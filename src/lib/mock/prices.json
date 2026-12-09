@@ -1,0 +1,22 @@
+{
+  "currency": "USD",
+  "freeMinutesPerDay": 15,
+  "plans": [
+    {
+      "id": "monthly",
+      "interval": "month",
+      "price": 9.99,
+      "billedAs": "$9.99 every month",
+      "cancelNote": "Cancel anytime in Settings. You keep access until the end of the month."
+    },
+    {
+      "id": "yearly",
+      "interval": "year",
+      "price": 59.99,
+      "pricePerMonth": 5.0,
+      "billedAs": "$59.99 once a year",
+      "savingsPercent": 50,
+      "cancelNote": "Cancel anytime in Settings. We remind you 7 days before renewal."
+    }
+  ]
+}

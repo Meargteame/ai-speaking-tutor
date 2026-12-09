@@ -1,0 +1,42 @@
+{
+  "scenarioId": "job-interview",
+  "tutorName": "Maya",
+  "level": "B1",
+  "turns": [
+    {
+      "id": "t1",
+      "speaker": "tutor",
+      "text": "Hi! Let's practise a job interview. Tell me about a project you're proud of. Take your time."
+    },
+    {
+      "id": "t2",
+      "speaker": "learner",
+      "heard": "Last year I have lead a team of five people for launch our app.",
+      "correction": {
+        "original": "Last year I have lead a team of five people for launch our app.",
+        "corrected": "Last year I led a team of five people to launch our app.",
+        "changes": [
+          { "from": "have lead", "to": "led" },
+          { "from": "for launch", "to": "to launch" }
+        ],
+        "tip": "Use the past simple for a finished time like \"last year\"."
+      }
+    },
+    {
+      "id": "t3",
+      "speaker": "tutor",
+      "text": "Great example! What was the hardest part of that project?"
+    },
+    {
+      "id": "t4",
+      "speaker": "learner",
+      "heard": "The hardest part was to keep everyone motivated when the deadline moved.",
+      "correction": null
+    },
+    {
+      "id": "t5",
+      "speaker": "tutor",
+      "text": "That's a very natural answer. How did you keep the team motivated?"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+/*
+ * Tailwind ↔ token mapping.
+ *
+ * `inline reference` means: utilities compile straight to var(--token)
+ * (so theme switches and nested [data-theme] scopes just work), and Tailwind
+ * emits no theme variables of its own. tokens.css stays the only place
+ * values are defined.
+ *
+ * Tailwind's default palette, type scale, radii and shadows are cleared with
+ * `initial`, so a stray `bg-blue-500` or `rounded-3xl` simply won't compile.
+ * Use the token-backed names below instead.
+ */
+@theme inline reference {
+  /* Colours → bg-surface, text-ink, border-line, bg-primary, text-on-primary… */
+  --color-*: initial;
+  --color-bg: var(--color-bg);
+  --color-surface: var(--color-surface);
+  --color-surface-2: var(--color-surface-2);
+  --color-ink: var(--color-ink);
+  --color-ink-muted: var(--color-ink-muted);
+  --color-line: var(--color-line);
+  --color-overlay: var(--color-overlay);
+  --color-primary: var(--color-primary);
+  --color-on-primary: var(--color-on-primary);
+  --color-primary-soft: var(--color-primary-soft);
+  --color-accent: var(--color-accent);
+  --color-on-accent: var(--color-on-accent);
+  --color-accent-soft: var(--color-accent-soft);
+  --color-success: var(--color-success);
+  --color-success-soft: var(--color-success-soft);
+  --color-warning: var(--color-warning);
+  --color-warning-soft: var(--color-warning-soft);
+  --color-danger: var(--color-danger);
+  --color-danger-soft: var(--color-danger-soft);
+  --color-correction: var(--color-correction);
+  --color-correction-soft: var(--color-correction-soft);
+  --color-focus: var(--color-focus);
+
+  /* Fonts → font-sans, font-display, font-mono */
+  --font-*: initial;
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+  --font-mono: var(--font-mono);
+
+  /* Type scale → text-xs … text-4xl (each sets its paired line height) */
+  --text-*: initial;
+  --text-xs: var(--text-xs);
+  --text-xs--line-height: var(--leading-xs);
+  --text-sm: var(--text-sm);
+  --text-sm--line-height: var(--leading-sm);
+  --text-md: var(--text-md);
+  --text-md--line-height: var(--leading-md);
+  --text-lg: var(--text-lg);
+  --text-lg--line-height: var(--leading-lg);
+  --text-xl: var(--text-xl);
+  --text-xl--line-height: var(--leading-xl);
+  --text-2xl: var(--text-2xl);
+  --text-2xl--line-height: var(--leading-2xl);
+  --text-3xl: var(--text-3xl);
+  --text-3xl--line-height: var(--leading-3xl);
+  --text-4xl: var(--text-4xl);
+  --text-4xl--line-height: var(--leading-4xl);
+
+  /* Weights → font-regular, font-medium, font-semibold, font-bold */
+  --font-weight-*: initial;
+  --font-weight-regular: var(--weight-regular);
+  --font-weight-medium: var(--weight-medium);
+  --font-weight-semibold: var(--weight-semibold);
+  --font-weight-bold: var(--weight-bold);
+
+  /* Spacing: p-4 = 4 × --space-unit (16px). Keep to the 4px grid. */
+  --spacing: var(--space-unit);
+
+  /* Radius → rounded-sm/md/lg/xl/full */
+  --radius-*: initial;
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-full: var(--radius-full);
+
+  /* Shadows → shadow-sm/md/lg */
+  --shadow-*: initial;
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+
+  /* Motion → duration-fast/base/slow, ease-standard/emphasized */
+  --ease-*: initial;
+  --ease-standard: var(--ease-standard);
+  --ease-emphasized: var(--ease-emphasized);
+
+  /* Sizes → min-h-tap, min-w-tap, size-tap, max-w-app */
+  --spacing-tap: var(--tap-min);
+  --container-app: var(--app-max-width);
+}
+
+/* Duration utilities read the motion tokens (and so honour reduced motion). */
+@utility duration-fast {
+  transition-duration: var(--duration-fast);
+}
+@utility duration-base {
+  transition-duration: var(--duration-base);
+}
+@utility duration-slow {
+  transition-duration: var(--duration-slow);
+}
+
+/* Safe-area padding helpers for standalone (installed) mode. */
+@utility pt-safe {
+  padding-top: var(--safe-top);
+}
+@utility pb-safe {
+  padding-bottom: var(--safe-bottom);
+}
+@utility px-safe {
+  padding-left: var(--safe-left);
+  padding-right: var(--safe-right);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    min-height: 100dvh;
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: var(--text-md);
+    line-height: var(--leading-md);
+    -webkit-font-smoothing: antialiased;
+    /*
+     * Installed PWA has no browser chrome: keep content clear of the notch.
+     * The BOTTOM inset is left to each screen (use `pb-safe`) so docks and
+     * bottom bars can paint their background under the home indicator.
+     */
+    padding: var(--safe-top) var(--safe-right) 0 var(--safe-left);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  /* Belt and braces for any animation not driven by the duration tokens. */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

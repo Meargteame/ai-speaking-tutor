@@ -1,0 +1,39 @@
+{
+  "sessionId": "s-2026-12-09-01",
+  "scenarioId": "job-interview",
+  "durationMinutes": 8,
+  "overall": 72,
+  "scores": {
+    "pronunciation": 68,
+    "fluency": 75,
+    "grammar": 71
+  },
+  "topFixes": [
+    {
+      "id": "f1",
+      "category": "grammar",
+      "title": "Past simple for finished time",
+      "youSaid": "Last year I have lead a team.",
+      "tryInstead": "Last year I led a team.",
+      "why": "\"Last year\" is finished, so use the past simple, not the present perfect."
+    },
+    {
+      "id": "f2",
+      "category": "pronunciation",
+      "title": "The \"th\" sound in \"three\"",
+      "youSaid": "tree years",
+      "tryInstead": "three years",
+      "why": "Put your tongue lightly between your teeth and push air out."
+    },
+    {
+      "id": "f3",
+      "category": "fluency",
+      "title": "Fewer long pauses",
+      "youSaid": "I was... um... responsible for... the design.",
+      "tryInstead": "I was responsible for the design.",
+      "why": "Short fillers like \"so\" or \"well\" buy you time without breaking the sentence."
+    }
+  ],
+  "minutesUsedToday": 8,
+  "minutesLimitToday": 15
+}
