@@ -1,30 +1,8 @@
 [
-  {
-    "id": "job-interview",
-    "title": "Job interview",
-    "description": "Answer common questions and talk about your experience.",
-    "minutes": 10,
-    "level": "B1"
-  },
-  {
-    "id": "meeting",
-    "title": "Team meeting",
-    "description": "Give an update, agree and disagree politely.",
-    "minutes": 8,
-    "level": "B1"
-  },
-  {
-    "id": "travel",
-    "title": "Travel",
-    "description": "Check in, ask for directions and order food.",
-    "minutes": 6,
-    "level": "A2"
-  },
-  {
-    "id": "ielts-speaking",
-    "title": "IELTS Speaking",
-    "description": "Practise Parts 1–3 with timed answers.",
-    "minutes": 14,
-    "level": "B2"
-  }
+  { "id": "job-interview", "key": "jobInterview", "topic": "work", "minutes": 10, "level": "B1" },
+  { "id": "team-meeting", "key": "teamMeeting", "topic": "work", "minutes": 8, "level": "B1" },
+  { "id": "cafe", "key": "cafe", "topic": "daily", "minutes": 5, "level": "A2" },
+  { "id": "small-talk", "key": "smallTalk", "topic": "daily", "minutes": 8, "level": "B1" },
+  { "id": "airport", "key": "airport", "topic": "travel", "minutes": 6, "level": "A2" },
+  { "id": "hotel", "key": "hotel", "topic": "travel", "minutes": 6, "level": "A2" }
 ]

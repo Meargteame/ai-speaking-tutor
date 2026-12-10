@@ -6,7 +6,9 @@
     {
       "id": "t1",
       "speaker": "tutor",
-      "text": "Hi! Let's practise a job interview. Tell me about a project you're proud of. Take your time."
+      "text": "Hi! Let's practise a job interview. Tell me about a project you're proud of. Take your time.",
+      "focusPhrase": "a project you're proud of",
+      "hint": "One project I'm proud of is…"
     },
     {
       "id": "t2",
@@ -19,24 +21,44 @@
           { "from": "have lead", "to": "led" },
           { "from": "for launch", "to": "to launch" }
         ],
-        "tip": "Use the past simple for a finished time like \"last year\"."
+        "tip": "\"Last year\" is finished time, so use the past simple: led."
       }
     },
     {
       "id": "t3",
       "speaker": "tutor",
-      "text": "Great example! What was the hardest part of that project?"
+      "text": "Great example! What was the hardest part of that project?",
+      "focusPhrase": "the hardest part",
+      "hint": "The hardest part was…"
     },
     {
       "id": "t4",
       "speaker": "learner",
-      "heard": "The hardest part was to keep everyone motivated when the deadline moved.",
+      "heard": "The hardest part was keeping everyone motivated when the deadline moved.",
       "correction": null
     },
     {
       "id": "t5",
       "speaker": "tutor",
-      "text": "That's a very natural answer. How did you keep the team motivated?"
+      "text": "That's a very natural answer. How did you keep the team motivated?",
+      "focusPhrase": "keep the team motivated",
+      "hint": "I kept the team motivated by…"
+    },
+    {
+      "id": "t6",
+      "speaker": "learner",
+      "heard": "I keeped everyone updated every morning and we celebrated small wins.",
+      "correction": {
+        "original": "I keeped everyone updated every morning and we celebrated small wins.",
+        "corrected": "I kept everyone updated every morning and we celebrated small wins.",
+        "changes": [{ "from": "keeped", "to": "kept" }],
+        "tip": "\"Keep\" is irregular: keep, kept, kept."
+      }
+    },
+    {
+      "id": "t7",
+      "speaker": "tutor",
+      "text": "Celebrating small wins is a strong answer. That's all for today. Well done!"
     }
   ]
 }

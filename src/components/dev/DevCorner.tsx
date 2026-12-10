@@ -1,16 +1,19 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
+import { Icon } from "@/components/ui/Icon";
 import { themes, useTheme } from "@/hooks/useTheme";
 import { useLocale } from "@/hooks/useLocale";
 import { isLocale, localeNames, locales } from "@/lib/i18n";
 import { cx } from "@/lib/cx";
 
 /**
- * Development-only quick switchers for theme and language. Pinned to the
- * right edge, vertically centred: every real corner of a phone screen is
- * taken by app UI (back button, header actions, mic dock, bottom nav).
- * Hide it by setting NEXT_PUBLIC_DEV_CORNER=off.
+ * Development-only quick switchers for theme and language. On a phone it's
+ * pinned to the right edge, vertically centred: every real corner is taken by
+ * app UI (back button, header actions, mic dock). On desktop it drops to the
+ * lower right, clear of side-panel content. Hide it with
+ * NEXT_PUBLIC_DEV_CORNER=off.
  */
 export function DevCorner() {
   const [open, setOpen] = useState(false);
@@ -21,7 +24,7 @@ export function DevCorner() {
 
   return (
     <div
-      className="fixed top-1/2 right-[var(--safe-right)] z-50 flex -translate-y-1/2 flex-row-reverse items-center gap-2"
+      className="fixed top-1/2 right-[var(--safe-right)] z-50 flex -translate-y-1/2 flex-row-reverse items-center gap-2 lg:top-auto lg:bottom-6 lg:translate-y-0 lg:items-end"
     >
       {open && (
         <div
@@ -62,6 +65,20 @@ export function DevCorner() {
               ))}
             </select>
           </label>
+
+          <nav aria-label={t.index.screensHeading} className="mt-3">
+            <p className="mb-1 font-semibold text-ink-muted">{t.index.screensHeading}</p>
+            <div className="grid grid-cols-2 gap-1">
+              {[["/welcome","welcome"],["/level-test","levelTest"],["/home","home"],["/conversation","conversation"],["/report","report"],["/paywall","paywall"],["/install","install"],["/open-in-browser","openInBrowser"]].map(([href,key]) => (
+                <Link key={href} href={href} className="flex min-h-tap items-center rounded-md bg-surface-2 px-2 text-xs font-semibold text-ink hover:bg-primary-soft">
+                  {t.screens[key as keyof typeof t.screens]}
+                </Link>
+              ))}
+              <Link href="/gallery" className="col-span-2 flex min-h-tap items-center rounded-md bg-surface-2 px-2 text-xs font-semibold text-ink hover:bg-primary-soft">
+                {t.gallery.title}
+              </Link>
+            </div>
+          </nav>
         </div>
       )}
 
@@ -71,9 +88,9 @@ export function DevCorner() {
         aria-expanded={open}
         aria-controls="dev-corner-panel"
         aria-label={open ? t.dev.close : t.dev.open}
-        className="size-tap rounded-l-full border border-r-0 border-line bg-surface text-lg text-ink opacity-80 shadow-md hover:opacity-100"
+        className="grid size-tap place-items-center rounded-l-full border border-r-0 border-line bg-surface text-ink opacity-80 shadow-md hover:opacity-100"
       >
-        <span aria-hidden="true">{open ? "✕" : "⚙"}</span>
+        <Icon name={open ? "close" : "settings"} />
       </button>
     </div>
   );

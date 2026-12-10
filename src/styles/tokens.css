@@ -1,149 +1,135 @@
 /*
- * DESIGN TOKENS: the single source of truth for every visual value.
- *
- * - Components never hard-code colours, sizes, radii, shadows or timings.
- *   They use Tailwind utilities (mapped to these variables in
- *   src/app/globals.css) or var(--token) directly.
- * - Light values live on :root / [data-theme="light"], dark overrides on
- *   [data-theme="dark"]. Because the overrides are attribute-scoped, any
- *   element can force a theme for its subtree (the gallery uses this to show
- *   light and dark side by side).
- * - This is a NEUTRAL STARTER palette. It will be replaced once a visual
- *   direction is chosen; keep token NAMES stable so components don't change.
+ * DESIGN TOKENS: ENQOR design system (applied 2026-12-09).
+ * Warm off-white, near-black ink, one blue (#1450e6) for actions, colour only
+ * for meaning, 1px borders instead of shadows, Instrument Sans 400/500.
  */
 
 :root,
 [data-theme="light"] {
   color-scheme: light;
 
-  /* ---------- Colour: surfaces & text ---------- */
-  --color-bg: #f6f6f4;            /* app background */
-  --color-surface: #ffffff;       /* cards, sheets, bubbles */
-  --color-surface-2: #ececea;     /* subtle fills, chips, tracks */
-  --color-ink: #1b1b1a;           /* primary text */
-  --color-ink-muted: #5c5c58;     /* secondary text (AA on bg + surface) */
-  --color-line: #dcdcd8;          /* borders, dividers */
-  --color-overlay: rgb(20 20 18 / 0.45); /* sheet / modal scrim */
+  /* ENQOR: warm off-white page, black-ish ink, one blue for actions. */
+  --color-bg: #fcfaf5;
+  --color-surface: #ffffff;
+  --color-surface-2: #f5f2ea;     /* paper: tracks, hover, chips, footers */
+  --color-ink: #252525;
+  --color-ink-muted: #5c5757;
+  --color-faint: #7d7777;
+  --color-line: #e7e3da;
+  --color-rule: #efebe3;
+  --color-control: #d6d1c6;
+  --color-overlay: rgb(37 37 37 / 0.45);
 
-  /* ---------- Colour: brand & roles ---------- */
-  --color-primary: #2d4fb3;
+  --color-primary: #1450e6;
+  --color-primary-hover: #0f40c0;
   --color-on-primary: #ffffff;
-  --color-primary-soft: #e3e9f8;
-  --color-accent: #b4532a;        /* the "speak" colour (mic) */
+  --color-primary-soft: #eaf0fd;
+  --color-accent: #1450e6;
   --color-on-accent: #ffffff;
-  --color-accent-soft: #f7e6dd;
+  --color-accent-soft: #eaf0fd;
+  --color-live: #19c46a;
 
-  /* ---------- Colour: feedback ---------- */
-  --color-success: #1f7a4d;
-  --color-success-soft: #dff1e7;
-  --color-warning: #8a5a00;
-  --color-warning-soft: #fbefd6;
-  --color-danger: #b42318;
-  --color-danger-soft: #fbe4e1;
-  --color-correction: #8a4b00;    /* inline correction text */
-  --color-correction-soft: #fff2de;
+  --color-success: #0b6b34;
+  --color-success-soft: #e4f4ea;
+  --color-warning: #9a5b00;
+  --color-warning-soft: #fbeedd;
+  --color-danger: #c4232f;
+  --color-danger-soft: #fdecee;
+  --color-correction: #0b6b34;
+  --color-correction-soft: #e4f4ea;
 
-  --color-focus: #2d4fb3;         /* focus ring */
+  --color-focus: #1246cc;
 
-  /* ---------- Typography ---------- */
-  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-display: var(--font-sans);
-  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --color-accent-ink: #1246cc;
+  --color-bubble-learner: #f5f2ea;
+  --color-meter: #1246cc;
+  --color-glow: transparent;
+  --color-companion: #1450e6;
+  --color-companion-ink: #ffffff;
+  --color-dock: #ffffff;
+  --color-on-dock: #252525;
 
-  /* Type scale (rem; 1rem = 16px). Line heights pair with each step. */
-  --text-xs: 0.75rem;   --leading-xs: 1rem;
-  --text-sm: 0.875rem;  --leading-sm: 1.25rem;
-  --text-md: 1rem;      --leading-md: 1.5rem;
-  --text-lg: 1.125rem;  --leading-lg: 1.625rem;
-  --text-xl: 1.25rem;   --leading-xl: 1.75rem;
-  --text-2xl: 1.5rem;   --leading-2xl: 2rem;
-  --text-3xl: 1.875rem; --leading-3xl: 2.25rem;
-  --text-4xl: 2.25rem;  --leading-4xl: 2.625rem;
+  /* Category tints (ENQOR): peach=enquiry, mint=visit, butter=quote, lilac=auto */
+  --color-pastel-peach: #fbeedd;
+  --color-pastel-peach-2: #f9e2d2;
+  --color-pastel-mint: #d9f1ef;
+  --color-pastel-mint-2: #cdebe8;
+  --color-pastel-butter: #ecf3d2;
+  --color-pastel-butter-2: #e2ecc2;
+  --color-pastel-lilac: #efe9fb;
+  --color-pastel-lilac-2: #e6dcfa;
+  --color-hero-from: #eaf0fd;
+  --color-hero-to: #dbe6fb;
 
+  --shadow-color: 37 37 37;
+
+  --glass-fill: var(--color-surface);
+  --glass-fill-solid: var(--color-surface);
+  --glass-blur: 0px;
+  --glass-saturate: 100%;
+  --glass-border: var(--color-line);
+  --glass-highlight: transparent;
+
+  --font-sans: var(--font-display-face), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display-face), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-display-face), ui-sans-serif, system-ui, sans-serif;
+
+  /* Type scale (ENQOR): body 15/24, page title 32, big numbers up to 34. */
+  --text-xs: 0.75rem;     --leading-xs: 1rem;
+  --text-sm: 0.8125rem;   --leading-sm: 1.25rem;
+  --text-md: 0.9375rem;   --leading-md: 1.5rem;
+  --text-lg: 1rem;        --leading-lg: 1.5rem;
+  --text-xl: 1.125rem;    --leading-xl: 1.625rem;
+  --text-2xl: 1.375rem;   --leading-2xl: 1.75rem;
+  --text-3xl: 1.75rem;    --leading-3xl: 1.75rem;
+  --text-4xl: 2rem;       --leading-4xl: 2.2rem;
+  --text-5xl: 2rem;       --leading-5xl: 2.2rem;
+  --text-6xl: 2.125rem;   --leading-6xl: 2.3rem;
+  --text-7xl: 2.125rem;   --leading-7xl: 2.3rem;
+  --text-8xl: 2.125rem;   --leading-8xl: 2.3rem;
+
+  /* ENQOR uses 400 and 500 only. */
   --weight-regular: 400;
   --weight-medium: 500;
-  --weight-semibold: 600;
-  --weight-bold: 700;
+  --weight-semibold: 500;
+  --weight-bold: 500;
+  --weight-extrabold: 500;
+  --weight-black: 500;
 
-  /* ---------- Spacing (4px grid) ---------- */
-  --space-unit: 0.25rem; /* Tailwind's p-1 = 1 unit, p-4 = 4 units = 16px */
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-5: 1.25rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
-  --space-10: 2.5rem;
-  --space-12: 3rem;
-  --space-16: 4rem;
+  --space-unit: 0.25rem;
+  --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
+  --space-5: 1.25rem; --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem;
+  --space-12: 3rem; --space-16: 4rem;
 
-  /* ---------- Radius ---------- */
+  /* Radius (ENQOR): fields 8, panels 12, tiles 18, pills full. Never 0. */
   --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 14px;
-  --radius-xl: 20px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 18px;
+  --radius-3xl: 18px;
   --radius-full: 9999px;
+  --radius-card: 12px;
+  --radius-bubble: 12px;
+  --radius-device: 18px;
 
-  /* ---------- Shadows ---------- */
-  --shadow-sm: 0 1px 2px rgb(20 20 18 / 0.06);
-  --shadow-md: 0 2px 4px rgb(20 20 18 / 0.05), 0 6px 16px rgb(20 20 18 / 0.07);
-  --shadow-lg: 0 8px 32px rgb(20 20 18 / 0.14);
-
-  /* ---------- Motion ---------- */
-  --duration-fast: 120ms;
-  --duration-base: 200ms;
-  --duration-slow: 320ms;
-  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
-  --ease-emphasized: cubic-bezier(0.3, 0, 0, 1.2);
-
-  /* ---------- Layout & accessibility ---------- */
-  --tap-min: 44px;            /* minimum tap target */
-  --app-max-width: 430px;     /* mobile column width */
-  --safe-top: env(safe-area-inset-top, 0px);
-  --safe-right: env(safe-area-inset-right, 0px);
-  --safe-bottom: env(safe-area-inset-bottom, 0px);
-  --safe-left: env(safe-area-inset-left, 0px);
-}
-
-[data-theme="dark"] {
-  color-scheme: dark;
-
-  --color-bg: #121211;
-  --color-surface: #1c1c1b;
-  --color-surface-2: #282826;
-  --color-ink: #f1f1ee;
-  --color-ink-muted: #a9a9a3;
-  --color-line: #34342f;
-  --color-overlay: rgb(0 0 0 / 0.6);
-
-  --color-primary: #8eaaf5;
-  --color-on-primary: #0c1a3d;
-  --color-primary-soft: #1d2a4d;
-  --color-accent: #f0956c;
-  --color-on-accent: #2a1205;
-  --color-accent-soft: #3d2519;
-
-  --color-success: #6fd3a0;
-  --color-success-soft: #173426;
-  --color-warning: #f3c063;
-  --color-warning-soft: #3a2c10;
-  --color-danger: #ff9b8f;
-  --color-danger-soft: #3f1d19;
-  --color-correction: #ffc37a;
-  --color-correction-soft: #3a2a12;
-
-  --color-focus: #8eaaf5;
-
-  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4);
-  --shadow-md: 0 2px 8px rgb(0 0 0 / 0.45);
-  --shadow-lg: 0 8px 32px rgb(0 0 0 / 0.6);
+  /* No drop shadows: depth is a 1px border ring. Only floating things shadow. */
+  --shadow-sm: 0 0 0 1px var(--color-line);
+  --shadow-raise: 0 0 0 1px var(--color-line);
+  --shadow-md: 0 0 0 1px var(--color-line);
+  --shadow-lg: 0 0 0 1px var(--color-line);
+  --shadow-float: 0 0 0 1px var(--color-line), 0 8px 24px -12px rgb(0 0 0 / 0.6);
+  --shadow-pop: 0 0 0 1px var(--color-control);
+  --shadow-glow: inset 0 0 0 1px rgb(0 0 0 / 0.3), inset 0 2px 0 #2c4fb0;
+  --shadow-glass: 0 0 0 1px var(--color-line);
+  --grain-opacity: 0;
 }
 
 /* Reduced motion: collapse all durations so every transition is instant. */
 @media (prefers-reduced-motion: reduce) {
   :root {
     --duration-fast: 0ms;
+    --duration-press: 0ms;
     --duration-base: 0ms;
     --duration-slow: 0ms;
   }

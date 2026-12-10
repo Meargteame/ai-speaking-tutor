@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { ScreenShell } from "@/components/layout/ScreenShell";
+import { LevelTestScreen } from "@/components/onboarding/LevelTestScreen";
 
 export const metadata: Metadata = { title: "Voice level test" };
 
-export default function LevelTestPage() {
-  return <ScreenShell screen="levelTest" />;
+export default function Page() {
+  return <LevelTestScreen />;
 }

@@ -1,8 +1,6 @@
-import type { Metadata } from "next";
-import { ScreenShell } from "@/components/layout/ScreenShell";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = { title: "Home" };
-
+/** Home and the landing page are one page now: it lives at "/". */
 export default function HomePage() {
-  return <ScreenShell screen="home" />;
+  redirect("/");
 }

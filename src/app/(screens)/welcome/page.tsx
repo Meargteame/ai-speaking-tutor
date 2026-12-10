@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { ScreenShell } from "@/components/layout/ScreenShell";
+import { WelcomeScreen } from "@/components/onboarding/WelcomeScreen";
 
 export const metadata: Metadata = { title: "Welcome" };
 
-export default function WelcomePage() {
-  return <ScreenShell screen="welcome" />;
+export default function Page() {
+  return <WelcomeScreen />;
 }

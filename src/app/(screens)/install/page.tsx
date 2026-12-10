@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { ScreenShell } from "@/components/layout/ScreenShell";
+import { InstallScreen } from "@/components/onboarding/InstallScreen";
 
 export const metadata: Metadata = { title: "Add to Home Screen" };
 
-export default function InstallPage() {
-  return <ScreenShell screen="install" />;
+export default function Page() {
+  return <InstallScreen />;
 }

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { ScreenShell } from "@/components/layout/ScreenShell";
+import { PaywallScreen } from "@/components/paywall/PaywallScreen";
 
 export const metadata: Metadata = { title: "Plans & pricing" };
 
 export default function PaywallPage() {
-  return <ScreenShell screen="paywall" />;
+  return <PaywallScreen />;
 }

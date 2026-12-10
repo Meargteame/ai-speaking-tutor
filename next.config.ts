@@ -5,6 +5,9 @@ const nextConfig: NextConfig = {
   // (e.g. http://192.168.1.20:3000). Next 16 blocks dev assets for any
   // hostname other than localhost unless it's listed here. Dev-only setting.
   allowedDevOrigins: ["192.168.*.*", "10.*.*.*"],
+  // Hide the idle "N" badge: on a phone it sits on top of the mic dock.
+  // Compile and runtime errors still show up.
+  devIndicators: false,
   cacheComponents: true,
   partialPrefetching: true,
   turbopack: {

@@ -8,7 +8,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Speaking Tutor",
     short_name: "Tutor",
     description: "Practise speaking English out loud with an AI tutor.",
-    start_url: "/",
+    start_url: "/home",
     scope: "/",
     display: "standalone",
     orientation: "portrait",

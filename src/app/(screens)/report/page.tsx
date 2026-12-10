@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { ScreenShell } from "@/components/layout/ScreenShell";
+import { ReportScreen } from "@/components/report/ReportScreen";
 
 export const metadata: Metadata = { title: "Session report" };
 
 export default function ReportPage() {
-  return <ScreenShell screen="report" />;
+  return <ReportScreen />;
 }

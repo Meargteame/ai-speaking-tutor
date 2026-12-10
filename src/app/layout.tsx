@@ -1,19 +1,12 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
 import { DevCorner } from "@/components/dev/DevCorner";
 import { InlineScript } from "@/components/layout/InlineScript";
 import { STORAGE_KEYS } from "@/lib/htmlAttributeStore";
 import { locales } from "@/lib/i18n";
+import { display } from "@/styles/fonts";
 import { pwaColors } from "@/styles/pwaColors";
 import "./globals.css";
 
-// Neutral starter font. Subsets include Vietnamese and Latin Extended so all
-// five launch languages render with the same face (no fallback glyphs).
-const inter = Inter({
-  variable: "--font-inter",
-  subsets: ["latin", "latin-ext", "vietnamese"],
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: { default: "Speaking Tutor: UI playground", template: "%s · Speaking Tutor" },
@@ -34,20 +27,25 @@ export const viewport: Viewport = {
 /**
  * Runs before first paint: applies the saved (or system) theme and saved
  * language to <html> so there's no light→dark flash. React hooks then read
- * these attributes (see src/lib/htmlAttributeStore.ts).
+ * these attributes (see src/lib/htmlAttributeStore.ts). `?theme=dark` and
+ * `?lang=vi` in the URL override them for that visit without saving, so a
+ * link can open a page in a given theme or language (handy on a phone).
  */
 const preHydrationScript = `(function(){try{
 var d=document.documentElement;
 var t=localStorage.getItem(${JSON.stringify(STORAGE_KEYS.theme)});
 if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}
+var q=new URLSearchParams(location.search);
+if(q.get("theme")==="light"||q.get("theme")==="dark"){t=q.get("theme");}
 d.setAttribute("data-theme",t);
 var l=localStorage.getItem(${JSON.stringify(STORAGE_KEYS.locale)});
+if(q.get("lang")){l=q.get("lang");}
 if(${JSON.stringify(locales)}.indexOf(l)>-1){d.setAttribute("lang",l);}
 }catch(e){}})();`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" data-theme="light" className={inter.variable} suppressHydrationWarning>
+    <html lang="en" data-theme="light" className={`${display.variable}`} suppressHydrationWarning>
       <head>
         <InlineScript html={preHydrationScript} />
       </head>

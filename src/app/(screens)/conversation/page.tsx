@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { ScreenShell } from "@/components/layout/ScreenShell";
+import { ConversationScreen } from "@/components/conversation/ConversationScreen";
 
-export const metadata: Metadata = { title: "Live conversation" };
+export const metadata: Metadata = { title: "Conversation" };
 
 export default function ConversationPage() {
-  return <ScreenShell screen="conversation" />;
+  return <ConversationScreen />;
 }
