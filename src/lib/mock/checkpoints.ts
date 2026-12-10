@@ -6,6 +6,9 @@ export type Turn = { waiter: string; en: string; you: string; hint?: string; not
 export type CheckpointDef = {
   title: string;
   who: string;
+  kind: "maya" | "pip" | "sunny" | "momo";
+  prop?: "coffee" | "key" | "heart" | "suitcase";
+  tint: string;
   scene: string;
   headline: string;
   tasks: { id: string; label: string; doneWhen: string }[];
@@ -20,6 +23,9 @@ export type CheckpointDef = {
 const cafeDef: CheckpointDef = {
   title: cafe.title,
   who: "the waiter",
+  kind: "sunny",
+  prop: "coffee",
+  tint: "var(--tint-peach)",
   scene: cafe.scene,
   headline: "You can order at a café",
   tasks: [...cafe.tasks],
@@ -34,6 +40,9 @@ const cafeDef: CheckpointDef = {
 const streetDef: CheckpointDef = {
   title: "Getting around",
   who: "a passer-by",
+  kind: "pip",
+  prop: "suitcase",
+  tint: "var(--tint-green)",
   scene: "You are in a small town and you need the station. Ask the way, follow the answer, ask if it is far, and buy a ticket.",
   headline: "You can ask for and follow directions",
   tasks: [
@@ -58,6 +67,9 @@ const streetDef: CheckpointDef = {
 const partyDef: CheckpointDef = {
   title: "Talking about yourself",
   who: "a new friend",
+  kind: "momo",
+  prop: "heart",
+  tint: "var(--tint-pink)",
   scene: "You are at a small party and meet someone new. Talk about your family, your work and your hobbies, and ask them a question.",
   headline: "You can talk about yourself",
   tasks: [

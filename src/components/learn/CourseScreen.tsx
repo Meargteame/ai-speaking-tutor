@@ -20,13 +20,34 @@ const glyphs: IconName[] = ["sparkle", "mic", "chat", "hint"];
 type NodeState = "done" | "current" | "todo" | "locked";
 
 export function CourseScreen() {
-  const { units } = useCourse();
+  const { units, onboarded } = useCourse();
   // Start where the learner is: the current unit first, then what comes next, finished units last.
   const ordered = [...units.filter((u) => u.status === "current"), ...units.filter((u) => u.status === "locked")];
   const finished = units.filter((u) => u.status === "done");
   return (
     <AppPage current="learn" rail={<Rail />}>
-      <div className="grid gap-10">
+      {!onboarded && ordered.length > 0 && (
+        <section className="mb-8 flex flex-wrap items-center gap-4 rounded-[28px] border-2 border-line px-5 py-4 shadow-[0_4px_0_var(--color-line)]" style={{ background: "linear-gradient(120deg, var(--tint-blue), var(--tint-peach))" }}>
+          <Buddy kind="maya" mood="grin" pose="wave" className="w-24 shrink-0" />
+          <div className="min-w-[12rem] flex-1">
+            <h2 className="font-display text-3xl leading-tight">Welcome! Let’s set up your course</h2>
+            <p className="mt-1">Tell Maya your goal and how much time you have. It takes about 2 minutes.</p>
+          </div>
+          <Link href="/onboarding" className={buttonClasses("primary", "xl")}>Set it up</Link>
+        </section>
+      )}
+      {ordered.length === 0 && (
+        <section className="mb-8 rounded-[28px] border-2 border-line px-6 py-8 text-center shadow-[0_4px_0_var(--color-line)]" style={{ background: "linear-gradient(120deg, var(--tint-yellow), var(--tint-peach))" }}>
+          <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="mx-auto w-40" />
+          <h2 className="mt-3 font-display text-4xl text-balance">You finished level A1!</h2>
+          <p className="mx-auto mt-2 max-w-[30rem] text-lg">Every unit is done. Look back at everything you can now do, or keep your phrases fresh with a review.</p>
+          <div className="mt-5 flex flex-wrap justify-center gap-3">
+            <Link href="/progress" className={buttonClasses("primary", "xl")}>See what I can do</Link>
+            <Link href="/review" className={buttonClasses("secondary", "xl")}>Review phrases</Link>
+          </div>
+        </section>
+      )}
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-10">
         {ordered.map((u) => <UnitPath key={u.id} u={u} i={u.id - 1} />)}
         {finished.length > 0 && (
           <section aria-labelledby="completed" className="grid gap-3">
@@ -76,7 +97,7 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
           const st = state(k);
           return (
             <li key={n.label} className="relative" style={{ transform: `translateX(${wiggle[k % wiggle.length]}px)` }}>
-              <PathNode state={st} check={n.kind === "check"} label={n.label} index={k + 1} glyph={glyphs[k % glyphs.length]} preview={!locked && n.kind === "check"} />
+              <PathNode state={st} check={n.kind === "check"} label={n.label} index={k + 1} glyph={glyphs[k % glyphs.length]} preview={!locked && n.kind === "check"} colour={unitColour[i]} shade={unitShadow[i]} />
               {k % 4 === 2 && (
                 <div aria-hidden="true" className="pointer-events-none absolute top-1/2 hidden -translate-y-1/2 sm:block" style={{ [k % 8 < 4 ? "left" : "right"]: "calc(100% + 64px)", width: 112 }}>
                   <span style={{ position: "absolute", left: "50%", bottom: -8, width: 120, height: 34, transform: "translateX(-50%)", borderRadius: "50%", background: "var(--color-surface-2)", boxShadow: "0 4px 0 var(--color-line)" }} />
@@ -91,11 +112,11 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
   );
 }
 
-function PathNode({ state, check, label, index, glyph, preview }: { state: NodeState; check: boolean; label: string; index: number; glyph: IconName; preview: boolean }) {
+function PathNode({ state, check, label, index, glyph, preview, colour, shade }: { state: NodeState; check: boolean; label: string; index: number; glyph: IconName; preview: boolean; colour: string; shade: string }) {
   const look = {
     done: { bg: "#1a8f4c", sh: "#0f5f31", fg: "#ffffff" },
-    current: { bg: "#1450e6", sh: "#0a2c8a", fg: "#ffffff" },
-    todo: { bg: "#e7e3da", sh: "#cfc9bb", fg: "#8a8479" },
+    current: { bg: colour, sh: shade, fg: "#ffffff" },
+    todo: { bg: `color-mix(in srgb, ${colour} 20%, var(--color-surface))`, sh: `color-mix(in srgb, ${colour} 38%, var(--color-surface))`, fg: colour },
     locked: { bg: "#e7e3da", sh: "#cfc9bb", fg: "#8a8479" },
   }[state];
   const current = state === "current";
@@ -103,7 +124,7 @@ function PathNode({ state, check, label, index, glyph, preview }: { state: NodeS
   const href = check ? "/checkpoint" : "/lesson";
 
   const disc = check ? (
-    <span className="grid place-items-center transition-transform active:translate-y-1" style={{ width: 92, height: 92, filter: current ? "none" : preview || state === "done" ? "grayscale(0.85) opacity(0.8)" : "grayscale(1) opacity(0.55)" }}>
+    <span className="grid place-items-center transition-transform active:translate-y-1" style={{ width: 92, height: 92, filter: current || preview ? "none" : state === "done" ? "grayscale(0.4) opacity(0.9)" : "grayscale(1) opacity(0.55)" }}>
       <ClayIcon name="target" size={84} />
     </span>
   ) : (
@@ -250,7 +271,7 @@ function StatsBar() {
     <div ref={ref} className="relative">
       <div className="flex items-center justify-between gap-1" role="group" aria-label="Your stats">
         <Stat open={open} setOpen={setOpen} k="lang" label={`Course: ${course.language}`}><FlagTile /></Stat>
-        <Stat open={open} setOpen={setOpen} k="streak" label={`${today.streak} day streak`}><ClayIcon name="flame" size={40} /><span className="text-lg text-[#c05a10]">{today.streak}</span></Stat>
+        <Stat open={open} setOpen={setOpen} k="streak" label={`${today.streak} day streak`}><ClayIcon name="flame" size={40} className={today.practisedToday ? "animate-flicker" : undefined} /><span className="text-lg text-[#c05a10]">{today.streak}</span></Stat>
         <Stat open={open} setOpen={setOpen} k="min" label={`${today.goal - today.minutes} minutes left today`}><ClayIcon name="mic" size={40} /><span className="text-lg text-accent-ink">{today.goal - today.minutes}</span></Stat>
         <Stat open={open} setOpen={setOpen} k="book" label={`${progress.phrasesMastered} phrases mastered`}><ClayIcon name="book" size={40} /><span className="text-lg text-success">{progress.phrasesMastered}</span></Stat>
       </div>

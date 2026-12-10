@@ -3,14 +3,15 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { learner } from "@/lib/mock/data";
-import { AppHeader, TabBar, pageClass, type NavKey } from "@/components/layout/AppNav";
-import { Buddy } from "@/components/buddy/Buddy";
+import { TabBar, pageClass, type NavKey } from "@/components/layout/AppNav";
+import { Buddy, type BuddyKind } from "@/components/buddy/Buddy";
+import { useCourse } from "@/lib/progressStore";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { speak } from "@/lib/speak";
 
-export const panel = "rounded-[28px] border border-line bg-surface p-6";
+export const panel = "rounded-[24px] border-2 border-line bg-surface p-6 shadow-[0_4px_0_var(--color-line)]";
 
 const sideItems: { key?: NavKey; href: string; clay?: ClayIconName; label: string }[] = [
   { key: "learn", href: "/course", clay: "target", label: "Learn" },
@@ -30,7 +31,7 @@ export function Avatar({ size = 36 }: { size?: number }) {
   );
 }
 
-const itemClass = (on: boolean) => cx("flex h-14 w-full items-center gap-3 rounded-xl border px-3 text-left text-[14px] uppercase tracking-[0.06em] transition-colors", on ? "border-primary bg-primary-soft text-accent-ink" : "border-transparent text-ink-muted hover:bg-surface-2");
+const itemClass = (on: boolean) => cx("flex h-14 w-full items-center gap-3 rounded-2xl border-2 px-3 text-left text-[16px] font-bold tracking-[0.01em] transition-colors", on ? "border-primary bg-primary-soft text-accent-ink" : "border-transparent text-ink-muted hover:bg-surface-2");
 
 /** "More": a small menu with Settings and the other rarely used places. */
 function MoreMenu({ current }: { current: NavKey }) {
@@ -85,13 +86,45 @@ function Sidebar({ current }: { current: NavKey }) {
   );
 }
 
+/** Phone top bar: logo, a streak flame and today's minutes, and your avatar. */
+function PhoneTop() {
+  const { today } = useCourse();
+  const pill = "inline-flex h-11 items-center gap-1.5 rounded-2xl border-2 border-line bg-surface pr-3 pl-1.5 font-display text-lg shadow-[0_3px_0_var(--color-line)]";
+  return (
+    <header className={cx(pageClass, "flex items-center justify-between gap-2 pt-[calc(var(--safe-top)+0.75rem)]")}>
+      <Link href="/" className="flex items-center gap-1 whitespace-nowrap">
+        <Buddy kind="maya" blink={false} className="w-10" />
+        <span className="hidden font-display text-2xl text-accent-ink min-[430px]:inline">Talkly</span>
+      </Link>
+      <div className="flex min-w-0 items-center gap-2">
+        <p className={pill} aria-label={`${today.streak} day streak`}><ClayIcon name="flame" size={30} className={today.practisedToday ? "animate-flicker" : undefined} /><span style={{ color: "#c2410c" }}>{today.streak}</span></p>
+        <p className={pill} aria-label={`${today.minutes} of ${today.goal} minutes today`}><ClayIcon name="mic" size={30} /><span className="text-accent-ink">{today.minutes}/{today.goal}</span></p>
+        <Link href="/profile" aria-label="Profile"><Avatar size={44} /></Link>
+      </div>
+    </header>
+  );
+}
+
+/** Maya (or a friend) says something. A speech bubble beside a small mascot. */
+export function Coach({ say, kind = "maya", mood = "smile", pose = "wave", tone = "var(--tint-blue)" }: { say: ReactNode; kind?: BuddyKind; mood?: "smile" | "grin" | "calm"; pose?: "wave" | "cheer" | "rest"; tone?: string }) {
+  return (
+    <div className="flex items-end gap-3">
+      <Buddy kind={kind} mood={mood} pose={pose} className="w-20 shrink-0 sm:w-24" />
+      <div className="relative mb-3 rounded-[22px] border-2 border-line px-5 py-3 font-display text-xl leading-snug shadow-[0_4px_0_var(--color-line)] sm:text-2xl" style={{ background: tone }}>
+        {say}
+        <span aria-hidden="true" className="absolute bottom-4 -left-2.5 size-4 rotate-45 border-b-2 border-l-2 border-line" style={{ background: tone }} />
+      </div>
+    </div>
+  );
+}
+
 /** An app page: left sidebar (desktop), content column, optional right rail, phone header and tab bar. */
 export function AppPage({ current, children, rail, wide }: { current: NavKey; children: ReactNode; rail?: ReactNode; wide?: boolean }) {
   return (
     <div className="min-h-dvh lg:flex">
       <Sidebar current={current} />
       <div className="flex min-w-0 flex-1 flex-col">
-        <div className="lg:hidden"><AppHeader current={current} /></div>
+        <div className="lg:hidden"><PhoneTop /></div>
         <div className="flex flex-1 justify-center gap-8 px-5 pt-6 pb-10 lg:px-10 lg:pt-8">
           <main className="min-w-0 w-full" style={{ maxWidth: wide ? 1000 : 600 }}>{children}</main>
           {rail && <aside aria-label="Your day" className="sticky top-8 hidden shrink-0 self-start xl:block" style={{ width: 320 }}>{rail}</aside>}
@@ -115,9 +148,23 @@ export function PageTitle({ eyebrow, title, note, action }: { eyebrow?: string; 
   );
 }
 
+/** A page header with a mascot: a coloured card, a big title and a friendly line. */
+export function Banner({ title, note, kind = "maya", mood = "grin", pose = "wave", from = "var(--tint-blue)", to = "var(--tint-peach)", action }: { title: string; note?: string; kind?: BuddyKind; mood?: "smile" | "grin" | "calm"; pose?: "wave" | "cheer" | "rest"; from?: string; to?: string; action?: ReactNode }) {
+  return (
+    <section className="flex flex-wrap items-center gap-5 overflow-hidden rounded-[28px] border-2 border-line px-6 py-4 shadow-[0_4px_0_var(--color-line)]" style={{ background: `linear-gradient(120deg, ${from}, ${to})` }}>
+      <Buddy kind={kind} mood={mood} pose={pose} className="w-24 shrink-0 sm:w-32" />
+      <div className="min-w-[14rem] flex-1">
+        <h1 className="font-display text-4xl leading-[1.05] text-balance sm:text-5xl">{title}</h1>
+        {note && <p className="mt-2 max-w-[40rem] text-lg">{note}</p>}
+      </div>
+      {action}
+    </section>
+  );
+}
+
 /** Normal and slow audio for a phrase (browser voice). */
 export function AudioButtons({ text, className }: { text: string; className?: string }) {
-  const b = "inline-flex h-9 items-center gap-1.5 rounded-full bg-surface-2 px-3 text-[14px] text-ink transition-colors duration-fast hover:bg-primary-soft";
+  const b = "inline-flex h-10 items-center gap-1.5 rounded-xl border-2 border-line bg-surface px-3.5 text-[15px] font-bold text-accent-ink shadow-[0_3px_0_var(--color-line)] transition-[transform,box-shadow] duration-fast hover:bg-primary-soft active:translate-y-[3px] active:shadow-none";
   return (
     <span className={cx("inline-flex gap-2", className)}>
       <button type="button" onClick={() => speak(text)} className={b}>
@@ -133,21 +180,21 @@ export function AudioButtons({ text, className }: { text: string; className?: st
 /** Top bar for focused flows (lesson, checkpoint, onboarding): exit, title, progress. */
 export function FlowBar({ exit, title, progress, right }: { exit: string; title: string; progress: number; right?: ReactNode }) {
   return (
-    <header className="sticky top-0 z-20 border-b border-line bg-bg/95 backdrop-blur">
+    <header className="sticky top-0 z-20 bg-bg/95 backdrop-blur">
       <div className={cx(pageClass, "flex h-16 items-center gap-4")}>
-        <Link href={exit} aria-label="Leave and go back" className="grid size-10 shrink-0 place-items-center rounded-full bg-surface text-ink-muted ring-1 ring-line transition-colors hover:bg-surface-2">
+        <Link href={exit} aria-label="Leave and go back" className="grid size-11 shrink-0 place-items-center rounded-full border-2 border-line bg-surface text-ink-muted shadow-[0_3px_0_var(--color-line)] transition-colors hover:bg-surface-2">
           <Icon name="close" size={20} />
         </Link>
-        <p className="hidden shrink-0 font-display text-lg sm:block">{title}</p>
+        <p className="hidden shrink-0 font-display text-xl sm:block">{title}</p>
         <div
           role="progressbar"
           aria-label={title}
           aria-valuemin={0}
           aria-valuemax={100}
           aria-valuenow={Math.round(progress * 100)}
-          className="h-2.5 min-w-0 flex-1 overflow-hidden rounded-full bg-surface-2"
+          className="h-5 min-w-0 flex-1 overflow-hidden rounded-full border-2 border-line bg-surface-2"
         >
-          <div className="h-full rounded-full bg-primary transition-[width] duration-slow" style={{ width: `${Math.max(2, progress * 100)}%` }} />
+          <div className="relative h-full rounded-full bg-primary transition-[width] duration-slow" style={{ width: `${Math.max(6, progress * 100)}%` }}><span aria-hidden="true" className="absolute top-1 right-2 left-2 h-1 rounded-full" style={{ background: "rgb(255 255 255 / 0.35)" }} /></div>
         </div>
         {right}
       </div>
@@ -157,5 +204,5 @@ export function FlowBar({ exit, title, progress, right }: { exit: string; title:
 
 export function Chip({ children, tone = "plain" }: { children: ReactNode; tone?: "plain" | "good" | "warn" | "blue" }) {
   const t = { plain: "bg-surface-2 text-ink-muted", good: "bg-success-soft text-success", warn: "bg-warning-soft text-warning", blue: "bg-primary-soft text-accent-ink" }[tone];
-  return <span className={cx("inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[13px]", t)}>{children}</span>;
+  return <span className={cx("inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[14px] font-bold", t)}>{children}</span>;
 }

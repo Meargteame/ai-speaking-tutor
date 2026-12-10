@@ -10,7 +10,7 @@ import { AudioButtons } from "./ui";
 
 type Props<T extends Ex> = { ex: T; done: boolean; onSubmit: (ok: boolean) => void };
 
-const opt = "flex min-h-14 w-full items-center gap-3 rounded-2xl border px-4 text-left text-lg transition-colors duration-fast";
+const opt = "flex min-h-16 w-full items-center gap-3 rounded-[18px] border-2 px-4 text-left text-xl font-bold shadow-[0_4px_0_var(--color-line)] transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none";
 
 function Options({ options, answer, done, onSubmit, lang }: { options: string[]; answer: string; done: boolean; onSubmit: (ok: boolean) => void; lang?: string }) {
   const [sel, setSel] = useState<string | null>(null);
@@ -87,7 +87,7 @@ export function Gap({ ex, done, onSubmit }: Props<Extract<Ex, { t: "gap" }>>) {
       </p>
       <div className="mt-6 flex flex-wrap gap-3">
         {ex.options.map((o) => (
-          <button key={o} type="button" lang="es" disabled={done} onClick={() => setSel(o)} className={cx("h-12 rounded-full border px-6 text-lg", sel === o ? "border-primary bg-primary-soft" : "border-line bg-surface hover:bg-surface-2")}>
+          <button key={o} type="button" lang="es" disabled={done} onClick={() => setSel(o)} className={cx("h-12 rounded-[14px] border-2 px-6 text-lg font-bold shadow-[0_3px_0_var(--color-line)]", sel === o ? "border-primary bg-primary-soft" : "border-line bg-surface hover:bg-surface-2")}>
             {o}
           </button>
         ))}
@@ -108,12 +108,12 @@ export function Build({ ex, done, onSubmit }: Props<Extract<Ex, { t: "build" }>>
       <div lang="es" className="mt-5 flex min-h-16 flex-wrap items-center gap-2 border-y border-line py-3" aria-live="polite">
         {picked.length === 0 && <span className="text-ink-muted">Tap the words in order</span>}
         {picked.map((i) => (
-          <button key={i} type="button" disabled={done} onClick={() => setPicked(picked.filter((p) => p !== i))} className="h-11 rounded-xl border border-line bg-surface px-4 text-lg">{ex.words[i]}</button>
+          <button key={i} type="button" disabled={done} onClick={() => setPicked(picked.filter((p) => p !== i))} className="h-12 rounded-[14px] border-2 border-line bg-surface px-4 text-lg font-bold shadow-[0_3px_0_var(--color-line)]">{ex.words[i]}</button>
         ))}
       </div>
       <div lang="es" className="mt-5 flex flex-wrap gap-2">
         {tiles.map(({ w, i }) => (
-          <button key={i} type="button" disabled={done || picked.includes(i)} onClick={() => setPicked([...picked, i])} className="h-11 rounded-xl border border-line bg-surface-2 px-4 text-lg disabled:opacity-30">{w}</button>
+          <button key={i} type="button" disabled={done || picked.includes(i)} onClick={() => setPicked([...picked, i])} className="h-12 rounded-[14px] border-2 border-line bg-surface px-4 text-lg font-bold shadow-[0_3px_0_var(--color-line)] disabled:opacity-30 disabled:shadow-none">{w}</button>
         ))}
       </div>
       {!done && <CheckButton disabled={picked.length !== ex.words.length} onClick={() => onSubmit(built.join(" ") === ex.words.join(" "))} />}
@@ -162,7 +162,7 @@ export function Match({ ex, done, onSubmit }: Props<Extract<Ex, { t: "match" }>>
     const ok = ex.pairs.find((p) => p[0] === left)?.[1] === en;
     if (ok) { setMatched([...matched, left]); setLeft(null); } else { setMisses(misses + 1); setFlash(en); setTimeout(() => setFlash(null), 600); }
   };
-  const base = "min-h-14 rounded-2xl border px-4 text-lg transition-colors";
+  const base = "min-h-16 rounded-[18px] border-2 px-4 text-lg font-bold shadow-[0_4px_0_var(--color-line)] transition-colors";
   return (
     <div>
       <Title>Match the pairs</Title>

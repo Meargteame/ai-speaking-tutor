@@ -10,6 +10,8 @@ import { cx } from "@/lib/cx";
 import { units as allUnits } from "@/lib/mock/course";
 import { checkpointFor, type CheckpointDef } from "@/lib/mock/checkpoints";
 import { passCheckpoint, useCourse } from "@/lib/progressStore";
+import { sfx } from "@/lib/sfx";
+import { Confetti } from "@/components/ui/Confetti";
 import { speak } from "@/lib/speak";
 import { Chip, FlowBar, panel } from "./ui";
 
@@ -84,7 +86,7 @@ function Setup({ cp: checkpoint, onStart }: { cp: CheckpointDef; onStart: () => 
   return (
     <section className={panel}>
       <div className="flex items-start gap-4">
-        <Buddy kind="sunny" mood="grin" className="w-20 shrink-0" />
+        <Buddy kind={checkpoint.kind} mood="grin" prop={checkpoint.prop} className="w-24 shrink-0" />
         <div>
           <Chip tone="blue">Challenge · about 4 minutes</Chip>
           <h1 className="mt-2 font-display text-4xl">{checkpoint.title}</h1>
@@ -101,11 +103,11 @@ function Setup({ cp: checkpoint, onStart }: { cp: CheckpointDef; onStart: () => 
           </li>
         ))}
       </ul>
-      <h2 className="mt-6 font-display text-xl">How the waiter helps</h2>
+      <h2 className="mt-6 font-display text-xl">How it works</h2>
       <ul className="mt-2 grid gap-1.5 text-ink-muted">
-        <li>• The waiter speaks slowly and only uses words from this unit.</li>
+        <li>• {checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} speaks slowly and only uses words from this unit.</li>
         <li>• A hint button shows a useful phrase. You can switch to English once.</li>
-        <li>• The waiter waits through long pauses and rephrases if you’re stuck.</li>
+        <li>• They wait through long pauses and rephrase if you’re stuck.</li>
         <li>• Retries are unlimited, and each retry changes the menu a little.</li>
       </ul>
       <div className="mt-8"><Button size="xl" fullWidth onClick={onStart}><Icon name="play" size={20} /> Start the challenge</Button></div>
@@ -122,64 +124,79 @@ function Play(p: {
   const cur = checkpoint.turns[p.turn];
   const end = useRef<HTMLDivElement>(null);
   const count = p.msgs.length;
-  useEffect(() => { end.current?.scrollIntoView({ behavior: "smooth", block: "end" }); }, [count, p.busy]);
+  useEffect(() => { end.current?.scrollIntoView({ behavior: "smooth", block: "nearest" }); }, [count, p.busy]);
   const over = p.msgs.length > 0 && p.msgs[p.msgs.length - 1].es === checkpoint.closing.waiter;
+  const lastWaiter = [...p.msgs].reverse().find((m) => m.who === "waiter");
+  const earlier = p.msgs.filter((m) => m !== lastWaiter);
   return (
-    <div className="grid gap-4 lg:grid-cols-[1fr_220px]">
-      <section aria-label="Conversation" className={cx(panel, "flex min-h-[420px] flex-col p-4 sm:p-6")}>
-        <ul className="flex flex-1 flex-col gap-3" aria-live="polite">
-          {p.msgs.map((m, i) => (
-            <li key={i} className={cx("max-w-[85%]", m.who === "you" ? "self-end" : "self-start")}>
-              <div className={cx("rounded-2xl px-4 py-3", m.who === "you" ? "bg-primary text-on-primary" : "bg-surface-2")}>
-                <p lang="es" className="text-lg">{m.es}</p>
-                {m.en && <p className="text-sm text-ink-muted">{m.en}</p>}
-              </div>
-              {m.who === "waiter" && <button type="button" onClick={() => speak(m.es, true)} className="mt-1 text-sm text-accent-ink underline">Hear it slowly</button>}
-              {m.note && <p className="mt-1 text-sm text-ink-muted">{m.note}</p>}
+    <div className="grid gap-4">
+      <ul aria-label="Tasks" className="flex flex-wrap gap-2">
+        {checkpoint.tasks.map((k) => {
+          const ok = p.done.includes(k.id);
+          return (
+            <li key={k.id} className={cx("flex items-center gap-2 rounded-full border-2 px-3.5 py-1.5 text-[15px] font-bold", ok ? "border-success bg-success-soft text-success" : "border-line bg-surface text-ink-muted")}>
+              <span className={cx("grid size-5 place-items-center rounded-full", ok ? "bg-success text-bg" : "border-2 border-control")}>{ok && <Icon name="check" size={12} strokeWidth={3.5} />}</span>
+              {k.label}
             </li>
-          ))}
-          {p.busy && <li className="self-start rounded-2xl bg-surface-2 px-4 py-3 text-ink-muted">…</li>}
-          <div ref={end} />
-        </ul>
+          );
+        })}
+      </ul>
 
-        {!over ? (
-          <div className="mt-4 border-t border-line pt-4">
-            {p.hint && <p className="mb-3 rounded-xl bg-primary-soft px-4 py-2.5">Hint: try <strong lang="es" className="font-medium text-accent-ink">“{"hint" in cur ? cur.hint : cur.you}”</strong>{p.native && " · In English: say it with what you already know."}</p>}
-            <div className="flex flex-wrap items-center gap-2">
-              <Button size="xl" onClick={p.onSay} disabled={p.busy} aria-label="Tap to speak"><Icon name="mic" size={22} /> Speak</Button>
-              <Button variant="secondary" size="xl" onClick={p.onHint} disabled={p.busy}><Icon name="hint" size={20} /> Hint</Button>
-              <Button variant="ghost" size="xl" onClick={p.onNative} disabled={p.native || p.busy}>{p.native ? "English used" : "Help in English (once)"}</Button>
-              <Button variant="ghost" size="xl" onClick={p.onSkip} disabled={p.busy}>Skip</Button>
-            </div>
+      <section aria-label="Scene" className="overflow-hidden rounded-[28px] border-2 border-line shadow-[0_4px_0_var(--color-line)]" style={{ background: checkpoint.tint }}>
+        <div className="flex flex-wrap items-end gap-4 px-5 pt-6 sm:px-8">
+          <div className={cx("w-28 shrink-0 sm:w-36", p.busy && "animate-bob")}>
+            <Buddy kind={checkpoint.kind} mood={p.busy ? "think" : over ? "grin" : "talk"} pose={over ? "cheer" : "wave"} prop={checkpoint.prop} className="w-full" />
           </div>
-        ) : (
-          <div className="mt-4"><Button size="xl" fullWidth onClick={p.onFinish}>See how it went</Button></div>
-        )}
-      </section>
+          <div className="relative mb-4 min-w-[14rem] flex-1 rounded-[22px] border-2 border-line bg-surface px-5 py-4 shadow-[0_4px_0_var(--color-line)]">
+            <p className="text-sm font-bold text-ink-muted">{checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} says</p>
+            {p.busy && !lastWaiter ? <p className="font-display text-3xl text-ink-muted">…</p> : (
+              <>
+                <p lang="es" className="font-display text-3xl leading-tight sm:text-4xl">{lastWaiter?.es}</p>
+                {lastWaiter?.en && <p className="mt-1 text-ink-muted">{lastWaiter.en}</p>}
+                {lastWaiter && <button type="button" onClick={() => speak(lastWaiter.es, true)} className="mt-2 inline-flex items-center gap-1.5 text-[15px] font-bold text-accent-ink"><Icon name="play" size={14} /> Hear it slowly</button>}
+              </>
+            )}
+            <span aria-hidden="true" className="absolute bottom-6 -left-2.5 size-4 rotate-45 border-b-2 border-l-2 border-line bg-surface" />
+          </div>
+        </div>
 
-      <aside aria-label="Tasks" className={cx(panel, "h-fit p-4")}>
-        <h2 className="font-display text-lg">Tasks</h2>
-        <ul className="mt-3 grid gap-2">
-          {checkpoint.tasks.map((k) => {
-            const ok = p.done.includes(k.id);
-            return (
-              <li key={k.id} className="flex items-center gap-2.5">
-                <span className={cx("grid size-6 shrink-0 place-items-center rounded-full", ok ? "" : "border-2 border-control")} style={ok ? { background: "var(--color-success)", color: "#ffffff" } : undefined}>
-                  {ok && <Icon name="check" size={14} strokeWidth={3} />}
-                </span>
-                <span className={cx(ok && "text-success")}>{k.label}</span>
-              </li>
-            );
-          })}
-        </ul>
-      </aside>
+        <div className="mt-4 rounded-t-[24px] border-t-2 border-line bg-surface px-5 py-5 sm:px-8">
+          {earlier.length > 0 && (
+            <ul className="mb-4 grid max-h-40 gap-2 overflow-y-auto" aria-live="polite">
+              {earlier.map((m, i) => (
+                <li key={i} className={cx("max-w-[88%] rounded-2xl px-4 py-2", m.who === "you" ? "justify-self-end bg-primary text-on-primary" : "justify-self-start bg-surface-2")}>
+                  <span lang="es">{m.es}</span>
+                  {m.note && <span className="mt-0.5 block text-sm opacity-90">{m.note}</span>}
+                </li>
+              ))}
+              <div ref={end} />
+            </ul>
+          )}
+          {!over ? (
+            <div className="grid justify-items-center gap-3">
+              {p.hint && <p className="w-full rounded-2xl bg-primary-soft px-4 py-2.5 text-center">Try saying <strong lang="es" className="text-accent-ink">“{"hint" in cur && cur.hint ? cur.hint : cur.you}”</strong>{p.native && " · You can say it in simple English once."}</p>}
+              <button type="button" onClick={p.onSay} disabled={p.busy} aria-label="Tap to speak" className="grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#1740b3] transition-transform active:translate-y-1.5 active:shadow-none disabled:opacity-60">
+                <Icon name="mic" size={40} />
+              </button>
+              <p className="text-ink-muted">{p.busy ? "Listening…" : "Tap the mic and answer out loud"}</p>
+              <div className="flex flex-wrap justify-center gap-2">
+                <Button variant="secondary" size="lg" onClick={p.onHint} disabled={p.busy}><Icon name="hint" size={18} /> Hint</Button>
+                <Button variant="secondary" size="lg" onClick={p.onNative} disabled={p.native || p.busy}>{p.native ? "English used" : "Help in English (once)"}</Button>
+                <Button variant="ghost" size="lg" onClick={p.onSkip} disabled={p.busy}>Skip</Button>
+              </div>
+            </div>
+          ) : (
+            <Button size="xl" fullWidth onClick={p.onFinish}>See how it went</Button>
+          )}
+        </div>
+      </section>
     </div>
   );
 }
 
 function Result({ cp: checkpoint, uid, done, onRetry }: { cp: CheckpointDef; uid: number; done: string[]; onRetry: () => void }) {
   const n = done.length;
-  useEffect(() => { if (n === 4) passCheckpoint(uid); }, [n, uid]);
+  useEffect(() => { if (n === 4) { passCheckpoint(uid); sfx.fanfare(); } }, [n, uid]);
   const nextId = uid < allUnits.length ? uid + 1 : null;
   const kind = n === 4 ? "all" : n >= 2 ? "most" : "few";
   const head = {
@@ -189,6 +206,7 @@ function Result({ cp: checkpoint, uid, done, onRetry }: { cp: CheckpointDef; uid
   }[kind];
   return (
     <div className="grid gap-4">
+      {kind === "all" && <Confetti count={70} />}
       <section className={cx(panel, "text-center")}>
         <Buddy kind="maya" mood={head.mood} pose={kind === "all" ? "cheer" : "wave"} prop={kind === "all" ? "medal" : undefined} className="mx-auto w-32" />
         <p className="mt-2 text-ink-muted">{n} of 4 tasks done</p>

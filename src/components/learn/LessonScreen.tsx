@@ -10,9 +10,12 @@ import { speakScores, type Ex } from "@/lib/mock/course";
 import { lessonContent, type LessonContent } from "@/lib/mock/lessons";
 import { speak } from "@/lib/speak";
 import { completeLesson, useCourse } from "@/lib/progressStore";
+import { sfx } from "@/lib/sfx";
+import { Confetti } from "@/components/ui/Confetti";
+import { ClayIcon } from "@/components/ui/ClayIcon";
 import { pageClass } from "@/components/layout/AppNav";
 import { Build, Choose, Gap, Listen, Match, Type, answerOf } from "./exercises";
-import { AudioButtons, FlowBar, panel } from "./ui";
+import { AudioButtons, Coach, FlowBar, panel } from "./ui";
 
 const steps = [
   { name: "Warm-up", time: "~1 min" },
@@ -44,9 +47,9 @@ export function LessonScreen() {
           <p className="mb-6 text-[13px] uppercase tracking-[0.06em] text-ink-muted sm:hidden">Step {step + 1} of {steps.length} · {steps[step].name}</p>
           <ol aria-label="Lesson steps" className="mb-8 hidden flex-wrap gap-2 sm:flex">
             {steps.map((s, i) => (
-              <li key={s.name} aria-current={i === step ? "step" : undefined} className={cx("flex items-center gap-2 rounded-full px-3 py-1.5 text-[13px]", i === step ? "bg-primary text-on-primary" : i < step ? "bg-success-soft text-success" : "bg-surface-2 text-ink-muted")}>
+              <li key={s.name} aria-current={i === step ? "step" : undefined} className={cx("flex items-center gap-2 rounded-full px-3.5 py-1.5 text-[14px] font-bold", i === step ? "bg-primary text-on-primary" : i < step ? "bg-success-soft text-success" : "bg-surface-2 text-ink-muted")}>
                 {i < step ? <Icon name="check" size={14} strokeWidth={2.75} /> : <span>{i + 1}</span>}
-                {s.name}<span className="hidden opacity-80 sm:inline">{s.time}</span>
+                {s.name}<span className="hidden opacity-80 xl:inline">{s.time}</span>
               </li>
             ))}
           </ol>
@@ -69,8 +72,9 @@ function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: n
   const go = () => { const n = i + 1; setShow(false); if (n >= warmUp.length) onDone(); else { setI(n); onProgress(n / warmUp.length); } };
   return (
     <section>
-      <h1 className="font-display text-3xl">Warm-up: phrases due for review</h1>
-      <p className="mt-2 text-ink-muted">Three phrases from earlier units. Say each one out loud if you can.</p>
+      <Coach say="Quick memory check! Do you remember these?" kind="maya" mood="grin" />
+      <h1 className="mt-6 font-display text-3xl">Warm-up</h1>
+      <p className="mt-1 text-ink-muted">Three phrases from earlier. Say each one out loud if you can.</p>
       <div className={cx(panel, "mt-6 text-center")}>
         <p className="text-sm text-ink-muted">{i + 1} of {warmUp.length}</p>
         <p lang="es" className="mt-3 font-display text-4xl text-accent-ink">{p.es}</p>
@@ -94,11 +98,12 @@ function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: n
 function Learn({ c, onDone }: { c: LessonContent; onDone: () => void }) {
   return (
     <section>
-      <h1 className="font-display text-3xl">New phrases</h1>
-      <p className="mt-2 text-ink-muted">Learn whole phrases, not single words. Tap any word to hear it.</p>
+      <Coach say="Here are today’s new phrases. Tap any word to hear it!" kind="sunny" mood="grin" pose="cheer" tone="var(--tint-peach)" />
+      <h1 className="mt-6 font-display text-3xl">New phrases</h1>
+      <p className="mt-1 text-ink-muted">Learn whole phrases, not single words.</p>
       <ul className="mt-6 grid gap-3">
-        {c.phrases.map((p) => (
-          <li key={p.es} className={cx(panel, "flex flex-wrap items-center justify-between gap-3 p-5")}>
+        {c.phrases.map((p, n) => (
+          <li key={p.es} className={cx(panel, "flex flex-wrap items-center justify-between gap-3 p-5")} style={{ background: ["var(--tint-blue)", "var(--tint-peach)", "var(--tint-green)", "var(--tint-pink)", "var(--tint-lilac)", "var(--tint-yellow)"][n % 6] }}>
             <div>
               <p lang="es" className="flex flex-wrap gap-x-1.5 font-display text-2xl text-accent-ink">
                 {p.es.split(" ").map((w, i) => (
@@ -128,11 +133,13 @@ function Practise({ c, onProgress, onBrought, onDone }: { c: LessonContent; onPr
 
   const submit = (ok: boolean) => {
     setRes(ok);
+    if (ok) sfx.right(); else sfx.miss();
     if (!ok) {
       const copy = { ...cur, uid: 1000 + queue.length };
       const at = Math.min(queue.length, i + 3);
       setQueue((q) => [...q.slice(0, at), copy, ...q.slice(at)]);
-      setBack((b) => { onBrought(b + 1); return b + 1; });
+      setBack(back + 1);
+      onBrought(back + 1);
     }
   };
   const cont = () => {
@@ -154,8 +161,9 @@ function Practise({ c, onProgress, onBrought, onDone }: { c: LessonContent; onPr
         {cur.ex.t === "match" && <Match {...props} />}
       </div>
       {res !== null && (
-        <div role="status" className={cx("mt-4 flex flex-wrap items-center justify-between gap-4 rounded-2xl p-4", res ? "bg-success-soft text-success" : "bg-warning-soft text-warning")}>
-          <div>
+        <div role="status" className={cx("mt-4 flex flex-wrap items-center gap-4 rounded-[24px] border-2 p-4", res ? "border-success bg-success-soft text-success" : "border-warning bg-warning-soft text-warning")}>
+          <Buddy kind="maya" mood={res ? "grin" : "calm"} pose={res ? "cheer" : "rest"} className="w-16 shrink-0" />
+          <div className="min-w-0 flex-1">
             <p className="font-display text-xl">{res ? "Nice, that’s right" : "Almost. Here is the answer"}</p>
             {!res && <p lang="es" className="text-ink">{answerOf(cur.ex)}</p>}
             {!res && <p className="text-sm text-ink-muted">This one comes back in a moment so you finish having got it right.</p>}
@@ -175,12 +183,13 @@ function Speak({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: nu
   const score = n > 0 ? (n === 1 ? { ...speakScores[0], tip: c.speakTip } : speakScores[n - 1]) : null;
   const record = () => {
     setListening(true);
-    setTimeout(() => { setListening(false); setN((v) => { onProgress(Math.min(0.95, (v + 1) / 3)); return v + 1; }); }, 1100);
+    setTimeout(() => { setListening(false); setN(n + 1); onProgress(Math.min(0.95, (n + 1) / 3)); }, 1100);
   };
   return (
     <section>
-      <h1 className="font-display text-3xl">Now say it</h1>
-      <p className="mt-2 text-ink-muted">Repeat after the tutor. {n}/3 tries. Mistakes are welcome here.</p>
+      <Coach say={n === 0 ? "Your turn! Say it out loud." : n < 3 ? "Nice! One more time." : "You did it!"} kind="pip" mood="grin" pose={n >= 3 ? "cheer" : "wave"} tone="var(--tint-green)" />
+      <h1 className="mt-6 font-display text-3xl">Now say it</h1>
+      <p className="mt-1 text-ink-muted">Repeat after Maya. {n}/3 tries. Mistakes are welcome here.</p>
       <div className={cx(panel, "mt-6 text-center")}>
         <p lang="es" className="font-display text-4xl text-accent-ink">{speakPhrase}</p>
         <p className="mt-1 text-ink-muted">{c.speak.en}</p>
@@ -211,12 +220,19 @@ function Speak({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: nu
 }
 
 function WrapUp({ said, brought, unitId, idx, total, title, nextTitle }: { said: string; brought: number; unitId: number; idx: number; total: number; title: string; nextTitle?: string }) {
-  useEffect(() => { completeLesson(unitId, idx); }, [unitId, idx]);
+  const { today } = useCourse();
+  useEffect(() => { completeLesson(unitId, idx); sfx.win(); }, [unitId, idx]);
   return (
+    <>
+    <Confetti />
     <section className={cx(panel, "text-center")}>
       <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="mx-auto w-36" />
       <h1 className="mt-4 font-display text-4xl text-balance">Lesson complete: {title}</h1>
       <p className="mt-2 text-ink-muted">{nextTitle ? `Next: ${nextTitle}.` : "Next: the unit checkpoint."}</p>
+      <div className="mt-5 flex flex-wrap justify-center gap-3">
+        <span className="animate-pop inline-flex items-center gap-2 rounded-2xl border-2 border-line bg-surface py-1.5 pr-4 pl-2 font-display text-xl shadow-[0_3px_0_var(--color-line)]"><ClayIcon name="flame" size={34} className="animate-flicker" /><span style={{ color: "#c2410c" }}>{today.streak}-day streak</span></span>
+        <span className="animate-pop inline-flex items-center gap-2 rounded-2xl border-2 border-line bg-surface py-1.5 pr-4 pl-2 font-display text-xl shadow-[0_3px_0_var(--color-line)]" style={{ animationDelay: "0.4s" }}><ClayIcon name="mic" size={34} /><span className="text-accent-ink">+7 min spoken</span></span>
+      </div>
       <ul className="mx-auto mt-6 grid max-w-md gap-2 text-left">
         {[`6 new phrases learned`, `Said “${said}” 3 times`, brought > 0 ? `${brought} mistake${brought > 1 ? "s" : ""} brought back and fixed` : "Every exercise right first time"].map((t) => (
           <li key={t} className="flex items-center gap-3 rounded-xl bg-surface-2 px-4 py-3"><Icon name="check" size={18} className="text-success" strokeWidth={2.75} />{t}</li>
@@ -224,12 +240,13 @@ function WrapUp({ said, brought, unitId, idx, total, title, nextTitle }: { said:
       </ul>
       <div className="mx-auto mt-6 max-w-md text-left">
         <p className="text-sm text-ink-muted">Progress to the checkpoint · {idx + 1} of {total} lessons</p>
-        <div className="mt-2 h-2.5 rounded-full bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${((idx + 1) / total) * 100}%` }} /></div>
+        <div className="mt-2 h-4 rounded-full border-2 border-line bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${((idx + 1) / total) * 100}%` }} /></div>
       </div>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
         <Link href="/course" className={buttonClasses("primary", "xl")}>Back to the course</Link>
         <Link href="/review" className={buttonClasses("secondary", "xl")}>Review now</Link>
       </div>
     </section>
+    </>
   );
 }

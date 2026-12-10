@@ -1,7 +1,8 @@
 /*
- * DESIGN TOKENS: ENQOR design system (applied 2026-12-09).
- * Warm off-white, near-black ink, one blue (#1450e6) for actions, colour only
- * for meaning, 1px borders instead of shadows, Instrument Sans 400/500.
+ * DESIGN TOKENS: Talkly Play (2026-12-10). A learning app, not a dashboard:
+ * big rounded type (Baloo 2 + Nunito), a warm cream page, navy ink, one bright
+ * blue for actions, chunky 2px outlines with a "ledge" under every card and
+ * button, and bold colour for each unit.
  */
 
 :root,
@@ -9,24 +10,24 @@
   color-scheme: light;
 
   /* ENQOR: warm off-white page, black-ish ink, one blue for actions. */
-  --color-bg: #fcfaf5;
+  --color-bg: #fff8ea;
   --color-surface: #ffffff;
-  --color-surface-2: #f5f2ea;     /* paper: tracks, hover, chips, footers */
-  --color-ink: #252525;
-  --color-ink-muted: #5c5757;
-  --color-faint: #716b6b;
-  --color-line: #e7e3da;
-  --color-rule: #efebe3;
-  --color-control: #d6d1c6;
-  --color-overlay: rgb(37 37 37 / 0.45);
+  --color-surface-2: #f8efdc;     /* paper: tracks, hover, chips, footers */
+  --color-ink: #1f2347;
+  --color-ink-muted: #565a78;
+  --color-faint: #666a86;
+  --color-line: #ecdfc4;
+  --color-rule: #f1e6cf;
+  --color-control: #d9c9a6;
+  --color-overlay: rgb(31 35 71 / 0.5);
 
-  --color-primary: #1450e6;
-  --color-primary-hover: #0f40c0;
+  --color-primary: #2563ff;
+  --color-primary-hover: #1d4fd6;
   --color-on-primary: #ffffff;
-  --color-primary-soft: #eaf0fd;
-  --color-accent: #1450e6;
+  --color-primary-soft: #e5edff;
+  --color-accent: #2563ff;
   --color-on-accent: #ffffff;
-  --color-accent-soft: #eaf0fd;
+  --color-accent-soft: #e5edff;
   --color-live: #19c46a;
 
   --color-success: #0b6b34;
@@ -38,16 +39,16 @@
   --color-correction: #0b6b34;
   --color-correction-soft: #e4f4ea;
 
-  --color-focus: #1246cc;
+  --color-focus: #1b4fd8;
 
-  --color-accent-ink: #1246cc;
+  --color-accent-ink: #1b4fd8;
   --color-bubble-learner: #f5f2ea;
-  --color-meter: #1246cc;
+  --color-meter: #1b4fd8;
   --color-glow: transparent;
-  --color-companion: #1450e6;
+  --color-companion: #2563ff;
   --color-companion-ink: #ffffff;
   --color-dock: #ffffff;
-  --color-on-dock: #252525;
+  --color-on-dock: #1f2347;
 
   /* Category tints (ENQOR): peach=enquiry, mint=visit, butter=quote, lilac=auto */
   --color-pastel-peach: #fbeedd;
@@ -61,7 +62,15 @@
   --color-hero-from: #eaf0fd;
   --color-hero-to: #dbe6fb;
 
-  --shadow-color: 37 37 37;
+  --shadow-color: 31 35 71;
+
+  /* Soft colour fields for banners, tiles and cards */
+  --tint-blue: #dbe7ff;
+  --tint-peach: #ffe9c9;
+  --tint-lilac: #e9e0ff;
+  --tint-pink: #fde3ec;
+  --tint-green: #d9f3e2;
+  --tint-yellow: #fff0b3;
 
   --glass-fill: var(--color-surface);
   --glass-fill-solid: var(--color-surface);
@@ -70,57 +79,57 @@
   --glass-border: var(--color-line);
   --glass-highlight: transparent;
 
-  --font-sans: var(--font-display-face), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-body-face), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-display-face), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-display-face), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-body-face), ui-sans-serif, system-ui, sans-serif;
 
   /* Type scale (ENQOR): body 15/24, page title 32, big numbers up to 34. */
-  --text-xs: 0.75rem;     --leading-xs: 1rem;
-  --text-sm: 0.8125rem;   --leading-sm: 1.25rem;
-  --text-md: 0.9375rem;   --leading-md: 1.5rem;
-  --text-lg: 1rem;        --leading-lg: 1.5rem;
-  --text-xl: 1.125rem;    --leading-xl: 1.625rem;
-  --text-2xl: 1.375rem;   --leading-2xl: 1.75rem;
-  --text-3xl: 1.75rem;    --leading-3xl: 1.75rem;
-  --text-4xl: 2rem;       --leading-4xl: 2.2rem;
-  --text-5xl: 2rem;       --leading-5xl: 2.2rem;
-  --text-6xl: 2.125rem;   --leading-6xl: 2.3rem;
-  --text-7xl: 2.125rem;   --leading-7xl: 2.3rem;
-  --text-8xl: 2.125rem;   --leading-8xl: 2.3rem;
+  --text-xs: 0.8125rem;     --leading-xs: 1.15rem;
+  --text-sm: 0.9375rem;   --leading-sm: 1.4rem;
+  --text-md: 1.0625rem;   --leading-md: 1.6rem;
+  --text-lg: 1.1875rem;        --leading-lg: 1.7rem;
+  --text-xl: 1.375rem;    --leading-xl: 1.85rem;
+  --text-2xl: 1.75rem;   --leading-2xl: 2.1rem;
+  --text-3xl: 2.125rem;    --leading-3xl: 2.4rem;
+  --text-4xl: 2.75rem;       --leading-4xl: 3rem;
+  --text-5xl: 3.25rem;       --leading-5xl: 3.4rem;
+  --text-6xl: 3.75rem;   --leading-6xl: 3.9rem;
+  --text-7xl: 4.5rem;   --leading-7xl: 4.6rem;
+  --text-8xl: 5.5rem;   --leading-8xl: 5.5rem;
 
-  /* ENQOR uses 400 and 500 only. */
-  --weight-regular: 400;
-  --weight-medium: 500;
-  --weight-semibold: 500;
-  --weight-bold: 500;
-  --weight-extrabold: 500;
-  --weight-black: 500;
+  /* Nunito 500-800, Baloo 2 600-800. */
+  --weight-regular: 500;
+  --weight-medium: 600;
+  --weight-semibold: 700;
+  --weight-bold: 800;
+  --weight-extrabold: 800;
+  --weight-black: 800;
 
   --space-unit: 0.25rem;
   --space-1: 0.25rem; --space-2: 0.5rem; --space-3: 0.75rem; --space-4: 1rem;
   --space-5: 1.25rem; --space-6: 1.5rem; --space-8: 2rem; --space-10: 2.5rem;
   --space-12: 3rem; --space-16: 4rem;
 
-  /* Radius (ENQOR): fields 8, panels 12, tiles 18, pills full. Never 0. */
-  --radius-sm: 6px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
-  --radius-xl: 16px;
-  --radius-2xl: 18px;
-  --radius-3xl: 18px;
+  /* Radius: friendly and round. Fields 12, buttons 16, cards 24. */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-3xl: 28px;
   --radius-full: 9999px;
-  --radius-card: 12px;
-  --radius-bubble: 12px;
-  --radius-device: 18px;
+  --radius-card: 24px;
+  --radius-bubble: 22px;
+  --radius-device: 28px;
 
-  /* No drop shadows: depth is a 1px border ring. Only floating things shadow. */
-  --shadow-sm: 0 0 0 1px var(--color-line);
-  --shadow-raise: 0 0 0 1px var(--color-line);
-  --shadow-md: 0 0 0 1px var(--color-line);
-  --shadow-lg: 0 0 0 1px var(--color-line);
-  --shadow-float: 0 0 0 1px var(--color-line), 0 8px 24px -12px rgb(0 0 0 / 0.6);
+  /* Depth is a solid ledge under cards and buttons, like a thick key. */
+  --shadow-sm: 0 2px 0 var(--color-line);
+  --shadow-raise: 0 4px 0 var(--color-line);
+  --shadow-md: 0 4px 0 var(--color-line);
+  --shadow-lg: 0 6px 0 var(--color-line);
+  --shadow-float: 0 0 0 2px var(--color-line), 0 10px 28px -10px rgb(31 35 71 / 0.35);
   --shadow-pop: 0 0 0 1px var(--color-control);
-  --shadow-glow: inset 0 0 0 1px rgb(0 0 0 / 0.3), inset 0 2px 0 #2c4fb0;
+  --shadow-glow: 0 6px 0 #1740b3;
   --shadow-glass: 0 0 0 1px var(--color-line);
   --grain-opacity: 0;
 }
@@ -133,4 +142,68 @@
     --duration-base: 0ms;
     --duration-slow: 0ms;
   }
+}
+
+/* Dark: deep navy night, same chunky ledges, brighter blue for actions. */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-bg: #141833;
+  --color-surface: #1e2347;
+  --color-surface-2: #272d58;
+  --color-ink: #f4f1ff;
+  --color-ink-muted: #b9bddb;
+  --color-faint: #a4a9cb;
+  --color-line: #323969;
+  --color-rule: #2a3060;
+  --color-control: #44507f;
+  --color-overlay: rgb(5 7 20 / 0.6);
+
+  --color-primary: #4b82ff;
+  --color-primary-hover: #6b97ff;
+  --color-on-primary: #0d1230;
+  --color-primary-soft: #26346b;
+  --color-accent: #4b82ff;
+  --color-on-accent: #0d1230;
+  --color-accent-soft: #26346b;
+  --color-accent-ink: #9db9ff;
+  --color-focus: #9db9ff;
+  --color-meter: #9db9ff;
+  --color-companion: #4b82ff;
+
+  --color-success: #5fe0a0;
+  --color-success-soft: #173a30;
+  --color-warning: #ffc467;
+  --color-warning-soft: #3d3220;
+  --color-danger: #ff8a93;
+  --color-danger-soft: #3d2030;
+  --color-correction: #5fe0a0;
+  --color-correction-soft: #173a30;
+
+  --color-bubble-learner: #272d58;
+  --color-dock: #1e2347;
+  --color-on-dock: #f4f1ff;
+
+  --color-pastel-peach: #4a3a3a;
+  --color-pastel-peach-2: #5a4440;
+  --color-pastel-mint: #1c3f46;
+  --color-pastel-mint-2: #21505a;
+  --color-pastel-butter: #3b4222;
+  --color-pastel-butter-2: #4a5329;
+  --color-pastel-lilac: #38305e;
+  --color-pastel-lilac-2: #433a72;
+  --color-hero-from: #26346b;
+  --color-hero-to: #1e2a5c;
+
+  --shadow-color: 0 0 0;
+  --tint-blue: #26346b;
+  --tint-peach: #4a3a33;
+  --tint-lilac: #3a3160;
+  --tint-pink: #4a2c46;
+  --tint-green: #1c3f3a;
+  --tint-yellow: #4a4424;
+  --shadow-sm: 0 2px 0 var(--color-line);
+  --shadow-raise: 0 4px 0 var(--color-line);
+  --shadow-md: 0 4px 0 var(--color-line);
+  --shadow-lg: 0 6px 0 var(--color-line);
 }

@@ -28,6 +28,7 @@ export type Saved = {
   goal: string;
   dailyGoal: number;
   onboarded: boolean;
+  sounds: boolean;
 };
 
 const initial: Saved = {
@@ -44,6 +45,7 @@ const initial: Saved = {
   goal: "travel",
   dailyGoal: baseToday.goal,
   onboarded: false,
+  sounds: true,
 };
 
 const listeners = new Set<() => void>();
@@ -116,7 +118,11 @@ export function finishReview(n: number) {
   write(practise({ ...s, reviewedToday: Math.max(1, n), minutesToday: s.minutesToday + 2, minutesSpoken: s.minutesSpoken + 2 }));
 }
 
-export function setPrefs(p: Partial<Pick<Saved, "goal" | "dailyGoal" | "onboarded">>) {
+export function getSounds() {
+  return read().sounds;
+}
+
+export function setPrefs(p: Partial<Pick<Saved, "goal" | "dailyGoal" | "onboarded" | "sounds">>) {
   write({ ...read(), ...p });
 }
 

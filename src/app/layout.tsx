@@ -3,7 +3,7 @@ import { DevCorner } from "@/components/dev/DevCorner";
 import { InlineScript } from "@/components/layout/InlineScript";
 import { STORAGE_KEYS } from "@/lib/htmlAttributeStore";
 import { locales } from "@/lib/i18n";
-import { display } from "@/styles/fonts";
+import { body, display } from "@/styles/fonts";
 import { pwaColors } from "@/styles/pwaColors";
 import "./globals.css";
 
@@ -45,7 +45,7 @@ if(${JSON.stringify(locales)}.indexOf(l)>-1){d.setAttribute("lang",l);}
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" data-theme="light" className={`${display.variable}`} suppressHydrationWarning>
+    <html lang="en" data-theme="light" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
       <head>
         <InlineScript html={preHydrationScript} />
       </head>

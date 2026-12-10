@@ -7,15 +7,17 @@ import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { intervals, reviewDeck } from "@/lib/mock/course";
-import { finishReview } from "@/lib/progressStore";
-import { AppPage, AudioButtons, Chip, PageTitle, panel } from "./ui";
+import { finishReview, useCourse } from "@/lib/progressStore";
+import { AppPage, AudioButtons, Banner, Chip, panel } from "./ui";
 
 /** Daily spaced repetition: a correct answer pushes a phrase further out, a mistake brings it back to tomorrow. */
 export function ReviewScreen() {
   const [i, setI] = useState(0);
   const [show, setShow] = useState(false);
   const [log, setLog] = useState<{ es: string; ok: boolean; next: string }[]>([]);
+  const { today } = useCourse();
   const finished = i >= reviewDeck.length;
+  const caughtUp = today.reviewed > 0 && i === 0;
   const p = reviewDeck[Math.min(i, reviewDeck.length - 1)];
   const total = log.length;
   useEffect(() => { if (finished) finishReview(total); }, [finished, total]);
@@ -29,9 +31,19 @@ export function ReviewScreen() {
 
   return (
     <AppPage current="review" wide>
-      <PageTitle title="Daily review" note="Phrases come back just before you would forget them, and your own weak spots come first. This is optional: your lessons also warm up with the due ones." action={<Chip tone="blue">{Math.min(i, reviewDeck.length)} of {reviewDeck.length} done</Chip>} />
+      <Banner title="Daily review" kind="momo" mood="smile" pose="wave" from="var(--tint-lilac)" to="var(--tint-blue)" note="Phrases come back just before you would forget them, and your weak spots come first. Optional, but it keeps them fresh." action={caughtUp ? undefined : <Chip tone="blue">{Math.min(i, reviewDeck.length)} of {reviewDeck.length} done</Chip>} />
       <div className="mx-auto mt-8 grid max-w-[720px] gap-4">
-        {!finished ? (
+        {caughtUp ? (
+          <section className={cx(panel, "text-center")}>
+            <Buddy kind="momo" mood="grin" pose="cheer" prop="heart" className="mx-auto w-36" />
+            <h2 className="mt-4 font-display text-4xl text-balance">All caught up!</h2>
+            <p className="mx-auto mt-2 max-w-[32rem] text-lg text-ink-muted">You already reviewed today. Your next phrases arrive tomorrow, just before you would forget them.</p>
+            <div className="mt-6 flex flex-wrap justify-center gap-3">
+              <Link href="/course" className={buttonClasses("primary", "xl")}>Back to my lessons</Link>
+              <Link href="/conversation" className={buttonClasses("secondary", "xl")}>Chat with Maya</Link>
+            </div>
+          </section>
+        ) : !finished ? (
           <section className={cx(panel, "text-center")}>
             <div className="flex flex-wrap justify-center gap-2">
               {p.weak && <Chip tone="warn">A weak spot</Chip>}

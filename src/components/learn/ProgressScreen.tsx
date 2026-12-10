@@ -9,7 +9,8 @@ import { cx } from "@/lib/cx";
 import { profile } from "@/lib/mock/course";
 import { useCourse } from "@/lib/progressStore";
 import { speak } from "@/lib/speak";
-import { AppPage, Chip, PageTitle, panel } from "./ui";
+import { Buddy } from "@/components/buddy/Buddy";
+import { AppPage, Chip, panel } from "./ui";
 
 export function ProgressScreen() {
   const [streakOn, setStreakOn] = useState(true);
@@ -19,7 +20,13 @@ export function ProgressScreen() {
   const done = units.filter((u) => u.status === "done");
   return (
     <AppPage current="progress" wide>
-      <PageTitle title="Your progress" note="Progress is real things you can now do in Spanish, backed by a light daily habit." />
+      <section className="relative flex flex-wrap items-center gap-6 overflow-hidden rounded-[28px] border-2 border-line px-6 py-5 shadow-[0_4px_0_var(--color-line)]" style={{ background: "linear-gradient(120deg, var(--tint-blue), var(--tint-peach))" }}>
+        <Buddy kind="maya" mood="grin" pose="cheer" className="w-28 shrink-0 sm:w-36" />
+        <div className="min-w-[14rem] flex-1">
+          <h1 className="font-display text-4xl leading-[1.05] text-balance sm:text-5xl">{p.streak} days in a row!</h1>
+          <p className="mt-2 text-lg">You can now do {done.length} things in Spanish. Keep going, every minute counts.</p>
+        </div>
+      </section>
 
       <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
         {[
@@ -27,8 +34,8 @@ export function ProgressScreen() {
           { icon: "book" as const, n: `${p.phrasesMastered}`, l: "phrases mastered" },
           { icon: "target" as const, n: `${p.checkpointsPassed} of ${p.checkpointsTotal}`, l: "checkpoints passed" },
           ...(streakOn ? [{ icon: "flame" as const, n: `${p.streak} days`, l: `streak · best ${p.longest}` }] : [{ icon: "check" as const, n: `${today.minutes}/${today.goal} min`, l: "today’s goal" }]),
-        ].map((s) => (
-          <section key={s.l} className={cx(panel, "flex items-center gap-4 p-5")}>
+        ].map((s, n) => (
+          <section key={s.l} className={cx(panel, "flex items-center gap-4 p-5")} style={{ background: ["var(--tint-pink)", "var(--tint-green)", "var(--tint-peach)", "var(--tint-peach)"][n] }}>
             <ClayIcon name={s.icon} size={52} />
             <div><p className="font-display text-3xl leading-none">{s.n}</p><p className="mt-1 text-ink-muted">{s.l}</p></div>
           </section>

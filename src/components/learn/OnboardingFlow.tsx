@@ -2,15 +2,14 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { Buddy } from "@/components/buddy/Buddy";
-import { pageClass } from "@/components/layout/AppNav";
+import { Buddy, type BuddyKind } from "@/components/buddy/Buddy";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { speak } from "@/lib/speak";
 import { setPrefs } from "@/lib/progressStore";
-import { FlowBar, panel } from "./ui";
+import { panel } from "./ui";
 
 const goals: { id: string; label: string; sub: string; icon: ClayIconName }[] = [
   { id: "travel", label: "Travel", sub: "Hotels, transport, ordering food", icon: "plane" },
@@ -29,13 +28,25 @@ const natives = ["English", "Português", "Español", "Bahasa Indonesia", "Tiế
 
 type Step = "language" | "goal" | "level" | "placement" | "mic" | "habit" | "install";
 
+const tile = (on: boolean) => cx("rounded-[20px] border-2 text-left transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none", on ? "border-primary bg-primary-soft shadow-[0_4px_0_#2563ff]" : "border-line bg-surface shadow-[0_4px_0_var(--color-line)] hover:bg-surface-2");
+
 const Choice = ({ on, onClick, title, sub, icon }: { on: boolean; onClick: () => void; title: string; sub?: string; icon?: ClayIconName }) => (
-  <button type="button" role="radio" aria-checked={on} onClick={onClick} className={cx("flex min-h-16 items-center gap-4 rounded-2xl border p-4 text-left transition-colors", on ? "border-primary bg-primary-soft ring-1 ring-primary" : "border-line bg-surface hover:bg-surface-2")}>
-    {icon && <ClayIcon name={icon} size={44} />}
-    <span className="flex-1"><span className="block text-lg">{title}</span>{sub && <span className="block text-ink-muted">{sub}</span>}</span>
-    {on && <Icon name="check" size={20} className="text-accent-ink" strokeWidth={2.75} />}
+  <button type="button" role="radio" aria-checked={on} onClick={onClick} className={cx(tile(on), "flex min-h-20 items-center gap-4 p-4")}>
+    {icon && <ClayIcon name={icon} size={56} />}
+    <span className="flex-1"><span className="block font-display text-2xl leading-tight">{title}</span>{sub && <span className="block text-ink-muted">{sub}</span>}</span>
+    <span aria-hidden="true" className={cx("grid size-7 shrink-0 place-items-center rounded-full border-2", on ? "border-primary bg-primary text-on-primary" : "border-control")}>{on && <Icon name="check" size={16} strokeWidth={3} />}</span>
   </button>
 );
+
+const stage: Record<Step, { bg: string; kind: BuddyKind; mood: "smile" | "grin" | "calm"; pose: "wave" | "cheer" | "rest"; say: string }> = {
+  language: { bg: "var(--tint-blue)", kind: "maya", mood: "grin", pose: "wave", say: "Hi, I’m Maya! I’ll be your speaking buddy. Let’s pick your language." },
+  goal: { bg: "var(--tint-peach)", kind: "sunny", mood: "grin", pose: "cheer", say: "Why Spanish? Tell me and I’ll pick the best situations for you." },
+  level: { bg: "var(--tint-green)", kind: "pip", mood: "smile", pose: "wave", say: "No wrong answers here. Just tell me where you are today." },
+  placement: { bg: "var(--tint-lilac)", kind: "momo", mood: "smile", pose: "rest", say: "A few quick questions. Skip any you don’t know." },
+  mic: { bg: "var(--tint-pink)", kind: "maya", mood: "smile", pose: "wave", say: "Let’s test your microphone. Say anything and watch the bar move!" },
+  habit: { bg: "var(--tint-yellow)", kind: "sunny", mood: "grin", pose: "cheer", say: "Tiny steps win. A few minutes a day adds up fast." },
+  install: { bg: "var(--tint-blue)", kind: "maya", mood: "grin", pose: "cheer", say: "You’re all set! Keep me on your home screen so I can wait for you." },
+};
 
 /** About 3 minutes: language, goal, level, placement (only if needed), mic check, daily habit, install. */
 export function OnboardingFlow() {
@@ -48,25 +59,47 @@ export function OnboardingFlow() {
   const order: Step[] = level === "zero" ? ["language", "goal", "level", "mic", "habit", "install"] : ["language", "goal", "level", "placement", "mic", "habit", "install"];
   const step = order[i];
   const go = (d: number) => { setI(Math.max(0, Math.min(order.length - 1, i + d))); window.scrollTo({ top: 0 }); };
+  const st = stage[step];
   const goalLabel = goals.find((g) => g.id === goal)?.label ?? "";
 
   return (
-    <div className="flex min-h-dvh flex-col">
-      <FlowBar exit="/" title="Set up" progress={(i + 1) / order.length} right={<span className="shrink-0 text-sm text-ink-muted">{i + 1} / {order.length}</span>} />
-      <div className={cx(pageClass, "flex-1 py-8 sm:py-12")}>
-        <div className="mx-auto max-w-[680px]">
+    <div className="flex min-h-dvh flex-col lg:flex-row">
+      <aside className="relative flex items-center gap-3 px-5 pt-16 pb-5 lg:sticky lg:top-0 lg:h-dvh lg:w-[42%] lg:flex-col lg:justify-center lg:gap-6 lg:px-10 lg:py-12" style={{ background: st.bg }}>
+        <Link href="/" aria-label="Leave set-up" className="absolute top-4 left-4 grid size-11 place-items-center rounded-full border-2 border-line bg-surface text-ink-muted shadow-[0_3px_0_var(--color-line)] transition-colors hover:bg-surface-2">
+          <Icon name="close" size={20} />
+        </Link>
+        <div key={step} className="order-2 w-[104px] shrink-0 animate-bob lg:w-[300px]">
+          <Buddy kind={st.kind} mood={st.mood} pose={st.pose} className="w-full" />
+        </div>
+        <div className="relative order-1 flex-1 rounded-[22px] border-2 border-line bg-surface p-4 shadow-[0_4px_0_var(--color-line)] lg:order-1 lg:flex-none lg:p-6" style={{ maxWidth: 420 }}>
+          <p className="font-display text-xl leading-snug lg:text-3xl">{st.say}</p>
+          <span aria-hidden="true" className="absolute top-1/2 -right-2.5 size-4 -translate-y-1/2 rotate-45 border-t-2 border-r-2 border-line bg-surface lg:top-auto lg:right-auto lg:-bottom-2.5 lg:left-1/2 lg:-translate-x-1/2 lg:border-t-0 lg:border-r-2 lg:border-b-2 lg:border-l-0" />
+        </div>
+      </aside>
+
+      <div className="flex min-w-0 flex-1 flex-col">
+        <div className="flex items-center gap-4 px-5 pt-6 sm:px-10 lg:pt-10">
+          <div role="progressbar" aria-label="Set-up progress" aria-valuemin={0} aria-valuemax={order.length} aria-valuenow={i + 1} className="h-5 flex-1 overflow-hidden rounded-full border-2 border-line bg-surface-2">
+            <div className="relative h-full rounded-full bg-primary transition-[width] duration-slow" style={{ width: `${((i + 1) / order.length) * 100}%` }}>
+              <span aria-hidden="true" className="absolute top-1 right-2 left-2 h-1 rounded-full" style={{ background: "rgb(255 255 255 / 0.35)" }} />
+            </div>
+          </div>
+          <span className="shrink-0 font-display text-lg text-ink-muted">{i + 1}/{order.length}</span>
+        </div>
+        <div className="flex-1 px-5 py-8 sm:px-10 lg:py-12">
+        <div className="mx-auto max-w-[600px]">
           {step === "language" && (
             <Q title="Which language do you want to learn?" note="The first build covers Spanish, level A1.">
               <div role="radiogroup" className="grid gap-3">
                 <Choice on onClick={() => {}} title="Spanish" sub="Español · A1 beginner" />
                 {["French", "German"].map((l) => (
-                  <div key={l} className="flex min-h-16 items-center justify-between rounded-2xl border border-line bg-surface-2 p-4 text-ink-muted"><span className="text-lg">{l}</span><span className="text-sm">Coming soon</span></div>
+                  <div key={l} className="flex min-h-16 items-center justify-between rounded-[20px] border-2 border-dashed border-line bg-surface-2 p-4 text-ink-muted"><span className="font-display text-xl">{l}</span><span className="text-sm">Coming soon</span></div>
                 ))}
               </div>
               <h2 className="mt-8 font-display text-xl">Your language, for translations and hints</h2>
               <div role="radiogroup" className="mt-3 flex flex-wrap gap-2">
                 {natives.map((n) => (
-                  <button key={n} type="button" role="radio" aria-checked={native === n} onClick={() => setNative(n)} className={cx("h-11 rounded-full border px-5", native === n ? "border-primary bg-primary-soft text-accent-ink" : "border-line bg-surface hover:bg-surface-2")}>{n}</button>
+                  <button key={n} type="button" role="radio" aria-checked={native === n} onClick={() => setNative(n)} className={cx(tile(native === n), "h-12 px-5 font-bold", native === n && "text-accent-ink")}>{n}</button>
                 ))}
               </div>
             </Q>
@@ -87,14 +120,14 @@ export function OnboardingFlow() {
             <Q title="Set a daily habit" note="A little every day beats a lot once a week.">
               <div role="radiogroup" className="grid grid-cols-3 gap-3">
                 {[5, 10, 15].map((m) => (
-                  <button key={m} type="button" role="radio" aria-checked={mins === m} onClick={() => setMins(m)} className={cx("rounded-2xl border p-5 text-center", mins === m ? "border-primary bg-primary-soft ring-1 ring-primary" : "border-line bg-surface hover:bg-surface-2")}>
-                    <span className="block font-display text-4xl">{m}</span><span className="text-ink-muted">minutes</span>
+                  <button key={m} type="button" role="radio" aria-checked={mins === m} onClick={() => setMins(m)} className={cx(tile(mins === m), "p-5 text-center")}>
+                    <span className="block font-display text-6xl leading-none">{m}</span><span className="text-ink-muted">minutes</span>
                   </button>
                 ))}
               </div>
-              <label className="mt-6 flex items-center justify-between gap-4 rounded-2xl border border-line bg-surface p-4">
+              <label className="mt-6 flex items-center justify-between gap-4 rounded-[20px] border-2 border-line bg-surface p-4 shadow-[0_4px_0_var(--color-line)]">
                 <span><span className="block text-lg">Reminder time</span><span className="text-ink-muted">A gentle nudge once a day</span></span>
-                <input type="time" value={time} onChange={(e) => setTime(e.target.value)} className="h-12 rounded-xl border border-control bg-surface px-3 text-lg" />
+                <input type="time" value={time} onChange={(e) => setTime(e.target.value)} className="h-12 rounded-xl border-2 border-control bg-surface px-3 text-lg" />
               </label>
             </Q>
           )}
@@ -112,15 +145,19 @@ export function OnboardingFlow() {
             </Q>
           )}
 
-          <div className="mt-8 flex items-center justify-between gap-3">
+        </div>
+        </div>
+
+        <div className="sticky bottom-0 z-10 border-t-2 border-line bg-bg/95 px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] backdrop-blur sm:px-10">
+          <div className="mx-auto flex max-w-[600px] items-center justify-between gap-3">
             <Button variant="ghost" size="xl" onClick={() => go(-1)} disabled={i === 0}><Icon name="back" size={20} /> Back</Button>
             {step === "install" ? (
               <div className="flex gap-3">
                 <Link href="/course" onClick={() => setPrefs({ goal, dailyGoal: mins, onboarded: true })} className={buttonClasses("secondary", "xl")}>Maybe later</Link>
-                <Link href="/lesson" onClick={() => setPrefs({ goal, dailyGoal: mins, onboarded: true })} className={buttonClasses("primary", "xl")}>Start my first lesson</Link>
+                <Link href="/lesson" onClick={() => setPrefs({ goal, dailyGoal: mins, onboarded: true })} className={buttonClasses("primary", "xl")}>Start lesson 1</Link>
               </div>
             ) : step !== "placement" ? (
-              <Button size="xl" onClick={() => go(1)}>Continue</Button>
+              <Button size="xl" onClick={() => go(1)} className="min-w-40">Continue</Button>
             ) : null}
           </div>
         </div>
@@ -132,7 +169,7 @@ export function OnboardingFlow() {
 function Q({ title, note, children }: { title: string; note?: string; children: React.ReactNode }) {
   return (
     <section>
-      <h1 className="font-display text-4xl tracking-[-0.02em] text-balance">{title}</h1>
+      <h1 className="font-display text-4xl leading-[1.05] text-balance lg:text-5xl lg:leading-[1.05]">{title}</h1>
       {note && <p className="mt-2 mb-6 text-ink-muted">{note}</p>}
       {children}
     </section>

@@ -10,7 +10,7 @@ import { localeNames, locales, type Locale } from "@/lib/i18n";
 import { prices } from "@/lib/mock/data";
 import { learner } from "@/lib/mock/data";
 import { resetProgress, setPrefs, useSaved } from "@/lib/progressStore";
-import { AppPage, PageTitle, panel } from "./ui";
+import { AppPage, Banner, panel } from "./ui";
 
 const sections = [
   ["account", "Account"],
@@ -70,13 +70,14 @@ export function SettingsScreen() {
   const [speed, setSpeed] = useState("slow");
   const [translations, setTranslations] = useState(true);
   const [hints, setHints] = useState(true);
-  const [sounds, setSounds] = useState(true);
+  const sounds = saved.sounds;
+  const setSounds = (v: boolean) => setPrefs({ sounds: v });
   const [streak, setStreak] = useState(true);
   const [deleted, setDeleted] = useState(false);
 
   return (
     <AppPage current="settings" wide>
-      <PageTitle title="Settings" note="Changes save as you make them. This prototype keeps them on this device only." />
+      <Banner title="Make it yours" kind="sunny" mood="grin" pose="cheer" from="var(--tint-peach)" to="var(--tint-pink)" note="Changes save as you make them. This prototype keeps them on this device only." />
       <div className="mt-8 grid gap-6 lg:grid-cols-[180px_1fr]">
         <nav aria-label="Settings sections" className="hidden lg:block">
           <ul className="sticky top-8 grid gap-1">

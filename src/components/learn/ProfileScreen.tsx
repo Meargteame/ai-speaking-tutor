@@ -23,7 +23,7 @@ export function ProfileScreen() {
   ];
   return (
     <AppPage current="profile" wide>
-      <section className={cx(panel, "relative overflow-hidden")} aria-labelledby="who">
+      <section className={cx(panel, "relative overflow-hidden")} style={{ background: "linear-gradient(120deg, var(--tint-blue), var(--tint-peach))" }} aria-labelledby="who">
         <span aria-hidden="true" className="halftone-corner" />
         <div className="relative flex flex-wrap items-center gap-6">
           <Avatar size={104} />

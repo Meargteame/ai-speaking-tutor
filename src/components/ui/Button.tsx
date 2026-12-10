@@ -5,29 +5,26 @@ export type ButtonVariant = "primary" | "secondary" | "soft" | "ghost" | "danger
 export type ButtonSize = "md" | "lg" | "xl";
 
 /*
- * ENQOR buttons: pills with a glassy top edge. One primary per area; every
- * variant keeps its own colour and presses down 1px.
+ * Talkly Play buttons: chunky keys. A solid ledge sits under every button and
+ * it sinks when pressed. One primary per area.
  */
 const base =
-  "inline-flex select-none items-center justify-center gap-2 whitespace-nowrap rounded-full font-sans font-medium " +
-  "transition-colors duration-fast active:translate-y-px disabled:cursor-not-allowed disabled:opacity-50";
+  "inline-flex select-none items-center justify-center gap-2 whitespace-nowrap rounded-[16px] font-sans font-bold " +
+  "transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none " +
+  "disabled:cursor-not-allowed disabled:opacity-50 disabled:active:translate-y-0";
 
 const variants: Record<ButtonVariant, string> = {
-  primary:
-    "bg-primary btn-sheen text-on-primary hover:bg-primary-hover " +
-    "shadow-[inset_0_0_0_1px_rgb(10_44_138/0.5),inset_0_2px_0_#0a2c8a]",
-  secondary:
-    "bg-surface text-ink hover:bg-surface-2 shadow-[inset_0_0_0_1px_var(--color-line),inset_0_2px_0_var(--color-ink)]",
-  soft: "bg-surface text-ink hover:bg-surface-2 shadow-[inset_0_0_0_1px_var(--color-line),inset_0_2px_0_var(--color-ink)]",
+  primary: "bg-primary text-on-primary hover:bg-primary-hover shadow-[0_4px_0_#1740b3]",
+  secondary: "border-2 border-line bg-surface text-ink hover:bg-surface-2 shadow-[0_4px_0_var(--color-line)]",
+  soft: "border-2 border-line bg-primary-soft text-accent-ink hover:bg-surface-2 shadow-[0_4px_0_var(--color-line)]",
   ghost: "bg-transparent text-ink-muted hover:bg-surface-2 hover:text-ink",
-  danger:
-    "bg-surface text-danger hover:bg-danger-soft shadow-[inset_0_0_0_1px_var(--color-line),inset_0_2px_0_var(--color-danger)]",
+  danger: "border-2 border-line bg-surface text-danger hover:bg-danger-soft shadow-[0_4px_0_var(--color-line)]",
 };
 
 const sizes: Record<ButtonSize, string> = {
-  md: "h-9 px-4 text-[14px]",
-  lg: "h-10 px-5 text-[14px]",
-  xl: "h-11 px-6 text-[15px]",
+  md: "h-10 px-4 text-[15px]",
+  lg: "h-12 px-5 text-[16px]",
+  xl: "h-14 px-7 text-[17px]",
 };
 
 /** Class string for anything that should look like a button (e.g. a Link). */
