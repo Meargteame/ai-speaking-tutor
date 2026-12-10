@@ -5,7 +5,7 @@ import { pwaColors } from "@/styles/pwaColors";
 // No service worker, offline logic or push yet.
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Speaking Tutor",
+    name: "Talkly",
     short_name: "Tutor",
     description: "Practise speaking English out loud with an AI tutor.",
     start_url: "/home",

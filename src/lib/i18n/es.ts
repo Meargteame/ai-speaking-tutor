@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 // Latin American Spanish (Mexico)
 export const es: Dictionary = {
   app: {
-    name: "Speaking Tutor",
+    name: "Talkly",
     tagline: "Playground de interfaz: solo datos de prueba",
   },
   index: {

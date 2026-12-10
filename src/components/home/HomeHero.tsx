@@ -38,7 +38,7 @@ export function HomeHero({ mood }: { mood?: Mood }) {
         </p>
 
         <div className="mt-6 flex w-full flex-col gap-3 sm:w-auto sm:flex-row lg:mt-auto lg:mb-12">
-          <Link href="/conversation" className={buttonClasses("primary", "xl")}>
+          <Link href="/onboarding" className={buttonClasses("primary", "xl")}>
             <Icon name="mic" size={24} />
             {t.conversation.startSpeaking}
           </Link>

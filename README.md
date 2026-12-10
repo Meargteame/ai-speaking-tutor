@@ -1,6 +1,7 @@
 # speaking-tutor-ui
 
-UI and design-system **playground** for an AI speaking tutor (PWA).
+UI and design-system **playground** for an AI speaking tutor. The prototype is
+mobile-first, responsive on desktop, and can be previewed as an installable PWA.
 
 > This repo is a UI playground only. There's no backend, auth, database,
 > payments, real AI or voice APIs. Every screen runs on mock data and fake,
@@ -13,8 +14,9 @@ npm install
 npm run dev          # http://localhost:3000
 ```
 
-Open **http://localhost:3000** first. It's an index page that links to every
-screen and to the component gallery (`/gallery`).
+Open **http://localhost:3000** for the landing page, then choose **Start free**
+to enter the clickable flow at `/onboarding`. The ⚙ dev corner links to every
+screen and the design-system gallery.
 
 Other scripts:
 
@@ -28,29 +30,70 @@ npm run build && npm start   # production build (faster on a phone)
 (e.g. `http://192.168.1.20:3000`) on a phone on the same Wi-Fi. On Windows,
 allow Node through the firewall the first time it asks.
 
+**Links for a theme or language:** add `?theme=dark` or `?lang=vi` (or both)
+to any URL, e.g. `/course?theme=dark&lang=pt`. It applies to that
+visit only and doesn't change your saved choice.
+
+## The app: Talkly
+
+The working name is **Talkly** (a one-word placeholder). The design system is
+**ENQOR**: Instrument Sans (400 and 500 only), a warm off-white page, one blue
+for actions, 1px borders instead of shadows, pill buttons with a glassy top
+edge, and a halftone dot texture. Mascots (Maya, Pip, Sunny, Momo) and the icon
+tiles are drawn in code as 3D clay objects (`buddy/`, `ui/ClayIcon.tsx`).
+
+The layout of the app screens follows a three-part pattern: a left sidebar, a
+centre column (the lesson path), and a right rail with stats and goals. On a
+phone the sidebar becomes a header and a bottom tab bar.
+
+The learning flow follows the "Learning Process" spec (lessons, a checkpoint at
+the end of each unit, spaced-repetition review). Everything is mock data.
+
+| Screen | URL | What to look at |
+| --- | --- | --- |
+| Landing | `/` | Hero, feelings check-in, features, plans, FAQ |
+| Onboarding | `/onboarding` | Language, goal, level, placement, mic check, daily habit, install |
+| Course | `/course` | The lesson path, stats panels, daily goals |
+| Lesson | `/lesson` | Warm-up, learn, practise (6 exercise types), speak, wrap-up |
+| Checkpoint | `/checkpoint` | Role-play with the waiter, tasks, three outcomes, report |
+| Review | `/review` | Daily spaced repetition |
+| Progress | `/progress` | Minutes, pronunciation trend, can-do goals, certificate |
+| Profile | `/profile` | Stats, can-do goals, what Maya remembers |
+| Settings | `/settings` | Account, learning, speaking, theme, language, privacy |
+| Earlier screens | `/conversation`, `/report`, `/paywall`, `/welcome`, `/level-test`, `/install`, `/open-in-browser` | The first-pass flow |
+
+Audio buttons use the browser's own Spanish voice; the mic and scoring are
+simulated. The new screens are English-only for now.
+
 ## Where things live
 
 ```
 src/
   app/
     layout.tsx           fonts, theme/lang pre-hydration script, dev corner
-    page.tsx             index linking to every screen + gallery
-    gallery/             every token and component, light + dark side by side
-    (screens)/…          welcome, level-test, conversation, report, install,
-                         open-in-browser, home, paywall
+    page.tsx             mock marketing landing page
+    (screens)/…          course, lesson, checkpoint, review, progress, profile,
+                         settings, onboarding, plus the earlier screens (thin routes)
+    gallery/             tokens and components (light + dark), /characters
     manifest.ts          PWA manifest (preview only)
   components/
-    ui/                  design-system primitives (Button, Card, …)
-    voice/               mic, waveform, transcript, inline correction
-    feedback/            scores, progress ring, feedback card, minutes meter
-    dev/DevCorner.tsx    theme + language switcher (dev only)
-    layout/              ScreenShell, InlineScript
+    buddy/               the clay mascots, speech bubble, scenery
+    learn/               the learning screens (course, lesson, checkpoint, …)
+    landing/             the landing page
+    ui/                  Button, Card, Ring, Icon, language picker, plan card,
+                         toast, bottom sheet, score and message states
+    layout/              AppNav (header, tab bar), FlowHeader, InlineScript
+    home/  conversation/  report/  paywall/  onboarding/   one folder per screen
+    dev/DevCorner.tsx    theme + language switcher, link to the index (dev only)
   styles/
     tokens.css           ALL design tokens (light + dark)
+    fonts.ts             Instrument Sans
     pwaColors.ts         manifest/theme-color hex values (mirror tokens.css)
   lib/
-    mock/                JSON mock data + types
+    mock/                JSON mock data + types; data.ts gives typed access;
+                         course.ts holds the Spanish A1 course content
     i18n/                en, pt, es, id, vi dictionaries (no library)
+    diff.ts              word diff for "what we heard → a better way"
   hooks/                 useTheme, useLocale, useMockConversation
 ```
 
@@ -80,24 +123,29 @@ src/
 
 ## Adding a component
 
-1. Pick the folder: `ui/` (generic primitive), `voice/` (speaking & listening)
-   or `feedback/` (scores & progress).
+1. Pick the folder: `ui/` (generic primitive), `buddy/` (characters and
+   their scenery) or the screen's own folder (`home/`, `conversation/`, …).
 2. One component per file, PascalCase name (`MicButton.tsx`). Expose states
    and variants as props (`state="listening"`, `variant="secondary"`).
 3. Style only with token-backed Tailwind classes or `var(--token)`. No raw hex,
    px font sizes or ad-hoc shadows.
-4. Accessibility: tap targets ≥ 44px (`min-h-tap`), visible labels or
+4. Design the desktop layout first, then the phone/PWA layout, in one
+   responsive component (no phone-sized mockups inside desktop pages).
+5. Accessibility: tap targets ≥ 44px (`min-h-tap`), visible labels or
    `aria-label`, captions/transcripts for any audio, and no essential
    motion (durations collapse under `prefers-reduced-motion`).
-5. Put user-facing text in the dictionaries: add the key to `src/lib/i18n/en.ts`
+6. Put user-facing text in the dictionaries: add the key to `src/lib/i18n/en.ts`
    first, and TypeScript will flag the other four locales until you add it there too.
-6. Add it to `/gallery` with **every** state, so it shows in light and dark.
+   Keep wording device-neutral ("Start speaking", not "Tap to speak").
+7. Add it to `/gallery` with **every** state, so it shows in light and dark.
 
 ## Dev corner
 
-The ⚙ button on the right edge of every page switches **theme** (light/dark)
-and **language** (en/pt/es/id/vi), so you can test long translated strings.
-Set `NEXT_PUBLIC_DEV_CORNER=off` to hide it.
+The settings tab on the right edge (lower right on desktop) switches **theme**
+(light/dark) and **language** (en/pt/es/id/vi), so you can test long
+translated strings. Set `NEXT_PUBLIC_DEV_CORNER=off` to hide it. Next's own
+"N" dev badge is turned off (`devIndicators: false`) because it covered the mic
+dock on phones. Build and runtime errors still show.
 
 ## PWA (preview only)
 
@@ -111,4 +159,6 @@ mode. There's no service worker, offline mode or push. Browsers only offer
 - Next.js 16 (App Router, Turbopack, `cacheComponents` on by default). APIs
   differ from older versions. See `AGENTS.md` and the bundled docs in
   `node_modules/next/dist/docs/`.
-- Tailwind CSS 4 (CSS-first config, no `tailwind.config.js`).
+- Tailwind CSS 4 (CSS-first config, no `tailwind.config.js`). `src/app/globals.css`
+  is the *source* file (it starts with `@import "tailwindcss"`); never overwrite it
+  with compiled output.

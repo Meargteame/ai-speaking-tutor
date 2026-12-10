@@ -20,7 +20,7 @@ export function HomeScreen() {
 
   return (
     <div className="flex min-h-dvh flex-col">
-      <AppHeader current="home" />
+      <AppHeader current="learn" />
       <main className={cx(pageClass, "pb-8 lg:pb-20")}>
         <HomeHero mood={mood} />
         <div className="mt-5 grid gap-5 lg:mt-6 lg:grid-cols-12 lg:gap-6">
@@ -33,7 +33,7 @@ export function HomeScreen() {
           <PremiumCard className="lg:col-span-5" />
         </div>
       </main>
-      <TabBar current="home" />
+      <TabBar current="learn" />
     </div>
   );
 }

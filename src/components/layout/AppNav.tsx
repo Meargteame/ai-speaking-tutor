@@ -9,12 +9,13 @@ import { cx } from "@/lib/cx";
 import { format } from "@/lib/i18n/format";
 import { learner, minutesToday } from "@/lib/mock/data";
 
-export type NavKey = "home" | "practice" | "progress";
+export type NavKey = "learn" | "review" | "talk" | "progress" | "profile" | "settings";
 
-const navItems: { key: NavKey; href: string; icon: IconName }[] = [
-  { key: "home", href: "/home", icon: "home" },
-  { key: "practice", href: "/conversation", icon: "chat" },
-  { key: "progress", href: "/report", icon: "chart" },
+const navItems: { key: NavKey; href: string; icon: IconName; label: string }[] = [
+  { key: "learn", href: "/course", icon: "home", label: "Learn" },
+  { key: "review", href: "/review", icon: "replay", label: "Review" },
+  { key: "talk", href: "/conversation", icon: "chat", label: "Talk" },
+  { key: "progress", href: "/progress", icon: "chart", label: "Progress" },
 ];
 
 /** Page width shared by every app screen: 1240px max, 20px margins on a phone. */
@@ -29,7 +30,7 @@ export function AppHeader({ current }: { current?: NavKey }) {
   const { t } = useLocale();
   return (
     <header className={cx(pageClass, "flex items-center justify-between gap-3 pt-[calc(var(--safe-top)+1rem)] lg:pt-7")}>
-      <Link href="/home" className="-ml-1 flex min-h-tap items-center gap-1.5 rounded-full pr-2">
+      <Link href="/" className="-ml-1 flex min-h-tap items-center gap-1.5 rounded-full pr-2">
         <Buddy kind="maya" blink={false} className="w-10 sm:w-11" />
         <span className="font-display text-xl font-extrabold tracking-tight text-accent-ink sm:text-2xl">
           {t.app.name}
@@ -51,7 +52,7 @@ export function AppHeader({ current }: { current?: NavKey }) {
                   )}
                 >
                   <Icon name={item.icon} size={18} />
-                  {t.nav[item.key]}
+                  {item.label}
                 </Link>
               </li>
             );
@@ -69,12 +70,9 @@ export function AppHeader({ current }: { current?: NavKey }) {
           />
           {format(t.conversation.minutesLeft, { n: minutesToday.left })}
         </p>
-        <span
-          aria-hidden="true"
-          className="hidden size-11 place-items-center rounded-full bg-[linear-gradient(150deg,var(--color-pastel-peach),var(--color-pastel-peach-2))] font-display text-lg font-extrabold sm:grid"
-        >
+        <Link href="/profile" aria-label="Profile" className="grid size-11 place-items-center rounded-full bg-[linear-gradient(150deg,var(--color-pastel-peach),var(--color-pastel-peach-2))] font-display text-lg font-extrabold ">
           {learner.name.charAt(0)}
-        </span>
+        </Link>
       </div>
     </header>
   );
@@ -88,7 +86,7 @@ export function TabBar({ current }: { current?: NavKey }) {
       aria-label={t.nav.label}
       className="pointer-events-none sticky bottom-0 z-20 mt-auto px-3 pt-6 pb-[calc(var(--safe-bottom)+0.75rem)] lg:hidden"
     >
-      <ul className="pointer-events-auto mx-auto grid max-w-md grid-cols-3 gap-1 rounded-2xl bg-dock p-2 shadow-float">
+      <ul className="pointer-events-auto mx-auto grid max-w-md grid-cols-4 gap-1 rounded-2xl bg-dock p-2 shadow-float">
         {navItems.map((item) => {
           const on = item.key === current;
           return (
@@ -102,7 +100,7 @@ export function TabBar({ current }: { current?: NavKey }) {
                 )}
               >
                 <Icon name={item.icon} size={22} />
-                {t.nav[item.key]}
+                {item.label}
               </Link>
             </li>
           );

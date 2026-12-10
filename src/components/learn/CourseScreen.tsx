@@ -1,0 +1,318 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useRef, useState } from "react";
+import { Buddy, type BuddyKind } from "@/components/buddy/Buddy";
+import { buttonClasses } from "@/components/ui/Button";
+import { ClayIcon } from "@/components/ui/ClayIcon";
+import { Icon, type IconName } from "@/components/ui/Icon";
+import { cx } from "@/lib/cx";
+import { course, progress, today, units, type Unit } from "@/lib/mock/course";
+import { learner } from "@/lib/mock/data";
+import { AppPage, panel } from "./ui";
+
+const unitColour = ["#1450e6", "#0c6559", "#a8461a", "#5b2fc4", "#a52a45"];
+const unitShadow = ["#0a2c8a", "#07403a", "#6e2d0f", "#3a1b80", "#6c1a2d"];
+const wiggle = [0, -38, -58, -38, 0, 38, 58, 38];
+const friends: BuddyKind[] = ["maya", "pip", "sunny", "momo"];
+const glyphs: IconName[] = ["sparkle", "mic", "chat", "hint"];
+
+type NodeState = "done" | "current" | "todo" | "locked";
+
+export function CourseScreen() {
+  // Start where the learner is: the current unit first, then what comes next, finished units last.
+  const ordered = [...units.filter((u) => u.status === "current"), ...units.filter((u) => u.status === "locked")];
+  const finished = units.filter((u) => u.status === "done");
+  return (
+    <AppPage current="learn" rail={<Rail />}>
+      <div className="grid gap-10">
+        {ordered.map((u) => <UnitPath key={u.id} u={u} i={u.id - 1} />)}
+        {finished.length > 0 && (
+          <section aria-labelledby="completed" className="grid gap-3">
+            <h2 id="completed" className="text-center text-[13px] uppercase tracking-[0.1em] text-ink-muted">Completed</h2>
+            {finished.map((u) => (
+              <Link key={u.id} href="/lesson" className={cx(panel, "flex items-center gap-4 p-4 transition-colors hover:bg-surface-2")}>
+                <span className="grid size-12 shrink-0 place-items-center rounded-full text-[#ffffff]" style={{ background: "#1a8f4c", boxShadow: "0 4px 0 #0f5f31" }}><Icon name="check" size={24} strokeWidth={3} /></span>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-sm text-ink-muted">Unit {u.id} · {u.title}</span>
+                  <span className="block text-success">“{u.canDo}”</span>
+                </span>
+                <span className="text-[13px] uppercase tracking-[0.06em] text-accent-ink">Practise</span>
+              </Link>
+            ))}
+          </section>
+        )}
+      </div>
+    </AppPage>
+  );
+}
+
+function UnitPath({ u, i }: { u: Unit; i: number }) {
+  const locked = u.status === "locked";
+  const nodes = [...u.lessons.map((l, k) => ({ label: l, kind: "lesson" as const, k })), { label: `Checkpoint: ${u.title}`, kind: "check" as const, k: u.lessons.length }];
+  const state = (k: number): NodeState => (locked ? "locked" : k === u.lessonsDone ? "current" : k < u.lessonsDone ? "done" : "todo");
+  return (
+    <section aria-labelledby={`u${u.id}`}>
+      <header className="sticky top-3 z-10 flex items-center justify-between gap-4 rounded-2xl px-5 py-4 text-[#ffffff]" style={{ background: unitColour[i], boxShadow: `0 4px 0 ${unitShadow[i]}` }}>
+        <div className="min-w-0">
+          <p className="flex items-center gap-2 text-[13px] uppercase tracking-[0.06em] opacity-95"><Icon name="back" size={16} /> {course.level} · Unit {u.id}</p>
+          <h2 id={`u${u.id}`} className="mt-0.5 truncate font-display text-2xl">{u.title}</h2>
+        </div>
+        <Link href="/review" className="flex h-12 shrink-0 items-center gap-2.5 rounded-xl border px-4 text-[14px] uppercase tracking-[0.06em]" style={{ borderColor: "rgb(255 255 255 / 0.45)", boxShadow: "0 3px 0 rgb(0 0 0 / 0.22)" }}>
+          <ClayIcon name="book" size={32} /> Phrasebook
+        </Link>
+      </header>
+
+      {locked && (
+        <div className="mt-8 flex flex-col items-center gap-2 text-center">
+          <Link href="/onboarding" className="rounded-xl border border-line bg-surface px-5 py-2 text-[14px] uppercase tracking-[0.06em] text-accent-ink" style={{ boxShadow: "0 3px 0 var(--color-line)" }}>Jump here</Link>
+          <p className="max-w-[30ch] text-ink-muted">{u.goal}</p>
+        </div>
+      )}
+
+      <ol className="mt-20 flex flex-col items-center gap-3 pb-4">
+        {nodes.map((n, k) => {
+          const st = state(k);
+          return (
+            <li key={n.label} className="relative" style={{ transform: `translateX(${wiggle[k % wiggle.length]}px)` }}>
+              <PathNode state={st} check={n.kind === "check"} label={n.label} index={k + 1} glyph={glyphs[k % glyphs.length]} preview={!locked && n.kind === "check"} />
+              {k % 4 === 2 && (
+                <div aria-hidden="true" className="pointer-events-none absolute top-1/2 hidden -translate-y-1/2 sm:block" style={{ [k % 8 < 4 ? "left" : "right"]: "calc(100% + 64px)", width: 112 }}>
+                  <span style={{ position: "absolute", left: "50%", bottom: -8, width: 120, height: 34, transform: "translateX(-50%)", borderRadius: "50%", background: "var(--color-surface-2)", boxShadow: "0 4px 0 var(--color-line)" }} />
+                  <div className="relative"><Buddy kind={friends[(i + k) % 4]} mood={locked ? "calm" : "smile"} pose={locked ? "rest" : "wave"} /></div>
+                </div>
+              )}
+            </li>
+          );
+        })}
+      </ol>
+    </section>
+  );
+}
+
+function PathNode({ state, check, label, index, glyph, preview }: { state: NodeState; check: boolean; label: string; index: number; glyph: IconName; preview: boolean }) {
+  const look = {
+    done: { bg: "#1a8f4c", sh: "#0f5f31", fg: "#ffffff" },
+    current: { bg: "#1450e6", sh: "#0a2c8a", fg: "#ffffff" },
+    todo: { bg: "#e7e3da", sh: "#cfc9bb", fg: "#8a8479" },
+    locked: { bg: "#e7e3da", sh: "#cfc9bb", fg: "#8a8479" },
+  }[state];
+  const current = state === "current";
+  const sr = `${check ? "" : `Lesson ${index}: `}${label}, ${state === "done" ? "completed" : current ? "start here" : preview ? "preview" : "locked"}`;
+  const href = check ? "/checkpoint" : "/lesson";
+
+  const disc = check ? (
+    <span className="grid place-items-center transition-transform active:translate-y-1" style={{ width: 92, height: 92, filter: preview || state === "done" ? "grayscale(0.85) opacity(0.8)" : "grayscale(1) opacity(0.55)" }}>
+      <ClayIcon name="target" size={84} />
+    </span>
+  ) : (
+    <span className="grid place-items-center rounded-full transition-transform active:translate-y-1" style={{ width: 76, height: 76, background: look.bg, color: look.fg, boxShadow: `0 6px 0 ${look.sh}` }}>
+      <Icon name={state === "done" ? "check" : glyph} size={34} strokeWidth={state === "done" ? 3 : 2} />
+    </span>
+  );
+  const ring = current ? (
+    <span className="relative grid place-items-center" style={{ width: 104, height: 104 }}>
+      <svg width="104" height="104" viewBox="0 0 104 104" className="absolute inset-0" aria-hidden="true" focusable="false">
+        <circle cx="52" cy="52" r="48" fill="none" stroke="var(--color-line)" strokeWidth="6" />
+      </svg>
+      {disc}
+    </span>
+  ) : disc;
+
+  return (
+    <div className="relative">
+      {current && (
+        <span className="absolute left-1/2 z-10 -translate-x-1/2 animate-bob whitespace-nowrap rounded-xl border border-line bg-surface px-5 py-2 text-[15px] uppercase tracking-[0.08em] text-accent-ink" style={{ top: -52 }}>
+          Start
+          <span aria-hidden="true" className="absolute left-1/2 size-3 -translate-x-1/2 rotate-45 border-r border-b border-line bg-surface" style={{ bottom: -7 }} />
+        </span>
+      )}
+      {state === "done" || current || preview ? <Link href={href} aria-label={sr} title={preview ? "Preview the checkpoint" : undefined}>{ring}</Link> : <span role="img" aria-label={sr}>{ring}</span>}
+    </div>
+  );
+}
+
+function Rail() {
+  const quests = [
+    { icon: "mic" as const, t: "Speak for 10 minutes", v: today.minutes, max: today.goal },
+    { icon: "book" as const, t: `Review ${today.dueReview} phrases`, v: 0, max: today.dueReview },
+    { icon: "target" as const, t: "Pass a checkpoint", v: 0, max: 1 },
+  ];
+  return (
+    <div className="grid gap-4">
+      <StatsBar />
+
+      <section className={cx(panel, "p-5")} style={{ background: "var(--color-primary-soft)" }}>
+        <div className="flex items-center gap-3">
+          <h2 className="font-display text-xl">Try Plus free</h2>
+          <Buddy kind="maya" mood="grin" pose="wave" className="ml-auto w-16" />
+        </div>
+        <p className="mt-1 text-ink">More speaking minutes, personal practice and no daily limit.</p>
+        <Link href="/paywall" className={cx(buttonClasses("primary", "xl", true), "mt-4")}>Start my free week</Link>
+      </section>
+
+      <section className={cx(panel, "p-5")} aria-labelledby="unlock">
+        <h2 id="unlock" className="font-display text-xl">Unlock Unit 4!</h2>
+        <div className="mt-3 flex items-center gap-4">
+          <ClayIcon name="target" size={56} />
+          <p className="text-ink">Pass the “At the café” checkpoint to open Getting around.</p>
+        </div>
+      </section>
+
+      <section className={cx(panel, "p-5")}>
+        <h2 className="font-display text-xl">Daily review</h2>
+        <div className="mt-3 flex items-center gap-4">
+          <ClayIcon name="book" size={48} />
+          <p className="text-ink-muted">{today.dueReview} phrases are due before you forget them.</p>
+        </div>
+        <Link href="/review" className={cx(buttonClasses("secondary", "lg", true), "mt-4")}>Start review</Link>
+      </section>
+
+      <section className={cx(panel, "p-5")} aria-labelledby="quests">
+        <div className="flex items-center justify-between">
+          <h2 id="quests" className="font-display text-xl">Daily goals</h2>
+          <Link href="/progress" className="text-[14px] uppercase tracking-[0.06em] text-accent-ink">View all</Link>
+        </div>
+        <ul className="mt-4 grid gap-5">
+          {quests.map((q) => (
+            <li key={q.t} className="flex items-center gap-4">
+              <ClayIcon name={q.icon} size={48} />
+              <div className="min-w-0 flex-1">
+                <p>{q.t}</p>
+                <div className="mt-1.5 flex items-center gap-3">
+                  <div role="progressbar" aria-label={q.t} aria-valuemin={0} aria-valuemax={q.max} aria-valuenow={q.v} className="h-3.5 flex-1 overflow-hidden rounded-full bg-surface-2">
+                    <div className="h-full rounded-full bg-primary" style={{ width: `${Math.max(q.v ? 6 : 0, (q.v / q.max) * 100)}%` }} />
+                  </div>
+                  <span className="text-sm text-ink-muted">{q.v}/{q.max}</span>
+                </div>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-4 gap-y-1 px-2 text-[13px] uppercase tracking-[0.06em] text-faint">
+        {["About", "Help", "Privacy", "Terms"].map((l) => <span key={l}>{l}</span>)}
+      </nav>
+    </div>
+  );
+}
+
+/** A small drawn flag tile for the course language (Spanish): glossy, rounded, like the clay icons. */
+function FlagTile({ w = 48 }: { w?: number }) {
+  return (
+    <svg width={w} height={w * 0.75} viewBox="0 0 48 36" aria-hidden="true" focusable="false">
+      <defs>
+        <clipPath id="flag"><rect width="48" height="36" rx="9" /></clipPath>
+        <linearGradient id="flagShine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff" stopOpacity="0.45" /><stop offset="0.5" stopColor="#fff" stopOpacity="0" /></linearGradient>
+      </defs>
+      <g clipPath="url(#flag)">
+        <rect width="48" height="36" fill="#d93a3a" />
+        <rect y="9" width="48" height="18" fill="#f6c342" />
+        <rect width="48" height="36" fill="url(#flagShine)" />
+      </g>
+      <rect x="0.75" y="0.75" width="46.5" height="34.5" rx="8.25" fill="none" stroke="rgb(0 0 0 / 0.18)" strokeWidth="1.5" />
+    </svg>
+  );
+}
+
+type Key = "lang" | "streak" | "min" | "book";
+
+function Stat({ k, open, setOpen, label, children }: { k: Key; open: Key | null; setOpen: (k: Key | null) => void; label: string; children: React.ReactNode }) {
+  return (
+    <button type="button" aria-expanded={open === k} aria-label={label} onClick={() => setOpen(open === k ? null : k)} className={cx("flex items-center gap-1.5 rounded-xl px-2 py-1 transition-colors", open === k ? "bg-surface ring-1 ring-line" : "hover:bg-surface-2")}>
+      {children}
+    </button>
+  );
+}
+
+/** The stats row. Each stat opens a small panel under it; click outside or press Esc to close. */
+function StatsBar() {
+  const [open, setOpen] = useState<Key | null>(null);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const down = (e: MouseEvent) => { if (!ref.current?.contains(e.target as Node)) setOpen(null); };
+    const key = (e: KeyboardEvent) => { if (e.key === "Escape") setOpen(null); };
+    document.addEventListener("mousedown", down);
+    document.addEventListener("keydown", key);
+    return () => { document.removeEventListener("mousedown", down); document.removeEventListener("keydown", key); };
+  }, [open]);
+
+  const pop = "absolute inset-x-0 top-full z-30 mt-3 rounded-[24px] border border-line bg-surface p-5 shadow-float";
+
+  return (
+    <div ref={ref} className="relative">
+      <div className="flex items-center justify-between gap-1" role="group" aria-label="Your stats">
+        <Stat open={open} setOpen={setOpen} k="lang" label={`Course: ${course.language}`}><FlagTile /></Stat>
+        <Stat open={open} setOpen={setOpen} k="streak" label={`${today.streak} day streak`}><ClayIcon name="flame" size={40} /><span className="text-lg text-[#c05a10]">{today.streak}</span></Stat>
+        <Stat open={open} setOpen={setOpen} k="min" label={`${today.goal - today.minutes} minutes left today`}><ClayIcon name="mic" size={40} /><span className="text-lg text-accent-ink">{today.goal - today.minutes}</span></Stat>
+        <Stat open={open} setOpen={setOpen} k="book" label={`${progress.phrasesMastered} phrases mastered`}><ClayIcon name="book" size={40} /><span className="text-lg text-success">{progress.phrasesMastered}</span></Stat>
+      </div>
+
+      {open === "lang" && (
+        <div className={pop} role="dialog" aria-label="My courses">
+          <p className="text-[13px] uppercase tracking-[0.08em] text-ink-muted">My courses</p>
+          <div className="mt-3 flex items-center gap-3 rounded-xl bg-primary-soft p-3 ring-1 ring-primary"><FlagTile w={40} /><span className="text-accent-ink">{course.language}</span><Icon name="check" size={18} className="ml-auto text-accent-ink" strokeWidth={2.75} /></div>
+          <Link href="/onboarding" className="mt-2 flex items-center gap-3 rounded-xl p-3 hover:bg-surface-2">
+            <span className="grid size-10 place-items-center rounded-lg border border-control text-ink-muted"><Icon name="plus" size={20} /></span>
+            <span><span className="block">Add a new course</span><span className="block text-sm text-ink-muted">French and German are coming soon</span></span>
+          </Link>
+        </div>
+      )}
+
+      {open === "streak" && <StreakPanel className={pop} />}
+
+      {open === "min" && (
+        <div className={pop} role="dialog" aria-label="Speaking minutes">
+          <h3 className="font-display text-2xl">{today.goal - today.minutes} minutes left today</h3>
+          <p className="mt-1 text-ink-muted">You have spoken {today.minutes} of {today.goal} minutes. A little each day is enough.</p>
+          <div className="mt-4 h-3.5 overflow-hidden rounded-full bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${(today.minutes / today.goal) * 100}%` }} /></div>
+          <Link href="/lesson" className={cx(buttonClasses("primary", "lg", true), "mt-4")}>Keep going</Link>
+        </div>
+      )}
+
+      {open === "book" && (
+        <div className={pop} role="dialog" aria-label="Phrases mastered">
+          <h3 className="font-display text-2xl">{progress.phrasesMastered} phrases mastered</h3>
+          <p className="mt-1 text-ink-muted">{today.dueReview} are due for review today, before you forget them.</p>
+          <Link href="/review" className={cx(buttonClasses("secondary", "lg", true), "mt-4")}>Start review</Link>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function StreakPanel({ className }: { className: string }) {
+  const days = learner.lastSevenDays.map((d, i, a) => ({ letter: "SMTWTFS"[new Date(d.date + "T00:00:00Z").getUTCDay()], ok: d.practised, today: i === a.length - 1 }));
+  return (
+    <div className={className} role="dialog" aria-label="Your streak">
+      <div className="flex items-start justify-between gap-3">
+        <div>
+          <h3 className="font-display text-3xl text-[#c05a10]">{today.streak} day streak</h3>
+          <p className="mt-1 text-ink">Do a lesson today to keep it going.</p>
+        </div>
+        <ClayIcon name="flame" size={64} />
+      </div>
+      <ol className="mt-4 grid grid-cols-7 gap-1 rounded-2xl bg-surface-2 p-3" aria-label="Last seven days">
+        {days.map((d, i) => (
+          <li key={i} className="grid justify-items-center gap-1.5">
+            <span className={cx("text-sm", d.today ? "text-accent-ink" : "text-ink-muted")}>{d.letter}</span>
+            <span className="grid size-8 place-items-center rounded-full" style={{ background: d.ok ? "#f07a3c" : "var(--color-surface)", boxShadow: d.today ? "0 0 0 2px var(--color-primary)" : "inset 0 0 0 1px var(--color-control)" }}>
+              {d.ok ? <Icon name="check" size={16} strokeWidth={3} className="text-[#ffffff]" /> : <span className="text-[11px] text-ink-muted">skip</span>}
+            </span>
+          </li>
+        ))}
+      </ol>
+      <div className="mt-3 flex items-center gap-3 rounded-2xl p-4" style={{ background: "#fdf1d6" }}>
+        <ClayIcon name="check" size={44} />
+        <p><span className="block">One free skip day</span><span className="block text-sm text-ink-muted">Each week, so one missed day never wipes your streak.</span></p>
+      </div>
+      <div className="mt-3 flex items-center gap-3 rounded-2xl border border-line p-4">
+        <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-surface-2 text-ink-muted"><Icon name="lock" size={22} /></span>
+        <p><span className="block">7-day badge</span><span className="block text-sm text-ink-muted">Reach a 7-day streak to earn it. You are one day away.</span></p>
+      </div>
+      <Link href="/progress" className={cx(buttonClasses("primary", "lg", true), "mt-4")}>View progress</Link>
+    </div>
+  );
+}

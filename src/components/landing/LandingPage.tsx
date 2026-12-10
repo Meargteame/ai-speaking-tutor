@@ -128,7 +128,7 @@ function TopBar() {
 
           <div className="flex items-center gap-1.5">
             <span className="hidden sm:block"><Link href="/home" className={buttonClasses("ghost", "lg")}>Log in</Link></span>
-            <Link href="/welcome" className={buttonClasses("primary", "lg")}>Start free</Link>
+            <Link href="/onboarding" className={buttonClasses("primary", "lg")}>Start free</Link>
             <button
               type="button"
               aria-expanded={open}
@@ -227,7 +227,7 @@ function FeedbackSplit() {
         <PlayCard icon="book" title="Get a better way" body="See what we heard, one kind fix and why. Then say it again." chips={["What we heard", "One clear fix"]} />
       </ul>
       <div className="mt-10 flex justify-center">
-        <Link href="/welcome" className={buttonClasses("primary", "xl")}><Icon name="mic" size={16} />Try a conversation</Link>
+        <Link href="/onboarding" className={buttonClasses("primary", "xl")}><Icon name="mic" size={16} />Try a conversation</Link>
       </div>
     </section>
   );
@@ -254,7 +254,7 @@ function Ways() {
             />
           ))}
         </ul>
-        <Link href="/welcome" className={cx(buttonClasses("secondary", "lg"), "mt-8")}>Pick a scenario</Link>
+        <Link href="/onboarding" className={cx(buttonClasses("secondary", "lg"), "mt-8")}>Pick a scenario</Link>
       </div>
     </section>
   );
@@ -374,7 +374,7 @@ function Cta() {
         <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="relative mx-auto w-32" />
         <h2 className="relative mt-4 text-[clamp(2rem,4vw,3.25rem)] leading-[1.05] font-medium tracking-[-0.03em]">Start speaking today</h2>
         <p className="relative mt-2 text-[15px] text-ink-muted">{prices.freeMinutesPerDay} free minutes are waiting. It takes two minutes to set up.</p>
-        <Link href="/welcome" className={cx(buttonClasses("primary", "xl"), "relative mt-7")}>
+        <Link href="/onboarding" className={cx(buttonClasses("primary", "xl"), "relative mt-7")}>
           <Icon name="mic" size={16} />
           Start speaking free
         </Link>

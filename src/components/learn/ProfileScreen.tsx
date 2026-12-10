@@ -1,0 +1,77 @@
+"use client";
+
+import Link from "next/link";
+import { Buddy } from "@/components/buddy/Buddy";
+import { buttonClasses } from "@/components/ui/Button";
+import { ClayIcon } from "@/components/ui/ClayIcon";
+import { Icon } from "@/components/ui/Icon";
+import { cx } from "@/lib/cx";
+import { course, profile, progress, today, units } from "@/lib/mock/course";
+import { learner } from "@/lib/mock/data";
+import { AppPage, Avatar, Chip, panel } from "./ui";
+
+/** The learner's page: who they are, what they have done, what they are working on. */
+export function ProfileScreen() {
+  const done = units.filter((u) => u.status === "done");
+  const stats = [
+    { icon: "flame" as const, n: `${progress.streak}`, l: "day streak" },
+    { icon: "mic" as const, n: `${progress.minutesSpoken}`, l: "minutes spoken" },
+    { icon: "book" as const, n: `${progress.phrasesMastered}`, l: "phrases mastered" },
+    { icon: "target" as const, n: `${progress.checkpointsPassed}`, l: "checkpoints passed" },
+  ];
+  return (
+    <AppPage current="profile" wide>
+      <section className={cx(panel, "relative overflow-hidden")} aria-labelledby="who">
+        <span aria-hidden="true" className="halftone-corner" />
+        <div className="relative flex flex-wrap items-center gap-6">
+          <Avatar size={104} />
+          <div className="min-w-0 flex-1">
+            <h1 id="who" className="font-display text-4xl tracking-[-0.02em]">{learner.name}</h1>
+            <p className="mt-1 text-ink-muted">Learning {course.language} · {course.level} beginner · joined November 2026</p>
+            <div className="mt-3 flex flex-wrap gap-2">
+              <Chip tone="blue">Goal: Travel</Chip>
+              <Chip>{today.goal} minutes a day</Chip>
+              <Chip>Speaks {course.native}</Chip>
+            </div>
+          </div>
+          <Link href="/settings" className={buttonClasses("secondary", "xl")}><Icon name="settings" size={20} /> Edit profile</Link>
+        </div>
+      </section>
+
+      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {stats.map((s) => (
+          <section key={s.l} className={cx(panel, "flex items-center gap-4 p-5")}>
+            <ClayIcon name={s.icon} size={52} />
+            <div><p className="font-display text-3xl leading-none">{s.n}</p><p className="mt-1 text-ink-muted">{s.l}</p></div>
+          </section>
+        ))}
+      </div>
+
+      <div className="mt-4 grid gap-4 lg:grid-cols-12">
+        <section className={cx(panel, "lg:col-span-7")} aria-labelledby="cando">
+          <h2 id="cando" className="font-display text-2xl">Things I can do in Spanish</h2>
+          <ul className="mt-4 grid gap-2">
+            {done.map((u) => (
+              <li key={u.id} className="flex items-center gap-3 rounded-xl bg-success-soft px-4 py-3 text-success"><Icon name="check" size={18} strokeWidth={2.75} />“{u.canDo}”</li>
+            ))}
+            {units.filter((u) => u.status !== "done").slice(0, 2).map((u) => (
+              <li key={u.id} className="flex items-center gap-3 rounded-xl bg-surface-2 px-4 py-3 text-ink-muted"><Icon name="lock" size={16} />Next: “{u.canDo}”</li>
+            ))}
+          </ul>
+          <Link href="/progress" className={cx(buttonClasses("secondary", "lg"), "mt-5")}>See all progress</Link>
+        </section>
+
+        <section className={cx(panel, "relative overflow-hidden lg:col-span-5")} aria-labelledby="mem" style={{ background: "var(--color-primary-soft)" }}>
+          <h2 id="mem" className="font-display text-2xl">What Maya remembers</h2>
+          <p className="mt-1 max-w-[70%] text-ink">Maya uses this to choose what to practise with you next.</p>
+          <ul className="mt-4 grid max-w-[75%] gap-2">
+            {profile.slice(1, 4).map((r) => (
+              <li key={r.field} className="rounded-xl bg-surface px-3 py-2"><span className="block text-sm text-ink-muted">{r.field}</span>{r.example}</li>
+            ))}
+          </ul>
+          <div style={{ position: "absolute", right: 8, bottom: 0, width: 96 }}><Buddy kind="maya" mood="smile" pose="wave" /></div>
+        </section>
+      </div>
+    </AppPage>
+  );
+}
