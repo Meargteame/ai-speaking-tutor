@@ -1,13 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Buddy } from "@/components/buddy/Buddy";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { exercises, newPhrases, speakPhrase, speakScores, warmUp, type Ex } from "@/lib/mock/course";
+import { speakScores, type Ex } from "@/lib/mock/course";
+import { lessonContent, type LessonContent } from "@/lib/mock/lessons";
 import { speak } from "@/lib/speak";
+import { completeLesson, useCourse } from "@/lib/progressStore";
 import { pageClass } from "@/components/layout/AppNav";
 import { Build, Choose, Gap, Listen, Match, Type, answerOf } from "./exercises";
 import { AudioButtons, FlowBar, panel } from "./ui";
@@ -20,20 +22,27 @@ const steps = [
   { name: "Wrap-up", time: "~30 s" },
 ];
 
-/** Unit 3, lesson 1: Ordering a drink. Five steps, and you speak in every lesson. */
+/** One lesson of the current unit. Five steps, and you speak in every lesson. */
 export function LessonScreen() {
+  const { current } = useCourse();
+  const liveIdx = Math.min(current?.lessonsDone ?? 0, (current?.lessons.length ?? 1) - 1);
+  const [locked, setLocked] = useState<number | null>(null);
+  const idx = locked ?? liveIdx;
+  const title = current?.lessons[idx] ?? "Lesson";
+  const c = lessonContent(current?.id ?? 3, idx);
   const [step, setStep] = useState(0);
   const [sub, setSub] = useState(0);        // 0..1 progress inside the step
   const [brought, setBrought] = useState(0); // mistakes brought back
-  const next = () => { setSub(0); setStep((s) => Math.min(4, s + 1)); window.scrollTo({ top: 0 }); };
+  const next = () => { if (step === 3) setLocked(liveIdx); setSub(0); setStep((s) => Math.min(4, s + 1)); window.scrollTo({ top: 0 }); };
   const progress = (step + sub) / steps.length;
 
   return (
     <div className="flex min-h-dvh flex-col">
-      <FlowBar exit="/course" title="Ordering a drink" progress={progress} />
+      <FlowBar exit="/course" title={title} progress={progress} />
       <div className={cx(pageClass, "flex-1 py-6 sm:py-10")}>
         <div className="mx-auto max-w-[720px]">
-          <ol aria-label="Lesson steps" className="mb-8 flex flex-wrap gap-2">
+          <p className="mb-6 text-[13px] uppercase tracking-[0.06em] text-ink-muted sm:hidden">Step {step + 1} of {steps.length} · {steps[step].name}</p>
+          <ol aria-label="Lesson steps" className="mb-8 hidden flex-wrap gap-2 sm:flex">
             {steps.map((s, i) => (
               <li key={s.name} aria-current={i === step ? "step" : undefined} className={cx("flex items-center gap-2 rounded-full px-3 py-1.5 text-[13px]", i === step ? "bg-primary text-on-primary" : i < step ? "bg-success-soft text-success" : "bg-surface-2 text-ink-muted")}>
                 {i < step ? <Icon name="check" size={14} strokeWidth={2.75} /> : <span>{i + 1}</span>}
@@ -41,20 +50,21 @@ export function LessonScreen() {
               </li>
             ))}
           </ol>
-          {step === 0 && <WarmUp onProgress={setSub} onDone={next} />}
-          {step === 1 && <Learn onDone={next} />}
-          {step === 2 && <Practise onProgress={setSub} onBrought={setBrought} onDone={next} />}
-          {step === 3 && <Speak onProgress={setSub} onDone={next} />}
-          {step === 4 && <WrapUp brought={brought} />}
+          {step === 0 && <WarmUp c={c} onProgress={setSub} onDone={next} />}
+          {step === 1 && <Learn c={c} onDone={next} />}
+          {step === 2 && <Practise c={c} onProgress={setSub} onBrought={setBrought} onDone={next} />}
+          {step === 3 && <Speak c={c} onProgress={setSub} onDone={next} />}
+          {step === 4 && current && <WrapUp said={c.speak.es} brought={brought} unitId={current.id} idx={idx} total={current.lessons.length} title={title} nextTitle={current.lessons[idx + 1]} />}
         </div>
       </div>
     </div>
   );
 }
 
-function WarmUp({ onProgress, onDone }: { onProgress: (n: number) => void; onDone: () => void }) {
+function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: number) => void; onDone: () => void }) {
   const [i, setI] = useState(0);
   const [show, setShow] = useState(false);
+  const warmUp = c.warmUp;
   const p = warmUp[i];
   const go = () => { const n = i + 1; setShow(false); if (n >= warmUp.length) onDone(); else { setI(n); onProgress(n / warmUp.length); } };
   return (
@@ -81,13 +91,13 @@ function WarmUp({ onProgress, onDone }: { onProgress: (n: number) => void; onDon
   );
 }
 
-function Learn({ onDone }: { onDone: () => void }) {
+function Learn({ c, onDone }: { c: LessonContent; onDone: () => void }) {
   return (
     <section>
       <h1 className="font-display text-3xl">New phrases</h1>
       <p className="mt-2 text-ink-muted">Learn whole phrases, not single words. Tap any word to hear it.</p>
       <ul className="mt-6 grid gap-3">
-        {newPhrases.map((p) => (
+        {c.phrases.map((p) => (
           <li key={p.es} className={cx(panel, "flex flex-wrap items-center justify-between gap-3 p-5")}>
             <div>
               <p lang="es" className="flex flex-wrap gap-x-1.5 font-display text-2xl text-accent-ink">
@@ -108,12 +118,12 @@ function Learn({ onDone }: { onDone: () => void }) {
 
 type Item = { ex: Ex; uid: number };
 
-function Practise({ onProgress, onBrought, onDone }: { onProgress: (n: number) => void; onBrought: (n: number) => void; onDone: () => void }) {
-  const [queue, setQueue] = useState<Item[]>(() => exercises.map((ex, uid) => ({ ex, uid })));
+function Practise({ c, onProgress, onBrought, onDone }: { c: LessonContent; onProgress: (n: number) => void; onBrought: (n: number) => void; onDone: () => void }) {
+  const [queue, setQueue] = useState<Item[]>(() => c.exercises.map((ex, uid) => ({ ex, uid })));
   const [i, setI] = useState(0);
   const [res, setRes] = useState<null | boolean>(null);
   const [back, setBack] = useState(0);
-  const total = exercises.length;
+  const total = c.exercises.length;
   const cur = queue[i];
 
   const submit = (ok: boolean) => {
@@ -158,10 +168,11 @@ function Practise({ onProgress, onBrought, onDone }: { onProgress: (n: number) =
   );
 }
 
-function Speak({ onProgress, onDone }: { onProgress: (n: number) => void; onDone: () => void }) {
+function Speak({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: number) => void; onDone: () => void }) {
   const [n, setN] = useState(0);
   const [listening, setListening] = useState(false);
-  const score = n > 0 ? speakScores[n - 1] : null;
+  const speakPhrase = c.speak.es;
+  const score = n > 0 ? (n === 1 ? { ...speakScores[0], tip: c.speakTip } : speakScores[n - 1]) : null;
   const record = () => {
     setListening(true);
     setTimeout(() => { setListening(false); setN((v) => { onProgress(Math.min(0.95, (v + 1) / 3)); return v + 1; }); }, 1100);
@@ -172,7 +183,7 @@ function Speak({ onProgress, onDone }: { onProgress: (n: number) => void; onDone
       <p className="mt-2 text-ink-muted">Repeat after the tutor. {n}/3 tries. Mistakes are welcome here.</p>
       <div className={cx(panel, "mt-6 text-center")}>
         <p lang="es" className="font-display text-4xl text-accent-ink">{speakPhrase}</p>
-        <p className="mt-1 text-ink-muted">A coffee, please</p>
+        <p className="mt-1 text-ink-muted">{c.speak.en}</p>
         <div className="mt-4 flex justify-center"><AudioButtons text={speakPhrase} /></div>
         <button
           type="button"
@@ -188,7 +199,7 @@ function Speak({ onProgress, onDone }: { onProgress: (n: number) => void; onDone
           <div role="status" className={cx("mt-4 rounded-2xl p-4 text-left", score.key === "great" ? "bg-success-soft" : "bg-warning-soft")}>
             <p className={cx("font-display text-xl", score.key === "great" ? "text-success" : "text-warning")}>{score.label}</p>
             <p className="text-ink">{score.tip}</p>
-            {score.key === "almost" && (
+            {score.key === "almost" && speakPhrase.includes("café") && (
               <p lang="es" className="mt-2 text-xl">un ca<mark className="rounded bg-warning-soft px-1 text-warning underline decoration-wavy">fé</mark>, por favor</p>
             )}
           </div>
@@ -199,20 +210,21 @@ function Speak({ onProgress, onDone }: { onProgress: (n: number) => void; onDone
   );
 }
 
-function WrapUp({ brought }: { brought: number }) {
+function WrapUp({ said, brought, unitId, idx, total, title, nextTitle }: { said: string; brought: number; unitId: number; idx: number; total: number; title: string; nextTitle?: string }) {
+  useEffect(() => { completeLesson(unitId, idx); }, [unitId, idx]);
   return (
     <section className={cx(panel, "text-center")}>
       <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="mx-auto w-36" />
-      <h1 className="mt-4 font-display text-4xl">You can now order a drink</h1>
-      <p className="mt-2 text-ink-muted">Next: ordering food.</p>
+      <h1 className="mt-4 font-display text-4xl text-balance">Lesson complete: {title}</h1>
+      <p className="mt-2 text-ink-muted">{nextTitle ? `Next: ${nextTitle}.` : "Next: the unit checkpoint."}</p>
       <ul className="mx-auto mt-6 grid max-w-md gap-2 text-left">
-        {[`6 new phrases learned`, `Said “Un café, por favor” 3 times`, brought > 0 ? `${brought} mistake${brought > 1 ? "s" : ""} brought back and fixed` : "Every exercise right first time"].map((t) => (
+        {[`6 new phrases learned`, `Said “${said}” 3 times`, brought > 0 ? `${brought} mistake${brought > 1 ? "s" : ""} brought back and fixed` : "Every exercise right first time"].map((t) => (
           <li key={t} className="flex items-center gap-3 rounded-xl bg-surface-2 px-4 py-3"><Icon name="check" size={18} className="text-success" strokeWidth={2.75} />{t}</li>
         ))}
       </ul>
       <div className="mx-auto mt-6 max-w-md text-left">
-        <p className="text-sm text-ink-muted">Progress to the checkpoint · 1 of 5 lessons</p>
-        <div className="mt-2 h-2.5 rounded-full bg-surface-2"><div className="h-full w-1/5 rounded-full bg-primary" /></div>
+        <p className="text-sm text-ink-muted">Progress to the checkpoint · {idx + 1} of {total} lessons</p>
+        <div className="mt-2 h-2.5 rounded-full bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${((idx + 1) / total) * 100}%` }} /></div>
       </div>
       <div className="mt-8 flex flex-wrap justify-center gap-3">
         <Link href="/course" className={buttonClasses("primary", "xl")}>Back to the course</Link>

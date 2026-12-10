@@ -7,7 +7,9 @@ import { pageClass } from "@/components/layout/AppNav";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { checkpoint } from "@/lib/mock/course";
+import { units as allUnits } from "@/lib/mock/course";
+import { checkpointFor, type CheckpointDef } from "@/lib/mock/checkpoints";
+import { passCheckpoint, useCourse } from "@/lib/progressStore";
 import { speak } from "@/lib/speak";
 import { Chip, FlowBar, panel } from "./ui";
 
@@ -16,6 +18,10 @@ type Phase = "setup" | "play" | "result";
 
 /** Unit 3 checkpoint: a 3–5 minute role-play. A challenge to win, not an exam to fail. */
 export function CheckpointScreen() {
+  const { current } = useCourse();
+  const [lockedId, setLockedId] = useState<number | null>(null);
+  const uid = lockedId ?? current?.id ?? 3;
+  const checkpoint = checkpointFor(uid);
   const [phase, setPhase] = useState<Phase>("setup");
   const [turn, setTurn] = useState(0);
   const [msgs, setMsgs] = useState<Msg[]>([]);
@@ -26,6 +32,7 @@ export function CheckpointScreen() {
   const t = checkpoint.turns;
 
   const start = () => {
+    setLockedId(uid);
     setPhase("play");
     setMsgs([{ who: "waiter", es: t[0].waiter, en: t[0].en }]);
   };
@@ -36,7 +43,7 @@ export function CheckpointScreen() {
     setBusy(true);
     setTimeout(() => {
       const learner: Msg = mode === "say"
-        ? { who: "you", es: cur.you, note: cur.completes === "pay" ? "Careful: “la cuenta”, not “el cuenta”. The waiter says it right back." : undefined }
+        ? { who: "you", es: cur.you, note: cur.note }
         : { who: "you", es: "…", note: "You passed on this one. That’s fine." };
       const out = [learner];
       if (mode === "say") setDone((d) => [...d, cur.completes]);
@@ -60,20 +67,20 @@ export function CheckpointScreen() {
       <FlowBar exit="/course" title={`Checkpoint · ${checkpoint.title}`} progress={progress} />
       <div className={cx(pageClass, "flex-1 py-6 sm:py-10")}>
         <div className="mx-auto max-w-[760px]">
-          {phase === "setup" && <Setup onStart={start} />}
+          {phase === "setup" && <Setup cp={checkpoint} onStart={start} />}
           {phase === "play" && (
-            <Play msgs={msgs} done={done} turn={turn} busy={busy} hint={hintShown} native={nativeUsed}
+            <Play cp={checkpoint} msgs={msgs} done={done} turn={turn} busy={busy} hint={hintShown} native={nativeUsed}
               onHint={() => setHintShown(true)} onNative={() => setNativeUsed(true)} onSay={() => reply("say")} onSkip={() => reply("skip")}
               onFinish={() => setPhase("result")} />
           )}
-          {phase === "result" && <Result done={done} onRetry={retry} />}
+          {phase === "result" && <Result cp={checkpoint} uid={uid} done={done} onRetry={retry} />}
         </div>
       </div>
     </div>
   );
 }
 
-function Setup({ onStart }: { onStart: () => void }) {
+function Setup({ cp: checkpoint, onStart }: { cp: CheckpointDef; onStart: () => void }) {
   return (
     <section className={panel}>
       <div className="flex items-start gap-4">
@@ -107,9 +114,11 @@ function Setup({ onStart }: { onStart: () => void }) {
 }
 
 function Play(p: {
+  cp: CheckpointDef;
   msgs: Msg[]; done: string[]; turn: number; busy: boolean; hint: boolean; native: boolean;
   onHint: () => void; onNative: () => void; onSay: () => void; onSkip: () => void; onFinish: () => void;
 }) {
+  const checkpoint = p.cp;
   const cur = checkpoint.turns[p.turn];
   const end = useRef<HTMLDivElement>(null);
   const count = p.msgs.length;
@@ -168,11 +177,13 @@ function Play(p: {
   );
 }
 
-function Result({ done, onRetry }: { done: string[]; onRetry: () => void }) {
+function Result({ cp: checkpoint, uid, done, onRetry }: { cp: CheckpointDef; uid: number; done: string[]; onRetry: () => void }) {
   const n = done.length;
+  useEffect(() => { if (n === 4) passCheckpoint(uid); }, [n, uid]);
+  const nextId = uid < allUnits.length ? uid + 1 : null;
   const kind = n === 4 ? "all" : n >= 2 ? "most" : "few";
   const head = {
-    all: { t: "Unit complete! You can order at a café", d: "Nice work. Unit 4 is unlocked and your can-do goal is saved.", mood: "grin" as const },
+    all: { t: `Unit complete! ${checkpoint.headline}`, d: nextId ? `Nice work. Unit ${nextId} is unlocked and your can-do goal is saved.` : "Nice work. You finished the whole level and your can-do goal is saved.", mood: "grin" as const },
     most: { t: "Almost! Practise these 3 things", d: "You did most of it. A short targeted review built from your own mistakes, then try again.", mood: "smile" as const },
     few: { t: "Good start. Let’s warm up first", d: "A little more practice will make this easier. Repeat one or two lessons, with your weak phrases marked.", mood: "calm" as const },
   }[kind];
@@ -195,9 +206,9 @@ function Result({ done, onRetry }: { done: string[]; onRetry: () => void }) {
           })}
         </ul>
         <div className="mt-6 flex flex-wrap justify-center gap-3">
-          {kind === "all" && <Link href="/course" className={buttonClasses("primary", "xl")}>Go to Unit 4</Link>}
+          {kind === "all" && <Link href="/course" className={buttonClasses("primary", "xl")}>{nextId ? `Go to Unit ${nextId}` : "Back to the course"}</Link>}
           {kind === "most" && <Link href="/review?mode=targeted" className={buttonClasses("primary", "xl")}>Start targeted review · 3–5 min</Link>}
-          {kind === "few" && <Link href="/lesson" className={buttonClasses("primary", "xl")}>Repeat lesson 1</Link>}
+          {kind === "few" && <Link href="/lesson" className={buttonClasses("primary", "xl")}>{checkpoint.repeat}</Link>}
           <Button variant="secondary" size="xl" onClick={onRetry}>Try again · new menu</Button>
         </div>
       </section>
@@ -208,8 +219,7 @@ function Result({ done, onRetry }: { done: string[]; onRetry: () => void }) {
           <div>
             <h3 className="font-display text-lg text-success">Done well</h3>
             <ul className="mt-2 grid gap-1.5">
-              <li>Clear, confident ordering</li>
-              <li>You used the hint at the right moment</li>
+              {checkpoint.done.map((d) => <li key={d}>{d}</li>)}
             </ul>
           </div>
           <div>
@@ -219,11 +229,11 @@ function Result({ done, onRetry }: { done: string[]; onRetry: () => void }) {
         </div>
         <h3 className="mt-5 font-display text-lg">One thing to practise</h3>
         <div className="mt-2 flex flex-wrap items-center justify-between gap-3 rounded-xl bg-warning-soft p-4">
-          <p lang="es" className="text-lg"><span className="text-danger line-through">el cuenta</span> → <strong className="font-medium text-success">la cuenta</strong>, por favor</p>
+          <p lang="es" className="text-lg"><span className="text-danger line-through">{checkpoint.slip.wrong}</span> → <strong className="font-medium text-success">{checkpoint.slip.right}</strong>{checkpoint.slip.tail}</p>
           <span className="text-sm text-ink-muted">Moves to tomorrow’s review</span>
         </div>
         <h3 className="mt-5 font-display text-lg">New words you used</h3>
-        <p lang="es" className="mt-2 flex flex-wrap gap-2">{["bocadillo", "cuenta", "euros"].map((w) => <Chip key={w} tone="blue">{w}</Chip>)}</p>
+        <p lang="es" className="mt-2 flex flex-wrap gap-2">{checkpoint.words.map((w) => <Chip key={w} tone="blue">{w}</Chip>)}</p>
       </section>
     </div>
   );

@@ -9,6 +9,7 @@ import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { speak } from "@/lib/speak";
+import { setPrefs } from "@/lib/progressStore";
 import { FlowBar, panel } from "./ui";
 
 const goals: { id: string; label: string; sub: string; icon: ClayIconName }[] = [
@@ -115,8 +116,8 @@ export function OnboardingFlow() {
             <Button variant="ghost" size="xl" onClick={() => go(-1)} disabled={i === 0}><Icon name="back" size={20} /> Back</Button>
             {step === "install" ? (
               <div className="flex gap-3">
-                <Link href="/course" className={buttonClasses("secondary", "xl")}>Maybe later</Link>
-                <Link href="/lesson" className={buttonClasses("primary", "xl")}>Start my first lesson</Link>
+                <Link href="/course" onClick={() => setPrefs({ goal, dailyGoal: mins, onboarded: true })} className={buttonClasses("secondary", "xl")}>Maybe later</Link>
+                <Link href="/lesson" onClick={() => setPrefs({ goal, dailyGoal: mins, onboarded: true })} className={buttonClasses("primary", "xl")}>Start my first lesson</Link>
               </div>
             ) : step !== "placement" ? (
               <Button size="xl" onClick={() => go(1)}>Continue</Button>

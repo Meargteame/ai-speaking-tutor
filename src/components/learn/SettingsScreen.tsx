@@ -9,6 +9,7 @@ import { cx } from "@/lib/cx";
 import { localeNames, locales, type Locale } from "@/lib/i18n";
 import { prices } from "@/lib/mock/data";
 import { learner } from "@/lib/mock/data";
+import { resetProgress, setPrefs, useSaved } from "@/lib/progressStore";
 import { AppPage, PageTitle, panel } from "./ui";
 
 const sections = [
@@ -18,6 +19,7 @@ const sections = [
   ["appearance", "Appearance"],
   ["privacy", "Privacy"],
   ["plan", "Plan"],
+  ["prototype", "Prototype"],
 ] as const;
 
 function Row({ label, hint, children, stack }: { label: string; hint?: string; children: ReactNode; stack?: boolean }) {
@@ -57,8 +59,12 @@ export function SettingsScreen() {
   const { locale, setLocale } = useLocale();
   const [name, setName] = useState(learner.name);
   const [email, setEmail] = useState("ana@example.com");
-  const [goal, setGoal] = useState("travel");
-  const [mins, setMins] = useState(10);
+  const saved = useSaved();
+  const goal = saved.goal;
+  const mins = saved.dailyGoal;
+  const setGoal = (g: string) => setPrefs({ goal: g });
+  const setMins = (m: number) => setPrefs({ dailyGoal: m });
+  const [didReset, setDidReset] = useState(false);
   const [remind, setRemind] = useState(true);
   const [time, setTime] = useState("19:00");
   const [speed, setSpeed] = useState("slow");
@@ -142,6 +148,13 @@ export function SettingsScreen() {
           <section id="plan" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-plan">
             <h2 id="h-plan" className="mb-4 font-display text-2xl">Plan</h2>
             <Row label="Free" hint={`${prices.freeMinutesPerDay} free minutes a day, refilled every night`}><Link href="/paywall" className={buttonClasses("primary", "lg")}>See Plus</Link></Row>
+          </section>
+
+          <section id="prototype" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-proto">
+            <h2 id="h-proto" className="mb-4 font-display text-2xl">Prototype</h2>
+            <Row label="Start the story again" hint="Clears the lessons, streak and unlocked units saved on this device">
+              {didReset ? <span className="text-success">Reset. Open Learn to begin again.</span> : <Button variant="secondary" size="lg" onClick={() => { resetProgress(); setDidReset(true); }}>Reset my progress</Button>}
+            </Row>
           </section>
         </div>
       </div>

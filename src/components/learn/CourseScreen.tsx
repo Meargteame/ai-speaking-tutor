@@ -7,8 +7,8 @@ import { buttonClasses } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon, type IconName } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { course, progress, today, units, type Unit } from "@/lib/mock/course";
-import { learner } from "@/lib/mock/data";
+import { course, type Unit } from "@/lib/mock/course";
+import { useCourse } from "@/lib/progressStore";
 import { AppPage, panel } from "./ui";
 
 const unitColour = ["#1450e6", "#0c6559", "#a8461a", "#5b2fc4", "#a52a45"];
@@ -20,6 +20,7 @@ const glyphs: IconName[] = ["sparkle", "mic", "chat", "hint"];
 type NodeState = "done" | "current" | "todo" | "locked";
 
 export function CourseScreen() {
+  const { units } = useCourse();
   // Start where the learner is: the current unit first, then what comes next, finished units last.
   const ordered = [...units.filter((u) => u.status === "current"), ...units.filter((u) => u.status === "locked")];
   const finished = units.filter((u) => u.status === "done");
@@ -31,7 +32,7 @@ export function CourseScreen() {
           <section aria-labelledby="completed" className="grid gap-3">
             <h2 id="completed" className="text-center text-[13px] uppercase tracking-[0.1em] text-ink-muted">Completed</h2>
             {finished.map((u) => (
-              <Link key={u.id} href="/lesson" className={cx(panel, "flex items-center gap-4 p-4 transition-colors hover:bg-surface-2")}>
+              <Link key={u.id} href="/review" className={cx(panel, "flex items-center gap-4 p-4 transition-colors hover:bg-surface-2")}>
                 <span className="grid size-12 shrink-0 place-items-center rounded-full text-[#ffffff]" style={{ background: "#1a8f4c", boxShadow: "0 4px 0 #0f5f31" }}><Icon name="check" size={24} strokeWidth={3} /></span>
                 <span className="min-w-0 flex-1">
                   <span className="block text-sm text-ink-muted">Unit {u.id} · {u.title}</span>
@@ -58,8 +59,8 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
           <p className="flex items-center gap-2 text-[13px] uppercase tracking-[0.06em] opacity-95"><Icon name="back" size={16} /> {course.level} · Unit {u.id}</p>
           <h2 id={`u${u.id}`} className="mt-0.5 truncate font-display text-2xl">{u.title}</h2>
         </div>
-        <Link href="/review" className="flex h-12 shrink-0 items-center gap-2.5 rounded-xl border px-4 text-[14px] uppercase tracking-[0.06em]" style={{ borderColor: "rgb(255 255 255 / 0.45)", boxShadow: "0 3px 0 rgb(0 0 0 / 0.22)" }}>
-          <ClayIcon name="book" size={32} /> Phrasebook
+        <Link href="/review" aria-label="Phrasebook" className="flex h-12 shrink-0 items-center gap-2.5 rounded-xl border px-3 sm:px-4 text-[14px] uppercase tracking-[0.06em]" style={{ borderColor: "rgb(255 255 255 / 0.45)", boxShadow: "0 3px 0 rgb(0 0 0 / 0.22)" }}>
+          <ClayIcon name="book" size={32} /> <span className="hidden sm:inline">Phrasebook</span>
         </Link>
       </header>
 
@@ -102,7 +103,7 @@ function PathNode({ state, check, label, index, glyph, preview }: { state: NodeS
   const href = check ? "/checkpoint" : "/lesson";
 
   const disc = check ? (
-    <span className="grid place-items-center transition-transform active:translate-y-1" style={{ width: 92, height: 92, filter: preview || state === "done" ? "grayscale(0.85) opacity(0.8)" : "grayscale(1) opacity(0.55)" }}>
+    <span className="grid place-items-center transition-transform active:translate-y-1" style={{ width: 92, height: 92, filter: current ? "none" : preview || state === "done" ? "grayscale(0.85) opacity(0.8)" : "grayscale(1) opacity(0.55)" }}>
       <ClayIcon name="target" size={84} />
     </span>
   ) : (
@@ -127,16 +128,17 @@ function PathNode({ state, check, label, index, glyph, preview }: { state: NodeS
           <span aria-hidden="true" className="absolute left-1/2 size-3 -translate-x-1/2 rotate-45 border-r border-b border-line bg-surface" style={{ bottom: -7 }} />
         </span>
       )}
-      {state === "done" || current || preview ? <Link href={href} aria-label={sr} title={preview ? "Preview the checkpoint" : undefined}>{ring}</Link> : <span role="img" aria-label={sr}>{ring}</span>}
+      {current || preview ? <Link href={href} aria-label={sr} title={preview ? "Preview the checkpoint" : undefined}>{ring}</Link> : <span role="img" aria-label={sr}>{ring}</span>}
     </div>
   );
 }
 
 function Rail() {
+  const { today, current, next } = useCourse();
   const quests = [
-    { icon: "mic" as const, t: "Speak for 10 minutes", v: today.minutes, max: today.goal },
-    { icon: "book" as const, t: `Review ${today.dueReview} phrases`, v: 0, max: today.dueReview },
-    { icon: "target" as const, t: "Pass a checkpoint", v: 0, max: 1 },
+    { icon: "mic" as const, t: `Speak for ${today.goal} minutes`, v: Math.min(today.minutes, today.goal), max: today.goal },
+    { icon: "book" as const, t: "Do your daily review", v: today.reviewed > 0 ? 1 : 0, max: 1 },
+    { icon: "target" as const, t: "Pass a checkpoint", v: today.checkpointsToday, max: 1 },
   ];
   return (
     <div className="grid gap-4">
@@ -151,19 +153,21 @@ function Rail() {
         <Link href="/paywall" className={cx(buttonClasses("primary", "xl", true), "mt-4")}>Start my free week</Link>
       </section>
 
-      <section className={cx(panel, "p-5")} aria-labelledby="unlock">
-        <h2 id="unlock" className="font-display text-xl">Unlock Unit 4!</h2>
-        <div className="mt-3 flex items-center gap-4">
-          <ClayIcon name="target" size={56} />
-          <p className="text-ink">Pass the “At the café” checkpoint to open Getting around.</p>
-        </div>
-      </section>
+      {current && next && (
+        <section className={cx(panel, "p-5")} aria-labelledby="unlock">
+          <h2 id="unlock" className="font-display text-xl">Unlock Unit {next.id}!</h2>
+          <div className="mt-3 flex items-center gap-4">
+            <ClayIcon name="target" size={56} />
+            <p className="text-ink">Pass the “{current.title}” checkpoint to open {next.title}.</p>
+          </div>
+        </section>
+      )}
 
       <section className={cx(panel, "p-5")}>
         <h2 className="font-display text-xl">Daily review</h2>
         <div className="mt-3 flex items-center gap-4">
           <ClayIcon name="book" size={48} />
-          <p className="text-ink-muted">{today.dueReview} phrases are due before you forget them.</p>
+          <p className="text-ink-muted">{today.dueReview > 0 ? `${today.dueReview} phrases are due before you forget them.` : "All caught up. Your next phrases arrive tomorrow."}</p>
         </div>
         <Link href="/review" className={cx(buttonClasses("secondary", "lg", true), "mt-4")}>Start review</Link>
       </section>
@@ -229,6 +233,7 @@ function Stat({ k, open, setOpen, label, children }: { k: Key; open: Key | null;
 /** The stats row. Each stat opens a small panel under it; click outside or press Esc to close. */
 function StatsBar() {
   const [open, setOpen] = useState<Key | null>(null);
+  const { today, progress } = useCourse();
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (!open) return;
@@ -284,13 +289,13 @@ function StatsBar() {
 }
 
 function StreakPanel({ className }: { className: string }) {
-  const days = learner.lastSevenDays.map((d, i, a) => ({ letter: "SMTWTFS"[new Date(d.date + "T00:00:00Z").getUTCDay()], ok: d.practised, today: i === a.length - 1 }));
+  const { today, days } = useCourse();
   return (
     <div className={className} role="dialog" aria-label="Your streak">
       <div className="flex items-start justify-between gap-3">
         <div>
           <h3 className="font-display text-3xl text-[#c05a10]">{today.streak} day streak</h3>
-          <p className="mt-1 text-ink">Do a lesson today to keep it going.</p>
+          <p className="mt-1 text-ink">{today.practisedToday ? "You practised today. Nice work!" : "Do a lesson today to keep it going."}</p>
         </div>
         <ClayIcon name="flame" size={64} />
       </div>
@@ -299,7 +304,7 @@ function StreakPanel({ className }: { className: string }) {
           <li key={i} className="grid justify-items-center gap-1.5">
             <span className={cx("text-sm", d.today ? "text-accent-ink" : "text-ink-muted")}>{d.letter}</span>
             <span className="grid size-8 place-items-center rounded-full" style={{ background: d.ok ? "#f07a3c" : "var(--color-surface)", boxShadow: d.today ? "0 0 0 2px var(--color-primary)" : "inset 0 0 0 1px var(--color-control)" }}>
-              {d.ok ? <Icon name="check" size={16} strokeWidth={3} className="text-[#ffffff]" /> : <span className="text-[11px] text-ink-muted">skip</span>}
+              {d.ok ? <Icon name="check" size={16} strokeWidth={3} className="text-[#ffffff]" /> : d.today ? null : <span className="text-[11px] text-ink-muted">skip</span>}
             </span>
           </li>
         ))}
@@ -309,8 +314,8 @@ function StreakPanel({ className }: { className: string }) {
         <p><span className="block">One free skip day</span><span className="block text-sm text-ink-muted">Each week, so one missed day never wipes your streak.</span></p>
       </div>
       <div className="mt-3 flex items-center gap-3 rounded-2xl border border-line p-4">
-        <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-surface-2 text-ink-muted"><Icon name="lock" size={22} /></span>
-        <p><span className="block">7-day badge</span><span className="block text-sm text-ink-muted">Reach a 7-day streak to earn it. You are one day away.</span></p>
+        <span className={cx("grid size-11 shrink-0 place-items-center rounded-xl", today.streak >= 7 ? "text-[#ffffff]" : "bg-surface-2 text-ink-muted")} style={today.streak >= 7 ? { background: "#f07a3c" } : undefined}><Icon name={today.streak >= 7 ? "check" : "lock"} size={22} /></span>
+        <p><span className="block">7-day badge</span><span className="block text-sm text-ink-muted">{today.streak >= 7 ? "Earned! Your streak is past a full week." : `Reach a 7-day streak to earn it. ${7 - today.streak} more day${7 - today.streak === 1 ? "" : "s"} to go.`}</span></p>
       </div>
       <Link href="/progress" className={cx(buttonClasses("primary", "lg", true), "mt-4")}>View progress</Link>
     </div>

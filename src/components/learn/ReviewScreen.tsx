@@ -1,12 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Buddy } from "@/components/buddy/Buddy";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { intervals, reviewDeck } from "@/lib/mock/course";
+import { finishReview } from "@/lib/progressStore";
 import { AppPage, AudioButtons, Chip, PageTitle, panel } from "./ui";
 
 /** Daily spaced repetition: a correct answer pushes a phrase further out, a mistake brings it back to tomorrow. */
@@ -16,6 +17,8 @@ export function ReviewScreen() {
   const [log, setLog] = useState<{ es: string; ok: boolean; next: string }[]>([]);
   const finished = i >= reviewDeck.length;
   const p = reviewDeck[Math.min(i, reviewDeck.length - 1)];
+  const total = log.length;
+  useEffect(() => { if (finished) finishReview(total); }, [finished, total]);
 
   const rate = (ok: boolean) => {
     const next = ok ? intervals[Math.min(intervals.length - 1, p.stage + 1)] : "tomorrow";

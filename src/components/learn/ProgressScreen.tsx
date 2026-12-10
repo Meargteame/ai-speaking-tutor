@@ -6,12 +6,14 @@ import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { Ring } from "@/components/ui/Ring";
 import { cx } from "@/lib/cx";
-import { progress, profile, today, units } from "@/lib/mock/course";
+import { profile } from "@/lib/mock/course";
+import { useCourse } from "@/lib/progressStore";
 import { speak } from "@/lib/speak";
 import { AppPage, Chip, PageTitle, panel } from "./ui";
 
 export function ProgressScreen() {
   const [streakOn, setStreakOn] = useState(true);
+  const { progress, today, units } = useCourse();
   const p = progress;
   const max = Math.max(...p.minutesByDay.map((d) => d.m));
   const done = units.filter((u) => u.status === "done");
@@ -102,7 +104,16 @@ export function ProgressScreen() {
         <section className={cx(panel, "lg:col-span-7")} aria-labelledby="mem">
           <h2 id="mem" className="font-display text-2xl">What Maya remembers about you</h2>
           <p className="text-ink-muted">Updated after every lesson, drill and checkpoint. Maya uses it to bring a weak phrase into a conversation.</p>
-          <div className="mt-4 overflow-x-auto">
+          <ul className="mt-4 grid gap-3 sm:hidden">
+            {profile.map((r) => (
+              <li key={r.field} className="rounded-xl bg-surface-2 p-4">
+                <p className="text-lg">{r.field}</p>
+                <p className="mt-1 text-ink-muted">{r.example}</p>
+                <p className="mt-2 text-sm text-ink-muted">Used for: {r.use}</p>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-4 hidden overflow-x-auto sm:block">
             <table className="w-full min-w-[520px] border-collapse text-left">
               <thead><tr className="border-b border-line text-sm text-ink-muted"><th className="py-2 pr-3 font-normal">Field</th><th className="py-2 pr-3 font-normal">Example</th><th className="py-2 font-normal">Used for</th></tr></thead>
               <tbody>

@@ -6,12 +6,14 @@ import { buttonClasses } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { course, profile, progress, today, units } from "@/lib/mock/course";
+import { course, profile } from "@/lib/mock/course";
+import { useCourse } from "@/lib/progressStore";
 import { learner } from "@/lib/mock/data";
 import { AppPage, Avatar, Chip, panel } from "./ui";
 
 /** The learner's page: who they are, what they have done, what they are working on. */
 export function ProfileScreen() {
+  const { units, progress, today, goal } = useCourse();
   const done = units.filter((u) => u.status === "done");
   const stats = [
     { icon: "flame" as const, n: `${progress.streak}`, l: "day streak" },
@@ -25,11 +27,11 @@ export function ProfileScreen() {
         <span aria-hidden="true" className="halftone-corner" />
         <div className="relative flex flex-wrap items-center gap-6">
           <Avatar size={104} />
-          <div className="min-w-0 flex-1">
+          <div className="min-w-[15rem] flex-1">
             <h1 id="who" className="font-display text-4xl tracking-[-0.02em]">{learner.name}</h1>
             <p className="mt-1 text-ink-muted">Learning {course.language} · {course.level} beginner · joined November 2026</p>
             <div className="mt-3 flex flex-wrap gap-2">
-              <Chip tone="blue">Goal: Travel</Chip>
+              <Chip tone="blue">Goal: {goal === "abroad" ? "Moving abroad" : goal === "exam" ? "An exam" : goal.charAt(0).toUpperCase() + goal.slice(1)}</Chip>
               <Chip>{today.goal} minutes a day</Chip>
               <Chip>Speaks {course.native}</Chip>
             </div>
