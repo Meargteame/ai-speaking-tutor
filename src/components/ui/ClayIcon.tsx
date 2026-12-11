@@ -4,8 +4,8 @@ import { useId } from "react";
 import { cx } from "@/lib/cx";
 
 /**
- * 3D clay icon tiles, drawn for this project: a soft glossy rounded tile with a
- * modelled object on it. Decorative (aria-hidden); the card text carries meaning.
+ * Pillow-puff icon tiles, drawn for this project: a smooth inflated rounded tile
+ * (soft inner light and shade, like the Buddies) with a white object on it. Decorative (aria-hidden); the card text carries meaning.
  */
 export type ClayIconName =
   | "briefcase" | "chat" | "coffee" | "smalltalk" | "plane" | "key"
@@ -13,13 +13,13 @@ export type ClayIconName =
 
 type Tone = { light: string; base: string; deep: string };
 const tones: Record<string, Tone> = {
-  blue: { light: "#b9c3ff", base: "#5b6cf0", deep: "#2f2fa6" },
-  lilac: { light: "#d9c8ff", base: "#8b5cf6", deep: "#5b2fc4" },
-  orange: { light: "#ffc9a3", base: "#f07a3c", deep: "#a8461a" },
-  teal: { light: "#a6eadf", base: "#2db3a0", deep: "#0c6559" },
-  gold: { light: "#ffe7a0", base: "#f4b52c", deep: "#a86f00" },
-  pink: { light: "#ffc2cf", base: "#ef5f7d", deep: "#a52a45" },
-  green: { light: "#b5ecc6", base: "#34b768", deep: "#13703a" },
+  blue: { light: "#A6CCFF", base: "#5A9BF5", deep: "#2F66C2" },
+  lilac: { light: "#B9A2FF", base: "#7B52F2", deep: "#5C37D1" },
+  orange: { light: "#FFB09B", base: "#FF7459", deep: "#C9452B" },
+  teal: { light: "#8FEBC9", base: "#38BF93", deep: "#22966F" },
+  gold: { light: "#FFE890", base: "#FFBE2E", deep: "#C98206" },
+  pink: { light: "#FFA9C8", base: "#F0679A", deep: "#B93670" },
+  green: { light: "#8FEBC9", base: "#38BF93", deep: "#22966F" },
 };
 
 export const clayTone: Record<ClayIconName, keyof typeof tones> = {
@@ -115,36 +115,25 @@ export function ClayIcon({ name, size = 60, className }: { name: ClayIconName; s
   return (
     <svg viewBox="0 0 64 64" width={size} height={size} aria-hidden="true" focusable="false" className={cx("shrink-0 overflow-visible", className)} style={{ color: t.deep }}>
       <defs>
-        <radialGradient id={`${id}g`} cx="0.32" cy="0.25" r="0.9">
-          <stop offset="0" stopColor={t.light} />
-          <stop offset="0.5" stopColor={t.base} />
-          <stop offset="1" stopColor={t.deep} />
-        </radialGradient>
-        <filter id={`${id}s`} x="-30%" y="-30%" width="160%" height="170%">
-          <feOffset in="SourceAlpha" dx="-2" dy="-3" result="o" />
-          <feGaussianBlur in="o" stdDeviation="2.5" result="b" />
-          <feComposite in="SourceAlpha" in2="b" operator="out" result="rim" />
-          <feFlood floodColor="#000" floodOpacity="0.25" />
-          <feComposite in2="rim" operator="in" result="dark" />
-          <feOffset in="SourceAlpha" dx="1.5" dy="2" result="o2" />
-          <feGaussianBlur in="o2" stdDeviation="1.6" result="b2" />
-          <feComposite in="SourceAlpha" in2="b2" operator="out" result="rim2" />
-          <feFlood floodColor="#fff" floodOpacity="0.5" />
-          <feComposite in2="rim2" operator="in" result="lite" />
-          <feDropShadow dx="0" dy="3" stdDeviation="2.5" floodColor={t.deep} floodOpacity="0.35" />
-          <feMerge>
-            <feMergeNode />
-            <feMergeNode in="SourceGraphic" />
-            <feMergeNode in="dark" />
-            <feMergeNode in="lite" />
-          </feMerge>
+        {/* pillow puff: soft inner shade underneath, soft inner light on top */}
+        <filter id={`${id}p`} x="-20%" y="-20%" width="140%" height="150%">
+          <feGaussianBlur in="SourceAlpha" stdDeviation="2.4" result="b" />
+          <feOffset in="b" dx="0" dy="3" result="bo" />
+          <feComposite in="SourceAlpha" in2="bo" operator="arithmetic" k2="1" k3="-1" result="inner" />
+          <feFlood floodColor={t.deep} floodOpacity="0.35" />
+          <feComposite in2="inner" operator="in" result="sh" />
+          <feOffset in="b" dx="0" dy="-3" result="bt" />
+          <feComposite in="SourceAlpha" in2="bt" operator="arithmetic" k2="1" k3="-1" result="inner2" />
+          <feFlood floodColor="#fff" floodOpacity="0.7" />
+          <feComposite in2="inner2" operator="in" result="hi" />
+          <feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="sh" /><feMergeNode in="hi" /></feMerge>
         </filter>
         <filter id={`${id}d`} x="-20%" y="-20%" width="140%" height="150%">
-          <feDropShadow dx="0" dy="1.6" stdDeviation="1.2" floodColor={t.deep} floodOpacity="0.55" />
+          <feDropShadow dx="0" dy="1.6" stdDeviation="1.2" floodColor={t.deep} floodOpacity="0.4" />
         </filter>
       </defs>
-      <rect x="4" y="4" width="56" height="56" rx="16" fill={`url(#${id}g)`} filter={`url(#${id}s)`} />
-      <ellipse cx="22" cy="13" rx="13" ry="5" fill="#fff" opacity="0.28" />
+      <ellipse cx="32" cy="60" rx="20" ry="2.6" fill={t.deep} opacity="0.25" />
+      <rect x="4" y="4" width="56" height="54" rx="22" fill={t.base} filter={`url(#${id}p)`} />
       <g filter={`url(#${id}d)`}>{glyph[name]}</g>
     </svg>
   );

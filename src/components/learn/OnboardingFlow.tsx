@@ -125,7 +125,7 @@ export function OnboardingFlow() {
             <Q title="Learn to speak, out loud." note="Set-up takes about three minutes.">
               <ul className="grid gap-3">
                 {perks.map((p, n) => (
-                  <li key={p.title} className="animate-rise flex items-center gap-4 rounded-[22px] border-2 border-line p-4 shadow-[0_4px_0_var(--color-line)]" style={{ background: p.bg, animationDelay: `${0.1 + n * 0.1}s` }}>
+                  <li key={p.title} className="animate-rise flex items-center gap-4 rounded-[22px] border-2 border-line bg-surface p-4 shadow-[0_4px_0_var(--color-line)]" style={{ animationDelay: `${0.1 + n * 0.1}s` }}>
                     <ClayIcon name={p.icon} size={56} />
                     <span><span className="block font-display text-2xl leading-tight">{p.title}</span><span className="text-ink-muted">{p.sub}</span></span>
                   </li>
