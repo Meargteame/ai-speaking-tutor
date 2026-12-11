@@ -11,8 +11,8 @@ import { course, type Unit } from "@/lib/mock/course";
 import { useCourse } from "@/lib/progressStore";
 import { AppPage, panel } from "./ui";
 
-const unitColour = ["#6a3df0", "#14816e", "#cf4a22", "#7a45e8", "#c93358"];
-const unitShadow = ["#4a28b8", "#0c5a4c", "#8f2f10", "#4f27b0", "#8f1f3c"];
+const unitColour = ["#997cf0", "#14816e", "#cf4a22", "#7a45e8", "#c93358"];
+const unitShadow = ["#7559d6", "#0c5a4c", "#8f2f10", "#4f27b0", "#8f1f3c"];
 const wiggle = [0, -38, -58, -38, 0, 38, 58, 38];
 const friends: BuddyKind[] = ["maya", "pip", "sunny", "momo"];
 const glyphs: IconName[] = ["sparkle", "mic", "chat", "hint"];

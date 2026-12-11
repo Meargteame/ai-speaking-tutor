@@ -352,7 +352,7 @@ function Prop({ prop, g, deep }: { prop: BuddyProp; g: Geometry; deep: string })
 function Fx({ fx, g }: { fx: BuddyFx; g: Geometry }) {
   if (fx === "listen") {
     return (
-      <g fill="none" stroke="#6A3DF0" strokeWidth="4.5" strokeLinecap="round">
+      <g fill="none" stroke="#997cf0" strokeWidth="4.5" strokeLinecap="round">
         <path d={`M182 ${g.eyeY - 16} Q192 ${g.eyeY} 182 ${g.eyeY + 16}`} className="animate-dot" />
         <path d={`M194 ${g.eyeY - 28} Q210 ${g.eyeY} 194 ${g.eyeY + 28}`} className="animate-dot" style={{ animationDelay: "0.25s" }} />
       </g>

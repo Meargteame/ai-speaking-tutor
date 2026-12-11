@@ -29,7 +29,7 @@ const natives = ["English", "Português", "Español", "Bahasa Indonesia", "Tiế
 
 type Step = "welcome" | "language" | "goal" | "level" | "placement" | "mic" | "habit" | "install";
 
-const tile = (on: boolean) => cx("rounded-[20px] border-2 text-left transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none", on ? "border-primary bg-primary-soft shadow-[0_4px_0_#6a3df0]" : "border-line bg-surface shadow-[0_4px_0_var(--color-line)] hover:bg-surface-2");
+const tile = (on: boolean) => cx("rounded-[20px] border-2 text-left transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none", on ? "border-primary bg-primary-soft shadow-[0_4px_0_#997cf0]" : "border-line bg-surface shadow-[0_4px_0_var(--color-line)] hover:bg-surface-2");
 
 const Choice = ({ on, onClick, title, sub, icon }: { on: boolean; onClick: () => void; title: string; sub?: string; icon?: ClayIconName }) => (
   <button type="button" role="radio" aria-checked={on} onClick={onClick} className={cx(tile(on), "flex min-h-20 items-center gap-4 p-4")}>
@@ -281,7 +281,7 @@ function MicCheck() {
             <span key={n} className={cx("w-2.5 rounded-full", state === "listening" ? "animate-bar bg-primary" : state === "ok" ? "bg-success" : "bg-control/60")} style={{ height: `${state === "listening" ? 100 : h * 0.5}%`, "--dur": `${0.5 + (n % 4) * 0.12}s`, "--delay": `${n * 0.05}s` } as CSSProperties} />
           ))}
         </div>
-        <button type="button" aria-label="Tap and say the phrase" onClick={() => { setState("listening"); setTimeout(() => setState("ok"), 1600); }} className={cx("mx-auto mt-4 grid size-24 place-items-center rounded-full text-on-primary transition-[transform,box-shadow,background-color] active:translate-y-1.5 active:shadow-none", state === "ok" ? "bg-success shadow-[0_6px_0_#157a44]" : "bg-primary shadow-[0_6px_0_#4a28b8]")}>
+        <button type="button" aria-label="Tap and say the phrase" onClick={() => { setState("listening"); setTimeout(() => setState("ok"), 1600); }} className={cx("mx-auto mt-4 grid size-24 place-items-center rounded-full text-on-primary transition-[transform,box-shadow,background-color] active:translate-y-1.5 active:shadow-none", state === "ok" ? "bg-success shadow-[0_6px_0_#157a44]" : "bg-primary shadow-[0_6px_0_#7559d6]")}>
           <Icon name={state === "ok" ? "check" : "mic"} size={40} />
         </button>
         <p className="mt-4 h-7 font-display text-xl" aria-live="polite">{state === "idle" ? "Tap and say the phrase" : state === "listening" ? "Listening…" : "Great, we hear you clearly!"}</p>

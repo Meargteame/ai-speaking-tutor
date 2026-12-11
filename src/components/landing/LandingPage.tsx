@@ -323,7 +323,7 @@ function ProductBand() {
 
         <div data-ui className="rounded-[28px] border-2 border-line bg-surface p-5 shadow-[0_6px_0_var(--color-line)] md:p-7">
           <div className="flex items-center gap-5">
-            <Ring value={report.overall / 100} size={112} stroke={14} track="var(--color-surface-2)" fill="#6a3df0">
+            <Ring value={report.overall / 100} size={112} stroke={14} track="var(--color-surface-2)" fill="#997cf0">
               <span className="block font-display text-[40px] leading-none font-extrabold tabular-nums">{report.overall}</span>
               <span className="text-[13px] font-bold text-ink-muted">of 100</span>
             </Ring>
