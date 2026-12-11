@@ -86,7 +86,7 @@ function Setup({ cp: checkpoint, onStart }: { cp: CheckpointDef; onStart: () => 
   return (
     <section className={panel}>
       <div className="flex items-start gap-4">
-        <Buddy kind={checkpoint.kind} mood="grin" prop={checkpoint.prop} className="w-24 shrink-0" />
+        <Buddy kind={checkpoint.kind} mood="talk" prop={checkpoint.prop} className="w-24 shrink-0" />
         <div>
           <Chip tone="blue">Challenge · about 4 minutes</Chip>
           <h1 className="mt-2 font-display text-4xl">{checkpoint.title}</h1>
@@ -175,7 +175,7 @@ function Play(p: {
           {!over ? (
             <div className="grid justify-items-center gap-3">
               {p.hint && <p className="w-full rounded-2xl bg-primary-soft px-4 py-2.5 text-center">Try saying <strong lang="es" className="text-accent-ink">“{"hint" in cur && cur.hint ? cur.hint : cur.you}”</strong>{p.native && " · You can say it in simple English once."}</p>}
-              <button type="button" onClick={p.onSay} disabled={p.busy} aria-label="Tap to speak" className="grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#1740b3] transition-transform active:translate-y-1.5 active:shadow-none disabled:opacity-60">
+              <button type="button" onClick={p.onSay} disabled={p.busy} aria-label="Tap to speak" className="grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#4a28b8] transition-transform active:translate-y-1.5 active:shadow-none disabled:opacity-60">
                 <Icon name="mic" size={40} />
               </button>
               <p className="text-ink-muted">{p.busy ? "Listening…" : "Tap the mic and answer out loud"}</p>

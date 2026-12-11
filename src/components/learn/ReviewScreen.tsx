@@ -31,7 +31,7 @@ export function ReviewScreen() {
 
   return (
     <AppPage current="review" wide>
-      <Banner title="Daily review" kind="momo" mood="smile" pose="wave" from="var(--tint-lilac)" to="var(--tint-blue)" note="Phrases come back just before you would forget them, and your weak spots come first. Optional, but it keeps them fresh." action={caughtUp ? undefined : <Chip tone="blue">{Math.min(i, reviewDeck.length)} of {reviewDeck.length} done</Chip>} />
+      <Banner title="Daily review" kind="momo" mood="think" pose="wave" from="var(--tint-lilac)" to="var(--tint-blue)" note="Phrases come back just before you would forget them, and your weak spots come first. Optional, but it keeps them fresh." action={caughtUp ? undefined : <Chip tone="blue">{Math.min(i, reviewDeck.length)} of {reviewDeck.length} done</Chip>} />
       <div className="mx-auto mt-8 grid max-w-[720px] gap-4">
         {caughtUp ? (
           <section className={cx(panel, "text-center")}>

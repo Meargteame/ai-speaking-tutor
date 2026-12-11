@@ -11,8 +11,8 @@ import { course, type Unit } from "@/lib/mock/course";
 import { useCourse } from "@/lib/progressStore";
 import { AppPage, panel } from "./ui";
 
-const unitColour = ["#1450e6", "#0c6559", "#a8461a", "#5b2fc4", "#a52a45"];
-const unitShadow = ["#0a2c8a", "#07403a", "#6e2d0f", "#3a1b80", "#6c1a2d"];
+const unitColour = ["#6a3df0", "#14816e", "#cf4a22", "#7a45e8", "#c93358"];
+const unitShadow = ["#4a28b8", "#0c5a4c", "#8f2f10", "#4f27b0", "#8f1f3c"];
 const wiggle = [0, -38, -58, -38, 0, 38, 58, 38];
 const friends: BuddyKind[] = ["maya", "pip", "sunny", "momo"];
 const glyphs: IconName[] = ["sparkle", "mic", "chat", "hint"];
@@ -28,7 +28,7 @@ export function CourseScreen() {
     <AppPage current="learn" rail={<Rail />}>
       {!onboarded && ordered.length > 0 && (
         <section className="mb-8 flex flex-wrap items-center gap-4 rounded-[28px] border-2 border-line px-5 py-4 shadow-[0_4px_0_var(--color-line)]" style={{ background: "linear-gradient(120deg, var(--tint-blue), var(--tint-peach))" }}>
-          <Buddy kind="maya" mood="grin" pose="wave" className="w-24 shrink-0" />
+          <Buddy kind="maya" mood="talk" pose="wave" className="w-24 shrink-0" />
           <div className="min-w-[12rem] flex-1">
             <h2 className="font-display text-3xl leading-tight">Welcome! Let’s set up your course</h2>
             <p className="mt-1">Tell Maya your goal and how much time you have. It takes about 2 minutes.</p>
@@ -168,7 +168,7 @@ function Rail() {
       <section className={cx(panel, "p-5")} style={{ background: "var(--color-primary-soft)" }}>
         <div className="flex items-center gap-3">
           <h2 className="font-display text-xl">Try Plus free</h2>
-          <Buddy kind="maya" mood="grin" pose="wave" className="ml-auto w-16" />
+          <Buddy kind="maya" mood="talk" pose="wave" className="ml-auto w-16" />
         </div>
         <p className="mt-1 text-ink">More speaking minutes, personal practice and no daily limit.</p>
         <Link href="/paywall" className={cx(buttonClasses("primary", "xl", true), "mt-4")}>Start my free week</Link>

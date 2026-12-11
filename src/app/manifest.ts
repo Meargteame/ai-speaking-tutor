@@ -7,7 +7,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Talkly",
     short_name: "Tutor",
-    description: "Practise speaking English out loud with an AI tutor.",
+    description: "Practise speaking out loud with an AI tutor.",
     start_url: "/home",
     scope: "/",
     display: "standalone",

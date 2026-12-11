@@ -4,6 +4,6 @@
  * (light and dark). This is the only place outside tokens.css with colour values.
  */
 export const pwaColors = {
-  light: "#fff8ea", // = --color-bg (light)
-  dark: "#141833", // = --color-bg (dark)
+  light: "#ffffff", // = --color-bg (light)
+  dark: "#17112b", // = --color-bg (dark)
 } as const;

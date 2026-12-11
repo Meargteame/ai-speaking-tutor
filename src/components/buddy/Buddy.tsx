@@ -8,7 +8,7 @@ import { cx } from "@/lib/cx";
  * One family style (sparkle eyes, blush, bean arms, soft top light and a
  * shaded belly) with four silhouettes, so each friend reads at a glance:
  *
- *   maya  violet drop with a curl: the tutor
+ *   maya  violet ghost with a wavy hem: the tutor
  *   pip   mint bean with a sprout
  *   sunny butter marshmallow with two antennae
  *   momo  peach round with bear ears
@@ -18,13 +18,13 @@ import { cx } from "@/lib/cx";
  */
 
 export type BuddyKind = "maya" | "pip" | "sunny" | "momo";
-export type BuddyMood = "smile" | "talk" | "grin" | "worried" | "calm" | "wow" | "think";
+export type BuddyMood = "smile" | "talk" | "grin" | "worried" | "calm" | "wow" | "think" | "listen";
 export type BuddyProp = "bowtie" | "coffee" | "bubble" | "suitcase" | "medal" | "crown" | "heart" | "key";
 export type BuddyFx = "listen" | "think" | "sparkle";
 export type BuddyPose = "rest" | "wave" | "cheer";
 /** gloss: original 3D look. duotone: ENQOR icon style (22% tint + line).
  *  halftone: flat colour, halftone dots for shade. tile: duotone inside a round category tile. */
-export type BuddyLook = "gloss" | "duotone" | "halftone" | "tile" | "clay";
+export type BuddyLook = "plush" | "gloss" | "duotone" | "halftone" | "tile" | "clay";
 
 /** 3D clay colours in the ENQOR category hues: light (lit side), base, deep (shade). */
 const clay: Record<BuddyKind, { light: string; base: string; deep: string }> = {
@@ -47,20 +47,20 @@ const BLUSH = "#FF7FA8";
 const GOLD = "#FFC83D";
 
 const palette: Record<BuddyKind, { top: string; bottom: string; deep: string }> = {
-  maya: { top: "#C2AEFF", bottom: "#6A3DF0", deep: "#5230D2" },
-  pip: { top: "#B5F7DE", bottom: "#2FBF8F", deep: "#1E9C72" },
-  sunny: { top: "#FFF2AE", bottom: "#FFB52E", deep: "#EC9710" },
-  momo: { top: "#FFD9CA", bottom: "#FF8A66", deep: "#EE6844" },
+  maya: { top: "#A98BFF", bottom: "#7B52F2", deep: "#5C37D1" },
+  pip: { top: "#86E8C4", bottom: "#38BF93", deep: "#22966F" },
+  sunny: { top: "#FFE483", bottom: "#FFBE2E", deep: "#E89A10" },
+  momo: { top: "#FFA48D", bottom: "#FF7459", deep: "#E4553A" },
 };
 
 type Geometry = { body: string; top: number; eyeY: number; gloss: [number, number] };
 
 const geometry: Record<BuddyKind, Geometry> = {
   maya: {
-    body: "M100 22 C110 22 118 32 126 44 C150 64 172 94 172 130 C172 165 141 184 100 184 C59 184 28 165 28 130 C28 94 50 64 74 44 C82 32 90 22 100 22 Z",
-    top: 22,
-    eyeY: 122,
-    gloss: [76, 66],
+    body: "M28 112 C28 64 58 26 100 26 C142 26 172 64 172 112 L172 166 C172 182 158 188 148 177 C138 166 124 166 116 177 C108 188 92 188 84 177 C76 166 62 166 52 177 C42 188 28 182 28 166 Z",
+    top: 26,
+    eyeY: 112,
+    gloss: [68, 62],
   },
   pip: {
     body: "M100 58 C143 58 174 87 174 128 C174 164 143 184 100 184 C57 184 26 164 26 128 C26 87 57 58 100 58 Z",
@@ -95,14 +95,23 @@ function Arm({ x, y, angle, fill, line }: { x: number; y: number; angle: number;
   return <ellipse cx={cx} cy={cy} rx="16.5" ry="9.5" fill={fill} {...line} filter={fill.startsWith("url(") ? fill.replace(/cl\)$/, "sh)") : undefined} transform={`rotate(${angle} ${cx} ${cy})`} />;
 }
 
+/** Motion classes per mood (full class names so Tailwind can see them). */
+const bodyMotion: Record<BuddyMood, string> = { smile: "animate-b-smile", talk: "animate-b-talk", grin: "animate-b-grin", wow: "animate-b-wow", think: "animate-b-think", calm: "animate-b-calm", worried: "animate-b-worried", listen: "animate-b-listen" };
+const shadowMotion: Partial<Record<BuddyMood, string>> = { smile: "animate-sh-smile", grin: "animate-sh-grin", wow: "animate-sh-wow" };
+const armL: Record<BuddyMood, string> = { smile: "animate-a-smile-l", talk: "animate-a-talk-l", grin: "animate-a-grin-l", wow: "animate-a-wow-l", think: "animate-a-think-l", calm: "animate-a-calm-l", worried: "animate-a-worried-l", listen: "animate-a-think-l" };
+const armR: Record<BuddyMood, string> = { smile: "animate-a-smile-r", talk: "animate-a-talk-r", grin: "animate-a-grin-r", wow: "animate-a-wow-r", think: "animate-a-think-r", calm: "animate-a-calm-r", worried: "animate-a-worried-r", listen: "animate-a-smile-r" };
+const eyeMotion: Partial<Record<BuddyMood, string>> = { think: "animate-e-think", worried: "animate-e-worried", talk: "animate-e-talk", wow: "animate-e-wow", grin: "animate-e-grin", listen: "animate-e-listen" };
+const mouthMotion: Partial<Record<BuddyMood, string>> = { grin: "animate-mo-grin", wow: "animate-mo-wow", worried: "animate-mo-worried", smile: "animate-mo-smile" };
+
 /** Friends blink out of step, so a group never blinks at once. */
 const blinkDelay: Record<BuddyKind, string> = { maya: "0s", pip: "-0.9s", sunny: "-1.7s", momo: "-2.3s" };
 
-function Face({ mood, eyeY, blink, delay, uid, is3d, gaze }: { mood: BuddyMood; eyeY: number; blink: boolean; delay: string; uid?: string; is3d?: boolean; gaze?: { x: number; y: number } }) {
+function Face({ mood, eyeY, blink, delay, uid, is3d, gaze, plush, motion }: { mood: BuddyMood; eyeY: number; blink: boolean; delay: string; uid?: string; is3d?: boolean; gaze?: { x: number; y: number }; plush?: boolean; motion?: boolean }) {
   const l = 79;
   const r = 121;
   const my = eyeY + 17;
-  const eyeRy = mood === "wow" ? 14.5 : 13;
+  const eyeRy = plush ? (mood === "wow" ? 10.5 : mood === "listen" ? 10.5 : 9) : mood === "wow" || mood === "listen" ? 14.5 : 13;
+  const eyeRx = plush ? 7 : 10.5;
   const look = gaze ? { dx: gaze.x * 4.5, dy: gaze.y * 3.5 } : mood === "think" ? { dx: 2, dy: -2 } : { dx: 0, dy: 0 };
 
   const eyes =
@@ -114,7 +123,7 @@ function Face({ mood, eyeY, blink, delay, uid, is3d, gaze }: { mood: BuddyMood; 
     ) : (
       <g className={blink ? "animate-blink" : undefined} style={blink ? { animationDelay: delay } : undefined}>
         {[l, r].map((x) => (
-          <g key={x}>
+          <g key={x} className={motion ? eyeMotion[mood] : undefined}>
             {is3d && (
               <>
                 <ellipse cx={x} cy={eyeY + 1.5} rx="15" ry={eyeRy + 4} fill={`url(#${uid}ew)`} />
@@ -122,10 +131,10 @@ function Face({ mood, eyeY, blink, delay, uid, is3d, gaze }: { mood: BuddyMood; 
               </>
             )}
             <g transform={`translate(${look.dx} ${look.dy})`}>
-              <ellipse cx={x} cy={eyeY} rx="10.5" ry={eyeRy} fill={is3d ? `url(#${uid}ei)` : INK} />
+              <ellipse cx={x} cy={eyeY} rx={eyeRx} ry={eyeRy} fill={is3d ? `url(#${uid}ei)` : INK} />
               {is3d && <ellipse cx={x} cy={eyeY + 3} rx="6.5" ry={eyeRy - 5} fill="#3b5bd6" opacity="0.35" />}
-              <circle cx={x + 3.5} cy={eyeY - 5} r="4.3" fill="#fff" />
-              <circle cx={x - 3.6} cy={eyeY + 5.2} r="2" fill="#fff" />
+              <circle cx={x + (plush ? 2.4 : 3.5)} cy={eyeY - (plush ? 3.4 : 5)} r={plush ? 2.7 : 4.3} fill="#fff" />
+              {!plush && <circle cx={x - 3.6} cy={eyeY + 5.2} r="2" fill="#fff" />}
             </g>
           </g>
         ))}
@@ -136,10 +145,10 @@ function Face({ mood, eyeY, blink, delay, uid, is3d, gaze }: { mood: BuddyMood; 
   switch (mood) {
     case "talk":
       mouth = (
-        <>
+        <g className={motion ? "animate-mouth-talk" : undefined}>
           <ellipse cx="100" cy={my + 3} rx="7" ry="8" fill={INK} />
           <ellipse cx="100" cy={my + 7.4} rx="4.2" ry="2.8" fill={BLUSH} />
-        </>
+        </g>
       );
       break;
     case "grin":
@@ -154,6 +163,9 @@ function Face({ mood, eyeY, blink, delay, uid, is3d, gaze }: { mood: BuddyMood; 
       mouth = (
         <path d={`M93 ${my + 5} Q100 ${my - 1} 107 ${my + 5}`} fill="none" stroke={INK} strokeWidth="4.2" strokeLinecap="round" />
       );
+      break;
+    case "listen":
+      mouth = <path d={`M95 ${my + 4} Q100 ${my + 6} 105 ${my + 4}`} fill="none" stroke={INK} strokeWidth="4" strokeLinecap="round" />;
       break;
     case "wow":
       mouth = <ellipse cx="100" cy={my + 3} rx="5" ry="6" fill={INK} />;
@@ -172,16 +184,73 @@ function Face({ mood, eyeY, blink, delay, uid, is3d, gaze }: { mood: BuddyMood; 
   return (
     <>
       {eyes}
+      {mood === "wow" && (
+        <g fill="none" stroke={INK} strokeWidth="4" strokeLinecap="round" className={motion ? "animate-br-wow" : undefined}>
+          <path d={`M${l - 9} ${eyeY - 22} Q${l} ${eyeY - 30} ${l + 9} ${eyeY - 22}`} />
+          <path d={`M${r - 9} ${eyeY - 22} Q${r} ${eyeY - 30} ${r + 9} ${eyeY - 22}`} />
+        </g>
+      )}
+      {mood === "listen" && (
+        <g fill="none" stroke={INK} strokeWidth="4" strokeLinecap="round" className={motion ? "animate-br-wow" : undefined}>
+          <path d={`M${l - 9} ${eyeY - 20} Q${l} ${eyeY - 25} ${l + 9} ${eyeY - 21}`} />
+          <path d={`M${r - 9} ${eyeY - 21} Q${r} ${eyeY - 25} ${r + 9} ${eyeY - 20}`} />
+        </g>
+      )}
+      {mood === "think" && (
+        <g fill="none" stroke={INK} strokeWidth="4" strokeLinecap="round">
+          <path d={`M${l - 9} ${eyeY - 24} Q${l} ${eyeY - 32} ${l + 9} ${eyeY - 27}`} className={motion ? "animate-br-think" : undefined} />
+          <path d={`M${r - 9} ${eyeY - 21} L${r + 9} ${eyeY - 22}`} />
+        </g>
+      )}
       {mood === "worried" && (
         <g fill="none" stroke={INK} strokeWidth="3.4" strokeLinecap="round">
           <path d={`M${l - 9} ${eyeY - 19} L${l + 7} ${eyeY - 23}`} />
           <path d={`M${r + 9} ${eyeY - 19} L${r - 7} ${eyeY - 23}`} />
         </g>
       )}
-      <ellipse cx={l - 17} cy={eyeY + 16} rx="10.5" ry="6.5" fill={BLUSH} opacity={is3d ? 0.6 : 0.5} filter={is3d ? `url(#${uid}sb)` : undefined} />
-      <ellipse cx={r + 17} cy={eyeY + 16} rx="10.5" ry="6.5" fill={BLUSH} opacity={is3d ? 0.6 : 0.5} filter={is3d ? `url(#${uid}sb)` : undefined} />
-      {mouth}
+      <ellipse cx={l - 17} cy={eyeY + 16} rx="10.5" ry="6.5" fill={BLUSH} opacity={is3d ? 0.6 : 0.5} filter={is3d ? `url(#${uid}sb)` : undefined} className={motion && mood === "grin" ? "animate-bl-pulse" : undefined} />
+      <ellipse cx={r + 17} cy={eyeY + 16} rx="10.5" ry="6.5" fill={BLUSH} opacity={is3d ? 0.6 : 0.5} filter={is3d ? `url(#${uid}sb)` : undefined} className={motion && mood === "grin" ? "animate-bl-pulse" : undefined} />
+      <g className={motion ? mouthMotion[mood] : undefined}>{mouth}</g>
     </>
+  );
+}
+
+/** Plush friends each wear one thing: headphones, round glasses, a leaf scarf, a little bow. */
+function Accessory({ kind, eyeY }: { kind: BuddyKind; eyeY: number }) {
+  const dark = "#2b2350";
+  if (kind === "maya")
+    return (
+      <g>
+        <path d="M31 104 C28 52 62 24 100 24 C138 24 172 52 169 104" fill="none" stroke={dark} strokeWidth="7" strokeLinecap="round" />
+        <rect x="19" y="96" width="21" height="38" rx="10" fill={dark} />
+        <rect x="160" y="96" width="21" height="38" rx="10" fill={dark} />
+        <rect x="23" y="102" width="6" height="26" rx="3" fill="#fff" opacity="0.25" />
+      </g>
+    );
+  if (kind === "sunny")
+    return (
+      <g fill="none" stroke={dark} strokeWidth="4" strokeLinecap="round">
+        <circle cx="79" cy={eyeY} r="19" />
+        <circle cx="121" cy={eyeY} r="19" />
+        <path d={`M98 ${eyeY - 2} Q100 ${eyeY - 6} 102 ${eyeY - 2}`} />
+      </g>
+    );
+  if (kind === "pip")
+    return (
+      <g strokeLinejoin="round">
+        <path d="M100 166 L74 154 L74 180 Z" fill="#ff7459" />
+        <path d="M100 166 L126 154 L126 180 Z" fill="#ff7459" />
+        <circle cx="100" cy="166" r="7" fill="#e4553a" />
+      </g>
+    );
+  return (
+    <g>
+      <g strokeLinejoin="round">
+        <path d="M142 50 L162 40 L162 62 Z" fill="#ff5d8f" />
+        <path d="M142 50 L122 40 L122 62 Z" fill="#ff5d8f" />
+        <circle cx="142" cy="50" r="5.5" fill="#c93358" />
+      </g>
+    </g>
   );
 }
 
@@ -319,6 +388,89 @@ function Fx({ fx, g }: { fx: BuddyFx; g: Geometry }) {
   );
 }
 
+/** Little effects that go with each mood. Timed to the same beat as the body. */
+function MoodFx({ mood, g, dark, soft }: { mood: BuddyMood; g: Geometry; dark: string; soft: string }) {
+  const star = (x: number, y: number, s: number, fill: string, cls: string, d: string, t?: string) => (
+    <path
+      key={`${x}-${y}`}
+      className={cls}
+      style={{ "--d": d, "--t": t } as CSSProperties}
+      d={`M${x} ${y - s} Q${x + s * 0.2} ${y - s * 0.2} ${x + s} ${y} Q${x + s * 0.2} ${y + s * 0.2} ${x} ${y + s} Q${x - s * 0.2} ${y + s * 0.2} ${x - s} ${y} Q${x - s * 0.2} ${y - s * 0.2} ${x} ${y - s}Z`}
+      fill={fill}
+    />
+  );
+  const top = g.top;
+  switch (mood) {
+    case "smile":
+      return <g>{star(168, top + 18, 8, GOLD, "animate-fx-twinkle", "0s")}{star(34, top + 40, 6, "#A58BFF", "animate-fx-twinkle", "2.6s")}</g>;
+    case "talk":
+      return (
+        <g fill="none" stroke={dark} strokeWidth="4.5" strokeLinecap="round">
+          {[0, 0.28, 0.56].map((d, i) => (
+            <path key={d} d={`M${180 + i * 9} ${g.eyeY - 8 - i * 4} Q${190 + i * 9} ${g.eyeY + 6} ${180 + i * 9} ${g.eyeY + 20 + i * 4}`} className="animate-fx-arc" style={{ "--d": `${d}s` } as CSSProperties} />
+          ))}
+        </g>
+      );
+    case "grin":
+      return (
+        <g>
+          {star(22, top + 40, 9, GOLD, "animate-fx-star", "0.45s")}
+          {star(180, top + 30, 8, "#FF5D8F", "animate-fx-star", "0.55s")}
+          {star(52, top - 2, 6, "#A58BFF", "animate-fx-star", "0.5s")}
+          {star(150, top - 6, 7, GOLD, "animate-fx-star", "0.6s")}
+          {star(190, top + 70, 5, "#2FBF8F", "animate-fx-star", "0.65s")}
+        </g>
+      );
+    case "wow":
+      return (
+        <g>
+          <g stroke={dark} strokeWidth="5" strokeLinecap="round" fill="none">
+            {[[-22, 0], [-18, -18], [-18, 18]].map(([dx, dy], i) => (
+              <path key={i} d={`M${28 + dx * 0.2} ${g.eyeY - 6 + dy} l${dx * 0.6} ${dy * 0.6 - 0}`} className="animate-fx-burst" />
+            ))}
+            {[[22, 0], [18, -18], [18, 18]].map(([dx, dy], i) => (
+              <path key={i} d={`M${172 + dx * 0.2} ${g.eyeY - 6 + dy} l${dx * 0.6} ${dy * 0.6}`} className="animate-fx-burst" />
+            ))}
+          </g>
+          <g className="animate-fx-bang">
+            <rect x="94" y={top - 34} width="12" height="22" rx="6" fill="#FF5D8F" />
+            <circle cx="100" cy={top - 4} r="6.5" fill="#FF5D8F" />
+          </g>
+        </g>
+      );
+    case "think":
+      return (
+        <g fill="#fff" stroke={dark} strokeWidth="3">
+          {[[150, top + 4, 4.5, "0s"], [163, top - 12, 7, "0.35s"], [180, top - 34, 11, "0.7s"]].map(([x, y, rr, d]) => (
+            <circle key={String(x)} cx={x as number} cy={y as number} r={rr as number} className="animate-fx-dot" style={{ "--d": d as string } as CSSProperties} />
+          ))}
+        </g>
+      );
+    case "worried":
+      return (
+        <g className="animate-fx-drop">
+          <path d={`M146 ${g.eyeY - 44} q-8 12 -8 18 a8 8 0 0 0 16 0 q0 -6 -8 -18 Z`} fill="#7CC8FF" stroke="#3E9BE0" strokeWidth="2.5" strokeLinejoin="round" />
+        </g>
+      );
+    case "listen":
+      return (
+        <g fill="none" stroke={dark} strokeWidth="4.5" strokeLinecap="round">
+          {[0, 0.3, 0.6].map((d, i) => (
+            <path key={d} d={`M${176 + i * 10} ${g.eyeY - 14 - i * 4} Q${164 + i * 10} ${g.eyeY} ${176 + i * 10} ${g.eyeY + 14 + i * 4}`} className="animate-fx-arc-in" style={{ "--d": `${d}s` } as CSSProperties} />
+          ))}
+        </g>
+      );
+    case "calm":
+      return (
+        <g fill={soft} opacity="0.9" stroke="none">
+          {[[28, 150, 5, "0s", "5s"], [176, 130, 4, "1.6s", "6s"], [40, 108, 3.5, "3.1s", "5.5s"], [168, 168, 6, "4.2s", "6.5s"]].map(([x, y, rr, d, t]) => (
+            <circle key={String(x)} cx={x as number} cy={y as number} r={rr as number} className="animate-fx-float" style={{ "--d": d as string, "--t": t as string } as CSSProperties} />
+          ))}
+        </g>
+      );
+  }
+}
+
 export function Buddy({
   kind = "maya",
   mood = "smile",
@@ -326,7 +478,7 @@ export function Buddy({
   prop,
   fx,
   blink = true,
-  look = "clay",
+  look = "plush",
   gaze,
   className,
 }: {
@@ -348,7 +500,8 @@ export function Buddy({
   const holds = prop === "coffee" || prop === "key";
   const is3d = look === "clay";
   const k = clay[kind];
-  const flat = look !== "gloss" && !is3d;
+  const plush = look === "plush";
+  const flat = look !== "gloss" && !plush && !is3d;
   const e = enqor[kind];
   const lined = look === "duotone" || look === "tile";
   const line: Line = lined ? { stroke: e.deep, strokeWidth: 5, strokeLinejoin: "round" } : undefined;
@@ -359,18 +512,18 @@ export function Buddy({
   const footFill = is3d ? `url(#${uid}cf)` : !flat ? c.deep : lined ? tint : e.deep;
   const earInner = is3d ? k.light : !flat ? "#FFB3A0" : lined ? "#fff" : e.soft;
   const accent = is3d ? k.deep : !flat ? c.deep : e.deep;
-  const curl = is3d ? k.base : !flat ? c.top : lined ? e.deep : e.mid;
   const shade3d = is3d ? { filter: `url(#${uid}sh)` } : {};
   const inner = (
     <>
 
       {look !== "tile" && (
-        <>
+        <g className={blink ? shadowMotion[mood] : undefined}>
           <ellipse cx="100" cy="190" rx={is3d ? 62 : 54} ry={is3d ? 9 : 6.5} fill={INK} opacity={is3d ? 0.18 : flat ? 0.06 : 0.1} filter={is3d ? `url(#${uid}bl)` : undefined} />
           {is3d && <ellipse cx="100" cy="188" rx="40" ry="4.5" fill={INK} opacity="0.3" filter={`url(#${uid}sb)`} />}
-        </>
+        </g>
       )}
 
+      <g filter={plush ? `url(#${uid}fz)` : undefined}>
       {/* behind the body: ears, antennae, feet, arms */}
       {kind === "momo" && (
         <g>
@@ -390,17 +543,25 @@ export function Buddy({
           <circle cx="127" cy="31" r="7.5" fill={flat ? (lined ? tint : e.mid) : GOLD} stroke={lined ? e.deep : "none"} />
         </g>
       )}
-      <ellipse cx="80" cy="182" rx="16" ry="9" fill={footFill} {...line} {...shade3d} />
-      <ellipse cx="120" cy="182" rx="16" ry="9" fill={footFill} {...line} {...shade3d} />
-      {pose === "wave" ? (
-        <g className="animate-wave" style={pivot(36, 134)}>
-          <Arm x={36} y={134} angle={-140} fill={limbFill} line={line} />
-        </g>
-      ) : (
-        <Arm x={36} y={134} angle={pose === "cheer" ? -130 : 150} fill={limbFill} line={line} />
+      {kind !== "maya" && (
+        <>
+          <ellipse cx="80" cy="182" rx="16" ry="9" fill={footFill} {...line} {...shade3d} />
+          <ellipse cx="120" cy="182" rx="16" ry="9" fill={footFill} {...line} {...shade3d} />
+        </>
       )}
-      <Arm x={164} y={134} angle={pose === "cheer" ? -50 : holds ? -12 : 30} fill={limbFill} line={line} />
-
+      </g>
+      {/* arms: each with its own small fuzz filter so they can move on their own */}
+      <g filter={plush ? `url(#${uid}fz)` : undefined}>
+        <g className={pose === "wave" ? "animate-wave" : blink ? (pose === "cheer" ? "animate-a-cheer" : armL[mood]) : undefined} style={pivot(36, 134)}>
+          <Arm x={36} y={134} angle={pose === "wave" ? -140 : pose === "cheer" ? -130 : 150} fill={limbFill} line={line} />
+        </g>
+      </g>
+      <g filter={plush ? `url(#${uid}fz)` : undefined}>
+        <g className={blink ? (pose === "cheer" ? "animate-a-cheer" : pose === "rest" && !holds ? armR[mood] : undefined) : undefined} style={pivot(164, 134)}>
+          <Arm x={164} y={134} angle={pose === "cheer" ? -50 : holds ? -12 : 30} fill={limbFill} line={line} />
+        </g>
+      </g>
+      <g filter={plush ? `url(#${uid}fz)` : undefined}>
       {/* body, belly shade, top light, gloss */}
       <path d={g.body} fill={bodyFill} {...shade3d} />
       {is3d && (
@@ -421,18 +582,16 @@ export function Buddy({
             <ellipse cx="100" cy="198" rx="96" ry="42" fill={c.deep} opacity="0.32" />
             <ellipse cx="78" cy={g.top + 40} rx="62" ry="48" fill={`url(#${uid}h)`} />
           </g>
-          <ellipse cx={g.gloss[0]} cy={g.gloss[1]} rx="15" ry="9" fill="#fff" opacity="0.72" transform={`rotate(-32 ${g.gloss[0]} ${g.gloss[1]})`} />
-          <circle cx={g.gloss[0] + 18} cy={g.gloss[1] - 10} r="3.6" fill="#fff" opacity="0.65" />
+          {!plush && <ellipse cx={g.gloss[0]} cy={g.gloss[1]} rx="15" ry="9" fill="#fff" opacity="0.72" transform={`rotate(-32 ${g.gloss[0]} ${g.gloss[1]})`} />}
+          {!plush && <circle cx={g.gloss[0] + 18} cy={g.gloss[1] - 10} r="3.6" fill="#fff" opacity="0.65" />}
         </>
       )}
       {look === "halftone" && (
         <rect x="0" y="0" width="200" height="200" fill={`url(#${uid}d)`} clipPath={`url(#${uid}c)`} mask={`url(#${uid}m)`} />
       )}
       {lined && <path d={g.body} fill="none" {...line} />}
+      </g>
 
-      {kind === "maya" && (
-        <path d="M100 25 C97 13 103 5 113 6 C108 9 106 14 107 20" fill="none" stroke={curl} strokeWidth="7" strokeLinecap="round" />
-      )}
       {kind === "pip" && (
         <g {...shade3d}>
           <path d="M100 60 C100 50 102 42 106 36" fill="none" stroke={accent} strokeWidth="4.5" strokeLinecap="round" />
@@ -441,18 +600,20 @@ export function Buddy({
         </g>
       )}
 
-      <Face mood={mood} eyeY={g.eyeY} blink={blink} delay={blinkDelay[kind]} uid={uid} is3d={is3d} gaze={gaze} />
+      <Face mood={mood} eyeY={g.eyeY} blink={blink} delay={blinkDelay[kind]} uid={uid} is3d={is3d} gaze={gaze} plush={plush} motion={blink} />
+      {plush && <Accessory kind={kind} eyeY={g.eyeY} />}
       {prop && (
         <g {...shade3d}>
           <Prop prop={prop} g={g} deep={is3d ? k.deep : c.deep} />
         </g>
       )}
       {fx && <Fx fx={fx} g={g} />}
+      {blink && !fx && <MoodFx mood={mood} g={g} dark={c.deep} soft={c.top} />}
     </>
   );
 
   return (
-    <svg viewBox="0 0 200 200" aria-hidden="true" focusable="false" className={cx("overflow-visible", className)}>
+    <svg viewBox="0 0 200 200" aria-hidden="true" focusable="false" className={cx("overflow-visible", className, blink && `${bodyMotion[mood]} motion-reduce:animate-none`)}>
       <defs>
         <linearGradient id={`${uid}b`} x1="0.25" y1="0" x2="0.55" y2="1">
           <stop offset="0" stopColor={c.top} />
@@ -512,6 +673,18 @@ export function Buddy({
             <feMergeNode in="dark" />
             <feMergeNode in="lite" />
           </feMerge>
+        </filter>
+        <filter id={`${uid}fz`} x="-8%" y="-8%" width="116%" height="116%" colorInterpolationFilters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="0.07" numOctaves="2" seed="4" result="w" />
+          <feDisplacementMap in="SourceGraphic" in2="w" scale="3.5" xChannelSelector="R" yChannelSelector="G" result="d1" />
+          <feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="1" seed="9" result="w2" />
+          <feDisplacementMap in="d1" in2="w2" scale="3" xChannelSelector="G" yChannelSelector="R" result="d" />
+          <feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="2" seed="7" result="n" />
+          <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -1.8 0.95" result="fur" />
+          <feComposite in="fur" in2="d" operator="in" result="fzin" />
+          <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.1  0 0 0 0 0.05  0 0 0 0 0.25  0 0 0 1.3 -0.72" result="dk" />
+          <feComposite in="dk" in2="d" operator="in" result="dkin" />
+          <feMerge><feMergeNode in="d" /><feMergeNode in="fzin" /><feMergeNode in="dkin" /></feMerge>
         </filter>
         <filter id={`${uid}gr`}>
           <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" />

@@ -30,7 +30,7 @@ export function HomeHero({ mood }: { mood?: Mood }) {
           id="home-title"
           className="font-display text-[clamp(2rem,9.6vw,2.5rem)] font-extrabold leading-[1] tracking-[-0.03em] text-balance sm:text-5xl xl:text-6xl lg:text-6xl xl:text-7xl"
         >
-          Speak English out loud.{" "}
+          Speak out loud.{" "}
           <span className="block text-accent-ink">Without the fear.</span>
         </h1>
         <p className="mt-4 max-w-[32rem] text-ink-muted sm:text-lg md:text-xl">

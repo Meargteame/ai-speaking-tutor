@@ -13,7 +13,7 @@ export type ClayIconName =
 
 type Tone = { light: string; base: string; deep: string };
 const tones: Record<string, Tone> = {
-  blue: { light: "#a9c1ff", base: "#3f6ff0", deep: "#1a3aa6" },
+  blue: { light: "#b9c3ff", base: "#5b6cf0", deep: "#2f2fa6" },
   lilac: { light: "#d9c8ff", base: "#8b5cf6", deep: "#5b2fc4" },
   orange: { light: "#ffc9a3", base: "#f07a3c", deep: "#a8461a" },
   teal: { light: "#a6eadf", base: "#2db3a0", deep: "#0c6559" },

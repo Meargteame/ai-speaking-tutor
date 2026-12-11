@@ -14,7 +14,7 @@ const base =
   "disabled:cursor-not-allowed disabled:opacity-50 disabled:active:translate-y-0";
 
 const variants: Record<ButtonVariant, string> = {
-  primary: "bg-primary text-on-primary hover:bg-primary-hover shadow-[0_4px_0_#1740b3]",
+  primary: "bg-primary text-on-primary hover:bg-primary-hover shadow-[0_4px_0_#4a28b8]",
   secondary: "border-2 border-line bg-surface text-ink hover:bg-surface-2 shadow-[0_4px_0_var(--color-line)]",
   soft: "border-2 border-line bg-primary-soft text-accent-ink hover:bg-surface-2 shadow-[0_4px_0_var(--color-line)]",
   ghost: "bg-transparent text-ink-muted hover:bg-surface-2 hover:text-ink",

@@ -89,7 +89,7 @@ export function ReportScreen() {
             </Ring>
             <Buddy
               kind="maya"
-              mood="grin"
+              mood={report.overall >= 70 ? "grin" : "smile"}
               pose="cheer"
               prop="medal"
               fx="sparkle"
@@ -118,7 +118,7 @@ export function ReportScreen() {
                     <div className="h-full rounded-full bg-primary" style={{ width: `${score}%` }} />
                   </div>
                   <p className="mt-4 max-w-[64%] text-ink">{skillText[skill].note}</p>
-                  <Buddy kind={art.kind} mood={art.mood} blink={false} className="absolute right-[4%] bottom-[-8%] -z-10 w-[34%] max-w-[150px]" />
+                  <Buddy kind={art.kind} mood={score < 60 ? "worried" : score >= 75 ? "grin" : art.mood} className="absolute right-[4%] bottom-[-8%] -z-10 w-[34%] max-w-[150px]" />
                 </li>
               );
             })}

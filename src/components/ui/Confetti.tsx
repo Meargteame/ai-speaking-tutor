@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 
-const colours = ["#2563ff", "#ff7a3c", "#ffc933", "#2fbf71", "#ff5d8f", "#8b5cf6"];
+const colours = ["#6a3df0", "#ff7a3c", "#ffc933", "#2fbf71", "#ff5d8f", "#8b5cf6"];
 
 /** A one-time burst of confetti that falls over the page. Decorative; stops for reduced motion. */
 export function Confetti({ count = 44 }: { count?: number }) {

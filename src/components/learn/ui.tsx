@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { learner } from "@/lib/mock/data";
 import { TabBar, pageClass, type NavKey } from "@/components/layout/AppNav";
-import { Buddy, type BuddyKind } from "@/components/buddy/Buddy";
+import { Buddy, type BuddyKind, type BuddyMood } from "@/components/buddy/Buddy";
 import { useCourse } from "@/lib/progressStore";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
@@ -79,7 +79,7 @@ function Sidebar({ current }: { current: NavKey }) {
         <MoreMenu current={current} />
       </nav>
       <Link href="/conversation" className="mt-auto flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
-        <Buddy kind="sunny" mood="grin" className="w-12 shrink-0" />
+        <Buddy kind="sunny" mood="talk" className="w-12 shrink-0" />
         <span className="text-[14px]"><span className="block">Just want to chat?</span><span className="text-accent-ink">Talk with Maya</span></span>
       </Link>
     </aside>
@@ -106,7 +106,7 @@ function PhoneTop() {
 }
 
 /** Maya (or a friend) says something. A speech bubble beside a small mascot. */
-export function Coach({ say, kind = "maya", mood = "smile", pose = "wave", tone = "var(--tint-blue)" }: { say: ReactNode; kind?: BuddyKind; mood?: "smile" | "grin" | "calm"; pose?: "wave" | "cheer" | "rest"; tone?: string }) {
+export function Coach({ say, kind = "maya", mood = "smile", pose = "wave", tone = "var(--tint-blue)" }: { say: ReactNode; kind?: BuddyKind; mood?: BuddyMood; pose?: "wave" | "cheer" | "rest"; tone?: string }) {
   return (
     <div className="flex items-end gap-3">
       <Buddy kind={kind} mood={mood} pose={pose} className="w-20 shrink-0 sm:w-24" />
@@ -149,7 +149,7 @@ export function PageTitle({ eyebrow, title, note, action }: { eyebrow?: string; 
 }
 
 /** A page header with a mascot: a coloured card, a big title and a friendly line. */
-export function Banner({ title, note, kind = "maya", mood = "grin", pose = "wave", from = "var(--tint-blue)", to = "var(--tint-peach)", action }: { title: string; note?: string; kind?: BuddyKind; mood?: "smile" | "grin" | "calm"; pose?: "wave" | "cheer" | "rest"; from?: string; to?: string; action?: ReactNode }) {
+export function Banner({ title, note, kind = "maya", mood = "smile", pose = "wave", from = "var(--tint-blue)", to = "var(--tint-peach)", action }: { title: string; note?: string; kind?: BuddyKind; mood?: BuddyMood; pose?: "wave" | "cheer" | "rest"; from?: string; to?: string; action?: ReactNode }) {
   return (
     <section className="flex flex-wrap items-center gap-5 overflow-hidden rounded-[28px] border-2 border-line px-6 py-4 shadow-[0_4px_0_var(--color-line)]" style={{ background: `linear-gradient(120deg, ${from}, ${to})` }}>
       <Buddy kind={kind} mood={mood} pose={pose} className="w-24 shrink-0 sm:w-32" />

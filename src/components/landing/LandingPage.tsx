@@ -241,7 +241,7 @@ function Ways() {
   return (
     <section id="practise" className={cx(wrap, "scroll-mt-6")}>
       <div className={cx(band, "bg-[var(--tint-blue)]")}>
-        <h2 className="text-[clamp(2.1rem,3.8vw,3.25rem)] leading-[1.05] font-display font-bold tracking-[-0.01em]">{scenarios.length} ways to practise speaking English</h2>
+        <h2 className="text-[clamp(2.1rem,3.8vw,3.25rem)] leading-[1.05] font-display font-bold tracking-[-0.01em]">{scenarios.length} ways to practise speaking</h2>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {scenarios.map((x) => (
             <PlayCard
@@ -304,56 +304,56 @@ function Plan({ name, price, per, note, badge, items, cta, featured, variant = "
   );
 }
 
-/* ---------- 8. product band (blue, split with a real report fragment) ---------- */
+/* ---------- 8. product band: a report card, soft tint, mascot with a medal ---------- */
 function ProductBand() {
+  const skills = [
+    ["Pronunciation", report.scores.pronunciation, "var(--tint-pink)", "#e0446a", "mic"],
+    ["Fluency", report.scores.fluency, "var(--tint-lilac)", "#7c4ddb", "speed"],
+    ["Grammar", report.scores.grammar, "var(--tint-green)", "#1f9d5a", "book"],
+  ] as const;
   return (
     <section className={wrap}>
-      <div className={cx(band, "grid items-center gap-10 bg-primary text-[#ffffff] md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]")}>
+      <div className={cx(band, "grid items-center gap-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]")} style={{ background: "var(--tint-yellow)" }}>
         <div>
-          <h2 className="text-[clamp(2.1rem,3.8vw,3.25rem)] leading-[1.05] font-display font-bold tracking-[-0.01em]">See every session at a glance</h2>
-          <p className="mt-3 max-w-[28rem] text-[15px] text-[#ffffffcc]">After each talk you get a short report: your score, what went well, and the three fixes worth your time.</p>
-          <Link href="/report" className={cx(buttonClasses("secondary", "lg"), "mt-7")}>See a sample report</Link>
+          <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="w-28" />
+          <h2 className="mt-4 text-[clamp(2.2rem,4vw,3.4rem)] leading-[1.02] font-display font-extrabold tracking-[-0.01em]">Every talk ends with a report card</h2>
+          <p className="mt-3 max-w-[28rem] text-[17px] text-ink-muted">Your score, what went well, and the fixes worth your time. Short, kind and never scary.</p>
+          <Link href="/report" className={cx(buttonClasses("primary", "lg"), "mt-7")}>See a sample report</Link>
         </div>
-        <div data-ui className="rounded-[28px] bg-surface p-6 text-ink md:p-8">
-          <div className="flex items-center justify-between gap-3">
-            <div>
-              <p className="text-[15px] text-ink-muted">Session report</p>
-              <p className="text-[18px] font-semibold tracking-[-0.015em]">Example report · {report.durationMinutes} min</p>
-            </div>
-            <ClayIcon name="briefcase" size={44} />
-          </div>
 
-          <div className="mt-6 grid items-center gap-6 sm:grid-cols-[auto_1fr]">
-            <Ring value={report.overall / 100} size={120} stroke={12} track="var(--color-surface-2)" fill="#1450e6">
-              <span className="block text-[38px] leading-none font-semibold tracking-[-0.03em] tabular-nums">{report.overall}</span>
-              <span className="text-[14px] text-ink-muted">out of 100</span>
+        <div data-ui className="rounded-[28px] border-2 border-line bg-surface p-5 shadow-[0_6px_0_var(--color-line)] md:p-7">
+          <div className="flex items-center gap-5">
+            <Ring value={report.overall / 100} size={112} stroke={14} track="var(--color-surface-2)" fill="#6a3df0">
+              <span className="block font-display text-[40px] leading-none font-extrabold tabular-nums">{report.overall}</span>
+              <span className="text-[13px] font-bold text-ink-muted">of 100</span>
             </Ring>
-            <ul className="flex flex-col gap-3">
-              {(
-                [
-                  ["Pronunciation", report.scores.pronunciation, "#ef5f7d"],
-                  ["Fluency", report.scores.fluency, "#8b5cf6"],
-                  ["Grammar", report.scores.grammar, "#34b768"],
-                ] as const
-              ).map(([l, v, c]) => (
-                <li key={l}>
-                  <div className="flex justify-between text-[16px]"><span>{l}</span><span className="font-semibold tabular-nums">{v}</span></div>
-                  <span className="mt-1.5 block h-2.5 rounded-full bg-surface-2"><span className="block h-full rounded-full" style={{ width: `${v}%`, background: c }} /></span>
-                </li>
-              ))}
-            </ul>
+            <div>
+              <p className="text-[15px] font-bold text-ink-muted">Example report · {report.durationMinutes} min</p>
+              <p className="font-display text-2xl leading-tight font-bold">Nice work, you kept going!</p>
+            </div>
           </div>
 
-          <p className="mt-7 text-[15px] font-medium text-ink-muted">Your fixes</p>
-          <ul className="mt-2 flex flex-col gap-2">
+          <ul className="mt-6 grid gap-2.5 sm:grid-cols-3">
+            {skills.map(([l, v, bg, c, ic]) => (
+              <li key={l} className="rounded-[18px] border-2 border-line p-3" style={{ background: bg }}>
+                <ClayIcon name={ic} size={34} />
+                <p className="mt-1 text-[15px] font-bold">{l}</p>
+                <p className="font-display text-3xl leading-none font-extrabold tabular-nums" style={{ color: c }}>{v}</p>
+                <span className="mt-2 block h-2.5 rounded-full bg-surface/70"><span className="block h-full rounded-full" style={{ width: `${v}%`, background: c }} /></span>
+              </li>
+            ))}
+          </ul>
+
+          <p className="mt-6 font-display text-lg font-bold">Two quick fixes</p>
+          <ul className="mt-2 grid gap-3">
             {report.topFixes.slice(0, 2).map((f) => (
-              <li key={f.id} className="grid gap-2 rounded-[16px] bg-surface-2 p-3 sm:grid-cols-2">
-                <p className="rounded-[12px] bg-surface px-3 py-2 text-[16px]">
-                  <span className="block text-[13px] text-ink-muted">You said</span>
+              <li key={f.id} className="grid gap-2">
+                <p className="max-w-[85%] rounded-[18px] rounded-bl-md bg-surface-2 px-4 py-2 text-[16px]">
+                  <span className="block text-[13px] font-bold text-ink-muted">You said</span>
                   <del className="text-ink-muted">{f.youSaid}</del>
                 </p>
-                <p className="rounded-[12px] bg-[var(--color-success-soft)] px-3 py-2 text-[16px]">
-                  <span className="block text-[13px] font-medium text-[var(--color-success)]">Better</span>
+                <p className="max-w-[85%] justify-self-end rounded-[18px] rounded-br-md border-2 border-success bg-[var(--color-success-soft)] px-4 py-2 text-[16px]">
+                  <span className="block text-[13px] font-bold text-[var(--color-success)]">Try this</span>
                   {f.tryInstead}
                 </p>
               </li>
@@ -371,7 +371,7 @@ function Cta() {
     <section className={wrap}>
       <div className={cx(band, "bg-[var(--tint-pink)] text-center")}>
         <span aria-hidden="true" className="halftone-corner" />
-        <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="relative mx-auto w-32" />
+        <Buddy kind="maya" mood="talk" pose="wave" className="relative mx-auto w-32" />
         <h2 className="relative mt-4 text-[clamp(2.4rem,4.4vw,3.75rem)] leading-[1.05] font-display font-bold tracking-[-0.01em]">Start speaking today</h2>
         <p className="relative mt-2 text-[18px] text-ink-muted">{prices.freeMinutesPerDay} free minutes are waiting. It takes two minutes to set up.</p>
         <Link href="/onboarding" className={cx(buttonClasses("primary", "xl"), "relative mt-7")}>
@@ -428,7 +428,7 @@ function Footer() {
         <div className="relative flex flex-col items-center px-6 pt-12 pb-10 text-center md:pt-16">
           <div className="flex items-center justify-center gap-3 md:gap-5">
             <Buddy kind="maya" blink={false} className="w-14 shrink-0 md:w-24" />
-            <p className="text-[clamp(2.5rem,8vw,6.5rem)] leading-none font-medium tracking-[-0.04em] text-[#1450e6]">{t.app.name}</p>
+            <p className="text-[clamp(2.5rem,8vw,6.5rem)] leading-none font-medium tracking-[-0.04em] text-[#5230d2]">{t.app.name}</p>
           </div>
           <p className="mt-4 text-[15px] text-ink-muted">Calm speaking practice for adults learning English.</p>
 
@@ -438,7 +438,7 @@ function Footer() {
                 <h3 className="text-[15px] font-medium text-ink-muted">{h}</h3>
                 <ul className="mt-3 flex flex-col gap-2 text-[16px]">
                   {links.map(([href, l]) => (
-                    <li key={l}><Link href={href} className="rounded-[6px] hover:text-[#1246cc]">{l}</Link></li>
+                    <li key={l}><Link href={href} className="rounded-[6px] hover:text-[#5230d2]">{l}</Link></li>
                   ))}
                 </ul>
               </div>

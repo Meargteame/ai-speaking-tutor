@@ -50,7 +50,7 @@ export function ProgressScreen() {
             {p.minutesByDay.map((d) => (
               <li key={d.d} className="flex h-full flex-1 flex-col items-center justify-end gap-2">
                 <span className="text-sm">{"skip" in d && d.skip ? "skip" : d.m}</span>
-                <span className={cx("w-full rounded-t-lg", "skip" in d && d.skip ? "bg-surface-2" : d.m >= today.goal ? "bg-primary" : "bg-[#8fb2fa]")} style={{ height: Math.max(6, (d.m / max) * 110) }} />
+                <span className={cx("w-full rounded-t-lg", "skip" in d && d.skip ? "bg-surface-2" : d.m >= today.goal ? "bg-primary" : "bg-[#b9a4ff]")} style={{ height: Math.max(6, (d.m / max) * 110) }} />
                 <span className="text-sm text-ink-muted">{d.d}</span>
               </li>
             ))}
@@ -133,7 +133,7 @@ export function ProgressScreen() {
         </section>
 
         <section className={cx(panel, "flex flex-col items-center text-center lg:col-span-5")} aria-labelledby="cert">
-          <Ring value={p.checkpointsPassed / p.checkpointsTotal} size={120} stroke={12} fill="#1450e6"><span className="font-display text-2xl">{p.checkpointsPassed}/{p.checkpointsTotal}</span></Ring>
+          <Ring value={p.checkpointsPassed / p.checkpointsTotal} size={120} stroke={12} fill="#5230d2"><span className="font-display text-2xl">{p.checkpointsPassed}/{p.checkpointsTotal}</span></Ring>
           <h2 id="cert" className="mt-4 font-display text-2xl">A1 level certificate</h2>
           <p className="mt-1 text-ink-muted">Pass all five checkpoints to earn a shareable summary of the things you can do.</p>
           <Chip>{p.checkpointsTotal - p.checkpointsPassed} checkpoints to go</Chip>

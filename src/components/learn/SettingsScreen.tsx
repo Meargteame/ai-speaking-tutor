@@ -77,7 +77,7 @@ export function SettingsScreen() {
 
   return (
     <AppPage current="settings" wide>
-      <Banner title="Make it yours" kind="sunny" mood="grin" pose="cheer" from="var(--tint-peach)" to="var(--tint-pink)" note="Changes save as you make them. This prototype keeps them on this device only." />
+      <Banner title="Make it yours" kind="sunny" mood="smile" pose="wave" from="var(--tint-peach)" to="var(--tint-pink)" note="Changes save as you make them. This prototype keeps them on this device only." />
       <div className="mt-8 grid gap-6 lg:grid-cols-[180px_1fr]">
         <nav aria-label="Settings sections" className="hidden lg:block">
           <ul className="sticky top-8 grid gap-1">

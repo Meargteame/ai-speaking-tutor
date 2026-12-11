@@ -49,7 +49,7 @@ export function LessonScreen() {
             {steps.map((s, i) => (
               <li key={s.name} aria-current={i === step ? "step" : undefined} className={cx("flex items-center gap-2 rounded-full px-3.5 py-1.5 text-[14px] font-bold", i === step ? "bg-primary text-on-primary" : i < step ? "bg-success-soft text-success" : "bg-surface-2 text-ink-muted")}>
                 {i < step ? <Icon name="check" size={14} strokeWidth={2.75} /> : <span>{i + 1}</span>}
-                {s.name}<span className="hidden opacity-80 xl:inline">{s.time}</span>
+                {s.name}{i === step && <span className="opacity-80">{s.time}</span>}
               </li>
             ))}
           </ol>
@@ -72,7 +72,7 @@ function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: n
   const go = () => { const n = i + 1; setShow(false); if (n >= warmUp.length) onDone(); else { setI(n); onProgress(n / warmUp.length); } };
   return (
     <section>
-      <Coach say="Quick memory check! Do you remember these?" kind="maya" mood="grin" />
+      <Coach say="Quick memory check! Do you remember these?" kind="maya" mood="think" />
       <h1 className="mt-6 font-display text-3xl">Warm-up</h1>
       <p className="mt-1 text-ink-muted">Three phrases from earlier. Say each one out loud if you can.</p>
       <div className={cx(panel, "mt-6 text-center")}>
@@ -98,7 +98,7 @@ function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: n
 function Learn({ c, onDone }: { c: LessonContent; onDone: () => void }) {
   return (
     <section>
-      <Coach say="Here are today’s new phrases. Tap any word to hear it!" kind="sunny" mood="grin" pose="cheer" tone="var(--tint-peach)" />
+      <Coach say="Here are today’s new phrases. Tap any word to hear it!" kind="sunny" mood="talk" pose="cheer" tone="var(--tint-peach)" />
       <h1 className="mt-6 font-display text-3xl">New phrases</h1>
       <p className="mt-1 text-ink-muted">Learn whole phrases, not single words.</p>
       <ul className="mt-6 grid gap-3">
@@ -162,7 +162,7 @@ function Practise({ c, onProgress, onBrought, onDone }: { c: LessonContent; onPr
       </div>
       {res !== null && (
         <div role="status" className={cx("mt-4 flex flex-wrap items-center gap-4 rounded-[24px] border-2 p-4", res ? "border-success bg-success-soft text-success" : "border-warning bg-warning-soft text-warning")}>
-          <Buddy kind="maya" mood={res ? "grin" : "calm"} pose={res ? "cheer" : "rest"} className="w-16 shrink-0" />
+          <Buddy kind="maya" mood={res ? "grin" : "think"} pose={res ? "cheer" : "rest"} className="w-16 shrink-0" />
           <div className="min-w-0 flex-1">
             <p className="font-display text-xl">{res ? "Nice, that’s right" : "Almost. Here is the answer"}</p>
             {!res && <p lang="es" className="text-ink">{answerOf(cur.ex)}</p>}
@@ -187,7 +187,7 @@ function Speak({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: nu
   };
   return (
     <section>
-      <Coach say={n === 0 ? "Your turn! Say it out loud." : n < 3 ? "Nice! One more time." : "You did it!"} kind="pip" mood="grin" pose={n >= 3 ? "cheer" : "wave"} tone="var(--tint-green)" />
+      <Coach say={n === 0 ? "Your turn! Say it out loud." : n < 3 ? "Nice! One more time." : "You did it!"} kind="pip" mood={n === 0 ? "listen" : "grin"} pose={n >= 3 ? "cheer" : "wave"} tone="var(--tint-green)" />
       <h1 className="mt-6 font-display text-3xl">Now say it</h1>
       <p className="mt-1 text-ink-muted">Repeat after Maya. {n}/3 tries. Mistakes are welcome here.</p>
       <div className={cx(panel, "mt-6 text-center")}>

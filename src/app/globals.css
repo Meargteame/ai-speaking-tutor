@@ -208,6 +208,16 @@
   100% { transform: translate3d(var(--dx, 0px), 105vh, 0) rotate(var(--rot, 540deg)); opacity: 0.9; }
 }
 @utility animate-confetti { animation: confetti var(--dur, 2.6s) cubic-bezier(0.2, 0.6, 0.4, 1) var(--delay, 0s) 1 both; }
+@keyframes bar {
+  0%, 100% { transform: scaleY(0.2); }
+  50% { transform: scaleY(1); }
+}
+@utility animate-bar { animation: bar var(--dur, 0.7s) ease-in-out var(--delay, 0s) infinite; transform-origin: 50% 50%; }
+@keyframes rise {
+  0% { transform: translateY(14px) scale(0.92); opacity: 0; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+@utility animate-rise { animation: rise 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
 @keyframes pop {
   0% { transform: scale(0.4); opacity: 0; }
   60% { transform: scale(1.15); opacity: 1; }
@@ -220,6 +230,114 @@
   60% { transform: scale(0.96) rotate(5deg); }
 }
 @utility animate-flicker { animation: flicker 1.6s ease-in-out infinite; transform-origin: 50% 90%; }
+/* Mood motion: body (on the svg itself, so it is composited), arms, eyes, brows, mouth, effects.
+   Every mood has its own period; arms, eyes and effects are timed to the body beat. */
+@keyframes b-smile { 0%,52%,100% { transform: scale(1,1); } 26% { transform: scale(1.018,0.982); } 62% { transform: scale(1.05,0.93); } 69% { transform: translateY(-8%) scale(0.97,1.05); } 77% { transform: scale(1.05,0.93); } 84% { transform: scale(0.99,1.01); } 92% { transform: scale(1,1); } }
+@keyframes b-talk { 0%,60%,100% { transform: translateY(0) rotate(0) scale(1); } 6% { transform: scale(1.035,0.965); } 14% { transform: translateY(-4%) rotate(-2.5deg) scale(0.985,1.02); } 24% { transform: scale(1.025,0.975); } 34% { transform: translateY(-3%) rotate(2deg) scale(0.99,1.015); } 44% { transform: scale(1.03,0.97); } 52% { transform: translateY(-2%) rotate(-1deg); } }
+@keyframes b-grin { 0%,100% { transform: translateY(0) scale(1,1); } 10% { transform: scale(1.1,0.86); } 38% { transform: translateY(-24%) scale(0.92,1.1) rotate(-3deg); } 52% { transform: translateY(-24%) scale(0.95,1.06) rotate(3deg); } 66% { transform: translateY(0) scale(1.12,0.84); } 76% { transform: scale(0.97,1.04); } 86% { transform: scale(1.02,0.98); } }
+@keyframes b-wow { 0%,6%,100% { transform: translateY(0) scale(1) rotate(0); } 11% { transform: scale(1.06,0.92); } 17% { transform: translateY(-12%) scale(1.15,1.18) rotate(-5deg); } 25% { transform: translateY(0) scale(0.96,1.04) rotate(2deg); } 33% { transform: scale(1.1) rotate(-3deg); } 42% { transform: scale(1.06) rotate(2deg); } 58% { transform: scale(1.05) rotate(0); } 78% { transform: scale(1.01); } }
+@keyframes b-think { 0%,100% { transform: rotate(-4.5deg) translateX(-1%); } 38% { transform: rotate(4.5deg) translateX(1%); } 58% { transform: rotate(4deg) translateX(1%) translateY(-1%); } 70% { transform: rotate(4.5deg) translateX(1%); } }
+@keyframes b-calm { 0%,100% { transform: translateY(0) scale(1,1); } 50% { transform: translateY(-2.5%) scale(1.03,0.975); } }
+@keyframes b-worried { 0%,60%,100% { transform: translateX(0) scale(0.97) rotate(0); } 6% { transform: translateX(-1.8%) scale(0.97) rotate(-1.5deg); } 12% { transform: translateX(1.8%) scale(0.97) rotate(1.5deg); } 18% { transform: translateX(-1.5%) scale(0.97) rotate(-1deg); } 24% { transform: translateX(1.5%) scale(0.97) rotate(1deg); } 30% { transform: translateX(-1%) scale(0.97); } 36% { transform: translateX(1%) scale(0.97); } 44% { transform: translateX(0) scale(0.97); } }
+@keyframes b-listen { 0%,100% { transform: rotate(0) translateX(0) scale(1); } 30% { transform: rotate(3.5deg) translateX(2%) scale(1.01,0.99); } 60% { transform: rotate(-1deg) translateX(1%) scale(1.02,0.98); } }
+@keyframes e-listen { 0%,100% { transform: translate(0,0); } 25% { transform: translate(3px,-1px); } 55% { transform: translate(5px,0); } 80% { transform: translate(1px,1px); } }
+@keyframes fx-arc-in { 0% { opacity: 0; transform: translateX(14px); } 35% { opacity: 1; } 100% { opacity: 0; transform: translateX(-4px); } }
+@utility animate-b-listen { animation: b-listen 3.4s ease-in-out infinite; transform-origin: 50% 94%; }
+@utility animate-e-listen { animation: e-listen 3.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@utility animate-fx-arc-in { animation: fx-arc-in 1.3s ease-out var(--d, 0s) infinite both; }
+@utility animate-b-smile { animation: b-smile 6s ease-in-out infinite; transform-origin: 50% 94%; }
+@utility animate-b-talk { animation: b-talk 2.4s ease-in-out infinite; transform-origin: 50% 94%; }
+@utility animate-b-grin { animation: b-grin 1.4s cubic-bezier(0.3, 0.1, 0.4, 1) infinite; transform-origin: 50% 94%; }
+@utility animate-b-wow { animation: b-wow 3.2s ease-in-out infinite; transform-origin: 50% 94%; }
+@utility animate-b-think { animation: b-think 4.2s ease-in-out infinite; transform-origin: 50% 94%; }
+@utility animate-b-calm { animation: b-calm 7s ease-in-out infinite; transform-origin: 50% 94%; }
+@utility animate-b-worried { animation: b-worried 2.2s ease-in-out infinite; transform-origin: 50% 94%; }
+
+/* The ground shadow stays on the floor while the body hops (user units: 1 = one viewBox unit). */
+@keyframes sh-smile { 0%,62%,100% { transform: translateY(0) scale(1); opacity: 1; } 69% { transform: translateY(14px) scale(0.8); opacity: 0.7; } 77% { transform: translateY(0) scale(1.06); } }
+@keyframes sh-grin { 0%,100% { transform: translateY(0) scale(1); } 38%,52% { transform: translateY(44px) scale(0.62); opacity: 0.6; } 66% { transform: translateY(0) scale(1.1); } }
+@keyframes sh-wow { 0%,11%,100% { transform: translateY(0) scale(1); } 17% { transform: translateY(22px) scale(0.75); opacity: 0.6; } 25% { transform: translateY(0) scale(1.05); } }
+@utility animate-sh-smile { animation: sh-smile 6s ease-in-out infinite; transform-box: view-box; transform-origin: 100px 190px; }
+@utility animate-sh-grin { animation: sh-grin 1.4s cubic-bezier(0.3, 0.1, 0.4, 1) infinite; transform-box: view-box; transform-origin: 100px 190px; }
+@utility animate-sh-wow { animation: sh-wow 3.2s ease-in-out infinite; transform-box: view-box; transform-origin: 100px 190px; }
+
+/* Arms rotate about the shoulder: positive lifts the left arm, negative lifts the right. */
+@keyframes a-smile-l { 0%,100% { transform: rotate(0); } 50% { transform: rotate(6deg); } }
+@keyframes a-smile-r { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-6deg); } }
+@keyframes a-talk-r { 0%,60%,100% { transform: rotate(0); } 14% { transform: rotate(-38deg); } 26% { transform: rotate(-12deg); } 36% { transform: rotate(-44deg); } 48% { transform: rotate(-6deg); } }
+@keyframes a-talk-l { 0%,60%,100% { transform: rotate(0); } 18% { transform: rotate(10deg); } 38% { transform: rotate(16deg); } 50% { transform: rotate(4deg); } }
+@keyframes a-grin-l { 0%,100% { transform: rotate(0); } 10% { transform: rotate(-8deg); } 38%,52% { transform: rotate(78deg); } 66% { transform: rotate(-6deg); } 80% { transform: rotate(12deg); } }
+@keyframes a-grin-r { 0%,100% { transform: rotate(0); } 10% { transform: rotate(8deg); } 38%,52% { transform: rotate(-78deg); } 66% { transform: rotate(6deg); } 80% { transform: rotate(-12deg); } }
+@keyframes a-wow-l { 0%,8%,100% { transform: rotate(0); } 17% { transform: rotate(62deg); } 25% { transform: rotate(44deg); } 33%,60% { transform: rotate(56deg); } 82% { transform: rotate(8deg); } }
+@keyframes a-wow-r { 0%,8%,100% { transform: rotate(0); } 17% { transform: rotate(-62deg); } 25% { transform: rotate(-44deg); } 33%,60% { transform: rotate(-56deg); } 82% { transform: rotate(-8deg); } }
+@keyframes a-think-r { 0%,100% { transform: rotate(-92deg); } 20% { transform: rotate(-98deg); } 40% { transform: rotate(-90deg); } 60% { transform: rotate(-99deg); } 80% { transform: rotate(-91deg); } }
+@keyframes a-think-l { 0%,100% { transform: rotate(0); } 50% { transform: rotate(4deg); } }
+@keyframes a-calm-l { 0%,100% { transform: rotate(0); } 50% { transform: rotate(9deg); } }
+@keyframes a-calm-r { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-9deg); } }
+@keyframes a-worried-l { 0%,60%,100% { transform: rotate(-14deg); } 6% { transform: rotate(-20deg); } 12% { transform: rotate(-10deg); } 18% { transform: rotate(-20deg); } 24% { transform: rotate(-10deg); } 30% { transform: rotate(-16deg); } }
+@keyframes a-worried-r { 0%,60%,100% { transform: rotate(14deg); } 6% { transform: rotate(20deg); } 12% { transform: rotate(10deg); } 18% { transform: rotate(20deg); } 24% { transform: rotate(10deg); } 30% { transform: rotate(16deg); } }
+@keyframes a-cheer { 0%,100% { transform: rotate(0); } 50% { transform: rotate(7deg); } }
+@utility animate-a-smile-l { animation: a-smile-l 6s ease-in-out infinite; }
+@utility animate-a-smile-r { animation: a-smile-r 6s ease-in-out infinite; }
+@utility animate-a-talk-l { animation: a-talk-l 2.4s ease-in-out infinite; }
+@utility animate-a-talk-r { animation: a-talk-r 2.4s ease-in-out infinite; }
+@utility animate-a-grin-l { animation: a-grin-l 1.4s cubic-bezier(0.3, 0.1, 0.4, 1) infinite; }
+@utility animate-a-grin-r { animation: a-grin-r 1.4s cubic-bezier(0.3, 0.1, 0.4, 1) infinite; }
+@utility animate-a-wow-l { animation: a-wow-l 3.2s ease-in-out infinite; }
+@utility animate-a-wow-r { animation: a-wow-r 3.2s ease-in-out infinite; }
+@utility animate-a-think-l { animation: a-think-l 4.2s ease-in-out infinite; }
+@utility animate-a-think-r { animation: a-think-r 2.1s ease-in-out infinite; }
+@utility animate-a-calm-l { animation: a-calm-l 7s ease-in-out infinite; }
+@utility animate-a-calm-r { animation: a-calm-r 7s ease-in-out infinite; }
+@utility animate-a-worried-l { animation: a-worried-l 2.2s ease-in-out infinite; }
+@utility animate-a-worried-r { animation: a-worried-r 2.2s ease-in-out infinite; }
+@utility animate-a-cheer { animation: a-cheer 0.7s ease-in-out infinite; }
+
+/* Eyes, brows and mouth. */
+@keyframes e-think { 0%,100% { transform: translate(0,0); } 14%,40% { transform: translate(5px,-4px); } 55%,80% { transform: translate(-4px,-3px); } 92% { transform: translate(0,0); } }
+@keyframes e-worried { 0%,100% { transform: translate(0,0); } 10% { transform: translate(-3px,1px); } 20% { transform: translate(3px,1px); } 30% { transform: translate(-2px,0); } 40% { transform: translate(0,2px); } 70% { transform: translate(2px,0); } }
+@keyframes e-talk { 0%,100% { transform: translate(0,0); } 30% { transform: translate(2px,0); } 60% { transform: translate(-2px,1px); } }
+@keyframes e-wow { 0%,8%,100% { transform: scale(1); } 17% { transform: scale(1.3); } 30% { transform: scale(1.18); } 70% { transform: scale(1.15); } 85% { transform: scale(1.02); } }
+@keyframes e-grin { 0%,10%,100% { transform: scaleY(1); } 22% { transform: scaleY(0.25); } 38%,52% { transform: scaleY(1.12); } 66% { transform: scaleY(0.2); } 80% { transform: scaleY(1); } }
+@keyframes br-wow { 0%,8%,100% { transform: translateY(0); } 17%,70% { transform: translateY(-6px); } 85% { transform: translateY(-1px); } }
+@keyframes br-think { 0%,100% { transform: translateY(0) rotate(0); } 14%,45% { transform: translateY(-4px) rotate(-6deg); } 60%,90% { transform: translateY(1px) rotate(2deg); } }
+@keyframes mo-grin { 0%,10%,100% { transform: scale(1); } 38%,52% { transform: scale(1.25,1.3); } 66% { transform: scale(1.05,0.85); } }
+@keyframes mo-wow { 0%,8%,100% { transform: scale(1); } 17% { transform: scale(1.6,1.8); } 30% { transform: scale(1.3,1.4); } 70% { transform: scale(1.25,1.3); } 90% { transform: scale(1); } }
+@keyframes mo-worried { 0%,100% { transform: scaleX(1); } 6% { transform: scaleX(0.82); } 12% { transform: scaleX(1.1); } 18% { transform: scaleX(0.85); } 24% { transform: scaleX(1.08); } 32% { transform: scaleX(1); } }
+@keyframes mo-smile { 0%,60%,100% { transform: scale(1); } 69% { transform: scale(1.18,1.3); } 80% { transform: scale(1); } }
+@keyframes bl-pulse { 0%,100% { opacity: 0.5; } 50% { opacity: 0.9; } }
+@utility animate-e-think { animation: e-think 5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@utility animate-e-worried { animation: e-worried 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@utility animate-e-talk { animation: e-talk 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@utility animate-e-wow { animation: e-wow 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@utility animate-e-grin { animation: e-grin 1.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@utility animate-br-wow { animation: br-wow 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@utility animate-br-think { animation: br-think 5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@utility animate-mo-grin { animation: mo-grin 1.4s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 20%; }
+@utility animate-mo-wow { animation: mo-wow 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 30%; }
+@utility animate-mo-worried { animation: mo-worried 2.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@utility animate-mo-smile { animation: mo-smile 6s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 20%; }
+@utility animate-bl-pulse { animation: bl-pulse 1.4s ease-in-out infinite; }
+@keyframes mouth-talk { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(0.5); } }
+@utility animate-mouth-talk { animation: mouth-talk 0.3s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 30%; }
+
+/* Effects around the character (stars, sound arcs, sweat, bubbles). */
+@keyframes fx-star { 0% { opacity: 0; transform: scale(0) rotate(0); } 18% { opacity: 1; transform: scale(1.3) rotate(25deg); } 55% { opacity: 1; transform: scale(1) translateY(-10px) rotate(50deg); } 100% { opacity: 0; transform: scale(0.3) translateY(-28px) rotate(110deg); } }
+@keyframes fx-arc { 0% { opacity: 0; transform: translateX(-6px); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateX(12px); } }
+@keyframes fx-drop { 0% { opacity: 0; transform: translateY(0) scale(0.5); } 15% { opacity: 1; transform: translateY(0) scale(1); } 70% { opacity: 1; transform: translateY(22px) scale(1); } 100% { opacity: 0; transform: translateY(32px) scale(0.9); } }
+@keyframes fx-float { 0% { opacity: 0; transform: translateY(0) scale(0.5); } 20% { opacity: 0.85; } 100% { opacity: 0; transform: translateY(-48px) scale(1.15); } }
+@keyframes fx-burst { 0%,8%,100% { opacity: 0; transform: scale(0.5); } 17% { opacity: 1; transform: scale(1.2); } 40% { opacity: 1; transform: scale(1); } 66% { opacity: 0; transform: scale(1.1); } }
+@keyframes fx-bang { 0%,10%,100% { opacity: 0; transform: scale(0) translateY(6px); } 18% { opacity: 1; transform: scale(1.35) translateY(0); } 28% { opacity: 1; transform: scale(1); } 66% { opacity: 1; transform: scale(1); } 80% { opacity: 0; transform: scale(0.8); } }
+@keyframes fx-dot { 0%,6% { opacity: 0; transform: scale(0.3); } 22% { opacity: 1; transform: scale(1.15); } 30% { transform: scale(1); } 78% { opacity: 1; } 94%,100% { opacity: 0; transform: scale(0.8); } }
+@keyframes fx-twinkle { 0%,70%,100% { opacity: 0; transform: scale(0) rotate(0); } 80% { opacity: 1; transform: scale(1.2) rotate(30deg); } 90% { opacity: 1; transform: scale(0.9) rotate(60deg); } }
+@utility animate-fx-star { animation: fx-star var(--t, 1.4s) ease-out var(--d, 0s) infinite both; transform-box: fill-box; transform-origin: center; }
+@utility animate-fx-arc { animation: fx-arc 1.2s ease-out var(--d, 0s) infinite both; }
+@utility animate-fx-drop { animation: fx-drop 2.2s ease-in var(--d, 0s) infinite both; transform-box: fill-box; transform-origin: center; }
+@utility animate-fx-float { animation: fx-float var(--t, 4s) ease-in var(--d, 0s) infinite both; transform-box: fill-box; transform-origin: center; }
+@utility animate-fx-burst { animation: fx-burst 3.2s ease-out var(--d, 0s) infinite both; transform-box: fill-box; transform-origin: center; }
+@utility animate-fx-bang { animation: fx-bang 3.2s ease-out infinite both; transform-box: fill-box; transform-origin: 50% 100%; }
+@utility animate-fx-dot { animation: fx-dot 4.2s ease-in-out var(--d, 0s) infinite both; transform-box: fill-box; transform-origin: center; }
+@utility animate-fx-twinkle { animation: fx-twinkle 6s ease-in-out var(--d, 0s) infinite both; transform-box: fill-box; transform-origin: center; }
 @keyframes bob {
   0%, 100% { transform: translateY(0) scale(1, 1); }
   50% { transform: translateY(-10px) scale(0.985, 1.015); }

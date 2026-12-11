@@ -44,7 +44,7 @@ export function TopFixCard({ className }: { className?: string }) {
           </h2>
           <p className="mt-1 text-ink-muted">{t.home.topFixNote}</p>
         </div>
-        <Buddy kind="pip" mood="grin" fx="sparkle" blink={false} className="-mt-3 w-20 shrink-0 md:w-24" />
+        <Buddy kind="pip" mood="think" className="-mt-3 w-20 shrink-0 md:w-24" />
       </div>
 
       <div className="mt-5 grid gap-3 md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] md:items-end">
