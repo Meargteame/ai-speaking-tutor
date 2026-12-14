@@ -9,6 +9,7 @@ import { buttonClasses } from "@/components/ui/Button";
 import { cardClasses } from "@/components/ui/Card";
 import { useLocale } from "@/hooks/useLocale";
 import { cx } from "@/lib/cx";
+import { useInstall } from "@/lib/install";
 
 /** The app's home-screen icon, drawn large: what you'll see after installing. */
 function AppIcon({ className }: { className?: string }) {
@@ -27,6 +28,7 @@ function AppIcon({ className }: { className?: string }) {
 export function InstallScreen() {
   const { t } = useLocale();
   const i = t.install;
+  const install = useInstall();
   const platforms = [
     { title: i.iphoneTitle, steps: [i.iphone1, i.iphone2, i.iphone3], ground: "bg-[linear-gradient(150deg,var(--color-pastel-lilac),var(--color-pastel-lilac-2))]" },
     { title: i.androidTitle, steps: [i.android1, i.android2, i.android3], ground: "bg-[linear-gradient(150deg,var(--color-pastel-mint),var(--color-pastel-mint-2))]" },
@@ -35,7 +37,7 @@ export function InstallScreen() {
 
   return (
     <div className="flex min-h-dvh flex-col">
-      <FlowHeader back="/home" />
+      <FlowHeader back="/course" />
       <main className={cx(pageClass, "pt-5 pb-10 lg:pt-8 lg:pb-20")}>
         <section aria-labelledby="install-title" className={cx(sceneGround, "grid items-center gap-6 px-6 py-8 md:px-10 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:px-14 lg:py-14")}>
           <SceneDecor glowAt="78% 50%" hill={false} />
@@ -45,10 +47,14 @@ export function InstallScreen() {
             </h1>
             <p className="mt-4 max-w-[34rem] text-ink-muted sm:text-lg md:text-xl">{i.intro}</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-              <Link href="/home" className={buttonClasses("primary", "xl")}>
-                {i.done}
-              </Link>
-              <Link href="/home" className={buttonClasses("secondary", "xl")}>
+              {install.state === "ready" ? (
+                <button type="button" onClick={() => { void install.install(); }} className={buttonClasses("primary", "xl")}>Install Talkly</button>
+              ) : (
+                <Link href="/course" className={buttonClasses("primary", "xl")}>
+                  {install.state === "installed" ? "Back to my course" : i.done}
+                </Link>
+              )}
+              <Link href="/course" className={buttonClasses("secondary", "xl")}>
                 {i.later}
               </Link>
             </div>

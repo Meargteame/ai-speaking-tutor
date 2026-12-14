@@ -127,7 +127,7 @@ function TopBar() {
           </nav>
 
           <div className="flex items-center gap-1.5">
-            <span className="hidden sm:block"><Link href="/home" className={buttonClasses("ghost", "lg")}>Log in</Link></span>
+            <span className="hidden sm:block"><Link href="/sign-in" className={buttonClasses("ghost", "lg")}>Log in</Link></span>
             <Link href="/onboarding" className={buttonClasses("primary", "lg")}>Start free</Link>
             <button
               type="button"
@@ -152,7 +152,7 @@ function TopBar() {
                   </li>
                 ))}
                 <li>
-                  <Link href="/home" className="flex h-12 items-center rounded-[14px] px-4 text-[15px] text-ink-muted hover:bg-surface-2">Log in</Link>
+                  <Link href="/sign-in" className="flex h-12 items-center rounded-[14px] px-4 text-[15px] text-ink-muted hover:bg-surface-2">Log in</Link>
                 </li>
               </ul>
             </nav>
@@ -299,7 +299,7 @@ function Plan({ name, price, per, note, badge, items, cta, featured, variant = "
           <li key={i} className="flex items-start gap-2.5"><Icon name="check" size={14} className="mt-1 shrink-0 text-[var(--color-success)]" />{i}</li>
         ))}
       </ul>
-      <Link href={name === "Free" ? "/welcome" : "/paywall"} className={cx(buttonClasses(featured ? "primary" : variant, "lg", true), "relative mt-6")}>{cta}</Link>
+      <Link href={name === "Free" ? "/onboarding" : "/paywall"} className={cx(buttonClasses(featured ? "primary" : variant, "lg", true), "relative mt-6")}>{cta}</Link>
     </div>
   );
 }
@@ -417,7 +417,7 @@ function Footer() {
   const { t } = useLocale();
   const cols: [string, [string, string][]][] = [
     ["Product", [["#features", "Features"], ["#practise", "Scenarios"], ["#plans", "Pricing"]]],
-    ["Practise", [["/welcome", "Get started"], ["/level-test", "Level check"], ["/install", "Install the app"]]],
+    ["Practise", [["/onboarding", "Get started"], ["/translate", "Translator"], ["/install", "Install the app"]]],
     ["Help", [["#faq", "FAQ"], ["/report", "Sample report"]]],
   ];
   return (

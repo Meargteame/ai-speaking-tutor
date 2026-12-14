@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { AppServices } from "@/components/AppServices";
 import { DevCorner } from "@/components/dev/DevCorner";
 import { InlineScript } from "@/components/layout/InlineScript";
 import { STORAGE_KEYS } from "@/lib/htmlAttributeStore";
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body>
         {children}
+        <AppServices />
         <DevCorner />
       </body>
     </html>

@@ -1,8 +1,10 @@
-import { checkpoint as cafe } from "./course";
+/*
+ * One role-play checkpoint per unit. In each turn the learner answers out
+ * loud; the task counts as done when what they said contains one of `keys`
+ * (accents and case ignored), so they can answer in their own words.
+ */
 
-/* One role-play checkpoint per unit. Sample content. */
-
-export type Turn = { waiter: string; en: string; you: string; hint?: string; note?: string; completes: string };
+export type Turn = { waiter: string; en: string; you: string; keys: string[]; hint?: string; note?: string; completes: string };
 export type CheckpointDef = {
   title: string;
   who: string;
@@ -14,27 +16,55 @@ export type CheckpointDef = {
   tasks: { id: string; label: string; doneWhen: string }[];
   turns: Turn[];
   closing: { waiter: string; en: string };
-  done: string[];
-  slip: { wrong: string; right: string; tail: string };
   words: string[];
-  repeat: string;
+};
+
+const helloDef: CheckpointDef = {
+  title: "Hello and introductions",
+  who: "Lucía",
+  kind: "momo",
+  prop: "heart",
+  tint: "var(--tint-pink)",
+  scene: "You meet Lucía at a language exchange in Madrid. Say hello, tell her your name and where you are from, and ask how she is.",
+  headline: "You can greet people and introduce yourself",
+  tasks: [
+    { id: "greet", label: "Say hello", doneWhen: "You greeted her in Spanish" },
+    { id: "name", label: "Say your name", doneWhen: "You said “me llamo…” or “soy…”" },
+    { id: "from", label: "Say where you are from", doneWhen: "You said “soy de…” or “vivo en…”" },
+    { id: "ask", label: "Ask how she is", doneWhen: "You asked in Spanish" },
+  ],
+  turns: [
+    { waiter: "¡Hola! Buenas tardes.", en: "Hi! Good afternoon.", you: "Hola, buenas tardes.", keys: ["hola", "buenas", "buenos"], completes: "greet" },
+    { waiter: "Me llamo Lucía. ¿Cómo te llamas?", en: "My name is Lucía. What is your name?", you: "Me llamo Ana. Mucho gusto.", keys: ["me llamo", "llamo", "soy"], hint: "me llamo…", completes: "name" },
+    { waiter: "Mucho gusto. ¿De dónde eres?", en: "Nice to meet you. Where are you from?", you: "Soy de Kenia.", keys: ["soy de", "vivo en", "de"], hint: "soy de…", completes: "from" },
+    { waiter: "¡Qué bien! Yo soy de Madrid.", en: "How nice! I am from Madrid.", you: "¿Qué tal?", keys: ["que tal", "como estas", "y tu"], completes: "ask" },
+  ],
+  closing: { waiter: "Muy bien, gracias. ¡Hasta luego!", en: "Very well, thank you. See you later!" },
+  words: ["llamo", "gusto", "eres"],
 };
 
 const cafeDef: CheckpointDef = {
-  title: cafe.title,
+  title: "At the café",
   who: "the waiter",
   kind: "sunny",
   prop: "coffee",
   tint: "var(--tint-peach)",
-  scene: cafe.scene,
+  scene: "You are in a café in Madrid. Order a drink and something to eat, ask how much it costs, and pay.",
   headline: "You can order at a café",
-  tasks: [...cafe.tasks],
-  turns: cafe.turns.map((t) => ({ ...t, note: t.completes === "pay" ? "Careful: “la cuenta”, not “el cuenta”. The waiter says it right back." : undefined })),
-  closing: { ...cafe.closing },
-  done: ["Clear, confident ordering", "You used the hint at the right moment"],
-  slip: { wrong: "el cuenta", right: "la cuenta", tail: ", por favor" },
+  tasks: [
+    { id: "drink", label: "Order a drink", doneWhen: "You named a drink" },
+    { id: "food", label: "Order food", doneWhen: "You named something to eat" },
+    { id: "price", label: "Ask the price", doneWhen: "You asked in Spanish" },
+    { id: "pay", label: "Pay", doneWhen: "You asked for the bill or said how you will pay" },
+  ],
+  turns: [
+    { waiter: "¡Hola! ¿Qué quieres?", en: "Hello! What would you like?", you: "Hola. Un café, por favor.", keys: ["cafe", "te", "agua"], completes: "drink" },
+    { waiter: "Muy bien. ¿Y para comer?", en: "Very good. And to eat?", you: "Un bocadillo, por favor.", keys: ["bocadillo", "ensalada", "tortilla"], hint: "un bocadillo", completes: "food" },
+    { waiter: "Perfecto. Un café y un bocadillo.", en: "Perfect. A coffee and a sandwich.", you: "¿Cuánto cuesta?", keys: ["cuanto"], completes: "price" },
+    { waiter: "Son seis euros.", en: "That's six euros.", you: "La cuenta, por favor.", keys: ["cuenta", "tarjeta", "efectivo", "pago"], note: "Careful: “la cuenta”, not “el cuenta”.", completes: "pay" },
+  ],
+  closing: { waiter: "Claro, la cuenta. Aquí tiene.", en: "Of course, the bill. Here you are." },
   words: ["bocadillo", "cuenta", "euros"],
-  repeat: "Repeat the last lesson",
 };
 
 const streetDef: CheckpointDef = {
@@ -49,47 +79,17 @@ const streetDef: CheckpointDef = {
     { id: "ask", label: "Ask where the station is", doneWhen: "You asked in Spanish" },
     { id: "follow", label: "Understand the directions", doneWhen: "You repeated or confirmed them" },
     { id: "far", label: "Ask if it is far", doneWhen: "You asked in Spanish" },
-    { id: "ticket", label: "Buy a ticket", doneWhen: "You asked for a ticket politely" },
+    { id: "ticket", label: "Buy a ticket", doneWhen: "You asked for a ticket" },
   ],
   turns: [
-    { waiter: "¡Hola! ¿Necesita ayuda?", en: "Hello! Do you need help?", you: "Perdone, ¿dónde está la estación?", completes: "ask" },
-    { waiter: "Todo recto y a la derecha.", en: "Straight ahead and to the right.", you: "Todo recto, a la derecha. Gracias.", hint: "todo recto", completes: "follow" },
-    { waiter: "De nada.", en: "You are welcome.", you: "¿Está lejos?", completes: "far" },
-    { waiter: "No, está muy cerca.", en: "No, it is very near.", you: "Un billete, por favor.", note: "Nice: “billete” sounds like bi-YE-te.", completes: "ticket" },
+    { waiter: "¡Hola! ¿Necesita ayuda?", en: "Hello! Do you need help?", you: "Perdone, ¿dónde está la estación?", keys: ["donde"], completes: "ask" },
+    { waiter: "Todo recto y a la derecha.", en: "Straight ahead and to the right.", you: "Todo recto, a la derecha. Gracias.", keys: ["recto", "derecha", "gracias"], hint: "todo recto", completes: "follow" },
+    { waiter: "De nada.", en: "You are welcome.", you: "¿Está lejos?", keys: ["lejos", "cerca"], completes: "far" },
+    { waiter: "No, está muy cerca.", en: "No, it is very near.", you: "Un billete, por favor.", keys: ["billete"], note: "“Billete” sounds like bi-YE-te.", completes: "ticket" },
   ],
   closing: { waiter: "Buen viaje.", en: "Have a good trip." },
-  done: ["You asked the way politely", "You repeated the directions to check them"],
-  slip: { wrong: "a la derechas", right: "a la derecha", tail: "" },
   words: ["estación", "derecha", "billete"],
-  repeat: "Repeat the last lesson",
 };
 
-const partyDef: CheckpointDef = {
-  title: "Talking about yourself",
-  who: "a new friend",
-  kind: "momo",
-  prop: "heart",
-  tint: "var(--tint-pink)",
-  scene: "You are at a small party and meet someone new. Talk about your family, your work and your hobbies, and ask them a question.",
-  headline: "You can talk about yourself",
-  tasks: [
-    { id: "family", label: "Talk about your family", doneWhen: "You said who is in your family" },
-    { id: "work", label: "Say what you do", doneWhen: "You said your work or study" },
-    { id: "hobby", label: "Share a hobby", doneWhen: "You said what you like" },
-    { id: "ask", label: "Ask them a question", doneWhen: "You asked in Spanish" },
-  ],
-  turns: [
-    { waiter: "¡Hola! ¿Tienes hermanos?", en: "Hi! Do you have brothers or sisters?", you: "Sí, tengo dos hermanos.", completes: "family" },
-    { waiter: "¡Qué bien! ¿A qué te dedicas?", en: "Nice! What do you do?", you: "Trabajo en una oficina.", hint: "trabajo en", completes: "work" },
-    { waiter: "Yo soy profesora. ¿Qué te gusta hacer?", en: "I am a teacher. What do you like to do?", you: "Me gusta leer y cantar.", completes: "hobby" },
-    { waiter: "¡A mí también!", en: "Me too!", you: "¿Y a ti, te gusta bailar?", note: "Good: “¿Y a ti…?” keeps the chat going.", completes: "ask" },
-  ],
-  closing: { waiter: "Sí, me encanta. Mucho gusto.", en: "Yes, I love it. Nice to meet you." },
-  done: ["You kept the conversation going", "You asked a question back"],
-  slip: { wrong: "yo tiene", right: "yo tengo", tail: " dos hermanos" },
-  words: ["hermanos", "oficina", "bailar"],
-  repeat: "Repeat the last lesson",
-};
-
-export const checkpoints: Record<number, CheckpointDef> = { 3: cafeDef, 4: streetDef, 5: partyDef };
-export const checkpointFor = (unitId: number): CheckpointDef => checkpoints[unitId] ?? cafeDef;
+export const checkpoints: Record<number, CheckpointDef> = { 1: helloDef, 2: cafeDef, 3: streetDef };
+export const checkpointFor = (unitId: number): CheckpointDef => checkpoints[unitId] ?? helloDef;

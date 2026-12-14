@@ -8,8 +8,9 @@ import { Button, buttonClasses } from "@/components/ui/Button";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { speak } from "@/lib/speak";
 import { setPrefs } from "@/lib/progressStore";
+import { useInstall } from "@/lib/install";
+import { listenMessage, useCanListen, useListen } from "@/lib/listen";
 import { panel } from "./ui";
 
 const goals: { id: string; label: string; sub: string; icon: ClayIconName }[] = [
@@ -20,14 +21,9 @@ const goals: { id: string; label: string; sub: string; icon: ClayIconName }[] = 
   { id: "family", label: "Family", sub: "Talk with people you love", icon: "smalltalk" },
   { id: "school", label: "School", sub: "Class topics and homework", icon: "book" },
 ];
-const levels = [
-  { id: "zero", label: "Complete beginner", sub: "Start with the very first phrases" },
-  { id: "basics", label: "I know some basics", sub: "A short placement check finds your start" },
-  { id: "simple", label: "I can hold a simple conversation", sub: "A short placement check finds your start" },
-];
 const natives = ["English", "Português", "Español", "Bahasa Indonesia", "Tiếng Việt"];
 
-type Step = "welcome" | "language" | "goal" | "level" | "placement" | "mic" | "habit" | "install";
+type Step = "welcome" | "language" | "goal" | "mic" | "habit" | "install";
 
 const tile = (on: boolean) => cx("rounded-[20px] border-2 text-left transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none", on ? "border-primary bg-primary-soft shadow-[0_4px_0_#997cf0]" : "border-line bg-surface shadow-[0_4px_0_var(--color-line)] hover:bg-surface-2");
 
@@ -63,22 +59,18 @@ const stage: Record<Step, { bg: string; kind: BuddyKind; mood: BuddyMood; pose: 
   welcome: { bg: "var(--tint-blue)", kind: "maya", mood: "talk", pose: "wave", say: "Hi, I’m Maya! I’ll be your speaking buddy. Ready to talk?" },
   language: { bg: "var(--tint-green)", kind: "maya", mood: "smile", pose: "wave", say: "Great! First, let’s pick your language." },
   goal: { bg: "var(--tint-peach)", kind: "sunny", mood: "think", pose: "wave", say: "Why Spanish? Tell me and I’ll pick the best situations for you." },
-  level: { bg: "var(--tint-blue)", kind: "pip", mood: "calm", pose: "wave", say: "No wrong answers here. Just tell me where you are today." },
-  placement: { bg: "var(--tint-lilac)", kind: "momo", mood: "think", pose: "rest", say: "A few quick questions. Skip any you don’t know." },
-  mic: { bg: "var(--tint-pink)", kind: "maya", mood: "listen", pose: "wave", say: "Let’s test your microphone. Say anything and watch the bar move!" },
+  mic: { bg: "var(--tint-pink)", kind: "maya", mood: "listen", pose: "wave", say: "Let’s test your microphone. Say hello in Spanish!" },
   habit: { bg: "var(--tint-yellow)", kind: "sunny", mood: "smile", pose: "wave", say: "Tiny steps win. A few minutes a day adds up fast." },
   install: { bg: "var(--tint-blue)", kind: "maya", mood: "grin", pose: "cheer", say: "You’re all set! Keep me on your home screen so I can wait for you." },
 };
 
-/** About 3 minutes: language, goal, level, placement (only if needed), mic check, daily habit, install. */
+/** About 2 minutes: language, goal, mic check, daily habit, install. Everyone starts at Unit 1 in V1. */
 export function OnboardingFlow() {
   const [i, setI] = useState(0);
   const [native, setNative] = useState("English");
   const [goal, setGoal] = useState("travel");
-  const [level, setLevel] = useState("zero");
   const [mins, setMins] = useState(10);
-  const [time, setTime] = useState("19:00");
-  const order: Step[] = level === "zero" ? ["welcome", "language", "goal", "level", "mic", "habit", "install"] : ["welcome", "language", "goal", "level", "placement", "mic", "habit", "install"];
+  const order: Step[] = ["welcome", "language", "goal", "mic", "habit", "install"];
   const step = order[i];
   const go = (d: number) => { setI(Math.max(0, Math.min(order.length - 1, i + d))); window.scrollTo({ top: 0 }); };
   const st = stage[step];
@@ -154,12 +146,6 @@ export function OnboardingFlow() {
               <div role="radiogroup" className="grid gap-3 sm:grid-cols-2">{goals.map((g) => <Choice key={g.id} on={goal === g.id} onClick={() => setGoal(g.id)} title={g.label} sub={g.sub} icon={g.icon} />)}</div>
             </Q>
           )}
-          {step === "level" && (
-            <Q title="How would you rate your Spanish today?" note="Be honest. There is no wrong answer, and you can always change it.">
-              <div role="radiogroup" className="grid gap-3">{levels.map((l) => <Choice key={l.id} on={level === l.id} onClick={() => setLevel(l.id)} title={l.label} sub={l.sub} />)}</div>
-            </Q>
-          )}
-          {step === "placement" && <Placement level={level} onDone={() => go(1)} />}
           {step === "mic" && <MicCheck />}
           {step === "habit" && (
             <Q title="Set a daily habit" note="A little every day beats a lot once a week.">
@@ -173,23 +159,15 @@ export function OnboardingFlow() {
                   </button>
                 ))}
               </div>
-              <label className="mt-6 flex items-center justify-between gap-4 rounded-[20px] border-2 border-line bg-surface p-4 shadow-[0_4px_0_var(--color-line)]">
-                <span><span className="block text-lg">Reminder time</span><span className="text-ink-muted">A gentle nudge once a day</span></span>
-                <input type="time" value={time} onChange={(e) => setTime(e.target.value)} className="h-12 rounded-xl border-2 border-control bg-surface px-3 text-lg" />
-              </label>
             </Q>
           )}
           {step === "install" && (
-            <Q title="Add the app to your home screen" note="Reminders and full-screen mode work best when it is installed.">
-              <ol className={cx(panel, "grid gap-4 p-5")}>
-                {[["Tap the Share button", "At the bottom of Safari on iPhone"], ["Choose “Add to Home Screen”", "Scroll down in the share sheet"], ["Tap “Add”", "Maya will wait for you on your home screen"]].map(([t, d], k) => (
-                  <li key={t} className="flex items-center gap-4"><span className="grid size-10 shrink-0 place-items-center rounded-full border-2 border-line font-display text-xl shadow-[0_3px_0_var(--color-line)]" style={{ background: ["var(--tint-blue)", "var(--tint-yellow)", "var(--tint-green)"][k] }}>{k + 1}</span><span><span className="block">{t}</span><span className="text-ink-muted">{d}</span></span></li>
-                ))}
-              </ol>
+            <Q title="Add the app to your home screen" note="Your daily lesson is one tap away, full screen.">
+              <InstallStep />
               <div className={cx(panel, "mt-4 flex items-center gap-4 p-5")} style={{ background: "var(--tint-yellow)" }}>
                 <Confetti />
                 <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="w-24 shrink-0" />
-                <p className="text-lg"><strong className="font-display text-2xl">All set!</strong><br /> {goalLabel.toLowerCase()} Spanish, {mins} minutes a day at {time}. Your first lesson starts right away.</p>
+                <p className="text-lg"><strong className="font-display text-2xl">All set!</strong><br /> {goalLabel.toLowerCase()} Spanish, {mins} minutes a day. Your first lesson starts right away.</p>
               </div>
             </Q>
           )}
@@ -205,9 +183,9 @@ export function OnboardingFlow() {
                 <Link href="/course" onClick={() => setPrefs({ goal, dailyGoal: mins, onboarded: true })} className={buttonClasses("secondary", "xl")}>Maybe later</Link>
                 <Link href="/lesson" onClick={() => setPrefs({ goal, dailyGoal: mins, onboarded: true })} className={buttonClasses("primary", "xl")}>Start lesson 1</Link>
               </div>
-            ) : step !== "placement" ? (
+            ) : (
               <Button size="xl" onClick={() => go(1)} className="min-w-40">{step === "welcome" ? "Let’s go!" : "Continue"}</Button>
-            ) : null}
+            )}
           </div>
         </div>
       </div>
@@ -225,53 +203,18 @@ function Q({ title, note, children }: { title: string; note?: string; children: 
   );
 }
 
-function Placement({ level, onDone }: { level: string; onDone: () => void }) {
-  const items = [
-    { kind: "Reading", q: "¿Cómo te llamas?", a: ["What is your name?", "Where are you from?", "How old are you?"], ok: 0 },
-    { kind: "Listening", q: "Son tres euros", a: ["It's three euros", "It's thirteen euros", "It's free"], ok: 0, audio: true },
-    { kind: "Speaking", q: "Say: “Me llamo Ana. Soy de Kenia.”", spoken: true },
-    { kind: "Speaking", q: "Say: “Un café, por favor.”", spoken: true },
-  ];
-  const [n, setN] = useState(0);
-  const [score, setScore] = useState(0);
-  const [mic, setMic] = useState(false);
-  const it = items[n];
-  const next = (good: boolean) => { setScore((s) => s + (good ? 1 : 0)); setN(n + 1); };
-
-  if (n >= items.length) {
-    const start = score >= 3 ? 3 : 2;
-    return (
-      <Q title={`You start at Unit ${start}`} note="Placement always lands at the start of a unit, never in the middle.">
-        <div className={cx(panel, "flex items-center gap-4")}>
-          <Buddy kind="maya" mood="grin" pose="cheer" className="w-24 shrink-0" />
-          <p className="text-lg">{start === 3 ? "At the café: order food and drink, ask the price, pay." : "Numbers and prices: understand and say prices and quantities."}</p>
-        </div>
-        <div className="mt-6"><Button size="xl" onClick={onDone}>Continue</Button></div>
-      </Q>
-    );
-  }
-  return (
-    <Q title="A quick placement check" note={`${level === "simple" ? "Just a few items." : "Four short items."} ${n + 1} of ${items.length} · ${it.kind}`}>
-      <div className={panel}>
-        <p lang="es" className="font-display text-3xl text-accent-ink">{it.q}</p>
-        {"audio" in it && it.audio && <button type="button" onClick={() => speak(it.q)} className="mt-3 inline-flex h-10 items-center gap-2 rounded-full bg-surface-2 px-4 hover:bg-primary-soft"><Icon name="play" size={18} />Listen</button>}
-        {"a" in it && it.a && (
-          <div className="mt-5 grid gap-3">{it.a.map((o, k) => <Button key={o} variant="secondary" size="xl" onClick={() => next(k === it.ok)}>{o}</Button>)}</div>
-        )}
-        {"spoken" in it && (
-          <div className="mt-6 flex flex-wrap items-center gap-3">
-            <Button size="xl" disabled={mic} onClick={() => { setMic(true); setTimeout(() => { setMic(false); next(true); }, 1000); }}><Icon name="mic" size={22} />{mic ? "Listening…" : "Tap and say it"}</Button>
-            <Button variant="ghost" size="xl" onClick={() => next(false)}>I’m not sure</Button>
-          </div>
-        )}
-      </div>
-    </Q>
-  );
-}
-
 function MicCheck() {
-  const [state, setState] = useState<"idle" | "listening" | "ok">("idle");
+  const canListen = useCanListen();
+  const { listen, listening } = useListen();
+  const [heard, setHeard] = useState<string | null>(null);
+  const [problem, setProblem] = useState<string | null>(null);
+  const state = listening ? "listening" : heard ? "ok" : "idle";
   const heights = [30, 55, 80, 45, 100, 65, 90, 50, 75, 35, 60];
+  const test = async () => {
+    setProblem(null);
+    const r = await listen();
+    if (r.ok) setHeard(r.alternatives[0]); else setProblem(listenMessage[r.reason]);
+  };
   return (
     <Q title="Check your microphone" note="Say one phrase so we know it works. This is also how speaking exercises will look.">
       <div className={cx(panel, "text-center")} style={{ background: state === "ok" ? "var(--tint-green)" : undefined }}>
@@ -281,12 +224,43 @@ function MicCheck() {
             <span key={n} className={cx("w-2.5 rounded-full", state === "listening" ? "animate-bar bg-primary" : state === "ok" ? "bg-success" : "bg-control/60")} style={{ height: `${state === "listening" ? 100 : h * 0.5}%`, "--dur": `${0.5 + (n % 4) * 0.12}s`, "--delay": `${n * 0.05}s` } as CSSProperties} />
           ))}
         </div>
-        <button type="button" aria-label="Tap and say the phrase" onClick={() => { setState("listening"); setTimeout(() => setState("ok"), 1600); }} className={cx("mx-auto mt-4 grid size-24 place-items-center rounded-full text-on-primary transition-[transform,box-shadow,background-color] active:translate-y-1.5 active:shadow-none", state === "ok" ? "bg-success shadow-[0_6px_0_#157a44]" : "bg-primary shadow-[0_6px_0_#7559d6]")}>
-          <Icon name={state === "ok" ? "check" : "mic"} size={40} />
-        </button>
-        <p className="mt-4 h-7 font-display text-xl" aria-live="polite">{state === "idle" ? "Tap and say the phrase" : state === "listening" ? "Listening…" : "Great, we hear you clearly!"}</p>
-        <p className="mt-2 text-sm text-ink-muted">No mic? Continue anyway: you can type answers in lessons.</p>
+        {canListen ? (
+          <>
+            <button type="button" aria-label="Tap and say the phrase" disabled={listening} onClick={() => { void test(); }} className={cx("mx-auto mt-4 grid size-24 place-items-center rounded-full text-on-primary transition-[transform,box-shadow,background-color] active:translate-y-1.5 active:shadow-none", state === "ok" ? "bg-success shadow-[0_6px_0_#157a44]" : "bg-primary shadow-[0_6px_0_#7559d6]")}>
+              <Icon name={state === "ok" ? "check" : "mic"} size={40} />
+            </button>
+            <p className="mt-4 min-h-7 font-display text-xl" aria-live="polite">{state === "listening" ? "Listening…" : state === "ok" ? "Great, we hear you!" : problem ?? "Tap and say the phrase"}</p>
+            {heard && <p className="text-ink-muted">I heard: <span lang="es">“{heard}”</span></p>}
+          </>
+        ) : (
+          <p className="mt-4 rounded-2xl bg-surface-2 p-4 text-ink-muted">{listenMessage.unsupported} You can still do the lessons: speaking practice will let you skip ahead.</p>
+        )}
+        <p className="mt-2 text-sm text-ink-muted">No mic right now? Continue anyway.</p>
       </div>
     </Q>
   );
+}
+
+/** The real install prompt where the browser offers one; the iPhone steps otherwise. */
+function InstallStep() {
+  const { state, install } = useInstall();
+  if (state === "installed") return <p className={cx(panel, "p-5")}>Talkly is already on your home screen.</p>;
+  if (state === "ready") {
+    return (
+      <div className={cx(panel, "flex flex-wrap items-center justify-between gap-4 p-5")}>
+        <p>Your browser can add Talkly in one tap.</p>
+        <Button size="xl" onClick={() => { void install(); }}>Install Talkly</Button>
+      </div>
+    );
+  }
+  if (state === "ios") {
+    return (
+      <ol className={cx(panel, "grid gap-4 p-5")}>
+        {[["Tap the Share button", "At the bottom of Safari"], ["Choose “Add to Home Screen”", "Scroll down in the share sheet"], ["Tap “Add”", "Maya will wait for you on your home screen"]].map(([t, d], k) => (
+          <li key={t} className="flex items-center gap-4"><span className="grid size-10 shrink-0 place-items-center rounded-full border-2 border-line font-display text-xl shadow-[0_3px_0_var(--color-line)]" style={{ background: ["var(--tint-blue)", "var(--tint-yellow)", "var(--tint-green)"][k] }}>{k + 1}</span><span><span className="block">{t}</span><span className="text-ink-muted">{d}</span></span></li>
+        ))}
+      </ol>
+    );
+  }
+  return <p className={cx(panel, "p-5 text-ink-muted")}>You can install Talkly later from your browser’s menu (look for “Install app” or “Add to Home screen”).</p>;
 }
