@@ -44,7 +44,7 @@ export function CheckIn({ mood, onMood, className }: { mood: Mood; onMood: (m: M
                   <Icon name="check" size={14} strokeWidth={3} />
                 </span>
               )}
-              <Buddy kind={m.kind} mood={m.face} blink={false} className="w-[76px]" />
+              <Buddy kind={m.kind} mood={m.face} className="w-[76px]" />
               {moodText(t, m.id).label}
             </button>
           );

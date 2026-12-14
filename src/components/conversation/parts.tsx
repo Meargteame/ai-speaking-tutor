@@ -18,7 +18,7 @@ export function mayaLook(
 ): { mood: BuddyMood; fx?: BuddyFx; pose: BuddyPose; prop: BuddyProp } {
   switch (status) {
     case "listening":
-      return { mood: "smile", fx: "listen", pose: "rest", prop: "bowtie" };
+      return { mood: "listen", fx: "listen", pose: "rest", prop: "bowtie" };
     case "processing":
     case "tutor-thinking":
       return { mood: "think", fx: "think", pose: "rest", prop: "bowtie" };

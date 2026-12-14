@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 // Vietnamese
 export const vi: Dictionary = {
   app: {
-    name: "Speaking Tutor",
+    name: "Talkly",
     tagline: "Sân chơi giao diện: chỉ dùng dữ liệu mẫu",
   },
   index: {

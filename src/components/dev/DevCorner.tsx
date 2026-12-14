@@ -74,6 +74,9 @@ export function DevCorner() {
                   {t.screens[key as keyof typeof t.screens]}
                 </Link>
               ))}
+              {[["/onboarding","Onboarding"],["/course","Course"],["/lesson","Lesson"],["/checkpoint","Checkpoint"],["/review","Review"],["/progress","Progress"]].map(([href,label]) => (
+                <Link key={href} href={href} className="flex min-h-tap items-center rounded-md bg-primary-soft px-2 text-xs font-semibold text-ink hover:bg-surface-2">{label}</Link>
+              ))}
               <Link href="/gallery" className="col-span-2 flex min-h-tap items-center rounded-md bg-surface-2 px-2 text-xs font-semibold text-ink hover:bg-primary-soft">
                 {t.gallery.title}
               </Link>

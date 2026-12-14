@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 // Brazilian Portuguese
 export const pt: Dictionary = {
   app: {
-    name: "Speaking Tutor",
+    name: "Talkly",
     tagline: "Playground de interface: apenas dados fictícios",
   },
   index: {

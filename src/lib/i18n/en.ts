@@ -2,7 +2,7 @@
 // locale must provide (TypeScript enforces this via `Dictionary`).
 export const en = {
   app: {
-    name: "Speaking Tutor",
+    name: "Talkly",
     tagline: "UI playground: mock data only",
   },
   index: {
@@ -208,7 +208,7 @@ export const en = {
   },
   welcome: {
     hello: "Hi! I’m {tutor}.",
-    headline: "Speak English, stress-free",
+    headline: "Speak out loud, stress-free",
     intro: "Practise real conversations with friendly characters. We show what we heard, then a better way to say it.",
     point1: "Talk out loud, at your speed",
     point2: "See what we heard before any correction",

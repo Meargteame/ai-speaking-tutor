@@ -4,7 +4,7 @@ import { Buddy, type BuddyKind, type BuddyMood, type BuddyProp } from "@/compone
 export const metadata: Metadata = { title: "Characters" };
 
 const kinds: BuddyKind[] = ["maya", "pip", "sunny", "momo"];
-const moods: BuddyMood[] = ["smile", "talk", "grin", "wow", "think", "calm", "worried"];
+const moods: BuddyMood[] = ["smile", "talk", "grin", "wow", "think", "calm", "worried", "listen"];
 const props: { kind: BuddyKind; prop: BuddyProp }[] = [
   { kind: "maya", prop: "bowtie" },
   { kind: "momo", prop: "coffee" },

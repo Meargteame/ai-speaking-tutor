@@ -23,7 +23,7 @@ import { prices, report, scenarios } from "@/lib/mock/data";
  */
 
 const wrap = "mx-auto w-full max-w-page px-5 md:px-10";
-const band = "relative overflow-hidden rounded-[18px] px-6 py-12 md:px-12 md:py-16";
+const band = "relative overflow-hidden rounded-[32px] border-2 border-line px-6 py-12 md:px-12 md:py-16";
 
 export function LandingPage() {
   const [mood, setMood] = useState<Mood>("okay");
@@ -115,7 +115,7 @@ function TopBar() {
                     href={`#${id}`}
                     aria-current={active === id ? "true" : undefined}
                     className={cx(
-                      "inline-flex h-9 items-center rounded-full px-4 text-[14px] transition-colors duration-fast",
+                      "inline-flex h-9 items-center rounded-full px-4 text-[15px] font-bold transition-colors duration-fast",
                       active === id ? "bg-surface font-medium text-ink shadow-[0_0_0_1px_var(--color-line)]" : "text-ink-muted hover:text-ink",
                     )}
                   >
@@ -127,8 +127,8 @@ function TopBar() {
           </nav>
 
           <div className="flex items-center gap-1.5">
-            <span className="hidden sm:block"><Link href="/home" className={buttonClasses("ghost", "lg")}>Log in</Link></span>
-            <Link href="/welcome" className={buttonClasses("primary", "lg")}>Start free</Link>
+            <span className="hidden sm:block"><Link href="/sign-in" className={buttonClasses("ghost", "lg")}>Log in</Link></span>
+            <Link href="/onboarding" className={buttonClasses("primary", "lg")}>Start free</Link>
             <button
               type="button"
               aria-expanded={open}
@@ -152,7 +152,7 @@ function TopBar() {
                   </li>
                 ))}
                 <li>
-                  <Link href="/home" className="flex h-12 items-center rounded-[14px] px-4 text-[15px] text-ink-muted hover:bg-surface-2">Log in</Link>
+                  <Link href="/sign-in" className="flex h-12 items-center rounded-[14px] px-4 text-[15px] text-ink-muted hover:bg-surface-2">Log in</Link>
                 </li>
               </ul>
             </nav>
@@ -176,7 +176,7 @@ function Today({ mood, onMood }: { mood: Mood; onMood: (m: Mood) => void }) {
 function SectionHead({ id, title, note, center }: { id?: string; title: string; note?: string; center?: boolean }) {
   return (
     <div className={cx("max-w-[40rem]", center && "mx-auto text-center")}>
-      <h2 id={id} className="text-[clamp(2rem,3.6vw,3rem)] leading-[1.05] font-medium tracking-[-0.03em] text-balance">{title}</h2>
+      <h2 id={id} className="text-[clamp(2.25rem,4vw,3.5rem)] leading-[1.05] font-display font-bold tracking-[-0.01em] text-balance">{title}</h2>
       {note && <p className="mt-3 text-[17px] text-ink-muted">{note}</p>}
     </div>
   );
@@ -185,14 +185,14 @@ function SectionHead({ id, title, note, center }: { id?: string; title: string; 
 /* ---------- shared card: clay icon, title, text, chips at the foot ---------- */
 function PlayCard({ icon, title, body, chips, className }: { icon: ClayIconName; title: string; body: string; chips?: string[]; className?: string }) {
   return (
-    <li className={cx("flex flex-col rounded-[28px] bg-surface p-7 shadow-[0_0_0_1px_var(--color-line)]", className)}>
+    <li className={cx("flex flex-col rounded-[28px] border-2 border-line bg-surface p-7 shadow-[0_5px_0_var(--color-line)]", className)}>
       <ClayIcon name={icon} size={60} className="-ml-1" />
-      <h3 className="mt-6 text-[22px] leading-tight font-semibold tracking-[-0.02em]">{title}</h3>
-      <p className="mt-2.5 text-[15px] leading-[24px] text-ink-muted">{body}</p>
+      <h3 className="mt-5 font-display text-[28px] leading-tight font-bold">{title}</h3>
+      <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{body}</p>
       {chips && chips.length > 0 && (
         <ul className="mt-auto flex flex-col items-start gap-2 pt-6">
           {chips.map((c) => (
-            <li key={c} className="inline-flex h-8 items-center rounded-full bg-surface-2 px-3.5 text-[13px] font-medium">{c}</li>
+            <li key={c} className="inline-flex h-9 items-center rounded-full bg-surface-2 px-4 text-[14px] font-bold">{c}</li>
           ))}
         </ul>
       )}
@@ -227,7 +227,7 @@ function FeedbackSplit() {
         <PlayCard icon="book" title="Get a better way" body="See what we heard, one kind fix and why. Then say it again." chips={["What we heard", "One clear fix"]} />
       </ul>
       <div className="mt-10 flex justify-center">
-        <Link href="/welcome" className={buttonClasses("primary", "xl")}><Icon name="mic" size={16} />Try a conversation</Link>
+        <Link href="/onboarding" className={buttonClasses("primary", "xl")}><Icon name="mic" size={16} />Try a conversation</Link>
       </div>
     </section>
   );
@@ -240,8 +240,8 @@ function Ways() {
   const { t } = useLocale();
   return (
     <section id="practise" className={cx(wrap, "scroll-mt-6")}>
-      <div className={cx(band, "bg-[#8fb2fa]")}>
-        <h2 className="text-[clamp(1.9rem,3.4vw,2.75rem)] leading-[1.05] font-medium tracking-[-0.03em]">{scenarios.length} ways to practise speaking English</h2>
+      <div className={cx(band, "bg-[var(--tint-blue)]")}>
+        <h2 className="text-[clamp(2.1rem,3.8vw,3.25rem)] leading-[1.05] font-display font-bold tracking-[-0.01em]">{scenarios.length} ways to practise speaking</h2>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {scenarios.map((x) => (
             <PlayCard
@@ -250,11 +250,11 @@ function Ways() {
               title={t.scenarios[x.key].title}
               body={t.scenarios[x.key].note}
               chips={[`${x.minutes} min · ${x.level}`, topicName[x.topic]]}
-              className="shadow-none"
+              className="shadow-[0_5px_0_var(--color-line)]"
             />
           ))}
         </ul>
-        <Link href="/welcome" className={cx(buttonClasses("secondary", "lg"), "mt-8")}>Pick a scenario</Link>
+        <Link href="/onboarding" className={cx(buttonClasses("secondary", "lg"), "mt-8")}>Pick a scenario</Link>
       </div>
     </section>
   );
@@ -266,8 +266,8 @@ function Plans() {
   return (
     <section id="plans" className={cx(wrap, "scroll-mt-6")}>
       <div className="flex flex-col items-start justify-between gap-2 md:flex-row md:items-end">
-        <h2 className="text-[clamp(1.9rem,3.4vw,2.75rem)] leading-[1.05] font-medium tracking-[-0.03em]">Three plans. One is free.</h2>
-        <p className="text-[14px] text-ink-muted">Prices in {prices.currency}. Cancel anytime.</p>
+        <h2 className="text-[clamp(2.1rem,3.8vw,3.25rem)] leading-[1.05] font-display font-bold tracking-[-0.01em]">Three plans. One is free.</h2>
+        <p className="text-[16px] text-ink-muted">Prices in {prices.currency}. Cancel anytime.</p>
       </div>
       <div className="mt-6 grid gap-4 md:grid-cols-3">
         <Plan name="Free" price="$0" per="forever" cta="Start free" variant="secondary"
@@ -285,75 +285,75 @@ function Plan({ name, price, per, note, badge, items, cta, featured, variant = "
   name: string; price: string; per: string; note?: string; badge?: string; items: string[]; cta: string; featured?: boolean; variant?: "primary" | "secondary";
 }) {
   return (
-    <div className={cx("flex flex-col rounded-[28px] p-7", featured ? "relative overflow-hidden bg-[#eaf0fd] shadow-[0_0_0_2px_#1450e6]" : "bg-surface shadow-[0_0_0_1px_var(--color-line)]")}>
+    <div className={cx("flex flex-col rounded-[28px] p-7", featured ? "relative overflow-hidden border-2 border-primary bg-primary-soft shadow-[0_5px_0_var(--color-primary)]" : "border-2 border-line bg-surface shadow-[0_5px_0_var(--color-line)]")}>
       <ClayIcon name={name === "Free" ? "mic" : name === "Yearly" ? "target" : "chart"} size={52} className="relative -ml-1 mb-5" />
       {featured && <span aria-hidden="true" className="halftone-corner" />}
       <div className="relative flex items-center justify-between">
         <h3 className="text-[22px] font-semibold tracking-[-0.02em]">{name}</h3>
-        {badge && <span className="inline-flex h-6 items-center rounded-full bg-[#e4f4ea] px-2.5 text-[12px] font-medium text-[#0b6b34]">{badge}</span>}
+        {badge && <span className="inline-flex h-6 items-center rounded-full bg-[var(--color-success-soft)] px-2.5 text-[14px] font-medium text-[var(--color-success)]">{badge}</span>}
       </div>
-      <p className="relative mt-4"><span className="text-[40px] leading-none font-medium tracking-[-0.03em] tabular-nums">{price}</span> <span className="text-[14px] text-ink-muted">{per}</span></p>
-      {note && <p className="relative mt-1 text-[13px] text-faint">{note}</p>}
-      <ul className="relative mt-5 flex flex-col gap-2.5 text-[14px]">
+      <p className="relative mt-4"><span className="text-[40px] leading-none font-display font-bold tracking-[-0.01em] tabular-nums">{price}</span> <span className="text-[16px] text-ink-muted">{per}</span></p>
+      {note && <p className="relative mt-1 text-[15px] text-faint">{note}</p>}
+      <ul className="relative mt-5 flex flex-col gap-2.5 text-[16px]">
         {items.map((i) => (
-          <li key={i} className="flex items-start gap-2.5"><Icon name="check" size={14} className="mt-1 shrink-0 text-[#0b6b34]" />{i}</li>
+          <li key={i} className="flex items-start gap-2.5"><Icon name="check" size={14} className="mt-1 shrink-0 text-[var(--color-success)]" />{i}</li>
         ))}
       </ul>
-      <Link href={name === "Free" ? "/welcome" : "/paywall"} className={cx(buttonClasses(featured ? "primary" : variant, "lg", true), "relative mt-6")}>{cta}</Link>
+      <Link href={name === "Free" ? "/onboarding" : "/paywall"} className={cx(buttonClasses(featured ? "primary" : variant, "lg", true), "relative mt-6")}>{cta}</Link>
     </div>
   );
 }
 
-/* ---------- 8. product band (blue, split with a real report fragment) ---------- */
+/* ---------- 8. product band: a report card, soft tint, mascot with a medal ---------- */
 function ProductBand() {
+  const skills = [
+    ["Pronunciation", report.scores.pronunciation, "var(--tint-pink)", "#e0446a", "mic"],
+    ["Fluency", report.scores.fluency, "var(--tint-lilac)", "#7c4ddb", "speed"],
+    ["Grammar", report.scores.grammar, "var(--tint-green)", "#1f9d5a", "book"],
+  ] as const;
   return (
     <section className={wrap}>
-      <div className={cx(band, "grid items-center gap-10 bg-[#1450e6] text-[#ffffff] md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]")}>
+      <div className={cx(band, "grid items-center gap-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]")} style={{ background: "var(--tint-yellow)" }}>
         <div>
-          <h2 className="text-[clamp(1.9rem,3.4vw,2.75rem)] leading-[1.05] font-medium tracking-[-0.03em]">See every session at a glance</h2>
-          <p className="mt-3 max-w-[28rem] text-[15px] text-[#ffffffcc]">After each talk you get a short report: your score, what went well, and the three fixes worth your time.</p>
-          <Link href="/report" className={cx(buttonClasses("secondary", "lg"), "mt-7")}>See a sample report</Link>
+          <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="w-28" />
+          <h2 className="mt-4 text-[clamp(2.2rem,4vw,3.4rem)] leading-[1.02] font-display font-extrabold tracking-[-0.01em]">Every talk ends with a report card</h2>
+          <p className="mt-3 max-w-[28rem] text-[17px] text-ink-muted">Your score, what went well, and the fixes worth your time. Short, kind and never scary.</p>
+          <Link href="/report" className={cx(buttonClasses("primary", "lg"), "mt-7")}>See a sample report</Link>
         </div>
-        <div data-ui className="rounded-[28px] bg-surface p-6 text-ink md:p-8">
-          <div className="flex items-center justify-between gap-3">
-            <div>
-              <p className="text-[13px] text-ink-muted">Session report</p>
-              <p className="text-[18px] font-semibold tracking-[-0.015em]">Example report · {report.durationMinutes} min</p>
-            </div>
-            <ClayIcon name="briefcase" size={44} />
-          </div>
 
-          <div className="mt-6 grid items-center gap-6 sm:grid-cols-[auto_1fr]">
-            <Ring value={report.overall / 100} size={120} stroke={12} track="var(--color-surface-2)" fill="#1450e6">
-              <span className="block text-[38px] leading-none font-semibold tracking-[-0.03em] tabular-nums">{report.overall}</span>
-              <span className="text-[12px] text-ink-muted">out of 100</span>
+        <div data-ui className="rounded-[28px] border-2 border-line bg-surface p-5 shadow-[0_6px_0_var(--color-line)] md:p-7">
+          <div className="flex items-center gap-5">
+            <Ring value={report.overall / 100} size={112} stroke={14} track="var(--color-surface-2)" fill="#997cf0">
+              <span className="block font-display text-[40px] leading-none font-extrabold tabular-nums">{report.overall}</span>
+              <span className="text-[13px] font-bold text-ink-muted">of 100</span>
             </Ring>
-            <ul className="flex flex-col gap-3">
-              {(
-                [
-                  ["Pronunciation", report.scores.pronunciation, "#ef5f7d"],
-                  ["Fluency", report.scores.fluency, "#8b5cf6"],
-                  ["Grammar", report.scores.grammar, "#34b768"],
-                ] as const
-              ).map(([l, v, c]) => (
-                <li key={l}>
-                  <div className="flex justify-between text-[14px]"><span>{l}</span><span className="font-semibold tabular-nums">{v}</span></div>
-                  <span className="mt-1.5 block h-2.5 rounded-full bg-surface-2"><span className="block h-full rounded-full" style={{ width: `${v}%`, background: c }} /></span>
-                </li>
-              ))}
-            </ul>
+            <div>
+              <p className="text-[15px] font-bold text-ink-muted">Example report · {report.durationMinutes} min</p>
+              <p className="font-display text-2xl leading-tight font-bold">Nice work, you kept going!</p>
+            </div>
           </div>
 
-          <p className="mt-7 text-[13px] font-medium text-ink-muted">Your fixes</p>
-          <ul className="mt-2 flex flex-col gap-2">
+          <ul className="mt-6 grid gap-2.5 sm:grid-cols-3">
+            {skills.map(([l, v, bg, c, ic]) => (
+              <li key={l} className="rounded-[18px] border-2 border-line p-3" style={{ background: bg }}>
+                <ClayIcon name={ic} size={34} />
+                <p className="mt-1 text-[15px] font-bold">{l}</p>
+                <p className="font-display text-3xl leading-none font-extrabold tabular-nums" style={{ color: c }}>{v}</p>
+                <span className="mt-2 block h-2.5 rounded-full bg-surface/70"><span className="block h-full rounded-full" style={{ width: `${v}%`, background: c }} /></span>
+              </li>
+            ))}
+          </ul>
+
+          <p className="mt-6 font-display text-lg font-bold">Two quick fixes</p>
+          <ul className="mt-2 grid gap-3">
             {report.topFixes.slice(0, 2).map((f) => (
-              <li key={f.id} className="grid gap-2 rounded-[16px] bg-surface-2 p-3 sm:grid-cols-2">
-                <p className="rounded-[12px] bg-surface px-3 py-2 text-[14px]">
-                  <span className="block text-[11px] text-ink-muted">You said</span>
+              <li key={f.id} className="grid gap-2">
+                <p className="max-w-[85%] rounded-[18px] rounded-bl-md bg-surface-2 px-4 py-2 text-[16px]">
+                  <span className="block text-[13px] font-bold text-ink-muted">You said</span>
                   <del className="text-ink-muted">{f.youSaid}</del>
                 </p>
-                <p className="rounded-[12px] bg-[#e4f4ea] px-3 py-2 text-[14px]">
-                  <span className="block text-[11px] font-medium text-[#0b6b34]">Better</span>
+                <p className="max-w-[85%] justify-self-end rounded-[18px] rounded-br-md border-2 border-success bg-[var(--color-success-soft)] px-4 py-2 text-[16px]">
+                  <span className="block text-[13px] font-bold text-[var(--color-success)]">Try this</span>
                   {f.tryInstead}
                 </p>
               </li>
@@ -369,12 +369,12 @@ function ProductBand() {
 function Cta() {
   return (
     <section className={wrap}>
-      <div className={cx(band, "bg-[#fdecee] text-center")}>
+      <div className={cx(band, "bg-[var(--tint-pink)] text-center")}>
         <span aria-hidden="true" className="halftone-corner" />
-        <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="relative mx-auto w-32" />
-        <h2 className="relative mt-4 text-[clamp(2rem,4vw,3.25rem)] leading-[1.05] font-medium tracking-[-0.03em]">Start speaking today</h2>
-        <p className="relative mt-2 text-[15px] text-ink-muted">{prices.freeMinutesPerDay} free minutes are waiting. It takes two minutes to set up.</p>
-        <Link href="/welcome" className={cx(buttonClasses("primary", "xl"), "relative mt-7")}>
+        <Buddy kind="maya" mood="talk" pose="wave" className="relative mx-auto w-32" />
+        <h2 className="relative mt-4 text-[clamp(2.4rem,4.4vw,3.75rem)] leading-[1.05] font-display font-bold tracking-[-0.01em]">Start speaking today</h2>
+        <p className="relative mt-2 text-[18px] text-ink-muted">{prices.freeMinutesPerDay} free minutes are waiting. It takes two minutes to set up.</p>
+        <Link href="/onboarding" className={cx(buttonClasses("primary", "xl"), "relative mt-7")}>
           <Icon name="mic" size={16} />
           Start speaking free
         </Link>
@@ -394,16 +394,16 @@ const faqs: [string, string][] = [
 function Faq() {
   return (
     <section id="faq" className={cx(wrap, "scroll-mt-6")}>
-      <div className="grid gap-8 rounded-[18px] border border-line bg-surface p-6 md:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] md:p-12">
-        <h2 className="text-[clamp(1.9rem,3.4vw,2.75rem)] leading-[1.05] font-medium tracking-[-0.03em]">Frequently asked questions</h2>
+      <div className="grid gap-8 rounded-[32px] border-2 border-line shadow-[0_5px_0_var(--color-line)] bg-surface p-6 md:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] md:p-12">
+        <h2 className="text-[clamp(2.1rem,3.8vw,3.25rem)] leading-[1.05] font-display font-bold tracking-[-0.01em]">Frequently asked questions</h2>
         <div className="flex flex-col gap-2">
           {faqs.map(([q, a]) => (
-            <details key={q} className="group rounded-[12px] border border-line bg-surface px-5 open:bg-surface-2">
-              <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 text-[15px] font-medium">
+            <details key={q} className="group rounded-[18px] border-2 border-line bg-surface px-5 open:bg-surface-2">
+              <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 text-[18px] font-bold">
                 {q}
                 <Icon name="plus" size={14} className="shrink-0 text-faint transition-transform duration-fast group-open:rotate-45" />
               </summary>
-              <p className="pb-5 text-[14px] text-ink-muted">{a}</p>
+              <p className="pb-5 text-[16px] text-ink-muted">{a}</p>
             </details>
           ))}
         </div>
@@ -417,28 +417,28 @@ function Footer() {
   const { t } = useLocale();
   const cols: [string, [string, string][]][] = [
     ["Product", [["#features", "Features"], ["#practise", "Scenarios"], ["#plans", "Pricing"]]],
-    ["Practise", [["/welcome", "Get started"], ["/level-test", "Level check"], ["/install", "Install the app"]]],
+    ["Practise", [["/onboarding", "Get started"], ["/translate", "Translator"], ["/install", "Install the app"]]],
     ["Help", [["#faq", "FAQ"], ["/report", "Sample report"]]],
   ];
   return (
     <footer className={cx(wrap, "mt-10")}>
-      <div className="relative overflow-hidden rounded-[12px] border border-line bg-surface">
+      <div className="relative overflow-hidden rounded-[24px] border-2 border-line shadow-[0_5px_0_var(--color-line)] bg-surface">
         <span aria-hidden="true" className="halftone-corner" />
 
         <div className="relative flex flex-col items-center px-6 pt-12 pb-10 text-center md:pt-16">
           <div className="flex items-center justify-center gap-3 md:gap-5">
             <Buddy kind="maya" blink={false} className="w-14 shrink-0 md:w-24" />
-            <p className="text-[clamp(2.5rem,8vw,6.5rem)] leading-none font-medium tracking-[-0.04em] text-[#1450e6]">{t.app.name}</p>
+            <p className="text-[clamp(2.5rem,8vw,6.5rem)] leading-none font-medium tracking-[-0.04em] text-[#5230d2]">{t.app.name}</p>
           </div>
           <p className="mt-4 text-[15px] text-ink-muted">Calm speaking practice for adults learning English.</p>
 
           <div className="mt-10 grid w-full max-w-[640px] grid-cols-3 gap-6 text-left sm:text-center">
             {cols.map(([h, links]) => (
               <div key={h}>
-                <h3 className="text-[13px] font-medium text-ink-muted">{h}</h3>
-                <ul className="mt-3 flex flex-col gap-2 text-[14px]">
+                <h3 className="text-[15px] font-medium text-ink-muted">{h}</h3>
+                <ul className="mt-3 flex flex-col gap-2 text-[16px]">
                   {links.map(([href, l]) => (
-                    <li key={l}><Link href={href} className="rounded-[6px] hover:text-[#1246cc]">{l}</Link></li>
+                    <li key={l}><Link href={href} className="rounded-[6px] hover:text-[#5230d2]">{l}</Link></li>
                   ))}
                 </ul>
               </div>
@@ -447,7 +447,7 @@ function Footer() {
         </div>
 
         {/* ENQOR panel footer bar */}
-        <div className="relative flex flex-wrap items-center justify-center gap-x-6 gap-y-2 rounded-b-[11px] border-t border-line bg-surface-2 px-5 py-3 text-[13px] text-faint sm:justify-between">
+        <div className="relative flex flex-wrap items-center justify-center gap-x-6 gap-y-2 rounded-b-[11px] border-t border-line bg-surface-2 px-5 py-3 text-[15px] text-faint sm:justify-between">
           <span>© 2026 {t.app.name}</span>
           <span className="inline-flex items-center gap-2"><span aria-hidden="true" className="size-2 rounded-full bg-[#19c46a]" />{prices.freeMinutesPerDay} free minutes refill at midnight</span>
           <a href="#top" className="hover:text-ink">Back to top ↑</a>

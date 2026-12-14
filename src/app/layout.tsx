@@ -1,17 +1,18 @@
 import type { Metadata, Viewport } from "next";
+import { AppServices } from "@/components/AppServices";
 import { DevCorner } from "@/components/dev/DevCorner";
 import { InlineScript } from "@/components/layout/InlineScript";
 import { STORAGE_KEYS } from "@/lib/htmlAttributeStore";
 import { locales } from "@/lib/i18n";
-import { display } from "@/styles/fonts";
+import { body, display } from "@/styles/fonts";
 import { pwaColors } from "@/styles/pwaColors";
 import "./globals.css";
 
 
 export const metadata: Metadata = {
-  title: { default: "Speaking Tutor: UI playground", template: "%s · Speaking Tutor" },
+  title: { default: "Talkly: UI playground", template: "%s · Talkly" },
   description: "UI and design-system playground for an AI speaking tutor. Mock data only.",
-  appleWebApp: { capable: true, title: "Speaking Tutor", statusBarStyle: "default" },
+  appleWebApp: { capable: true, title: "Talkly", statusBarStyle: "default" },
 };
 
 export const viewport: Viewport = {
@@ -45,12 +46,13 @@ if(${JSON.stringify(locales)}.indexOf(l)>-1){d.setAttribute("lang",l);}
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" data-theme="light" className={`${display.variable}`} suppressHydrationWarning>
+    <html lang="en" data-theme="light" className={`${display.variable} ${body.variable}`} suppressHydrationWarning>
       <head>
         <InlineScript html={preHydrationScript} />
       </head>
       <body>
         {children}
+        <AppServices />
         <DevCorner />
       </body>
     </html>
