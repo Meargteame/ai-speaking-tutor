@@ -72,7 +72,8 @@ export function SettingsScreen() {
   const [hints, setHints] = useState(true);
   const sounds = saved.sounds;
   const setSounds = (v: boolean) => setPrefs({ sounds: v });
-  const [streak, setStreak] = useState(true);
+  const streak = saved.showStreak;
+  const setStreak = (v: boolean) => setPrefs({ showStreak: v });
   const [deleted, setDeleted] = useState(false);
 
   return (
@@ -123,6 +124,13 @@ export function SettingsScreen() {
             <Row label="Show translations" hint="Under each new phrase"><Switch on={translations} onChange={setTranslations} label="Show translations" /></Row>
             <Row label="Hints in my language" hint="Explanations in English at A1–A2"><Switch on={hints} onChange={setHints} label="Hints in my language" /></Row>
             <Row label="Sound effects"><Switch on={sounds} onChange={setSounds} label="Sound effects" /></Row>
+            <Row label="Rest day" hint="One day a week that never breaks your streak">
+              <select aria-label="Rest day" value={saved.restDay} onChange={(e) => setPrefs({ restDay: Number(e.target.value) })} className={field}>
+                <option value={-1}>No rest day</option>
+                {["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"].map((d, i) => <option key={d} value={i}>{d}</option>)}
+              </select>
+            </Row>
+            <Row label="Pause my streak" hint="Away or unwell? While this is on, missed days never break your streak."><Switch on={saved.paused} onChange={(v) => setPrefs({ paused: v })} label="Pause my streak" /></Row>
           </section>
 
           <section id="appearance" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-appearance">

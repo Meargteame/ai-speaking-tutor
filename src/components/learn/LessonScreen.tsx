@@ -14,7 +14,7 @@ import { sfx } from "@/lib/sfx";
 import { Confetti } from "@/components/ui/Confetti";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { pageClass } from "@/components/layout/AppNav";
-import { Build, Choose, Gap, Listen, Match, Type, answerOf } from "./exercises";
+import { Build, CheckCtx, Choose, Gap, Listen, Match, Type, type CheckReg } from "./exercises";
 import { AudioButtons, Coach, FlowBar, panel } from "./ui";
 
 const steps = [
@@ -39,13 +39,17 @@ export function LessonScreen() {
   const next = () => { if (step === 3) setLocked(liveIdx); setSub(0); setStep((s) => Math.min(4, s + 1)); window.scrollTo({ top: 0 }); };
   const progress = (step + sub) / steps.length;
 
+  if (step === 4 && current) {
+    return <WrapUp said={c.speak.es} brought={brought} exercises={c.exercises.length} unitId={current.id} idx={idx} total={current.lessons.length} title={title} nextTitle={current.lessons[idx + 1]} />;
+  }
+
   return (
-    <div className="flex min-h-dvh flex-col">
+    <div className="flex h-dvh flex-col overflow-hidden">
       <FlowBar exit="/course" title={title} progress={progress} />
-      <div className={cx(pageClass, "flex-1 py-6 sm:py-10")}>
-        <div className="mx-auto max-w-[720px]">
-          <p className="mb-6 text-[13px] uppercase tracking-[0.06em] text-ink-muted sm:hidden">Step {step + 1} of {steps.length} · {steps[step].name}</p>
-          <ol aria-label="Lesson steps" className="mb-8 hidden flex-wrap gap-2 sm:flex">
+      <div className={cx(pageClass, "flex min-h-0 flex-1 flex-col py-4 sm:py-6")}>
+        <div className="mx-auto flex min-h-0 w-full max-w-[720px] flex-1 flex-col">
+          <p className="mb-4 text-[13px] uppercase tracking-[0.06em] text-ink-muted sm:hidden">Step {step + 1} of {steps.length} · {steps[step].name}</p>
+          <ol aria-label="Lesson steps" className="mb-5 hidden flex-wrap gap-2 sm:flex">
             {steps.map((s, i) => (
               <li key={s.name} aria-current={i === step ? "step" : undefined} className={cx("flex items-center gap-2 rounded-full px-3.5 py-1.5 text-[14px] font-bold", i === step ? "bg-primary text-on-primary" : i < step ? "bg-success-soft text-success" : "bg-surface-2 text-ink-muted")}>
                 {i < step ? <Icon name="check" size={14} strokeWidth={2.75} /> : <span>{i + 1}</span>}
@@ -53,11 +57,12 @@ export function LessonScreen() {
               </li>
             ))}
           </ol>
+          <div className="min-h-0 flex-1 overflow-y-auto px-1 pb-2">
           {step === 0 && <WarmUp c={c} onProgress={setSub} onDone={next} />}
           {step === 1 && <Learn c={c} onDone={next} />}
           {step === 2 && <Practise c={c} onProgress={setSub} onBrought={setBrought} onDone={next} />}
           {step === 3 && <Speak c={c} onProgress={setSub} onDone={next} />}
-          {step === 4 && current && <WrapUp said={c.speak.es} brought={brought} unitId={current.id} idx={idx} total={current.lessons.length} title={title} nextTitle={current.lessons[idx + 1]} />}
+          </div>
         </div>
       </div>
     </div>
@@ -149,30 +154,34 @@ function Practise({ c, onProgress, onBrought, onDone }: { c: LessonContent; onPr
     onProgress(Math.min(0.95, (i + 1) / queue.length));
   };
   const props = { ex: cur.ex as never, done: res !== null, onSubmit: submit };
+  const [check, setCheck] = useState<CheckReg>(null);
   return (
-    <section>
-      <p className="text-sm text-ink-muted">Practise · exercise {Math.min(i + 1, queue.length)} of {queue.length}{back > 0 && ` · ${back} brought back to get right`}</p>
-      <div className={cx(panel, "mt-3")} key={cur.uid}>
-        {cur.ex.t === "choose" && <Choose {...props} />}
-        {cur.ex.t === "listen" && <Listen {...props} />}
-        {cur.ex.t === "gap" && <Gap {...props} />}
-        {cur.ex.t === "build" && <Build {...props} />}
-        {cur.ex.t === "type" && <Type {...props} />}
-        {cur.ex.t === "match" && <Match {...props} />}
-      </div>
-      {res !== null && (
-        <div role="status" className={cx("mt-4 flex flex-wrap items-center gap-4 rounded-[24px] border-2 p-4", res ? "border-success bg-success-soft text-success" : "border-warning bg-warning-soft text-warning")}>
-          <Buddy kind="maya" mood={res ? "grin" : "think"} pose={res ? "cheer" : "rest"} className="w-16 shrink-0" />
-          <div className="min-w-0 flex-1">
-            <p className="font-display text-xl">{res ? "Nice, that’s right" : "Almost. Here is the answer"}</p>
-            {!res && <p lang="es" className="text-ink">{answerOf(cur.ex)}</p>}
-            {!res && <p className="text-sm text-ink-muted">This one comes back in a moment so you finish having got it right.</p>}
-          </div>
-          <Button size="xl" onClick={cont}>Continue</Button>
+    <CheckCtx.Provider value={setCheck}>
+      <section>
+        <p className="text-sm text-ink-muted">Practise · exercise {Math.min(i + 1, queue.length)} of {queue.length}{back > 0 && ` · ${back} ${back === 1 ? "mistake" : "mistakes"}`}</p>
+        <div className={cx(panel, "mt-3")} key={cur.uid}>
+          {cur.ex.t === "choose" && <Choose {...props} />}
+          {cur.ex.t === "listen" && <Listen {...props} />}
+          {cur.ex.t === "gap" && <Gap {...props} />}
+          {cur.ex.t === "build" && <Build {...props} />}
+          {cur.ex.t === "type" && <Type {...props} />}
+          {cur.ex.t === "match" && <Match {...props} />}
         </div>
-      )}
-      <span className="sr-only">{total} planned exercises</span>
-    </section>
+        <span className="sr-only">{total} planned exercises</span>
+        {(res !== null || check) && (
+          <div role="status" className={cx("sticky bottom-0 mt-4 flex items-center gap-4 rounded-[24px] border-2 p-3 pl-4 transition-colors", res === null ? "border-line bg-bg" : res ? "border-success bg-success-soft text-success" : "border-warning bg-warning-soft text-warning")}>
+            {res !== null && <Buddy kind="maya" mood={res ? "grin" : "think"} pose={res ? "cheer" : "rest"} className="hidden w-14 shrink-0 sm:block" />}
+            <div className="min-w-0 flex-1">
+              {res !== null && <p className="font-display text-xl">{res ? "Nice, that’s right" : "Not quite"}</p>}
+              {res === false && <p className="text-sm text-ink">{back} {back === 1 ? "mistake" : "mistakes"} so far. This one comes back for another try.</p>}
+            </div>
+            {res === null && check
+              ? <Button size="xl" disabled={check.disabled} onClick={check.run} className="min-w-40">Check</Button>
+              : <Button size="xl" onClick={cont} className="min-w-40">Continue</Button>}
+          </div>
+        )}
+      </section>
+    </CheckCtx.Provider>
   );
 }
 
@@ -219,34 +228,46 @@ function Speak({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: nu
   );
 }
 
-function WrapUp({ said, brought, unitId, idx, total, title, nextTitle }: { said: string; brought: number; unitId: number; idx: number; total: number; title: string; nextTitle?: string }) {
+function WrapUp({ brought, exercises, unitId, idx, total, title, nextTitle }: { said: string; brought: number; exercises: number; unitId: number; idx: number; total: number; title: string; nextTitle?: string }) {
   const { today } = useCourse();
   useEffect(() => { completeLesson(unitId, idx); sfx.win(); }, [unitId, idx]);
+  const accuracy = Math.round((exercises / (exercises + brought)) * 100);
+  const stats = [
+    { label: "New phrases", value: "6", icon: "book" as const, tone: "var(--color-accent-ink)", bg: "var(--tint-lilac)" },
+    { label: accuracy === 100 ? "Perfect" : "Accuracy", value: `${accuracy}%`, icon: "target" as const, tone: "var(--color-success)", bg: "var(--tint-green)" },
+    { label: "Streak", value: `${today.streak}`, icon: "flame" as const, tone: "#c2410c", bg: "var(--tint-peach)" },
+  ];
   return (
-    <>
-    <Confetti />
-    <section className={cx(panel, "text-center")}>
-      <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="mx-auto w-36" />
-      <h1 className="mt-4 font-display text-4xl text-balance">Lesson complete: {title}</h1>
-      <p className="mt-2 text-ink-muted">{nextTitle ? `Next: ${nextTitle}.` : "Next: the unit checkpoint."}</p>
-      <div className="mt-5 flex flex-wrap justify-center gap-3">
-        <span className="animate-pop inline-flex items-center gap-2 rounded-2xl border-2 border-line bg-surface py-1.5 pr-4 pl-2 font-display text-xl shadow-[0_3px_0_var(--color-line)]"><ClayIcon name="flame" size={34} className="animate-flicker" /><span style={{ color: "#c2410c" }}>{today.streak}-day streak</span></span>
-        <span className="animate-pop inline-flex items-center gap-2 rounded-2xl border-2 border-line bg-surface py-1.5 pr-4 pl-2 font-display text-xl shadow-[0_3px_0_var(--color-line)]" style={{ animationDelay: "0.4s" }}><ClayIcon name="mic" size={34} /><span className="text-accent-ink">+7 min spoken</span></span>
+    <div className="flex h-dvh flex-col overflow-hidden bg-bg">
+      <Confetti />
+      <main className="grid min-h-0 flex-1 place-items-center overflow-y-auto px-5 py-6 text-center">
+        <div className="mx-auto w-full max-w-[560px]">
+          <div className="animate-rise relative mx-auto w-40 sm:w-52">
+            <span aria-hidden="true" className="absolute -bottom-2 left-1/2 h-5 w-[70%] -translate-x-1/2 rounded-[50%] bg-ink/10 blur-[2px]" />
+            <div className="animate-bob"><Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="w-full" /></div>
+          </div>
+          <h1 className="mt-6 font-display text-4xl text-accent-ink sm:text-5xl">Lesson complete!</h1>
+          <p className="mt-2 text-ink-muted">{title} · {nextTitle ? `Next: ${nextTitle}` : "Next: the unit checkpoint"}</p>
+          <ul className="mt-8 grid grid-cols-3 gap-3">
+            {stats.map((st, n) => (
+              <li key={st.label} className="animate-pop overflow-hidden rounded-[20px] border-2 text-center" style={{ borderColor: st.tone, animationDelay: `${0.3 + n * 0.15}s` }}>
+                <p className="py-1 text-[12px] font-bold tracking-[0.06em] text-on-primary uppercase" style={{ background: st.tone }}>{st.label}</p>
+                <p className="flex items-center justify-center gap-2 py-4 font-display text-3xl" style={{ background: st.bg, color: st.tone }}><ClayIcon name={st.icon} size={30} />{st.value}</p>
+              </li>
+            ))}
+          </ul>
+          <div className="mx-auto mt-6 max-w-sm text-left">
+            <p className="text-sm text-ink-muted">Progress to the checkpoint · {idx + 1} of {total} lessons</p>
+            <div className="mt-2 h-4 rounded-full border-2 border-line bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${((idx + 1) / total) * 100}%` }} /></div>
+          </div>
+        </div>
+      </main>
+      <div className="shrink-0 border-t-2 border-line px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+        <div className="mx-auto flex max-w-[720px] items-center justify-between gap-3">
+          <Link href="/review" className={buttonClasses("secondary", "xl")}>Review lesson</Link>
+          <Link href="/course" className={cx(buttonClasses("primary", "xl"), "min-w-44")}>Continue</Link>
+        </div>
       </div>
-      <ul className="mx-auto mt-6 grid max-w-md gap-2 text-left">
-        {[`6 new phrases learned`, `Said “${said}” 3 times`, brought > 0 ? `${brought} mistake${brought > 1 ? "s" : ""} brought back and fixed` : "Every exercise right first time"].map((t) => (
-          <li key={t} className="flex items-center gap-3 rounded-xl bg-surface-2 px-4 py-3"><Icon name="check" size={18} className="text-success" strokeWidth={2.75} />{t}</li>
-        ))}
-      </ul>
-      <div className="mx-auto mt-6 max-w-md text-left">
-        <p className="text-sm text-ink-muted">Progress to the checkpoint · {idx + 1} of {total} lessons</p>
-        <div className="mt-2 h-4 rounded-full border-2 border-line bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${((idx + 1) / total) * 100}%` }} /></div>
-      </div>
-      <div className="mt-8 flex flex-wrap justify-center gap-3">
-        <Link href="/course" className={buttonClasses("primary", "xl")}>Back to the course</Link>
-        <Link href="/review" className={buttonClasses("secondary", "xl")}>Review now</Link>
-      </div>
-    </section>
-    </>
+    </div>
   );
 }

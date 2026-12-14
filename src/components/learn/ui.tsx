@@ -97,7 +97,7 @@ function PhoneTop() {
         <span className="hidden font-display text-2xl text-accent-ink min-[430px]:inline">Talkly</span>
       </Link>
       <div className="flex min-w-0 items-center gap-2">
-        <p className={pill} aria-label={`${today.streak} day streak`}><ClayIcon name="flame" size={30} className={today.practisedToday ? "animate-flicker" : undefined} /><span style={{ color: "#c2410c" }}>{today.streak}</span></p>
+        {today.showStreak && <p className={pill} aria-label={`${today.streak} day streak`}><ClayIcon name="flame" size={30} className={today.practisedToday ? "animate-flicker" : undefined} /><span style={{ color: "#c2410c" }}>{today.streak}</span></p>}
         <p className={pill} aria-label={`${today.minutes} of ${today.goal} minutes today`}><ClayIcon name="mic" size={30} /><span className="text-accent-ink">{today.minutes}/{today.goal}</span></p>
         <Link href="/profile" aria-label="Profile"><Avatar size={44} /></Link>
       </div>

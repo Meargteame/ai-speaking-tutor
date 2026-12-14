@@ -12,7 +12,15 @@ import { learner } from "@/lib/mock/data";
  */
 
 const KEY = "talkly-progress-v1";
-const TODAY = "2026-12-10"; // the prototype's "today" (the mock week ends the day before)
+const TODAY = "2026-12-10"; // the prototype's "today" for the week dots (the mock week ends the day before)
+export const MAX_FREEZES = 2;
+
+/* ---------- dates (local calendar days as YYYY-MM-DD) ---------- */
+
+const pad = (n: number) => String(n).padStart(2, "0");
+const isoToday = () => { const d = new Date(); return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; };
+const addDays = (iso: string, n: number) => { const d = new Date(iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+const weekday = (iso: string) => new Date(iso + "T00:00:00Z").getUTCDay();
 
 export type Saved = {
   unitsDone: number[];
@@ -29,6 +37,14 @@ export type Saved = {
   dailyGoal: number;
   onboarded: boolean;
   sounds: boolean;
+  /* streak kindness: a freeze covers a missed day, a rest day is skipped, pause holds everything */
+  today: string;          // the day the daily counters were last reset
+  lastPractised: string;  // the last day that counted towards the streak
+  freezes: number;        // automatic streak freezes in hand (max 2)
+  freezesUsed: number;    // how many were spent when the learner came back
+  restDay: number;        // weekday that never breaks the streak (0 = Sunday), -1 for none
+  paused: boolean;        // while on, missed days never break the streak
+  showStreak: boolean;    // hide the streak everywhere if it adds pressure
 };
 
 const initial: Saved = {
@@ -46,7 +62,39 @@ const initial: Saved = {
   dailyGoal: baseToday.goal,
   onboarded: false,
   sounds: true,
+  today: "",
+  lastPractised: "",
+  freezes: 1,
+  freezesUsed: 0,
+  restDay: -1,
+  paused: false,
+  showStreak: true,
 };
+
+/**
+ * Brings the saved state up to the real date. Runs once per day: resets the
+ * daily counters, then walks every missed day since the learner last practised.
+ * A rest day is skipped, a freeze is spent automatically, and only when
+ * neither is left does the streak go back to zero. While paused nothing breaks.
+ */
+function reconcile(s: Saved): Saved {
+  const t = isoToday();
+  if (s.today === t) return s;
+  const yesterday = addDays(t, -1);
+  let n: Saved = { ...s, today: t, practisedToday: false, minutesToday: 0, reviewedToday: 0, checkpointsToday: 0 };
+  if (!n.lastPractised) n.lastPractised = yesterday; // first visit: the starting streak carries on
+  if (n.paused) {
+    if (n.lastPractised < yesterday) n.lastPractised = yesterday;
+    return n;
+  }
+  for (let d = addDays(n.lastPractised, 1); d <= yesterday; d = addDays(d, 1)) {
+    if (weekday(d) === n.restDay) continue;
+    if (n.freezes > 0) { n = { ...n, freezes: n.freezes - 1, freezesUsed: n.freezesUsed + 1 }; continue; }
+    n = { ...n, streak: 0 };
+    break;
+  }
+  return n;
+}
 
 const listeners = new Set<() => void>();
 let cache: Saved | null = null;
@@ -56,9 +104,11 @@ function read(): Saved {
   if (cache) return cache;
   try {
     const raw = window.localStorage.getItem(KEY);
-    cache = raw ? { ...initial, ...(JSON.parse(raw) as Partial<Saved>) } : initial;
+    const loaded: Saved = raw ? { ...initial, ...(JSON.parse(raw) as Partial<Saved>) } : initial;
+    cache = reconcile(loaded);
+    if (cache !== loaded) window.localStorage.setItem(KEY, JSON.stringify(cache));
   } catch {
-    cache = initial;
+    cache = reconcile(initial);
   }
   return cache;
 }
@@ -81,12 +131,13 @@ function subscribe(cb: () => void) {
 function practise(s: Saved): Saved {
   if (s.practisedToday) return s;
   const streak = s.streak + 1;
-  return { ...s, practisedToday: true, streak, longest: Math.max(s.longest, streak) };
+  const freezes = streak % 7 === 0 ? Math.min(MAX_FREEZES, s.freezes + 1) : s.freezes; // a week in a row earns a freeze
+  return { ...s, practisedToday: true, lastPractised: isoToday(), streak, freezes, longest: Math.max(s.longest, streak) };
 }
 
 /** Finish lesson `idx` (0-based) of a unit. Only the next lesson counts; replays give no reward. */
 export function completeLesson(unitId: number, idx: number) {
-  const s = read();
+  const s = reconcile(read());
   if ((s.lessonsDone[unitId] ?? 0) !== idx) return;
   write(practise({
     ...s,
@@ -99,7 +150,7 @@ export function completeLesson(unitId: number, idx: number) {
 
 /** Pass a unit's checkpoint: the unit is done and the next one opens. */
 export function passCheckpoint(unitId: number) {
-  const s = read();
+  const s = reconcile(read());
   if (s.unitsDone.includes(unitId)) return;
   write(practise({
     ...s,
@@ -113,7 +164,7 @@ export function passCheckpoint(unitId: number) {
 
 /** Finish the daily review (n phrases). Counts once a day. */
 export function finishReview(n: number) {
-  const s = read();
+  const s = reconcile(read());
   if (s.reviewedToday > 0) return;
   write(practise({ ...s, reviewedToday: Math.max(1, n), minutesToday: s.minutesToday + 2, minutesSpoken: s.minutesSpoken + 2 }));
 }
@@ -122,12 +173,18 @@ export function getSounds() {
   return read().sounds;
 }
 
-export function setPrefs(p: Partial<Pick<Saved, "goal" | "dailyGoal" | "onboarded" | "sounds">>) {
-  write({ ...read(), ...p });
+export function setPrefs(p: Partial<Pick<Saved, "goal" | "dailyGoal" | "onboarded" | "sounds" | "restDay" | "paused" | "showStreak">>) {
+  write({ ...reconcile(read()), ...p });
+}
+
+/** Clears the note that a freeze was just spent, once the learner has seen it. */
+export function dismissFreezeNote() {
+  const s = read();
+  if (s.freezesUsed > 0) write({ ...s, freezesUsed: 0 });
 }
 
 export function resetProgress() {
-  write(initial);
+  write(reconcile(initial));
 }
 
 /* ---------- reading ---------- */
@@ -155,6 +212,11 @@ export function useCourse() {
     goal: s.dailyGoal,
     dueReview: s.reviewedToday > 0 ? 0 : baseToday.dueReview,
     streak: s.streak,
+    freezes: s.freezes,
+    freezesUsed: s.freezesUsed,
+    restDay: s.restDay,
+    paused: s.paused,
+    showStreak: s.showStreak,
     practisedToday: s.practisedToday,
     reviewed: s.reviewedToday,
     checkpointsToday: s.checkpointsToday,

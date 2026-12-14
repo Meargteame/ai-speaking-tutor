@@ -8,7 +8,7 @@ import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon, type IconName } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { course, type Unit } from "@/lib/mock/course";
-import { useCourse } from "@/lib/progressStore";
+import { dismissFreezeNote, useCourse } from "@/lib/progressStore";
 import { AppPage, panel } from "./ui";
 
 const unitColour = ["#997cf0", "#14816e", "#cf4a22", "#7a45e8", "#c93358"];
@@ -271,7 +271,7 @@ function StatsBar() {
     <div ref={ref} className="relative">
       <div className="flex items-center justify-between gap-1" role="group" aria-label="Your stats">
         <Stat open={open} setOpen={setOpen} k="lang" label={`Course: ${course.language}`}><FlagTile /></Stat>
-        <Stat open={open} setOpen={setOpen} k="streak" label={`${today.streak} day streak`}><ClayIcon name="flame" size={40} className={today.practisedToday ? "animate-flicker" : undefined} /><span className="text-lg text-[#c05a10]">{today.streak}</span></Stat>
+        {today.showStreak && <Stat open={open} setOpen={setOpen} k="streak" label={`${today.streak} day streak`}><ClayIcon name="flame" size={40} className={today.practisedToday ? "animate-flicker" : undefined} /><span className="text-lg text-[#c05a10]">{today.streak}</span></Stat>}
         <Stat open={open} setOpen={setOpen} k="min" label={`${today.goal - today.minutes} minutes left today`}><ClayIcon name="mic" size={40} /><span className="text-lg text-accent-ink">{today.goal - today.minutes}</span></Stat>
         <Stat open={open} setOpen={setOpen} k="book" label={`${progress.phrasesMastered} phrases mastered`}><ClayIcon name="book" size={40} /><span className="text-lg text-success">{progress.phrasesMastered}</span></Stat>
       </div>
@@ -311,6 +311,7 @@ function StatsBar() {
 
 function StreakPanel({ className }: { className: string }) {
   const { today, days } = useCourse();
+  useEffect(() => () => dismissFreezeNote(), []); // the "freeze used" note shows once
   return (
     <div className={className} role="dialog" aria-label="Your streak">
       <div className="flex items-start justify-between gap-3">
@@ -332,7 +333,15 @@ function StreakPanel({ className }: { className: string }) {
       </ol>
       <div className="mt-3 flex items-center gap-3 rounded-2xl p-4" style={{ background: "#fdf1d6" }}>
         <ClayIcon name="check" size={44} />
-        <p><span className="block">One free skip day</span><span className="block text-sm text-ink-muted">Each week, so one missed day never wipes your streak.</span></p>
+        <p>
+          <span className="block">{today.paused ? "Streak paused" : `Streak freezes: ${today.freezes} of 2`}</span>
+          <span className="block text-sm text-ink-muted">
+            {today.paused ? "Missed days won’t break your streak until you turn the pause off."
+              : today.freezesUsed > 0 ? "A freeze covered the day you missed, so your streak is safe."
+              : "If you miss a day, a freeze is used for you. Every 7 days in a row earns another."}
+          </span>
+          <span className="block text-sm text-ink-muted">{today.restDay >= 0 ? `Rest day: ${["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"][today.restDay]}.` : "No rest day set."} <Link href="/settings#learning" className="text-accent-ink underline">Change</Link></span>
+        </p>
       </div>
       <div className="mt-3 flex items-center gap-3 rounded-2xl border border-line p-4">
         <span className={cx("grid size-11 shrink-0 place-items-center rounded-xl", today.streak >= 7 ? "text-[#ffffff]" : "bg-surface-2 text-ink-muted")} style={today.streak >= 7 ? { background: "#f07a3c" } : undefined}><Icon name={today.streak >= 7 ? "check" : "lock"} size={22} /></span>

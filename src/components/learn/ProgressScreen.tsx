@@ -1,20 +1,20 @@
 "use client";
 
-import { useState } from "react";
 import { Button } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { Ring } from "@/components/ui/Ring";
 import { cx } from "@/lib/cx";
 import { profile } from "@/lib/mock/course";
-import { useCourse } from "@/lib/progressStore";
+import { setPrefs, useCourse } from "@/lib/progressStore";
 import { speak } from "@/lib/speak";
 import { Buddy } from "@/components/buddy/Buddy";
 import { AppPage, Chip, panel } from "./ui";
 
 export function ProgressScreen() {
-  const [streakOn, setStreakOn] = useState(true);
   const { progress, today, units } = useCourse();
+  const streakOn = today.showStreak;
+  const setStreakOn = (v: boolean) => setPrefs({ showStreak: v });
   const p = progress;
   const max = Math.max(...p.minutesByDay.map((d) => d.m));
   const done = units.filter((u) => u.status === "done");
