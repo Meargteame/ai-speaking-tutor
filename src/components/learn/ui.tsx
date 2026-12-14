@@ -2,7 +2,9 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { learner } from "@/lib/mock/data";
+import { useRouter } from "next/navigation";
+import { useAccount } from "@/lib/account";
+import { authClient } from "@/lib/auth-client";
 import { TabBar, pageClass, type NavKey } from "@/components/layout/AppNav";
 import { Buddy, type BuddyKind, type BuddyMood } from "@/components/buddy/Buddy";
 import { useCourse } from "@/lib/progressStore";
@@ -16,17 +18,17 @@ export const panel = "rounded-[24px] border-2 border-line bg-surface p-6 shadow-
 const sideItems: { key?: NavKey; href: string; clay?: ClayIconName; label: string }[] = [
   { key: "learn", href: "/course", clay: "target", label: "Learn" },
   { key: "review", href: "/review", clay: "book", label: "Review" },
-  { key: "talk", href: "/conversation", clay: "chat", label: "Talk" },
+  { key: "translate", href: "/translate", clay: "chat", label: "Translate" },
   { key: "progress", href: "/progress", clay: "chart", label: "Progress" },
-  { href: "/paywall", clay: "key", label: "Plans" },
   { key: "profile", href: "/profile", label: "Profile" },
 ];
 
 /** The learner's avatar: a soft peach disc with their initial. */
 export function Avatar({ size = 36 }: { size?: number }) {
+  const { name } = useAccount();
   return (
     <span aria-hidden="true" className="grid shrink-0 place-items-center rounded-full font-display text-ink" style={{ width: size, height: size, fontSize: size * 0.45, background: "linear-gradient(150deg, var(--color-pastel-peach), var(--color-pastel-peach-2))", boxShadow: "inset 0 0 0 1px rgb(0 0 0 / 0.08)" }}>
-      {learner.name.charAt(0)}
+      {name ? name.charAt(0).toUpperCase() : "?"}
     </span>
   );
 }
@@ -37,6 +39,8 @@ const itemClass = (on: boolean) => cx("flex h-14 w-full items-center gap-3 round
 function MoreMenu({ current }: { current: NavKey }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
+  const { signedIn } = useAccount();
+  const router = useRouter();
   useEffect(() => {
     if (!open) return;
     const down = (e: MouseEvent) => { if (!ref.current?.contains(e.target as Node)) setOpen(false); };
@@ -55,7 +59,11 @@ function MoreMenu({ current }: { current: NavKey }) {
         <div role="menu" className="absolute bottom-full left-0 z-30 mb-2 w-full rounded-2xl border border-line bg-surface p-2 shadow-float">
           <Link role="menuitem" href="/settings" className={row}><Icon name="settings" size={20} /> Settings</Link>
           <Link role="menuitem" href="/install" className={row}><Icon name="plus" size={20} /> Install the app</Link>
-          <Link role="menuitem" href="/" className={row}><Icon name="back" size={20} /> Log out</Link>
+          {signedIn ? (
+            <button type="button" role="menuitem" className={cx(row, "w-full")} onClick={async () => { await authClient.signOut(); setOpen(false); router.push("/"); }}><Icon name="back" size={20} /> Log out</button>
+          ) : (
+            <Link role="menuitem" href="/sign-up" className={row}><Icon name="user" size={20} /> Create an account</Link>
+          )}
         </div>
       )}
     </div>
@@ -78,11 +86,25 @@ function Sidebar({ current }: { current: NavKey }) {
         ))}
         <MoreMenu current={current} />
       </nav>
-      <Link href="/conversation" className="mt-auto flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
-        <Buddy kind="sunny" mood="talk" className="w-12 shrink-0" />
-        <span className="text-[14px]"><span className="block">Just want to chat?</span><span className="text-accent-ink">Talk with Maya</span></span>
-      </Link>
+      <AccountCard />
     </aside>
+  );
+}
+
+/** Bottom of the sidebar: who is signed in, or an invitation to save progress. */
+function AccountCard() {
+  const { signedIn, name, pending } = useAccount();
+  if (pending) return null;
+  return signedIn ? (
+    <Link href="/profile" className="mt-auto flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
+      <Avatar size={40} />
+      <span className="min-w-0 text-[14px]"><span className="block truncate">{name}</span><span className="text-accent-ink">Progress saved</span></span>
+    </Link>
+  ) : (
+    <Link href="/sign-up" className="mt-auto flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
+      <Buddy kind="sunny" mood="talk" className="w-12 shrink-0" />
+      <span className="text-[14px]"><span className="block">Learning as a guest</span><span className="text-accent-ink">Create a free account</span></span>
+    </Link>
   );
 }
 

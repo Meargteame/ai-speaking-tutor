@@ -1,11 +1,16 @@
 # speaking-tutor-ui
 
-UI and design-system **playground** for an AI speaking tutor. The prototype is
-mobile-first, responsive on desktop, and can be previewed as an installable PWA.
+Talkly, an AI speaking tutor. **V1** teaches Spanish to English speakers,
+level A1: three units of 4–5 lessons, each unit ending in a spoken
+checkpoint. Mobile-first, responsive on desktop, installable as a PWA.
 
-> This repo is a UI playground only. There's no backend, auth, database,
-> payments, real AI or voice APIs. Every screen runs on mock data and fake,
-> timed states so we can look at, compare and iterate on the design.
+What's real in V1: lessons with five practice types (choose the
+translation, complete the sentence, listen and choose, match pairs, repeat
+after the tutor), speech recognition with the browser's own recogniser,
+spaced review (missed phrases come back tomorrow, known ones later), streak
+and daily goal, an English → Spanish translator, accounts, guest limits
+(2 lessons) and the install prompt. Screens outside V1 (`/conversation`,
+`/paywall`, `/report`, `/welcome`, `/level-test`) are still mock data.
 
 ## Run it
 
@@ -14,9 +19,18 @@ npm install
 npm run dev          # http://localhost:3000
 ```
 
-Open **http://localhost:3000** for the landing page, then choose **Start free**
-to enter the clickable flow at `/onboarding`. The ⚙ dev corner links to every
-screen and the design-system gallery.
+**Setup** (once):
+
+1. `.env` needs `DATABASE_URL`, `BETTER_AUTH_SECRET` and `BETTER_AUTH_URL`.
+2. Create the tables: run `better-auth_migrations/*.sql`, then
+   `db/progress.sql`, against the database.
+3. The translator calls Claude: set `ANTHROPIC_API_KEY` in `.env` (or run
+   `ant auth login` on your own machine). Without it, everything else works
+   and the translator says it isn't set up.
+
+Speech recognition works best in Chrome and Edge, and needs an internet
+connection there. Where the browser can't listen (Firefox), lessons let you
+skip the speaking step and checkpoints let you type answers.
 
 Other scripts:
 

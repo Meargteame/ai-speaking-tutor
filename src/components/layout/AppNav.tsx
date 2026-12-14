@@ -10,12 +10,12 @@ import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { format } from "@/lib/i18n/format";
 import { learner, minutesToday } from "@/lib/mock/data";
 
-export type NavKey = "learn" | "review" | "talk" | "progress" | "profile" | "settings";
+export type NavKey = "learn" | "review" | "talk" | "translate" | "progress" | "profile" | "settings";
 
 const navItems: { key: NavKey; href: string; icon: IconName; label: string }[] = [
   { key: "learn", href: "/course", icon: "home", label: "Learn" },
   { key: "review", href: "/review", icon: "replay", label: "Review" },
-  { key: "talk", href: "/conversation", icon: "chat", label: "Talk" },
+  { key: "translate", href: "/translate", icon: "chat", label: "Translate" },
   { key: "progress", href: "/progress", icon: "chart", label: "Progress" },
 ];
 

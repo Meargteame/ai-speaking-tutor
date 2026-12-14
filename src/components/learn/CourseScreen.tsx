@@ -8,7 +8,9 @@ import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon, type IconName } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { course, type Unit } from "@/lib/mock/course";
-import { dismissFreezeNote, useCourse } from "@/lib/progressStore";
+import { GUEST_LESSON_LIMIT, useCourse } from "@/lib/progressStore";
+import { useAccount } from "@/lib/account";
+import { InstallCard } from "./gates";
 import { AppPage, panel } from "./ui";
 
 const unitColour = ["#997cf0", "#14816e", "#cf4a22", "#7a45e8", "#c93358"];
@@ -20,7 +22,9 @@ const glyphs: IconName[] = ["sparkle", "mic", "chat", "hint"];
 type NodeState = "done" | "current" | "todo" | "locked";
 
 export function CourseScreen() {
-  const { units, onboarded } = useCourse();
+  const { units, onboarded, lessonsFinished } = useCourse();
+  const { signedIn, pending } = useAccount();
+  const guestOut = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT;
   // Start where the learner is: the current unit first, then what comes next, finished units last.
   const ordered = [...units.filter((u) => u.status === "current"), ...units.filter((u) => u.status === "locked")];
   const finished = units.filter((u) => u.status === "done");
@@ -34,6 +38,16 @@ export function CourseScreen() {
             <p className="mt-1">Tell Maya your goal and how much time you have. It takes about 2 minutes.</p>
           </div>
           <Link href="/onboarding" className={buttonClasses("primary", "xl")}>Set it up</Link>
+        </section>
+      )}
+      {guestOut && (
+        <section className="mb-8 flex flex-wrap items-center gap-4 rounded-[28px] border-2 border-line px-5 py-4 shadow-[0_4px_0_var(--color-line)]" style={{ background: "linear-gradient(120deg, var(--tint-lilac), var(--tint-blue))" }}>
+          <Buddy kind="maya" mood="grin" pose="wave" className="w-24 shrink-0" />
+          <div className="min-w-[12rem] flex-1">
+            <h2 className="font-display text-3xl leading-tight">Keep your progress</h2>
+            <p className="mt-1">You’ve used your {GUEST_LESSON_LIMIT} free lessons. Create a free account to carry on.</p>
+          </div>
+          <Link href="/sign-up?next=/course" className={buttonClasses("primary", "xl")}>Create account</Link>
         </section>
       )}
       {ordered.length === 0 && (
@@ -86,10 +100,7 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
       </header>
 
       {locked && (
-        <div className="mt-8 flex flex-col items-center gap-2 text-center">
-          <Link href="/onboarding" className="rounded-xl border border-line bg-surface px-5 py-2 text-[14px] uppercase tracking-[0.06em] text-accent-ink" style={{ boxShadow: "0 3px 0 var(--color-line)" }}>Jump here</Link>
-          <p className="max-w-[30ch] text-ink-muted">{u.goal}</p>
-        </div>
+        <p className="mx-auto mt-8 max-w-[30ch] text-center text-ink-muted">{u.goal}</p>
       )}
 
       <ol className="mt-20 flex flex-col items-center gap-3 pb-4">
@@ -155,7 +166,7 @@ function PathNode({ state, check, label, index, glyph, preview, colour, shade }:
 }
 
 function Rail() {
-  const { today, current, next } = useCourse();
+  const { today, current, next, lessonsFinished } = useCourse();
   const quests = [
     { icon: "mic" as const, t: `Speak for ${today.goal} minutes`, v: Math.min(today.minutes, today.goal), max: today.goal },
     { icon: "book" as const, t: "Do your daily review", v: today.reviewed > 0 ? 1 : 0, max: 1 },
@@ -165,14 +176,7 @@ function Rail() {
     <div className="grid gap-4">
       <StatsBar />
 
-      <section className={cx(panel, "p-5")} style={{ background: "var(--color-primary-soft)" }}>
-        <div className="flex items-center gap-3">
-          <h2 className="font-display text-xl">Try Plus free</h2>
-          <Buddy kind="maya" mood="talk" pose="wave" className="ml-auto w-16" />
-        </div>
-        <p className="mt-1 text-ink">More speaking minutes, personal practice and no daily limit.</p>
-        <Link href="/paywall" className={cx(buttonClasses("primary", "xl", true), "mt-4")}>Start my free week</Link>
-      </section>
+      {lessonsFinished >= 1 && <InstallCard />}
 
       {current && next && (
         <section className={cx(panel, "p-5")} aria-labelledby="unlock">
@@ -188,7 +192,7 @@ function Rail() {
         <h2 className="font-display text-xl">Daily review</h2>
         <div className="mt-3 flex items-center gap-4">
           <ClayIcon name="book" size={48} />
-          <p className="text-ink-muted">{today.dueReview > 0 ? `${today.dueReview} phrases are due before you forget them.` : "All caught up. Your next phrases arrive tomorrow."}</p>
+          <p className="text-ink-muted">{today.dueReview > 0 ? `${today.dueReview} phrase${today.dueReview > 1 ? "s are" : " is"} due today.` : lessonsFinished ? "All caught up. More phrases come back soon." : "Finish a lesson and its phrases come back here."}</p>
         </div>
         <Link href="/review" className={cx(buttonClasses("secondary", "lg", true), "mt-4")}>Start review</Link>
       </section>
@@ -272,18 +276,18 @@ function StatsBar() {
       <div className="flex items-center justify-between gap-1" role="group" aria-label="Your stats">
         <Stat open={open} setOpen={setOpen} k="lang" label={`Course: ${course.language}`}><FlagTile /></Stat>
         {today.showStreak && <Stat open={open} setOpen={setOpen} k="streak" label={`${today.streak} day streak`}><ClayIcon name="flame" size={40} className={today.practisedToday ? "animate-flicker" : undefined} /><span className="text-lg text-[#c05a10]">{today.streak}</span></Stat>}
-        <Stat open={open} setOpen={setOpen} k="min" label={`${today.goal - today.minutes} minutes left today`}><ClayIcon name="mic" size={40} /><span className="text-lg text-accent-ink">{today.goal - today.minutes}</span></Stat>
-        <Stat open={open} setOpen={setOpen} k="book" label={`${progress.phrasesMastered} phrases mastered`}><ClayIcon name="book" size={40} /><span className="text-lg text-success">{progress.phrasesMastered}</span></Stat>
+        <Stat open={open} setOpen={setOpen} k="min" label={`${today.minutes} of ${today.goal} minutes today`}><ClayIcon name="mic" size={40} /><span className="text-lg text-accent-ink">{today.minutes}/{today.goal}</span></Stat>
+        <Stat open={open} setOpen={setOpen} k="book" label={`${progress.phrasesLearned} phrases learned`}><ClayIcon name="book" size={40} /><span className="text-lg text-success">{progress.phrasesLearned}</span></Stat>
       </div>
 
       {open === "lang" && (
         <div className={pop} role="dialog" aria-label="My courses">
           <p className="text-[13px] uppercase tracking-[0.08em] text-ink-muted">My courses</p>
           <div className="mt-3 flex items-center gap-3 rounded-xl bg-primary-soft p-3 ring-1 ring-primary"><FlagTile w={40} /><span className="text-accent-ink">{course.language}</span><Icon name="check" size={18} className="ml-auto text-accent-ink" strokeWidth={2.75} /></div>
-          <Link href="/onboarding" className="mt-2 flex items-center gap-3 rounded-xl p-3 hover:bg-surface-2">
-            <span className="grid size-10 place-items-center rounded-lg border border-control text-ink-muted"><Icon name="plus" size={20} /></span>
-            <span><span className="block">Add a new course</span><span className="block text-sm text-ink-muted">French and German are coming soon</span></span>
-          </Link>
+          <p className="mt-2 flex items-center gap-3 rounded-xl p-3 text-ink-muted">
+            <span className="grid size-10 place-items-center rounded-lg border border-control"><Icon name="plus" size={20} /></span>
+            More languages are coming soon
+          </p>
         </div>
       )}
 
@@ -291,17 +295,17 @@ function StatsBar() {
 
       {open === "min" && (
         <div className={pop} role="dialog" aria-label="Speaking minutes">
-          <h3 className="font-display text-2xl">{today.goal - today.minutes} minutes left today</h3>
-          <p className="mt-1 text-ink-muted">You have spoken {today.minutes} of {today.goal} minutes. A little each day is enough.</p>
-          <div className="mt-4 h-3.5 overflow-hidden rounded-full bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${(today.minutes / today.goal) * 100}%` }} /></div>
+          <h3 className="font-display text-2xl">{today.minutes >= today.goal ? "Daily goal reached!" : `${today.goal - today.minutes} minutes to your goal`}</h3>
+          <p className="mt-1 text-ink-muted">You have practised {today.minutes} of {today.goal} minutes today. A little each day is enough.</p>
+          <div className="mt-4 h-3.5 overflow-hidden rounded-full bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${Math.min(100, (today.minutes / today.goal) * 100)}%` }} /></div>
           <Link href="/lesson" className={cx(buttonClasses("primary", "lg", true), "mt-4")}>Keep going</Link>
         </div>
       )}
 
       {open === "book" && (
         <div className={pop} role="dialog" aria-label="Phrases mastered">
-          <h3 className="font-display text-2xl">{progress.phrasesMastered} phrases mastered</h3>
-          <p className="mt-1 text-ink-muted">{today.dueReview} are due for review today, before you forget them.</p>
+          <h3 className="font-display text-2xl">{progress.phrasesLearned} phrases learned</h3>
+          <p className="mt-1 text-ink-muted">{progress.phrasesMastered} well known. {today.dueReview} due for review today.</p>
           <Link href="/review" className={cx(buttonClasses("secondary", "lg", true), "mt-4")}>Start review</Link>
         </div>
       )}
@@ -311,13 +315,12 @@ function StatsBar() {
 
 function StreakPanel({ className }: { className: string }) {
   const { today, days } = useCourse();
-  useEffect(() => () => dismissFreezeNote(), []); // the "freeze used" note shows once
   return (
     <div className={className} role="dialog" aria-label="Your streak">
       <div className="flex items-start justify-between gap-3">
         <div>
           <h3 className="font-display text-3xl text-[#c05a10]">{today.streak} day streak</h3>
-          <p className="mt-1 text-ink">{today.practisedToday ? "You practised today. Nice work!" : "Do a lesson today to keep it going."}</p>
+          <p className="mt-1 text-ink">{today.practisedToday ? "You practised today. Nice work!" : today.streak ? "Do a lesson today to keep it going." : "Do a lesson today to start one."}</p>
         </div>
         <ClayIcon name="flame" size={64} />
       </div>
@@ -326,7 +329,7 @@ function StreakPanel({ className }: { className: string }) {
           <li key={i} className="grid justify-items-center gap-1.5">
             <span className={cx("text-sm", d.today ? "text-accent-ink" : "text-ink-muted")}>{d.letter}</span>
             <span className="grid size-8 place-items-center rounded-full" style={{ background: d.ok ? "#f07a3c" : "var(--color-surface)", boxShadow: d.today ? "0 0 0 2px var(--color-primary)" : "inset 0 0 0 1px var(--color-control)" }}>
-              {d.ok ? <Icon name="check" size={16} strokeWidth={3} className="text-[#ffffff]" /> : d.today ? null : <span className="text-[11px] text-ink-muted">skip</span>}
+              {d.ok ? <Icon name="check" size={16} strokeWidth={3} className="text-[#ffffff]" /> : null}
             </span>
           </li>
         ))}
@@ -337,7 +340,7 @@ function StreakPanel({ className }: { className: string }) {
           <span className="block">{today.paused ? "Streak paused" : `Streak freezes: ${today.freezes} of 2`}</span>
           <span className="block text-sm text-ink-muted">
             {today.paused ? "Missed days won’t break your streak until you turn the pause off."
-              : today.freezesUsed > 0 ? "A freeze covered the day you missed, so your streak is safe."
+              : today.freezeCovers > 0 ? `You missed ${today.freezeCovers} day${today.freezeCovers === 1 ? "" : "s"}. A freeze keeps your streak safe once you practise.`
               : "If you miss a day, a freeze is used for you. Every 7 days in a row earns another."}
           </span>
           <span className="block text-sm text-ink-muted">{today.restDay >= 0 ? `Rest day: ${["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"][today.restDay]}.` : "No rest day set."} <Link href="/settings#learning" className="text-accent-ink underline">Change</Link></span>

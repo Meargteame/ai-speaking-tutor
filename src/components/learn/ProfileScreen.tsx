@@ -6,19 +6,20 @@ import { buttonClasses } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { course, profile } from "@/lib/mock/course";
+import { course } from "@/lib/mock/course";
+import { useAccount } from "@/lib/account";
 import { useCourse } from "@/lib/progressStore";
-import { learner } from "@/lib/mock/data";
 import { AppPage, Avatar, Chip, panel } from "./ui";
 
 /** The learner's page: who they are, what they have done, what they are working on. */
 export function ProfileScreen() {
   const { units, progress, today, goal } = useCourse();
+  const { name, signedIn } = useAccount();
   const done = units.filter((u) => u.status === "done");
   const stats = [
     { icon: "flame" as const, n: `${progress.streak}`, l: "day streak" },
-    { icon: "mic" as const, n: `${progress.minutesSpoken}`, l: "minutes spoken" },
-    { icon: "book" as const, n: `${progress.phrasesMastered}`, l: "phrases mastered" },
+    { icon: "mic" as const, n: `${progress.minutesSpoken}`, l: "minutes practised" },
+    { icon: "book" as const, n: `${progress.phrasesLearned}`, l: "phrases learned" },
     { icon: "target" as const, n: `${progress.checkpointsPassed}`, l: "checkpoints passed" },
   ];
   return (
@@ -28,8 +29,8 @@ export function ProfileScreen() {
         <div className="relative flex flex-wrap items-center gap-6">
           <Avatar size={104} />
           <div className="min-w-[15rem] flex-1">
-            <h1 id="who" className="font-display text-4xl tracking-[-0.02em]">{learner.name}</h1>
-            <p className="mt-1 text-ink-muted">Learning {course.language} · {course.level} beginner · joined November 2026</p>
+            <h1 id="who" className="font-display text-4xl tracking-[-0.02em]">{name ?? "Guest"}</h1>
+            <p className="mt-1 text-ink-muted">Learning {course.language} · {course.level} beginner{signedIn ? "" : " · progress saved on this device only"}</p>
             <div className="mt-3 flex flex-wrap gap-2">
               <Chip tone="blue">Goal: {goal === "abroad" ? "Moving abroad" : goal === "exam" ? "An exam" : goal.charAt(0).toUpperCase() + goal.slice(1)}</Chip>
               <Chip>{today.goal} minutes a day</Chip>
@@ -64,13 +65,9 @@ export function ProfileScreen() {
         </section>
 
         <section className={cx(panel, "relative overflow-hidden lg:col-span-5")} aria-labelledby="mem" style={{ background: "var(--color-primary-soft)" }}>
-          <h2 id="mem" className="font-display text-2xl">What Maya remembers</h2>
-          <p className="mt-1 max-w-[70%] text-ink">Maya uses this to choose what to practise with you next.</p>
-          <ul className="mt-4 grid max-w-[75%] gap-2">
-            {profile.slice(1, 4).map((r) => (
-              <li key={r.field} className="rounded-xl bg-surface px-3 py-2"><span className="block text-sm text-ink-muted">{r.field}</span>{r.example}</li>
-            ))}
-          </ul>
+          <h2 id="mem" className="font-display text-2xl">Your review</h2>
+          <p className="mt-1 max-w-[70%] text-ink">{today.dueReview ? `${today.dueReview} phrase${today.dueReview > 1 ? "s are" : " is"} due today.` : progress.phrasesLearned ? "Nothing due today. Phrases come back just before you’d forget them." : "Finish a lesson and its phrases arrive here."}</p>
+          <Link href="/review" className={cx(buttonClasses("primary", "lg"), "mt-4")}>Open review</Link>
           <div style={{ position: "absolute", right: 8, bottom: 0, width: 96 }}><Buddy kind="maya" mood="smile" pose="wave" /></div>
         </section>
       </div>
