@@ -140,12 +140,12 @@ function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: n
 function Learn({ c, first, onDone }: { c: LessonContent; first: boolean; onDone: () => void }) {
   return (
     <section>
-      <Coach say={first ? "¡Hola! Let’s learn your first Spanish phrases. Tap any word to hear it." : "Here are today’s new phrases. Tap any word to hear it!"} kind="sunny" mood="talk" pose="cheer" tone="var(--tint-peach)" />
+      <Coach say={first ? "¡Hola! Let’s learn your first Spanish phrases. Tap any word to hear it." : "Here are today’s new phrases. Tap any word to hear it!"} kind="sunny" mood="talk" pose="cheer" />
       <h1 className="mt-6 font-display text-3xl">New phrases</h1>
       <p className="mt-1 text-ink-muted">Learn whole phrases, not single words.</p>
       <ul className="mt-6 grid gap-3">
         {c.phrases.map((p, n) => (
-          <li key={p.es} className={cx(panel, "flex flex-wrap items-center justify-between gap-3 p-5")} style={{ background: ["var(--tint-blue)", "var(--tint-peach)", "var(--tint-green)", "var(--tint-pink)", "var(--tint-lilac)", "var(--tint-yellow)"][n % 6] }}>
+          <li key={p.es} className={cx(panel, "flex flex-wrap items-center justify-between gap-3 p-5")}>
             <div>
               <p lang="es" className="flex flex-wrap gap-x-1.5 font-display text-2xl text-accent-ink">
                 {p.es.split(" ").map((w, i) => (
@@ -256,7 +256,7 @@ function Speak({ c, onProgress, onSaid, onDone }: { c: LessonContent; onProgress
 
   return (
     <section>
-      <Coach say={!result ? "Your turn! Say it out loud." : finished ? "Nice work!" : "Have another go."} kind="pip" mood={!result ? "listen" : "grin"} pose={finished ? "cheer" : "wave"} tone="var(--tint-green)" />
+      <Coach say={!result ? "Your turn! Say it out loud." : finished ? "Nice work!" : "Have another go."} kind="pip" mood={!result ? "listen" : "grin"} pose={finished ? "cheer" : "wave"} />
       <h1 className="mt-6 font-display text-3xl">Now say it</h1>
       <p className="mt-1 text-ink-muted">Repeat after Maya. Mistakes are welcome here.</p>
       <div className={cx(panel, "mt-6 text-center")}>
@@ -313,9 +313,9 @@ function WrapUp({ c, said, missed, unitId, idx, total, title, nextTitle, started
   const guestDone = !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT;
   const nPhrases = c.phrases.length;
   const stats = [
-    { label: "New phrases", value: `${nPhrases}`, icon: "book" as const, tone: "var(--color-accent-ink)", bg: "var(--tint-lilac)" },
-    { label: said !== null ? "Said" : "First try", value: said !== null ? `${said}%` : `${nPhrases - missed.length}/${nPhrases}`, icon: said !== null ? ("mic" as const) : ("target" as const), tone: "var(--color-success)", bg: "var(--tint-green)" },
-    { label: "Streak", value: `${today.streak}`, icon: "flame" as const, tone: "#c2410c", bg: "var(--tint-peach)" },
+    { label: "New phrases", value: `${nPhrases}`, icon: "book" as const, tone: "var(--color-accent-ink)", bg: "var(--color-surface)" },
+    { label: said !== null ? "Said" : "First try", value: said !== null ? `${said}%` : `${nPhrases - missed.length}/${nPhrases}`, icon: said !== null ? ("mic" as const) : ("target" as const), tone: "var(--color-success)", bg: "var(--color-surface)" },
+    { label: "Streak", value: `${today.streak}`, icon: "flame" as const, tone: "#c2410c", bg: "var(--color-surface)" },
   ];
   return (
     <div className="flex h-dvh flex-col overflow-hidden bg-bg">

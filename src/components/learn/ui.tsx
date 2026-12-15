@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import { useAccount } from "@/lib/account";
+import { usePremium } from "@/lib/premium";
 import { authClient } from "@/lib/auth-client";
 import { TabBar, pageClass, type NavKey } from "@/components/layout/AppNav";
 import { Buddy, type BuddyKind, type BuddyMood } from "@/components/buddy/Buddy";
@@ -20,7 +21,7 @@ const sideItems: { key?: NavKey; href: string; clay?: ClayIconName; label: strin
   { key: "review", href: "/review", clay: "book", label: "Review" },
   { key: "translate", href: "/translate", clay: "chat", label: "Translate" },
   { key: "progress", href: "/progress", clay: "chart", label: "Progress" },
-  { key: "profile", href: "/profile", label: "Profile" },
+  { key: "profile", href: "/profile", clay: "profile", label: "Profile" },
 ];
 
 /** The learner's avatar: a soft peach disc with their initial. */
@@ -53,16 +54,20 @@ function MoreMenu({ current }: { current: NavKey }) {
   return (
     <div ref={ref} className="relative">
       <button type="button" aria-expanded={open} aria-haspopup="menu" onClick={() => setOpen(!open)} className={itemClass(open || current === "settings")}>
-        <span className="grid size-9 shrink-0 place-items-center rounded-full text-[#ffffff]" style={{ background: "#8b5cf6" }}><Icon name="menu" size={18} /></span> More
+        <ClayIcon name="more" size={36} /> More
       </button>
       {open && (
         <div role="menu" className="absolute bottom-full left-0 z-30 mb-2 w-full rounded-2xl border border-line bg-surface p-2 shadow-float">
-          <Link role="menuitem" href="/settings" className={row}><Icon name="settings" size={20} /> Settings</Link>
-          <Link role="menuitem" href="/install" className={row}><Icon name="plus" size={20} /> Install the app</Link>
+          <Link role="menuitem" href="/story" className={row}><ClayIcon name="book" size={32} /> Stories</Link>
+          <Link role="menuitem" href="/free-talk" className={row}><ClayIcon name="chat" size={32} /> Free talk</Link>
+          <Link role="menuitem" href="/friends" className={row}><ClayIcon name="profile" size={32} /> Friends</Link>
+          <Link role="menuitem" href="/sound-clinic" className={row}><ClayIcon name="headphones" size={32} /> Sound clinic</Link>
+          <Link role="menuitem" href="/settings" className={row}><ClayIcon name="settings" size={32} /> Settings</Link>
+          <Link role="menuitem" href="/install" className={row}><ClayIcon name="install" size={32} /> Install the app</Link>
           {signedIn ? (
-            <button type="button" role="menuitem" className={cx(row, "w-full")} onClick={async () => { await authClient.signOut(); setOpen(false); router.push("/"); }}><Icon name="back" size={20} /> Log out</button>
+            <button type="button" role="menuitem" className={cx(row, "w-full")} onClick={async () => { await authClient.signOut(); setOpen(false); router.push("/"); }}><ClayIcon name="logout" size={32} /> Log out</button>
           ) : (
-            <Link role="menuitem" href="/sign-up" className={row}><Icon name="user" size={20} /> Create an account</Link>
+            <Link role="menuitem" href="/sign-up" className={row}><ClayIcon name="profile" size={32} /> Create an account</Link>
           )}
         </div>
       )}
@@ -94,11 +99,12 @@ function Sidebar({ current }: { current: NavKey }) {
 /** Bottom of the sidebar: who is signed in, or an invitation to save progress. */
 function AccountCard() {
   const { signedIn, name, pending } = useAccount();
+  const premium = usePremium();
   if (pending) return null;
   return signedIn ? (
     <Link href="/profile" className="mt-auto flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
-      <Avatar size={40} />
-      <span className="min-w-0 text-[14px]"><span className="block truncate">{name}</span><span className="text-accent-ink">Progress saved</span></span>
+      <ClayIcon name="profile" size={40} />
+      <span className="min-w-0 text-[14px]"><span className="block truncate">{name}</span>{premium ? <span className="inline-flex items-center gap-1 rounded-full bg-warning-soft px-2 py-0.5 text-xs font-bold text-warning">★ Premium</span> : <span className="text-accent-ink">Progress saved</span>}</span>
     </Link>
   ) : (
     <Link href="/sign-up" className="mt-auto flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
@@ -128,7 +134,7 @@ function PhoneTop() {
 }
 
 /** Maya (or a friend) says something. A speech bubble beside a small mascot. */
-export function Coach({ say, kind = "maya", mood = "smile", pose = "wave", tone = "var(--tint-blue)" }: { say: ReactNode; kind?: BuddyKind; mood?: BuddyMood; pose?: "wave" | "cheer" | "rest"; tone?: string }) {
+export function Coach({ say, kind = "maya", mood = "smile", pose = "wave", tone = "var(--color-surface)" }: { say: ReactNode; kind?: BuddyKind; mood?: BuddyMood; pose?: "wave" | "cheer" | "rest"; tone?: string }) {
   return (
     <div className="flex items-end gap-3">
       <Buddy kind={kind} mood={mood} pose={pose} className="w-20 shrink-0 sm:w-24" />
@@ -171,15 +177,15 @@ export function PageTitle({ eyebrow, title, note, action }: { eyebrow?: string; 
 }
 
 /** A page header with a mascot: a coloured card, a big title and a friendly line. */
-export function Banner({ title, note, kind = "maya", mood = "smile", pose = "wave", from = "var(--tint-blue)", to = "var(--tint-peach)", action }: { title: string; note?: string; kind?: BuddyKind; mood?: BuddyMood; pose?: "wave" | "cheer" | "rest"; from?: string; to?: string; action?: ReactNode }) {
+export function Banner({ title, note, kind = "maya", mood = "smile", pose = "wave", action }: { title: string; note?: string; kind?: BuddyKind; mood?: BuddyMood; pose?: "wave" | "cheer" | "rest"; action?: ReactNode }) {
   return (
-    <section className="flex flex-wrap items-center gap-5 overflow-hidden rounded-[28px] border-2 border-line px-6 py-4 shadow-[0_4px_0_var(--color-line)]" style={{ background: `linear-gradient(120deg, ${from}, ${to})` }}>
-      <Buddy kind={kind} mood={mood} pose={pose} className="w-24 shrink-0 sm:w-32" />
-      <div className="min-w-[14rem] flex-1">
-        <h1 className="font-display text-4xl leading-[1.05] text-balance sm:text-5xl">{title}</h1>
-        {note && <p className="mt-2 max-w-[40rem] text-lg">{note}</p>}
+    <section className="relative min-h-32 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-7 py-6 pr-36 sm:pr-48">
+      <div className="absolute -right-3 -bottom-4 w-32 sm:w-40">
+        <Buddy kind={kind} mood={mood} pose={pose} className="w-full" />
       </div>
-      {action}
+      <h1 className="font-display text-4xl leading-tight text-balance">{title}</h1>
+      {note && <p className="mt-1 max-w-[34rem] text-lg opacity-90">{note}</p>}
+      {action && <div className="mt-3">{action}</div>}
     </section>
   );
 }

@@ -80,7 +80,7 @@ export function AppHeader({ current }: { current?: NavKey }) {
 }
 
 /** Phone and tablet nav: a full-width bar with clay icons. The current place sits in a solid tile; the rest are quiet. */
-const tabIcons: Record<string, ClayIconName> = { learn: "target", review: "book", talk: "chat", progress: "chart" };
+const tabIcons: Partial<Record<NavKey, ClayIconName>> = { learn: "target", review: "book", talk: "chat", translate: "chat", progress: "chart" };
 export function TabBar({ current }: { current?: NavKey }) {
   const { t } = useLocale();
   return (
@@ -99,7 +99,7 @@ export function TabBar({ current }: { current?: NavKey }) {
                 className="group flex flex-col items-center gap-0.5 py-1 font-display text-[12px] font-bold tracking-[0.06em] uppercase"
               >
                 <span className={cx("grid size-12 place-items-center rounded-2xl border-2 transition-[background-color,border-color,transform] duration-fast group-active:scale-95", on ? "border-primary bg-primary-soft" : "border-transparent group-hover:bg-surface-2")}>
-                  <ClayIcon name={tabIcons[item.key]} size={34} className={on ? undefined : "opacity-55 grayscale"} />
+                  <ClayIcon name={tabIcons[item.key] ?? "target"} size={34} className={on ? undefined : "opacity-55 grayscale"} />
                 </span>
                 <span className={on ? "text-accent-ink" : "text-ink-muted"}>{item.label}</span>
               </Link>

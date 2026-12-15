@@ -46,7 +46,7 @@ export function ReviewScreen() {
 
   return (
     <AppPage current="review" wide>
-      <Banner title="Daily review" kind="momo" mood="think" pose="wave" from="var(--tint-lilac)" to="var(--tint-blue)" note="Phrases you missed come back tomorrow. The ones you know come back later, just before you would forget them." action={deck && !finished ? <Chip tone="blue">{i} of {deck.length} done</Chip> : undefined} />
+      <Banner title="Daily review" kind="momo" mood="think" pose="wave" note="Phrases you missed come back tomorrow. The ones you know come back later, just before you would forget them." action={deck && !finished ? <Chip tone="blue">{i} of {deck.length} done</Chip> : undefined} />
       <div className="mx-auto mt-8 grid max-w-[720px] gap-4">
         {!today ? (
           <p className="text-center text-ink-muted">Loading your phrases…</p>

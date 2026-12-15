@@ -9,7 +9,9 @@ import { cx } from "@/lib/cx";
 import { localeNames, locales, type Locale } from "@/lib/i18n";
 import { useRouter } from "next/navigation";
 import { useAccount } from "@/lib/account";
+import { usePremium } from "@/lib/premium";
 import { authClient } from "@/lib/auth-client";
+import { forgetAll, forgetFact, useFacts } from "@/lib/memory";
 import { resetProgress, setPaused, setPrefs, useSaved } from "@/lib/progressStore";
 import { AppPage, Banner, panel } from "./ui";
 
@@ -51,20 +53,33 @@ function Segmented<T extends string | number>({ value, options, onChange, label 
   );
 }
 
+/** A wrapped row of pill buttons: pick one. Replaces dropdowns, so every option is visible at a glance. */
+function Chips<T extends string | number>({ value, options, onChange, label }: { value: T; options: { v: T; l: string }[]; onChange: (v: T) => void; label: string }) {
+  return (
+    <div role="radiogroup" aria-label={label} className="flex w-full flex-wrap gap-2">
+      {options.map((o) => (
+        <button key={String(o.v)} type="button" role="radio" aria-checked={value === o.v} onClick={() => onChange(o.v)} className={cx("h-11 rounded-full border-2 px-5 font-bold transition-colors duration-fast", value === o.v ? "border-primary bg-primary text-on-primary" : "border-line bg-surface text-ink-muted hover:bg-surface-2 hover:text-ink")}>{o.l}</button>
+      ))}
+    </div>
+  );
+}
+
 const field = "h-12 rounded-xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary";
 
 export function SettingsScreen() {
   const { theme, setTheme } = useTheme();
   const { locale, setLocale } = useLocale();
   const { user, signedIn, pending } = useAccount();
+  const premium = usePremium();
   const router = useRouter();
   const saved = useSaved();
+  const facts = useFacts();
   const [didReset, setDidReset] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
 
   return (
     <AppPage current="settings" wide>
-      <Banner title="Make it yours" kind="sunny" mood="smile" pose="wave" from="var(--tint-peach)" to="var(--tint-pink)" note={signedIn ? "Changes save as you make them, to your account." : "Changes save as you make them, on this device."} />
+      <Banner title="Make it yours" kind="sunny" mood="smile" pose="wave" note={signedIn ? "Changes save as you make them, to your account." : "Changes save as you make them, on this device."} />
       <div className="mt-8 grid gap-6 lg:grid-cols-[180px_1fr]">
         <nav aria-label="Settings sections" className="hidden lg:block">
           <ul className="sticky top-8 grid gap-1">
@@ -80,6 +95,7 @@ export function SettingsScreen() {
             {pending ? <p className="text-ink-muted">Loading…</p> : signedIn && user ? (
               <>
                 <Row label="Name"><span className="text-lg">{user.name}</span></Row>
+                <Row label="Plan"><span className={premium ? "inline-flex items-center gap-1 rounded-full bg-warning-soft px-3 py-1 font-bold text-warning" : "text-lg text-ink-muted"}>{premium ? "★ Premium" : "Free"}</span></Row>
                 <Row label="Email" hint="Used to sign in"><span className="text-lg">{user.email}</span></Row>
                 <Row label="Log out" hint="Your progress stays saved in your account"><Button variant="secondary" size="lg" onClick={async () => { await authClient.signOut(); router.push("/"); }}>Log out</Button></Row>
               </>
@@ -96,19 +112,14 @@ export function SettingsScreen() {
           <section id="learning" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-learning">
             <h2 id="h-learning" className="mb-4 font-display text-2xl">Learning</h2>
             <Row label="Course" hint="Spanish · A1 beginner · you speak English. More languages are coming."><span className="text-ink-muted">Spanish</span></Row>
-            <Row label="Goal" hint="Why you’re learning">
-              <select aria-label="Goal" value={saved.goal} onChange={(e) => setPrefs({ goal: e.target.value })} className={field}>
-                {[["travel", "Travel"], ["work", "Work"], ["exam", "An exam"], ["abroad", "Moving abroad"], ["family", "Family"], ["school", "School"]].map(([v, l]) => <option key={v} value={v}>{l}</option>)}
-              </select>
+            <Row label="Goal" hint="Why you’re learning" stack>
+              <Chips label="Goal" value={saved.goal} onChange={(g) => setPrefs({ goal: g })} options={[["travel", "Travel"], ["work", "Work"], ["exam", "An exam"], ["abroad", "Moving abroad"], ["family", "Family"], ["school", "School"]].map(([v, l]) => ({ v, l }))} />
             </Row>
             <Row label="Daily goal" hint="A little each day beats a lot once a week">
               <Segmented label="Daily goal" value={saved.dailyGoal} onChange={(m) => setPrefs({ dailyGoal: m })} options={[{ v: 5, l: "5 min" }, { v: 10, l: "10 min" }, { v: 15, l: "15 min" }]} />
             </Row>
-            <Row label="Rest day" hint="One day a week that never breaks your streak">
-              <select aria-label="Rest day" value={saved.restDay} onChange={(e) => setPrefs({ restDay: Number(e.target.value) })} className={field}>
-                <option value={-1}>No rest day</option>
-                {["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"].map((d, i) => <option key={d} value={i}>{d}</option>)}
-              </select>
+            <Row label="Rest day" hint="One day a week that never breaks your streak" stack>
+              <Chips label="Rest day" value={saved.restDay} onChange={(d) => setPrefs({ restDay: d })} options={[{ v: -1, l: "None" }, ...["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].map((l, v) => ({ v, l }))]} />
             </Row>
             <Row label="Pause my streak" hint="Away or unwell? While this is on, missed days never break your streak."><Switch on={saved.paused} onChange={setPaused} label="Pause my streak" /></Row>
             <Row label="Show my streak" hint="Turn it off if streaks add pressure. Your daily goal stays."><Switch on={saved.showStreak} onChange={(v) => setPrefs({ showStreak: v })} label="Show my streak" /></Row>
@@ -124,11 +135,27 @@ export function SettingsScreen() {
             <Row label="Theme">
               <Segmented label="Theme" value={theme} onChange={setTheme} options={[{ v: "light", l: "Light" }, { v: "dark", l: "Dark" }]} />
             </Row>
-            <Row label="App language" hint="The language of buttons and menus">
-              <select aria-label="App language" value={locale} onChange={(e) => setLocale(e.target.value as Locale)} className={field}>
-                {locales.map((l) => <option key={l} value={l}>{localeNames[l]}</option>)}
-              </select>
+            <Row label="App language" hint="The language of buttons and menus" stack>
+              <Chips label="App language" value={locale} onChange={(l) => setLocale(l as Locale)} options={locales.map((l) => ({ v: l as string, l: localeNames[l] }))} />
             </Row>
+          </section>
+
+          <section id="memory" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-memory">
+            <h2 id="h-memory" className="mb-1 font-display text-2xl">What Lucía remembers</h2>
+            <p className="mb-4 text-ink-muted">Small things you mention in a checkpoint, so she can ask about them next time. They stay on this device.</p>
+            {facts.length === 0 ? <p className="text-ink-muted">Nothing yet.</p> : (
+              <>
+                <ul className="flex flex-wrap gap-2">
+                  {facts.map((f) => (
+                    <li key={f} className="flex items-center gap-2 rounded-full bg-surface-2 py-1.5 pl-4 pr-2">
+                      {f}
+                      <button type="button" aria-label={`Forget: ${f}`} onClick={() => forgetFact(f)} className="grid size-8 place-items-center rounded-full hover:bg-primary-soft">✕</button>
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-4"><Button variant="secondary" size="lg" onClick={forgetAll}>Forget everything</Button></div>
+              </>
+            )}
           </section>
 
           <section id="progress" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-progress">

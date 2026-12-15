@@ -7,11 +7,12 @@ import { Ring } from "@/components/ui/Ring";
 import { cx } from "@/lib/cx";
 import { setPrefs, useCourse, useSaved } from "@/lib/progressStore";
 import { speak } from "@/lib/speak";
-import { Buddy } from "@/components/buddy/Buddy";
-import { AppPage, Chip, panel } from "./ui";
+import { levelOf } from "@/lib/level";
+import { ShareCard } from "./ShareCard";
+import { AppPage, Banner, Chip, panel } from "./ui";
 
 export function ProgressScreen() {
-  const { progress, today, units } = useCourse();
+  const { progress, today, units, lessonsFinished } = useCourse();
   const streakOn = today.showStreak;
   const setStreakOn = (v: boolean) => setPrefs({ showStreak: v });
   const p = progress;
@@ -21,16 +22,18 @@ export function ProgressScreen() {
   const sp = p.speaking.slice(-10);
   const x = (k: number) => (sp.length > 1 ? 10 + (k * 280) / (sp.length - 1) : 150);
   const y = (v: number) => 130 - (v / 100) * 110;
+  const level = levelOf(lessonsFinished, units.reduce((n, u) => n + u.lessons.length, 0), p.checkpointsPassed, p.checkpointsTotal);
+  const weekMinutes = p.minutesByDay.reduce((n, d) => n + d.m, 0);
+  const activeDays = p.minutesByDay.filter((d) => d.m > 0).length;
+  const bestSaid = sp.length ? Math.max(...sp) : null;
   const weak = Object.values(saved.cards).filter((c) => c.misses > 0).sort((a, b) => b.misses - a.misses || a.stage - b.stage).slice(0, 5);
   return (
     <AppPage current="progress" wide>
-      <section className="relative flex flex-wrap items-center gap-6 overflow-hidden rounded-[28px] border-2 border-line px-6 py-5 shadow-[0_4px_0_var(--color-line)]" style={{ background: "linear-gradient(120deg, var(--tint-blue), var(--tint-peach))" }}>
-        <Buddy kind="maya" mood="grin" pose="cheer" className="w-28 shrink-0 sm:w-36" />
-        <div className="min-w-[14rem] flex-1">
-          <h1 className="font-display text-4xl leading-[1.05] text-balance sm:text-5xl">{p.streak > 1 ? `${p.streak} days in a row!` : p.streak === 1 ? "You practised today!" : "Your progress"}</h1>
-          <p className="mt-2 text-lg">{done.length ? `You can now do ${done.length} thing${done.length > 1 ? "s" : ""} in Spanish. Keep going, every minute counts.` : `${p.phrasesLearned} phrases learned so far. Every minute counts.`}</p>
-        </div>
-      </section>
+      <Banner
+        kind="maya" mood="grin" pose="cheer"
+        title={p.streak > 1 ? `${p.streak} days in a row!` : p.streak === 1 ? "You practised today!" : "Your progress"}
+        note={done.length ? `You can now do ${done.length} thing${done.length > 1 ? "s" : ""} in Spanish. Keep going, every minute counts.` : `${p.phrasesLearned} phrases learned so far. Every minute counts.`}
+      />
 
       <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
         {[
@@ -39,12 +42,33 @@ export function ProgressScreen() {
           { icon: "target" as const, n: `${p.checkpointsPassed} of ${p.checkpointsTotal}`, l: "checkpoints passed" },
           ...(streakOn ? [{ icon: "flame" as const, n: `${p.streak} days`, l: `streak · best ${p.longest}` }] : [{ icon: "check" as const, n: `${today.minutes}/${today.goal} min`, l: "today’s goal" }]),
         ].map((s, n) => (
-          <section key={s.l} className={cx(panel, "flex items-center gap-4 p-5")} style={{ background: ["var(--tint-pink)", "var(--tint-green)", "var(--tint-peach)", "var(--tint-peach)"][n] }}>
+          <section key={s.l} className={cx(panel, "flex items-center gap-4 p-5")}>
             <ClayIcon name={s.icon} size={52} />
             <div><p className="font-display text-3xl leading-none">{s.n}</p><p className="mt-1 text-ink-muted">{s.l}</p></div>
           </section>
         ))}
       </div>
+
+      <section className={cx(panel, "mt-6")} aria-labelledby="recap">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h2 id="recap" className="font-display text-2xl">Your week out loud</h2>
+          <Chip tone="blue">{level.label}</Chip>
+        </div>
+        <div className="mt-4 grid gap-6 md:grid-cols-2">
+          <div>
+            <p className="font-display text-6xl leading-none text-accent-ink">{weekMinutes}<span className="ml-2 text-2xl text-ink-muted">min</span></p>
+            <p className="mt-2 text-ink-muted">{weekMinutes === 0 ? "No practice yet this week. One lesson is a good start." : `practised over ${activeDays} day${activeDays === 1 ? "" : "s"} this week${bestSaid !== null ? `. Best speaking result: ${bestSaid}%.` : "."}`}</p>
+            <p className="mt-4 text-ink-muted">{level.note}</p>
+          </div>
+          {weekMinutes > 0 && (
+            <ShareCard data={{
+              eyebrow: "My week",
+              title: `${weekMinutes} minutes speaking Spanish`,
+              lines: [`${activeDays} day${activeDays === 1 ? "" : "s"} practised`, `${p.phrasesLearned} phrases learned`, level.label],
+            }} />
+          )}
+        </div>
+      </section>
 
       <div className="mt-4 grid gap-4 lg:grid-cols-12">
         <section className={cx(panel, "lg:col-span-7")} aria-labelledby="min-title">
@@ -92,7 +116,10 @@ export function ProgressScreen() {
           <h2 id="cando" className="font-display text-2xl">Things I can now do</h2>
           <ul className="mt-4 grid gap-2">
             {done.map((u) => (
-              <li key={u.id} className="flex items-center gap-3 rounded-xl bg-success-soft px-4 py-3 text-success"><Icon name="check" size={18} strokeWidth={2.75} />“{u.canDo}”</li>
+              <li key={u.id} className="grid gap-3">
+                <span className="flex items-center gap-3 rounded-xl bg-success-soft px-4 py-3 text-success"><Icon name="check" size={18} strokeWidth={2.75} />“{u.canDo}”</span>
+                <ShareCard data={{ eyebrow: `Unit ${u.id} complete`, title: u.canDo, lines: [u.title, `${u.lessons.length} lessons`, level.label] }} />
+              </li>
             ))}
             {units.filter((u) => u.status !== "done").map((u) => (
               <li key={u.id} className="flex items-center gap-3 rounded-xl bg-surface-2 px-4 py-3 text-ink-muted"><Icon name="lock" size={16} />“{u.canDo}”</li>
@@ -119,10 +146,10 @@ export function ProgressScreen() {
 
       <div className="mt-4 grid gap-4">
         <section className={cx(panel, "flex flex-col items-center text-center ")} aria-labelledby="cert">
-          <Ring value={p.checkpointsPassed / p.checkpointsTotal} size={120} stroke={12} fill="#5230d2"><span className="font-display text-2xl">{p.checkpointsPassed}/{p.checkpointsTotal}</span></Ring>
-          <h2 id="cert" className="mt-4 font-display text-2xl">A1 level certificate</h2>
-          <p className="mt-1 text-ink-muted">Pass all {p.checkpointsTotal} checkpoints to finish level A1.</p>
-          <Chip>{p.checkpointsTotal - p.checkpointsPassed === 0 ? "Level complete!" : `${p.checkpointsTotal - p.checkpointsPassed} checkpoints to go`}</Chip>
+          <Ring value={level.fraction} size={120} stroke={12} fill="#997cf0"><span className="font-display text-2xl">{Math.round(level.fraction * 100)}%</span></Ring>
+          <h2 id="cert" className="mt-4 font-display text-2xl">Your level: {level.label}</h2>
+          <p className="mt-1 max-w-md text-ink-muted">{level.note}</p>
+          <Chip>{p.checkpointsTotal - p.checkpointsPassed === 0 ? "All checkpoints passed" : `${p.checkpointsTotal - p.checkpointsPassed} checkpoint${p.checkpointsTotal - p.checkpointsPassed === 1 ? "" : "s"} to go`}</Chip>
         </section>
       </div>
     </AppPage>

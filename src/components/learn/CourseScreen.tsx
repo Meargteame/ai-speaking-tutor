@@ -13,7 +13,8 @@ import { useAccount } from "@/lib/account";
 import { InstallCard } from "./gates";
 import { AppPage, panel } from "./ui";
 
-const unitColour = ["#997cf0", "#14816e", "#cf4a22", "#7a45e8", "#c93358"];
+const WELCOME_KEY = "talkly:welcome-dismissed";
+const unitColour =["#997cf0", "#14816e", "#cf4a22", "#7a45e8", "#c93358"];
 const unitShadow = ["#7559d6", "#0c5a4c", "#8f2f10", "#4f27b0", "#8f1f3c"];
 const wiggle = [0, -38, -58, -38, 0, 38, 58, 38];
 const friends: BuddyKind[] = ["maya", "pip", "sunny", "momo"];
@@ -24,39 +25,51 @@ type NodeState = "done" | "current" | "todo" | "locked";
 export function CourseScreen() {
   const { units, onboarded, lessonsFinished } = useCourse();
   const { signedIn, pending } = useAccount();
+  const [welcomeHidden, setWelcomeHidden] = useState(true); // hidden until we've read the saved choice, so it doesn't flash
+  useEffect(() => {
+    try { setWelcomeHidden(localStorage.getItem(WELCOME_KEY) === "1"); } catch { setWelcomeHidden(false); }
+  }, []);
   const guestOut = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT;
   // Start where the learner is: the current unit first, then what comes next, finished units last.
   const ordered = [...units.filter((u) => u.status === "current"), ...units.filter((u) => u.status === "locked")];
   const finished = units.filter((u) => u.status === "done");
   return (
     <AppPage current="learn" rail={<Rail />}>
-      {!onboarded && ordered.length > 0 && (
-        <section className="mb-8 flex flex-wrap items-center gap-4 rounded-[28px] border-2 border-line px-5 py-4 shadow-[0_4px_0_var(--color-line)]" style={{ background: "linear-gradient(120deg, var(--tint-blue), var(--tint-peach))" }}>
-          <Buddy kind="maya" mood="talk" pose="wave" className="w-24 shrink-0" />
+      {!onboarded && !welcomeHidden && ordered.length > 0 && (
+        <section className="relative mb-8 flex flex-wrap items-center gap-4 rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-5 py-3 pr-14">
+          <button
+            type="button"
+            aria-label="Dismiss"
+            onClick={() => { setWelcomeHidden(true); try { localStorage.setItem(WELCOME_KEY, "1"); } catch {} }}
+            className="absolute top-3 right-3 grid size-9 place-items-center rounded-full bg-white/20 transition-colors hover:bg-white/30"
+          >
+            <Icon name="close" size={18} />
+          </button>
+          <Buddy kind="maya" mood="talk" pose="wave" className="w-20 shrink-0" />
           <div className="min-w-[12rem] flex-1">
-            <h2 className="font-display text-3xl leading-tight">Welcome! Let’s set up your course</h2>
-            <p className="mt-1">Tell Maya your goal and how much time you have. It takes about 2 minutes.</p>
+            <h2 className="font-display text-2xl leading-tight">Let’s set up your course</h2>
+            <p className="mt-1 text-[15px] opacity-90">Tell Maya your goal and time. About 2 minutes.</p>
+            <Link href="/onboarding" className={cx(buttonClasses("secondary", "md"), "mt-3")}>Set it up</Link>
           </div>
-          <Link href="/onboarding" className={buttonClasses("primary", "xl")}>Set it up</Link>
         </section>
       )}
       {guestOut && (
-        <section className="mb-8 flex flex-wrap items-center gap-4 rounded-[28px] border-2 border-line px-5 py-4 shadow-[0_4px_0_var(--color-line)]" style={{ background: "linear-gradient(120deg, var(--tint-lilac), var(--tint-blue))" }}>
+        <section className="mb-8 flex flex-wrap items-center gap-4 rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-5 py-4">
           <Buddy kind="maya" mood="grin" pose="wave" className="w-24 shrink-0" />
           <div className="min-w-[12rem] flex-1">
             <h2 className="font-display text-3xl leading-tight">Keep your progress</h2>
             <p className="mt-1">You’ve used your {GUEST_LESSON_LIMIT} free lessons. Create a free account to carry on.</p>
           </div>
-          <Link href="/sign-up?next=/course" className={buttonClasses("primary", "xl")}>Create account</Link>
+          <Link href="/sign-up?next=/course" className={buttonClasses("secondary", "xl")}>Create account</Link>
         </section>
       )}
       {ordered.length === 0 && (
-        <section className="mb-8 rounded-[28px] border-2 border-line px-6 py-8 text-center shadow-[0_4px_0_var(--color-line)]" style={{ background: "linear-gradient(120deg, var(--tint-yellow), var(--tint-peach))" }}>
+        <section className="mb-8 rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-8 text-center">
           <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="mx-auto w-40" />
           <h2 className="mt-3 font-display text-4xl text-balance">You finished level A1!</h2>
           <p className="mx-auto mt-2 max-w-[30rem] text-lg">Every unit is done. Look back at everything you can now do, or keep your phrases fresh with a review.</p>
           <div className="mt-5 flex flex-wrap justify-center gap-3">
-            <Link href="/progress" className={buttonClasses("primary", "xl")}>See what I can do</Link>
+            <Link href="/progress" className={buttonClasses("secondary", "xl")}>See what I can do</Link>
             <Link href="/review" className={buttonClasses("secondary", "xl")}>Review phrases</Link>
           </div>
         </section>
