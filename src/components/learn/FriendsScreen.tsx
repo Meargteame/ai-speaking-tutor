@@ -6,6 +6,7 @@ import { Buddy } from "@/components/buddy/Buddy";
 import { Button } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { useAccount } from "@/lib/account";
+import { useNow } from "@/lib/clock";
 import { cx } from "@/lib/cx";
 import { useCourse, useSaved } from "@/lib/progressStore";
 import { AppPage, Banner, panel } from "./ui";
@@ -87,11 +88,11 @@ export function FriendsScreen() {
     } catch { /* cancelled */ }
   };
 
-  const [now] = useState(() => Date.now());
-  const localToday = new Date(now - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  const now = useNow() ?? 0; // 0 only during the build; the real time fills in on the device
+  const localToday = new Date(now - new Date(now).getTimezoneOffset() * 60000).toISOString().slice(0, 10);
   const first = (name ?? "You").split(" ")[0];
   // Minutes in the last 7 days (today and the 6 before it).
-  const weekKeys = Array.from({ length: 7 }, (_, n) => new Date(now - n * 86400000 - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10));
+  const weekKeys = Array.from({ length: 7 }, (_, n) => new Date(now - n * 86400000 - new Date(now).getTimezoneOffset() * 60000).toISOString().slice(0, 10));
   const weekOf = (days: Record<string, number>) => weekKeys.reduce((m, k) => m + (days[k] ?? 0), 0);
   const rows = [
     { id: "me", name: first, streak: progress.streak as number | null, hidden: false, practised: today.practisedToday, me: true, longest: progress.longest as number | null, week: weekOf(mine.days) },

@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import { Buddy } from "@/components/buddy/Buddy";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
+import { useNow } from "@/lib/clock";
 import { cx } from "@/lib/cx";
 import { listenMessage, scoreSpeech, useCanListen, useListen } from "@/lib/listen";
 import { drills, wordsOf, type Drill, type Word } from "@/lib/mock/sounds";
@@ -330,8 +331,8 @@ const SESSION = 5;
 
 /** A 14-day bar chart of spoken tries, coloured by how many sounded right. */
 function History({ daily }: { daily: Record<string, { tries: number; right: number }> }) {
-  const [now] = useState(() => Date.now());
-  const days = Array.from({ length: 14 }, (_, n) => { const d = new Date(now - (13 - n) * 86400000 - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10); return { d, t: daily[d] }; });
+  const now = useNow() ?? 0; // 0 only during the build; the real time fills in on the device
+  const days = Array.from({ length: 14 }, (_, n) => { const d = new Date(now - (13 - n) * 86400000 - new Date(now).getTimezoneOffset() * 60000).toISOString().slice(0, 10); return { d, t: daily[d] }; });
   const max = Math.max(1, ...days.map((x) => x.t?.tries ?? 0));
   const total = days.reduce((n, x) => n + (x.t?.tries ?? 0), 0);
   const right = days.reduce((n, x) => n + (x.t?.right ?? 0), 0);
