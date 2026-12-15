@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, type CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { Confetti } from "@/components/ui/Confetti";
 import { Buddy, type BuddyKind, type BuddyMood } from "@/components/buddy/Buddy";
 import { Button, buttonClasses } from "@/components/ui/Button";
@@ -70,6 +70,7 @@ export function OnboardingFlow() {
   const [native, setNative] = useState("English");
   const [goal, setGoal] = useState("travel");
   const [mins, setMins] = useState(10);
+  const [micOk, setMicOk] = useState(false);
   const order: Step[] = ["welcome", "language", "goal", "mic", "habit", "install"];
   const step = order[i];
   const go = (d: number) => { setI(Math.max(0, Math.min(order.length - 1, i + d))); window.scrollTo({ top: 0 }); };
@@ -77,8 +78,8 @@ export function OnboardingFlow() {
   const goalLabel = goals.find((g) => g.id === goal)?.label ?? "";
 
   return (
-    <div className="flex min-h-dvh flex-col lg:flex-row">
-      <aside className="relative flex items-center gap-3 px-5 pt-16 pb-5 lg:sticky lg:top-0 lg:h-dvh lg:w-[42%] lg:flex-col lg:justify-center lg:gap-6 lg:px-10 lg:py-12" style={{ background: st.bg }}>
+    <div className="flex h-dvh flex-col overflow-hidden lg:flex-row">
+      <aside className="relative flex shrink-0 items-center gap-3 px-5 pt-16 pb-5 lg:h-full lg:w-[42%] lg:flex-col lg:justify-center lg:gap-6 lg:px-10 lg:py-12" style={{ background: st.bg }}>
         <Link href="/" aria-label="Leave set-up" className="absolute top-4 left-4 grid size-11 place-items-center rounded-full border-2 border-line bg-surface text-ink-muted shadow-[0_3px_0_var(--color-line)] transition-colors hover:bg-surface-2">
           <Icon name="close" size={20} />
         </Link>
@@ -97,12 +98,13 @@ export function OnboardingFlow() {
           <div className="animate-bob"><Buddy kind={st.kind} mood={st.mood} pose={st.pose} className="w-full" /></div>
         </div>
         <div className="relative order-1 flex-1 rounded-[22px] border-2 border-line bg-surface p-4 shadow-[0_4px_0_var(--color-line)] lg:order-1 lg:flex-none lg:p-6" style={{ maxWidth: 420 }}>
-          <p className="font-display text-xl leading-snug lg:text-3xl">{st.say}</p>
+          <p className="mb-1 text-sm font-bold text-accent-ink">Maya</p>
+          <p className="font-display text-xl leading-snug lg:text-2xl">{st.say}</p>
           <span aria-hidden="true" className="absolute top-1/2 -right-2.5 size-4 -translate-y-1/2 rotate-45 border-t-2 border-r-2 border-line bg-surface lg:top-auto lg:right-auto lg:-bottom-2.5 lg:left-1/2 lg:-translate-x-1/2 lg:border-t-0 lg:border-r-2 lg:border-b-2 lg:border-l-0" />
         </div>
       </aside>
 
-      <div className="flex min-w-0 flex-1 flex-col">
+      <div className="flex min-h-0 min-w-0 flex-1 flex-col">
         <div className={cx("flex items-center gap-4 px-5 pt-6 sm:px-10 lg:pt-10", step === "welcome" && "invisible")}>
           <div role="progressbar" aria-label="Set-up progress" aria-valuemin={0} aria-valuemax={order.length - 1} aria-valuenow={i} className="h-5 flex-1 overflow-hidden rounded-full border-2 border-line bg-surface-2">
             <div className="relative h-full rounded-full bg-primary transition-[width] duration-slow" style={{ width: `${Math.max(4, (i / (order.length - 1)) * 100)}%` }}>
@@ -111,7 +113,7 @@ export function OnboardingFlow() {
           </div>
           <span className="shrink-0 font-display text-lg text-ink-muted">{i}/{order.length - 1}</span>
         </div>
-        <div className="flex-1 px-5 py-8 sm:px-10 lg:py-12">
+        <div className="min-h-0 flex-1 overflow-y-auto px-5 py-8 sm:px-10 lg:py-10">
         <div className="mx-auto max-w-[600px]">
           {step === "welcome" && (
             <Q title="Learn to speak, out loud." note="Set-up takes about three minutes.">
@@ -146,14 +148,13 @@ export function OnboardingFlow() {
               <div role="radiogroup" className="grid gap-3 sm:grid-cols-2">{goals.map((g) => <Choice key={g.id} on={goal === g.id} onClick={() => setGoal(g.id)} title={g.label} sub={g.sub} icon={g.icon} />)}</div>
             </Q>
           )}
-          {step === "mic" && <MicCheck />}
+          {step === "mic" && <MicCheck onReady={() => setMicOk(true)} />}
           {step === "habit" && (
             <Q title="Set a daily habit" note="A little every day beats a lot once a week.">
               <div role="radiogroup" className="grid grid-cols-3 gap-3">
-                {([[5, "Easy", "var(--tint-green)"], [10, "Steady", "var(--tint-yellow)"], [15, "Serious", "var(--tint-peach)"]] as const).map(([m, label, bg]) => (
-                  <button key={m} type="button" role="radio" aria-checked={mins === m} onClick={() => setMins(m)} className={cx(tile(mins === m), "relative flex flex-col items-center p-4 pt-5 text-center")} style={mins === m ? undefined : { background: bg }}>
-                    <ClayIcon name="flame" size={m === 5 ? 36 : m === 10 ? 44 : 52} />
-                    <span className="mt-1 block font-display text-5xl leading-none">{m}</span>
+                {([[5, "Easy"], [10, "Steady"], [15, "Serious"]] as const).map(([m, label]) => (
+                  <button key={m} type="button" role="radio" aria-checked={mins === m} onClick={() => setMins(m)} className={cx(tile(mins === m), "relative flex flex-col items-center p-4 pt-5 text-center")}>
+                    <span className="block font-display text-5xl leading-none">{m}</span>
                     <span className="text-ink-muted">minutes</span>
                     <span className="mt-2 rounded-full bg-surface px-3 py-0.5 text-sm font-bold">{label}</span>
                   </button>
@@ -175,7 +176,7 @@ export function OnboardingFlow() {
         </div>
         </div>
 
-        <div className="sticky bottom-0 z-10 border-t-2 border-line bg-bg/95 px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] backdrop-blur sm:px-10">
+        <div className="z-10 shrink-0 border-t-2 border-line bg-bg/95 px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] backdrop-blur sm:px-10">
           <div className="mx-auto flex max-w-[600px] items-center justify-between gap-3">
             <Button variant="ghost" size="xl" onClick={() => go(-1)} disabled={i === 0}><Icon name="back" size={20} /> Back</Button>
             {step === "install" ? (
@@ -183,7 +184,7 @@ export function OnboardingFlow() {
                 <Link href="/course" onClick={() => setPrefs({ goal, dailyGoal: mins, onboarded: true })} className={buttonClasses("secondary", "xl")}>Maybe later</Link>
                 <Link href="/lesson" onClick={() => setPrefs({ goal, dailyGoal: mins, onboarded: true })} className={buttonClasses("primary", "xl")}>Start lesson 1</Link>
               </div>
-            ) : (
+            ) : step === "mic" && !micOk ? null : (
               <Button size="xl" onClick={() => go(1)} className="min-w-40">{step === "welcome" ? "Let’s go!" : "Continue"}</Button>
             )}
           </div>
@@ -197,18 +198,21 @@ function Q({ title, note, children }: { title: string; note?: string; children: 
   return (
     <section>
       <h1 className="font-display text-4xl leading-[1.05] text-balance lg:text-5xl lg:leading-[1.05]">{title}</h1>
-      {note && <p className="mt-2 mb-6 text-ink-muted">{note}</p>}
+      <div className="mt-6" />
       {children}
     </section>
   );
 }
 
-function MicCheck() {
+function MicCheck({ onReady }: { onReady: () => void }) {
   const canListen = useCanListen();
   const { listen, stop, listening, checking } = useListen();
   const [heard, setHeard] = useState<string | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
   const state = listening || checking ? "listening" : heard ? "ok" : "idle";
+  // Continue stays hidden until the phrase was heard, unless recording can't work on this device
+  const stuck = !canListen || !!problem;
+  useEffect(() => { if (heard || stuck) onReady(); }, [heard, stuck, onReady]);
   const heights = [30, 55, 80, 45, 100, 65, 90, 50, 75, 35, 60];
   const test = async () => {
     setProblem(null);
@@ -235,7 +239,6 @@ function MicCheck() {
         ) : (
           <p className="mt-4 rounded-2xl bg-surface-2 p-4 text-ink-muted">{listenMessage.unsupported} You can still do the lessons: speaking practice will let you skip ahead.</p>
         )}
-        <p className="mt-2 text-sm text-ink-muted">No mic right now? Continue anyway.</p>
       </div>
     </Q>
   );

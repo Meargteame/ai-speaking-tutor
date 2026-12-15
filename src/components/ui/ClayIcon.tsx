@@ -9,7 +9,7 @@ import { cx } from "@/lib/cx";
  */
 export type ClayIconName =
   | "briefcase" | "chat" | "coffee" | "smalltalk" | "plane" | "key"
-  | "mic" | "headphones" | "chart" | "speed" | "flame" | "check" | "target" | "book";
+  | "mic" | "headphones" | "chart" | "speed" | "flame" | "check" | "target" | "book" | "profile" | "more" | "settings" | "install" | "logout";
 
 type Tone = { light: string; base: string; deep: string };
 const tones: Record<string, Tone> = {
@@ -25,7 +25,7 @@ const tones: Record<string, Tone> = {
 export const clayTone: Record<ClayIconName, keyof typeof tones> = {
   briefcase: "blue", chat: "lilac", coffee: "orange", smalltalk: "teal", plane: "blue", key: "gold",
   mic: "pink", headphones: "blue", chart: "green", speed: "lilac", flame: "orange", check: "green",
-  target: "gold", book: "green",
+  target: "gold", book: "green", profile: "pink", more: "lilac", settings: "blue", install: "teal", logout: "orange",
 };
 
 /** White glyphs with a soft drop, sitting on the tile. viewBox 0 0 64 64. */
@@ -99,6 +99,38 @@ const glyph: Record<ClayIconName, React.ReactNode> = {
       <circle cx="30" cy="34" r="10" fill="currentColor" opacity="0.35" />
       <circle cx="30" cy="34" r="4.5" fill="#fff" />
       <path d="M31 33 47 17M42 15h6v6" fill="none" stroke="#fff" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
+    </>
+  ),
+  profile: (
+    <>
+      <circle cx="32" cy="23" r="9" fill="#fff" />
+      <path d="M15 49a17 14 0 0 1 34 0v1H15Z" fill="#fff" opacity="0.92" />
+    </>
+  ),
+  settings: (
+    <>
+      <path d="M14 24h36M14 40h36" stroke="#fff" strokeWidth="4.5" strokeLinecap="round" />
+      <circle cx="25" cy="24" r="6" fill="#fff" />
+      <circle cx="40" cy="40" r="6" fill="#fff" />
+    </>
+  ),
+  install: (
+    <>
+      <path d="M32 13v22M21 26l11 11 11-11" fill="none" stroke="#fff" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M16 43v3a4 4 0 0 0 4 4h24a4 4 0 0 0 4-4v-3" fill="none" stroke="#fff" strokeWidth="5" strokeLinecap="round" />
+    </>
+  ),
+  logout: (
+    <>
+      <path d="M28 16H20a4 4 0 0 0-4 4v24a4 4 0 0 0 4 4h8" fill="none" stroke="#fff" strokeWidth="4.5" strokeLinecap="round" />
+      <path d="M26 32h24M42 23l9 9-9 9" fill="none" stroke="#fff" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
+    </>
+  ),
+  more: (
+    <>
+      <rect x="15" y="19" width="34" height="5.5" rx="2.75" fill="#fff" />
+      <rect x="15" y="29.5" width="34" height="5.5" rx="2.75" fill="#fff" opacity="0.9" />
+      <rect x="15" y="40" width="34" height="5.5" rx="2.75" fill="#fff" opacity="0.8" />
     </>
   ),
   book: (

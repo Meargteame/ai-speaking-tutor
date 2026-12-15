@@ -20,7 +20,7 @@ import { ClayIcon } from "@/components/ui/ClayIcon";
 import { pageClass } from "@/components/layout/AppNav";
 import { explain } from "@/lib/explain";
 import { phraseNotes } from "@/lib/mock/guidebook";
-import { Build, Choose, Gap, Listen, Match, Type } from "./exercises";
+import { Build, CheckCtx, Choose, Gap, Listen, Match, Type, type CheckReg } from "./exercises";
 import { InstallCard, ReminderOffer, SignUpWall } from "./gates";
 import { useReminder } from "@/lib/reminders";
 import { HearYourself } from "./HearYourself";
@@ -69,11 +69,15 @@ export function LessonScreen() {
   const gated = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT && step < 4;
   const allDone = !current;
 
+  if (step === 4 && current && !allDone) {
+    return <WrapUp c={c} said={said} answered={answered} missed={missed} unitId={unitId} idx={idx} total={current.lessons.length} title={title} nextTitle={current.lessons[idx + 1]} startedAt={started} />;
+  }
+
   return (
-    <div className="flex min-h-dvh flex-col">
+    <div className="flex h-dvh flex-col overflow-hidden">
       <FlowBar exit="/course" title={title} progress={progress} />
-      <div className={cx(pageClass, "flex-1 py-6 sm:py-10")}>
-        <div className="mx-auto max-w-[720px]">
+      <div className={cx(pageClass, "flex min-h-0 flex-1 flex-col py-4 sm:py-6")}>
+        <div className="mx-auto flex min-h-0 w-full max-w-[720px] flex-1 flex-col">
           {allDone ? (
             <section className={cx(panel, "text-center")}>
               <h1 className="font-display text-3xl">You’ve finished every lesson</h1>
@@ -86,8 +90,8 @@ export function LessonScreen() {
             <SignUpWall />
           ) : (
             <>
-              <p className="mb-6 text-[13px] uppercase tracking-[0.06em] text-ink-muted sm:hidden">Step {step + 1} of {steps.length} · {steps[step].name}</p>
-              <ol aria-label="Lesson steps" className="mb-8 hidden flex-wrap gap-2 sm:flex">
+              <p className="mb-4 text-[13px] uppercase tracking-[0.06em] text-ink-muted sm:hidden">Step {step + 1} of {steps.length} · {steps[step].name}</p>
+              <ol aria-label="Lesson steps" className="mb-5 hidden flex-wrap gap-2 sm:flex">
                 {steps.map((s, i) => (i === 0 && !hasWarm ? null : (
                   <li key={s.name} aria-current={i === step ? "step" : undefined} className={cx("flex items-center gap-2 rounded-full px-3.5 py-1.5 text-[14px] font-bold", i === step ? "bg-primary text-on-primary" : i < step ? "bg-success-soft text-success" : "bg-surface-2 text-ink-muted")}>
                     {i < step ? <Icon name="check" size={14} strokeWidth={2.75} /> : <span>{i + 1}</span>}
@@ -95,13 +99,12 @@ export function LessonScreen() {
                   </li>
                 )))}
               </ol>
+              <div className="min-h-0 flex-1 overflow-y-auto px-1 pb-2">
               {step === 0 && <WarmUp c={c} onProgress={setSub} onDone={next} />}
               {step === 1 && <Learn c={c} unitId={unitId} first={!hasWarm && idx === 0} onDone={next} />}
               {step === 2 && <Practise c={c} onProgress={setSub} onMissed={setMissed} onDone={next} />}
               {step === 3 && <Speak c={c} onProgress={setSub} onSaid={setSaid} onAnswered={setAnswered} onDone={next} />}
-              {step === 4 && current && (
-                <WrapUp c={c} said={said} answered={answered} missed={missed} unitId={unitId} idx={idx} total={current.lessons.length} title={title} nextTitle={current.lessons[idx + 1]} startedAt={started} />
-              )}
+              </div>
             </>
           )}
         </div>
@@ -145,12 +148,12 @@ function Learn({ c, unitId, first, onDone }: { c: LessonContent; unitId: number;
   const tricky = c.phrases.some((p) => phraseNotes[p.es]);
   return (
     <section>
-      <Coach say={first ? "¡Hola! Let’s learn your first Spanish phrases. Tap any word to hear it." : "Here are today’s new phrases. Tap any word to hear it!"} kind="sunny" mood="talk" pose="cheer" tone="var(--tint-peach)" />
+      <Coach say={first ? "¡Hola! Let’s learn your first Spanish phrases. Tap any word to hear it." : "Here are today’s new phrases. Tap any word to hear it!"} kind="sunny" mood="talk" pose="cheer" />
       <h1 className="mt-6 font-display text-3xl">New phrases</h1>
       <p className="mt-1 text-ink-muted">Learn whole phrases, not single words.</p>
       <ul className="mt-6 grid gap-3">
         {c.phrases.map((p, n) => (
-          <li key={p.es} className={cx(panel, "flex flex-wrap items-center justify-between gap-3 p-5")} style={{ background: ["var(--tint-blue)", "var(--tint-peach)", "var(--tint-green)", "var(--tint-pink)", "var(--tint-lilac)", "var(--tint-yellow)"][n % 6] }}>
+          <li key={p.es} className={cx(panel, "flex flex-wrap items-center justify-between gap-3 p-5")}>
             <div>
               <p lang="es" className="flex flex-wrap gap-x-1.5 font-display text-2xl text-accent-ink">
                 {p.es.split(" ").map((w, i) => (
@@ -211,35 +214,40 @@ function Practise({ c, onProgress, onMissed, onDone }: { c: LessonContent; onPro
     onProgress(Math.min(0.95, (i + 1) / queue.length));
   };
   const props = { ex: cur.ex as never, done: res !== null, onSubmit: submit };
+  const [check, setCheck] = useState<CheckReg>(null);
   return (
-    <section>
-      <p className="text-sm text-ink-muted">Practise · exercise {Math.min(i + 1, queue.length)} of {queue.length}{back > 0 && ` · ${back} brought back to get right`}</p>
-      <div className={cx(panel, "mt-3")} key={cur.uid}>
-        {cur.ex.t === "choose" && <Choose {...props} />}
-        {cur.ex.t === "listen" && <Listen {...props} />}
-        {cur.ex.t === "gap" && <Gap {...props} />}
-        {cur.ex.t === "build" && <Build {...props} />}
-        {cur.ex.t === "type" && <Type {...props} />}
-        {cur.ex.t === "match" && <Match {...props} />}
-      </div>
-      {res !== null && (
-        <div role="status" className={cx("mt-4 flex flex-wrap items-center gap-4 rounded-[24px] border-2 p-4", res ? "border-success bg-success-soft text-success" : "border-warning bg-warning-soft text-warning")}>
-          <Buddy kind="maya" mood={res ? "grin" : "think"} pose={res ? "cheer" : "rest"} className="w-16 shrink-0" />
-          <div className="min-w-0 flex-1">
-            <p className="font-display text-xl">{res ? "Nice, that’s right" : "Almost. Here is the answer"}</p>
-            {why && (
-              <>
-                {why.answer.map((t) => <p key={t} className="font-bold text-ink">{t}</p>)}
-                {why.why.map((t) => <p key={t} className="text-ink">{t}</p>)}
-                {why.notes.map((t) => <p key={t} className="mt-2 rounded-xl bg-surface px-3 py-2 text-[15px] text-ink"><span className="font-bold">Good to know:</span> {t}</p>)}
-                <p className="mt-2 text-sm text-ink-muted">It comes back in a moment, and again in tomorrow’s review.</p>
-              </>
-            )}
-          </div>
-          <Button size="xl" onClick={cont}>Continue</Button>
+    <CheckCtx.Provider value={setCheck}>
+      <section>
+        <p className="text-sm text-ink-muted">Practise · exercise {Math.min(i + 1, queue.length)} of {queue.length}{back > 0 && ` · ${back} ${back === 1 ? "mistake" : "mistakes"}`}</p>
+        <div className={cx(panel, "mt-3")} key={cur.uid}>
+          {cur.ex.t === "choose" && <Choose {...props} />}
+          {cur.ex.t === "listen" && <Listen {...props} />}
+          {cur.ex.t === "gap" && <Gap {...props} />}
+          {cur.ex.t === "build" && <Build {...props} />}
+          {cur.ex.t === "type" && <Type {...props} />}
+          {cur.ex.t === "match" && <Match {...props} />}
         </div>
-      )}
-    </section>
+        {(res !== null || check) && (
+          <div role="status" className={cx("sticky bottom-0 mt-4 flex items-center gap-4 rounded-[24px] border-2 p-3 pl-4 transition-colors", res === null ? "border-line bg-bg" : res ? "border-success bg-success-soft text-success" : "border-warning bg-warning-soft text-warning")}>
+            {res !== null && <Buddy kind="maya" mood={res ? "grin" : "think"} pose={res ? "cheer" : "rest"} className="hidden w-14 shrink-0 sm:block" />}
+            <div className="min-w-0 flex-1">
+              {res !== null && <p className="font-display text-xl">{res ? "Nice, that’s right" : "Not quite"}</p>}
+              {why && (
+                <>
+                  {why.answer.map((t) => <p key={t} className="font-bold text-ink">{t}</p>)}
+                  {why.why.map((t) => <p key={t} className="text-ink">{t}</p>)}
+                  {why.notes.map((t) => <p key={t} className="mt-2 rounded-xl bg-surface px-3 py-2 text-[15px] text-ink"><span className="font-bold">Good to know:</span> {t}</p>)}
+                </>
+              )}
+              {res === false && <p className="mt-1 text-sm text-ink">{back} {back === 1 ? "mistake" : "mistakes"} so far. This one comes back for another try, and again in tomorrow’s review.</p>}
+            </div>
+            {res === null && check
+              ? <Button size="xl" disabled={check.disabled} onClick={check.run} className="min-w-40">Check</Button>
+              : <Button size="xl" onClick={cont} className="min-w-40">Continue</Button>}
+          </div>
+        )}
+      </section>
+    </CheckCtx.Provider>
   );
 }
 
@@ -472,50 +480,66 @@ function WrapUp({ c, said, answered, missed, unitId, idx, total, title, nextTitl
     sfx.win();
   }, [unitId, idx, c.phrases, missed, startedAt]);
   const guestDone = !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT;
-  const lines = [
-    `${c.phrases.length} new phrases learned`,
-    said !== null ? `Said “${c.speak.es}”: ${said}% of the words heard` : pause.paused ? `Speaking paused until ${pause.untilLabel}` : "Speaking skipped this time",
-    answered ? "Answered Maya’s question in your own words" : null,
-    missed.length > 0 ? `${missed.length} phrase${missed.length > 1 ? "s" : ""} to review tomorrow` : "Every exercise right first time",
-  ].filter((t): t is string => t !== null);
+  const nPhrases = c.phrases.length;
+  const stats = [
+    { label: "New phrases", value: `${nPhrases}`, icon: "book" as const, tone: "var(--color-accent-ink)", bg: "var(--color-surface)" },
+    { label: said !== null ? "Said" : "First try", value: said !== null ? `${said}%` : `${nPhrases - missed.length}/${nPhrases}`, icon: said !== null ? ("mic" as const) : ("target" as const), tone: "var(--color-success)", bg: "var(--color-surface)" },
+    { label: "Streak", value: `${today.streak}`, icon: "flame" as const, tone: "#c2410c", bg: "var(--color-surface)" },
+  ];
+  const notes = [
+    answered ? "You answered Maya’s question in your own words." : null,
+    said === null && pause.paused ? `Speaking is paused until ${pause.untilLabel}.` : null,
+  ].filter((n): n is string => n !== null);
   return (
-    <>
-    <Confetti />
-    <section className={cx(panel, "text-center")}>
-      <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="mx-auto w-36" />
-      <h1 className="mt-4 font-display text-4xl text-balance">Lesson complete: {title}</h1>
-      <p className="mt-2 text-ink-muted">{nextTitle ? `Next: ${nextTitle}.` : "Next: the unit checkpoint."}</p>
-      <div className="mt-5 flex flex-wrap justify-center gap-3">
-        <span className="animate-pop inline-flex items-center gap-2 rounded-2xl border-2 border-line bg-surface py-1.5 pr-4 pl-2 font-display text-xl shadow-[0_3px_0_var(--color-line)]"><ClayIcon name="flame" size={34} className="animate-flicker" /><span style={{ color: "#c2410c" }}>{today.streak}-day streak</span></span>
-        <span className="animate-pop inline-flex items-center gap-2 rounded-2xl border-2 border-line bg-surface py-1.5 pr-4 pl-2 font-display text-xl shadow-[0_3px_0_var(--color-line)]" style={{ animationDelay: "0.4s" }}><ClayIcon name="mic" size={34} /><span className="text-accent-ink">{today.minutes}/{today.goal} min today</span></span>
-      </div>
-      <ul className="mx-auto mt-6 grid max-w-md gap-2 text-left">
-        {lines.map((t) => (
-          <li key={t} className="flex items-center gap-3 rounded-xl bg-surface-2 px-4 py-3"><Icon name="check" size={18} className="text-success" strokeWidth={2.75} />{t}</li>
-        ))}
-      </ul>
-      <div className="mx-auto mt-6 max-w-md text-left">
-        <p className="text-sm text-ink-muted">Progress to the checkpoint · {idx + 1} of {total} lessons{minutes ? ` · ${minutes} min` : ""}</p>
-        <div className="mt-2 h-4 rounded-full border-2 border-line bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${((idx + 1) / total) * 100}%` }} /></div>
-      </div>
-      {guestDone ? (
-        <div className="mx-auto mt-8 max-w-md rounded-2xl bg-primary-soft p-5">
-          <p className="font-display text-xl">Keep your progress</p>
-          <p className="mt-1 text-ink">You’ve used your {GUEST_LESSON_LIMIT} free lessons. Create a free account to save your streak and carry on.</p>
-          <div className="mt-4 flex flex-wrap justify-center gap-3">
-            <Link href="/sign-up?next=/course" className={buttonClasses("primary", "xl")}>Create a free account</Link>
-            <Link href="/sign-in?next=/course" className={buttonClasses("secondary", "xl")}>Sign in</Link>
+    <div className="flex h-dvh flex-col overflow-hidden bg-bg">
+      <Confetti />
+      <main className="min-h-0 flex-1 overflow-y-auto px-5 py-6 text-center">
+        <div className="mx-auto flex min-h-full w-full max-w-[560px] flex-col justify-center">
+          <div className="animate-rise relative mx-auto w-36 sm:w-48">
+            <span aria-hidden="true" className="absolute -bottom-2 left-1/2 h-5 w-[70%] -translate-x-1/2 rounded-[50%] bg-ink/10 blur-[2px]" />
+            <div className="animate-bob"><Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="w-full" /></div>
           </div>
+          <h1 className="mt-6 font-display text-4xl text-accent-ink sm:text-5xl">Lesson complete!</h1>
+          <p className="mt-2 text-ink-muted">{title} · {nextTitle ? `Next: ${nextTitle}` : "Next: the unit checkpoint"}{minutes ? ` · ${minutes} min` : ""}</p>
+          <ul className="mt-8 grid grid-cols-3 gap-3">
+            {stats.map((st, n) => (
+              <li key={st.label} className="animate-pop overflow-hidden rounded-[20px] border-2 text-center" style={{ borderColor: st.tone, animationDelay: `${0.3 + n * 0.15}s` }}>
+                <p className="py-1 text-[12px] font-bold tracking-[0.06em] text-on-primary uppercase" style={{ background: st.tone }}>{st.label}</p>
+                <p className="flex items-center justify-center gap-2 py-4 font-display text-3xl" style={{ background: st.bg, color: st.tone }}><ClayIcon name={st.icon} size={30} />{st.value}</p>
+              </li>
+            ))}
+          </ul>
+          {missed.length > 0 && <p className="mt-4 text-ink-muted">{missed.length} phrase{missed.length > 1 ? "s" : ""} to review tomorrow.</p>}
+          {notes.map((t) => <p key={t} className="mt-2 text-ink-muted">{t}</p>)}
+          <div className="mx-auto mt-6 w-full max-w-sm text-left">
+            <p className="text-sm text-ink-muted">Progress to the checkpoint · {idx + 1} of {total} lessons</p>
+            <div className="mt-2 h-4 rounded-full border-2 border-line bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${((idx + 1) / total) * 100}%` }} /></div>
+          </div>
+          {guestDone && (
+            <div className="mx-auto mt-6 w-full max-w-md rounded-2xl bg-primary-soft p-5">
+              <p className="font-display text-xl">Keep your progress</p>
+              <p className="mt-1 text-ink">You’ve used your {GUEST_LESSON_LIMIT} free lessons. Create a free account to save your streak and carry on.</p>
+            </div>
+          )}
+          <Link href={`/guide/${unitId}`} className="mx-auto mt-4 font-bold text-accent-ink underline underline-offset-4">Unit {unitId} guidebook</Link>
+          {lessonsFinished >= 1 && (offerReminder ? <ReminderOffer className="mt-4 text-left" /> : <InstallCard className="mt-4" />)}
         </div>
-      ) : (
-        <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <Link href="/course" className={buttonClasses("primary", "xl")}>Back to the course</Link>
-          {missed.length > 0 && <Link href="/review" className={buttonClasses("secondary", "xl")}>Review now</Link>}
-          <Link href={`/guide/${unitId}`} className={buttonClasses("secondary", "xl")}>Unit {unitId} guidebook</Link>
+      </main>
+      <div className="shrink-0 border-t-2 border-line px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+        <div className="mx-auto flex max-w-[720px] items-center justify-between gap-3">
+          {guestDone ? (
+            <>
+              <Link href="/sign-in?next=/course" className={buttonClasses("secondary", "xl")}>Sign in</Link>
+              <Link href="/sign-up?next=/course" className={cx(buttonClasses("primary", "xl"), "min-w-44")}>Create a free account</Link>
+            </>
+          ) : (
+            <>
+              {missed.length > 0 ? <Link href="/review" className={buttonClasses("secondary", "xl")}>Review now</Link> : <span />}
+              <Link href="/course" className={cx(buttonClasses("primary", "xl"), "min-w-44")}>Continue</Link>
+            </>
+          )}
         </div>
-      )}
-    </section>
-    {lessonsFinished >= 1 && (offerReminder ? <ReminderOffer className="mt-4" /> : <InstallCard className="mt-4" />)}
-    </>
+      </div>
+    </div>
   );
 }

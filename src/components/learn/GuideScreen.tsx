@@ -26,7 +26,7 @@ export function GuideScreen({ unitId }: { unitId: number }) {
 
   return (
     <>
-      <Banner title={`Unit ${unit.id} guidebook`} note={`${unit.title}: ${guide.intro}`} kind="sunny" mood="talk" from="var(--tint-green)" to="var(--tint-yellow)" />
+      <Banner title={`Unit ${unit.id} guidebook`} note={`${unit.title}: ${guide.intro}`} kind="sunny" mood="talk" />
       <div className="mt-5"><Suspense fallback={<BackLink />}><BackFromSearch /></Suspense></div>
 
       <section aria-labelledby="how" className="mt-8">

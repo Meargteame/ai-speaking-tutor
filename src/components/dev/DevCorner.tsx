@@ -35,15 +35,15 @@ function SpeechSwitch() {
  * Development-only quick switchers for theme and language. On a phone it's
  * pinned to the right edge, vertically centred: every real corner is taken by
  * app UI (back button, header actions, mic dock). On desktop it drops to the
- * lower right, clear of side-panel content. Hide it with
- * NEXT_PUBLIC_DEV_CORNER=off.
+ * lower right, clear of side-panel content. Off by default: theme and language
+ * live in Settings. Turn it on while developing with NEXT_PUBLIC_DEV_CORNER=on.
  */
 export function DevCorner() {
   const [open, setOpen] = useState(false);
   const { theme, setTheme } = useTheme();
   const { locale, setLocale, t } = useLocale();
 
-  if (process.env.NEXT_PUBLIC_DEV_CORNER === "off") return null;
+  if (process.env.NEXT_PUBLIC_DEV_CORNER !== "on") return null;
 
   return (
     <div
