@@ -8,6 +8,7 @@ import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { course } from "@/lib/mock/course";
 import { useAccount } from "@/lib/account";
+import { usePremium } from "@/lib/premium";
 import { useCourse } from "@/lib/progressStore";
 import { AppPage, Avatar, Chip, panel } from "./ui";
 
@@ -15,6 +16,7 @@ import { AppPage, Avatar, Chip, panel } from "./ui";
 export function ProfileScreen() {
   const { units, progress, today, goal } = useCourse();
   const { name, signedIn } = useAccount();
+  const premium = usePremium();
   const done = units.filter((u) => u.status === "done");
   const stats = [
     { icon: "flame" as const, n: `${progress.streak}`, l: "day streak" },
@@ -24,12 +26,13 @@ export function ProfileScreen() {
   ];
   return (
     <AppPage current="profile" wide>
-      <section className={cx(panel, "relative overflow-hidden")} style={{ background: "linear-gradient(120deg, var(--tint-blue), var(--tint-peach))" }} aria-labelledby="who">
+      <section className={cx(panel, "relative overflow-hidden")} aria-labelledby="who">
         <span aria-hidden="true" className="halftone-corner" />
         <div className="relative flex flex-wrap items-center gap-6">
           <Avatar size={104} />
           <div className="min-w-[15rem] flex-1">
             <h1 id="who" className="font-display text-4xl tracking-[-0.02em]">{name ?? "Guest"}</h1>
+            {premium && <p className="mt-1"><span className="inline-flex items-center gap-1 rounded-full bg-warning-soft px-3 py-1 text-sm font-bold text-warning">★ Premium</span></p>}
             <p className="mt-1 text-ink-muted">Learning {course.language} · {course.level} beginner{signedIn ? "" : " · progress saved on this device only"}</p>
             <div className="mt-3 flex flex-wrap gap-2">
               <Chip tone="blue">Goal: {goal === "abroad" ? "Moving abroad" : goal === "exam" ? "An exam" : goal.charAt(0).toUpperCase() + goal.slice(1)}</Chip>

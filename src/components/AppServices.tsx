@@ -3,7 +3,10 @@
 import { useEffect, useRef } from "react";
 import { useAccount } from "@/lib/account";
 import "@/lib/install"; // starts listening for the browser's install prompt as early as possible
-import { clearDevice, getSaved, onSavedChange, replaceSaved, type Saved } from "@/lib/progressStore";
+import { clearDevice, getSaved, onSavedChange, replaceSaved, useCourse, type Saved } from "@/lib/progressStore";
+import { units } from "@/lib/mock/course";
+import { checkReminder, reportActivity, showDueBadge, turnOffReminders } from "@/lib/reminders";
+import { unitAudio } from "@/lib/speak";
 
 const OWNER_KEY = "talkly-progress-owner";
 
@@ -11,8 +14,10 @@ const OWNER_KEY = "talkly-progress-owner";
  * Keeps this device's progress and the signed-in account in step.
  * - First sign-in with guest progress: the guest progress moves to the account.
  * - Signing in on a new device: the account's progress is loaded.
- * - Signing out: this device's copy is cleared.
- * Renders nothing.
+ * - Signing out: this device's copy is cleared, and its daily reminder turned off.
+ * - Offline: progress is saved on this device and sent when the connection returns.
+ * Also keeps the app ready offline (useOfflineReady) and the daily reminder
+ * up to date (useReminderUpkeep). Renders nothing.
  */
 export function AppServices() {
   const { user, pending } = useAccount();
@@ -23,33 +28,40 @@ export function AppServices() {
     if (pending) return;
     const owner = localStorage.getItem(OWNER_KEY);
     if (!uid) {
-      if (owner) { localStorage.removeItem(OWNER_KEY); clearDevice(); }
+      if (owner) { localStorage.removeItem(OWNER_KEY); clearDevice(); void turnOffReminders(); }
       synced.current = null;
       return;
     }
-    if (synced.current === uid) return;
 
     let stop = false;
     let timer: ReturnType<typeof setTimeout> | undefined;
     const push = (keepalive = false) =>
       fetch("/api/progress", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(getSaved()), keepalive }).catch(() => {});
 
-    (async () => {
-      const res = await fetch("/api/progress").catch(() => null);
-      if (stop || !res?.ok) return;
-      const { data } = (await res.json()) as { data: Saved | null };
-      const local = getSaved();
-      const mine = owner === uid;
-      if (!data) {
-        if (mine || !owner) await push(); else clearDevice();
-      } else if (mine && local.updatedAt > (data.updatedAt ?? 0)) {
-        await push();
-      } else {
-        replaceSaved(data);
+    let starting = false;
+    const start = async () => {
+      if (starting) return;
+      starting = true;
+      try {
+        const res = await fetch("/api/progress").catch(() => null);
+        if (stop || !res?.ok) return; // offline: progress stays on this device until we reconnect
+        const { data } = (await res.json()) as { data: Saved | null };
+        const local = getSaved();
+        const mine = localStorage.getItem(OWNER_KEY) === uid;
+        if (!data) {
+          if (mine || !localStorage.getItem(OWNER_KEY)) await push(); else clearDevice();
+        } else if (mine && local.updatedAt > (data.updatedAt ?? 0)) {
+          await push();
+        } else {
+          replaceSaved(data);
+        }
+        localStorage.setItem(OWNER_KEY, uid);
+        synced.current = uid;
+      } finally {
+        starting = false;
       }
-      localStorage.setItem(OWNER_KEY, uid);
-      synced.current = uid;
-    })();
+    };
+    if (synced.current !== uid) void start(); // already in step: just listen for changes again
 
     const off = onSavedChange(() => {
       if (synced.current !== uid) return;
@@ -57,9 +69,84 @@ export function AppServices() {
       timer = setTimeout(() => { void push(); }, 1500);
     });
     const flush = () => { if (timer && synced.current === uid) { clearTimeout(timer); timer = undefined; void push(true); } };
+    // Back online: send what was saved offline, or finish the first sync if it never got through.
+    const reconnect = () => { if (synced.current === uid) void push(); else void start(); };
     window.addEventListener("pagehide", flush);
-    return () => { stop = true; off(); flush(); window.removeEventListener("pagehide", flush); };
+    window.addEventListener("online", reconnect);
+    return () => { stop = true; off(); flush(); window.removeEventListener("pagehide", flush); window.removeEventListener("online", reconnect); };
   }, [uid, pending]);
 
+  useOfflineReady();
+  useReminderUpkeep();
   return null;
+}
+
+/*
+ * The daily reminder (src/lib/reminders.ts). When the app opens, check that
+ * a reminder that's on still works. After practice, tell the server, so it
+ * doesn't remind someone who has already practised today: a few seconds
+ * after each change, or straight away if the app is closed or hidden.
+ * Also keeps the app icon's badge at the number of review phrases due.
+ */
+function useReminderUpkeep() {
+  const { today } = useCourse();
+  const due = today.dueReview;
+
+  useEffect(() => {
+    void checkReminder();
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const soon = () => { clearTimeout(timer); timer = setTimeout(() => { timer = undefined; void reportActivity(); }, 3000); };
+    const now = () => { if (timer) { clearTimeout(timer); timer = undefined; void reportActivity(true); } };
+    const onHide = () => { if (document.visibilityState === "hidden") now(); };
+    const off = onSavedChange(soon);
+    window.addEventListener("online", soon);
+    window.addEventListener("pagehide", now);
+    document.addEventListener("visibilitychange", onHide);
+    return () => {
+      now();
+      off();
+      window.removeEventListener("online", soon);
+      window.removeEventListener("pagehide", now);
+      document.removeEventListener("visibilitychange", onHide);
+    };
+  }, []);
+
+  useEffect(() => { showDueBadge(due); }, [due]);
+}
+
+const SAVED_KEY = "talkly-offline-saved";
+/** Pages that should open without a connection. */
+const OFFLINE_PAGES = ["/course", "/lesson", "/review", "/checkpoint", "/progress", ...units.map((u) => `/guide/${u.id}`)];
+
+/*
+ * Offline lessons. The service worker (public/sw.js) keeps pages and course
+ * recordings on the device. Once a day, and whenever the learner reaches a
+ * new unit, it is asked to save the app's pages plus the recordings for the
+ * current and next unit. Only in production: in development the worker runs
+ * with saving off (it still shows reminders), so it never serves stale code.
+ */
+function useOfflineReady() {
+  const { current, onboarded, lessonsFinished } = useCourse();
+  const unit = current?.id ?? null;
+  const learning = onboarded || lessonsFinished > 0; // visitors who never start a lesson don't download the course
+
+  useEffect(() => {
+    if (!("serviceWorker" in navigator)) return;
+    const script = process.env.NODE_ENV === "production" ? "/sw.js" : "/sw.js?cache=off";
+    navigator.serviceWorker.register(script, { scope: "/", updateViaCache: "none" }).catch(() => {});
+  }, []);
+
+  useEffect(() => {
+    if (process.env.NODE_ENV !== "production" || !("serviceWorker" in navigator) || !learning) return;
+    let stop = false;
+    void navigator.serviceWorker.ready.then((reg) => {
+      if (stop || !navigator.onLine || !reg.active) return;
+      const mark = `${unit ?? "done"}|${new Date().toDateString()}`;
+      if (localStorage.getItem(SAVED_KEY) === mark) return;
+      const audio = unit === null ? [] : [...unitAudio(unit), ...unitAudio(unit + 1)];
+      reg.active.postMessage({ type: "save", pages: OFFLINE_PAGES, audio });
+      localStorage.setItem(SAVED_KEY, mark);
+    });
+    return () => { stop = true; };
+  }, [unit, learning]);
 }

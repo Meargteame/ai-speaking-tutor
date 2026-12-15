@@ -6,6 +6,7 @@ import { Icon, type IconName } from "@/components/ui/Icon";
 import { Ring } from "@/components/ui/Ring";
 import { useLocale } from "@/hooks/useLocale";
 import { cx } from "@/lib/cx";
+import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { format } from "@/lib/i18n/format";
 import { learner, minutesToday } from "@/lib/mock/data";
 
@@ -78,15 +79,16 @@ export function AppHeader({ current }: { current?: NavKey }) {
   );
 }
 
-/** Phone and tablet nav: a floating dock pinned to the bottom (sticky, so it never covers the last card). */
+/** Phone and tablet nav: a full-width bar with clay icons. The current place sits in a solid tile; the rest are quiet. */
+const tabIcons: Partial<Record<NavKey, ClayIconName>> = { learn: "target", review: "book", talk: "chat", translate: "chat", progress: "chart" };
 export function TabBar({ current }: { current?: NavKey }) {
   const { t } = useLocale();
   return (
     <nav
       aria-label={t.nav.label}
-      className="pointer-events-none sticky bottom-0 z-20 mt-auto px-3 pt-6 pb-[calc(var(--safe-bottom)+0.75rem)] lg:hidden"
+      className="sticky bottom-0 z-20 mt-auto border-t-2 border-line bg-surface pb-[var(--safe-bottom)] lg:hidden"
     >
-      <ul className="pointer-events-auto mx-auto grid max-w-md grid-cols-4 gap-1 rounded-2xl bg-dock p-2 shadow-float">
+      <ul className="mx-auto grid max-w-md grid-cols-4 px-2 py-1.5">
         {navItems.map((item) => {
           const on = item.key === current;
           return (
@@ -94,13 +96,12 @@ export function TabBar({ current }: { current?: NavKey }) {
               <Link
                 href={item.href}
                 aria-current={on ? "page" : undefined}
-                className={cx(
-                  "flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl font-display text-sm font-bold transition-colors duration-fast",
-                  on ? "bg-primary-soft text-accent-ink" : "text-ink-muted hover:text-ink",
-                )}
+                className="group flex flex-col items-center gap-0.5 py-1 font-display text-[12px] font-bold tracking-[0.06em] uppercase"
               >
-                <Icon name={item.icon} size={22} />
-                {item.label}
+                <span className={cx("grid size-12 place-items-center rounded-2xl border-2 transition-[background-color,border-color,transform] duration-fast group-active:scale-95", on ? "border-primary bg-primary-soft" : "border-transparent group-hover:bg-surface-2")}>
+                  <ClayIcon name={tabIcons[item.key] ?? "target"} size={34} className={on ? undefined : "opacity-55 grayscale"} />
+                </span>
+                <span className={on ? "text-accent-ink" : "text-ink-muted"}>{item.label}</span>
               </Link>
             </li>
           );

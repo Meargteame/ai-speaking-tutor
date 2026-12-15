@@ -1,10 +1,32 @@
 import type { Ex, Phrase } from "./course";
 
 /*
- * Lesson content for the three V1 units. Each lesson is six phrases plus one
- * phrase to say out loud. The practice exercises are built from the phrases,
- * so every lesson has the same shape.
+ * Lesson content for the three V1 units. Each lesson is six phrases, one
+ * phrase to say out loud, and one question from Maya to answer in your own
+ * words. The practice exercises are built from the phrases, so every lesson
+ * has the same shape.
  */
+
+/**
+ * "Answer the tutor": Maya asks a real question and the learner answers in
+ * their own words. Any answer that fits one of `accept` counts: words to find
+ * (accents and case ignored), where "_" stands for any word the learner
+ * chooses, as in "soy de _" (any country).
+ */
+export type Ask = {
+  q: string;
+  en: string;
+  accept: string[];
+  /** A model answer; "…" marks where the learner's own details go. */
+  hint: string;
+  /** What to try after a miss. */
+  tip: string;
+  /** Maya's reply to a good answer. */
+  reply: string;
+  replyEn: string;
+  /** The answer is the learner's name: the hint can use it. */
+  own?: "name";
+};
 
 export type LessonContent = {
   warmUp: Phrase[];
@@ -12,11 +34,40 @@ export type LessonContent = {
   exercises: Ex[];
   speak: Phrase;
   speakTip: string;
+  ask: Ask;
 };
 
 const p = (es: string, en: string): Phrase => ({ es, en });
 
 type Def = { speak: Phrase; tip: string; phrases: Phrase[] };
+
+const drinks = ["cafe", "te", "agua"];
+const food = ["bocadillo", "ensalada", "tortilla"];
+const directions = ["derecha", "izquierda", "todo recto", "cerca", "lejos"];
+
+/** One question per lesson, in lesson order. */
+const asks: Record<number, Ask[]> = {
+  1: [
+    { q: "¡Hola! Buenos días.", en: "Hi! Good morning.", accept: ["hola", "buenos dias", "buenas tardes", "buenas noches"], hint: "¡Hola! Buenos días.", tip: "Greet her back: “Hola” or “Buenos días”.", reply: "¡Muy bien! Hasta luego.", replyEn: "Very good! See you later." },
+    { q: "Me llamo Maya. ¿Cómo te llamas?", en: "My name is Maya. What is your name?", accept: ["me llamo _", "soy _", "mi nombre es _"], hint: "Me llamo …", tip: "Start with “Me llamo…”, then your name.", reply: "¡Mucho gusto!", replyEn: "Nice to meet you!", own: "name" },
+    { q: "¿De dónde eres?", en: "Where are you from?", accept: ["soy de _", "vivo en _"], hint: "Soy de …", tip: "Start with “Soy de…”, then your country.", reply: "¡Qué bien!", replyEn: "How nice!" },
+    { q: "¡Hola! ¿Qué tal?", en: "Hi! How are you?", accept: ["bien", "mas o menos", "estoy _", "cansado", "cansada", "regular", "mal"], hint: "Muy bien, gracias. ¿Y tú?", tip: "Say how you are: “Muy bien”, “Más o menos”…", reply: "Yo estoy muy bien, gracias.", replyEn: "I am very well, thank you." },
+  ],
+  2: [
+    { q: "¡Hola! ¿Qué quieres beber?", en: "Hi! What would you like to drink?", accept: drinks, hint: "Un café, por favor.", tip: "Choose a drink: “Un café”, “Un té” or “Un agua”.", reply: "¡Muy bien! Ahora mismo.", replyEn: "Very good! Right away." },
+    { q: "¿Y para comer?", en: "And to eat?", accept: food, hint: "Una tortilla, por favor.", tip: "Choose some food: “Un bocadillo”, “Una ensalada” or “Una tortilla”.", reply: "¡Perfecto!", replyEn: "Perfect!" },
+    { q: "Aquí tiene su café. ¿Algo más?", en: "Here is your coffee. Anything else?", accept: ["cuanto es", "cuanto cuesta"], hint: "No, gracias. ¿Cuánto es?", tip: "Ask the price: “¿Cuánto es?”", reply: "Son dos euros.", replyEn: "That is two euros." },
+    { q: "Son seis euros. ¿Con tarjeta o en efectivo?", en: "That is six euros. By card or in cash?", accept: ["tarjeta", "efectivo"], hint: "Pago con tarjeta.", tip: "Say how you will pay: “Pago con tarjeta” or “Pago en efectivo”.", reply: "¡Gracias! Aquí tiene.", replyEn: "Thank you! Here you are." },
+    { q: "Buenas tardes. ¿Qué desea?", en: "Good afternoon. What would you like?", accept: [...drinks, ...food], hint: "Un té y un bocadillo, por favor.", tip: "Order something: a drink, some food, or both.", reply: "¡Muy bien! Ahora mismo.", replyEn: "Very good! Right away." },
+  ],
+  3: [
+    { q: "¿Adónde vas?", en: "Where are you going?", accept: ["voy a _", "voy al _", "a la _", "al _"], hint: "Voy a la estación.", tip: "Start with “Voy a…”, then a place.", reply: "¡Muy bien! Hasta luego.", replyEn: "Very good! See you later." },
+    { q: "Perdone, ¿dónde está el museo?", en: "Excuse me, where is the museum?", accept: directions, hint: "Todo recto, a la derecha.", tip: "Give a direction: “A la derecha”, “A la izquierda” or “Todo recto”.", reply: "¡Muchas gracias!", replyEn: "Thank you very much!" },
+    { q: "Hola, ¿necesitas ayuda?", en: "Hi, do you need help?", accept: ["donde esta _"], hint: "Sí. ¿Dónde está la estación?", tip: "Ask where a place is: “¿Dónde está…?”", reply: "Está cerca. Todo recto.", replyEn: "It is near. Straight ahead." },
+    { q: "Buenos días. ¿Qué desea?", en: "Good morning. What would you like? (at the ticket office)", accept: ["billete"], hint: "Un billete, por favor.", tip: "Ask for a ticket: “Un billete, por favor”.", reply: "Aquí tiene. Son dos euros.", replyEn: "Here you are. That is two euros." },
+    { q: "¿Está lejos el banco?", en: "Is the bank far?", accept: directions, hint: "No, está cerca. Todo recto.", tip: "Say if it is near or far: “Está cerca” or “Está lejos”.", reply: "¡Gracias!", replyEn: "Thank you!" },
+  ],
+};
 
 const defs: Record<number, Def[]> = {
   1: [
@@ -34,7 +85,7 @@ const defs: Record<number, Def[]> = {
   ],
   3: [
     { speak: p("Voy a la estación", "I am going to the station"), tip: "“Estación” stresses the last sound: es-ta-CIÓN. Hear it slowly, then try again.", phrases: [p("La estación", "The station"), p("El banco", "The bank"), p("La farmacia", "The pharmacy"), p("El museo", "The museum"), p("La plaza", "The square"), p("Voy a la estación", "I am going to the station")] },
-    { speak: p("Gire a la derecha", "Turn right"), tip: "Roll the “r” lightly in “derecha”. Hear it slowly, then try again.", phrases: [p("A la derecha", "To the right"), p("A la izquierda", "To the left"), p("Todo recto", "Straight ahead"), p("Gire a la derecha", "Turn right"), p("Está cerca", "It is near"), p("Está lejos", "It is far")] },
+    { speak: p("Gire a la derecha", "Turn right"), tip: "The “r” in “derecha” is one quick tap of the tongue, like the “tt” in American “butter”. Hear it slowly, then try again.", phrases: [p("A la derecha", "To the right"), p("A la izquierda", "To the left"), p("Todo recto", "Straight ahead"), p("Gire a la derecha", "Turn right"), p("Está cerca", "It is near"), p("Está lejos", "It is far")] },
     { speak: p("¿Dónde está la estación?", "Where is the station?"), tip: "Say “dónde” with a strong start: DÓN-de. Hear it slowly, then try again.", phrases: [p("¿Dónde está la estación?", "Where is the station?"), p("¿Dónde está el banco?", "Where is the bank?"), p("Perdone, ¿dónde está el hotel?", "Excuse me, where is the hotel?"), p("¿Está lejos?", "Is it far?"), p("¿Está cerca?", "Is it near?"), p("No entiendo", "I do not understand")] },
     { speak: p("Un billete, por favor", "A ticket, please"), tip: "The double “ll” sounds like a “y”: bi-YE-te. Hear it slowly, then try again.", phrases: [p("El autobús", "The bus"), p("El tren", "The train"), p("El taxi", "The taxi"), p("Un billete, por favor", "A ticket, please"), p("¿A qué hora sale el tren?", "What time does the train leave?"), p("¿Cuánto cuesta el billete?", "How much is the ticket?")] },
     { speak: p("Perdone, ¿dónde está el banco?", "Excuse me, where is the bank?"), tip: "Slow down at the comma, then finish the question. Hear it slowly, then try again.", phrases: [p("¿Dónde está la estación?", "Where is the station?"), p("A la derecha", "To the right"), p("Todo recto", "Straight ahead"), p("¿Está lejos?", "Is it far?"), p("Un billete, por favor", "A ticket, please"), p("Muchas gracias", "Thank you very much")] },
@@ -84,7 +135,7 @@ function build(ph: Phrase[]): Ex[] {
   const tiles = ph.map((x, i) => ({ i, n: words(x.es).length })).filter((x) => x.n >= 2 && x.n <= 5).sort((a, b) => a.n - b.n)[0]?.i ?? 0;
   const out: (Ex | null)[] = [
     { t: "choose", prompt: ph[2].es, options: en(2), answer: ph[2].en, ref: [ph[2].es] },
-    { t: "listen", audio: lower(ph[0].es), options: es(0), answer: lower(ph[0].es), ref: [ph[0].es] },
+    { t: "listen", audio: ph[0].es, options: es(0), answer: lower(ph[0].es), ref: [ph[0].es] }, // play the phrase as written, so a question sounds like one
     gap(ph, [0, 2, tiles]),
     { t: "build", en: ph[tiles].en, words: words(ph[tiles].es), ref: [ph[tiles].es] },
     { t: "choose", prompt: ph[3].es, options: en(3), answer: ph[3].en, ref: [ph[3].es] },
@@ -97,6 +148,7 @@ function build(ph: Phrase[]): Ex[] {
 export function lessonContent(unitId: number, idx: number): LessonContent {
   const list = defs[unitId] ?? defs[1];
   const d = list[Math.min(idx, list.length - 1)];
+  const questions = asks[unitId] ?? asks[1];
   // Warm-up: three phrases from the lesson before (or the previous unit's last lesson). The very first lesson has none.
   const prevUnit = defs[unitId - 1];
   const prev = idx > 0 ? list[Math.min(idx - 1, list.length - 1)].phrases : prevUnit ? prevUnit[prevUnit.length - 1].phrases : null;
@@ -106,5 +158,6 @@ export function lessonContent(unitId: number, idx: number): LessonContent {
     exercises: build(d.phrases),
     speak: d.speak,
     speakTip: d.tip,
+    ask: questions[Math.min(idx, questions.length - 1)],
   };
 }

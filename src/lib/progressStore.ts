@@ -18,10 +18,12 @@ export const GUEST_LESSON_LIMIT = 2;
 
 /** One phrase in the review schedule. */
 export type Card = Phrase & {
-  /** 0 = missed (back tomorrow), then 1..3 = 3 days, 1 week, 3 weeks. */
+  /** 0 = missed (back tomorrow), then 1..5 = 3 days, 1 week, 3 weeks, 2 months, 6 months. */
   stage: number;
   due: string;
   misses: number;
+  /** Set when a phrase from 2 months or more is forgotten: the stage a right answer tomorrow returns it to. */
+  resume?: number;
 };
 
 export type Saved = {
@@ -43,7 +45,15 @@ export type Saved = {
   onboarded: boolean;
   sounds: boolean;
   updatedAt: number;
+  /* streak kindness: a freeze covers a missed day, a rest day is skipped, pause holds the streak */
+  freezes: number;           // automatic streak freezes in hand (max MAX_FREEZES)
+  restDay: number;           // weekday that never breaks the streak (0 = Sunday), -1 for none
+  paused: boolean;           // while on, missed days never break the streak
+  pausedFrom: string | null; // the day the pause began
+  showStreak: boolean;       // hide the streak everywhere if it adds pressure
 };
+
+export const MAX_FREEZES = 2;
 
 export const initialSaved: Saved = {
   unitsDone: [],
@@ -62,6 +72,11 @@ export const initialSaved: Saved = {
   onboarded: false,
   sounds: true,
   updatedAt: 0,
+  freezes: 1,
+  restDay: -1,
+  paused: false,
+  pausedFrom: null,
+  showStreak: true,
 };
 
 /* ---------- dates ---------- */
@@ -72,6 +87,25 @@ export const todayStr = () => dayOf(new Date());
 export function addDays(day: string, n: number) {
   const [y, m, d] = day.split("-").map(Number);
   return dayOf(new Date(y, m - 1, d + n));
+}
+
+const weekdayOf = (day: string) => { const [y, m, d] = day.split("-").map(Number); return new Date(y, m - 1, d).getDay(); };
+
+/**
+ * Days since the learner last practised that would break the streak, leaving
+ * out their rest day. A freeze covers one each; with none left the streak ends.
+ */
+export function missedDays(s: Saved, today: string): number {
+  if (!s.lastDay) return 0;
+  let n = 0;
+  for (let d = addDays(s.lastDay, 1); d < today; d = addDays(d, 1)) if (weekdayOf(d) !== s.restDay) n++;
+  return n;
+}
+
+/** Is the streak still going on `today`? (Read-only: nothing is spent until the learner practises.) */
+export function streakAlive(s: Saved, today: string | null): boolean {
+  if (!today || !s.lastDay || s.streak === 0) return false;
+  return s.lastDay === today || s.paused || missedDays(s, today) <= s.freezes;
 }
 
 /* ---------- storage ---------- */
@@ -115,9 +149,34 @@ export const onSavedChange = (cb: () => void) => { listeners.add(cb); return () 
 function practise(s: Saved, minutes: number): Saved {
   const today = todayStr();
   const days = { ...s.days, [today]: (s.days[today] ?? 0) + minutes };
-  let { streak } = s;
-  if (s.lastDay !== today) streak = s.lastDay === addDays(today, -1) ? streak + 1 : 1;
-  return { ...s, days, streak, longest: Math.max(s.longest, streak), lastDay: today, minutesSpoken: s.minutesSpoken + minutes };
+  let { streak, freezes } = s;
+  if (s.lastDay !== today) {
+    if (streakAlive(s, today)) {
+      if (!s.paused) freezes -= missedDays(s, today); // each missed day spends a freeze
+      streak += 1;
+      if (streak % 7 === 0) freezes = Math.min(MAX_FREEZES, freezes + 1); // a week in a row earns one
+    } else {
+      streak = 1;
+    }
+  }
+  return { ...s, days, streak, freezes, longest: Math.max(s.longest, streak), lastDay: today, minutesSpoken: s.minutesSpoken + minutes };
+}
+
+/**
+ * Move a card along the ladder (intervalDays). Right: the next gap. Wrong:
+ * back tomorrow. A phrase forgotten after 2 months or more isn't sent back
+ * to the start: get it right tomorrow and it returns two stages down (a
+ * 6-month phrase to 3 weeks, a 2-month one to 1 week). Miss it again and it
+ * starts over.
+ */
+export function rateCard(c: Card, ok: boolean, today: string): Card {
+  const { resume, ...card } = c;
+  if (ok) {
+    const stage = card.stage === 0 && resume ? resume : Math.min(intervalDays.length - 1, card.stage + 1);
+    return { ...card, stage, due: addDays(today, intervalDays[stage]) };
+  }
+  const back = card.stage - 2;
+  return { ...card, stage: 0, due: addDays(today, intervalDays[0]), misses: card.misses + 1, ...(back > 1 ? { resume: back } : {}) };
 }
 
 /** Put phrases into the review schedule after a lesson: missed ones tomorrow, the rest in 3 days. */
@@ -126,10 +185,14 @@ function schedule(cards: Record<string, Card>, phrases: Phrase[], missed: Set<st
   const out = { ...cards };
   for (const ph of phrases) {
     const had = out[ph.es];
-    if (missed.has(ph.es)) {
-      out[ph.es] = { ...ph, stage: 0, due: addDays(today, intervalDays[0]), misses: (had?.misses ?? 0) + 1 };
-    } else if (!had || had.stage === 0) {
-      out[ph.es] = { ...ph, stage: 1, due: addDays(today, intervalDays[1]), misses: had?.misses ?? 0 };
+    if (!had) {
+      out[ph.es] = missed.has(ph.es)
+        ? { ...ph, stage: 0, due: addDays(today, intervalDays[0]), misses: 1 }
+        : { ...ph, stage: 1, due: addDays(today, intervalDays[1]), misses: 0 };
+    } else if (missed.has(ph.es)) {
+      out[ph.es] = rateCard(had, false, today);
+    } else if (had.stage === 0) {
+      out[ph.es] = rateCard(had, true, today);
     }
   }
   return out;
@@ -164,15 +227,14 @@ export function passCheckpoint(unitId: number, minutes: number) {
   }, minutes));
 }
 
-/** Rate one review card: right moves it to the next gap, a miss brings it back tomorrow. */
-export function reviewCard(es: string, ok: boolean) {
+/** Rate one review card (see rateCard). Returns the card as rescheduled. */
+export function reviewCard(es: string, ok: boolean): Card | null {
   const s = read();
   const c = s.cards[es];
-  if (!c) return;
-  const today = todayStr();
-  const stage = ok ? Math.min(intervalDays.length - 1, c.stage + 1) : 0;
-  const next: Card = { ...c, stage, due: addDays(today, intervalDays[stage]), misses: c.misses + (ok ? 0 : 1) };
+  if (!c) return null;
+  const next = rateCard(c, ok, todayStr());
   write({ ...s, cards: { ...s.cards, [es]: next } });
+  return next;
 }
 
 /** Add a phrase of the learner's own (from the translator) to review, due tomorrow. */
@@ -192,12 +254,27 @@ export function getSounds() {
   return read().sounds;
 }
 
-export function setPrefs(p: Partial<Pick<Saved, "goal" | "dailyGoal" | "onboarded" | "sounds">>) {
+export function setPrefs(p: Partial<Pick<Saved, "goal" | "dailyGoal" | "onboarded" | "sounds" | "restDay" | "showStreak">>) {
   write({ ...read(), ...p });
 }
 
+/** Pause or resume the streak. Resuming forgives the days it was paused. */
+export function setPaused(on: boolean) {
+  const s = read();
+  const today = todayStr();
+  if (on === s.paused) return;
+  if (on) {
+    // a streak that is already over stays over: pausing doesn't bring it back
+    write({ ...s, paused: true, pausedFrom: today, streak: streakAlive(s, today) ? s.streak : 0 });
+  } else {
+    const yesterday = addDays(today, -1);
+    write({ ...s, paused: false, pausedFrom: null, lastDay: s.streak > 0 && s.lastDay && s.lastDay < yesterday ? yesterday : s.lastDay });
+  }
+}
+
 export function resetProgress() {
-  write({ ...initialSaved, onboarded: read().onboarded });
+  const s = read();
+  write({ ...initialSaved, onboarded: s.onboarded, restDay: s.restDay, showStreak: s.showStreak });
 }
 
 /** Clear everything on this device (used on sign-out). */
@@ -245,8 +322,8 @@ export function useCourse() {
   const current = units.find((u) => u.status === "current");
   const next = current ? units.find((u) => u.id === current.id + 1) : undefined;
 
-  const yesterday = today ? addDays(today, -1) : null;
-  const streak = today && (s.lastDay === today || s.lastDay === yesterday) ? s.streak : 0;
+  const streak = streakAlive(s, today) ? s.streak : 0;
+  const covered = today && streak > 0 && !s.paused ? missedDays(s, today) : 0; // days a freeze will cover
   const due = dueCards(s, today);
   const cards = Object.values(s.cards);
 
@@ -255,6 +332,11 @@ export function useCourse() {
     goal: s.dailyGoal,
     dueReview: due.length,
     streak,
+    freezes: s.freezes,
+    freezeCovers: covered,
+    restDay: s.restDay,
+    paused: s.paused,
+    showStreak: s.showStreak,
     practisedToday: !!today && s.lastDay === today,
     reviewed: today && s.reviewedOn === today ? 1 : 0,
     checkpointsToday: today ? (s.checkpointsOn[today] ?? 0) : 0,
