@@ -8,11 +8,12 @@ import type { Ex } from "@/lib/mock/course";
 import { norm, speak } from "@/lib/speak";
 import { AudioButtons } from "./ui";
 
-type Props<T extends Ex> = { ex: T; done: boolean; onSubmit: (ok: boolean) => void };
+/** `onSubmit(ok, given)`: whether the answer was right, and what the learner gave (for explaining a mistake). */
+type Props<T extends Ex> = { ex: T; done: boolean; onSubmit: (ok: boolean, given?: string) => void };
 
 const opt = "flex min-h-16 w-full items-center gap-3 rounded-[18px] border-2 px-4 text-left text-xl font-bold shadow-[0_4px_0_var(--color-line)] transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none";
 
-function Options({ options, answer, done, onSubmit, lang }: { options: string[]; answer: string; done: boolean; onSubmit: (ok: boolean) => void; lang?: string }) {
+function Options({ options, answer, done, onSubmit, lang }: { options: string[]; answer: string; done: boolean; onSubmit: (ok: boolean, given?: string) => void; lang?: string }) {
   const [sel, setSel] = useState<string | null>(null);
   return (
     <>
@@ -37,7 +38,7 @@ function Options({ options, answer, done, onSubmit, lang }: { options: string[];
           );
         })}
       </div>
-      {!done && <CheckButton disabled={!sel} onClick={() => onSubmit(sel === answer)} />}
+      {!done && <CheckButton disabled={!sel} onClick={() => onSubmit(sel === answer, sel ?? undefined)} />}
     </>
   );
 }
@@ -92,7 +93,7 @@ export function Gap({ ex, done, onSubmit }: Props<Extract<Ex, { t: "gap" }>>) {
           </button>
         ))}
       </div>
-      {!done && <CheckButton disabled={!sel} onClick={() => onSubmit(sel === ex.answer)} />}
+      {!done && <CheckButton disabled={!sel} onClick={() => onSubmit(sel === ex.answer, sel ?? undefined)} />}
     </div>
   );
 }
@@ -116,7 +117,7 @@ export function Build({ ex, done, onSubmit }: Props<Extract<Ex, { t: "build" }>>
           <button key={i} type="button" disabled={done || picked.includes(i)} onClick={() => setPicked([...picked, i])} className="h-12 rounded-[14px] border-2 border-line bg-surface px-4 text-lg font-bold shadow-[0_3px_0_var(--color-line)] disabled:opacity-30 disabled:shadow-none">{w}</button>
         ))}
       </div>
-      {!done && <CheckButton disabled={picked.length !== ex.words.length} onClick={() => onSubmit(built.join(" ") === ex.words.join(" "))} />}
+      {!done && <CheckButton disabled={picked.length !== ex.words.length} onClick={() => onSubmit(built.join(" ") === ex.words.join(" "), built.join(" "))} />}
     </div>
   );
 }
@@ -132,13 +133,13 @@ export function Type({ ex, done, onSubmit }: Props<Extract<Ex, { t: "type" }>>) 
         value={v}
         disabled={done}
         onChange={(e) => setV(e.target.value)}
-        onKeyDown={(e) => e.key === "Enter" && v && !done && onSubmit(norm(v) === norm(ex.audio))}
+        onKeyDown={(e) => e.key === "Enter" && v && !done && onSubmit(norm(v) === norm(ex.audio), v.trim())}
         aria-label="Type what you heard"
         placeholder="Type what you hear"
         autoComplete="off"
         className="mt-6 h-14 w-full rounded-2xl border border-control bg-surface px-4 text-xl outline-none focus:border-primary"
       />
-      {!done && <CheckButton disabled={!v.trim()} onClick={() => onSubmit(norm(v) === norm(ex.audio))} />}
+      {!done && <CheckButton disabled={!v.trim()} onClick={() => onSubmit(norm(v) === norm(ex.audio), v.trim())} />}
     </div>
   );
 }
@@ -184,13 +185,4 @@ export function Match({ ex, done, onSubmit }: Props<Extract<Ex, { t: "match" }>>
       </div>
     </div>
   );
-}
-
-export function answerOf(ex: Ex): string {
-  switch (ex.t) {
-    case "choose": case "listen": case "gap": return ex.answer;
-    case "build": return ex.words.join(" ");
-    case "type": return ex.audio;
-    case "match": return "all five pairs";
-  }
 }

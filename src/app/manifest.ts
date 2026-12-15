@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
 import { pwaColors } from "@/styles/pwaColors";
 
-// PWA preview only: lets us test standalone (installed) mode.
-// No service worker, offline logic or push yet.
+// The installed app. Its service worker (public/sw.js, registered by
+// AppServices) keeps lessons working offline and shows the daily reminder.
+// On iPhone and iPad, push reminders and the badge work only once it's installed.
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Talkly",

@@ -12,6 +12,9 @@ import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { speak } from "@/lib/speak";
+import { pauseSpeaking, useSpeakingPause } from "@/lib/speakingPause";
+import { useOnline } from "@/lib/online";
+import { Button } from "@/components/ui/Button";
 
 export const panel = "rounded-[24px] border-2 border-line bg-surface p-6 shadow-[0_4px_0_var(--color-line)]";
 
@@ -196,6 +199,39 @@ export function AudioButtons({ text, className }: { text: string; className?: st
         <Icon name="speed" size={16} /> Slow
       </button>
     </span>
+  );
+}
+
+/** "Can't speak now": turns speaking off for an hour on this device (see speakingPause.ts). */
+export function CantSpeakButton({ onPaused, disabled, label = "Can’t speak now" }: { onPaused?: () => void; disabled?: boolean; label?: string }) {
+  return (
+    <Button variant="ghost" size="lg" disabled={disabled} onClick={() => { pauseSpeaking(); onPaused?.(); }}>
+      {label}
+    </Button>
+  );
+}
+
+/** Shown in place of the microphone while speaking is paused, or while the device is offline. */
+export function SpeakingPaused({ note, className }: { note?: string; className?: string }) {
+  const { paused, untilLabel, resume } = useSpeakingPause();
+  const online = useOnline();
+  if (!paused && !online) {
+    return (
+      <div role="status" className={cx("rounded-2xl bg-surface-2 px-4 py-3 text-left", className)}>
+        <p className="font-bold">You’re offline</p>
+        {note && <p className="text-ink-muted">{note}</p>}
+        <p className="mt-1 text-[15px] text-ink-muted">Checking your speech needs the internet. The microphone comes back when you reconnect.</p>
+      </div>
+    );
+  }
+  return (
+    <div role="status" className={cx("rounded-2xl bg-surface-2 px-4 py-3 text-left", className)}>
+      <p className="font-bold">Speaking is paused until {untilLabel}</p>
+      {note && <p className="text-ink-muted">{note}</p>}
+      <button type="button" onClick={resume} className="mt-1 inline-flex min-h-11 items-center gap-1.5 text-[15px] font-bold text-accent-ink hover:underline">
+        <Icon name="mic" size={16} /> Turn speaking back on
+      </button>
+    </div>
   );
 }
 

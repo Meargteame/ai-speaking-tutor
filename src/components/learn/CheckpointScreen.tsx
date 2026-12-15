@@ -12,11 +12,13 @@ import { checkpointFor, type CheckpointDef } from "@/lib/mock/checkpoints";
 import { GUEST_LESSON_LIMIT, passCheckpoint, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
 import { heardAny, listenMessage, useCanListen, useListen } from "@/lib/listen";
+import { useOnline } from "@/lib/online";
+import { useSpeakingPause } from "@/lib/speakingPause";
 import { sfx } from "@/lib/sfx";
 import { Confetti } from "@/components/ui/Confetti";
 import { speak } from "@/lib/speak";
 import { SignUpWall } from "./gates";
-import { Chip, FlowBar, panel } from "./ui";
+import { CantSpeakButton, Chip, FlowBar, SpeakingPaused, panel } from "./ui";
 
 type Msg = { who: "waiter" | "you"; es: string; en?: string; note?: string };
 type Phase = "setup" | "play" | "result";
@@ -118,6 +120,7 @@ function Setup({ cp: checkpoint, ready, onStart }: { cp: CheckpointDef; ready: b
         <li>• {checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} speaks slowly and only uses words from this unit.</li>
         <li>• Answer out loud in your own words. A hint shows a phrase you can use.</li>
         <li>• If you’re stuck, skip a task. Retries are unlimited.</li>
+        <li>• Can’t speak right now? Tap “Can’t speak now” and type your answers instead.</li>
       </ul>
       {!ready && <p className="mt-6 rounded-2xl bg-warning-soft p-4 text-ink">This is a preview: finish the unit’s lessons first, then the checkpoint counts.</p>}
       <div className="mt-8"><Button size="xl" fullWidth onClick={onStart}><Icon name="play" size={20} /> {ready ? "Start the challenge" : "Try it anyway"}</Button></div>
@@ -133,7 +136,10 @@ function Play(p: {
   const checkpoint = p.cp;
   const cur = checkpoint.turns[p.turn];
   const canListen = useCanListen();
-  const { listen, listening } = useListen();
+  const { listen, stop, listening, checking } = useListen();
+  const { paused } = useSpeakingPause();
+  const online = useOnline();
+  const typing = !canListen || paused || !online; // answer by typing instead of speaking
   const [problem, setProblem] = useState<string | null>(null);
   const [misses, setMisses] = useState(0);
   const [typed, setTyped] = useState("");
@@ -143,9 +149,9 @@ function Play(p: {
   const over = p.msgs.length > 0 && p.msgs[p.msgs.length - 1].es === checkpoint.closing.waiter;
   const lastWaiter = [...p.msgs].reverse().find((m) => m.who === "waiter");
   const earlier = p.msgs.filter((m) => m !== lastWaiter);
-  const waiting = p.busy || listening;
+  const waiting = p.busy || listening || checking;
 
-  const check = (alternatives: string[]) => {
+  const check = (alternatives: string[], wrote = false) => {
     if (heardAny(alternatives, cur.keys)) {
       sfx.right();
       setProblem(null); setMisses(0); setTyped("");
@@ -154,7 +160,7 @@ function Play(p: {
       sfx.miss();
       const n = misses + 1;
       setMisses(n);
-      setProblem(`I heard “${alternatives[0]}”. ${checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} didn’t quite get that. Try again${n >= 2 ? ", or use the hint" : ""}.`);
+      setProblem(`${wrote ? "You wrote" : "I heard"} “${alternatives[0]}”. ${checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} didn’t quite get that. Try again${n >= 2 ? ", or use the hint" : ""}.`);
       if (n >= 2) p.onHint();
     }
   };
@@ -209,22 +215,26 @@ function Play(p: {
             <div className="grid justify-items-center gap-3">
               {p.hint && <p className="w-full rounded-2xl bg-primary-soft px-4 py-2.5 text-center">Try saying <strong lang="es" className="text-accent-ink">“{cur.hint ?? cur.you}”</strong></p>}
               {problem && <p role="status" className="w-full rounded-2xl bg-warning-soft px-4 py-2.5 text-center text-ink">{problem}</p>}
-              {canListen ? (
+              {!typing ? (
                 <>
-                  <button type="button" onClick={() => { void talk(); }} disabled={waiting} aria-label="Tap to speak" className={cx("grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#7559d6] transition-transform active:translate-y-1.5 active:shadow-none disabled:opacity-60", listening && "animate-pulse")}>
-                    <Icon name="mic" size={40} />
+                  <button type="button" onClick={() => { if (listening) stop(); else void talk(); }} disabled={p.busy || checking} aria-label={listening ? "Stop listening" : "Tap to speak"} className={cx("grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#7559d6] transition-transform active:translate-y-1.5 active:shadow-none disabled:opacity-60", (listening || checking) && "animate-pulse")}>
+                    <Icon name={listening ? "stop" : "mic"} size={40} />
                   </button>
-                  <p className="text-ink-muted">{listening ? "Listening… answer now" : p.busy ? "…" : "Tap the mic and answer out loud"}</p>
+                  <p className="text-ink-muted">{listening ? "Listening… answer now" : checking ? "Checking what you said…" : p.busy ? "…" : "Tap the mic and answer out loud"}</p>
                 </>
               ) : (
-                <form className="flex w-full gap-2" onSubmit={(e) => { e.preventDefault(); if (typed.trim()) check([typed.trim()]); }}>
-                  <input lang="es" value={typed} onChange={(e) => setTyped(e.target.value)} disabled={p.busy} aria-label="Your answer in Spanish" placeholder="This browser can’t listen. Type your answer" autoComplete="off" className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
-                  <Button type="submit" size="xl" disabled={p.busy || !typed.trim()}>Send</Button>
-                </form>
+                <>
+                  {paused || !online ? <SpeakingPaused className="w-full" note="Type your answers in Spanish for now." /> : <p className="text-ink-muted">{listenMessage.unsupported} Type your answers in Spanish instead.</p>}
+                  <form className="flex w-full gap-2" onSubmit={(e) => { e.preventDefault(); if (typed.trim()) check([typed.trim()], true); }}>
+                    <input lang="es" value={typed} onChange={(e) => setTyped(e.target.value)} disabled={p.busy} aria-label="Your answer in Spanish" placeholder="Type your answer in Spanish" autoComplete="off" className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
+                    <Button type="submit" size="xl" disabled={p.busy || !typed.trim()}>Send</Button>
+                  </form>
+                </>
               )}
               <div className="flex flex-wrap justify-center gap-2">
                 <Button variant="secondary" size="lg" onClick={p.onHint} disabled={waiting}><Icon name="hint" size={18} /> Hint</Button>
                 <Button variant="ghost" size="lg" onClick={() => { setProblem(null); setMisses(0); p.onSkip(); }} disabled={waiting}>Skip</Button>
+                {!typing && <CantSpeakButton disabled={waiting} onPaused={() => setProblem(null)} />}
               </div>
             </div>
           ) : (

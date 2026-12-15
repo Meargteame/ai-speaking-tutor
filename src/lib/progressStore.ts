@@ -18,10 +18,12 @@ export const GUEST_LESSON_LIMIT = 2;
 
 /** One phrase in the review schedule. */
 export type Card = Phrase & {
-  /** 0 = missed (back tomorrow), then 1..3 = 3 days, 1 week, 3 weeks. */
+  /** 0 = missed (back tomorrow), then 1..5 = 3 days, 1 week, 3 weeks, 2 months, 6 months. */
   stage: number;
   due: string;
   misses: number;
+  /** Set when a phrase from 2 months or more is forgotten: the stage a right answer tomorrow returns it to. */
+  resume?: number;
 };
 
 export type Saved = {
@@ -120,16 +122,37 @@ function practise(s: Saved, minutes: number): Saved {
   return { ...s, days, streak, longest: Math.max(s.longest, streak), lastDay: today, minutesSpoken: s.minutesSpoken + minutes };
 }
 
+/**
+ * Move a card along the ladder (intervalDays). Right: the next gap. Wrong:
+ * back tomorrow. A phrase forgotten after 2 months or more isn't sent back
+ * to the start: get it right tomorrow and it returns two stages down (a
+ * 6-month phrase to 3 weeks, a 2-month one to 1 week). Miss it again and it
+ * starts over.
+ */
+export function rateCard(c: Card, ok: boolean, today: string): Card {
+  const { resume, ...card } = c;
+  if (ok) {
+    const stage = card.stage === 0 && resume ? resume : Math.min(intervalDays.length - 1, card.stage + 1);
+    return { ...card, stage, due: addDays(today, intervalDays[stage]) };
+  }
+  const back = card.stage - 2;
+  return { ...card, stage: 0, due: addDays(today, intervalDays[0]), misses: card.misses + 1, ...(back > 1 ? { resume: back } : {}) };
+}
+
 /** Put phrases into the review schedule after a lesson: missed ones tomorrow, the rest in 3 days. */
 function schedule(cards: Record<string, Card>, phrases: Phrase[], missed: Set<string>): Record<string, Card> {
   const today = todayStr();
   const out = { ...cards };
   for (const ph of phrases) {
     const had = out[ph.es];
-    if (missed.has(ph.es)) {
-      out[ph.es] = { ...ph, stage: 0, due: addDays(today, intervalDays[0]), misses: (had?.misses ?? 0) + 1 };
-    } else if (!had || had.stage === 0) {
-      out[ph.es] = { ...ph, stage: 1, due: addDays(today, intervalDays[1]), misses: had?.misses ?? 0 };
+    if (!had) {
+      out[ph.es] = missed.has(ph.es)
+        ? { ...ph, stage: 0, due: addDays(today, intervalDays[0]), misses: 1 }
+        : { ...ph, stage: 1, due: addDays(today, intervalDays[1]), misses: 0 };
+    } else if (missed.has(ph.es)) {
+      out[ph.es] = rateCard(had, false, today);
+    } else if (had.stage === 0) {
+      out[ph.es] = rateCard(had, true, today);
     }
   }
   return out;
@@ -164,15 +187,14 @@ export function passCheckpoint(unitId: number, minutes: number) {
   }, minutes));
 }
 
-/** Rate one review card: right moves it to the next gap, a miss brings it back tomorrow. */
-export function reviewCard(es: string, ok: boolean) {
+/** Rate one review card (see rateCard). Returns the card as rescheduled. */
+export function reviewCard(es: string, ok: boolean): Card | null {
   const s = read();
   const c = s.cards[es];
-  if (!c) return;
-  const today = todayStr();
-  const stage = ok ? Math.min(intervalDays.length - 1, c.stage + 1) : 0;
-  const next: Card = { ...c, stage, due: addDays(today, intervalDays[stage]), misses: c.misses + (ok ? 0 : 1) };
+  if (!c) return null;
+  const next = rateCard(c, ok, todayStr());
   write({ ...s, cards: { ...s.cards, [es]: next } });
+  return next;
 }
 
 /** Add a phrase of the learner's own (from the translator) to review, due tomorrow. */

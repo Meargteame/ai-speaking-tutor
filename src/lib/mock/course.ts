@@ -45,9 +45,12 @@ export type Ex = (
   | { t: "match"; pairs: [string, string][] }
 ) & { ref: string[] };
 
-/** Days until a phrase comes back, by stage. A mistake drops it to stage 0. */
-export const intervalDays = [1, 3, 7, 21];
-export const intervalLabels = ["1 day", "3 days", "1 week", "3 weeks"];
+/**
+ * Days until a phrase comes back, by stage. A mistake drops it to stage 0
+ * (tomorrow); see `rateCard` in progressStore.ts for what happens next.
+ */
+export const intervalDays = [1, 3, 7, 21, 60, 180];
+export const intervalLabels = ["1 day", "3 days", "1 week", "3 weeks", "2 months", "6 months"];
 
 /** What the tutor remembers about a learner (shown on Progress and Profile). */
 export const profile = [

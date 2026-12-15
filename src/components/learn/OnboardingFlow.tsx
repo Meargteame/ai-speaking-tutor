@@ -205,10 +205,10 @@ function Q({ title, note, children }: { title: string; note?: string; children: 
 
 function MicCheck() {
   const canListen = useCanListen();
-  const { listen, listening } = useListen();
+  const { listen, stop, listening, checking } = useListen();
   const [heard, setHeard] = useState<string | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
-  const state = listening ? "listening" : heard ? "ok" : "idle";
+  const state = listening || checking ? "listening" : heard ? "ok" : "idle";
   const heights = [30, 55, 80, 45, 100, 65, 90, 50, 75, 35, 60];
   const test = async () => {
     setProblem(null);
@@ -226,10 +226,10 @@ function MicCheck() {
         </div>
         {canListen ? (
           <>
-            <button type="button" aria-label="Tap and say the phrase" disabled={listening} onClick={() => { void test(); }} className={cx("mx-auto mt-4 grid size-24 place-items-center rounded-full text-on-primary transition-[transform,box-shadow,background-color] active:translate-y-1.5 active:shadow-none", state === "ok" ? "bg-success shadow-[0_6px_0_#157a44]" : "bg-primary shadow-[0_6px_0_#7559d6]")}>
+            <button type="button" aria-label={listening ? "Stop listening" : "Tap and say the phrase"} disabled={checking} onClick={() => { if (listening) stop(); else void test(); }} className={cx("mx-auto mt-4 grid size-24 place-items-center rounded-full text-on-primary transition-[transform,box-shadow,background-color] active:translate-y-1.5 active:shadow-none", state === "ok" ? "bg-success shadow-[0_6px_0_#157a44]" : "bg-primary shadow-[0_6px_0_#7559d6]")}>
               <Icon name={state === "ok" ? "check" : "mic"} size={40} />
             </button>
-            <p className="mt-4 min-h-7 font-display text-xl" aria-live="polite">{state === "listening" ? "Listening…" : state === "ok" ? "Great, we hear you!" : problem ?? "Tap and say the phrase"}</p>
+            <p className="mt-4 min-h-7 font-display text-xl" aria-live="polite">{checking ? "Checking…" : listening ? "Listening…" : state === "ok" ? "Great, we hear you!" : problem ?? "Tap and say the phrase"}</p>
             {heard && <p className="text-ink-muted">I heard: <span lang="es">“{heard}”</span></p>}
           </>
         ) : (

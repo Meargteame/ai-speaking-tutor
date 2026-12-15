@@ -94,8 +94,8 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
           <p className="flex items-center gap-2 text-[13px] uppercase tracking-[0.06em] opacity-95"><Icon name="back" size={16} /> {course.level} · Unit {u.id}</p>
           <h2 id={`u${u.id}`} className="mt-0.5 truncate font-display text-2xl">{u.title}</h2>
         </div>
-        <Link href="/review" aria-label="Phrasebook" className="flex h-12 shrink-0 items-center gap-2.5 rounded-xl border px-3 sm:px-4 text-[14px] uppercase tracking-[0.06em]" style={{ borderColor: "rgb(255 255 255 / 0.45)", boxShadow: "0 3px 0 rgb(0 0 0 / 0.22)" }}>
-          <ClayIcon name="book" size={32} /> <span className="hidden sm:inline">Phrasebook</span>
+        <Link href={`/guide/${u.id}`} aria-label={`Unit ${u.id} guidebook`} className="flex h-12 shrink-0 items-center gap-2.5 rounded-xl border px-3 sm:px-4 text-[14px] uppercase tracking-[0.06em]" style={{ borderColor: "rgb(255 255 255 / 0.45)", boxShadow: "0 3px 0 rgb(0 0 0 / 0.22)" }}>
+          <ClayIcon name="book" size={32} /> <span className="hidden sm:inline">Guidebook</span>
         </Link>
       </header>
 

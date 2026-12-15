@@ -1,6 +1,8 @@
 import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
 import { pool } from "@/lib/db";
+import { units } from "@/lib/mock/course";
+import { activityOf, type ProgressLike } from "@/lib/reminderRules";
 
 /*
  * The signed-in learner's progress, stored as one JSON document per account
@@ -35,5 +37,13 @@ export async function PUT(request: Request) {
      on conflict ("userId") do update set "data" = excluded."data", "updatedAt" = now()`,
     [id, JSON.stringify(data)],
   );
+  // Practice on any device counts for the learner's daily reminders, even one without reminders on.
+  const activity = activityOf(data as ProgressLike, units);
+  await pool.query(
+    `update "reminder" set "practisedOn" = greatest("practisedOn", $2), "due" = $3, "next" = $4, "updatedAt" = now() where "userId" = $1`,
+    [id, activity.practisedOn, JSON.stringify(activity.due), activity.next],
+  ).catch((error: { code?: string }) => {
+    if (error.code !== "42P01") console.error("progress: updating reminders failed", error); // 42P01: reminders not set up yet
+  });
   return Response.json({ ok: true });
 }
