@@ -23,15 +23,15 @@ import { Chip, FlowBar, panel } from "./ui";
 
 type Msg = { who: "waiter" | "you"; es: string; en?: string; note?: string };
 type Correction = { youSaid: string; tryInstead: string; en: string; why: string };
-type AiTurn = { reply: { es: string; en: string }; hint?: string; met: string[]; evidence: Record<string, string>; correction: Correction | null; facts?: string[]; over: boolean };
+type AiTurn = { reply: { es: string; en: string }; hint?: string; met: string[]; evidence: Record<string, string>; correction: Correction | null; facts?: string[]; over: boolean; autoHint?: boolean; stuck?: number };
 
 /** Ask the AI partner/grader for the next turn. Null means "not available": the caller falls back to the script. */
-async function callAI(unitId: number, history: Msg[], said: string | null, done: string[]): Promise<AiTurn | null> {
+async function callAI(unitId: number, history: Msg[], said: string | null, done: string[], mode: Attempt["mode"], stuck = 0): Promise<AiTurn | null> {
   try {
     const res = await fetch("/api/checkpoint", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ unitId, history: history.map((m) => ({ who: m.who, es: m.es })), said, done, facts: getFacts() }),
+      body: JSON.stringify({ unitId, history: history.map((m) => ({ who: m.who, es: m.es })), said, done, facts: getFacts(), mode, stuck }),
     });
     return res.ok ? ((await res.json()) as AiTurn) : null;
   } catch { return null; }
@@ -61,6 +61,7 @@ export function CheckpointScreen() {
   const [mode, setMode] = useState<Attempt["mode"]>("guided");
   const [hintsUsed, setHintsUsed] = useState(0);
   const [skips, setSkips] = useState(0);
+  const [stuck, setStuck] = useState(0);
   const started = useRef(0);
   const t = checkpoint.turns;
 
@@ -69,7 +70,7 @@ export function CheckpointScreen() {
     setLockedId(uid);
     setStarting(true);
     // Try the live AI partner; if it isn't available, play the scripted checkpoint instead.
-    const first = await callAI(uid, [], null, []);
+    const first = await callAI(uid, [], null, [], mode);
     setStarting(false);
     setPhase("play");
     if (first) {
@@ -91,7 +92,7 @@ export function CheckpointScreen() {
     setMsgs((m) => [...m, learner]);
     setBusy(true);
     setAiError(null);
-    const r = await callAI(uid, history, said, done);
+    const r = await callAI(uid, history, said, done, mode, stuck);
     if (!r) {
       setMsgs((m) => m.slice(0, -1));
       setBusy(false);
@@ -104,7 +105,9 @@ export function CheckpointScreen() {
     setMsgs((m) => [...m, { who: "waiter", es: r.reply.es, en: r.reply.en }]);
     speak(r.reply.es, true);
     setAiHint(r.hint ?? "");
-    setHintShown(false);
+    setStuck(r.stuck ?? 0);
+    // Stuck for a couple of turns: the hint appears by itself (it doesn't count as a hint used).
+    setHintShown(!!r.autoHint && !!r.hint);
     setBusy(false);
     if (r.over) setFinished(true);
   };
@@ -127,9 +130,9 @@ export function CheckpointScreen() {
     }, 700);
   };
 
-  const retry = () => { setPhase("setup"); setTurn(0); setMsgs([]); setDone([]); setHintShown(false); setBusy(false); setAi(false); setAiHint(""); setAiError(null); setFinished(false); setEvidence({}); setCorrections([]); setHintsUsed(0); setSkips(0); };
+  const retry = () => { setPhase("setup"); setTurn(0); setMsgs([]); setDone([]); setHintShown(false); setBusy(false); setAi(false); setAiHint(""); setAiError(null); setFinished(false); setEvidence({}); setCorrections([]); setHintsUsed(0); setSkips(0); setStuck(0); };
   // Next keeps this page alive (hidden) after you leave it: start over next time.
-  useLayoutEffect(() => () => { setPhase("setup"); setTurn(0); setMsgs([]); setDone([]); setHintShown(false); setBusy(false); setLockedId(null); setAi(false); setAiHint(""); setAiError(null); setFinished(false); setEvidence({}); setCorrections([]); setHintsUsed(0); setSkips(0); }, []);
+  useLayoutEffect(() => () => { setPhase("setup"); setTurn(0); setMsgs([]); setDone([]); setHintShown(false); setBusy(false); setLockedId(null); setAi(false); setAiHint(""); setAiError(null); setFinished(false); setEvidence({}); setCorrections([]); setHintsUsed(0); setSkips(0); setStuck(0); }, []);
 
   const progress = phase === "setup" ? 0 : phase === "result" ? 1 : ai ? Math.min(0.95, 0.1 + done.length / checkpoint.tasks.length * 0.85) : (turn + 0.5) / t.length;
   const gated = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT && phase === "setup";

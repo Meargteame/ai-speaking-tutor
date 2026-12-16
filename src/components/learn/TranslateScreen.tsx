@@ -85,8 +85,8 @@ export function TranslateScreen() {
     setError(null);
     try {
       const res = await fetch("/api/translate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text: en }) });
-      const body = (await res.json()) as { spanish?: string; lesson?: Lesson; error?: string };
-      if (!res.ok || !body.spanish) setError(body.error ?? "Something went wrong. Try again.");
+      const body = (await res.json()) as { spanish?: string; lesson?: Lesson; error?: string; message?: string };
+      if (!res.ok || !body.spanish) setError(body.message ?? body.error ?? "Something went wrong. Try again.");
       else { const d = { en, es: body.spanish, lesson: body.lesson }; setLatest(d); addEntry(d); }
     } catch {
       setError("Couldn’t reach the translator. Check your connection.");

@@ -10,6 +10,8 @@ import { cx } from "@/lib/cx";
 import { course, type Unit } from "@/lib/mock/course";
 import { GUEST_LESSON_LIMIT, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
+import { useDailyPlan } from "@/lib/dailyPlan";
+import type { PlanKind } from "@/lib/engine/plan";
 import { InstallCard } from "./gates";
 import { AppPage, panel } from "./ui";
 
@@ -201,14 +203,7 @@ function Rail() {
         </section>
       )}
 
-      <section className={cx(panel, "p-5")}>
-        <h2 className="font-display text-xl">Daily review</h2>
-        <div className="mt-3 flex items-center gap-4">
-          <ClayIcon name="book" size={48} />
-          <p className="text-ink-muted">{today.dueReview > 0 ? `${today.dueReview} phrase${today.dueReview > 1 ? "s are" : " is"} due today.` : lessonsFinished ? "All caught up. More phrases come back soon." : "Finish a lesson and its phrases come back here."}</p>
-        </div>
-        <Link href="/review" className={cx(buttonClasses("secondary", "lg", true), "mt-4")}>Start review</Link>
-      </section>
+      <TodayPlan />
 
       <section className={cx(panel, "p-5")} aria-labelledby="quests">
         <div className="flex items-center justify-between">
@@ -237,6 +232,49 @@ function Rail() {
         {["About", "Help", "Privacy", "Terms"].map((l) => <span key={l}>{l}</span>)}
       </nav>
     </div>
+  );
+}
+
+const PLAN_ICON: Record<PlanKind, "book" | "target" | "mic" | "chat"> = { review: "book", lesson: "target", checkpoint: "target", sound: "mic", story: "book", talk: "chat" };
+
+/** Today's plan: a few steps picked for this learner that fill their daily minutes. */
+function TodayPlan() {
+  const plan = useDailyPlan();
+  if (!plan) return null;
+  const { items, goal, minutesToday } = plan;
+  const planned = items.reduce((n, i) => n + i.minutes, 0);
+  const doneCount = items.filter((i) => i.done).length;
+  const next = items.find((i) => !i.done);
+  return (
+    <section className={cx(panel, "p-5")} aria-labelledby="plan">
+      <div className="flex items-baseline justify-between gap-3">
+        <h2 id="plan" className="font-display text-xl">Today’s plan</h2>
+        <span className="text-sm text-ink-muted">{doneCount}/{items.length} · about {planned} min</span>
+      </div>
+      {items.length === 0 ? (
+        <p className="mt-3 text-ink-muted">Nothing planned. Start a lesson to begin.</p>
+      ) : (
+        <ol className="mt-4 grid gap-2">
+          {items.map((it) => (
+            <li key={it.kind}>
+              <Link href={it.href} className={cx("flex items-center gap-3 rounded-2xl p-2 transition-colors hover:bg-surface-2", it === next && "bg-primary-soft hover:bg-primary-soft")}>
+                <ClayIcon name={PLAN_ICON[it.kind]} size={40} />
+                <div className="min-w-0 flex-1">
+                  <p className={cx("font-bold", it.done && "text-ink-muted line-through")}>{it.title}</p>
+                  <p className="text-sm text-ink-muted">{it.why} · {it.minutes} min</p>
+                </div>
+                {it.done ? <Icon name="check" size={20} className="text-success" /> : <Icon name="chevron" size={18} className="text-ink-muted" />}
+              </Link>
+            </li>
+          ))}
+        </ol>
+      )}
+      {next ? (
+        <Link href={next.href} className={cx(buttonClasses("primary", "lg", true), "mt-4")}>{doneCount ? "Keep going" : "Start"}</Link>
+      ) : items.length > 0 ? (
+        <p className="mt-4 text-success">All done for today. {minutesToday >= goal ? "Daily goal met!" : ""}</p>
+      ) : null}
+    </section>
   );
 }
 

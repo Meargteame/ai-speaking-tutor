@@ -34,3 +34,6 @@ export const forgetAll = () => write([]);
 export function useFacts() {
   return useSyncExternalStore((cb) => { subs.add(cb); return () => { subs.delete(cb); }; }, getFacts, () => EMPTY);
 }
+
+/** For syncing with the account (see learnerSync). */
+export const syncable = { ns: "memory", get: () => read() as unknown, set: (d: unknown) => write(d as string[]), clear: () => write([]), subscribe: (cb: () => void) => { subs.add(cb); return () => { subs.delete(cb); }; } };

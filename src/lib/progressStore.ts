@@ -2,6 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { intervalDays, units as baseUnits, type Phrase, type Unit } from "@/lib/mock/course";
+import { MAX_NEW_PER_DAY, norm, type CardSource, type Suggestion } from "@/lib/engine/review";
 
 /*
  * The learner's progress. Kept in this browser's localStorage; when the
@@ -22,6 +23,9 @@ export type Card = Phrase & {
   stage: number;
   due: string;
   misses: number;
+  /** Where the card came from (missing on older cards = a lesson). */
+  source?: CardSource;
+  why?: string;
 };
 
 export type Saved = {
@@ -49,6 +53,9 @@ export type Saved = {
   paused: boolean;           // while on, missed days never break the streak
   pausedFrom: string | null; // the day the pause began
   showStreak: boolean;       // hide the streak everywhere if it adds pressure
+  /* review engine: phrases it has suggested (never re-added once removed), and how many it added today */
+  autoSeen: string[];
+  autoAdded: { day: string; n: number };
 };
 
 export const MAX_FREEZES = 2;
@@ -75,6 +82,8 @@ export const initialSaved: Saved = {
   paused: false,
   pausedFrom: null,
   showStreak: true,
+  autoSeen: [],
+  autoAdded: { day: "", n: 0 },
 };
 
 /* ---------- dates ---------- */
@@ -219,7 +228,32 @@ export function reviewCard(es: string, ok: boolean) {
 export function addToReview(ph: Phrase) {
   const s = read();
   if (s.cards[ph.es]) return;
-  write({ ...s, cards: { ...s.cards, [ph.es]: { ...ph, stage: 0, due: addDays(todayStr(), intervalDays[0]), misses: 0 } } });
+  write({ ...s, cards: { ...s.cards, [ph.es]: { ...ph, stage: 0, due: addDays(todayStr(), intervalDays[0]), misses: 0, source: "manual" } } });
+}
+
+/** How many more cards the review engine may add today. */
+export function autoRoom(s: Saved, today: string) {
+  return MAX_NEW_PER_DAY - (s.autoAdded?.day === today ? s.autoAdded.n : 0);
+}
+
+/** Add the review engine's suggestions, due tomorrow like any new card. */
+export function addSuggested(list: Suggestion[]) {
+  if (!list.length) return;
+  const s = read();
+  const today = todayStr();
+  const cards = { ...s.cards };
+  for (const x of list) if (!cards[x.es]) cards[x.es] = { es: x.es, en: x.en, stage: 0, due: addDays(today, intervalDays[0]), misses: 0, source: x.source, why: x.why };
+  const n = (s.autoAdded?.day === today ? s.autoAdded.n : 0) + list.length;
+  write({ ...s, cards, autoSeen: [...(s.autoSeen ?? []), ...list.map((x) => norm(x.es))].slice(-500), autoAdded: { day: today, n } });
+}
+
+/** Take a card out of review for good. */
+export function removeCard(es: string) {
+  const s = read();
+  if (!s.cards[es]) return;
+  const cards = { ...s.cards };
+  delete cards[es];
+  write({ ...s, cards });
 }
 
 /** Finish a review session. */
