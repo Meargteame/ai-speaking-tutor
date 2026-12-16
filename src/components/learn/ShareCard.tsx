@@ -21,7 +21,7 @@ async function drawCard(d: ShareData): Promise<Blob | null> {
   if (!g) return null;
   const grad = g.createLinearGradient(0, 0, size, size);
   grad.addColorStop(0, d.from ?? "#b9a4ff");
-  grad.addColorStop(1, d.to ?? "#997cf0");
+  grad.addColorStop(1, d.to ?? "#6a3fd8");
   g.fillStyle = grad;
   g.fillRect(0, 0, size, size);
   g.fillStyle = "rgba(255,255,255,0.16)";
@@ -85,7 +85,7 @@ export function ShareCard({ data, className }: { data: ShareData; className?: st
 
   return (
     <div className={cx("overflow-hidden rounded-[24px] border-2 border-line", className)}>
-      <div className="px-6 py-6 text-white" style={{ background: `linear-gradient(135deg, ${data.from ?? "#b9a4ff"}, ${data.to ?? "#997cf0"})` }}>
+      <div className="px-6 py-6 text-white" style={{ background: `linear-gradient(135deg, ${data.from ?? "#b9a4ff"}, ${data.to ?? "#6a3fd8"})` }}>
         <p className="text-[13px] font-bold tracking-[0.08em] uppercase opacity-90">{data.eyebrow}</p>
         <p className="mt-1 font-display text-3xl leading-tight text-balance">{data.title}</p>
         <ul className="mt-3 grid gap-1">

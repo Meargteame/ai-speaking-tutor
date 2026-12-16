@@ -1,22 +1,43 @@
 "use client";
 
-import { createContext, useContext, useEffect, useRef, useState } from "react";
+import Image from "next/image";
+import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
+import type { BuddyKind } from "@/components/buddy/Buddy";
+import { Cast, type CastMood } from "@/components/buddy/Cast";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import type { Ex } from "@/lib/mock/course";
-import { norm, speak } from "@/lib/speak";
-import { AudioButtons } from "./ui";
+import type { Ex, Pair } from "@/lib/mock/course";
+import { sfx } from "@/lib/sfx";
+import { norm, speakAs } from "@/lib/speak";
+import { AudioButtons, Coach } from "./ui";
 
-/** `onSubmit(ok, given)`: whether the answer was right, and what the learner gave (for explaining a mistake). */
-type Props<T extends Ex> = { ex: T; done: boolean; onSubmit: (ok: boolean, given?: string) => void };
+/**
+ * `onSubmit(ok, given, slips)`: whether the answer was right, what the learner
+ * gave (for explaining a mistake), and which phrases of `ex.ref` went wrong,
+ * if that can be told. `who` is the character in the exercise: everything in it
+ * is said in their voice. `mood` is how they
+ * take the answer.
+ */
+type Props<T extends Ex> = { ex: T; done: boolean; who: BuddyKind; mood: CastMood; onSubmit: (ok: boolean, given?: string, slips?: string[]) => void };
 
-const opt = "flex min-h-16 w-full items-center gap-3 rounded-[18px] border-2 px-4 text-left text-xl font-bold shadow-[0_4px_0_var(--color-line)] transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none";
+const opt = "flex min-h-16 w-full items-center gap-3 rounded-[18px] border-2 px-4 text-left text-xl font-bold transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none";
 
-function Options({ options, answer, done, onSubmit, lang }: { options: string[]; answer: string; done: boolean; onSubmit: (ok: boolean, given?: string) => void; lang?: string }) {
+/** A word to tap, in a gap or a sentence. */
+const tile = "h-12 rounded-[12px] border-2 px-4 text-lg transition-[transform,box-shadow,background-color,border-color] duration-fast active:translate-y-[2px] active:shadow-none";
+/** Colours for anything with a small ledge: picture cards and word tiles. */
+const look = {
+  right: "border-success bg-success-soft text-success shadow-[0_2px_0_var(--color-success)]",
+  wrong: "border-danger bg-danger-soft text-danger shadow-[0_2px_0_var(--color-danger)]",
+  selected: "border-primary bg-primary-soft text-accent-ink shadow-[0_2px_0_var(--color-primary)]",
+  idle: "border-line bg-surface shadow-[0_2px_0_var(--color-line)] hover:bg-surface-2",
+};
+
+/** `say`: the options are Spanish, so a tap says them too. */
+function Options({ who, options, answer, done, onSubmit, lang, say }: { who: BuddyKind; options: string[]; answer: string; done: boolean; onSubmit: (ok: boolean, given?: string) => void; lang?: string; say?: boolean }) {
   const [sel, setSel] = useState<string | null>(null);
   return (
     <>
-      <div role="radiogroup" className="mt-6 grid gap-3">
+      <div role="radiogroup" className="mt-4 grid gap-3">
         {options.map((o) => {
           const right = done && o === answer;
           const wrong = done && sel === o && o !== answer;
@@ -28,8 +49,14 @@ function Options({ options, answer, done, onSubmit, lang }: { options: string[];
               aria-checked={sel === o}
               lang={lang}
               disabled={done}
-              onClick={() => setSel(o)}
-              className={cx(opt, sel === o ? "border-primary bg-primary text-on-primary shadow-[0_4px_0_#7559d6]" : "border-line bg-surface hover:bg-surface-2", right && "border-success bg-success-soft", wrong && "border-danger bg-danger-soft")}
+              onClick={() => { setSel(o); if (say) speakAs(who, o); }}
+              className={cx(
+                opt,
+                right ? "border-success bg-success-soft text-success shadow-[0_4px_0_var(--color-success)]"
+                  : wrong ? "border-danger bg-danger-soft text-danger shadow-[0_4px_0_var(--color-danger)]"
+                  : sel === o ? "border-primary bg-primary text-on-primary shadow-[0_4px_0_#4a24a6]"
+                  : "border-line bg-surface shadow-[0_4px_0_var(--color-line)] hover:bg-surface-2",
+              )}
             >
               {o}
               {right && <Icon name="check" size={20} className="ml-auto text-success" strokeWidth={2.75} />}
@@ -49,7 +76,7 @@ export const CheckCtx = createContext<(r: CheckReg) => void>(() => {});
 export function CheckButton({ disabled, onClick }: { disabled?: boolean; onClick: () => void }) {
   const register = useContext(CheckCtx);
   const fn = useRef(onClick);
-  fn.current = onClick;
+  useEffect(() => { fn.current = onClick; });
   useEffect(() => {
     register({ disabled: !!disabled, run: () => fn.current() });
     return () => register(null);
@@ -59,42 +86,150 @@ export function CheckButton({ disabled, onClick }: { disabled?: boolean; onClick
 
 const Title = ({ children }: { children: React.ReactNode }) => <h2 className="font-display text-3xl text-balance">{children}</h2>;
 
-export function Choose({ ex, done, onSubmit }: Props<Extract<Ex, { t: "choose" }>>) {
+/** A new phrase: tap it to see what it means. */
+function NewPhrase({ es, en, who }: { es: string; en: string; who: BuddyKind }) {
+  const [open, setOpen] = useState(false);
   return (
-    <div>
-      <Title>Choose the translation</Title>
-      <p lang="es" className="mt-4 flex flex-wrap items-center gap-3 text-2xl text-accent-ink">
-        {ex.prompt} <AudioButtons text={ex.prompt} />
-      </p>
-      <Options options={ex.options} answer={ex.answer} done={done} onSubmit={onSubmit} />
+    <span className="relative">
+      <button type="button" lang="es" aria-expanded={open} onClick={() => { setOpen(!open); if (!open) speakAs(who, es); }} className="text-left text-accent-ink underline decoration-2 decoration-dotted underline-offset-[6px]">{es}</button>
+      <span role="status">
+        {open && <span className="animate-snap absolute top-full left-0 z-10 mt-2 w-max max-w-[min(260px,60vw)] rounded-[12px] bg-ink px-3.5 py-2 text-base text-bg">{en}</span>}
+      </span>
+    </span>
+  );
+}
+
+/** A character says the phrase out loud as the exercise opens. `hidden`: only the sound, not the words. `meaning`: for a new phrase, what a tap shows. */
+function Says({ text, hidden, meaning, who, mood, done }: { text: string; hidden?: boolean; meaning?: string; who: BuddyKind; mood: CastMood; done: boolean }) {
+  useEffect(() => {
+    if (done) return;
+    const t = setTimeout(() => speakAs(who, text), 350);
+    return () => clearTimeout(t);
+  }, [text, who, done]);
+  return (
+    <div className="mt-3">
+      <Coach
+        kind={who}
+        mood={mood}
+        say={hidden ? <AudioButtons text={text} who={who} /> : (
+          <div className="flex items-center gap-3">
+            <AudioButtons text={text} who={who} icons className="shrink-0" />
+            {meaning && !done ? <NewPhrase es={text} en={meaning} who={who} /> : <p lang="es" className="text-accent-ink">{text}</p>}
+          </div>
+        )}
+      />
     </div>
   );
 }
 
-export function Listen({ ex, done, onSubmit }: Props<Extract<Ex, { t: "listen" }>>) {
+/** A character with something to read in its bubble: the English to put into Spanish, or a sentence with a gap. */
+function Shows({ who, mood, children }: { who: BuddyKind; mood: CastMood; children: ReactNode }) {
+  return <div className="mt-3"><Coach kind={who} mood={mood} say={children} /></div>;
+}
+
+/** `tip`: say that a new phrase can be tapped, the first time there is one. */
+export function Choose({ ex, done, who, mood, onSubmit, tip }: Props<Extract<Ex, { t: "choose" }>> & { tip: boolean }) {
+  return (
+    <div>
+      <Title>What does this mean?</Title>
+      {tip && <p className="mt-1 text-ink-muted">New to you? Tap the Spanish to see its meaning.</p>}
+      <Says text={ex.prompt} meaning={ex.fresh ? ex.answer : undefined} who={who} mood={mood} done={done} />
+      <Options who={who} options={ex.options} answer={ex.answer} done={done} onSubmit={onSubmit} />
+    </div>
+  );
+}
+
+/** Choose the Spanish for an English phrase: from picture cards, or from a list when there are no pictures. */
+export function Pick(props: Props<Extract<Ex, { t: "pick" }>>) {
+  const { ex, done, who, mood, onSubmit } = props;
+  if (ex.options.every((o) => o.img)) return <PictureCards {...props} />;
+  return (
+    <div>
+      <Title>How do you say this in Spanish?</Title>
+      <Shows who={who} mood={mood}>{ex.en}</Shows>
+      <Options who={who} options={ex.options.map((o) => o.es)} answer={ex.answer} done={done} onSubmit={onSubmit} lang="es" say />
+    </div>
+  );
+}
+
+/** Picture cards: tap one (it says its word), or press its number key. */
+function PictureCards({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "pick" }>>) {
+  const title = "Tap the right picture";
+  const [sel, setSel] = useState<string | null>(null);
+  const choose = (es: string) => { setSel(es); speakAs(who, es); };
+  useEffect(() => {
+    if (done) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.altKey || e.ctrlKey || e.metaKey || (e.target as HTMLElement | null)?.closest("input, textarea")) return;
+      const o = ex.options[Number(e.key) - 1];
+      if (o) { setSel(o.es); speakAs(who, o.es); }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [done, who, ex.options]);
+  return (
+    <div>
+      <Title>{title}</Title>
+      <Shows who={who} mood={mood}>{ex.en}</Shows>
+      <div role="radiogroup" aria-label={`${title}: ${ex.en}`} className="mt-4 grid grid-cols-3 gap-2">
+        {ex.options.map((o, n) => {
+          const right = done && o.es === ex.answer;
+          const wrong = done && sel === o.es && o.es !== ex.answer;
+          return (
+            <button
+              key={o.es}
+              type="button"
+              role="radio"
+              aria-checked={sel === o.es}
+              lang="es"
+              disabled={done}
+              onClick={() => choose(o.es)}
+              className={cx(
+                "flex flex-col rounded-[12px] border-2 p-2 text-left transition-[transform,box-shadow,background-color,border-color] duration-fast active:translate-y-[2px] active:shadow-none sm:min-h-[250px] sm:p-4",
+                look[right ? "right" : wrong ? "wrong" : sel === o.es ? "selected" : "idle"],
+              )}
+            >
+              <Image src={`/words/${o.img}.png`} alt="" width={256} height={256} sizes="(min-width: 640px) 180px, 30vw" className="m-auto aspect-square w-full max-w-[150px] select-none" draggable={false} />
+              <span className="mt-2 flex items-center gap-2">
+                <span className="min-w-0 flex-1 text-base">{o.es}</span>
+                <kbd aria-hidden="true" className={cx("hidden h-7 w-7 shrink-0 place-items-center rounded-[8px] border-2 font-sans text-sm font-bold sm:grid", right || sel === o.es ? "border-current" : "border-line text-ink-muted")}>{n + 1}</kbd>
+              </span>
+            </button>
+          );
+        })}
+      </div>
+      {!done && <CheckButton disabled={!sel} onClick={() => onSubmit(sel === ex.answer, sel ?? undefined)} />}
+    </div>
+  );
+}
+
+export function Listen({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "listen" }>>) {
   return (
     <div>
       <Title>Listen and choose what you heard</Title>
-      <div className="mt-5"><AudioButtons text={ex.audio} /></div>
-      <Options options={ex.options} answer={ex.answer} done={done} onSubmit={onSubmit} lang="es" />
+      <Says text={ex.audio} hidden who={who} mood={mood} done={done} />
+      <Options who={who} options={ex.options} answer={ex.answer} done={done} onSubmit={onSubmit} lang="es" />
     </div>
   );
 }
 
-export function Gap({ ex, done, onSubmit }: Props<Extract<Ex, { t: "gap" }>>) {
+export function Gap({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "gap" }>>) {
   const [sel, setSel] = useState<string | null>(null);
+  const line = !sel ? "border-control text-transparent" : !done ? "border-primary text-accent-ink" : sel === ex.answer ? "border-success text-success" : "border-danger text-danger";
   return (
     <div>
       <Title>Fill the gap</Title>
       <p className="mt-3 text-ink-muted">{ex.en}</p>
-      <p lang="es" className="mt-5 text-3xl">
-        {ex.before}{" "}
-        <span key={sel ?? "none"} className={cx("inline-block min-w-28 border-b-2 px-2 text-center", sel && "animate-snap", sel ? "border-primary text-accent-ink" : "border-control text-transparent")}>{sel ?? "____"}</span>
-        {ex.after}
-      </p>
+      <Shows who={who} mood={mood}>
+        <p lang="es">
+          {ex.before}
+          <span key={sel ?? "none"} className={cx("inline-block min-w-28 border-b-2 px-2 text-center", sel && "animate-snap", line)}>{sel ?? "____"}</span>
+          {ex.after}
+        </p>
+      </Shows>
       <div className="mt-6 flex flex-wrap gap-3">
         {ex.options.map((o) => (
-          <button key={o} type="button" lang="es" disabled={done} onClick={() => setSel(o)} className={cx("h-12 rounded-[14px] border-2 px-6 text-lg font-bold shadow-[0_3px_0_var(--color-line)]", sel === o ? "border-primary bg-primary text-on-primary shadow-[0_4px_0_#7559d6]" : "border-line bg-surface hover:bg-surface-2")}>
+          <button key={o} type="button" lang="es" disabled={done} aria-pressed={sel === o} onClick={() => { setSel(o); speakAs(who, o); }} className={cx(tile, "font-bold", look[done && o === ex.answer ? "right" : done && sel === o ? "wrong" : sel === o ? "selected" : "idle"])}>
             {o}
           </button>
         ))}
@@ -104,90 +239,109 @@ export function Gap({ ex, done, onSubmit }: Props<Extract<Ex, { t: "gap" }>>) {
   );
 }
 
-export function Build({ ex, done, onSubmit }: Props<Extract<Ex, { t: "build" }>>) {
-  const tiles = [...ex.words].map((w, i) => ({ w, i })).sort((a, b) => ((a.i * 7 + 3) % 5) - ((b.i * 7 + 3) % 5));
+/** Write the sentence with word tiles, from the English or (`heard`) by ear. Some don't belong. A tap says the word and moves it up, or back down. */
+export function Build({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "build" }>>) {
   const [picked, setPicked] = useState<number[]>([]);
-  const built = picked.map((i) => ex.words[i]);
+  const built = picked.map((i) => ex.tiles[i]).join(" ");
+  const ok = ex.answers.includes(built);
+  const check = () => onSubmit(ok, built, ex.ref.filter((es) => !` ${norm(built)} `.includes(` ${norm(es)} `)));
   return (
     <div>
-      <Title>Build the sentence</Title>
-      <p className="mt-3 text-xl text-ink-muted">{ex.en}</p>
-      <div lang="es" className="mt-5 flex min-h-16 flex-wrap items-center gap-2 border-y border-line py-3" aria-live="polite">
-        {picked.length === 0 && <span className="text-ink-muted">Tap the words in order</span>}
-        {picked.map((i) => (
-          <button key={i} type="button" disabled={done} onClick={() => setPicked(picked.filter((p) => p !== i))} className="animate-snap h-12 rounded-[14px] border-2 border-line bg-surface px-4 text-lg font-bold shadow-[0_3px_0_var(--color-line)]">{ex.words[i]}</button>
-        ))}
-      </div>
-      <div lang="es" className="mt-5 flex flex-wrap gap-2">
-        {tiles.map(({ w, i }) => (
-          <button key={i} type="button" disabled={done || picked.includes(i)} onClick={() => setPicked([...picked, i])} className="h-12 rounded-[14px] border-2 border-line bg-surface px-4 text-lg font-bold shadow-[0_3px_0_var(--color-line)] disabled:opacity-30 disabled:shadow-none">{w}</button>
-        ))}
-      </div>
-      {!done && <CheckButton disabled={picked.length !== ex.words.length} onClick={() => onSubmit(built.join(" ") === ex.words.join(" "), built.join(" "))} />}
-    </div>
-  );
-}
-
-export function Type({ ex, done, onSubmit }: Props<Extract<Ex, { t: "type" }>>) {
-  const [v, setV] = useState("");
-  return (
-    <div>
-      <Title>Listen and type it</Title>
-      <div className="mt-5"><AudioButtons text={ex.audio} /></div>
-      <input
+      <Title>{ex.heard ? "Tap what you hear" : "Write this in Spanish"}</Title>
+      {ex.heard
+        ? <Says text={ex.es} hidden who={who} mood={mood} done={done} />
+        : <Shows who={who} mood={mood}>{ex.en}</Shows>}
+      {/* Ruled like paper, one line per row of tiles. Short answers need one line, except on phones. */}
+      <div
         lang="es"
-        value={v}
-        disabled={done}
-        onChange={(e) => setV(e.target.value)}
-        onKeyDown={(e) => e.key === "Enter" && v && !done && onSubmit(norm(v) === norm(ex.audio), v.trim())}
-        aria-label="Type what you heard"
-        placeholder="Type what you hear"
-        autoComplete="off"
-        className="mt-6 h-14 w-full rounded-2xl border border-control bg-surface px-4 text-xl outline-none focus:border-primary"
-      />
-      {!done && <CheckButton disabled={!v.trim()} onClick={() => onSubmit(norm(v) === norm(ex.audio), v.trim())} />}
+        role="group"
+        aria-label="Your answer"
+        aria-live="polite"
+        className={cx("mt-4 flex min-h-[120px] flex-wrap content-start gap-x-2 gap-y-3 pt-1 bg-[repeating-linear-gradient(transparent_0_58px,var(--color-line)_58px_60px)]", ex.answers[0].split(" ").length < 4 && "sm:min-h-[60px]")}
+      >
+        {picked.map((i) => (
+          <button key={i} type="button" disabled={done} onClick={() => setPicked(picked.filter((p) => p !== i))} className={cx("animate-snap", tile, look[!done ? "idle" : ok ? "right" : "wrong"])}>{ex.tiles[i]}</button>
+        ))}
+      </div>
+      <div lang="es" className="mt-6 flex flex-wrap justify-center gap-x-2 gap-y-2.5">
+        {ex.tiles.map((w, i) => {
+          const used = picked.includes(i);
+          return (
+            <button key={i} type="button" disabled={done || used} onClick={() => { setPicked([...picked, i]); speakAs(who, w); }} className={cx(tile, used ? "border-line bg-surface-2 text-transparent" : look.idle)}>{w}</button>
+          );
+        })}
+      </div>
+      {!done && <CheckButton disabled={!picked.length} onClick={check} />}
     </div>
   );
 }
 
-export function Match({ ex, done, onSubmit }: Props<Extract<Ex, { t: "match" }>>) {
-  const right = [...ex.pairs].map((p) => p[1]).sort((a, b) => ((a.length * 3) % 7) - ((b.length * 3) % 7) || a.localeCompare(b));
+/**
+ * `tried`: every pair tried so far, right or wrong. The lesson keeps the list,
+ * so Skip knows how far this got. A `retry` leaves out the instruction, which
+ * makes room for its "Try again" tag.
+ */
+export function Match({ ex, done, who, mood, onSubmit, tried, onTry, retry }: Props<Extract<Ex, { t: "match" }>> & { tried: Pair[]; onTry: (pair: Pair) => void; retry?: boolean }) {
   const [left, setLeft] = useState<string | null>(null);
-  const [matched, setMatched] = useState<string[]>([]);
-  const [flash, setFlash] = useState<string | null>(null);
-  const [misses, setMisses] = useState(0);
+  const [good, setGood] = useState<string[]>([]); // Spanish side of pairs still glowing green
+  const [bad, setBad] = useState<Pair | null>(null); // the wrong pair glowing red
+  const isRight = ([es, en]: Pair) => ex.pairs.some((p) => p[0] === es && p[1] === en);
+  const matched = tried.filter(isRight).map(([es]) => es);
+  const finished = matched.length === ex.pairs.length;
+  const clean = tried.every(isRight);
 
   useEffect(() => {
-    if (matched.length === ex.pairs.length && !done) {
-      const t = setTimeout(() => onSubmit(misses === 0), 500);
+    if (finished && !done) {
+      const t = setTimeout(() => onSubmit(clean), 1000);
       return () => clearTimeout(t);
     }
-  }, [matched, misses, done, ex.pairs.length, onSubmit]);
+  }, [finished, clean, done, onSubmit]);
 
   const pick = (en: string) => {
     if (!left) return;
-    const ok = ex.pairs.find((p) => p[0] === left)?.[1] === en;
-    if (ok) { setMatched([...matched, left]); setLeft(null); } else { setMisses(misses + 1); setFlash(en); setTimeout(() => setFlash(null), 600); }
+    const pair: Pair = [left, en];
+    setLeft(null);
+    onTry(pair);
+    if (isRight(pair)) {
+      sfx.right();
+      setGood((g) => [...g, left]);
+      setTimeout(() => setGood((g) => g.filter((x) => x !== left)), 600);
+    } else {
+      sfx.miss();
+      setBad(pair);
+      setTimeout(() => setBad((b) => (b === pair ? null : b)), 600);
+    }
   };
-  const base = "min-h-16 rounded-[18px] border-2 px-4 text-lg font-bold shadow-[0_4px_0_var(--color-line)] transition-[opacity,transform,background-color] duration-slow";
+  const base = "min-h-12 rounded-[14px] border-2 px-3 py-1 text-[17px] leading-tight font-bold transition-[opacity,scale,color,background-color,border-color,box-shadow]";
+  // Colour snaps in, then drains slowly: a right pair to grey, a wrong pair back to normal so it can be tried again.
+  const glow = {
+    good: "pointer-events-none scale-[1.03] border-success bg-success-soft text-success shadow-[0_4px_0_var(--color-success)] duration-100",
+    matched: "pointer-events-none border-line bg-surface-2 text-ink-muted opacity-60 shadow-[0_4px_0_var(--color-line)] duration-500",
+    selected: "border-primary bg-primary-soft shadow-[0_4px_0_var(--color-primary)] duration-100",
+    bad: "border-danger bg-danger-soft text-danger shadow-[0_4px_0_var(--color-danger)] duration-100",
+    idle: "border-line bg-surface shadow-[0_4px_0_var(--color-line)] duration-500 hover:bg-surface-2",
+  };
   return (
     <div>
-      <Title>Match the pairs</Title>
-      <p className="mt-3 text-ink-muted">Tap a Spanish phrase, then its meaning.</p>
-      <div className="mt-6 grid grid-cols-2 gap-3">
-        <div className="grid gap-3">
-          {ex.pairs.map(([es]) => (
-            <button key={es} type="button" lang="es" disabled={matched.includes(es)} onClick={() => { setLeft(es); speak(es); }} className={cx(base, matched.includes(es) ? "pointer-events-none scale-95 border-success bg-success-soft opacity-0" : left === es ? "border-primary bg-primary-soft" : "border-line bg-surface hover:bg-surface-2")}>{es}</button>
-          ))}
+      <div className="flex items-end justify-between gap-3">
+        <div className="min-w-0">
+          <Title>Match the pairs</Title>
+          {!retry && <p className="mt-2 text-ink-muted">Tap a Spanish phrase, then its meaning.</p>}
         </div>
-        <div className="grid gap-3">
-          {right.map((en) => {
-            const m = matched.some((l) => ex.pairs.find((p) => p[0] === l)?.[1] === en);
-            return (
-              <button key={en} type="button" disabled={m} onClick={() => pick(en)} className={cx(base, m ? "pointer-events-none scale-95 border-success bg-success-soft opacity-0" : flash === en ? "border-danger bg-danger-soft" : "border-line bg-surface hover:bg-surface-2")}>{en}</button>
-            );
-          })}
-        </div>
+        <Cast kind={who} mood={mood} className="-mt-4 w-16 shrink-0" />
+      </div>
+      {/* Filled column by column, so a row keeps one height even when a phrase takes two lines. */}
+      <div className="mt-5 grid grid-flow-col grid-cols-2 gap-x-3 gap-y-2.5" style={{ gridTemplateRows: `repeat(${ex.pairs.length}, auto)` }}>
+        {ex.pairs.map(([es]) => (
+          <button key={es} type="button" lang="es" disabled={done || matched.includes(es)} onClick={() => { setLeft(es); speakAs(who, es); }} className={cx(base, glow[good.includes(es) ? "good" : matched.includes(es) ? "matched" : left === es ? "selected" : bad?.[0] === es ? "bad" : "idle"])}>{es}</button>
+        ))}
+        {ex.right.map((en) => {
+          const has = (list: string[]) => list.some((l) => ex.pairs.find((p) => p[0] === l)?.[1] === en);
+          const m = has(matched);
+          return (
+            <button key={en} type="button" disabled={done || m} onClick={() => pick(en)} className={cx(base, glow[has(good) ? "good" : m ? "matched" : bad?.[1] === en ? "bad" : "idle"])}>{en}</button>
+          );
+        })}
       </div>
     </div>
   );

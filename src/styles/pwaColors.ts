@@ -5,5 +5,5 @@
  */
 export const pwaColors = {
   light: "#ffffff", // = --color-bg (light)
-  dark: "#17112b", // = --color-bg (dark)
+  dark: "#18181b", // = --color-bg (dark)
 } as const;

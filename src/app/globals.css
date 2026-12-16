@@ -44,6 +44,9 @@
   --color-correction-soft: var(--color-correction-soft);
   --color-focus: var(--color-focus);
   --color-accent-ink: var(--color-accent-ink);
+  --color-nav-on: var(--color-nav-on);
+  --color-nav-on-soft: var(--color-nav-on-soft);
+  --color-nav-on-ink: var(--color-nav-on-ink);
   --color-bubble-learner: var(--color-bubble-learner);
   --color-meter: var(--color-meter);
   --color-glow: var(--color-glow);
@@ -225,6 +228,11 @@
 }
 @utility animate-pop { animation: pop 0.55s cubic-bezier(0.2, 0.9, 0.3, 1.3) 0.2s both; }
 @utility animate-snap { animation: pop 0.3s cubic-bezier(0.2, 0.9, 0.3, 1.3) both; }
+/* Lesson progress: fills from empty when the lesson opens, then a glint on every step. */
+@keyframes fill { from { width: 0; } }
+@utility animate-fill { animation: fill 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
+@keyframes glint { 0% { opacity: 1; transform: translateX(-100%); } 100% { opacity: 0; transform: translateX(100%); } }
+@utility animate-glint { animation: glint 0.9s ease-out 0.15s both; }
 @keyframes flicker {
   0%, 100% { transform: scale(1) rotate(0deg); }
   25% { transform: scale(1.12) rotate(-6deg); }
@@ -411,7 +419,7 @@
     background: var(--color-bg);
     color: var(--color-ink);
     font-family: var(--font-sans);
-    font-weight: var(--weight-medium); /* Nunito reads thin at 400 on lavender */
+    font-weight: var(--weight-regular); /* Baloo 2 is already round and bold; 500 keeps paragraphs easy to read */
     font-size: var(--text-md);
     line-height: var(--leading-md);
     letter-spacing: -0.006em;
@@ -447,3 +455,28 @@
   }
 }
 
+/* Critters (critters.tsx): body motions, face parts and effects for her ten moods. */
+@keyframes pcat-breathe { 0%,100% { transform: scale(1,1); } 50% { transform: scale(1.015,1.025); } }
+@keyframes pcat-hop { 0%,100% { transform: translateY(0) scale(1,1); } 15% { transform: translateY(0) scale(1.06,0.94); } 40% { transform: translateY(-12px) scale(0.96,1.05); } 62% { transform: translateY(0) scale(1.06,0.94); } 78% { transform: scale(1,1); } }
+@keyframes pcat-sway { 0%,100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+@keyframes pcat-shake { 0%,100% { transform: rotate(0deg) translateY(0); } 25% { transform: rotate(-3deg) translateY(-2px); } 75% { transform: rotate(3deg) translateY(-1px); } }
+@keyframes pcat-jump { 0%,60%,100% { transform: translateY(0) scale(1,1); } 6% { transform: scale(1.06,0.92); } 14% { transform: translateY(-16px) scale(0.94,1.08); } 24% { transform: translateY(0) scale(1.05,0.95); } 32% { transform: scale(1,1); } }
+@keyframes pcat-tremble { 0%,55%,100% { transform: translateX(0); } 60%,70%,80% { transform: translateX(-1.5px); } 65%,75%,85% { transform: translateX(1.5px); } }
+@keyframes pcat-tail { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-14deg); } }
+@keyframes pcat-tilt { 0%,40%,100% { transform: rotate(0deg); } 48%,70% { transform: rotate(-8deg); } 78% { transform: rotate(0deg); } }
+@keyframes pcat-ear-r { 0%,80%,100% { transform: rotate(0deg); } 83% { transform: rotate(12deg); } 86% { transform: rotate(-3deg); } 89% { transform: rotate(8deg); } 92% { transform: rotate(0deg); } }
+@keyframes pcat-ear-l { 0%,84%,100% { transform: rotate(0deg); } 88% { transform: rotate(-10deg); } 92% { transform: rotate(0deg); } }
+@keyframes pcat-blink { 0%,90%,96%,100% { transform: scaleY(1); } 93% { transform: scaleY(0.08); } }
+@keyframes pcat-look { 0%,25%,100% { transform: translate(0,0); } 32%,50% { transform: translate(3px,0); } 58%,78% { transform: translate(-3px,0); } 85% { transform: translate(0,0); } }
+@keyframes pcat-tag { 0%,100% { transform: rotate(-10deg); } 50% { transform: rotate(10deg); } }
+@keyframes pcat-beat { 0%,100% { transform: scale(1); } 30% { transform: scale(1.14); } 50% { transform: scale(0.98); } 70% { transform: scale(1.08); } }
+@keyframes pcat-chatter { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(0.7); } }
+@keyframes pcat-float { 0% { opacity: 0; transform: translateY(6px) scale(0.6); } 25% { opacity: 1; } 100% { opacity: 0; transform: translateY(-26px) scale(1.15); } }
+@keyframes pcat-twinkle { 0%,100% { opacity: 0; transform: scale(0.3) rotate(0deg); } 50% { opacity: 1; transform: scale(1.1) rotate(45deg); } }
+@keyframes pcat-tear { 0%,15% { opacity: 0; transform: translateY(0) scale(0.6); } 30% { opacity: 1; transform: translateY(0) scale(1); } 85% { opacity: 1; transform: translateY(16px); } 100% { opacity: 0; transform: translateY(22px); } }
+@keyframes pcat-pop { 0%,100% { transform: translateY(0) scale(1); } 10% { transform: translateY(-4px) scale(1.15); } 22% { transform: translateY(0) scale(1); } }
+@keyframes pcat-zzz { 0% { opacity: 0; transform: translate(0,6px) scale(0.6); } 30% { opacity: 1; } 100% { opacity: 0; transform: translate(8px,-14px) scale(1.1); } }
+@keyframes pcat-throb { 0%,100% { transform: scale(1); } 50% { transform: scale(1.25); } }
+
+/* Buddy animals: a still figure (blink={false}) runs no loops. */
+.pcat-still * { animation: none !important; }

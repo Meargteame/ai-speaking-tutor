@@ -1,8 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { Suspense } from "react";
-import { useSearchParams } from "next/navigation";
 import { buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
@@ -27,7 +25,7 @@ export function GuideScreen({ unitId }: { unitId: number }) {
   return (
     <>
       <Banner title={`Unit ${unit.id} guidebook`} note={`${unit.title}: ${guide.intro}`} kind="sunny" mood="talk" />
-      <div className="mt-5"><Suspense fallback={<BackLink />}><BackFromSearch /></Suspense></div>
+      <div className="mt-5"><BackLink /></div>
 
       <section aria-labelledby="how" className="mt-8">
         <h2 id="how" className="font-display text-3xl">How it works</h2>
@@ -92,7 +90,7 @@ export function GuideScreen({ unitId }: { unitId: number }) {
         </div>
       </section>
 
-      <div className="mt-8"><Suspense fallback={<BackLink />}><BackFromSearch /></Suspense></div>
+      <div className="mt-8"><BackLink /></div>
     </>
   );
 }
@@ -134,15 +132,10 @@ function Play({ text }: { text: string }) {
   );
 }
 
-/** Opened from a lesson (`?from=lesson`)? Then lead back to it: Next keeps the lesson where you left it. */
-function BackFromSearch() {
-  return <BackLink toLesson={useSearchParams().get("from") === "lesson"} />;
-}
-
-function BackLink({ toLesson = false }: { toLesson?: boolean }) {
+function BackLink() {
   return (
-    <Link href={toLesson ? "/lesson" : "/course"} className={buttonClasses("secondary", "lg")}>
-      <Icon name="back" size={18} /> {toLesson ? "Back to your lesson" : "Back to the course"}
+    <Link href="/course" className={buttonClasses("secondary", "lg")}>
+      <Icon name="back" size={18} /> Back to the course
     </Link>
   );
 }

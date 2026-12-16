@@ -8,7 +8,8 @@ import { Button, buttonClasses } from "@/components/ui/Button";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { setPrefs } from "@/lib/progressStore";
+import { useAccount } from "@/lib/account";
+import { setPrefs, useCourse } from "@/lib/progressStore";
 import { useInstall } from "@/lib/install";
 import { listenMessage, useCanListen, useListen } from "@/lib/listen";
 import { panel } from "./ui";
@@ -25,7 +26,7 @@ const natives = ["English", "Português", "Español", "Bahasa Indonesia", "Tiế
 
 type Step = "welcome" | "language" | "goal" | "mic" | "habit" | "install";
 
-const tile = (on: boolean) => cx("rounded-[20px] border-2 text-left transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none", on ? "border-primary bg-primary-soft shadow-[0_4px_0_#997cf0]" : "border-line bg-surface shadow-[0_4px_0_var(--color-line)] hover:bg-surface-2");
+const tile = (on: boolean) => cx("rounded-[20px] border-2 text-left transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none", on ? "border-primary bg-primary-soft shadow-[0_4px_0_#6a3fd8]" : "border-line bg-surface shadow-[0_4px_0_var(--color-line)] hover:bg-surface-2");
 
 const Choice = ({ on, onClick, title, sub, icon }: { on: boolean; onClick: () => void; title: string; sub?: string; icon?: ClayIconName }) => (
   <button type="button" role="radio" aria-checked={on} onClick={onClick} className={cx(tile(on), "flex min-h-20 items-center gap-4 p-4")}>
@@ -76,11 +77,15 @@ export function OnboardingFlow() {
   const go = (d: number) => { setI(Math.max(0, Math.min(order.length - 1, i + d))); window.scrollTo({ top: 0 }); };
   const st = stage[step];
   const goalLabel = goals.find((g) => g.id === goal)?.label ?? "";
+  // Opened from inside the app (signed in, or a course already started): leaving goes back to it, not to the landing page.
+  const { signedIn } = useAccount();
+  const { onboarded, lessonsFinished } = useCourse();
+  const hasCourse = signedIn || onboarded || lessonsFinished > 0;
 
   return (
     <div className="flex h-dvh flex-col overflow-hidden lg:flex-row">
       <aside className="relative flex shrink-0 items-center gap-3 px-5 pt-16 pb-5 lg:h-full lg:w-[42%] lg:flex-col lg:justify-center lg:gap-6 lg:px-10 lg:py-12" style={{ background: st.bg }}>
-        <Link href="/" aria-label="Leave set-up" className="absolute top-4 left-4 grid size-11 place-items-center rounded-full border-2 border-line bg-surface text-ink-muted shadow-[0_3px_0_var(--color-line)] transition-colors hover:bg-surface-2">
+        <Link href={hasCourse ? "/course" : "/"} aria-label="Leave set-up" className="absolute top-4 left-4 grid size-11 place-items-center rounded-full border-2 border-line bg-surface text-ink-muted shadow-[0_3px_0_var(--color-line)] transition-colors hover:bg-surface-2">
           <Icon name="close" size={20} />
         </Link>
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden overflow-hidden lg:block">
@@ -230,7 +235,7 @@ function MicCheck({ onReady }: { onReady: () => void }) {
         </div>
         {canListen ? (
           <>
-            <button type="button" aria-label={listening ? "Stop listening" : "Tap and say the phrase"} disabled={checking} onClick={() => { if (listening) stop(); else void test(); }} className={cx("mx-auto mt-4 grid size-24 place-items-center rounded-full text-on-primary transition-[transform,box-shadow,background-color] active:translate-y-1.5 active:shadow-none", state === "ok" ? "bg-success shadow-[0_6px_0_#157a44]" : "bg-primary shadow-[0_6px_0_#7559d6]")}>
+            <button type="button" aria-label={listening ? "Stop listening" : "Tap and say the phrase"} disabled={checking} onClick={() => { if (listening) stop(); else void test(); }} className={cx("mx-auto mt-4 grid size-24 place-items-center rounded-full text-on-primary transition-[transform,box-shadow,background-color] active:translate-y-1.5 active:shadow-none", state === "ok" ? "bg-success shadow-[0_6px_0_#157a44]" : "bg-primary shadow-[0_6px_0_#4a24a6]")}>
               <Icon name={state === "ok" ? "check" : "mic"} size={40} />
             </button>
             <p className="mt-4 min-h-7 font-display text-xl" aria-live="polite">{checking ? "Checking…" : listening ? "Listening…" : state === "ok" ? "Great, we hear you!" : problem ?? "Tap and say the phrase"}</p>

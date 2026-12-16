@@ -19,7 +19,7 @@ import { useOnline } from "@/lib/online";
 import { useSpeakingPause } from "@/lib/speakingPause";
 import { sfx } from "@/lib/sfx";
 import { Confetti } from "@/components/ui/Confetti";
-import { speak } from "@/lib/speak";
+import { speak, speakAs } from "@/lib/speak";
 import { SignUpWall } from "./gates";
 import { CantSpeakButton, Chip, FlowBar, SpeakingPaused, panel } from "./ui";
 
@@ -78,11 +78,11 @@ export function CheckpointScreen() {
       setAi(true);
       setAiHint(first.hint ?? "");
       setMsgs([{ who: "waiter", es: first.reply.es, en: first.reply.en }]);
-      speak(first.reply.es, true);
+      speakAs(checkpoint.kind, first.reply.es, true);
     } else {
       setAi(false);
       setMsgs([{ who: "waiter", es: t[0].waiter, en: t[0].en }]);
-      speak(t[0].waiter, true);
+      speakAs(checkpoint.kind, t[0].waiter, true);
     }
   };
 
@@ -104,7 +104,7 @@ export function CheckpointScreen() {
     if (r.facts?.length) addFacts(r.facts);
     if (r.correction) setCorrections((c) => [...c, r.correction!]);
     setMsgs((m) => [...m, { who: "waiter", es: r.reply.es, en: r.reply.en }]);
-    speak(r.reply.es, true);
+    speakAs(checkpoint.kind, r.reply.es, true);
     setAiHint(r.hint ?? "");
     setHintShown(false);
     setBusy(false);
@@ -122,7 +122,7 @@ export function CheckpointScreen() {
     const line: Msg = nxt ? { who: "waiter", es: nxt.waiter, en: nxt.en } : { who: "waiter", es: checkpoint.closing.waiter, en: checkpoint.closing.en };
     setTimeout(() => {
       setMsgs((m) => [...m, line]);
-      speak(line.es, true);
+      speakAs(checkpoint.kind, line.es, true);
       setBusy(false);
       setHintShown(false);
       if (nxt) setTurn(turn + 1); else setTimeout(() => setPhase("result"), 1800);
@@ -284,7 +284,7 @@ function Play(p: {
             <p className="text-sm font-bold text-ink-muted">{checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} says</p>
             <p lang="es" className="font-display text-3xl leading-tight sm:text-4xl">{lastWaiter?.es}</p>
             {lastWaiter?.en && <p className="mt-1 text-ink-muted">{lastWaiter.en}</p>}
-            {lastWaiter && <button type="button" onClick={() => speak(lastWaiter.es, true)} className="mt-2 inline-flex items-center gap-1.5 text-[15px] font-bold text-accent-ink"><Icon name="play" size={14} /> Hear it again</button>}
+            {lastWaiter && <button type="button" onClick={() => speakAs(checkpoint.kind, lastWaiter.es, true)} className="mt-2 inline-flex items-center gap-1.5 text-[15px] font-bold text-accent-ink"><Icon name="play" size={14} /> Hear it again</button>}
             <span aria-hidden="true" className="absolute bottom-6 -left-2.5 size-4 rotate-45 border-b-2 border-l-2 border-line bg-surface" />
           </div>
         </div>
@@ -308,7 +308,7 @@ function Play(p: {
               {problem && <p role="status" className="w-full rounded-2xl bg-warning-soft px-4 py-2.5 text-center text-ink">{problem}</p>}
               {!typing ? (
                 <>
-                  <button type="button" onClick={() => { if (listening) stop(); else void talk(); }} disabled={p.busy || checking} aria-label={listening ? "Stop listening" : "Tap to speak"} className={cx("grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#7559d6] transition-transform active:translate-y-1.5 active:shadow-none disabled:opacity-60", (listening || checking) && "animate-pulse")}>
+                  <button type="button" onClick={() => { if (listening) stop(); else void talk(); }} disabled={p.busy || checking} aria-label={listening ? "Stop listening" : "Tap to speak"} className={cx("grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#4a24a6] transition-transform active:translate-y-1.5 active:shadow-none disabled:opacity-60", (listening || checking) && "animate-pulse")}>
                     <Icon name={listening ? "stop" : "mic"} size={40} />
                   </button>
                   <p className="text-ink-muted">{listening ? "Listening… answer now" : checking ? "Checking what you said…" : p.busy ? "…" : "Tap the mic and answer out loud"}</p>

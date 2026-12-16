@@ -2,13 +2,14 @@
 
 import Link from "next/link";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { Buddy } from "@/components/buddy/Buddy";
+import type { BuddyKind } from "@/components/buddy/Buddy";
+import { Cast, usePreloadCast, type CastMood } from "@/components/buddy/Cast";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import type { Ex } from "@/lib/mock/course";
-import { lessonContent, type Ask, type LessonContent } from "@/lib/mock/lessons";
-import { speak } from "@/lib/speak";
+import type { Ex, Pair } from "@/lib/mock/course";
+import { lessonContent, lessonPractice, secondTry, shaky, speakerOf, type Ask, type LessonContent } from "@/lib/mock/lessons";
+import { speak, speakAs } from "@/lib/speak";
 import { GUEST_LESSON_LIMIT, completeLesson, recordSpeaking, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
 import { fitsPattern, listenMessage, scoreSpeech, useCanListen, useListen, type Score } from "@/lib/listen";
@@ -16,26 +17,23 @@ import { pauseSpeaking, useSpeakingPause } from "@/lib/speakingPause";
 import { useOnline } from "@/lib/online";
 import { sfx } from "@/lib/sfx";
 import { Confetti } from "@/components/ui/Confetti";
-import { ClayIcon } from "@/components/ui/ClayIcon";
 import { pageClass } from "@/components/layout/AppNav";
 import { explain } from "@/lib/explain";
 import { phraseNotes } from "@/lib/mock/guidebook";
-import { Build, CheckCtx, Choose, Gap, Listen, Match, Type, type CheckReg } from "./exercises";
-import { InstallCard, ReminderOffer, SignUpWall } from "./gates";
+import { Build, CheckCtx, Choose, Gap, Listen, Match, Pick, type CheckReg } from "./exercises";
+import { ReminderOffer, SignUpWall } from "./gates";
 import { useReminder } from "@/lib/reminders";
 import { HearYourself } from "./HearYourself";
-import { AudioButtons, CantSpeakButton, Coach, FlowBar, SpeakingPaused, panel } from "./ui";
+import { LessonStep, LessonTop, toneButton, type Tone } from "./LessonStep";
+import { AudioButtons, CantSpeakButton, Coach, SpeakingPaused, panel } from "./ui";
 
-const steps = [
-  { name: "Warm-up", time: "~1 min" },
-  { name: "Learn", time: "~2 min" },
-  { name: "Practise", time: "~3 min" },
-  { name: "Speak", time: "~2 min" },
-  { name: "Wrap-up", time: "~30 s" },
-];
+/** How much of the progress bar each step fills: warm-up, practise, speak. */
+const SHARE = [10, 70, 20];
+const sum = (list: number[]) => list.reduce((a, b) => a + b, 0);
 
-/** One lesson of the current unit. Five steps, and you speak in every lesson. */
+/** One lesson of the current unit: warm-up, practise, speak, wrap-up. You speak in every lesson. */
 export function LessonScreen() {
+  usePreloadCast();
   const { current, lessonsFinished } = useCourse();
   const { signedIn, pending } = useAccount();
   const liveIdx = Math.min(current?.lessonsDone ?? 0, (current?.lessons.length ?? 1) - 1);
@@ -49,66 +47,58 @@ export function LessonScreen() {
   const step = stepRaw === 0 && !hasWarm ? 1 : stepRaw; // the very first lesson has nothing to warm up
   const [sub, setSub] = useState(0);        // 0..1 progress inside the step
   const [missed, setMissed] = useState<string[]>([]);
-  const [said, setSaid] = useState<number | null>(null);
-  const [answered, setAnswered] = useState<boolean | null>(null);
   const started = useRef<number | null>(null);
   useEffect(() => { started.current ??= Date.now(); }, []);
   // Next keeps this page alive (hidden) after you leave it. Once a lesson is finished,
   // start fresh next time so the following lesson opens instead of this wrap-up.
   const finishedRef = useRef(false);
-  useEffect(() => { finishedRef.current = step === 4; }, [step]);
+  useEffect(() => { finishedRef.current = step === 3; }, [step]);
   useLayoutEffect(() => () => {
     if (!finishedRef.current) return;
-    setLocked(null); setStep(0); setSub(0); setMissed([]); setSaid(null); setAnswered(null);
+    setLocked(null); setStep(0); setSub(0); setMissed([]);
     started.current = null;
   }, []);
-  const next = () => { if (step >= 1 && !locked) setLocked({ unit: unitId, idx }); setSub(0); setStep(Math.min(4, step + 1)); window.scrollTo({ top: 0 }); };
-  const progress = (step + sub) / steps.length;
+  // From the first thing done in the practice, this stays the lesson, whatever else syncs.
+  const lock = () => { if (step >= 1 && !locked) setLocked({ unit: unitId, idx }); };
+  const next = () => { lock(); setSub(0); setStep(Math.min(3, step + 1)); };
+  const share = hasWarm ? SHARE : [0, ...SHARE.slice(1)];
+  const progress = (sum(share.slice(0, step)) + sub * (share[step] ?? 0)) / sum(share);
 
   // Guests get a few lessons; after that we ask them to make an account.
-  const gated = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT && step < 4;
+  const gated = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT && step < 3;
   const allDone = !current;
 
-  if (step === 4 && current && !allDone) {
-    return <WrapUp c={c} said={said} answered={answered} missed={missed} unitId={unitId} idx={idx} total={current.lessons.length} title={title} nextTitle={current.lessons[idx + 1]} startedAt={started} />;
+  if (step === 3 && current && !allDone) {
+    return <WrapUp c={c} missed={missed} unitId={unitId} idx={idx} title={title} nextTitle={current.lessons[idx + 1]} startedAt={started} />;
   }
 
+  const blocked = allDone || pending || gated;
   return (
     <div className="flex h-dvh flex-col overflow-hidden">
-      <FlowBar exit="/course" title={title} progress={progress} />
-      <div className={cx(pageClass, "flex min-h-0 flex-1 flex-col py-4 sm:py-6")}>
-        <div className="mx-auto flex min-h-0 w-full max-w-[720px] flex-1 flex-col">
-          {allDone ? (
-            <section className={cx(panel, "text-center")}>
-              <h1 className="font-display text-3xl">You’ve finished every lesson</h1>
-              <p className="mt-2 text-ink-muted">Keep your phrases fresh with a review.</p>
-              <Link href="/review" className={cx(buttonClasses("primary", "xl"), "mt-6")}>Review phrases</Link>
-            </section>
-          ) : pending && step < 4 ? (
-            <p className="text-center text-ink-muted" aria-live="polite">Loading your lesson…</p>
-          ) : gated ? (
-            <SignUpWall />
-          ) : (
-            <>
-              <p className="mb-4 text-[13px] uppercase tracking-[0.06em] text-ink-muted sm:hidden">Step {step + 1} of {steps.length} · {steps[step].name}</p>
-              <ol aria-label="Lesson steps" className="mb-5 hidden flex-wrap gap-2 sm:flex">
-                {steps.map((s, i) => (i === 0 && !hasWarm ? null : (
-                  <li key={s.name} aria-current={i === step ? "step" : undefined} className={cx("flex items-center gap-2 rounded-full px-3.5 py-1.5 text-[14px] font-bold", i === step ? "bg-primary text-on-primary" : i < step ? "bg-success-soft text-success" : "bg-surface-2 text-ink-muted")}>
-                    {i < step ? <Icon name="check" size={14} strokeWidth={2.75} /> : <span>{i + 1}</span>}
-                    {s.name}{i === step && <span className="opacity-80">{s.time}</span>}
-                  </li>
-                )))}
-              </ol>
-              <div className="min-h-0 flex-1 overflow-y-auto px-1 pb-2">
-              {step === 0 && <WarmUp c={c} onProgress={setSub} onDone={next} />}
-              {step === 1 && <Learn c={c} unitId={unitId} first={!hasWarm && idx === 0} onDone={next} />}
-              {step === 2 && <Practise c={c} onProgress={setSub} onMissed={setMissed} onDone={next} />}
-              {step === 3 && <Speak c={c} onProgress={setSub} onSaid={setSaid} onAnswered={setAnswered} onDone={next} />}
-              </div>
-            </>
-          )}
+      <LessonTop exit="/course" title={title} progress={progress} />
+      {blocked ? (
+        <div className={cx(pageClass, "min-h-0 flex-1 overflow-y-auto py-4 sm:py-6")}>
+          <div className="mx-auto w-full max-w-[720px]">
+            {allDone ? (
+              <section className={cx(panel, "text-center")}>
+                <h1 className="font-display text-3xl">You’ve finished every lesson</h1>
+                <p className="mt-2 text-ink-muted">Keep your phrases fresh with a review.</p>
+                <Link href="/review" className={cx(buttonClasses("primary", "xl"), "mt-6")}>Review phrases</Link>
+              </section>
+            ) : pending ? (
+              <p className="text-center text-ink-muted" aria-live="polite">Loading your lesson…</p>
+            ) : (
+              <SignUpWall />
+            )}
+          </div>
         </div>
-      </div>
+      ) : (
+        <>
+          {step === 0 && <WarmUp c={c} onProgress={setSub} onDone={next} />}
+          {step === 1 && <Practise c={c} unitId={unitId} idx={idx} onProgress={(n) => { lock(); setSub(n); }} onMissed={setMissed} onDone={next} />}
+          {step === 2 && <Speak c={c} onProgress={setSub} onDone={next} />}
+        </>
+      )}
     </div>
   );
 }
@@ -120,154 +110,177 @@ function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: n
   const p = warmUp[i];
   const go = () => { const n = i + 1; setShow(false); if (n >= warmUp.length) onDone(); else { setI(n); onProgress(n / warmUp.length); } };
   return (
-    <section>
-      <Coach say="Quick memory check! Do you remember these?" kind="maya" mood="think" />
-      <h1 className="mt-6 font-display text-3xl">Warm-up</h1>
-      <p className="mt-1 text-ink-muted">Three phrases from earlier. Say each one out loud if you can.</p>
-      <div className={cx(panel, "mt-6 text-center")}>
-        <p className="text-sm text-ink-muted">{i + 1} of {warmUp.length}</p>
-        <p lang="es" className="mt-3 font-display text-4xl text-accent-ink">{p.es}</p>
+    <LessonStep
+      left={show && <Button variant="secondary" size="xl" onClick={go}>Not yet</Button>}
+      action={show ? <Button size="xl" className="min-w-40" onClick={go}>I knew it</Button> : <Button size="xl" className="min-w-40" onClick={() => setShow(true)}>Show meaning</Button>}
+    >
+      <Coach say="Quick memory check! Do you remember this?" kind="maya" mood="think" />
+      <h1 className="mt-6 font-display text-3xl">Say it out loud if you can</h1>
+      <div className="mt-10 text-center">
+        <p lang="es" className="font-display text-4xl text-accent-ink">{p.es}</p>
         <div className="mt-4 flex justify-center"><AudioButtons text={p.es} /></div>
-        <p className="mt-6 h-8 text-2xl" aria-live="polite">{show ? p.en : ""}</p>
-        <div className="mt-6 flex flex-wrap justify-center gap-3">
-          {!show ? (
-            <Button variant="secondary" size="xl" onClick={() => setShow(true)}>Show meaning</Button>
-          ) : (
-            <>
-              <Button variant="secondary" size="xl" onClick={go}>Not yet</Button>
-              <Button size="xl" onClick={go}>I knew it</Button>
-            </>
-          )}
-        </div>
+        <p className="mt-6 min-h-8 text-2xl" aria-live="polite">{show ? p.en : ""}</p>
       </div>
-    </section>
+    </LessonStep>
   );
 }
 
-function Learn({ c, unitId, first, onDone }: { c: LessonContent; unitId: number; first: boolean; onDone: () => void }) {
-  const tricky = c.phrases.some((p) => phraseNotes[p.es]);
-  return (
-    <section>
-      <Coach say={first ? "¡Hola! Let’s learn your first Spanish phrases. Tap any word to hear it." : "Here are today’s new phrases. Tap any word to hear it!"} kind="sunny" mood="talk" pose="cheer" />
-      <h1 className="mt-6 font-display text-3xl">New phrases</h1>
-      <p className="mt-1 text-ink-muted">Learn whole phrases, not single words.</p>
-      <ul className="mt-6 grid gap-3">
-        {c.phrases.map((p, n) => (
-          <li key={p.es} className={cx(panel, "flex flex-wrap items-center justify-between gap-3 p-5")}>
-            <div>
-              <p lang="es" className="flex flex-wrap gap-x-1.5 font-display text-2xl text-accent-ink">
-                {p.es.split(" ").map((w, i) => (
-                  <button key={i} type="button" onClick={() => speak(w.replace(/[¿?¡!,.]/g, ""))} className="rounded-md hover:bg-primary-soft">{w}</button>
-                ))}
-              </p>
-              <p className="text-ink-muted">{p.en}</p>
-            </div>
-            <AudioButtons text={p.es} />
-            {phraseNotes[p.es] && (
-              <p className="w-full rounded-xl bg-surface px-3 py-2 text-[15px] text-ink"><span className="font-bold">Good to know:</span> {phraseNotes[p.es]}</p>
-            )}
-          </li>
-        ))}
-      </ul>
-      {tricky && (
-        <p className="mt-4 text-ink-muted">
-          Want the why? <Link href={`/guide/${unitId}?from=lesson`} className="font-bold text-accent-ink underline underline-offset-4">Open the Unit {unitId} guidebook</Link>
-        </p>
-      )}
-      <div className="mt-6"><Button size="xl" fullWidth onClick={onDone}>Start practising</Button></div>
-    </section>
-  );
-}
+/** `who` does the exercise, and its second try: the recordings are in their voice. */
+type Item = { ex: Ex; who: BuddyKind; retry?: boolean };
 
-type Item = { ex: Ex; uid: number; retry?: boolean };
+/** The whole Spanish sentence of an exercise that only showed parts of it. */
+const sentenceOf = (ex: Ex) => (ex.t === "build" ? ex.es : ex.t === "gap" ? ex.before + ex.answer + ex.after : null);
 
-function Practise({ c, onProgress, onMissed, onDone }: { c: LessonContent; onProgress: (n: number) => void; onMissed: (es: string[]) => void; onDone: () => void }) {
-  const [queue, setQueue] = useState<Item[]>(() => c.exercises.map((ex, uid) => ({ ex, uid })));
+/**
+ * The practice: every exercise once, then the missed ones together, until
+ * each is right. New phrases are learnt here too. The bar moves when an
+ * exercise is solved, not when it's seen.
+ */
+function Practise({ c, unitId, idx, onProgress, onMissed, onDone }: { c: LessonContent; unitId: number; idx: number; onProgress: (n: number) => void; onMissed: (es: string[]) => void; onDone: () => void }) {
+  const [queue, setQueue] = useState<Item[]>(() => lessonPractice(unitId, idx).map((ex, n) => ({ ex, who: speakerOf(n) }))); // only grows, so the index is an exercise's id
+  const [total] = useState(queue.length);
   const [i, setI] = useState(0);
   const [res, setRes] = useState<null | boolean>(null);
-  const [given, setGiven] = useState<string | undefined>(undefined); // the learner's answer, to explain a miss
+  const [given, setGiven] = useState<string>(); // the answer, to explain a miss
+  const [tried, setTried] = useState<Pair[]>([]); // the same for a match: every pair tried
   const [missed, setMissed] = useState<string[]>([]);
+  const [solved, setSolved] = useState(0);
+  const [fixing, setFixing] = useState(false); // past Maya's "let's fix them"
+  const [check, setCheck] = useState<CheckReg>(null);
+  const voice = useRef<ReturnType<typeof setTimeout>>(undefined);
+  useEffect(() => () => clearTimeout(voice.current), []);
   const cur = queue[i];
-  const back = queue.filter((q) => q.retry).length;
-  const why = res === false ? explain(cur.ex, given, c.phrases) : null;
+  const why = res === false ? explain(cur.ex, given, c.known, tried) : null;
 
-  const submit = (ok: boolean, answer?: string) => {
+  const solve = () => { setSolved(solved + 1); onProgress((solved + 1) / total); };
+  const submit = (ok: boolean, answer?: string, slips: string[] = [], skipped = false) => {
     setRes(ok);
     setGiven(answer);
-    if (ok) sfx.right(); else sfx.miss();
-    if (!ok) {
-      // A miss on the first try sends the phrase to tomorrow's review, and the exercise comes back in a moment.
-      if (!cur.retry) {
-        const m = [...new Set([...missed, ...cur.ex.ref])];
-        setMissed(m);
-        onMissed(m);
-      }
-      const copy = { ...cur, uid: 1000 + queue.length, retry: true };
-      const at = Math.min(queue.length, i + 3);
-      setQueue((q) => [...q.slice(0, at), copy, ...q.slice(at)]);
+    // Match chimes on every pair itself, so it stays quiet here.
+    if (cur.ex.t !== "match" || skipped) { if (ok) sfx.right(); else sfx.miss(); }
+    // After the chime, hear the sentence they wrote or completed.
+    const es = sentenceOf(cur.ex);
+    if (es) voice.current = setTimeout(() => speakAs(cur.who, es), 600);
+    if (ok) return solve();
+    // A miss on the first try sends the phrase to tomorrow's review.
+    if (!cur.retry) {
+      const m = [...new Set([...missed, ...(cur.ex.t === "match" ? shaky(cur.ex, tried) : slips.length ? slips : cur.ex.ref)])];
+      setMissed(m);
+      onMissed(m);
     }
+    // Skipping a second try lets it go, so skipping can't go round in circles.
+    if (skipped && cur.retry) return solve();
+    setQueue((q) => [...q, { ex: secondTry(cur.ex, tried), who: cur.who, retry: true }]);
   };
   const cont = () => {
+    clearTimeout(voice.current);
     setRes(null);
-    if (i + 1 >= queue.length) return onDone();
-    setI(i + 1);
-    onProgress(Math.min(0.95, (i + 1) / queue.length));
+    setTried([]);
+    if (i + 1 >= queue.length) onDone();
+    else setI(i + 1);
   };
-  const props = { ex: cur.ex as never, done: res !== null, onSubmit: submit };
-  const [check, setCheck] = useState<CheckReg>(null);
+
+  if (i === total && !fixing) {
+    const n = queue.length - total;
+    return (
+      <LessonStep action={<Button size="xl" className="min-w-40" onClick={() => setFixing(true)}>Continue</Button>}>
+        <div className="flex min-h-[50dvh] flex-col items-center justify-center text-center">
+          <h2 className="animate-rise relative rounded-[22px] border-2 border-line bg-surface px-7 py-4 font-display text-2xl leading-snug shadow-[0_4px_0_var(--color-line)] sm:text-3xl">
+            Almost there!<br />Let’s fix the {n === 1 ? "one" : n} you missed.
+            <span aria-hidden="true" className="absolute -bottom-3 left-1/2 size-5 -translate-x-1/2 rotate-45 border-r-4 border-b-4 border-line bg-surface" />
+          </h2>
+          <Cast kind="maya" mood="talk" className="mt-8 w-40 sm:w-52" />
+        </div>
+      </LessonStep>
+    );
+  }
+
+  // A right answer adds what the exercise itself didn't show: the meaning of a phrase they only heard, the note on a new one.
+  const [about] = cur.ex.ref;
+  const means = cur.ex.t === "listen" || (cur.ex.t === "build" && cur.ex.heard) ? c.known.find((p) => p.es === about)?.en : undefined;
+  const note = cur.ex.fresh ? phraseNotes[about] : undefined;
+  const mood: CastMood = res === null ? "talk" : res ? "happy" : "sad";
+  const props = { ex: cur.ex as never, done: res !== null, who: cur.who, mood, onSubmit: submit };
+  const tone: Tone = res === null ? "idle" : res ? "right" : "wrong";
+  const tag = cur.retry ? "Try again" : cur.ex.fresh ? "New phrase" : null;
   return (
     <CheckCtx.Provider value={setCheck}>
-      <section>
-        <p className="text-sm text-ink-muted">Practise · exercise {Math.min(i + 1, queue.length)} of {queue.length}{back > 0 && ` · ${back} ${back === 1 ? "mistake" : "mistakes"}`}</p>
-        <div className={cx(panel, "mt-3")} key={cur.uid}>
-          {cur.ex.t === "choose" && <Choose {...props} />}
-          {cur.ex.t === "listen" && <Listen {...props} />}
-          {cur.ex.t === "gap" && <Gap {...props} />}
-          {cur.ex.t === "build" && <Build {...props} />}
-          {cur.ex.t === "type" && <Type {...props} />}
-          {cur.ex.t === "match" && <Match {...props} />}
-        </div>
-        {(res !== null || check) && (
-          <div role="status" className={cx("sticky bottom-0 mt-4 flex items-center gap-4 rounded-[24px] border-2 p-3 pl-4 transition-colors", res === null ? "border-line bg-bg" : res ? "border-success bg-success-soft text-success" : "border-warning bg-warning-soft text-warning")}>
-            {res !== null && <Buddy kind="maya" mood={res ? "grin" : "think"} pose={res ? "cheer" : "rest"} className="hidden w-14 shrink-0 sm:block" />}
-            <div className="min-w-0 flex-1">
-              {res !== null && <p className="font-display text-xl">{res ? "Nice, that’s right" : "Not quite"}</p>}
-              {why && (
-                <>
-                  {why.answer.map((t) => <p key={t} className="font-bold text-ink">{t}</p>)}
-                  {why.why.map((t) => <p key={t} className="text-ink">{t}</p>)}
-                  {why.notes.map((t) => <p key={t} className="mt-2 rounded-xl bg-surface px-3 py-2 text-[15px] text-ink"><span className="font-bold">Good to know:</span> {t}</p>)}
-                </>
-              )}
-              {res === false && <p className="mt-1 text-sm text-ink">{back} {back === 1 ? "mistake" : "mistakes"} so far. This one comes back for another try, and again in tomorrow’s review.</p>}
-            </div>
-            {res === null && check
-              ? <Button size="xl" disabled={check.disabled} onClick={check.run} className="min-w-40">Check</Button>
-              : <Button size="xl" onClick={cont} className="min-w-40">Continue</Button>}
-          </div>
+      <LessonStep
+        key={i}
+        tone={tone}
+        // A match skipped without a wrong choice has nothing to correct.
+        title={res ? "Nice, that’s right!" : why?.answer.length ? "Correct solution:" : "You skipped this one"}
+        detail={why && (why.answer.length ? (
+          <>
+            {why.answer.map((t) => <p key={t} className="font-bold text-pretty">{t}</p>)}
+            {why.why.map((t) => <p key={t}>{t}</p>)}
+            {why.notes.map((t) => <p key={t} className="mt-2 text-[15px]"><span className="font-bold">Good to know:</span> {t}</p>)}
+          </>
+        ) : !cur.retry && "You’ll get another try at the end.") || (res && (means || note) && (
+          <>
+            {means && <p>It means “{means}”.</p>}
+            {note && <p><span className="font-bold">Good to know:</span> {note}</p>}
+          </>
+        ))}
+        left={res === null && <Button variant="secondary" size="xl" onClick={() => submit(false, undefined, [], true)}>Skip</Button>}
+        action={res === null
+          // Match has nothing to check: it finishes by itself.
+          ? cur.ex.t !== "match" && <Button size="xl" disabled={!check || check.disabled} onClick={check?.run} className="min-w-40">Check</Button>
+          : <Button variant={toneButton[tone]} size="xl" onClick={cont} className="min-w-40">Continue</Button>}
+      >
+        {tag && (
+          <p className={cx("mb-2 w-fit rounded-[8px] px-2.5 py-1 text-[13px] font-bold tracking-wide uppercase", cur.retry ? "bg-warning-soft text-warning" : "bg-primary-soft text-accent-ink")}>{tag}</p>
         )}
-      </section>
+        {cur.ex.t === "pick" && <Pick {...props} />}
+        {cur.ex.t === "choose" && <Choose {...props} tip={unitId === 1 && idx === 0 && i === 0} />}
+        {cur.ex.t === "listen" && <Listen {...props} />}
+        {cur.ex.t === "gap" && <Gap {...props} />}
+        {cur.ex.t === "build" && <Build {...props} />}
+        {cur.ex.t === "match" && <Match {...props} tried={tried} onTry={(pair) => setTried([...tried, pair])} retry={cur.retry} />}
+      </LessonStep>
     </CheckCtx.Provider>
   );
 }
 
-/** The Speak step: repeat the lesson's phrase after Maya, then answer her question in your own words. */
-function Speak({ c, onProgress, onSaid, onAnswered, onDone }: { c: LessonContent; onProgress: (n: number) => void; onSaid: (best: number) => void; onAnswered: (ok: boolean) => void; onDone: () => void }) {
+/** The Speak step: repeat the lesson's phrase after Pip, then answer her question in your own words. */
+function Speak({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: number) => void; onDone: () => void }) {
   const [part, setPart] = useState<"repeat" | "answer">("repeat");
-  if (part === "answer") return <Answer ask={c.ask} onProgress={(n) => onProgress(0.5 + n / 2)} onAnswered={onAnswered} onDone={onDone} />;
+  if (part === "answer") return <Answer ask={c.ask} onProgress={(n) => onProgress(0.5 + n / 2)} onDone={onDone} />;
   return (
     <Repeat
       c={c}
       onProgress={(n) => onProgress(n / 2)}
-      onSaid={onSaid}
-      onNext={() => { setPart("answer"); onProgress(0.5); window.scrollTo({ top: 0 }); speak(c.ask.q, true); }}
+      onNext={() => { setPart("answer"); onProgress(0.5); speak(c.ask.q, true); }}
       onDone={onDone}
     />
   );
 }
 
+/** After a miss, brings the microphone back into view: on a phone the result bar can cover it. */
+function useMicInView(missed: boolean) {
+  const mic = useRef<HTMLButtonElement>(null);
+  useEffect(() => { if (missed) mic.current?.scrollIntoView({ block: "nearest" }); }, [missed]);
+  return mic;
+}
+
+/** The microphone: a plain icon, big enough to tap easily. */
+function Mic({ ref, label, listening, checking, disabled, onStart, onStop }: { ref: React.Ref<HTMLButtonElement>; label: string; listening: boolean; checking: boolean; disabled?: boolean; onStart: () => void; onStop: () => void }) {
+  return (
+    <button
+      ref={ref}
+      type="button"
+      onClick={listening ? onStop : onStart}
+      disabled={checking || disabled}
+      aria-label={listening ? "Stop listening" : label}
+      className={cx("mx-auto mt-1 grid size-20 sm:mt-3 scroll-mb-12 place-items-center rounded-full text-primary transition-transform hover:scale-110 active:scale-95 disabled:opacity-60", (listening || checking) && "animate-pulse")}
+    >
+      <Icon name={listening ? "stop" : "mic"} size={60} />
+    </button>
+  );
+}
+
 /** Repeat after the tutor: we listen, and check which words were heard. */
-function Repeat({ c, onProgress, onSaid, onNext, onDone }: { c: LessonContent; onProgress: (n: number) => void; onSaid: (best: number) => void; onNext: () => void; onDone: () => void }) {
+function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgress: (n: number) => void; onNext: () => void; onDone: () => void }) {
   const canListen = useCanListen();
   const { listen, stop, listening, checking } = useListen();
   const { paused: pausedByUser } = useSpeakingPause();
@@ -291,61 +304,53 @@ function Repeat({ c, onProgress, onSaid, onNext, onDone }: { c: LessonContent; o
     setResult(s);
     setTries(n);
     setBest(b);
-    onSaid(b);
     onProgress(Math.min(0.95, b >= 80 ? 0.95 : n / 3));
-    if (s.score >= 80) sfx.right();
+    if (s.score >= 80) sfx.right(); else sfx.miss();
     if (b >= 80 || n >= 3) recordSpeaking(b);
   };
 
   const label = !result ? null : result.score >= 80 ? { key: "great", t: "Great", tip: "That sounded clear. You can say it." } : result.score >= 50 ? { key: "almost", t: "Almost", tip: c.speakTip } : { key: "again", t: "Not quite yet", tip: "Listen once more, slowly, then try again." };
 
+  const scored = result && label && !listening && !checking && !paused ? { result, label } : null;
+  const tone: Tone = !scored ? "idle" : scored.label.key === "great" ? "right" : "wrong";
+  const mic = useMicInView(tone === "wrong");
+  const canGo = pausedByUser || finished || !canListen || !online;
+
   return (
-    <section>
-      <Coach say={paused ? "Just listen this time. We’ll speak later!" : !result ? "Your turn! Say it out loud." : finished ? "Nice work!" : "Have another go."} kind="pip" mood={!result ? "listen" : "grin"} pose={finished ? "cheer" : "wave"} tone="var(--tint-green)" />
-      <h1 className="mt-6 font-display text-3xl">Now say it</h1>
-      <p className="mt-1 text-ink-muted">Repeat after Maya. Mistakes are welcome here.</p>
-      <div className={cx(panel, "mt-6 text-center")}>
+    <LessonStep
+      tight
+      tone={tone}
+      title={scored && `${scored.label.t} · ${scored.result.score}% of the words heard`}
+      detail={scored && (
+        <>
+          <p>{scored.label.tip}</p>
+          <p className="mt-1 text-sm">I heard: <span lang="es">“{scored.result.heard}”</span></p>
+        </>
+      )}
+      left={!canGo && <Button variant="ghost" size="lg" disabled={listening || checking || selfRecording} onClick={() => { pauseSpeaking(); onDone(); }}>I can’t speak right now</Button>}
+      action={<Button variant={toneButton[tone]} size="xl" className="min-w-40" disabled={!canGo || selfRecording || listening || checking} onClick={pausedByUser ? onDone : onNext}>Continue</Button>}
+    >
+      <Coach say={paused ? "Just listen this time. We’ll speak later!" : !result ? "Your turn! Say it out loud." : finished ? "Nice work!" : "Have another go."} kind="pip" mood={!result ? "listen" : finished ? "happy" : "sad"} tone="var(--tint-green)" />
+      <h1 className="sr-only">Now say it</h1>
+      <div className="mt-4 text-center">
         <p lang="es" className="font-display text-4xl text-accent-ink">
           {result ? result.words.map((w, i) => <span key={i} className={cx(!w.heard && "rounded bg-warning-soft px-1 text-warning underline decoration-wavy")}>{w.word}{i < result.words.length - 1 ? " " : ""}</span>) : phrase}
         </p>
         <p className="mt-1 text-ink-muted">{c.speak.en}</p>
-        <div className="mt-4 flex justify-center"><AudioButtons text={phrase} /></div>
+        <div className="mt-4 flex justify-center"><AudioButtons text={phrase} who="pip" /></div>
         {paused ? (
           <SpeakingPaused className="mt-6" note="Listen, say it in your head, and carry on." />
         ) : canListen ? (
           <>
-            <button
-              type="button"
-              onClick={() => { if (listening) stop(); else void record(); }}
-              disabled={checking || selfRecording}
-              aria-label={listening ? "Stop listening" : "Tap and say the phrase"}
-              className={cx("mx-auto mt-8 grid size-24 place-items-center rounded-full bg-primary text-on-primary transition-transform active:scale-95 disabled:opacity-60", (listening || checking) && "animate-pulse")}
-            >
-              <Icon name={listening ? "stop" : "mic"} size={40} />
-            </button>
-            <p className="mt-3 min-h-6 text-ink-muted" aria-live="polite">{listening ? "Listening… say the phrase now" : checking ? "Checking what you said…" : problem ?? (tries ? `Try ${tries} of 3` : "Tap the mic and say it")}</p>
+            <Mic ref={mic} label="Tap and say the phrase" listening={listening} checking={checking} disabled={selfRecording} onStart={() => void record()} onStop={stop} />
+            <p className="min-h-6 text-ink-muted" aria-live="polite">{listening ? "Listening… say the phrase now" : checking ? "Checking what you said…" : problem ?? (tries ? `Try ${tries} of 3` : "Tap the mic and say it")}</p>
           </>
         ) : (
           <p className="mt-6 rounded-2xl bg-surface-2 p-4 text-ink-muted">{listenMessage.unsupported} You can still say it out loud along with the audio, then carry on.</p>
         )}
-        {result && label && !listening && !checking && !paused && (
-          <div role="status" className={cx("mt-4 rounded-2xl p-4 text-left", label.key === "great" ? "bg-success-soft" : "bg-warning-soft")}>
-            <p className={cx("font-display text-xl", label.key === "great" ? "text-success" : "text-warning")}>{label.t} · {result.score}% of the words heard</p>
-            <p className="text-ink">{label.tip}</p>
-            <p className="mt-2 text-sm text-ink-muted">I heard: <span lang="es">“{result.heard}”</span></p>
-          </div>
-        )}
       </div>
-      {!pausedByUser && <HearYourself text={phrase} disabled={listening || checking} onBusy={setSelfRecording} />}
-      <div className="mt-6 grid gap-3">
-        {pausedByUser ? (
-          <Button size="xl" fullWidth onClick={onDone}>Finish the lesson</Button>
-        ) : (finished || !canListen || !online) && (
-          <Button size="xl" fullWidth onClick={onNext} disabled={selfRecording}>Next: answer Maya</Button>
-        )}
-        {!finished && canListen && !paused && <Button variant="ghost" size="lg" disabled={listening || checking || selfRecording} onClick={() => { pauseSpeaking(); onDone(); }}>I can’t speak right now</Button>}
-      </div>
-    </section>
+      {!pausedByUser && <HearYourself text={phrase} who="pip" name="Pip" disabled={listening || checking} onBusy={setSelfRecording} />}
+    </LessonStep>
   );
 }
 
@@ -354,7 +359,7 @@ function Repeat({ c, onProgress, onSaid, onNext, onDone }: { c: LessonContent; o
  * their own details. Any answer that fits the pattern counts ("Soy de…" plus
  * any country). Without a microphone, the learner types the answer instead.
  */
-function Answer({ ask, onProgress, onAnswered, onDone }: { ask: Ask; onProgress: (n: number) => void; onAnswered: (ok: boolean) => void; onDone: () => void }) {
+function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number) => void; onDone: () => void }) {
   const canListen = useCanListen();
   const { listen, stop, listening, checking } = useListen();
   const { paused } = useSpeakingPause();
@@ -380,13 +385,11 @@ function Answer({ ask, onProgress, onAnswered, onDone }: { ask: Ask; onProgress:
       setOk(true);
       sfx.right();
       speak(ask.reply, true);
-      onAnswered(true);
       onProgress(0.95);
     } else {
       sfx.miss();
       setHint(true);
       onProgress(Math.min(0.9, n / 3));
-      if (n >= 3) onAnswered(false);
     }
   };
   const talk = async () => {
@@ -396,18 +399,40 @@ function Answer({ ask, onProgress, onAnswered, onDone }: { ask: Ask; onProgress:
     check(r.alternatives);
   };
 
+  const shown = heard && !busy && !paused ? heard : null;
+  const tone: Tone = !shown ? "idle" : ok ? "right" : "wrong";
+  const micButton = useMicInView(tone === "wrong");
+
   return (
-    <section>
-      <Coach say={ok ? "Great answer!" : "Now answer me. Use your own words!"} kind="maya" mood={ok ? "grin" : "talk"} pose={ok ? "cheer" : "wave"} tone="var(--tint-peach)" />
-      <h1 className="mt-6 font-display text-3xl">Now answer Maya</h1>
-      <p className="mt-1 text-ink-muted">Answer with your own details. Any name, place or choice counts.</p>
-      <div className={cx(panel, "mt-6 text-center")}>
-        <p className="text-sm font-bold text-ink-muted">Maya asks</p>
+    <LessonStep
+      tight
+      tone={tone}
+      title={ok ? "Great answer!" : "Not quite yet"}
+      detail={shown && (
+        <>
+          {ok ? <p><span lang="es">Maya: “{ask.reply}”</span> ({ask.replyEn})</p> : <p>{ask.tip}</p>}
+          <p className="mt-1 text-sm">{shown.wrote ? "You wrote" : "I heard"}: <span lang="es">“{shown.text}”</span></p>
+        </>
+      )}
+      left={!finished && !paused && (
+        <>
+          <Button variant="secondary" size="xl" disabled={busy} onClick={onDone}>Skip</Button>
+          {mic && <CantSpeakButton className="max-sm:px-2 max-sm:text-[13px]" disabled={busy} onPaused={onDone} />}
+        </>
+      )}
+      // Narrower on phones: three buttons share the row, and the microphone above needs the space.
+      action={<Button variant={toneButton[tone]} size="xl" className="sm:min-w-40" disabled={busy || !(finished || paused)} onClick={onDone}>Continue</Button>}
+    >
+      <Coach say={ok ? "Great answer!" : "Now answer me!"} kind="maya" mood={ok ? "happy" : tone === "wrong" ? "sad" : listening ? "listen" : "talk"} tone="var(--tint-peach)" />
+      {/* The bubble already says it, and the whole step fits on one screen without a heading. */}
+      <h1 className="sr-only">Now answer Maya</h1>
+      <div className="mt-4 text-center">
+        {!hint && <p className="text-ink-muted">Answer with your own details. Any name, place or choice counts.</p>}
         <p lang="es" className="mt-1 font-display text-4xl text-balance text-accent-ink">{ask.q}</p>
         <p className="mt-1 text-ink-muted">{ask.en}</p>
         <div className="mt-4 flex justify-center"><AudioButtons text={ask.q} /></div>
         {hint && !ok && (
-          <p className="mt-6 rounded-2xl bg-primary-soft px-4 py-2.5">
+          <p className="mt-4 rounded-2xl bg-primary-soft px-4 py-2.5">
             Try saying <strong lang="es" className="text-accent-ink">“{example}”</strong>{example.includes("…") ? " with your own details" : ""}
           </p>
         )}
@@ -415,16 +440,8 @@ function Answer({ ask, onProgress, onAnswered, onDone }: { ask: Ask; onProgress:
           <SpeakingPaused className="mt-6" note="Think of your answer, and carry on." />
         ) : ok ? null : mic ? (
           <>
-            <button
-              type="button"
-              onClick={() => { if (listening) stop(); else void talk(); }}
-              disabled={checking}
-              aria-label={listening ? "Stop listening" : "Tap and answer Maya"}
-              className={cx("mx-auto mt-8 grid size-24 place-items-center rounded-full bg-primary text-on-primary transition-transform active:scale-95 disabled:opacity-60", busy && "animate-pulse")}
-            >
-              <Icon name={listening ? "stop" : "mic"} size={40} />
-            </button>
-            <p className="mt-3 min-h-6 text-ink-muted" aria-live="polite">{listening ? "Listening… answer now" : checking ? "Checking what you said…" : problem ?? (tries ? `Try ${tries} of 3` : "Tap the mic and answer out loud")}</p>
+            <Mic ref={micButton} label="Tap and answer Maya" listening={listening} checking={checking} onStart={() => void talk()} onStop={stop} />
+            <p className="min-h-6 text-ink-muted" aria-live="polite">{listening ? "Listening… answer now" : checking ? "Checking what you said…" : problem ?? (tries ? `Try ${tries} of 3` : "Tap the mic and answer out loud")}</p>
           </>
         ) : (
           <>
@@ -435,39 +452,19 @@ function Answer({ ask, onProgress, onAnswered, onDone }: { ask: Ask; onProgress:
           </form>
           </>
         )}
-        {heard && !busy && !paused && (
-          <div role="status" className={cx("mt-4 rounded-2xl p-4 text-left", ok ? "bg-success-soft" : "bg-warning-soft")}>
-            <p className={cx("font-display text-xl", ok ? "text-success" : "text-warning")}>{ok ? "Great answer!" : "Not quite yet"}</p>
-            {ok ? (
-              <p className="text-ink"><span lang="es">Maya: “{ask.reply}”</span> <span className="text-ink-muted">({ask.replyEn})</span></p>
-            ) : (
-              <p className="text-ink">{ask.tip}</p>
-            )}
-            <p className="mt-2 text-sm text-ink-muted">{heard.wrote ? "You wrote" : "I heard"}: <span lang="es">“{heard.text}”</span></p>
-          </div>
+        {!hint && !finished && !paused && (
+          <Button variant="ghost" size="lg" disabled={busy} onClick={() => setHint(true)}><Icon name="hint" size={18} /> Hint</Button>
         )}
       </div>
-      <div className="mt-6 grid gap-3">
-        {finished || paused ? (
-          <Button size="xl" fullWidth onClick={onDone}>Finish the lesson</Button>
-        ) : (
-          <div className="flex flex-wrap justify-center gap-2">
-            {!hint && <Button variant="secondary" size="lg" disabled={busy} onClick={() => setHint(true)}><Icon name="hint" size={18} /> Hint</Button>}
-            <Button variant="ghost" size="lg" disabled={busy} onClick={onDone}>Skip</Button>
-            {mic && <CantSpeakButton disabled={busy} onPaused={onDone} />}
-          </div>
-        )}
-      </div>
-    </section>
+    </LessonStep>
   );
 }
 
-function WrapUp({ c, said, answered, missed, unitId, idx, total, title, nextTitle, startedAt }: { c: LessonContent; said: number | null; answered: boolean | null; missed: string[]; unitId: number; idx: number; total: number; title: string; nextTitle?: string; startedAt: React.RefObject<number | null> }) {
-  const { today, lessonsFinished } = useCourse();
+function WrapUp({ c, missed, unitId, idx, title, nextTitle, startedAt }: { c: LessonContent; missed: string[]; unitId: number; idx: number; title: string; nextTitle?: string; startedAt: React.RefObject<number | null> }) {
+  const { lessonsFinished } = useCourse();
   const { signedIn } = useAccount();
-  const pause = useSpeakingPause();
   const reminder = useReminder();
-  // One card under the result: the reminder offer if it applies, else the install card. Chosen once, so it doesn't swap after a tap.
+  // Chosen once, so the box doesn’t vanish after a tap.
   const [offerReminder] = useState(() => reminder.state.status === "off" && !reminder.offerDismissed);
   const [minutes, setMinutes] = useState(0);
   const saved = useRef(false);
@@ -480,49 +477,22 @@ function WrapUp({ c, said, answered, missed, unitId, idx, total, title, nextTitl
     sfx.win();
   }, [unitId, idx, c.phrases, missed, startedAt]);
   const guestDone = !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT;
-  const nPhrases = c.phrases.length;
-  const stats = [
-    { label: "New phrases", value: `${nPhrases}`, icon: "book" as const, tone: "var(--color-accent-ink)", bg: "var(--color-surface)" },
-    { label: said !== null ? "Said" : "First try", value: said !== null ? `${said}%` : `${nPhrases - missed.length}/${nPhrases}`, icon: said !== null ? ("mic" as const) : ("target" as const), tone: "var(--color-success)", bg: "var(--color-surface)" },
-    { label: "Streak", value: `${today.streak}`, icon: "flame" as const, tone: "#c2410c", bg: "var(--color-surface)" },
-  ];
-  const notes = [
-    answered ? "You answered Maya’s question in your own words." : null,
-    said === null && pause.paused ? `Speaking is paused until ${pause.untilLabel}.` : null,
-  ].filter((n): n is string => n !== null);
   return (
     <div className="flex h-dvh flex-col overflow-hidden bg-bg">
       <Confetti />
-      <main className="min-h-0 flex-1 overflow-y-auto px-5 py-6 text-center">
+      <main className="min-h-0 flex-1 overflow-y-auto px-5 py-4 text-center sm:py-6">
         <div className="mx-auto flex min-h-full w-full max-w-[560px] flex-col justify-center">
-          <div className="animate-rise relative mx-auto w-36 sm:w-48">
+          <div className="animate-rise relative mx-auto w-28 sm:w-52">
             <span aria-hidden="true" className="absolute -bottom-2 left-1/2 h-5 w-[70%] -translate-x-1/2 rounded-[50%] bg-ink/10 blur-[2px]" />
-            <div className="animate-bob"><Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="w-full" /></div>
+            <Cast kind="maya" mood="cheer" className="relative w-full" />
           </div>
-          <h1 className="mt-6 font-display text-4xl text-accent-ink sm:text-5xl">Lesson complete!</h1>
-          <p className="mt-2 text-ink-muted">{title} · {nextTitle ? `Next: ${nextTitle}` : "Next: the unit checkpoint"}{minutes ? ` · ${minutes} min` : ""}</p>
-          <ul className="mt-8 grid grid-cols-3 gap-3">
-            {stats.map((st, n) => (
-              <li key={st.label} className="animate-pop overflow-hidden rounded-[20px] border-2 text-center" style={{ borderColor: st.tone, animationDelay: `${0.3 + n * 0.15}s` }}>
-                <p className="py-1 text-[12px] font-bold tracking-[0.06em] text-on-primary uppercase" style={{ background: st.tone }}>{st.label}</p>
-                <p className="flex items-center justify-center gap-2 py-4 font-display text-3xl" style={{ background: st.bg, color: st.tone }}><ClayIcon name={st.icon} size={30} />{st.value}</p>
-              </li>
-            ))}
-          </ul>
-          {missed.length > 0 && <p className="mt-4 text-ink-muted">{missed.length} phrase{missed.length > 1 ? "s" : ""} to review tomorrow.</p>}
-          {notes.map((t) => <p key={t} className="mt-2 text-ink-muted">{t}</p>)}
-          <div className="mx-auto mt-6 w-full max-w-sm text-left">
-            <p className="text-sm text-ink-muted">Progress to the checkpoint · {idx + 1} of {total} lessons</p>
-            <div className="mt-2 h-4 rounded-full border-2 border-line bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${((idx + 1) / total) * 100}%` }} /></div>
-          </div>
-          {guestDone && (
-            <div className="mx-auto mt-6 w-full max-w-md rounded-2xl bg-primary-soft p-5">
-              <p className="font-display text-xl">Keep your progress</p>
-              <p className="mt-1 text-ink">You’ve used your {GUEST_LESSON_LIMIT} free lessons. Create a free account to save your streak and carry on.</p>
-            </div>
-          )}
-          <Link href={`/guide/${unitId}`} className="mx-auto mt-4 font-bold text-accent-ink underline underline-offset-4">Unit {unitId} guidebook</Link>
-          {lessonsFinished >= 1 && (offerReminder ? <ReminderOffer className="mt-4 text-left" /> : <InstallCard className="mt-4" />)}
+          <h1 className="mt-4 font-display text-4xl text-accent-ink sm:mt-6 sm:text-5xl">Lesson complete!</h1>
+          <p className="mt-2 text-ink-muted">
+            {guestDone
+              ? `You’ve used your ${GUEST_LESSON_LIMIT} free lessons. Create a free account to save your progress and carry on.`
+              : `${title} · ${nextTitle ? `Next: ${nextTitle}` : "Next: the unit checkpoint"}${minutes ? ` · ${minutes} min` : ""}`}
+          </p>
+          {offerReminder && <ReminderOffer className="mt-5 sm:mt-8" />}
         </div>
       </main>
       <div className="shrink-0 border-t-2 border-line px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))]">

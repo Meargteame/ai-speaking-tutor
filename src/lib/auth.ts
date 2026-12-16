@@ -17,8 +17,22 @@ if (process.env.NODE_ENV !== "production") {
   trustedOrigins.push("http://localhost:*", "http://127.0.0.1:*", "http://192.168.*.*:*", "http://10.*.*.*:*");
 }
 
+/** Google sign-in is on when both Google OAuth values are set (see README: "Google sign-in"). */
+export const googleEnabled = !!(process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET);
+
 export const auth = betterAuth({
   database: pool,
   emailAndPassword: { enabled: true },
+  socialProviders: googleEnabled
+    ? {
+        google: {
+          clientId: process.env.GOOGLE_CLIENT_ID!,
+          clientSecret: process.env.GOOGLE_CLIENT_SECRET!,
+          prompt: "select_account", // let people pick which Google account, instead of silently reusing the last one
+        },
+      }
+    : {},
+  // Someone who signed up with email can later use "Continue with Google" for the same address.
+  account: { accountLinking: { enabled: true, trustedProviders: ["google"] } },
   trustedOrigins,
 });

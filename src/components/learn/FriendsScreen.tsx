@@ -133,7 +133,7 @@ export function FriendsScreen() {
             <Buddy kind="sunny" mood="smile" pose="wave" className="mx-auto w-28" />
             <h2 className="mt-2 font-display text-2xl">Sign in to add friends</h2>
             <p className="mt-2 text-ink-muted">Friends are tied to your account so your streak follows you to any device.</p>
-            <Link href="/sign-in" className="mt-4 inline-flex h-12 items-center rounded-2xl bg-primary px-6 font-bold text-on-primary shadow-[0_4px_0_#7559d6]">Sign in</Link>
+            <Link href="/sign-in" className="mt-4 inline-flex h-12 items-center rounded-2xl bg-primary px-6 font-bold text-on-primary shadow-[0_4px_0_#4a24a6]">Sign in</Link>
           </section>
           {howItWorks}
         </div>

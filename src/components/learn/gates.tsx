@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Buddy } from "@/components/buddy/Buddy";
+import { Cast } from "@/components/buddy/Cast";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { cx } from "@/lib/cx";
 import { useInstall } from "@/lib/install";
@@ -63,7 +64,7 @@ export function ReminderOffer({ className }: { className?: string }) {
 
   return (
     <section className={cx(panel, "flex flex-wrap items-center gap-4 p-5 text-left", className)} aria-labelledby="reminder-offer">
-      <Buddy kind="maya" mood={result === "on" ? "grin" : "smile"} className="w-14 shrink-0" />
+      <Cast kind="maya" mood={result === "on" ? "happy" : "talk"} className="w-16 shrink-0" />
       <div className="min-w-[12rem] flex-1" aria-live="polite">
         <h2 id="reminder-offer" className="font-display text-xl">{result === "on" ? "Reminder on" : "Want a nudge tomorrow?"}</h2>
         <p className="text-ink-muted">

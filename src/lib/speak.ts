@@ -1,21 +1,28 @@
+import type { BuddyKind } from "@/components/buddy/Buddy";
 import recorded from "@/lib/audio/clips.json";
 import { clipKey } from "@/lib/audioKey";
 
 /*
- * The tutor's voice. Course phrases play from recordings made once with one
- * Gemini voice (scripts/make-audio.mjs), so they sound the same on every
- * device and work offline. Anything not recorded (translator results, the
- * learner's own name) falls back to the browser's speech voice.
+ * The characters' voices. Course phrases play from recordings made once with
+ * Gemini, one voice per character (scripts/make-audio.mjs), so they sound the
+ * same on every device and work offline. A line a character has no recording
+ * of plays in Maya's voice; anything not recorded at all (translator results,
+ * the learner's own name) falls back to the browser's speech voice.
  */
 
-type Clips = { voice: string | null; clips: Record<string, (string | null)[]>; units: Record<string, string[]> };
+type Lines = Record<string, (string | null)[]>;
+/** `clips` is Maya's voice, `cast` the others'. */
+type Clips = { voice: string | null; clips: Lines; cast?: Partial<Record<BuddyKind, Lines>>; units: Record<string, string[]> };
 const manifest = recorded as Clips;
 const AUDIO = "/audio/es/";
+/** Keeps the characters apart in the browser's voice too. */
+const PITCH: Record<BuddyKind, number> = { maya: 1, pip: 0.7, sunny: 1.4, momo: 1.15 };
 
-function clipFor(text: string, slow: boolean): { file: string; rate: number } | null {
+function clipFor(text: string, slow: boolean, who: BuddyKind): { file: string; rate: number } | null {
   const k = clipKey(text);
   // Match cards and tapped words drop the question marks: fall back to the question's recording.
-  const entry = manifest.clips[k] ?? manifest.clips[k.endsWith("?") ? k.slice(0, -1) : `${k}?`];
+  const find = (lines?: Lines) => lines?.[k] ?? lines?.[k.endsWith("?") ? k.slice(0, -1) : `${k}?`];
+  const entry = find(manifest.cast?.[who]) ?? find(manifest.clips);
   if (!entry) return null;
   const [normal, slowed] = entry;
   // A missing speed borrows the other recording; a normal one is slowed down by the player.
@@ -41,15 +48,18 @@ export function stopSpeaking() {
   end?.();
 }
 
+/** Say `text` in Maya's voice. */
+export const speak = (text: string, slow = false, onEnd?: () => void) => speakAs("maya", text, slow, onEnd);
+
 /**
- * Say `text` in Spanish, normal or slow. `onEnd` runs when it has finished,
- * or right away if this browser can't speak.
+ * Say `text` in Spanish in a character's voice, normal or slow. `onEnd` runs
+ * when it has finished, or right away if this browser can't speak.
  */
-export function speak(text: string, slow = false, onEnd?: () => void) {
+export function speakAs(who: BuddyKind, text: string, slow = false, onEnd?: () => void) {
   if (typeof window === "undefined") { onEnd?.(); return; }
   stopSpeaking();
-  const clip = clipFor(text, slow);
-  if (!clip) { browserVoice(text, slow, onEnd); return; }
+  const clip = clipFor(text, slow, who);
+  if (!clip) { browserVoice(who, text, slow, onEnd); return; }
 
   // One shared element: once a tap has started it, iPhones let it play again without a tap.
   const a = (player ??= new Audio());
@@ -64,7 +74,7 @@ export function speak(text: string, slow = false, onEnd?: () => void) {
     if (over || pending !== finish) return; // a newer line took over
     over = true;
     pending = null;
-    browserVoice(text, slow, onEnd);
+    browserVoice(who, text, slow, onEnd);
   };
   pending = finish;
   a.onended = finish;
@@ -74,11 +84,12 @@ export function speak(text: string, slow = false, onEnd?: () => void) {
   a.play().catch(fallBack);
 }
 
-function browserVoice(text: string, slow: boolean, onEnd?: () => void) {
+function browserVoice(who: BuddyKind, text: string, slow: boolean, onEnd?: () => void) {
   if (!("speechSynthesis" in window)) { onEnd?.(); return; }
   const u = new SpeechSynthesisUtterance(text);
   u.lang = "es-ES";
   u.rate = slow ? 0.55 : 0.9;
+  u.pitch = PITCH[who];
   if (onEnd) { u.onend = () => onEnd(); u.onerror = () => onEnd(); }
   window.speechSynthesis.cancel();
   window.speechSynthesis.speak(u);

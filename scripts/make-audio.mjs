@@ -1,11 +1,11 @@
 /*
- * Records the course audio with one Gemini voice, so the tutor sounds the
- * same on every device and lessons can work offline.
+ * Records the course audio with Gemini, one voice per character, so they sound
+ * the same on every device and lessons can work offline. Maya's voice covers
+ * everything; the others only what they say in the lessons and checkpoints.
  *
  *   npm run audio -- --dry       list what would be recorded, with time and cost
  *   npm run audio -- --sample    record a handful of clips to listen to first
  *   npm run audio                record everything that is missing (safe to re-run)
- *   npm run audio -- --voice=Kore    try another Gemini voice
  *
  * Needs GOOGLE_API_KEY (or GEMINI_API_KEY) in .env. Writes MP3s to
  * public/audio/es/ and the list the app plays from to src/lib/audio/clips.json.
@@ -22,41 +22,46 @@ import { Mp3Encoder } from "@breezystack/lamejs";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const load = (p) => import(pathToFileURL(join(root, p)).href);
 const { units } = await load("src/lib/mock/course.ts");
-const { lessonContent } = await load("src/lib/mock/lessons.ts");
+const { lessonContent, lessonPractice, speakerOf } = await load("src/lib/mock/lessons.ts");
 const { guideFor } = await load("src/lib/mock/guidebook.ts");
 const { checkpointFor } = await load("src/lib/mock/checkpoints.ts");
 const { clipKey } = await load("src/lib/audioKey.ts");
 
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(`--${name}`);
-const option = (name) => args.find((a) => a.startsWith(`--${name}=`))?.split("=")[1];
 
 const MODEL = "gemini-3.8-flash-tts";
-const VOICE = option("voice") ?? "Sulafat";
 const KBPS = 48;
 const OUT_DIR = join(root, "public", "audio", "es");
 const MANIFEST = join(root, "src", "lib", "audio", "clips.json");
-const STYLE = {
-  normal: "Say in a warm, friendly voice with a Castilian (Spain) Spanish accent, clearly and at a relaxed, natural pace",
-  slow: "Say slowly and very clearly, with a short pause between words, in a warm, friendly voice with a Castilian (Spain) Spanish accent, the way a teacher helps a beginner repeat it",
+// How to say it. Sent beside the text, never in it: this model reads everything in the text aloud.
+const styled = (how, slowly) => ({
+  normal: `${how}, clear, at a relaxed natural pace`,
+  slow: `${slowly}slow and very clear, like a teacher helping a beginner repeat it`,
+});
+const CAST = {
+  maya: { voice: "Sulafat", style: styled("warm and friendly", "") },
+  pip: { voice: "Charon", style: styled("deep, calm and good-natured", "calm, ") },
+  sunny: { voice: "Puck", style: styled("bright, bubbly and playful", "cheerful, ") },
+  momo: { voice: "Aoede", style: styled("light, confident and friendly", "friendly, ") },
 };
-// Changing the model, voice or style gives every clip a new file name, so everything is recorded again.
-const VOICE_ID = `${MODEL}/${VOICE}/${createHash("sha1").update(JSON.stringify(STYLE)).digest("hex").slice(0, 6)}`;
+// Changing the model, or a character's voice or style, gives their clips new file names, so those are recorded again.
+for (const c of Object.values(CAST)) c.id = `${MODEL}/${c.voice}/${createHash("sha1").update(JSON.stringify(c.style)).digest("hex").slice(0, 6)}`;
 
 /* ---------- 1. What the app speaks ---------- */
 
-/** key → { text, normal, slow, units } */
+/** who|key → { who, key, text, normal, slow, units } */
 const want = new Map();
 const NORMAL = { normal: true }, SLOW = { slow: true }, BOTH = { normal: true, slow: true };
-function add(raw, speeds, unit) {
+function add(raw, speeds, unit, who = "maya") {
   const text = raw.trim();
   if (!text) return;
   const key = clipKey(text);
-  const w = want.get(key) ?? { key, text, normal: false, slow: false, units: new Set() };
+  const w = want.get(`${who}|${key}`) ?? { who, key, text, normal: false, slow: false, units: new Set() };
   w.normal ||= !!speeds.normal;
   w.slow ||= !!speeds.slow;
   w.units.add(unit);
-  want.set(key, w);
+  want.set(`${who}|${key}`, w);
 }
 const bare = (w) => w.replace(/[¿?¡!,.]/g, ""); // as the Learn step speaks a tapped word
 
@@ -66,25 +71,34 @@ for (const u of units) {
     for (const p of [...c.warmUp, ...c.phrases]) add(p.es, BOTH, u.id); // Listen and Slow buttons
     for (const p of c.phrases) for (const w of p.es.split(" ")) add(bare(w), NORMAL, u.id);
     add(c.speak.es, BOTH, u.id);
+    add(c.speak.es, BOTH, u.id, "pip"); // he leads the "say it" step
     add(c.ask.q, BOTH, u.id);
     add(c.ask.reply, SLOW, u.id);
-    for (const ex of c.exercises) {
-      if (ex.t === "listen" || ex.t === "type") add(ex.audio, BOTH, u.id);
-      if (ex.t === "choose") add(ex.prompt, BOTH, u.id);
-      // Match cards drop ¿?¡!; the app finds those under the question's own recording.
+    for (const [n, ex] of lessonPractice(u.id, i).entries()) {
+      // Maya's voice has every line as well: it stands in if another recording is missing.
+      for (const who of new Set(["maya", speakerOf(n)])) {
+        if (ex.t === "listen") add(ex.audio, BOTH, u.id, who);
+        if (ex.t === "build" && ex.heard) add(ex.es, BOTH, u.id, who);
+        if (ex.t === "choose") add(ex.prompt, BOTH, u.id, who);
+      }
+      const who = speakerOf(n);
+      if (ex.t === "build") for (const es of [ex.es, ...ex.tiles]) add(es, NORMAL, u.id, who);
+      if (ex.t === "gap") for (const es of [ex.before + ex.answer + ex.after, ...ex.options]) add(es, NORMAL, u.id, who);
+      if (ex.t === "pick") for (const o of ex.options) add(o.es, NORMAL, u.id, who);
+      if (ex.t === "match") for (const [es] of ex.pairs) add(es, NORMAL, u.id, who);
     }
   }
   const g = guideFor(u.id);
   for (const n of g?.notes ?? []) for (const x of n.examples) add(x.es, NORMAL, u.id);
   for (const s of g?.sounds ?? []) add(s.word, NORMAL, u.id);
   const cp = checkpointFor(u.id);
-  for (const t of cp.turns) add(t.waiter, SLOW, u.id);
-  add(cp.closing.waiter, SLOW, u.id);
+  for (const t of cp.turns) add(t.waiter, SLOW, u.id, cp.kind);
+  add(cp.closing.waiter, SLOW, u.id, cp.kind);
 }
 
-const fileOf = (text, speed) => createHash("sha1").update(`${VOICE_ID}|${speed}|${text}`).digest("hex").slice(0, 12);
+const fileOf = (who, text, speed) => createHash("sha1").update(`${CAST[who].id}|${speed}|${text}`).digest("hex").slice(0, 12);
 const jobs = [...want.values()].flatMap((w) =>
-  ["normal", "slow"].filter((s) => w[s]).map((speed) => ({ ...w, speed, file: fileOf(w.text, speed) })),
+  ["normal", "slow"].filter((s) => w[s]).map((speed) => ({ ...w, speed, file: fileOf(w.who, w.text, speed) })),
 );
 const pathOf = (file) => join(OUT_DIR, `${file}.mp3`);
 
@@ -93,12 +107,12 @@ const pathOf = (file) => join(OUT_DIR, `${file}.mp3`);
 const secondsOf = (j) => (j.speed === "slow" ? j.text.length / 6 + 0.6 : j.text.length / 12 + 0.3);
 const totalSeconds = jobs.reduce((n, j) => n + secondsOf(j), 0);
 const missing = jobs.filter((j) => !existsSync(pathOf(j.file)));
-// An upper bound: 32 audio tokens a second at $18 per million (Google's listed 2027 price; it is $9 until the end of 2026).
-const usd = (s) => `$${((s * 32 * 18) / 1e6).toFixed(2)}`;
-console.log(`Voice: ${VOICE_ID}`);
-console.log(`${want.size} texts → ${jobs.length} clips (${jobs.filter((j) => j.speed === "slow").length} slow), about ${Math.round(totalSeconds / 60)} min of audio, ~${Math.round((totalSeconds * KBPS) / 8 / 1024)} MB as MP3.`);
+// 25 audio tokens a second at $18 per million: Google's 2027 price. It is half that until the end of 2026.
+const usd = (s) => `$${((s * 25 * 18) / 1e6).toFixed(2)}`;
+console.log(`${want.size} lines → ${jobs.length} clips (${jobs.filter((j) => j.speed === "slow").length} slow), about ${Math.round(totalSeconds / 60)} min of audio, ~${Math.round((totalSeconds * KBPS) / 8 / 1024)} MB as MP3.`);
 console.log(`Missing: ${missing.length} clips, at most about ${usd(missing.reduce((n, j) => n + secondsOf(j), 0))} to record.`);
 if (flag("dry")) {
+  for (const [who, c] of Object.entries(CAST)) console.log(`  ${who} (${c.voice}): ${jobs.filter((j) => j.who === who).length} clips`);
   for (const u of units) console.log(`  Unit ${u.id}: ${jobs.filter((j) => j.units.has(u.id)).length} clips`);
   process.exit(0);
 }
@@ -119,17 +133,34 @@ function apiKey() {
 class Stop extends Error {}
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
+/** 16-bit samples and their rate, from a WAV file or bare PCM. */
+function samples(bytes, mimeType = "") {
+  let rate = Number(/rate=(\d+)/.exec(mimeType)?.[1] ?? 24000);
+  let from = 0, to = bytes.length;
+  if (bytes.toString("latin1", 0, 4) === "RIFF") {
+    for (let at = 12; at + 8 <= bytes.length; ) {
+      const id = bytes.toString("latin1", at, at + 4), size = bytes.readUInt32LE(at + 4);
+      if (id === "fmt ") rate = bytes.readUInt32LE(at + 12);
+      if (id === "data") { from = at + 8; to = Math.min(to, from + size); break; }
+      at += 8 + size + (size % 2);
+    }
+  }
+  const pcm = new Int16Array((to - from) >> 1);
+  for (let i = 0; i < pcm.length; i++) pcm[i] = bytes.readInt16LE(from + i * 2);
+  return { pcm, rate };
+}
+
 /** One clip from Gemini: 16-bit PCM samples and their rate. */
-async function tts(key, text, speed) {
+async function tts(key, { who, text, speed }) {
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, {
       method: "POST",
       headers: { "x-goog-api-key": key, "Content-Type": "application/json" },
       body: JSON.stringify({
-        contents: [{ parts: [{ text: `${STYLE[speed]}: ${text}` }] }],
+        contents: [{ parts: [{ text, speech_metadata: { style: CAST[who].style[speed] } }] }],
         generationConfig: {
           responseModalities: ["AUDIO"],
-          speechConfig: { languageCode: "es-ES", voiceConfig: { prebuiltVoiceConfig: { voiceName: VOICE } } },
+          speechConfig: { languageCode: "es-ES", voiceConfig: { prebuiltVoiceConfig: { voiceName: CAST[who].voice } } },
         },
       }),
     }).catch(() => null);
@@ -137,11 +168,7 @@ async function tts(key, text, speed) {
     if (res?.ok) {
       const part = body.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data);
       if (part) {
-        const rate = Number(/rate=(\d+)/.exec(part.inlineData.mimeType ?? "")?.[1] ?? 24000);
-        const bytes = Buffer.from(part.inlineData.data, "base64");
-        const pcm = new Int16Array(bytes.length >> 1);
-        for (let i = 0; i < pcm.length; i++) pcm[i] = bytes.readInt16LE(i * 2);
-        return { pcm, rate };
+        return samples(Buffer.from(part.inlineData.data, "base64"), part.inlineData.mimeType);
       }
     }
     const status = res?.status ?? 0;
@@ -177,17 +204,18 @@ function mp3(pcm, rate) {
 }
 
 function writeManifest() {
-  const clips = {};
+  const lines = { maya: {}, pip: {}, sunny: {}, momo: {} };
   const byUnit = {};
   for (const j of jobs) {
     if (!existsSync(pathOf(j.file))) continue;
-    (clips[j.key] ??= [null, null])[j.speed === "slow" ? 1 : 0] = j.file;
+    (lines[j.who][j.key] ??= [null, null])[j.speed === "slow" ? 1 : 0] = j.file;
     for (const u of j.units) (byUnit[u] ??= []).push(j.file);
   }
-  const sorted = Object.fromEntries(Object.entries(clips).sort(([a], [b]) => a.localeCompare(b)));
+  const sorted = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => a.localeCompare(b)));
+  const { maya, ...cast } = lines;
   mkdirSync(dirname(MANIFEST), { recursive: true });
-  writeFileSync(MANIFEST, `${JSON.stringify({ voice: VOICE_ID, clips: sorted, units: byUnit }, null, 1)}\n`);
-  return Object.keys(sorted).length;
+  writeFileSync(MANIFEST, `${JSON.stringify({ voice: CAST.maya.id, clips: sorted(maya), cast: Object.fromEntries(Object.entries(cast).map(([who, l]) => [who, sorted(l)])), units: byUnit }, null, 1)}\n`);
+  return Object.values(lines).reduce((n, l) => n + Object.keys(l).length, 0);
 }
 
 const key = apiKey();
@@ -197,9 +225,13 @@ if (!key) {
 }
 mkdirSync(OUT_DIR, { recursive: true });
 
-const SAMPLE = ["Hola", "¿Cómo te llamas?", "Perdone, ¿dónde está el hotel?", "Gire a la derecha"];
+const SAMPLE = ["Hola", "¿Cómo te llamas?", "Perdone, ¿dónde está el hotel?", "Gire a la derecha"]; // in Maya's voice
+const perVoice = Object.keys(CAST).filter((who) => who !== "maya").flatMap((who) => {
+  const own = jobs.filter((j) => j.who === who && j.text.length > 12);
+  return [own.find((j) => j.speed === "normal"), own.find((j) => j.speed === "slow")];
+});
 const todo = flag("sample")
-  ? missing.filter((j) => SAMPLE.includes(j.text))
+  ? missing.filter((j) => (j.who === "maya" ? SAMPLE.includes(j.text) : perVoice.includes(j)))
   : missing;
 let done = 0, failed = 0;
 let stopped = null; // a problem that ends the whole run (billing, a rejected request)
@@ -207,10 +239,14 @@ const queue = [...todo];
 async function worker() {
   for (let j = queue.shift(); j && !stopped; j = queue.shift()) {
     try {
-      const { pcm, rate } = await tts(key, j.text, j.speed);
-      writeFileSync(pathOf(j.file), mp3(trim(pcm, rate), rate));
+      const { pcm, rate } = await tts(key, j);
+      const clip = trim(pcm, rate);
+      // Far too long means it says more than the text. Stop before paying for hundreds like it.
+      const seconds = clip.length / rate;
+      if (seconds > secondsOf(j) * 3 + 1.5) throw new Stop(`The ${j.speed} clip of “${j.text}” is ${seconds.toFixed(1)} seconds long, so it must say more than that.`);
+      writeFileSync(pathOf(j.file), mp3(clip, rate));
       done++;
-      if (flag("sample")) console.log(`  ${j.speed.padEnd(6)} ${j.text}  →  public/audio/es/${j.file}.mp3`);
+      if (flag("sample")) console.log(`  ${j.who.padEnd(5)} ${j.speed.padEnd(6)} ${j.text}  →  public/audio/es/${j.file}.mp3`);
       else if (done % 25 === 0) console.log(`  ${done} of ${todo.length} recorded…`);
     } catch (e) {
       if (e instanceof Stop) { stopped = e; return; }
@@ -235,5 +271,5 @@ if (stopped) {
   if (stale.length) console.log(`Removed ${stale.length} old recordings.`);
 }
 const count = writeManifest();
-console.log(`Recorded ${done} new clip${done === 1 ? "" : "s"}${failed ? `, ${failed} failed (run again to retry)` : ""}. The app now has recordings for ${count} of ${want.size} texts.`);
-if (flag("sample") && done) console.log("Listen to the files above. Happy with the voice? Run `npm run audio` for the rest, or try --voice=<name>.");
+console.log(`Recorded ${done} new clip${done === 1 ? "" : "s"}${failed ? `, ${failed} failed (run again to retry)` : ""}. The app now has recordings for ${count} of ${want.size} lines.`);
+if (flag("sample") && done) console.log("Listen to the files above. Happy with the voices? Run `npm run audio` for the rest, or change one in CAST above.");

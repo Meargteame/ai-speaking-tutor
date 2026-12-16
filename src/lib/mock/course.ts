@@ -32,18 +32,27 @@ export const units: Unit[] = [
 
 export type Phrase = { es: string; en: string };
 
+/** A Spanish phrase and a meaning: its own, or the one a learner chose for it. */
+export type Pair = [es: string, en: string];
+
 /**
  * One practice exercise. `ref` lists the Spanish phrases it tests, so a
- * mistake can send exactly those phrases back to tomorrow's review.
+ * mistake can send exactly those phrases back to tomorrow's review. `fresh`
+ * marks the first exercise on a phrase no earlier lesson has taught.
  */
 export type Ex = (
+  /** Read the Spanish, choose the English. */
   | { t: "choose"; prompt: string; options: string[]; answer: string }
-  | { t: "build"; en: string; words: string[] }
+  /** Read the English, choose the Spanish: picture cards if every option has an `img` (a file in public/words), otherwise text. */
+  | { t: "pick"; en: string; options: { es: string; img?: string }[]; answer: string }
+  /** "Write this in Spanish": `tiles` holds the words and a few that don't belong; `answers` is every word order that is right. `heard` makes it "Tap what you hear". */
+  | { t: "build"; es: string; en: string; tiles: string[]; answers: string[]; heard?: boolean }
+  /** `before` and `after` are the text on either side of the gap, spaces and punctuation included. */
   | { t: "gap"; before: string; after: string; options: string[]; answer: string; en: string }
   | { t: "listen"; audio: string; options: string[]; answer: string }
-  | { t: "type"; audio: string }
-  | { t: "match"; pairs: [string, string][] }
-) & { ref: string[] };
+  /** `pairs` line up with `ref`; `right` is the order of the English column. */
+  | { t: "match"; pairs: Pair[]; right: string[] }
+) & { ref: string[]; fresh?: boolean };
 
 /**
  * Days until a phrase comes back, by stage. A mistake drops it to stage 0

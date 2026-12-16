@@ -146,7 +146,7 @@ export function ProgressScreen() {
 
       <div className="mt-4 grid gap-4">
         <section className={cx(panel, "flex flex-col items-center text-center ")} aria-labelledby="cert">
-          <Ring value={level.fraction} size={120} stroke={12} fill="#997cf0"><span className="font-display text-2xl">{Math.round(level.fraction * 100)}%</span></Ring>
+          <Ring value={level.fraction} size={120} stroke={12} fill="#6a3fd8"><span className="font-display text-2xl">{Math.round(level.fraction * 100)}%</span></Ring>
           <h2 id="cert" className="mt-4 font-display text-2xl">Your level: {level.label}</h2>
           <p className="mt-1 max-w-md text-ink-muted">{level.note}</p>
           <Chip>{p.checkpointsTotal - p.checkpointsPassed === 0 ? "All checkpoints passed" : `${p.checkpointsTotal - p.checkpointsPassed} checkpoint${p.checkpointsTotal - p.checkpointsPassed === 1 ? "" : "s"} to go`}</Chip>

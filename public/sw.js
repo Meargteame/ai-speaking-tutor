@@ -6,6 +6,7 @@
  *   the saved copy (or a short "you're offline" page).
  * - /_next/static: build files never change under the same name, so a saved
  *   copy is always right.
+ * - /cast: the lesson characters, under the same rule: a redrawn one gets a new name.
  * - /audio: course recordings. The app asks for the current and next unit
  *   (AppServices posts a "save" message); others are saved as they play.
  * - /api and Next's own navigation data: always live. When that data can't
@@ -48,7 +49,7 @@ if (CACHING) {
     if (url.pathname.startsWith("/api/") || req.headers.get("RSC") || url.searchParams.has("_rsc")) return;
 
     if (req.mode === "navigate") event.respondWith(page(req, url));
-    else if (url.pathname.startsWith("/_next/static/")) event.respondWith(file(req));
+    else if (url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/cast/")) event.respondWith(file(req));
     else if (url.pathname.startsWith("/audio/")) event.respondWith(audio(req, url));
   });
 
@@ -146,7 +147,7 @@ async function page(req, url) {
 
 function offlinePage() {
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Offline · Talkly</title>
-<style>body{margin:0;min-height:100dvh;display:grid;place-items:center;font:18px/1.5 system-ui,sans-serif;background:#fff;color:#1f1d2b;padding:24px}main{max-width:26rem;text-align:center}a{display:inline-block;margin-top:16px;padding:12px 20px;border-radius:14px;background:#997cf0;color:#fff;font-weight:700;text-decoration:none}@media(prefers-color-scheme:dark){body{background:#17151f;color:#f2f0f8}}</style></head>
+<style>body{margin:0;min-height:100dvh;display:grid;place-items:center;font:18px/1.5 system-ui,sans-serif;background:#fff;color:#1f1d2b;padding:24px}main{max-width:26rem;text-align:center}a{display:inline-block;margin-top:16px;padding:12px 20px;border-radius:14px;background:#6a3fd8;color:#fff;font-weight:700;text-decoration:none}@media(prefers-color-scheme:dark){body{background:#17151f;color:#f2f0f8}}</style></head>
 <body><main><h1>You’re offline</h1><p>This page isn’t saved on this device yet. Your lessons, review and guidebooks are.</p><a href="/course">Go to my lessons</a></main></body></html>`;
   return new Response(html, { status: 200, headers: { "Content-Type": "text/html; charset=utf-8" } });
 }

@@ -191,7 +191,7 @@ export function FreeTalkScreen() {
                 <li key={t} className="flex gap-2"><Icon name="check" size={20} strokeWidth={2.75} className="mt-0.5 shrink-0 text-success" />{t}</li>
               ))}
             </ul>
-            <Link href={!signedIn || gate === "sign-in" ? "/sign-in" : "/paywall"} className="mt-6 inline-flex h-12 items-center rounded-2xl bg-primary px-6 font-bold text-on-primary shadow-[0_4px_0_#7559d6]">
+            <Link href={!signedIn || gate === "sign-in" ? "/sign-in" : "/paywall"} className="mt-6 inline-flex h-12 items-center rounded-2xl bg-primary px-6 font-bold text-on-primary shadow-[0_4px_0_#4a24a6]">
               {!signedIn || gate === "sign-in" ? "Sign in" : "See Premium"}
             </Link>
           </section>
@@ -293,7 +293,7 @@ export function FreeTalkScreen() {
               </div>
             )}
             <form className="mt-4 flex items-center gap-2 border-t border-line pt-4" onSubmit={(e) => { e.preventDefault(); answer(typed); }}>
-              <button type="button" onClick={() => { void speakIt(); }} disabled={!canListen || listening || busy} aria-label="Speak" className={cx("grid size-14 shrink-0 place-items-center rounded-full text-on-primary shadow-[0_4px_0_#7559d6] disabled:opacity-60", listening ? "bg-success" : "bg-primary")}>
+              <button type="button" onClick={() => { void speakIt(); }} disabled={!canListen || listening || busy} aria-label="Speak" className={cx("grid size-14 shrink-0 place-items-center rounded-full text-on-primary shadow-[0_4px_0_#4a24a6] disabled:opacity-60", listening ? "bg-success" : "bg-primary")}>
                 <Icon name="mic" size={24} />
               </button>
               <input value={typed} maxLength={300} onChange={(e) => setTyped(e.target.value)} lang="es" placeholder={listening ? "Listening…" : "Or type in Spanish…"} className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />

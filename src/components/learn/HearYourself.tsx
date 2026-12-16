@@ -5,22 +5,22 @@ import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { listenMessage } from "@/lib/listen";
 import { canRecord, startRecording, type Recorder } from "@/lib/record";
-import { speak, stopSpeaking } from "@/lib/speak";
-import { panel } from "./ui";
+import type { BuddyKind } from "@/components/buddy/Buddy";
+import { speakAs, stopSpeaking } from "@/lib/speak";
 
 type Take = { url: string; peaks: number[] | null };
-type Playing = "maya" | "you" | null;
+type Playing = "model" | "you" | null;
 
 const noop = () => () => {};
 const btn = "inline-flex h-11 items-center gap-1.5 rounded-xl border-2 border-line bg-surface px-3.5 text-[15px] font-bold text-accent-ink shadow-[0_3px_0_var(--color-line)] transition-[transform,box-shadow] duration-fast hover:bg-primary-soft active:translate-y-[3px] active:shadow-none disabled:opacity-50";
 
 /**
- * Record and compare: record yourself saying the phrase, then play Maya and
- * yourself back to back. No score and no limit on tries; the recording stays
+ * Record and compare: record yourself saying the phrase, then play the
+ * character (`who`) and yourself back to back. No score and no limit on tries; the recording stays
  * on this device. `onBusy` reports while recording, so the scored mic can
  * wait (they can't share the microphone).
  */
-export function HearYourself({ text, disabled, onBusy }: { text: string; disabled?: boolean; onBusy?: (recording: boolean) => void }) {
+export function HearYourself({ text, who, name, disabled, onBusy }: { text: string; who: BuddyKind; name: string; disabled?: boolean; onBusy?: (recording: boolean) => void }) {
   const can = useSyncExternalStore(noop, canRecord, () => false);
   const [recording, setRecording] = useState(false);
   const [playing, setPlaying] = useState<Playing>(null);
@@ -69,43 +69,29 @@ export function HearYourself({ text, disabled, onBusy }: { text: string; disable
     void a.play().catch(() => { if (turn.current === mine) setPlaying(null); });
   };
 
-  const playMaya = (then?: () => void) => {
+  const playModel = (then?: () => void) => {
     const mine = ++turn.current;
-    setPlaying("maya");
-    speak(text, false, () => { if (turn.current !== mine) return; setPlaying(null); then?.(); });
+    setPlaying("model");
+    speakAs(who, text, false, () => { if (turn.current !== mine) return; setPlaying(null); then?.(); });
     return mine;
   };
 
   const playBoth = () => {
     stopPlaying();
-    // Start (silently) and pause the recording inside the tap, so iPhones let it play later, after Maya.
+    // Start (silently) and pause the recording inside the tap, so iPhones let it play later, after the character.
     const a = player.current;
     let unlocked: Promise<void> = Promise.resolve();
     if (a) {
       a.muted = true;
       unlocked = a.play().then(() => a.pause()).catch(() => {}).finally(() => { a.muted = false; });
     }
-    const mine: number = playMaya(() => { void unlocked.then(() => playYou(mine)); });
+    const mine: number = playModel(() => { void unlocked.then(() => playYou(mine)); });
   };
 
   const busy = disabled || recording;
   return (
-    <section className={cx(panel, "mt-4")} aria-labelledby="hear-yourself">
-      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
-        <h2 id="hear-yourself" className="font-display text-xl">Hear yourself</h2>
-        <p className="text-sm text-ink-muted">No score. Record as often as you like; it stays on this device.</p>
-      </div>
-      {take?.peaks && (
-        <div className="mt-4 flex items-center gap-3">
-          <span className="w-10 shrink-0 text-sm font-bold text-ink-muted">You</span>
-          <div aria-hidden="true" className="flex h-12 min-w-0 flex-1 items-center gap-[2px]">
-            {take.peaks.map((p, i) => (
-              <span key={i} className={cx("min-w-[2px] flex-1 rounded-full transition-colors", playing === "you" ? "bg-primary" : "bg-primary/60")} style={{ height: `${Math.max(8, p * 100)}%` }} />
-            ))}
-          </div>
-        </div>
-      )}
-      <div className="mt-4 flex flex-wrap gap-2">
+    <section className="mt-3" aria-label="Hear yourself">
+      <div className="flex flex-wrap justify-center gap-2">
         {recording ? (
           <button type="button" onClick={() => recorder.current?.stop()} className={cx(btn, "animate-pulse")}>
             <Icon name="stop" size={16} /> Stop
@@ -117,20 +103,27 @@ export function HearYourself({ text, disabled, onBusy }: { text: string; disable
         )}
         {take && (
           <>
-            <button type="button" onClick={() => { const was = playing; stopPlaying(); if (was !== "maya") playMaya(); }} disabled={busy} aria-pressed={playing === "maya"} className={btn}>
-              <Icon name="play" size={16} /> Maya
+            <button type="button" onClick={() => { const was = playing; stopPlaying(); if (was !== "model") playModel(); }} disabled={busy} aria-pressed={playing === "model"} className={btn}>
+              <Icon name="play" size={16} /> {name}
             </button>
             <button type="button" onClick={() => { const was = playing; stopPlaying(); if (was !== "you") playYou(); }} disabled={busy} aria-pressed={playing === "you"} className={btn}>
               <Icon name="play" size={16} /> You
+              {take.peaks && (
+                <span aria-hidden="true" className="flex h-6 w-16 items-center gap-px max-sm:hidden">
+                  {take.peaks.filter((_, i) => i % 3 === 0).map((p, i) => (
+                    <span key={i} className={cx("min-w-px flex-1 rounded-full transition-colors", playing === "you" ? "bg-primary" : "bg-primary/60")} style={{ height: `${Math.max(12, p * 100)}%` }} />
+                  ))}
+                </span>
+              )}
             </button>
             <button type="button" onClick={playBoth} disabled={busy} className={btn}>
-              <Icon name="replay" size={16} /> Maya, then you
+              <Icon name="replay" size={16} /> {name}, then you
             </button>
           </>
         )}
       </div>
-      <p className="mt-2 min-h-6 text-sm text-ink-muted" aria-live="polite">
-        {recording ? `Recording… say “${text}”` : problem ?? (take ? "Listen to Maya, then to yourself. What sounds different?" : "")}
+      <p className="mt-2 min-h-5 text-center text-sm text-ink-muted" aria-live="polite">
+        {recording ? `Recording… say “${text}”` : problem ?? (take ? `Listen to ${name}, then to yourself. What sounds different?` : "Just for you: no score, and it stays on this device.")}
       </p>
       {take && <audio ref={player} src={take.url} preload="auto" onEnded={() => { if (turn.current === youTurn.current) setPlaying(null); }} />}
     </section>
