@@ -49,7 +49,9 @@ export const listenMessage: Record<Exclude<HeardResult, { ok: true }>["reason"],
   unsupported: "This browser can’t listen. Try Chrome or Edge.",
   blocked: "The microphone is blocked. Allow it in your browser’s site settings, then try again.",
   silence: "I didn’t hear anything. Tap the mic and speak a little louder.",
-  network: "Speech recognition needs an internet connection. Check it and try again.",
+  network: typeof navigator !== "undefined" && "brave" in navigator
+    ? "Brave blocks the speech service this app uses. Open Talkly in Chrome or Edge to practise speaking."
+    : "Couldn’t reach the speech service. Check your connection, or try Chrome or Edge.",
   other: "Something went wrong while listening. Try again.",
 };
 

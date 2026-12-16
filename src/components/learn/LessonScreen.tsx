@@ -320,24 +320,24 @@ function WrapUp({ c, said, missed, unitId, idx, total, title, nextTitle, started
   return (
     <div className="flex h-dvh flex-col overflow-hidden bg-bg">
       <Confetti />
-      <main className="min-h-0 flex-1 overflow-y-auto px-5 py-6 text-center">
+      <main className="min-h-0 flex-1 overflow-y-auto px-5 py-4 text-center [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
         <div className="mx-auto flex min-h-full w-full max-w-[560px] flex-col justify-center">
-          <div className="animate-rise relative mx-auto w-36 sm:w-48">
+          <div className="animate-rise relative mx-auto w-28 sm:w-36">
             <span aria-hidden="true" className="absolute -bottom-2 left-1/2 h-5 w-[70%] -translate-x-1/2 rounded-[50%] bg-ink/10 blur-[2px]" />
             <div className="animate-bob"><Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="w-full" /></div>
           </div>
-          <h1 className="mt-6 font-display text-4xl text-accent-ink sm:text-5xl">Lesson complete!</h1>
+          <h1 className="mt-4 font-display text-4xl text-accent-ink sm:text-5xl">Lesson complete!</h1>
           <p className="mt-2 text-ink-muted">{title} · {nextTitle ? `Next: ${nextTitle}` : "Next: the unit checkpoint"}{minutes ? ` · ${minutes} min` : ""}</p>
-          <ul className="mt-8 grid grid-cols-3 gap-3">
+          <ul className="mt-5 grid grid-cols-3 gap-3">
             {stats.map((st, n) => (
               <li key={st.label} className="animate-pop overflow-hidden rounded-[20px] border-2 text-center" style={{ borderColor: st.tone, animationDelay: `${0.3 + n * 0.15}s` }}>
                 <p className="py-1 text-[12px] font-bold tracking-[0.06em] text-on-primary uppercase" style={{ background: st.tone }}>{st.label}</p>
-                <p className="flex items-center justify-center gap-2 py-4 font-display text-3xl" style={{ background: st.bg, color: st.tone }}><ClayIcon name={st.icon} size={30} />{st.value}</p>
+                <p className="flex items-center justify-center gap-2 py-3 font-display text-3xl" style={{ background: st.bg, color: st.tone }}><ClayIcon name={st.icon} size={30} />{st.value}</p>
               </li>
             ))}
           </ul>
           {missed.length > 0 && <p className="mt-4 text-ink-muted">{missed.length} phrase{missed.length > 1 ? "s" : ""} to review tomorrow.</p>}
-          <div className="mx-auto mt-6 w-full max-w-sm text-left">
+          <div className="mx-auto mt-4 w-full max-w-sm text-left">
             <p className="text-sm text-ink-muted">Progress to the checkpoint · {idx + 1} of {total} lessons</p>
             <div className="mt-2 h-4 rounded-full border-2 border-line bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${((idx + 1) / total) * 100}%` }} /></div>
           </div>
@@ -347,7 +347,7 @@ function WrapUp({ c, said, missed, unitId, idx, total, title, nextTitle, started
               <p className="mt-1 text-ink">You’ve used your {GUEST_LESSON_LIMIT} free lessons. Create a free account to save your streak and carry on.</p>
             </div>
           )}
-          {lessonsFinished >= 1 && <InstallCard className="mt-4" />}
+          {lessonsFinished >= 1 && <InstallCard className="mt-3" />}
         </div>
       </main>
       <div className="shrink-0 border-t-2 border-line px-5 py-4 pb-[max(1rem,env(safe-area-inset-bottom))]">

@@ -447,3 +447,10 @@
   }
 }
 
+
+/* Purple scrollbars everywhere */
+* { scrollbar-color: #997cf0 transparent; scrollbar-width: thin; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #997cf0; border-radius: 999px; border: 2px solid transparent; background-clip: padding-box; }
+::-webkit-scrollbar-thumb:hover { background: #7c5ce6; background-clip: padding-box; }

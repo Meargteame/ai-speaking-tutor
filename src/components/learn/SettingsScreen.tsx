@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { useLocale } from "@/hooks/useLocale";
-import { useTheme } from "@/hooks/useTheme";
+import { useThemePreference } from "@/hooks/useTheme";
 import { cx } from "@/lib/cx";
 import { localeNames, locales, type Locale } from "@/lib/i18n";
 import { useRouter } from "next/navigation";
@@ -67,7 +67,7 @@ function Chips<T extends string | number>({ value, options, onChange, label }: {
 const field = "h-12 rounded-xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary";
 
 export function SettingsScreen() {
-  const { theme, setTheme } = useTheme();
+  const themePref = useThemePreference();
   const { locale, setLocale } = useLocale();
   const { user, signedIn, pending } = useAccount();
   const premium = usePremium();
@@ -133,7 +133,7 @@ export function SettingsScreen() {
           <section id="appearance" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-appearance">
             <h2 id="h-appearance" className="mb-4 font-display text-2xl">Appearance</h2>
             <Row label="Theme">
-              <Segmented label="Theme" value={theme} onChange={setTheme} options={[{ v: "light", l: "Light" }, { v: "dark", l: "Dark" }]} />
+              <Segmented label="Theme" value={themePref.preference} onChange={themePref.setPreference} options={[{ v: "light", l: "Light" }, { v: "dark", l: "Dark" }, { v: "system", l: "System" }]} />
             </Row>
             <Row label="App language" hint="The language of buttons and menus" stack>
               <Chips label="App language" value={locale} onChange={(l) => setLocale(l as Locale)} options={locales.map((l) => ({ v: l as string, l: localeNames[l] }))} />

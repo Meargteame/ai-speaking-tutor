@@ -28,9 +28,9 @@ type Step = "welcome" | "language" | "goal" | "mic" | "habit" | "install";
 const tile = (on: boolean) => cx("rounded-[20px] border-2 text-left transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none", on ? "border-primary bg-primary-soft shadow-[0_4px_0_#997cf0]" : "border-line bg-surface shadow-[0_4px_0_var(--color-line)] hover:bg-surface-2");
 
 const Choice = ({ on, onClick, title, sub, icon }: { on: boolean; onClick: () => void; title: string; sub?: string; icon?: ClayIconName }) => (
-  <button type="button" role="radio" aria-checked={on} onClick={onClick} className={cx(tile(on), "flex min-h-20 items-center gap-4 p-4")}>
-    {icon && <ClayIcon name={icon} size={56} />}
-    <span className="flex-1"><span className="block font-display text-2xl leading-tight">{title}</span>{sub && <span className="block text-ink-muted">{sub}</span>}</span>
+  <button type="button" role="radio" aria-checked={on} onClick={onClick} className={cx(tile(on), "flex min-h-16 items-center gap-3 p-3 lg:min-h-[72px]")}>
+    {icon && <ClayIcon name={icon} size={44} />}
+    <span className="flex-1"><span className="block font-display text-xl leading-tight">{title}</span>{sub && <span className="block text-sm text-ink-muted">{sub}</span>}</span>
     <span aria-hidden="true" className={cx("grid size-7 shrink-0 place-items-center rounded-full border-2", on ? "border-primary bg-primary text-on-primary" : "border-control")}>{on && <Icon name="check" size={16} strokeWidth={3} />}</span>
   </button>
 );
@@ -105,7 +105,7 @@ export function OnboardingFlow() {
       </aside>
 
       <div className="flex min-h-0 min-w-0 flex-1 flex-col">
-        <div className={cx("flex items-center gap-4 px-5 pt-6 sm:px-10 lg:pt-10", step === "welcome" && "invisible")}>
+        <div className={cx("flex items-center gap-4 px-5 pt-6 sm:px-10 lg:pt-8", step === "welcome" && "invisible")}>
           <div role="progressbar" aria-label="Set-up progress" aria-valuemin={0} aria-valuemax={order.length - 1} aria-valuenow={i} className="h-5 flex-1 overflow-hidden rounded-full border-2 border-line bg-surface-2">
             <div className="relative h-full rounded-full bg-primary transition-[width] duration-slow" style={{ width: `${Math.max(4, (i / (order.length - 1)) * 100)}%` }}>
               <span aria-hidden="true" className="absolute top-1 right-2 left-2 h-1 rounded-full" style={{ background: "rgb(255 255 255 / 0.35)" }} />
@@ -113,8 +113,8 @@ export function OnboardingFlow() {
           </div>
           <span className="shrink-0 font-display text-lg text-ink-muted">{i}/{order.length - 1}</span>
         </div>
-        <div className="min-h-0 flex-1 overflow-y-auto px-5 py-8 sm:px-10 lg:py-10">
-        <div className="mx-auto max-w-[600px]">
+        <div className="flex min-h-0 flex-1 flex-col overflow-y-auto px-5 py-6 [scrollbar-width:none] sm:px-10 lg:py-6 [&::-webkit-scrollbar]:hidden">
+        <div className="m-auto w-full max-w-[600px]">
           {step === "welcome" && (
             <Q title="Learn to speak, out loud." note="Set-up takes about three minutes.">
               <ul className="grid gap-3">
@@ -132,10 +132,10 @@ export function OnboardingFlow() {
               <div role="radiogroup" className="grid gap-3">
                 <Choice on onClick={() => {}} title="Spanish" sub="Español · A1 beginner" />
                 {["French", "German"].map((l) => (
-                  <div key={l} className="flex min-h-16 items-center justify-between rounded-[20px] border-2 border-dashed border-line bg-surface-2 p-4 text-ink-muted"><span className="font-display text-xl">{l}</span><span className="text-sm">Coming soon</span></div>
+                  <div key={l} className="flex min-h-14 items-center justify-between rounded-[20px] border-2 border-dashed border-line bg-surface-2 p-4 text-ink-muted"><span className="font-display text-xl">{l}</span><span className="text-sm">Coming soon</span></div>
                 ))}
               </div>
-              <h2 className="mt-8 font-display text-xl">Your language, for translations and hints</h2>
+              <h2 className="mt-6 font-display text-xl">Your language, for translations and hints</h2>
               <div role="radiogroup" className="mt-3 flex flex-wrap gap-2">
                 {natives.map((n) => (
                   <button key={n} type="button" role="radio" aria-checked={native === n} onClick={() => setNative(n)} className={cx(tile(native === n), "h-12 px-5 font-bold", native === n && "text-accent-ink")}>{n}</button>
@@ -197,8 +197,8 @@ export function OnboardingFlow() {
 function Q({ title, note, children }: { title: string; note?: string; children: React.ReactNode }) {
   return (
     <section>
-      <h1 className="font-display text-4xl leading-[1.05] text-balance lg:text-5xl lg:leading-[1.05]">{title}</h1>
-      <div className="mt-6" />
+      <h1 className="font-display text-3xl leading-[1.05] text-balance lg:text-4xl lg:leading-[1.05]">{title}</h1>
+      <div className="mt-5" />
       {children}
     </section>
   );
