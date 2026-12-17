@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { createContext, useContext, useRef, useState } from "react";
 import { Buddy } from "@/components/buddy/Buddy";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
@@ -9,6 +9,7 @@ import { cx } from "@/lib/cx";
 import { listenMessage, scoreSpeech, useCanListen, useListen } from "@/lib/listen";
 import { drills, wordsOf, type Drill, type Word } from "@/lib/mock/sounds";
 import { markDiagnosed, mastered, PASS, recordCheck, recordEar, recordSession, recordWord, resetSounds, useSounds, weak } from "@/lib/soundStore";
+import { useOpenPractice } from "@/lib/practiceClock";
 import { useRecorder } from "@/lib/recorder";
 import { norm, speak } from "@/lib/speak";
 import { toWav16k } from "@/lib/wav";
@@ -37,10 +38,14 @@ function Scores({ s }: { s: Scored }) {
   );
 }
 
+/** Counts the time up to an answer towards the daily goal. */
+const LogTime = createContext<() => void>(() => {});
+
 type Result = { kind: "right" | "other" | "miss"; heard: string; said?: string } | { kind: "error"; message: string };
 
 /** One word to practise: hear it, say it, and hear yourself next to the model. */
 function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; check: Drill["check"]; onResult?: (ok: boolean) => void }) {
+  const logTime = useContext(LogTime);
   const canListen = useCanListen();
   const { listen, listening } = useListen();
   const recorder = useRecorder();
@@ -69,6 +74,7 @@ function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; 
     const heard = r.alternatives[0] ?? "";
     const good = check === "phrase" ? scoreSpeech(word.es, r.alternatives).score >= 70 : heardWord(r.alternatives, word.es, accent);
     recordWord(word.es, good);
+    logTime();
     onResult?.(good);
     if (good) setResult({ kind: "right", heard });
     else if (other && heardWord(r.alternatives, other.es, accent)) setResult({ kind: "other", heard, said: other.es });
@@ -140,12 +146,14 @@ function makeQuestions(d: Drill, n: number): Q[] {
 }
 
 function EarQuestion({ q, onAnswer }: { q: Q; onAnswer: (ok: boolean) => void }) {
+  const logTime = useContext(LogTime);
   const [picked, setPicked] = useState<string | null>(null);
   const pick = (w: Word) => {
     if (picked) return;
     setPicked(w.es);
     const ok = w.es === q.target.es;
     recordEar(q.target.es, ok);
+    logTime();
     onAnswer(ok);
   };
   return (
@@ -351,6 +359,7 @@ export function SoundClinicScreen() {
   const st = useSounds();
   const [view, setView] = useState<View>({ k: "home" });
   const [confirm, setConfirm] = useState(false);
+  const practice = useOpenPractice(view.k !== "home");
 
   const all = drills.filter((d) => d.id !== "twisters").flatMap(itemsOf);
   const total = drills.reduce((n, d) => n + wordsOf(d).length, 0);
@@ -375,7 +384,7 @@ export function SoundClinicScreen() {
     return (
       <AppPage current="settings" wide>
         <Banner title="Sound clinic" kind="pip" mood="listen" pose="wave" note="Learn it, hear it, say it, use it, then check yourself." />
-        <Drilled key={d.id} drill={d} best={st.passed[d.id]} onBack={() => setView({ k: "home" })} onNext={idx < drills.length - 1 ? () => { setView({ k: "drill", id: drills[idx + 1].id }); window.scrollTo({ top: 0 }); } : undefined} />
+        <LogTime value={practice.log}><Drilled key={d.id} drill={d} best={st.passed[d.id]} onBack={() => setView({ k: "home" })} onNext={idx < drills.length - 1 ? () => { setView({ k: "drill", id: drills[idx + 1].id }); window.scrollTo({ top: 0 }); } : undefined} /></LogTime>
       </AppPage>
     );
   }
@@ -383,7 +392,7 @@ export function SoundClinicScreen() {
     return (
       <AppPage current="settings" wide>
         <Banner title={view.diagnostic ? "Find my sounds" : "Quick session"} kind="pip" mood="listen" pose="wave" note={view.diagnostic ? "One word from each sound. It tells us where to start. Don’t worry about getting them wrong." : `${SESSION} words, about 3 minutes. Missed words come first.`} />
-        <Session items={view.items} diagnostic={view.diagnostic} onExit={() => setView({ k: "home" })} />
+        <LogTime value={practice.log}><Session items={view.items} diagnostic={view.diagnostic} onExit={() => setView({ k: "home" })} /></LogTime>
       </AppPage>
     );
   }

@@ -8,7 +8,7 @@ import { ClayIcon } from "@/components/ui/ClayIcon";
 import { useAccount } from "@/lib/account";
 import { useNow } from "@/lib/clock";
 import { cx } from "@/lib/cx";
-import { useCourse, useSaved } from "@/lib/progressStore";
+import { useCourse, useSaved, wholeMinutes } from "@/lib/progressStore";
 import { AppPage, Banner, panel } from "./ui";
 
 type Friend = { id: string; name: string; hidden: boolean; streak: number | null; longest: number | null; lastDay: string | null; days: Record<string, number> };
@@ -93,7 +93,7 @@ export function FriendsScreen() {
   const first = (name ?? "You").split(" ")[0];
   // Minutes in the last 7 days (today and the 6 before it).
   const weekKeys = Array.from({ length: 7 }, (_, n) => new Date(now - n * 86400000 - new Date(now).getTimezoneOffset() * 60000).toISOString().slice(0, 10));
-  const weekOf = (days: Record<string, number>) => weekKeys.reduce((m, k) => m + (days[k] ?? 0), 0);
+  const weekOf = (days: Record<string, number>) => wholeMinutes(weekKeys.reduce((m, k) => m + (days[k] ?? 0), 0));
   const rows = [
     { id: "me", name: first, streak: progress.streak as number | null, hidden: false, practised: today.practisedToday, me: true, longest: progress.longest as number | null, week: weekOf(mine.days) },
     ...(data?.friends ?? []).map((f) => ({ ...f, practised: !!f.lastDay && f.lastDay === localToday, me: false, week: weekOf(f.days) })),

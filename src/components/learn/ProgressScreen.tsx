@@ -5,7 +5,7 @@ import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { Ring } from "@/components/ui/Ring";
 import { cx } from "@/lib/cx";
-import { setPrefs, useCourse, useSaved } from "@/lib/progressStore";
+import { setPrefs, useCourse, useSaved, wholeMinutes } from "@/lib/progressStore";
 import { speak } from "@/lib/speak";
 import { levelOf } from "@/lib/level";
 import { ShareCard } from "./ShareCard";
@@ -23,7 +23,7 @@ export function ProgressScreen() {
   const x = (k: number) => (sp.length > 1 ? 10 + (k * 280) / (sp.length - 1) : 150);
   const y = (v: number) => 130 - (v / 100) * 110;
   const level = levelOf(lessonsFinished, units.reduce((n, u) => n + u.lessons.length, 0), p.checkpointsPassed, p.checkpointsTotal);
-  const weekMinutes = p.minutesByDay.reduce((n, d) => n + d.m, 0);
+  const weekMinutes = wholeMinutes(p.minutesByDay.reduce((n, d) => n + d.m, 0));
   const activeDays = p.minutesByDay.filter((d) => d.m > 0).length;
   const bestSaid = sp.length ? Math.max(...sp) : null;
   const weak = Object.values(saved.cards).filter((c) => c.misses > 0).sort((a, b) => b.misses - a.misses || a.stage - b.stage).slice(0, 5);
@@ -51,19 +51,19 @@ export function ProgressScreen() {
 
       <section className={cx(panel, "mt-6")} aria-labelledby="recap">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 id="recap" className="font-display text-2xl">Your week out loud</h2>
+          <h2 id="recap" className="font-display text-2xl">Your practice week</h2>
           <Chip tone="blue">{level.label}</Chip>
         </div>
         <div className="mt-4 grid gap-6 md:grid-cols-2">
           <div>
             <p className="font-display text-6xl leading-none text-accent-ink">{weekMinutes}<span className="ml-2 text-2xl text-ink-muted">min</span></p>
-            <p className="mt-2 text-ink-muted">{weekMinutes === 0 ? "No practice yet this week. One lesson is a good start." : `practised over ${activeDays} day${activeDays === 1 ? "" : "s"} this week${bestSaid !== null ? `. Best speaking result: ${bestSaid}%.` : "."}`}</p>
+            <p className="mt-2 text-ink-muted">{activeDays === 0 ? "No practice yet this week. One lesson is a good start." : `practised over ${activeDays} day${activeDays === 1 ? "" : "s"} this week${bestSaid !== null ? `. Best speaking result: ${bestSaid}%.` : "."}`}</p>
             <p className="mt-4 text-ink-muted">{level.note}</p>
           </div>
           {weekMinutes > 0 && (
             <ShareCard data={{
               eyebrow: "My week",
-              title: `${weekMinutes} minutes speaking Spanish`,
+              title: `${weekMinutes} minutes practising Spanish`,
               lines: [`${activeDays} day${activeDays === 1 ? "" : "s"} practised`, `${p.phrasesLearned} phrases learned`, level.label],
             }} />
           )}
@@ -77,8 +77,8 @@ export function ProgressScreen() {
           <ul className="mt-6 flex h-44 items-end gap-3">
             {p.minutesByDay.map((d) => (
               <li key={d.d} className="flex h-full flex-1 flex-col items-center justify-end gap-2">
-                <span className="text-sm">{d.m}</span>
-                <span className={cx("w-full rounded-t-lg", d.m === 0 ? "bg-surface-2" : d.m >= today.goal ? "bg-primary" : "bg-[#b9a4ff]")} style={{ height: Math.max(6, (d.m / max) * 110) }} />
+                <span className="text-sm">{wholeMinutes(d.m)}</span>
+                <span className={cx("w-full rounded-t-lg", d.m === 0 ? "bg-surface-2" : wholeMinutes(d.m) >= today.goal ? "bg-primary" : "bg-[#b9a4ff]")} style={{ height: Math.max(6, (d.m / max) * 110) }} />
                 <span className="text-sm text-ink-muted">{d.d}</span>
               </li>
             ))}

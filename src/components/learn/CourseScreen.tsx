@@ -203,7 +203,7 @@ function PathNode({ state, check, label, index, glyph, preview, colour, shade }:
 function Rail() {
   const { today, current, next, lessonsFinished } = useCourse();
   const quests = [
-    { icon: "mic" as const, t: `Speak for ${today.goal} minutes`, v: Math.min(today.minutes, today.goal), max: today.goal },
+    { icon: "mic" as const, t: `Practise for ${today.goal} minutes`, v: Math.min(today.minutes, today.goal), max: today.goal },
     { icon: "book" as const, t: "Do your daily review", v: today.reviewed > 0 ? 1 : 0, max: 1 },
     { icon: "target" as const, t: "Pass a checkpoint", v: today.checkpointsToday, max: 1 },
   ];
@@ -336,7 +336,7 @@ function StatsBar() {
       {open === "streak" && <StreakPanel className={pop} />}
 
       {open === "min" && (
-        <div className={pop} role="dialog" aria-label="Speaking minutes">
+        <div className={pop} role="dialog" aria-label="Practice minutes">
           <h3 className="font-display text-2xl">{today.minutes >= today.goal ? "Daily goal reached!" : `${today.goal - today.minutes} minutes to your goal`}</h3>
           <p className="mt-1 text-ink-muted">You have practised {today.minutes} of {today.goal} minutes today. A little each day is enough.</p>
           <div className="mt-4 h-3.5 overflow-hidden rounded-full bg-surface-2"><div className="h-full rounded-full bg-primary" style={{ width: `${Math.min(100, (today.minutes / today.goal) * 100)}%` }} /></div>

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useLayoutEffect, useRef, useState } from "react";
+import { useLayoutEffect, useState } from "react";
 import { Buddy } from "@/components/buddy/Buddy";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
@@ -9,6 +9,7 @@ import { cx } from "@/lib/cx";
 import { intervalLabels } from "@/lib/mock/course";
 import { dueCards, finishReview, reviewCard, useSaved, useToday, type Card } from "@/lib/progressStore";
 import { listenMessage, scoreSpeech, useCanListen, useListen } from "@/lib/listen";
+import { usePracticeClock } from "@/lib/practiceClock";
 import { useOnline } from "@/lib/online";
 import { useSpeakingPause } from "@/lib/speakingPause";
 import { sfx } from "@/lib/sfx";
@@ -25,12 +26,13 @@ export function ReviewScreen() {
   const [i, setI] = useState(0);
   const [show, setShow] = useState(false);
   const [log, setLog] = useState<{ es: string; ok: boolean; next: string }[]>([]);
-  const started = useRef(0);
+
+  const finished = deck !== null && i >= deck.length;
+  const clock = usePracticeClock(deck !== null && !finished);
 
   // Next keeps this page alive (hidden) after you leave it: show today's deck fresh next time.
   useLayoutEffect(() => () => { setDeck(null); setI(0); setLog([]); setShow(false); }, []);
-  const start = (cards: Card[]) => { started.current = Date.now(); setDeck(cards); setI(0); setLog([]); setShow(false); };
-  const finished = deck !== null && i >= deck.length;
+  const start = (cards: Card[]) => { clock.take(); setDeck(cards); setI(0); setLog([]); setShow(false); };
   const p = deck?.[Math.min(i, deck.length - 1)];
 
   const rate = (ok: boolean) => {
@@ -40,7 +42,7 @@ export function ReviewScreen() {
     setLog(nextLog);
     setShow(false);
     setI(i + 1);
-    if (i + 1 >= deck.length) finishReview(Math.max(1, Math.round((Date.now() - started.current) / 60_000)));
+    if (i + 1 >= deck.length) finishReview(clock.take());
   };
 
   const weakest = [...all].sort((a, b) => a.stage - b.stage || b.misses - a.misses).slice(0, 10);

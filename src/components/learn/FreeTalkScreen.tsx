@@ -11,7 +11,8 @@ import { usePremium } from "@/lib/premium";
 import { cx } from "@/lib/cx";
 import { listenMessage, useCanListen, useListen } from "@/lib/listen";
 import { addFacts, forgetFact, getFacts, useFacts } from "@/lib/memory";
-import { addToReview } from "@/lib/progressStore";
+import { useOpenPractice } from "@/lib/practiceClock";
+import { addToReview, wholeMinutes } from "@/lib/progressStore";
 import { speak } from "@/lib/speak";
 import { scenarios, type Scenario } from "@/lib/mock/talkScenarios";
 import { clearSessions, commonFixes, saveSession, useSessions } from "@/lib/talkStore";
@@ -19,7 +20,6 @@ import { AppPage, AudioButtons, Banner, panel } from "./ui";
 
 type Fix = { youSaid: string; tryInstead: string; en: string; why: string };
 type Msg = { who: "lucia" | "you"; es: string; en?: string; fix?: Fix | null };
-const nowMs = () => Date.now();
 type Gate = "ok" | "sign-in" | "premium" | "down";
 
 const topics: { id: string; label: string; blurb: string; icon: ClayIconName; tint: string }[] = [
@@ -77,7 +77,7 @@ export function FreeTalkScreen() {
   const [mode, setMode] = useState<"scenarios" | "open">("scenarios");
   const [ideas, setIdeas] = useState(false);
   const [confirmClear, setConfirmClear] = useState(false);
-  const startedAt = useRef(0);
+  const sessionMinutes = useRef(0);
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [typed, setTyped] = useState("");
   const [busy, setBusy] = useState(false);
@@ -86,6 +86,8 @@ export function FreeTalkScreen() {
   const [showEn, setShowEn] = useState(false);
   const [ended, setEnded] = useState(false);
   const end = useRef<HTMLDivElement>(null);
+  const practice = useOpenPractice(topic !== null && !ended);
+  const logTime = () => { sessionMinutes.current += practice.log(); };
 
   useEffect(() => { end.current?.scrollIntoView({ behavior: "smooth", block: "end" }); }, [msgs, busy]);
 
@@ -117,15 +119,17 @@ export function FreeTalkScreen() {
     }
   };
 
-  const begin = (t: string, sc: Scenario | null = null) => { setTopic(t); setScenario(sc); setGoals([]); setMsgs([]); setEnded(false); setIdeas(false); startedAt.current = nowMs(); void send(null, [], t, sc, []); };
+  const begin = (t: string, sc: Scenario | null = null) => { setTopic(t); setScenario(sc); setGoals([]); setMsgs([]); setEnded(false); setIdeas(false); sessionMinutes.current = 0; void send(null, [], t, sc, []); };
   const finish = () => {
+    logTime();
     const fx = msgs.flatMap((m) => (m.fix ? [m.fix] : []));
-    saveSession({ at: new Date().toISOString(), title: topic ?? "Free talk", scenario: scenario?.id ?? null, turns: msgs.filter((m) => m.who === "you").length, minutes: Math.max(1, Math.round((nowMs() - startedAt.current) / 60_000)), goalsMet: goals.length, goalsTotal: scenario?.goals.length ?? 0, fixes: fx });
+    saveSession({ at: new Date().toISOString(), title: topic ?? "Free talk", scenario: scenario?.id ?? null, turns: msgs.filter((m) => m.who === "you").length, minutes: sessionMinutes.current, goalsMet: goals.length, goalsTotal: scenario?.goals.length ?? 0, fixes: fx });
     setEnded(true);
   };
   const answer = (said: string) => {
     const text = said.trim();
     if (!text || busy || !topic) return;
+    logTime();
     const history = msgs;
     setMsgs([...history, { who: "you", es: text }]);
     setTyped("");
@@ -236,7 +240,7 @@ export function FreeTalkScreen() {
                   <dl className="mt-3 grid grid-cols-3 gap-2 text-center">
                     <div className="rounded-xl bg-surface-2 py-3"><dt className="text-sm text-ink-muted">Conversations</dt><dd className="font-display text-3xl">{sessions.length}</dd></div>
                     <div className="rounded-xl bg-surface-2 py-3"><dt className="text-sm text-ink-muted">Turns in Spanish</dt><dd className="font-display text-3xl">{sessions.reduce((n, x) => n + x.turns, 0)}</dd></div>
-                    <div className="rounded-xl bg-surface-2 py-3"><dt className="text-sm text-ink-muted">Minutes</dt><dd className="font-display text-3xl">{sessions.reduce((n, x) => n + x.minutes, 0)}</dd></div>
+                    <div className="rounded-xl bg-surface-2 py-3"><dt className="text-sm text-ink-muted">Minutes</dt><dd className="font-display text-3xl">{wholeMinutes(sessions.reduce((n, x) => n + x.minutes, 0))}</dd></div>
                   </dl>
                   <ul className="mt-4 grid gap-2">
                     {sessions.slice(0, 5).map((x) => (

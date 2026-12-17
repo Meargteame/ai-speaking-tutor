@@ -7,6 +7,7 @@ import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { listenMessage, scoreSpeech, useCanListen, useListen, type Score } from "@/lib/listen";
 import { glossary, pictureWords, stories, type PictureWord, type Story } from "@/lib/mock/stories";
+import { useOpenPractice } from "@/lib/practiceClock";
 import { addToReview, useCourse } from "@/lib/progressStore";
 import { norm, speak } from "@/lib/speak";
 import { recordQuiz, recordReadAloud, resetStories, understood, useStories, type StoryStat } from "@/lib/storyStore";
@@ -78,13 +79,14 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
   const [lineScores, setLineScores] = useState<Record<number, number>>({});
   const stop = useRef<null | (() => void)>(null);
   const logged = useRef(false);
+  const practice = useOpenPractice(true);
   useEffect(() => () => stop.current?.(), []);
 
   const play = (withoutText: boolean) => {
     stop.current?.();
     setHide(withoutText);
     setPlaying(true);
-    stop.current = playLines(story.lines.map((l) => l.es), SPEEDS[speed].r, setNow, () => setPlaying(false));
+    stop.current = playLines(story.lines.map((l) => l.es), SPEEDS[speed].r, (i) => { practice.touch(); setNow(i); }, () => setPlaying(false));
   };
   const answered = Object.keys(picked).length;
   const total = story.questions.length;
@@ -133,7 +135,7 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
                     : <p lang="es" className="text-xl leading-relaxed">{l.es.split(" ").map((w, k) => <button key={k} type="button" onClick={() => { setWord(bare(w)); speak(bare(w), true); }} className={cx("mr-1 rounded-md px-0.5 hover:bg-primary-soft", word === bare(w) && "bg-primary-soft underline")}>{w}</button>)}</p>}
                   {!hide && <button type="button" onClick={() => speak(l.es)} className="mt-1 inline-flex items-center gap-1 text-sm font-bold text-accent-ink"><Icon name="play" size={12} /> Hear the line</button>}
                   {english && <p className="mt-1 text-sm text-ink-muted">{l.en}</p>}
-                  {aloud && !hide && <ReadLine text={l.es} onScore={(v) => onScore(i, v)} />}
+                  {aloud && !hide && <ReadLine text={l.es} onScore={(v) => { practice.log(); onScore(i, v); }} />}
                 </div>
               </li>
             );
@@ -168,7 +170,7 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
                   const chosen = picked[i] === k;
                   const showRight = picked[i] !== undefined && k === q.answer;
                   return (
-                    <button key={o} type="button" role="radio" aria-checked={chosen} disabled={picked[i] !== undefined} onClick={() => setPicked({ ...picked, [i]: k })}
+                    <button key={o} type="button" role="radio" aria-checked={chosen} disabled={picked[i] !== undefined} onClick={() => { practice.log(); setPicked({ ...picked, [i]: k }); }}
                       className={cx("min-h-11 rounded-2xl border-2 px-4 py-2 font-bold transition-colors", showRight ? "border-success bg-success-soft text-success" : chosen ? "border-warning bg-warning-soft text-warning" : "border-line bg-surface hover:bg-surface-2")}>
                       {o}
                     </button>
@@ -217,11 +219,13 @@ function PictureRecall({ words }: { words: PictureWord[] }) {
   const [state, setState] = useState<"ask" | "right" | "wrong">("ask");
   const [hard, setHard] = useState<PictureWord[]>([]);
   const [done, setDone] = useState(false);
+  const practice = useOpenPractice(!done);
   const cur = queue[i];
 
   const strip = (s: string) => norm(s).replace(/^(el|la|los|las|un|una) /, "");
   const check = () => {
     // The picture tests the word; the article is a bonus. Accents don't matter here.
+    practice.log();
     const ok = strip(guess) === strip(cur.es);
     setState(ok ? "right" : "wrong");
     if (ok) return;

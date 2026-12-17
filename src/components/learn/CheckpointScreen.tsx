@@ -15,6 +15,7 @@ import { unitPhrases } from "@/lib/mock/lessons";
 import { GUEST_LESSON_LIMIT, addToReview, passCheckpoint, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
 import { heardAny, listenMessage, useCanListen, useListen } from "@/lib/listen";
+import { usePracticeClock } from "@/lib/practiceClock";
 import { useOnline } from "@/lib/online";
 import { useSpeakingPause } from "@/lib/speakingPause";
 import { sfx } from "@/lib/sfx";
@@ -63,11 +64,11 @@ export function CheckpointScreen() {
   const [mode, setMode] = useState<Attempt["mode"]>("guided");
   const [hintsUsed, setHintsUsed] = useState(0);
   const [skips, setSkips] = useState(0);
-  const started = useRef(0);
+  const clock = usePracticeClock(phase === "play");
   const t = checkpoint.turns;
 
   const start = async () => {
-    started.current = Date.now();
+    clock.take(); // start from zero
     setLockedId(uid);
     setStarting(true);
     // Try the live AI partner; if it isn't available, play the scripted checkpoint instead.
@@ -150,7 +151,7 @@ export function CheckpointScreen() {
                   onHint={() => { if (!hintShown) setHintsUsed((n) => n + 1); setHintShown(true); }} onAnswer={ai ? (said) => { void answerAI(said); } : advance} onSkip={() => { setSkips((n) => n + 1); if (ai) void answerAI(""); else advance(null); }}
                   onFinish={() => setPhase("result")} />
               )}
-              {phase === "result" && <Result cp={checkpoint} uid={uid} mode={mode} hints={hintsUsed} skips={skips} ai={ai} done={done} msgs={msgs} evidence={evidence} corrections={corrections} startedAt={started} onRetry={retry} />}
+              {phase === "result" && <Result cp={checkpoint} uid={uid} mode={mode} hints={hintsUsed} skips={skips} ai={ai} done={done} msgs={msgs} evidence={evidence} corrections={corrections} takeMinutes={clock.take} onRetry={retry} />}
             </>
           )}
         </div>
@@ -337,19 +338,20 @@ function Play(p: {
   );
 }
 
-function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evidence, corrections, startedAt, onRetry }: { cp: CheckpointDef; uid: number; mode: Attempt["mode"]; hints: number; skips: number; ai: boolean; done: string[]; msgs: Msg[]; evidence: Record<string, string>; corrections: Correction[]; startedAt: React.RefObject<number>; onRetry: () => void }) {
+function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evidence, corrections, takeMinutes, onRetry }: { cp: CheckpointDef; uid: number; mode: Attempt["mode"]; hints: number; skips: number; ai: boolean; done: string[]; msgs: Msg[]; evidence: Record<string, string>; corrections: Correction[]; takeMinutes: () => number; onRetry: () => void }) {
   const n = done.length;
   const total = checkpoint.tasks.length;
   const { current } = useCourse();
   const saved = useRef(false);
+  const took = useRef<number | null>(null); // this run's minutes: taken once, used twice below
   // Only a run after the unit's lessons counts; a preview doesn't unlock anything.
   const counts = !current || current.id !== uid || current.lessonsDone >= current.lessons.length;
   useEffect(() => {
     if (saved.current || n !== total || !counts) return;
     saved.current = true;
-    passCheckpoint(uid, Math.max(1, Math.round((Date.now() - startedAt.current) / 60_000)));
+    passCheckpoint(uid, (took.current ??= takeMinutes()));
     sfx.fanfare();
-  }, [n, total, uid, counts, startedAt]);
+  }, [n, total, uid, counts, takeMinutes]);
   const attempts = useAttempts();
   const logged = useRef(false);
   const sc = scoreOf({ tasks: n, total, hints, fixes: corrections.length, mode });
@@ -358,8 +360,8 @@ function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evide
   useEffect(() => {
     if (logged.current) return;
     logged.current = true;
-    saveAttempt(uid, { at: new Date().toISOString(), mode, tasks: n, total, hints, skips, fixes: corrections.length, turns: msgs.filter((m) => m.who === "you" && m.es !== "…").length, minutes: Math.max(1, Math.round((Date.now() - startedAt.current) / 60_000)), score: sc.total, ai });
-  }, [uid, mode, n, total, hints, skips, corrections.length, msgs, startedAt, sc.total, ai]);
+    saveAttempt(uid, { at: new Date().toISOString(), mode, tasks: n, total, hints, skips, fixes: corrections.length, turns: msgs.filter((m) => m.who === "you" && m.es !== "…").length, minutes: (took.current ??= takeMinutes()), score: sc.total, ai });
+  }, [uid, mode, n, total, hints, skips, corrections.length, msgs, takeMinutes, sc.total, ai]);
   const [addedAll, setAddedAll] = useState(false);
   const nextId = uid < allUnits.length ? uid + 1 : null;
   const kind = n === total ? (counts ? "all" : "preview") : n >= 2 ? "most" : "few";
