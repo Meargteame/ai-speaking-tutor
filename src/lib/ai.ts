@@ -40,9 +40,12 @@ export function aiPlan() {
 }
 
 /** `fast`: no thinking (Claude), for simple yes/no checks where speed matters most. */
-function model(p: Provider, maxTokens: number, name = modelName(p), fast = false) {
+/** How hard Claude thinks. Live features stay on "low"; offline jobs such as drafting content can ask for more. */
+type Effort = "low" | "medium" | "high";
+
+function model(p: Provider, maxTokens: number, name = modelName(p), fast = false, effort: Effort = "low") {
   return p === "claude"
-    ? new ChatAnthropic({ model: name, maxTokens, maxRetries: 1, outputConfig: { effort: "low" }, ...(fast ? { thinking: { type: "disabled" as const } } : {}) })
+    ? new ChatAnthropic({ model: name, maxTokens, maxRetries: 1, outputConfig: { effort }, ...(fast ? { thinking: { type: "disabled" as const } } : {}) })
     : new ChatGoogleGenerativeAI({ model: name, apiKey: geminiKey(), maxOutputTokens: Math.max(maxTokens, 2000), maxRetries: 1, temperature: 0.6 });
 }
 
@@ -74,7 +77,7 @@ function classify(e: unknown): AiError {
   if (status === 401 || status === 402 || status === 403 || status === 404 || err.lc_error_code === "MODEL_AUTHENTICATION") return new AiError("not-configured", `status ${status || err.lc_error_code}`);
   if (status === 429 || err.lc_error_code === "MODEL_RATE_LIMIT") return new AiError("busy", "rate limited");
   if (/refus|SAFETY|blocked/i.test(msg)) return new AiError("refused");
-  return new AiError("failed", err.name ?? "error");
+  return new AiError("failed", `${err.name ?? "error"}${msg ? `: ${msg.slice(0, 200)}` : ""}`);
 }
 
 /**
@@ -83,7 +86,7 @@ function classify(e: unknown): AiError {
  * `claude` pins one feature to a specific Claude model, tried first even in
  * development (e.g. Haiku for fast speaking checks), with the usual plan as fallback.
  */
-export async function generate<S extends z.ZodType>(schema: S, system: string, user: string, opts: { name: string; maxTokens?: number; claude?: string; fast?: boolean }): Promise<z.infer<S>> {
+export async function generate<S extends z.ZodType>(schema: S, system: string, user: string, opts: { name: string; maxTokens?: number; claude?: string; fast?: boolean; effort?: Effort }): Promise<z.infer<S>> {
   await loadSettings();
   const plan = aiPlan();
   const order: Provider[] = opts.claude && plan.have.claude ? ["claude", ...plan.order.filter((p) => p !== "claude")] : plan.order;
@@ -93,7 +96,7 @@ export async function generate<S extends z.ZodType>(schema: S, system: string, u
     const name = p === "claude" && opts.claude ? opts.claude : modelName(p);
     const m = meter(opts.name, p, name);
     try {
-      const runnable = model(p, opts.maxTokens ?? 1500, name, opts.fast).withStructuredOutput(schema, { name: opts.name, ...(p === "claude" ? { method: "jsonSchema" as const } : {}) });
+      const runnable = model(p, opts.maxTokens ?? 1500, name, opts.fast, opts.effort).withStructuredOutput(schema, { name: opts.name, ...(p === "claude" ? { method: "jsonSchema" as const } : {}) });
       const out = await runnable.invoke([["system", system], ["user", user]], { callbacks: m.callbacks });
       const parsed = schema.safeParse(out);
       if (parsed.success) { m.done(true); return parsed.data as z.infer<S>; }

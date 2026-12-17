@@ -1,0 +1,235 @@
+/*
+ * Drafts a whole new course unit with Claude, in the course's own format:
+ * lessons, Maya's questions, the checkpoint role-play and the guide.
+ *
+ *   npm run content:draft -- 4 "Shopping for clothes"
+ *       writes content/drafts/unit-4.json, a draft for a person to review
+ *   npm run content:draft -- --apply content/drafts/unit-4.json
+ *       adds the reviewed draft to course.ts, lessons.ts, checkpoints.ts
+ *       and guidebook.ts; then run `npm test` (the content check)
+ *
+ * The draft is a starting point, not finished content: a Spanish speaker
+ * reads every line before it is applied. Needs ANTHROPIC_API_KEY.
+ */
+
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { z } from "zod";
+import { generate } from "@/lib/ai";
+import { units } from "@/lib/mock/course";
+import { lessonContent, unitPhrases } from "@/lib/mock/lessons";
+import { checkpoints } from "@/lib/mock/checkpoints";
+import { guideFor } from "@/lib/mock/guidebook";
+import { fitsPattern, heardAny } from "@/lib/speechMatch";
+
+/* ---------- The shape of a draft ---------- */
+
+const Phrase = z.object({ es: z.string(), en: z.string() });
+/*
+ * Drafted in three parts (lessons, then checkpoint and guide), because one
+ * schema for the whole unit is too big for structured output. Optional text
+ * is an empty string, not null: nulls make the schema bigger still.
+ */
+const LessonsPart = z.object({
+  unit: z.object({
+    title: z.string(),
+    goal: z.string(),
+    example: z.string(),
+    canDo: z.string().describe("Starts with “I can…”"),
+    icon: z.enum(["chat", "key", "coffee", "plane", "smalltalk"]),
+  }),
+  lessons: z.array(z.object({
+    title: z.string(),
+    phrases: z.array(Phrase).describe("Exactly 6, all different"),
+    speak: Phrase.describe("The one sentence the learner says out loud"),
+    tip: z.string().describe("A pronunciation tip for `speak`, ending “Hear it slowly, then try again.”"),
+    ask: z.object({
+      q: z.string(), en: z.string(),
+      accept: z.array(z.string()).describe("Lower case, no accents or punctuation; “_” is any one word"),
+      hint: z.string().describe("A model answer that fits `accept`; “…” marks the learner's own detail"),
+      tip: z.string(), reply: z.string(), replyEn: z.string(),
+    }),
+  })).describe("4 or 5 lessons; the last one is a review of the unit"),
+  twins: z.array(z.array(z.string())).describe("Pairs (two each) of this unit's phrases an English speaker could translate the same way"),
+  alsoRight: z.array(z.object({ phrase: z.string(), words: z.array(z.string()) })).describe("Words that would also make a phrase correct, so they are never offered as wrong answers"),
+});
+const Checkpoint = z.object({
+  title: z.string(),
+  who: z.string(),
+  kind: z.enum(["maya", "pip", "sunny", "momo"]),
+  prop: z.string().describe("One of coffee, key, heart, suitcase, or empty"),
+  scene: z.string(),
+  headline: z.string().describe("Starts with “You can…”"),
+  tasks: z.array(z.object({ id: z.string(), label: z.string(), doneWhen: z.string() })),
+  turns: z.array(z.object({
+    waiter: z.string().describe("What the other person says"), en: z.string(),
+    you: z.string().describe("A model answer, which must contain one of `keys`"),
+    keys: z.array(z.string()), hint: z.string().describe("Or empty"), note: z.string().describe("Or empty"),
+    completes: z.string().describe("The id of the task this turn completes"),
+  })),
+  closing: z.object({ waiter: z.string(), en: z.string() }),
+  words: z.array(z.string()),
+});
+const Guide = z.object({
+  intro: z.string(),
+  notes: z.array(z.object({ title: z.string(), text: z.string(), examples: z.array(Phrase) })),
+  sounds: z.array(z.object({ word: z.string(), tip: z.string() })),
+  regional: z.array(z.object({ en: z.string(), spain: z.string(), latam: z.string(), note: z.string().describe("Or empty") })),
+});
+const Draft = LessonsPart.extend({ checkpoint: Checkpoint, guide: Guide });
+type Draft = z.infer<typeof Draft>;
+
+/* ---------- Checks a draft must pass ---------- */
+
+function problems(d: Draft): string[] {
+  const out: string[] = [];
+  if (d.lessons.length < 4 || d.lessons.length > 5) out.push(`has ${d.lessons.length} lessons, not 4 or 5`);
+  d.lessons.forEach((l, i) => {
+    const at = `lesson ${i + 1} (${l.title})`;
+    if (l.phrases.length !== 6) out.push(`${at} has ${l.phrases.length} phrases, not 6`);
+    if (new Set(l.phrases.map((p) => p.es)).size !== l.phrases.length) out.push(`${at} repeats a phrase`);
+    if (!fitsPattern([l.ask.hint.replace(/…/g, "Kenia")], l.ask.accept)) out.push(`${at}: the hint “${l.ask.hint}” fails its own answers`);
+  });
+  const tasks = new Set(d.checkpoint.tasks.map((t) => t.id));
+  for (const t of d.checkpoint.turns) {
+    if (!tasks.has(t.completes)) out.push(`checkpoint turn “${t.waiter}” completes unknown task “${t.completes}”`);
+    if (!heardAny([t.you], t.keys)) out.push(`checkpoint: the model answer “${t.you}” misses its own keys`);
+  }
+  for (const id of tasks) if (!d.checkpoint.turns.some((t) => t.completes === id)) out.push(`checkpoint: no turn completes “${id}”`);
+  return out;
+}
+
+/* ---------- Drafting ---------- */
+
+const SYSTEM = `You write lessons for Talkly, a Spanish course for English speakers at level A1. It teaches the Spanish of Spain.
+Write a new unit in exactly the course's format. Rules:
+- Each lesson teaches 6 short, useful phrases, a learner can say them in a real situation. Build on phrases already taught; never assume grammar the course has not shown.
+- The last lesson is a review: it reuses this unit's phrases (it may add one or two).
+- "speak" is one sentence from the lesson to say out loud; "tip" is a concrete pronunciation tip for it, written for an English speaker, ending "Hear it slowly, then try again."
+- "ask" is Maya, the tutor, asking a real question the learner answers in their own words. "accept" lists the word patterns that count as a good answer: lower case, no accents, no punctuation, "_" is any single word. Be generous: list every natural way to answer. "hint" is a model answer that matches one pattern; put "…" where the learner's own detail goes.
+- The checkpoint is a short role-play that uses only this unit's phrases: 4 tasks, one turn each, in a natural order. "keys" are words (lower case, no accents) any good answer would contain; "you" is a model answer containing one key.
+- The guide explains the grammar and sounds behind the phrases in 2 or 3 short notes, 2 or 3 sound tips, and where Spain and Latin America differ.
+- Plain, warm English. Short sentences. No jargon.
+Follow the style of the example unit exactly.`;
+
+async function draft(id: number, topic: string) {
+  const known = units.flatMap((u) => unitPhrases(u.id)).map((p) => p.es);
+  const ex = units[1];
+  const example = {
+    unit: { title: ex.title, goal: ex.goal, example: ex.example, canDo: ex.canDo, icon: ex.icon },
+    lessons: ex.lessons.map((title, i) => {
+      const c = lessonContent(ex.id, i);
+      return { title, phrases: c.phrases, speak: c.speak, tip: c.speakTip, ask: c.ask };
+    }),
+    checkpoint: checkpoints[ex.id],
+    guide: guideFor(ex.id),
+  };
+  const user = `Write Unit ${id}: "${topic}".
+
+Units so far: ${units.map((u) => `${u.id}. ${u.title}`).join("; ")}.
+Phrases already taught (the learner knows these): ${known.join(" | ")}
+
+The example unit, Unit ${ex.id}:
+${JSON.stringify(example)}`;
+  console.log(`Drafting Unit ${id} (“${topic}”) with Claude. This takes a minute or two…`);
+  const t = Date.now();
+  const opts = { name: "content_draft", maxTokens: 16000, claude: "claude-opus-5-5", effort: "medium" as const };
+  const lessons = await generate(LessonsPart, SYSTEM, `${user}\n\nNow write the unit and its lessons (the checkpoint and guide come next).`, opts);
+  console.log("  lessons written; now the checkpoint and the guide…");
+  const theUnit = `This unit's lessons, already written:\n${JSON.stringify(lessons)}`;
+  const [checkpoint, guide] = await Promise.all([
+    generate(Checkpoint, SYSTEM, `${user}\n\n${theUnit}\n\nNow write the unit's checkpoint role-play, using only phrases the learner knows.`, opts),
+    generate(Guide, SYSTEM, `${user}\n\n${theUnit}\n\nNow write the unit's guide.`, opts),
+  ]);
+  const d: Draft = { ...lessons, checkpoint, guide };
+  console.log(`Done in ${Math.round((Date.now() - t) / 1000)} s.`);
+  mkdirSync("content/drafts", { recursive: true });
+  const file = `content/drafts/unit-${id}.json`;
+  writeFileSync(file, `${JSON.stringify({ id, topic, ...d }, null, 2)}\n`);
+  const bad = problems(d);
+  console.log(`\nWrote ${file}: ${d.lessons.length} lessons, ${d.lessons.reduce((n, l) => n + l.phrases.length, 0)} phrases.`);
+  console.log(bad.length ? `\nFix before applying:\n${bad.map((b) => `  - ${b}`).join("\n")}` : "\nIt passes the draft checks.");
+  console.log(`\nNext: have a Spanish speaker review it, then: npm run content:draft -- --apply ${file}`);
+}
+
+/* ---------- Applying a reviewed draft ---------- */
+
+/** A TypeScript literal in the files' own style: {es, en} pairs as p("…", "…"), nulls and empty text left out. */
+function lit(v: unknown, pad = ""): string {
+  if (v === null || v === undefined) return "undefined";
+  if (typeof v !== "object") return JSON.stringify(v);
+  if (Array.isArray(v)) {
+    if (v.every((x) => typeof x !== "object" || (x && "es" in x && Object.keys(x).length === 2))) return `[${v.map((x) => lit(x)).join(", ")}]`;
+    return `[\n${v.map((x) => `${pad}  ${lit(x, `${pad}  `)},`).join("\n")}\n${pad}]`;
+  }
+  const o = v as Record<string, unknown>;
+  const keys = Object.keys(o).filter((k) => o[k] !== null && o[k] !== undefined && o[k] !== "");
+  if (keys.length === 2 && "es" in o && "en" in o) return `p(${JSON.stringify(o.es)}, ${JSON.stringify(o.en)})`;
+  const flat = `{ ${keys.map((k) => `${k}: ${lit(o[k])}`).join(", ")} }`;
+  if (flat.length <= 160 && !flat.includes("\n")) return flat;
+  return `{\n${keys.map((k) => `${pad}  ${k}: ${lit(o[k], `${pad}  `)},`).join("\n")}\n${pad}}`;
+}
+
+/** Inserts `text` just before the line that closes the block starting at `start`. */
+function insertInBlock(src: string, file: string, start: string, close: string, text: string) {
+  const from = src.indexOf(start);
+  const at = from < 0 ? -1 : src.indexOf(`\n${close}`, from);
+  if (at < 0) throw new Error(`Could not find “${start}” in ${file}; add this unit by hand.`);
+  return src.slice(0, at) + `\n${text}` + src.slice(at);
+}
+
+function edit(file: string, change: (src: string) => string) {
+  writeFileSync(file, change(readFileSync(file, "utf8")));
+  console.log(`  updated ${file}`);
+}
+
+function apply(path: string) {
+  if (!existsSync(path)) throw new Error(`No draft at ${path}`);
+  const { id, topic: _topic, ...raw } = JSON.parse(readFileSync(path, "utf8"));
+  const d = Draft.parse(raw);
+  if (id !== units.length + 1) throw new Error(`The next unit is ${units.length + 1}, but this draft is Unit ${id}.`);
+  const bad = problems(d);
+  if (bad.length) throw new Error(`Fix the draft first:\n${bad.map((b) => `  - ${b}`).join("\n")}`);
+  const tints = ["pink", "peach", "green", "blue", "lilac", "yellow"];
+  const name = `unit${id}Def`;
+
+  const { icon, ...about } = d.unit;
+  const unit = { id, ...about, status: "locked", lessons: d.lessons.map((l) => l.title), lessonsDone: 0, icon };
+  const line = `{ ${Object.entries(unit).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join(", ")} }`;
+  edit("src/lib/mock/course.ts", (s) => insertInBlock(s, "course.ts", "export const units: Unit[] = [", "];", `  ${line},`));
+  edit("src/lib/mock/lessons.ts", (s) => {
+    s = insertInBlock(s, "lessons.ts", "const asks: Record<number, Ask[]> = {", "};", `  ${id}: [\n${d.lessons.map((l) => `    ${lit(l.ask)},`).join("\n")}\n  ],`);
+    s = insertInBlock(s, "lessons.ts", "const defs: Record<number, Def[]> = {", "};", `  ${id}: [\n${d.lessons.map((l) => `    ${lit({ speak: l.speak, tip: l.tip, phrases: l.phrases })},`).join("\n")}\n  ],`);
+    const twins = d.twins.filter((t) => t.length === 2);
+    if (twins.length) s = s.replace(/(const twins: \[string, string\]\[\] = \[)(.*)(\];)/, (_m, a, b, c) => `${a}${b}, ${twins.map((t) => lit(t)).join(", ")}${c}`);
+    if (d.alsoRight.length) s = insertInBlock(s, "lessons.ts", "const alsoRight: Record<string, string[]> = {", "};", d.alsoRight.map((a) => `  ${JSON.stringify(a.phrase)}: ${lit(a.words)},`).join("\n"));
+    return s;
+  });
+  edit("src/lib/mock/checkpoints.ts", (s) => {
+    const cp = { ...d.checkpoint, prop: ["coffee", "key", "heart", "suitcase"].includes(d.checkpoint.prop) ? d.checkpoint.prop : "", tint: `var(--tint-${tints[(id - 1) % tints.length]})` };
+    const def = `const ${name}: CheckpointDef = ${lit(cp)};\n\n`;
+    const at = s.indexOf("export const checkpoints");
+    if (at < 0) throw new Error("Could not find the checkpoints list in checkpoints.ts.");
+    return (s.slice(0, at) + def + s.slice(at)).replace(/(export const checkpoints[^\n]*?) \};/, `$1, ${id}: ${name} };`);
+  });
+  edit("src/lib/mock/guidebook.ts", (s) => insertInBlock(s, "guidebook.ts", "const guides: Record<number, Guide> = {", "};", `  ${id}: ${lit(d.guide, "  ")},`));
+  console.log(`\nUnit ${id} added. Now run: npm test   (the content check confirms it all fits)`);
+  console.log("Then: npm run audio -- --dry   to see what the new unit needs recorded.");
+}
+
+/* ---------- Command line ---------- */
+
+const args = process.argv.slice(2);
+try {
+  if (args[0] === "--apply") apply(args[1] ?? "");
+  else {
+    const id = Number(args[0]);
+    const topic = args.slice(1).join(" ").trim();
+    if (!Number.isInteger(id) || !topic) throw new Error('Usage: npm run content:draft -- <unit number> "<topic>"');
+    if (id !== units.length + 1) throw new Error(`The next unit is ${units.length + 1}.`);
+    await draft(id, topic);
+  }
+  process.exit(0);
+} catch (e) {
+  console.error(e instanceof Error ? e.message : e);
+  process.exit(1);
+}
