@@ -13,6 +13,7 @@ export const FEATURES: Record<string, string> = {
   free_talk: "Free talk",
   translation: "Translator",
   speak_check: "Speaking check",
+  content_draft: "Content drafting",
 };
 export const featureName = (f: string) => FEATURES[f] ?? f;
 export const ERROR_KINDS = ["not-configured", "busy", "refused", "failed"] as const;

@@ -15,12 +15,15 @@ export type Alert = { id: number; key: string; level: Firing["level"]; title: st
 
 export const thresholds = (): Thresholds => ({ ...DEFAULT_THRESHOLDS, dailyBudgetUsd: settings().dailyBudgetUsd });
 
+/** Offline jobs (drafting course content) are slow on purpose: left out of the reply-speed alert, still counted in spend. */
+const OFFLINE = `'content_draft'`;
+
 async function metrics(): Promise<Metrics> {
   const L = LIMITS();
   const [spend, hour, prov, lim] = await Promise.all([
     pool.query<{ v: number }>(`select coalesce(sum("costUsd"), 0)::float v from "aiCall" where "at" >= current_date`),
     pool.query<{ calls: number; failed: number; p90: number | null }>(`select count(*)::int calls, (count(*) filter (where not "ok"))::int failed,
-        (percentile_cont(0.9) within group (order by "ms") filter (where "ok"))::float p90 from "aiCall" where "at" > now() - interval '1 hour'`),
+        (percentile_cont(0.9) within group (order by "ms") filter (where "ok" and "feature" not in (${OFFLINE})))::float p90 from "aiCall" where "at" > now() - interval '1 hour'`),
     pool.query<{ provider: string; calls: number; failed: number; last_error: string | null }>(`select "provider", count(*)::int calls, (count(*) filter (where not "ok"))::int failed,
         (array_agg("error" order by "at" desc) filter (where not "ok"))[1] last_error from "aiCall" where "at" > now() - interval '30 minutes' group by 1`),
     pool.query<{ n: number }>(`select count(*)::int n from "aiUsage" a where a."day" = current_date and a."subject" not like '%|speech' and a."calls" >= case
