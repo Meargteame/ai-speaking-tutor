@@ -1,0 +1,479 @@
+{
+  "id": 5,
+  "topic": "Days, times and making plans",
+  "unit": {
+    "title": "Days, times and making plans",
+    "goal": "Say the day and the time, and arrange to meet a friend",
+    "example": "¿Quedamos el sábado? Vale, perfecto.",
+    "canDo": "I can make a plan with a friend",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Today and tomorrow",
+      "phrases": [
+        {
+          "es": "Hoy",
+          "en": "Today"
+        },
+        {
+          "es": "Mañana",
+          "en": "Tomorrow"
+        },
+        {
+          "es": "El lunes",
+          "en": "On Monday"
+        },
+        {
+          "es": "El sábado",
+          "en": "On Saturday"
+        },
+        {
+          "es": "Hoy es lunes",
+          "en": "Today is Monday"
+        },
+        {
+          "es": "¿Qué día es hoy?",
+          "en": "What day is it today?"
+        }
+      ],
+      "speak": {
+        "es": "Hoy es lunes",
+        "en": "Today is Monday"
+      },
+      "tip": "The “h” in “hoy” is silent. Just say OY, like the start of “oyster”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oye, ¿qué día es hoy?",
+        "en": "Hey, what day is it today?",
+        "accept": [
+          "hoy es _",
+          "es _",
+          "lunes",
+          "martes",
+          "miercoles",
+          "jueves",
+          "viernes",
+          "sabado",
+          "domingo"
+        ],
+        "hint": "Hoy es …",
+        "tip": "Say the day: “Hoy es lunes” or “Hoy es sábado”.",
+        "reply": "¡Ah, sí! Gracias.",
+        "replyEn": "Oh, yes! Thanks."
+      }
+    },
+    {
+      "title": "Telling the time",
+      "phrases": [
+        {
+          "es": "¿Qué hora es?",
+          "en": "What time is it?"
+        },
+        {
+          "es": "Es la una",
+          "en": "It is one o'clock"
+        },
+        {
+          "es": "Son las dos",
+          "en": "It is two o'clock"
+        },
+        {
+          "es": "Son las cinco y media",
+          "en": "It is half past five"
+        },
+        {
+          "es": "A las ocho",
+          "en": "At eight o'clock"
+        },
+        {
+          "es": "¿A qué hora?",
+          "en": "At what time?"
+        }
+      ],
+      "speak": {
+        "es": "Son las cinco y media",
+        "en": "It is half past five"
+      },
+      "tip": "In Spain, “c” before “i” sounds like the “th” in “thin”: THIN-co. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Perdone, ¿qué hora es?",
+        "en": "Excuse me, what time is it?",
+        "accept": [
+          "son las _",
+          "son las _ y media",
+          "es la una",
+          "es la una y media",
+          "las _",
+          "la una"
+        ],
+        "hint": "Son las …",
+        "tip": "Say the time: “Es la una” or “Son las dos”.",
+        "reply": "¡Uy, es tarde! Muchas gracias.",
+        "replyEn": "Oh, it's late! Thank you very much."
+      }
+    },
+    {
+      "title": "Are you free?",
+      "phrases": [
+        {
+          "es": "Por la mañana",
+          "en": "In the morning"
+        },
+        {
+          "es": "Por la tarde",
+          "en": "In the afternoon"
+        },
+        {
+          "es": "Por la noche",
+          "en": "At night"
+        },
+        {
+          "es": "¿Estás libre?",
+          "en": "Are you free?"
+        },
+        {
+          "es": "Estoy libre",
+          "en": "I am free"
+        },
+        {
+          "es": "Estoy ocupada",
+          "en": "I am busy"
+        }
+      ],
+      "speak": {
+        "es": "¿Estás libre el sábado?",
+        "en": "Are you free on Saturday?"
+      },
+      "tip": "Stress the end of “estás”: es-TÁS. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Estás libre el sábado?",
+        "en": "Are you free on Saturday?",
+        "accept": [
+          "estoy libre",
+          "estoy ocupada",
+          "estoy ocupado",
+          "libre",
+          "ocupada",
+          "ocupado",
+          "si",
+          "no",
+          "por la manana",
+          "por la tarde",
+          "por la noche"
+        ],
+        "hint": "Sí, estoy libre por la …",
+        "tip": "Say if you are free: “Estoy libre” or “Estoy ocupada”.",
+        "reply": "¡Vale! Gracias.",
+        "replyEn": "Okay! Thanks."
+      }
+    },
+    {
+      "title": "Making a plan",
+      "phrases": [
+        {
+          "es": "¿Tomamos un café?",
+          "en": "Shall we have a coffee?"
+        },
+        {
+          "es": "¿Quedamos mañana?",
+          "en": "Shall we meet tomorrow?"
+        },
+        {
+          "es": "¿A qué hora quedamos?",
+          "en": "What time shall we meet?"
+        },
+        {
+          "es": "Vale, perfecto",
+          "en": "Okay, perfect"
+        },
+        {
+          "es": "Lo siento, no puedo",
+          "en": "Sorry, I can't"
+        },
+        {
+          "es": "Hasta mañana",
+          "en": "See you tomorrow"
+        }
+      ],
+      "speak": {
+        "es": "¿Tomamos un café?",
+        "en": "Shall we have a coffee?"
+      },
+      "tip": "Stress the middle of “tomamos”: to-MA-mos. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Quedamos mañana?",
+        "en": "Shall we meet tomorrow?",
+        "accept": [
+          "vale",
+          "si",
+          "perfecto",
+          "claro",
+          "a las _",
+          "a la una",
+          "no puedo",
+          "lo siento"
+        ],
+        "hint": "Vale, a las …",
+        "tip": "Say yes with “Vale, perfecto”, or no with “Lo siento, no puedo”.",
+        "reply": "¡Perfecto! Hasta mañana.",
+        "replyEn": "Perfect! See you tomorrow."
+      }
+    },
+    {
+      "title": "Plans review",
+      "phrases": [
+        {
+          "es": "¿Qué día es hoy?",
+          "en": "What day is it today?"
+        },
+        {
+          "es": "¿Qué hora es?",
+          "en": "What time is it?"
+        },
+        {
+          "es": "Son las dos",
+          "en": "It is two o'clock"
+        },
+        {
+          "es": "Por la tarde",
+          "en": "In the afternoon"
+        },
+        {
+          "es": "¿Quedamos mañana?",
+          "en": "Shall we meet tomorrow?"
+        },
+        {
+          "es": "Vale, perfecto",
+          "en": "Okay, perfect"
+        }
+      ],
+      "speak": {
+        "es": "¿Quedamos el sábado por la tarde?",
+        "en": "Shall we meet on Saturday afternoon?"
+      },
+      "tip": "“Qu” is a hard k sound: ke-DA-mos. Say it all in one smooth breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Genial! ¿A qué hora quedamos?",
+        "en": "Great! What time shall we meet?",
+        "accept": [
+          "a las _",
+          "a las _ y media",
+          "a la una",
+          "las _",
+          "la una",
+          "por la manana",
+          "por la tarde",
+          "por la noche"
+        ],
+        "hint": "A las …, por la tarde.",
+        "tip": "Say a time: “A las ocho” or “A la una”.",
+        "reply": "¡Vale, perfecto! Hasta luego.",
+        "replyEn": "Okay, perfect! See you later."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Estoy ocupada",
+      "words": [
+        "ocupado"
+      ]
+    },
+    {
+      "phrase": "Vale, perfecto",
+      "words": [
+        "sí"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Making plans",
+    "who": "your friend Lucía",
+    "kind": "pip",
+    "prop": "coffee",
+    "scene": "Your friend Lucía calls you in Madrid. Say you are free, suggest a coffee, choose a time, and agree to the plan.",
+    "headline": "You can make a plan with a friend",
+    "tasks": [
+      {
+        "id": "free",
+        "label": "Say if you are free",
+        "doneWhen": "You said you are free or busy"
+      },
+      {
+        "id": "plan",
+        "label": "Suggest a plan",
+        "doneWhen": "You suggested a coffee or a meeting"
+      },
+      {
+        "id": "time",
+        "label": "Choose a time",
+        "doneWhen": "You said a time"
+      },
+      {
+        "id": "agree",
+        "label": "Agree and say goodbye",
+        "doneWhen": "You said yes and goodbye"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Hola! ¿Qué tal? ¿Estás libre el sábado?",
+        "en": "Hi! How are you? Are you free on Saturday?",
+        "you": "Sí, estoy libre por la tarde.",
+        "keys": [
+          "libre",
+          "ocupada",
+          "ocupado",
+          "si"
+        ],
+        "hint": "Sí, estoy libre por la …",
+        "note": "“Libre” is the same for everyone. A man says “ocupado”, a woman “ocupada”.",
+        "completes": "free"
+      },
+      {
+        "waiter": "¡Genial! ¿Qué hacemos?",
+        "en": "Great! What shall we do?",
+        "you": "¿Tomamos un café?",
+        "keys": [
+          "tomamos",
+          "cafe",
+          "te",
+          "quedamos"
+        ],
+        "hint": "¿Tomamos un café?",
+        "note": "",
+        "completes": "plan"
+      },
+      {
+        "waiter": "¡Vale! ¿A qué hora quedamos?",
+        "en": "Okay! What time shall we meet?",
+        "you": "A las cinco.",
+        "keys": [
+          "las",
+          "una",
+          "media"
+        ],
+        "hint": "A las …",
+        "note": "Careful: “a la una”, but “a las dos”, “a las cinco”.",
+        "completes": "time"
+      },
+      {
+        "waiter": "Perfecto. El sábado a las cinco, en la plaza.",
+        "en": "Perfect. On Saturday at five, in the square.",
+        "you": "Vale, perfecto. Hasta luego.",
+        "keys": [
+          "vale",
+          "perfecto",
+          "hasta",
+          "adios"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "agree"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Genial! Hasta el sábado.",
+      "en": "Great! See you on Saturday."
+    },
+    "words": [
+      "libre",
+      "quedamos",
+      "sábado"
+    ]
+  },
+  "guide": {
+    "intro": "Saying the day and the time, and making a plan with a friend.",
+    "notes": [
+      {
+        "title": "Days, today and tomorrow",
+        "text": "To say “on Monday”, just put el before the day: el lunes, el sábado. There is no extra word for “on”. Days are written with a small letter. To say what day it is, drop the el: “Hoy es lunes”. Watch out for mañana: on its own it means “tomorrow”, but la mañana is “the morning”. So “por la mañana” is “in the morning”.",
+        "examples": [
+          {
+            "es": "El sábado",
+            "en": "On Saturday"
+          },
+          {
+            "es": "Hoy es lunes",
+            "en": "Today is Monday"
+          },
+          {
+            "es": "Mañana por la mañana",
+            "en": "Tomorrow morning"
+          }
+        ]
+      },
+      {
+        "title": "Es la una, son las dos",
+        "text": "For one o’clock, use es la, because there is only one hour: “Es la una”. For every other hour, use son las, because there is more than one: “Son las dos”, “Son las cinco”. Add y media for half past. To say “at” a time, use a: “A las ocho”, “A la una”.",
+        "examples": [
+          {
+            "es": "Es la una",
+            "en": "It is one o'clock"
+          },
+          {
+            "es": "Son las cinco y media",
+            "en": "It is half past five"
+          },
+          {
+            "es": "A las ocho",
+            "en": "At eight o'clock"
+          }
+        ]
+      },
+      {
+        "title": "“Shall we…?” with -amos",
+        "text": "Words ending in -amos mean “we”: tomamos (we have), quedamos (we meet). Ask them as a question and they become a friendly suggestion: “¿Tomamos un café?” means “Shall we have a coffee?”. Quedar is the everyday word for meeting up with friends. One more thing: a woman says “Estoy ocupada” and a man says “Estoy ocupado”, just like cansada and cansado.",
+        "examples": [
+          {
+            "es": "¿Tomamos un café?",
+            "en": "Shall we have a coffee?"
+          },
+          {
+            "es": "¿Quedamos mañana?",
+            "en": "Shall we meet tomorrow?"
+          },
+          {
+            "es": "Estoy ocupado",
+            "en": "I am busy (said by a man)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Hoy",
+        "tip": "The h is always silent in Spanish. Just say OY, like the start of “oyster”."
+      },
+      {
+        "word": "Mañana",
+        "tip": "ñ sounds like the “ny” in “canyon”: ma-NYA-na."
+      },
+      {
+        "word": "Cinco",
+        "tip": "In Spain, c before i or e sounds like the “th” in “thin”: THIN-co. The second c is a hard k."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Okay",
+        "spain": "Vale",
+        "latam": "Está bien (dale in Argentina)",
+        "note": "You will hear vale all the time in Spain. Outside Spain it sounds very Spanish."
+      },
+      {
+        "en": "Shall we meet?",
+        "spain": "¿Quedamos?",
+        "latam": "¿Nos vemos?",
+        "note": "Quedar for meeting up is mostly used in Spain. “¿Nos vemos mañana?” is understood everywhere."
+      },
+      {
+        "en": "Five",
+        "spain": "Cinco (with a “th” sound)",
+        "latam": "Cinco (with an “s” sound)",
+        "note": "Same word. In Latin America and parts of southern Spain, c before i or e sounds like s."
+      }
+    ]
+  }
+}

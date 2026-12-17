@@ -100,6 +100,17 @@ function problems(d: Draft): string[] {
 
 /* ---------- Drafting ---------- */
 
+/** Drafts for units after the course's last one and before `before`, in order, with no gaps. */
+function pendingDrafts(before: number): (Draft & { id: number })[] {
+  const out: (Draft & { id: number })[] = [];
+  for (let id = units.length + 1; id < before; id++) {
+    const file = `content/drafts/unit-${id}.json`;
+    if (!existsSync(file)) break;
+    out.push(JSON.parse(readFileSync(file, "utf8")));
+  }
+  return out;
+}
+
 const SYSTEM = `You write lessons for Talkly, a Spanish course for English speakers at level A1. It teaches the Spanish of Spain.
 Write a new unit in exactly the course's format. Rules:
 - Each lesson teaches 6 short, useful phrases, a learner can say them in a real situation. Build on phrases already taught; never assume grammar the course has not shown.
@@ -112,7 +123,10 @@ Write a new unit in exactly the course's format. Rules:
 Follow the style of the example unit exactly.`;
 
 async function draft(id: number, topic: string) {
-  const known = units.flatMap((u) => unitPhrases(u.id)).map((p) => p.es);
+  // Drafts not yet in the course count as taught too, so Unit 6 can build on a Unit 5 still in review.
+  const pending = pendingDrafts(id);
+  const known = [...units.flatMap((u) => unitPhrases(u.id)), ...pending.flatMap((d) => d.lessons.flatMap((l) => l.phrases))].map((p) => p.es);
+  const titles = [...units.map((u) => `${u.id}. ${u.title}`), ...pending.map((d) => `${d.id}. ${d.unit.title} (draft)`)];
   const ex = units[1];
   const example = {
     unit: { title: ex.title, goal: ex.goal, example: ex.example, canDo: ex.canDo, icon: ex.icon },
@@ -125,7 +139,7 @@ async function draft(id: number, topic: string) {
   };
   const user = `Write Unit ${id}: "${topic}".
 
-Units so far: ${units.map((u) => `${u.id}. ${u.title}`).join("; ")}.
+Units so far: ${titles.join("; ")}.
 Phrases already taught (the learner knows these): ${known.join(" | ")}
 
 The example unit, Unit ${ex.id}:
@@ -184,7 +198,7 @@ function edit(file: string, change: (src: string) => string) {
 
 function apply(path: string) {
   if (!existsSync(path)) throw new Error(`No draft at ${path}`);
-  const { id, topic: _topic, ...raw } = JSON.parse(readFileSync(path, "utf8"));
+  const { id, ...raw } = JSON.parse(readFileSync(path, "utf8"));
   const d = Draft.parse(raw);
   if (id !== units.length + 1) throw new Error(`The next unit is ${units.length + 1}, but this draft is Unit ${id}.`);
   const bad = problems(d);
@@ -225,7 +239,8 @@ try {
     const id = Number(args[0]);
     const topic = args.slice(1).join(" ").trim();
     if (!Number.isInteger(id) || !topic) throw new Error('Usage: npm run content:draft -- <unit number> "<topic>"');
-    if (id !== units.length + 1) throw new Error(`The next unit is ${units.length + 1}.`);
+    const next = units.length + 1 + pendingDrafts(Infinity).length;
+    if (id !== next) throw new Error(`The next unit to draft is ${next}.`);
     await draft(id, topic);
   }
   process.exit(0);

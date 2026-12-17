@@ -1,0 +1,474 @@
+{
+  "id": 6,
+  "topic": "Checking into a hotel",
+  "unit": {
+    "title": "Checking into a hotel",
+    "goal": "Check in, choose a room, ask about the hotel, report a problem",
+    "example": "Tengo una reserva. ¿Hay wifi?",
+    "canDo": "I can check into a hotel",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "At reception",
+      "phrases": [
+        {
+          "es": "Tengo una reserva",
+          "en": "I have a booking"
+        },
+        {
+          "es": "A nombre de Ana",
+          "en": "In the name of Ana"
+        },
+        {
+          "es": "¿Tiene una habitación?",
+          "en": "Do you have a room?"
+        },
+        {
+          "es": "Para una noche",
+          "en": "For one night"
+        },
+        {
+          "es": "Para dos noches",
+          "en": "For two nights"
+        },
+        {
+          "es": "Para dos personas",
+          "en": "For two people"
+        }
+      ],
+      "speak": {
+        "es": "Tengo una reserva",
+        "en": "I have a booking"
+      },
+      "tip": "The “r” at the start of “reserva” is a strong roll, like a purring cat: rre-SER-va. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buenas tardes. ¿A nombre de quién es la reserva?",
+        "en": "Good afternoon. Whose name is the booking under?",
+        "accept": [
+          "a nombre de _",
+          "a nombre de _ _",
+          "me llamo _",
+          "me llamo _ _",
+          "soy _",
+          "soy _ _",
+          "tengo una reserva a nombre de _",
+          "tengo una reserva a nombre de _ _"
+        ],
+        "hint": "Tengo una reserva a nombre de …",
+        "tip": "Give your name: “A nombre de …”",
+        "reply": "¡Perfecto! Aquí está su reserva.",
+        "replyEn": "Perfect! Here is your booking."
+      }
+    },
+    {
+      "title": "Choosing a room",
+      "phrases": [
+        {
+          "es": "Una habitación doble",
+          "en": "A double room"
+        },
+        {
+          "es": "Una habitación individual",
+          "en": "A single room"
+        },
+        {
+          "es": "Con baño",
+          "en": "With a bathroom"
+        },
+        {
+          "es": "Con desayuno",
+          "en": "With breakfast"
+        },
+        {
+          "es": "¿El desayuno está incluido?",
+          "en": "Is breakfast included?"
+        },
+        {
+          "es": "¿A qué hora es el desayuno?",
+          "en": "What time is breakfast?"
+        }
+      ],
+      "speak": {
+        "es": "Una habitación doble, por favor",
+        "en": "A double room, please"
+      },
+      "tip": "The “h” in “habitación” is silent, and in Spain “ci” sounds like “th”: a-bi-ta-THION. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Quiere una habitación individual o doble?",
+        "en": "Would you like a single or a double room?",
+        "accept": [
+          "individual",
+          "doble"
+        ],
+        "hint": "Una habitación doble, por favor.",
+        "tip": "Choose a room: “individual” or “doble”.",
+        "reply": "Muy bien. El desayuno está incluido.",
+        "replyEn": "Very good. Breakfast is included."
+      }
+    },
+    {
+      "title": "Key, wifi and lift",
+      "phrases": [
+        {
+          "es": "La llave, por favor",
+          "en": "The key, please"
+        },
+        {
+          "es": "¿Hay wifi?",
+          "en": "Is there wifi?"
+        },
+        {
+          "es": "¿Cuál es la contraseña?",
+          "en": "What is the password?"
+        },
+        {
+          "es": "¿Dónde está el ascensor?",
+          "en": "Where is the lift?"
+        },
+        {
+          "es": "Está en la primera planta",
+          "en": "It is on the first floor"
+        },
+        {
+          "es": "Está a la derecha",
+          "en": "It is on the right"
+        }
+      ],
+      "speak": {
+        "es": "¿Dónde está el ascensor?",
+        "en": "Where is the lift?"
+      },
+      "tip": "In Spain the “c” in “ascensor” sounds like “th”: as-then-SOR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Aquí tiene la llave. ¿Necesita algo más?",
+        "en": "Here is the key. Do you need anything else?",
+        "accept": [
+          "wifi",
+          "contrasena",
+          "ascensor",
+          "desayuno",
+          "nada mas",
+          "no gracias",
+          "eso es todo"
+        ],
+        "hint": "Sí. ¿Hay wifi?",
+        "tip": "Ask about the wifi or the lift, or say “Nada más, gracias”.",
+        "reply": "¡Claro! Aquí tiene. Buenas noches.",
+        "replyEn": "Of course! Here you are. Good night."
+      }
+    },
+    {
+      "title": "A problem in the room",
+      "phrases": [
+        {
+          "es": "No funciona",
+          "en": "It does not work"
+        },
+        {
+          "es": "La ducha no funciona",
+          "en": "The shower does not work"
+        },
+        {
+          "es": "El aire acondicionado no funciona",
+          "en": "The air conditioning does not work"
+        },
+        {
+          "es": "No hay agua caliente",
+          "en": "There is no hot water"
+        },
+        {
+          "es": "Necesito una toalla",
+          "en": "I need a towel"
+        },
+        {
+          "es": "¿Puede ayudarme?",
+          "en": "Can you help me?"
+        }
+      ],
+      "speak": {
+        "es": "No hay agua caliente",
+        "en": "There is no hot water"
+      },
+      "tip": "The “h” in “hay” is silent, so “hay” sounds like the English word “eye”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Recepción, buenas noches. ¿Qué pasa?",
+        "en": "Reception, good evening. What is wrong?",
+        "accept": [
+          "no funciona",
+          "no hay",
+          "necesito",
+          "agua caliente",
+          "toalla",
+          "ayudarme"
+        ],
+        "hint": "La ducha no funciona.",
+        "tip": "Say what is wrong: “… no funciona” or “No hay agua caliente”.",
+        "reply": "Lo siento mucho. Ahora mismo subo.",
+        "replyEn": "I am so sorry. I will come up right away."
+      }
+    },
+    {
+      "title": "Hotel review",
+      "phrases": [
+        {
+          "es": "Tengo una reserva",
+          "en": "I have a booking"
+        },
+        {
+          "es": "Para dos noches",
+          "en": "For two nights"
+        },
+        {
+          "es": "Una habitación doble",
+          "en": "A double room"
+        },
+        {
+          "es": "¿El desayuno está incluido?",
+          "en": "Is breakfast included?"
+        },
+        {
+          "es": "¿Hay wifi?",
+          "en": "Is there wifi?"
+        },
+        {
+          "es": "No hay agua caliente",
+          "en": "There is no hot water"
+        }
+      ],
+      "speak": {
+        "es": "Tengo una reserva para dos noches",
+        "en": "I have a booking for two nights"
+      },
+      "tip": "Keep it smooth in one breath, and stress the middle of each long word: re-SER-va, NO-ches. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Hola, buenas noches! ¿En qué puedo ayudarle?",
+        "en": "Hello, good evening! How can I help you?",
+        "accept": [
+          "reserva",
+          "habitacion",
+          "doble",
+          "individual",
+          "noche",
+          "noches"
+        ],
+        "hint": "Tengo una reserva para dos noches.",
+        "tip": "Say you have a booking, or ask for a room.",
+        "reply": "Muy bien. ¿A nombre de quién?",
+        "replyEn": "Very good. In whose name?"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Está en la primera planta",
+      "words": [
+        "piso"
+      ]
+    },
+    {
+      "phrase": "¿Hay wifi?",
+      "words": [
+        "internet"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Checking into a hotel",
+    "who": "the receptionist",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You arrive at a small hotel in Seville in the afternoon. Say you have a booking, choose your room, ask about the hotel, and later call reception about a problem.",
+    "headline": "You can check into a hotel",
+    "tasks": [
+      {
+        "id": "booking",
+        "label": "Say you have a booking",
+        "doneWhen": "You mentioned your booking or your name"
+      },
+      {
+        "id": "room",
+        "label": "Choose a room",
+        "doneWhen": "You said single or double"
+      },
+      {
+        "id": "ask",
+        "label": "Ask about the hotel",
+        "doneWhen": "You asked about the wifi, the lift or breakfast"
+      },
+      {
+        "id": "problem",
+        "label": "Report a problem",
+        "doneWhen": "You said what is wrong in your room"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Buenas tardes. ¿En qué puedo ayudarle?",
+        "en": "Good afternoon. How can I help you?",
+        "you": "Hola. Tengo una reserva a nombre de Ana.",
+        "keys": [
+          "reserva",
+          "nombre",
+          "habitacion"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "booking"
+      },
+      {
+        "waiter": "Muy bien. ¿Una habitación individual o doble?",
+        "en": "Very good. A single or a double room?",
+        "you": "Una habitación doble, por favor.",
+        "keys": [
+          "doble",
+          "individual"
+        ],
+        "hint": "una habitación doble",
+        "note": "Careful: “una habitación”, not “un habitación”.",
+        "completes": "room"
+      },
+      {
+        "waiter": "Perfecto. Aquí tiene la llave. ¿Necesita algo más?",
+        "en": "Perfect. Here is the key. Do you need anything else?",
+        "you": "Sí. ¿Hay wifi?",
+        "keys": [
+          "wifi",
+          "internet",
+          "contrasena",
+          "ascensor",
+          "desayuno"
+        ],
+        "hint": "¿Hay wifi?",
+        "note": "",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Recepción, buenas noches. ¿Qué pasa?",
+        "en": "Reception, good evening. What is wrong?",
+        "you": "La ducha no funciona.",
+        "keys": [
+          "funciona",
+          "hay",
+          "necesito",
+          "toalla",
+          "ayudarme"
+        ],
+        "hint": "no funciona",
+        "note": "The “h” in “hay” is silent: it sounds like “eye”.",
+        "completes": "problem"
+      }
+    ],
+    "closing": {
+      "waiter": "Lo siento mucho. Ahora mismo subo.",
+      "en": "I am so sorry. I will come up right away."
+    },
+    "words": [
+      "reserva",
+      "llave",
+      "ducha"
+    ]
+  },
+  "guide": {
+    "intro": "Checking in, choosing a room, asking about the hotel and reporting a problem.",
+    "notes": [
+      {
+        "title": "Hay: there is, there are",
+        "text": "“Hay” means both “there is” and “there are”. It never changes. Ask a question just by raising your voice at the end: “¿Hay wifi?” (Is there wifi?). Put “no” in front to say something is missing: “No hay agua caliente” (There is no hot water). The h is silent, so “hay” sounds like the English word “eye”.",
+        "examples": [
+          {
+            "es": "¿Hay wifi?",
+            "en": "Is there wifi?"
+          },
+          {
+            "es": "No hay agua caliente",
+            "en": "There is no hot water"
+          }
+        ]
+      },
+      {
+        "title": "Tengo or tiene?",
+        "text": "A verb ending in -o often means “I”: tengo (I have), necesito (I need). You already know quiero, pago, vivo and hablo. When you talk to the receptionist, use the polite usted form, which often ends in -e: “¿Tiene una habitación?” (Do you have a room?), “¿Puede ayudarme?” (Can you help me?).",
+        "examples": [
+          {
+            "es": "Tengo una reserva",
+            "en": "I have a booking"
+          },
+          {
+            "es": "Necesito una toalla",
+            "en": "I need a towel"
+          },
+          {
+            "es": "¿Tiene una habitación?",
+            "en": "Do you have a room? (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Saying something doesn't work",
+        "text": "To make a sentence negative, put “no” just before the verb. “Funciona” means “it works”, so “no funciona” means “it doesn't work”. Name the thing first, then say “no funciona”: “La ducha no funciona”. If you don't know the word, point and say “No funciona”.",
+        "examples": [
+          {
+            "es": "No funciona",
+            "en": "It does not work"
+          },
+          {
+            "es": "La ducha no funciona",
+            "en": "The shower does not work"
+          },
+          {
+            "es": "El aire acondicionado no funciona",
+            "en": "The air conditioning does not work"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Reserva",
+        "tip": "An r at the start of a word is a strong roll, like a purring cat: rre-SER-va."
+      },
+      {
+        "word": "Habitación",
+        "tip": "The h is silent. In Spain “ci” sounds like “th”, and the accent puts the stress at the end: a-bi-ta-THION."
+      },
+      {
+        "word": "Llave",
+        "tip": "ll sounds like y, and v sounds much like a soft b: YA-be."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A booking",
+        "spain": "Una reserva",
+        "latam": "Una reserva (una reservación in Mexico)",
+        "note": ""
+      },
+      {
+        "en": "The lift",
+        "spain": "El ascensor",
+        "latam": "El ascensor (el elevador in Mexico)",
+        "note": ""
+      },
+      {
+        "en": "The first floor",
+        "spain": "La primera planta",
+        "latam": "El primer piso",
+        "note": "In Spain the ground floor is “la planta baja”, so “la primera planta” is one floor up. In much of Latin America “el primer piso” can mean the ground floor."
+      },
+      {
+        "en": "The shower",
+        "spain": "La ducha",
+        "latam": "La ducha (la regadera in Mexico)",
+        "note": ""
+      },
+      {
+        "en": "Wifi",
+        "spain": "El wifi, said “GUI-fi”",
+        "latam": "El wifi, said “UAI-fai”",
+        "note": "Spaniards usually say it the Spanish way. In Latin America it often sounds like English."
+      }
+    ]
+  }
+}
