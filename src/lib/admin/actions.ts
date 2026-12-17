@@ -8,6 +8,7 @@ import { RANGE_COOKIE, ownerEmails, requireAdmin } from "@/lib/admin/access";
 import { loadSettings, settingsReport } from "@/lib/settings";
 import { SETTINGS, SETTING_LABELS, parseSetting, type SettingKey } from "@/lib/settingsRules";
 import { runAlertChecks } from "@/lib/admin/alerts";
+import { deleteAccountData } from "@/lib/accountData";
 
 /*
  * Things an admin can do to a learner. Every action checks the admin again on
@@ -117,9 +118,7 @@ export async function deleteAccount(_: ActionState, f: FormData): Promise<Action
   if (field(f, "confirm").toLowerCase() !== who.email.toLowerCase()) return { ok: false, message: "Type the learner’s email to confirm." };
   try {
     await withLog(me.email, "account.delete", who, {}, async (q) => {
-      await q(`delete from "aiUsage" where "subject" in ($1, $2)`, [`u:${who.id}`, `u:${who.id}|speech`]);
-      await q(`delete from "verification" where "identifier" = $1`, [who.email]);
-      await q(`delete from "user" where "id" = $1`, [who.id]); // progress, learner data, sessions, friends, premium… go with it
+      await deleteAccountData(q as Parameters<typeof deleteAccountData>[0], who); // progress, learner data, sessions, friends, premium… all go
     });
   } catch (e) {
     return { ok: false, message: `Couldn’t delete: ${(e as Error).message}` };

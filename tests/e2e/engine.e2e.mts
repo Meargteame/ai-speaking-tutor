@@ -187,3 +187,28 @@ test("speech allowance: transcription is capped per day in the database (no Gemi
   const ai = (await pool.query(`select "calls" from "aiUsage" where "subject" = $1 and "day" = current_date`, [`u:${userId}`])).rows[0]?.calls ?? 0;
   assert.ok(ai < 100000, "the AI allowance is separate from the speech one");
 });
+
+// Runs last: it deletes the test learner.
+test("own data: learner downloads everything, then deletes the account and every row goes", async () => {
+  const exp = await call("/api/account");
+  assert.equal(exp.status, 200);
+  assert.match(exp.headers.get("content-disposition") ?? "", /attachment/);
+  const data = await json(exp);
+  assert.equal(data.user.email, email);
+  assert.ok(data.progress && data.learnerData.length >= 2, "progress and practice data included");
+  assert.doesNotMatch(JSON.stringify(data), /password|"token"/i, "no login secrets in the export");
+
+  const wrong = await call("/api/account", { method: "DELETE", body: { confirm: "someone@else.test" } });
+  assert.equal(wrong.status, 400);
+  const ok = await json(await call("/api/account", { method: "DELETE", body: { confirm: email.toUpperCase() } }));
+  assert.deepEqual(ok, { ok: true });
+
+  const left = async (sql: string, arg: string) => (await pool.query(sql, [arg])).rows[0].n as number;
+  assert.equal(await left(`select count(*)::int n from "user" where "id" = $1`, userId), 0);
+  for (const t of ["progress", "learnerData", "session", "account"]) assert.equal(await left(`select count(*)::int n from "${t}" where "userId" = $1`, userId), 0, `${t} rows removed`);
+  assert.equal(await left(`select count(*)::int n from "aiUsage" where "subject" like $1`, `u:${userId}%`), 0, "usage rows removed");
+  const log = (await pool.query(`select "action", "targetEmail" from "adminAction" where "targetUserId" = $1`, [userId])).rows;
+  assert.deepEqual(log, [{ action: "account.self_delete", targetEmail: null }], "logged without the email");
+  assert.equal((await call("/api/account")).status, 401, "the old session no longer works");
+  await pool.query(`delete from "adminAction" where "targetUserId" = $1`, [userId]); // test cleanup
+});

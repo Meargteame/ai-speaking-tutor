@@ -30,7 +30,7 @@ const date = (d: Date | string | null) => (d ? new Date(d).toISOString().slice(0
 const panel = "rounded-2xl border-2 border-line bg-surface p-5";
 const th = "px-3 py-2 text-left text-sm font-bold text-ink-muted whitespace-nowrap";
 const td = "px-3 py-2 tabular-nums whitespace-nowrap";
-const ACTIONS: Record<string, string> = { "premium.grant": "Gave or extended Premium", "premium.remove": "Removed Premium", "progress.reset": "Reset progress", "data.export": "Exported data", "account.delete": "Deleted account" };
+const ACTIONS: Record<string, string> = { "premium.grant": "Gave or extended Premium", "premium.remove": "Removed Premium", "progress.reset": "Reset progress", "data.export": "Exported data", "account.delete": "Deleted account", "account.self_delete": "Learner deleted their own account" };
 
 async function Learner({ params, searchParams }: Props) {
   const me = await requireAdmin();

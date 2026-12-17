@@ -21,7 +21,7 @@ export default function SettingsPage() {
 }
 
 const panel = "rounded-2xl border-2 border-line bg-surface p-5";
-const ACTIONS: Record<string, string> = { "premium.grant": "Gave or extended Premium", "premium.remove": "Removed Premium", "progress.reset": "Reset progress", "data.export": "Exported data", "account.delete": "Deleted account", "data.csv": "Downloaded a CSV", "settings.update": "Changed settings" };
+const ACTIONS: Record<string, string> = { "premium.grant": "Gave or extended Premium", "premium.remove": "Removed Premium", "progress.reset": "Reset progress", "data.export": "Exported data", "account.delete": "Deleted account", "account.self_delete": "Learner deleted their own account", "data.csv": "Downloaded a CSV", "settings.update": "Changed settings" };
 
 function Row({ label, hint, children }: { label: string; hint?: string; children: React.ReactNode }) {
   return (
