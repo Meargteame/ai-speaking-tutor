@@ -39,16 +39,17 @@ export function aiPlan() {
   return { order: wanted.filter((p) => have[p]), dev: isDev(), claudeModel: CLAUDE_MODEL(), geminiModel: GEMINI_MODEL(), have };
 }
 
-function model(p: Provider, maxTokens: number) {
+/** `fast`: no thinking (Claude), for simple yes/no checks where speed matters most. */
+function model(p: Provider, maxTokens: number, name = modelName(p), fast = false) {
   return p === "claude"
-    ? new ChatAnthropic({ model: CLAUDE_MODEL(), maxTokens, maxRetries: 1, outputConfig: { effort: "low" } })
-    : new ChatGoogleGenerativeAI({ model: GEMINI_MODEL(), apiKey: geminiKey(), maxOutputTokens: Math.max(maxTokens, 2000), maxRetries: 1, temperature: 0.6 });
+    ? new ChatAnthropic({ model: name, maxTokens, maxRetries: 1, outputConfig: { effort: "low" }, ...(fast ? { thinking: { type: "disabled" as const } } : {}) })
+    : new ChatGoogleGenerativeAI({ model: name, apiKey: geminiKey(), maxOutputTokens: Math.max(maxTokens, 2000), maxRetries: 1, temperature: 0.6 });
 }
 
 const modelName = (p: Provider) => (p === "claude" ? CLAUDE_MODEL() : GEMINI_MODEL());
 
 /** Counts tokens and time for one provider attempt, then writes it to the AI call log. */
-function meter(feature: string, p: Provider) {
+function meter(feature: string, p: Provider, name = modelName(p)) {
   const start = Date.now();
   const tokens = { in: 0, out: 0 };
   const callbacks = [{
@@ -60,7 +61,7 @@ function meter(feature: string, p: Provider) {
     },
   }];
   const done = (ok: boolean, error?: AiError) =>
-    logCall({ feature, provider: p, model: modelName(p), inputTokens: tokens.in, outputTokens: tokens.out, ms: Date.now() - start, ok, error: error ? `${error.kind}: ${error.message}` : undefined });
+    logCall({ feature, provider: p, model: name, inputTokens: tokens.in, outputTokens: tokens.out, ms: Date.now() - start, ok, error: error ? `${error.kind}: ${error.message}` : undefined });
   return { callbacks, done };
 }
 
@@ -79,16 +80,20 @@ function classify(e: unknown): AiError {
 /**
  * Ask for a structured answer. The model must return an object matching `schema`.
  * Throws AiError (not-configured / busy / refused / failed).
+ * `claude` pins one feature to a specific Claude model, tried first even in
+ * development (e.g. Haiku for fast speaking checks), with the usual plan as fallback.
  */
-export async function generate<S extends z.ZodType>(schema: S, system: string, user: string, opts: { name: string; maxTokens?: number }): Promise<z.infer<S>> {
+export async function generate<S extends z.ZodType>(schema: S, system: string, user: string, opts: { name: string; maxTokens?: number; claude?: string; fast?: boolean }): Promise<z.infer<S>> {
   await loadSettings();
-  const { order } = aiPlan();
+  const plan = aiPlan();
+  const order: Provider[] = opts.claude && plan.have.claude ? ["claude", ...plan.order.filter((p) => p !== "claude")] : plan.order;
   if (order.length === 0) throw new AiError("not-configured", "no AI key set");
   let first: AiError | null = null;
   for (const p of order) {
-    const m = meter(opts.name, p);
+    const name = p === "claude" && opts.claude ? opts.claude : modelName(p);
+    const m = meter(opts.name, p, name);
     try {
-      const runnable = model(p, opts.maxTokens ?? 1500).withStructuredOutput(schema, { name: opts.name, ...(p === "claude" ? { method: "jsonSchema" as const } : {}) });
+      const runnable = model(p, opts.maxTokens ?? 1500, name, opts.fast).withStructuredOutput(schema, { name: opts.name, ...(p === "claude" ? { method: "jsonSchema" as const } : {}) });
       const out = await runnable.invoke([["system", system], ["user", user]], { callbacks: m.callbacks });
       const parsed = schema.safeParse(out);
       if (parsed.success) { m.done(true); return parsed.data as z.infer<S>; }

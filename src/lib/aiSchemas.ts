@@ -52,3 +52,11 @@ export const TranslationLesson = z.object({
   tip: z.string().describe("one short grammar or usage tip, or empty"),
 });
 export type TranslationLesson = z.infer<typeof TranslationLesson>;
+
+export const SpeakJudge = z.object({
+  means: z.string().describe("what the learner said, in plain English (written first, to check meaning before judging)"),
+  correction,
+  ok: z.boolean().describe("true if a patient A1 teacher would accept the answer"),
+  feedback: z.string().describe("one warm sentence to the learner, in English, 15 words at most"),
+});
+export type SpeakJudge = z.infer<typeof SpeakJudge>;

@@ -12,6 +12,7 @@ export const FEATURES: Record<string, string> = {
   checkpoint_reply: "Checkpoint partner",
   free_talk: "Free talk",
   translation: "Translator",
+  speak_check: "Speaking check",
 };
 export const featureName = (f: string) => FEATURES[f] ?? f;
 export const ERROR_KINDS = ["not-configured", "busy", "refused", "failed"] as const;
@@ -79,7 +80,7 @@ export async function getAiReport(days: number, f: AiFilters, errPage: number): 
       from "aiUsage" a left join "user" u on a."subject" = 'u:' || u."id"
       where a."day" > current_date - ${n} and a."subject" like 'u:%' group by 1, 3, 4, 5 order by calls desc limit 10`, []),
     q<{ subjects: number; calls: number }>(`select count(distinct "subject")::int subjects, coalesce(sum("calls"), 0)::int calls
-      from "aiUsage" where "day" > current_date - ${n} and "subject" like 'g:%'`, []),
+      from "aiUsage" where "day" > current_date - ${n} and "subject" like 'g:%' and "subject" not like '%|speech'`, []),
     q<AiReport["errors"]["rows"][number]>(`select "at", "feature", "provider", "model", "error", "ms" from "aiCall" where ${errWhere.join(" and ")}
       order by "at" desc limit 50 offset ${Math.max(0, errPage - 1) * 50}`, errArgs),
     q<{ n: number }>(`select count(*)::int n from "aiCall" where ${errWhere.join(" and ")}`, errArgs),
