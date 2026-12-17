@@ -15,11 +15,13 @@ import { unitPhrases } from "@/lib/mock/lessons";
 import { GUEST_LESSON_LIMIT, addToReview, passCheckpoint, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
 import { heardAny, listenMessage, useCanListen, useListen } from "@/lib/listen";
+import { useOnline } from "@/lib/online";
+import { useSpeakingPause } from "@/lib/speakingPause";
 import { sfx } from "@/lib/sfx";
 import { Confetti } from "@/components/ui/Confetti";
-import { speak } from "@/lib/speak";
+import { speak, speakAs } from "@/lib/speak";
 import { SignUpWall } from "./gates";
-import { Chip, FlowBar, panel } from "./ui";
+import { CantSpeakButton, Chip, FlowBar, SpeakingPaused, panel } from "./ui";
 
 type Msg = { who: "waiter" | "you"; es: string; en?: string; note?: string };
 type Correction = { youSaid: string; tryInstead: string; en: string; why: string };
@@ -77,11 +79,11 @@ export function CheckpointScreen() {
       setAi(true);
       setAiHint(first.hint ?? "");
       setMsgs([{ who: "waiter", es: first.reply.es, en: first.reply.en }]);
-      speak(first.reply.es, true);
+      speakAs(checkpoint.kind, first.reply.es, true);
     } else {
       setAi(false);
       setMsgs([{ who: "waiter", es: t[0].waiter, en: t[0].en }]);
-      speak(t[0].waiter, true);
+      speakAs(checkpoint.kind, t[0].waiter, true);
     }
   };
 
@@ -103,7 +105,7 @@ export function CheckpointScreen() {
     if (r.facts?.length) addFacts(r.facts);
     if (r.correction) setCorrections((c) => [...c, r.correction!]);
     setMsgs((m) => [...m, { who: "waiter", es: r.reply.es, en: r.reply.en }]);
-    speak(r.reply.es, true);
+    speakAs(checkpoint.kind, r.reply.es, true);
     setAiHint(r.hint ?? "");
     setStuck(r.stuck ?? 0);
     // Stuck for a couple of turns: the hint appears by itself (it doesn't count as a hint used).
@@ -123,7 +125,7 @@ export function CheckpointScreen() {
     const line: Msg = nxt ? { who: "waiter", es: nxt.waiter, en: nxt.en } : { who: "waiter", es: checkpoint.closing.waiter, en: checkpoint.closing.en };
     setTimeout(() => {
       setMsgs((m) => [...m, line]);
-      speak(line.es, true);
+      speakAs(checkpoint.kind, line.es, true);
       setBusy(false);
       setHintShown(false);
       if (nxt) setTurn(turn + 1); else setTimeout(() => setPhase("result"), 1800);
@@ -209,6 +211,7 @@ function Setup({ cp: checkpoint, uid, mode, onMode, ready, starting, onStart }: 
         <li>• {checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} speaks slowly and only uses words from this unit.</li>
         <li>• Answer out loud in your own words. {mode === "guided" ? "A hint shows a phrase you can use." : "No hints in Challenge mode."}</li>
         <li>• If you’re stuck, skip a task. Retries are unlimited.</li>
+        <li>• Can’t speak right now? Tap “Can’t speak now” and type your answers instead.</li>
       </ul>
       {!ready && <p className="mt-6 rounded-2xl bg-warning-soft p-4 text-ink">This is a preview: finish the unit’s lessons first, then the checkpoint counts.</p>}
       <div className="mt-8"><Button size="xl" fullWidth onClick={onStart} disabled={starting}><Icon name="play" size={20} /> {starting ? `Calling ${checkpoint.who}…` : ready ? "Start the challenge" : "Try it anyway"}</Button></div>
@@ -225,7 +228,10 @@ function Play(p: {
   const checkpoint = p.cp;
   const cur = checkpoint.turns[Math.min(p.turn, checkpoint.turns.length - 1)];
   const canListen = useCanListen();
-  const { listen, listening } = useListen();
+  const { listen, stop, listening, checking } = useListen();
+  const { paused } = useSpeakingPause();
+  const online = useOnline();
+  const typing = !canListen || paused || !online; // answer by typing instead of speaking
   const [problem, setProblem] = useState<string | null>(null);
   const [misses, setMisses] = useState(0);
   const [typed, setTyped] = useState("");
@@ -235,9 +241,9 @@ function Play(p: {
   const over = p.ai ? p.finished : p.msgs.length > 0 && p.msgs[p.msgs.length - 1].es === checkpoint.closing.waiter;
   const lastWaiter = [...p.msgs].reverse().find((m) => m.who === "waiter");
   const earlier = p.msgs.filter((m) => m !== lastWaiter);
-  const waiting = p.busy || listening;
+  const waiting = p.busy || listening || checking;
 
-  const check = (alternatives: string[]) => {
+  const check = (alternatives: string[], wrote = false) => {
     if (p.ai) { setProblem(null); setTyped(""); p.onAnswer(alternatives[0]); return; } // the grader decides, not a keyword list
     if (heardAny(alternatives, cur.keys)) {
       sfx.right();
@@ -247,7 +253,7 @@ function Play(p: {
       sfx.miss();
       const n = misses + 1;
       setMisses(n);
-      setProblem(`I heard “${alternatives[0]}”. ${checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} didn’t quite get that. Try again${n >= 2 && !p.challenge ? ", or use the hint" : ""}.`);
+      setProblem(`${wrote ? "You wrote" : "I heard"} “${alternatives[0]}”. ${checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} didn’t quite get that. Try again${n >= 2 && !p.challenge ? ", or use the hint" : ""}.`);
       if (n >= 2 && !p.challenge) p.onHint();
     }
   };
@@ -281,7 +287,7 @@ function Play(p: {
             <p className="text-sm font-bold text-ink-muted">{checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} says</p>
             <p lang="es" className="font-display text-3xl leading-tight sm:text-4xl">{lastWaiter?.es}</p>
             {lastWaiter?.en && <p className="mt-1 text-ink-muted">{lastWaiter.en}</p>}
-            {lastWaiter && <button type="button" onClick={() => speak(lastWaiter.es, true)} className="mt-2 inline-flex items-center gap-1.5 text-[15px] font-bold text-accent-ink"><Icon name="play" size={14} /> Hear it again</button>}
+            {lastWaiter && <button type="button" onClick={() => speakAs(checkpoint.kind, lastWaiter.es, true)} className="mt-2 inline-flex items-center gap-1.5 text-[15px] font-bold text-accent-ink"><Icon name="play" size={14} /> Hear it again</button>}
             <span aria-hidden="true" className="absolute bottom-6 -left-2.5 size-4 rotate-45 border-b-2 border-l-2 border-line bg-surface" />
           </div>
         </div>
@@ -303,22 +309,26 @@ function Play(p: {
               {!p.challenge && p.hint && (p.ai ? p.aiHint : true) && <p className="w-full rounded-2xl bg-primary-soft px-4 py-2.5 text-center">Try saying <strong lang="es" className="text-accent-ink">“{p.ai ? p.aiHint : cur.hint ?? cur.you}”</strong></p>}
               {p.aiError && <p role="status" className="w-full rounded-2xl bg-warning-soft px-4 py-2.5 text-center text-ink">{p.aiError}</p>}
               {problem && <p role="status" className="w-full rounded-2xl bg-warning-soft px-4 py-2.5 text-center text-ink">{problem}</p>}
-              {canListen ? (
+              {!typing ? (
                 <>
-                  <button type="button" onClick={() => { void talk(); }} disabled={waiting} aria-label="Tap to speak" className={cx("grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#7559d6] transition-transform active:translate-y-1.5 active:shadow-none disabled:opacity-60", listening && "animate-pulse")}>
-                    <Icon name="mic" size={40} />
+                  <button type="button" onClick={() => { if (listening) stop(); else void talk(); }} disabled={p.busy || checking} aria-label={listening ? "Stop listening" : "Tap to speak"} className={cx("grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#4a24a6] transition-transform active:translate-y-1.5 active:shadow-none disabled:opacity-60", (listening || checking) && "animate-pulse")}>
+                    <Icon name={listening ? "stop" : "mic"} size={40} />
                   </button>
-                  <p className="text-ink-muted">{listening ? "Listening… answer now" : p.busy ? "…" : "Tap the mic and answer out loud"}</p>
+                  <p className="text-ink-muted">{listening ? "Listening… answer now" : checking ? "Checking what you said…" : p.busy ? "…" : "Tap the mic and answer out loud"}</p>
                 </>
               ) : (
-                <form className="flex w-full gap-2" onSubmit={(e) => { e.preventDefault(); if (typed.trim()) check([typed.trim()]); }}>
-                  <input lang="es" value={typed} onChange={(e) => setTyped(e.target.value)} disabled={p.busy} aria-label="Your answer in Spanish" placeholder="This browser can’t listen. Type your answer" autoComplete="off" className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
-                  <Button type="submit" size="xl" disabled={p.busy || !typed.trim()}>Send</Button>
-                </form>
+                <>
+                  {paused || !online ? <SpeakingPaused className="w-full" note="Type your answers in Spanish for now." /> : <p className="text-ink-muted">{listenMessage.unsupported} Type your answers in Spanish instead.</p>}
+                  <form className="flex w-full gap-2" onSubmit={(e) => { e.preventDefault(); if (typed.trim()) check([typed.trim()], true); }}>
+                    <input lang="es" value={typed} onChange={(e) => setTyped(e.target.value)} disabled={p.busy} aria-label="Your answer in Spanish" placeholder="Type your answer in Spanish" autoComplete="off" className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
+                    <Button type="submit" size="xl" disabled={p.busy || !typed.trim()}>Send</Button>
+                  </form>
+                </>
               )}
               <div className="flex flex-wrap justify-center gap-2">
                 {!p.challenge && <Button variant="secondary" size="lg" onClick={p.onHint} disabled={waiting}><Icon name="hint" size={18} /> Hint</Button>}
                 <Button variant="ghost" size="lg" onClick={() => { setProblem(null); setMisses(0); p.onSkip(); }} disabled={waiting}>Skip</Button>
+                {!typing && <CantSpeakButton disabled={waiting} onPaused={() => setProblem(null)} />}
               </div>
             </div>
           ) : (

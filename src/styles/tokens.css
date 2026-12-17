@@ -1,6 +1,6 @@
 /*
  * DESIGN TOKENS: Talkly Play (2026-12-10). A learning app, not a dashboard:
- * big rounded type (Baloo 2 + Nunito), a warm cream page, navy ink, one bright
+ * big rounded type (Baloo 2 throughout), a warm cream page, navy ink, one bright
  * blue for actions, chunky 2px outlines with a "ledge" under every card and
  * button, and bold colour for each unit.
  */
@@ -21,11 +21,11 @@
   --color-control: #cfc3f2;
   --color-overlay: rgb(35 25 63 / 0.5);
 
-  --color-primary: #997cf0;
-  --color-primary-hover: #8466e0;
+  --color-primary: #6a3fd8;
+  --color-primary-hover: #5a32c2;
   --color-on-primary: #ffffff;
   --color-primary-soft: #ece6ff;
-  --color-accent: #997cf0;
+  --color-accent: #6a3fd8;
   --color-on-accent: #ffffff;
   --color-accent-soft: #ece6ff;
   --color-live: #19c46a;
@@ -42,10 +42,13 @@
   --color-focus: #5230d2;
 
   --color-accent-ink: #5230d2;
+  --color-nav-on: #2f6fe4;        /* sidebar selected item: border */
+  --color-nav-on-soft: #e3edff;   /* sidebar selected item: fill */
+  --color-nav-on-ink: #1b4fb8;    /* sidebar selected item: text */
   --color-bubble-learner: #efe9ff;
   --color-meter: #5230d2;
   --color-glow: transparent;
-  --color-companion: #997cf0;
+  --color-companion: #6a3fd8;
   --color-companion-ink: #ffffff;
   --color-dock: #ffffff;
   --color-on-dock: #23193f;
@@ -79,9 +82,9 @@
   --glass-border: var(--color-line);
   --glass-highlight: transparent;
 
-  --font-sans: var(--font-body-face), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-display-face), ui-sans-serif, system-ui, sans-serif; /* one playful face everywhere */
   --font-display: var(--font-display-face), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-body-face), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-display-face), ui-sans-serif, system-ui, sans-serif;
 
   /* Type scale (ENQOR): body 15/24, page title 32, big numbers up to 34. */
   --text-xs: 0.8125rem;     --leading-xs: 1.15rem;
@@ -97,7 +100,7 @@
   --text-7xl: 4.5rem;   --leading-7xl: 4.6rem;
   --text-8xl: 5.5rem;   --leading-8xl: 5.5rem;
 
-  /* Nunito 500-800, Baloo 2 600-800. */
+  /* Baloo 2, loaded at 500-800. */
   --weight-regular: 500;
   --weight-medium: 600;
   --weight-semibold: 700;
@@ -129,7 +132,7 @@
   --shadow-lg: 0 6px 0 var(--color-line);
   --shadow-float: 0 0 0 2px var(--color-line), 0 10px 28px -10px rgb(106 61 240 / 0.3);
   --shadow-pop: 0 0 0 1px var(--color-control);
-  --shadow-glow: 0 6px 0 #7559d6;
+  --shadow-glow: 0 6px 0 #4a24a6;
   --shadow-glass: 0 0 0 1px var(--color-line);
   --grain-opacity: 0;
 }
@@ -148,7 +151,7 @@
 [data-theme="dark"] {
   color-scheme: dark;
 
-  --color-bg: #17112b;
+  --color-bg: #18181b; /* neutral charcoal, darker than the purple cards so they read as raised */
   --color-surface: #221a40;
   --color-surface-2: #2d2352;
   --color-ink: #f6f2ff;
@@ -159,17 +162,20 @@
   --color-control: #4d4280;
   --color-overlay: rgb(5 7 20 / 0.6);
 
-  --color-primary: #9b7cff;
-  --color-primary-hover: #b098ff;
-  --color-on-primary: #1a0f3d;
+  --color-primary: #7c4dff;
+  --color-primary-hover: #8f66ff;
+  --color-on-primary: #ffffff;
   --color-primary-soft: #352a66;
-  --color-accent: #9b7cff;
-  --color-on-accent: #1a0f3d;
+  --color-accent: #7c4dff;
+  --color-on-accent: #ffffff;
   --color-accent-soft: #352a66;
   --color-accent-ink: #c9b9ff;
+  --color-nav-on: #5b9bff;
+  --color-nav-on-soft: #1c2f57;
+  --color-nav-on-ink: #b8d2ff;
   --color-focus: #c9b9ff;
   --color-meter: #c9b9ff;
-  --color-companion: #9b7cff;
+  --color-companion: #7c4dff;
 
   --color-success: #5fe0a0;
   --color-success-soft: #173a30;

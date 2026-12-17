@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { Buddy } from "@/components/buddy/Buddy";
 import { buttonClasses } from "@/components/ui/Button";
@@ -11,6 +12,7 @@ import { CheckIn } from "@/components/home/CheckIn";
 import type { Mood } from "@/components/home/moods";
 import { HomeHero } from "@/components/home/HomeHero";
 import { useLocale } from "@/hooks/useLocale";
+import { useAccount } from "@/lib/account";
 import { cx } from "@/lib/cx";
 import { prices, report, scenarios } from "@/lib/mock/data";
 
@@ -27,6 +29,10 @@ const band = "relative overflow-hidden rounded-[32px] border-2 border-line px-6 
 
 export function LandingPage() {
   const [mood, setMood] = useState<Mood>("okay");
+  // Already signed in: skip the marketing page and open the course.
+  const { signedIn } = useAccount();
+  const router = useRouter();
+  useEffect(() => { if (signedIn) router.replace("/course"); }, [signedIn, router]);
   return (
     <div id="top" className="min-h-dvh bg-bg pb-10">
       <TopBar />
@@ -323,7 +329,7 @@ function ProductBand() {
 
         <div data-ui className="rounded-[28px] border-2 border-line bg-surface p-5 shadow-[0_6px_0_var(--color-line)] md:p-7">
           <div className="flex items-center gap-5">
-            <Ring value={report.overall / 100} size={112} stroke={14} track="var(--color-surface-2)" fill="#997cf0">
+            <Ring value={report.overall / 100} size={112} stroke={14} track="var(--color-surface-2)" fill="#6a3fd8">
               <span className="block font-display text-[40px] leading-none font-extrabold tabular-nums">{report.overall}</span>
               <span className="text-[13px] font-bold text-ink-muted">of 100</span>
             </Ring>

@@ -1,7 +1,7 @@
 import type { ButtonHTMLAttributes } from "react";
 import { cx } from "@/lib/cx";
 
-export type ButtonVariant = "primary" | "secondary" | "soft" | "ghost" | "danger";
+export type ButtonVariant = "primary" | "secondary" | "soft" | "ghost" | "danger" | "success" | "wrong";
 export type ButtonSize = "md" | "lg" | "xl";
 
 /*
@@ -14,11 +14,14 @@ const base =
   "disabled:cursor-not-allowed disabled:opacity-50 disabled:active:translate-y-0";
 
 const variants: Record<ButtonVariant, string> = {
-  primary: "bg-primary text-on-primary hover:bg-primary-hover shadow-[0_4px_0_#7559d6]",
+  primary: "bg-primary text-on-primary hover:bg-primary-hover shadow-[0_4px_0_#4a24a6]",
   secondary: "border-2 border-line bg-surface text-ink hover:bg-surface-2 shadow-[0_4px_0_var(--color-line)]",
   soft: "border-2 border-line bg-primary-soft text-accent-ink hover:bg-surface-2 shadow-[0_4px_0_var(--color-line)]",
   ghost: "bg-transparent text-ink-muted hover:bg-surface-2 hover:text-ink",
   danger: "border-2 border-line bg-surface text-danger hover:bg-danger-soft shadow-[0_4px_0_var(--color-line)]",
+  // Continue after an answer: the lesson bar's green or red, filled.
+  success: "bg-success text-surface hover:brightness-110 shadow-[0_4px_0_color-mix(in_srgb,var(--color-success)_65%,black)]",
+  wrong: "bg-danger text-surface hover:brightness-110 shadow-[0_4px_0_color-mix(in_srgb,var(--color-danger)_65%,black)]",
 };
 
 const sizes: Record<ButtonSize, string> = {

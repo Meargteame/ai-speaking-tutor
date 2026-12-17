@@ -4,15 +4,18 @@ import Link from "next/link";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import { useAccount } from "@/lib/account";
-import { usePremium } from "@/lib/premium";
 import { authClient } from "@/lib/auth-client";
 import { TabBar, pageClass, type NavKey } from "@/components/layout/AppNav";
 import { Buddy, type BuddyKind, type BuddyMood } from "@/components/buddy/Buddy";
+import { Cast, type CastMood } from "@/components/buddy/Cast";
 import { useCourse } from "@/lib/progressStore";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { speak } from "@/lib/speak";
+import { speakAs } from "@/lib/speak";
+import { pauseSpeaking, useSpeakingPause } from "@/lib/speakingPause";
+import { useOnline } from "@/lib/online";
+import { Button } from "@/components/ui/Button";
 
 export const panel = "rounded-[24px] border-2 border-line bg-surface p-6 shadow-[0_4px_0_var(--color-line)]";
 
@@ -34,7 +37,7 @@ export function Avatar({ size = 36 }: { size?: number }) {
   );
 }
 
-const itemClass = (on: boolean) => cx("flex h-14 w-full items-center gap-3 rounded-2xl border-2 px-3 text-left text-[16px] font-bold tracking-[0.01em] transition-colors", on ? "border-primary bg-primary-soft text-accent-ink" : "border-transparent text-ink-muted hover:bg-surface-2");
+const itemClass = (on: boolean) => cx("flex h-14 w-full items-center gap-3 rounded-2xl border-2 px-3 text-left text-[16px] font-extrabold uppercase tracking-[0.06em] transition-colors", on ? "border-nav-on bg-nav-on-soft text-nav-on-ink" : "border-transparent text-ink-muted hover:bg-surface-2");
 
 /** "More": a small menu with Settings and the other rarely used places. */
 function MoreMenu({ current }: { current: NavKey }) {
@@ -79,7 +82,7 @@ function MoreMenu({ current }: { current: NavKey }) {
 function Sidebar({ current }: { current: NavKey }) {
   return (
     <aside aria-label="Main" className="sticky top-0 hidden h-dvh shrink-0 flex-col border-r border-line px-4 py-6 lg:flex" style={{ width: 240 }}>
-      <Link href="/" className="mb-6 flex items-center gap-1.5 whitespace-nowrap px-2">
+      <Link href="/course" className="mb-6 flex items-center gap-1.5 whitespace-nowrap px-2">
         <Buddy kind="maya" blink={false} className="w-10" />
         <span className="font-display text-2xl text-accent-ink">Talkly</span>
       </Link>
@@ -96,17 +99,11 @@ function Sidebar({ current }: { current: NavKey }) {
   );
 }
 
-/** Bottom of the sidebar: who is signed in, or an invitation to save progress. */
+/** Bottom of the sidebar, for guests only: an invitation to save progress. Signed-in learners reach their account via Profile. */
 function AccountCard() {
-  const { signedIn, name, pending } = useAccount();
-  const premium = usePremium();
-  if (pending) return null;
-  return signedIn ? (
-    <Link href="/profile" className="mt-auto flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
-      <ClayIcon name="profile" size={40} />
-      <span className="min-w-0 text-[14px]"><span className="block truncate">{name}</span>{premium ? <span className="inline-flex items-center gap-1 rounded-full bg-warning-soft px-2 py-0.5 text-xs font-bold text-warning">★ Premium</span> : <span className="text-accent-ink">Progress saved</span>}</span>
-    </Link>
-  ) : (
+  const { signedIn, pending } = useAccount();
+  if (pending || signedIn) return null;
+  return (
     <Link href="/sign-up" className="mt-auto flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
       <Buddy kind="sunny" mood="talk" className="w-12 shrink-0" />
       <span className="text-[14px]"><span className="block">Learning as a guest</span><span className="text-accent-ink">Create a free account</span></span>
@@ -117,10 +114,10 @@ function AccountCard() {
 /** Phone top bar: logo, a streak flame and today's minutes, and your avatar. */
 function PhoneTop() {
   const { today } = useCourse();
-  const pill = "inline-flex h-11 items-center gap-1.5 rounded-2xl border-2 border-line bg-surface pr-3 pl-1.5 font-display text-lg shadow-[0_3px_0_var(--color-line)]";
+  const pill = "inline-flex h-11 items-center gap-1.5 rounded-2xl border-2 border-line bg-surface pr-3 pl-1.5 font-display text-lg font-extrabold tracking-[0.04em] shadow-[0_3px_0_var(--color-line)]";
   return (
     <header className={cx(pageClass, "flex items-center justify-between gap-2 pt-[calc(var(--safe-top)+0.75rem)]")}>
-      <Link href="/" className="flex items-center gap-1 whitespace-nowrap">
+      <Link href="/course" className="flex items-center gap-1 whitespace-nowrap">
         <Buddy kind="maya" blink={false} className="w-10" />
         <span className="hidden font-display text-2xl text-accent-ink min-[430px]:inline">Talkly</span>
       </Link>
@@ -134,11 +131,11 @@ function PhoneTop() {
 }
 
 /** Maya (or a friend) says something. A speech bubble beside a small mascot. */
-export function Coach({ say, kind = "maya", mood = "smile", pose = "wave", tone = "var(--color-surface)" }: { say: ReactNode; kind?: BuddyKind; mood?: BuddyMood; pose?: "wave" | "cheer" | "rest"; tone?: string }) {
+export function Coach({ say, kind = "maya", mood = "talk", tone = "var(--color-surface)" }: { say: ReactNode; kind?: BuddyKind; mood?: CastMood; tone?: string }) {
   return (
     <div className="flex items-end gap-3">
-      <Buddy kind={kind} mood={mood} pose={pose} className="w-20 shrink-0 sm:w-24" />
-      <div className="relative mb-3 rounded-[22px] border-2 border-line px-5 py-3 font-display text-xl leading-snug shadow-[0_4px_0_var(--color-line)] sm:text-2xl" style={{ background: tone }}>
+      <Cast kind={kind} mood={mood} className="w-20 shrink-0 sm:w-24" />
+      <div className="relative mb-3 rounded-[22px] border-2 border-line px-5 py-3 font-display text-xl leading-snug text-balance shadow-[0_4px_0_var(--color-line)] sm:text-2xl" style={{ background: tone }}>
         {say}
         <span aria-hidden="true" className="absolute bottom-4 -left-2.5 size-4 rotate-45 border-b-2 border-l-2 border-line" style={{ background: tone }} />
       </div>
@@ -153,9 +150,9 @@ export function AppPage({ current, children, rail, wide }: { current: NavKey; ch
       <Sidebar current={current} />
       <div className="flex min-w-0 flex-1 flex-col">
         <div className="lg:hidden"><PhoneTop /></div>
-        <div className="flex flex-1 justify-center gap-8 px-5 pt-6 pb-10 lg:px-10 lg:pt-8">
+        <div className="flex flex-1 justify-center gap-6 px-5 pt-6 pb-10 md:px-8 lg:pt-8 xl:gap-8 xl:px-10">
           <main className="min-w-0 w-full" style={{ maxWidth: wide ? 1000 : 600 }}>{children}</main>
-          {rail && <aside aria-label="Your day" className="sticky top-8 hidden shrink-0 self-start xl:block" style={{ width: 320 }}>{rail}</aside>}
+          {rail && <aside aria-label="Your day" className="sticky top-8 hidden w-[300px] shrink-0 self-start min-[1120px]:block xl:w-[320px]">{rail}</aside>}
         </div>
         <TabBar current={current} />
       </div>
@@ -180,8 +177,8 @@ export function PageTitle({ eyebrow, title, note, action }: { eyebrow?: string; 
 export function Banner({ title, note, kind = "maya", mood = "smile", pose = "wave", action }: { title: string; note?: string; kind?: BuddyKind; mood?: BuddyMood; pose?: "wave" | "cheer" | "rest"; action?: ReactNode }) {
   return (
     <section className="relative min-h-32 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-7 py-6 pr-36 sm:pr-48">
-      <div className="absolute -right-3 -bottom-4 w-32 sm:w-40">
-        <Buddy kind={kind} mood={mood} pose={pose} className="w-full" />
+      <div aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-7 w-32 sm:w-40">
+        <Buddy kind={kind} mood={mood} pose={pose} look="flat" className="w-full" />
       </div>
       <h1 className="font-display text-4xl leading-tight text-balance">{title}</h1>
       {note && <p className="mt-1 max-w-[34rem] text-lg opacity-90">{note}</p>}
@@ -191,17 +188,52 @@ export function Banner({ title, note, kind = "maya", mood = "smile", pose = "wav
 }
 
 /** Normal and slow audio for a phrase (browser voice). */
-export function AudioButtons({ text, className }: { text: string; className?: string }) {
+/** `icons`: just the icons, where space is short. */
+export function AudioButtons({ text, who = "maya", className, icons }: { text: string; who?: BuddyKind; className?: string; icons?: boolean }) {
+  const label = icons ? "sr-only" : undefined;
   const b = "inline-flex h-10 items-center gap-1.5 rounded-xl border-2 border-line bg-surface px-3.5 text-[15px] font-bold text-accent-ink shadow-[0_3px_0_var(--color-line)] transition-[transform,box-shadow] duration-fast hover:bg-primary-soft active:translate-y-[3px] active:shadow-none";
   return (
     <span className={cx("inline-flex gap-2", className)}>
-      <button type="button" onClick={() => speak(text)} className={b}>
-        <Icon name="play" size={16} /> Listen
+      <button type="button" onClick={() => speakAs(who, text)} className={b}>
+        <Icon name="play" size={16} /> <span className={label}>Listen</span>
       </button>
-      <button type="button" onClick={() => speak(text, true)} className={b}>
-        <Icon name="speed" size={16} /> Slow
+      <button type="button" onClick={() => speakAs(who, text, true)} className={b}>
+        <Icon name="speed" size={16} /> <span className={label}>Slow</span>
       </button>
     </span>
+  );
+}
+
+/** "Can't speak now": turns speaking off for an hour on this device (see speakingPause.ts). */
+export function CantSpeakButton({ onPaused, disabled, label = "Can’t speak now", className }: { onPaused?: () => void; disabled?: boolean; label?: string; className?: string }) {
+  return (
+    <Button variant="ghost" size="lg" className={className} disabled={disabled} onClick={() => { pauseSpeaking(); onPaused?.(); }}>
+      {label}
+    </Button>
+  );
+}
+
+/** Shown in place of the microphone while speaking is paused, or while the device is offline. */
+export function SpeakingPaused({ note, className }: { note?: string; className?: string }) {
+  const { paused, untilLabel, resume } = useSpeakingPause();
+  const online = useOnline();
+  if (!paused && !online) {
+    return (
+      <div role="status" className={cx("rounded-2xl bg-surface-2 px-4 py-3 text-left", className)}>
+        <p className="font-bold">You’re offline</p>
+        {note && <p className="text-ink-muted">{note}</p>}
+        <p className="mt-1 text-[15px] text-ink-muted">Checking your speech needs the internet. The microphone comes back when you reconnect.</p>
+      </div>
+    );
+  }
+  return (
+    <div role="status" className={cx("rounded-2xl bg-surface-2 px-4 py-3 text-left", className)}>
+      <p className="font-bold">Speaking is paused until {untilLabel}</p>
+      {note && <p className="text-ink-muted">{note}</p>}
+      <button type="button" onClick={resume} className="mt-1 inline-flex min-h-11 items-center gap-1.5 text-[15px] font-bold text-accent-ink hover:underline">
+        <Icon name="mic" size={16} /> Turn speaking back on
+      </button>
+    </div>
   );
 }
 

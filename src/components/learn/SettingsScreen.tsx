@@ -13,11 +13,14 @@ import { usePremium } from "@/lib/premium";
 import { authClient } from "@/lib/auth-client";
 import { forgetAll, forgetFact, useFacts } from "@/lib/memory";
 import { resetProgress, setPaused, setPrefs, useSaved } from "@/lib/progressStore";
+import { changeReminderHour, hourLabel, turnOffReminders, turnOnReminders, useHourNow, useReminder, type ReminderState } from "@/lib/reminders";
+import { ReminderHourSelect } from "./gates";
 import { AppPage, Banner, panel } from "./ui";
 
 const sections = [
   ["account", "Account"],
   ["learning", "Learning"],
+  ["reminders", "Reminders"],
   ["sound", "Sound"],
   ["appearance", "Appearance"],
   ["progress", "Progress"],
@@ -35,9 +38,9 @@ function Row({ label, hint, children, stack }: { label: string; hint?: string; c
   );
 }
 
-function Switch({ on, onChange, label }: { on: boolean; onChange: (v: boolean) => void; label: string }) {
+function Switch({ on, onChange, label, disabled }: { on: boolean; onChange: (v: boolean) => void; label: string; disabled?: boolean }) {
   return (
-    <button type="button" role="switch" aria-checked={on} aria-label={label} onClick={() => onChange(!on)} className={cx("relative shrink-0 rounded-full transition-colors", on ? "bg-primary" : "bg-control")} style={{ width: 56, height: 32 }}>
+    <button type="button" role="switch" aria-checked={on} aria-label={label} disabled={disabled} onClick={() => onChange(!on)} className={cx("relative shrink-0 rounded-full transition-colors disabled:opacity-60", on ? "bg-primary" : "bg-control")} style={{ width: 56, height: 32 }}>
       <span className="absolute top-1 rounded-full bg-surface transition-[left]" style={{ left: on ? 32 : 4, width: 24, height: 24 }} />
     </button>
   );
@@ -65,6 +68,57 @@ function Chips<T extends string | number>({ value, options, onChange, label }: {
 }
 
 const field = "h-12 rounded-xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary";
+
+/** The daily reminder on this device: on or off, and when. */
+function ReminderRows({ signedIn }: { signedIn: boolean }) {
+  const { state } = useReminder();
+  const hourNow = useHourNow();
+  const [picked, setPicked] = useState<number | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [note, setNote] = useState<string | null>(null);
+
+  if (state.status === "unknown") return <p className="text-ink-muted">Loading…</p>;
+  const cannot: Partial<Record<ReminderState["status"], { hint: string; action: ReactNode }>> = {
+    install: { hint: "On iPhone and iPad, reminders work once Talkly is on your Home Screen.", action: <Link href="/install" className={buttonClasses("secondary", "lg")}>Show me how</Link> },
+    blocked: { hint: "Notifications are blocked for Talkly. Allow them in your browser’s site settings, then come back here.", action: <span className="text-ink-muted">Blocked</span> },
+    unsupported: { hint: "This browser can’t show reminders. Chrome, Edge, Firefox and Safari can.", action: <span className="text-ink-muted">Not available</span> },
+    unavailable: { hint: "Reminders aren’t set up on this server yet.", action: <span className="text-ink-muted">Not available</span> },
+  };
+  const cant = cannot[state.status];
+  if (cant) return <Row label="Daily reminder" hint={cant.hint}>{cant.action}</Row>;
+
+  const on = state.status === "on";
+  const hour = on ? state.hour : (picked ?? hourNow ?? 19);
+  const run = async (work: () => Promise<string | null>) => {
+    setBusy(true);
+    setNote(null);
+    setNote(await work());
+    setBusy(false);
+  };
+  const toggle = (next: boolean) => run(async () => {
+    if (!next) { await turnOffReminders(); return null; }
+    const result = await turnOnReminders(hour);
+    if (result === "dismissed") return "Reminders need your OK to show notifications.";
+    if (result === "failed") return "Couldn’t turn reminders on just now. Try again.";
+    return null; // on, or blocked (the row above explains)
+  });
+  const pickHour = (h: number) => {
+    if (!on) { setPicked(h); return; }
+    void run(async () => ((await changeReminderHour(h)) ? null : "Couldn’t change the time just now. Try again."));
+  };
+
+  return (
+    <>
+      <Row label="Daily reminder" hint={on ? `Around ${hourLabel(hour)}, only on days you haven’t practised yet.` : "One notification a day at the time you pick, only if you haven’t practised yet."}>
+        <Switch on={on} disabled={busy} onChange={(v) => { void toggle(v); }} label="Daily reminder" />
+      </Row>
+      <Row label="Time" hint={signedIn ? "Set on each device. With reminders on more than one, you still get one a day." : undefined}>
+        <ReminderHourSelect value={hour} onChange={pickHour} disabled={busy} />
+      </Row>
+      {note && <p role="status" className="pt-4 text-ink-muted">{note}</p>}
+    </>
+  );
+}
 
 export function SettingsScreen() {
   const themePref = useThemePreference();
@@ -123,6 +177,11 @@ export function SettingsScreen() {
             </Row>
             <Row label="Pause my streak" hint="Away or unwell? While this is on, missed days never break your streak."><Switch on={saved.paused} onChange={setPaused} label="Pause my streak" /></Row>
             <Row label="Show my streak" hint="Turn it off if streaks add pressure. Your daily goal stays."><Switch on={saved.showStreak} onChange={(v) => setPrefs({ showStreak: v })} label="Show my streak" /></Row>
+          </section>
+
+          <section id="reminders" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-reminders">
+            <h2 id="h-reminders" className="mb-4 font-display text-2xl">Reminders</h2>
+            <ReminderRows signedIn={signedIn} />
           </section>
 
           <section id="sound" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-sound">

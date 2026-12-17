@@ -9,8 +9,10 @@ import { cx } from "@/lib/cx";
 import { intervalLabels } from "@/lib/mock/course";
 import { dueCards, finishReview, removeCard, reviewCard, useSaved, useToday, type Card } from "@/lib/progressStore";
 import { listenMessage, scoreSpeech, useCanListen, useListen } from "@/lib/listen";
+import { useOnline } from "@/lib/online";
+import { useSpeakingPause } from "@/lib/speakingPause";
 import { sfx } from "@/lib/sfx";
-import { AppPage, AudioButtons, Banner, Chip, panel } from "./ui";
+import { AppPage, AudioButtons, Banner, CantSpeakButton, Chip, SpeakingPaused, panel } from "./ui";
 
 /** Daily spaced repetition: a correct answer pushes a phrase further out, a miss brings it back tomorrow. */
 export function ReviewScreen() {
@@ -33,9 +35,8 @@ export function ReviewScreen() {
 
   const rate = (ok: boolean) => {
     if (!deck || !p) return;
-    reviewCard(p.es, ok);
-    const stage = ok ? Math.min(intervalLabels.length - 1, p.stage + 1) : 0;
-    const nextLog = [...log, { es: p.es, ok, next: ok ? `in ${intervalLabels[stage]}` : "tomorrow" }];
+    const card = reviewCard(p.es, ok);
+    const nextLog = [...log, { es: p.es, ok, next: !card || card.stage === 0 ? "tomorrow" : `in ${intervalLabels[card.stage]}` }];
     setLog(nextLog);
     setShow(false);
     setI(i + 1);
@@ -101,7 +102,7 @@ export function ReviewScreen() {
               </li>
             ))}
           </ol>
-          <p className="mt-3 text-ink-muted">A correct answer moves a phrase to the next gap. A mistake brings it back tomorrow.</p>
+          <p className="mt-3 text-ink-muted">A correct answer moves a phrase to the next gap. A mistake brings it back tomorrow. If you had known it for 2 months or more, getting it right then puts it two steps back, not at the start.</p>
           {log.length > 0 && (
             <ul className="mt-4 grid gap-1.5 border-t border-line pt-4">
               {log.map((l, k) => (
@@ -123,7 +124,10 @@ const FROM: Record<string, string> = { fix: "From free talk", star: "Starred tra
 
 function ReviewCard({ p, show, onShow, onRate, onRemove }: { p: Card; show: boolean; onShow: () => void; onRate: (ok: boolean) => void; onRemove: () => void }) {
   const canListen = useCanListen();
-  const { listen, listening } = useListen();
+  const { listen, stop, listening, checking } = useListen();
+  const { paused } = useSpeakingPause();
+  const online = useOnline();
+  const mic = canListen && !paused && online;
   const [heard, setHeard] = useState<{ score: number; text: string } | null>(null);
   const [problem, setProblem] = useState<string | null>(null);
   const say = async () => {
@@ -157,8 +161,12 @@ function ReviewCard({ p, show, onShow, onRate, onRemove }: { p: Card; show: bool
       <div className="mt-4 flex flex-wrap justify-center gap-3">
         {!show ? (
           <>
-            {canListen && <Button size="xl" onClick={() => { void say(); }} disabled={listening}><Icon name="mic" size={20} /> {listening ? "Listening…" : "Say it"}</Button>}
-            <Button variant={canListen ? "secondary" : "primary"} size="xl" onClick={onShow}>Show the answer</Button>
+            {mic && (
+              <Button size="xl" onClick={() => { if (listening) stop(); else void say(); }} disabled={checking} aria-label={listening ? "Stop listening" : undefined}>
+                <Icon name={listening ? "stop" : "mic"} size={20} /> {listening ? "Listening…" : checking ? "Checking…" : "Say it"}
+              </Button>
+            )}
+            <Button variant={mic ? "secondary" : "primary"} size="xl" onClick={onShow} disabled={listening || checking}>Show the answer</Button>
           </>
         ) : heard && heard.score >= 80 ? (
           <Button size="xl" onClick={() => onRate(true)}>Next</Button>
@@ -169,6 +177,8 @@ function ReviewCard({ p, show, onShow, onRate, onRemove }: { p: Card; show: bool
           </>
         )}
       </div>
+      {!show && mic && <div className="mt-2"><CantSpeakButton disabled={listening || checking} /></div>}
+      {!show && (paused || !online) && <SpeakingPaused className="mx-auto mt-4 max-w-md" note="Say it in your head, then check the answer." />}
       {p.source && p.source !== "lesson" && <button type="button" onClick={onRemove} className="mt-4 text-sm text-ink-muted underline hover:text-ink">Remove from review</button>}
     </section>
   );

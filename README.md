@@ -4,13 +4,15 @@ Talkly, an AI speaking tutor. **V1** teaches Spanish to English speakers,
 level A1: three units of 4–5 lessons, each unit ending in a spoken
 checkpoint. Mobile-first, responsive on desktop, installable as a PWA.
 
-What's real in V1: lessons with five practice types (choose the
-translation, complete the sentence, listen and choose, match pairs, repeat
-after the tutor), speech recognition with the browser's own recogniser,
-spaced review (missed phrases come back tomorrow, known ones later), streak
-and daily goal, an English → Spanish translator, accounts, guest limits
-(2 lessons) and the install prompt. Screens outside V1 (`/conversation`,
-`/paywall`, `/report`, `/welcome`, `/level-test`) are still mock data.
+What's real in V1: lessons that teach six phrases purely through practice,
+from easy to hard (choose, listen, match, fill the gap, tap
+what you hear, write the sentence), bring the
+missed ones back at the end, then have the learner say the last sentence out
+loud; speech recognition with the browser's own recogniser, spaced review
+(missed phrases come back tomorrow, known ones later), streak and daily goal,
+an English → Spanish translator, accounts, guest limits (2 lessons) and the
+install prompt. Screens outside V1 (`/conversation`, `/paywall`, `/report`,
+`/welcome`, `/level-test`) are still mock data.
 
 ## Run it
 
@@ -27,6 +29,21 @@ npm run dev          # http://localhost:3000
 3. The translator calls Claude: set `ANTHROPIC_API_KEY` in `.env` (or run
    `ant auth login` on your own machine). Without it, everything else works
    and the translator says it isn't set up.
+4. Google sign-in (optional): set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`
+   in `.env`. Without them, the "Continue with Google" button is hidden.
+
+**Google sign-in:** in Google Cloud Console → APIs & Services → Credentials,
+create an *OAuth client ID* of type *Web application*. Add these:
+
+- Authorized JavaScript origins: `http://localhost:3000` and your live site
+  (e.g. `https://ai-speaking-tutor-ten.vercel.app`).
+- Authorized redirect URIs: `http://localhost:3000/api/auth/callback/google`
+  and `https://<your live site>/api/auth/callback/google`.
+
+Put the client ID and secret in `.env`, and in Vercel's environment variables
+for the live site (where `BETTER_AUTH_URL` must be the live address). Google
+won't redirect to a phone's network address (`192.168.x.x`), so test Google
+sign-in on `localhost` or the live site.
 
 Speech recognition works best in Chrome and Edge, and needs an internet
 connection there. Where the browser can't listen (Firefox), lessons let you
@@ -68,7 +85,7 @@ the end of each unit, spaced-repetition review). Everything is mock data.
 | Landing | `/` | Hero, feelings check-in, features, plans, FAQ |
 | Onboarding | `/onboarding` | Language, goal, level, placement, mic check, daily habit, install |
 | Course | `/course` | The lesson path, stats panels, daily goals |
-| Lesson | `/lesson` | Warm-up, learn, practise (6 exercise types), speak, wrap-up |
+| Lesson | `/lesson` | Warm-up, practise (10–15 exercises that also teach the new phrases, missed ones again at the end), speak, wrap-up |
 | Checkpoint | `/checkpoint` | Role-play with the waiter, tasks, three outcomes, report |
 | Review | `/review` | Daily spaced repetition |
 | Progress | `/progress` | Minutes, pronunciation trend, can-do goals, certificate |

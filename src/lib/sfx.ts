@@ -27,10 +27,19 @@ function tone(freq: number, start: number, dur: number, type: OscillatorType = "
 }
 
 export const sfx = {
-  /** A right answer: one bright note. */
-  right: () => { tone(784, 0, 0.14); tone(1175, 0.09, 0.2); },
-  /** A miss: a soft low note, never harsh. */
-  miss: () => tone(262, 0, 0.22, "triangle", 0.1),
+  /** A right answer: a fast upward sparkle that lands on a ringing high note. */
+  right: () => {
+    [784, 988, 1175].forEach((f, i) => tone(f, i * 0.055, 0.12, "triangle", 0.13));
+    tone(1568, 0.165, 0.45, "triangle", 0.15);
+    tone(3136, 0.165, 0.3, "sine", 0.04); // an octave up, for the bell-like shine
+    tone(2349, 0.24, 0.35, "sine", 0.05);
+  },
+  /** A miss: two falling "uh-oh" notes, high and loud enough for laptop and phone speakers. */
+  miss: () => {
+    tone(440, 0, 0.18, "triangle", 0.28);
+    tone(311, 0.15, 0.38, "triangle", 0.3);
+    tone(622, 0.15, 0.25, "sine", 0.08); // an octave up, so small speakers carry it
+  },
   /** Lesson done: a quick rising run. */
   win: () => { [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.1, 0.22)); },
   /** Checkpoint passed: a longer fanfare. */

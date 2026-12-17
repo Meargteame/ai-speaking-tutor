@@ -102,6 +102,8 @@ const paths = {
       <path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5" />
     </>
   ),
+  /** An open book: two pages meeting at the spine. */
+  book: <path d="M12 7v13M12 7c-1.8-1.6-4.6-2.2-8.5-2v12.5c3.9-.2 6.7.4 8.5 2.5 1.8-2.1 4.6-2.7 8.5-2.5V5c-3.9-.2-6.7.4-8.5 2z" />,
 } as const;
 
 export type IconName = keyof typeof paths;

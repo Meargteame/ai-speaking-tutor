@@ -1,8 +1,10 @@
 "use client";
 
+import type { CSSProperties } from "react";
+import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
-import { Buddy, type BuddyKind } from "@/components/buddy/Buddy";
+import { useEffect, useId, useRef, useState } from "react";
+import { Cast, castMoods, type CastMood } from "@/components/buddy/Cast";
 import { buttonClasses } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon, type IconName } from "@/components/ui/Icon";
@@ -16,10 +18,15 @@ import { InstallCard } from "./gates";
 import { AppPage, panel } from "./ui";
 
 const WELCOME_KEY = "talkly:welcome-dismissed";
-const unitColour =["#997cf0", "#14816e", "#cf4a22", "#7a45e8", "#c93358"];
-const unitShadow = ["#7559d6", "#0c5a4c", "#8f2f10", "#4f27b0", "#8f1f3c"];
+const unitColour =["#6a3fd8", "#14816e", "#cf4a22", "#7a45e8", "#c93358"];
+/** Illustrations for each unit banner, drawn with Gemini and cut out to a transparent background. */
+const unitArt: Record<number, { src: string; w: number; h: number }> = {
+  1: { src: "/illustrations/unit-1-3d-clean.png", w: 604, h: 300 },
+  2: { src: "/illustrations/unit-2-3d-clean.png", w: 433, h: 300 },
+  3: { src: "/illustrations/unit-3-3d-clean.png", w: 519, h: 300 },
+};
+const unitShadow = ["#4a24a6", "#0c5a4c", "#8f2f10", "#4f27b0", "#8f1f3c"];
 const wiggle = [0, -38, -58, -38, 0, 38, 58, 38];
-const friends: BuddyKind[] = ["maya", "pip", "sunny", "momo"];
 const glyphs: IconName[] = ["sparkle", "mic", "chat", "hint"];
 
 type NodeState = "done" | "current" | "todo" | "locked";
@@ -38,7 +45,7 @@ export function CourseScreen() {
   return (
     <AppPage current="learn" rail={<Rail />}>
       {!onboarded && !welcomeHidden && ordered.length > 0 && (
-        <section className="relative mb-8 flex flex-wrap items-center gap-4 rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-5 py-3 pr-14">
+        <section className="relative mb-8 flex flex-wrap items-center gap-4 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-5 pr-36 sm:pr-44">
           <button
             type="button"
             aria-label="Dismiss"
@@ -47,7 +54,7 @@ export function CourseScreen() {
           >
             <Icon name="close" size={18} />
           </button>
-          <Buddy kind="maya" mood="talk" pose="wave" className="w-20 shrink-0" />
+          <div aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-7 w-32 sm:w-36"><Cast kind="maya" mood="talk" className="w-full" /></div>
           <div className="min-w-[12rem] flex-1">
             <h2 className="font-display text-2xl leading-tight">Let’s set up your course</h2>
             <p className="mt-1 text-[15px] opacity-90">Tell Maya your goal and time. About 2 minutes.</p>
@@ -56,8 +63,8 @@ export function CourseScreen() {
         </section>
       )}
       {guestOut && (
-        <section className="mb-8 flex flex-wrap items-center gap-4 rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-5 py-4">
-          <Buddy kind="maya" mood="grin" pose="wave" className="w-24 shrink-0" />
+        <section className="relative mb-8 flex flex-wrap items-center gap-4 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-5 pr-36 sm:pr-44">
+          <div aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-7 w-32 sm:w-36"><Cast kind="maya" mood="happy" className="w-full" /></div>
           <div className="min-w-[12rem] flex-1">
             <h2 className="font-display text-3xl leading-tight">Keep your progress</h2>
             <p className="mt-1">You’ve used your {GUEST_LESSON_LIMIT} free lessons. Create a free account to carry on.</p>
@@ -67,7 +74,7 @@ export function CourseScreen() {
       )}
       {ordered.length === 0 && (
         <section className="mb-8 rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-8 text-center">
-          <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="mx-auto w-40" />
+          <Cast kind="maya" mood="cheer" className="mx-auto w-40" />
           <h2 className="mt-3 font-display text-4xl text-balance">You finished level A1!</h2>
           <p className="mx-auto mt-2 max-w-[30rem] text-lg">Every unit is done. Look back at everything you can now do, or keep your phrases fresh with a review.</p>
           <div className="mt-5 flex flex-wrap justify-center gap-3">
@@ -104,14 +111,21 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
   const state = (k: number): NodeState => (locked ? "locked" : k === u.lessonsDone ? "current" : k < u.lessonsDone ? "done" : "todo");
   return (
     <section aria-labelledby={`u${u.id}`}>
-      <header className="sticky top-3 z-10 flex items-center justify-between gap-4 rounded-2xl px-5 py-4 text-[#ffffff]" style={{ background: unitColour[i], boxShadow: `0 4px 0 ${unitShadow[i]}` }}>
-        <div className="min-w-0">
-          <p className="flex items-center gap-2 text-[13px] uppercase tracking-[0.06em] opacity-95"><Icon name="back" size={16} /> {course.level} · Unit {u.id}</p>
-          <h2 id={`u${u.id}`} className="mt-0.5 truncate font-display text-2xl">{u.title}</h2>
-        </div>
-        <Link href="/review" aria-label="Phrasebook" className="flex h-12 shrink-0 items-center gap-2.5 rounded-xl border px-3 sm:px-4 text-[14px] uppercase tracking-[0.06em]" style={{ borderColor: "rgb(255 255 255 / 0.45)", boxShadow: "0 3px 0 rgb(0 0 0 / 0.22)" }}>
-          <ClayIcon name="book" size={32} /> <span className="hidden sm:inline">Phrasebook</span>
+      {/* Unit banner: label and title on the left. On wider screens the guidebook sits top right, and the unit's
+          illustration peeks up from the bottom edge below it, cut off at about half height. */}
+      <header
+        className={cx("sticky top-3 z-10 overflow-hidden rounded-2xl px-5 pt-4 pb-5 text-[#ffffff]", unitArt[u.id] && "sm:min-h-[176px] sm:pr-[var(--art-pr)]")}
+        style={{ background: unitColour[i], boxShadow: `0 4px 0 ${unitShadow[i]}`, ...(unitArt[u.id] && { "--art-pr": `${Math.round((unitArt[u.id].w * 184) / unitArt[u.id].h) + 32}px` }) } as CSSProperties}
+      >
+        <p className="flex items-center gap-2 font-display text-[15px] font-extrabold uppercase tracking-[0.05em] opacity-90"><Icon name="back" size={16} strokeWidth={2.75} /> {course.level} · Unit {u.id}</p>
+        <h2 id={`u${u.id}`} className="mt-0.5 font-display text-2xl leading-tight text-balance">{u.title}</h2>
+        {/* Outlined pressable button: the header's own colour inside a darker outline in the unit's shade, with a thicker bottom edge as the ledge. Pressing collapses the ledge and drops the button by the same amount. */}
+        <Link href={`/guide/${u.id}`} aria-label={`Unit ${u.id} guidebook`} className={cx("mt-3 inline-flex h-11 items-center gap-2 rounded-2xl border-2 border-b-[5px] px-3 font-display text-[16px] font-extrabold uppercase tracking-[0.04em] transition-[transform,background-color,border-width] duration-100 hover:bg-[rgb(255_255_255/0.1)] active:translate-y-[3px] active:border-b-2 sm:px-4", unitArt[u.id] && "sm:absolute sm:top-4 sm:right-5 sm:z-[1] sm:mt-0")} style={{ borderColor: unitShadow[i] }}>
+          <Icon name="book" size={22} strokeWidth={2.75} /> <span className="pt-0.5">Guidebook</span>
         </Link>
+        {unitArt[u.id] && (
+          <Image src={unitArt[u.id].src} alt="" width={unitArt[u.id].w} height={unitArt[u.id].h} priority={i === 0} className="pointer-events-none absolute right-5 -bottom-[78px] hidden h-[184px] w-auto select-none sm:block" />
+        )}
       </header>
 
       {locked && (
@@ -125,9 +139,9 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
             <li key={n.label} className="relative" style={{ transform: `translateX(${wiggle[k % wiggle.length]}px)` }}>
               <PathNode state={st} check={n.kind === "check"} label={n.label} index={k + 1} glyph={glyphs[k % glyphs.length]} preview={!locked && n.kind === "check"} colour={unitColour[i]} shade={unitShadow[i]} />
               {k % 4 === 2 && (
-                <div aria-hidden="true" className="pointer-events-none absolute top-1/2 hidden -translate-y-1/2 sm:block" style={{ [k % 8 < 4 ? "left" : "right"]: "calc(100% + 64px)", width: 112 }}>
-                  <span style={{ position: "absolute", left: "50%", bottom: -8, width: 120, height: 34, transform: "translateX(-50%)", borderRadius: "50%", background: "var(--color-surface-2)", boxShadow: "0 4px 0 var(--color-line)" }} />
-                  <div className="relative"><Buddy kind={friends[(i + k) % 4]} mood={locked ? "calm" : "smile"} pose={locked ? "rest" : "wave"} /></div>
+                <div className="absolute top-1/2 hidden -translate-y-1/2 sm:block" style={{ [k % 8 < 4 ? "left" : "right"]: "calc(100% + 56px)", width: 144 }}>
+                  <span aria-hidden="true" style={{ position: "absolute", left: "50%", bottom: -18, width: 124, height: 62, transform: "translateX(-50%)", borderRadius: "50%", background: "var(--color-surface-2)" }} />
+                  <MayaSpot locked={locked} />
                 </div>
               )}
             </li>
@@ -138,24 +152,32 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
   );
 }
 
+/** Lessons not opened yet (later in this unit, or in a locked unit) share this warm grey. */
+const lockedLook = { bg: "#e7e3da", sh: "#cfc9bb", fg: "#8a8479" };
+
 function PathNode({ state, check, label, index, glyph, preview, colour, shade }: { state: NodeState; check: boolean; label: string; index: number; glyph: IconName; preview: boolean; colour: string; shade: string }) {
   const look = {
     done: { bg: "#1a8f4c", sh: "#0f5f31", fg: "#ffffff" },
     current: { bg: colour, sh: shade, fg: "#ffffff" },
-    todo: { bg: `color-mix(in srgb, ${colour} 20%, var(--color-surface))`, sh: `color-mix(in srgb, ${colour} 38%, var(--color-surface))`, fg: colour },
-    locked: { bg: "#e7e3da", sh: "#cfc9bb", fg: "#8a8479" },
+    todo: lockedLook, // not reached yet: same grey as a locked unit's lessons
+    locked: lockedLook,
   }[state];
   const current = state === "current";
   const sr = `${check ? "" : `Lesson ${index}: `}${label}, ${state === "done" ? "completed" : current ? "start here" : preview ? "preview" : "locked"}`;
   const href = check ? "/checkpoint" : "/lesson";
 
   const disc = check ? (
-    <span className="grid place-items-center transition-transform active:translate-y-1" style={{ width: 92, height: 92, filter: current || preview ? "none" : state === "done" ? "grayscale(0.4) opacity(0.9)" : "grayscale(1) opacity(0.55)" }}>
+    <span className="grid place-items-center transition-transform duration-150 group-hover:translate-y-[2px] group-active:translate-y-1" style={{ width: 92, height: 92, filter: current || preview ? "none" : state === "done" ? "grayscale(0.4) opacity(0.9)" : "grayscale(1) opacity(0.55)" }}>
       <ClayIcon name="target" size={84} />
     </span>
   ) : (
-    <span className="grid place-items-center rounded-full transition-transform active:translate-y-1" style={{ width: 76, height: 76, background: look.bg, color: look.fg, boxShadow: `0 6px 0 ${look.sh}` }}>
-      <Icon name={state === "done" ? "check" : glyph} size={34} strokeWidth={state === "done" ? 3 : 2} />
+    // A tilted coin: an oval face (wider than tall) on a darker base 8px lower. The base stays put;
+    // only the face sinks onto it (halfway on hover, fully on click).
+    <span className="relative block" style={{ width: 78, height: 72 }}>
+      <span aria-hidden="true" className="absolute inset-x-0 bottom-0 rounded-[50%]" style={{ height: 64, background: look.sh }} />
+      <span className="absolute inset-x-0 top-0 grid place-items-center rounded-[50%] transition-transform duration-150 group-hover:translate-y-[4px] group-active:translate-y-[8px]" style={{ height: 64, background: look.bg, color: look.fg }}>
+        <Icon name={state === "done" ? "check" : glyph} size={34} strokeWidth={state === "done" ? 3 : 2} />
+      </span>
     </span>
   );
   const ring = current ? (
@@ -175,7 +197,7 @@ function PathNode({ state, check, label, index, glyph, preview, colour, shade }:
           <span aria-hidden="true" className="absolute left-1/2 size-3 -translate-x-1/2 rotate-45 border-r border-b border-line bg-surface" style={{ bottom: -7 }} />
         </span>
       )}
-      {current || preview ? <Link href={href} aria-label={sr} title={preview ? "Preview the checkpoint" : undefined}>{ring}</Link> : <span role="img" aria-label={sr}>{ring}</span>}
+      {current || preview ? <Link href={href} aria-label={sr} title={preview ? "Preview the checkpoint" : undefined} className="group">{ring}</Link> : <span role="img" aria-label={sr}>{ring}</span>}
     </div>
   );
 }
@@ -279,19 +301,26 @@ function TodayPlan() {
 }
 
 /** A small drawn flag tile for the course language (Spanish): glossy, rounded, like the clay icons. */
+/** Spain, as a chunky tile: flat stripes and a simple emblem, a darker lip along the bottom, and a thick outline. */
 function FlagTile({ w = 48 }: { w?: number }) {
+  const id = useId();
   return (
-    <svg width={w} height={w * 0.75} viewBox="0 0 48 36" aria-hidden="true" focusable="false">
+    <svg width={w} height={w * 0.75} viewBox="0 0 48 36" aria-hidden="true" focusable="false" className="shrink-0">
       <defs>
-        <clipPath id="flag"><rect width="48" height="36" rx="9" /></clipPath>
-        <linearGradient id="flagShine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff" stopOpacity="0.45" /><stop offset="0.5" stopColor="#fff" stopOpacity="0" /></linearGradient>
+        <clipPath id={`${id}f`}><rect x="1.5" y="1.5" width="45" height="33" rx="8" /></clipPath>
       </defs>
-      <g clipPath="url(#flag)">
-        <rect width="48" height="36" fill="#d93a3a" />
-        <rect y="9" width="48" height="18" fill="#f6c342" />
-        <rect width="48" height="36" fill="url(#flagShine)" />
+      <g clipPath={`url(#${id}f)`}>
+        <rect width="48" height="36" fill="#EA3D3D" />
+        <rect y="10" width="48" height="16" fill="#FFC83D" />
+        {/* emblem: a small shield with a crown */}
+        <rect x="11" y="13.5" width="6.5" height="9" rx="2" fill="#C62A2A" />
+        <rect x="11.75" y="11.5" width="5" height="2.4" rx="1" fill="#E89B1E" />
+        <rect x="12.6" y="15.5" width="3.3" height="2" rx="0.6" fill="#FFC83D" />
+        {/* darker lip along the bottom */}
+        <rect y="30" width="48" height="6" fill="#000" opacity="0.14" />
+        <rect x="5" y="5" width="9" height="2.6" rx="1.3" fill="#fff" opacity="0.45" />
       </g>
-      <rect x="0.75" y="0.75" width="46.5" height="34.5" rx="8.25" fill="none" stroke="rgb(0 0 0 / 0.18)" strokeWidth="1.5" />
+      <rect x="1.5" y="1.5" width="45" height="33" rx="8" fill="none" style={{ stroke: "var(--color-line)" }} strokeWidth="3" />
     </svg>
   );
 }
@@ -300,7 +329,7 @@ type Key = "lang" | "streak" | "min" | "book";
 
 function Stat({ k, open, setOpen, label, children }: { k: Key; open: Key | null; setOpen: (k: Key | null) => void; label: string; children: React.ReactNode }) {
   return (
-    <button type="button" aria-expanded={open === k} aria-label={label} onClick={() => setOpen(open === k ? null : k)} className={cx("flex items-center gap-1.5 rounded-xl px-2 py-1 transition-colors", open === k ? "bg-surface ring-1 ring-line" : "hover:bg-surface-2")}>
+    <button type="button" aria-expanded={open === k} aria-label={label} onClick={() => setOpen(open === k ? null : k)} className={cx("flex items-center gap-1.5 rounded-xl px-2 py-1 font-extrabold tracking-[0.04em] transition-colors", open === k ? "bg-surface ring-1 ring-line" : "hover:bg-surface-2")}>
       {children}
     </button>
   );
@@ -405,3 +434,18 @@ function StreakPanel({ className }: { className: string }) {
     </div>
   );
 }
+
+/** How each picture reads in the button's label. */
+const moodWords: Record<CastMood, string> = { talk: "talking", listen: "listening", think: "thinking", happy: "happy", sad: "sad", cheer: "cheering" };
+
+/** Maya on the path: click (or press Enter or Space) to cycle through her pictures. She starts happy on open units and thinking on locked ones. */
+function MayaSpot({ locked }: { locked: boolean }) {
+  const [mood, setMood] = useState<CastMood>(locked ? "think" : "happy");
+  const next = () => setMood((m) => castMoods[(castMoods.indexOf(m) + 1) % castMoods.length]);
+  return (
+    <button type="button" onClick={next} aria-label={`Maya the cat is ${moodWords[mood]}. Change her mood.`} className="relative block w-full cursor-pointer rounded-3xl transition-transform duration-150 active:scale-95">
+      <Cast kind="maya" mood={mood} className="w-full" />
+    </button>
+  );
+}
+

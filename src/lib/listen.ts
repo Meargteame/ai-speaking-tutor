@@ -1,13 +1,18 @@
 "use client";
 
-import { useCallback, useRef, useState, useSyncExternalStore } from "react";
+import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { canRecord, startRecording, type Recorder, type Recording } from "@/lib/record";
 import { norm } from "@/lib/speak";
 
 /*
- * Speech recognition with the browser's own recogniser (Web Speech API).
- * Free, no backend. Works best in Chrome and Edge (which send the audio to
- * their own speech service); Safari supports it on recent versions; Firefox
- * does not. It tells us which words were heard, not how well they were
+ * Hearing what the learner says, in one of two ways:
+ * - "browser": the browser's own recogniser (Web Speech API). Free and quick;
+ *   Chrome, Edge, Safari and Firefox 160+ have one.
+ * - "server": we record the answer and our server has Gemini write down
+ *   exactly what was said (see /api/transcribe). Used in the installed iPhone
+ *   app, where the browser's recogniser has been reported missing; in browsers
+ *   without a recogniser; and on a device where the recogniser failed.
+ * Either way we learn which words were heard, not how well they were
  * pronounced.
  */
 
@@ -34,36 +39,141 @@ function ctor(): RecCtor | null {
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
 }
 
-const noop = () => () => {};
-/** True when this browser can recognise speech (false while server rendering). */
-export function useCanListen() {
-  return useSyncExternalStore(noop, () => ctor() !== null, () => false);
+/* ---------- which way to listen ---------- */
+
+export type SpeechEngine = "browser" | "server";
+
+/** Set on this device after the browser's recogniser fails, or from the dev menu for testing. */
+const ENGINE_KEY = "talkly-speech-engine";
+const engineListeners = new Set<() => void>();
+
+function chosen(): SpeechEngine | null {
+  try { const v = localStorage.getItem(ENGINE_KEY); return v === "browser" || v === "server" ? v : null; } catch { return null; }
 }
 
-export type HeardResult = { ok: true; alternatives: string[] } | { ok: false; reason: "unsupported" | "blocked" | "silence" | "network" | "other" };
+/** Always use one engine on this device, or `null` to decide automatically. */
+export function setSpeechEngine(engine: SpeechEngine | null) {
+  try { if (engine) localStorage.setItem(ENGINE_KEY, engine); else localStorage.removeItem(ENGINE_KEY); } catch { /* private mode */ }
+  engineListeners.forEach((l) => l());
+}
 
-const reasonOf = (e: string): Exclude<HeardResult, { ok: true }>["reason"] =>
-  e === "not-allowed" || e === "service-not-allowed" || e === "audio-capture" ? "blocked" : e === "no-speech" ? "silence" : e === "network" ? "network" : "other";
+/** An iPhone or iPad running the app from its Home Screen. */
+function installedOnIOS() {
+  const n = navigator as Navigator & { standalone?: boolean };
+  const ios = /iphone|ipad|ipod/i.test(n.userAgent) || (/macintosh/i.test(n.userAgent) && n.maxTouchPoints > 1);
+  return ios && (n.standalone === true || !!window.matchMedia?.("(display-mode: standalone)").matches);
+}
 
-export const listenMessage: Record<Exclude<HeardResult, { ok: true }>["reason"], string> = {
-  unsupported: "This browser can’t listen. Try Chrome or Edge.",
+/** How this device listens, or null if it can't. */
+export function speechEngine(): SpeechEngine | null {
+  if (typeof window === "undefined") return null;
+  const browser = ctor() !== null;
+  const server = canRecord();
+  const want = chosen() ?? (installedOnIOS() ? "server" : "browser");
+  if (want === "server" && server) return "server";
+  if (browser) return "browser";
+  return server ? "server" : null;
+}
+
+function subscribeEngine(cb: () => void) {
+  engineListeners.add(cb);
+  const onStorage = (e: StorageEvent) => { if (e.key === ENGINE_KEY) cb(); };
+  window.addEventListener("storage", onStorage);
+  return () => { engineListeners.delete(cb); window.removeEventListener("storage", onStorage); };
+}
+
+/** True when this device can hear the learner one way or another (false while server rendering). */
+export function useCanListen() {
+  return useSyncExternalStore(subscribeEngine, () => speechEngine() !== null, () => false);
+}
+
+/** The engine in use, and the one chosen on this device if any (for the dev menu). */
+export function useSpeechEngine() {
+  const engine = useSyncExternalStore(subscribeEngine, speechEngine, () => null);
+  const choice = useSyncExternalStore(subscribeEngine, chosen, () => null);
+  return { engine, choice, setEngine: setSpeechEngine };
+}
+
+/* ---------- listening ---------- */
+
+type Reason = "unsupported" | "blocked" | "silence" | "network" | "retry" | "unavailable" | "other";
+
+/** What was heard (one or more guesses, best first), or why nothing was. `audio` is the recording, when there is one. */
+export type HeardResult = { ok: true; alternatives: string[]; audio?: Blob } | { ok: false; reason: Reason };
+
+const reasonOf = (e: string): Reason =>
+  e === "not-allowed" || e === "audio-capture" ? "blocked" : e === "no-speech" ? "silence" : e === "network" ? "network" : "other";
+
+/** Browser errors that mean its speech service won't work on this device, so we switch to recording. */
+const brokenService = (e: string) =>
+  e === "service-not-allowed" || e === "language-not-supported" || (e === "network" && navigator.onLine);
+
+export const listenMessage: Record<Reason, string> = {
+  unsupported: "This browser can’t use the microphone.",
   blocked: "The microphone is blocked. Allow it in your browser’s site settings, then try again.",
   silence: "I didn’t hear anything. Tap the mic and speak a little louder.",
   network: typeof navigator !== "undefined" && "brave" in navigator
     ? "Brave blocks the speech service this app uses. Open Talkly in Chrome or Edge to practise speaking."
-    : "Couldn’t reach the speech service. Check your connection, or try Chrome or Edge.",
+    : "Checking your speech needs an internet connection. Check it and try again.",
+  retry: "Let’s try that once more. Tap the mic and say it again.",
+  unavailable: "Speech checking isn’t available right now. Try again in a minute, or skip this one.",
   other: "Something went wrong while listening. Try again.",
 };
 
-/** Listen once in Spanish. `listen()` resolves with what was heard (several guesses) or why it failed. */
-export function useListen(lang = "es-ES") {
-  const [listening, setListening] = useState(false);
-  const rec = useRef<Recognizer | null>(null);
+/** Send a recorded answer to our server (as WAV, or the browser's own format) and get back what was said. */
+async function transcribe(rec: Recording, lang: string): Promise<HeardResult> {
+  const body = rec.wav ?? rec.audio;
+  const type = rec.wav ? "audio/wav" : rec.audio.type.split(";")[0];
+  let res: Response;
+  try {
+    res = await fetch(`/api/transcribe?lang=${encodeURIComponent(lang)}`, { method: "POST", headers: { "Content-Type": type }, body });
+  } catch {
+    return { ok: false, reason: "network" };
+  }
+  const out = (await res.json().catch(() => ({}))) as { text?: string };
+  if (!res.ok) return { ok: false, reason: res.status === 429 || res.status === 503 ? "unavailable" : "other" };
+  const text = out.text?.trim() ?? "";
+  console.info("[listen] server heard:", text);
+  return text ? { ok: true, alternatives: [text] } : { ok: false, reason: "silence" };
+}
 
-  const listen = useCallback((): Promise<HeardResult> => {
-    const C = ctor();
-    if (!C) return Promise.resolve({ ok: false, reason: "unsupported" });
+/**
+ * Listen once in Spanish. Call `listen()` straight from a tap; it resolves
+ * with what was heard or why nothing was. `stop()` ends the answer early.
+ * `checking` is true while the server works out what was said.
+ */
+export function useListen(lang = "es-ES") {
+  const [state, setState] = useState<"idle" | "listening" | "checking">("idle");
+  const rec = useRef<Recognizer | null>(null);
+  const recorder = useRef<Recorder | null>(null);
+  const turn = useRef(0); // only the latest answer may change the state
+
+  // Leaving the screen mid-answer: let go of the microphone.
+  useEffect(() => () => { rec.current?.abort(); recorder.current?.cancel(); }, []);
+
+  const listen = useCallback(async (): Promise<HeardResult> => {
+    const engine = speechEngine();
+    if (!engine) return { ok: false, reason: "unsupported" };
     rec.current?.abort();
+    recorder.current?.cancel();
+    const mine = ++turn.current;
+    const set = (s: "idle" | "listening" | "checking") => { if (turn.current === mine) setState(s); };
+
+    if (engine === "server") {
+      const r = startRecording(); // before any await: iOS only starts audio inside the tap
+      recorder.current = r;
+      set("listening");
+      const got = await r.done;
+      if (recorder.current === r) recorder.current = null;
+      if (!got.ok) { set("idle"); return { ok: false, reason: got.reason }; }
+      set("checking");
+      const heard = await transcribe(got.rec, lang);
+      set("idle");
+      return heard.ok ? { ...heard, audio: got.rec.audio } : heard;
+    }
+
+    const C = ctor();
+    if (!C) return { ok: false, reason: "unsupported" };
     return new Promise((resolve) => {
       const r = new C();
       rec.current = r;
@@ -72,22 +182,28 @@ export function useListen(lang = "es-ES") {
       r.continuous = false;
       r.maxAlternatives = 5;
       let settled = false;
-      const done = (v: HeardResult) => { if (!settled) { settled = true; setListening(false); resolve(v); } };
+      const done = (v: HeardResult) => { if (!settled) { settled = true; set("idle"); resolve(v); } };
+      // The browser's speech service is unusable here: record from now on, and ask for the answer again.
+      const switchToServer = () => { setSpeechEngine("server"); done({ ok: false, reason: "retry" }); };
       r.onresult = (e) => {
         const alts: string[] = [];
         for (let i = 0; i < e.results.length; i++) for (let j = 0; j < e.results[i].length; j++) alts.push(e.results[i][j].transcript);
         console.info("[listen] heard:", alts);
         done(alts.length ? { ok: true, alternatives: alts } : { ok: false, reason: "silence" });
       };
-      r.onerror = (e) => { console.info("[listen] recogniser error:", e.error); done({ ok: false, reason: reasonOf(e.error) }); };
+      r.onerror = (e) => {
+        console.info("[listen] recogniser error:", e.error);
+        if (brokenService(e.error) && canRecord()) switchToServer();
+        else done({ ok: false, reason: reasonOf(e.error) });
+      };
       r.onend = () => { if (!settled) console.info("[listen] recogniser stopped without hearing any words"); done({ ok: false, reason: "silence" }); };
-      setListening(true);
-      try { r.start(); } catch { done({ ok: false, reason: "other" }); }
+      set("listening");
+      try { r.start(); } catch { if (canRecord()) switchToServer(); else done({ ok: false, reason: "other" }); }
     });
   }, [lang]);
 
-  const stop = useCallback(() => rec.current?.stop(), []);
-  return { listen, stop, listening };
+  const stop = useCallback(() => { rec.current?.stop(); recorder.current?.stop(); }, []);
+  return { listen, stop, listening: state === "listening", checking: state === "checking" };
 }
 
 /* ---------- scoring ---------- */
@@ -113,6 +229,16 @@ function compare(target: string, heard: string): Score {
 /** Score the best of the recogniser's guesses against the target phrase. */
 export function scoreSpeech(target: string, alternatives: string[]): Score {
   return alternatives.map((a) => compare(target, a)).sort((a, b) => b.score - a.score)[0] ?? compare(target, "");
+}
+
+/**
+ * True when what was heard fits any of the answer patterns: whole words,
+ * accents and case ignored, where "_" stands for any one word the learner
+ * chooses. "soy de _" fits "Hola, soy de Etiopía" but not "soy de".
+ */
+export function fitsPattern(alternatives: string[], patterns: string[]) {
+  const res = patterns.map((p) => new RegExp(`(^| )${p.split(/\s+/).map((w) => (w === "_" ? "[a-z0-9]+" : norm(w))).join(" ")}( |$)`));
+  return alternatives.some((a) => { const s = norm(a); return res.some((re) => re.test(s)); });
 }
 
 /** True when what was heard contains any of the keys as whole words (accents and case ignored). */
