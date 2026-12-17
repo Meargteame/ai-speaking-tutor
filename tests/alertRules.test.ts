@@ -36,3 +36,12 @@ test("many learners at the AI limit", () => {
   assert.deepEqual(keys({ ...calm, atLimit: 2 }), []);
   assert.deepEqual(keys({ ...calm, atLimit: 3 }), ["limits:warning"]);
 });
+
+test("server errors: a new one warns, many at once is critical", () => {
+  const base: Metrics = { spendToday: 0, hour: { calls: 0, failed: 0, p90Ms: null }, providers: [], atLimit: 0 };
+  assert.equal(evaluateAlerts({ ...base, errors: { newLastHour: 0, activeLastHour: 3, latest: null } }, T).length, 0);
+  const one = evaluateAlerts({ ...base, errors: { newLastHour: 1, activeLastHour: 1, latest: "boom" } }, T);
+  assert.deepEqual(one.map((f) => [f.key, f.level]), [["errors", "warning"]]);
+  assert.match(one[0].detail, /boom/);
+  assert.equal(evaluateAlerts({ ...base, errors: { newLastHour: 2, activeLastHour: 12, latest: null } }, T)[0].level, "critical");
+});

@@ -196,3 +196,14 @@ export async function saveSettings(_: ActionState, f: FormData): Promise<ActionS
   revalidatePath("/admin", "layout");
   return { ok: true, message: `Saved ${changes.map((ch) => SETTING_LABELS[ch.key]).join(", ")}. Other servers pick it up within 15 seconds.` };
 }
+
+/** Mark an error as fixed. It re-opens by itself if it happens again. */
+export async function resolveError(_: ActionState, f: FormData): Promise<ActionState> {
+  const me = await requireAdmin();
+  const id = field(f, "fingerprint");
+  const { rowCount } = await pool.query(`update "appError" set "resolvedAt" = now() where "fingerprint" = $1 and "resolvedAt" is null`, [id]);
+  if (!rowCount) return { ok: false, message: "Already marked fixed." };
+  await pool.query('insert into "adminAction" ("adminEmail","action","targetUserId","targetEmail","detail") values ($1,$2,$3,$4,$5)', [me.email, "error.resolve", null, null, JSON.stringify({ fingerprint: id })]).catch(() => {});
+  revalidatePath("/admin/errors");
+  return { ok: true, message: "Marked fixed. It comes back here if it happens again." };
+}

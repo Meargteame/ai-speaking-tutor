@@ -10,6 +10,7 @@ const ITEMS = [
   { href: "/admin/ai", label: "AI & costs" },
   { href: "/admin/learning", label: "Learning quality" },
   { href: "/admin/alerts", label: "Alerts" },
+  { href: "/admin/errors", label: "Errors" },
   { href: "/admin/settings", label: "Settings" },
 ];
 

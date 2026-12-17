@@ -33,6 +33,11 @@ async function metrics(): Promise<Metrics> {
     hour: { calls: hour.rows[0].calls, failed: hour.rows[0].failed, p90Ms: hour.rows[0].p90 },
     providers: prov.rows.map((r) => ({ provider: r.provider, calls: r.calls, failed: r.failed, lastError: r.last_error })),
     atLimit: lim.rows[0].n,
+    errors: await pool.query<{ fresh: number; active: number; latest: string | null }>(`select (count(*) filter (where "firstAt" > now() - interval '1 hour'))::int fresh,
+        count(*)::int active, (array_agg("message" order by "firstAt" desc))[1] latest
+      from "appError" where "kind" = 'server' and "lastAt" > now() - interval '1 hour' and "resolvedAt" is null`)
+      .then((r) => ({ newLastHour: r.rows[0].fresh, activeLastHour: r.rows[0].active, latest: r.rows[0].latest?.slice(0, 120) ?? null }))
+      .catch(() => undefined), // table not created yet
   };
 }
 

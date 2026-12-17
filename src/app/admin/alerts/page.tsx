@@ -89,6 +89,7 @@ async function Alerts() {
             <li><strong>Slow replies</strong>: the slowest 10% take over {t.slowP90Ms / 1000}s in the last hour.</li>
             <li><strong>A provider down</strong>: every one of 3+ calls to Claude or Gemini failed in the last 30 minutes.</li>
             <li><strong>Daily AI limit</strong>: {t.atLimitWarn}+ learners or guests used up today’s allowance.</li>
+            <li><strong>Server errors</strong>: warning when a new one appears, critical at 10+ different ones in an hour (see Errors).</li>
           </ul>
         </div>
         <div className="rounded-2xl border-2 border-line bg-surface p-5">

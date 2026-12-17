@@ -11,7 +11,9 @@ export type Metrics = {
   hour: { calls: number; failed: number; p90Ms: number | null };
   /** Last 30 minutes, per provider. `lastError` is the most recent error kind. */
   providers: { provider: string; calls: number; failed: number; lastError: string | null }[];
-  /** Learners and guests who used up today's AI allowance. */
+  /** Server errors: distinct errors first seen in the last hour, and distinct errors seen at all in the last hour. */
+  errors?: { newLastHour: number; activeLastHour: number; latest: string | null };
+  /** Learners and guests who used up today’s AI allowance. */
   atLimit: number;
 };
 
@@ -60,6 +62,12 @@ export function evaluateAlerts(m: Metrics, t: Thresholds): Firing[] {
       const why = p.lastError?.startsWith("not-configured") ? "the key or account looks broken (bad key, no credit, or model retired)" : p.lastError?.startsWith("busy") ? "it is rate-limiting us" : "every call errored";
       out.push({ key: `down:${p.provider}`, level: "critical", title: `${name} is down for us`, detail: `All ${p.calls} calls in the last 30 minutes failed: ${why}.` });
     }
+  }
+
+  if (m.errors && m.errors.activeLastHour >= 10) {
+    out.push({ key: "errors", level: "critical", title: "Many different server errors", detail: `${m.errors.activeLastHour} different server errors in the last hour. Something may be broken. See Errors.` });
+  } else if (m.errors && m.errors.newLastHour > 0) {
+    out.push({ key: "errors", level: "warning", title: m.errors.newLastHour === 1 ? "A new server error" : `${m.errors.newLastHour} new server errors`, detail: `First seen in the last hour${m.errors.latest ? `: “${m.errors.latest}”` : ""}. See Errors.` });
   }
 
   if (m.atLimit >= t.atLimitWarn) {
