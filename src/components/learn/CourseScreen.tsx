@@ -3,7 +3,7 @@
 import type { CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState, useSyncExternalStore } from "react";
 import { Cast, castMoods, type CastMood } from "@/components/buddy/Cast";
 import { buttonClasses } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
@@ -18,6 +18,20 @@ import { InstallCard } from "./gates";
 import { AppPage, panel } from "./ui";
 
 const WELCOME_KEY = "talkly:welcome-dismissed";
+
+/* Whether the welcome card was dismissed, read from this device (hidden on the server, so it never flashes). */
+const welcomeSubs = new Set<() => void>();
+let dismissedNow = false; // also hides it when storage is unavailable
+function welcomeDismissed() {
+  if (dismissedNow) return true;
+  try { return localStorage.getItem(WELCOME_KEY) === "1"; } catch { return false; }
+}
+function dismissWelcome() {
+  dismissedNow = true;
+  try { localStorage.setItem(WELCOME_KEY, "1"); } catch { /* private mode */ }
+  welcomeSubs.forEach((f) => f());
+}
+const subscribeWelcome = (cb: () => void) => { welcomeSubs.add(cb); return () => { welcomeSubs.delete(cb); }; };
 const unitColour =["#6a3fd8", "#14816e", "#cf4a22", "#7a45e8", "#c93358"];
 /** Illustrations for each unit banner, drawn with Gemini and cut out to a transparent background. */
 const unitArt: Record<number, { src: string; w: number; h: number }> = {
@@ -34,10 +48,7 @@ type NodeState = "done" | "current" | "todo" | "locked";
 export function CourseScreen() {
   const { units, onboarded, lessonsFinished } = useCourse();
   const { signedIn, pending } = useAccount();
-  const [welcomeHidden, setWelcomeHidden] = useState(true); // hidden until we've read the saved choice, so it doesn't flash
-  useEffect(() => {
-    try { setWelcomeHidden(localStorage.getItem(WELCOME_KEY) === "1"); } catch { setWelcomeHidden(false); }
-  }, []);
+  const welcomeHidden = useSyncExternalStore(subscribeWelcome, welcomeDismissed, () => true);
   const guestOut = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT;
   // Start where the learner is: the current unit first, then what comes next, finished units last.
   const ordered = [...units.filter((u) => u.status === "current"), ...units.filter((u) => u.status === "locked")];
@@ -49,7 +60,7 @@ export function CourseScreen() {
           <button
             type="button"
             aria-label="Dismiss"
-            onClick={() => { setWelcomeHidden(true); try { localStorage.setItem(WELCOME_KEY, "1"); } catch {} }}
+            onClick={dismissWelcome}
             className="absolute top-3 right-3 grid size-9 place-items-center rounded-full bg-white/20 transition-colors hover:bg-white/30"
           >
             <Icon name="close" size={18} />

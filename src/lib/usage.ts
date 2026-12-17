@@ -15,7 +15,11 @@ export const LIMITS = () => { const s = settings(); return { guest: s.aiLimitGue
 
 export type Gate = { ok: true; subject: string; tier: "guest" | "free" | "premium"; used: number; limit: number } | { ok: false; response: Response };
 
-export async function aiGate(): Promise<Gate> {
+/** Speech checks (speech-to-text, pronunciation) are counted separately, at this many times the AI limit, so speaking never eats the AI practice. */
+export const SPEECH_FACTOR = 3;
+
+/** Counts one request for the caller and says whether it is within today’s limit. `pool: "speech"` uses the separate speech allowance. */
+export async function aiGate(pool_: "ai" | "speech" = "ai"): Promise<Gate> {
   const [h] = await Promise.all([headers(), loadSettings()]);
   const session = await auth.api.getSession({ headers: h });
   let tier: "guest" | "free" | "premium" = "guest";
@@ -31,14 +35,15 @@ export async function aiGate(): Promise<Gate> {
     const ip = (h.get("x-forwarded-for") ?? h.get("x-real-ip") ?? "unknown").split(",")[0].trim();
     subject = `g:${createHash("sha256").update(ip).digest("hex").slice(0, 16)}`;
   }
-  const limit = LIMITS()[tier];
+  const limit = LIMITS()[tier] * (pool_ === "speech" ? SPEECH_FACTOR : 1);
+  const key = pool_ === "speech" ? `${subject}|speech` : subject; // speech rows don’t match "u:<id>", so admin AI counts stay AI-only
   try {
     const { rows } = await pool.query<{ calls: number }>(
       `insert into "aiUsage" ("subject", "day", "calls") values ($1, CURRENT_DATE, 1)
-       on conflict ("subject", "day") do update set "calls" = "aiUsage"."calls" + 1 returning "calls"`, [subject]);
+       on conflict ("subject", "day") do update set "calls" = "aiUsage"."calls" + 1 returning "calls"`, [key]);
     const used = rows[0]?.calls ?? 1;
     if (used > limit) {
-      return { ok: false, response: Response.json({ error: "limit", tier, limit, message: tier === "guest" ? "You’ve used today’s free tries. Create a free account for more." : tier === "free" ? "You’ve used today’s AI practice. It resets tomorrow, or go Premium for much more." : "You’ve reached today’s limit. It resets tomorrow." }, { status: 429 }) };
+      return { ok: false, response: Response.json({ error: "limit", tier, limit, message: pool_ === "speech" ? (tier === "guest" ? "You’ve used today’s speaking checks. Create a free account for more." : "You’ve used today’s speaking checks. They reset tomorrow.") : tier === "guest" ? "You’ve used today’s free tries. Create a free account for more." : tier === "free" ? "You’ve used today’s AI practice. It resets tomorrow, or go Premium for much more." : "You’ve reached today’s limit. It resets tomorrow." }, { status: 429 }) };
     }
     return { ok: true, subject, tier, used, limit };
   } catch (e) {

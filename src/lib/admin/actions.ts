@@ -117,7 +117,7 @@ export async function deleteAccount(_: ActionState, f: FormData): Promise<Action
   if (field(f, "confirm").toLowerCase() !== who.email.toLowerCase()) return { ok: false, message: "Type the learner’s email to confirm." };
   try {
     await withLog(me.email, "account.delete", who, {}, async (q) => {
-      await q(`delete from "aiUsage" where "subject" = $1`, [`u:${who.id}`]);
+      await q(`delete from "aiUsage" where "subject" in ($1, $2)`, [`u:${who.id}`, `u:${who.id}|speech`]);
       await q(`delete from "verification" where "identifier" = $1`, [who.email]);
       await q(`delete from "user" where "id" = $1`, [who.id]); // progress, learner data, sessions, friends, premium… go with it
     });

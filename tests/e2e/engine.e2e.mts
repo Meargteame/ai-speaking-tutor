@@ -36,7 +36,7 @@ const json = async (r: Response) => { const t = await r.text(); try { return JSO
 
 after(async () => {
   if (userId) {
-    await pool.query(`delete from "aiUsage" where "subject" = $1`, [`u:${userId}`]);
+    await pool.query(`delete from "aiUsage" where "subject" like $1`, [`u:${userId}%`]);
     await pool.query(`delete from "user" where "id" = $1`, [userId]);
     const left = (await pool.query(`select count(*)::int n from "user" where "email" like 'e2e-%@example.test'`)).rows[0].n;
     console.log(`cleanup: test learner deleted (e2e users left: ${left})`);
@@ -159,4 +159,31 @@ test("daily limit: over the limit gets a 429 with a message", async () => {
   assert.equal(r.status, 429);
   assert.equal(b.error, "limit");
   assert.ok(b.message);
+});
+
+test("speaking check: Claude Haiku judges meaning, instant rules skip AI", async () => {
+  await pool.query(`delete from "aiUsage" where "subject" = $1`, [`u:${userId}`]); // the limit test above used up the day
+  const exact = await json(await call("/api/speak-check", { body: { mode: "repeat", target: "Perdone, ¿dónde está el hotel?", heard: "perdone donde esta el hotel" } }));
+  assert.deepEqual([exact.ok, exact.by], [true, "rules"]);
+  const vengo = await json(await call("/api/speak-check", { body: { mode: "answer", question: "¿De dónde eres?", accept: ["soy de _", "vivo en _"], heard: "Vengo de México" } }));
+  assert.equal(vengo.ok, true, `"Vengo de México" answers the question (${JSON.stringify(vengo)})`);
+  const wrong = await json(await call("/api/speak-check", { body: { mode: "repeat", target: "Perdone, ¿dónde está el hotel?", heard: "perdone donde esta el hospital" } }));
+  assert.equal(wrong.ok, false, `"hospital" is not "hotel" (${JSON.stringify(wrong)})`);
+  assert.match(wrong.feedback, /hotel/i);
+});
+
+test("speech allowance: transcription is capped per day in the database (no Gemini call once over)", async () => {
+  const wav = Buffer.alloc(44 + 3200); // 0.1 s of silence, 16 kHz mono 16-bit
+  wav.write("RIFF", 0); wav.writeUInt32LE(36 + 3200, 4); wav.write("WAVE", 8); wav.write("fmt ", 12);
+  wav.writeUInt32LE(16, 16); wav.writeUInt16LE(1, 20); wav.writeUInt16LE(1, 22); wav.writeUInt32LE(16000, 24);
+  wav.writeUInt32LE(32000, 28); wav.writeUInt16LE(2, 32); wav.writeUInt16LE(16, 34); wav.write("data", 36); wav.writeUInt32LE(3200, 40);
+  await pool.query(`insert into "aiUsage" ("subject","day","calls") values ($1, current_date, 100000)
+    on conflict ("subject","day") do update set "calls" = 100000`, [`u:${userId}|speech`]);
+  const res = await fetch(`${BASE}/api/transcribe?lang=es-ES`, { method: "POST", headers: { "Content-Type": "audio/wav", Cookie: cookie, Origin: process.env.BETTER_AUTH_URL || BASE }, body: new Uint8Array(wav) });
+  const b = await json(res);
+  assert.equal(res.status, 429);
+  assert.equal(b.error, "limit");
+  assert.match(b.message, /speaking checks/);
+  const ai = (await pool.query(`select "calls" from "aiUsage" where "subject" = $1 and "day" = current_date`, [`u:${userId}`])).rows[0]?.calls ?? 0;
+  assert.ok(ai < 100000, "the AI allowance is separate from the speech one");
 });
