@@ -1,0 +1,429 @@
+{
+  "id": 4,
+  "topic": "Shopping at the market",
+  "unit": {
+    "title": "Shopping at the market",
+    "goal": "Buy fruit, bread and cheese, ask the price, finish your order",
+    "example": "Un kilo de tomates, por favor. Nada más, gracias.",
+    "canDo": "I can buy food at a market",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Buying fruit",
+      "phrases": [
+        {
+          "es": "Las manzanas",
+          "en": "The apples"
+        },
+        {
+          "es": "Los tomates",
+          "en": "The tomatoes"
+        },
+        {
+          "es": "Las naranjas",
+          "en": "The oranges"
+        },
+        {
+          "es": "Un kilo de tomates",
+          "en": "A kilo of tomatoes"
+        },
+        {
+          "es": "Medio kilo de naranjas",
+          "en": "Half a kilo of oranges"
+        },
+        {
+          "es": "Quiero un kilo de manzanas",
+          "en": "I would like a kilo of apples"
+        }
+      ],
+      "speak": {
+        "es": "Un kilo de tomates, por favor",
+        "en": "A kilo of tomatoes, please"
+      },
+      "tip": "Stress the middle of “tomates”: to-MA-tes. The last “e” is a short, clear “eh”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Buenos días! ¿Qué quiere?",
+        "en": "Good morning! What would you like?",
+        "accept": [
+          "tomates",
+          "tomate",
+          "manzanas",
+          "manzana",
+          "naranjas",
+          "naranja"
+        ],
+        "hint": "Un kilo de manzanas, por favor.",
+        "tip": "Choose some fruit: “Un kilo de tomates”, “Un kilo de manzanas” or “Medio kilo de naranjas”.",
+        "reply": "¡Muy bien! Aquí tiene.",
+        "replyEn": "Very good! Here you are."
+      }
+    },
+    {
+      "title": "Asking what they have",
+      "phrases": [
+        {
+          "es": "¿Tiene tomates?",
+          "en": "Do you have tomatoes?"
+        },
+        {
+          "es": "¿Tiene pan?",
+          "en": "Do you have bread?"
+        },
+        {
+          "es": "Una barra de pan",
+          "en": "A loaf of bread"
+        },
+        {
+          "es": "Un poco de queso",
+          "en": "A little cheese"
+        },
+        {
+          "es": "Sí, claro",
+          "en": "Yes, of course"
+        },
+        {
+          "es": "No, lo siento",
+          "en": "No, sorry"
+        }
+      ],
+      "speak": {
+        "es": "¿Tiene pan?",
+        "en": "Do you have bread?"
+      },
+      "tip": "“Tiene” has two beats, not three: TIE-ne. Let your voice rise on “pan”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buenos días. ¿Qué busca?",
+        "en": "Good morning. What are you looking for?",
+        "accept": [
+          "tiene _",
+          "pan",
+          "queso",
+          "tomates",
+          "manzanas",
+          "naranjas"
+        ],
+        "hint": "¿Tiene queso?",
+        "tip": "Ask if they have something: “¿Tiene pan?” or “¿Tiene queso?”",
+        "reply": "Sí, claro. Aquí tiene.",
+        "replyEn": "Yes, of course. Here you are."
+      }
+    },
+    {
+      "title": "Finishing your order",
+      "phrases": [
+        {
+          "es": "¿Cuánto cuesta el kilo?",
+          "en": "How much is a kilo?"
+        },
+        {
+          "es": "Dos euros el kilo",
+          "en": "Two euros a kilo"
+        },
+        {
+          "es": "¿Algo más?",
+          "en": "Anything else?"
+        },
+        {
+          "es": "Nada más, gracias",
+          "en": "Nothing else, thanks"
+        },
+        {
+          "es": "Eso es todo",
+          "en": "That is all"
+        },
+        {
+          "es": "Una bolsa, por favor",
+          "en": "A bag, please"
+        }
+      ],
+      "speak": {
+        "es": "Nada más, gracias",
+        "en": "Nothing else, thanks"
+      },
+      "tip": "In Spain the “c” in “gracias” sounds like the “th” in “think”: GRA-thias. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Un kilo de tomates. ¿Algo más?",
+        "en": "A kilo of tomatoes. Anything else?",
+        "accept": [
+          "nada mas",
+          "eso es todo",
+          "no gracias",
+          "cuanto es",
+          "cuanto cuesta",
+          "bolsa",
+          "pan",
+          "queso",
+          "manzanas",
+          "naranjas"
+        ],
+        "hint": "Nada más, gracias.",
+        "tip": "Say you are done: “Nada más, gracias” or “Eso es todo”. Or ask for one more thing.",
+        "reply": "Muy bien. Son tres euros.",
+        "replyEn": "Very good. That is three euros."
+      }
+    },
+    {
+      "title": "Market review",
+      "phrases": [
+        {
+          "es": "Un kilo de tomates",
+          "en": "A kilo of tomatoes"
+        },
+        {
+          "es": "¿Tiene pan?",
+          "en": "Do you have bread?"
+        },
+        {
+          "es": "¿Cuánto cuesta el kilo?",
+          "en": "How much is a kilo?"
+        },
+        {
+          "es": "Nada más, gracias",
+          "en": "Nothing else, thanks"
+        },
+        {
+          "es": "Una bolsa, por favor",
+          "en": "A bag, please"
+        },
+        {
+          "es": "Pago en efectivo",
+          "en": "I pay in cash"
+        }
+      ],
+      "speak": {
+        "es": "Un kilo de tomates y una barra de pan, por favor",
+        "en": "A kilo of tomatoes and a loaf of bread, please"
+      },
+      "tip": "Link the words together: “barra-de-pan” flows as one. Roll the “rr” in “barra” with a quick tap of the tongue. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Hola! ¿Qué le pongo?",
+        "en": "Hi! What can I get you?",
+        "accept": [
+          "tomates",
+          "manzanas",
+          "naranjas",
+          "pan",
+          "queso",
+          "kilo",
+          "tiene _"
+        ],
+        "hint": "Medio kilo de naranjas, por favor.",
+        "tip": "Order something: fruit, bread or cheese.",
+        "reply": "¡Muy bien! ¿Algo más?",
+        "replyEn": "Very good! Anything else?"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Nada más, gracias",
+      "Eso es todo"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "¿Tiene tomates?",
+      "words": [
+        "tienes"
+      ]
+    },
+    {
+      "phrase": "¿Tiene pan?",
+      "words": [
+        "tienes"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the market",
+    "who": "the stallholder",
+    "kind": "momo",
+    "prop": "",
+    "scene": "You are at a food market in Valencia. Buy some fruit, ask if they have bread, ask the price, and finish your order.",
+    "headline": "You can buy food at a market",
+    "tasks": [
+      {
+        "id": "fruit",
+        "label": "Buy some fruit",
+        "doneWhen": "You named some fruit"
+      },
+      {
+        "id": "ask",
+        "label": "Ask what they have",
+        "doneWhen": "You asked if they have bread or cheese"
+      },
+      {
+        "id": "price",
+        "label": "Ask the price",
+        "doneWhen": "You asked in Spanish"
+      },
+      {
+        "id": "finish",
+        "label": "Finish your order",
+        "doneWhen": "You said that is all or said how you will pay"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Buenos días! ¿Qué quiere?",
+        "en": "Good morning! What would you like?",
+        "you": "Buenos días. Un kilo de tomates, por favor.",
+        "keys": [
+          "tomates",
+          "tomate",
+          "manzanas",
+          "manzana",
+          "naranjas",
+          "naranja",
+          "kilo"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "fruit"
+      },
+      {
+        "waiter": "Muy bien. Aquí tiene, un kilo de tomates.",
+        "en": "Very good. Here you are, a kilo of tomatoes.",
+        "you": "Gracias. ¿Tiene pan?",
+        "keys": [
+          "tiene",
+          "tienes",
+          "pan",
+          "queso"
+        ],
+        "hint": "¿tiene pan?",
+        "note": "“¿Tiene…?” is the polite form for a stallholder. To a friend you’d say “¿Tienes…?”",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Sí, claro. Una barra de pan.",
+        "en": "Yes, of course. A loaf of bread.",
+        "you": "¿Cuánto es?",
+        "keys": [
+          "cuanto"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "price"
+      },
+      {
+        "waiter": "Son tres euros. ¿Algo más?",
+        "en": "That is three euros. Anything else?",
+        "you": "Nada más, gracias. Pago en efectivo.",
+        "keys": [
+          "nada",
+          "todo",
+          "pago",
+          "efectivo",
+          "tarjeta"
+        ],
+        "hint": "nada más, gracias",
+        "note": "",
+        "completes": "finish"
+      }
+    ],
+    "closing": {
+      "waiter": "Perfecto. Muchas gracias. ¡Hasta luego!",
+      "en": "Perfect. Thank you very much. See you later!"
+    },
+    "words": [
+      "kilo",
+      "barra",
+      "bolsa"
+    ]
+  },
+  "guide": {
+    "intro": "Buying fruit, bread and cheese, and finishing your order.",
+    "notes": [
+      {
+        "title": "El, la, los, las",
+        "text": "For more than one thing, add -s to the noun: tomate becomes tomates. The word for “the” changes too. Masculine: el tomate, los tomates. Feminine: la manzana, las manzanas. So “los” and “las” are just the plural of “el” and “la”.",
+        "examples": [
+          {
+            "es": "Los tomates",
+            "en": "The tomatoes"
+          },
+          {
+            "es": "Las manzanas",
+            "en": "The apples"
+          },
+          {
+            "es": "Las naranjas",
+            "en": "The oranges"
+          }
+        ]
+      },
+      {
+        "title": "A kilo of, a little of: de",
+        "text": "De means “of”. Use it to say how much you want: “un kilo de tomates” (a kilo of tomatoes), “una barra de pan” (a loaf of bread), “un poco de queso” (a little cheese). For half, say “medio kilo”. There is no word for “a” before medio.",
+        "examples": [
+          {
+            "es": "Un kilo de tomates",
+            "en": "A kilo of tomatoes"
+          },
+          {
+            "es": "Medio kilo de naranjas",
+            "en": "Half a kilo of oranges"
+          },
+          {
+            "es": "Un poco de queso",
+            "en": "A little cheese"
+          }
+        ]
+      },
+      {
+        "title": "¿Tiene…? Do you have…?",
+        "text": "Spanish has no extra word like “do” for questions. Just say the words and let your voice rise: “¿Tiene pan?” (Do you have bread?). Tiene is the polite usted form, right for a stallholder. To a friend you’d say “¿Tienes pan?”",
+        "examples": [
+          {
+            "es": "¿Tiene pan?",
+            "en": "Do you have bread? (polite)"
+          },
+          {
+            "es": "¿Tienes pan?",
+            "en": "Do you have bread? (to a friend)"
+          },
+          {
+            "es": "Sí, claro",
+            "en": "Yes, of course"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Naranjas",
+        "tip": "j is a breathy sound from the back of the throat, like a strong h: na-RAN-has."
+      },
+      {
+        "word": "Barra",
+        "tip": "rr is a rolled r: tap the tip of your tongue fast behind your top teeth: BA-rra."
+      },
+      {
+        "word": "Gracias",
+        "tip": "In Spain, c before i or e sounds like the “th” in “think”: GRA-thias."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Tomatoes",
+        "spain": "Tomates",
+        "latam": "Tomates (jitomates in Mexico)",
+        "note": "In Mexico, “tomate” often means a green tomatillo."
+      },
+      {
+        "en": "Half a kilo",
+        "spain": "Medio kilo",
+        "latam": "Medio kilo (una libra in some countries)",
+        "note": "In places like Colombia, people often buy by the libra, about half a kilo."
+      },
+      {
+        "en": "What can I get you?",
+        "spain": "¿Qué le pongo?",
+        "latam": "¿Qué le doy? / ¿Qué va a llevar?",
+        "note": "Stallholders in Spain say “¿Qué le pongo?” all the time; it is friendly and polite."
+      }
+    ]
+  }
+}

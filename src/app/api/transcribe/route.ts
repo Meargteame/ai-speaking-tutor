@@ -1,4 +1,5 @@
 import { clientAddress, rateLimiter } from "@/lib/rateLimit";
+import { aiGate } from "@/lib/usage";
 
 /*
  * Speech to text, for when the browser can't recognise speech itself (the
@@ -22,7 +23,7 @@ const FORMATS: Record<string, { looksRight: (b: Buffer) => boolean; gemini: stri
   "audio/ogg": { looksRight: (b) => b.toString("ascii", 0, 4) === "OggS", gemini: "audio/ogg" },
   "audio/mp4": { looksRight: (b) => b.toString("ascii", 4, 8) === "ftyp", gemini: "audio/m4a" }, // Safari's recordings
 };
-const allowed = rateLimiter(300); // answers per address per hour: generous for a learner, a ceiling for abuse
+const allowed = rateLimiter(300); // burst guard per server instance; the real cap is the daily speech allowance (aiGate)
 
 type Interaction = {
   status?: string;
@@ -56,6 +57,8 @@ export async function POST(request: Request) {
   const audio = Buffer.from(await request.arrayBuffer());
   if (audio.length > MAX_BYTES) return Response.json({ error: "That answer is too long." }, { status: 413 });
   if (audio.length < 44 || !format.looksRight(audio)) return Response.json({ error: "That isn’t an audio recording." }, { status: 400 });
+  const gate = await aiGate("speech"); // daily speaking allowance, counted in the database
+  if (!gate.ok) return gate.response;
 
   let res: Response;
   try {

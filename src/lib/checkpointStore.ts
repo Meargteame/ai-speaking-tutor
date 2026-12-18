@@ -42,3 +42,6 @@ export const attemptsFor = (s: Store, unitId: number) => s[unitId] ?? [];
 export function useAttempts(): Store {
   return useSyncExternalStore((cb) => { subs.add(cb); return () => { subs.delete(cb); }; }, () => (typeof window === "undefined" ? EMPTY : read()), () => EMPTY);
 }
+
+/** For syncing with the account (see learnerSync). */
+export const syncable = { ns: "checkpoints", get: () => read() as unknown, set: (d: unknown) => write(d as Store), clear: () => write({}), subscribe: (cb: () => void) => { subs.add(cb); return () => { subs.delete(cb); }; } };

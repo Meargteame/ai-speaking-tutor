@@ -26,3 +26,6 @@ export function commonFixes(list: Session[]) {
   for (const s of list) for (const f of s.fixes) { const k = f.tryInstead.toLowerCase(); const c = m.get(k); m.set(k, { fix: f, n: (c?.n ?? 0) + 1 }); }
   return [...m.values()].sort((a, b) => b.n - a.n);
 }
+
+/** For syncing with the account (see learnerSync). */
+export const syncable = { ns: "talk", get: () => read() as unknown, set: (d: unknown) => write(d as Session[]), clear: () => write([]), subscribe: (cb: () => void) => { subs.add(cb); return () => { subs.delete(cb); }; } };

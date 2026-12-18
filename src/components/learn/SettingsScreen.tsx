@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { useLocale } from "@/hooks/useLocale";
-import { useTheme } from "@/hooks/useTheme";
+import { useThemePreference } from "@/hooks/useTheme";
 import { cx } from "@/lib/cx";
 import { localeNames, locales, type Locale } from "@/lib/i18n";
 import { useRouter } from "next/navigation";
@@ -12,7 +12,8 @@ import { useAccount } from "@/lib/account";
 import { usePremium } from "@/lib/premium";
 import { authClient } from "@/lib/auth-client";
 import { forgetAll, forgetFact, useFacts } from "@/lib/memory";
-import { resetProgress, setPaused, setPrefs, useSaved } from "@/lib/progressStore";
+import { clearDevice, resetProgress, setPaused, setPrefs, useSaved } from "@/lib/progressStore";
+import { clearLearner } from "@/lib/learnerSync";
 import { changeReminderHour, hourLabel, turnOffReminders, turnOnReminders, useHourNow, useReminder, type ReminderState } from "@/lib/reminders";
 import { ReminderHourSelect } from "./gates";
 import { AppPage, Banner, panel } from "./ui";
@@ -120,8 +121,55 @@ function ReminderRows({ signedIn }: { signedIn: boolean }) {
   );
 }
 
+/** Download or delete the signed-in learner's account (the server does both; see /api/account). */
+function YourData({ email }: { email: string }) {
+  const router = useRouter();
+  const [open, setOpen] = useState(false);
+  const [typed, setTyped] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [problem, setProblem] = useState<string | null>(null);
+  const match = typed.trim().toLowerCase() === email.toLowerCase();
+
+  const remove = async () => {
+    setBusy(true);
+    setProblem(null);
+    const res = await fetch("/api/account", { method: "DELETE", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ confirm: typed }) }).catch(() => null);
+    if (!res?.ok) {
+      const b = (await res?.json().catch(() => ({}))) as { error?: string } | undefined;
+      setProblem(b?.error ?? "Couldn’t reach Talkly. Check your connection and try again.");
+      setBusy(false);
+      return;
+    }
+    clearDevice();
+    clearLearner();
+    await authClient.signOut().catch(() => {});
+    router.push("/?deleted=1");
+  };
+
+  return (
+    <>
+      <Row label="Download my data" hint="Everything Talkly stores about you, as a file you can keep">
+        <a href="/api/account" download className={buttonClasses("secondary", "lg")}>Download</a>
+      </Row>
+      <Row label="Delete my account" hint="Removes your account, progress, friends and Premium for good. This can’t be undone." stack={open}>
+        {!open ? <Button variant="secondary" size="lg" onClick={() => setOpen(true)}>Delete account…</Button> : (
+          <div className="grid w-full max-w-md gap-2">
+            <label htmlFor="confirm-delete" className="text-ink-muted">Type your email, <strong className="text-ink">{email}</strong>, to confirm</label>
+            <input id="confirm-delete" type="email" autoComplete="off" value={typed} onChange={(e) => setTyped(e.target.value)} className="h-12 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
+            {problem && <p role="alert" className="text-warning">{problem}</p>}
+            <span className="flex gap-2">
+              <Button variant="ghost" size="lg" disabled={busy} onClick={() => { setOpen(false); setTyped(""); setProblem(null); }}>Cancel</Button>
+              <Button variant="danger" size="lg" disabled={!match || busy} onClick={() => void remove()}>{busy ? "Deleting…" : "Delete forever"}</Button>
+            </span>
+          </div>
+        )}
+      </Row>
+    </>
+  );
+}
+
 export function SettingsScreen() {
-  const { theme, setTheme } = useTheme();
+  const themePref = useThemePreference();
   const { locale, setLocale } = useLocale();
   const { user, signedIn, pending } = useAccount();
   const premium = usePremium();
@@ -152,6 +200,7 @@ export function SettingsScreen() {
                 <Row label="Plan"><span className={premium ? "inline-flex items-center gap-1 rounded-full bg-warning-soft px-3 py-1 font-bold text-warning" : "text-lg text-ink-muted"}>{premium ? "★ Premium" : "Free"}</span></Row>
                 <Row label="Email" hint="Used to sign in"><span className="text-lg">{user.email}</span></Row>
                 <Row label="Log out" hint="Your progress stays saved in your account"><Button variant="secondary" size="lg" onClick={async () => { await authClient.signOut(); router.push("/"); }}>Log out</Button></Row>
+                <YourData email={user.email} />
               </>
             ) : (
               <Row label="You’re learning as a guest" hint="Create a free account to save your progress and use it on any device">
@@ -192,7 +241,7 @@ export function SettingsScreen() {
           <section id="appearance" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-appearance">
             <h2 id="h-appearance" className="mb-4 font-display text-2xl">Appearance</h2>
             <Row label="Theme">
-              <Segmented label="Theme" value={theme} onChange={setTheme} options={[{ v: "light", l: "Light" }, { v: "dark", l: "Dark" }]} />
+              <Segmented label="Theme" value={themePref.preference} onChange={themePref.setPreference} options={[{ v: "light", l: "Light" }, { v: "dark", l: "Dark" }, { v: "system", l: "System" }]} />
             </Row>
             <Row label="App language" hint="The language of buttons and menus" stack>
               <Chips label="App language" value={locale} onChange={(l) => setLocale(l as Locale)} options={locales.map((l) => ({ v: l as string, l: localeNames[l] }))} />
@@ -229,6 +278,12 @@ export function SettingsScreen() {
                 ) : <Button variant="secondary" size="lg" onClick={() => setConfirmReset(true)}>Start again</Button>}
             </Row>
           </section>
+
+          <p className="px-2 text-ink-muted">
+            <Link href="/privacy" className="underline hover:text-ink">Privacy policy</Link>
+            {" · "}
+            <Link href="/terms" className="underline hover:text-ink">Terms of use</Link>
+          </p>
         </div>
       </div>
     </AppPage>

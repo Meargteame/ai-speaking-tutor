@@ -12,7 +12,9 @@ import { lessonContent, lessonPractice, secondTry, shaky, speakerOf, type Ask, t
 import { speak, speakAs } from "@/lib/speak";
 import { GUEST_LESSON_LIMIT, completeLesson, recordSpeaking, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
-import { fitsPattern, listenMessage, scoreSpeech, useCanListen, useListen, type Score } from "@/lib/listen";
+import { listenMessage, scoreSpeech, useCanListen, useListen, type Score } from "@/lib/listen";
+import { judgeSpeech } from "@/lib/speakJudge";
+import type { SpeakVerdict } from "@/lib/engine/speakCheck";
 import { pauseSpeaking, useSpeakingPause } from "@/lib/speakingPause";
 import { useOnline } from "@/lib/online";
 import { sfx } from "@/lib/sfx";
@@ -290,28 +292,36 @@ function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgres
   const [tries, setTries] = useState(0);
   const [best, setBest] = useState(0);
   const [result, setResult] = useState<Score | null>(null);
+  const [verdict, setVerdict] = useState<SpeakVerdict | null>(null);
+  const [passed, setPassed] = useState(false);
+  const [judging, setJudging] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
   const phrase = c.speak.es;
-  const finished = best >= 80 || tries >= 3;
+  const finished = passed || tries >= 3;
 
   const record = async () => {
     setProblem(null);
     const r = await listen();
     if (!r.ok) { setProblem(listenMessage[r.reason]); return; }
     const s = scoreSpeech(phrase, r.alternatives);
+    setJudging(true);
+    const v = await judgeSpeech({ mode: "repeat", target: phrase, heard: s.heard });
+    setJudging(false);
     const n = tries + 1;
     const b = Math.max(best, s.score);
     setResult(s);
+    setVerdict(v);
     setTries(n);
     setBest(b);
-    onProgress(Math.min(0.95, b >= 80 ? 0.95 : n / 3));
-    if (s.score >= 80) sfx.right(); else sfx.miss();
-    if (b >= 80 || n >= 3) recordSpeaking(b);
+    if (v.ok) setPassed(true);
+    onProgress(Math.min(0.95, v.ok ? 0.95 : n / 3));
+    if (v.ok) sfx.right(); else sfx.miss();
+    if (v.ok || n >= 3) recordSpeaking(v.ok ? Math.max(b, 80) : b);
   };
 
-  const label = !result ? null : result.score >= 80 ? { key: "great", t: "Great", tip: "That sounded clear. You can say it." } : result.score >= 50 ? { key: "almost", t: "Almost", tip: c.speakTip } : { key: "again", t: "Not quite yet", tip: "Listen once more, slowly, then try again." };
+  const label = !result || !verdict ? null : verdict.ok ? { key: "great", t: "Great", tip: verdict.feedback || "That sounded clear. You can say it." } : result.score >= 50 ? { key: "almost", t: "Almost", tip: verdict.feedback || c.speakTip } : { key: "again", t: "Not quite yet", tip: verdict.feedback || "Listen once more, slowly, then try again." };
 
-  const scored = result && label && !listening && !checking && !paused ? { result, label } : null;
+  const scored = result && label && !listening && !checking && !judging && !paused ? { result, label } : null;
   const tone: Tone = !scored ? "idle" : scored.label.key === "great" ? "right" : "wrong";
   const mic = useMicInView(tone === "wrong");
   const canGo = pausedByUser || finished || !canListen || !online;
@@ -320,7 +330,7 @@ function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgres
     <LessonStep
       tight
       tone={tone}
-      title={scored && `${scored.label.t} · ${scored.result.score}% of the words heard`}
+      title={scored && (scored.label.key === "great" ? scored.label.t : `${scored.label.t} · ${scored.result.score}% of the words heard`)}
       detail={scored && (
         <>
           <p>{scored.label.tip}</p>
@@ -328,7 +338,7 @@ function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgres
         </>
       )}
       left={!canGo && <Button variant="ghost" size="lg" disabled={listening || checking || selfRecording} onClick={() => { pauseSpeaking(); onDone(); }}>I can’t speak right now</Button>}
-      action={<Button variant={toneButton[tone]} size="xl" className="min-w-40" disabled={!canGo || selfRecording || listening || checking} onClick={pausedByUser ? onDone : onNext}>Continue</Button>}
+      action={<Button variant={toneButton[tone]} size="xl" className="min-w-40" disabled={!canGo || selfRecording || listening || checking || judging} onClick={pausedByUser ? onDone : onNext}>Continue</Button>}
     >
       <Coach say={paused ? "Just listen this time. We’ll speak later!" : !result ? "Your turn! Say it out loud." : finished ? "Nice work!" : "Have another go."} kind="pip" mood={!result ? "listen" : finished ? "happy" : "sad"} tone="var(--tint-green)" />
       <h1 className="sr-only">Now say it</h1>
@@ -342,8 +352,8 @@ function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgres
           <SpeakingPaused className="mt-6" note="Listen, say it in your head, and carry on." />
         ) : canListen ? (
           <>
-            <Mic ref={mic} label="Tap and say the phrase" listening={listening} checking={checking} disabled={selfRecording} onStart={() => void record()} onStop={stop} />
-            <p className="min-h-6 text-ink-muted" aria-live="polite">{listening ? "Listening… say the phrase now" : checking ? "Checking what you said…" : problem ?? (tries ? `Try ${tries} of 3` : "Tap the mic and say it")}</p>
+            <Mic ref={mic} label="Tap and say the phrase" listening={listening} checking={checking || judging} disabled={selfRecording} onStart={() => void record()} onStop={stop} />
+            <p className="min-h-6 text-ink-muted" aria-live="polite">{listening ? "Listening… say the phrase now" : checking || judging ? "Checking what you said…" : problem ?? (tries ? `Try ${tries} of 3` : "Tap the mic and say it")}</p>
           </>
         ) : (
           <p className="mt-6 rounded-2xl bg-surface-2 p-4 text-ink-muted">{listenMessage.unsupported} You can still say it out loud along with the audio, then carry on.</p>
@@ -372,13 +382,19 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
   const [problem, setProblem] = useState<string | null>(null);
   const [hint, setHint] = useState(false);
   const [typed, setTyped] = useState("");
+  const [verdict, setVerdict] = useState<SpeakVerdict | null>(null);
+  const [judging, setJudging] = useState(false);
   const finished = ok || tries >= 3;
-  const busy = listening || checking;
+  const busy = listening || checking || judging;
   const example = ask.own === "name" && name ? ask.hint.replace("…", name.split(" ")[0]) : ask.hint;
 
-  const check = (alternatives: string[], wrote = false) => {
+  const check = async (alternatives: string[], wrote = false) => {
+    setJudging(true);
+    const v = await judgeSpeech({ mode: "answer", question: ask.q, accept: ask.accept, heard: alternatives[0] ?? "" });
+    setJudging(false);
     const n = tries + 1;
-    const right = fitsPattern(alternatives, ask.accept);
+    const right = v.ok;
+    setVerdict(v);
     setTries(n);
     setHeard({ text: alternatives[0], wrote });
     if (right) {
@@ -396,7 +412,7 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
     setProblem(null);
     const r = await listen();
     if (!r.ok) { setProblem(listenMessage[r.reason]); return; }
-    check(r.alternatives);
+    await check(r.alternatives);
   };
 
   const shown = heard && !busy && !paused ? heard : null;
@@ -410,7 +426,9 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
       title={ok ? "Great answer!" : "Not quite yet"}
       detail={shown && (
         <>
-          {ok ? <p><span lang="es">Maya: “{ask.reply}”</span> ({ask.replyEn})</p> : <p>{ask.tip}</p>}
+          {ok ? <p><span lang="es">Maya: “{ask.reply}”</span> ({ask.replyEn})</p> : <p>{verdict?.by === "ai" && verdict.feedback ? verdict.feedback : ask.tip}</p>}
+          {ok && verdict?.by === "ai" && verdict.feedback && <p className="mt-1">{verdict.feedback}</p>}
+          {verdict?.correction && <p className="mt-1">Try: <strong lang="es">“{verdict.correction.tryInstead}”</strong>{verdict.correction.why ? ` · ${verdict.correction.why}` : ""}</p>}
           <p className="mt-1 text-sm">{shown.wrote ? "You wrote" : "I heard"}: <span lang="es">“{shown.text}”</span></p>
         </>
       )}
@@ -440,13 +458,13 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
           <SpeakingPaused className="mt-6" note="Think of your answer, and carry on." />
         ) : ok ? null : mic ? (
           <>
-            <Mic ref={micButton} label="Tap and answer Maya" listening={listening} checking={checking} onStart={() => void talk()} onStop={stop} />
-            <p className="min-h-6 text-ink-muted" aria-live="polite">{listening ? "Listening… answer now" : checking ? "Checking what you said…" : problem ?? (tries ? `Try ${tries} of 3` : "Tap the mic and answer out loud")}</p>
+            <Mic ref={micButton} label="Tap and answer Maya" listening={listening} checking={checking || judging} onStart={() => void talk()} onStop={stop} />
+            <p className="min-h-6 text-ink-muted" aria-live="polite">{listening ? "Listening… answer now" : checking || judging ? "Checking what you said…" : problem ?? (tries ? `Try ${tries} of 3` : "Tap the mic and answer out loud")}</p>
           </>
         ) : (
           <>
           {!online && <p className="mt-6 text-ink-muted">You’re offline, so type your answer this time.</p>}
-          <form className={cx("flex gap-2", online ? "mt-6" : "mt-3")} onSubmit={(e) => { e.preventDefault(); if (typed.trim()) check([typed.trim()], true); }}>
+          <form className={cx("flex gap-2", online ? "mt-6" : "mt-3")} onSubmit={(e) => { e.preventDefault(); if (typed.trim() && !judging) void check([typed.trim()], true); }}>
             <input lang="es" value={typed} onChange={(e) => setTyped(e.target.value)} aria-label="Your answer in Spanish" placeholder="Type your answer in Spanish" autoComplete="off" className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
             <Button type="submit" size="xl" disabled={!typed.trim()}>Send</Button>
           </form>

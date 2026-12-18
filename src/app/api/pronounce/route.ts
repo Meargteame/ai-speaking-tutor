@@ -1,3 +1,5 @@
+import { aiGate } from "@/lib/usage";
+
 /*
  * Sound scores. The browser sends a short 16 kHz WAV of the learner saying a
  * word; Azure Speech's pronunciation assessment scores it against the word and
@@ -18,6 +20,8 @@ export async function POST(request: Request) {
   if (!text) return Response.json({ error: "Missing text" }, { status: 400 });
   const audio = await request.arrayBuffer();
   if (audio.byteLength < 2000 || audio.byteLength > MAX_BYTES) return Response.json({ error: "Bad audio" }, { status: 400 });
+  const gate = await aiGate("speech"); // daily speaking allowance, counted in the database
+  if (!gate.ok) return gate.response;
 
   const config = Buffer.from(JSON.stringify({ ReferenceText: text, GradingSystem: "HundredMark", Granularity: "Phoneme", Dimension: "Comprehensive" })).toString("base64");
   try {
