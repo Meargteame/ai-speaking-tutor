@@ -49,8 +49,8 @@ export const guides: Record<number, Guide> = {
       {
         en: "Greeting a friend",
         spain: "La bise: a light kiss on each cheek",
-        latam: "Belgium: often one kiss. Switzerland: often three",
-        note: "The number of kisses changes from region to region, even within France. A handshake is fine with people you don't know.",
+        latam: "La bise too: usually two kisses",
+        note: "Belgium: often one kiss. Switzerland: often three. The number of kisses changes from region to region, even within France. A handshake is fine with people you don't know.",
       },
     ],
   },
@@ -196,7 +196,7 @@ export const guides: Record<number, Guide> = {
       {
         en: "Seventy euros",
         spain: "Soixante-dix euros",
-        latam: "Septante euros",
+        latam: "Soixante-dix (Québec counts like France)",
         note: "In Belgium and Switzerland, 70 is septante and 90 is nonante. Handy for prices!",
       },
     ],
@@ -239,7 +239,7 @@ export const guides: Record<number, Guide> = {
       {
         en: "See you later (today)",
         spain: "À tout à l'heure",
-        latam: "À tantôt (Belgium)",
+        latam: "À tantôt / À plus tard",
         note: "In Belgium, “à tantôt” is everyday. In Québec, “à tantôt” is also heard, and “À plus tard” works everywhere.",
       },
       { en: "OK", spain: "D'accord", latam: "C'est beau (Québec)", note: "“D'accord” is understood everywhere." },
@@ -267,7 +267,7 @@ export const guides: Record<number, Guide> = {
     sounds: [
       { word: "Chambre", tip: "ch is like English sh, and “am” is a nasal sound: let the air go through your nose and don't close your lips for the m: SHAHN-bruh." },
       { word: "Ascenseur", tip: "c before e sounds like s, “en” is nasal, and “eu” is like the “ur” in “fur” with rounded lips: a-sahn-SEUR." },
-      { word: "Il y a", tip: "Run it together into one quick sound: ee-lya. In fast speech people often just say “ya”: “Ya un problème”." },
+      { word: "Il y a", tip: "Run it together into one quick sound: ee-lya. In fast speech people often just say “ya”: “Y a un problème”." },
     ],
     regional: [
       {
@@ -279,8 +279,8 @@ export const guides: Record<number, Guide> = {
       {
         en: "Eighty euros",
         spain: "Quatre-vingts euros",
-        latam: "Huitante euros (parts of Switzerland)",
-        note: "Belgium and Switzerland also say septante (70) and nonante (90). Québec counts like France.",
+        latam: "Quatre-vingts (Québec counts like France)",
+        note: "Belgium and Switzerland also say septante (70) and nonante (90), and parts of Switzerland say huitante (80).",
       },
       {
         en: "Hello? (on the phone)",

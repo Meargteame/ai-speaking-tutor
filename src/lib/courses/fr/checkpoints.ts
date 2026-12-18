@@ -306,8 +306,8 @@ const unit6Def: CheckpointDef = {
       completes: "ask",
     },
     {
-      waiter: "Tout est sur cette carte. … Allô, la réception. Il y a un problème?",
-      en: "It's all on this card. … (Later) Hello, reception. Is there a problem?",
+      waiter: "Tout est sur cette carte. … Réception, bonsoir! Il y a un problème?",
+      en: "It's all on this card. … (Later) Reception, good evening! Is there a problem?",
       you: "Oui, la douche ne marche pas.",
       keys: ["marche", "fonctionne", "pas", "bruyant", "probleme", "changer"],
       hint: "la douche ne marche pas",

@@ -15,7 +15,7 @@ export const drills: Drill[] = [
       [{ es: "vu", en: "seen" }, { es: "vous", en: "you (polite)" }],
       [{ es: "lu", en: "read" }, { es: "loup", en: "wolf" }],
     ],
-    sentences: [{ es: "Tu as vu la rue?", en: "Did you see the street?" }, { es: "Vous avez tout lu.", en: "You have read everything." }, { es: "Le loup est dessous.", en: "The wolf is underneath." }],
+    sentences: [{ es: "Tu as vu la rue?", en: "Did you see the street?" }, { es: "Vous avez tout lu.", en: "You have read everything." }, { es: "Le loup est en dessous.", en: "The wolf is underneath." }],
   },
   {
     id: "nasal", title: "Nasal vowels", short: "an, on, in: through the nose", level: "Essential", check: "word",
@@ -41,8 +41,8 @@ export const drills: Drill[] = [
   },
   {
     id: "silent", title: "Silent endings", short: "Written, not said", level: "Essential", check: "word",
-    tip: "Most final consonants are silent in French, and so is a final e: “petit” is “puh-TEE”, “trois” is “TRWAH”. The common exceptions are c, r, f and l (think of the word “careful”): “avec”, “bonjour”, “neuf”, “sel”.",
-    steps: ["Look at the last letter. Is it c, r, f or l? Then say it.", "Anything else (s, t, d, x, z, e): stop on the vowel before it.", "Stress the last sounded syllable, lightly."],
+    tip: "Most final consonants are silent in French, and so is a final e: “petit” is “puh-TEE”, “trois” is “TRWAH”. The common exceptions are c, r, f and l (think of the word “careful”): “avec”, “bonjour”, “neuf”, “sel”. But the r of -er is silent in verbs and most longer words (“parler”, “premier”), and so is c after n (“blanc”).",
+    steps: ["Look at the last letter. Is it c, r, f or l? Usually say it (not in -er verbs like “manger”, or c after n like “blanc”).", "Anything else (s, t, d, x, z, e): stop on the vowel before it.", "Stress the last sounded syllable, lightly."],
     mistake: "Saying every letter: “Paris” with an s, “beaucoup” with a p.",
     items: [[{ es: "petit", en: "small" }], [{ es: "beaucoup", en: "a lot" }], [{ es: "trois", en: "three" }], [{ es: "grand", en: "big" }], [{ es: "avec", en: "with" }], [{ es: "bonjour", en: "hello" }]],
     sentences: [{ es: "Merci beaucoup.", en: "Thank you very much." }, { es: "Un petit café avec du lait.", en: "A small coffee with milk." }, { es: "Trois grands croissants.", en: "Three big croissants." }],
@@ -72,14 +72,14 @@ export const drills: Drill[] = [
   {
     id: "eu", title: "EU and Œ", short: "deux, sœur: the rounded “uh”", level: "Next", check: "word",
     tip: "Eu and œu are like the “u” in “fur” (without any r), said with rounded lips. It is closed in “deux” and a little more open in “sœur” and “heure”.",
-    steps: ["Say “eh”.", "Keep your tongue there and round your lips: that is “eu”.", "For “sœur”, open the mouth a little more."],
+    steps: ["Say “ay” as in “café”, with no glide.", "Keep your tongue there and round your lips: that is “eu”.", "For “sœur”, open the mouth a little more."],
     mistake: "Saying “deux” as “doo” or “duh”, or “sœur” as “sir”.",
     items: [[{ es: "deux", en: "two" }], [{ es: "bleu", en: "blue" }], [{ es: "peu", en: "a little" }], [{ es: "heure", en: "hour" }], [{ es: "sœur", en: "sister" }], [{ es: "œuf", en: "egg" }]],
     sentences: [{ es: "Deux œufs, s'il vous plaît.", en: "Two eggs, please." }, { es: "Ma sœur a les yeux bleus.", en: "My sister has blue eyes." }, { es: "Il est deux heures.", en: "It’s two o’clock." }],
   },
   {
     id: "h", title: "Silent H and TH", short: "hôtel is “oh-TEL”", level: "Next", check: "word",
-    tip: "The letter h is never pronounced in French, and th is just t. Start straight on the vowel: “hôtel” is “oh-TEL”, “thé” is “tay”.",
+    tip: "The letter h is never pronounced in French, and th is just t. Start straight on the vowel: “hôtel” is “oh-TEL”, “thé” is “tay”. A few words still act as if the h were a consonant: no l' and no linking (“le haricot”, “les | héros”).",
     steps: ["Look at the word and ignore the h.", "For th, say a plain t, never the English “th”.", "Ch is different: it is “sh”, as in “chat” (cat)."],
     mistake: "Breathing out an English h (“hhh-otel”) or using the English th in “thé”.",
     items: [[{ es: "hôtel", en: "hotel" }], [{ es: "homme", en: "man" }], [{ es: "heure", en: "hour" }], [{ es: "thé", en: "tea" }], [{ es: "théâtre", en: "theatre" }], [{ es: "habiter", en: "to live" }]],

@@ -9,17 +9,17 @@ export const phrasebook: Category[] = [
   ] },
   { id: "eat", title: "Café and food", phrases: [
     { es: "Une table pour deux, s'il vous plaît", en: "A table for two, please" }, { es: "La carte, s'il vous plaît", en: "The menu, please" }, { es: "Je voudrais un café crème", en: "I’d like a coffee with milk" },
-    { es: "Je suis végétarien", en: "I’m vegetarian", note: "Say végétarienne if you are a woman." }, { es: "Je suis allergique aux noix", en: "I’m allergic to nuts" },
+    { es: "Je suis végétarien", en: "I’m vegetarian", note: "Say végétarienne if you are a woman." }, { es: "Je suis allergique aux fruits à coque", en: "I’m allergic to nuts" },
     { es: "Qu'est-ce que vous me conseillez?", en: "What do you recommend?" }, { es: "L'addition, s'il vous plaît", en: "The bill, please" }, { es: "C'était délicieux", en: "It was delicious" },
   ] },
   { id: "around", title: "Getting around", phrases: [
     { es: "Où est la gare?", en: "Where is the station?" }, { es: "Pour aller au centre-ville?", en: "How do I get to the town centre?" }, { es: "C'est loin?", en: "Is it far?" },
     { es: "Un aller-retour", en: "A return ticket" }, { es: "Le train part à quelle heure?", en: "What time does the train leave?" }, { es: "C'est combien, le taxi pour l'aéroport?", en: "How much is a taxi to the airport?" },
-    { es: "Arrêtez-vous ici, s'il vous plaît", en: "Stop here, please" }, { es: "Je suis perdu", en: "I’m lost", note: "Say perdue if you are a woman. It sounds the same." },
+    { es: "Vous pouvez vous arrêter ici, s'il vous plaît?", en: "Can you stop here, please?" }, { es: "Je suis perdu", en: "I’m lost", note: "Say perdue if you are a woman. It sounds the same." },
   ] },
   { id: "shop", title: "Shopping", phrases: [
     { es: "C'est combien?", en: "How much is it?" }, { es: "C'est très cher", en: "It’s very expensive" }, { es: "Vous avez moins cher?", en: "Do you have something cheaper?" },
-    { es: "Je le prends", en: "I’ll take it" }, { es: "Je peux payer par carte?", en: "Can I pay by card?" }, { es: "Je regarde seulement", en: "I’m just looking" },
+    { es: "Je le prends", en: "I’ll take it" }, { es: "Je peux payer par carte?", en: "Can I pay by card?" }, { es: "Je regarde, merci", en: "I’m just looking, thanks" },
     { es: "Vous l'avez dans une autre taille?", en: "Do you have this in another size?" }, { es: "Je peux avoir un sac?", en: "Could I have a bag?" },
   ] },
   { id: "hotel", title: "Hotel", phrases: [

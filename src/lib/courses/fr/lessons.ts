@@ -139,8 +139,8 @@ export const asks: Record<number, Ask[]> = {
   accept: ["metro", "bus", "pied", "taxi", "velo"],
   hint: "Je prends le métro.",
   tip: "Say how you travel: “le métro”, “le bus” or “à pied”.",
-  reply: "Bonne idée! C'est rapide.",
-  replyEn: "Good idea! It's quick.",
+  reply: "Bonne idée!",
+  replyEn: "Good idea!",
 },
     {
   q: "Excusez-moi, où est la gare?",
@@ -266,8 +266,8 @@ export const asks: Record<number, Ask[]> = {
   replyEn: "Good question! It's all on this card.",
 },
     {
-  q: "Allô, la réception. Il y a un problème?",
-  en: "Hello, reception. Is there a problem?",
+  q: "Réception, bonsoir! Il y a un problème?",
+  en: "Reception, good evening! Is there a problem?",
   accept: ["ne marche pas", "marche pas", "pas de _", "bruyant", "changer de chambre", "probleme"],
   hint: "Oui, le chauffage ne marche pas.",
   tip: "Say what's wrong: “La douche ne marche pas” or “Il n'y a pas de serviettes”.",
@@ -310,7 +310,7 @@ export const defs: Record<number, LessonDef[]> = {
 },
     {
   speak: p("Je m'appelle Paul et je viens de Londres", "My name is Paul and I'm from London"),
-  tip: "Don't say the final letters: “Paul” ends on the l, and “Londres” is LON-druh. Hear it slowly, then try again.",
+  tip: "In “Paul” you say the l. In “Londres” the final s is silent: LON-druh. Hear it slowly, then try again.",
   phrases: [p("Bonjour", "Hello"), p("Je m'appelle Paul", "My name is Paul"), p("Enchanté", "Nice to meet you (a woman writes Enchantée)"), p("Tu viens d'où?", "Where are you from?"), p("Je viens de Londres", "I'm from London"), p("Au revoir", "Goodbye")],
 },
   ],
@@ -359,7 +359,7 @@ export const defs: Record<number, LessonDef[]> = {
 },
     {
   speak: p("Je prends le métro", "I take the metro"),
-  tip: "In “prends”, the n and d are silent: push the vowel through your nose, like “prahn” without the n. Then “may-TRO”. Hear it slowly, then try again.",
+  tip: "In “prends”, the n, d and s are silent: push the vowel through your nose, like “prahn” without the n. Then “may-TRO”. Hear it slowly, then try again.",
   phrases: [p("Le métro", "The metro"), p("Le bus", "The bus"), p("À pied", "On foot"), p("Je prends le métro", "I take the metro"), p("Je vais à la gare", "I am going to the station"), p("Un ticket, s'il vous plaît", "A ticket, please")],
 },
     {
