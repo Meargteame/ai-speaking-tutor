@@ -7,6 +7,7 @@ import { clearLearner, startLearnerSync } from "@/lib/learnerSync";
 import { useAutoReview } from "@/lib/reviewEngine";
 import { clearDevice, getSaved, onSavedChange, replaceSaved, useCourse, type Saved } from "@/lib/progressStore";
 import { COURSES } from "@/lib/course";
+import { CourseReady } from "@/lib/courseStore";
 import { checkReminder, reportActivity, showDueBadge, turnOffReminders } from "@/lib/reminders";
 import { unitAudio } from "@/lib/speak";
 
@@ -92,7 +93,7 @@ export function AppServices() {
 
   useOfflineReady();
   useReminderUpkeep();
-  return null;
+  return <CourseReady />;
 }
 
 /*

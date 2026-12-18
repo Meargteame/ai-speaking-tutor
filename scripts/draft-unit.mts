@@ -18,7 +18,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { z } from "zod";
 import { generate } from "@/lib/ai";
 import { flushAiLog } from "@/lib/aiLog";
-import { getCourse, isCourseId, type Course, type CourseId } from "@/lib/course";
+import { getCourse, getDraftCourse, isCourseId, type Course, type CourseId } from "@/lib/course";
 import { fitsPattern, heardAny } from "@/lib/speechMatch";
 
 /* ---------- Which course ---------- */
@@ -38,7 +38,7 @@ const args = process.argv.slice(2);
 const flagAt = args.indexOf("--course");
 const courseId = flagAt >= 0 ? args.splice(flagAt, 2)[1] : "es";
 if (!isCourseId(courseId)) { console.error(`Unknown course “${courseId}”.`); process.exit(1); }
-const course: Course = getCourse(courseId);
+const course: Course = getDraftCourse(courseId);
 const { units } = course;
 const profile = PROFILE[courseId];
 const draftsDir = `content/drafts/${courseId}`;
@@ -208,6 +208,14 @@ function lit(v: unknown, pad = ""): string {
   return `{\n${keys.map((k) => `${pad}  ${k}: ${lit(o[k], `${pad}  `)},`).join("\n")}\n${pad}}`;
 }
 
+/** A new course's files start without the p("…", "…") helper the drafted lines use: add it (and its type) before the first unit goes in. */
+function withPhraseHelper(src: string) {
+  if (src.includes("const p = ") || !/(export const (defs|guides))/.test(src)) return src;
+  const typed = src.replace(/import type \{ ([^}]*) \} from "@\/lib\/course\/types";/, (m, names: string) => (names.split(",").map((n) => n.trim()).includes("Phrase") ? m : `import type { ${names}, Phrase } from "@/lib/course/types";`));
+  const at = typed.indexOf("*/") + 2; // just after the file's opening comment
+  return typed.slice(0, at) + "\n\nconst p = (es: string, en: string): Phrase => ({ es, en });" + typed.slice(at);
+}
+
 /** Inserts `text` just before the line that closes the block starting at `start`. */
 function insertInBlock(src: string, file: string, start: string, close: string, text: string) {
   const from = src.indexOf(start);
@@ -217,7 +225,7 @@ function insertInBlock(src: string, file: string, start: string, close: string, 
 }
 
 function edit(file: string, change: (src: string) => string) {
-  writeFileSync(file, change(readFileSync(file, "utf8")));
+  writeFileSync(file, change(withPhraseHelper(readFileSync(file, "utf8"))));
   console.log(`  updated ${file}`);
 }
 

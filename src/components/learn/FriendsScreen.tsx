@@ -8,6 +8,7 @@ import { ClayIcon } from "@/components/ui/ClayIcon";
 import { useAccount } from "@/lib/account";
 import { useNow } from "@/lib/clock";
 import { cx } from "@/lib/cx";
+import { useActiveCourse } from "@/lib/courseStore";
 import { useCourse, useSaved } from "@/lib/progressStore";
 import { AppPage, Banner, panel } from "./ui";
 
@@ -45,6 +46,7 @@ const steps = [
 export function FriendsScreen() {
   const { signedIn, pending, name } = useAccount();
   const { today, progress } = useCourse();
+  const { meta } = useActiveCourse();
   const mine = useSaved();
   const [data, setData] = useState<Data | null>(null);
   const [state, setState] = useState<"loading" | "ok" | "down">("loading");
@@ -79,7 +81,7 @@ export function FriendsScreen() {
   const clearNudges = async () => { await fetch("/api/friends", { method: "PATCH" }); void load(); };
   const remove = async (id: string) => { await fetch(`/api/friends?id=${encodeURIComponent(id)}`, { method: "DELETE" }); void load(); };
 
-  const invite = `Learn Spanish with me on Talkly. Add my friend code: ${data?.code ?? ""}`;
+  const invite = `Learn ${meta.language} with me on Talkly. Add my friend code: ${data?.code ?? ""}`;
   const share = async () => {
     try {
       if (navigator.share) { await navigator.share({ text: invite }); return; }

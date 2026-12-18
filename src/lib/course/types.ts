@@ -28,6 +28,29 @@ export type CourseMeta = {
   variety: string;
   /** The tutor's name in role-plays and free talk. */
   partner: string;
+  /** Language facts the AI prompts and the translator need. */
+  teach: Teach;
+};
+
+/** How the AI talks about this language. Examples are written in the language itself. */
+export type Teach = {
+  /** The other big variety, shown as the alternative wording: "Latin America". */
+  otherVariety: string;
+  /** Informal and formal "you": "tú" / "usted". */
+  informal: string;
+  formal: string;
+  /** Labels for the six present-tense persons, in table order (yo, tú, él, nosotros, vosotros, ellos). */
+  persons: [string, string, string, string, string, string];
+  /** Nouns with their article, for the translator: '"la mesa", "el tren"'. */
+  articles: string;
+  /** The articles themselves, as norm() writes them ("l'" is "l"): picture recall accepts a noun with or without one. */
+  articleWords: string[];
+  /** Sentences that stop before the information: '"Soy de" or "Me llamo" with nothing after'. */
+  cutOff: string;
+  /** The same question in other words: 'for "is it far?", "¿Está cerca?" counts'. */
+  sameAsk: string;
+  /** A slip in the structure a question practises: '"Yo soy Etiopía" for "¿De dónde eres?" misses "de"'. */
+  structureSlip: string;
 };
 
 export type UnitStatus = "done" | "current" | "locked";
@@ -179,6 +202,8 @@ export type LangRules = {
   pictures: Record<string, string>;
   /** The word for "and": it stays in place when the parts of a sentence swap. */
   and: string;
+  /** Words a finished phrase can't end on ("Soy de", "Me llamo"): the checkpoint grader won't accept a quote that ends on one. Lowercase, no accents. */
+  dangling: string[];
 };
 
 /** Everything a language provides. */

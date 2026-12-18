@@ -107,6 +107,7 @@ export function LessonScreen() {
 }
 
 function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: number) => void; onDone: () => void }) {
+  const lang = useActiveCourse().meta.htmlLang;
   const [i, setI] = useState(0);
   const [show, setShow] = useState(false);
   const warmUp = c.warmUp;
@@ -120,7 +121,7 @@ function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: n
       <Coach say="Quick memory check! Do you remember this?" kind="maya" mood="think" />
       <h1 className="mt-6 font-display text-3xl">Say it out loud if you can</h1>
       <div className="mt-10 text-center">
-        <p lang="es" className="font-display text-4xl text-accent-ink">{p.es}</p>
+        <p lang={lang} className="font-display text-4xl text-accent-ink">{p.es}</p>
         <div className="mt-4 flex justify-center"><AudioButtons text={p.es} /></div>
         <p className="mt-6 min-h-8 text-2xl" aria-live="polite">{show ? p.en : ""}</p>
       </div>
@@ -285,6 +286,7 @@ function Mic({ ref, label, listening, checking, disabled, onStart, onStop }: { r
 
 /** Repeat after the tutor: we listen, and check which words were heard. */
 function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgress: (n: number) => void; onNext: () => void; onDone: () => void }) {
+  const lang = useActiveCourse().meta.htmlLang;
   const canListen = useCanListen();
   const { listen, stop, listening, checking } = useListen();
   const { paused: pausedByUser } = useSpeakingPause();
@@ -336,7 +338,7 @@ function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgres
       detail={scored && (
         <>
           <p>{scored.label.tip}</p>
-          <p className="mt-1 text-sm">I heard: <span lang="es">“{scored.result.heard}”</span></p>
+          <p className="mt-1 text-sm">I heard: <span lang={lang}>“{scored.result.heard}”</span></p>
         </>
       )}
       left={!canGo && <Button variant="ghost" size="lg" disabled={listening || checking || selfRecording} onClick={() => { pauseSpeaking(); onDone(); }}>I can’t speak right now</Button>}
@@ -345,7 +347,7 @@ function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgres
       <Coach say={paused ? "Just listen this time. We’ll speak later!" : !result ? "Your turn! Say it out loud." : finished ? "Nice work!" : "Have another go."} kind="pip" mood={!result ? "listen" : finished ? "happy" : "sad"} tone="var(--tint-green)" />
       <h1 className="sr-only">Now say it</h1>
       <div className="mt-4 text-center">
-        <p lang="es" className="font-display text-4xl text-accent-ink">
+        <p lang={lang} className="font-display text-4xl text-accent-ink">
           {result ? result.words.map((w, i) => <span key={i} className={cx(!w.heard && "rounded bg-warning-soft px-1 text-warning underline decoration-wavy")}>{w.word}{i < result.words.length - 1 ? " " : ""}</span>) : phrase}
         </p>
         <p className="mt-1 text-ink-muted">{c.speak.en}</p>
@@ -372,6 +374,8 @@ function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgres
  * any country). Without a microphone, the learner types the answer instead.
  */
 function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number) => void; onDone: () => void }) {
+  const { meta } = useActiveCourse();
+  const lang = meta.htmlLang;
   const canListen = useCanListen();
   const { listen, stop, listening, checking } = useListen();
   const { paused } = useSpeakingPause();
@@ -428,10 +432,10 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
       title={ok ? "Great answer!" : "Not quite yet"}
       detail={shown && (
         <>
-          {ok ? <p><span lang="es">Maya: “{ask.reply}”</span> ({ask.replyEn})</p> : <p>{verdict?.by === "ai" && verdict.feedback ? verdict.feedback : ask.tip}</p>}
+          {ok ? <p><span lang={lang}>Maya: “{ask.reply}”</span> ({ask.replyEn})</p> : <p>{verdict?.by === "ai" && verdict.feedback ? verdict.feedback : ask.tip}</p>}
           {ok && verdict?.by === "ai" && verdict.feedback && <p className="mt-1">{verdict.feedback}</p>}
-          {verdict?.correction && <p className="mt-1">Try: <strong lang="es">“{verdict.correction.tryInstead}”</strong>{verdict.correction.why ? ` · ${verdict.correction.why}` : ""}</p>}
-          <p className="mt-1 text-sm">{shown.wrote ? "You wrote" : "I heard"}: <span lang="es">“{shown.text}”</span></p>
+          {verdict?.correction && <p className="mt-1">Try: <strong lang={lang}>“{verdict.correction.tryInstead}”</strong>{verdict.correction.why ? ` · ${verdict.correction.why}` : ""}</p>}
+          <p className="mt-1 text-sm">{shown.wrote ? "You wrote" : "I heard"}: <span lang={lang}>“{shown.text}”</span></p>
         </>
       )}
       left={!finished && !paused && (
@@ -448,12 +452,12 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
       <h1 className="sr-only">Now answer Maya</h1>
       <div className="mt-4 text-center">
         {!hint && <p className="text-ink-muted">Answer with your own details. Any name, place or choice counts.</p>}
-        <p lang="es" className="mt-1 font-display text-4xl text-balance text-accent-ink">{ask.q}</p>
+        <p lang={lang} className="mt-1 font-display text-4xl text-balance text-accent-ink">{ask.q}</p>
         <p className="mt-1 text-ink-muted">{ask.en}</p>
         <div className="mt-4 flex justify-center"><AudioButtons text={ask.q} /></div>
         {hint && !ok && (
           <p className="mt-4 rounded-2xl bg-primary-soft px-4 py-2.5">
-            Try saying <strong lang="es" className="text-accent-ink">“{example}”</strong>{example.includes("…") ? " with your own details" : ""}
+            Try saying <strong lang={lang} className="text-accent-ink">“{example}”</strong>{example.includes("…") ? " with your own details" : ""}
           </p>
         )}
         {paused ? (
@@ -467,7 +471,7 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
           <>
           {!online && <p className="mt-6 text-ink-muted">You’re offline, so type your answer this time.</p>}
           <form className={cx("flex gap-2", online ? "mt-6" : "mt-3")} onSubmit={(e) => { e.preventDefault(); if (typed.trim() && !judging) void check([typed.trim()], true); }}>
-            <input lang="es" value={typed} onChange={(e) => setTyped(e.target.value)} aria-label="Your answer in Spanish" placeholder="Type your answer in Spanish" autoComplete="off" className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
+            <input lang={lang} value={typed} onChange={(e) => setTyped(e.target.value)} aria-label={`Your answer in ${meta.language}`} placeholder={`Type your answer in ${meta.language}`} autoComplete="off" className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
             <Button type="submit" size="xl" disabled={!typed.trim()}>Send</Button>
           </form>
           </>

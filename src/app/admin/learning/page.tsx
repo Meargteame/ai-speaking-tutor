@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { Downloads } from "@/components/admin/Downloads";
 import { RangePicker } from "@/components/admin/AdminNav";
 import { rangeOf, requireAdmin } from "@/lib/admin/access";
+import { DEFAULT_COURSE, getCourse } from "@/lib/course";
 import { getLearning } from "@/lib/admin/learning";
 import type { Step } from "@/lib/admin/learningStats";
 import { cx } from "@/lib/cx";
@@ -19,6 +20,8 @@ export default function LearningPage({ searchParams }: Props) {
   );
 }
 
+/** For lang="": the stats here cover the default course for now. */
+const lang = getCourse(DEFAULT_COURSE).meta.htmlLang;
 const panel = "rounded-2xl border-2 border-line bg-surface p-5";
 const th = "px-3 py-2 text-left text-sm font-bold text-ink-muted whitespace-nowrap";
 const td = "px-3 py-2 tabular-nums whitespace-nowrap";
@@ -193,8 +196,8 @@ async function Learning({ searchParams }: Props) {
               <tbody>
                 {stats.fixes.map((f) => (
                   <tr key={f.phrase} className="border-b border-line last:border-0">
-                    <td className="px-3 py-2"><span lang="es" className="font-bold">{f.phrase}</span> <span className="text-sm text-ink-muted">{f.en}</span></td>
-                    <td className={td}>{f.learners}</td><td className={td}>{f.times}</td><td lang="es" className="px-3 py-2 text-ink-muted">“{f.example}”</td>
+                    <td className="px-3 py-2"><span lang={lang} className="font-bold">{f.phrase}</span> <span className="text-sm text-ink-muted">{f.en}</span></td>
+                    <td className={td}>{f.learners}</td><td className={td}>{f.times}</td><td lang={lang} className="px-3 py-2 text-ink-muted">“{f.example}”</td>
                   </tr>
                 ))}
               </tbody>
@@ -210,7 +213,7 @@ async function Learning({ searchParams }: Props) {
               <tbody>
                 {stats.missed.map((m) => (
                   <tr key={m.phrase} className="border-b border-line last:border-0">
-                    <td className="px-3 py-2"><span lang="es" className="font-bold">{m.phrase}</span> <span className="text-sm text-ink-muted">{m.en}</span></td>
+                    <td className="px-3 py-2"><span lang={lang} className="font-bold">{m.phrase}</span> <span className="text-sm text-ink-muted">{m.en}</span></td>
                     <td className={td}>{m.learners}</td><td className={td}>{m.misses}</td>
                   </tr>
                 ))}

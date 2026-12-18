@@ -1,6 +1,6 @@
 import { aiFailure, generate } from "@/lib/ai";
 import * as prompts from "@/lib/aiPrompts";
-import { PartnerLine } from "@/lib/aiSchemas";
+import { schemasFor } from "@/lib/aiSchemas";
 import { gradeTurn, speakerName, transcript, type Line } from "@/lib/engine/grade";
 import { runCheckpointTurn, type TurnDeps } from "@/lib/engine/checkpointGraph";
 import { aiGate } from "@/lib/usage";
@@ -43,9 +43,9 @@ export async function POST(request: Request) {
   const who = speakerName(cp);
 
   const deps: TurnDeps = {
-    grade: gradeTurn,
+    grade: (...a) => gradeTurn(course, ...a),
     reply: async (s) => {
-      const r = await generate(PartnerLine, prompts.checkpointPartner(cp, vocab, s.remaining, s.known, s.over, { simpler: s.simpler, retry: s.retry }),
+      const r = await generate(schemasFor(course.meta).PartnerLine, prompts.checkpointPartner(course.meta, cp, vocab, s.remaining, s.known, s.over, { simpler: s.simpler, retry: s.retry }),
         `Conversation so far:\n${transcript(s.history, who)}\n\n${s.said === null ? "Open the conversation with a friendly greeting." : s.said ? `<said>${s.said}</said>` : "(the learner skipped this turn)"}`,
         { name: "checkpoint_reply" });
       return { es: str(r.es, 300) ?? "", en: str(r.en, 300) ?? "", hint: str(r.hint, 80) ?? "" };

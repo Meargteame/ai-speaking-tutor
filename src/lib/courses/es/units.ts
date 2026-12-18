@@ -16,6 +16,17 @@ export const meta: CourseMeta = {
   htmlLang: "es",
   variety: "Spain",
   partner: "Lucía",
+  teach: {
+    otherVariety: "Latin America",
+    informal: "tú",
+    formal: "usted",
+    persons: ["yo", "tú", "él / ella / usted", "nosotros", "vosotros", "ellos / ustedes"],
+    articles: `"la mesa", "el tren"`,
+    articleWords: ["el", "la", "los", "las", "un", "una", "unos", "unas"],
+    cutOff: `"Soy de" or "Me llamo" with nothing after, "Quiero" without what`,
+    sameAsk: `for "is it far?", "¿Está cerca?" counts`,
+    structureSlip: `"Yo soy Etiopía" for "¿De dónde eres?" misses "de"`,
+  },
 };
 
 export const units: Unit[] = [

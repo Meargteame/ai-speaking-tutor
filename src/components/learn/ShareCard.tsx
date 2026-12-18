@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
+import { useActiveCourse } from "@/lib/courseStore";
 
 export type ShareData = {
   eyebrow: string;       // small line above the title
@@ -12,8 +13,8 @@ export type ShareData = {
   to?: string;
 };
 
-/** Draws the card to a square image so it can be shared or saved. */
-async function drawCard(d: ShareData): Promise<Blob | null> {
+/** Draws the card to a square image so it can be shared or saved. `language` is the course's: "Spanish". */
+async function drawCard(d: ShareData, language: string): Promise<Blob | null> {
   const size = 1080;
   const c = document.createElement("canvas");
   c.width = size; c.height = size;
@@ -54,17 +55,18 @@ async function drawCard(d: ShareData): Promise<Blob | null> {
   for (const l of d.lines.slice(0, 3)) y = wrap(l, 90, y, size - 180, 58, `600 44px ${font}`) + 8;
   g.fillStyle = "rgba(255,255,255,0.8)";
   g.font = `600 34px ${font}`;
-  g.fillText("Learning Spanish out loud with Talkly", 90, size - 120);
+  g.fillText(`Learning ${language} out loud with Talkly`, 90, size - 120);
   return new Promise((r) => c.toBlob((b) => r(b), "image/png"));
 }
 
 /** A small card on screen, with a button that shares it as an image (or saves it). */
 export function ShareCard({ data, className }: { data: ShareData; className?: string }) {
+  const { meta } = useActiveCourse();
   const [state, setState] = useState<"idle" | "busy" | "saved" | "shared">("idle");
 
   const share = async () => {
     setState("busy");
-    const blob = await drawCard(data);
+    const blob = await drawCard(data, meta.language);
     if (!blob) { setState("idle"); return; }
     const file = new File([blob], "talkly.png", { type: "image/png" });
     const text = `${data.title}. ${data.lines.join(" · ")}`;

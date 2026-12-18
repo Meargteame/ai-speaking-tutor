@@ -94,4 +94,7 @@ const mixUps: Record<string, string[]> = {
 };
 
 /** What the practice generator needs to know about Spanish. */
-export const rules: LangRules = { twins, alsoRight, mixUps, pictures, and: "y" };
+export const rules: LangRules = {
+  twins, alsoRight, mixUps, pictures, and: "y",
+  dangling: ["de", "del", "en", "a", "al", "el", "la", "los", "las", "un", "una", "unos", "unas", "por", "para", "con", "y", "llamo", "quiero", "mi"],
+};

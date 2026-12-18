@@ -1,4 +1,5 @@
 import { spanish } from "@/lib/courses/es";
+import { french } from "@/lib/courses/fr";
 import { makeLessons } from "./practice";
 import type { Course, CourseData, CourseId, Drill } from "./types";
 
@@ -11,6 +12,9 @@ import type { Course, CourseData, CourseId, Drill } from "./types";
 
 export const DEFAULT_COURSE: CourseId = "es";
 
+/** Where this device remembers the learner's course (read by courseStore and the pre-paint script in layout.tsx). */
+export const COURSE_STORAGE_KEY = "talkly-course";
+
 function makeCourse(data: CourseData): Course {
   const first = Number(Object.keys(data.checkpoints)[0] ?? 1);
   return {
@@ -21,16 +25,33 @@ function makeCourse(data: CourseData): Course {
   };
 }
 
-const courses: Partial<Record<CourseId, Course>> = { es: makeCourse(spanish) };
+const courses: Record<CourseId, Course> = { es: makeCourse(spanish), fr: makeCourse(french) };
 
-/** The courses a learner can pick, in the order they are offered. */
-export const COURSES: Course[] = Object.values(courses);
+/**
+ * The courses a learner can pick, in the order they are offered: those with
+ * at least one unit. A course still being written (no units yet) stays out of
+ * the app, its progress areas and its content checks until its first unit lands.
+ */
+export const COURSES: Course[] = Object.values(courses).filter((c) => c.units.length > 0);
 
-export const isCourseId = (v: unknown): v is CourseId => typeof v === "string" && v in courses;
+/** Any course the app knows, open or still being written (the content drafter works on both). */
+export const isCourseId = (v: unknown): v is CourseId => typeof v === "string" && Object.hasOwn(courses, v);
 
-/** A course by id. Anything unknown (an old link, a course since withdrawn) gets the default. */
+/** A course a learner can pick now. */
+export const isOpenCourse = (v: unknown): v is CourseId => COURSES.some((c) => c.meta.id === v);
+
+/**
+ * A course by id. Anything unknown (an old link, a course since withdrawn)
+ * gets the default; so does a course that isn't open yet, so a stale choice
+ * never shows a learner an empty course.
+ */
 export function getCourse(id?: string | null): Course {
-  return (isCourseId(id) && courses[id]) || courses[DEFAULT_COURSE]!;
+  return isOpenCourse(id) ? courses[id] : courses[DEFAULT_COURSE];
+}
+
+/** A course by id even if it isn't open yet: for the content tools only. */
+export function getDraftCourse(id: CourseId): Course {
+  return courses[id];
 }
 
 /** Every word or pair a sound drill practises. */

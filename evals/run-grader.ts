@@ -9,7 +9,8 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { gradeTurn, type Line } from "@/lib/engine/grade";
 import { getCourse } from "@/lib/course";
 
-const { checkpoints } = getCourse("es");
+const course = getCourse("es");
+const { checkpoints } = course;
 
 type Case = { id: string; said: string; expect: string[]; alsoOk?: string[]; done?: string[]; history?: Line[]; expectCorrection?: boolean };
 type Suite = { units: { unit: number; history: Line[]; cases: Case[] }[] };
@@ -30,7 +31,7 @@ async function runOne({ u, c }: (typeof jobs)[number]): Promise<Result> {
   const cp = checkpoints[u.unit];
   const t = Date.now();
   try {
-    const g = await gradeTurn(cp, c.history ?? u.history, c.said, c.done ?? []);
+    const g = await gradeTurn(course, cp, c.history ?? u.history, c.said, c.done ?? []);
     const got = [...g.met].sort();
     const expect = [...c.expect].sort();
     const falsePositive = got.filter((x) => !expect.includes(x) && !(c.alsoOk ?? []).includes(x));

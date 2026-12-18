@@ -13,7 +13,7 @@ import { aiGate } from "@/lib/usage";
 
 const ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/interactions";
 const MODEL = "gemini-transcribe-1";
-const LANGS = new Set(["es-ES"]);
+const LANGS = new Set(["es-ES", "fr-FR"]); // the courses' locales (src/lib/courses/*/units.ts)
 const MAX_BYTES = 1024 * 1024; // ~30 s of 16 kHz mono WAV; the app stops recording at 15 s
 
 /** Formats we accept: how to recognise the file, and the type Gemini knows it by. */

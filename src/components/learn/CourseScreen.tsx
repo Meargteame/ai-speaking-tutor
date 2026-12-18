@@ -9,8 +9,8 @@ import { buttonClasses } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon, type IconName } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import type { Unit } from "@/lib/course";
-import { useActiveCourse } from "@/lib/courseStore";
+import { COURSES, type CourseId, type Unit } from "@/lib/course";
+import { setCourse, useActiveCourse } from "@/lib/courseStore";
 import { GUEST_LESSON_LIMIT, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
 import { useDailyPlan } from "@/lib/dailyPlan";
@@ -313,9 +313,12 @@ function TodayPlan() {
   );
 }
 
-/** A small drawn flag tile for the course language (Spanish): glossy, rounded, like the clay icons. */
-/** Spain, as a chunky tile: flat stripes and a simple emblem, a darker lip along the bottom, and a thick outline. */
-function FlagTile({ w = 48 }: { w?: number }) {
+/**
+ * A small drawn flag tile for a course's language, glossy and rounded like the
+ * clay icons: flat stripes (Spain gets a simple emblem), a darker lip along the
+ * bottom, and a thick outline.
+ */
+function FlagTile({ course, w = 48 }: { course: CourseId; w?: number }) {
   const id = useId();
   return (
     <svg width={w} height={w * 0.75} viewBox="0 0 48 36" aria-hidden="true" focusable="false" className="shrink-0">
@@ -323,12 +326,22 @@ function FlagTile({ w = 48 }: { w?: number }) {
         <clipPath id={`${id}f`}><rect x="1.5" y="1.5" width="45" height="33" rx="8" /></clipPath>
       </defs>
       <g clipPath={`url(#${id}f)`}>
-        <rect width="48" height="36" fill="#EA3D3D" />
-        <rect y="10" width="48" height="16" fill="#FFC83D" />
-        {/* emblem: a small shield with a crown */}
-        <rect x="11" y="13.5" width="6.5" height="9" rx="2" fill="#C62A2A" />
-        <rect x="11.75" y="11.5" width="5" height="2.4" rx="1" fill="#E89B1E" />
-        <rect x="12.6" y="15.5" width="3.3" height="2" rx="0.6" fill="#FFC83D" />
+        {course === "fr" ? (
+          <>
+            <rect width="16" height="36" fill="#2E5BD8" />
+            <rect x="16" width="16" height="36" fill="#FFFFFF" />
+            <rect x="32" width="16" height="36" fill="#EA3D3D" />
+          </>
+        ) : (
+          <>
+            <rect width="48" height="36" fill="#EA3D3D" />
+            <rect y="10" width="48" height="16" fill="#FFC83D" />
+            {/* emblem: a small shield with a crown */}
+            <rect x="11" y="13.5" width="6.5" height="9" rx="2" fill="#C62A2A" />
+            <rect x="11.75" y="11.5" width="5" height="2.4" rx="1" fill="#E89B1E" />
+            <rect x="12.6" y="15.5" width="3.3" height="2" rx="0.6" fill="#FFC83D" />
+          </>
+        )}
         {/* darker lip along the bottom */}
         <rect y="30" width="48" height="6" fill="#000" opacity="0.14" />
         <rect x="5" y="5" width="9" height="2.6" rx="1.3" fill="#fff" opacity="0.45" />
@@ -368,7 +381,7 @@ function StatsBar() {
   return (
     <div ref={ref} className="relative">
       <div className="flex items-center justify-between gap-1" role="group" aria-label="Your stats">
-        <Stat open={open} setOpen={setOpen} k="lang" label={`Course: ${course.language}`}><FlagTile /></Stat>
+        <Stat open={open} setOpen={setOpen} k="lang" label={`Course: ${course.language}`}><FlagTile course={course.id} /></Stat>
         {today.showStreak && <Stat open={open} setOpen={setOpen} k="streak" label={`${today.streak} day streak`}><ClayIcon name="flame" size={40} className={today.practisedToday ? "animate-flicker" : undefined} /><span className="text-lg text-[#c05a10]">{today.streak}</span></Stat>}
         <Stat open={open} setOpen={setOpen} k="min" label={`${today.minutes} of ${today.goal} minutes today`}><ClayIcon name="mic" size={40} /><span className="text-lg text-accent-ink">{today.minutes}/{today.goal}</span></Stat>
         <Stat open={open} setOpen={setOpen} k="book" label={`${progress.phrasesLearned} phrases learned`}><ClayIcon name="book" size={40} /><span className="text-lg text-success">{progress.phrasesLearned}</span></Stat>
@@ -377,7 +390,20 @@ function StatsBar() {
       {open === "lang" && (
         <div className={pop} role="dialog" aria-label="My courses">
           <p className="text-[13px] uppercase tracking-[0.08em] text-ink-muted">My courses</p>
-          <div className="mt-3 flex items-center gap-3 rounded-xl bg-primary-soft p-3 ring-1 ring-primary"><FlagTile w={40} /><span className="text-accent-ink">{course.language}</span><Icon name="check" size={18} className="ml-auto text-accent-ink" strokeWidth={2.75} /></div>
+          <ul className="mt-3 grid gap-2">
+            {COURSES.map(({ meta: c }) => (
+              <li key={c.id}>
+                {c.id === course.id ? (
+                  <p className="flex items-center gap-3 rounded-xl bg-primary-soft p-3 ring-1 ring-primary"><FlagTile course={c.id} w={40} /><span className="text-accent-ink">{c.language}</span><Icon name="check" size={18} className="ml-auto text-accent-ink" strokeWidth={2.75} /><span className="sr-only">(current course)</span></p>
+                ) : (
+                  <button type="button" onClick={() => { setCourse(c.id); setOpen(null); }} className="flex w-full items-center gap-3 rounded-xl p-3 text-left ring-1 ring-line transition-colors hover:bg-surface-2">
+                    <FlagTile course={c.id} w={40} /><span>{c.language}</span><span lang={c.htmlLang} className="ml-auto text-[13px] font-bold text-ink-muted">{c.ownName}</span>
+                  </button>
+                )}
+              </li>
+            ))}
+          </ul>
+          {COURSES.length > 1 && <p className="mt-2 text-[13px] text-ink-muted">Your progress in each course is kept separately.</p>}
           <p className="mt-2 flex items-center gap-3 rounded-xl p-3 text-ink-muted">
             <span className="grid size-10 place-items-center rounded-lg border border-control"><Icon name="plus" size={20} /></span>
             More languages are coming soon

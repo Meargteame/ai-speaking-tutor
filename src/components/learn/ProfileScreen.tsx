@@ -56,7 +56,7 @@ export function ProfileScreen() {
 
       <div className="mt-4 grid gap-4 lg:grid-cols-12">
         <section className={cx(panel, "lg:col-span-7")} aria-labelledby="cando">
-          <h2 id="cando" className="font-display text-2xl">Things I can do in Spanish</h2>
+          <h2 id="cando" className="font-display text-2xl">Things I can do in {course.language}</h2>
           <ul className="mt-4 grid gap-2">
             {done.map((u) => (
               <li key={u.id} className="flex items-center gap-3 rounded-xl bg-success-soft px-4 py-3 text-success"><Icon name="check" size={18} strokeWidth={2.75} />“{u.canDo}”</li>

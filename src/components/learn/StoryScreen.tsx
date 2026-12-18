@@ -18,7 +18,7 @@ const SPEEDS = [{ r: 0.65, l: "Slow" }, { r: 0.85, l: "Normal" }, { r: 1, l: "Fa
 const bare = (w: string) => w.replace(/[¿?¡!,.]/g, "").toLowerCase();
 
 /** Speak lines one after another. Returns a function that stops it. */
-function playLines(lines: string[], rate: number, onLine: (i: number) => void, onEnd: () => void) {
+function playLines(lines: string[], locale: string, rate: number, onLine: (i: number) => void, onEnd: () => void) {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) { onEnd(); return () => {}; }
   let stopped = false;
   window.speechSynthesis.cancel();
@@ -27,7 +27,7 @@ function playLines(lines: string[], rate: number, onLine: (i: number) => void, o
     if (i >= lines.length) { onLine(-1); onEnd(); return; }
     onLine(i);
     const u = new SpeechSynthesisUtterance(lines[i]);
-    u.lang = "es-ES";
+    u.lang = locale;
     u.rate = rate;
     u.onend = () => next(i + 1);
     u.onerror = () => next(i + 1);
@@ -42,6 +42,7 @@ const levelName = (l: 1 | 2) => (l === 1 ? "Level 1 · short" : "Level 2 · long
 
 /** One line you read out loud, with a score and the words that weren't heard. */
 function ReadLine({ text, onScore }: { text: string; onScore: (pct: number) => void }) {
+  const lang = useActiveCourse().meta.htmlLang;
   const can = useCanListen();
   const { listen, listening } = useListen();
   const [res, setRes] = useState<Score | null>(null);
@@ -59,14 +60,14 @@ function ReadLine({ text, onScore }: { text: string; onScore: (pct: number) => v
     <div className="mt-2">
       <button type="button" onClick={() => { void go(); }} disabled={listening} className="inline-flex h-9 items-center gap-1.5 rounded-xl bg-primary px-3 text-sm font-bold text-on-primary disabled:opacity-60"><Icon name="mic" size={14} /> {listening ? "Listening…" : res ? "Again" : "Read it"}</button>
       {err && <span className="ml-2 text-sm text-ink-muted">{err}</span>}
-      {res && <p className="mt-1.5 text-sm">{res.words.map((w, i) => <span key={i} lang="es" className={cx("mr-1.5", w.heard ? "text-success" : "text-warning underline")}>{w.word}</span>)}<span className="ml-1 font-bold">{res.score}%</span></p>}
+      {res && <p className="mt-1.5 text-sm">{res.words.map((w, i) => <span key={i} lang={lang} className={cx("mr-1.5", w.heard ? "text-success" : "text-warning underline")}>{w.word}</span>)}<span className="ml-1 font-bold">{res.score}%</span></p>}
     </div>
   );
 }
 
 /** Read a story: tap any word, listen at your speed, read it aloud, then answer questions. */
 function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story; onBack: () => void; onNext: () => void }) {
-  const { glossary } = useActiveCourse();
+  const { glossary, meta } = useActiveCourse();
   const all = useStories();
   const [playing, setPlaying] = useState(false);
   const [now, setNow] = useState(-1);
@@ -86,7 +87,7 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
     stop.current?.();
     setHide(withoutText);
     setPlaying(true);
-    stop.current = playLines(story.lines.map((l) => l.es), SPEEDS[speed].r, setNow, () => setPlaying(false));
+    stop.current = playLines(story.lines.map((l) => l.es), meta.locale, SPEEDS[speed].r, setNow, () => setPlaying(false));
   };
   const answered = Object.keys(picked).length;
   const total = story.questions.length;
@@ -132,7 +133,7 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
                   <p className="text-[12px] font-bold tracking-[0.08em] text-ink-muted uppercase">{l.who}</p>
                   {hide
                     ? <p className="text-ink-muted" aria-label="Text hidden while you listen">••• •••</p>
-                    : <p lang="es" className="text-xl leading-relaxed">{l.es.split(" ").map((w, k) => <button key={k} type="button" onClick={() => { setWord(bare(w)); speak(bare(w), true); }} className={cx("mr-1 rounded-md px-0.5 hover:bg-primary-soft", word === bare(w) && "bg-primary-soft underline")}>{w}</button>)}</p>}
+                    : <p lang={meta.htmlLang} className="text-xl leading-relaxed">{l.es.split(" ").map((w, k) => <button key={k} type="button" onClick={() => { setWord(bare(w)); speak(bare(w), true); }} className={cx("mr-1 rounded-md px-0.5 hover:bg-primary-soft", word === bare(w) && "bg-primary-soft underline")}>{w}</button>)}</p>}
                   {!hide && <button type="button" onClick={() => speak(l.es)} className="mt-1 inline-flex items-center gap-1 text-sm font-bold text-accent-ink"><Icon name="play" size={12} /> Hear the line</button>}
                   {english && <p className="mt-1 text-sm text-ink-muted">{l.en}</p>}
                   {aloud && !hide && <ReadLine text={l.es} onScore={(v) => onScore(i, v)} />}
@@ -147,7 +148,7 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
       {word && (
         <section className="sticky bottom-20 z-10 rounded-2xl border-2 border-primary bg-surface px-5 py-3 shadow-float lg:bottom-4" aria-live="polite">
           <div className="flex flex-wrap items-center gap-3">
-            <span lang="es" className="font-display text-2xl">{word}</span>
+            <span lang={meta.htmlLang} className="font-display text-2xl">{word}</span>
             <span className="text-lg">{meaning ?? "No translation saved for this word yet."}</span>
             <span className="ml-auto flex gap-2">
               <Button variant="secondary" size="md" onClick={() => speak(word, true)}><Icon name="play" size={14} /> Hear</Button>
@@ -200,7 +201,7 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
         <ul className="mt-3 flex flex-wrap gap-2">
           {used.map((w) => (
             <li key={w} className="flex items-center gap-1 rounded-full bg-surface-2 py-1 pl-3 pr-1">
-              <button type="button" lang="es" onClick={() => speak(w, true)} className="font-bold">{w}</button><span className="text-sm text-ink-muted">{glossary[w]}</span>
+              <button type="button" lang={meta.htmlLang} onClick={() => speak(w, true)} className="font-bold">{w}</button><span className="text-sm text-ink-muted">{glossary[w]}</span>
               {saved.includes(w) ? <span className="px-2 text-success">✓</span> : <button type="button" aria-label={`Save ${w}`} onClick={() => { addToReview({ es: w, en: glossary[w] }); setSaved((s) => [...s, w]); }} className="grid size-7 place-items-center rounded-full hover:bg-primary-soft"><Icon name="plus" size={14} /></button>}
             </li>
           ))}
@@ -213,6 +214,7 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
 
 /** See a picture, say the word. Missed ones come back, and the session ends with what was hard. */
 function PictureRecall({ words }: { words: PictureWord[] }) {
+  const { meta } = useActiveCourse();
   const [queue, setQueue] = useState<PictureWord[]>(() => [...words]);
   const [i, setI] = useState(0);
   const [guess, setGuess] = useState("");
@@ -221,7 +223,7 @@ function PictureRecall({ words }: { words: PictureWord[] }) {
   const [done, setDone] = useState(false);
   const cur = queue[i];
 
-  const strip = (s: string) => norm(s).replace(/^(el|la|los|las|un|una) /, "");
+  const strip = (s: string) => { const w = norm(s).split(" "); return (w.length > 1 && meta.teach.articleWords.includes(w[0]) ? w.slice(1) : w).join(" "); };
   const check = () => {
     // The picture tests the word; the article is a bonus. Accents don't matter here.
     const ok = strip(guess) === strip(cur.es);
@@ -246,7 +248,7 @@ function PictureRecall({ words }: { words: PictureWord[] }) {
             {hard.map((w) => (
               <li key={w.es} className="flex items-center gap-3 rounded-xl bg-surface-2 px-4 py-3">
                 <span className="text-3xl" aria-hidden="true">{w.picture}</span>
-                <span className="flex-1"><span lang="es" className="block text-lg text-accent-ink">{w.es}</span><span className="block text-sm text-ink-muted">{w.en}</span></span>
+                <span className="flex-1"><span lang={meta.htmlLang} className="block text-lg text-accent-ink">{w.es}</span><span className="block text-sm text-ink-muted">{w.en}</span></span>
                 <Button variant="soft" size="md" onClick={() => addToReview({ es: w.es, en: w.en })}><Icon name="plus" size={16} /> Review</Button>
               </li>
             ))}
@@ -259,7 +261,7 @@ function PictureRecall({ words }: { words: PictureWord[] }) {
 
   return (
     <section className={cx(panel, "text-center")} aria-labelledby="pr-title">
-      <h2 id="pr-title" className="font-display text-2xl">What is it in Spanish?</h2>
+      <h2 id="pr-title" className="font-display text-2xl">What is it in {meta.language}?</h2>
       <p className="text-sm text-ink-muted">{Math.min(i + 1, queue.length)} of {queue.length}</p>
       <div className="mx-auto mt-4 grid size-40 place-items-center rounded-[28px] bg-surface-2 text-8xl" aria-label={`Picture of ${cur.en}`} role="img">{cur.picture}</div>
       <form onSubmit={(e) => { e.preventDefault(); if (state === "ask" && guess.trim()) check(); }} className="mx-auto mt-6 max-w-sm">
@@ -267,15 +269,15 @@ function PictureRecall({ words }: { words: PictureWord[] }) {
           value={guess}
           onChange={(e) => setGuess(e.target.value)}
           disabled={state !== "ask"}
-          lang="es"
+          lang={meta.htmlLang}
           autoComplete="off"
-          aria-label="The word in Spanish"
-          placeholder="Type it in Spanish"
+          aria-label={`The word in ${meta.language}`}
+          placeholder={`Type it in ${meta.language}`}
           className="h-14 w-full rounded-2xl border-2 border-control bg-surface px-4 text-center text-xl outline-none focus:border-primary disabled:opacity-70"
         />
         <div aria-live="polite" className="mt-3 min-h-8 text-lg">
-          {state === "right" && <p className="text-success"><Icon name="check" size={18} strokeWidth={2.75} className="mr-1 inline" />Yes: <span lang="es">{cur.es}</span></p>}
-          {state === "wrong" && <p className="text-warning">It is <strong lang="es">{cur.es}</strong>. It will come back.</p>}
+          {state === "right" && <p className="text-success"><Icon name="check" size={18} strokeWidth={2.75} className="mr-1 inline" />Yes: <span lang={meta.htmlLang}>{cur.es}</span></p>}
+          {state === "wrong" && <p className="text-warning">It is <strong lang={meta.htmlLang}>{cur.es}</strong>. It will come back.</p>}
         </div>
         <div className="mt-2 flex justify-center gap-3">
           {state === "ask"

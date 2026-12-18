@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { AppServices } from "@/components/AppServices";
 import { DevCorner } from "@/components/dev/DevCorner";
 import { InlineScript } from "@/components/layout/InlineScript";
+import { COURSE_STORAGE_KEY, COURSES, DEFAULT_COURSE } from "@/lib/course";
 import { STORAGE_KEYS } from "@/lib/htmlAttributeStore";
 import { locales } from "@/lib/i18n";
 import { display } from "@/styles/fonts";
@@ -31,7 +32,11 @@ export const viewport: Viewport = {
  * these attributes (see src/lib/htmlAttributeStore.ts). `?theme=dark` and
  * `?lang=vi` in the URL override them for that visit without saving, so a
  * link can open a page in a given theme or language (handy on a phone).
+ * A learner of a course other than the default gets data-course, which keeps
+ * the page hidden until it is drawn in their course (see courseStore.ts),
+ * for 3 seconds at most.
  */
+const otherCourses = COURSES.map((c) => c.meta.id).filter((id) => id !== DEFAULT_COURSE);
 const preHydrationScript = `(function(){try{
 var d=document.documentElement;
 var t=localStorage.getItem(${JSON.stringify(STORAGE_KEYS.theme)});
@@ -42,6 +47,8 @@ d.setAttribute("data-theme",t);
 var l=localStorage.getItem(${JSON.stringify(STORAGE_KEYS.locale)});
 if(q.get("lang")){l=q.get("lang");}
 if(${JSON.stringify(locales)}.indexOf(l)>-1){d.setAttribute("lang",l);}
+var c=localStorage.getItem(${JSON.stringify(COURSE_STORAGE_KEY)});
+if(${JSON.stringify(otherCourses)}.indexOf(c)>-1){d.setAttribute("data-course",c);setTimeout(function(){d.setAttribute("data-course-ready","");},3000);}
 }catch(e){}})();`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

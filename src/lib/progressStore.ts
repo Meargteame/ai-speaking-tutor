@@ -2,7 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { COURSES, DEFAULT_COURSE, getCourse, intervalDays, type CourseId, type Phrase, type Unit } from "@/lib/course";
-import { activeCourseId, onCourseChange } from "@/lib/courseStore";
+import { activeCourseId, onCourseChange, useCourseId } from "@/lib/courseStore";
 import { progressArea } from "@/lib/learnerAreas";
 import { MAX_NEW_PER_DAY, norm, type CardSource, type Suggestion } from "@/lib/engine/review";
 
@@ -417,9 +417,9 @@ export function useToday(): string | null {
   return useSyncExternalStore(subscribeClock, todayStr, () => null);
 }
 
-/** Lessons finished in total in the current course, across units (for the guest limit). */
-export function lessonsFinished(s: Saved) {
-  return courseUnits().reduce((n, u) => n + (s.unitsDone.includes(u.id) ? u.lessons.length : Math.min(u.lessons.length, s.lessonsDone[u.id] ?? 0)), 0);
+/** Lessons finished in total in a course (the current one unless `units` says), across units (for the guest limit). */
+export function lessonsFinished(s: Saved, units: Unit[] = courseUnits()) {
+  return units.reduce((n, u) => n + (s.unitsDone.includes(u.id) ? u.lessons.length : Math.min(u.lessons.length, s.lessonsDone[u.id] ?? 0)), 0);
 }
 
 /** Cards due on `today`, weakest first. */
@@ -434,7 +434,8 @@ export function dueCards(s: Saved, today: string | null): Card[] {
 export function useCourse() {
   const s = useSaved();
   const today = useToday();
-  const baseUnits = courseUnits();
+  // Through the hook, not courseUnits(): while the page hydrates it must match the server (the default course).
+  const baseUnits = getCourse(useCourseId()).units;
   const firstOpen = baseUnits.find((u) => !s.unitsDone.includes(u.id))?.id;
   const units: Unit[] = baseUnits.map((u) => {
     const done = s.unitsDone.includes(u.id);
@@ -481,5 +482,5 @@ export function useCourse() {
 
   const days: DayDot[] = week.map((day) => ({ letter: letter(day), ok: (s.days[day] ?? 0) > 0, today: day === today }));
 
-  return { units, current, next, today: todayInfo, progress, days, goal: s.goal, onboarded: s.onboarded, lessonsFinished: lessonsFinished(s) };
+  return { units, current, next, today: todayInfo, progress, days, goal: s.goal, onboarded: s.onboarded, lessonsFinished: lessonsFinished(s, baseUnits) };
 }

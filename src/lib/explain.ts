@@ -1,5 +1,5 @@
 import type { Ex, Pair, Phrase } from "@/lib/course";
-import { norm } from "@/lib/speak";
+import { norm } from "@/lib/textNorm";
 
 /*
  * "Explain my answer", built in: no AI. Every wrong option in a practice

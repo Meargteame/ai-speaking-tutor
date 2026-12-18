@@ -8,6 +8,7 @@ import { aiGate } from "@/lib/usage";
  * "not-configured" and the Sound clinic quietly stays on its basic check.
  */
 const MAX_BYTES = 600 * 1024;
+const LANGS = new Set(["es-ES", "fr-FR"]); // the courses' locales
 
 type Phoneme = { Phoneme?: string; PronunciationAssessment?: { AccuracyScore?: number } };
 type Word = { Word?: string; PronunciationAssessment?: { AccuracyScore?: number }; Phonemes?: Phoneme[] };
@@ -16,7 +17,10 @@ export async function POST(request: Request) {
   const key = process.env.AZURE_SPEECH_KEY, region = process.env.AZURE_SPEECH_REGION;
   if (!key || !region || !/^[a-z0-9-]+$/i.test(region)) return Response.json({ error: "not-configured" }, { status: 503 });
 
-  const text = new URL(request.url).searchParams.get("text")?.trim().slice(0, 60);
+  const params = new URL(request.url).searchParams;
+  const text = params.get("text")?.trim().slice(0, 60);
+  const lang = params.get("lang") ?? "es-ES";
+  if (!LANGS.has(lang)) return Response.json({ error: "Unsupported language" }, { status: 400 });
   if (!text) return Response.json({ error: "Missing text" }, { status: 400 });
   const audio = await request.arrayBuffer();
   if (audio.byteLength < 2000 || audio.byteLength > MAX_BYTES) return Response.json({ error: "Bad audio" }, { status: 400 });
@@ -25,7 +29,7 @@ export async function POST(request: Request) {
 
   const config = Buffer.from(JSON.stringify({ ReferenceText: text, GradingSystem: "HundredMark", Granularity: "Phoneme", Dimension: "Comprehensive" })).toString("base64");
   try {
-    const res = await fetch(`https://${region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language=es-ES&format=detailed`, {
+    const res = await fetch(`https://${region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language=${lang}&format=detailed`, {
       method: "POST",
       headers: { "Ocp-Apim-Subscription-Key": key, "Content-Type": "audio/wav; codecs=audio/pcm; samplerate=16000", "Pronunciation-Assessment": config, Accept: "application/json" },
       body: audio,
