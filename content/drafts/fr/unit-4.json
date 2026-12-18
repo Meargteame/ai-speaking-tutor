@@ -1,0 +1,440 @@
+{
+  "id": 4,
+  "topic": "Shopping at the market: Buy fruit, bread and cheese, ask the price, finish your order. Lessons: Buying fruit, Asking what they have, Finishing your order, Market review.\nThe same situation as the Spanish course's Unit 4, made natural for the French of France.",
+  "unit": {
+    "title": "At the market",
+    "goal": "Buy fruit, bread and cheese, ask the price, finish your order",
+    "example": "Un kilo de pommes, s'il vous plaît. C'est tout, merci.",
+    "canDo": "I can buy food at a market",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Buying fruit",
+      "phrases": [
+        {
+          "es": "Des pommes",
+          "en": "Some apples"
+        },
+        {
+          "es": "Des fraises",
+          "en": "Some strawberries"
+        },
+        {
+          "es": "Un kilo de pommes",
+          "en": "A kilo of apples"
+        },
+        {
+          "es": "Une barquette de fraises",
+          "en": "A punnet of strawberries"
+        },
+        {
+          "es": "Je voudrais des fraises",
+          "en": "I would like some strawberries"
+        },
+        {
+          "es": "C'est combien, le kilo?",
+          "en": "How much is it per kilo?"
+        }
+      ],
+      "speak": {
+        "es": "Un kilo de pommes, s'il vous plaît",
+        "en": "A kilo of apples, please"
+      },
+      "tip": "“Pommes” is one short syllable, POM. The -es at the end is silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Qu'est-ce que je vous sers?",
+        "en": "Hello! What can I get you?",
+        "accept": [
+          "pommes",
+          "pomme",
+          "fraises",
+          "fraise"
+        ],
+        "hint": "Un kilo de pommes, s'il vous plaît.",
+        "tip": "Choose some fruit: “Des pommes” or “Des fraises”.",
+        "reply": "Voilà! Elles sont très bonnes.",
+        "replyEn": "Here you are! They are very good."
+      }
+    },
+    {
+      "title": "Asking what they have",
+      "phrases": [
+        {
+          "es": "Du pain",
+          "en": "Some bread"
+        },
+        {
+          "es": "Une baguette",
+          "en": "A baguette"
+        },
+        {
+          "es": "Du fromage",
+          "en": "Some cheese"
+        },
+        {
+          "es": "Un morceau de comté",
+          "en": "A piece of Comté cheese"
+        },
+        {
+          "es": "Vous avez du fromage?",
+          "en": "Do you have any cheese?"
+        },
+        {
+          "es": "Qu'est-ce que vous avez?",
+          "en": "What do you have?"
+        }
+      ],
+      "speak": {
+        "es": "Vous avez du fromage?",
+        "en": "Do you have any cheese?"
+      },
+      "tip": "Join “vous” and “avez”: the s becomes a z sound, voo-za-VAY. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Vous cherchez quelque chose?",
+        "en": "Hello! Are you looking for something?",
+        "accept": [
+          "vous avez _",
+          "vous avez du _",
+          "vous avez des _",
+          "vous avez une _",
+          "vous avez un _",
+          "qu est ce que vous avez",
+          "pain",
+          "baguette",
+          "fromage",
+          "comte"
+        ],
+        "hint": "Oui. Vous avez du …?",
+        "tip": "Ask what they have: “Vous avez du pain?” or “Vous avez du fromage?”",
+        "reply": "Oui, bien sûr! Regardez.",
+        "replyEn": "Yes, of course! Have a look."
+      }
+    },
+    {
+      "title": "Finishing your order",
+      "phrases": [
+        {
+          "es": "Et avec ça?",
+          "en": "Anything else?"
+        },
+        {
+          "es": "Et aussi une baguette",
+          "en": "And a baguette too"
+        },
+        {
+          "es": "C'est tout, merci",
+          "en": "That's all, thank you"
+        },
+        {
+          "es": "Non, merci",
+          "en": "No, thank you"
+        },
+        {
+          "es": "Ça fait combien en tout?",
+          "en": "How much is that altogether?"
+        },
+        {
+          "es": "Ça fait douze euros",
+          "en": "That's twelve euros"
+        }
+      ],
+      "speak": {
+        "es": "C'est tout, merci",
+        "en": "That's all, thank you"
+      },
+      "tip": "The t at the end of “tout” is silent: say TOO. “C'est” sounds like “say”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Et avec ça?",
+        "en": "Anything else?",
+        "accept": [
+          "c est tout",
+          "c est tout merci",
+          "non merci",
+          "non c est tout",
+          "et aussi _",
+          "et aussi du _",
+          "et aussi des _",
+          "et aussi un _",
+          "et aussi une _",
+          "je voudrais _",
+          "je voudrais du _",
+          "je voudrais des _",
+          "je voudrais un _",
+          "je voudrais une _",
+          "ca fait combien",
+          "ca fait combien en tout",
+          "c est combien"
+        ],
+        "hint": "C'est tout, merci.",
+        "tip": "Say you are done: “C'est tout, merci”. Or add something: “Et aussi une baguette”.",
+        "reply": "Très bien. Ça fait douze euros.",
+        "replyEn": "Very good. That's twelve euros."
+      }
+    },
+    {
+      "title": "Market review",
+      "phrases": [
+        {
+          "es": "Un kilo de pommes, s'il vous plaît",
+          "en": "A kilo of apples, please"
+        },
+        {
+          "es": "Vous avez du fromage?",
+          "en": "Do you have any cheese?"
+        },
+        {
+          "es": "Une baguette, s'il vous plaît",
+          "en": "A baguette, please"
+        },
+        {
+          "es": "C'est combien, le kilo?",
+          "en": "How much is it per kilo?"
+        },
+        {
+          "es": "C'est tout, merci",
+          "en": "That's all, thank you"
+        },
+        {
+          "es": "Ça fait combien en tout?",
+          "en": "How much is that altogether?"
+        }
+      ],
+      "speak": {
+        "es": "Une baguette et du fromage, s'il vous plaît",
+        "en": "A baguette and some cheese, please"
+      },
+      "tip": "For “du”, round your lips as if to say “oo”, then say “ee”. Keep it all in one smooth breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Qu'est-ce que je vous sers?",
+        "en": "Hello! What can I get you?",
+        "accept": [
+          "pommes",
+          "pomme",
+          "fraises",
+          "fraise",
+          "pain",
+          "baguette",
+          "fromage",
+          "comte",
+          "vous avez _",
+          "vous avez du _",
+          "vous avez des _"
+        ],
+        "hint": "Un kilo de pommes et une baguette, s'il vous plaît.",
+        "tip": "Order something: some fruit, some bread, some cheese, or all three.",
+        "reply": "Très bien! Et avec ça?",
+        "replyEn": "Very good! Anything else?"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Ça fait combien en tout?",
+      "Ça fait combien?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Ça fait combien en tout?",
+      "words": [
+        "c'est"
+      ]
+    },
+    {
+      "phrase": "Je voudrais des fraises",
+      "words": [
+        "une barquette de"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the market",
+    "who": "the stallholder",
+    "kind": "momo",
+    "prop": "",
+    "scene": "You are at an open-air market in Lyon. Buy some fruit, ask if they have cheese, say you are done, and ask how much it all costs.",
+    "headline": "You can buy food at a market",
+    "tasks": [
+      {
+        "id": "fruit",
+        "label": "Buy some fruit",
+        "doneWhen": "You named a fruit"
+      },
+      {
+        "id": "cheese",
+        "label": "Ask for cheese",
+        "doneWhen": "You asked for cheese in French"
+      },
+      {
+        "id": "done",
+        "label": "Finish your order",
+        "doneWhen": "You said that's all"
+      },
+      {
+        "id": "price",
+        "label": "Ask the total",
+        "doneWhen": "You asked how much it is"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bonjour! Qu'est-ce que je vous sers?",
+        "en": "Hello! What can I get you?",
+        "you": "Bonjour. Un kilo de pommes, s'il vous plaît.",
+        "keys": [
+          "pommes",
+          "pomme",
+          "fraises",
+          "fraise"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "fruit"
+      },
+      {
+        "waiter": "Voilà, un kilo de pommes. Et avec ça?",
+        "en": "Here you are, a kilo of apples. Anything else?",
+        "you": "Vous avez du fromage?",
+        "keys": [
+          "fromage",
+          "comte"
+        ],
+        "hint": "vous avez du fromage",
+        "note": "Careful: “du fromage”, not “de fromage”.",
+        "completes": "cheese"
+      },
+      {
+        "waiter": "Oui, bien sûr! Voilà un morceau de comté. Et avec ça?",
+        "en": "Yes, of course! Here is a piece of Comté. Anything else?",
+        "you": "C'est tout, merci.",
+        "keys": [
+          "tout",
+          "non"
+        ],
+        "hint": "c'est tout",
+        "note": "",
+        "completes": "done"
+      },
+      {
+        "waiter": "Très bien.",
+        "en": "Very good.",
+        "you": "Ça fait combien en tout?",
+        "keys": [
+          "combien"
+        ],
+        "hint": "",
+        "note": "The t at the end of “tout” is silent: TOO.",
+        "completes": "price"
+      }
+    ],
+    "closing": {
+      "waiter": "Ça fait douze euros. Merci et bonne journée!",
+      "en": "That's twelve euros. Thank you and have a nice day!"
+    },
+    "words": [
+      "pommes",
+      "fromage",
+      "en tout"
+    ]
+  },
+  "guide": {
+    "intro": "Buying fruit, bread and cheese, asking what they have, and finishing your order.",
+    "notes": [
+      {
+        "title": "Du, des: “some”",
+        "text": "French usually puts a little word before food where English says “some” or nothing at all. Use du before a masculine word: du pain (some bread), du fromage (some cheese). Use des before a plural word: des pommes (some apples), des fraises (some strawberries). Before a feminine word it is de la: de la salade (some salad). You can’t leave this word out in French.",
+        "examples": [
+          {
+            "es": "Du pain",
+            "en": "Some bread"
+          },
+          {
+            "es": "Du fromage",
+            "en": "Some cheese"
+          },
+          {
+            "es": "Des fraises",
+            "en": "Some strawberries"
+          }
+        ]
+      },
+      {
+        "title": "Un kilo de, un morceau de",
+        "text": "After an amount, use just de, never du or des. So it is “des pommes” (some apples) but “un kilo de pommes” (a kilo of apples). The same goes for “une barquette de fraises” (a punnet of strawberries) and “un morceau de comté” (a piece of Comté).",
+        "examples": [
+          {
+            "es": "Un kilo de pommes",
+            "en": "A kilo of apples"
+          },
+          {
+            "es": "Une barquette de fraises",
+            "en": "A punnet of strawberries"
+          },
+          {
+            "es": "Un morceau de comté",
+            "en": "A piece of Comté cheese"
+          }
+        ]
+      },
+      {
+        "title": "Asking a question",
+        "text": "The easiest way to ask a yes-or-no question is to say a normal sentence and let your voice rise at the end. “Vous avez du fromage.” means “You have cheese.” Say it with a rising voice and it becomes “Do you have any cheese?” To ask “what?”, start with “Qu'est-ce que”: “Qu'est-ce que vous avez?” (What do you have?)",
+        "examples": [
+          {
+            "es": "Vous avez du fromage?",
+            "en": "Do you have any cheese?"
+          },
+          {
+            "es": "Qu'est-ce que vous avez?",
+            "en": "What do you have?"
+          },
+          {
+            "es": "C'est combien, le kilo?",
+            "en": "How much is it per kilo?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Pommes",
+        "tip": "One short syllable, POM. The -es at the end is silent, so “pomme” and “pommes” sound the same."
+      },
+      {
+        "word": "Du",
+        "tip": "Round your lips as if to say “oo”, then try to say “ee” without moving them. It is not “doo”."
+      },
+      {
+        "word": "Fromage",
+        "tip": "The r is a soft sound at the back of the throat. The g sounds like the s in “measure”: fro-MAZH."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A punnet of strawberries",
+        "spain": "Une barquette de fraises",
+        "latam": "Un casseau de fraises",
+        "note": "Casseau is the everyday word in Québec for a small fruit basket."
+      },
+      {
+        "en": "To do the food shopping",
+        "spain": "Faire les courses",
+        "latam": "Faire l'épicerie",
+        "note": "In Québec, l'épicerie is both the grocery shop and the groceries."
+      },
+      {
+        "en": "Anything else?",
+        "spain": "Et avec ça?",
+        "latam": "Ça va être tout?",
+        "note": "Québec sellers often ask “Will that be all?”; “C'est tout, merci” works as an answer everywhere."
+      },
+      {
+        "en": "Seventy euros",
+        "spain": "Soixante-dix euros",
+        "latam": "Septante euros",
+        "note": "In Belgium and Switzerland, 70 is septante and 90 is nonante. Handy for prices!"
+      }
+    ]
+  }
+}

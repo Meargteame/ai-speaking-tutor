@@ -30,7 +30,7 @@ const PROFILE: Record<CourseId, { language: string; variety: string; regional: s
     language: "French",
     variety: "the French of France",
     regional: "where France and Canada (Québec) differ, with Belgium, Switzerland or West Africa when it helps; put France in `spain` and the other in `latam`",
-    extra: "- Write questions and exclamations with no space before ? or ! (Ça va?), and the straight apostrophe (J'ai, l'eau). Accents always.\n- Give a feminine form in the English when it matters (Je suis fatigué / fatiguée).\n",
+    extra: "- Write questions and exclamations with no space before ? or ! (Ça va?), and the straight apostrophe (J'ai, l'eau). Accents always.\n- Give a feminine form in the English when it matters (Je suis fatigué / fatiguée).\n- In `accept` patterns and checkpoint `keys`, an apostrophe becomes a space, never nothing: \"c est combien\", \"j habite a _\", \"qu est ce que\" (not \"cest\", \"jhabite\").\n",
   },
 };
 

@@ -1,5 +1,12 @@
 /** Role-play scenarios for free talk: Lucía plays a role, the learner has goals to reach. */
-import type { Scenario } from "@/lib/course/types";
+import type { Scenario, TasteLine } from "@/lib/course/types";
+
+/** The example chat shown before free talk opens. */
+export const taste: TasteLine[] = [
+  { who: "partner", es: "¡Hola! ¿Cómo te llamas?", en: "Hi! What’s your name?" },
+  { who: "you", es: "Me llamo Sam. Yo soy de Londres." },
+  { who: "partner", es: "¡Mucho gusto, Sam! ¿Te gusta Londres?", en: "Nice to meet you, Sam! Do you like London?" },
+];
 
 export const scenarios: Scenario[] = [
   { id: "taxi", title: "Take a taxi", blurb: "Tell the driver where to go", icon: "plane", tint: "var(--tint-blue)", role: "a friendly taxi driver", setting: "The learner gets into your taxi in a Spanish city.",

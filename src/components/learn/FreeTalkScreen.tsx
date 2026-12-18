@@ -33,11 +33,6 @@ const topicsWith = (partner: string): { id: string; label: string; blurb: string
   { id: "Anything you like", label: "Surprise me", blurb: `${partner} picks something easy`, icon: "mic", tint: "var(--color-surface)" },
 ];
 
-const sample: Msg[] = [
-  { who: "lucia", es: "¡Hola! ¿Cómo te llamas?", en: "Hi! What’s your name?" },
-  { who: "you", es: "Me llamo Sam. Yo soy de Londres." },
-  { who: "lucia", es: "¡Mucho gusto, Sam! ¿Te gusta Londres?", en: "Nice to meet you, Sam! Do you like London?" },
-];
 
 function Bubble({ m, showEn }: { m: Msg; showEn: boolean }) {
   const lang = useActiveCourse().meta.htmlLang;
@@ -69,7 +64,7 @@ function FixNote({ fix }: { fix: Fix }) {
 
 /** Open conversation with Lucía. Premium: the server decides who is allowed in. */
 export function FreeTalkScreen() {
-  const { scenarios, meta } = useActiveCourse();
+  const { scenarios, meta, taste } = useActiveCourse();
   const { signedIn, pending } = useAccount();
   const premium = usePremium();
   const canListen = useCanListen();
@@ -233,7 +228,7 @@ export function FreeTalkScreen() {
           </section>
           <section className={cx(panel, "bg-surface-2")} aria-label="Example conversation">
             <p className="mb-3 text-sm font-bold uppercase tracking-wide text-ink-muted">A taste</p>
-            <ol className="grid gap-3">{sample.map((m, i) => <Bubble key={i} m={m} showEn />)}</ol>
+            <ol className="grid gap-3">{taste.map((t, i) => <Bubble key={i} m={{ who: t.who === "partner" ? "lucia" : "you", es: t.es, en: t.en }} showEn />)}</ol>
           </section>
         </div>
       ) : gate === "down" ? (

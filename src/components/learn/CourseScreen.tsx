@@ -33,14 +33,18 @@ function dismissWelcome() {
   welcomeSubs.forEach((f) => f());
 }
 const subscribeWelcome = (cb: () => void) => { welcomeSubs.add(cb); return () => { welcomeSubs.delete(cb); }; };
-const unitColour =["#6a3fd8", "#14816e", "#cf4a22", "#7a45e8", "#c93358"];
-/** Illustrations for each unit banner, drawn with Gemini and cut out to a transparent background. */
-const unitArt: Record<number, { src: string; w: number; h: number }> = {
-  1: { src: "/illustrations/unit-1-3d-clean.png", w: 604, h: 300 },
-  2: { src: "/illustrations/unit-2-3d-clean.png", w: 433, h: 300 },
-  3: { src: "/illustrations/unit-3-3d-clean.png", w: 519, h: 300 },
-};
-const unitShadow = ["#4a24a6", "#0c5a4c", "#8f2f10", "#4f27b0", "#8f1f3c"];
+const unitColour = ["#6a3fd8", "#14816e", "#cf4a22", "#7a45e8", "#c93358", "#1d6fc9"];
+type Art = { src: string; w: number; h: number };
+/**
+ * Illustrations for each unit banner, drawn with Gemini and cut out to a
+ * transparent background, by course: Units 1 and 2 have Spanish speech
+ * bubbles drawn in, so other courses only get the art without words.
+ */
+const hello: Art = { src: "/illustrations/unit-1-3d-clean.png", w: 604, h: 300 };
+const cafe: Art = { src: "/illustrations/unit-2-3d-clean.png", w: 433, h: 300 };
+const signpost: Art = { src: "/illustrations/unit-3-3d-clean.png", w: 519, h: 300 };
+const unitArtByCourse: Record<CourseId, Record<number, Art>> = { es: { 1: hello, 2: cafe, 3: signpost }, fr: { 3: signpost } };
+const unitShadow = ["#4a24a6", "#0c5a4c", "#8f2f10", "#4f27b0", "#8f1f3c", "#124a8a"];
 const wiggle = [0, -38, -58, -38, 0, 38, 58, 38];
 const glyphs: IconName[] = ["sparkle", "mic", "chat", "hint"];
 
@@ -119,6 +123,7 @@ export function CourseScreen() {
 
 function UnitPath({ u, i }: { u: Unit; i: number }) {
   const { meta: course } = useActiveCourse();
+  const unitArt = unitArtByCourse[course.id];
   const locked = u.status === "locked";
   const nodes = [...u.lessons.map((l, k) => ({ label: l, kind: "lesson" as const, k })), { label: `Checkpoint: ${u.title}`, kind: "check" as const, k: u.lessons.length }];
   const state = (k: number): NodeState => (locked ? "locked" : k === u.lessonsDone ? "current" : k < u.lessonsDone ? "done" : "todo");
@@ -128,12 +133,12 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
           illustration peeks up from the bottom edge below it, cut off at about half height. */}
       <header
         className={cx("sticky top-3 z-10 overflow-hidden rounded-2xl px-5 pt-4 pb-5 text-[#ffffff]", unitArt[u.id] && "sm:min-h-[176px] sm:pr-[var(--art-pr)]")}
-        style={{ background: unitColour[i], boxShadow: `0 4px 0 ${unitShadow[i]}`, ...(unitArt[u.id] && { "--art-pr": `${Math.round((unitArt[u.id].w * 184) / unitArt[u.id].h) + 32}px` }) } as CSSProperties}
+        style={{ background: unitColour[i % unitColour.length], boxShadow: `0 4px 0 ${unitShadow[i % unitShadow.length]}`, ...(unitArt[u.id] && { "--art-pr": `${Math.round((unitArt[u.id].w * 184) / unitArt[u.id].h) + 32}px` }) } as CSSProperties}
       >
         <p className="flex items-center gap-2 font-display text-[15px] font-extrabold uppercase tracking-[0.05em] opacity-90"><Icon name="back" size={16} strokeWidth={2.75} /> {course.level} · Unit {u.id}</p>
         <h2 id={`u${u.id}`} className="mt-0.5 font-display text-2xl leading-tight text-balance">{u.title}</h2>
         {/* Outlined pressable button: the header's own colour inside a darker outline in the unit's shade, with a thicker bottom edge as the ledge. Pressing collapses the ledge and drops the button by the same amount. */}
-        <Link href={`/guide/${u.id}`} aria-label={`Unit ${u.id} guidebook`} className={cx("mt-3 inline-flex h-11 items-center gap-2 rounded-2xl border-2 border-b-[5px] px-3 font-display text-[16px] font-extrabold uppercase tracking-[0.04em] transition-[transform,background-color,border-width] duration-100 hover:bg-[rgb(255_255_255/0.1)] active:translate-y-[3px] active:border-b-2 sm:px-4", unitArt[u.id] && "sm:absolute sm:top-4 sm:right-5 sm:z-[1] sm:mt-0")} style={{ borderColor: unitShadow[i] }}>
+        <Link href={`/guide/${u.id}`} aria-label={`Unit ${u.id} guidebook`} className={cx("mt-3 inline-flex h-11 items-center gap-2 rounded-2xl border-2 border-b-[5px] px-3 font-display text-[16px] font-extrabold uppercase tracking-[0.04em] transition-[transform,background-color,border-width] duration-100 hover:bg-[rgb(255_255_255/0.1)] active:translate-y-[3px] active:border-b-2 sm:px-4", unitArt[u.id] && "sm:absolute sm:top-4 sm:right-5 sm:z-[1] sm:mt-0")} style={{ borderColor: unitShadow[i % unitShadow.length] }}>
           <Icon name="book" size={22} strokeWidth={2.75} /> <span className="pt-0.5">Guidebook</span>
         </Link>
         {unitArt[u.id] && (
@@ -150,7 +155,7 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
           const st = state(k);
           return (
             <li key={n.label} className="relative" style={{ transform: `translateX(${wiggle[k % wiggle.length]}px)` }}>
-              <PathNode state={st} check={n.kind === "check"} label={n.label} index={k + 1} glyph={glyphs[k % glyphs.length]} preview={!locked && n.kind === "check"} colour={unitColour[i]} shade={unitShadow[i]} />
+              <PathNode state={st} check={n.kind === "check"} label={n.label} index={k + 1} glyph={glyphs[k % glyphs.length]} preview={!locked && n.kind === "check"} colour={unitColour[i % unitColour.length]} shade={unitShadow[i % unitShadow.length]} />
               {k % 4 === 2 && (
                 <div className="absolute top-1/2 hidden -translate-y-1/2 sm:block" style={{ [k % 8 < 4 ? "left" : "right"]: "calc(100% + 56px)", width: 144 }}>
                   <span aria-hidden="true" style={{ position: "absolute", left: "50%", bottom: -18, width: 124, height: 62, transform: "translateX(-50%)", borderRadius: "50%", background: "var(--color-surface-2)" }} />

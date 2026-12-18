@@ -1,0 +1,482 @@
+{
+  "id": 5,
+  "topic": "Days, times and making plans: Say the day and the time, and arrange to meet a friend. Lessons: Today and tomorrow, Telling the time, Are you free?, Making a plan, Plans review.\nThe same situation as the Spanish course's Unit 5, made natural for the French of France.",
+  "unit": {
+    "title": "Days, times and making plans",
+    "goal": "Say the day and the time, and arrange to meet a friend",
+    "example": "Tu es libre samedi? On se retrouve à sept heures.",
+    "canDo": "I can make a plan to meet a friend",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Today and tomorrow",
+      "phrases": [
+        {
+          "es": "Aujourd'hui",
+          "en": "Today"
+        },
+        {
+          "es": "Demain",
+          "en": "Tomorrow"
+        },
+        {
+          "es": "Lundi",
+          "en": "Monday"
+        },
+        {
+          "es": "Samedi",
+          "en": "Saturday"
+        },
+        {
+          "es": "On est quel jour?",
+          "en": "What day is it?"
+        },
+        {
+          "es": "Aujourd'hui, on est lundi",
+          "en": "Today is Monday"
+        }
+      ],
+      "speak": {
+        "es": "Aujourd'hui, on est lundi",
+        "en": "Today is Monday"
+      },
+      "tip": "Say “aujourd'hui” as oh-zhoor-DWEE. The j is soft, like the s in “measure”, and the last part is quick: dwee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "On est quel jour aujourd'hui?",
+        "en": "What day is it today?",
+        "accept": [
+          "on est _",
+          "c est _",
+          "lundi",
+          "mardi",
+          "mercredi",
+          "jeudi",
+          "vendredi",
+          "samedi",
+          "dimanche"
+        ],
+        "hint": "Aujourd'hui, on est …",
+        "tip": "Say the day: “On est lundi” or “On est samedi”.",
+        "reply": "Super, merci!",
+        "replyEn": "Great, thanks!"
+      }
+    },
+    {
+      "title": "Telling the time",
+      "phrases": [
+        {
+          "es": "Quelle heure est-il?",
+          "en": "What time is it?"
+        },
+        {
+          "es": "Il est midi",
+          "en": "It is noon"
+        },
+        {
+          "es": "Il est trois heures",
+          "en": "It is three o'clock"
+        },
+        {
+          "es": "Il est huit heures et demie",
+          "en": "It is half past eight"
+        },
+        {
+          "es": "À quelle heure?",
+          "en": "At what time?"
+        },
+        {
+          "es": "À sept heures",
+          "en": "At seven o'clock"
+        }
+      ],
+      "speak": {
+        "es": "Il est trois heures",
+        "en": "It is three o'clock"
+      },
+      "tip": "The h in “heures” is silent, so the s of “trois” joins on as a z sound: trwa-ZER. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Pardon, quelle heure est-il?",
+        "en": "Excuse me, what time is it?",
+        "accept": [
+          "il est _ heures",
+          "il est _ heure",
+          "_ heures",
+          "_ heure",
+          "_ heures et demie",
+          "_ heure et demie",
+          "il est midi",
+          "il est minuit",
+          "midi",
+          "minuit"
+        ],
+        "hint": "Il est … heures.",
+        "tip": "Say the time: “Il est trois heures” or “Il est midi”.",
+        "reply": "Merci! C'est l'heure du café.",
+        "replyEn": "Thanks! It's coffee time."
+      }
+    },
+    {
+      "title": "Are you free?",
+      "phrases": [
+        {
+          "es": "Tu es libre ce soir?",
+          "en": "Are you free tonight?"
+        },
+        {
+          "es": "Tu es libre samedi?",
+          "en": "Are you free on Saturday?"
+        },
+        {
+          "es": "Oui, je suis libre",
+          "en": "Yes, I'm free"
+        },
+        {
+          "es": "Désolé, je ne peux pas",
+          "en": "Sorry, I can't (a woman writes Désolée)"
+        },
+        {
+          "es": "Je travaille demain",
+          "en": "I'm working tomorrow"
+        },
+        {
+          "es": "Peut-être dimanche?",
+          "en": "Maybe Sunday?"
+        }
+      ],
+      "speak": {
+        "es": "Tu es libre samedi?",
+        "en": "Are you free on Saturday?"
+      },
+      "tip": "In “libre”, the final e is almost silent: LEEBR. Make the r soft, at the back of your throat, and let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu es libre samedi?",
+        "en": "Are you free on Saturday?",
+        "accept": [
+          "oui",
+          "je suis libre",
+          "non",
+          "je ne peux pas",
+          "desole",
+          "desolee",
+          "je travaille",
+          "peut etre _"
+        ],
+        "hint": "Oui, je suis libre.",
+        "tip": "Say yes or no: “Oui, je suis libre” or “Désolé, je ne peux pas”.",
+        "reply": "D'accord, merci!",
+        "replyEn": "OK, thanks!"
+      }
+    },
+    {
+      "title": "Making a plan",
+      "phrases": [
+        {
+          "es": "On se retrouve où?",
+          "en": "Where shall we meet?"
+        },
+        {
+          "es": "On se retrouve à quelle heure?",
+          "en": "What time shall we meet?"
+        },
+        {
+          "es": "Devant le musée",
+          "en": "In front of the museum"
+        },
+        {
+          "es": "Au café",
+          "en": "At the café"
+        },
+        {
+          "es": "D'accord",
+          "en": "OK"
+        },
+        {
+          "es": "À samedi!",
+          "en": "See you Saturday!"
+        }
+      ],
+      "speak": {
+        "es": "On se retrouve à quelle heure?",
+        "en": "What time shall we meet?"
+      },
+      "tip": "“On” is a nasal sound: say it through your nose and don't touch the n. In “heure”, the h is silent: just ER with rounded lips. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Samedi, on se retrouve où?",
+        "en": "On Saturday, where shall we meet?",
+        "accept": [
+          "devant _",
+          "devant _ _",
+          "au _",
+          "a la _",
+          "a l _",
+          "a _"
+        ],
+        "hint": "Devant le …",
+        "tip": "Say a place: “Devant le musée” or “Au café”.",
+        "reply": "D'accord! À samedi!",
+        "replyEn": "OK! See you Saturday!"
+      }
+    },
+    {
+      "title": "Plans review",
+      "phrases": [
+        {
+          "es": "Tu es libre samedi?",
+          "en": "Are you free on Saturday?"
+        },
+        {
+          "es": "Oui, je suis libre",
+          "en": "Yes, I'm free"
+        },
+        {
+          "es": "Désolé, je ne peux pas",
+          "en": "Sorry, I can't (a woman writes Désolée)"
+        },
+        {
+          "es": "On se retrouve à quelle heure?",
+          "en": "What time shall we meet?"
+        },
+        {
+          "es": "À sept heures",
+          "en": "At seven o'clock"
+        },
+        {
+          "es": "D'accord, à samedi!",
+          "en": "OK, see you Saturday!"
+        }
+      ],
+      "speak": {
+        "es": "À sept heures, devant le musée",
+        "en": "At seven o'clock, in front of the museum"
+      },
+      "tip": "The p in “sept” is silent, and the t joins onto “heures”: seh-TER. Hear it slowly, then try again.",
+      "ask": {
+        "q": "On se retrouve à quelle heure samedi?",
+        "en": "What time shall we meet on Saturday?",
+        "accept": [
+          "a _ heures",
+          "a _ heure",
+          "_ heures",
+          "_ heure",
+          "a _ heures et demie",
+          "_ heures et demie",
+          "a midi",
+          "midi"
+        ],
+        "hint": "À … heures.",
+        "tip": "Say a time: “À sept heures” or “À midi”.",
+        "reply": "Parfait! À samedi!",
+        "replyEn": "Perfect! See you Saturday!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Désolé, je ne peux pas",
+      "words": [
+        "Désolée"
+      ]
+    },
+    {
+      "phrase": "Aujourd'hui, on est lundi",
+      "words": [
+        "c'est"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Meeting a friend",
+    "who": "your friend Léa",
+    "kind": "pip",
+    "prop": "heart",
+    "scene": "You live in Paris, and your friend Léa wants to see you at the weekend. Say you're free, choose a time and a place to meet, and say goodbye.",
+    "headline": "You can make a plan to meet a friend",
+    "tasks": [
+      {
+        "id": "free",
+        "label": "Say you're free",
+        "doneWhen": "You said yes, you're free"
+      },
+      {
+        "id": "time",
+        "label": "Choose a time",
+        "doneWhen": "You said a time"
+      },
+      {
+        "id": "place",
+        "label": "Choose a place",
+        "doneWhen": "You named a place to meet"
+      },
+      {
+        "id": "bye",
+        "label": "Agree and say goodbye",
+        "doneWhen": "You said OK or see you Saturday"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Salut! Ça va? Tu es libre samedi?",
+        "en": "Hi! How are you? Are you free on Saturday?",
+        "you": "Oui, je suis libre.",
+        "keys": [
+          "oui",
+          "libre"
+        ],
+        "hint": "",
+        "note": "“Libre” is the same for a man and a woman.",
+        "completes": "free"
+      },
+      {
+        "waiter": "Super! On se retrouve à quelle heure?",
+        "en": "Great! What time shall we meet?",
+        "you": "À sept heures.",
+        "keys": [
+          "heures",
+          "heure",
+          "midi"
+        ],
+        "hint": "à sept heures",
+        "note": "The h in “heures” is silent: “sept heures” sounds like seh-TER.",
+        "completes": "time"
+      },
+      {
+        "waiter": "D'accord. On se retrouve où?",
+        "en": "OK. Where shall we meet?",
+        "you": "Devant le musée.",
+        "keys": [
+          "devant",
+          "cafe",
+          "musee",
+          "gare",
+          "au"
+        ],
+        "hint": "devant le musée",
+        "note": "",
+        "completes": "place"
+      },
+      {
+        "waiter": "Parfait! À sept heures, devant le musée.",
+        "en": "Perfect! At seven o'clock, in front of the museum.",
+        "you": "D'accord, à samedi!",
+        "keys": [
+          "accord",
+          "samedi",
+          "bientot"
+        ],
+        "hint": "",
+        "note": "Careful: “à samedi”, with no “le” before the day.",
+        "completes": "bye"
+      }
+    ],
+    "closing": {
+      "waiter": "Super! À samedi! Salut!",
+      "en": "Great! See you Saturday! Bye!"
+    },
+    "words": [
+      "libre",
+      "heures",
+      "devant"
+    ]
+  },
+  "guide": {
+    "intro": "Saying the day and the time, and making a plan to meet a friend.",
+    "notes": [
+      {
+        "title": "On: the everyday “we”",
+        "text": "In spoken French, people often use on to mean “we”. The verb looks like the one for “he” or “she”: on est, on se retrouve. You also find on in set phrases about the day: “On est lundi” means “It's Monday”. “C'est lundi” is also fine.",
+        "examples": [
+          {
+            "es": "On est quel jour?",
+            "en": "What day is it?"
+          },
+          {
+            "es": "Aujourd'hui, on est lundi",
+            "en": "Today is Monday"
+          },
+          {
+            "es": "On se retrouve où?",
+            "en": "Where shall we meet?"
+          }
+        ]
+      },
+      {
+        "title": "Il est … heures",
+        "text": "To tell the time, start with “Il est” (it is), then the number and heures. Use heure with no s for one o'clock: “Il est une heure”. Add “et demie” for half past. Noon is midi and midnight is minuit, with no heures. To say “at” a time, use à: “À sept heures”. In France, times are often written with an h and the 24-hour clock: 19h means 7 pm.",
+        "examples": [
+          {
+            "es": "Il est trois heures",
+            "en": "It is three o'clock"
+          },
+          {
+            "es": "Il est huit heures et demie",
+            "en": "It is half past eight"
+          },
+          {
+            "es": "À midi",
+            "en": "At noon"
+          }
+        ]
+      },
+      {
+        "title": "Days: no “on”, no capital",
+        "text": "Days of the week start with a small letter in French: lundi, samedi. You don't need a word for “on”: just say the day. “Tu es libre samedi?” means “Are you free on Saturday?”. To say goodbye until that day, use à: “À samedi!” (See you Saturday!). A woman writes “Désolée” with an extra e, but it sounds the same.",
+        "examples": [
+          {
+            "es": "Tu es libre samedi?",
+            "en": "Are you free on Saturday?"
+          },
+          {
+            "es": "Peut-être dimanche?",
+            "en": "Maybe Sunday?"
+          },
+          {
+            "es": "D'accord, à samedi!",
+            "en": "OK, see you Saturday!"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Aujourd'hui",
+        "tip": "Three beats: oh-zhoor-DWEE. The j is soft, like the s in “measure”, and the stress is on the last part."
+      },
+      {
+        "word": "Trois heures",
+        "tip": "The h is silent, so the last letter of the number joins on: trois heures sounds like trwa-ZER, sept heures like seh-TER, huit heures like wee-TER."
+      },
+      {
+        "word": "Lundi",
+        "tip": "“Un” is a nasal sound: say it through your nose and don't touch the n. Then a light “dee”: lun-DEE."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Lunch / dinner",
+        "spain": "Le déjeuner / le dîner",
+        "latam": "Le dîner / le souper",
+        "note": "In Québec, Belgium and Switzerland, dîner is lunch and souper is dinner. Check before you meet for “dîner”!"
+      },
+      {
+        "en": "The weekend",
+        "spain": "Le week-end",
+        "latam": "La fin de semaine",
+        "note": "Québec avoids many English words; you'll hear “la fin de semaine” there."
+      },
+      {
+        "en": "See you later (today)",
+        "spain": "À tout à l'heure",
+        "latam": "À tantôt (Belgium)",
+        "note": "In Belgium, “à tantôt” is everyday. In Québec, “à tantôt” is also heard, and “À plus tard” works everywhere."
+      },
+      {
+        "en": "OK",
+        "spain": "D'accord",
+        "latam": "C'est beau (Québec)",
+        "note": "“D'accord” is understood everywhere."
+      }
+    ]
+  }
+}

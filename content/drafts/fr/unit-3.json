@@ -1,0 +1,495 @@
+{
+  "id": 3,
+  "topic": "Getting around: Ask for and understand simple directions. Lessons: Places in town, Left and right, Asking the way, Transport, Directions review.\nThe same situation as the Spanish course's Unit 3, made natural for the French of France.",
+  "unit": {
+    "title": "Getting around",
+    "goal": "Ask for and understand simple directions",
+    "example": "Excusez-moi, où est la gare? Tournez à gauche.",
+    "canDo": "I can ask the way and follow simple directions",
+    "icon": "plane"
+  },
+  "lessons": [
+    {
+      "title": "Places in town",
+      "phrases": [
+        {
+          "es": "La gare",
+          "en": "The train station"
+        },
+        {
+          "es": "Le musée",
+          "en": "The museum"
+        },
+        {
+          "es": "La pharmacie",
+          "en": "The pharmacy"
+        },
+        {
+          "es": "Les toilettes",
+          "en": "The toilets"
+        },
+        {
+          "es": "Où est la gare?",
+          "en": "Where is the station?"
+        },
+        {
+          "es": "Où sont les toilettes?",
+          "en": "Where are the toilets?"
+        }
+      ],
+      "speak": {
+        "es": "Où est la gare?",
+        "en": "Where is the station?"
+      },
+      "tip": "“Où” sounds like “oo” and “est” is a short “eh”. The s and t are silent: oo-eh-la-GAR. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu cherches quoi?",
+        "en": "What are you looking for?",
+        "accept": [
+          "gare",
+          "musee",
+          "pharmacie",
+          "toilettes",
+          "ou est _",
+          "ou sont _"
+        ],
+        "hint": "Où est la gare?",
+        "tip": "Name a place: “la gare”, “le musée”, “la pharmacie” or “les toilettes”.",
+        "reply": "Ah! C'est tout près.",
+        "replyEn": "Ah! It's very close."
+      }
+    },
+    {
+      "title": "Left and right",
+      "phrases": [
+        {
+          "es": "À gauche",
+          "en": "On the left"
+        },
+        {
+          "es": "À droite",
+          "en": "On the right"
+        },
+        {
+          "es": "Tout droit",
+          "en": "Straight ahead"
+        },
+        {
+          "es": "Tournez à gauche",
+          "en": "Turn left"
+        },
+        {
+          "es": "Tournez à droite",
+          "en": "Turn right"
+        },
+        {
+          "es": "Allez tout droit",
+          "en": "Go straight ahead"
+        }
+      ],
+      "speak": {
+        "es": "Tournez à droite",
+        "en": "Turn right"
+      },
+      "tip": "“Droite” sounds like “drwat”: say the t at the end. The French r is soft, made at the back of the throat. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Le café, c'est à gauche ou à droite?",
+        "en": "The café: is it on the left or on the right?",
+        "accept": [
+          "a gauche",
+          "a droite",
+          "tout droit",
+          "gauche",
+          "droite"
+        ],
+        "hint": "C'est à gauche.",
+        "tip": "Choose a direction: “à gauche”, “à droite” or “tout droit”.",
+        "reply": "Merci beaucoup!",
+        "replyEn": "Thank you very much!"
+      }
+    },
+    {
+      "title": "Asking the way",
+      "phrases": [
+        {
+          "es": "Excusez-moi",
+          "en": "Excuse me"
+        },
+        {
+          "es": "Où est le musée?",
+          "en": "Where is the museum?"
+        },
+        {
+          "es": "C'est loin?",
+          "en": "Is it far?"
+        },
+        {
+          "es": "C'est près d'ici",
+          "en": "It's near here"
+        },
+        {
+          "es": "C'est à cinq minutes",
+          "en": "It's five minutes away"
+        },
+        {
+          "es": "Je suis perdu",
+          "en": "I am lost (Je suis perdue for a woman)"
+        }
+      ],
+      "speak": {
+        "es": "Excusez-moi, où est le musée?",
+        "en": "Excuse me, where is the museum?"
+      },
+      "tip": "Say “ex-ku-zay-MWA”. In “musée”, say “ee” with your lips round, as if to whistle: mu-ZAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Je peux vous aider?",
+        "en": "Hello! Can I help you?",
+        "accept": [
+          "ou est _",
+          "ou est la _",
+          "ou est le _",
+          "ou sont _",
+          "perdu",
+          "perdue",
+          "loin"
+        ],
+        "hint": "Oui, merci. Où est la …?",
+        "tip": "Ask for a place: “Où est la gare?”, or say “Je suis perdu”.",
+        "reply": "C'est tout droit, à cinq minutes.",
+        "replyEn": "It's straight ahead, five minutes away."
+      }
+    },
+    {
+      "title": "Transport",
+      "phrases": [
+        {
+          "es": "Le métro",
+          "en": "The metro"
+        },
+        {
+          "es": "Le bus",
+          "en": "The bus"
+        },
+        {
+          "es": "À pied",
+          "en": "On foot"
+        },
+        {
+          "es": "Je prends le métro",
+          "en": "I take the metro"
+        },
+        {
+          "es": "Je vais à la gare",
+          "en": "I am going to the station"
+        },
+        {
+          "es": "Un ticket, s'il vous plaît",
+          "en": "A ticket, please"
+        }
+      ],
+      "speak": {
+        "es": "Je prends le métro",
+        "en": "I take the metro"
+      },
+      "tip": "In “prends”, the n and d are silent: push the vowel through your nose, like “prahn” without the n. Then “may-TRO”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu prends le métro ou le bus?",
+        "en": "Are you taking the metro or the bus?",
+        "accept": [
+          "metro",
+          "bus",
+          "pied",
+          "taxi",
+          "velo"
+        ],
+        "hint": "Je prends le métro.",
+        "tip": "Say how you travel: “le métro”, “le bus” or “à pied”.",
+        "reply": "Bonne idée! C'est rapide.",
+        "replyEn": "Good idea! It's quick."
+      }
+    },
+    {
+      "title": "Directions review",
+      "phrases": [
+        {
+          "es": "Excusez-moi",
+          "en": "Excuse me"
+        },
+        {
+          "es": "Où est la gare?",
+          "en": "Where is the station?"
+        },
+        {
+          "es": "C'est loin?",
+          "en": "Is it far?"
+        },
+        {
+          "es": "Tournez à gauche",
+          "en": "Turn left"
+        },
+        {
+          "es": "Allez tout droit",
+          "en": "Go straight ahead"
+        },
+        {
+          "es": "Je prends le métro",
+          "en": "I take the metro"
+        }
+      ],
+      "speak": {
+        "es": "Excusez-moi, où est la pharmacie?",
+        "en": "Excuse me, where is the pharmacy?"
+      },
+      "tip": "“ph” is an f sound, and the stress is light on the last part: far-ma-SEE. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Excusez-moi, où est la gare?",
+        "en": "Excuse me, where is the station?",
+        "accept": [
+          "gauche",
+          "droite",
+          "tout droit",
+          "loin",
+          "pres",
+          "metro",
+          "bus",
+          "pied"
+        ],
+        "hint": "Allez tout droit, puis tournez à …",
+        "tip": "Help Maya: say “à gauche”, “à droite” or “tout droit”.",
+        "reply": "Merci beaucoup! Bonne journée!",
+        "replyEn": "Thank you very much! Have a good day!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Où est la gare?",
+      "words": [
+        "pharmacie"
+      ]
+    },
+    {
+      "phrase": "Où est le musée?",
+      "words": [
+        "métro",
+        "bus"
+      ]
+    },
+    {
+      "phrase": "Tournez à gauche",
+      "words": [
+        "droite"
+      ]
+    },
+    {
+      "phrase": "Tournez à droite",
+      "words": [
+        "gauche"
+      ]
+    },
+    {
+      "phrase": "C'est à cinq minutes",
+      "words": [
+        "deux",
+        "dix"
+      ]
+    },
+    {
+      "phrase": "Je prends le métro",
+      "words": [
+        "bus"
+      ]
+    },
+    {
+      "phrase": "Je vais à la gare",
+      "words": [
+        "pharmacie"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Finding the station",
+    "who": "a passer-by",
+    "kind": "pip",
+    "prop": "suitcase",
+    "scene": "You are in Paris with your suitcase, and you need the train station. Stop a passer-by, ask the way, ask if it's far, choose how to travel, and check which way to go.",
+    "headline": "You can ask the way and follow simple directions",
+    "tasks": [
+      {
+        "id": "way",
+        "label": "Ask the way",
+        "doneWhen": "You asked where the station is"
+      },
+      {
+        "id": "far",
+        "label": "Ask if it's far",
+        "doneWhen": "You asked about the distance in French"
+      },
+      {
+        "id": "transport",
+        "label": "Choose your transport",
+        "doneWhen": "You said how you will travel"
+      },
+      {
+        "id": "direction",
+        "label": "Check the direction",
+        "doneWhen": "You said which way to go"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bonjour! Je peux vous aider?",
+        "en": "Hello! Can I help you?",
+        "you": "Excusez-moi, où est la gare?",
+        "keys": [
+          "gare"
+        ],
+        "hint": "Excusez-moi, où est la gare?",
+        "note": "Careful: “la gare”, not “le gare”.",
+        "completes": "way"
+      },
+      {
+        "waiter": "La gare? Allez tout droit, puis tournez à gauche.",
+        "en": "The station? Go straight ahead, then turn left.",
+        "you": "Merci. C'est loin?",
+        "keys": [
+          "loin",
+          "pres",
+          "minutes"
+        ],
+        "hint": "C'est loin?",
+        "note": "",
+        "completes": "far"
+      },
+      {
+        "waiter": "Oui, c'est loin. Vous prenez le métro ou le bus?",
+        "en": "Yes, it's far. Are you taking the metro or the bus?",
+        "you": "Je prends le métro.",
+        "keys": [
+          "metro",
+          "bus",
+          "pied"
+        ],
+        "hint": "le métro",
+        "note": "Use “Je prends” to say how you travel: “Je prends le bus”.",
+        "completes": "transport"
+      },
+      {
+        "waiter": "Le métro? C'est à droite, à deux minutes.",
+        "en": "The metro? It's on the right, two minutes away.",
+        "you": "À droite? Merci beaucoup!",
+        "keys": [
+          "droite"
+        ],
+        "hint": "À droite?",
+        "note": "Say the t at the end of “droite”: drwat.",
+        "completes": "direction"
+      }
+    ],
+    "closing": {
+      "waiter": "Oui, à droite. Bonne journée!",
+      "en": "Yes, on the right. Have a good day!"
+    },
+    "words": [
+      "gare",
+      "loin",
+      "droite"
+    ]
+  },
+  "guide": {
+    "intro": "Asking where places are, understanding left, right and straight ahead, and getting around town.",
+    "notes": [
+      {
+        "title": "Le, la, les",
+        "text": "Every French noun is masculine or feminine. The word for “the” matches it: le for masculine (le musée, le métro), la for feminine (la gare, la pharmacie). For more than one, use les: les toilettes. In French, “toilets” is always plural. So you ask “Où est…?” for one thing and “Où sont…?” for more than one. Learn each new word with its le or la.",
+        "examples": [
+          {
+            "es": "Où est le musée?",
+            "en": "Where is the museum?"
+          },
+          {
+            "es": "Où est la pharmacie?",
+            "en": "Where is the pharmacy?"
+          },
+          {
+            "es": "Où sont les toilettes?",
+            "en": "Where are the toilets?"
+          }
+        ]
+      },
+      {
+        "title": "Tournez, allez, excusez-moi",
+        "text": "When someone gives you directions, they usually use the polite vous form. It often ends in -ez: tournez (turn), allez (go). You use the same polite form when you stop a stranger: “Excusez-moi”. With a friend, people often say “Tourne à gauche” instead, but with strangers in the street, the -ez form is what you'll hear.",
+        "examples": [
+          {
+            "es": "Tournez à gauche",
+            "en": "Turn left"
+          },
+          {
+            "es": "Allez tout droit",
+            "en": "Go straight ahead"
+          },
+          {
+            "es": "Excusez-moi, où est la gare?",
+            "en": "Excuse me, where is the station?"
+          }
+        ]
+      },
+      {
+        "title": "Droite or droit?",
+        "text": "These two look almost the same, but they mean different things. “À droite” means on the right. “Tout droit” means straight ahead. Listen for the end: in droite you hear the t, in droit you don't. Also listen for “à” or “tout” in front: it tells you which one it is.",
+        "examples": [
+          {
+            "es": "Tournez à droite",
+            "en": "Turn right"
+          },
+          {
+            "es": "Allez tout droit",
+            "en": "Go straight ahead"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Où",
+        "tip": "Just one sound, like “oo” in “food”. “Ou” without the accent (meaning “or”) sounds exactly the same."
+      },
+      {
+        "word": "Droite / Droit",
+        "tip": "Droite is “drwat”, with the t. Droit is “drwa”, with no t. The r is soft, made at the back of the throat."
+      },
+      {
+        "word": "Musée",
+        "tip": "For the u, say “ee” but round your lips as if to whistle. Then the s sounds like a z: mu-ZAY."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The bus",
+        "spain": "Le bus",
+        "latam": "L'autobus",
+        "note": "In France, “le car” is a coach between towns. In Québec, people often just say “le bus” too."
+      },
+      {
+        "en": "A ticket (for the metro or bus)",
+        "spain": "Un ticket",
+        "latam": "Un billet",
+        "note": "In France, “un ticket” is for the metro or bus, and “un billet” is for the train."
+      },
+      {
+        "en": "The car",
+        "spain": "La voiture",
+        "latam": "Le char (casual) / La voiture",
+        "note": "“Le char” is everyday Québec French. In France it means a tank!"
+      },
+      {
+        "en": "The toilets",
+        "spain": "Les toilettes / Les WC",
+        "latam": "Les toilettes / La salle de bain",
+        "note": "In Belgium and Switzerland, “les toilettes” works too. “WC” is said “vay-SAY”."
+      }
+    ]
+  }
+}

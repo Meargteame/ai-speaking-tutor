@@ -186,6 +186,8 @@ export type PhraseEntry = { es: string; en: string; note?: string };
 export type Category = { id: string; title: string; phrases: PhraseEntry[] };
 
 export type Goal = { id: string; label: string };
+/** A line of the example chat shown before free talk opens: the partner or the learner. */
+export type TasteLine = { who: "partner" | "you"; es: string; en?: string };
 export type Scenario = { id: string; title: string; blurb: string; icon: "plane" | "coffee" | "key" | "briefcase" | "chat" | "target"; tint: string; role: string; setting: string; goals: Goal[]; starters: string[] };
 
 /* ---------- A whole course ---------- */
@@ -226,6 +228,8 @@ export type CourseData = {
   drills: Drill[];
   phrasebook: Category[];
   scenarios: Scenario[];
+  /** A short example of free talk, shown to learners who can't open it yet. */
+  taste: TasteLine[];
 };
 
 /** A course with its lessons worked out: what the app uses. */
