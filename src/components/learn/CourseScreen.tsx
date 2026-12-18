@@ -56,7 +56,7 @@ export function CourseScreen() {
   return (
     <AppPage current="learn" rail={<Rail />}>
       {!onboarded && !welcomeHidden && ordered.length > 0 && (
-        <section className="relative mb-8 flex flex-wrap items-center gap-4 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-5 pr-36 sm:pr-44">
+        <section className="relative mb-8 flex flex-wrap items-center gap-4 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[4px_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-5 pr-36 sm:pr-44">
           <button
             type="button"
             aria-label="Dismiss"
@@ -74,7 +74,7 @@ export function CourseScreen() {
         </section>
       )}
       {guestOut && (
-        <section className="relative mb-8 flex flex-wrap items-center gap-4 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-5 pr-36 sm:pr-44">
+        <section className="relative mb-8 flex flex-wrap items-center gap-4 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[4px_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-5 pr-36 sm:pr-44">
           <div aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-7 w-32 sm:w-36"><Cast kind="maya" mood="happy" className="w-full" /></div>
           <div className="min-w-[12rem] flex-1">
             <h2 className="font-display text-3xl leading-tight">Keep your progress</h2>
@@ -84,7 +84,7 @@ export function CourseScreen() {
         </section>
       )}
       {ordered.length === 0 && (
-        <section className="mb-8 rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-8 text-center">
+        <section className="mb-8 rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[4px_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-8 text-center">
           <Cast kind="maya" mood="cheer" className="mx-auto w-40" />
           <h2 className="mt-3 font-display text-4xl text-balance">You finished level A1!</h2>
           <p className="mx-auto mt-2 max-w-[30rem] text-lg">Every unit is done. Look back at everything you can now do, or keep your phrases fresh with a review.</p>
@@ -126,12 +126,12 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
           illustration peeks up from the bottom edge below it, cut off at about half height. */}
       <header
         className={cx("sticky top-3 z-10 overflow-hidden rounded-2xl px-5 pt-4 pb-5 text-[#ffffff]", unitArt[u.id] && "sm:min-h-[176px] sm:pr-[var(--art-pr)]")}
-        style={{ background: unitColour[i], boxShadow: `0 4px 0 ${unitShadow[i]}`, ...(unitArt[u.id] && { "--art-pr": `${Math.round((unitArt[u.id].w * 184) / unitArt[u.id].h) + 32}px` }) } as CSSProperties}
+        style={{ background: unitColour[i], boxShadow: `4px 4px 0 ${unitShadow[i]}`, ...(unitArt[u.id] && { "--art-pr": `${Math.round((unitArt[u.id].w * 184) / unitArt[u.id].h) + 32}px` }) } as CSSProperties}
       >
         <p className="flex items-center gap-2 font-display text-[15px] font-extrabold uppercase tracking-[0.05em] opacity-90"><Icon name="back" size={16} strokeWidth={2.75} /> {course.level} · Unit {u.id}</p>
         <h2 id={`u${u.id}`} className="mt-0.5 font-display text-2xl leading-tight text-balance">{u.title}</h2>
-        {/* Outlined pressable button: the header's own colour inside a darker outline in the unit's shade, with a thicker bottom edge as the ledge. Pressing collapses the ledge and drops the button by the same amount. */}
-        <Link href={`/guide/${u.id}`} aria-label={`Unit ${u.id} guidebook`} className={cx("mt-3 inline-flex h-11 items-center gap-2 rounded-2xl border-2 border-b-[5px] px-3 font-display text-[16px] font-extrabold uppercase tracking-[0.04em] transition-[transform,background-color,border-width] duration-100 hover:bg-[rgb(255_255_255/0.1)] active:translate-y-[3px] active:border-b-2 sm:px-4", unitArt[u.id] && "sm:absolute sm:top-4 sm:right-5 sm:z-[1] sm:mt-0")} style={{ borderColor: unitShadow[i] }}>
+        {/* Outlined pressable button: the header's own colour inside a darker outline in the unit's shade, with thicker bottom and right edges as the ledge. Pressing collapses the ledge and moves the button down and right by the same amount. */}
+        <Link href={`/guide/${u.id}`} aria-label={`Unit ${u.id} guidebook`} className={cx("mt-3 inline-flex h-11 items-center gap-2 rounded-2xl border-2 border-r-[5px] border-b-[5px] px-3 font-display text-[16px] font-extrabold uppercase tracking-[0.04em] transition-[translate,border-width] duration-100 hover:translate-x-[1.5px] hover:translate-y-[1.5px] hover:border-r-[3.5px] hover:border-b-[3.5px] active:translate-x-[3px] active:translate-y-[3px] active:border-r-2 active:border-b-2 sm:px-4", unitArt[u.id] && "sm:absolute sm:top-4 sm:right-5 sm:z-[1] sm:mt-0")} style={{ borderColor: unitShadow[i] }}>
           <Icon name="book" size={22} strokeWidth={2.75} /> <span className="pt-0.5">Guidebook</span>
         </Link>
         {unitArt[u.id] && (

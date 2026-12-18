@@ -186,7 +186,7 @@ function Practise({ c, unitId, idx, onProgress, onMissed, onDone }: { c: LessonC
     return (
       <LessonStep action={<Button size="xl" className="min-w-40" onClick={() => setFixing(true)}>Continue</Button>}>
         <div className="flex min-h-[50dvh] flex-col items-center justify-center text-center">
-          <h2 className="animate-rise relative rounded-[22px] border-2 border-line bg-surface px-7 py-4 font-display text-2xl leading-snug shadow-[0_4px_0_var(--color-line)] sm:text-3xl">
+          <h2 className="animate-rise relative rounded-[22px] border-2 border-line bg-surface px-7 py-4 font-display text-2xl leading-snug shadow-[4px_4px_0_var(--color-line)] sm:text-3xl">
             Almost there!<br />Let’s fix the {n === 1 ? "one" : n} you missed.
             <span aria-hidden="true" className="absolute -bottom-3 left-1/2 size-5 -translate-x-1/2 rotate-45 border-r-4 border-b-4 border-line bg-surface" />
           </h2>

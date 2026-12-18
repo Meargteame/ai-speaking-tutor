@@ -26,7 +26,7 @@ export default function AnimalsPage() {
           type="button"
           onClick={() => setFlat((f) => !f)}
           aria-pressed={flat}
-          className="h-12 rounded-2xl border-2 border-line bg-surface px-5 font-display font-bold shadow-[0_3px_0_var(--color-line)] active:translate-y-[3px] active:shadow-none"
+          className="h-12 rounded-2xl border-2 border-line bg-surface px-5 font-display font-bold shadow-[0_3px_0_var(--color-line)] transition-[translate,box-shadow] hover:translate-y-[1.5px] hover:shadow-[0_1.5px_0_var(--color-line)] active:translate-y-[3px] active:shadow-none"
         >
           {flat ? "Show colour version" : "Show flat 2D banner version"}
         </button>

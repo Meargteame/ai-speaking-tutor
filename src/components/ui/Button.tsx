@@ -10,18 +10,26 @@ export type ButtonSize = "md" | "lg" | "xl";
  */
 const base =
   "inline-flex select-none items-center justify-center gap-2 whitespace-nowrap rounded-[16px] font-sans font-bold " +
-  "transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none " +
-  "disabled:cursor-not-allowed disabled:opacity-50 disabled:active:translate-y-0";
+  "transition-[translate,box-shadow,background-color] duration-fast active:translate-x-[3px] active:translate-y-[3px] active:shadow-none " +
+  "disabled:cursor-not-allowed disabled:opacity-50 disabled:active:translate-x-0 disabled:active:translate-y-0";
+
+/*
+ * The ledge's color sits in --ledge. Hover sinks a button halfway into its ledge and keeps its color; a press
+ * sinks it all the way. A disabled button doesn't move.
+ */
+const ledge =
+  "shadow-[4px_4px_0_var(--ledge)] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--ledge)] " +
+  "disabled:hover:translate-x-0 disabled:hover:translate-y-0 disabled:hover:shadow-[4px_4px_0_var(--ledge)]";
 
 const variants: Record<ButtonVariant, string> = {
-  primary: "bg-primary text-on-primary hover:bg-primary-hover shadow-[0_4px_0_#4a24a6]",
-  secondary: "border-2 border-line bg-surface text-ink hover:bg-surface-2 shadow-[0_4px_0_var(--color-line)]",
-  soft: "border-2 border-line bg-primary-soft text-accent-ink hover:bg-surface-2 shadow-[0_4px_0_var(--color-line)]",
+  primary: cx("bg-primary text-on-primary [--ledge:#4a24a6]", ledge),
+  secondary: cx("border-2 border-line bg-surface text-ink [--ledge:var(--color-line)]", ledge),
+  soft: cx("border-2 border-line bg-primary-soft text-accent-ink [--ledge:var(--color-line)]", ledge),
   ghost: "bg-transparent text-ink-muted hover:bg-surface-2 hover:text-ink",
-  danger: "border-2 border-line bg-surface text-danger hover:bg-danger-soft shadow-[0_4px_0_var(--color-line)]",
+  danger: cx("border-2 border-line bg-surface text-danger [--ledge:var(--color-line)]", ledge),
   // Continue after an answer: the lesson bar's green or red, filled.
-  success: "bg-success text-surface hover:brightness-110 shadow-[0_4px_0_color-mix(in_srgb,var(--color-success)_65%,black)]",
-  wrong: "bg-danger text-surface hover:brightness-110 shadow-[0_4px_0_color-mix(in_srgb,var(--color-danger)_65%,black)]",
+  success: cx("bg-success text-surface [--ledge:color-mix(in_srgb,var(--color-success)_65%,black)]", ledge),
+  wrong: cx("bg-danger text-surface [--ledge:color-mix(in_srgb,var(--color-danger)_65%,black)]", ledge),
 };
 
 const sizes: Record<ButtonSize, string> = {

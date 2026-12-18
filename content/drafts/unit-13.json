@@ -1,0 +1,505 @@
+{
+  "id": 13,
+  "topic": "Weather, months and dates",
+  "unit": {
+    "title": "Weather, months and dates",
+    "goal": "Talk about the weather and the seasons, and say dates and birthdays",
+    "example": "Hoy hace mucho calor",
+    "canDo": "I can talk about the weather, months and dates",
+    "icon": "plane"
+  },
+  "lessons": [
+    {
+      "title": "The weather",
+      "phrases": [
+        {
+          "es": "Hace calor",
+          "en": "It is hot"
+        },
+        {
+          "es": "Hace frío",
+          "en": "It is cold"
+        },
+        {
+          "es": "Hace sol",
+          "en": "It is sunny"
+        },
+        {
+          "es": "Llueve",
+          "en": "It is raining"
+        },
+        {
+          "es": "Nieva",
+          "en": "It is snowing"
+        },
+        {
+          "es": "Hace buen tiempo",
+          "en": "The weather is nice"
+        }
+      ],
+      "speak": {
+        "es": "Hoy hace buen tiempo",
+        "en": "The weather is nice today"
+      },
+      "tip": "The h in “hoy” and “hace” is silent, and in Spain the “c” in “hace” sounds like “th”: OY A-the. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hola, ¿qué tal? ¿Hace frío ahí?",
+        "en": "Hi, how are you? Is it cold there?",
+        "accept": [
+          "hace _",
+          "llueve",
+          "nieva",
+          "esta nublado"
+        ],
+        "hint": "No, hace …",
+        "tip": "Say what the weather is like: “Hace calor”, “Hace frío”, “Llueve”…",
+        "reply": "Aquí, en Madrid, hace sol.",
+        "replyEn": "Here in Madrid it is sunny."
+      }
+    },
+    {
+      "title": "Seasons and months",
+      "phrases": [
+        {
+          "es": "En verano",
+          "en": "In summer"
+        },
+        {
+          "es": "En invierno",
+          "en": "In winter"
+        },
+        {
+          "es": "En primavera",
+          "en": "In spring"
+        },
+        {
+          "es": "En otoño",
+          "en": "In autumn"
+        },
+        {
+          "es": "En agosto hace calor",
+          "en": "It is hot in August"
+        },
+        {
+          "es": "En enero hace frío",
+          "en": "It is cold in January"
+        }
+      ],
+      "speak": {
+        "es": "En verano hace calor",
+        "en": "It is hot in summer"
+      },
+      "tip": "The “v” in “verano” sounds like a soft b: be-RA-no. Stress the end of “calor”: ca-LOR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué estación del año te gusta más?",
+        "en": "Which season do you like best?",
+        "accept": [
+          "verano",
+          "primavera",
+          "otono",
+          "invierno"
+        ],
+        "hint": "Me gusta el verano.",
+        "tip": "Name a season: “el verano”, “la primavera”, “el otoño” or “el invierno”.",
+        "reply": "¡Qué bien! A mí me encanta la primavera.",
+        "replyEn": "How nice! I love spring."
+      }
+    },
+    {
+      "title": "Dates and birthdays",
+      "phrases": [
+        {
+          "es": "¿Cuándo es tu cumpleaños?",
+          "en": "When is your birthday?"
+        },
+        {
+          "es": "Mi cumpleaños es el doce de mayo",
+          "en": "My birthday is on the twelfth of May"
+        },
+        {
+          "es": "Mañana es mi cumpleaños",
+          "en": "Tomorrow is my birthday"
+        },
+        {
+          "es": "¡Feliz cumpleaños!",
+          "en": "Happy birthday!"
+        },
+        {
+          "es": "¿Qué fecha es hoy?",
+          "en": "What is the date today?"
+        },
+        {
+          "es": "Hoy es tres de junio",
+          "en": "Today is the third of June"
+        }
+      ],
+      "speak": {
+        "es": "Mi cumpleaños es el doce de mayo",
+        "en": "My birthday is on the twelfth of May"
+      },
+      "tip": "The ñ in “cumpleaños” sounds like the “ny” in “canyon”: cum-ple-A-nyos. In Spain the “c” in “doce” is a th sound: DO-the. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oye, ¿cuándo es tu cumpleaños?",
+        "en": "Hey, when is your birthday?",
+        "accept": [
+          "el _ de _",
+          "enero",
+          "febrero",
+          "marzo",
+          "abril",
+          "mayo",
+          "junio",
+          "julio",
+          "agosto",
+          "septiembre",
+          "setiembre",
+          "octubre",
+          "noviembre",
+          "diciembre"
+        ],
+        "hint": "Mi cumpleaños es el … de …",
+        "tip": "Say the number, then the month: “el doce de mayo”.",
+        "reply": "¡Qué bien! Mi cumpleaños es en marzo.",
+        "replyEn": "How nice! My birthday is in March."
+      }
+    },
+    {
+      "title": "Talking about the weather",
+      "phrases": [
+        {
+          "es": "¿Qué tiempo hace?",
+          "en": "What is the weather like?"
+        },
+        {
+          "es": "Hace mucho calor",
+          "en": "It is very hot"
+        },
+        {
+          "es": "Está nublado",
+          "en": "It is cloudy"
+        },
+        {
+          "es": "Hace viento",
+          "en": "It is windy"
+        },
+        {
+          "es": "Hace veinte grados",
+          "en": "It is twenty degrees"
+        },
+        {
+          "es": "Hace mal tiempo",
+          "en": "The weather is bad"
+        }
+      ],
+      "speak": {
+        "es": "Está nublado y hace viento",
+        "en": "It is cloudy and windy"
+      },
+      "tip": "The “d” in “nublado” is soft, almost the “th” in “this”: nu-BLA-do. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué tiempo hace hoy?",
+        "en": "What is the weather like today?",
+        "accept": [
+          "hace _",
+          "llueve",
+          "nieva",
+          "nublado",
+          "grados"
+        ],
+        "hint": "Hoy hace …",
+        "tip": "Describe the weather: “Hace sol”, “Está nublado”, “Hace veinte grados”…",
+        "reply": "Aquí, en Bilbao, llueve mucho.",
+        "replyEn": "Here in Bilbao it is raining a lot."
+      }
+    },
+    {
+      "title": "Weather review",
+      "phrases": [
+        {
+          "es": "Hace frío",
+          "en": "It is cold"
+        },
+        {
+          "es": "Hace buen tiempo",
+          "en": "The weather is nice"
+        },
+        {
+          "es": "En verano",
+          "en": "In summer"
+        },
+        {
+          "es": "¿Cuándo es tu cumpleaños?",
+          "en": "When is your birthday?"
+        },
+        {
+          "es": "¿Qué tiempo hace?",
+          "en": "What is the weather like?"
+        },
+        {
+          "es": "Hace mucho calor",
+          "en": "It is very hot"
+        }
+      ],
+      "speak": {
+        "es": "En verano hace mucho calor",
+        "en": "It is very hot in summer"
+      },
+      "tip": "“Mucho” has the “ch” of “church”: MU-cho. Say “hace mucho calor” in one smooth breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué tiempo hace en tu país en enero?",
+        "en": "What is the weather like in your country in January?",
+        "accept": [
+          "hace _",
+          "llueve",
+          "nieva",
+          "nublado",
+          "grados"
+        ],
+        "hint": "En enero hace …",
+        "tip": "Start with “Hace…”: “Hace calor”, “Hace buen tiempo”…",
+        "reply": "¡Qué interesante! En Madrid hace mucho frío en enero.",
+        "replyEn": "How interesting! In Madrid it is very cold in January."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "¿Qué fecha es hoy?",
+      "¿Qué día es hoy?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Hoy es tres de junio",
+      "words": [
+        "el"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Planning a trip",
+    "who": "your friend Luis",
+    "kind": "sunny",
+    "prop": "suitcase",
+    "scene": "You and your friend Luis are planning a trip to Granada over a coffee in Madrid. Choose when to go, say what the weather is like then, pick a date, and tell him when your birthday is.",
+    "headline": "You can talk about the weather, months and dates",
+    "tasks": [
+      {
+        "id": "when",
+        "label": "Choose when to go",
+        "doneWhen": "You named a season or a month"
+      },
+      {
+        "id": "weather",
+        "label": "Say what the weather is like",
+        "doneWhen": "You described the weather"
+      },
+      {
+        "id": "date",
+        "label": "Choose a date",
+        "doneWhen": "You said a day and a month"
+      },
+      {
+        "id": "birthday",
+        "label": "Say when your birthday is",
+        "doneWhen": "You said the date of your birthday"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¿Cuándo vamos a Granada? ¿En verano?",
+        "en": "When shall we go to Granada? In summer?",
+        "you": "No, en verano hace mucho calor. ¿En mayo?",
+        "keys": [
+          "verano",
+          "invierno",
+          "primavera",
+          "otono",
+          "enero",
+          "febrero",
+          "marzo",
+          "abril",
+          "mayo",
+          "junio",
+          "julio",
+          "agosto",
+          "septiembre",
+          "octubre",
+          "noviembre",
+          "diciembre"
+        ],
+        "hint": "en primavera",
+        "note": "“Hace mucho calor”, not “muy calor”: calor is a noun.",
+        "completes": "when"
+      },
+      {
+        "waiter": "Vale, en mayo. ¿Hace frío en Granada en mayo?",
+        "en": "Okay, in May. Is it cold in Granada in May?",
+        "you": "No, hace buen tiempo. Hace sol.",
+        "keys": [
+          "hace",
+          "llueve",
+          "nieva",
+          "nublado",
+          "grados"
+        ],
+        "hint": "hace buen tiempo",
+        "note": "",
+        "completes": "weather"
+      },
+      {
+        "waiter": "¡Perfecto! ¿Qué día vamos?",
+        "en": "Perfect! Which day shall we go?",
+        "you": "El doce de mayo.",
+        "keys": [
+          "enero",
+          "febrero",
+          "marzo",
+          "abril",
+          "mayo",
+          "junio",
+          "julio",
+          "agosto",
+          "septiembre",
+          "octubre",
+          "noviembre",
+          "diciembre",
+          "lunes",
+          "martes",
+          "miercoles",
+          "jueves",
+          "viernes",
+          "sabado",
+          "domingo"
+        ],
+        "hint": "el doce de mayo",
+        "note": "Say el, the number, de and the month: “el doce de mayo”.",
+        "completes": "date"
+      },
+      {
+        "waiter": "¡Genial! Mi cumpleaños es el catorce de mayo. ¿Y el tuyo?",
+        "en": "Great! My birthday is on the fourteenth of May. And yours?",
+        "you": "Mi cumpleaños es el tres de junio.",
+        "keys": [
+          "enero",
+          "febrero",
+          "marzo",
+          "abril",
+          "mayo",
+          "junio",
+          "julio",
+          "agosto",
+          "septiembre",
+          "octubre",
+          "noviembre",
+          "diciembre"
+        ],
+        "hint": "mi cumpleaños es el …",
+        "note": "",
+        "completes": "birthday"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Perfecto! Granada en mayo, y mi cumpleaños allí. ¡Qué ilusión!",
+      "en": "Perfect! Granada in May, and my birthday there. I can’t wait!"
+    },
+    "words": [
+      "tiempo",
+      "verano",
+      "cumpleaños"
+    ]
+  },
+  "guide": {
+    "intro": "The weather, the seasons and months, dates and birthdays.",
+    "notes": [
+      {
+        "title": "Hace frío: the weather with hacer",
+        "text": "Most weather uses “hace” (literally “it makes”): hace calor, hace frío, hace sol, hace viento, hace buen tiempo. Rain and snow have verbs of their own: “llueve” (it rains, it’s raining) and “nieva” (it snows, it’s snowing). Clouds use está: “Está nublado”. To ask about the weather, say “¿Qué tiempo hace?”.",
+        "examples": [
+          {
+            "es": "Hace frío",
+            "en": "It is cold"
+          },
+          {
+            "es": "Llueve",
+            "en": "It is raining"
+          },
+          {
+            "es": "Está nublado",
+            "en": "It is cloudy"
+          }
+        ]
+      },
+      {
+        "title": "Mucho calor, not muy calor",
+        "text": "In Spanish, calor and frío are nouns (heat, cold), so “very” is mucho: “Hace mucho calor”, “Hace mucho frío”. Muy goes with describing words: “Está muy nublado”.",
+        "examples": [
+          {
+            "es": "Hace mucho calor",
+            "en": "It is very hot"
+          },
+          {
+            "es": "Hace mucho frío",
+            "en": "It is very cold"
+          },
+          {
+            "es": "Está muy nublado",
+            "en": "It is very cloudy"
+          }
+        ]
+      },
+      {
+        "title": "Dates: el doce de mayo",
+        "text": "Say el, the number, de and the month: “el doce de mayo”. Spanish uses the ordinary numbers, not “twelfth”. After “hoy es” you can leave el out: “Hoy es tres de junio”. Months and seasons have no capital letter, and “in” is en: “en mayo”, “en verano”. To talk about a season as a thing, use el or la: “Me gusta el verano”.",
+        "examples": [
+          {
+            "es": "Mi cumpleaños es el doce de mayo",
+            "en": "My birthday is on the twelfth of May"
+          },
+          {
+            "es": "Hoy es tres de junio",
+            "en": "Today is the third of June"
+          },
+          {
+            "es": "En verano",
+            "en": "In summer"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Llueve",
+        "tip": "ll sounds like y, and “ue” is one quick beat, like “weh”: YUE-be."
+      },
+      {
+        "word": "Cumpleaños",
+        "tip": "ñ sounds like the “ny” in “canyon”: cum-ple-A-nyos."
+      },
+      {
+        "word": "Invierno",
+        "tip": "v sounds like a soft b, and the n before it turns into an m: im-BIER-no."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The first of May",
+        "spain": "El uno de mayo",
+        "latam": "El primero de mayo",
+        "note": "Spain usually says “el uno” for the first of the month; Latin America prefers “el primero”."
+      },
+      {
+        "en": "Summer",
+        "spain": "El verano: June to September",
+        "latam": "In Argentina and Chile: December to March",
+        "note": "South of the equator the seasons are the other way round, so Christmas comes in summer."
+      },
+      {
+        "en": "Winter",
+        "spain": "El invierno: the cold months",
+        "latam": "Near the equator, “el invierno” often means the rainy season",
+        "note": ""
+      }
+    ]
+  }
+}

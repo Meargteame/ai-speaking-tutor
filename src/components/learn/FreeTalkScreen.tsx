@@ -227,7 +227,7 @@ export function FreeTalkScreen() {
                 <li key={t} className="flex gap-2"><Icon name="check" size={20} strokeWidth={2.75} className="mt-0.5 shrink-0 text-success" />{t}</li>
               ))}
             </ul>
-            <Link href={!signedIn || gate === "sign-in" ? "/sign-in" : "/paywall"} className="mt-6 inline-flex h-12 items-center rounded-2xl bg-primary px-6 font-bold text-on-primary shadow-[0_4px_0_#4a24a6]">
+            <Link href={!signedIn || gate === "sign-in" ? "/sign-in" : "/paywall"} className="mt-6 inline-flex h-12 items-center rounded-2xl bg-primary px-6 font-bold text-on-primary shadow-[4px_4px_0_#4a24a6]">
               {!signedIn || gate === "sign-in" ? "Sign in" : "See Premium"}
             </Link>
           </section>
@@ -252,12 +252,12 @@ export function FreeTalkScreen() {
             <p className="text-ink-muted">{mode === "scenarios" ? "Lucía plays a role. You have three goals to reach, in Spanish." : "No goals, just conversation."}</p>
             <div className="mt-3 grid gap-3 sm:grid-cols-2">
               {mode === "scenarios" ? scenarios.map((x) => (
-                <button key={x.id} type="button" onClick={() => begin(x.title, x)} className="flex items-center gap-4 rounded-[22px] border-2 border-line p-4 text-left shadow-[0_4px_0_var(--color-line)] transition-[transform,box-shadow] active:translate-y-[3px] active:shadow-none" style={{ background: x.tint }}>
+                <button key={x.id} type="button" onClick={() => begin(x.title, x)} className="flex items-center gap-4 rounded-[22px] border-2 border-line p-4 text-left shadow-[4px_4px_0_var(--color-line)] transition-[translate,box-shadow] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--color-line)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none" style={{ background: x.tint }}>
                   <ClayIcon name={x.icon} size={56} />
                   <span><span className="block font-display text-xl">{x.title}</span><span className="block text-ink-muted">{x.blurb}</span><span className="mt-1 block text-sm font-bold">{x.goals.length} goals</span></span>
                 </button>
               )) : topics.map((t) => (
-                <button key={t.id} type="button" onClick={() => begin(t.id)} className="flex items-center gap-4 rounded-[22px] border-2 border-line p-4 text-left shadow-[0_4px_0_var(--color-line)] transition-[transform,box-shadow] active:translate-y-[3px] active:shadow-none" style={{ background: t.tint }}>
+                <button key={t.id} type="button" onClick={() => begin(t.id)} className="flex items-center gap-4 rounded-[22px] border-2 border-line p-4 text-left shadow-[4px_4px_0_var(--color-line)] transition-[translate,box-shadow] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--color-line)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none" style={{ background: t.tint }}>
                   <ClayIcon name={t.icon} size={56} />
                   <span><span className="block font-display text-xl">{t.label}</span><span className="block text-ink-muted">{t.blurb}</span></span>
                 </button>
@@ -329,7 +329,7 @@ export function FreeTalkScreen() {
               </div>
             )}
             <form className="mt-4 flex items-center gap-2 border-t border-line pt-4" onSubmit={(e) => { e.preventDefault(); answer(typed); }}>
-              <button type="button" onClick={() => { void speakIt(); }} disabled={!canListen || listening || busy} aria-label="Speak" className={cx("grid size-14 shrink-0 place-items-center rounded-full text-on-primary shadow-[0_4px_0_#4a24a6] disabled:opacity-60", listening ? "bg-success" : "bg-primary")}>
+              <button type="button" onClick={() => { void speakIt(); }} disabled={!canListen || listening || busy} aria-label="Speak" className={cx("grid size-14 shrink-0 place-items-center rounded-full text-on-primary shadow-[0_4px_0_#4a24a6] transition-[translate,box-shadow] duration-fast enabled:hover:translate-y-[2px] enabled:hover:shadow-[0_2px_0_#4a24a6] enabled:active:translate-y-1 enabled:active:shadow-none disabled:opacity-60", listening ? "bg-success" : "bg-primary")}>
                 <Icon name="mic" size={24} />
               </button>
               <input value={typed} maxLength={300} onChange={(e) => setTyped(e.target.value)} lang="es" placeholder={listening ? "Listening…" : "Or type in Spanish…"} className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />

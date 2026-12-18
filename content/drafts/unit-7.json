@@ -1,0 +1,528 @@
+{
+  "id": 7,
+  "topic": "My family",
+  "unit": {
+    "title": "My family",
+    "goal": "Talk about your family, say how old people are, and introduce your friends",
+    "example": "Tengo dos hermanos. Este es mi amigo Luis.",
+    "canDo": "I can talk about my family",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Your family",
+      "phrases": [
+        {
+          "es": "Mi madre",
+          "en": "My mother"
+        },
+        {
+          "es": "Mi padre",
+          "en": "My father"
+        },
+        {
+          "es": "Mi hermano",
+          "en": "My brother"
+        },
+        {
+          "es": "Mi hermana",
+          "en": "My sister"
+        },
+        {
+          "es": "Tengo dos hermanos",
+          "en": "I have two siblings"
+        },
+        {
+          "es": "¿Tienes hermanos?",
+          "en": "Do you have any brothers or sisters?"
+        }
+      ],
+      "speak": {
+        "es": "Tengo dos hermanos",
+        "en": "I have two siblings"
+      },
+      "tip": "The “h” in “hermanos” is silent, so start on the “e”: er-MA-nos. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Tienes hermanos?",
+        "en": "Do you have any brothers or sisters?",
+        "accept": [
+          "hermano",
+          "hermana",
+          "hermanos",
+          "hermanas",
+          "no tengo",
+          "hija unica",
+          "hijo unico"
+        ],
+        "hint": "Sí, tengo … hermanos.",
+        "tip": "Say how many: “Tengo dos hermanos”, or “No tengo hermanos”.",
+        "reply": "Ah, vale. Yo tengo una hermana.",
+        "replyEn": "Ah, okay. I have a sister."
+      }
+    },
+    {
+      "title": "How old?",
+      "phrases": [
+        {
+          "es": "¿Cuántos años tienes?",
+          "en": "How old are you?"
+        },
+        {
+          "es": "Tengo treinta años",
+          "en": "I am thirty years old"
+        },
+        {
+          "es": "Mi hermana tiene veinte años",
+          "en": "My sister is twenty years old"
+        },
+        {
+          "es": "¿Y tu hermano?",
+          "en": "And your brother?"
+        },
+        {
+          "es": "Mi hermano tiene dieciocho años",
+          "en": "My brother is eighteen years old"
+        },
+        {
+          "es": "Mi padre tiene sesenta y cinco años",
+          "en": "My father is sixty-five years old"
+        }
+      ],
+      "speak": {
+        "es": "Tengo treinta años",
+        "en": "I am thirty years old"
+      },
+      "tip": "The “ñ” in “años” sounds like the “ny” in “canyon”: A-nyos. Keep the wave on the n: “anos” is a different, rude word. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Cuántos años tienes?",
+        "en": "How old are you?",
+        "accept": [
+          "tengo _ anos",
+          "tengo _ y _ anos",
+          "_ anos",
+          "_ y _ anos",
+          "veinte",
+          "treinta",
+          "cuarenta",
+          "cincuenta",
+          "sesenta",
+          "setenta",
+          "ochenta",
+          "noventa"
+        ],
+        "hint": "Tengo … años.",
+        "tip": "Start with “Tengo…”, then your age and “años”.",
+        "reply": "¡Muy bien! Yo tengo veinticinco años.",
+        "replyEn": "Very good! I am twenty-five."
+      }
+    },
+    {
+      "title": "Partners and children",
+      "phrases": [
+        {
+          "es": "Estoy casada",
+          "en": "I am married"
+        },
+        {
+          "es": "Estoy soltera",
+          "en": "I am single"
+        },
+        {
+          "es": "Mi marido",
+          "en": "My husband"
+        },
+        {
+          "es": "Mi mujer",
+          "en": "My wife"
+        },
+        {
+          "es": "Mis hijos",
+          "en": "My children"
+        },
+        {
+          "es": "No tengo hijos",
+          "en": "I do not have children"
+        }
+      ],
+      "speak": {
+        "es": "Estoy casada y tengo dos hijos",
+        "en": "I am married and I have two children"
+      },
+      "tip": "In “hijos” the “h” is silent and the “j” is a breathy sound from the back of the throat: EE-hos. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Estás casada?",
+        "en": "Are you married?",
+        "accept": [
+          "casada",
+          "casado",
+          "soltera",
+          "soltero",
+          "divorciada",
+          "divorciado",
+          "separada",
+          "separado",
+          "viuda",
+          "viudo",
+          "pareja",
+          "novio",
+          "novia",
+          "marido",
+          "mi mujer"
+        ],
+        "hint": "No, estoy soltera.",
+        "tip": "Say “Estoy casada” or “Estoy soltera”.",
+        "reply": "Ah, vale. ¡Gracias!",
+        "replyEn": "Ah, okay. Thank you!"
+      }
+    },
+    {
+      "title": "Friends",
+      "phrases": [
+        {
+          "es": "Este es mi amigo Luis",
+          "en": "This is my friend Luis"
+        },
+        {
+          "es": "Esta es mi amiga Marta",
+          "en": "This is my friend Marta"
+        },
+        {
+          "es": "Mi mejor amiga",
+          "en": "My best friend"
+        },
+        {
+          "es": "Se llama Lucía",
+          "en": "Her name is Lucía"
+        },
+        {
+          "es": "¿Cómo se llama tu amigo?",
+          "en": "What is your friend's name?"
+        },
+        {
+          "es": "Luis es de Sevilla",
+          "en": "Luis is from Seville"
+        }
+      ],
+      "speak": {
+        "es": "Este es mi amigo Luis",
+        "en": "This is my friend Luis"
+      },
+      "tip": "“Este es” runs together into one smooth sound, ES-tes, and “Luis” is one quick syllable: LWEES. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Cómo se llama tu mejor amigo?",
+        "en": "What is your best friend's name?",
+        "accept": [
+          "se llama _",
+          "mi mejor amiga es _",
+          "mi mejor amigo es _",
+          "mi amiga _",
+          "mi amigo _",
+          "mi hermana",
+          "mi hermano",
+          "mi marido",
+          "mi mujer",
+          "mi madre",
+          "mi padre"
+        ],
+        "hint": "Mi mejor amiga se llama …",
+        "tip": "Start with “Se llama…”, then the name.",
+        "reply": "¡Qué nombre tan bonito!",
+        "replyEn": "What a lovely name!"
+      }
+    },
+    {
+      "title": "Family review",
+      "phrases": [
+        {
+          "es": "Esta es mi familia",
+          "en": "This is my family"
+        },
+        {
+          "es": "Tengo dos hermanos",
+          "en": "I have two siblings"
+        },
+        {
+          "es": "¿Cuántos años tienes?",
+          "en": "How old are you?"
+        },
+        {
+          "es": "Mi hermana tiene veinte años",
+          "en": "My sister is twenty years old"
+        },
+        {
+          "es": "Estoy casada",
+          "en": "I am married"
+        },
+        {
+          "es": "Este es mi amigo Luis",
+          "en": "This is my friend Luis"
+        }
+      ],
+      "speak": {
+        "es": "Tengo treinta años y estoy casada",
+        "en": "I am thirty years old and I am married"
+      },
+      "tip": "“Treinta” has two beats, TREIN-ta, and its “ei” sounds like the “ay” in “say”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Tienes una familia grande?",
+        "en": "Do you have a big family?",
+        "accept": [
+          "hermano",
+          "hermana",
+          "hermanos",
+          "hermanas",
+          "hijo",
+          "hija",
+          "hijos",
+          "hijas",
+          "grande",
+          "pequena",
+          "marido",
+          "mujer",
+          "padres",
+          "madre",
+          "padre"
+        ],
+        "hint": "Sí, tengo … hermanos.",
+        "tip": "Say who is in your family: “Tengo dos hermanos…”",
+        "reply": "Yo tengo una familia pequeña: mi madre, mi hermana y yo.",
+        "replyEn": "I have a small family: my mother, my sister and me."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Estoy casada",
+      "words": [
+        "soy"
+      ]
+    },
+    {
+      "phrase": "Estoy soltera",
+      "words": [
+        "soy"
+      ]
+    },
+    {
+      "phrase": "Mi mejor amiga",
+      "words": [
+        "amigo"
+      ]
+    },
+    {
+      "phrase": "¿Cómo se llama tu amigo?",
+      "words": [
+        "amiga"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At a party",
+    "who": "Pablo, a new friend",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "You go to Pablo’s birthday party in Madrid with your friend Marta. You have only just met Pablo. Introduce Marta, then tell him about your brothers and sisters, your age and your family.",
+    "headline": "You can talk about your family",
+    "tasks": [
+      {
+        "id": "friend",
+        "label": "Introduce your friend",
+        "doneWhen": "You said “Esta es…” or “Este es…”"
+      },
+      {
+        "id": "siblings",
+        "label": "Talk about your brothers and sisters",
+        "doneWhen": "You said if you have brothers or sisters"
+      },
+      {
+        "id": "age",
+        "label": "Say how old you are",
+        "doneWhen": "You said your age with “tengo… años”"
+      },
+      {
+        "id": "partner",
+        "label": "Talk about your partner or children",
+        "doneWhen": "You said if you are married or have children"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Hola! Soy Pablo. ¿Quién es tu amiga?",
+        "en": "Hi! I am Pablo. Who is your friend?",
+        "you": "Esta es mi amiga Marta.",
+        "keys": [
+          "esta",
+          "este",
+          "amiga",
+          "amigo",
+          "llama"
+        ],
+        "hint": "Esta es mi amiga …",
+        "note": "Use “esta” for a woman and “este” for a man.",
+        "completes": "friend"
+      },
+      {
+        "waiter": "¡Mucho gusto, Marta! Esta es mi hermana, Laura. ¿Y tú, Ana? ¿Tienes hermanos?",
+        "en": "Nice to meet you, Marta! This is my sister, Laura. And you, Ana? Do you have any brothers or sisters?",
+        "you": "Sí, tengo dos hermanos.",
+        "keys": [
+          "hermanos",
+          "hermano",
+          "hermana",
+          "hermanas",
+          "tengo",
+          "hija unica"
+        ],
+        "hint": "Tengo … hermanos",
+        "note": "“Hermanos” can mean brothers, or brothers and sisters together.",
+        "completes": "siblings"
+      },
+      {
+        "waiter": "¡Qué bien! Hoy es mi cumpleaños: tengo treinta años. ¿Y tú, cuántos años tienes?",
+        "en": "How nice! It is my birthday today: I am thirty. And you, how old are you?",
+        "you": "Tengo veintiocho años.",
+        "keys": [
+          "anos",
+          "tengo",
+          "veinte",
+          "treinta",
+          "cuarenta",
+          "cincuenta"
+        ],
+        "hint": "Tengo … años",
+        "note": "Spanish uses “tener” for age: “Tengo treinta años”, not “Soy treinta”.",
+        "completes": "age"
+      },
+      {
+        "waiter": "Laura está casada y tiene dos hijos. ¿Y tú? ¿Estás casada?",
+        "en": "Laura is married and has two children. And you? Are you married?",
+        "you": "No, estoy soltera. No tengo hijos.",
+        "keys": [
+          "casada",
+          "casado",
+          "soltera",
+          "soltero",
+          "hijos",
+          "hijo",
+          "hija",
+          "hijas",
+          "marido",
+          "mujer",
+          "pareja",
+          "novio",
+          "novia"
+        ],
+        "hint": "Estoy …",
+        "note": "A woman says “casada” or “soltera”; a man says “casado” or “soltero”.",
+        "completes": "partner"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Genial! Ven, te presento a mis padres.",
+      "en": "Great! Come on, let me introduce you to my parents."
+    },
+    "words": [
+      "hermanos",
+      "años",
+      "amiga"
+    ]
+  },
+  "guide": {
+    "intro": "Your family, ages, partners and children, and introducing your friends.",
+    "notes": [
+      {
+        "title": "Mi, tu, su: my, your, his and her",
+        "text": "Mi means “my”: mi madre, mi hermano. To a friend, “your” is tu, with no accent (tú with an accent means “you”). Su means “his”, “her”, or the polite “your”, so su madre can be his mother or her mother. For more than one thing, add -s: mis hijos, tus hermanos. Careful with hermanos: it means brothers, or brothers and sisters together. “Tengo dos hermanos” can be two brothers, or a brother and a sister. Hijos (children) and padres (parents) work the same way.",
+        "examples": [
+          {
+            "es": "Mi hermano",
+            "en": "My brother"
+          },
+          {
+            "es": "¿Y tu hermano?",
+            "en": "And your brother?"
+          },
+          {
+            "es": "Su madre",
+            "en": "His mother, or her mother"
+          },
+          {
+            "es": "Mis hijos",
+            "en": "My children"
+          }
+        ]
+      },
+      {
+        "title": "Tengo treinta años: tener for age",
+        "text": "In Spanish you don’t “be” thirty: you “have” thirty years. “Tengo treinta años” means “I am thirty years old”. Ask a friend “¿Cuántos años tienes?”. The tens are diez, veinte, treinta, cuarenta, cincuenta, sesenta, setenta, ochenta and noventa, and 100 is cien. From 31 on, join them with y: treinta y uno, sesenta y cinco. From 16 to 29 a number is one word: dieciocho, veinticinco.",
+        "examples": [
+          {
+            "es": "Tengo treinta años",
+            "en": "I am thirty years old"
+          },
+          {
+            "es": "Mi hermana tiene veinte años",
+            "en": "My sister is twenty years old"
+          },
+          {
+            "es": "Mi padre tiene sesenta y cinco años",
+            "en": "My father is sixty-five years old"
+          }
+        ]
+      },
+      {
+        "title": "Este es, esta es: introducing someone",
+        "text": "To introduce a man, say “Este es…”; to introduce a woman, “Esta es…”. Friend changes too: amigo for a man, amiga for a woman. Married and single work the same way: a woman says “Estoy casada” or “Estoy soltera”, a man says “Estoy casado” or “Estoy soltero”. Spanish usually uses estar for being married, though you will also hear “Soy soltera”.",
+        "examples": [
+          {
+            "es": "Este es mi amigo Luis",
+            "en": "This is my friend Luis"
+          },
+          {
+            "es": "Esta es mi amiga Marta",
+            "en": "This is my friend Marta"
+          },
+          {
+            "es": "Estoy casado",
+            "en": "I am married (said by a man)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Hermano",
+        "tip": "The h is silent: er-MA-no."
+      },
+      {
+        "word": "Años",
+        "tip": "ñ sounds like the “ny” in “canyon”: A-nyos. Don’t drop the wave: “anos” is a different, rude word."
+      },
+      {
+        "word": "Hijos",
+        "tip": "The h is silent, and j is a breathy sound from the back of the throat: EE-hos."
+      }
+    ],
+    "regional": [
+      {
+        "en": "My husband",
+        "spain": "Mi marido",
+        "latam": "Mi esposo",
+        "note": ""
+      },
+      {
+        "en": "My wife",
+        "spain": "Mi mujer",
+        "latam": "Mi esposa",
+        "note": "In Spain “mi mujer” is the everyday way to say it. In much of Latin America “mi esposa” is more usual."
+      },
+      {
+        "en": "This is my friend",
+        "spain": "Este es mi amigo",
+        "latam": "Este es mi amigo / Él es mi amigo",
+        "note": "In Latin America you will often hear “Él es…” or “Ella es…” to introduce someone."
+      }
+    ]
+  }
+}

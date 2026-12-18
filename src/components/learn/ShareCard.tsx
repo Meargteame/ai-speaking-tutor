@@ -94,7 +94,7 @@ export function ShareCard({ data, className }: { data: ShareData; className?: st
       </div>
       <div className="flex items-center justify-between gap-3 bg-surface px-4 py-3">
         <p className="text-sm text-ink-muted" aria-live="polite">{state === "saved" ? "Saved as an image" : state === "shared" ? "Shared" : "Share it with a friend"}</p>
-        <button type="button" onClick={share} disabled={state === "busy"} className="inline-flex h-10 items-center gap-2 rounded-xl border-2 border-line bg-surface px-4 font-bold text-accent-ink shadow-[0_3px_0_var(--color-line)] transition-[transform,box-shadow] active:translate-y-[3px] active:shadow-none disabled:opacity-60">
+        <button type="button" onClick={share} disabled={state === "busy"} className="inline-flex h-10 items-center gap-2 rounded-xl border-2 border-line bg-surface px-4 font-bold text-accent-ink shadow-[3px_3px_0_var(--color-line)] transition-[translate,box-shadow] enabled:hover:translate-x-[1.5px] enabled:hover:translate-y-[1.5px] enabled:hover:shadow-[1.5px_1.5px_0_var(--color-line)] enabled:active:translate-x-[3px] enabled:active:translate-y-[3px] enabled:active:shadow-none disabled:opacity-60">
           <Icon name="share" size={16} /> Share
         </button>
       </div>

@@ -1,0 +1,538 @@
+{
+  "id": 22,
+  "topic": "Phone calls and errands",
+  "unit": {
+    "title": "Phone calls and errands",
+    "goal": "Make a phone call, leave a message, book an appointment, and sort things out at the post office and the bank",
+    "example": "¿Diga? Quería pedir una cita.",
+    "canDo": "I can make phone calls, book appointments and run errands",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "On the phone",
+      "phrases": [
+        {
+          "es": "¿Diga?",
+          "en": "Hello? (answering the phone)"
+        },
+        {
+          "es": "Hola, soy Ana",
+          "en": "Hi, this is Ana"
+        },
+        {
+          "es": "¿Está Marta?",
+          "en": "Is Marta there?"
+        },
+        {
+          "es": "¿De parte de quién?",
+          "en": "Who is calling?"
+        },
+        {
+          "es": "Un momento",
+          "en": "One moment"
+        },
+        {
+          "es": "Ahora no está",
+          "en": "She is not here right now"
+        }
+      ],
+      "speak": {
+        "es": "Hola, soy Ana. ¿Está Marta?",
+        "en": "Hi, this is Ana. Is Marta there?"
+      },
+      "tip": "The accent in “está” puts the stress on the end, es-TÁ, and your voice rises on “¿Está Marta?” like an English question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Diga?",
+        "en": "Hello? (answering the phone)",
+        "accept": [
+          "soy _",
+          "me llamo _",
+          "de parte de _",
+          "esta _"
+        ],
+        "hint": "Hola, soy … ¿Está Marta?",
+        "tip": "Say who you are, “Soy…”, then ask for someone: “¿Está…?”",
+        "reply": "Hola. Un momento, por favor.",
+        "replyEn": "Hi. One moment, please."
+      }
+    },
+    {
+      "title": "Messages",
+      "phrases": [
+        {
+          "es": "¿Puedo dejar un mensaje?",
+          "en": "Can I leave a message?"
+        },
+        {
+          "es": "¿Quiere dejar un mensaje?",
+          "en": "Would you like to leave a message?"
+        },
+        {
+          "es": "La llamo más tarde",
+          "en": "I will call her later"
+        },
+        {
+          "es": "No te oigo bien",
+          "en": "I cannot hear you well (to a friend)"
+        },
+        {
+          "es": "¿Puede hablar más despacio?",
+          "en": "Can you speak more slowly?"
+        },
+        {
+          "es": "¿Puede repetir, por favor?",
+          "en": "Can you repeat that, please?"
+        }
+      ],
+      "speak": {
+        "es": "¿Puede hablar más despacio, por favor?",
+        "en": "Can you speak more slowly, please?"
+      },
+      "tip": "In Spain the “c” in “despacio” sounds like the “th” in “think”: des-PA-thio. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Lo siento, Marta no está. ¿Quiere dejar un mensaje?",
+        "en": "Sorry, Marta is not here. Would you like to leave a message?",
+        "accept": [
+          "mas tarde",
+          "mensaje",
+          "no gracias",
+          "la llamo",
+          "llamo luego",
+          "llamo manana"
+        ],
+        "hint": "No, gracias. La llamo más tarde.",
+        "tip": "Leave a message, or say you will call later: “La llamo más tarde”.",
+        "reply": "Vale. ¡Hasta luego!",
+        "replyEn": "Okay. See you later!"
+      }
+    },
+    {
+      "title": "Appointments",
+      "phrases": [
+        {
+          "es": "Quería pedir una cita",
+          "en": "I would like to make an appointment"
+        },
+        {
+          "es": "¿Tiene hora para el jueves?",
+          "en": "Do you have a slot on Thursday?"
+        },
+        {
+          "es": "¿Le va bien a las diez?",
+          "en": "Does ten o'clock work for you? (polite)"
+        },
+        {
+          "es": "Sí, me va bien",
+          "en": "Yes, that works for me"
+        },
+        {
+          "es": "¿Tiene algo por la tarde?",
+          "en": "Do you have anything in the afternoon?"
+        },
+        {
+          "es": "Tengo que cancelar la cita",
+          "en": "I have to cancel the appointment"
+        }
+      ],
+      "speak": {
+        "es": "Quería pedir una cita para el jueves",
+        "en": "I would like to make an appointment for Thursday"
+      },
+      "tip": "Say “quería” in three beats with a quick tapped r: ke-RÍ-a. In Spain “cita” starts with a “th” sound: THI-ta. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Centro de salud, buenos días. ¿Qué día le va bien?",
+        "en": "Health centre, good morning. What day works for you?",
+        "accept": [
+          "lunes",
+          "martes",
+          "miercoles",
+          "jueves",
+          "viernes",
+          "sabado",
+          "manana",
+          "tarde",
+          "hoy",
+          "hora para _"
+        ],
+        "hint": "¿Tiene hora para el …?",
+        "tip": "Name a day, “El jueves”, or ask: “¿Tiene hora para el jueves?”",
+        "reply": "Muy bien. ¿Le va bien a las diez?",
+        "replyEn": "Very good. Does ten o'clock work for you?"
+      }
+    },
+    {
+      "title": "Post office and bank",
+      "phrases": [
+        {
+          "es": "Quería enviar un paquete",
+          "en": "I would like to send a parcel"
+        },
+        {
+          "es": "Un sello para Kenia",
+          "en": "A stamp for Kenya"
+        },
+        {
+          "es": "Quería abrir una cuenta",
+          "en": "I would like to open an account"
+        },
+        {
+          "es": "He perdido mi tarjeta",
+          "en": "I have lost my card"
+        },
+        {
+          "es": "¿Dónde hay un cajero?",
+          "en": "Where is there a cash machine?"
+        },
+        {
+          "es": "El cajero no funciona",
+          "en": "The cash machine does not work"
+        }
+      ],
+      "speak": {
+        "es": "Quería enviar un paquete a Kenia",
+        "en": "I would like to send a parcel to Kenya"
+      },
+      "tip": "“Qu” is a hard k and the u is silent: pa-KE-te. In “enviar” the v sounds like a soft b: em-BIAR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buenos días. ¿En qué puedo ayudarle?",
+        "en": "Good morning. How can I help you?",
+        "accept": [
+          "paquete",
+          "sello",
+          "carta",
+          "cuenta",
+          "tarjeta",
+          "cajero",
+          "enviar _",
+          "queria _"
+        ],
+        "hint": "Quería enviar un paquete a …",
+        "tip": "Say what you need: “Quería enviar…”, “Quería abrir una cuenta” or “He perdido mi tarjeta”.",
+        "reply": "Claro. Un momento, por favor.",
+        "replyEn": "Of course. One moment, please."
+      }
+    },
+    {
+      "title": "Calls and errands review",
+      "phrases": [
+        {
+          "es": "Hola, soy Ana",
+          "en": "Hi, this is Ana"
+        },
+        {
+          "es": "¿De parte de quién?",
+          "en": "Who is calling?"
+        },
+        {
+          "es": "¿Puede repetir, por favor?",
+          "en": "Can you repeat that, please?"
+        },
+        {
+          "es": "Quería pedir una cita",
+          "en": "I would like to make an appointment"
+        },
+        {
+          "es": "Sí, me va bien",
+          "en": "Yes, that works for me"
+        },
+        {
+          "es": "Quería enviar un paquete",
+          "en": "I would like to send a parcel"
+        }
+      ],
+      "speak": {
+        "es": "Hola, soy Ana. Quería pedir una cita.",
+        "en": "Hi, this is Ana. I would like to make an appointment."
+      },
+      "tip": "Pause briefly at the full stop, then start the request fresh: ke-RÍ-a pe-DIR U-na THI-ta. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Clínica dental, buenos días. ¿Dígame?",
+        "en": "Dental clinic, good morning. How can I help?",
+        "accept": [
+          "cita",
+          "hora para _",
+          "queria _",
+          "cancelar",
+          "repetir",
+          "despacio"
+        ],
+        "hint": "Hola, soy … Quería pedir una cita.",
+        "tip": "Ask for an appointment: “Quería pedir una cita”.",
+        "reply": "Muy bien. ¿Me dice su nombre, por favor?",
+        "replyEn": "Very good. Can I have your name, please?"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "¿Quiere dejar un mensaje?",
+      "words": [
+        "quieres"
+      ]
+    },
+    {
+      "phrase": "¿Puede hablar más despacio?",
+      "words": [
+        "puedes"
+      ]
+    },
+    {
+      "phrase": "¿Puede repetir, por favor?",
+      "words": [
+        "puedes"
+      ]
+    },
+    {
+      "phrase": "Quería pedir una cita",
+      "words": [
+        "quiero",
+        "quisiera"
+      ]
+    },
+    {
+      "phrase": "¿Tiene hora para el jueves?",
+      "words": [
+        "tienes"
+      ]
+    },
+    {
+      "phrase": "¿Tiene algo por la tarde?",
+      "words": [
+        "tienes",
+        "para"
+      ]
+    },
+    {
+      "phrase": "Quería enviar un paquete",
+      "words": [
+        "quiero",
+        "quisiera"
+      ]
+    },
+    {
+      "phrase": "Quería abrir una cuenta",
+      "words": [
+        "quiero",
+        "quisiera"
+      ]
+    },
+    {
+      "phrase": "He perdido mi tarjeta",
+      "words": [
+        "la"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Booking an appointment",
+    "who": "the receptionist",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You phone a dental clinic in Valencia to book a check-up. Ask for an appointment, choose a day, ask the receptionist to slow down when she talks too fast, and agree on a time.",
+    "headline": "You can book an appointment by phone",
+    "tasks": [
+      {
+        "id": "ask",
+        "label": "Ask for an appointment",
+        "doneWhen": "You asked for an appointment"
+      },
+      {
+        "id": "day",
+        "label": "Choose a day",
+        "doneWhen": "You said a day or asked about one"
+      },
+      {
+        "id": "slow",
+        "label": "Ask her to slow down",
+        "doneWhen": "You asked her to repeat or to speak more slowly"
+      },
+      {
+        "id": "time",
+        "label": "Agree on a time",
+        "doneWhen": "You chose a time or said it works for you"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Clínica dental Sonrisa, ¿dígame?",
+        "en": "Sonrisa Dental Clinic, how can I help?",
+        "you": "Hola, buenos días. Soy Ana. Quería pedir una cita.",
+        "keys": [
+          "cita",
+          "hora",
+          "queria",
+          "quiero",
+          "quisiera"
+        ],
+        "hint": "Quería pedir una cita.",
+        "note": "“Quería” is the polite way to ask here: it means “I would like”, not “I wanted”.",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Muy bien. ¿Qué día le va bien?",
+        "en": "Very good. What day works for you?",
+        "you": "¿Tiene hora para el jueves?",
+        "keys": [
+          "lunes",
+          "martes",
+          "miercoles",
+          "jueves",
+          "viernes",
+          "manana",
+          "tarde",
+          "hoy"
+        ],
+        "hint": "¿Tiene hora para el …?",
+        "note": "",
+        "completes": "day"
+      },
+      {
+        "waiter": "A ver… El jueves tengo hora a las diez con la doctora Ruiz o a las cinco y media con el doctor Gómez.",
+        "en": "Let's see… On Thursday I have a slot at ten with Doctor Ruiz or at half past five with Doctor Gómez. (She speaks very fast.)",
+        "you": "Perdone, ¿puede hablar más despacio?",
+        "keys": [
+          "despacio",
+          "repetir",
+          "no entiendo"
+        ],
+        "hint": "¿Puede repetir, por favor?",
+        "note": "She is a stranger, so use usted: “perdone” and “¿puede…?”.",
+        "completes": "slow"
+      },
+      {
+        "waiter": "Perdone. El jueves a las diez o a las cinco y media. ¿Qué hora le va bien?",
+        "en": "Sorry. Thursday at ten or at half past five. What time works for you?",
+        "you": "A las diez me va bien, gracias.",
+        "keys": [
+          "diez",
+          "cinco",
+          "media",
+          "bien",
+          "vale",
+          "perfecto"
+        ],
+        "hint": "A las …",
+        "note": "",
+        "completes": "time"
+      }
+    ],
+    "closing": {
+      "waiter": "Perfecto, ya tiene su cita. ¡Hasta el jueves!",
+      "en": "Perfect, your appointment is booked. See you on Thursday!"
+    },
+    "words": [
+      "cita",
+      "despacio",
+      "quería"
+    ]
+  },
+  "guide": {
+    "intro": "Phone calls, messages, appointments, and errands at the post office and the bank.",
+    "notes": [
+      {
+        "title": "On the phone",
+        "text": "In Spain people answer the phone with “¿Diga?” or “¿Dígame?”, or just “¿Sí?”. To say who is calling, use “soy”, just as when you meet someone: “Hola, soy Ana” (Hi, this is Ana). To ask for someone, use estar, as for where people are: “¿Está Marta?” (Is Marta there?). If she is out, you’ll hear “Ahora no está”.",
+        "examples": [
+          {
+            "es": "¿Diga?",
+            "en": "Hello? (answering the phone)"
+          },
+          {
+            "es": "Hola, soy Ana",
+            "en": "Hi, this is Ana"
+          },
+          {
+            "es": "¿Está Marta?",
+            "en": "Is Marta there?"
+          },
+          {
+            "es": "Ahora no está",
+            "en": "She is not here right now"
+          }
+        ]
+      },
+      {
+        "title": "Quería: the polite way to ask",
+        "text": "“Quería” comes from querer (to want). It is a past form, but at a counter or on the phone it simply means “I would like”, and it sounds softer than “quiero”. You will hear it all day in Spanish shops and offices. To ask staff to do something, use “¿Puede…?” plus a verb: “¿Puede repetir?” (Can you repeat that?).",
+        "examples": [
+          {
+            "es": "Quería pedir una cita",
+            "en": "I would like to make an appointment"
+          },
+          {
+            "es": "Quería enviar un paquete",
+            "en": "I would like to send a parcel"
+          },
+          {
+            "es": "¿Puede hablar más despacio?",
+            "en": "Can you speak more slowly?"
+          }
+        ]
+      },
+      {
+        "title": "Le and la: “you” with usted",
+        "text": "With usted, “you” before the verb is le or la. “¿Le va bien a las diez?” means “Does ten work for you?”. It is built like “me gusta”: “me va bien” (it works for me), and to a friend “¿te va bien?”. With llamar (to call), la means “her”, or “you” to a woman you call usted: “La llamo más tarde” (I will call her later). For a man it is “lo”, though in Spain you will often hear “le”.",
+        "examples": [
+          {
+            "es": "¿Le va bien a las diez?",
+            "en": "Does ten o'clock work for you? (polite)"
+          },
+          {
+            "es": "Sí, me va bien",
+            "en": "Yes, that works for me"
+          },
+          {
+            "es": "La llamo más tarde",
+            "en": "I will call her later"
+          },
+          {
+            "es": "Lo llamo más tarde",
+            "en": "I will call him later"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "¿Diga?",
+        "tip": "A hard g, as in “go”: DI-ga. Let your voice rise at the end."
+      },
+      {
+        "word": "Despacio",
+        "tip": "In Spain “ci” sounds like the th in “think”: des-PA-thio."
+      },
+      {
+        "word": "Cajero",
+        "tip": "The j is a breathy sound from the back of the throat, stronger than an English h: ca-HE-ro."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Hello? (on the phone)",
+        "spain": "¿Diga? / ¿Dígame?",
+        "latam": "¿Aló? (¿Bueno? in Mexico, ¿Hola? in Argentina)",
+        "note": ""
+      },
+      {
+        "en": "A mobile phone",
+        "spain": "Un móvil",
+        "latam": "Un celular",
+        "note": ""
+      },
+      {
+        "en": "An appointment",
+        "spain": "Una cita",
+        "latam": "Una cita (un turno in Argentina)",
+        "note": "In Spain you can also “pedir hora” at the doctor’s or the hairdresser’s: “¿Tiene hora para el jueves?”"
+      },
+      {
+        "en": "The post office",
+        "spain": "Correos",
+        "latam": "El correo",
+        "note": "In Spain the post office is named after the company: “Voy a Correos”."
+      }
+    ]
+  }
+}

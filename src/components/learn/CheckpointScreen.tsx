@@ -279,12 +279,12 @@ function Play(p: {
         })}
       </ul>
 
-      <section aria-label="Scene" className="overflow-hidden rounded-[28px] border-2 border-line shadow-[0_4px_0_var(--color-line)]" style={{ background: checkpoint.tint }}>
+      <section aria-label="Scene" className="overflow-hidden rounded-[28px] border-2 border-line shadow-[4px_4px_0_var(--color-line)]" style={{ background: checkpoint.tint }}>
         <div className="flex flex-wrap items-end gap-4 px-5 pt-6 sm:px-8">
           <div className={cx("w-28 shrink-0 sm:w-36", p.busy && "animate-bob")}>
             <Buddy kind={checkpoint.kind} mood={p.busy ? "think" : over ? "grin" : listening ? "listen" : "talk"} pose={over ? "cheer" : "wave"} prop={checkpoint.prop} className="w-full" />
           </div>
-          <div className="relative mb-4 min-w-[14rem] flex-1 rounded-[22px] border-2 border-line bg-surface px-5 py-4 shadow-[0_4px_0_var(--color-line)]">
+          <div className="relative mb-4 min-w-[14rem] flex-1 rounded-[22px] border-2 border-line bg-surface px-5 py-4 shadow-[4px_4px_0_var(--color-line)]">
             <p className="text-sm font-bold text-ink-muted">{checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} says</p>
             <p lang="es" className="font-display text-3xl leading-tight sm:text-4xl">{lastWaiter?.es}</p>
             {lastWaiter?.en && <p className="mt-1 text-ink-muted">{lastWaiter.en}</p>}
@@ -312,7 +312,7 @@ function Play(p: {
               {problem && <p role="status" className="w-full rounded-2xl bg-warning-soft px-4 py-2.5 text-center text-ink">{problem}</p>}
               {!typing ? (
                 <>
-                  <button type="button" onClick={() => { if (listening) stop(); else void talk(); }} disabled={p.busy || checking} aria-label={listening ? "Stop listening" : "Tap to speak"} className={cx("grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#4a24a6] transition-transform active:translate-y-1.5 active:shadow-none disabled:opacity-60", (listening || checking) && "animate-pulse")}>
+                  <button type="button" onClick={() => { if (listening) stop(); else void talk(); }} disabled={p.busy || checking} aria-label={listening ? "Stop listening" : "Tap to speak"} className={cx("grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#4a24a6] transition-[translate,box-shadow] enabled:hover:translate-y-[3px] enabled:hover:shadow-[0_3px_0_#4a24a6] enabled:active:translate-y-1.5 enabled:active:shadow-none disabled:opacity-60", (listening || checking) && "animate-pulse")}>
                     <Icon name={listening ? "stop" : "mic"} size={40} />
                   </button>
                   <p className="text-ink-muted">{listening ? "Listening… answer now" : checking ? "Checking what you said…" : p.busy ? "…" : "Tap the mic and answer out loud"}</p>

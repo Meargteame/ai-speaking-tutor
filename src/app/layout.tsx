@@ -21,7 +21,8 @@ export const viewport: Viewport = {
   viewportFit: "cover", // let content go under the notch; tokens add safe-area padding
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: pwaColors.light },
-    { media: "(prefers-color-scheme: dark)", color: pwaColors.dark },
+    // Dark mode is switched off for now: the site is light only.
+    // { media: "(prefers-color-scheme: dark)", color: pwaColors.dark },
   ],
 };
 
@@ -34,11 +35,14 @@ export const viewport: Viewport = {
  */
 const preHydrationScript = `(function(){try{
 var d=document.documentElement;
+/* Dark mode is switched off for now: always light. To bring it back, restore these lines:
 var t=localStorage.getItem(${JSON.stringify(STORAGE_KEYS.theme)});
 if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}
-var q=new URLSearchParams(location.search);
 if(q.get("theme")==="light"||q.get("theme")==="dark"){t=q.get("theme");}
 d.setAttribute("data-theme",t);
+*/
+var q=new URLSearchParams(location.search);
+d.setAttribute("data-theme","light");
 var l=localStorage.getItem(${JSON.stringify(STORAGE_KEYS.locale)});
 if(q.get("lang")){l=q.get("lang");}
 if(${JSON.stringify(locales)}.indexOf(l)>-1){d.setAttribute("lang",l);}

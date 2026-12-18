@@ -1,0 +1,527 @@
+{
+  "id": 23,
+  "topic": "Instructions and advice",
+  "unit": {
+    "title": "Instructions and advice",
+    "goal": "Give a friend directions, follow polite instructions, give advice and explain a recipe",
+    "example": "Sigue todo recto y cruza la plaza",
+    "canDo": "I can give and follow instructions and advice",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Directions for a friend",
+      "phrases": [
+        {
+          "es": "Coge el metro",
+          "en": "Take the metro"
+        },
+        {
+          "es": "Baja en la tercera parada",
+          "en": "Get off at the third stop"
+        },
+        {
+          "es": "Cruza la plaza",
+          "en": "Cross the square"
+        },
+        {
+          "es": "Sigue todo recto",
+          "en": "Go straight on"
+        },
+        {
+          "es": "Toma la primera calle a la derecha",
+          "en": "Take the first street on the right"
+        },
+        {
+          "es": "Ven a mi casa",
+          "en": "Come to my place"
+        }
+      ],
+      "speak": {
+        "es": "Coge el metro y baja en la tercera parada",
+        "en": "Take the metro and get off at the third stop"
+      },
+      "tip": "In “coge” the g before e is the breathy Spanish j: KO-he. “Parada” has one quick tapped r: pa-RA-da. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Hola! Estoy en la estación. ¿Cómo voy a tu casa?",
+        "en": "Hi! I am at the station. How do I get to your place?",
+        "accept": [
+          "coge _",
+          "toma _",
+          "baja en _",
+          "sigue _",
+          "cruza _",
+          "gira _",
+          "ven en _",
+          "todo recto",
+          "a la derecha",
+          "a la izquierda"
+        ],
+        "hint": "Coge el metro y baja en la … parada.",
+        "tip": "Tell your friend what to do: “Coge…”, “Sigue…”, “Cruza…”.",
+        "reply": "¡Perfecto! Hasta ahora.",
+        "replyEn": "Perfect! See you in a bit."
+      }
+    },
+    {
+      "title": "Polite instructions",
+      "phrases": [
+        {
+          "es": "Pase, por favor",
+          "en": "Come in, please (polite)"
+        },
+        {
+          "es": "Siéntese, por favor",
+          "en": "Please sit down (polite)"
+        },
+        {
+          "es": "Rellene este formulario",
+          "en": "Fill in this form (polite)"
+        },
+        {
+          "es": "Firme aquí",
+          "en": "Sign here (polite)"
+        },
+        {
+          "es": "Espere un momento",
+          "en": "Wait a moment (polite)"
+        },
+        {
+          "es": "Vuelva el lunes",
+          "en": "Come back on Monday (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Rellene este formulario, por favor",
+        "en": "Fill in this form, please (polite)"
+      },
+      "tip": "“Rellene” starts with a rolled r, and the ll sounds like y: rre-YE-ne. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buenos días. ¿Tiene cita?",
+        "en": "Good morning. Do you have an appointment?",
+        "accept": [
+          "cita",
+          "a las _",
+          "no tengo",
+          "si tengo",
+          "tengo hora"
+        ],
+        "hint": "Sí, tengo una cita a las …",
+        "tip": "Say if you have an appointment: “Sí, tengo una cita a las…”",
+        "reply": "Muy bien. Siéntese y espere un momento, por favor.",
+        "replyEn": "Very good. Sit down and wait a moment, please."
+      }
+    },
+    {
+      "title": "Advice",
+      "phrases": [
+        {
+          "es": "Tienes que descansar",
+          "en": "You have to rest (to a friend)"
+        },
+        {
+          "es": "Deberías dormir más",
+          "en": "You should sleep more"
+        },
+        {
+          "es": "¿Por qué no vas al médico?",
+          "en": "Why don't you go to the doctor?"
+        },
+        {
+          "es": "Te recomiendo beber mucha agua",
+          "en": "I recommend drinking a lot of water"
+        },
+        {
+          "es": "Haz más deporte",
+          "en": "Do more exercise"
+        },
+        {
+          "es": "No te preocupes",
+          "en": "Don't worry"
+        }
+      ],
+      "speak": {
+        "es": "No te preocupes. Deberías dormir más.",
+        "en": "Don't worry. You should sleep more."
+      },
+      "tip": "“Deberías” has four beats with the stress on the í: de-be-RÍ-as. In “preocupes” say the e and the o separately: pre-o-CU-pes. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Estoy muy cansada y me duele la cabeza. ¿Qué hago?",
+        "en": "I am very tired and I have a headache. What should I do?",
+        "accept": [
+          "tienes que _",
+          "deberias _",
+          "por que no _",
+          "te recomiendo _",
+          "hay que _",
+          "haz _",
+          "descansa",
+          "duerme",
+          "no te preocupes"
+        ],
+        "hint": "Deberías dormir más.",
+        "tip": "Give advice: “Deberías…” or “Tienes que…”, then a verb.",
+        "reply": "Tienes razón. Voy a descansar un poco.",
+        "replyEn": "You are right. I am going to rest a bit."
+      }
+    },
+    {
+      "title": "Cooking",
+      "phrases": [
+        {
+          "es": "Primero corta las patatas",
+          "en": "First, cut the potatoes"
+        },
+        {
+          "es": "Bate los huevos",
+          "en": "Beat the eggs"
+        },
+        {
+          "es": "Pon aceite en la sartén",
+          "en": "Put oil in the frying pan"
+        },
+        {
+          "es": "Añade un poco de sal",
+          "en": "Add a little salt"
+        },
+        {
+          "es": "Espera cinco minutos",
+          "en": "Wait five minutes (to a friend)"
+        },
+        {
+          "es": "Ya está",
+          "en": "It's ready"
+        }
+      ],
+      "speak": {
+        "es": "Pon aceite en la sartén",
+        "en": "Put oil in the frying pan"
+      },
+      "tip": "In Spain “aceite” has a “th” sound in the middle: a-THEI-te. “Sartén” stresses the end: sar-TÉN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Cómo se hace una tortilla de patatas?",
+        "en": "How do you make a potato omelette?",
+        "accept": [
+          "primero _",
+          "corta _",
+          "bate _",
+          "pon _",
+          "anade _",
+          "patatas",
+          "huevos",
+          "aceite"
+        ],
+        "hint": "Primero corta las patatas.",
+        "tip": "Give the first step: “Primero corta…” or “Pon…”.",
+        "reply": "¡Mmm! Me encanta la tortilla.",
+        "replyEn": "Mmm! I love tortilla."
+      }
+    },
+    {
+      "title": "Instructions review",
+      "phrases": [
+        {
+          "es": "Coge el metro",
+          "en": "Take the metro"
+        },
+        {
+          "es": "Sigue todo recto",
+          "en": "Go straight on"
+        },
+        {
+          "es": "Cruza la plaza",
+          "en": "Cross the square"
+        },
+        {
+          "es": "Espere un momento",
+          "en": "Wait a moment (polite)"
+        },
+        {
+          "es": "Deberías dormir más",
+          "en": "You should sleep more"
+        },
+        {
+          "es": "No te preocupes",
+          "en": "Don't worry"
+        }
+      ],
+      "speak": {
+        "es": "Sigue todo recto y cruza la plaza",
+        "en": "Go straight on and cross the square"
+      },
+      "tip": "Roll the r at the start of “recto”, but tap it once in “cruza”. In Spain the z is a “th”: CRU-tha. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Mañana tengo un examen y estoy muy nerviosa. ¿Qué hago?",
+        "en": "I have an exam tomorrow and I am very nervous. What should I do?",
+        "accept": [
+          "no te preocupes",
+          "tienes que _",
+          "deberias _",
+          "por que no _",
+          "te recomiendo _",
+          "duerme",
+          "descansa",
+          "estudia"
+        ],
+        "hint": "No te preocupes. Deberías dormir más.",
+        "tip": "Calm her down, “No te preocupes”, then give advice: “Deberías…”",
+        "reply": "Vale, gracias. ¡Eres muy simpática!",
+        "replyEn": "Okay, thanks. You are very nice!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Coge el metro",
+      "words": [
+        "toma"
+      ]
+    },
+    {
+      "phrase": "Toma la primera calle a la derecha",
+      "words": [
+        "coge"
+      ]
+    },
+    {
+      "phrase": "¿Por qué no vas al médico?",
+      "words": [
+        "va"
+      ]
+    },
+    {
+      "phrase": "Te recomiendo beber mucha agua",
+      "words": [
+        "le"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Helping a friend",
+    "who": "your friend Carlos",
+    "kind": "sunny",
+    "prop": "",
+    "scene": "Your friend Carlos has just moved to Seville. Tell him how to get to your flat, show him how to make a tortilla, give him some advice, and cheer him up.",
+    "headline": "You can give a friend directions, instructions and advice",
+    "tasks": [
+      {
+        "id": "way",
+        "label": "Give directions",
+        "doneWhen": "You told him what to take or which way to go"
+      },
+      {
+        "id": "cook",
+        "label": "Explain a recipe",
+        "doneWhen": "You gave him a step of the recipe"
+      },
+      {
+        "id": "advice",
+        "label": "Give advice",
+        "doneWhen": "You told him what he should do"
+      },
+      {
+        "id": "cheer",
+        "label": "Cheer him up",
+        "doneWhen": "You told him not to worry or suggested a plan"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Hola! Estoy en la estación de Santa Justa. ¿Cómo voy a tu piso?",
+        "en": "Hi! I am at Santa Justa station. How do I get to your flat?",
+        "you": "Coge el autobús y baja en la tercera parada.",
+        "keys": [
+          "coge",
+          "toma",
+          "baja",
+          "sigue",
+          "cruza",
+          "gira",
+          "recto",
+          "derecha",
+          "izquierda",
+          "metro",
+          "autobus",
+          "taxi"
+        ],
+        "hint": "Coge el …",
+        "note": "To a friend, use tú commands: coge, sigue, cruza.",
+        "completes": "way"
+      },
+      {
+        "waiter": "¡Ya estoy aquí! Tengo hambre. ¿Hacemos una tortilla? ¿Qué hago primero?",
+        "en": "I am here! I am hungry. Shall we make a tortilla? What do I do first?",
+        "you": "Primero corta las patatas.",
+        "keys": [
+          "corta",
+          "bate",
+          "pon",
+          "anade",
+          "espera",
+          "patatas",
+          "huevos",
+          "aceite",
+          "sal",
+          "primero"
+        ],
+        "hint": "Primero corta las …",
+        "note": "",
+        "completes": "cook"
+      },
+      {
+        "waiter": "Uf, estoy muy cansado. Trabajo mucho y duermo muy poco.",
+        "en": "Phew, I am very tired. I work a lot and I sleep very little.",
+        "you": "Deberías dormir más.",
+        "keys": [
+          "deberias",
+          "tienes que",
+          "por que no",
+          "te recomiendo",
+          "descansa",
+          "duerme",
+          "descansar",
+          "dormir"
+        ],
+        "hint": "Deberías …",
+        "note": "“Deberías” (you should) is softer than “tienes que” (you have to).",
+        "completes": "advice"
+      },
+      {
+        "waiter": "Y no conozco a nadie en Sevilla…",
+        "en": "And I don't know anyone in Seville…",
+        "you": "No te preocupes. ¿Quedamos el sábado con mis amigos?",
+        "keys": [
+          "preocupes",
+          "quedamos",
+          "vamos",
+          "quieres",
+          "ven"
+        ],
+        "hint": "No te preocupes.",
+        "note": "",
+        "completes": "cheer"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Gracias! ¡Eres una amiga genial!",
+      "en": "Thanks! You are a great friend!"
+    },
+    "words": [
+      "coge",
+      "sartén",
+      "deberías"
+    ]
+  },
+  "guide": {
+    "intro": "Directions for a friend, polite instructions, advice and a recipe.",
+    "notes": [
+      {
+        "title": "Commands for a friend",
+        "text": "To tell a friend what to do, use the “he/she” form of the present: toma (take), coge (take), sigue (carry on), cruza (cross), corta (cut), espera (wait). A few common ones are short and irregular: pon (put), ven (come), haz (do, make) and sal (go out). “No te preocupes” (don’t worry) is a fixed phrase: learn it whole.",
+        "examples": [
+          {
+            "es": "Coge el metro",
+            "en": "Take the metro"
+          },
+          {
+            "es": "Sigue todo recto",
+            "en": "Go straight on"
+          },
+          {
+            "es": "Pon aceite en la sartén",
+            "en": "Put oil in the frying pan"
+          },
+          {
+            "es": "Ven a mi casa",
+            "en": "Come to my place"
+          }
+        ]
+      },
+      {
+        "title": "Polite commands with usted",
+        "text": "To a stranger, a receptionist or a doctor, swap the vowel at the end. -ar verbs end in -e: pase, espere, firme, rellene. -er and -ir verbs end in -a: vuelva. Little words like se join the end: “siéntese” (sit down). You met “Gire a la derecha” and “Perdone” in Unit 3: they are usted commands too. Compare “Espere un momento” (polite) with “Espera cinco minutos” (to a friend).",
+        "examples": [
+          {
+            "es": "Pase, por favor",
+            "en": "Come in, please (polite)"
+          },
+          {
+            "es": "Espere un momento",
+            "en": "Wait a moment (polite)"
+          },
+          {
+            "es": "Espera cinco minutos",
+            "en": "Wait five minutes (to a friend)"
+          },
+          {
+            "es": "Siéntese, por favor",
+            "en": "Please sit down (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Tienes que, deberías, hay que",
+        "text": "“Tienes que” + verb means “you have to”: strong advice. “Deberías” + verb means “you should”: softer and friendlier. “Hay que” + verb means “you have to” as a general rule, for everyone: “Hay que añadir sal”. To suggest something kindly, ask “¿Por qué no…?” (Why don’t you…?).",
+        "examples": [
+          {
+            "es": "Tienes que descansar",
+            "en": "You have to rest (to a friend)"
+          },
+          {
+            "es": "Deberías dormir más",
+            "en": "You should sleep more"
+          },
+          {
+            "es": "Hay que añadir sal",
+            "en": "You have to add salt"
+          },
+          {
+            "es": "¿Por qué no vas al médico?",
+            "en": "Why don't you go to the doctor?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Coge",
+        "tip": "g before e or i is the breathy Spanish j: KO-he."
+      },
+      {
+        "word": "Siéntese",
+        "tip": "Stress the first part, where the accent is: SIEN-te-se."
+      },
+      {
+        "word": "Añade",
+        "tip": "ñ sounds like the ny in “canyon”: a-NYA-de."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Take the metro",
+        "spain": "Coge el metro",
+        "latam": "Toma el metro",
+        "note": "In Spain “coger” is everyday. In parts of Latin America it is rude slang, so say “tomar” there."
+      },
+      {
+        "en": "Potatoes",
+        "spain": "Patatas",
+        "latam": "Papas",
+        "note": ""
+      },
+      {
+        "en": "Fill in this form",
+        "spain": "Rellene este formulario",
+        "latam": "Llene este formulario",
+        "note": ""
+      },
+      {
+        "en": "Come in (to a group of friends)",
+        "spain": "Pasad",
+        "latam": "Pasen",
+        "note": "To a group of friends Spain uses the vosotros command; Latin America uses the ustedes form."
+      }
+    ]
+  }
+}

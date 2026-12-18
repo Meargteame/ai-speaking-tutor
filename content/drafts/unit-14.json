@@ -1,0 +1,530 @@
+{
+  "id": 14,
+  "topic": "Shopping for clothes",
+  "unit": {
+    "title": "Shopping for clothes",
+    "goal": "Ask for clothes in your colour and size, try them on, compare and choose",
+    "example": "¿Lo tiene en azul?",
+    "canDo": "I can shop for clothes",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "Clothes",
+      "phrases": [
+        {
+          "es": "Una camiseta",
+          "en": "A T-shirt"
+        },
+        {
+          "es": "Unos pantalones",
+          "en": "A pair of trousers"
+        },
+        {
+          "es": "Un vestido",
+          "en": "A dress"
+        },
+        {
+          "es": "Una chaqueta",
+          "en": "A jacket"
+        },
+        {
+          "es": "Unos zapatos",
+          "en": "A pair of shoes"
+        },
+        {
+          "es": "Busco una camiseta",
+          "en": "I am looking for a T-shirt"
+        }
+      ],
+      "speak": {
+        "es": "Hola, busco una chaqueta",
+        "en": "Hello, I am looking for a jacket"
+      },
+      "tip": "“Ch” sounds as in “church”, and “qu” is a hard k: cha-KE-ta. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Hola! ¿Busca algo?",
+        "en": "Hello! Are you looking for something?",
+        "accept": [
+          "busco _",
+          "camiseta",
+          "pantalones",
+          "vestido",
+          "chaqueta",
+          "zapatos",
+          "solo estoy mirando",
+          "estoy mirando"
+        ],
+        "hint": "Sí, busco una …",
+        "tip": "Say what you are looking for: “Busco una camiseta”.",
+        "reply": "Muy bien. Están aquí, a la derecha.",
+        "replyEn": "Very good. They are here, on the right."
+      }
+    },
+    {
+      "title": "Colours and sizes",
+      "phrases": [
+        {
+          "es": "La camiseta roja",
+          "en": "The red T-shirt"
+        },
+        {
+          "es": "Los zapatos negros",
+          "en": "The black shoes"
+        },
+        {
+          "es": "¿Lo tiene en azul?",
+          "en": "Do you have it in blue?"
+        },
+        {
+          "es": "¿Qué talla usa?",
+          "en": "What size do you take?"
+        },
+        {
+          "es": "Uso la talla treinta y ocho",
+          "en": "I take a size thirty-eight"
+        },
+        {
+          "es": "¿Tiene una talla más grande?",
+          "en": "Do you have a bigger size?"
+        }
+      ],
+      "speak": {
+        "es": "¿Tiene una talla más grande?",
+        "en": "Do you have a bigger size?"
+      },
+      "tip": "In “talla”, the “ll” sounds like y: TA-ya. Let your voice rise at the end, on “grande”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿De qué color la quiere?",
+        "en": "What colour would you like it in?",
+        "accept": [
+          "rojo",
+          "roja",
+          "negro",
+          "negra",
+          "azul",
+          "blanco",
+          "blanca",
+          "verde",
+          "amarillo",
+          "amarilla",
+          "gris",
+          "rosa",
+          "marron",
+          "naranja"
+        ],
+        "hint": "En azul, por favor.",
+        "tip": "Name a colour: “roja”, “negra”, “azul”…",
+        "reply": "Muy bien. ¿Y qué talla usa?",
+        "replyEn": "Very good. And what size do you take?"
+      }
+    },
+    {
+      "title": "Trying it on",
+      "phrases": [
+        {
+          "es": "¿Puedo probármelo?",
+          "en": "Can I try it on?"
+        },
+        {
+          "es": "¿Dónde están los probadores?",
+          "en": "Where are the fitting rooms?"
+        },
+        {
+          "es": "¿Qué tal me queda?",
+          "en": "How does it look on me?"
+        },
+        {
+          "es": "Me queda bien",
+          "en": "It fits me well"
+        },
+        {
+          "es": "Me queda pequeño",
+          "en": "It is too small for me"
+        },
+        {
+          "es": "Me lo llevo",
+          "en": "I will take it"
+        }
+      ],
+      "speak": {
+        "es": "Me queda bien. Me lo llevo",
+        "en": "It fits me well. I will take it"
+      },
+      "tip": "“Queda” starts with a hard k: KE-da. The “ll” in “llevo” sounds like y: me lo YE-bo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué tal le queda?",
+        "en": "How does it fit you?",
+        "accept": [
+          "queda _",
+          "me lo llevo",
+          "me la llevo",
+          "bien",
+          "pequeno",
+          "pequena",
+          "grande",
+          "perfecto",
+          "perfecta"
+        ],
+        "hint": "Me queda bien. Me lo llevo.",
+        "tip": "Say how it fits: “Me queda bien” or “Me queda pequeño”.",
+        "reply": "Vale. También tenemos otras tallas.",
+        "replyEn": "Okay. We also have other sizes."
+      }
+    },
+    {
+      "title": "Choosing",
+      "phrases": [
+        {
+          "es": "Esta camiseta",
+          "en": "This T-shirt"
+        },
+        {
+          "es": "Ese vestido",
+          "en": "That dress"
+        },
+        {
+          "es": "Esta es más barata",
+          "en": "This one is cheaper"
+        },
+        {
+          "es": "Este es más bonito que ese",
+          "en": "This one is nicer than that one"
+        },
+        {
+          "es": "Es demasiado caro",
+          "en": "It is too expensive"
+        },
+        {
+          "es": "Prefiero esta",
+          "en": "I prefer this one"
+        }
+      ],
+      "speak": {
+        "es": "Prefiero esta. Es más barata",
+        "en": "I prefer this one. It is cheaper"
+      },
+      "tip": "The “r” in “prefiero” and “barata” is one quick tap of the tongue: pre-FIE-ro, ba-RA-ta. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Prefiere esta camiseta o esa?",
+        "en": "Do you prefer this T-shirt or that one?",
+        "accept": [
+          "prefiero _",
+          "esta",
+          "esa",
+          "me gusta _",
+          "la roja",
+          "la azul",
+          "la negra",
+          "la blanca"
+        ],
+        "hint": "Prefiero esta. Es más barata.",
+        "tip": "Choose one: “Prefiero esta” or “Prefiero esa”.",
+        "reply": "¡Muy buena elección!",
+        "replyEn": "A very good choice!"
+      }
+    },
+    {
+      "title": "Clothes review",
+      "phrases": [
+        {
+          "es": "Busco una camiseta",
+          "en": "I am looking for a T-shirt"
+        },
+        {
+          "es": "Solo estoy mirando, gracias",
+          "en": "I am just looking, thanks"
+        },
+        {
+          "es": "¿Lo tiene en azul?",
+          "en": "Do you have it in blue?"
+        },
+        {
+          "es": "¿Puedo probármelo?",
+          "en": "Can I try it on?"
+        },
+        {
+          "es": "Me queda bien",
+          "en": "It fits me well"
+        },
+        {
+          "es": "Me lo llevo",
+          "en": "I will take it"
+        }
+      ],
+      "speak": {
+        "es": "Busco una camiseta. ¿La tiene en azul?",
+        "en": "I am looking for a T-shirt. Do you have it in blue?"
+      },
+      "tip": "Say “la” for the T-shirt, and in Spain the “z” in “azul” sounds like the “th” in “think”: a-THUL. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buenas tardes. ¿Puedo ayudarle?",
+        "en": "Good afternoon. Can I help you?",
+        "accept": [
+          "busco _",
+          "solo estoy mirando",
+          "estoy mirando",
+          "tiene _",
+          "camiseta",
+          "pantalones",
+          "vestido",
+          "chaqueta",
+          "zapatos",
+          "probadores"
+        ],
+        "hint": "Sí, busco unos …",
+        "tip": "Say what you are looking for, or “Solo estoy mirando, gracias”.",
+        "reply": "Muy bien. Si necesita algo, aquí estoy.",
+        "replyEn": "Very good. If you need anything, I am here."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "¿Lo tiene en azul?",
+      "words": [
+        "la"
+      ]
+    },
+    {
+      "phrase": "¿Qué talla usa?",
+      "words": [
+        "tiene",
+        "lleva"
+      ]
+    },
+    {
+      "phrase": "Uso la talla treinta y ocho",
+      "words": [
+        "tengo",
+        "llevo"
+      ]
+    },
+    {
+      "phrase": "¿Puedo probármelo?",
+      "words": [
+        "probármela"
+      ]
+    },
+    {
+      "phrase": "Me queda pequeño",
+      "words": [
+        "pequeña"
+      ]
+    },
+    {
+      "phrase": "Me lo llevo",
+      "words": [
+        "la"
+      ]
+    },
+    {
+      "phrase": "Es demasiado caro",
+      "words": [
+        "cara"
+      ]
+    },
+    {
+      "phrase": "Prefiero esta",
+      "words": [
+        "este"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Shopping for clothes",
+    "who": "the shop assistant",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You are in a clothes shop in the centre of Madrid. Say what you are looking for, ask for another colour, ask to try it on, and buy it.",
+    "headline": "You can buy clothes in a shop",
+    "tasks": [
+      {
+        "id": "look",
+        "label": "Say what you are looking for",
+        "doneWhen": "You named something to wear"
+      },
+      {
+        "id": "colour",
+        "label": "Ask for another colour or size",
+        "doneWhen": "You asked for a colour or a size"
+      },
+      {
+        "id": "try",
+        "label": "Ask to try it on",
+        "doneWhen": "You asked to try it on or where the fitting rooms are"
+      },
+      {
+        "id": "buy",
+        "label": "Say how it fits and buy it",
+        "doneWhen": "You said how it fits or that you will take it"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Hola, buenas tardes! ¿Puedo ayudarle?",
+        "en": "Hello, good afternoon! Can I help you?",
+        "you": "Sí, busco una chaqueta.",
+        "keys": [
+          "busco",
+          "camiseta",
+          "pantalones",
+          "vestido",
+          "chaqueta",
+          "zapatos"
+        ],
+        "hint": "busco una chaqueta",
+        "note": "",
+        "completes": "look"
+      },
+      {
+        "waiter": "Tenemos esta chaqueta en negro.",
+        "en": "We have this jacket in black.",
+        "you": "¿La tiene en azul?",
+        "keys": [
+          "azul",
+          "rojo",
+          "roja",
+          "blanco",
+          "blanca",
+          "verde",
+          "gris",
+          "talla",
+          "grande"
+        ],
+        "hint": "¿la tiene en azul?",
+        "note": "Chaqueta is feminine, so “¿La tiene…?”. For a dress, “¿Lo tiene…?”.",
+        "completes": "colour"
+      },
+      {
+        "waiter": "Sí, aquí tiene. En azul.",
+        "en": "Yes, here you are. In blue.",
+        "you": "Gracias. ¿Dónde están los probadores?",
+        "keys": [
+          "probadores",
+          "probarmela",
+          "probarmelo",
+          "probar"
+        ],
+        "hint": "¿dónde están los probadores?",
+        "note": "",
+        "completes": "try"
+      },
+      {
+        "waiter": "¿Qué tal le queda?",
+        "en": "How does it fit you?",
+        "you": "Me queda bien. Me la llevo.",
+        "keys": [
+          "queda",
+          "llevo"
+        ],
+        "hint": "me la llevo",
+        "note": "For “la chaqueta”, say “me la llevo”; for “el vestido”, “me lo llevo”.",
+        "completes": "buy"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Le queda genial! Puede pagar en la caja. ¡Gracias!",
+      "en": "It looks great on you! You can pay at the till. Thank you!"
+    },
+    "words": [
+      "talla",
+      "probadores",
+      "llevo"
+    ]
+  },
+  "guide": {
+    "intro": "Clothes, colours and sizes, trying things on and choosing.",
+    "notes": [
+      {
+        "title": "Colours match",
+        "text": "Colours go after the noun and match it, like other describing words: “la camiseta roja”, “el vestido rojo”, “los zapatos negros”. Colours that end in -e or a consonant, like verde and azul, stay the same for masculine and feminine; for more than one they add -s or -es: “los zapatos azules”.",
+        "examples": [
+          {
+            "es": "La camiseta roja",
+            "en": "The red T-shirt"
+          },
+          {
+            "es": "Los zapatos negros",
+            "en": "The black shoes"
+          },
+          {
+            "es": "Los zapatos azules",
+            "en": "The blue shoes"
+          }
+        ]
+      },
+      {
+        "title": "Este, ese: this and that",
+        "text": "“Este” means this and “ese” means that. They match the noun: este vestido, esta camiseta, ese vestido, esa camiseta. On their own they mean “this one” and “that one”: “Prefiero esta”. To compare, add más (more) and que (than): “Este es más bonito que ese”. “Demasiado” means too: “Es demasiado caro”.",
+        "examples": [
+          {
+            "es": "Esta camiseta",
+            "en": "This T-shirt"
+          },
+          {
+            "es": "Prefiero esta",
+            "en": "I prefer this one"
+          },
+          {
+            "es": "Este es más bonito que ese",
+            "en": "This one is nicer than that one"
+          }
+        ]
+      },
+      {
+        "title": "Lo and la: it",
+        "text": "Spanish “it” goes before the verb and matches the thing: lo for el vestido, la for la camiseta. “¿Lo tiene en azul?” asks about the dress, “¿La tiene en azul?” about the T-shirt, and “Me lo llevo” means “I’ll take it”. For more than one thing, use los or las: “¿Los tiene en azul?” (the shoes). After a verb ending in -r, it joins the end of the verb: “¿Puedo probármelo?” (Can I try it on?).",
+        "examples": [
+          {
+            "es": "¿Lo tiene en azul?",
+            "en": "Do you have it in blue? (the dress)"
+          },
+          {
+            "es": "¿La tiene en azul?",
+            "en": "Do you have it in blue? (the T-shirt)"
+          },
+          {
+            "es": "Me lo llevo",
+            "en": "I will take it"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Talla",
+        "tip": "ll sounds like y: TA-ya."
+      },
+      {
+        "word": "Zapatos",
+        "tip": "In Spain z sounds like the th in “think”: tha-PA-tos."
+      },
+      {
+        "word": "Probármelo",
+        "tip": "The accent keeps the stress on “bar”, even with me and lo on the end: pro-BAR-me-lo."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A T-shirt",
+        "spain": "Una camiseta",
+        "latam": "Una camiseta (una playera in Mexico, una remera in Argentina, una polera in Chile)",
+        "note": ""
+      },
+      {
+        "en": "A jacket",
+        "spain": "Una chaqueta",
+        "latam": "Una chaqueta (una chamarra in Mexico, una campera in Argentina)",
+        "note": ""
+      },
+      {
+        "en": "The fitting rooms",
+        "spain": "Los probadores",
+        "latam": "Los probadores (los vestidores in Mexico)",
+        "note": ""
+      }
+    ]
+  }
+}

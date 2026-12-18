@@ -98,7 +98,7 @@ function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; 
         type="button"
         onClick={() => { void sayIt(); }}
         disabled={!canListen || listening}
-        className={cx("mt-4 inline-flex h-12 w-full items-center justify-center gap-2 rounded-2xl font-bold transition-[transform,box-shadow] active:translate-y-[3px] active:shadow-none disabled:opacity-60", listening ? "bg-success text-on-primary shadow-[0_4px_0_#157a44]" : "bg-primary text-on-primary shadow-[0_4px_0_#4a24a6]")}
+        className={cx("mt-4 inline-flex h-12 w-full items-center justify-center gap-2 rounded-2xl font-bold transition-[translate,box-shadow] enabled:hover:translate-x-[2px] enabled:hover:translate-y-[2px] enabled:active:translate-x-[3px] enabled:active:translate-y-[3px] enabled:active:shadow-none disabled:opacity-60", listening ? "bg-success text-on-primary shadow-[4px_4px_0_#157a44] enabled:hover:shadow-[2px_2px_0_#157a44]" : "bg-primary text-on-primary shadow-[4px_4px_0_#4a24a6] enabled:hover:shadow-[2px_2px_0_#4a24a6]")}
       >
         <Icon name="mic" size={20} /> {listening ? "Listening…" : `Say “${word.es}”`}
       </button>
@@ -159,7 +159,7 @@ function EarQuestion({ q, onAnswer }: { q: Q; onAnswer: (ok: boolean) => void })
   return (
     <div className="rounded-[20px] border-2 border-line bg-surface p-5">
       <p className="font-display text-xl">Which word did you hear?</p>
-      <div className="mt-3 flex gap-2"><button type="button" onClick={() => speak(q.target.es)} className="inline-flex h-12 items-center gap-2 rounded-2xl bg-primary px-5 font-bold text-on-primary shadow-[0_4px_0_#4a24a6]"><Icon name="play" size={18} /> Play</button><button type="button" onClick={() => speak(q.target.es, true)} className="inline-flex h-12 items-center gap-2 rounded-2xl border-2 border-line px-4 font-bold"><Icon name="speed" size={18} /> Slow</button></div>
+      <div className="mt-3 flex gap-2"><button type="button" onClick={() => speak(q.target.es)} className="inline-flex h-12 items-center gap-2 rounded-2xl bg-primary px-5 font-bold text-on-primary shadow-[4px_4px_0_#4a24a6]"><Icon name="play" size={18} /> Play</button><button type="button" onClick={() => speak(q.target.es, true)} className="inline-flex h-12 items-center gap-2 rounded-2xl border-2 border-line px-4 font-bold"><Icon name="speed" size={18} /> Slow</button></div>
       <div className={cx("mt-4 grid gap-2", q.options.length > 2 ? "sm:grid-cols-3" : "sm:grid-cols-2")}>
         {q.options.map((o) => {
           const right = o.es === q.target.es;
@@ -448,7 +448,7 @@ export function SoundClinicScreen() {
             const ws = wordsOf(d);
             const m = ws.filter((w) => mastered(st.words[w.es])).length;
             return (
-              <button key={d.id} type="button" onClick={() => setView({ k: "drill", id: d.id })} className="rounded-[22px] border-2 border-line bg-surface p-4 text-left shadow-[0_4px_0_var(--color-line)] transition-[transform,box-shadow] hover:bg-primary-soft active:translate-y-[3px] active:shadow-none">
+              <button key={d.id} type="button" onClick={() => setView({ k: "drill", id: d.id })} className="rounded-[22px] border-2 border-line bg-surface p-4 text-left shadow-[4px_4px_0_var(--color-line)] transition-[translate,box-shadow] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--color-line)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none">
                 <div className="flex items-center justify-between gap-2"><span className="font-display text-xl">{d.title}</span><span className={cx("rounded-full px-2.5 py-0.5 text-xs font-bold", levelTone[d.level])}>{d.level}</span></div>
                 <p className="mt-1 text-ink-muted">{d.short}</p>
                 <div className="mt-3"><Bar value={m / ws.length} /></div>

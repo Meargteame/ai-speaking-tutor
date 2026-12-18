@@ -1,0 +1,525 @@
+{
+  "id": 15,
+  "topic": "At the restaurant",
+  "unit": {
+    "title": "At the restaurant",
+    "goal": "Book a table, order from the menu, say what you can’t eat, and ask for things during the meal",
+    "example": "De primero, la sopa",
+    "canDo": "I can book a table and order a meal",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Booking a table",
+      "phrases": [
+        {
+          "es": "Quiero reservar una mesa",
+          "en": "I would like to book a table"
+        },
+        {
+          "es": "¿Tienen mesa para dos?",
+          "en": "Do you have a table for two?"
+        },
+        {
+          "es": "Para cuatro personas",
+          "en": "For four people"
+        },
+        {
+          "es": "Para esta noche",
+          "en": "For tonight"
+        },
+        {
+          "es": "A las nueve y media",
+          "en": "At half past nine"
+        },
+        {
+          "es": "Una mesa en la terraza",
+          "en": "A table on the terrace"
+        }
+      ],
+      "speak": {
+        "es": "Quiero reservar una mesa para esta noche",
+        "en": "I would like to book a table for tonight"
+      },
+      "tip": "Roll the “r” at the start of “reservar”, and make the one at the end a light tap: rre-ser-BAR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buenas noches. ¿Para cuántas personas?",
+        "en": "Good evening. For how many people?",
+        "accept": [
+          "para _",
+          "_ personas",
+          "somos _",
+          "dos",
+          "tres",
+          "cuatro",
+          "cinco",
+          "seis"
+        ],
+        "hint": "Para … personas.",
+        "tip": "Say how many: “Para dos personas” or “Para cuatro personas”.",
+        "reply": "Muy bien. Tenemos una mesa en la terraza.",
+        "replyEn": "Very good. We have a table on the terrace."
+      }
+    },
+    {
+      "title": "The menu",
+      "phrases": [
+        {
+          "es": "La carta, por favor",
+          "en": "The menu, please"
+        },
+        {
+          "es": "El menú del día",
+          "en": "The set menu of the day"
+        },
+        {
+          "es": "¿Qué hay de primero?",
+          "en": "What is there for the first course?"
+        },
+        {
+          "es": "¿Y de segundo?",
+          "en": "And for the main course?"
+        },
+        {
+          "es": "¿Qué hay de postre?",
+          "en": "What is there for dessert?"
+        },
+        {
+          "es": "¿Qué me recomienda?",
+          "en": "What do you recommend?"
+        }
+      ],
+      "speak": {
+        "es": "El menú del día, por favor",
+        "en": "The set menu of the day, please"
+      },
+      "tip": "Stress the end of “menú”: me-NÚ. “Día” has two beats: DI-a. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hola, buenas. ¿Quiere la carta o el menú del día?",
+        "en": "Hello. Would you like the menu or the set menu of the day?",
+        "accept": [
+          "carta",
+          "menu"
+        ],
+        "hint": "El menú del día, por favor.",
+        "tip": "Choose: “La carta, por favor” or “El menú del día”.",
+        "reply": "Muy bien. Hoy de primero hay sopa o ensalada.",
+        "replyEn": "Very good. Today for the first course there is soup or salad."
+      }
+    },
+    {
+      "title": "Ordering",
+      "phrases": [
+        {
+          "es": "De primero, la sopa",
+          "en": "For the first course, the soup"
+        },
+        {
+          "es": "De segundo, el pescado",
+          "en": "For the main course, the fish"
+        },
+        {
+          "es": "Quisiera el pollo",
+          "en": "I would like the chicken"
+        },
+        {
+          "es": "Para beber, agua",
+          "en": "To drink, water"
+        },
+        {
+          "es": "Soy vegetariana",
+          "en": "I am vegetarian"
+        },
+        {
+          "es": "Soy alérgica a los frutos secos",
+          "en": "I am allergic to nuts"
+        }
+      ],
+      "speak": {
+        "es": "Soy vegetariana. ¿Qué me recomienda?",
+        "en": "I am vegetarian. What do you recommend?"
+      },
+      "tip": "In “vegetariana” the “g” is a breathy h sound: be-he-ta-RIA-na. In “recomienda”, stress “mien”: re-co-MIEN-da. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué va a tomar de primero?",
+        "en": "What will you have for the first course?",
+        "accept": [
+          "de primero _",
+          "quisiera _",
+          "quiero _",
+          "para mi _",
+          "sopa",
+          "ensalada",
+          "gazpacho",
+          "paella",
+          "tortilla",
+          "pescado",
+          "pollo",
+          "verduras",
+          "lentejas",
+          "soy vegetariana",
+          "soy vegetariano"
+        ],
+        "hint": "De primero, la …",
+        "tip": "Choose a dish: “De primero, la sopa”.",
+        "reply": "Muy bien. ¿Y de segundo?",
+        "replyEn": "Very good. And for the main course?"
+      }
+    },
+    {
+      "title": "During the meal",
+      "phrases": [
+        {
+          "es": "Está muy rico",
+          "en": "It tastes delicious"
+        },
+        {
+          "es": "¿Me trae más pan?",
+          "en": "Could you bring me more bread?"
+        },
+        {
+          "es": "Falta un tenedor",
+          "en": "There is a fork missing"
+        },
+        {
+          "es": "La sopa está fría",
+          "en": "The soup is cold"
+        },
+        {
+          "es": "¿La bebida está incluida?",
+          "en": "Is the drink included?"
+        },
+        {
+          "es": "Todo muy bien, gracias",
+          "en": "Everything is fine, thanks"
+        }
+      ],
+      "speak": {
+        "es": "Está muy rico. ¿Me trae más pan?",
+        "en": "It tastes delicious. Could you bring me more bread?"
+      },
+      "tip": "Roll the “r” at the start of “rico”: RRI-co. “Trae” has two beats: TRA-e. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué tal la comida? ¿Todo bien?",
+        "en": "How is the food? Is everything all right?",
+        "accept": [
+          "rico",
+          "rica",
+          "todo bien",
+          "muy bien",
+          "bien",
+          "fria",
+          "frio",
+          "falta _",
+          "me trae _",
+          "delicioso",
+          "buenisimo",
+          "esta bueno"
+        ],
+        "hint": "Todo muy bien, gracias. Está muy rico.",
+        "tip": "Say “Está muy rico”, or ask for something: “¿Me trae más pan?”",
+        "reply": "¡Me alegro! ¿Quiere postre?",
+        "replyEn": "I am glad! Would you like dessert?"
+      }
+    },
+    {
+      "title": "Restaurant review",
+      "phrases": [
+        {
+          "es": "Quiero reservar una mesa",
+          "en": "I would like to book a table"
+        },
+        {
+          "es": "¿Qué me recomienda?",
+          "en": "What do you recommend?"
+        },
+        {
+          "es": "De primero, la sopa",
+          "en": "For the first course, the soup"
+        },
+        {
+          "es": "Soy vegetariana",
+          "en": "I am vegetarian"
+        },
+        {
+          "es": "Está muy rico",
+          "en": "It tastes delicious"
+        },
+        {
+          "es": "¿Me trae más pan?",
+          "en": "Could you bring me more bread?"
+        }
+      ],
+      "speak": {
+        "es": "Quiero reservar una mesa para dos",
+        "en": "I would like to book a table for two"
+      },
+      "tip": "“Quiero” starts with a hard k: KIE-ro. Then roll the “r” at the start of “reservar”: rre-ser-BAR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Algo de postre?",
+        "en": "Anything for dessert?",
+        "accept": [
+          "de postre _",
+          "flan",
+          "fruta",
+          "helado",
+          "tarta",
+          "natillas",
+          "arroz con leche",
+          "que hay de postre",
+          "quisiera _",
+          "quiero _",
+          "cafe",
+          "nada",
+          "no gracias",
+          "la cuenta"
+        ],
+        "hint": "De postre, …, por favor.",
+        "tip": "Choose a dessert, ask “¿Qué hay de postre?”, or say “No, gracias. La cuenta, por favor”.",
+        "reply": "¡Muy bien! Ahora mismo.",
+        "replyEn": "Very good! Right away."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Quiero reservar una mesa",
+      "words": [
+        "quisiera"
+      ]
+    },
+    {
+      "phrase": "¿Tienen mesa para dos?",
+      "words": [
+        "tiene"
+      ]
+    },
+    {
+      "phrase": "Quisiera el pollo",
+      "words": [
+        "quiero"
+      ]
+    },
+    {
+      "phrase": "Soy vegetariana",
+      "words": [
+        "vegetariano"
+      ]
+    },
+    {
+      "phrase": "Soy alérgica a los frutos secos",
+      "words": [
+        "alérgico"
+      ]
+    },
+    {
+      "phrase": "Está muy rico",
+      "words": [
+        "rica",
+        "bueno"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the restaurant",
+    "who": "the waiter",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You and a friend go for lunch at a busy restaurant in Salamanca on a weekday. Ask for a table, order from the menú del día, mention your allergy, and talk to the waiter during the meal.",
+    "headline": "You can order a meal in a restaurant",
+    "tasks": [
+      {
+        "id": "table",
+        "label": "Ask for a table",
+        "doneWhen": "You asked for a table or said how many you are"
+      },
+      {
+        "id": "order",
+        "label": "Order your first course",
+        "doneWhen": "You chose a dish"
+      },
+      {
+        "id": "allergy",
+        "label": "Say what you can’t eat",
+        "doneWhen": "You said you are allergic to something or vegetarian"
+      },
+      {
+        "id": "meal",
+        "label": "Talk to the waiter during the meal",
+        "doneWhen": "You said how the food is or asked for something"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Hola, buenas! ¿Tienen reserva?",
+        "en": "Hello! Do you have a booking?",
+        "you": "No. ¿Tienen mesa para dos?",
+        "keys": [
+          "mesa",
+          "personas",
+          "dos",
+          "tres",
+          "cuatro",
+          "somos",
+          "reserva"
+        ],
+        "hint": "¿tienen mesa para dos?",
+        "note": "“¿Tienen…?” asks the restaurant as a whole. “¿Tiene…?” also works.",
+        "completes": "table"
+      },
+      {
+        "waiter": "Sí, aquí. Hoy tenemos el menú del día. ¿Qué van a tomar de primero?",
+        "en": "Yes, here. Today we have the set menu of the day. What will you have for the first course?",
+        "you": "De primero, la sopa.",
+        "keys": [
+          "primero",
+          "sopa",
+          "ensalada",
+          "gazpacho",
+          "quisiera",
+          "quiero"
+        ],
+        "hint": "de primero, la sopa",
+        "note": "“Quisiera” is a polite “I would like”: “Quisiera la sopa”.",
+        "completes": "order"
+      },
+      {
+        "waiter": "Muy bien. ¿Alguna alergia?",
+        "en": "Very good. Any allergies?",
+        "you": "Sí, soy alérgica a los frutos secos.",
+        "keys": [
+          "alergica",
+          "alergico",
+          "vegetariana",
+          "vegetariano",
+          "frutos",
+          "secos"
+        ],
+        "hint": "soy alérgica a …",
+        "note": "A woman says “alérgica” and “vegetariana”; a man says “alérgico” and “vegetariano”.",
+        "completes": "allergy"
+      },
+      {
+        "waiter": "¿Qué tal todo? ¿Está bien la comida?",
+        "en": "How is everything? Is the food all right?",
+        "you": "Está muy rico. ¿Me trae más pan?",
+        "keys": [
+          "rico",
+          "rica",
+          "trae",
+          "pan",
+          "falta",
+          "fria",
+          "cuenta",
+          "bien"
+        ],
+        "hint": "está muy rico",
+        "note": "Use “está” for how food tastes: “Está muy rico”.",
+        "completes": "meal"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Ahora mismo! Que aproveche.",
+      "en": "Right away! Enjoy your meal."
+    },
+    "words": [
+      "mesa",
+      "primero",
+      "rico"
+    ]
+  },
+  "guide": {
+    "intro": "Booking a table, the menu, ordering, and asking for things during the meal.",
+    "notes": [
+      {
+        "title": "Quisiera and ¿me trae…?",
+        "text": "“Quiero” (I want) is fine in a café, but in a restaurant “quisiera” sounds softer and more polite: “Quisiera el pollo” (I would like the chicken). To ask the waiter for something, use “¿Me trae…?” (Could you bring me…?): “¿Me trae más pan?”, “¿Me trae la cuenta?”.",
+        "examples": [
+          {
+            "es": "Quisiera el pollo",
+            "en": "I would like the chicken"
+          },
+          {
+            "es": "¿Me trae más pan?",
+            "en": "Could you bring me more bread?"
+          },
+          {
+            "es": "¿Me trae la cuenta?",
+            "en": "Could you bring me the bill?"
+          }
+        ]
+      },
+      {
+        "title": "Está rico: how food tastes",
+        "text": "Use está for how food tastes or is right now: “Está muy rico” (It tastes delicious), “La sopa está fría” (The soup is cold). Use es for what something is like in general: “El gazpacho es una sopa fría” (Gazpacho is a cold soup), “El pescado aquí es muy bueno” (The fish here is very good). Rico matches the food: “el pescado está rico”, “la sopa está rica”.",
+        "examples": [
+          {
+            "es": "Está muy rico",
+            "en": "It tastes delicious"
+          },
+          {
+            "es": "La sopa está fría",
+            "en": "The soup is cold"
+          },
+          {
+            "es": "El gazpacho es una sopa fría",
+            "en": "Gazpacho is a cold soup"
+          }
+        ]
+      },
+      {
+        "title": "The menú del día",
+        "text": "On weekdays most Spanish restaurants offer a “menú del día” at lunch, usually from two to four: one price for a first course (de primero), a main course (de segundo), dessert or coffee (de postre), bread and a drink. “La carta” is the full menu, where you pay dish by dish. Service is included in the price; leaving a little change is kind, not a rule.",
+        "examples": [
+          {
+            "es": "El menú del día",
+            "en": "The set menu of the day"
+          },
+          {
+            "es": "De primero, la sopa",
+            "en": "For the first course, the soup"
+          },
+          {
+            "es": "De segundo, el pescado",
+            "en": "For the main course, the fish"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Quisiera",
+        "tip": "qu is a hard k and the u is silent; the r is one quick tap: ki-SIE-ra."
+      },
+      {
+        "word": "Recomienda",
+        "tip": "Roll the r at the start, and say “mien” in one beat: rre-co-MIEN-da."
+      },
+      {
+        "word": "Pescado",
+        "tip": "The d between vowels is soft, close to the th in “this”: pes-CA-do."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The menu",
+        "spain": "La carta",
+        "latam": "El menú or la carta",
+        "note": "In Spain “el menú” usually means the set menu; the full list of dishes is “la carta”."
+      },
+      {
+        "en": "The waiter",
+        "spain": "El camarero",
+        "latam": "El mesero (Mexico), el mozo (Argentina)",
+        "note": ""
+      },
+      {
+        "en": "Enjoy your meal!",
+        "spain": "¡Que aproveche!",
+        "latam": "¡Buen provecho!",
+        "note": "Say it to anyone who is eating, even people you don’t know."
+      }
+    ]
+  }
+}

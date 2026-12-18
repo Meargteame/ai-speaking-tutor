@@ -20,16 +20,16 @@ import { AudioButtons, Coach } from "./ui";
  */
 type Props<T extends Ex> = { ex: T; done: boolean; who: BuddyKind; mood: CastMood; onSubmit: (ok: boolean, given?: string, slips?: string[]) => void };
 
-const opt = "flex min-h-16 w-full items-center gap-3 rounded-[18px] border-2 px-4 text-left text-xl font-bold transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none";
+const opt = "flex min-h-16 w-full items-center gap-3 rounded-[18px] border-2 px-4 text-left text-xl font-bold transition-[translate,box-shadow,background-color] duration-fast enabled:hover:translate-x-[2px] enabled:hover:translate-y-[2px] enabled:active:translate-x-[3px] enabled:active:translate-y-[3px] enabled:active:shadow-none";
 
 /** A word to tap, in a gap or a sentence. */
-const tile = "h-12 rounded-[12px] border-2 px-4 text-lg transition-[transform,box-shadow,background-color,border-color] duration-fast active:translate-y-[2px] active:shadow-none";
+const tile = "h-12 rounded-[12px] border-2 px-4 text-lg transition-[translate,box-shadow,background-color,border-color] duration-fast enabled:hover:translate-x-px enabled:hover:translate-y-px enabled:active:translate-x-[2px] enabled:active:translate-y-[2px] enabled:active:shadow-none";
 /** Colours for anything with a small ledge: picture cards and word tiles. */
 const look = {
-  right: "border-success bg-success-soft text-success shadow-[0_2px_0_var(--color-success)]",
-  wrong: "border-danger bg-danger-soft text-danger shadow-[0_2px_0_var(--color-danger)]",
-  selected: "border-primary bg-primary-soft text-accent-ink shadow-[0_2px_0_var(--color-primary)]",
-  idle: "border-line bg-surface shadow-[0_2px_0_var(--color-line)] hover:bg-surface-2",
+  right: "border-success bg-success-soft text-success shadow-[2px_2px_0_var(--color-success)] enabled:hover:shadow-[1px_1px_0_var(--color-success)]",
+  wrong: "border-danger bg-danger-soft text-danger shadow-[2px_2px_0_var(--color-danger)] enabled:hover:shadow-[1px_1px_0_var(--color-danger)]",
+  selected: "border-primary bg-primary-soft text-accent-ink shadow-[2px_2px_0_var(--color-primary)] enabled:hover:shadow-[1px_1px_0_var(--color-primary)]",
+  idle: "border-line bg-surface shadow-[2px_2px_0_var(--color-line)] enabled:hover:shadow-[1px_1px_0_var(--color-line)]",
 };
 
 /** `say`: the options are Spanish, so a tap says them too. */
@@ -52,10 +52,10 @@ function Options({ who, options, answer, done, onSubmit, lang, say }: { who: Bud
               onClick={() => { setSel(o); if (say) speakAs(who, o); }}
               className={cx(
                 opt,
-                right ? "border-success bg-success-soft text-success shadow-[0_4px_0_var(--color-success)]"
-                  : wrong ? "border-danger bg-danger-soft text-danger shadow-[0_4px_0_var(--color-danger)]"
-                  : sel === o ? "border-primary bg-primary text-on-primary shadow-[0_4px_0_#4a24a6]"
-                  : "border-line bg-surface shadow-[0_4px_0_var(--color-line)] hover:bg-surface-2",
+                right ? "border-success bg-success-soft text-success shadow-[4px_4px_0_var(--color-success)] enabled:hover:shadow-[2px_2px_0_var(--color-success)]"
+                  : wrong ? "border-danger bg-danger-soft text-danger shadow-[4px_4px_0_var(--color-danger)] enabled:hover:shadow-[2px_2px_0_var(--color-danger)]"
+                  : sel === o ? "border-primary bg-primary text-on-primary shadow-[4px_4px_0_#4a24a6] enabled:hover:shadow-[2px_2px_0_#4a24a6]"
+                  : "border-line bg-surface shadow-[4px_4px_0_var(--color-line)] enabled:hover:shadow-[2px_2px_0_var(--color-line)]",
               )}
             >
               {o}
@@ -185,7 +185,7 @@ function PictureCards({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: 
               disabled={done}
               onClick={() => choose(o.es)}
               className={cx(
-                "flex flex-col rounded-[12px] border-2 p-2 text-left transition-[transform,box-shadow,background-color,border-color] duration-fast active:translate-y-[2px] active:shadow-none sm:min-h-[250px] sm:p-4",
+                "flex flex-col rounded-[12px] border-2 p-2 text-left transition-[translate,box-shadow,background-color,border-color] duration-fast enabled:hover:translate-x-px enabled:hover:translate-y-px enabled:active:translate-x-[2px] enabled:active:translate-y-[2px] enabled:active:shadow-none sm:min-h-[250px] sm:p-4",
                 look[right ? "right" : wrong ? "wrong" : sel === o.es ? "selected" : "idle"],
               )}
             >
@@ -312,14 +312,14 @@ export function Match({ ex, done, who, mood, onSubmit, tried, onTry, retry }: Pr
       setTimeout(() => setBad((b) => (b === pair ? null : b)), 600);
     }
   };
-  const base = "min-h-12 rounded-[14px] border-2 px-3 py-1 text-[17px] leading-tight font-bold transition-[opacity,scale,color,background-color,border-color,box-shadow]";
+  const base = "min-h-12 rounded-[14px] border-2 px-3 py-1 text-[17px] leading-tight font-bold transition-[opacity,scale,translate,color,background-color,border-color,box-shadow]";
   // Colour snaps in, then drains slowly: a right pair to grey, a wrong pair back to normal so it can be tried again.
   const glow = {
-    good: "pointer-events-none scale-[1.03] border-success bg-success-soft text-success shadow-[0_4px_0_var(--color-success)] duration-100",
-    matched: "pointer-events-none border-line bg-surface-2 text-ink-muted opacity-60 shadow-[0_4px_0_var(--color-line)] duration-500",
-    selected: "border-primary bg-primary-soft shadow-[0_4px_0_var(--color-primary)] duration-100",
-    bad: "border-danger bg-danger-soft text-danger shadow-[0_4px_0_var(--color-danger)] duration-100",
-    idle: "border-line bg-surface shadow-[0_4px_0_var(--color-line)] duration-500 hover:bg-surface-2",
+    good: "pointer-events-none scale-[1.03] border-success bg-success-soft text-success shadow-[4px_4px_0_var(--color-success)] duration-100",
+    matched: "pointer-events-none border-line bg-surface-2 text-ink-muted opacity-60 shadow-[4px_4px_0_var(--color-line)] duration-500",
+    selected: "border-primary bg-primary-soft shadow-[4px_4px_0_var(--color-primary)] duration-100 hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--color-primary)]",
+    bad: "border-danger bg-danger-soft text-danger shadow-[4px_4px_0_var(--color-danger)] duration-100",
+    idle: "border-line bg-surface shadow-[4px_4px_0_var(--color-line)] duration-500 hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--color-line)] hover:duration-fast",
   };
   return (
     <div>

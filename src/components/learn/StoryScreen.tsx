@@ -358,7 +358,7 @@ export function StoryScreen() {
                 const x = all[s.id];
                 const label = x && x.best >= 0 ? (understood(x) ? `Understood · ${x.best}%` : `Best ${x.best}%`) : "Not read yet";
                 return (
-                  <button key={s.id} type="button" disabled={locked} onClick={() => setView({ k: "story", id: s.id })} className="rounded-[22px] border-2 border-line bg-surface p-4 text-left shadow-[0_4px_0_var(--color-line)] transition-[transform,box-shadow] hover:bg-primary-soft active:translate-y-[3px] active:shadow-none disabled:opacity-50 disabled:hover:bg-surface">
+                  <button key={s.id} type="button" disabled={locked} onClick={() => setView({ k: "story", id: s.id })} className="rounded-[22px] border-2 border-line bg-surface p-4 text-left shadow-[4px_4px_0_var(--color-line)] transition-[translate,box-shadow] enabled:hover:translate-x-[2px] enabled:hover:translate-y-[2px] enabled:hover:shadow-[2px_2px_0_var(--color-line)] enabled:active:translate-x-[3px] enabled:active:translate-y-[3px] enabled:active:shadow-none disabled:opacity-50">
                     <div className="flex items-center justify-between gap-2"><span className="rounded-full bg-primary-soft px-2.5 py-0.5 text-xs font-bold text-accent-ink">{levelName(s.level)}</span><span className="text-sm text-ink-muted">~{s.minutes} min</span></div>
                     <p className="mt-2 font-display text-xl">{s.title}</p>
                     <p className="text-ink-muted">{s.intro}</p>

@@ -78,7 +78,7 @@ export function AuthScreen({ mode, google = false }: { mode: "sign-up" | "sign-i
         <p className="mt-1 text-center text-ink-muted">{up ? "Your streak, phrases and place in the course are saved to it." : "Sign in to carry on where you left off."}</p>
         {google && (
           <>
-            <button type="button" onClick={withGoogle} disabled={busy} className="mt-6 flex h-14 w-full items-center justify-center gap-3 rounded-2xl border-2 border-line bg-surface text-lg font-bold shadow-[0_3px_0_var(--color-line)] transition-[transform,box-shadow] active:translate-y-[3px] active:shadow-none disabled:opacity-60">
+            <button type="button" onClick={withGoogle} disabled={busy} className="mt-6 flex h-14 w-full items-center justify-center gap-3 rounded-2xl border-2 border-line bg-surface text-lg font-bold shadow-[3px_3px_0_var(--color-line)] transition-[translate,box-shadow] enabled:hover:translate-x-[1.5px] enabled:hover:translate-y-[1.5px] enabled:hover:shadow-[1.5px_1.5px_0_var(--color-line)] enabled:active:translate-x-[3px] enabled:active:translate-y-[3px] enabled:active:shadow-none disabled:opacity-60">
               <GoogleG /> Continue with Google
             </button>
             <p aria-hidden="true" className="mt-5 flex items-center gap-3 text-sm text-ink-muted before:h-0.5 before:flex-1 before:bg-line after:h-0.5 after:flex-1 after:bg-line">or with email</p>

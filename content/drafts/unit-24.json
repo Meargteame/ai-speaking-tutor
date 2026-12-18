@@ -1,0 +1,518 @@
+{
+  "id": 24,
+  "topic": "Opinions and comparisons",
+  "unit": {
+    "title": "Opinions and comparisons",
+    "goal": "Give your opinion, agree and disagree, compare places and describe your town",
+    "example": "Tienes razón, estoy de acuerdo",
+    "canDo": "I can give my opinion and compare places",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "What you think",
+      "phrases": [
+        {
+          "es": "¿Qué te parece?",
+          "en": "What do you think of it?"
+        },
+        {
+          "es": "Creo que sí",
+          "en": "I think so"
+        },
+        {
+          "es": "Creo que no",
+          "en": "I don't think so"
+        },
+        {
+          "es": "Creo que es caro",
+          "en": "I think it is expensive"
+        },
+        {
+          "es": "Para mí es mejor",
+          "en": "For me, it is better"
+        },
+        {
+          "es": "Me parece interesante",
+          "en": "I find it interesting"
+        }
+      ],
+      "speak": {
+        "es": "Creo que sí. Me parece interesante.",
+        "en": "I think so. I find it interesting."
+      },
+      "tip": "“Creo” has two beats, KRE-o, with a tapped r after the k. In Spain the c in “parece” sounds like “th”: pa-RE-the. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué te parece Madrid?",
+        "en": "What do you think of Madrid?",
+        "accept": [
+          "me parece _",
+          "creo que _",
+          "para mi _",
+          "es muy _",
+          "es un poco _",
+          "me gusta",
+          "me encanta",
+          "es bonita",
+          "es grande",
+          "es interesante",
+          "es cara"
+        ],
+        "hint": "Me parece muy …",
+        "tip": "Give your opinion: “Me parece…” or “Creo que es…”.",
+        "reply": "¡Qué interesante! A mí me encanta.",
+        "replyEn": "How interesting! I love it."
+      }
+    },
+    {
+      "title": "Agreeing",
+      "phrases": [
+        {
+          "es": "Estoy de acuerdo",
+          "en": "I agree"
+        },
+        {
+          "es": "No estoy de acuerdo",
+          "en": "I disagree"
+        },
+        {
+          "es": "Tienes razón",
+          "en": "You are right"
+        },
+        {
+          "es": "Es verdad",
+          "en": "That is true"
+        },
+        {
+          "es": "Depende",
+          "en": "It depends"
+        },
+        {
+          "es": "No sé",
+          "en": "I do not know"
+        }
+      ],
+      "speak": {
+        "es": "Tienes razón, estoy de acuerdo",
+        "en": "You are right, I agree"
+      },
+      "tip": "In Spain the z in “razón” sounds like “th”, and the r at the start is rolled: rra-THON. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Creo que el español es muy fácil. ¿Estás de acuerdo?",
+        "en": "I think Spanish is very easy. Do you agree?",
+        "accept": [
+          "estoy de acuerdo",
+          "tienes razon",
+          "depende",
+          "no se",
+          "es verdad",
+          "creo que _",
+          "para mi _",
+          "me parece _"
+        ],
+        "hint": "Depende. Para mí es un poco …",
+        "tip": "Agree or disagree: “Estoy de acuerdo” or “No estoy de acuerdo”.",
+        "reply": "¡Ja, ja! Bueno, a veces es difícil.",
+        "replyEn": "Ha ha! Well, sometimes it is difficult."
+      }
+    },
+    {
+      "title": "Comparing",
+      "phrases": [
+        {
+          "es": "Madrid es más grande que Sevilla",
+          "en": "Madrid is bigger than Seville"
+        },
+        {
+          "es": "El tren es más rápido que el autobús",
+          "en": "The train is faster than the bus"
+        },
+        {
+          "es": "Es menos caro",
+          "en": "It is less expensive"
+        },
+        {
+          "es": "Valencia es tan bonita como Sevilla",
+          "en": "Valencia is as pretty as Seville"
+        },
+        {
+          "es": "El metro es mejor",
+          "en": "The metro is better"
+        },
+        {
+          "es": "Es peor que antes",
+          "en": "It is worse than before"
+        }
+      ],
+      "speak": {
+        "es": "El tren es más rápido que el autobús",
+        "en": "The train is faster than the bus"
+      },
+      "tip": "Roll the r at the start of “rápido” and stress the first part: RRA-pi-do. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué prefieres, el tren o el autobús?",
+        "en": "Which do you prefer, the train or the bus?",
+        "accept": [
+          "tren",
+          "autobus",
+          "metro",
+          "coche",
+          "avion",
+          "prefiero _",
+          "depende"
+        ],
+        "hint": "Prefiero el tren. Es más rápido.",
+        "tip": "Choose one and say why: “Prefiero el tren. Es más…”",
+        "reply": "Para mí, el tren es mejor. ¡Es más cómodo!",
+        "replyEn": "For me, the train is better. It is more comfortable!"
+      }
+    },
+    {
+      "title": "Your town",
+      "phrases": [
+        {
+          "es": "Mi ciudad es tranquila",
+          "en": "My city is quiet"
+        },
+        {
+          "es": "Hay mucho tráfico",
+          "en": "There is a lot of traffic"
+        },
+        {
+          "es": "Hay muchos parques",
+          "en": "There are lots of parks"
+        },
+        {
+          "es": "Lo mejor es la comida",
+          "en": "The best thing is the food"
+        },
+        {
+          "es": "Lo peor es el ruido",
+          "en": "The worst thing is the noise"
+        },
+        {
+          "es": "Prefiero vivir en el campo",
+          "en": "I prefer living in the countryside"
+        }
+      ],
+      "speak": {
+        "es": "Mi ciudad es tranquila y hay muchos parques",
+        "en": "My city is quiet and there are lots of parks"
+      },
+      "tip": "In Spain “ciudad” starts with a “th” sound, and the final d is very soft, almost silent: thiu-DAD. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Cómo es tu ciudad?",
+        "en": "What is your city like?",
+        "accept": [
+          "mi ciudad es _",
+          "es muy _",
+          "es un poco _",
+          "es _ y _",
+          "hay _",
+          "lo mejor es _",
+          "lo peor es _",
+          "es tranquila",
+          "es grande",
+          "es pequena",
+          "es bonita",
+          "es ruidosa"
+        ],
+        "hint": "Es muy … y hay muchos parques.",
+        "tip": "Describe it: “Es muy…”, “Hay mucho…”, “Lo mejor es…”.",
+        "reply": "¡Qué bien! Me gustaría visitarla.",
+        "replyEn": "How nice! I would like to visit it."
+      }
+    },
+    {
+      "title": "Opinions review",
+      "phrases": [
+        {
+          "es": "Creo que sí",
+          "en": "I think so"
+        },
+        {
+          "es": "Me parece interesante",
+          "en": "I find it interesting"
+        },
+        {
+          "es": "Estoy de acuerdo",
+          "en": "I agree"
+        },
+        {
+          "es": "Tienes razón",
+          "en": "You are right"
+        },
+        {
+          "es": "El tren es más rápido que el autobús",
+          "en": "The train is faster than the bus"
+        },
+        {
+          "es": "Lo mejor es la comida",
+          "en": "The best thing is the food"
+        }
+      ],
+      "speak": {
+        "es": "Estoy de acuerdo. Lo mejor es la comida.",
+        "en": "I agree. The best thing is the food."
+      },
+      "tip": "Say “de acuerdo” smoothly as one word: de-a-KWER-do. In “mejor” the j is a breathy throat sound: me-HOR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué es mejor, vivir en la ciudad o en el campo?",
+        "en": "What is better, living in the city or in the countryside?",
+        "accept": [
+          "ciudad",
+          "campo",
+          "depende",
+          "prefiero _",
+          "creo que _",
+          "para mi _"
+        ],
+        "hint": "Para mí es mejor el campo. Es más tranquilo.",
+        "tip": "Give your opinion and a reason: “Para mí es mejor… Es más…”.",
+        "reply": "Interesante. ¡Depende de la persona!",
+        "replyEn": "Interesting. It depends on the person!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "¿Qué te parece?",
+      "words": [
+        "le"
+      ]
+    },
+    {
+      "phrase": "Creo que sí",
+      "words": [
+        "pienso"
+      ]
+    },
+    {
+      "phrase": "Creo que no",
+      "words": [
+        "pienso"
+      ]
+    },
+    {
+      "phrase": "Creo que es caro",
+      "words": [
+        "pienso"
+      ]
+    },
+    {
+      "phrase": "Tienes razón",
+      "words": [
+        "tiene"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Where to live",
+    "who": "your friend Javier",
+    "kind": "pip",
+    "prop": "",
+    "scene": "Your friend Javier has a new job in Spain and can’t decide where to live. Over a coffee in Madrid, give your opinion of Valencia, compare it with Madrid, agree or disagree with him, and say what you prefer.",
+    "headline": "You can give your opinion and compare places",
+    "tasks": [
+      {
+        "id": "opinion",
+        "label": "Give your opinion",
+        "doneWhen": "You said what you think of Valencia"
+      },
+      {
+        "id": "compare",
+        "label": "Compare two cities",
+        "doneWhen": "You compared Madrid and Valencia"
+      },
+      {
+        "id": "agree",
+        "label": "Agree or disagree",
+        "doneWhen": "You said if you agree with him"
+      },
+      {
+        "id": "prefer",
+        "label": "Say what you prefer",
+        "doneWhen": "You said where you would live, or gave him advice"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Puedo trabajar en Madrid o en Valencia. ¿Qué te parece Valencia?",
+        "en": "I can work in Madrid or in Valencia. What do you think of Valencia?",
+        "you": "Me parece muy bonita. Hay muchos parques.",
+        "keys": [
+          "parece",
+          "creo",
+          "bonita",
+          "tranquila",
+          "interesante",
+          "grande",
+          "pequena",
+          "mejor",
+          "me gusta",
+          "me encanta",
+          "para mi"
+        ],
+        "hint": "Me parece …",
+        "note": "Valencia is “una ciudad”, so describing words end in -a: bonita, tranquila.",
+        "completes": "opinion"
+      },
+      {
+        "waiter": "¿Y Madrid? ¿Es mejor que Valencia?",
+        "en": "And Madrid? Is it better than Valencia?",
+        "you": "Madrid es más grande que Valencia.",
+        "keys": [
+          "mas",
+          "menos",
+          "tan",
+          "mejor",
+          "peor"
+        ],
+        "hint": "Madrid es más … que Valencia.",
+        "note": "Say “mejor” (better) and “peor” (worse), not “más bueno” or “más malo”.",
+        "completes": "compare"
+      },
+      {
+        "waiter": "Creo que Madrid es mejor. Hay más trabajo y más cosas que hacer.",
+        "en": "I think Madrid is better. There is more work and more to do.",
+        "you": "No estoy de acuerdo. Hay mucho tráfico.",
+        "keys": [
+          "acuerdo",
+          "razon",
+          "depende",
+          "verdad"
+        ],
+        "hint": "(No) estoy de acuerdo.",
+        "note": "",
+        "completes": "agree"
+      },
+      {
+        "waiter": "Entonces, ¿dónde vivo?",
+        "en": "So, where should I live?",
+        "you": "Yo prefiero Valencia. Lo mejor es la playa.",
+        "keys": [
+          "prefiero",
+          "deberias",
+          "creo",
+          "mejor",
+          "valencia",
+          "madrid"
+        ],
+        "hint": "Yo prefiero …",
+        "note": "",
+        "completes": "prefer"
+      }
+    ],
+    "closing": {
+      "waiter": "Vale, gracias. ¡Lo voy a pensar!",
+      "en": "Okay, thanks. I am going to think about it!"
+    },
+    "words": [
+      "acuerdo",
+      "razón",
+      "mejor"
+    ]
+  },
+  "guide": {
+    "intro": "Opinions, agreeing and disagreeing, comparisons and your town.",
+    "notes": [
+      {
+        "title": "Creo que and me parece",
+        "text": "“Creo que” + a sentence means “I think (that)…”: “Creo que es caro”. For a quick answer: “Creo que sí” (I think so), “Creo que no” (I don’t think so). “Me parece” works like “me gusta”: “Me parece interesante” (I find it interesting). To ask a friend: “¿Qué te parece?” (What do you think of it?).",
+        "examples": [
+          {
+            "es": "Creo que es caro",
+            "en": "I think it is expensive"
+          },
+          {
+            "es": "Creo que no",
+            "en": "I don't think so"
+          },
+          {
+            "es": "Me parece interesante",
+            "en": "I find it interesting"
+          },
+          {
+            "es": "¿Qué te parece?",
+            "en": "What do you think of it?"
+          }
+        ]
+      },
+      {
+        "title": "Más… que, menos… que, tan… como",
+        "text": "To compare, put más (more) or menos (less) before the describing word and que (than) after it: “más rápido que el autobús” (faster than the bus). To say two things are equal, use tan… como: “tan bonita como Sevilla” (as pretty as Seville). The describing word still matches: Valencia is una ciudad, so it is “bonita”.",
+        "examples": [
+          {
+            "es": "El tren es más rápido que el autobús",
+            "en": "The train is faster than the bus"
+          },
+          {
+            "es": "Es menos caro",
+            "en": "It is less expensive"
+          },
+          {
+            "es": "Valencia es tan bonita como Sevilla",
+            "en": "Valencia is as pretty as Seville"
+          }
+        ]
+      },
+      {
+        "title": "Mejor, peor and lo mejor",
+        "text": "Good and bad have their own words for comparing: mejor (better) and peor (worse), not “más bueno” or “más malo”. Mayor (older) and menor (younger) work the same way for people: “Mi hermana es mayor”. “Lo mejor” means “the best thing” and “lo peor” “the worst thing”.",
+        "examples": [
+          {
+            "es": "El metro es mejor",
+            "en": "The metro is better"
+          },
+          {
+            "es": "Es peor que antes",
+            "en": "It is worse than before"
+          },
+          {
+            "es": "Mi hermano es menor",
+            "en": "My brother is younger"
+          },
+          {
+            "es": "Lo mejor es la comida",
+            "en": "The best thing is the food"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Acuerdo",
+        "tip": "cu sounds like kw: a-KWER-do."
+      },
+      {
+        "word": "Razón",
+        "tip": "Roll the r at the start; in Spain the z is a th: rra-THON."
+      },
+      {
+        "word": "Ciudad",
+        "tip": "In Spain: thiu-DAD, with a final d so soft it almost disappears."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Okay",
+        "spain": "Vale",
+        "latam": "Está bien (dale in Argentina, órale in Mexico)",
+        "note": "In Spain “vale” is everywhere: to agree, to say yes, or to end a conversation."
+      },
+      {
+        "en": "Great! Cool!",
+        "spain": "¡Qué guay!",
+        "latam": "¡Qué padre! (Mexico), ¡Qué chévere! (Colombia, Venezuela), ¡Qué bueno!",
+        "note": ""
+      },
+      {
+        "en": "A traffic jam",
+        "spain": "Un atasco",
+        "latam": "Un embotellamiento (un trancón in Colombia, un taco in Chile)",
+        "note": ""
+      }
+    ]
+  }
+}
