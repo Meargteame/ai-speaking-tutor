@@ -1,6 +1,5 @@
 /** Role-play scenarios for free talk: Lucía plays a role, the learner has goals to reach. */
-export type Goal = { id: string; label: string };
-export type Scenario = { id: string; title: string; blurb: string; icon: "plane" | "coffee" | "key" | "briefcase" | "chat" | "target"; tint: string; role: string; setting: string; goals: Goal[]; starters: string[] };
+import type { Scenario } from "@/lib/course/types";
 
 export const scenarios: Scenario[] = [
   { id: "taxi", title: "Take a taxi", blurb: "Tell the driver where to go", icon: "plane", tint: "var(--tint-blue)", role: "a friendly taxi driver", setting: "The learner gets into your taxi in a Spanish city.",

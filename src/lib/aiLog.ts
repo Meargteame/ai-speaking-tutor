@@ -31,13 +31,23 @@ export function costOf(model: string, inputTokens: number, outputTokens: number)
 export type CallRow = { feature: string; provider: string; model: string; inputTokens: number; outputTokens: number; ms: number; ok: boolean; error?: string };
 
 let warned = false;
+/** Writes not yet finished, so a script can wait for them before it exits (flushAiLog). */
+const pending = new Set<Promise<unknown>>();
+
 export function logCall(r: CallRow) {
   if (process.env.AI_LOG_DEBUG) console.log("aiLog", JSON.stringify({ ...r, costUsd: costOf(r.model, r.inputTokens, r.outputTokens) }));
   if (!process.env.DATABASE_URL) return;
-  pool.query(
+  const write = pool.query(
     'insert into "aiCall" ("feature","provider","model","inputTokens","outputTokens","ms","ok","error","costUsd") values ($1,$2,$3,$4,$5,$6,$7,$8,$9)',
     [r.feature, r.provider, r.model, r.inputTokens, r.outputTokens, Math.round(r.ms), r.ok, r.error?.slice(0, 200) ?? null, costOf(r.model, r.inputTokens, r.outputTokens)],
   ).catch((e: unknown) => {
     if (!warned) { warned = true; console.warn(`aiLog: not recording AI calls (${(e as Error).message}). Run db/ai_log.sql.`); }
   });
+  pending.add(write);
+  void write.finally(() => pending.delete(write));
+}
+
+/** Waits for every AI call record still being written. For scripts, before they exit. */
+export async function flushAiLog() {
+  await Promise.allSettled([...pending]);
 }

@@ -8,6 +8,7 @@ import { LearnerActions } from "@/components/admin/LearnerActions";
 import { rangeOf, requireAdmin } from "@/lib/admin/access";
 import { getLearner } from "@/lib/admin/learners";
 import { lessonsFinished, type SkillId } from "@/lib/engine/learner";
+import { DEFAULT_COURSE, getCourse } from "@/lib/course";
 import { cx } from "@/lib/cx";
 
 export const metadata: Metadata = { title: "Learner" };
@@ -75,7 +76,7 @@ async function Learner({ params, searchParams }: Props) {
 
       <section aria-label="Progress" className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-3 xl:grid-cols-6">
         <Kpi label="Level" value={null} text={model.level.label} hint={`${Math.round(model.level.fraction * 100)}% of A1`} />
-        <Kpi label="Lessons finished" value={lessonsFinished(saved)} hint={`${saved.unitsDone?.length ?? 0} unit checkpoints passed`} />
+        <Kpi label="Lessons finished" value={lessonsFinished(saved, getCourse(DEFAULT_COURSE).units)} hint={`${saved.unitsDone?.length ?? 0} unit checkpoints passed`} />
         <Kpi label="Minutes practised" value={saved.minutesSpoken ?? 0} format="min" hint={`Goal ${saved.dailyGoal ?? 10} min a day`} />
         <Kpi label="Streak" value={saved.streak ?? 0} hint={`Best ever ${saved.longest ?? 0} days`} />
         <Kpi label="Phrases in review" value={cards.length} hint={`${cards.filter((c) => c.stage >= 2).length} well known`} />

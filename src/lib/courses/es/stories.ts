@@ -4,10 +4,7 @@
  * all greetings, so it has none.
  */
 
-export type StoryLine = { who: string; es: string; en: string };
-export type Question = { q: string; options: string[]; answer: number };
-export type Story = { id: string; unit: number; level: 1 | 2; minutes: number; title: string; intro: string; hero: string; lines: StoryLine[]; questions: Question[] };
-export type PictureWord = { es: string; en: string; picture: string };
+import type { PictureWord, Story } from "@/lib/course/types";
 
 export const stories: Story[] = [
   {

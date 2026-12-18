@@ -8,10 +8,12 @@ import type { Attempt } from "@/lib/checkpointStore";
 import type { Session } from "@/lib/talkStore";
 import type { StoryStat } from "@/lib/storyStore";
 import type { WordStat } from "@/lib/soundStore";
-import { units } from "@/lib/mock/course";
-import { stories } from "@/lib/mock/stories";
-import { drills, wordsOf } from "@/lib/mock/sounds";
+import { DEFAULT_COURSE, getCourse, wordsOf } from "@/lib/course";
 import { lessonsFinished } from "@/lib/engine/learner";
+
+// The learning stats cover the default course (Spanish): its progress is the "progress" table and
+// the plain learner areas. Other courses keep theirs in their own areas (see learnerAreas).
+const { units, stories, drills } = getCourse(DEFAULT_COURSE);
 
 export type LearnerData = {
   saved: Partial<Saved> | null;
@@ -40,7 +42,7 @@ const avg = (xs: number[]) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.le
 
 export function summarizeLearning(all: LearnerData[]): LearningStats {
   const saved = all.map((l) => ({ unitsDone: [], lessonsDone: {}, cards: {}, ...(l.saved ?? {}) }) as Saved);
-  const finished = saved.map((s) => lessonsFinished(s));
+  const finished = saved.map((s) => lessonsFinished(s, units));
 
   const funnel: Step[] = [
     { label: "Signed up", count: all.length },

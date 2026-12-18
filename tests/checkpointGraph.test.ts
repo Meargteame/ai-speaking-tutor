@@ -1,7 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { MAX_EXCHANGES, runCheckpointTurn, type TurnDeps, type TurnInput } from "../src/lib/engine/checkpointGraph";
-import { checkpoints } from "../src/lib/mock/checkpoints";
+import { getCourse } from "../src/lib/course";
+
+const { checkpoints } = getCourse("es");
 
 const cp = checkpoints[1];
 const ids = cp.tasks.map((t) => t.id);

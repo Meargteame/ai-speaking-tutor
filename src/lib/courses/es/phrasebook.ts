@@ -1,6 +1,5 @@
 /** A built-in survival phrasebook: no AI needed, works offline. */
-export type PhraseEntry = { es: string; en: string; note?: string };
-export type Category = { id: string; title: string; phrases: PhraseEntry[] };
+import type { Category } from "@/lib/course/types";
 
 export const phrasebook: Category[] = [
   { id: "basics", title: "Basics", phrases: [

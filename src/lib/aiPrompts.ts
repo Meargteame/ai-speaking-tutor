@@ -1,5 +1,4 @@
-import type { CheckpointDef } from "@/lib/mock/checkpoints";
-import type { Scenario } from "@/lib/mock/talkScenarios";
+import type { CheckpointDef, Scenario } from "@/lib/course";
 
 /*
  * Every prompt in one place. The answer's shape is set by the schemas in

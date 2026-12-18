@@ -1,4 +1,4 @@
-import type { Phrase } from "./course";
+import type { Guide, Phrase } from "@/lib/course/types";
 
 /*
  * The unit guidebooks: the grammar and sounds behind each unit's phrases, in
@@ -10,14 +10,10 @@ import type { Phrase } from "./course";
  * involving the phrase shows them again.
  */
 
-export type GuideNote = { title: string; text: string; examples: Phrase[] };
-export type GuideSound = { word: string; tip: string };
-export type GuideRegional = { en: string; spain: string; latam: string; note?: string };
-export type Guide = { intro: string; notes: GuideNote[]; sounds: GuideSound[]; regional: GuideRegional[] };
 
 const p = (es: string, en: string): Phrase => ({ es, en });
 
-const guides: Record<number, Guide> = {
+export const guides: Record<number, Guide> = {
   1: {
     intro: "Greetings, your name, where you’re from and how you are.",
     notes: [
@@ -127,10 +123,6 @@ const guides: Record<number, Guide> = {
     ],
   },
 };
-
-export function guideFor(unitId: number): Guide | null {
-  return guides[unitId] ?? null;
-}
 
 /** "Good to know" notes for single course phrases, keyed by the phrase as the lessons write it. */
 export const phraseNotes: Record<string, string> = {

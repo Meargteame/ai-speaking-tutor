@@ -1,7 +1,7 @@
 import { generate } from "@/lib/ai";
 import * as prompts from "@/lib/aiPrompts";
 import { CheckpointGrade } from "@/lib/aiSchemas";
-import type { CheckpointDef } from "@/lib/mock/checkpoints";
+import type { CheckpointDef } from "@/lib/course";
 
 /*
  * The checkpoint grader: decides which tasks the learner's latest message

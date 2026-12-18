@@ -6,7 +6,8 @@ import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { listenMessage, scoreSpeech, useCanListen, useListen, type Score } from "@/lib/listen";
-import { glossary, pictureWords, stories, type PictureWord, type Story } from "@/lib/mock/stories";
+import type { PictureWord, Story } from "@/lib/course";
+import { useActiveCourse, useCourseId } from "@/lib/courseStore";
 import { addToReview, useCourse } from "@/lib/progressStore";
 import { norm, speak } from "@/lib/speak";
 import { recordQuiz, recordReadAloud, resetStories, understood, useStories, type StoryStat } from "@/lib/storyStore";
@@ -65,6 +66,7 @@ function ReadLine({ text, onScore }: { text: string; onScore: (pct: number) => v
 
 /** Read a story: tap any word, listen at your speed, read it aloud, then answer questions. */
 function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story; onBack: () => void; onNext: () => void }) {
+  const { glossary } = useActiveCourse();
   const all = useStories();
   const [playing, setPlaying] = useState(false);
   const [now, setNow] = useState(-1);
@@ -287,7 +289,13 @@ function PictureRecall({ words }: { words: PictureWord[] }) {
 
 
 /** The story library: a reading ladder per unit, with your progress on each story. */
+/** Starts afresh when the learner switches course: what was open may not exist in the other one. */
 export function StoryScreen() {
+  return <StoryScreenFor key={useCourseId()} />;
+}
+
+function StoryScreenFor() {
+  const { stories, pictureWords } = useActiveCourse();
   const { units } = useCourse();
   const all = useStories();
   const open = units.filter((u) => u.status !== "locked");

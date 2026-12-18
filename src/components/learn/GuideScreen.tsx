@@ -4,17 +4,16 @@ import Link from "next/link";
 import { buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { units } from "@/lib/mock/course";
-import { guideFor, phraseNotes } from "@/lib/mock/guidebook";
-import { lessonContent } from "@/lib/mock/lessons";
+import { useActiveCourse } from "@/lib/courseStore";
 import { speak } from "@/lib/speak";
 import { Banner, panel } from "./ui";
 
 /** A unit's guidebook: the grammar and sounds behind its phrases, Spain vs Latin America, and every phrase. The page wraps it in AppPage. */
 export function GuideScreen({ unitId }: { unitId: number }) {
+  const { units, guideFor, lessonContent, phraseNotes } = useActiveCourse();
   const unit = units.find((u) => u.id === unitId);
   const guide = guideFor(unitId);
-  if (!unit || !guide) return null; // the page answers 404 before we get here
+  if (!unit || !guide) return null; // a unit this course doesn't have (the page answers 404 for units no course has)
 
   // The unit's phrases, lesson by lesson. Review lessons repeat earlier phrases, so each phrase shows once.
   const seen = new Set<string>();

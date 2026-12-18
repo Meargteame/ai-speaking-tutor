@@ -8,9 +8,7 @@ import type { Attempt } from "@/lib/checkpointStore";
 import type { Session } from "@/lib/talkStore";
 import type { StoryStat } from "@/lib/storyStore";
 import type { WordStat } from "@/lib/soundStore";
-import { units } from "@/lib/mock/course";
-import { drills, wordsOf } from "@/lib/mock/sounds";
-import { stories } from "@/lib/mock/stories";
+import { wordsOf, type Course, type Unit } from "@/lib/course";
 import { levelOf, type LevelInfo } from "@/lib/level";
 
 export type SoundData = {
@@ -20,6 +18,8 @@ export type SoundData = {
 };
 
 export type LearnerInput = {
+  /** The course this progress belongs to. */
+  course: Course;
   saved: Pick<Saved, "unitsDone" | "lessonsDone" | "days" | "streak" | "longest" | "minutesSpoken" | "cards" | "speaking" | "dailyGoal">;
   sounds?: SoundData;
   stories?: Record<string, StoryStat>;
@@ -74,7 +74,7 @@ function skill(id: SkillId, series: number[], evidence: number, note: (score: nu
   return { id, score, evidence, trend: trendOf(series), note: note(score) };
 }
 
-export function lessonsFinished(saved: LearnerInput["saved"]) {
+export function lessonsFinished(saved: Pick<LearnerInput["saved"], "unitsDone" | "lessonsDone">, units: Unit[]) {
   return units.reduce((n, u) => n + (saved.unitsDone.includes(u.id) ? u.lessons.length : Math.min(u.lessons.length, saved.lessonsDone[u.id] ?? 0)), 0);
 }
 
@@ -106,7 +106,7 @@ export function buildLearnerModel(input: LearnerInput, today: string): LearnerMo
   const pronunciation = tries < MIN_EVIDENCE
     ? { id: "pronunciation" as const, score: null, evidence: tries, trend: null, note: "Try the sound clinic to see this." }
     : skill("pronunciation", [(right / tries) * 100], tries, (s) => (s >= 80 ? "Your sounds are clear." : "Some Spanish sounds still trip you up."), "");
-  for (const d of drills) {
+  for (const d of input.course.drills) {
     const words = wordsOf(d).map((w) => w.es.toLowerCase());
     const stats = words.map((w) => sounds.words[w]).filter(Boolean) as WordStat[];
     const t = stats.reduce((n, w) => n + w.tries, 0);
@@ -122,11 +122,11 @@ export function buildLearnerModel(input: LearnerInput, today: string): LearnerMo
   const earTries = ear.reduce((n, e) => n + e.tries, 0);
   const listenSeries = [...storyBests, ...(earTries ? [(ear.reduce((n, e) => n + e.right, 0) / earTries) * 100] : [])];
   const listening = skill("listening", listenSeries, storyBests.length + earTries,
-    (s) => (s >= 80 ? "You follow spoken Spanish well." : "Short stories will train your ear."),
+    (s) => (s >= 80 ? `You follow spoken ${input.course.meta.language} well.` : "Short stories will train your ear."),
     "Read a story or two to see this.");
   for (const [id, st] of Object.entries(storyStats)) {
     if (st.tries > 0 && st.best < 67) {
-      const story = stories.find((s) => s.id === id);
+      const story = input.course.stories.find((s) => s.id === id);
       weakSpots.push({ kind: "story", id, label: story?.title ?? id, detail: `Best quiz score ${st.best}%.` });
     }
   }
@@ -181,6 +181,7 @@ export function buildLearnerModel(input: LearnerInput, today: string): LearnerMo
     : scored.length === 0 ? null
     : (["speaking", "pronunciation", "listening", "conversation"] as SkillId[]).find((id) => skills[id].score === null) ?? null;
 
-  const level = levelOf(lessonsFinished(saved), units.reduce((n, u) => n + u.lessons.length, 0), saved.unitsDone.length, units.length);
+  const { units } = input.course;
+  const level = levelOf(lessonsFinished(saved, units), units.reduce((n, u) => n + u.lessons.length, 0), saved.unitsDone.length, units.length);
   return { level, skills, weakSpots, strengths, nextFocus };
 }

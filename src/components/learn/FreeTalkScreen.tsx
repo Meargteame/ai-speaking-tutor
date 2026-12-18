@@ -13,7 +13,8 @@ import { listenMessage, useCanListen, useListen } from "@/lib/listen";
 import { addFacts, forgetFact, getFacts, useFacts } from "@/lib/memory";
 import { addToReview } from "@/lib/progressStore";
 import { speak } from "@/lib/speak";
-import { scenarios, type Scenario } from "@/lib/mock/talkScenarios";
+import type { Scenario } from "@/lib/course";
+import { activeCourseId, useActiveCourse } from "@/lib/courseStore";
 import { clearSessions, commonFixes, saveSession, useSessions } from "@/lib/talkStore";
 import { AppPage, AudioButtons, Banner, panel } from "./ui";
 
@@ -66,6 +67,7 @@ function FixNote({ fix }: { fix: Fix }) {
 
 /** Open conversation with Lucía. Premium: the server decides who is allowed in. */
 export function FreeTalkScreen() {
+  const { scenarios } = useActiveCourse();
   const { signedIn, pending } = useAccount();
   const premium = usePremium();
   const canListen = useCanListen();
@@ -96,7 +98,7 @@ export function FreeTalkScreen() {
     try {
       const res = await fetch("/api/talk", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ history: history.map((m) => ({ who: m.who, es: m.es })), said, facts: getFacts(), topic: t, scenario: sc?.id, done: doneGoals, stream: true }),
+        body: JSON.stringify({ course: activeCourseId(), history: history.map((m) => ({ who: m.who, es: m.es })), said, facts: getFacts(), topic: t, scenario: sc?.id, done: doneGoals, stream: true }),
       });
       if (res.status === 401) { setGate("sign-in"); setTopic(null); return; }
       if (res.status === 402) { setGate("premium"); setTopic(null); return; }

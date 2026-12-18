@@ -7,7 +7,9 @@
  */
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { gradeTurn, type Line } from "@/lib/engine/grade";
-import { checkpoints } from "@/lib/mock/checkpoints";
+import { getCourse } from "@/lib/course";
+
+const { checkpoints } = getCourse("es");
 
 type Case = { id: string; said: string; expect: string[]; alsoOk?: string[]; done?: string[]; history?: Line[]; expectCorrection?: boolean };
 type Suite = { units: { unit: number; history: Line[]; cases: Case[] }[] };

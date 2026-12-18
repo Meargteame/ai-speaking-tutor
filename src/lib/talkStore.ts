@@ -1,24 +1,19 @@
 "use client";
 import { useSyncExternalStore } from "react";
+import { courseDoc } from "@/lib/courseDoc";
 
-/* Free-talk sessions, so fixes and progress add up over time. Kept on this device only. */
+/* Free-talk sessions, per course, so fixes and progress add up over time. Kept on this device and synced to the account. */
 export type Fix = { youSaid: string; tryInstead: string; en: string; why: string };
 export type Session = { at: string; title: string; scenario: string | null; turns: number; minutes: number; goalsMet: number; goalsTotal: number; fixes: Fix[] };
 
-const KEY = "talkly-talk-v1";
 const MAX = 30;
 const EMPTY: Session[] = [];
-let cache: Session[] | null = null;
-const subs = new Set<() => void>();
-function read(): Session[] {
-  if (cache) return cache;
-  try { const v = JSON.parse(localStorage.getItem(KEY) ?? "[]"); cache = Array.isArray(v) ? (v as Session[]) : []; } catch { cache = []; }
-  return cache;
-}
-function write(n: Session[]) { cache = n; try { localStorage.setItem(KEY, JSON.stringify(n)); } catch { /* private mode */ } subs.forEach((f) => f()); }
+const doc = courseDoc<Session[]>("talkly-talk-v1", "talk", () => [], (v) => (Array.isArray(v) ? (v as Session[]) : []));
+const read = () => doc.read();
+const write = (n: Session[]) => doc.write(n);
 export const saveSession = (s: Session) => write([s, ...read()].slice(0, MAX));
 export const clearSessions = () => write([]);
-export function useSessions(): Session[] { return useSyncExternalStore((cb) => { subs.add(cb); return () => { subs.delete(cb); }; }, () => (typeof window === "undefined" ? EMPTY : read()), () => EMPTY); }
+export function useSessions(): Session[] { return useSyncExternalStore(doc.subscribe, () => doc.read(), () => EMPTY); }
 
 /** The fixes that keep coming up, most frequent first. */
 export function commonFixes(list: Session[]) {
@@ -27,5 +22,5 @@ export function commonFixes(list: Session[]) {
   return [...m.values()].sort((a, b) => b.n - a.n);
 }
 
-/** For syncing with the account (see learnerSync). */
-export const syncable = { ns: "talk", get: () => read() as unknown, set: (d: unknown) => write(d as Session[]), clear: () => write([]), subscribe: (cb: () => void) => { subs.add(cb); return () => { subs.delete(cb); }; } };
+/** For syncing with the account, one per course (see learnerSync). */
+export const syncables = doc.syncables;

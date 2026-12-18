@@ -2,8 +2,7 @@
 
 import { useSyncExternalStore } from "react";
 import { rememberedAccount } from "@/lib/account";
-import { units } from "@/lib/mock/course";
-import { getSaved, GUEST_LESSON_LIMIT, lessonsFinished } from "@/lib/progressStore";
+import { courseUnits, getCurrentSaved, GUEST_LESSON_LIMIT, lessonsFinished } from "@/lib/progressStore";
 import { activityOf } from "@/lib/reminderRules";
 
 /*
@@ -165,8 +164,8 @@ async function currentSubscription(create: boolean) {
 
 /** What the server needs to decide on a reminder: time zone, last day practised, phrases due, what's next. */
 function activity() {
-  const saved = getSaved();
-  const a = activityOf(saved, units);
+  const saved = getCurrentSaved();
+  const a = activityOf(saved, courseUnits());
   // A guest who has used the free lessons needs an account for the next one, so remind them about reviews only.
   const locked = !rememberedAccount() && lessonsFinished(saved) >= GUEST_LESSON_LIMIT;
   return { timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone, ...a, next: locked && a.next === "lesson" ? null : a.next };

@@ -1,23 +1,10 @@
+import type { CheckpointDef } from "@/lib/course/types";
+
 /*
  * One role-play checkpoint per unit. In each turn the learner answers out
  * loud; the task counts as done when what they said contains one of `keys`
  * (accents and case ignored), so they can answer in their own words.
  */
-
-export type Turn = { waiter: string; en: string; you: string; keys: string[]; hint?: string; note?: string; completes: string };
-export type CheckpointDef = {
-  title: string;
-  who: string;
-  kind: "maya" | "pip" | "sunny" | "momo";
-  prop?: "coffee" | "key" | "heart" | "suitcase";
-  tint: string;
-  scene: string;
-  headline: string;
-  tasks: { id: string; label: string; doneWhen: string }[];
-  turns: Turn[];
-  closing: { waiter: string; en: string };
-  words: string[];
-};
 
 const helloDef: CheckpointDef = {
   title: "Hello and introductions",
@@ -92,4 +79,3 @@ const streetDef: CheckpointDef = {
 };
 
 export const checkpoints: Record<number, CheckpointDef> = { 1: helloDef, 2: cafeDef, 3: streetDef };
-export const checkpointFor = (unitId: number): CheckpointDef => checkpoints[unitId] ?? helloDef;

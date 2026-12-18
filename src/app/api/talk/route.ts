@@ -6,7 +6,7 @@ import { loadSettings, settings } from "@/lib/settings";
 import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
 import { pool } from "@/lib/db";
-import { scenarios } from "@/lib/mock/talkScenarios";
+import { getCourse } from "@/lib/course";
 
 /*
  * Premium free talk with Lucía: open conversation at A1 level.
@@ -39,7 +39,7 @@ export async function POST(request: Request) {
   if (ok === null) return Response.json({ error: "not-configured" }, { status: 503 });
   if (!ok) return Response.json({ error: "premium" }, { status: 402 });
 
-  let b: { history?: unknown; said?: unknown; facts?: unknown; topic?: unknown; scenario?: unknown; done?: unknown; stream?: unknown } = {};
+  let b: { course?: unknown; history?: unknown; said?: unknown; facts?: unknown; topic?: unknown; scenario?: unknown; done?: unknown; stream?: unknown } = {};
   try { b = await request.json(); } catch { /* below */ }
   const history: Line[] = (Array.isArray(b.history) ? b.history : []).slice(-20).flatMap((m) => {
     const o = m as { who?: unknown; es?: unknown }; const es = str(o?.es, 300);
@@ -52,7 +52,8 @@ export async function POST(request: Request) {
   const gate = await aiGate();
   if (!gate.ok) return gate.response;
   const topic = str(b.topic, 60);
-  const sc = scenarios.find((x) => x.id === b.scenario);
+  const course = getCourse(typeof b.course === "string" ? b.course : null);
+  const sc = course.scenarios.find((x) => x.id === b.scenario);
   const doneGoals = (Array.isArray(b.done) ? b.done : []).filter((x): x is string => typeof x === "string" && !!sc?.goals.some((g) => g.id === x));
   const system = freeTalk({ scenario: sc ?? null, doneGoals, topic: topic ?? null, facts });
   const user = `Conversation so far:\n${history.map((l) => `${l.who === "you" ? "Learner" : "Lucía"}: ${l.es}`).join("\n") || "(not started)"}\n\n${said ? `<said>${said}</said>` : "Greet the learner and ask one easy question."}`;

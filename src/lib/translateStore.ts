@@ -1,21 +1,15 @@
 "use client";
 import { useSyncExternalStore } from "react";
 import type { Lesson } from "@/app/api/translate/route";
+import { courseDoc } from "@/lib/courseDoc";
 
-/* Everything the learner has translated, so it survives a reload. Kept on this device only. */
+/* Everything the learner has translated, per course, so it survives a reload. Kept on this device and synced to the account. */
 export type Entry = { en: string; es: string; lesson?: Lesson; at: string; star: boolean };
-const KEY = "talkly-translations-v1";
 const MAX = 50;
 const EMPTY: Entry[] = [];
-let cache: Entry[] | null = null;
-const subs = new Set<() => void>();
-
-function read(): Entry[] {
-  if (cache) return cache;
-  try { const v = JSON.parse(localStorage.getItem(KEY) ?? "[]"); cache = Array.isArray(v) ? (v as Entry[]).filter((e) => e && typeof e.en === "string" && typeof e.es === "string") : []; } catch { cache = []; }
-  return cache;
-}
-function write(n: Entry[]) { cache = n; try { localStorage.setItem(KEY, JSON.stringify(n)); } catch { /* private mode */ } subs.forEach((f) => f()); }
+const doc = courseDoc<Entry[]>("talkly-translations-v1", "translations", () => [], (v) => (Array.isArray(v) ? (v as Entry[]).filter((e) => e && typeof e.en === "string" && typeof e.es === "string") : []));
+const read = () => doc.read();
+const write = (n: Entry[]) => doc.write(n);
 
 export function addEntry(e: { en: string; es: string; lesson?: Lesson }) {
   const have = read();
@@ -29,7 +23,7 @@ export function addEntry(e: { en: string; es: string; lesson?: Lesson }) {
 export const toggleStar = (en: string) => write(read().map((x) => (x.en === en ? { ...x, star: !x.star } : x)));
 export const removeEntry = (en: string) => write(read().filter((x) => x.en !== en));
 export const clearHistory = () => write(read().filter((x) => x.star));
-export function useEntries(): Entry[] { return useSyncExternalStore((cb) => { subs.add(cb); return () => { subs.delete(cb); }; }, () => (typeof window === "undefined" ? EMPTY : read()), () => EMPTY); }
+export function useEntries(): Entry[] { return useSyncExternalStore(doc.subscribe, () => doc.read(), () => EMPTY); }
 
-/** For syncing with the account (see learnerSync). */
-export const syncable = { ns: "translations", get: () => read() as unknown, set: (d: unknown) => write(d as Entry[]), clear: () => write([]), subscribe: (cb: () => void) => { subs.add(cb); return () => { subs.delete(cb); }; } };
+/** For syncing with the account, one per course (see learnerSync). */
+export const syncables = doc.syncables;

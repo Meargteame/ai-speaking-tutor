@@ -9,7 +9,8 @@ import { buttonClasses } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon, type IconName } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { course, type Unit } from "@/lib/mock/course";
+import type { Unit } from "@/lib/course";
+import { useActiveCourse } from "@/lib/courseStore";
 import { GUEST_LESSON_LIMIT, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
 import { useDailyPlan } from "@/lib/dailyPlan";
@@ -117,6 +118,7 @@ export function CourseScreen() {
 }
 
 function UnitPath({ u, i }: { u: Unit; i: number }) {
+  const { meta: course } = useActiveCourse();
   const locked = u.status === "locked";
   const nodes = [...u.lessons.map((l, k) => ({ label: l, kind: "lesson" as const, k })), { label: `Checkpoint: ${u.title}`, kind: "check" as const, k: u.lessons.length }];
   const state = (k: number): NodeState => (locked ? "locked" : k === u.lessonsDone ? "current" : k < u.lessonsDone ? "done" : "todo");
@@ -349,6 +351,7 @@ function Stat({ k, open, setOpen, label, children }: { k: Key; open: Key | null;
 /** The stats row. Each stat opens a small panel under it; click outside or press Esc to close. */
 function StatsBar() {
   const [open, setOpen] = useState<Key | null>(null);
+  const { meta: course } = useActiveCourse();
   const { today, progress } = useCourse();
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {

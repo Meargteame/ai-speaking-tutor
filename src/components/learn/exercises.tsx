@@ -6,7 +6,7 @@ import type { BuddyKind } from "@/components/buddy/Buddy";
 import { Cast, type CastMood } from "@/components/buddy/Cast";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import type { Ex, Pair } from "@/lib/mock/course";
+import type { Ex, Pair } from "@/lib/course";
 import { sfx } from "@/lib/sfx";
 import { norm, speakAs } from "@/lib/speak";
 import { AudioButtons, Coach } from "./ui";

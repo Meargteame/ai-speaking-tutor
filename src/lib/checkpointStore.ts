@@ -1,7 +1,8 @@
 "use client";
 import { useSyncExternalStore } from "react";
+import { courseDoc } from "@/lib/courseDoc";
 
-/* Every checkpoint attempt, so a retake can be compared with the last one. Kept on this device only. */
+/* Every checkpoint attempt, per course, so a retake can be compared with the last one. Kept on this device and synced to the account. */
 export type Attempt = {
   at: string;           // ISO date
   mode: "guided" | "challenge";
@@ -17,17 +18,10 @@ export type Attempt = {
 };
 type Store = Record<string, Attempt[]>;
 
-const KEY = "talkly-checkpoints-v1";
 const EMPTY: Store = {};
-let cache: Store | null = null;
-const subs = new Set<() => void>();
-
-function read(): Store {
-  if (cache) return cache;
-  try { const v = JSON.parse(localStorage.getItem(KEY) ?? "{}"); cache = v && typeof v === "object" && !Array.isArray(v) ? (v as Store) : {}; } catch { cache = {}; }
-  return cache;
-}
-function write(next: Store) { cache = next; try { localStorage.setItem(KEY, JSON.stringify(next)); } catch { /* private mode */ } subs.forEach((f) => f()); }
+const doc = courseDoc<Store>("talkly-checkpoints-v1", "checkpoints", () => ({}), (v) => (v && typeof v === "object" && !Array.isArray(v) ? (v as Store) : {}));
+const read = () => doc.read();
+const write = (next: Store) => doc.write(next);
 
 /** Tasks are 60 points, doing it without hints 20, and speaking without needing corrections 20. */
 export function scoreOf(a: Pick<Attempt, "tasks" | "total" | "hints" | "fixes" | "mode">) {
@@ -40,8 +34,8 @@ export function scoreOf(a: Pick<Attempt, "tasks" | "total" | "hints" | "fixes" |
 export function saveAttempt(unitId: number, a: Attempt) { const s = read(); write({ ...s, [unitId]: [...(s[unitId] ?? []), a].slice(-20) }); }
 export const attemptsFor = (s: Store, unitId: number) => s[unitId] ?? [];
 export function useAttempts(): Store {
-  return useSyncExternalStore((cb) => { subs.add(cb); return () => { subs.delete(cb); }; }, () => (typeof window === "undefined" ? EMPTY : read()), () => EMPTY);
+  return useSyncExternalStore(doc.subscribe, () => doc.read(), () => EMPTY);
 }
 
-/** For syncing with the account (see learnerSync). */
-export const syncable = { ns: "checkpoints", get: () => read() as unknown, set: (d: unknown) => write(d as Store), clear: () => write({}), subscribe: (cb: () => void) => { subs.add(cb); return () => { subs.delete(cb); }; } };
+/** For syncing with the account, one per course (see learnerSync). */
+export const syncables = doc.syncables;

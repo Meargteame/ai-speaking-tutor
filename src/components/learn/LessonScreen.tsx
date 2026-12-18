@@ -7,8 +7,9 @@ import { Cast, usePreloadCast, type CastMood } from "@/components/buddy/Cast";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import type { Ex, Pair } from "@/lib/mock/course";
-import { lessonContent, lessonPractice, secondTry, shaky, speakerOf, type Ask, type LessonContent } from "@/lib/mock/lessons";
+import type { Ex, Pair } from "@/lib/course";
+import { secondTry, shaky, speakerOf, type Ask, type LessonContent } from "@/lib/course";
+import { useActiveCourse } from "@/lib/courseStore";
 import { speak, speakAs } from "@/lib/speak";
 import { GUEST_LESSON_LIMIT, completeLesson, recordSpeaking, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
@@ -21,7 +22,6 @@ import { sfx } from "@/lib/sfx";
 import { Confetti } from "@/components/ui/Confetti";
 import { pageClass } from "@/components/layout/AppNav";
 import { explain } from "@/lib/explain";
-import { phraseNotes } from "@/lib/mock/guidebook";
 import { Build, CheckCtx, Choose, Gap, Listen, Match, Pick, type CheckReg } from "./exercises";
 import { ReminderOffer, SignUpWall } from "./gates";
 import { useReminder } from "@/lib/reminders";
@@ -37,13 +37,14 @@ const sum = (list: number[]) => list.reduce((a, b) => a + b, 0);
 export function LessonScreen() {
   usePreloadCast();
   const { current, lessonsFinished } = useCourse();
+  const course = useActiveCourse();
   const { signedIn, pending } = useAccount();
   const liveIdx = Math.min(current?.lessonsDone ?? 0, (current?.lessons.length ?? 1) - 1);
   const [locked, setLocked] = useState<{ unit: number; idx: number } | null>(null);
   const unitId = locked?.unit ?? current?.id ?? 1;
   const idx = locked?.idx ?? liveIdx;
   const title = current?.lessons[idx] ?? "Lesson";
-  const c = lessonContent(unitId, idx);
+  const c = course.lessonContent(unitId, idx);
   const hasWarm = c.warmUp.length > 0;
   const [stepRaw, setStep] = useState(0);
   const step = stepRaw === 0 && !hasWarm ? 1 : stepRaw; // the very first lesson has nothing to warm up
@@ -97,7 +98,7 @@ export function LessonScreen() {
       ) : (
         <>
           {step === 0 && <WarmUp c={c} onProgress={setSub} onDone={next} />}
-          {step === 1 && <Practise c={c} unitId={unitId} idx={idx} onProgress={(n) => { lock(); setSub(n); }} onMissed={setMissed} onDone={next} />}
+          {step === 1 && <Practise key={course.meta.id} c={c} unitId={unitId} idx={idx} onProgress={(n) => { lock(); setSub(n); }} onMissed={setMissed} onDone={next} />}
           {step === 2 && <Speak c={c} onProgress={setSub} onDone={next} />}
         </>
       )}
@@ -139,7 +140,8 @@ const sentenceOf = (ex: Ex) => (ex.t === "build" ? ex.es : ex.t === "gap" ? ex.b
  * exercise is solved, not when it's seen.
  */
 function Practise({ c, unitId, idx, onProgress, onMissed, onDone }: { c: LessonContent; unitId: number; idx: number; onProgress: (n: number) => void; onMissed: (es: string[]) => void; onDone: () => void }) {
-  const [queue, setQueue] = useState<Item[]>(() => lessonPractice(unitId, idx).map((ex, n) => ({ ex, who: speakerOf(n) }))); // only grows, so the index is an exercise's id
+  const course = useActiveCourse();
+  const [queue, setQueue] = useState<Item[]>(() => course.lessonPractice(unitId, idx).map((ex, n) => ({ ex, who: speakerOf(n) }))); // only grows, so the index is an exercise's id
   const [total] = useState(queue.length);
   const [i, setI] = useState(0);
   const [res, setRes] = useState<null | boolean>(null);
@@ -152,7 +154,7 @@ function Practise({ c, unitId, idx, onProgress, onMissed, onDone }: { c: LessonC
   const voice = useRef<ReturnType<typeof setTimeout>>(undefined);
   useEffect(() => () => clearTimeout(voice.current), []);
   const cur = queue[i];
-  const why = res === false ? explain(cur.ex, given, c.known, tried) : null;
+  const why = res === false ? explain(cur.ex, given, c.known, tried, course.phraseNotes) : null;
 
   const solve = () => { setSolved(solved + 1); onProgress((solved + 1) / total); };
   const submit = (ok: boolean, answer?: string, slips: string[] = [], skipped = false) => {
@@ -200,7 +202,7 @@ function Practise({ c, unitId, idx, onProgress, onMissed, onDone }: { c: LessonC
   // A right answer adds what the exercise itself didn't show: the meaning of a phrase they only heard, the note on a new one.
   const [about] = cur.ex.ref;
   const means = cur.ex.t === "listen" || (cur.ex.t === "build" && cur.ex.heard) ? c.known.find((p) => p.es === about)?.en : undefined;
-  const note = cur.ex.fresh ? phraseNotes[about] : undefined;
+  const note = cur.ex.fresh ? course.phraseNotes[about] : undefined;
   const mood: CastMood = res === null ? "talk" : res ? "happy" : "sad";
   const props = { ex: cur.ex as never, done: res !== null, who: cur.who, mood, onSubmit: submit };
   const tone: Tone = res === null ? "idle" : res ? "right" : "wrong";

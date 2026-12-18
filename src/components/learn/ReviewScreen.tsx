@@ -6,7 +6,7 @@ import { Buddy } from "@/components/buddy/Buddy";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { intervalLabels } from "@/lib/mock/course";
+import { intervalLabels } from "@/lib/course";
 import { dueCards, finishReview, removeCard, reviewCard, useSaved, useToday, type Card } from "@/lib/progressStore";
 import { listenMessage, scoreSpeech, useCanListen, useListen } from "@/lib/listen";
 import { useOnline } from "@/lib/online";

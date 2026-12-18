@@ -1,12 +1,13 @@
 import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
 import { pool } from "@/lib/db";
+import { ALL_AREAS } from "@/lib/learnerAreas";
 
 /*
  * Per-area learner data for the signed-in account (db/learner.sql).
  * GET returns every area; PUT saves one area. Last write wins by updatedAt.
  */
-const NAMESPACES = new Set(["sounds", "stories", "translations", "talk", "checkpoints", "memory"]);
+const NAMESPACES = ALL_AREAS;
 const MAX_BYTES = 256 * 1024;
 
 async function userId() {

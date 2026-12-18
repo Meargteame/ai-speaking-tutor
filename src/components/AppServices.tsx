@@ -6,7 +6,7 @@ import "@/lib/install"; // starts listening for the browser's install prompt as 
 import { clearLearner, startLearnerSync } from "@/lib/learnerSync";
 import { useAutoReview } from "@/lib/reviewEngine";
 import { clearDevice, getSaved, onSavedChange, replaceSaved, useCourse, type Saved } from "@/lib/progressStore";
-import { units } from "@/lib/mock/course";
+import { COURSES } from "@/lib/course";
 import { checkReminder, reportActivity, showDueBadge, turnOffReminders } from "@/lib/reminders";
 import { unitAudio } from "@/lib/speak";
 
@@ -130,7 +130,7 @@ function useReminderUpkeep() {
 
 const SAVED_KEY = "talkly-offline-saved";
 /** Pages that should open without a connection. */
-const OFFLINE_PAGES = ["/course", "/lesson", "/review", "/checkpoint", "/progress", ...units.map((u) => `/guide/${u.id}`)];
+const OFFLINE_PAGES = ["/course", "/lesson", "/review", "/checkpoint", "/progress", ...new Set(COURSES.flatMap((c) => c.units.map((u) => `/guide/${u.id}`)))];
 
 /*
  * Offline lessons. The service worker (public/sw.js) keeps pages and course

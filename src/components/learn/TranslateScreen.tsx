@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { listenMessage, scoreSpeech, useCanListen, useListen, type Score } from "@/lib/listen";
-import { phrasebook } from "@/lib/mock/phrasebook";
+import { useActiveCourse, useCourseId } from "@/lib/courseStore";
 import { addToReview, useSaved } from "@/lib/progressStore";
 import { addEntry, clearHistory, removeEntry, toggleStar, useEntries, type Entry } from "@/lib/translateStore";
 import { AppPage, AudioButtons, Banner, panel } from "./ui";
@@ -64,7 +64,13 @@ function Practice({ pool }: { pool: { en: string; es: string }[] }) {
 }
 
 /** Type English, get Spanish, then keep, browse and practise everything you've translated. */
+/** Starts afresh when the learner switches course: what was open may not exist in the other one. */
 export function TranslateScreen() {
+  return <TranslateScreenFor key={useCourseId()} />;
+}
+
+function TranslateScreenFor() {
+  const { phrasebook } = useActiveCourse();
   const saved = useSaved();
   const entries = useEntries();
   const [tab, setTab] = useState<Tab>("translate");

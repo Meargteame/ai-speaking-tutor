@@ -6,7 +6,7 @@ import { buttonClasses } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { course } from "@/lib/mock/course";
+import { useActiveCourse } from "@/lib/courseStore";
 import { useAccount } from "@/lib/account";
 import { usePremium } from "@/lib/premium";
 import { useCourse } from "@/lib/progressStore";
@@ -15,6 +15,7 @@ import { AppPage, Avatar, Chip, panel } from "./ui";
 /** The learner's page: who they are, what they have done, what they are working on. */
 export function ProfileScreen() {
   const { units, progress, today, goal } = useCourse();
+  const { meta: course } = useActiveCourse();
   const { name, signedIn } = useAccount();
   const premium = usePremium();
   const done = units.filter((u) => u.status === "done");
@@ -37,7 +38,7 @@ export function ProfileScreen() {
             <div className="mt-3 flex flex-wrap gap-2">
               <Chip tone="blue">Goal: {goal === "abroad" ? "Moving abroad" : goal === "exam" ? "An exam" : goal.charAt(0).toUpperCase() + goal.slice(1)}</Chip>
               <Chip>{today.goal} minutes a day</Chip>
-              <Chip>Speaks {course.native}</Chip>
+              <Chip>Speaks {course.forSpeakers}</Chip>
             </div>
           </div>
           <Link href="/settings" className={buttonClasses("secondary", "xl")}><Icon name="settings" size={20} /> Edit profile</Link>

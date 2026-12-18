@@ -21,10 +21,9 @@ import { Mp3Encoder } from "@breezystack/lamejs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const load = (p) => import(pathToFileURL(join(root, p)).href);
-const { units } = await load("src/lib/mock/course.ts");
-const { lessonContent, lessonPractice, speakerOf } = await load("src/lib/mock/lessons.ts");
-const { guideFor } = await load("src/lib/mock/guidebook.ts");
-const { checkpointFor } = await load("src/lib/mock/checkpoints.ts");
+// Run with tsx (npm run audio), which reads the TypeScript course files and their @/ imports.
+const { getCourse, speakerOf } = await load("src/lib/course/index.ts");
+const { units, lessonContent, lessonPractice, guideFor, checkpointFor } = getCourse("es");
 const { clipKey } = await load("src/lib/audioKey.ts");
 
 const args = process.argv.slice(2);

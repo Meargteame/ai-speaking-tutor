@@ -1,0 +1,217 @@
+import type { BuddyKind } from "@/components/buddy/Buddy";
+
+/*
+ * The shape of a course. Every language (src/lib/courses/<id>/) fills the same
+ * shape, and the app reads it through getCourse() (./index.ts).
+ *
+ * A note on names: phrases keep the field name `es` from when Spanish was the
+ * only course. It means "the phrase in the course's language", whatever that is.
+ */
+
+export type CourseId = "es" | "fr";
+
+/** About a course: what it is called, and how its language is spoken and heard. */
+export type CourseMeta = {
+  id: CourseId;
+  /** "Spanish" */
+  language: string;
+  /** The language's own name: "Español" */
+  ownName: string;
+  /** Who the course is for: "English" (speakers). */
+  forSpeakers: string;
+  level: "A1";
+  /** For speech recognition and voices: "es-ES" */
+  locale: string;
+  /** For lang="" attributes: "es" */
+  htmlLang: string;
+  /** Where the course's language is from: "Spain" */
+  variety: string;
+  /** The tutor's name in role-plays and free talk. */
+  partner: string;
+};
+
+export type UnitStatus = "done" | "current" | "locked";
+
+export type Unit = {
+  id: number;
+  title: string;
+  goal: string;
+  example: string;
+  canDo: string;
+  status: UnitStatus;
+  lessons: string[];
+  lessonsDone: number;
+  icon: "chat" | "key" | "coffee" | "plane" | "smalltalk";
+};
+
+export type Phrase = { es: string; en: string };
+
+/** A phrase in the course language and a meaning: its own, or the one a learner chose for it. */
+export type Pair = [es: string, en: string];
+
+/**
+ * One practice exercise. `ref` lists the phrases it tests, so a mistake can
+ * send exactly those phrases back to tomorrow's review. `fresh` marks the
+ * first exercise on a phrase no earlier lesson has taught.
+ */
+export type Ex = (
+  /** Read the phrase, choose the English. */
+  | { t: "choose"; prompt: string; options: string[]; answer: string }
+  /** Read the English, choose the phrase: picture cards if every option has an `img` (a file in public/words), otherwise text. */
+  | { t: "pick"; en: string; options: { es: string; img?: string }[]; answer: string }
+  /** "Write this": `tiles` holds the words and a few that don't belong; `answers` is every word order that is right. `heard` makes it "Tap what you hear". */
+  | { t: "build"; es: string; en: string; tiles: string[]; answers: string[]; heard?: boolean }
+  /** `before` and `after` are the text on either side of the gap, spaces and punctuation included. */
+  | { t: "gap"; before: string; after: string; options: string[]; answer: string; en: string }
+  | { t: "listen"; audio: string; options: string[]; answer: string }
+  /** `pairs` line up with `ref`; `right` is the order of the English column. */
+  | { t: "match"; pairs: Pair[]; right: string[] }
+) & { ref: string[]; fresh?: boolean };
+
+/**
+ * "Answer the tutor": Maya asks a real question and the learner answers in
+ * their own words. Any answer that fits one of `accept` counts: words to find
+ * (accents and case ignored), where "_" stands for any word the learner
+ * chooses, as in "soy de _" (any country).
+ */
+export type Ask = {
+  q: string;
+  en: string;
+  accept: string[];
+  /** A model answer; "…" marks where the learner's own details go. */
+  hint: string;
+  /** What to try after a miss. */
+  tip: string;
+  /** Maya's reply to a good answer. */
+  reply: string;
+  replyEn: string;
+  /** The answer is the learner's name: the hint can use it. */
+  own?: "name";
+};
+
+/** One lesson as written: six phrases, the one to say out loud and a tip for it. */
+export type LessonDef = { speak: Phrase; tip: string; phrases: Phrase[] };
+
+export type LessonContent = {
+  warmUp: Phrase[];
+  phrases: Phrase[];
+  /** Every phrase met so far, this lesson's first. Wrong answers can come from any of them. */
+  known: Phrase[];
+  speak: Phrase;
+  speakTip: string;
+  ask: Ask;
+};
+
+/* ---------- Checkpoints ---------- */
+
+export type Turn = { waiter: string; en: string; you: string; keys: string[]; hint?: string; note?: string; completes: string };
+export type CheckpointDef = {
+  title: string;
+  who: string;
+  kind: "maya" | "pip" | "sunny" | "momo";
+  prop?: "coffee" | "key" | "heart" | "suitcase";
+  tint: string;
+  scene: string;
+  headline: string;
+  tasks: { id: string; label: string; doneWhen: string }[];
+  turns: Turn[];
+  closing: { waiter: string; en: string };
+  words: string[];
+};
+
+/* ---------- Guides ---------- */
+
+export type GuideNote = { title: string; text: string; examples: Phrase[] };
+export type GuideSound = { word: string; tip: string };
+/** How a phrase differs between the course's variety and the other main one (Spain and Latin America; France and Canada). */
+export type GuideRegional = { en: string; spain: string; latam: string; note?: string };
+export type Guide = { intro: string; notes: GuideNote[]; sounds: GuideSound[]; regional: GuideRegional[] };
+
+/* ---------- Stories ---------- */
+
+export type StoryLine = { who: string; es: string; en: string };
+export type Question = { q: string; options: string[]; answer: number };
+export type Story = { id: string; unit: number; level: 1 | 2; minutes: number; title: string; intro: string; hero: string; lines: StoryLine[]; questions: Question[] };
+export type PictureWord = { es: string; en: string; picture: string };
+
+/* ---------- Sound clinic ---------- */
+
+export type Word = { es: string; en: string };
+export type Drill = {
+  id: string;
+  title: string;
+  /** One line for the sound map. */
+  short: string;
+  /** Plain-English tip, written for an English speaker. */
+  tip: string;
+  /** How to make the sound, step by step. */
+  steps: string[];
+  /** What English speakers usually do instead. */
+  mistake: string;
+  /** Essential sounds come first; the rest sharpen your accent. */
+  level: "Essential" | "Next" | "Challenge";
+  /** Which kind of check fits: `word` matches one word, `accent` must also respect the written accent, `phrase` scores a whole phrase. */
+  check: "word" | "accent" | "phrase";
+  items: Word[][]; // each entry is a pair (or a single word) to practise
+  /** Short everyday sentences using the sound, for the "In sentences" stage. */
+  sentences: Word[];
+};
+
+/* ---------- Phrasebook and free talk ---------- */
+
+export type PhraseEntry = { es: string; en: string; note?: string };
+export type Category = { id: string; title: string; phrases: PhraseEntry[] };
+
+export type Goal = { id: string; label: string };
+export type Scenario = { id: string; title: string; blurb: string; icon: "plane" | "coffee" | "key" | "briefcase" | "chat" | "target"; tint: string; role: string; setting: string; goals: Goal[]; starters: string[] };
+
+/* ---------- A whole course ---------- */
+
+/** The language rules the practice generator needs to make good wrong answers. */
+export type LangRules = {
+  /** Phrases an English speaker could translate the same way. Never a wrong answer for each other. */
+  twins: [string, string][];
+  /** Words that would also make a phrase right, so they are never offered as wrong ones. */
+  alsoRight: Record<string, string[]>;
+  /** Words learners really do mix up, the likeliest first. */
+  mixUps: Record<string, string[]>;
+  /** Phrases with a picture in public/words. */
+  pictures: Record<string, string>;
+  /** The word for "and": it stays in place when the parts of a sentence swap. */
+  and: string;
+};
+
+/** Everything a language provides. */
+export type CourseData = {
+  meta: CourseMeta;
+  units: Unit[];
+  /** Lessons by unit, in order. */
+  defs: Record<number, LessonDef[]>;
+  /** Maya's question for each lesson, by unit, in lesson order. */
+  asks: Record<number, Ask[]>;
+  rules: LangRules;
+  checkpoints: Record<number, CheckpointDef>;
+  guides: Record<number, Guide>;
+  /** "Good to know" notes for single phrases, keyed by the phrase as the lessons write it. */
+  phraseNotes: Record<string, string>;
+  stories: Story[];
+  pictureWords: Record<number, PictureWord[]>;
+  /** Story words with meanings, for tap-a-word. Lowercase, no punctuation. */
+  glossary: Record<string, string>;
+  drills: Drill[];
+  phrasebook: Category[];
+  scenarios: Scenario[];
+};
+
+/** A course with its lessons worked out: what the app uses. */
+export type Course = CourseData & {
+  lessonContent(unitId: number, idx: number): LessonContent;
+  lessonPractice(unitId: number, idx: number): Ex[];
+  unitPhrases(unitId: number): Phrase[];
+  checkpointFor(unitId: number): CheckpointDef;
+  guideFor(unitId: number): Guide | null;
+  /** How many lessons and questions a unit really has (0 when it has none), for the content check. */
+  contentCounts(unitId: number): { lessons: number; asks: number };
+};
+
+export type { BuddyKind };

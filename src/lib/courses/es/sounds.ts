@@ -1,25 +1,6 @@
 /** The sound clinic: Spanish sounds that English speakers tend to get wrong. */
 
-export type Word = { es: string; en: string };
-export type Drill = {
-  id: string;
-  title: string;
-  /** One line for the sound map. */
-  short: string;
-  /** Plain-English tip, written for an English speaker. */
-  tip: string;
-  /** How to make the sound, step by step. */
-  steps: string[];
-  /** What English speakers usually do instead. */
-  mistake: string;
-  /** Essential sounds come first; the rest sharpen your accent. */
-  level: "Essential" | "Next" | "Challenge";
-  /** Which kind of check fits: `word` matches one word, `accent` must also respect the written accent, `phrase` scores a whole phrase. */
-  check: "word" | "accent" | "phrase";
-  items: Word[][]; // each entry is a pair (or a single word) to practise
-  /** Short everyday sentences using the sound, for the "In sentences" stage. */
-  sentences: Word[];
-};
+import type { Drill } from "@/lib/course/types";
 
 export const drills: Drill[] = [
   {
@@ -128,4 +109,3 @@ export const drills: Drill[] = [
   },
 ];
 
-export const wordsOf = (d: Drill) => d.items.flat();

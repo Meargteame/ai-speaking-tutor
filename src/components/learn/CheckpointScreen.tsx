@@ -7,11 +7,10 @@ import { pageClass } from "@/components/layout/AppNav";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { units as allUnits } from "@/lib/mock/course";
-import { checkpointFor, type CheckpointDef } from "@/lib/mock/checkpoints";
+import type { CheckpointDef } from "@/lib/course";
+import { activeCourseId, useActiveCourse } from "@/lib/courseStore";
 import { addFacts, getFacts } from "@/lib/memory";
 import { attemptsFor, saveAttempt, scoreOf, useAttempts, type Attempt } from "@/lib/checkpointStore";
-import { unitPhrases } from "@/lib/mock/lessons";
 import { GUEST_LESSON_LIMIT, addToReview, passCheckpoint, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
 import { heardAny, listenMessage, useCanListen, useListen } from "@/lib/listen";
@@ -33,7 +32,7 @@ async function callAI(unitId: number, history: Msg[], said: string | null, done:
     const res = await fetch("/api/checkpoint", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ unitId, history: history.map((m) => ({ who: m.who, es: m.es })), said, done, facts: getFacts(), mode, stuck }),
+      body: JSON.stringify({ course: activeCourseId(), unitId, history: history.map((m) => ({ who: m.who, es: m.es })), said, done, facts: getFacts(), mode, stuck }),
     });
     return res.ok ? ((await res.json()) as AiTurn) : null;
   } catch { return null; }
@@ -43,10 +42,11 @@ type Phase = "setup" | "play" | "result";
 /** The unit checkpoint: a short role-play, answered out loud. A challenge to win, not an exam to fail. */
 export function CheckpointScreen() {
   const { current, lessonsFinished } = useCourse();
+  const course = useActiveCourse();
   const { signedIn, pending } = useAccount();
   const [lockedId, setLockedId] = useState<number | null>(null);
   const uid = lockedId ?? current?.id ?? 1;
-  const checkpoint = checkpointFor(uid);
+  const checkpoint = course.checkpointFor(uid);
   const [phase, setPhase] = useState<Phase>("setup");
   const [turn, setTurn] = useState(0);
   const [msgs, setMsgs] = useState<Msg[]>([]);
@@ -341,6 +341,7 @@ function Play(p: {
 }
 
 function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evidence, corrections, startedAt, onRetry }: { cp: CheckpointDef; uid: number; mode: Attempt["mode"]; hints: number; skips: number; ai: boolean; done: string[]; msgs: Msg[]; evidence: Record<string, string>; corrections: Correction[]; startedAt: React.RefObject<number>; onRetry: () => void }) {
+  const course = useActiveCourse();
   const n = done.length;
   const total = checkpoint.tasks.length;
   const { current } = useCourse();
@@ -364,7 +365,7 @@ function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evide
     saveAttempt(uid, { at: new Date().toISOString(), mode, tasks: n, total, hints, skips, fixes: corrections.length, turns: msgs.filter((m) => m.who === "you" && m.es !== "…").length, minutes: Math.max(1, Math.round((Date.now() - startedAt.current) / 60_000)), score: sc.total, ai });
   }, [uid, mode, n, total, hints, skips, corrections.length, msgs, startedAt, sc.total, ai]);
   const [addedAll, setAddedAll] = useState(false);
-  const nextId = uid < allUnits.length ? uid + 1 : null;
+  const nextId = uid < course.units.length ? uid + 1 : null;
   const kind = n === total ? (counts ? "all" : "preview") : n >= 2 ? "most" : "few";
   const head = {
     all: { t: `Unit complete! ${checkpoint.headline}`, d: nextId ? `Nice work. Unit ${nextId} is unlocked.` : "Nice work. You finished the whole level.", mood: "grin" as const },
@@ -416,7 +417,7 @@ function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evide
           {n === total && hints === 0 && corrections.length === 0 && <li className="rounded-xl bg-surface-2 px-4 py-3"><strong>Clean run.</strong> Talk about this topic freely with Lucía in Free talk.</li>}
           <li className="rounded-xl bg-surface-2 px-4 py-3"><strong>Sounds tripped you up?</strong> <Link href="/sound-clinic" className="font-bold text-accent-ink underline">Open the Sound clinic</Link>.</li>
         </ul>
-        <div className="mt-4">{addedAll ? <span className="text-success">All of this unit’s phrases are in your review.</span> : <Button variant="secondary" size="lg" onClick={() => { unitPhrases(uid).forEach((ph) => addToReview(ph)); setAddedAll(true); }}>Add this unit’s phrases to review</Button>}</div>
+        <div className="mt-4">{addedAll ? <span className="text-success">All of this unit’s phrases are in your review.</span> : <Button variant="secondary" size="lg" onClick={() => { course.unitPhrases(uid).forEach((ph) => addToReview(ph)); setAddedAll(true); }}>Add this unit’s phrases to review</Button>}</div>
       </section>
 
       {corrections.length > 0 && (

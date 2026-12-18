@@ -1,6 +1,10 @@
 import { pool } from "@/lib/db";
 import type { Saved } from "@/lib/progressStore";
 import { buildLearnerModel, lessonsFinished, type LearnerModel } from "@/lib/engine/learner";
+import { DEFAULT_COURSE, getCourse } from "@/lib/course";
+
+// A learner's page shows the default course (Spanish), whose progress is the "progress" table.
+const course = getCourse(DEFAULT_COURSE);
 import type { Attempt } from "@/lib/checkpointStore";
 import type { Session } from "@/lib/talkStore";
 import type { StoryStat } from "@/lib/storyStore";
@@ -60,7 +64,7 @@ export async function listLearners(opts: { q: string; sort: Sort; page: number; 
     total: rows[0]?.total ?? 0,
     rows: rows.map((r) => {
       const s = toSaved(r.data);
-      return { id: r.id, name: r.name, email: r.email, joined: r.joined, lastActive: (r as unknown as { last_active: string | null }).last_active, streak: r.streak, minutes: r.minutes, lessons: lessonsFinished(s), units: s.unitsDone.length, premium: r.premium, aiCalls: r.aiCalls };
+      return { id: r.id, name: r.name, email: r.email, joined: r.joined, lastActive: (r as unknown as { last_active: string | null }).last_active, streak: r.streak, minutes: r.minutes, lessons: lessonsFinished(s, course.units), units: s.unitsDone.length, premium: r.premium, aiCalls: r.aiCalls };
     }),
   };
 }
@@ -108,6 +112,7 @@ export async function getLearner(id: string, days: number): Promise<LearnerDetai
   const talk = arr<Session>(area.talk);
   const memory = area.memory;
   const model = buildLearnerModel({
+    course,
     saved,
     sounds: { words: sounds.words ?? {}, ear: sounds.ear ?? {}, passed: sounds.passed ?? {} },
     stories, checkpoints: cps, talk,

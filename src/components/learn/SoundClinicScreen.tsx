@@ -7,7 +7,8 @@ import { Icon } from "@/components/ui/Icon";
 import { useNow } from "@/lib/clock";
 import { cx } from "@/lib/cx";
 import { listenMessage, scoreSpeech, useCanListen, useListen } from "@/lib/listen";
-import { drills, wordsOf, type Drill, type Word } from "@/lib/mock/sounds";
+import { wordsOf, type Drill, type Word } from "@/lib/course";
+import { useActiveCourse, useCourseId } from "@/lib/courseStore";
 import { markDiagnosed, mastered, PASS, recordCheck, recordEar, recordSession, recordWord, resetSounds, useSounds, weak } from "@/lib/soundStore";
 import { useRecorder } from "@/lib/recorder";
 import { norm, speak } from "@/lib/speak";
@@ -347,7 +348,13 @@ function History({ daily }: { daily: Record<string, { tries: number; right: numb
 }
 
 /** Practise the Spanish sounds English speakers most often get wrong. */
+/** Starts afresh when the learner switches course: what was open may not exist in the other one. */
 export function SoundClinicScreen() {
+  return <SoundClinicScreenFor key={useCourseId()} />;
+}
+
+function SoundClinicScreenFor() {
+  const { drills } = useActiveCourse();
   const st = useSounds();
   const [view, setView] = useState<View>({ k: "home" });
   const [confirm, setConfirm] = useState(false);

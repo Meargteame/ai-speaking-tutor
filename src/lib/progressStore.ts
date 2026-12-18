@@ -1,7 +1,9 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { intervalDays, units as baseUnits, type Phrase, type Unit } from "@/lib/mock/course";
+import { COURSES, DEFAULT_COURSE, getCourse, intervalDays, type CourseId, type Phrase, type Unit } from "@/lib/course";
+import { activeCourseId, onCourseChange } from "@/lib/courseStore";
+import { progressArea } from "@/lib/learnerAreas";
 import { MAX_NEW_PER_DAY, norm, type CardSource, type Suggestion } from "@/lib/engine/review";
 
 /*
@@ -119,38 +121,115 @@ export function streakAlive(s: Saved, today: string | null): boolean {
 
 /* ---------- storage ---------- */
 
+/*
+ * Progress belongs partly to a course (lessons, units, review cards) and
+ * partly to the learner (streak, minutes, goal, settings). The main document
+ * holds the learner's part and the default course's (Spanish) part, as it did
+ * before there was a choice of course, and ProgressSync mirrors it to the
+ * "progress" table. Another course keeps its part in a document of its own
+ * (KEY:fr), synced as the learner area "progress:fr". `read` puts the two
+ * together for the current course, and `write` takes them apart again.
+ */
+const COURSE_FIELDS = ["unitsDone", "lessonsDone", "cards", "reviewedOn", "checkpointsOn", "speaking", "autoSeen", "autoAdded"] as const;
+type CourseFields = Pick<Saved, (typeof COURSE_FIELDS)[number]>;
+const courseFields = (s: Partial<Saved>): CourseFields => Object.fromEntries(COURSE_FIELDS.map((k) => [k, s[k] ?? initialSaved[k]])) as CourseFields;
+const courseKey = (c: CourseId) => `${KEY}:${c}`;
+
+/** Screens: told of every change, and of a switch to another course. */
 const listeners = new Set<() => void>();
-let cache: Saved | null = null;
+/** ProgressSync: told when the main document changes. */
+const mainListeners = new Set<() => void>();
+/** Learner sync, per other course: told when that course's part changes. */
+const courseListeners = new Map<CourseId, Set<() => void>>();
+let main: Saved | null = null;
+const parts = new Map<CourseId, CourseFields>();
+const merged = new Map<CourseId, Saved>();
+
+function readMain(): Saved {
+  if (main) return main;
+  try {
+    const raw = window.localStorage.getItem(KEY);
+    main = raw ? { ...initialSaved, ...(JSON.parse(raw) as Partial<Saved>) } : initialSaved;
+  } catch {
+    main = initialSaved;
+  }
+  return main;
+}
+
+function readPart(c: CourseId): CourseFields {
+  const hit = parts.get(c);
+  if (hit) return hit;
+  let v: CourseFields;
+  try { v = courseFields(JSON.parse(window.localStorage.getItem(courseKey(c)) ?? "{}") as Partial<Saved>); } catch { v = courseFields({}); }
+  parts.set(c, v);
+  return v;
+}
 
 function read(): Saved {
   if (typeof window === "undefined") return initialSaved;
-  if (cache) return cache;
-  try {
-    const raw = window.localStorage.getItem(KEY);
-    cache = raw ? { ...initialSaved, ...(JSON.parse(raw) as Partial<Saved>) } : initialSaved;
-  } catch {
-    cache = initialSaved;
-  }
-  return cache;
+  const c = activeCourseId();
+  if (c === DEFAULT_COURSE) return readMain();
+  const hit = merged.get(c);
+  if (hit) return hit;
+  const s = { ...readMain(), ...readPart(c) };
+  merged.set(c, s);
+  return s;
+}
+
+function writeMain(next: Saved) {
+  main = next;
+  merged.clear();
+  try { window.localStorage.setItem(KEY, JSON.stringify(next)); } catch { /* private mode: keep in memory */ }
+  mainListeners.forEach((l) => l());
+}
+
+function writePart(c: CourseId, part: CourseFields) {
+  parts.set(c, part);
+  merged.delete(c);
+  try { window.localStorage.setItem(courseKey(c), JSON.stringify(part)); } catch { /* private mode: keep in memory */ }
+  courseListeners.get(c)?.forEach((l) => l());
 }
 
 function write(next: Saved, touch = true) {
-  cache = touch ? { ...next, updatedAt: Date.now() } : next;
-  try { window.localStorage.setItem(KEY, JSON.stringify(cache)); } catch { /* private mode: keep in memory */ }
+  const s = touch ? { ...next, updatedAt: Date.now() } : next;
+  const c = activeCourseId();
+  if (c === DEFAULT_COURSE) {
+    writeMain(s);
+  } else {
+    // This course's part on its own; the rest to the main document, which keeps the default course's part as it was.
+    const m = readMain();
+    writePart(c, courseFields(s));
+    writeMain({ ...s, ...courseFields(m) });
+  }
   listeners.forEach((l) => l());
 }
 
 function subscribe(cb: () => void) {
   listeners.add(cb);
-  const onStorage = (e: StorageEvent) => { if (e.key === KEY) { cache = null; cb(); } };
+  const offCourse = onCourseChange(cb);
+  const onStorage = (e: StorageEvent) => { if (e.key?.startsWith(KEY)) { main = null; parts.clear(); merged.clear(); cb(); } };
   window.addEventListener("storage", onStorage);
-  return () => { listeners.delete(cb); window.removeEventListener("storage", onStorage); };
+  return () => { listeners.delete(cb); offCourse(); window.removeEventListener("storage", onStorage); };
 }
 
-/** For ProgressSync: the whole saved state, and a way to replace it with the account's copy. */
-export const getSaved = read;
-export function replaceSaved(next: Saved) { write({ ...initialSaved, ...next }, false); }
-export const onSavedChange = (cb: () => void) => { listeners.add(cb); return () => { listeners.delete(cb); }; };
+/** For ProgressSync: the main document (learner and default course), and a way to replace it with the account's copy. */
+export const getSaved = () => (typeof window === "undefined" ? initialSaved : readMain());
+export function replaceSaved(next: Saved) { writeMain({ ...initialSaved, ...next }); listeners.forEach((l) => l()); }
+export const onSavedChange = (cb: () => void) => { mainListeners.add(cb); return () => { mainListeners.delete(cb); }; };
+
+/** For learner sync: each other course's part of the progress (see learnerAreas). */
+export const courseProgress = COURSES.filter((c) => c.meta.id !== DEFAULT_COURSE).map(({ meta: { id } }) => ({
+  ns: progressArea(id),
+  get: () => readPart(id) as unknown,
+  set: (d: unknown) => { writePart(id, courseFields((d ?? {}) as Partial<Saved>)); listeners.forEach((l) => l()); },
+  clear: () => { writePart(id, courseFields({})); listeners.forEach((l) => l()); },
+  subscribe: (cb: () => void) => {
+    const s = courseListeners.get(id) ?? new Set<() => void>();
+    courseListeners.set(id, s);
+    s.add(cb);
+    return () => { s.delete(cb); };
+  },
+}));
 
 /* ---------- actions ---------- */
 
@@ -313,10 +392,18 @@ export function resetProgress() {
 
 /** Clear everything on this device (used on sign-out). */
 export function clearDevice() {
-  write(initialSaved, false);
+  writeMain(initialSaved);
+  for (const c of COURSES) if (c.meta.id !== DEFAULT_COURSE) writePart(c.meta.id, courseFields({}));
+  listeners.forEach((l) => l());
 }
 
 /* ---------- reading ---------- */
+
+/** The current course's units, as written (before the learner's progress is applied). */
+export const courseUnits = () => getCourse(activeCourseId()).units;
+
+/** The progress of the current course, with the learner's streak and settings (outside React). */
+export const getCurrentSaved = () => read();
 
 export type DayDot = { letter: string; ok: boolean; today: boolean };
 
@@ -330,9 +417,9 @@ export function useToday(): string | null {
   return useSyncExternalStore(subscribeClock, todayStr, () => null);
 }
 
-/** Lessons finished in total, across units (for the guest limit). */
+/** Lessons finished in total in the current course, across units (for the guest limit). */
 export function lessonsFinished(s: Saved) {
-  return baseUnits.reduce((n, u) => n + (s.unitsDone.includes(u.id) ? u.lessons.length : Math.min(u.lessons.length, s.lessonsDone[u.id] ?? 0)), 0);
+  return courseUnits().reduce((n, u) => n + (s.unitsDone.includes(u.id) ? u.lessons.length : Math.min(u.lessons.length, s.lessonsDone[u.id] ?? 0)), 0);
 }
 
 /** Cards due on `today`, weakest first. */
@@ -347,6 +434,7 @@ export function dueCards(s: Saved, today: string | null): Card[] {
 export function useCourse() {
   const s = useSaved();
   const today = useToday();
+  const baseUnits = courseUnits();
   const firstOpen = baseUnits.find((u) => !s.unitsDone.includes(u.id))?.id;
   const units: Unit[] = baseUnits.map((u) => {
     const done = s.unitsDone.includes(u.id);
