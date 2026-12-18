@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { Buddy } from "@/components/buddy/Buddy";
+import { Cast } from "@/components/buddy/Cast";
 import { pageClass } from "@/components/layout/AppNav";
 import { Button } from "@/components/ui/Button";
 import { authClient } from "@/lib/auth-client";
@@ -71,7 +71,7 @@ export function AuthScreen({ mode, google = false }: { mode: "sign-up" | "sign-i
     <main className={cx(pageClass, "grid min-h-dvh place-items-center py-10")}>
       <section className={cx(panel, "w-full max-w-[440px]")}>
         <Link href="/" className="mx-auto mb-2 flex w-fit items-center gap-1.5">
-          <Buddy kind="maya" blink={false} className="w-12" />
+          <Cast kind="maya" mood="talk" className="w-12" />
           <span className="font-display text-2xl text-accent-ink">Talkly</span>
         </Link>
         <h1 className="text-center font-display text-3xl">{up ? "Create your free account" : "Welcome back"}</h1>

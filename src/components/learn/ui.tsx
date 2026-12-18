@@ -83,7 +83,7 @@ function Sidebar({ current }: { current: NavKey }) {
   return (
     <aside aria-label="Main" className="sticky top-0 hidden h-dvh shrink-0 flex-col border-r border-line px-4 py-6 lg:flex" style={{ width: 240 }}>
       <Link href="/course" className="mb-6 flex items-center gap-1.5 whitespace-nowrap px-2">
-        <Buddy kind="maya" blink={false} className="w-10" />
+        <Cast kind="maya" mood="talk" className="w-10" />
         <span className="font-display text-2xl text-accent-ink">Talkly</span>
       </Link>
       <nav className="grid gap-1.5">
@@ -105,7 +105,7 @@ function AccountCard() {
   if (pending || signedIn) return null;
   return (
     <Link href="/sign-up" className="mt-auto flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
-      <Buddy kind="sunny" mood="talk" className="w-12 shrink-0" />
+      <Cast kind="sunny" mood="talk" className="w-12 shrink-0" />
       <span className="text-[14px]"><span className="block">Learning as a guest</span><span className="text-accent-ink">Create a free account</span></span>
     </Link>
   );
@@ -118,7 +118,7 @@ function PhoneTop() {
   return (
     <header className={cx(pageClass, "flex items-center justify-between gap-2 pt-[calc(var(--safe-top)+0.75rem)]")}>
       <Link href="/course" className="flex items-center gap-1 whitespace-nowrap">
-        <Buddy kind="maya" blink={false} className="w-10" />
+        <Cast kind="maya" mood="talk" className="w-10" />
         <span className="hidden font-display text-2xl text-accent-ink min-[430px]:inline">Talkly</span>
       </Link>
       <div className="flex min-w-0 items-center gap-2">

@@ -1,6 +1,6 @@
 "use client";
 
-import { Buddy } from "@/components/buddy/Buddy";
+import { Cast } from "@/components/buddy/Cast";
 import { cardClasses } from "@/components/ui/Card";
 import { Icon } from "@/components/ui/Icon";
 import { useLocale } from "@/hooks/useLocale";
@@ -44,7 +44,7 @@ export function CheckIn({ mood, onMood, className }: { mood: Mood; onMood: (m: M
                   <Icon name="check" size={14} strokeWidth={3} />
                 </span>
               )}
-              <Buddy kind={m.kind} mood={m.face} className="w-[76px]" />
+              <Cast kind={m.kind} mood={m.face} className="w-[76px]" />
               {moodText(t, m.id).label}
             </button>
           );

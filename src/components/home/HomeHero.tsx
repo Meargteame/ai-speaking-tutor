@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Buddy } from "@/components/buddy/Buddy";
+import { Cast } from "@/components/buddy/Cast";
 import { Sparkle, SPARKLE_GOLD, SPARKLE_VIOLET } from "@/components/buddy/Sparkle";
 import { SpeechBubble } from "@/components/buddy/SpeechBubble";
 import { buttonClasses } from "@/components/ui/Button";
@@ -11,7 +11,7 @@ import type { Mood } from "./moods";
 
 /**
  * The welcome: a big greeting on the left, the Buddy family on a hill on the
- * right (Maya, dressed for today's job interview, waves and talks). Today's
+ * right (still 3D pictures; Maya talks). Today's
  * session is spelled out as facts (topic, level, speed) and the speed follows
  * the feelings check-in below.
  */
@@ -55,7 +55,7 @@ export function HomeHero({ mood }: { mood?: Mood }) {
 
 function FamilyScene() {
   return (
-    <div className="relative order-first h-[262px] sm:h-[360px] lg:order-none lg:h-auto lg:min-h-[520px]">
+    <div className="relative order-first h-[300px] sm:h-[420px] lg:order-none lg:h-auto lg:min-h-[520px]">
       {/* soft light behind the family, and two hills to stand on */}
       <div
         aria-hidden="true"
@@ -78,16 +78,14 @@ function FamilyScene() {
       <Sparkle color={SPARKLE_VIOLET} className="absolute top-[46%] right-[4%] w-3.5 animate-twinkle [animation-delay:0.4s]" />
 
       {/* back row */}
-      <Buddy kind="momo" mood="calm" className="absolute bottom-[31%] left-[61%] w-[15%] animate-float [animation-delay:1.2s]" />
+      <Cast kind="momo" mood="listen" className="absolute bottom-[31%] left-[64%] w-[20%] animate-float [animation-delay:1.2s]" />
       {/* front row */}
-      <Buddy kind="pip" mood="smile" className="absolute bottom-[7%] left-[4%] w-[25%]" />
-      <Buddy kind="sunny" mood="grin" pose="cheer" className="absolute right-[4%] bottom-[6%] w-[24%]" />
-      <Buddy
+      <Cast kind="pip" mood="happy" className="absolute bottom-[7%] left-[4%] w-[26%]" />
+      <Cast kind="sunny" mood="cheer" className="absolute right-[3%] bottom-[6%] w-[26%]" />
+      <Cast
         kind="maya"
         mood="talk"
-        pose="wave"
-        prop="bowtie"
-        className="absolute bottom-[9%] left-1/2 w-[40%] -translate-x-1/2 animate-float sm:w-[44%]"
+        className="absolute bottom-[9%] left-1/2 w-[36%] max-w-[250px] -translate-x-1/2 animate-float lg:w-[44%] lg:max-w-none"
       />
 
       <SpeechBubble

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Buddy } from "@/components/buddy/Buddy";
+import { Cast } from "@/components/buddy/Cast";
 import { Icon } from "@/components/ui/Icon";
 import { useLocale } from "@/hooks/useLocale";
 import { cx } from "@/lib/cx";
@@ -23,7 +23,7 @@ export function FlowHeader({ back, step, total }: { back?: string; step?: number
         </Link>
       )}
       <span className="flex min-w-0 flex-1 items-center gap-1.5">
-        <Buddy kind="maya" blink={false} className="w-10 shrink-0" />
+        <Cast kind="maya" mood="talk" className="w-10 shrink-0" />
         <span className={cx("truncate font-display text-xl font-extrabold tracking-tight text-accent-ink sm:text-2xl", !!back && !!step && "max-sm:sr-only")}>
           {t.app.name}
         </span>

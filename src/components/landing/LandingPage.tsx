@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
-import { Buddy } from "@/components/buddy/Buddy";
+import { Cast } from "@/components/buddy/Cast";
 import { buttonClasses } from "@/components/ui/Button";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
@@ -109,7 +109,7 @@ function TopBar() {
           )}
         >
           <Link href="/" className="flex items-center gap-2 rounded-full pr-2">
-            <Buddy kind="maya" blink={false} className="w-9" />
+            <Cast kind="maya" mood="talk" className="w-9" />
             <span className="text-[17px] font-semibold tracking-[-0.02em] whitespace-nowrap">{t.app.name}</span>
           </Link>
 
@@ -321,7 +321,7 @@ function ProductBand() {
     <section className={wrap}>
       <div className={cx(band, "grid items-center gap-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]")} style={{ background: "var(--tint-yellow)" }}>
         <div>
-          <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="w-28" />
+          <Cast kind="maya" mood="cheer" className="w-32" />
           <h2 className="mt-4 text-[clamp(2.2rem,4vw,3.4rem)] leading-[1.02] font-display font-extrabold tracking-[-0.01em]">Every talk ends with a report card</h2>
           <p className="mt-3 max-w-[28rem] text-[17px] text-ink-muted">Your score, what went well, and the fixes worth your time. Short, kind and never scary.</p>
           <Link href="/report" className={cx(buttonClasses("primary", "lg"), "mt-7")}>See a sample report</Link>
@@ -377,7 +377,7 @@ function Cta() {
     <section className={wrap}>
       <div className={cx(band, "bg-[var(--tint-pink)] text-center")}>
         <span aria-hidden="true" className="halftone-corner" />
-        <Buddy kind="maya" mood="talk" pose="wave" className="relative mx-auto w-32" />
+        <Cast kind="maya" mood="talk" className="relative mx-auto w-32" />
         <h2 className="relative mt-4 text-[clamp(2.4rem,4.4vw,3.75rem)] leading-[1.05] font-display font-bold tracking-[-0.01em]">Start speaking today</h2>
         <p className="relative mt-2 text-[18px] text-ink-muted">{prices.freeMinutesPerDay} free minutes are waiting. It takes two minutes to set up.</p>
         <Link href="/onboarding" className={cx(buttonClasses("primary", "xl"), "relative mt-7")}>
@@ -433,7 +433,7 @@ function Footer() {
 
         <div className="relative flex flex-col items-center px-6 pt-12 pb-10 text-center md:pt-16">
           <div className="flex items-center justify-center gap-3 md:gap-5">
-            <Buddy kind="maya" blink={false} className="w-14 shrink-0 md:w-24" />
+            <Cast kind="maya" mood="talk" className="w-14 shrink-0 md:w-24" />
             <p className="text-[clamp(2.5rem,8vw,6.5rem)] leading-none font-medium tracking-[-0.04em] text-[#5230d2]">{t.app.name}</p>
           </div>
           <p className="mt-4 text-[15px] text-ink-muted">Calm speaking practice for adults learning English.</p>
