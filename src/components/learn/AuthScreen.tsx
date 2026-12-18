@@ -107,6 +107,11 @@ export function AuthScreen({ mode, google = false }: { mode: "sign-up" | "sign-i
           {up ? "Already have an account? " : "New here? "}
           <Link href={other} className="font-bold text-accent-ink" onClick={(e) => { e.preventDefault(); router.push(other + window.location.search); }}>{up ? "Sign in" : "Create one"}</Link>
         </p>
+        {up && (
+          <p className="mt-3 text-center text-sm text-ink-muted">
+            By creating an account you agree to the <Link href="/terms" className="underline hover:text-ink">terms</Link> and <Link href="/privacy" className="underline hover:text-ink">privacy policy</Link>.
+          </p>
+        )}
       </section>
     </main>
   );

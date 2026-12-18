@@ -27,3 +27,6 @@ export const resetStories = () => write({});
 export function useStories(): Store { return useSyncExternalStore((cb) => { subs.add(cb); return () => { subs.delete(cb); }; }, () => (typeof window === "undefined" ? EMPTY : read()), () => EMPTY); }
 /** Understood = most of the questions right. */
 export const understood = (s?: StoryStat) => !!s && s.best >= 67;
+
+/** For syncing with the account (see learnerSync). */
+export const syncable = { ns: "stories", get: () => read() as unknown, set: (d: unknown) => write(d as Store), clear: () => write({}), subscribe: (cb: () => void) => { subs.add(cb); return () => { subs.delete(cb); }; } };

@@ -59,3 +59,6 @@ export const weak = (w?: WordStat) => !!w && w.tries > w.right;
 export function useSounds(): Store {
   return useSyncExternalStore((cb) => { subs.add(cb); return () => { subs.delete(cb); }; }, () => (typeof window === "undefined" ? EMPTY : read()), () => EMPTY);
 }
+
+/** For syncing with the account (see learnerSync). */
+export const syncable = { ns: "sounds", get: () => read() as unknown, set: (d: unknown) => write(d as Store), clear: () => write(fresh()), subscribe: (cb: () => void) => { subs.add(cb); return () => { subs.delete(cb); }; } };

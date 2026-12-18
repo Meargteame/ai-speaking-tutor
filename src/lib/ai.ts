@@ -1,9 +1,22 @@
-import Anthropic from "@anthropic-ai/sdk";
+import { ChatAnthropic } from "@langchain/anthropic";
+import { ChatGoogleGenerativeAI } from "@langchain/google-genai";
+import { JsonOutputParser, StringOutputParser } from "@langchain/core/output_parsers";
+import { toJsonSchema } from "@langchain/core/utils/json_schema";
+import { transformJSONSchema } from "@anthropic-ai/sdk/lib/transform-json-schema";
+import type { LLMResult } from "@langchain/core/outputs";
+import type { z } from "zod";
+import { logCall } from "@/lib/aiLog";
+import { loadSettings, settings } from "@/lib/settings";
 
 /*
- * One place for every AI call. Claude is the default; Gemini is the backup, and
- * either can be first (AI_PROVIDER=gemini). A provider is used only if its key
- * is set, and if it fails (bad key, no credit, busy) the other one is tried.
+ * One place for every AI call, built on LangChain.
+ * - Every call returns a typed object that matches a zod schema (structured
+ *   output), so routes never parse free text.
+ * - Production: Claude goes first, Gemini is the backup (AI_PROVIDER=gemini swaps them).
+ * - Development: the cheapest Gemini model only, so testing never bills Claude.
+ *   AI_PROVIDER=claude (or =gemini) in .env.local turns the normal pair back on.
+ *   A provider is used only if its key is set; if it fails (bad key, no credit,
+ *   busy, broken output) the other one is tried.
  * Keys stay on the server and are never logged.
  */
 export type AiKind = "not-configured" | "busy" | "refused" | "failed";
@@ -11,67 +24,131 @@ export class AiError extends Error {
   constructor(public kind: AiKind, message?: string) { super(message ?? kind); }
 }
 
-let claude: Anthropic | null = null;
+type Provider = "claude" | "gemini";
+const geminiKey = () => process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || "";
+const isDev = () => process.env.NODE_ENV !== "production";
+const CLAUDE_MODEL = () => process.env.CLAUDE_MODEL || "claude-opus-5-5";
+/** Development uses Gemini 3.1 Flash Lite, the model the team chose for dev. If Google retires it, set GEMINI_MODEL. */
+const GEMINI_MODEL = () => process.env.GEMINI_MODEL || (isDev() ? "gemini-3.1-flash-lite" : "gemini-3.5-flash");
 
-async function askClaude(system: string, user: string, maxTokens: number): Promise<string> {
-  try {
-    claude ??= new Anthropic();
-    const r = await claude.beta.messages.create({
-      model: "claude-opus-5-5",
-      max_tokens: maxTokens,
-      output_config: { effort: "low" },
-      betas: ["server-side-fallback-2026-07-01"],
-      fallbacks: "default",
-      system,
-      messages: [{ role: "user", content: user }],
-    });
-    if (r.stop_reason === "refusal") throw new AiError("refused");
-    return r.content.flatMap((b) => (b.type === "text" ? [b.text] : [])).join("").trim();
-  } catch (e) {
-    if (e instanceof AiError) throw e;
-    if (e instanceof Anthropic.CredentialsError || e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError) throw new AiError("not-configured", "anthropic credential rejected");
-    if (e instanceof Anthropic.RateLimitError) throw new AiError("busy", "anthropic rate limited");
-    throw new AiError("failed", `anthropic: ${e instanceof Anthropic.APIError ? e.status : "error"}`);
-  }
+/** Which providers to try, in order, given the keys that are set. */
+export function aiPlan() {
+  const have: Record<Provider, boolean> = { claude: !!process.env.ANTHROPIC_API_KEY, gemini: !!geminiKey() };
+  const pref = settings().aiProvider; // "auto" unless set in the console or AI_PROVIDER
+  const wanted: Provider[] = pref === "gemini" ? ["gemini", "claude"] : pref === "claude" ? ["claude", "gemini"] : isDev() ? ["gemini"] : ["claude", "gemini"];
+  return { order: wanted.filter((p) => have[p]), dev: isDev(), claudeModel: CLAUDE_MODEL(), geminiModel: GEMINI_MODEL(), have };
 }
 
-async function askGemini(system: string, user: string, maxTokens: number): Promise<string> {
-  const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
-  let res: Response;
-  try {
-    res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
-      method: "POST",
-      headers: { "content-type": "application/json", "x-goog-api-key": process.env.GEMINI_API_KEY ?? "" },
-      body: JSON.stringify({
-        systemInstruction: { parts: [{ text: system }] },
-        contents: [{ role: "user", parts: [{ text: user }] }],
-        generationConfig: { maxOutputTokens: Math.max(maxTokens, 2000), responseMimeType: "application/json", temperature: 0.6 },
-      }),
-    });
-  } catch { throw new AiError("failed", "gemini unreachable"); }
-  if (res.status === 401 || res.status === 402 || res.status === 403) throw new AiError("not-configured", `gemini ${res.status}`);
-  if (res.status === 429) throw new AiError("busy", "gemini rate limited");
-  if (!res.ok) throw new AiError("failed", `gemini ${res.status}`);
-  const j = (await res.json()) as { promptFeedback?: { blockReason?: string }; candidates?: { content?: { parts?: { text?: string }[] } }[] };
-  if (j.promptFeedback?.blockReason) throw new AiError("refused");
-  return (j.candidates?.[0]?.content?.parts ?? []).map((p) => p.text ?? "").join("").trim();
+/** `fast`: no thinking (Claude), for simple yes/no checks where speed matters most. */
+/** How hard Claude thinks. Live features stay on "low"; offline jobs such as drafting content can ask for more. */
+type Effort = "low" | "medium" | "high";
+
+function model(p: Provider, maxTokens: number, name = modelName(p), fast = false, effort: Effort = "low") {
+  return p === "claude"
+    ? new ChatAnthropic({ model: name, maxTokens, maxRetries: 1, outputConfig: { effort }, ...(fast ? { thinking: { type: "disabled" as const } } : {}) })
+    : new ChatGoogleGenerativeAI({ model: name, apiKey: geminiKey(), maxOutputTokens: Math.max(maxTokens, 2000), maxRetries: 1, temperature: 0.6 });
 }
 
-/** Ask the model for text (our prompts ask for a single JSON object). Throws AiError. */
-export async function ask(system: string, user: string, maxTokens = 1500): Promise<string> {
-  const have = { claude: !!process.env.ANTHROPIC_API_KEY, gemini: !!process.env.GEMINI_API_KEY };
-  const order = (process.env.AI_PROVIDER === "gemini" ? ["gemini", "claude"] : ["claude", "gemini"]).filter((p) => have[p as "claude" | "gemini"]);
+const modelName = (p: Provider) => (p === "claude" ? CLAUDE_MODEL() : GEMINI_MODEL());
+
+/** Counts tokens and time for one provider attempt, then writes it to the AI call log. */
+function meter(feature: string, p: Provider, name = modelName(p)) {
+  const start = Date.now();
+  const tokens = { in: 0, out: 0 };
+  const callbacks = [{
+    handleLLMEnd(out: LLMResult) {
+      for (const g of out.generations.flat()) {
+        const u = (g as { message?: { usage_metadata?: { input_tokens?: number; output_tokens?: number } } }).message?.usage_metadata;
+        if (u) { tokens.in += u.input_tokens ?? 0; tokens.out += u.output_tokens ?? 0; }
+      }
+    },
+  }];
+  const done = (ok: boolean, error?: AiError) =>
+    logCall({ feature, provider: p, model: name, inputTokens: tokens.in, outputTokens: tokens.out, ms: Date.now() - start, ok, error: error ? `${error.kind}: ${error.message}` : undefined });
+  return { callbacks, done };
+}
+
+/** Map any provider error onto the four kinds the routes understand. */
+function classify(e: unknown): AiError {
+  if (e instanceof AiError) return e;
+  const err = e as { status?: number; lc_error_code?: string; message?: string; name?: string };
+  const status = err.status ?? 0;
+  const msg = String(err.message ?? "");
+  if (status === 401 || status === 402 || status === 403 || status === 404 || err.lc_error_code === "MODEL_AUTHENTICATION") return new AiError("not-configured", `status ${status || err.lc_error_code}`);
+  if (status === 429 || err.lc_error_code === "MODEL_RATE_LIMIT") return new AiError("busy", "rate limited");
+  if (/refus|SAFETY|blocked/i.test(msg)) return new AiError("refused");
+  return new AiError("failed", `${err.name ?? "error"}${msg ? `: ${msg.slice(0, 200)}` : ""}`);
+}
+
+/**
+ * Ask for a structured answer. The model must return an object matching `schema`.
+ * Throws AiError (not-configured / busy / refused / failed).
+ * `claude` pins one feature to a specific Claude model, tried first even in
+ * development (e.g. Haiku for fast speaking checks), with the usual plan as fallback.
+ */
+export async function generate<S extends z.ZodType>(schema: S, system: string, user: string, opts: { name: string; maxTokens?: number; claude?: string; fast?: boolean; effort?: Effort }): Promise<z.infer<S>> {
+  await loadSettings();
+  const plan = aiPlan();
+  const order: Provider[] = opts.claude && plan.have.claude ? ["claude", ...plan.order.filter((p) => p !== "claude")] : plan.order;
   if (order.length === 0) throw new AiError("not-configured", "no AI key set");
   let first: AiError | null = null;
   for (const p of order) {
+    const name = p === "claude" && opts.claude ? opts.claude : modelName(p);
+    const m = meter(opts.name, p, name);
     try {
-      const text = p === "claude" ? await askClaude(system, user, maxTokens) : await askGemini(system, user, maxTokens);
-      if (text) return text;
-      first ??= new AiError("failed", `${p} returned nothing`);
+      const runnable = model(p, opts.maxTokens ?? 1500, name, opts.fast, opts.effort).withStructuredOutput(schema, { name: opts.name, ...(p === "claude" ? { method: "jsonSchema" as const } : {}) });
+      const out = await runnable.invoke([["system", system], ["user", user]], { callbacks: m.callbacks });
+      const parsed = schema.safeParse(out);
+      if (parsed.success) { m.done(true); return parsed.data as z.infer<S>; }
+      throw new AiError("failed", `${p} returned the wrong shape`);
     } catch (e) {
-      const err = e instanceof AiError ? e : new AiError("failed");
+      const err = classify(e);
+      m.done(false, err);
       if (err.kind === "refused") throw err; // a refusal isn't a provider problem
-      console.error(`ai: ${p} failed (${err.message})`);
+      console.error(`ai: ${p} failed on ${opts.name} (${err.kind}: ${err.message})`);
+      first ??= err;
+    }
+  }
+  throw first ?? new AiError("failed");
+}
+
+/**
+ * Like generate, but yields the answer as it is written: partial objects first,
+ * then the validated whole one. Falls back to the next provider only if the
+ * first failed before sending anything (once text is on screen we can't switch).
+ */
+export async function* streamGenerate<S extends z.ZodType>(schema: S, system: string, user: string, opts: { name: string; maxTokens?: number }): AsyncGenerator<{ partial: Partial<z.infer<S>> } | { final: z.infer<S> }> {
+  await loadSettings();
+  const { order } = aiPlan();
+  if (order.length === 0) throw new AiError("not-configured", "no AI key set");
+  let first: AiError | null = null;
+  for (const p of order) {
+    let sent = false;
+    const m = meter(opts.name, p);
+    try {
+      // Structured output only hands back the finished object, so stream the raw JSON
+      // text instead and parse it as it grows. Claude is held to the schema natively;
+      // Gemini gets JSON mode plus the schema in the prompt. Either way it's checked at the end.
+      const json = toJsonSchema(schema) as Record<string, unknown>;
+      const max = opts.maxTokens ?? 1500;
+      const runnable = p === "claude"
+        ? new ChatAnthropic({ model: CLAUDE_MODEL(), maxTokens: max, maxRetries: 1, outputConfig: { effort: "low", format: { type: "json_schema", schema: transformJSONSchema(json) } } }).pipe(new StringOutputParser()).pipe(new JsonOutputParser())
+        : new ChatGoogleGenerativeAI({ model: GEMINI_MODEL(), apiKey: geminiKey(), maxOutputTokens: Math.max(max, 2000), maxRetries: 1, temperature: 0.6, json: true }).pipe(new StringOutputParser()).pipe(new JsonOutputParser());
+      const sys = p === "claude" ? system : `${system}\n\nReply with ONE JSON object only, matching this JSON schema:\n${JSON.stringify(json)}`;
+      let last: unknown = null;
+      for await (const chunk of await runnable.stream([["system", sys], ["user", user]], { callbacks: m.callbacks })) {
+        last = chunk;
+        sent = true;
+        yield { partial: chunk as Partial<z.infer<S>> };
+      }
+      const parsed = schema.safeParse(last);
+      if (parsed.success) { m.done(true); yield { final: parsed.data as z.infer<S> }; return; }
+      throw new AiError("failed", `${p} returned the wrong shape`);
+    } catch (e) {
+      const err = classify(e);
+      m.done(false, err);
+      if (err.kind === "refused" || sent) throw err;
+      console.error(`ai: ${p} failed on ${opts.name} (${err.kind}: ${err.message})`);
       first ??= err;
     }
   }

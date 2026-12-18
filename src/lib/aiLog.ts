@@ -1,0 +1,43 @@
+import { settings } from "@/lib/settings";
+import { pool } from "@/lib/db";
+
+/*
+ * Cost and error log for AI calls (table "aiCall", db/ai_log.sql).
+ * Never blocks or breaks a request: if the table is missing or the DB is down,
+ * the row is dropped (and a warning printed once).
+ */
+
+/** US dollars per million tokens. Claude from Anthropic's price list; Gemini set in the console Settings or .env.local. */
+const PRICES: Record<string, { in: number; out: number }> = {
+  "claude-opus-5-5": { in: 4, out: 20 },
+  "claude-sonnet-5-5": { in: 2, out: 10 },
+  "claude-haiku-5-5": { in: 0.1, out: 0.5 },
+};
+
+export function priceOf(model: string): { in: number; out: number } | null {
+  if (PRICES[model]) return PRICES[model];
+  if (model.startsWith("gemini")) {
+    const { geminiPriceIn: i, geminiPriceOut: o } = settings();
+    return i != null && o != null ? { in: i, out: o } : null;
+  }
+  return null;
+}
+
+export function costOf(model: string, inputTokens: number, outputTokens: number): number | null {
+  const p = priceOf(model);
+  return p ? (inputTokens * p.in + outputTokens * p.out) / 1_000_000 : null;
+}
+
+export type CallRow = { feature: string; provider: string; model: string; inputTokens: number; outputTokens: number; ms: number; ok: boolean; error?: string };
+
+let warned = false;
+export function logCall(r: CallRow) {
+  if (process.env.AI_LOG_DEBUG) console.log("aiLog", JSON.stringify({ ...r, costUsd: costOf(r.model, r.inputTokens, r.outputTokens) }));
+  if (!process.env.DATABASE_URL) return;
+  pool.query(
+    'insert into "aiCall" ("feature","provider","model","inputTokens","outputTokens","ms","ok","error","costUsd") values ($1,$2,$3,$4,$5,$6,$7,$8,$9)',
+    [r.feature, r.provider, r.model, r.inputTokens, r.outputTokens, Math.round(r.ms), r.ok, r.error?.slice(0, 200) ?? null, costOf(r.model, r.inputTokens, r.outputTokens)],
+  ).catch((e: unknown) => {
+    if (!warned) { warned = true; console.warn(`aiLog: not recording AI calls (${(e as Error).message}). Run db/ai_log.sql.`); }
+  });
+}

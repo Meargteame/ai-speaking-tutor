@@ -30,3 +30,6 @@ export const toggleStar = (en: string) => write(read().map((x) => (x.en === en ?
 export const removeEntry = (en: string) => write(read().filter((x) => x.en !== en));
 export const clearHistory = () => write(read().filter((x) => x.star));
 export function useEntries(): Entry[] { return useSyncExternalStore((cb) => { subs.add(cb); return () => { subs.delete(cb); }; }, () => (typeof window === "undefined" ? EMPTY : read()), () => EMPTY); }
+
+/** For syncing with the account (see learnerSync). */
+export const syncable = { ns: "translations", get: () => read() as unknown, set: (d: unknown) => write(d as Entry[]), clear: () => write([]), subscribe: (cb: () => void) => { subs.add(cb); return () => { subs.delete(cb); }; } };

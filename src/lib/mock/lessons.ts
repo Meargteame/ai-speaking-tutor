@@ -97,6 +97,9 @@ const defs: Record<number, Def[]> = {
   ],
 };
 
+/** How many lessons and questions a unit really has (0 when it has none), for the content check. */
+export const contentCounts = (unitId: number) => ({ lessons: defs[unitId]?.length ?? 0, asks: asks[unitId]?.length ?? 0 });
+
 /** Every phrase in a unit, for the checkpoint and the unit's practice. */
 export function unitPhrases(unitId: number): Phrase[] {
   const seen = new Set<string>();
@@ -104,7 +107,7 @@ export function unitPhrases(unitId: number): Phrase[] {
 }
 
 /** Phrases with a picture in public/words, for the "Which one of these is…?" exercise. */
-const pictures: Record<string, string> = {
+export const pictures: Record<string, string> = {
   "Buenos días": "buenos-dias", "Buenas tardes": "buenas-tardes", "Buenas noches": "buenas-noches",
   "Un café": "cafe", "Un té": "te", "Un agua": "agua",
   "Un bocadillo": "bocadillo", "Una ensalada": "ensalada", "Una tortilla": "tortilla",

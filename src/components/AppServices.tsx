@@ -3,6 +3,8 @@
 import { useEffect, useRef } from "react";
 import { useAccount } from "@/lib/account";
 import "@/lib/install"; // starts listening for the browser's install prompt as early as possible
+import { clearLearner, startLearnerSync } from "@/lib/learnerSync";
+import { useAutoReview } from "@/lib/reviewEngine";
 import { clearDevice, getSaved, onSavedChange, replaceSaved, useCourse, type Saved } from "@/lib/progressStore";
 import { units } from "@/lib/mock/course";
 import { checkReminder, reportActivity, showDueBadge, turnOffReminders } from "@/lib/reminders";
@@ -16,6 +18,8 @@ const OWNER_KEY = "talkly-progress-owner";
  * - Signing in on a new device: the account's progress is loaded.
  * - Signing out: this device's copy is cleared, and its daily reminder turned off.
  * - Offline: progress is saved on this device and sent when the connection returns.
+ * - The other practice areas (sounds, stories, talk, checkpoints...) sync the same
+ *   way through learnerSync, and new review cards are suggested (useAutoReview).
  * Also keeps the app ready offline (useOfflineReady) and the daily reminder
  * up to date (useReminderUpkeep). Renders nothing.
  */
@@ -23,12 +27,16 @@ export function AppServices() {
   const { user, pending } = useAccount();
   const uid = user?.id ?? null;
   const synced = useRef<string | null>(null);
+  /** The running learner-data sync and whose it is (outlives effect re-runs for the same account). */
+  const learner = useRef<{ uid: string; off: () => void } | null>(null);
+  useAutoReview();
 
   useEffect(() => {
     if (pending) return;
     const owner = localStorage.getItem(OWNER_KEY);
+    if (learner.current && learner.current.uid !== uid) { learner.current.off(); learner.current = null; }
     if (!uid) {
-      if (owner) { localStorage.removeItem(OWNER_KEY); clearDevice(); void turnOffReminders(); }
+      if (owner) { localStorage.removeItem(OWNER_KEY); clearDevice(); clearLearner(); void turnOffReminders(); }
       synced.current = null;
       return;
     }
@@ -47,13 +55,19 @@ export function AppServices() {
         if (stop || !res?.ok) return; // offline: progress stays on this device until we reconnect
         const { data } = (await res.json()) as { data: Saved | null };
         const local = getSaved();
-        const mine = localStorage.getItem(OWNER_KEY) === uid;
+        const prevOwner = localStorage.getItem(OWNER_KEY);
+        const mine = prevOwner === uid;
         if (!data) {
-          if (mine || !localStorage.getItem(OWNER_KEY)) await push(); else clearDevice();
+          if (mine || !prevOwner) await push(); else clearDevice();
         } else if (mine && local.updatedAt > (data.updatedAt ?? 0)) {
           await push();
         } else {
           replaceSaved(data);
+        }
+        if (!learner.current) {
+          const offLearner = await startLearnerSync(mine, prevOwner).catch(() => () => {});
+          if (stop) { offLearner(); return; }
+          learner.current = { uid, off: offLearner };
         }
         localStorage.setItem(OWNER_KEY, uid);
         synced.current = uid;

@@ -19,7 +19,8 @@ import { clearSessions, commonFixes, saveSession, useSessions } from "@/lib/talk
 import { AppPage, AudioButtons, Banner, panel } from "./ui";
 
 type Fix = { youSaid: string; tryInstead: string; en: string; why: string };
-type Msg = { who: "lucia" | "you"; es: string; en?: string; fix?: Fix | null };
+type Msg = { who: "lucia" | "you"; es: string; en?: string; fix?: Fix | null; live?: boolean };
+type Done = { reply: { es: string; en: string }; correction?: Fix | null; facts?: string[]; goalsMet?: string[] };
 type Gate = "ok" | "sign-in" | "premium" | "down";
 
 const topics: { id: string; label: string; blurb: string; icon: ClayIconName; tint: string }[] = [
@@ -97,19 +98,50 @@ export function FreeTalkScreen() {
     try {
       const res = await fetch("/api/talk", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ history: history.map((m) => ({ who: m.who, es: m.es })), said, facts: getFacts(), topic: t, scenario: sc?.id, done: doneGoals }),
+        body: JSON.stringify({ history: history.map((m) => ({ who: m.who, es: m.es })), said, facts: getFacts(), topic: t, scenario: sc?.id, done: doneGoals, stream: true }),
       });
       if (res.status === 401) { setGate("sign-in"); setTopic(null); return; }
       if (res.status === 402) { setGate("premium"); setTopic(null); return; }
       if (res.status === 503) { setGate("down"); setTopic(null); return; }
-      const r = (await res.json()) as { reply?: { es: string; en: string }; correction?: Fix | null; facts?: string[]; goalsMet?: string[] };
-      if (!res.ok || !r.reply) { setNote("Lucía lost the line for a moment. Say that again."); return; }
+      if (res.status === 429) { const j = (await res.json()) as { message?: string }; setNote(j.message ?? "Lucía needs a short break. Try again in a minute."); return; }
+      // The reply streams in as NDJSON: show Lucía's words as they are written.
+      let r: Done | null = null;
+      if (res.ok && res.body) {
+        const reader = res.body.getReader();
+        const dec = new TextDecoder();
+        let buf = "";
+        for (;;) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buf += dec.decode(value, { stream: true });
+          let nl: number;
+          while ((nl = buf.indexOf("\n")) >= 0) {
+            const line = buf.slice(0, nl).trim();
+            buf = buf.slice(nl + 1);
+            if (!line) continue;
+            const ev = JSON.parse(line) as { t: "es"; es: string } | ({ t: "done" } & Done) | { t: "error"; error: string };
+            if (ev.t === "es") {
+              setMsgs((m) => (m.at(-1)?.live ? [...m.slice(0, -1), { ...m.at(-1)!, es: ev.es }] : [...m, { who: "lucia", es: ev.es, live: true }]));
+            } else if (ev.t === "done") {
+              r = ev;
+            } else if (ev.error === "busy") {
+              setNote("Lucía needs a short break. Try again in a minute.");
+            }
+          }
+        }
+      }
+      if (!r) {
+        setMsgs((m) => (m.at(-1)?.live ? m.slice(0, -1) : m));
+        setNote((n) => n ?? "Lucía lost the line for a moment. Say that again.");
+        return;
+      }
       if (r.facts?.length) addFacts(r.facts);
-      if (r.goalsMet?.length) setGoals((g) => [...new Set([...g, ...r.goalsMet!])]);
+      if (r.goalsMet?.length) { const met = r.goalsMet; setGoals((g) => [...new Set([...g, ...met])]); }
       setMsgs((m) => {
         const next = [...m];
+        if (next.at(-1)?.live) next.pop();
         if (r.correction && next.length && next[next.length - 1].who === "you") next[next.length - 1] = { ...next[next.length - 1], fix: r.correction };
-        return [...next, { who: "lucia", es: r.reply!.es, en: r.reply!.en }];
+        return [...next, { who: "lucia", es: r!.reply.es, en: r!.reply.en }];
       });
       speak(r.reply.es, true);
     } catch {
@@ -286,7 +318,7 @@ export function FreeTalkScreen() {
             </div>
             <ol className="grid flex-1 content-start gap-3" aria-live="polite">
               {msgs.map((m, i) => <Bubble key={i} m={m} showEn={showEn} />)}
-              {busy && <li className="text-ink-muted">Lucía is typing…</li>}
+              {busy && !msgs.at(-1)?.live && <li className="text-ink-muted">Lucía is typing…</li>}
             </ol>
             <div ref={end} />
             {note && <p role="status" className="mt-3 rounded-xl bg-warning-soft px-4 py-2.5">{note}</p>}

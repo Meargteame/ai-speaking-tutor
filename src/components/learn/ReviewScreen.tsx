@@ -7,7 +7,7 @@ import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { intervalLabels } from "@/lib/mock/course";
-import { dueCards, finishReview, reviewCard, useSaved, useToday, type Card } from "@/lib/progressStore";
+import { dueCards, finishReview, removeCard, reviewCard, useSaved, useToday, type Card } from "@/lib/progressStore";
 import { listenMessage, scoreSpeech, useCanListen, useListen } from "@/lib/listen";
 import { usePracticeClock } from "@/lib/practiceClock";
 import { useOnline } from "@/lib/online";
@@ -82,7 +82,7 @@ export function ReviewScreen() {
             )}
           </section>
         ) : !finished && p ? (
-          <ReviewCard key={p.es + i} p={p} show={show} onShow={() => setShow(true)} onRate={rate} />
+          <ReviewCard key={p.es + i} p={p} show={show} onShow={() => setShow(true)} onRate={rate} onRemove={() => { removeCard(p.es); setShow(false); setI(i + 1); }} />
         ) : (
           <section className={cx(panel, "text-center")}>
             <Buddy kind="maya" mood="grin" pose="cheer" className="mx-auto w-28" />
@@ -122,7 +122,9 @@ export function ReviewScreen() {
 }
 
 /** One card: see the English, say or recall the Spanish, then rate it (or let the mic rate it). */
-function ReviewCard({ p, show, onShow, onRate }: { p: Card; show: boolean; onShow: () => void; onRate: (ok: boolean) => void }) {
+const FROM: Record<string, string> = { fix: "From free talk", star: "Starred translation", sound: "Sound clinic", story: "From a story", manual: "You added this" };
+
+function ReviewCard({ p, show, onShow, onRate, onRemove }: { p: Card; show: boolean; onShow: () => void; onRate: (ok: boolean) => void; onRemove: () => void }) {
   const canListen = useCanListen();
   const { listen, stop, listening, checking } = useListen();
   const { paused } = useSpeakingPause();
@@ -142,8 +144,10 @@ function ReviewCard({ p, show, onShow, onRate }: { p: Card; show: boolean; onSho
   return (
     <section className={cx(panel, "text-center")}>
       <div className="flex flex-wrap justify-center gap-2">
-        {p.stage === 0 ? <Chip tone="warn">Missed last time</Chip> : <Chip>Learned</Chip>}
+        {p.stage === 0 && p.misses > 0 ? <Chip tone="warn">Missed last time</Chip> : p.stage === 0 ? <Chip tone="blue">New</Chip> : <Chip>Learned</Chip>}
+        {p.source && FROM[p.source] && <Chip>{FROM[p.source]}</Chip>}
       </div>
+      {p.why && <p className="mt-2 text-sm text-ink-muted">{p.why}</p>}
       <p className="mt-6 text-ink-muted">How do you say…</p>
       <p className="mt-1 font-display text-4xl text-balance">{p.en}</p>
       <div className="mt-6 min-h-24" aria-live="polite">
@@ -177,6 +181,7 @@ function ReviewCard({ p, show, onShow, onRate }: { p: Card; show: boolean; onSho
       </div>
       {!show && mic && <div className="mt-2"><CantSpeakButton disabled={listening || checking} /></div>}
       {!show && (paused || !online) && <SpeakingPaused className="mx-auto mt-4 max-w-md" note="Say it in your head, then check the answer." />}
+      {p.source && p.source !== "lesson" && <button type="button" onClick={onRemove} className="mt-4 text-sm text-ink-muted underline hover:text-ink">Remove from review</button>}
     </section>
   );
 }
