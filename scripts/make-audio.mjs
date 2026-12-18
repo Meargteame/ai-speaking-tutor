@@ -6,9 +6,11 @@
  *   npm run audio -- --dry       list what would be recorded, with time and cost
  *   npm run audio -- --sample    record a handful of clips to listen to first
  *   npm run audio                record everything that is missing (safe to re-run)
+ *   npm run audio -- --course fr --dry    the same for another course (Spanish by default)
  *
  * Needs GOOGLE_API_KEY (or GEMINI_API_KEY) in .env. Writes MP3s to
- * public/audio/es/ and the list the app plays from to src/lib/audio/clips.json.
+ * public/audio/<course>/ and the list the app plays from to
+ * src/lib/audio/clips.json (Spanish) or clips.<course>.json.
  * Anything without a recording (translator results, the learner's own name)
  * is still read by the browser's voice.
  */
@@ -22,17 +24,19 @@ import { Mp3Encoder } from "@breezystack/lamejs";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const load = (p) => import(pathToFileURL(join(root, p)).href);
 // Run with tsx (npm run audio), which reads the TypeScript course files and their @/ imports.
-const { getCourse, speakerOf } = await load("src/lib/course/index.ts");
-const { units, lessonContent, lessonPractice, guideFor, checkpointFor } = getCourse("es");
+const { getDraftCourse, isCourseId, DEFAULT_COURSE, speakerOf } = await load("src/lib/course/index.ts");
 const { clipKey } = await load("src/lib/audioKey.ts");
 
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(`--${name}`);
+const courseId = args.includes("--course") ? args[args.indexOf("--course") + 1] : DEFAULT_COURSE;
+if (!isCourseId(courseId)) { console.error(`Unknown course “${courseId}”.`); process.exit(1); }
+const { meta, units, lessonContent, lessonPractice, guideFor, checkpointFor } = getDraftCourse(courseId);
 
 const MODEL = "gemini-3.8-flash-tts";
 const KBPS = 48;
-const OUT_DIR = join(root, "public", "audio", "es");
-const MANIFEST = join(root, "src", "lib", "audio", "clips.json");
+const OUT_DIR = join(root, "public", "audio", courseId);
+const MANIFEST = join(root, "src", "lib", "audio", courseId === DEFAULT_COURSE ? "clips.json" : `clips.${courseId}.json`);
 // How to say it. Sent beside the text, never in it: this model reads everything in the text aloud.
 const styled = (how, slowly) => ({
   normal: `${how}, clear, at a relaxed natural pace`,
@@ -108,7 +112,7 @@ const totalSeconds = jobs.reduce((n, j) => n + secondsOf(j), 0);
 const missing = jobs.filter((j) => !existsSync(pathOf(j.file)));
 // 25 audio tokens a second at $18 per million: Google's 2027 price. It is half that until the end of 2026.
 const usd = (s) => `$${((s * 25 * 18) / 1e6).toFixed(2)}`;
-console.log(`${want.size} lines → ${jobs.length} clips (${jobs.filter((j) => j.speed === "slow").length} slow), about ${Math.round(totalSeconds / 60)} min of audio, ~${Math.round((totalSeconds * KBPS) / 8 / 1024)} MB as MP3.`);
+console.log(`${meta.language}: ${want.size} lines → ${jobs.length} clips (${jobs.filter((j) => j.speed === "slow").length} slow), about ${Math.round(totalSeconds / 60)} min of audio, ~${Math.round((totalSeconds * KBPS) / 8 / 1024)} MB as MP3.`);
 console.log(`Missing: ${missing.length} clips, at most about ${usd(missing.reduce((n, j) => n + secondsOf(j), 0))} to record.`);
 if (flag("dry")) {
   for (const [who, c] of Object.entries(CAST)) console.log(`  ${who} (${c.voice}): ${jobs.filter((j) => j.who === who).length} clips`);
@@ -159,7 +163,7 @@ async function tts(key, { who, text, speed }) {
         contents: [{ parts: [{ text, speech_metadata: { style: CAST[who].style[speed] } }] }],
         generationConfig: {
           responseModalities: ["AUDIO"],
-          speechConfig: { languageCode: "es-ES", voiceConfig: { prebuiltVoiceConfig: { voiceName: CAST[who].voice } } },
+          speechConfig: { languageCode: meta.locale, voiceConfig: { prebuiltVoiceConfig: { voiceName: CAST[who].voice } } },
         },
       }),
     }).catch(() => null);
@@ -224,7 +228,8 @@ if (!key) {
 }
 mkdirSync(OUT_DIR, { recursive: true });
 
-const SAMPLE = ["Hola", "¿Cómo te llamas?", "Perdone, ¿dónde está el hotel?", "Gire a la derecha"]; // in Maya's voice
+// A few lines to hear in Maya's voice first: each course's first phrases.
+const SAMPLE = [...new Set(units.slice(0, 3).flatMap((u) => lessonContent(u.id, 0).phrases.slice(0, 2).map((p) => p.es.trim())))].slice(0, 4);
 const perVoice = Object.keys(CAST).filter((who) => who !== "maya").flatMap((who) => {
   const own = jobs.filter((j) => j.who === who && j.text.length > 12);
   return [own.find((j) => j.speed === "normal"), own.find((j) => j.speed === "slow")];
@@ -245,7 +250,7 @@ async function worker() {
       if (seconds > secondsOf(j) * 3 + 1.5) throw new Stop(`The ${j.speed} clip of “${j.text}” is ${seconds.toFixed(1)} seconds long, so it must say more than that.`);
       writeFileSync(pathOf(j.file), mp3(clip, rate));
       done++;
-      if (flag("sample")) console.log(`  ${j.who.padEnd(5)} ${j.speed.padEnd(6)} ${j.text}  →  public/audio/es/${j.file}.mp3`);
+      if (flag("sample")) console.log(`  ${j.who.padEnd(5)} ${j.speed.padEnd(6)} ${j.text}  →  public/audio/${courseId}/${j.file}.mp3`);
       else if (done % 25 === 0) console.log(`  ${done} of ${todo.length} recorded…`);
     } catch (e) {
       if (e instanceof Stop) { stopped = e; return; }

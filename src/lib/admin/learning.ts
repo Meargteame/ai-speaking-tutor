@@ -1,8 +1,11 @@
 import { pool } from "@/lib/db";
+import { DEFAULT_COURSE, getCourse, type CourseId } from "@/lib/course";
+import { areaFor, COURSE_AREAS, progressArea } from "@/lib/learnerAreas";
 import { summarizeLearning, type LearnerData, type LearningStats } from "./learningStats";
 
 /*
- * Loads every signed-in learner's synced data and summarises it, plus retention
+ * Loads every signed-in learner's synced data for one course and summarises
+ * it, plus retention (account-wide: practice days are shared by all courses)
  * (do people come back?) from sign-up dates and practice days.
  * Practice days are the learner's local dates and sign-ups are UTC, so a day
  * either side can shift for learners far from UTC.
@@ -16,13 +19,15 @@ const PRACTICE = `
 export type Retention = { label: string; eligible: number; returned: number }[];
 export type Cohort = { week: string; size: number; weeks: (number | null)[] };
 
-export async function getLearning(days: number): Promise<{ stats: LearningStats; retention: Retention; cohorts: Cohort[] }> {
+export async function getLearning(days: number, courseId: CourseId = DEFAULT_COURSE): Promise<{ stats: LearningStats; retention: Retention; cohorts: Cohort[] }> {
   const n = Math.floor(days);
+  // Spanish progress is the "progress" table; another course's is an area that holds just that course's fields.
+  const names = [...COURSE_AREAS.map((a) => areaFor(a, courseId)), ...(courseId === DEFAULT_COURSE ? [] : [progressArea(courseId)])];
   const [users, areas, ret, coh] = await Promise.all([
     pool.query<{ id: string; data: LearnerData["saved"]; premium: boolean }>(`select u."id", p."data",
         exists (select 1 from "entitlement" e where e."userId" = u."id" and (e."until" is null or e."until" > now())) as premium
       from "user" u left join "progress" p on p."userId" = u."id"`),
-    pool.query<{ userId: string; namespace: string; data: unknown }>(`select "userId", "namespace", "data" from "learnerData" where "namespace" in ('checkpoints', 'stories', 'sounds', 'talk')`),
+    pool.query<{ userId: string; namespace: string; data: unknown }>(`select "userId", "namespace", "data" from "learnerData" where "namespace" = any($1)`, [names]),
     pool.query<{ d1e: number; d1r: number; d7e: number; d7r: number; d30e: number; d30r: number }>(`with a as (${PRACTICE}),
       u as (select "id", "createdAt"::date as joined from "user" where "createdAt" >= current_date - ${n} - 60)
       select
@@ -44,15 +49,22 @@ export async function getLearning(days: number): Promise<{ stats: LearningStats;
   const byUser = new Map<string, Record<string, unknown>>();
   for (const r of areas.rows) byUser.set(r.userId, { ...(byUser.get(r.userId) ?? {}), [r.namespace]: r.data });
   const obj = <T,>(v: unknown): T | undefined => (v && typeof v === "object" && !Array.isArray(v) ? (v as T) : undefined);
-  const learners: LearnerData[] = users.rows.map((u) => {
+  const other = courseId !== DEFAULT_COURSE;
+  // Another course counts only the learners who have started it; Spanish counts everyone, as before.
+  const learners: LearnerData[] = users.rows.filter((u) => !other || byUser.has(u.id)).map((u) => {
     const a = byUser.get(u.id) ?? {};
+    const area = (base: string) => a[areaFor(base, courseId)];
+    const main = obj<NonNullable<LearnerData["saved"]>>(u.data);
+    // The course's own fields (units, lessons, cards…) from its area, over the account-wide ones (days, streak…).
+    const part = other ? { unitsDone: [], lessonsDone: {}, cards: {}, ...obj<NonNullable<LearnerData["saved"]>>(a[progressArea(courseId)]) } : {};
+    const talk = area("talk");
     return {
-      saved: obj(u.data) ?? null,
+      saved: other ? { ...main, ...part } : main ?? null,
       premium: u.premium,
-      checkpoints: obj(a.checkpoints),
-      stories: obj(a.stories),
-      sounds: obj(a.sounds),
-      talk: Array.isArray(a.talk) ? (a.talk as LearnerData["talk"]) : undefined,
+      checkpoints: obj(area("checkpoints")),
+      stories: obj(area("stories")),
+      sounds: obj(area("sounds")),
+      talk: Array.isArray(talk) ? (talk as LearnerData["talk"]) : undefined,
     };
   });
 
@@ -72,5 +84,5 @@ export async function getLearning(days: number): Promise<{ stats: LearningStats;
     cohorts.set(row.week, c);
   }
 
-  return { stats: summarizeLearning(learners), retention, cohorts: [...cohorts.values()] };
+  return { stats: summarizeLearning(learners, getCourse(courseId)), retention, cohorts: [...cohorts.values()] };
 }

@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Downloads } from "@/components/admin/Downloads";
-import { RangePicker } from "@/components/admin/AdminNav";
-import { rangeOf, requireAdmin } from "@/lib/admin/access";
-import { DEFAULT_COURSE, getCourse } from "@/lib/course";
+import { CoursePicker, RangePicker } from "@/components/admin/AdminNav";
+import { courseOf, rangeOf, requireAdmin } from "@/lib/admin/access";
+import { COURSES, getCourse } from "@/lib/course";
 import { getLearning } from "@/lib/admin/learning";
 import type { Step } from "@/lib/admin/learningStats";
 import { cx } from "@/lib/cx";
 
 export const metadata: Metadata = { title: "Learning quality" };
 
-type Props = { searchParams: Promise<{ range?: string | string[] }> };
+type Props = { searchParams: Promise<{ range?: string | string[]; course?: string | string[] }> };
 
 export default function LearningPage({ searchParams }: Props) {
   return (
@@ -20,8 +20,6 @@ export default function LearningPage({ searchParams }: Props) {
   );
 }
 
-/** For lang="": the stats here cover the default course for now. */
-const lang = getCourse(DEFAULT_COURSE).meta.htmlLang;
 const panel = "rounded-2xl border-2 border-line bg-surface p-5";
 const th = "px-3 py-2 text-left text-sm font-bold text-ink-muted whitespace-nowrap";
 const td = "px-3 py-2 tabular-nums whitespace-nowrap";
@@ -49,10 +47,13 @@ function Steps({ steps, of, label }: { steps: Step[]; of: number; label: string 
 
 async function Learning({ searchParams }: Props) {
   await requireAdmin();
-  const range = await rangeOf((await searchParams).range);
+  const sp = await searchParams;
+  const range = await rangeOf(sp.range);
+  const course = courseOf(sp.course);
+  const { htmlLang: lang, language } = getCourse(course).meta;
   let data;
   try {
-    data = await getLearning(range);
+    data = await getLearning(range, course);
   } catch (e) {
     return <p className="rounded-2xl bg-warning-soft p-4">Couldn’t load learning data ({(e as Error).message}).</p>;
   }
@@ -65,10 +66,11 @@ async function Learning({ searchParams }: Props) {
       <header className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="font-display text-3xl">Learning quality</h1>
-          <p className="mt-1 text-ink-muted">Is Talkly working? Built from {stats.learners.toLocaleString("en-US")} signed-in learners’ synced progress. Cohorts cover sign-ups from the last {range} days, and retention the last {range + 60} (so a return after 30–59 days can be measured). Everything else is all-time.</p>
+          <p className="mt-1 text-ink-muted">Is Talkly working? Built from {stats.learners.toLocaleString("en-US")} signed-in learners’ synced progress{COURSES.length > 1 ? ` in ${language}` : ""}. Retention and cohorts count practice in any course. Cohorts cover sign-ups from the last {range} days, and retention the last {range + 60} (so a return after 30–59 days can be measured). Everything else is all-time.</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <Downloads items={[{ kind: "checkpoints", label: "Checkpoints CSV", days: range }, { kind: "cohorts", label: "Cohorts CSV", days: range }]} />
+          <Downloads items={[{ kind: "checkpoints", label: "Checkpoints CSV", days: range, extra: { course } }, { kind: "cohorts", label: "Cohorts CSV", days: range }]} />
+          <CoursePicker value={course} courses={COURSES.map((c) => ({ id: c.meta.id, language: c.meta.language }))} />
           <RangePicker value={range} />
         </div>
       </header>

@@ -2,14 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { Downloads } from "@/components/admin/Downloads";
-import { RangePicker } from "@/components/admin/AdminNav";
-import { rangeOf, requireAdmin } from "@/lib/admin/access";
+import { CoursePicker, RangePicker } from "@/components/admin/AdminNav";
+import { courseOf, rangeOf, requireAdmin } from "@/lib/admin/access";
+import { COURSES, DEFAULT_COURSE, getCourse } from "@/lib/course";
 import { PAGE_SIZE, SORTS, listLearners, sortOf, type Sort } from "@/lib/admin/learners";
 import { cx } from "@/lib/cx";
 
 export const metadata: Metadata = { title: "Learners" };
 
-type Search = { range?: string | string[]; q?: string | string[]; sort?: string | string[]; page?: string | string[]; deleted?: string | string[] };
+type Search = { range?: string | string[]; course?: string | string[]; q?: string | string[]; sort?: string | string[]; page?: string | string[]; deleted?: string | string[] };
 type Props = { searchParams: Promise<Search> };
 
 export default function LearnersPage({ searchParams }: Props) {
@@ -34,11 +35,15 @@ async function Learners({ searchParams }: Props) {
   await requireAdmin();
   const sp = await searchParams;
   const range = await rangeOf(sp.range);
+  const course = courseOf(sp.course);
+  const { language } = getCourse(course).meta;
+  const several = COURSES.length > 1;
   const q = one(sp.q);
   const sort = sortOf(one(sp.sort));
   const page = Math.max(1, Number(one(sp.page)) || 1);
   const link = (over: Partial<{ q: string; sort: Sort; page: number }>) => {
     const p = new URLSearchParams({ range: String(range) });
+    if (course !== DEFAULT_COURSE) p.set("course", course);
     const nq = over.q ?? q, ns = over.sort ?? sort, np = over.page ?? 1;
     if (nq) p.set("q", nq);
     if (ns !== "active") p.set("sort", ns);
@@ -48,7 +53,7 @@ async function Learners({ searchParams }: Props) {
 
   let data;
   try {
-    data = await listLearners({ q, sort, page, days: range });
+    data = await listLearners({ q, sort, page, days: range, course });
   } catch (e) {
     return <p className="rounded-2xl bg-warning-soft p-4">Couldn’t load learners ({(e as Error).message}).</p>;
   }
@@ -63,7 +68,8 @@ async function Learners({ searchParams }: Props) {
           <p className="mt-1 text-ink-muted">{total.toLocaleString("en-US")} {q ? "matching" : "signed-up"} learners. Guests who never signed in aren’t listed. AI calls are for the last {range} days.</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
-          <Downloads items={[{ kind: "learners", label: q ? "CSV (these results)" : "CSV", days: range, extra: { ...(q ? { q } : {}), sort } }]} />
+          <Downloads items={[{ kind: "learners", label: q ? "CSV (these results)" : "CSV", days: range, extra: { ...(q ? { q } : {}), sort, course } }]} />
+          <CoursePicker value={course} courses={COURSES.map((c) => ({ id: c.meta.id, language: c.meta.language }))} />
           <RangePicker value={range} />
         </div>
       </header>
@@ -90,20 +96,21 @@ async function Learners({ searchParams }: Props) {
         <table className="w-full">
           <thead>
             <tr className="border-b-2 border-line">
-              <th className={th}>Learner</th><th className={th}>Joined</th><th className={th}>Last practised</th><th className={th}>Lessons</th><th className={th}>Units passed</th>
+              <th className={th}>Learner</th><th className={th}>Joined</th><th className={th}>Last practised</th>{several && <th className={th}>Studying</th>}<th className={th}>{several ? `${language} lessons` : "Lessons"}</th><th className={th}>Units passed</th>
               <th className={th}>Minutes</th><th className={th}>Best streak</th><th className={th}>AI calls</th><th className={th}>Plan</th>
             </tr>
           </thead>
           <tbody>
-            {rows.length === 0 && <tr><td className={td} colSpan={9}>{q ? `No learners match “${q}”.` : "No learners yet."}</td></tr>}
+            {rows.length === 0 && <tr><td className={td} colSpan={several ? 10 : 9}>{q ? `No learners match “${q}”.` : "No learners yet."}</td></tr>}
             {rows.map((r) => (
               <tr key={r.id} className="border-b border-line last:border-0 hover:bg-surface-2">
                 <td className="px-3 py-2.5">
-                  <Link href={`/admin/learners/${encodeURIComponent(r.id)}?range=${range}`} className="font-bold hover:underline">{r.name || "(no name)"}</Link>
+                  <Link href={`/admin/learners/${encodeURIComponent(r.id)}?range=${range}${course !== DEFAULT_COURSE ? `&course=${course}` : ""}`} className="font-bold hover:underline">{r.name || "(no name)"}</Link>
                   <p className="text-sm text-ink-muted">{r.email}</p>
                 </td>
                 <td className={td}>{date(r.joined)}</td>
                 <td className={td}>{daysAgo(r.lastActive)}</td>
+                {several && <td className={td}>{getCourse(r.studying).meta.language}</td>}
                 <td className={td}>{r.lessons}</td>
                 <td className={td}>{r.units}</td>
                 <td className={td}>{Math.round(r.minutes).toLocaleString("en-US")}</td>

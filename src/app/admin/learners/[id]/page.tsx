@@ -2,18 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { RangePicker } from "@/components/admin/AdminNav";
+import { CoursePicker, RangePicker } from "@/components/admin/AdminNav";
 import { BarChart, Kpi } from "@/components/admin/Charts";
 import { LearnerActions } from "@/components/admin/LearnerActions";
-import { rangeOf, requireAdmin } from "@/lib/admin/access";
+import { courseOf, rangeOf, requireAdmin } from "@/lib/admin/access";
 import { getLearner } from "@/lib/admin/learners";
 import { lessonsFinished, type SkillId } from "@/lib/engine/learner";
-import { DEFAULT_COURSE, getCourse } from "@/lib/course";
+import { COURSES, DEFAULT_COURSE, getCourse } from "@/lib/course";
 import { cx } from "@/lib/cx";
 
 export const metadata: Metadata = { title: "Learner" };
 
-type Props = { params: Promise<{ id: string }>; searchParams: Promise<{ range?: string | string[] }> };
+type Props = { params: Promise<{ id: string }>; searchParams: Promise<{ range?: string | string[]; course?: string | string[] }> };
 
 export default function LearnerPage(props: Props) {
   return (
@@ -37,9 +37,10 @@ async function Learner({ params, searchParams }: Props) {
   const me = await requireAdmin();
   const [{ id }, sp] = await Promise.all([params, searchParams]);
   const range = await rangeOf(sp.range);
+  const course = courseOf(sp.course);
   let l;
   try {
-    l = await getLearner(decodeURIComponent(id), range);
+    l = await getLearner(decodeURIComponent(id), range, course);
   } catch (e) {
     return <p className="rounded-2xl bg-warning-soft p-4">Couldn’t load this learner ({(e as Error).message}).</p>;
   }
@@ -59,7 +60,7 @@ async function Learner({ params, searchParams }: Props) {
 
   return (
     <>
-      <Link href={`/admin/learners?range=${range}`} className="text-sm text-ink-muted underline hover:text-ink">← All learners</Link>
+      <Link href={`/admin/learners?range=${range}${course !== DEFAULT_COURSE ? `&course=${course}` : ""}`} className="text-sm text-ink-muted underline hover:text-ink">← All learners</Link>
       <header className="mt-3 flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="flex flex-wrap items-center gap-3 font-display text-3xl">
@@ -71,12 +72,15 @@ async function Learner({ params, searchParams }: Props) {
             {premium && ` · Premium since ${date(premium.since)}${premium.until ? `, until ${date(premium.until)}` : ""}`}
           </p>
         </div>
-        <RangePicker value={range} />
+        <div className="flex flex-wrap items-center gap-2">
+          <CoursePicker value={course} courses={COURSES.map((c) => ({ id: c.meta.id, language: c.meta.language }))} />
+          <RangePicker value={range} />
+        </div>
       </header>
 
       <section aria-label="Progress" className="mt-6 grid grid-cols-2 gap-4 lg:grid-cols-3 xl:grid-cols-6">
         <Kpi label="Level" value={null} text={model.level.label} hint={`${Math.round(model.level.fraction * 100)}% of A1`} />
-        <Kpi label="Lessons finished" value={lessonsFinished(saved, getCourse(DEFAULT_COURSE).units)} hint={`${saved.unitsDone?.length ?? 0} unit checkpoints passed`} />
+        <Kpi label="Lessons finished" value={lessonsFinished(saved, getCourse(course).units)} hint={`${saved.unitsDone?.length ?? 0} unit checkpoints passed`} />
         <Kpi label="Minutes practised" value={saved.minutesSpoken ?? 0} format="min" hint={`Goal ${saved.dailyGoal ?? 10} min a day`} />
         <Kpi label="Streak" value={saved.streak ?? 0} hint={`Best ever ${saved.longest ?? 0} days`} />
         <Kpi label="Phrases in review" value={cards.length} hint={`${cards.filter((c) => c.stage >= 2).length} well known`} />

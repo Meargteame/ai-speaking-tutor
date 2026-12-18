@@ -1,5 +1,7 @@
 "use server";
 
+import { COURSES, DEFAULT_COURSE } from "@/lib/course";
+import { areaFor, COURSE_AREAS, progressArea } from "@/lib/learnerAreas";
 import { revalidatePath } from "next/cache";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
@@ -18,12 +20,19 @@ import { deleteAccountData } from "@/lib/accountData";
 export type ActionState = { ok: boolean; message: string } | null;
 
 /** Empty values for each synced area, so a reset wins over older copies on the learner's devices. */
-const EMPTY_AREAS: Record<string, unknown> = {
+const EMPTY_COURSE_AREA: Record<(typeof COURSE_AREAS)[number], unknown> = {
   sounds: { words: {}, sessions: 0, ear: {}, passed: {}, daily: {}, diagnosed: false },
   stories: {},
   checkpoints: {},
   talk: [],
   translations: [],
+};
+/** Every course's areas (and another course's progress, which "{}" empties), plus what the tutor remembers. */
+const EMPTY_AREAS: Record<string, unknown> = {
+  ...Object.fromEntries(COURSES.flatMap(({ meta: { id } }) => [
+    ...COURSE_AREAS.map((a) => [areaFor(a, id), EMPTY_COURSE_AREA[a]] as const),
+    ...(id === DEFAULT_COURSE ? [] : [[progressArea(id), {}] as const]),
+  ])),
   memory: [],
 };
 
