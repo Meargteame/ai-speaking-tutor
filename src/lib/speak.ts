@@ -1,9 +1,7 @@
 import type { BuddyKind } from "@/components/buddy/Buddy";
-import recordedEs from "@/lib/audio/clips.json";
-import recordedFr from "@/lib/audio/clips.fr.json";
 import { clipKey } from "@/lib/audioKey";
 import { getCourse, type CourseId } from "@/lib/course";
-import { activeCourseId } from "@/lib/courseStore";
+import { activeCourseId, onCourseChange } from "@/lib/courseStore";
 
 /*
  * The characters' voices. Course phrases play from recordings made once with
@@ -14,13 +12,32 @@ import { activeCourseId } from "@/lib/courseStore";
  *
  * Each course has its own recordings (clips.json for Spanish, clips.<id>.json
  * for the others, in public/audio/<id>/), and speaks in its own language.
+ * Only the learner's course's list is downloaded, when the app starts or the
+ * course changes; until it arrives, lines play in the browser's voice.
  */
 
 type Lines = Record<string, (string | null)[]>;
 /** `clips` is Maya's voice, `cast` the others'. */
 type Clips = { voice: string | null; clips: Lines; cast?: Partial<Record<BuddyKind, Lines>>; units: Record<string, string[]> };
-const manifests: Record<CourseId, Clips> = { es: recordedEs as Clips, fr: recordedFr as Clips };
-const manifestOf = (c: CourseId) => manifests[c];
+const sources: Record<CourseId, () => Promise<{ default: unknown }>> = {
+  es: () => import("@/lib/audio/clips.json"),
+  fr: () => import("@/lib/audio/clips.fr.json"),
+};
+const NONE: Clips = { voice: null, clips: {}, units: {} };
+const manifests: Partial<Record<CourseId, Clips>> = {};
+const loading: Partial<Record<CourseId, Promise<Clips>>> = {};
+/** A course's list of recordings, downloaded once. */
+function loadManifest(c: CourseId): Promise<Clips> {
+  return (loading[c] ??= sources[c]().then(
+    (m) => (manifests[c] = m.default as Clips),
+    () => { delete loading[c]; return NONE; }, // offline or a failed download: try again next time
+  ));
+}
+const manifestOf = (c: CourseId) => manifests[c] ?? (void loadManifest(c), NONE);
+if (typeof window !== "undefined") {
+  void loadManifest(activeCourseId());
+  onCourseChange(() => void loadManifest(activeCourseId()));
+}
 const audioDir = (c: CourseId) => `/audio/${c}/`;
 /** Keeps the characters apart in the browser's voice too. */
 const PITCH: Record<BuddyKind, number> = { maya: 1, pip: 0.7, sunny: 1.4, momo: 1.15 };
@@ -39,9 +56,9 @@ function clipFor(text: string, slow: boolean, who: BuddyKind): { file: string; r
 }
 
 /** Paths of every recording a unit of the current course uses, to keep that unit ready offline. */
-export function unitAudio(unitId: number): string[] {
+export async function unitAudio(unitId: number): Promise<string[]> {
   const c = activeCourseId();
-  return (manifestOf(c).units[String(unitId)] ?? []).map((f) => `${audioDir(c)}${f}.mp3`);
+  return ((await loadManifest(c)).units[String(unitId)] ?? []).map((f) => `${audioDir(c)}${f}.mp3`);
 }
 
 let player: HTMLAudioElement | null = null;

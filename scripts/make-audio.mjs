@@ -8,7 +8,7 @@
  *   npm run audio                record everything that is missing (safe to re-run)
  *   npm run audio -- --course fr --dry    the same for another course (Spanish by default)
  *
- * Needs GOOGLE_API_KEY (or GEMINI_API_KEY) in .env. Writes MP3s to
+ * Needs GOOGLE_API_KEY (or GEMINI_API_KEY) in .env.local. Writes MP3s to
  * public/audio/<course>/ and the list the app plays from to
  * src/lib/audio/clips.json (Spanish) or clips.<course>.json.
  * Anything without a recording (translator results, the learner's own name)

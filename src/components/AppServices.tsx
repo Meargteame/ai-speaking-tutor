@@ -7,7 +7,7 @@ import { clearLearner, startLearnerSync } from "@/lib/learnerSync";
 import { useAutoReview } from "@/lib/reviewEngine";
 import { clearDevice, getSaved, onSavedChange, replaceSaved, useCourse, type Saved } from "@/lib/progressStore";
 import { COURSES } from "@/lib/course";
-import { CourseReady } from "@/lib/courseStore";
+import { CourseReady, useCourseId } from "@/lib/courseStore";
 import { checkReminder, reportActivity, showDueBadge, turnOffReminders } from "@/lib/reminders";
 import { unitAudio } from "@/lib/speak";
 
@@ -142,6 +142,7 @@ const OFFLINE_PAGES = ["/course", "/lesson", "/review", "/checkpoint", "/progres
  */
 function useOfflineReady() {
   const { current, onboarded, lessonsFinished } = useCourse();
+  const courseId = useCourseId();
   const unit = current?.id ?? null;
   const learning = onboarded || lessonsFinished > 0; // visitors who never start a lesson don't download the course
 
@@ -154,14 +155,15 @@ function useOfflineReady() {
   useEffect(() => {
     if (process.env.NODE_ENV !== "production" || !("serviceWorker" in navigator) || !learning) return;
     let stop = false;
-    void navigator.serviceWorker.ready.then((reg) => {
+    void navigator.serviceWorker.ready.then(async (reg) => {
       if (stop || !navigator.onLine || !reg.active) return;
-      const mark = `${unit ?? "done"}|${new Date().toDateString()}`;
+      const mark = `${courseId}|${unit ?? "done"}|${new Date().toDateString()}`;
       if (localStorage.getItem(SAVED_KEY) === mark) return;
-      const audio = unit === null ? [] : [...unitAudio(unit), ...unitAudio(unit + 1)];
+      const audio = unit === null ? [] : [...(await unitAudio(unit)), ...(await unitAudio(unit + 1))];
+      if (stop || !reg.active) return;
       reg.active.postMessage({ type: "save", pages: OFFLINE_PAGES, audio });
       localStorage.setItem(SAVED_KEY, mark);
     });
     return () => { stop = true; };
-  }, [unit, learning]);
+  }, [unit, learning, courseId]);
 }
