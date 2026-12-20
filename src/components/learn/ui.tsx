@@ -17,7 +17,7 @@ import { pauseSpeaking, useSpeakingPause } from "@/lib/speakingPause";
 import { useOnline } from "@/lib/online";
 import { Button } from "@/components/ui/Button";
 
-export const panel = "rounded-[24px] border-2 border-line bg-surface p-6 shadow-[0_4px_0_var(--color-line)]";
+export const panel = "rounded-[24px] border-2 border-line bg-surface p-6 shadow-[4px_4px_0_var(--color-line)]";
 
 const sideItems: { key?: NavKey; href: string; clay?: ClayIconName; label: string }[] = [
   { key: "learn", href: "/course", clay: "target", label: "Learn" },
@@ -82,8 +82,7 @@ function MoreMenu({ current }: { current: NavKey }) {
 function Sidebar({ current }: { current: NavKey }) {
   return (
     <aside aria-label="Main" className="sticky top-0 hidden h-dvh shrink-0 flex-col border-r border-line px-4 py-6 lg:flex" style={{ width: 240 }}>
-      <Link href="/course" className="mb-6 flex items-center gap-1.5 whitespace-nowrap px-2">
-        <Buddy kind="maya" blink={false} className="w-10" />
+      <Link href="/course" className="mb-6 flex items-center whitespace-nowrap px-2">
         <span className="font-display text-2xl text-accent-ink">Talkly</span>
       </Link>
       <nav className="grid gap-1.5">
@@ -105,7 +104,7 @@ function AccountCard() {
   if (pending || signedIn) return null;
   return (
     <Link href="/sign-up" className="mt-auto flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
-      <Buddy kind="sunny" mood="talk" className="w-12 shrink-0" />
+      <Cast kind="sunny" mood="talk" className="w-12 shrink-0" />
       <span className="text-[14px]"><span className="block">Learning as a guest</span><span className="text-accent-ink">Create a free account</span></span>
     </Link>
   );
@@ -114,11 +113,11 @@ function AccountCard() {
 /** Phone top bar: logo, a streak flame and today's minutes, and your avatar. */
 function PhoneTop() {
   const { today } = useCourse();
-  const pill = "inline-flex h-11 items-center gap-1.5 rounded-2xl border-2 border-line bg-surface pr-3 pl-1.5 font-display text-lg font-extrabold tracking-[0.04em] shadow-[0_3px_0_var(--color-line)]";
+  const pill = "inline-flex h-11 items-center gap-1.5 rounded-2xl border-2 border-line bg-surface pr-3 pl-1.5 font-display text-lg font-extrabold tracking-[0.04em] shadow-[3px_3px_0_var(--color-line)]";
   return (
     <header className={cx(pageClass, "flex items-center justify-between gap-2 pt-[calc(var(--safe-top)+0.75rem)]")}>
       <Link href="/course" className="flex items-center gap-1 whitespace-nowrap">
-        <Buddy kind="maya" blink={false} className="w-10" />
+        <Cast kind="maya" mood="talk" className="w-10" />
         <span className="hidden font-display text-2xl text-accent-ink min-[430px]:inline">Talkly</span>
       </Link>
       <div className="flex min-w-0 items-center gap-2">
@@ -135,7 +134,7 @@ export function Coach({ say, kind = "maya", mood = "talk", tone = "var(--color-s
   return (
     <div className="flex items-end gap-3">
       <Cast kind={kind} mood={mood} className="w-20 shrink-0 sm:w-24" />
-      <div className="relative mb-3 rounded-[22px] border-2 border-line px-5 py-3 font-display text-xl leading-snug text-balance shadow-[0_4px_0_var(--color-line)] sm:text-2xl" style={{ background: tone }}>
+      <div className="relative mb-3 rounded-[22px] border-2 border-line px-5 py-3 font-display text-xl leading-snug text-balance shadow-[4px_4px_0_var(--color-line)] sm:text-2xl" style={{ background: tone }}>
         {say}
         <span aria-hidden="true" className="absolute bottom-4 -left-2.5 size-4 rotate-45 border-b-2 border-l-2 border-line" style={{ background: tone }} />
       </div>
@@ -176,7 +175,7 @@ export function PageTitle({ eyebrow, title, note, action }: { eyebrow?: string; 
 /** A page header with a mascot: a coloured card, a big title and a friendly line. */
 export function Banner({ title, note, kind = "maya", mood = "smile", pose = "wave", action }: { title: string; note?: string; kind?: BuddyKind; mood?: BuddyMood; pose?: "wave" | "cheer" | "rest"; action?: ReactNode }) {
   return (
-    <section className="relative min-h-32 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[0_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-7 py-6 pr-36 sm:pr-48">
+    <section className="relative min-h-32 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[4px_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-7 py-6 pr-36 sm:pr-48">
       <div aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-7 w-32 sm:w-40">
         <Buddy kind={kind} mood={mood} pose={pose} look="flat" className="w-full" />
       </div>
@@ -191,7 +190,7 @@ export function Banner({ title, note, kind = "maya", mood = "smile", pose = "wav
 /** `icons`: just the icons, where space is short. */
 export function AudioButtons({ text, who = "maya", className, icons }: { text: string; who?: BuddyKind; className?: string; icons?: boolean }) {
   const label = icons ? "sr-only" : undefined;
-  const b = "inline-flex h-10 items-center gap-1.5 rounded-xl border-2 border-line bg-surface px-3.5 text-[15px] font-bold text-accent-ink shadow-[0_3px_0_var(--color-line)] transition-[transform,box-shadow] duration-fast hover:bg-primary-soft active:translate-y-[3px] active:shadow-none";
+  const b = "inline-flex h-10 items-center gap-1.5 rounded-xl border-2 border-line bg-surface px-3.5 text-[15px] font-bold text-accent-ink shadow-[3px_3px_0_var(--color-line)] transition-[translate,box-shadow] duration-fast hover:translate-x-[1.5px] hover:translate-y-[1.5px] hover:shadow-[1.5px_1.5px_0_var(--color-line)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none";
   return (
     <span className={cx("inline-flex gap-2", className)}>
       <button type="button" onClick={() => speakAs(who, text)} className={b}>
@@ -242,7 +241,7 @@ export function FlowBar({ exit, title, progress, right }: { exit: string; title:
   return (
     <header className="sticky top-0 z-20 bg-bg/95 backdrop-blur">
       <div className={cx(pageClass, "flex h-16 items-center gap-4")}>
-        <Link href={exit} aria-label="Leave and go back" className="grid size-11 shrink-0 place-items-center rounded-full border-2 border-line bg-surface text-ink-muted shadow-[0_3px_0_var(--color-line)] transition-colors hover:bg-surface-2">
+        <Link href={exit} aria-label="Leave and go back" className="grid size-11 shrink-0 place-items-center rounded-full border-2 border-line bg-surface text-ink-muted shadow-[0_3px_0_var(--color-line)] transition-[translate,box-shadow] duration-fast hover:translate-y-[1.5px] hover:shadow-[0_1.5px_0_var(--color-line)] active:translate-y-[3px] active:shadow-none">
           <Icon name="close" size={20} />
         </Link>
         <p className="hidden shrink-0 font-display text-xl sm:block">{title}</p>

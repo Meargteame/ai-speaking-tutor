@@ -15,10 +15,9 @@ import { format } from "@/lib/i18n/format";
 import { prices } from "@/lib/mock/data";
 
 type PlanId = "monthly" | "yearly";
-const PREMIUM_MINUTES = 60;
 
 /**
- * An honest paywall: the free minutes stay free and are said first, both
+ * An honest paywall: what stays free is said first, both
  * prices show the full amount billed, nothing is preselected towards the
  * bigger charge, and the cancel terms sit under the button at body size.
  */
@@ -43,7 +42,7 @@ export function PaywallScreen() {
   ];
   const chosen = plans.find((x) => x.id === plan)!;
   const rows = [
-    { label: p.rowMinutes, free: String(prices.freeMinutesPerDay), premium: String(PREMIUM_MINUTES) },
+    { label: p.rowPractice, free: p.practiceFree, premium: p.practicePremium },
     { label: p.rowScenarios, free: p.scenariosFree, premium: p.scenariosAll },
     { label: p.rowReports, free: p.reportsFree, premium: p.reportsFull },
   ];

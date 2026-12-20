@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { RangeChooser, SignOut, ThemeChooser } from "@/components/admin/SettingsControls";
+import { RangeChooser, SignOut /* , ThemeChooser: dark mode switched off */ } from "@/components/admin/SettingsControls";
 import { SettingsForm } from "@/components/admin/SettingsForm";
 import { defaultRange, ownerEmails, requireAdmin } from "@/lib/admin/access";
 import { aiPlan } from "@/lib/ai";
@@ -64,9 +64,11 @@ async function Settings() {
       <section className="mt-6 grid gap-4 xl:grid-cols-2">
         <div className={panel}>
           <h2 className="font-display text-xl">Preferences</h2>
+          {/* Dark mode is switched off for now.
           <Row label="Theme" hint="Saved on this browser. “System” follows your device’s light or dark setting. The app uses the same choice.">
             <ThemeChooser />
           </Row>
+          */}
           <Row label="Default time range" hint="What every page shows until you pick another range.">
             <RangeChooser value={range} />
           </Row>

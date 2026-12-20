@@ -1,0 +1,482 @@
+{
+  "id": 8,
+  "topic": "Work and studies",
+  "unit": {
+    "title": "Work and studies",
+    "goal": "Say what you do and where, give your contact details, and describe your working day",
+    "example": "Soy profesora. Trabajo de lunes a viernes.",
+    "canDo": "I can talk about my work and give my contact details",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Jobs",
+      "phrases": [
+        {
+          "es": "¿A qué te dedicas?",
+          "en": "What do you do for a living?"
+        },
+        {
+          "es": "Soy profesora",
+          "en": "I am a teacher"
+        },
+        {
+          "es": "Soy estudiante",
+          "en": "I am a student"
+        },
+        {
+          "es": "Mi marido es médico",
+          "en": "My husband is a doctor"
+        },
+        {
+          "es": "Mi hermano es camarero",
+          "en": "My brother is a waiter"
+        },
+        {
+          "es": "Trabajo en una oficina",
+          "en": "I work in an office"
+        }
+      ],
+      "speak": {
+        "es": "Trabajo en una oficina",
+        "en": "I work in an office"
+      },
+      "tip": "The “j” in “trabajo” is a breathy sound from the throat: tra-BA-ho. In Spain the “ci” in “oficina” sounds like “th”: o-fi-THI-na. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿A qué te dedicas?",
+        "en": "What do you do for a living?",
+        "accept": [
+          "soy _",
+          "trabajo _",
+          "estudio",
+          "no trabajo",
+          "jubilada",
+          "jubilado",
+          "en paro",
+          "busco trabajo"
+        ],
+        "hint": "Soy …",
+        "tip": "Say your job: “Soy profesora”, “Soy estudiante”…",
+        "reply": "¡Qué interesante!",
+        "replyEn": "How interesting!"
+      }
+    },
+    {
+      "title": "Where you work and study",
+      "phrases": [
+        {
+          "es": "¿Dónde trabajas?",
+          "en": "Where do you work?"
+        },
+        {
+          "es": "Trabajo en un hospital",
+          "en": "I work in a hospital"
+        },
+        {
+          "es": "Trabajo en casa",
+          "en": "I work from home"
+        },
+        {
+          "es": "Estudio en la universidad",
+          "en": "I study at university"
+        },
+        {
+          "es": "Estudio español",
+          "en": "I study Spanish"
+        },
+        {
+          "es": "No trabajo",
+          "en": "I do not work"
+        }
+      ],
+      "speak": {
+        "es": "Trabajo en un hospital",
+        "en": "I work in a hospital"
+      },
+      "tip": "The “h” in “hospital” is silent and the stress falls at the end: os-pi-TAL. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Dónde trabajas?",
+        "en": "Where do you work?",
+        "accept": [
+          "trabajo _",
+          "en un _",
+          "en una _",
+          "en el _",
+          "en la _",
+          "en casa",
+          "no trabajo",
+          "estudio",
+          "estudiante",
+          "jubilada",
+          "jubilado",
+          "en paro"
+        ],
+        "hint": "Trabajo en …",
+        "tip": "Start with “Trabajo en…”, then the place.",
+        "reply": "¡Muy bien! Yo trabajo en casa.",
+        "replyEn": "Very good! I work from home."
+      }
+    },
+    {
+      "title": "Contact details",
+      "phrases": [
+        {
+          "es": "¿Cuál es tu número de teléfono?",
+          "en": "What is your phone number?"
+        },
+        {
+          "es": "Te doy mi número",
+          "en": "Let me give you my number"
+        },
+        {
+          "es": "¿Cuál es tu correo?",
+          "en": "What is your email?"
+        },
+        {
+          "es": "¿Cuál es tu dirección?",
+          "en": "What is your address?"
+        },
+        {
+          "es": "Vivo en la calle Mayor",
+          "en": "I live on Calle Mayor"
+        },
+        {
+          "es": "¿Cómo se escribe?",
+          "en": "How do you spell it?"
+        }
+      ],
+      "speak": {
+        "es": "¿Cuál es tu número de teléfono?",
+        "en": "What is your phone number?"
+      },
+      "tip": "The accents show the stress: NÚ-me-ro, te-LÉ-fo-no. “Cuál” is one syllable: KWAL. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Cuál es tu dirección?",
+        "en": "What is your address?",
+        "accept": [
+          "vivo en _",
+          "calle _",
+          "avenida _",
+          "plaza _",
+          "paseo _"
+        ],
+        "hint": "Vivo en la calle …",
+        "tip": "Start with “Vivo en la calle…”, then the street.",
+        "reply": "Perfecto, gracias.",
+        "replyEn": "Perfect, thank you."
+      }
+    },
+    {
+      "title": "Your working day",
+      "phrases": [
+        {
+          "es": "Empiezo a las nueve",
+          "en": "I start at nine"
+        },
+        {
+          "es": "Termino a las cinco",
+          "en": "I finish at five"
+        },
+        {
+          "es": "Trabajo de lunes a viernes",
+          "en": "I work from Monday to Friday"
+        },
+        {
+          "es": "¿A qué hora empiezas?",
+          "en": "What time do you start?"
+        },
+        {
+          "es": "Mi trabajo es interesante",
+          "en": "My job is interesting"
+        },
+        {
+          "es": "Es un poco aburrido",
+          "en": "It is a bit boring"
+        }
+      ],
+      "speak": {
+        "es": "Trabajo de lunes a viernes",
+        "en": "I work from Monday to Friday"
+      },
+      "tip": "The “v” in “viernes” sounds like a soft “b”: BYER-nes. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿A qué hora empiezas a trabajar?",
+        "en": "What time do you start work?",
+        "accept": [
+          "a las _",
+          "a la una",
+          "las _",
+          "empiezo _",
+          "no trabajo"
+        ],
+        "hint": "Empiezo a las …",
+        "tip": "Say a time: “Empiezo a las nueve”.",
+        "reply": "¡Ah, vale! Yo empiezo a las diez.",
+        "replyEn": "Oh, okay! I start at ten."
+      }
+    },
+    {
+      "title": "Work review",
+      "phrases": [
+        {
+          "es": "¿A qué te dedicas?",
+          "en": "What do you do for a living?"
+        },
+        {
+          "es": "Soy profesora",
+          "en": "I am a teacher"
+        },
+        {
+          "es": "¿Dónde trabajas?",
+          "en": "Where do you work?"
+        },
+        {
+          "es": "¿Cuál es tu número de teléfono?",
+          "en": "What is your phone number?"
+        },
+        {
+          "es": "Trabajo de lunes a viernes",
+          "en": "I work from Monday to Friday"
+        },
+        {
+          "es": "Mi trabajo es interesante",
+          "en": "My job is interesting"
+        }
+      ],
+      "speak": {
+        "es": "Soy profesora y mi trabajo es interesante",
+        "en": "I am a teacher and my job is interesting"
+      },
+      "tip": "Each “r” in “profesora” and “interesante” is one quick tap of the tongue: pro-fe-SO-ra, in-te-re-SAN-te. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Y qué tal tu trabajo?",
+        "en": "And how is your job going?",
+        "accept": [
+          "interesante",
+          "aburrido",
+          "aburrida",
+          "bien",
+          "mal",
+          "regular",
+          "mas o menos",
+          "me gusta",
+          "no trabajo",
+          "estudio"
+        ],
+        "hint": "Es muy interesante.",
+        "tip": "Say what your job is like: “Es interesante” or “Es un poco aburrido”.",
+        "reply": "Yo soy profesora. ¡Me encanta mi trabajo!",
+        "replyEn": "I am a teacher. I love my job!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Soy profesora",
+      "words": [
+        "profesor"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At a language school",
+    "who": "the receptionist",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You are signing up for a Spanish course at a language school in Salamanca. The receptionist fills in a form with you: your job, the days you work, your phone number and your address.",
+    "headline": "You can talk about your work and give your contact details",
+    "tasks": [
+      {
+        "id": "job",
+        "label": "Say what you do",
+        "doneWhen": "You said your job or what you study"
+      },
+      {
+        "id": "days",
+        "label": "Say when you work",
+        "doneWhen": "You said your working days or hours"
+      },
+      {
+        "id": "phone",
+        "label": "Give your phone number",
+        "doneWhen": "You said your number"
+      },
+      {
+        "id": "address",
+        "label": "Give your address",
+        "doneWhen": "You said where you live"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Hola, bienvenida! Para el formulario: ¿a qué te dedicas?",
+        "en": "Hi, welcome! For the form: what do you do for a living?",
+        "you": "Soy profesora.",
+        "keys": [
+          "soy",
+          "trabajo",
+          "estudio",
+          "estudiante",
+          "profesora",
+          "profesor"
+        ],
+        "hint": "Soy …",
+        "note": "No “una” before a job: “Soy profesora”, not “Soy una profesora”.",
+        "completes": "job"
+      },
+      {
+        "waiter": "Muy bien. Las clases son por la mañana o por la tarde. ¿Qué días trabajas?",
+        "en": "Very good. The classes are in the morning or in the afternoon. Which days do you work?",
+        "you": "Trabajo de lunes a viernes. Termino a las cinco.",
+        "keys": [
+          "lunes",
+          "viernes",
+          "sabado",
+          "domingo",
+          "manana",
+          "tarde",
+          "empiezo",
+          "termino",
+          "trabajo"
+        ],
+        "hint": "Trabajo de lunes a …",
+        "note": "",
+        "completes": "days"
+      },
+      {
+        "waiter": "Vale, entonces las clases de la tarde. ¿Cuál es tu número de teléfono?",
+        "en": "Okay, then the afternoon classes. What is your phone number?",
+        "you": "Mi número es el 612 345 678.",
+        "keys": [
+          "numero",
+          "es el",
+          "movil",
+          "telefono",
+          "seis",
+          "siete"
+        ],
+        "hint": "Mi número es el …",
+        "note": "You can say a phone number one digit at a time: “seis, uno, dos…”.",
+        "completes": "phone"
+      },
+      {
+        "waiter": "Gracias. ¿Y cuál es tu dirección?",
+        "en": "Thanks. And what is your address?",
+        "you": "Vivo en la calle Mayor, número diez.",
+        "keys": [
+          "calle",
+          "vivo",
+          "avenida",
+          "plaza",
+          "numero"
+        ],
+        "hint": "Vivo en la calle …",
+        "note": "",
+        "completes": "address"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Perfecto! Tu clase empieza el lunes a las seis. ¡Hasta el lunes!",
+      "en": "Perfect! Your class starts on Monday at six. See you on Monday!"
+    },
+    "words": [
+      "trabajo",
+      "número",
+      "dirección"
+    ]
+  },
+  "guide": {
+    "intro": "Your job, where you work or study, your contact details and your working day.",
+    "notes": [
+      {
+        "title": "Soy profesora: no “a” before a job",
+        "text": "English says “I am a teacher”, but Spanish leaves out the “a”: “Soy profesora”, “Mi marido es médico”. Many jobs change for men and women: profesor and profesora, camarero and camarera, médico and médica. Jobs ending in -e or -ista stay the same: estudiante, periodista. The lessons use profesora because you are Ana; a man says “Soy profesor”.",
+        "examples": [
+          {
+            "es": "Soy profesora",
+            "en": "I am a teacher"
+          },
+          {
+            "es": "Soy profesor",
+            "en": "I am a teacher (said by a man)"
+          },
+          {
+            "es": "Mi hermano es camarero",
+            "en": "My brother is a waiter"
+          }
+        ]
+      },
+      {
+        "title": "Trabajo, trabajas: verbs ending in -ar",
+        "text": "Most Spanish verbs end in -ar: trabajar (to work), estudiar (to study), terminar (to finish). For “I”, change -ar to -o: trabajo, estudio, termino. For “you” (a friend), change it to -as: trabajas, estudias. A few verbs also change in the middle: empezar (to start) gives empiezo and empiezas.",
+        "examples": [
+          {
+            "es": "Trabajo en una oficina",
+            "en": "I work in an office"
+          },
+          {
+            "es": "¿Dónde trabajas?",
+            "en": "Where do you work?"
+          },
+          {
+            "es": "Empiezo a las nueve",
+            "en": "I start at nine"
+          }
+        ]
+      },
+      {
+        "title": "Phone numbers and emails",
+        "text": "Spaniards often say a phone number in small groups, but you can always say it one digit at a time: seis, uno, dos… Start with “es el”: “Mi número es el seis, uno, dos…”. In an email address, @ is “arroba” and a dot is “punto”. If you don’t catch a name or a street, ask “¿Cómo se escribe?”.",
+        "examples": [
+          {
+            "es": "¿Cuál es tu número de teléfono?",
+            "en": "What is your phone number?"
+          },
+          {
+            "es": "Te doy mi número",
+            "en": "Let me give you my number"
+          },
+          {
+            "es": "¿Cómo se escribe?",
+            "en": "How do you spell it?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Trabajo",
+        "tip": "j is a breathy sound from the back of the throat, like a strong h: tra-BA-ho."
+      },
+      {
+        "word": "Oficina",
+        "tip": "In Spain “ci” sounds like the “th” in “think”: o-fi-THI-na."
+      },
+      {
+        "word": "Dirección",
+        "tip": "The first c is a k; in Spain the second sounds like “th”: di-rek-THION."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A waiter",
+        "spain": "Un camarero",
+        "latam": "Un mesero (un mozo in Argentina)",
+        "note": ""
+      },
+      {
+        "en": "A mobile phone",
+        "spain": "Un móvil",
+        "latam": "Un celular",
+        "note": "In Spain you give “mi número de móvil”; in Latin America “mi número de celular”."
+      },
+      {
+        "en": "A computer",
+        "spain": "Un ordenador",
+        "latam": "Una computadora (un computador in some countries)",
+        "note": ""
+      }
+    ]
+  }
+}

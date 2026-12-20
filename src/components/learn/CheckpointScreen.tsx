@@ -14,6 +14,7 @@ import { attemptsFor, saveAttempt, scoreOf, useAttempts, type Attempt } from "@/
 import { GUEST_LESSON_LIMIT, addToReview, passCheckpoint, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
 import { heardAny, listenMessage, useCanListen, useListen } from "@/lib/listen";
+import { usePracticeClock } from "@/lib/practiceClock";
 import { useOnline } from "@/lib/online";
 import { useSpeakingPause } from "@/lib/speakingPause";
 import { sfx } from "@/lib/sfx";
@@ -63,12 +64,12 @@ export function CheckpointScreen() {
   const [mode, setMode] = useState<Attempt["mode"]>("guided");
   const [hintsUsed, setHintsUsed] = useState(0);
   const [skips, setSkips] = useState(0);
+  const clock = usePracticeClock(phase === "play");
   const [stuck, setStuck] = useState(0);
-  const started = useRef(0);
   const t = checkpoint.turns;
 
   const start = async () => {
-    started.current = Date.now();
+    clock.take(); // start from zero
     setLockedId(uid);
     setStarting(true);
     // Try the live AI partner; if it isn't available, play the scripted checkpoint instead.
@@ -153,7 +154,7 @@ export function CheckpointScreen() {
                   onHint={() => { if (!hintShown) setHintsUsed((n) => n + 1); setHintShown(true); }} onAnswer={ai ? (said) => { void answerAI(said); } : advance} onSkip={() => { setSkips((n) => n + 1); if (ai) void answerAI(""); else advance(null); }}
                   onFinish={() => setPhase("result")} />
               )}
-              {phase === "result" && <Result cp={checkpoint} uid={uid} mode={mode} hints={hintsUsed} skips={skips} ai={ai} done={done} msgs={msgs} evidence={evidence} corrections={corrections} startedAt={started} onRetry={retry} />}
+              {phase === "result" && <Result cp={checkpoint} uid={uid} mode={mode} hints={hintsUsed} skips={skips} ai={ai} done={done} msgs={msgs} evidence={evidence} corrections={corrections} takeMinutes={clock.take} onRetry={retry} />}
             </>
           )}
         </div>
@@ -280,12 +281,12 @@ function Play(p: {
         })}
       </ul>
 
-      <section aria-label="Scene" className="overflow-hidden rounded-[28px] border-2 border-line shadow-[0_4px_0_var(--color-line)]" style={{ background: checkpoint.tint }}>
+      <section aria-label="Scene" className="overflow-hidden rounded-[28px] border-2 border-line shadow-[4px_4px_0_var(--color-line)]" style={{ background: checkpoint.tint }}>
         <div className="flex flex-wrap items-end gap-4 px-5 pt-6 sm:px-8">
           <div className={cx("w-28 shrink-0 sm:w-36", p.busy && "animate-bob")}>
             <Buddy kind={checkpoint.kind} mood={p.busy ? "think" : over ? "grin" : listening ? "listen" : "talk"} pose={over ? "cheer" : "wave"} prop={checkpoint.prop} className="w-full" />
           </div>
-          <div className="relative mb-4 min-w-[14rem] flex-1 rounded-[22px] border-2 border-line bg-surface px-5 py-4 shadow-[0_4px_0_var(--color-line)]">
+          <div className="relative mb-4 min-w-[14rem] flex-1 rounded-[22px] border-2 border-line bg-surface px-5 py-4 shadow-[4px_4px_0_var(--color-line)]">
             <p className="text-sm font-bold text-ink-muted">{checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} says</p>
             <p lang={meta.htmlLang} className="font-display text-3xl leading-tight sm:text-4xl">{lastWaiter?.es}</p>
             {lastWaiter?.en && <p className="mt-1 text-ink-muted">{lastWaiter.en}</p>}
@@ -313,7 +314,7 @@ function Play(p: {
               {problem && <p role="status" className="w-full rounded-2xl bg-warning-soft px-4 py-2.5 text-center text-ink">{problem}</p>}
               {!typing ? (
                 <>
-                  <button type="button" onClick={() => { if (listening) stop(); else void talk(); }} disabled={p.busy || checking} aria-label={listening ? "Stop listening" : "Tap to speak"} className={cx("grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#4a24a6] transition-transform active:translate-y-1.5 active:shadow-none disabled:opacity-60", (listening || checking) && "animate-pulse")}>
+                  <button type="button" onClick={() => { if (listening) stop(); else void talk(); }} disabled={p.busy || checking} aria-label={listening ? "Stop listening" : "Tap to speak"} className={cx("grid size-24 place-items-center rounded-full bg-primary text-on-primary shadow-[0_6px_0_#4a24a6] transition-[translate,box-shadow] enabled:hover:translate-y-[3px] enabled:hover:shadow-[0_3px_0_#4a24a6] enabled:active:translate-y-1.5 enabled:active:shadow-none disabled:opacity-60", (listening || checking) && "animate-pulse")}>
                     <Icon name={listening ? "stop" : "mic"} size={40} />
                   </button>
                   <p className="text-ink-muted">{listening ? "Listening… answer now" : checking ? "Checking what you said…" : p.busy ? "…" : "Tap the mic and answer out loud"}</p>
@@ -342,20 +343,21 @@ function Play(p: {
   );
 }
 
-function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evidence, corrections, startedAt, onRetry }: { cp: CheckpointDef; uid: number; mode: Attempt["mode"]; hints: number; skips: number; ai: boolean; done: string[]; msgs: Msg[]; evidence: Record<string, string>; corrections: Correction[]; startedAt: React.RefObject<number>; onRetry: () => void }) {
+function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evidence, corrections, takeMinutes, onRetry }: { cp: CheckpointDef; uid: number; mode: Attempt["mode"]; hints: number; skips: number; ai: boolean; done: string[]; msgs: Msg[]; evidence: Record<string, string>; corrections: Correction[]; takeMinutes: () => number; onRetry: () => void }) {
   const course = useActiveCourse();
   const n = done.length;
   const total = checkpoint.tasks.length;
   const { current } = useCourse();
   const saved = useRef(false);
+  const took = useRef<number | null>(null); // this run's minutes: taken once, used twice below
   // Only a run after the unit's lessons counts; a preview doesn't unlock anything.
   const counts = !current || current.id !== uid || current.lessonsDone >= current.lessons.length;
   useEffect(() => {
     if (saved.current || n !== total || !counts) return;
     saved.current = true;
-    passCheckpoint(uid, Math.max(1, Math.round((Date.now() - startedAt.current) / 60_000)));
+    passCheckpoint(uid, (took.current ??= takeMinutes()));
     sfx.fanfare();
-  }, [n, total, uid, counts, startedAt]);
+  }, [n, total, uid, counts, takeMinutes]);
   const attempts = useAttempts();
   const logged = useRef(false);
   const sc = scoreOf({ tasks: n, total, hints, fixes: corrections.length, mode });
@@ -364,8 +366,8 @@ function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evide
   useEffect(() => {
     if (logged.current) return;
     logged.current = true;
-    saveAttempt(uid, { at: new Date().toISOString(), mode, tasks: n, total, hints, skips, fixes: corrections.length, turns: msgs.filter((m) => m.who === "you" && m.es !== "…").length, minutes: Math.max(1, Math.round((Date.now() - startedAt.current) / 60_000)), score: sc.total, ai });
-  }, [uid, mode, n, total, hints, skips, corrections.length, msgs, startedAt, sc.total, ai]);
+    saveAttempt(uid, { at: new Date().toISOString(), mode, tasks: n, total, hints, skips, fixes: corrections.length, turns: msgs.filter((m) => m.who === "you" && m.es !== "…").length, minutes: (took.current ??= takeMinutes()), score: sc.total, ai });
+  }, [uid, mode, n, total, hints, skips, corrections.length, msgs, takeMinutes, sc.total, ai]);
   const [addedAll, setAddedAll] = useState(false);
   const nextId = uid < course.units.length ? uid + 1 : null;
   const kind = n === total ? (counts ? "all" : "preview") : n >= 2 ? "most" : "few";

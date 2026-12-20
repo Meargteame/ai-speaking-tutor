@@ -11,7 +11,8 @@ import type { Ex, Pair } from "@/lib/course";
 import { secondTry, shaky, speakerOf, type Ask, type LessonContent } from "@/lib/course";
 import { useActiveCourse } from "@/lib/courseStore";
 import { speak, speakAs } from "@/lib/speak";
-import { GUEST_LESSON_LIMIT, completeLesson, recordSpeaking, useCourse } from "@/lib/progressStore";
+import { GUEST_LESSON_LIMIT, completeLesson, recordSpeaking, useCourse, wholeMinutes } from "@/lib/progressStore";
+import { usePracticeClock } from "@/lib/practiceClock";
 import { useAccount } from "@/lib/account";
 import { listenMessage, scoreSpeech, useCanListen, useListen, type Score } from "@/lib/listen";
 import { judgeSpeech } from "@/lib/speakJudge";
@@ -50,8 +51,6 @@ export function LessonScreen() {
   const step = stepRaw === 0 && !hasWarm ? 1 : stepRaw; // the very first lesson has nothing to warm up
   const [sub, setSub] = useState(0);        // 0..1 progress inside the step
   const [missed, setMissed] = useState<string[]>([]);
-  const started = useRef<number | null>(null);
-  useEffect(() => { started.current ??= Date.now(); }, []);
   // Next keeps this page alive (hidden) after you leave it. Once a lesson is finished,
   // start fresh next time so the following lesson opens instead of this wrap-up.
   const finishedRef = useRef(false);
@@ -59,7 +58,6 @@ export function LessonScreen() {
   useLayoutEffect(() => () => {
     if (!finishedRef.current) return;
     setLocked(null); setStep(0); setSub(0); setMissed([]);
-    started.current = null;
   }, []);
   // From the first thing done in the practice, this stays the lesson, whatever else syncs.
   const lock = () => { if (step >= 1 && !locked) setLocked({ unit: unitId, idx }); };
@@ -70,9 +68,10 @@ export function LessonScreen() {
   // Guests get a few lessons; after that we ask them to make an account.
   const gated = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT && step < 3;
   const allDone = !current;
+  const clock = usePracticeClock(!allDone && !pending && !gated && step < 3);
 
   if (step === 3 && current && !allDone) {
-    return <WrapUp c={c} missed={missed} unitId={unitId} idx={idx} title={title} nextTitle={current.lessons[idx + 1]} startedAt={started} />;
+    return <WrapUp c={c} missed={missed} unitId={unitId} idx={idx} title={title} nextTitle={current.lessons[idx + 1]} takeMinutes={clock.take} />;
   }
 
   const blocked = allDone || pending || gated;
@@ -190,7 +189,7 @@ function Practise({ c, unitId, idx, onProgress, onMissed, onDone }: { c: LessonC
     return (
       <LessonStep action={<Button size="xl" className="min-w-40" onClick={() => setFixing(true)}>Continue</Button>}>
         <div className="flex min-h-[50dvh] flex-col items-center justify-center text-center">
-          <h2 className="animate-rise relative rounded-[22px] border-2 border-line bg-surface px-7 py-4 font-display text-2xl leading-snug shadow-[0_4px_0_var(--color-line)] sm:text-3xl">
+          <h2 className="animate-rise relative rounded-[22px] border-2 border-line bg-surface px-7 py-4 font-display text-2xl leading-snug shadow-[4px_4px_0_var(--color-line)] sm:text-3xl">
             Almost there!<br />Let’s fix the {n === 1 ? "one" : n} you missed.
             <span aria-hidden="true" className="absolute -bottom-3 left-1/2 size-5 -translate-x-1/2 rotate-45 border-r-4 border-b-4 border-line bg-surface" />
           </h2>
@@ -484,22 +483,22 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
   );
 }
 
-function WrapUp({ c, missed, unitId, idx, title, nextTitle, startedAt }: { c: LessonContent; missed: string[]; unitId: number; idx: number; title: string; nextTitle?: string; startedAt: React.RefObject<number | null> }) {
+function WrapUp({ c, missed, unitId, idx, title, nextTitle, takeMinutes }: { c: LessonContent; missed: string[]; unitId: number; idx: number; title: string; nextTitle?: string; takeMinutes: () => number }) {
   const { lessonsFinished } = useCourse();
   const { signedIn } = useAccount();
   const reminder = useReminder();
   // Chosen once, so the box doesn’t vanish after a tap.
   const [offerReminder] = useState(() => reminder.state.status === "off" && !reminder.offerDismissed);
-  const [minutes, setMinutes] = useState(0);
+  const [minutes, setMinutes] = useState<number | null>(null);
   const saved = useRef(false);
   useEffect(() => {
     if (saved.current) return;
     saved.current = true;
-    const m = Math.max(1, Math.round((Date.now() - (startedAt.current ?? Date.now())) / 60_000));
+    const m = takeMinutes();
     setMinutes(m);
     completeLesson(unitId, idx, c.phrases, missed, m);
     sfx.win();
-  }, [unitId, idx, c.phrases, missed, startedAt]);
+  }, [unitId, idx, c.phrases, missed, takeMinutes]);
   const guestDone = !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT;
   return (
     <div className="flex h-dvh flex-col overflow-hidden bg-bg">
@@ -514,7 +513,7 @@ function WrapUp({ c, missed, unitId, idx, title, nextTitle, startedAt }: { c: Le
           <p className="mt-2 text-ink-muted">
             {guestDone
               ? `You’ve used your ${GUEST_LESSON_LIMIT} free lessons. Create a free account to save your progress and carry on.`
-              : `${title} · ${nextTitle ? `Next: ${nextTitle}` : "Next: the unit checkpoint"}${minutes ? ` · ${minutes} min` : ""}`}
+              : `${title} · ${nextTitle ? `Next: ${nextTitle}` : "Next: the unit checkpoint"}${minutes === null ? "" : ` · ${wholeMinutes(minutes) || "under 1"} min`}`}
           </p>
           {offerReminder && <ReminderOffer className="mt-5 sm:mt-8" />}
         </div>

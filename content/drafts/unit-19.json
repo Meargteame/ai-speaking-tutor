@@ -1,0 +1,597 @@
+{
+  "id": 19,
+  "topic": "Last weekend",
+  "unit": {
+    "title": "Last weekend",
+    "goal": "Say what you did yesterday and last weekend, where you went and how it was",
+    "example": "El sábado fui al cine. ¡Fue genial!",
+    "canDo": "I can say what I did last weekend",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Yesterday",
+      "phrases": [
+        {
+          "es": "¿Qué hiciste ayer?",
+          "en": "What did you do yesterday?"
+        },
+        {
+          "es": "Ayer trabajé mucho",
+          "en": "Yesterday I worked a lot"
+        },
+        {
+          "es": "Ayer comí con mi madre",
+          "en": "Yesterday I had lunch with my mother"
+        },
+        {
+          "es": "Ayer me levanté tarde",
+          "en": "Yesterday I got up late"
+        },
+        {
+          "es": "Anoche cené fuera",
+          "en": "Last night I had dinner out"
+        },
+        {
+          "es": "No hice nada",
+          "en": "I did not do anything"
+        }
+      ],
+      "speak": {
+        "es": "Ayer comí con mi madre",
+        "en": "Yesterday I had lunch with my mother"
+      },
+      "tip": "Stress the end of “comí”: co-MÍ. The written accent tells you where the stress goes. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué hiciste ayer?",
+        "en": "What did you do yesterday?",
+        "accept": [
+          "trabaje",
+          "comi",
+          "cene",
+          "desayune",
+          "estudie",
+          "hice",
+          "fui",
+          "fuimos",
+          "estuve",
+          "estuvimos",
+          "sali",
+          "salimos",
+          "vi",
+          "lei",
+          "jugue",
+          "descanse",
+          "cocine",
+          "me levante",
+          "me acoste",
+          "volvi",
+          "viaje",
+          "baile",
+          "nade",
+          "compre",
+          "hable",
+          "visite",
+          "dormi",
+          "comimos",
+          "cenamos",
+          "lo pase _"
+        ],
+        "hint": "Ayer trabajé mucho.",
+        "tip": "Use a past form: “Trabajé…”, “Comí…”, “Fui…”, or “No hice nada”.",
+        "reply": "¡Ah! Yo ayer no hice nada.",
+        "replyEn": "Oh! I did not do anything yesterday."
+      }
+    },
+    {
+      "title": "Where you went",
+      "phrases": [
+        {
+          "es": "¿Adónde fuiste?",
+          "en": "Where did you go?"
+        },
+        {
+          "es": "El sábado fui al cine",
+          "en": "On Saturday I went to the cinema"
+        },
+        {
+          "es": "¿Con quién fuiste?",
+          "en": "Who did you go with?"
+        },
+        {
+          "es": "Fuimos a la playa",
+          "en": "We went to the beach"
+        },
+        {
+          "es": "¿Dónde estuviste?",
+          "en": "Where were you?"
+        },
+        {
+          "es": "Estuve en casa",
+          "en": "I was at home"
+        }
+      ],
+      "speak": {
+        "es": "El sábado fui al cine",
+        "en": "On Saturday I went to the cinema"
+      },
+      "tip": "“Fui” is one quick beat, like “fwee”. In Spain the “c” in “cine” sounds like “th”: THI-ne. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Adónde fuiste el sábado?",
+        "en": "Where did you go on Saturday?",
+        "accept": [
+          "fui a _",
+          "fui al _",
+          "fuimos a _",
+          "fuimos al _",
+          "estuve en _",
+          "estuvimos en _",
+          "al _",
+          "a la _"
+        ],
+        "hint": "Fui al cine con …",
+        "tip": "Start with “Fui a…” or “Fui al…”, or say “Estuve en casa”.",
+        "reply": "¡Ah, vale! Yo estuve en casa.",
+        "replyEn": "Oh, okay! I was at home."
+      }
+    },
+    {
+      "title": "How was it?",
+      "phrases": [
+        {
+          "es": "¿Qué tal el fin de semana?",
+          "en": "How was the weekend?"
+        },
+        {
+          "es": "Fue genial",
+          "en": "It was great"
+        },
+        {
+          "es": "Fue muy aburrido",
+          "en": "It was very boring"
+        },
+        {
+          "es": "Lo pasé muy bien",
+          "en": "I had a very good time"
+        },
+        {
+          "es": "Me gustó mucho",
+          "en": "I liked it a lot"
+        },
+        {
+          "es": "¿Te gustó?",
+          "en": "Did you like it?"
+        }
+      ],
+      "speak": {
+        "es": "Fue genial. Lo pasé muy bien.",
+        "en": "It was great. I had a very good time."
+      },
+      "tip": "The “g” in “genial” is a breathy sound from the throat: he-NIAL. Stress the end of “pasé”: pa-SÉ. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué tal el fin de semana?",
+        "en": "How was the weekend?",
+        "accept": [
+          "fue _",
+          "lo pase _",
+          "me gusto",
+          "genial",
+          "bien",
+          "regular",
+          "mal",
+          "aburrido",
+          "tranquilo",
+          "fatal"
+        ],
+        "hint": "Fue genial. Lo pasé muy bien.",
+        "tip": "Say how it was: “Fue genial”, “Lo pasé muy bien” or “Fue muy aburrido”.",
+        "reply": "¡Ah! ¿Y qué hiciste?",
+        "replyEn": "Oh! And what did you do?"
+      }
+    },
+    {
+      "title": "When it happened",
+      "phrases": [
+        {
+          "es": "El fin de semana pasado",
+          "en": "Last weekend"
+        },
+        {
+          "es": "La semana pasada",
+          "en": "Last week"
+        },
+        {
+          "es": "El año pasado",
+          "en": "Last year"
+        },
+        {
+          "es": "Hace dos días",
+          "en": "Two days ago"
+        },
+        {
+          "es": "Después volví a casa",
+          "en": "Then I went back home"
+        },
+        {
+          "es": "La semana pasada estuve en Sevilla",
+          "en": "Last week I was in Seville"
+        }
+      ],
+      "speak": {
+        "es": "La semana pasada estuve en Sevilla",
+        "en": "Last week I was in Seville"
+      },
+      "tip": "In “Sevilla” the “v” is a soft “b” and the “ll” sounds like a “y”: se-BI-ya. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Cuándo empezaste a estudiar español?",
+        "en": "When did you start learning Spanish?",
+        "accept": [
+          "pasado",
+          "pasada",
+          "hace _ _",
+          "ayer",
+          "este ano",
+          "este mes",
+          "esta semana",
+          "en verano",
+          "en invierno",
+          "en primavera",
+          "en otono",
+          "en enero",
+          "en febrero",
+          "en marzo",
+          "en abril",
+          "en mayo",
+          "en junio",
+          "en julio",
+          "en agosto",
+          "en septiembre",
+          "en octubre",
+          "en noviembre",
+          "en diciembre",
+          "el lunes",
+          "el martes",
+          "el miercoles",
+          "el jueves",
+          "el viernes",
+          "el sabado",
+          "el domingo"
+        ],
+        "hint": "Hace dos …",
+        "tip": "Say when: “El año pasado”, “La semana pasada” or “Hace dos meses”.",
+        "reply": "¡Pues ya hablas muy bien!",
+        "replyEn": "Well, you already speak very well!"
+      }
+    },
+    {
+      "title": "Weekend review",
+      "phrases": [
+        {
+          "es": "¿Qué hiciste ayer?",
+          "en": "What did you do yesterday?"
+        },
+        {
+          "es": "Ayer comí con mi madre",
+          "en": "Yesterday I had lunch with my mother"
+        },
+        {
+          "es": "El sábado fui al cine",
+          "en": "On Saturday I went to the cinema"
+        },
+        {
+          "es": "¿Qué tal el fin de semana?",
+          "en": "How was the weekend?"
+        },
+        {
+          "es": "Lo pasé muy bien",
+          "en": "I had a very good time"
+        },
+        {
+          "es": "Después volví a casa",
+          "en": "Then I went back home"
+        }
+      ],
+      "speak": {
+        "es": "El sábado fui al cine y lo pasé muy bien",
+        "en": "On Saturday I went to the cinema and I had a very good time"
+      },
+      "tip": "Say “fui al” as one smooth sound, fwee-AL, and stress the end of “pasé”: pa-SÉ. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Hola! ¿Qué hiciste el fin de semana?",
+        "en": "Hi! What did you do at the weekend?",
+        "accept": [
+          "trabaje",
+          "comi",
+          "cene",
+          "desayune",
+          "estudie",
+          "hice",
+          "fui",
+          "fuimos",
+          "estuve",
+          "estuvimos",
+          "sali",
+          "salimos",
+          "vi",
+          "lei",
+          "jugue",
+          "descanse",
+          "cocine",
+          "me levante",
+          "me acoste",
+          "volvi",
+          "viaje",
+          "baile",
+          "nade",
+          "compre",
+          "hable",
+          "visite",
+          "dormi",
+          "comimos",
+          "cenamos",
+          "lo pase _",
+          "fue _"
+        ],
+        "hint": "Fui al cine con … Lo pasé muy bien.",
+        "tip": "Use past forms: “Fui al…”, “Estuve en…”, “Comí con…”.",
+        "reply": "¡Ah! Yo fui a la playa con mi hermana.",
+        "replyEn": "Oh! I went to the beach with my sister."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "¿Qué hiciste ayer?",
+      "words": [
+        "hizo"
+      ]
+    },
+    {
+      "phrase": "¿Adónde fuiste?",
+      "words": [
+        "fue"
+      ]
+    },
+    {
+      "phrase": "¿Con quién fuiste?",
+      "words": [
+        "fue"
+      ]
+    },
+    {
+      "phrase": "¿Dónde estuviste?",
+      "words": [
+        "estuvo"
+      ]
+    },
+    {
+      "phrase": "Fue genial",
+      "words": [
+        "estuvo"
+      ]
+    },
+    {
+      "phrase": "Fue muy aburrido",
+      "words": [
+        "estuvo"
+      ]
+    },
+    {
+      "phrase": "¿Te gustó?",
+      "words": [
+        "le"
+      ]
+    },
+    {
+      "phrase": "Después volví a casa",
+      "words": [
+        "luego"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Monday morning",
+    "who": "your friend Lucía",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "It is Monday morning at a café near your work in Barcelona. Your friend Lucía wants to hear about your weekend. Say how it was, where you went and what you did, then ask about hers.",
+    "headline": "You can say what you did last weekend",
+    "tasks": [
+      {
+        "id": "how",
+        "label": "Say how your weekend was",
+        "doneWhen": "You said how it was"
+      },
+      {
+        "id": "where",
+        "label": "Say where you went",
+        "doneWhen": "You said where you went or where you were"
+      },
+      {
+        "id": "did",
+        "label": "Say what you did on Sunday",
+        "doneWhen": "You said something you did"
+      },
+      {
+        "id": "ask",
+        "label": "Ask about her weekend",
+        "doneWhen": "You asked what she did or where she went"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Buenos días, Ana! ¿Qué tal el fin de semana?",
+        "en": "Good morning, Ana! How was the weekend?",
+        "you": "Fue genial. Lo pasé muy bien.",
+        "keys": [
+          "fue",
+          "pase",
+          "genial",
+          "bien",
+          "mal",
+          "aburrido",
+          "regular"
+        ],
+        "hint": "Fue genial",
+        "note": "",
+        "completes": "how"
+      },
+      {
+        "waiter": "¡Qué bien! ¿Y adónde fuiste?",
+        "en": "How nice! And where did you go?",
+        "you": "El sábado fui a la playa.",
+        "keys": [
+          "fui",
+          "fuimos",
+          "estuve",
+          "estuvimos"
+        ],
+        "hint": "Fui a…",
+        "note": "“Fui” is I went; “fue” is it was.",
+        "completes": "where"
+      },
+      {
+        "waiter": "¿Y el domingo? ¿Qué hiciste?",
+        "en": "And on Sunday? What did you do?",
+        "you": "No hice nada. Estuve en casa.",
+        "keys": [
+          "hice",
+          "estuve",
+          "fui",
+          "comi",
+          "cene",
+          "trabaje",
+          "volvi",
+          "sali",
+          "descanse",
+          "levante",
+          "nada"
+        ],
+        "hint": "No hice nada",
+        "note": "",
+        "completes": "did"
+      },
+      {
+        "waiter": "Pues yo tuve un fin de semana muy interesante…",
+        "en": "Well, I had a very interesting weekend…",
+        "you": "¿Sí? ¿Qué hiciste?",
+        "keys": [
+          "hiciste",
+          "fuiste",
+          "estuviste",
+          "que tal"
+        ],
+        "hint": "¿Qué hiciste?",
+        "note": "To ask a friend, use the tú form: “¿Qué hiciste?”, “¿Adónde fuiste?”.",
+        "completes": "ask"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Fui a un concierto de flamenco! Te lo cuento con un café.",
+      "en": "I went to a flamenco concert! I will tell you all about it over a coffee."
+    },
+    "words": [
+      "fui",
+      "hice",
+      "genial"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you did yesterday and last weekend, where you went and how it was.",
+    "notes": [
+      {
+        "title": "-é, -aste, -ó and -í, -iste, -ió",
+        "text": "The preterite tells what happened at a finished time: yesterday, last night, on Saturday. For -ar verbs: trabajé (I worked), trabajaste (you worked), trabajó (he or she worked). For -er and -ir verbs: comí, comiste, comió. Watch the written accents: “trabajo” is I work, but “trabajó” is he worked. “Me gustó” (I liked it) works just like “me gusta”.",
+        "examples": [
+          {
+            "es": "Ayer trabajé mucho",
+            "en": "Yesterday I worked a lot"
+          },
+          {
+            "es": "Ayer comí con mi madre",
+            "en": "Yesterday I had lunch with my mother"
+          },
+          {
+            "es": "Me gustó mucho",
+            "en": "I liked it a lot"
+          }
+        ]
+      },
+      {
+        "title": "Fui, hice, estuve",
+        "text": "The most common verbs are irregular, and they have no written accent. Ir (to go) and ser (to be) share the same forms, so “fui al cine” is I went to the cinema and “fue genial” is it was great. Hacer (to do): hice, hiciste, hizo. Estar (to be): estuve, estuviste, estuvo. For “we went”, say fuimos.",
+        "examples": [
+          {
+            "es": "El sábado fui al cine",
+            "en": "On Saturday I went to the cinema"
+          },
+          {
+            "es": "Fue genial",
+            "en": "It was great"
+          },
+          {
+            "es": "No hice nada",
+            "en": "I did not do anything"
+          },
+          {
+            "es": "Estuve en casa",
+            "en": "I was at home"
+          }
+        ]
+      },
+      {
+        "title": "He comido or comí?",
+        "text": "In Spain the two past tenses split the time. Today, this week and “ever” take the perfect: “Hoy he comido en casa”. Yesterday, last night, last weekend and any other finished time take the preterite: “Ayer comí con mi madre”. Ayer, anoche, el sábado, la semana pasada and hace dos días are your signal for the preterite.",
+        "examples": [
+          {
+            "es": "Hoy he comido en casa",
+            "en": "Today I have had lunch at home"
+          },
+          {
+            "es": "Ayer comí con mi madre",
+            "en": "Yesterday I had lunch with my mother"
+          },
+          {
+            "es": "La semana pasada estuve en Sevilla",
+            "en": "Last week I was in Seville"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Trabajé",
+        "tip": "The accent puts the stress at the end: tra-ba-HÉ. “Trabajo” (I work) stresses the middle: tra-BA-ho."
+      },
+      {
+        "word": "Fui",
+        "tip": "One quick beat, like “fwee”, not two."
+      },
+      {
+        "word": "Hiciste",
+        "tip": "The h is silent and, in Spain, the c sounds like th: i-THIS-te."
+      }
+    ],
+    "regional": [
+      {
+        "en": "What have you done today?",
+        "spain": "¿Qué has hecho hoy?",
+        "latam": "¿Qué hiciste hoy?",
+        "note": "For today, Spain uses the perfect and most of Latin America the preterite. For yesterday, everyone says “¿Qué hiciste ayer?”."
+      },
+      {
+        "en": "I had a very good time",
+        "spain": "Lo pasé muy bien",
+        "latam": "La pasé muy bien",
+        "note": "In much of Latin America it’s “la pasé”, not “lo pasé”."
+      },
+      {
+        "en": "Great!",
+        "spain": "¡Genial! (¡Guay!, informal)",
+        "latam": "¡Genial! (¡Qué chévere! in Colombia and Venezuela, ¡Qué padre! in Mexico)",
+        "note": "“Genial” works everywhere. “Guay” sounds very Spanish."
+      }
+    ]
+  }
+}

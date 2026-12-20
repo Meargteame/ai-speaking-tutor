@@ -1,0 +1,507 @@
+{
+  "id": 16,
+  "topic": "Health",
+  "unit": {
+    "title": "Health",
+    "goal": "Say what hurts and how you feel, and get help at the doctor’s and the pharmacy",
+    "example": "Me duele la cabeza",
+    "canDo": "I can explain how I feel at the doctor’s and the pharmacy",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Where it hurts",
+      "phrases": [
+        {
+          "es": "Me duele la cabeza",
+          "en": "I have a headache"
+        },
+        {
+          "es": "Me duele el estómago",
+          "en": "I have a stomach ache"
+        },
+        {
+          "es": "Me duele la garganta",
+          "en": "I have a sore throat"
+        },
+        {
+          "es": "Me duelen los pies",
+          "en": "My feet hurt"
+        },
+        {
+          "es": "Me duele aquí",
+          "en": "It hurts here"
+        },
+        {
+          "es": "¿Qué te duele?",
+          "en": "What hurts? (to a friend)"
+        }
+      ],
+      "speak": {
+        "es": "Me duele la cabeza",
+        "en": "I have a headache"
+      },
+      "tip": "“Duele” has two beats, with “ue” said quickly, like “weh”: DUE-le. In Spain the “z” in “cabeza” is a th sound: ca-BE-tha. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Ay! ¿Qué te pasa? ¿Qué te duele?",
+        "en": "Oh! What is wrong? What hurts?",
+        "accept": [
+          "me duele _",
+          "me duelen _",
+          "cabeza",
+          "estomago",
+          "garganta",
+          "aqui"
+        ],
+        "hint": "Me duele la …",
+        "tip": "Start with “Me duele…”, then the place: “Me duele la cabeza”.",
+        "reply": "¡Pobrecita! ¿Quieres un té?",
+        "replyEn": "Poor thing! Would you like a tea?"
+      }
+    },
+    {
+      "title": "How you feel",
+      "phrases": [
+        {
+          "es": "Tengo fiebre",
+          "en": "I have a fever"
+        },
+        {
+          "es": "Tengo tos",
+          "en": "I have a cough"
+        },
+        {
+          "es": "Estoy resfriada",
+          "en": "I have a cold"
+        },
+        {
+          "es": "Tengo gripe",
+          "en": "I have the flu"
+        },
+        {
+          "es": "Estoy enferma",
+          "en": "I am ill"
+        },
+        {
+          "es": "No me encuentro bien",
+          "en": "I do not feel well"
+        }
+      ],
+      "speak": {
+        "es": "No me encuentro bien. Tengo fiebre",
+        "en": "I do not feel well. I have a fever"
+      },
+      "tip": "Say the “ue” in “encuentro” as one quick beat: en-CUEN-tro. “Fiebre” has two beats: FIE-bre. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hola, Ana. ¿Qué tal estás? Tienes mala cara.",
+        "en": "Hi, Ana. How are you? You do not look well.",
+        "accept": [
+          "tengo _",
+          "estoy _",
+          "no me encuentro bien",
+          "me encuentro _",
+          "me duele _",
+          "me duelen _",
+          "mal",
+          "enferma",
+          "enfermo"
+        ],
+        "hint": "No me encuentro bien. Tengo …",
+        "tip": "Say how you feel: “Tengo fiebre” or “Estoy resfriada”.",
+        "reply": "¡Vaya! Tienes que descansar.",
+        "replyEn": "Oh dear! You have to rest."
+      }
+    },
+    {
+      "title": "At the doctor’s",
+      "phrases": [
+        {
+          "es": "Necesito una cita",
+          "en": "I need an appointment"
+        },
+        {
+          "es": "¿Desde cuándo?",
+          "en": "Since when?"
+        },
+        {
+          "es": "Desde ayer",
+          "en": "Since yesterday"
+        },
+        {
+          "es": "Desde hace dos días",
+          "en": "For two days now"
+        },
+        {
+          "es": "Tiene que descansar",
+          "en": "You have to rest (polite)"
+        },
+        {
+          "es": "Tres veces al día",
+          "en": "Three times a day"
+        }
+      ],
+      "speak": {
+        "es": "Necesito una cita, por favor",
+        "en": "I need an appointment, please"
+      },
+      "tip": "In Spain “c” before e or i is a th sound: ne-the-SI-to, THI-ta. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Muy bien. ¿Y desde cuándo le duele?",
+        "en": "All right. And how long has it been hurting?",
+        "accept": [
+          "desde _",
+          "hace _ dias",
+          "hace _ semanas",
+          "_ dias",
+          "ayer",
+          "hoy"
+        ],
+        "hint": "Desde hace … días.",
+        "tip": "Say since when: “Desde ayer” or “Desde hace dos días”.",
+        "reply": "Vale. Tiene que descansar y beber mucha agua.",
+        "replyEn": "Okay. You have to rest and drink lots of water."
+      }
+    },
+    {
+      "title": "At the pharmacy",
+      "phrases": [
+        {
+          "es": "¿Tiene algo para la tos?",
+          "en": "Do you have anything for a cough?"
+        },
+        {
+          "es": "Necesito unas aspirinas",
+          "en": "I need some aspirin"
+        },
+        {
+          "es": "¿Necesito receta?",
+          "en": "Do I need a prescription?"
+        },
+        {
+          "es": "¿Cuántas veces al día?",
+          "en": "How many times a day?"
+        },
+        {
+          "es": "Una pastilla cada ocho horas",
+          "en": "One pill every eight hours"
+        },
+        {
+          "es": "¡Que te mejores!",
+          "en": "Get well soon!"
+        }
+      ],
+      "speak": {
+        "es": "¿Tiene algo para la tos?",
+        "en": "Do you have anything for a cough?"
+      },
+      "tip": "The “g” in “algo” is soft, a light version of the g in “go”: AL-go. Let your voice rise on “tos”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buenos días. ¿Qué necesita?",
+        "en": "Good morning. What do you need?",
+        "accept": [
+          "algo para _",
+          "necesito _",
+          "aspirinas",
+          "aspirina",
+          "pastillas",
+          "tos",
+          "fiebre",
+          "receta",
+          "me duele _"
+        ],
+        "hint": "¿Tiene algo para la …?",
+        "tip": "Ask for something: “¿Tiene algo para la tos?” or “Necesito unas aspirinas”.",
+        "reply": "Sí, claro. Tome esto tres veces al día.",
+        "replyEn": "Yes, of course. Take this three times a day."
+      }
+    },
+    {
+      "title": "Health review",
+      "phrases": [
+        {
+          "es": "Me duele la cabeza",
+          "en": "I have a headache"
+        },
+        {
+          "es": "Tengo fiebre",
+          "en": "I have a fever"
+        },
+        {
+          "es": "No me encuentro bien",
+          "en": "I do not feel well"
+        },
+        {
+          "es": "Necesito una cita",
+          "en": "I need an appointment"
+        },
+        {
+          "es": "¿Tiene algo para la tos?",
+          "en": "Do you have anything for a cough?"
+        },
+        {
+          "es": "¡Que te mejores!",
+          "en": "Get well soon!"
+        }
+      ],
+      "speak": {
+        "es": "No me encuentro bien. Me duele la cabeza",
+        "en": "I do not feel well. I have a headache"
+      },
+      "tip": "Pause at the full stop, then go on. In Spain the “z” in “cabeza” sounds like “th”: ca-BE-tha. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hola, ¿qué tal? ¿Cómo te encuentras hoy?",
+        "en": "Hi, how are you? How are you feeling today?",
+        "accept": [
+          "me encuentro _",
+          "no me encuentro bien",
+          "me duele _",
+          "me duelen _",
+          "tengo _",
+          "estoy _",
+          "bien",
+          "mejor",
+          "mal"
+        ],
+        "hint": "No me encuentro bien. Tengo …",
+        "tip": "Say how you feel: “No me encuentro bien”, “Tengo fiebre” or “Estoy mejor”.",
+        "reply": "Gracias por contármelo. ¡Cuídate mucho!",
+        "replyEn": "Thanks for telling me. Take good care of yourself!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Estoy resfriada",
+      "words": [
+        "resfriado",
+        "constipada"
+      ]
+    },
+    {
+      "phrase": "Tengo gripe",
+      "words": [
+        "la"
+      ]
+    },
+    {
+      "phrase": "Estoy enferma",
+      "words": [
+        "enfermo",
+        "mal",
+        "mala"
+      ]
+    },
+    {
+      "phrase": "No me encuentro bien",
+      "words": [
+        "siento"
+      ]
+    },
+    {
+      "phrase": "¿Tiene algo para la tos?",
+      "words": [
+        "tienes"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the doctor’s",
+    "who": "the doctor",
+    "kind": "pip",
+    "prop": "heart",
+    "scene": "You fall ill during a stay in Zaragoza and see a doctor at the health centre. Say what is wrong, say since when, answer the doctor’s questions, and ask about the medicine.",
+    "headline": "You can explain what is wrong at the doctor’s",
+    "tasks": [
+      {
+        "id": "wrong",
+        "label": "Say what is wrong",
+        "doneWhen": "You said what hurts or how you feel"
+      },
+      {
+        "id": "since",
+        "label": "Say since when",
+        "doneWhen": "You said when it started"
+      },
+      {
+        "id": "symptoms",
+        "label": "Answer about your symptoms",
+        "doneWhen": "You said if you have a fever or a cough"
+      },
+      {
+        "id": "medicine",
+        "label": "Ask about the medicine",
+        "doneWhen": "You asked how often to take it"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Buenos días. Siéntese. ¿Qué le pasa?",
+        "en": "Good morning. Have a seat. What is wrong?",
+        "you": "No me encuentro bien. Me duele la garganta.",
+        "keys": [
+          "duele",
+          "duelen",
+          "encuentro",
+          "tengo",
+          "estoy",
+          "fiebre",
+          "tos",
+          "gripe",
+          "resfriada",
+          "resfriado",
+          "enferma",
+          "enfermo"
+        ],
+        "hint": "me duele la garganta",
+        "note": "",
+        "completes": "wrong"
+      },
+      {
+        "waiter": "Vaya. ¿Desde cuándo?",
+        "en": "Oh dear. Since when?",
+        "you": "Desde ayer.",
+        "keys": [
+          "desde",
+          "ayer",
+          "hace",
+          "dias",
+          "hoy"
+        ],
+        "hint": "desde ayer",
+        "note": "For longer, say “Desde hace dos días” (for two days now).",
+        "completes": "since"
+      },
+      {
+        "waiter": "¿Tiene fiebre? ¿Tos?",
+        "en": "Do you have a fever? A cough?",
+        "you": "Sí, tengo fiebre y tos.",
+        "keys": [
+          "fiebre",
+          "tos",
+          "tengo"
+        ],
+        "hint": "tengo fiebre",
+        "note": "Fever and cough take tener: “Tengo fiebre”, “Tengo tos”.",
+        "completes": "symptoms"
+      },
+      {
+        "waiter": "Es una gripe. Aquí tiene la receta.",
+        "en": "It is the flu. Here is your prescription.",
+        "you": "Gracias. ¿Cuántas veces al día?",
+        "keys": [
+          "cuantas",
+          "veces",
+          "dia",
+          "tomar",
+          "cuando"
+        ],
+        "hint": "¿cuántas veces al día?",
+        "note": "",
+        "completes": "medicine"
+      }
+    ],
+    "closing": {
+      "waiter": "Tres veces al día. Y tiene que descansar. ¡Que se mejore!",
+      "en": "Three times a day. And you have to rest. Get well soon!"
+    },
+    "words": [
+      "duele",
+      "fiebre",
+      "receta"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what hurts and how you feel, at the doctor’s and at the pharmacy.",
+    "notes": [
+      {
+        "title": "Me duele, me duelen",
+        "text": "Doler (to hurt) works like gustar: the thing that hurts comes after it. One thing: “Me duele la cabeza”. More than one: “Me duelen los pies”. Spanish says “the head”, not “my head”, because “me” already shows whose it is. A friend asks “¿Qué te duele?”; the doctor asks “¿Qué le duele?”.",
+        "examples": [
+          {
+            "es": "Me duele la cabeza",
+            "en": "I have a headache"
+          },
+          {
+            "es": "Me duelen los pies",
+            "en": "My feet hurt"
+          },
+          {
+            "es": "¿Qué le duele?",
+            "en": "What hurts? (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Tengo fiebre, estoy resfriada",
+        "text": "Many symptoms use tener (to have): “Tengo fiebre”, “Tengo tos”, “Tengo gripe”. Being ill is how you are now, so it uses estar: “Estoy resfriada”, “Estoy enferma”. A man says “resfriado” and “enfermo”. To say you feel unwell: “No me encuentro bien”.",
+        "examples": [
+          {
+            "es": "Tengo fiebre",
+            "en": "I have a fever"
+          },
+          {
+            "es": "Estoy resfriada",
+            "en": "I have a cold"
+          },
+          {
+            "es": "Estoy resfriado",
+            "en": "I have a cold (a man)"
+          }
+        ]
+      },
+      {
+        "title": "Tener que, desde",
+        "text": "“Tener que” + a verb means “have to”: “Tengo que descansar” (I have to rest). The doctor uses the polite form: “Tiene que descansar”. To say how long you’ve been ill, use desde: “desde ayer” (since yesterday), “desde hace dos días” (for two days now).",
+        "examples": [
+          {
+            "es": "Tengo que descansar",
+            "en": "I have to rest"
+          },
+          {
+            "es": "Tiene que descansar",
+            "en": "You have to rest (polite)"
+          },
+          {
+            "es": "Desde hace dos días",
+            "en": "For two days now"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Duele",
+        "tip": "“ue” is one quick beat, like “weh”: DUE-le."
+      },
+      {
+        "word": "Garganta",
+        "tip": "Both g’s are hard, as in “go”: gar-GAN-ta."
+      },
+      {
+        "word": "Receta",
+        "tip": "Roll the r at the start; in Spain c before e is a th sound: rre-THE-ta."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I have a cold",
+        "spain": "Estoy resfriada, or estoy constipada",
+        "latam": "Estoy resfriada",
+        "note": "Careful: in Spain “constipada” means you have a cold, not that you are constipated."
+      },
+      {
+        "en": "The flu",
+        "spain": "La gripe",
+        "latam": "La gripe (la gripa in Mexico and Colombia)",
+        "note": ""
+      },
+      {
+        "en": "The health centre",
+        "spain": "El centro de salud",
+        "latam": "La clínica, el consultorio",
+        "note": "In Spain you see your family doctor at the local “centro de salud”."
+      }
+    ]
+  }
+}

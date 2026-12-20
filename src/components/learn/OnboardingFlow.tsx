@@ -27,7 +27,7 @@ const natives = ["English", "Português", "Español", "Bahasa Indonesia", "Tiế
 
 type Step = "welcome" | "language" | "goal" | "mic" | "habit" | "install";
 
-const tile = (on: boolean) => cx("rounded-[20px] border-2 text-left transition-[transform,box-shadow,background-color] duration-fast active:translate-y-[3px] active:shadow-none", on ? "border-primary bg-primary-soft shadow-[0_4px_0_#6a3fd8]" : "border-line bg-surface shadow-[0_4px_0_var(--color-line)] hover:bg-surface-2");
+const tile = (on: boolean) => cx("rounded-[20px] border-2 text-left transition-[translate,box-shadow,background-color] duration-fast hover:translate-x-[2px] hover:translate-y-[2px] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none", on ? "border-primary bg-primary-soft shadow-[4px_4px_0_#6a3fd8] hover:shadow-[2px_2px_0_#6a3fd8]" : "border-line bg-surface shadow-[4px_4px_0_var(--color-line)] hover:shadow-[2px_2px_0_var(--color-line)]");
 
 const Choice = ({ on, onClick, title, sub, icon }: { on: boolean; onClick: () => void; title: string; sub?: string; icon?: ClayIconName }) => (
   <button type="button" role="radio" aria-checked={on} onClick={onClick} className={cx(tile(on), "flex min-h-16 items-center gap-3 p-3 lg:min-h-[72px]")}>
@@ -88,7 +88,7 @@ export function OnboardingFlow() {
   return (
     <div className="flex h-dvh flex-col overflow-hidden lg:flex-row">
       <aside className="relative flex shrink-0 items-center gap-3 px-5 pt-16 pb-5 lg:h-full lg:w-[42%] lg:flex-col lg:justify-center lg:gap-6 lg:px-10 lg:py-12" style={{ background: st.bg }}>
-        <Link href={hasCourse ? "/course" : "/"} aria-label="Leave set-up" className="absolute top-4 left-4 grid size-11 place-items-center rounded-full border-2 border-line bg-surface text-ink-muted shadow-[0_3px_0_var(--color-line)] transition-colors hover:bg-surface-2">
+        <Link href={hasCourse ? "/course" : "/"} aria-label="Leave set-up" className="absolute top-4 left-4 grid size-11 place-items-center rounded-full border-2 border-line bg-surface text-ink-muted shadow-[0_3px_0_var(--color-line)] transition-[translate,box-shadow] duration-fast hover:translate-y-[1.5px] hover:shadow-[0_1.5px_0_var(--color-line)] active:translate-y-[3px] active:shadow-none">
           <Icon name="close" size={20} />
         </Link>
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 hidden overflow-hidden lg:block">
@@ -105,7 +105,7 @@ export function OnboardingFlow() {
           <span aria-hidden="true" className="absolute -bottom-3 left-1/2 hidden h-6 w-[70%] -translate-x-1/2 rounded-[50%] bg-ink/10 blur-[2px] lg:block" />
           <div className="animate-bob"><Buddy kind={st.kind} mood={st.mood} pose={st.pose} className="w-full" /></div>
         </div>
-        <div className="relative order-1 flex-1 rounded-[22px] border-2 border-line bg-surface p-4 shadow-[0_4px_0_var(--color-line)] lg:order-1 lg:flex-none lg:p-6" style={{ maxWidth: 420 }}>
+        <div className="relative order-1 flex-1 rounded-[22px] border-2 border-line bg-surface p-4 shadow-[4px_4px_0_var(--color-line)] lg:order-1 lg:flex-none lg:p-6" style={{ maxWidth: 420 }}>
           <p className="mb-1 text-sm font-bold text-accent-ink">Maya</p>
           <p className="font-display text-xl leading-snug lg:text-2xl">{st.say}</p>
           <span aria-hidden="true" className="absolute top-1/2 -right-2.5 size-4 -translate-y-1/2 rotate-45 border-t-2 border-r-2 border-line bg-surface lg:top-auto lg:right-auto lg:-bottom-2.5 lg:left-1/2 lg:-translate-x-1/2 lg:border-t-0 lg:border-r-2 lg:border-b-2 lg:border-l-0" />
@@ -127,7 +127,7 @@ export function OnboardingFlow() {
             <Q title="Learn to speak, out loud." note="Set-up takes about three minutes.">
               <ul className="grid gap-3">
                 {perks.map((p, n) => (
-                  <li key={p.title} className="animate-rise flex items-center gap-4 rounded-[22px] border-2 border-line bg-surface p-4 shadow-[0_4px_0_var(--color-line)]" style={{ animationDelay: `${0.1 + n * 0.1}s` }}>
+                  <li key={p.title} className="animate-rise flex items-center gap-4 rounded-[22px] border-2 border-line bg-surface p-4 shadow-[4px_4px_0_var(--color-line)]" style={{ animationDelay: `${0.1 + n * 0.1}s` }}>
                     <ClayIcon name={p.icon} size={56} />
                     <span><span className="block font-display text-2xl leading-tight">{p.title}</span><span className="text-ink-muted">{p.sub}</span></span>
                   </li>
@@ -241,7 +241,7 @@ function MicCheck({ onReady }: { onReady: () => void }) {
         </div>
         {canListen ? (
           <>
-            <button type="button" aria-label={listening ? "Stop listening" : "Tap and say the phrase"} disabled={checking} onClick={() => { if (listening) stop(); else void test(); }} className={cx("mx-auto mt-4 grid size-24 place-items-center rounded-full text-on-primary transition-[transform,box-shadow,background-color] active:translate-y-1.5 active:shadow-none", state === "ok" ? "bg-success shadow-[0_6px_0_#157a44]" : "bg-primary shadow-[0_6px_0_#4a24a6]")}>
+            <button type="button" aria-label={listening ? "Stop listening" : "Tap and say the phrase"} disabled={checking} onClick={() => { if (listening) stop(); else void test(); }} className={cx("mx-auto mt-4 grid size-24 place-items-center rounded-full text-on-primary transition-[translate,box-shadow,background-color] enabled:hover:translate-y-[3px] enabled:active:translate-y-1.5 enabled:active:shadow-none", state === "ok" ? "bg-success shadow-[0_6px_0_#157a44] enabled:hover:shadow-[0_3px_0_#157a44]" : "bg-primary shadow-[0_6px_0_#4a24a6] enabled:hover:shadow-[0_3px_0_#4a24a6]")}>
               <Icon name={state === "ok" ? "check" : "mic"} size={40} />
             </button>
             <p className="mt-4 min-h-7 font-display text-xl" aria-live="polite">{checking ? "Checking…" : listening ? "Listening…" : state === "ok" ? "Great, we hear you!" : problem ?? "Tap and say the phrase"}</p>

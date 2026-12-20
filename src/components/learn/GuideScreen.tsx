@@ -127,7 +127,7 @@ function Play({ text }: { text: string }) {
       type="button"
       onClick={() => speak(text)}
       aria-label={`Listen: ${text}`}
-      className="grid size-10 shrink-0 place-items-center rounded-xl border-2 border-line bg-surface text-accent-ink shadow-[0_3px_0_var(--color-line)] transition-[transform,box-shadow] duration-fast hover:bg-primary-soft active:translate-y-[3px] active:shadow-none"
+      className="grid size-10 shrink-0 place-items-center rounded-xl border-2 border-line bg-surface text-accent-ink shadow-[3px_3px_0_var(--color-line)] transition-[translate,box-shadow] duration-fast hover:translate-x-[1.5px] hover:translate-y-[1.5px] hover:shadow-[1.5px_1.5px_0_var(--color-line)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none"
     >
       <Icon name="play" size={16} />
     </button>

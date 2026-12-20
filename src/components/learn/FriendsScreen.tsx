@@ -9,7 +9,7 @@ import { useAccount } from "@/lib/account";
 import { useNow } from "@/lib/clock";
 import { cx } from "@/lib/cx";
 import { useActiveCourse } from "@/lib/courseStore";
-import { useCourse, useSaved } from "@/lib/progressStore";
+import { useCourse, useSaved, wholeMinutes } from "@/lib/progressStore";
 import { AppPage, Banner, panel } from "./ui";
 
 type Friend = { id: string; name: string; hidden: boolean; streak: number | null; longest: number | null; lastDay: string | null; days: Record<string, number> };
@@ -29,7 +29,7 @@ function Initial({ name, size = 44 }: { name: string; size?: number }) {
 
 function Stat({ icon, n, l }: { icon: "flame" | "target" | "mic" | "chart"; n: string; l: string }) {
   return (
-    <div className="flex items-center gap-3 rounded-[20px] border-2 border-line bg-surface px-4 py-3 shadow-[0_3px_0_var(--color-line)]">
+    <div className="flex items-center gap-3 rounded-[20px] border-2 border-line bg-surface px-4 py-3 shadow-[3px_3px_0_var(--color-line)]">
       <ClayIcon name={icon} size={44} />
       <div><p className="font-display text-3xl leading-none">{n}</p><p className="mt-1 text-sm text-ink-muted">{l}</p></div>
     </div>
@@ -95,7 +95,7 @@ export function FriendsScreen() {
   const first = (name ?? "You").split(" ")[0];
   // Minutes in the last 7 days (today and the 6 before it).
   const weekKeys = Array.from({ length: 7 }, (_, n) => new Date(now - n * 86400000 - new Date(now).getTimezoneOffset() * 60000).toISOString().slice(0, 10));
-  const weekOf = (days: Record<string, number>) => weekKeys.reduce((m, k) => m + (days[k] ?? 0), 0);
+  const weekOf = (days: Record<string, number>) => wholeMinutes(weekKeys.reduce((m, k) => m + (days[k] ?? 0), 0));
   const rows = [
     { id: "me", name: first, streak: progress.streak as number | null, hidden: false, practised: today.practisedToday, me: true, longest: progress.longest as number | null, week: weekOf(mine.days) },
     ...(data?.friends ?? []).map((f) => ({ ...f, practised: !!f.lastDay && f.lastDay === localToday, me: false, week: weekOf(f.days) })),
@@ -135,7 +135,7 @@ export function FriendsScreen() {
             <Buddy kind="sunny" mood="smile" pose="wave" className="mx-auto w-28" />
             <h2 className="mt-2 font-display text-2xl">Sign in to add friends</h2>
             <p className="mt-2 text-ink-muted">Friends are tied to your account so your streak follows you to any device.</p>
-            <Link href="/sign-in" className="mt-4 inline-flex h-12 items-center rounded-2xl bg-primary px-6 font-bold text-on-primary shadow-[0_4px_0_#4a24a6]">Sign in</Link>
+            <Link href="/sign-in" className="mt-4 inline-flex h-12 items-center rounded-2xl bg-primary px-6 font-bold text-on-primary shadow-[4px_4px_0_#4a24a6]">Sign in</Link>
           </section>
           {howItWorks}
         </div>

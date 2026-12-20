@@ -1,0 +1,569 @@
+{
+  "id": 20,
+  "topic": "Your last holiday",
+  "unit": {
+    "title": "Your last holiday",
+    "goal": "Tell the story of a trip: where you went, what you did, what went wrong and how it was",
+    "example": "El verano pasado fui a Italia. ¡Fue un viaje increíble!",
+    "canDo": "I can tell the story of my last holiday",
+    "icon": "plane"
+  },
+  "lessons": [
+    {
+      "title": "Where and how",
+      "phrases": [
+        {
+          "es": "¿Adónde fuiste de vacaciones?",
+          "en": "Where did you go on holiday?"
+        },
+        {
+          "es": "El verano pasado fui a Italia",
+          "en": "Last summer I went to Italy"
+        },
+        {
+          "es": "Fui en avión",
+          "en": "I went by plane"
+        },
+        {
+          "es": "Viajé en tren",
+          "en": "I travelled by train"
+        },
+        {
+          "es": "Estuve una semana",
+          "en": "I stayed for a week"
+        },
+        {
+          "es": "¿Cuándo volviste?",
+          "en": "When did you come back?"
+        }
+      ],
+      "speak": {
+        "es": "El verano pasado fui a Italia",
+        "en": "Last summer I went to Italy"
+      },
+      "tip": "The “v” in “verano” is a soft “b”: be-RA-no. In “Italia” stress the “ta”: i-TA-lia. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Adónde fuiste de vacaciones el año pasado?",
+        "en": "Where did you go on holiday last year?",
+        "accept": [
+          "fui a _",
+          "fui al _",
+          "fuimos a _",
+          "fuimos al _",
+          "estuve en _",
+          "estuvimos en _",
+          "viaje a _"
+        ],
+        "hint": "Fui a … con mi familia.",
+        "tip": "Start with “Fui a…”, then a place.",
+        "reply": "¡Qué bien! ¿Te gustó?",
+        "replyEn": "How nice! Did you like it?"
+      }
+    },
+    {
+      "title": "What you did",
+      "phrases": [
+        {
+          "es": "¿Qué hiciste allí?",
+          "en": "What did you do there?"
+        },
+        {
+          "es": "Visité muchos museos",
+          "en": "I visited lots of museums"
+        },
+        {
+          "es": "Comí muy bien",
+          "en": "I ate very well"
+        },
+        {
+          "es": "Conocí a gente muy simpática",
+          "en": "I met some very nice people"
+        },
+        {
+          "es": "Hice muchas fotos",
+          "en": "I took lots of photos"
+        },
+        {
+          "es": "Nadé en el mar",
+          "en": "I swam in the sea"
+        }
+      ],
+      "speak": {
+        "es": "Comí muy bien y nadé en el mar",
+        "en": "I ate very well and I swam in the sea"
+      },
+      "tip": "The accents show the stress: co-MÍ, na-DÉ. Tap the “r” in “mar” once, quickly. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué hiciste en las vacaciones?",
+        "en": "What did you do in the holidays?",
+        "accept": [
+          "trabaje",
+          "comi",
+          "cene",
+          "desayune",
+          "estudie",
+          "hice",
+          "fui",
+          "fuimos",
+          "estuve",
+          "estuvimos",
+          "sali",
+          "salimos",
+          "vi",
+          "lei",
+          "jugue",
+          "descanse",
+          "cocine",
+          "me levante",
+          "me acoste",
+          "volvi",
+          "viaje",
+          "baile",
+          "nade",
+          "compre",
+          "hable",
+          "visite",
+          "dormi",
+          "comimos",
+          "cenamos",
+          "lo pase _",
+          "conoci",
+          "tome",
+          "bebi",
+          "camine",
+          "pasee",
+          "hicimos",
+          "visitamos",
+          "nadamos",
+          "descansamos"
+        ],
+        "hint": "Visité muchos museos y comí muy bien.",
+        "tip": "Use past forms: “Visité…”, “Comí…”, “Hice…”, “Nadé…”.",
+        "reply": "¡Qué envidia! Yo no fui de vacaciones.",
+        "replyEn": "I am so jealous! I did not go on holiday."
+      }
+    },
+    {
+      "title": "Things that went wrong",
+      "phrases": [
+        {
+          "es": "Perdí el pasaporte",
+          "en": "I lost my passport"
+        },
+        {
+          "es": "Perdí el tren",
+          "en": "I missed the train"
+        },
+        {
+          "es": "El vuelo llegó tarde",
+          "en": "The flight arrived late"
+        },
+        {
+          "es": "Tuve que esperar tres horas",
+          "en": "I had to wait three hours"
+        },
+        {
+          "es": "Hizo mal tiempo",
+          "en": "The weather was bad"
+        },
+        {
+          "es": "Llovió mucho",
+          "en": "It rained a lot"
+        }
+      ],
+      "speak": {
+        "es": "El vuelo llegó tarde y perdí el tren",
+        "en": "The flight arrived late and I missed the train"
+      },
+      "tip": "The “ll” in “llegó” sounds like a “y”, with the stress at the end: ye-GÓ. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Uy! ¿Qué pasó en el viaje?",
+        "en": "Oh! What happened on the trip?",
+        "accept": [
+          "perdi _",
+          "perdimos _",
+          "llego tarde",
+          "llovio",
+          "hizo _",
+          "tuve _",
+          "tuvimos _"
+        ],
+        "hint": "Perdí el pasaporte.",
+        "tip": "Say what went wrong: “Perdí…”, “Llovió mucho”, “El vuelo llegó tarde”.",
+        "reply": "¡Qué mala suerte!",
+        "replyEn": "What bad luck!"
+      }
+    },
+    {
+      "title": "Telling the story",
+      "phrases": [
+        {
+          "es": "¿Qué tal el viaje?",
+          "en": "How was the trip?"
+        },
+        {
+          "es": "Primero fuimos a Roma",
+          "en": "First we went to Rome"
+        },
+        {
+          "es": "Después fuimos a Venecia",
+          "en": "Then we went to Venice"
+        },
+        {
+          "es": "El primer día descansamos",
+          "en": "On the first day we rested"
+        },
+        {
+          "es": "Al final todo salió bien",
+          "en": "In the end everything went well"
+        },
+        {
+          "es": "Fue un viaje increíble",
+          "en": "It was an amazing trip"
+        }
+      ],
+      "speak": {
+        "es": "Fue un viaje increíble",
+        "en": "It was an amazing trip"
+      },
+      "tip": "In Spain the “c” in “increíble” sounds like “th”, and the stress falls on the “í”: in-thre-Í-ble. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Hola! ¿Qué tal el viaje?",
+        "en": "Hi! How was the trip?",
+        "accept": [
+          "fue _",
+          "lo pase _",
+          "me gusto",
+          "genial",
+          "increible",
+          "bien",
+          "regular",
+          "mal",
+          "fatal"
+        ],
+        "hint": "Fue un viaje increíble.",
+        "tip": "Say how it was: “Fue un viaje increíble”, “Fue genial” or “Lo pasé muy bien”.",
+        "reply": "¿Sí? ¿Y qué hiciste?",
+        "replyEn": "Really? And what did you do?"
+      }
+    },
+    {
+      "title": "Holiday review",
+      "phrases": [
+        {
+          "es": "El verano pasado fui a Italia",
+          "en": "Last summer I went to Italy"
+        },
+        {
+          "es": "Fui en avión",
+          "en": "I went by plane"
+        },
+        {
+          "es": "Visité muchos museos",
+          "en": "I visited lots of museums"
+        },
+        {
+          "es": "Conocí a gente muy simpática",
+          "en": "I met some very nice people"
+        },
+        {
+          "es": "Perdí el pasaporte",
+          "en": "I lost my passport"
+        },
+        {
+          "es": "Fue un viaje increíble",
+          "en": "It was an amazing trip"
+        }
+      ],
+      "speak": {
+        "es": "Visité muchos museos y conocí a gente muy simpática",
+        "en": "I visited lots of museums and I met some very nice people"
+      },
+      "tip": "Stress the accented endings: vi-si-TÉ, co-no-CÍ. In Spain the “c” in “conocí” sounds like “th”: co-no-THÍ. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Cuál fue tu mejor viaje?",
+        "en": "What was your best trip?",
+        "accept": [
+          "fui a _",
+          "fui al _",
+          "fuimos a _",
+          "fuimos al _",
+          "fue _",
+          "estuve en _",
+          "viaje a _"
+        ],
+        "hint": "Fui a … con mi familia. ¡Fue increíble!",
+        "tip": "Say where you went: “Fui a…”, then how it was.",
+        "reply": "¡Qué bonito! Me gustaría ir.",
+        "replyEn": "How lovely! I would like to go."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "¿Adónde fuiste de vacaciones?",
+      "words": [
+        "fue"
+      ]
+    },
+    {
+      "phrase": "El verano pasado fui a Italia",
+      "words": [
+        "viajé"
+      ]
+    },
+    {
+      "phrase": "Fui en avión",
+      "words": [
+        "viajé"
+      ]
+    },
+    {
+      "phrase": "Viajé en tren",
+      "words": [
+        "fui"
+      ]
+    },
+    {
+      "phrase": "Estuve una semana",
+      "words": [
+        "fui"
+      ]
+    },
+    {
+      "phrase": "¿Cuándo volviste?",
+      "words": [
+        "volvió"
+      ]
+    },
+    {
+      "phrase": "¿Qué hiciste allí?",
+      "words": [
+        "hizo"
+      ]
+    },
+    {
+      "phrase": "Perdí el pasaporte",
+      "words": [
+        "mi"
+      ]
+    },
+    {
+      "phrase": "Nadé en el mar",
+      "words": [
+        "la"
+      ]
+    },
+    {
+      "phrase": "Después fuimos a Venecia",
+      "words": [
+        "luego"
+      ]
+    },
+    {
+      "phrase": "Al final todo salió bien",
+      "words": [
+        "fue"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Back from holiday",
+    "who": "your friend Carlos",
+    "kind": "pip",
+    "prop": "suitcase",
+    "scene": "You are back in Madrid after a holiday. Your friend Carlos meets you at a bar and wants to hear all about your trip. Tell him where you went, what you did, what went wrong, and how it was.",
+    "headline": "You can tell the story of your last holiday",
+    "tasks": [
+      {
+        "id": "where",
+        "label": "Say where you went",
+        "doneWhen": "You named a place you went to"
+      },
+      {
+        "id": "did",
+        "label": "Say what you did there",
+        "doneWhen": "You said something you did on the trip"
+      },
+      {
+        "id": "wrong",
+        "label": "Say what went wrong",
+        "doneWhen": "You told him about a problem, or said it all went well"
+      },
+      {
+        "id": "how",
+        "label": "Say how the trip was",
+        "doneWhen": "You said how it was"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Hola, Ana! ¡Ya has vuelto! ¿Adónde fuiste?",
+        "en": "Hi, Ana! You are back! Where did you go?",
+        "you": "Fui a Italia, en avión.",
+        "keys": [
+          "fui",
+          "fuimos",
+          "estuve",
+          "estuvimos",
+          "viaje"
+        ],
+        "hint": "Fui a…",
+        "note": "",
+        "completes": "where"
+      },
+      {
+        "waiter": "¡Qué bien! ¿Y qué hiciste allí?",
+        "en": "How nice! And what did you do there?",
+        "you": "Visité muchos museos y comí muy bien.",
+        "keys": [
+          "visite",
+          "comi",
+          "conoci",
+          "hice",
+          "nade",
+          "fui",
+          "fuimos",
+          "vi",
+          "visitamos",
+          "descansamos"
+        ],
+        "hint": "Visité…",
+        "note": "Stress the accented endings: visi-TÉ, co-MÍ, na-DÉ.",
+        "completes": "did"
+      },
+      {
+        "waiter": "¿Y todo fue bien? ¿Algún problema?",
+        "en": "And did it all go well? Any problems?",
+        "you": "Perdí el tren y llovió mucho.",
+        "keys": [
+          "perdi",
+          "llego",
+          "llovio",
+          "hizo",
+          "tuve",
+          "problema",
+          "todo"
+        ],
+        "hint": "Perdí…",
+        "note": "",
+        "completes": "wrong"
+      },
+      {
+        "waiter": "Bueno, ¿y qué tal el viaje?",
+        "en": "Well, and how was the trip?",
+        "you": "¡Fue un viaje increíble!",
+        "keys": [
+          "fue",
+          "genial",
+          "increible",
+          "pase",
+          "bien",
+          "gusto"
+        ],
+        "hint": "Fue un viaje…",
+        "note": "",
+        "completes": "how"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Qué envidia! El año que viene voy contigo.",
+      "en": "I am so jealous! Next year I am coming with you."
+    },
+    "words": [
+      "viaje",
+      "fui",
+      "perdí"
+    ]
+  },
+  "guide": {
+    "intro": "Telling the story of a trip: where you went, what you did, what went wrong and how it was.",
+    "notes": [
+      {
+        "title": "More irregular past forms",
+        "text": "Some everyday verbs have their own preterite. Tener (to have): tuve, tuviste, tuvo, and “tuve que…” means I had to. Hacer: hice (I did, I made), hizo (he, she or it did). The weather uses hizo: “Hizo mal tiempo”, “Hizo calor”. Llover (to rain) gives llovió (it rained). For “we”, -ar verbs end in -amos, the same as the present: “visitamos”, “descansamos”. Words like ayer or el primer día tell you it’s the past.",
+        "examples": [
+          {
+            "es": "Tuve que esperar tres horas",
+            "en": "I had to wait three hours"
+          },
+          {
+            "es": "Hizo mal tiempo",
+            "en": "The weather was bad"
+          },
+          {
+            "es": "Llovió mucho",
+            "en": "It rained a lot"
+          }
+        ]
+      },
+      {
+        "title": "Conocer a: meeting people",
+        "text": "Conocer means to know, or to meet for the first time. In the past, “conocí” usually means I met. Put a before a person: “Conocí a Marta en Roma”. A place needs no a: “Conocí Roma” means I got to know Rome.",
+        "examples": [
+          {
+            "es": "Conocí a gente muy simpática",
+            "en": "I met some very nice people"
+          },
+          {
+            "es": "Conocí a Marta en Roma",
+            "en": "I met Marta in Rome"
+          }
+        ]
+      },
+      {
+        "title": "Primero, después, al final",
+        "text": "Story words put your trip in order: primero (first), después or luego (then, afterwards), al final (in the end). Before a masculine word, primero drops its -o: el primer día (the first day).",
+        "examples": [
+          {
+            "es": "Primero fuimos a Roma",
+            "en": "First we went to Rome"
+          },
+          {
+            "es": "Después fuimos a Venecia",
+            "en": "Then we went to Venice"
+          },
+          {
+            "es": "Al final todo salió bien",
+            "en": "In the end everything went well"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Llegó",
+        "tip": "ll sounds like y, and the stress is at the end: ye-GÓ."
+      },
+      {
+        "word": "Avión",
+        "tip": "The v is a soft b, and the stress is at the end: a-BIÓN."
+      },
+      {
+        "word": "Increíble",
+        "tip": "In Spain the c sounds like th, and the í carries the stress: in-thre-Í-ble."
+      }
+    ],
+    "regional": [
+      {
+        "en": "To take photos",
+        "spain": "Hacer fotos",
+        "latam": "Sacar fotos (tomar fotos)",
+        "note": "“Sacar fotos” is common in Spain too."
+      },
+      {
+        "en": "Nice (about people)",
+        "spain": "Simpático, majo",
+        "latam": "Simpático, amable",
+        "note": "“Majo” is very common in Spain and rarely heard in Latin America: “Conocí a gente muy maja”."
+      },
+      {
+        "en": "A plane ticket",
+        "spain": "Un billete de avión",
+        "latam": "Un boleto de avión (un pasaje)",
+        "note": ""
+      }
+    ]
+  }
+}

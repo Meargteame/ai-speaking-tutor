@@ -1,0 +1,507 @@
+{
+  "id": 17,
+  "topic": "What have you done?",
+  "unit": {
+    "title": "What have you done?",
+    "goal": "Say what you have done today, what you haven’t done yet, and what you have done in your life",
+    "example": "Hoy he trabajado mucho. ¿Y tú?",
+    "canDo": "I can talk about what I have done",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Today",
+      "phrases": [
+        {
+          "es": "¿Qué has hecho hoy?",
+          "en": "What have you done today?"
+        },
+        {
+          "es": "He trabajado mucho",
+          "en": "I have worked a lot"
+        },
+        {
+          "es": "He comido en casa",
+          "en": "I have had lunch at home"
+        },
+        {
+          "es": "He ido al gimnasio",
+          "en": "I have been to the gym"
+        },
+        {
+          "es": "He estudiado español",
+          "en": "I have studied Spanish"
+        },
+        {
+          "es": "No he hecho nada",
+          "en": "I have not done anything"
+        }
+      ],
+      "speak": {
+        "es": "Hoy he trabajado mucho",
+        "en": "Today I have worked a lot"
+      },
+      "tip": "The “h” is always silent, so “hoy” sounds like “oy” and “he” like the “e” in “bed”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Hola, Ana! ¿Qué has hecho hoy?",
+        "en": "Hi, Ana! What have you done today?",
+        "accept": [
+          "he _",
+          "hemos _",
+          "nada especial",
+          "no mucho"
+        ],
+        "hint": "He trabajado mucho. ¿Y tú?",
+        "tip": "Start with “He…”: “He trabajado mucho”, “He comido en casa”…",
+        "reply": "¡Muy bien! Yo he ido al gimnasio.",
+        "replyEn": "Very good! I have been to the gym."
+      }
+    },
+    {
+      "title": "Already, not yet",
+      "phrases": [
+        {
+          "es": "¿Ya has terminado?",
+          "en": "Have you finished yet?"
+        },
+        {
+          "es": "Todavía no",
+          "en": "Not yet"
+        },
+        {
+          "es": "Ya he terminado",
+          "en": "I have already finished"
+        },
+        {
+          "es": "Ya he comido",
+          "en": "I have already had lunch"
+        },
+        {
+          "es": "Todavía no he cenado",
+          "en": "I have not had dinner yet"
+        },
+        {
+          "es": "Esta semana he trabajado mucho",
+          "en": "I have worked a lot this week"
+        }
+      ],
+      "speak": {
+        "es": "Todavía no he cenado",
+        "en": "I have not had dinner yet"
+      },
+      "tip": "Stress the “í” in “todavía”: to-da-VÍ-a. The “d” is soft, like the “th” in “this”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Ya has cenado?",
+        "en": "Have you had dinner yet?",
+        "accept": [
+          "todavia no",
+          "aun no",
+          "ya he cenado",
+          "he cenado",
+          "no he cenado",
+          "ya he comido",
+          "si ya"
+        ],
+        "hint": "Todavía no. ¿Y tú?",
+        "tip": "Say “Todavía no” (not yet) or “Sí, ya he cenado”.",
+        "reply": "¡Ah, vale! Yo todavía no he cenado.",
+        "replyEn": "Oh, okay! I have not had dinner yet."
+      }
+    },
+    {
+      "title": "Experiences",
+      "phrases": [
+        {
+          "es": "¿Has estado alguna vez en México?",
+          "en": "Have you ever been to Mexico?"
+        },
+        {
+          "es": "Nunca he estado en Perú",
+          "en": "I have never been to Peru"
+        },
+        {
+          "es": "He estado dos veces",
+          "en": "I have been twice"
+        },
+        {
+          "es": "¿Has probado la paella?",
+          "en": "Have you tried paella?"
+        },
+        {
+          "es": "He comido paella muchas veces",
+          "en": "I have eaten paella many times"
+        },
+        {
+          "es": "Nunca he visto la nieve",
+          "en": "I have never seen snow"
+        }
+      ],
+      "speak": {
+        "es": "¿Has estado alguna vez en México?",
+        "en": "Have you ever been to Mexico?"
+      },
+      "tip": "In “México” the “x” sounds like the Spanish “j”, a breathy sound from the throat: MÉ-hi-co. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Has estado alguna vez en España?",
+        "en": "Have you ever been to Spain?",
+        "accept": [
+          "he estado",
+          "hemos estado",
+          "nunca",
+          "todavia no",
+          "una vez",
+          "dos veces",
+          "_ veces"
+        ],
+        "hint": "Sí, he estado en … dos veces.",
+        "tip": "Say “He estado…” or “Nunca he estado…”.",
+        "reply": "¡Tienes que ir a Sevilla! Es muy bonita.",
+        "replyEn": "You have to go to Seville! It is very beautiful."
+      }
+    },
+    {
+      "title": "News",
+      "phrases": [
+        {
+          "es": "¿Qué te ha pasado?",
+          "en": "What has happened to you?"
+        },
+        {
+          "es": "He perdido las llaves",
+          "en": "I have lost my keys"
+        },
+        {
+          "es": "¡Qué pena!",
+          "en": "What a pity!"
+        },
+        {
+          "es": "He encontrado trabajo",
+          "en": "I have found a job"
+        },
+        {
+          "es": "¡Qué bien!",
+          "en": "How nice!"
+        },
+        {
+          "es": "Mi hermana ha tenido un bebé",
+          "en": "My sister has had a baby"
+        }
+      ],
+      "speak": {
+        "es": "He encontrado trabajo",
+        "en": "I have found a job"
+      },
+      "tip": "Stress the middle of “encontrado”: en-con-TRA-do. The “d” between vowels is soft, like the “th” in “this”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Uy! ¿Qué te ha pasado?",
+        "en": "Oh! What has happened to you?",
+        "accept": [
+          "he _",
+          "ha _",
+          "hemos _"
+        ],
+        "hint": "He perdido las llaves.",
+        "tip": "Give your news with “He…”: “He perdido…”, “He encontrado…”.",
+        "reply": "¡Vaya! ¡Qué día!",
+        "replyEn": "Wow! What a day!"
+      }
+    },
+    {
+      "title": "Perfect review",
+      "phrases": [
+        {
+          "es": "¿Qué has hecho hoy?",
+          "en": "What have you done today?"
+        },
+        {
+          "es": "He comido en casa",
+          "en": "I have had lunch at home"
+        },
+        {
+          "es": "He estudiado español",
+          "en": "I have studied Spanish"
+        },
+        {
+          "es": "Todavía no he cenado",
+          "en": "I have not had dinner yet"
+        },
+        {
+          "es": "Nunca he estado en Perú",
+          "en": "I have never been to Peru"
+        },
+        {
+          "es": "He encontrado trabajo",
+          "en": "I have found a job"
+        }
+      ],
+      "speak": {
+        "es": "Hoy he comido en casa y he estudiado español",
+        "en": "Today I have had lunch at home and I have studied Spanish"
+      },
+      "tip": "Run “he estudiado” together, e-es-tu-DIA-do, and say the “ñ” in “español” like the “ny” in “canyon”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué has hecho esta semana?",
+        "en": "What have you done this week?",
+        "accept": [
+          "he _",
+          "hemos _",
+          "nada especial",
+          "no mucho"
+        ],
+        "hint": "Esta semana he trabajado mucho.",
+        "tip": "Use “He…”: “He trabajado…”, “He estudiado…”, “He ido…”.",
+        "reply": "¡Ah, vale! Yo he estudiado mucho.",
+        "replyEn": "Oh, okay! I have studied a lot."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "¿Qué has hecho hoy?",
+      "words": [
+        "ha"
+      ]
+    },
+    {
+      "phrase": "¿Ya has terminado?",
+      "words": [
+        "ha"
+      ]
+    },
+    {
+      "phrase": "¿Has estado alguna vez en México?",
+      "words": [
+        "ha"
+      ]
+    },
+    {
+      "phrase": "¿Has probado la paella?",
+      "words": [
+        "ha"
+      ]
+    },
+    {
+      "phrase": "Nunca he estado en Perú",
+      "words": [
+        "no"
+      ]
+    },
+    {
+      "phrase": "Nunca he visto la nieve",
+      "words": [
+        "no"
+      ]
+    },
+    {
+      "phrase": "¿Qué te ha pasado?",
+      "words": [
+        "le"
+      ]
+    },
+    {
+      "phrase": "He perdido las llaves",
+      "words": [
+        "mis"
+      ]
+    },
+    {
+      "phrase": "He encontrado trabajo",
+      "words": [
+        "un"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Coffee after work",
+    "who": "your friend Carlos",
+    "kind": "momo",
+    "prop": "coffee",
+    "scene": "You meet your friend Carlos at a café in Madrid after work. Tell him what you have done today, say what you haven’t done yet, talk about where you have been, and share your good news.",
+    "headline": "You can talk about what you have done",
+    "tasks": [
+      {
+        "id": "today",
+        "label": "Say what you have done today",
+        "doneWhen": "You said something you have done today"
+      },
+      {
+        "id": "yet",
+        "label": "Say what you haven’t done yet",
+        "doneWhen": "You said “ya” or “todavía no”"
+      },
+      {
+        "id": "ever",
+        "label": "Talk about where you have been",
+        "doneWhen": "You said if you have ever been there"
+      },
+      {
+        "id": "news",
+        "label": "Share your news",
+        "doneWhen": "You told him your good news"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Hola, Ana! ¿Qué tal? ¿Qué has hecho hoy?",
+        "en": "Hi, Ana! How are you? What have you done today?",
+        "you": "He trabajado mucho y he ido al gimnasio.",
+        "keys": [
+          "he",
+          "hemos",
+          "trabajado",
+          "comido",
+          "estudiado",
+          "ido"
+        ],
+        "hint": "He trabajado…",
+        "note": "Use “he” + the -ado or -ido word: “he trabajado”, “he comido”.",
+        "completes": "today"
+      },
+      {
+        "waiter": "¡Uf! ¿Y ya has cenado?",
+        "en": "Phew! And have you had dinner yet?",
+        "you": "Todavía no.",
+        "keys": [
+          "todavia",
+          "ya",
+          "cenado",
+          "comido"
+        ],
+        "hint": "Todavía no",
+        "note": "",
+        "completes": "yet"
+      },
+      {
+        "waiter": "Yo tampoco. Oye, en agosto voy a México. ¿Has estado alguna vez?",
+        "en": "Me neither. Listen, I am going to Mexico in August. Have you ever been?",
+        "you": "No, nunca he estado en México.",
+        "keys": [
+          "nunca",
+          "estado",
+          "vez",
+          "veces",
+          "todavia"
+        ],
+        "hint": "Nunca he estado…",
+        "note": "“Nunca” goes before “he”: “Nunca he estado”.",
+        "completes": "ever"
+      },
+      {
+        "waiter": "¡Estás muy contenta hoy! ¿Qué te ha pasado?",
+        "en": "You are very happy today! What has happened?",
+        "you": "¡He encontrado trabajo!",
+        "keys": [
+          "encontrado",
+          "he",
+          "ha"
+        ],
+        "hint": "He encontrado…",
+        "note": "",
+        "completes": "news"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Qué bien! ¡Enhorabuena! Hoy invito yo.",
+      "en": "How nice! Congratulations! It is my treat today."
+    },
+    "words": [
+      "hecho",
+      "todavía",
+      "nunca"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you have done today and this week, what you haven’t done yet, and what you have done in your life.",
+    "notes": [
+      {
+        "title": "He, has, ha + -ado or -ido",
+        "text": "The perfect is two words. First a short form of haber: he (I have), has (you have), ha (he, she, or you polite), hemos (we have). Then the main verb with a new ending: -ar verbs take -ado (trabajar → trabajado), -er and -ir verbs take -ido (comer → comido, ir → ido). The -ado word never changes: a woman says “he terminado” too. Nothing goes between the two words, so “no” and “nunca” go in front: “No he hecho nada”.",
+        "examples": [
+          {
+            "es": "He trabajado mucho",
+            "en": "I have worked a lot"
+          },
+          {
+            "es": "¿Qué has hecho hoy?",
+            "en": "What have you done today?"
+          },
+          {
+            "es": "Mi hermana ha tenido un bebé",
+            "en": "My sister has had a baby"
+          }
+        ]
+      },
+      {
+        "title": "Hecho, visto and other short cuts",
+        "text": "A few common verbs have their own form instead of -ado or -ido. Learn them as you meet them: hacer → hecho (done), ver → visto (seen), decir → dicho (said), escribir → escrito (written), volver → vuelto (come back), poner → puesto (put).",
+        "examples": [
+          {
+            "es": "No he hecho nada",
+            "en": "I have not done anything"
+          },
+          {
+            "es": "Nunca he visto la nieve",
+            "en": "I have never seen snow"
+          },
+          {
+            "es": "He escrito un correo",
+            "en": "I have written an email"
+          }
+        ]
+      },
+      {
+        "title": "When Spain uses the perfect",
+        "text": "In Spain the perfect is for a time that isn’t over yet: hoy (today), esta semana (this week), este año (this year). It is also for your life so far: alguna vez (ever), nunca (never), dos veces (twice). “Ya” means already and “todavía no” means not yet. For yesterday and before, Spain uses another past tense: it comes in Unit 19. And remember that in Spain “comer” is usually lunch, the big meal of the day.",
+        "examples": [
+          {
+            "es": "Esta semana he trabajado mucho",
+            "en": "I have worked a lot this week"
+          },
+          {
+            "es": "Ya he comido",
+            "en": "I have already had lunch"
+          },
+          {
+            "es": "Todavía no he cenado",
+            "en": "I have not had dinner yet"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "He",
+        "tip": "The h is silent, so “he” sounds like the “e” in “bed”: just “eh”."
+      },
+      {
+        "word": "Hecho",
+        "tip": "Silent h again, and ch as in “church”: E-cho."
+      },
+      {
+        "word": "Todavía",
+        "tip": "Four beats, with the stress on the í: to-da-VÍ-a. The d is soft, like the th in “this”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I have had lunch at home today",
+        "spain": "Hoy he comido en casa",
+        "latam": "Hoy comí en casa",
+        "note": "Spain uses the perfect for today and this week. Most of Latin America uses the simple past (comí) instead. Both are understood everywhere."
+      },
+      {
+        "en": "What has happened to you?",
+        "spain": "¿Qué te ha pasado?",
+        "latam": "¿Qué te pasó?",
+        "note": ""
+      },
+      {
+        "en": "A job",
+        "spain": "Un trabajo (un curro, informal)",
+        "latam": "Un trabajo (una chamba in Mexico and Peru)",
+        "note": "“He encontrado trabajo” works everywhere. “Curro” is everyday slang in Spain."
+      }
+    ]
+  }
+}

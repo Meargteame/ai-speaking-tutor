@@ -1,185 +1,195 @@
-"use client";
-
-import { useId } from "react";
 import { cx } from "@/lib/cx";
 
 /**
- * Chunky colour icons, drawn for this project: the object alone (no tile behind it) in one colour
- * family (main shade, a neighbouring accent hue, a white shine), with its lower part shaded darker. Decorative (aria-hidden); the card text carries meaning.
+ * Flat chunky colour icons, drawn for this project: bold solid shapes, no outlines, no shadows. Each icon has
+ * one main colour (currentColor), a lighter shade of it for one part (var(--clay-light)) and white details.
+ * Decorative (aria-hidden); the card text carries meaning.
  */
 export type ClayIconName =
   | "briefcase" | "chat" | "coffee" | "smalltalk" | "plane" | "key"
   | "mic" | "headphones" | "chart" | "speed" | "flame" | "check" | "target" | "book" | "profile" | "more" | "settings" | "install" | "logout";
 
-/** base: the main shape; accent: a neighbouring hue for one part (same colour family, never an opposite); deep: the 3D ledge. */
-type Tone = { light: string; base: string; deep: string; accent: string };
-const tones: Record<string, Tone> = {
-  blue: { light: "#A6CCFF", base: "#5A9BF5", deep: "#2F66C2", accent: "#8FD3FF" },   // blue → sky
-  lilac: { light: "#B9A2FF", base: "#7B52F2", deep: "#5C37D1", accent: "#C79BFF" },  // violet → orchid
-  orange: { light: "#FFB09B", base: "#FF7459", deep: "#C9452B", accent: "#FFC23D" }, // coral → amber (a flame's core)
-  teal: { light: "#8FEBC9", base: "#38BF93", deep: "#22966F", accent: "#A6E36B" },   // mint → lime
-  gold: { light: "#FFE890", base: "#FFBE2E", deep: "#C98206", accent: "#FF8A3D" },   // gold → orange
-  pink: { light: "#FFA9C8", base: "#F0679A", deep: "#B93670", accent: "#FF9C84" },   // pink → peach
-  green: { light: "#8FEBC9", base: "#38BF93", deep: "#22966F", accent: "#A6E36B" },  // mint → lime
-};
+type Tone = { base: string; light: string };
+const tones = {
+  purple: { base: "#7C4DFF", light: "#B9A2FF" },
+  green: { base: "#3DBE5C", light: "#9BE8AE" },
+  orange: { base: "#FF9F1C", light: "#FFD089" },
+  red: { base: "#FF5A5F", light: "#FFB0B2" },
+  blue: { base: "#2FA8F5", light: "#A6DCFC" },
+  yellow: { base: "#FFC914", light: "#FFE88A" },
+  teal: { base: "#1FC7B6", light: "#97EDE3" },
+  pink: { base: "#FF6FB1", light: "#FFC0DD" },
+} satisfies Record<string, Tone>;
 
 export const clayTone: Record<ClayIconName, keyof typeof tones> = {
-  briefcase: "blue", chat: "lilac", coffee: "orange", smalltalk: "teal", plane: "blue", key: "gold",
-  mic: "pink", headphones: "blue", chart: "green", speed: "lilac", flame: "orange", check: "green",
-  target: "gold", book: "green", profile: "pink", more: "lilac", settings: "blue", install: "teal", logout: "orange",
+  mic: "purple", headphones: "blue", chat: "green", book: "red", flame: "orange", target: "pink", chart: "teal",
+  check: "green", speed: "yellow", plane: "blue", coffee: "orange", briefcase: "purple", key: "yellow", profile: "pink",
+  settings: "teal", smalltalk: "teal", more: "purple", install: "blue", logout: "red",
 };
 
-/** Main shapes in the icon's colour (currentColor), one part in its accent (A / AS), white details. viewBox 0 0 64 64. */
-const A = { fill: "var(--clay-accent)" } as const;    // accent fill
-const AS = { stroke: "var(--clay-accent)" } as const; // accent stroke
-const SHINE = { fill: "none", stroke: "#fff", strokeWidth: 3, strokeLinecap: "round", opacity: 0.6 } as const;
+const B = "currentColor";      // main colour
+const L = "var(--clay-light)"; // lighter shade
+const W = "#fff";
+const INK = "#2E1F5E";
+const YOLK = "#FFE07A";
+const shine = { fill: W, opacity: 0.7 } as const;
+
+/** viewBox 0 0 120 120. */
 const glyph: Record<ClayIconName, React.ReactNode> = {
-  briefcase: (
-    <>
-      <path d="M25 22v-3a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3" fill="none" style={AS} strokeWidth="3.4" strokeLinecap="round" />
-      <rect x="14" y="22" width="36" height="25" rx="6" fill="currentColor" />
-      <path d="M19 27h6" {...SHINE} />
-      <rect x="28" y="29" width="8" height="7" rx="2" style={A} />
-    </>
-  ),
-  chat: (
-    <>
-      <path d="M14 22a7 7 0 0 1 7-7h22a7 7 0 0 1 7 7v12a7 7 0 0 1-7 7H28l-8 7v-7a7 7 0 0 1-6-7Z" fill="currentColor" />
-      {[24, 32, 40].map((x) => <circle key={x} cx={x} cy="28" r="3" style={A} />)}
-      <path d="M19 19.5h5" {...SHINE} />
-    </>
-  ),
-  coffee: (
-    <>
-      <path d="M26 12c-2 3 2 4 0 7M33 12c-2 3 2 4 0 7" fill="none" style={AS} strokeWidth="2.8" strokeLinecap="round" />
-      <path d="M15 25h28v10a12 12 0 0 1-12 12h-4a12 12 0 0 1-12-12Z" fill="currentColor" />
-      <path d="M43 28h3a5 5 0 0 1 0 10h-4" fill="none" stroke="currentColor" strokeWidth="3.4" />
-    </>
-  ),
-  smalltalk: (
-    <>
-      <path d="M12 20a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v8a6 6 0 0 1-6 6h-9l-6 5v-5a6 6 0 0 1-7-6Z" fill="currentColor" />
-      <path d="M52 32a6 6 0 0 0-6-6h-3v4a9 9 0 0 1-9 9h-4a6 6 0 0 0 6 5h6l6 5v-5a6 6 0 0 0 4-6Z" style={A} />
-    </>
-  ),
-  plane: (
-    <>
-      <path d="M31 12c2 0 3 2 3 4v10l15 9v5l-15-5v9l5 4v4l-8-2-8 2v-4l5-4v-9l-15 5v-5l15-9V16c0-2 1-4 3-4Z" fill="currentColor" />
-      <path d="M34 26l15 9v5l-15-5ZM28 26l-15 9v5l15-5Z" style={A} />
-    </>
-  ),
-  key: (
-    <>
-      <path d="M31 33 46 48M40 42l4-4M44 46l4-4" fill="none" style={AS} strokeWidth="4.5" strokeLinecap="round" />
-      <circle cx="24" cy="26" r="10" fill="currentColor" />
-      <circle cx="24" cy="26" r="4" fill="#fff" opacity="0.6" />
-    </>
-  ),
   mic: (
     <>
-      <path d="M17 31a15 15 0 0 0 30 0M32 46v6M25 53h14" fill="none" style={AS} strokeWidth="3.4" strokeLinecap="round" />
-      <rect x="24" y="11" width="16" height="27" rx="8" fill="currentColor" />
-      <path d="M28.5 16v7" {...SHINE} />
+      <path d="M30 54a30 30 0 0 0 60 0" fill="none" stroke={B} strokeWidth="10" strokeLinecap="round" />
+      <rect x="55" y="84" width="10" height="16" fill={B} />
+      <rect x="36" y="96" width="48" height="12" rx="6" fill={B} />
+      <rect x="41" y="10" width="38" height="62" rx="19" fill={B} />
+      <rect x="50" y="19" width="9" height="26" rx="4.5" {...shine} />
     </>
   ),
   headphones: (
     <>
-      <path d="M15 37v-5a17 17 0 0 1 34 0v5" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
-      <rect x="11" y="33" width="11" height="16" rx="5" style={A} />
-      <rect x="42" y="33" width="11" height="16" rx="5" style={A} />
+      <path d="M24 72V60a36 36 0 0 1 72 0v12" fill="none" stroke={B} strokeWidth="11" strokeLinecap="round" />
+      <rect x="12" y="60" width="30" height="46" rx="13" fill={B} />
+      <rect x="78" y="60" width="30" height="46" rx="13" fill={B} />
+      <rect x="22" y="68" width="12" height="30" rx="6" fill={L} />
+      <rect x="86" y="68" width="12" height="30" rx="6" fill={L} />
     </>
   ),
-  chart: (
+  chat: (
     <>
-      <rect x="14" y="34" width="9" height="15" rx="3" fill="currentColor" />
-      <rect x="27.5" y="25" width="9" height="24" rx="3" fill="currentColor" />
-      <rect x="41" y="15" width="9" height="34" rx="3" style={A} />
+      <path d="M36 80 26 108l36-26Z" fill={B} stroke={B} strokeWidth="6" strokeLinejoin="round" />
+      <rect x="12" y="14" width="96" height="70" rx="24" fill={B} />
+      {[38, 60, 82].map((x) => <circle key={x} cx={x} cy="49" r="8" fill={W} />)}
     </>
   ),
-  speed: (
+  smalltalk: (
     <>
-      <path d="M13 42a19 19 0 1 1 38 0" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" />
-      <path d="M32 42 41 29" style={AS} strokeWidth="4.5" strokeLinecap="round" />
-      <circle cx="32" cy="42" r="4.5" style={A} />
-    </>
-  ),
-  flame: (
-    <>
-      <path d="M33 10c1 8 13 12 13 25a14 14 0 0 1-28 0c0-7 4-10 6-14 1 4 3 6 5 6-2-6 0-12 4-17Z" fill="currentColor" />
-      <path d="M32 29c2 5 8 7 8 13a8 8 0 0 1-16 0c0-4 3-6 4-9 1 2 2 3 3 3-1-3 0-5 1-7Z" style={A} />
-      <path d="M23 30c-1 2-1.5 4-1.5 6" {...SHINE} />
-    </>
-  ),
-  check: (
-    <>
-      <circle cx="32" cy="32" r="20" style={A} opacity="0.35" />
-      <path d="m19 33 9 9 17-19" fill="none" stroke="currentColor" strokeWidth="6.5" strokeLinecap="round" strokeLinejoin="round" />
-    </>
-  ),
-  target: (
-    <>
-      <circle cx="30" cy="34" r="16" fill="currentColor" />
-      <path d="M19 28a12 12 0 0 1 5-5" {...SHINE} />
-      <circle cx="30" cy="34" r="10" fill="#fff" opacity="0.5" />
-      <circle cx="30" cy="34" r="4.5" style={A} />
-      <path d="M31 33 47 17M42 15h6v6" fill="none" style={AS} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
-    </>
-  ),
-  profile: (
-    <>
-      <circle cx="32" cy="23" r="9" fill="currentColor" />
-      <path d="M27.5 20a5 5 0 0 1 2.5-2.5" {...SHINE} />
-      <path d="M15 49a17 14 0 0 1 34 0v1H15Z" style={A} />
-    </>
-  ),
-  settings: (
-    <>
-      <path d="M14 24h36M14 40h36" stroke="currentColor" strokeWidth="4.5" strokeLinecap="round" />
-      <circle cx="25" cy="24" r="6" style={A} />
-      <circle cx="40" cy="40" r="6" style={A} />
-    </>
-  ),
-  install: (
-    <>
-      <path d="M32 13v22M21 26l11 11 11-11" fill="none" stroke="currentColor" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M16 43v3a4 4 0 0 0 4 4h24a4 4 0 0 0 4-4v-3" fill="none" style={AS} strokeWidth="5" strokeLinecap="round" />
-    </>
-  ),
-  logout: (
-    <>
-      <path d="M28 16H20a4 4 0 0 0-4 4v24a4 4 0 0 0 4 4h8" fill="none" stroke="currentColor" strokeWidth="4.5" strokeLinecap="round" />
-      <path d="M26 32h24M42 23l9 9-9 9" fill="none" style={AS} strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
-    </>
-  ),
-  more: (
-    <>
-      <rect x="15" y="19" width="34" height="5.5" rx="2.75" fill="currentColor" />
-      <rect x="15" y="29.5" width="34" height="5.5" rx="2.75" style={A} />
-      <rect x="15" y="40" width="34" height="5.5" rx="2.75" fill="currentColor" />
+      <path d="M88 74 100 98 74 78Z" fill={L} stroke={L} strokeWidth="6" strokeLinejoin="round" />
+      <rect x="46" y="34" width="64" height="48" rx="18" fill={L} />
+      <path d="M28 60 20 88l30-24Z" fill={B} stroke={B} strokeWidth="6" strokeLinejoin="round" />
+      <rect x="10" y="14" width="72" height="54" rx="20" fill={B} />
+      {[32, 46, 60].map((x) => <circle key={x} cx={x} cy="41" r="6" fill={W} />)}
     </>
   ),
   book: (
     <>
-      <path d="M32 20c-5-4-12-5-18-4v29c6-1 13 0 18 4Z" fill="currentColor" opacity="0.85" />
-      <path d="M18 21v8" {...SHINE} />
-      <path d="M32 20c5-4 12-5 18-4v29c-6-1-13 0-18 4Z" fill="currentColor" />
-      <path d="M39 17.5V31l3.5-2.5L46 31V16.6" style={A} />
+      <path d="M60 28C46 18 28 18 14 22v74c14-4 32-4 46 8 14-12 32-12 46-8V22c-14-4-32-4-46 6Z" fill={B} stroke={B} strokeWidth="6" strokeLinejoin="round" />
+      <path d="M54 36c-10-6-22-6-30-4v54c10-2 22 0 30 6Z" fill={W} />
+      <path d="M66 36c10-6 22-6 30-4v54c-10-2-22 0-30 6Z" fill={W} />
+      <path d="M31 46h16M31 58h16M31 70h12M73 46h16M73 58h16M73 70h12" stroke={L} strokeWidth="5" strokeLinecap="round" />
+    </>
+  ),
+  flame: (
+    <>
+      <path d="M60 8c12 24 38 38 36 70-2 22-18 34-36 34s-34-12-36-34c-2-20 12-30 18-46 5 12 10 16 14 16-2-14-1-28 4-40Z" fill={B} />
+      <path d="M60 56c9 13 19 20 17 35-1 10-9 16-17 16s-16-6-17-16c-1-11 9-18 17-35Z" fill={YOLK} />
+      <path d="M40 70c0-8 4-14 8-18" fill="none" stroke={W} strokeWidth="6" strokeLinecap="round" opacity="0.7" />
+    </>
+  ),
+  target: (
+    <>
+      <circle cx="60" cy="60" r="50" fill={B} />
+      <circle cx="60" cy="60" r="35" fill={W} />
+      <circle cx="60" cy="60" r="21" fill={B} />
+      <circle cx="60" cy="60" r="8" fill={W} />
+    </>
+  ),
+  chart: (
+    <>
+      <rect x="14" y="64" width="24" height="44" rx="8" fill={B} />
+      <rect x="48" y="40" width="24" height="68" rx="8" fill={B} />
+      <rect x="82" y="14" width="24" height="94" rx="8" fill={B} />
+      <rect x="21" y="71" width="6" height="16" rx="3" {...shine} />
+      <rect x="55" y="47" width="6" height="20" rx="3" {...shine} />
+      <rect x="89" y="21" width="6" height="24" rx="3" {...shine} />
+    </>
+  ),
+  check: (
+    <>
+      <circle cx="60" cy="60" r="50" fill={B} />
+      <path d="M36 62 52 78 86 42" fill="none" stroke={W} strokeWidth="15" strokeLinecap="round" strokeLinejoin="round" />
+    </>
+  ),
+  speed: (
+    <>
+      <path d="M16 86a44 44 0 0 1 88 0" fill="none" stroke={B} strokeWidth="18" strokeLinecap="round" />
+      <path d="M60 86 86 54" stroke={INK} strokeWidth="9" strokeLinecap="round" />
+      <circle cx="60" cy="86" r="11" fill={INK} />
+    </>
+  ),
+  plane: (
+    <>
+      <path d="M10 58 110 14 82 106 60 74Z" fill={B} stroke={B} strokeWidth="6" strokeLinejoin="round" />
+      <path d="M60 74 110 14 50 66Z" fill={L} stroke={L} strokeWidth="4" strokeLinejoin="round" />
+      <path d="M50 66 54 96 66 80Z" fill={B} stroke={B} strokeWidth="5" strokeLinejoin="round" />
+    </>
+  ),
+  coffee: (
+    <>
+      <path d="M42 12q8 7 0 14t0 14M64 12q8 7 0 14t0 14" fill="none" stroke={L} strokeWidth="6" strokeLinecap="round" />
+      <path d="M86 56h5a14 14 0 0 1 0 28h-5" fill="none" stroke={B} strokeWidth="10" />
+      <path d="M18 48h70v32c0 18-12 28-28 28H46c-16 0-28-10-28-28Z" fill={B} />
+      <rect x="28" y="58" width="8" height="24" rx="4" {...shine} />
+    </>
+  ),
+  briefcase: (
+    <>
+      <path d="M42 38V28a9 9 0 0 1 9-9h18a9 9 0 0 1 9 9v10" fill="none" stroke={B} strokeWidth="10" />
+      <rect x="10" y="36" width="100" height="70" rx="16" fill={B} />
+      <rect x="10" y="60" width="100" height="9" fill={L} />
+      <rect x="50" y="54" width="20" height="21" rx="5" fill={YOLK} />
+    </>
+  ),
+  key: (
+    <>
+      <circle cx="36" cy="60" r="26" fill={B} />
+      <rect x="54" y="52" width="56" height="16" rx="8" fill={B} />
+      <rect x="88" y="60" width="13" height="26" rx="5" fill={B} />
+      <rect x="70" y="60" width="13" height="19" rx="5" fill={B} />
+      <circle cx="36" cy="60" r="10" fill={W} />
+    </>
+  ),
+  profile: (
+    <>
+      <circle cx="60" cy="36" r="24" fill={B} />
+      <path d="M16 108c0-26 20-40 44-40s44 14 44 40Z" fill={B} />
+      <circle cx="51" cy="28" r="6" {...shine} />
+    </>
+  ),
+  settings: (
+    <>
+      {[0, 45, 90, 135, 180, 225, 270, 315].map((r) => <rect key={r} x="51" y="6" width="18" height="26" rx="6" fill={B} transform={`rotate(${r} 60 60)`} />)}
+      <circle cx="60" cy="60" r="38" fill={B} />
+      <circle cx="60" cy="60" r="15" fill={W} />
+    </>
+  ),
+  more: (
+    <>
+      <rect x="16" y="22" width="88" height="16" rx="8" fill={B} />
+      <rect x="16" y="52" width="88" height="16" rx="8" fill={L} />
+      <rect x="16" y="82" width="88" height="16" rx="8" fill={B} />
+    </>
+  ),
+  install: (
+    <>
+      <path d="M16 78v18a10 10 0 0 0 10 10h68a10 10 0 0 0 10-10V78" fill="none" stroke={L} strokeWidth="14" strokeLinecap="round" />
+      <rect x="52" y="10" width="16" height="50" rx="8" fill={B} />
+      <path d="M32 48 60 78 88 48Z" fill={B} stroke={B} strokeWidth="10" strokeLinejoin="round" />
+    </>
+  ),
+  logout: (
+    <>
+      <rect x="12" y="12" width="56" height="96" rx="14" fill={B} />
+      <circle cx="54" cy="62" r="5" fill={W} />
+      <path d="M60 60h44M88 42l18 18-18 18" fill="none" stroke={L} strokeWidth="14" strokeLinecap="round" strokeLinejoin="round" />
     </>
   ),
 };
 
 export function ClayIcon({ name, size = 60, className }: { name: ClayIconName; size?: number; className?: string }) {
-  const id = useId();
   const t = tones[clayTone[name]];
   return (
-    <svg viewBox="0 0 64 64" width={size} height={size} aria-hidden="true" focusable="false" className={cx("shrink-0 overflow-visible", className)} style={{ color: t.base, "--clay-accent": t.accent } as React.CSSProperties}>
-      {/* No tile: the object alone, scaled up to fill the space the tile took. */}
-      <g transform="translate(32 32) scale(1.35) translate(-32 -32)">
-        <defs><clipPath id={`${id}lo`}><rect x="0" y="40" width="64" height="30" /></clipPath></defs>
-        {glyph[name]}
-        {/* Flat game-icon shading: the lower part of every shape a shade darker, so it has weight without a drop shadow. */}
-        <g clipPath={`url(#${id}lo)`} style={{ color: t.deep, "--clay-accent": t.deep } as React.CSSProperties} opacity="0.3">{glyph[name]}</g>
-      </g>
+    <svg viewBox="0 0 120 120" width={size} height={size} aria-hidden="true" focusable="false" className={cx("shrink-0 overflow-visible", className)} style={{ color: t.base, "--clay-light": t.light } as React.CSSProperties}>
+      {glyph[name]}
     </svg>
   );
 }

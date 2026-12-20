@@ -5,6 +5,8 @@
  *
  *   npm run audio -- --dry       list what would be recorded, with time and cost
  *   npm run audio -- --sample    record a handful of clips to listen to first
+ *   npm run audio -- --only=maya:y,sunny:está
+ *                                record just these lines at normal speed, to listen to; the app's list stays as it is
  *   npm run audio                record everything that is missing (safe to re-run)
  *   npm run audio -- --course fr --dry    the same for another course (Spanish by default)
  *
@@ -48,8 +50,16 @@ const CAST = {
   sunny: { voice: "Puck", style: styled("bright, bubbly and playful", "cheerful, ") },
   momo: { voice: "Aoede", style: styled("light, confident and friendly", "friendly, ") },
 };
-// Changing the model, or a character's voice or style, gives their clips new file names, so those are recorded again.
-for (const c of Object.values(CAST)) c.id = `${MODEL}/${c.voice}/${createHash("sha1").update(JSON.stringify(c.style)).digest("hex").slice(0, 6)}`;
+// A single word gives the voice too little to say: asked to be "playful", it can fill the gap with a laugh. So words are read plainly.
+const PLAIN = "neutral and even, like a dictionary recording: only the word itself, no laughing, breathing or other sounds";
+const WORD_STYLE = { normal: `${PLAIN}, at a natural pace`, slow: `${PLAIN}, slow and very clear` };
+const isWord = (text) => !/\s/.test(text);
+// Phrases the voice acts out (a sigh on "I am tired") are read plainly too.
+const ACTED_OUT = new Set(["Estoy cansado", "Estoy cansada"]);
+const PHRASE_STYLE = { normal: "neutral and even, only the words given, no sighing, laughing or other sounds, at a natural pace", slow: "neutral and even, only the words given, no sighing, laughing or other sounds, slow and very clear" };
+const styleOf = (who, text) => (isWord(text) ? WORD_STYLE : ACTED_OUT.has(text) ? PHRASE_STYLE : CAST[who].style);
+// Changing the model, or a voice or style, gives the clips that use it new file names, so those are recorded again.
+const voiceId = (who, style) => `${MODEL}/${CAST[who].voice}/${createHash("sha1").update(JSON.stringify(style)).digest("hex").slice(0, 6)}`;
 
 /* ---------- 1. What the app speaks ---------- */
 
@@ -99,7 +109,7 @@ for (const u of units) {
   add(cp.closing.waiter, SLOW, u.id, cp.kind);
 }
 
-const fileOf = (who, text, speed) => createHash("sha1").update(`${CAST[who].id}|${speed}|${text}`).digest("hex").slice(0, 12);
+const fileOf = (who, text, speed) => createHash("sha1").update(`${voiceId(who, styleOf(who, text))}|${speed}|${text}`).digest("hex").slice(0, 12);
 const jobs = [...want.values()].flatMap((w) =>
   ["normal", "slow"].filter((s) => w[s]).map((speed) => ({ ...w, speed, file: fileOf(w.who, w.text, speed) })),
 );
@@ -160,7 +170,7 @@ async function tts(key, { who, text, speed }) {
       method: "POST",
       headers: { "x-goog-api-key": key, "Content-Type": "application/json" },
       body: JSON.stringify({
-        contents: [{ parts: [{ text, speech_metadata: { style: CAST[who].style[speed] } }] }],
+        contents: [{ parts: [{ text, speech_metadata: { style: styleOf(who, text)[speed] } }] }],
         generationConfig: {
           responseModalities: ["AUDIO"],
           speechConfig: { languageCode: meta.locale, voiceConfig: { prebuiltVoiceConfig: { voiceName: CAST[who].voice } } },
@@ -217,7 +227,7 @@ function writeManifest() {
   const sorted = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => a.localeCompare(b)));
   const { maya, ...cast } = lines;
   mkdirSync(dirname(MANIFEST), { recursive: true });
-  writeFileSync(MANIFEST, `${JSON.stringify({ voice: CAST.maya.id, clips: sorted(maya), cast: Object.fromEntries(Object.entries(cast).map(([who, l]) => [who, sorted(l)])), units: byUnit }, null, 1)}\n`);
+  writeFileSync(MANIFEST, `${JSON.stringify({ voice: voiceId("maya", CAST.maya.style), clips: sorted(maya), cast: Object.fromEntries(Object.entries(cast).map(([who, l]) => [who, sorted(l)])), units: byUnit }, null, 1)}\n`);
   return Object.values(lines).reduce((n, l) => n + Object.keys(l).length, 0);
 }
 
@@ -234,7 +244,10 @@ const perVoice = Object.keys(CAST).filter((who) => who !== "maya").flatMap((who)
   const own = jobs.filter((j) => j.who === who && j.text.length > 12);
   return [own.find((j) => j.speed === "normal"), own.find((j) => j.speed === "slow")];
 });
-const todo = flag("sample")
+const only = args.find((a) => a.startsWith("--only="))?.slice("--only=".length).split(",").map((x) => x.split(":"));
+const todo = only
+  ? missing.filter((j) => j.speed === "normal" && only.some(([who, text]) => j.who === who && j.key === clipKey(text ?? "")))
+  : flag("sample")
   ? missing.filter((j) => (j.who === "maya" ? SAMPLE.includes(j.text) : perVoice.includes(j)))
   : missing;
 let done = 0, failed = 0;
@@ -250,7 +263,7 @@ async function worker() {
       if (seconds > secondsOf(j) * 3 + 1.5) throw new Stop(`The ${j.speed} clip of “${j.text}” is ${seconds.toFixed(1)} seconds long, so it must say more than that.`);
       writeFileSync(pathOf(j.file), mp3(clip, rate));
       done++;
-      if (flag("sample")) console.log(`  ${j.who.padEnd(5)} ${j.speed.padEnd(6)} ${j.text}  →  public/audio/${courseId}/${j.file}.mp3`);
+      if (only || flag("sample")) console.log(`  ${j.who.padEnd(5)} ${j.speed.padEnd(6)} ${j.text}  →  public/audio/${courseId}/${j.file}.mp3`);
       else if (done % 25 === 0) console.log(`  ${done} of ${todo.length} recorded…`);
     } catch (e) {
       if (e instanceof Stop) { stopped = e; return; }
@@ -267,12 +280,16 @@ if (stopped) {
     ? "Top up the AI Studio project's credits, then run this again: it continues where it stopped."
     : "Fix the problem above and run this again: it continues where it stopped.");
   process.exitCode = 1;
-} else if (!flag("sample") && !failed) {
+} else if (!only && !flag("sample") && !failed) {
   // A full, clean run: remove recordings of text the course no longer has (or of an older voice).
   const keep = new Set(jobs.map((j) => `${j.file}.mp3`));
   const stale = readdirSync(OUT_DIR).filter((f) => f.endsWith(".mp3") && !keep.has(f));
   for (const f of stale) rmSync(join(OUT_DIR, f));
   if (stale.length) console.log(`Removed ${stale.length} old recordings.`);
+}
+if (only) {
+  console.log(`Recorded ${done} of ${only.length} lines to listen to${failed ? `, ${failed} failed` : ""}. The app's list is unchanged.`);
+  process.exit();
 }
 const count = writeManifest();
 console.log(`Recorded ${done} new clip${done === 1 ? "" : "s"}${failed ? `, ${failed} failed (run again to retry)` : ""}. The app now has recordings for ${count} of ${want.size} lines.`);

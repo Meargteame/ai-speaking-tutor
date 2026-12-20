@@ -1,0 +1,537 @@
+{
+  "id": 9,
+  "topic": "Describing people",
+  "unit": {
+    "title": "Describing people",
+    "goal": "Say what people look like, what they are like and how they feel today",
+    "example": "Es alta y morena. Es muy simpática.",
+    "canDo": "I can describe people",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Looks",
+      "phrases": [
+        {
+          "es": "Es alto",
+          "en": "He is tall"
+        },
+        {
+          "es": "Es baja",
+          "en": "She is short"
+        },
+        {
+          "es": "Es moreno",
+          "en": "He is dark-haired"
+        },
+        {
+          "es": "Tiene el pelo largo",
+          "en": "She has long hair"
+        },
+        {
+          "es": "Tiene los ojos azules",
+          "en": "He has blue eyes"
+        },
+        {
+          "es": "Lleva gafas",
+          "en": "She wears glasses"
+        }
+      ],
+      "speak": {
+        "es": "Es alto y tiene los ojos azules",
+        "en": "He is tall and he has blue eyes"
+      },
+      "tip": "The “j” in “ojos” is a breathy sound from the throat: O-hos. In Spain the “z” in “azules” sounds like “th”: a-THU-les. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Cómo eres?",
+        "en": "What are you like?",
+        "accept": [
+          "soy muy _",
+          "soy un poco _",
+          "tengo el pelo _",
+          "tengo los ojos _",
+          "llevo gafas",
+          "alta",
+          "alto",
+          "baja",
+          "bajo",
+          "morena",
+          "moreno",
+          "rubia",
+          "rubio",
+          "simpatica",
+          "simpatico",
+          "divertida",
+          "divertido",
+          "timida",
+          "timido",
+          "seria",
+          "serio",
+          "trabajadora",
+          "trabajador",
+          "inteligente",
+          "joven"
+        ],
+        "hint": "Soy alta y tengo el pelo …",
+        "tip": "Describe yourself: “Soy alta”, “Tengo el pelo largo”…",
+        "reply": "Yo soy baja y llevo gafas.",
+        "replyEn": "I am short and I wear glasses."
+      }
+    },
+    {
+      "title": "Character",
+      "phrases": [
+        {
+          "es": "Es muy simpática",
+          "en": "She is very nice"
+        },
+        {
+          "es": "Es divertido",
+          "en": "He is fun"
+        },
+        {
+          "es": "Soy un poco tímida",
+          "en": "I am a bit shy"
+        },
+        {
+          "es": "Es un poco serio",
+          "en": "He is a bit serious"
+        },
+        {
+          "es": "Es trabajador",
+          "en": "He is hard-working"
+        },
+        {
+          "es": "Mi madre es muy inteligente",
+          "en": "My mother is very intelligent"
+        }
+      ],
+      "speak": {
+        "es": "Es muy simpática y un poco tímida",
+        "en": "She is very nice and a bit shy"
+      },
+      "tip": "The accents show the stress: sim-PÁ-ti-ca, TÍ-mi-da. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Cómo es tu mejor amigo?",
+        "en": "What is your best friend like?",
+        "accept": [
+          "es muy _",
+          "es un poco _",
+          "simpatico",
+          "simpatica",
+          "divertido",
+          "divertida",
+          "timido",
+          "timida",
+          "serio",
+          "seria",
+          "trabajador",
+          "trabajadora",
+          "inteligente",
+          "amable",
+          "alto",
+          "alta",
+          "guapo",
+          "guapa"
+        ],
+        "hint": "Es muy …",
+        "tip": "Start with “Es muy…”, then a word like “simpático” or “divertida”.",
+        "reply": "¡Qué bien! Un buen amigo es un tesoro.",
+        "replyEn": "How nice! A good friend is a treasure."
+      }
+    },
+    {
+      "title": "How someone feels",
+      "phrases": [
+        {
+          "es": "Estoy contenta",
+          "en": "I am happy"
+        },
+        {
+          "es": "Está triste",
+          "en": "She is sad"
+        },
+        {
+          "es": "Está enfadado",
+          "en": "He is angry"
+        },
+        {
+          "es": "Está nerviosa",
+          "en": "She is nervous"
+        },
+        {
+          "es": "¿Qué te pasa?",
+          "en": "What is the matter?"
+        },
+        {
+          "es": "¿Estás bien?",
+          "en": "Are you all right?"
+        }
+      ],
+      "speak": {
+        "es": "Hoy estoy muy contenta",
+        "en": "Today I am very happy"
+      },
+      "tip": "The “h” in “hoy” is silent, so it sounds like “oy”. Stress the middle of “contenta”: con-TEN-ta. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¡Hola! ¿Qué tal estás hoy?",
+        "en": "Hi! How are you feeling today?",
+        "accept": [
+          "estoy _",
+          "estoy muy _",
+          "estoy un poco _",
+          "bien",
+          "mal",
+          "regular",
+          "mas o menos",
+          "contenta",
+          "contento",
+          "cansada",
+          "cansado",
+          "triste",
+          "nerviosa",
+          "nervioso",
+          "enfadada",
+          "enfadado"
+        ],
+        "hint": "Estoy muy …",
+        "tip": "Start with “Estoy…”: “Estoy contenta”, “Estoy cansada”…",
+        "reply": "Yo estoy muy contenta: ¡hoy es sábado!",
+        "replyEn": "I am very happy: today is Saturday!"
+      }
+    },
+    {
+      "title": "Asking about someone",
+      "phrases": [
+        {
+          "es": "¿Cómo es tu hermano?",
+          "en": "What is your brother like?"
+        },
+        {
+          "es": "Es alto y moreno",
+          "en": "He is tall and dark-haired"
+        },
+        {
+          "es": "Es joven",
+          "en": "He is young"
+        },
+        {
+          "es": "¿Cómo está tu madre?",
+          "en": "How is your mother?"
+        },
+        {
+          "es": "Está muy bien",
+          "en": "She is very well"
+        },
+        {
+          "es": "Está un poco cansada",
+          "en": "She is a bit tired"
+        }
+      ],
+      "speak": {
+        "es": "¿Cómo está tu madre?",
+        "en": "How is your mother?"
+      },
+      "tip": "Stress the end of “está”: es-TÁ. The “d” in “madre” is soft, close to the “th” in “mother”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Cómo está tu familia?",
+        "en": "How is your family?",
+        "accept": [
+          "bien",
+          "mal",
+          "regular",
+          "mas o menos",
+          "cansada",
+          "cansado",
+          "cansados",
+          "contenta",
+          "contento",
+          "contentos",
+          "ocupada",
+          "ocupados"
+        ],
+        "hint": "Mi familia está muy bien, gracias.",
+        "tip": "Say how they are: “Mi familia está bien, gracias”.",
+        "reply": "Gracias. ¡Saludos a tu familia!",
+        "replyEn": "Thank you. Say hello to your family from me!"
+      }
+    },
+    {
+      "title": "People review",
+      "phrases": [
+        {
+          "es": "Es alto",
+          "en": "He is tall"
+        },
+        {
+          "es": "Tiene el pelo largo",
+          "en": "She has long hair"
+        },
+        {
+          "es": "Es muy simpática",
+          "en": "She is very nice"
+        },
+        {
+          "es": "Estoy contenta",
+          "en": "I am happy"
+        },
+        {
+          "es": "¿Cómo es tu hermano?",
+          "en": "What is your brother like?"
+        },
+        {
+          "es": "¿Cómo está tu madre?",
+          "en": "How is your mother?"
+        }
+      ],
+      "speak": {
+        "es": "Tiene el pelo largo y es muy simpática",
+        "en": "She has long hair and she is very nice"
+      },
+      "tip": "Join “y” and “es” into one sound, like the English word “yes”: LAR-go-yes-muy. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Cómo es tu madre?",
+        "en": "What is your mother like?",
+        "accept": [
+          "es muy _",
+          "es un poco _",
+          "alta",
+          "baja",
+          "morena",
+          "rubia",
+          "simpatica",
+          "divertida",
+          "seria",
+          "timida",
+          "trabajadora",
+          "inteligente",
+          "amable",
+          "joven",
+          "mayor",
+          "tiene el pelo _",
+          "tiene los ojos _",
+          "lleva gafas"
+        ],
+        "hint": "Es alta y muy …",
+        "tip": "Describe her: “Es alta”, “Es muy simpática”…",
+        "reply": "¡Qué bien la describes!",
+        "replyEn": "You describe her so well!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [],
+  "checkpoint": {
+    "title": "Meeting a friend at the airport",
+    "who": "your friend Sergio",
+    "kind": "sunny",
+    "prop": "suitcase",
+    "scene": "Your friend Marta lands at Madrid airport today, but you are stuck at work. Your friend Sergio is going to meet her, and he has never seen her. Tell him what she looks like, what she is like and how she is feeling.",
+    "headline": "You can describe people",
+    "tasks": [
+      {
+        "id": "looks",
+        "label": "Say what she looks like",
+        "doneWhen": "You described her height or her hair colour"
+      },
+      {
+        "id": "detail",
+        "label": "Give one more detail",
+        "doneWhen": "You mentioned her hair, her eyes or her glasses"
+      },
+      {
+        "id": "character",
+        "label": "Say what she is like",
+        "doneWhen": "You described her character"
+      },
+      {
+        "id": "feelings",
+        "label": "Say how she feels",
+        "doneWhen": "You said how she is feeling with “está”"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Hola! Voy al aeropuerto ahora. ¿Cómo es Marta? ¿Es alta?",
+        "en": "Hi! I am going to the airport now. What does Marta look like? Is she tall?",
+        "you": "Sí, es alta y morena.",
+        "keys": [
+          "alta",
+          "baja",
+          "morena",
+          "rubia",
+          "alto",
+          "bajo",
+          "moreno",
+          "rubio",
+          "joven"
+        ],
+        "hint": "Es alta y …",
+        "note": "Marta is a woman, so the words end in -a: alta, morena.",
+        "completes": "looks"
+      },
+      {
+        "waiter": "Vale. ¿Y tiene el pelo largo?",
+        "en": "Okay. And does she have long hair?",
+        "you": "Sí, tiene el pelo largo. Y lleva gafas.",
+        "keys": [
+          "pelo",
+          "ojos",
+          "gafas",
+          "largo",
+          "corto",
+          "lleva"
+        ],
+        "hint": "Tiene el pelo …",
+        "note": "For hair and eyes, use “tiene”: “Tiene el pelo largo”, “Tiene los ojos azules”.",
+        "completes": "detail"
+      },
+      {
+        "waiter": "Perfecto. ¿Y cómo es? ¿Es simpática?",
+        "en": "Perfect. And what is she like? Is she nice?",
+        "you": "Sí, es muy simpática y un poco tímida.",
+        "keys": [
+          "simpatica",
+          "divertida",
+          "timida",
+          "seria",
+          "trabajadora",
+          "inteligente",
+          "simpatico",
+          "divertido",
+          "timido",
+          "serio",
+          "amable"
+        ],
+        "hint": "Es muy …",
+        "note": "",
+        "completes": "character"
+      },
+      {
+        "waiter": "Es su primer viaje a España, ¿verdad? ¿Cómo está?",
+        "en": "It is her first trip to Spain, isn’t it? How is she feeling?",
+        "you": "Está un poco nerviosa.",
+        "keys": [
+          "nerviosa",
+          "contenta",
+          "cansada",
+          "triste",
+          "nervioso",
+          "contento",
+          "cansado",
+          "bien",
+          "esta"
+        ],
+        "hint": "Está un poco …",
+        "note": "For how she feels right now, use “está”, not “es”.",
+        "completes": "feelings"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Vale! Alta, morena, con gafas y un poco nerviosa. ¡Seguro que la encuentro!",
+      "en": "Okay! Tall, dark-haired, with glasses and a bit nervous. I am sure I will find her!"
+    },
+    "words": [
+      "alta",
+      "simpática",
+      "nerviosa"
+    ]
+  },
+  "guide": {
+    "intro": "What people look like, what they are like, and how they feel today.",
+    "notes": [
+      {
+        "title": "Es or está?",
+        "text": "Use es (from ser) for what someone is like: their looks and their character. Use está (from estar) for how someone feels right now. So “Es simpática” means she is a nice person, and “Está triste” means she is sad at the moment. The questions work the same way: “¿Cómo es tu hermano?” asks what he is like, and “¿Cómo está tu madre?” asks how she is today.",
+        "examples": [
+          {
+            "es": "Es muy simpática",
+            "en": "She is very nice"
+          },
+          {
+            "es": "Está triste",
+            "en": "She is sad"
+          },
+          {
+            "es": "¿Cómo es tu hermano?",
+            "en": "What is your brother like?"
+          },
+          {
+            "es": "¿Cómo está tu madre?",
+            "en": "How is your mother?"
+          }
+        ]
+      },
+      {
+        "title": "Alto, alta, altos: describing words match",
+        "text": "Describing words match the person. For a man: alto, moreno, serio, trabajador. For a woman: alta, morena, seria, trabajadora. For more than one person, add -s: altos, altas. Words ending in -e stay the same for everyone: triste, joven, inteligente. Careful: simpático means nice or friendly, not “sympathetic”.",
+        "examples": [
+          {
+            "es": "Es alto",
+            "en": "He is tall"
+          },
+          {
+            "es": "Es baja",
+            "en": "She is short"
+          },
+          {
+            "es": "Es trabajador",
+            "en": "He is hard-working"
+          }
+        ]
+      },
+      {
+        "title": "Tiene el pelo largo; muy and un poco",
+        "text": "For hair and eyes, Spanish uses tener with el or los: “Tiene el pelo largo”, “Tiene los ojos azules”. For glasses, use llevar (to wear): “Lleva gafas”. Make a word stronger with muy (very), or softer with un poco (a bit). Un poco sounds kinder before something negative: “Es un poco serio”.",
+        "examples": [
+          {
+            "es": "Tiene el pelo largo",
+            "en": "She has long hair"
+          },
+          {
+            "es": "Lleva gafas",
+            "en": "She wears glasses"
+          },
+          {
+            "es": "Es un poco serio",
+            "en": "He is a bit serious"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Ojos",
+        "tip": "j is a breathy sound from the back of the throat: O-hos."
+      },
+      {
+        "word": "Azules",
+        "tip": "In Spain z sounds like the “th” in “think”: a-THU-les."
+      },
+      {
+        "word": "Simpática",
+        "tip": "The accent shows the stress: sim-PÁ-ti-ca."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Glasses",
+        "spain": "Gafas",
+        "latam": "Lentes (anteojos in Argentina)",
+        "note": ""
+      },
+      {
+        "en": "Angry",
+        "spain": "Enfadado",
+        "latam": "Enojado",
+        "note": "Spaniards understand “enojado”, but they say “enfadado”."
+      },
+      {
+        "en": "Dark-haired",
+        "spain": "Moreno",
+        "latam": "Moreno (morocho in Argentina)",
+        "note": "In Spain “moreno” usually means dark-haired, or tanned after the summer. In parts of Latin America it more often describes dark skin."
+      }
+    ]
+  }
+}

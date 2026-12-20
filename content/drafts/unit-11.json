@@ -1,0 +1,497 @@
+{
+  "id": 11,
+  "topic": "My day",
+  "unit": {
+    "title": "My day",
+    "goal": "Talk about your morning and evening, say how often you do things, and put your day in order",
+    "example": "Me levanto a las siete. Después desayuno.",
+    "canDo": "I can talk about my daily routine",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Mornings",
+      "phrases": [
+        {
+          "es": "Me levanto a las siete",
+          "en": "I get up at seven"
+        },
+        {
+          "es": "Me ducho",
+          "en": "I have a shower"
+        },
+        {
+          "es": "Desayuno en casa",
+          "en": "I have breakfast at home"
+        },
+        {
+          "es": "Me visto",
+          "en": "I get dressed"
+        },
+        {
+          "es": "Salgo de casa a las ocho",
+          "en": "I leave the house at eight"
+        },
+        {
+          "es": "¿A qué hora te levantas?",
+          "en": "What time do you get up?"
+        }
+      ],
+      "speak": {
+        "es": "Me levanto a las siete y me ducho",
+        "en": "I get up at seven and I have a shower"
+      },
+      "tip": "The “v” in “levanto” is a soft “b”: le-BAN-to. The “ch” in “ducho” sounds as in “church”: DU-cho. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿A qué hora te levantas?",
+        "en": "What time do you get up?",
+        "accept": [
+          "me levanto _",
+          "a las _",
+          "a la una",
+          "las _",
+          "temprano",
+          "pronto"
+        ],
+        "hint": "Me levanto a las …",
+        "tip": "Start with “Me levanto a las…”, then a time.",
+        "reply": "¡Ah, vale! Yo me levanto a las ocho.",
+        "replyEn": "Oh, okay! I get up at eight."
+      }
+    },
+    {
+      "title": "Afternoons and evenings",
+      "phrases": [
+        {
+          "es": "Como a las dos",
+          "en": "I have lunch at two"
+        },
+        {
+          "es": "Vuelvo a casa",
+          "en": "I go back home"
+        },
+        {
+          "es": "Ceno a las nueve",
+          "en": "I have dinner at nine"
+        },
+        {
+          "es": "Veo la tele",
+          "en": "I watch TV"
+        },
+        {
+          "es": "Leo un libro",
+          "en": "I read a book"
+        },
+        {
+          "es": "Me acuesto tarde",
+          "en": "I go to bed late"
+        }
+      ],
+      "speak": {
+        "es": "Ceno a las nueve y me acuesto tarde",
+        "en": "I have dinner at nine and I go to bed late"
+      },
+      "tip": "In Spain “ce” sounds like the “th” in “think”: THE-no. “Acuesto” has the “kw” of “quest”: a-KWES-to. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿A qué hora cenas?",
+        "en": "What time do you have dinner?",
+        "accept": [
+          "ceno _",
+          "a las _",
+          "las _",
+          "no ceno",
+          "nunca ceno"
+        ],
+        "hint": "Ceno a las …",
+        "tip": "Start with “Ceno a las…”, then a time.",
+        "reply": "En España cenamos a las nueve o a las diez.",
+        "replyEn": "In Spain we have dinner at nine or ten."
+      }
+    },
+    {
+      "title": "How often",
+      "phrases": [
+        {
+          "es": "Siempre desayuno en casa",
+          "en": "I always have breakfast at home"
+        },
+        {
+          "es": "Nunca veo la tele",
+          "en": "I never watch TV"
+        },
+        {
+          "es": "A veces me acuesto tarde",
+          "en": "Sometimes I go to bed late"
+        },
+        {
+          "es": "Me ducho todos los días",
+          "en": "I have a shower every day"
+        },
+        {
+          "es": "Normalmente como a las dos",
+          "en": "I usually have lunch at two"
+        },
+        {
+          "es": "Los fines de semana me levanto tarde",
+          "en": "At weekends I get up late"
+        }
+      ],
+      "speak": {
+        "es": "Me ducho todos los días",
+        "en": "I have a shower every day"
+      },
+      "tip": "“Días” has two beats with the stress on the “í”: DÍ-as. The “d” in “todos” is soft, close to the “th” in “this”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Desayunas todos los días?",
+        "en": "Do you have breakfast every day?",
+        "accept": [
+          "siempre",
+          "nunca",
+          "a veces",
+          "todos los dias",
+          "normalmente",
+          "desayuno",
+          "no desayuno"
+        ],
+        "hint": "Sí, siempre desayuno en casa.",
+        "tip": "Say how often: “Siempre”, “A veces”, “Nunca”…",
+        "reply": "Yo siempre desayuno un café con tostadas.",
+        "replyEn": "I always have coffee and toast for breakfast."
+      }
+    },
+    {
+      "title": "First, then",
+      "phrases": [
+        {
+          "es": "Primero me ducho",
+          "en": "First I have a shower"
+        },
+        {
+          "es": "Después desayuno",
+          "en": "After that I have breakfast"
+        },
+        {
+          "es": "Luego voy al trabajo",
+          "en": "Then I go to work"
+        },
+        {
+          "es": "Voy al trabajo en autobús",
+          "en": "I go to work by bus"
+        },
+        {
+          "es": "¿Y después?",
+          "en": "And then?"
+        },
+        {
+          "es": "Por la noche ceno en casa",
+          "en": "In the evening I have dinner at home"
+        }
+      ],
+      "speak": {
+        "es": "Luego voy al trabajo en autobús",
+        "en": "Then I go to work by bus"
+      },
+      "tip": "“Luego” starts with a quick “lw” sound: LWE-go. “Autobús” is stressed at the end: au-to-BÚS. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué haces por la mañana?",
+        "en": "What do you do in the morning?",
+        "accept": [
+          "me levanto",
+          "me ducho",
+          "desayuno",
+          "me visto",
+          "salgo _",
+          "voy _",
+          "trabajo",
+          "estudio",
+          "leo",
+          "tomo _",
+          "primero _"
+        ],
+        "hint": "Primero me ducho y después …",
+        "tip": "Say what you do first: “Primero me ducho…”",
+        "reply": "¡Muy bien! Yo primero tomo un café.",
+        "replyEn": "Very good! First I have a coffee."
+      }
+    },
+    {
+      "title": "Day review",
+      "phrases": [
+        {
+          "es": "Me levanto a las siete",
+          "en": "I get up at seven"
+        },
+        {
+          "es": "¿A qué hora te levantas?",
+          "en": "What time do you get up?"
+        },
+        {
+          "es": "Como a las dos",
+          "en": "I have lunch at two"
+        },
+        {
+          "es": "Ceno a las nueve",
+          "en": "I have dinner at nine"
+        },
+        {
+          "es": "Me acuesto tarde",
+          "en": "I go to bed late"
+        },
+        {
+          "es": "Siempre desayuno en casa",
+          "en": "I always have breakfast at home"
+        }
+      ],
+      "speak": {
+        "es": "Normalmente me levanto a las siete",
+        "en": "I usually get up at seven"
+      },
+      "tip": "“Normalmente” is long but even: nor-mal-MEN-te, with the stress on MEN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Cómo es un día normal para ti?",
+        "en": "What is a normal day like for you?",
+        "accept": [
+          "me levanto",
+          "me ducho",
+          "desayuno",
+          "me visto",
+          "salgo _",
+          "voy _",
+          "trabajo",
+          "estudio",
+          "como _",
+          "vuelvo _",
+          "ceno",
+          "veo _",
+          "leo",
+          "me acuesto",
+          "primero _"
+        ],
+        "hint": "Me levanto a las … y voy al trabajo.",
+        "tip": "Say two or three things you do: “Me levanto…”, “Desayuno…”",
+        "reply": "¡Qué día tan completo!",
+        "replyEn": "What a full day!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Nunca veo la tele",
+      "words": [
+        "no"
+      ]
+    },
+    {
+      "phrase": "Después desayuno",
+      "words": [
+        "luego"
+      ]
+    },
+    {
+      "phrase": "Luego voy al trabajo",
+      "words": [
+        "después"
+      ]
+    },
+    {
+      "phrase": "¿Y después?",
+      "words": [
+        "luego"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Coffee with a flatmate",
+    "who": "your flatmate Elena",
+    "kind": "maya",
+    "prop": "coffee",
+    "scene": "You have just moved into a shared flat in Granada. Over a morning coffee, your new flatmate Elena asks about your day, so you can share the bathroom and the kitchen.",
+    "headline": "You can talk about your daily routine",
+    "tasks": [
+      {
+        "id": "up",
+        "label": "Say when you get up",
+        "doneWhen": "You said what time you get up"
+      },
+      {
+        "id": "shower",
+        "label": "Say when you have a shower",
+        "doneWhen": "You said when you have a shower"
+      },
+      {
+        "id": "dinner",
+        "label": "Say when you have dinner",
+        "doneWhen": "You said what time you have dinner"
+      },
+      {
+        "id": "weekend",
+        "label": "Talk about your weekends",
+        "doneWhen": "You said what you do at weekends"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Buenos días! Oye, ¿a qué hora te levantas normalmente?",
+        "en": "Good morning! Listen, what time do you usually get up?",
+        "you": "Me levanto a las siete.",
+        "keys": [
+          "levanto",
+          "las",
+          "una",
+          "media"
+        ],
+        "hint": "Me levanto a las …",
+        "note": "",
+        "completes": "up"
+      },
+      {
+        "waiter": "Vale. Yo me levanto a las ocho. ¿Te duchas por la mañana o por la noche?",
+        "en": "Okay. I get up at eight. Do you have a shower in the morning or at night?",
+        "you": "Me ducho por la mañana, a las siete y media.",
+        "keys": [
+          "ducho",
+          "manana",
+          "noche",
+          "tarde"
+        ],
+        "hint": "Me ducho por la …",
+        "note": "Say “me ducho”: the “me” goes before the verb.",
+        "completes": "shower"
+      },
+      {
+        "waiter": "Perfecto: tú primero y luego yo. ¿Y a qué hora cenas?",
+        "en": "Perfect: you first and then me. And what time do you have dinner?",
+        "you": "Normalmente ceno a las nueve.",
+        "keys": [
+          "ceno",
+          "las",
+          "cena",
+          "nunca"
+        ],
+        "hint": "Ceno a las …",
+        "note": "In Spain dinner is late: nine or ten is normal.",
+        "completes": "dinner"
+      },
+      {
+        "waiter": "Yo también. ¿Y los fines de semana? ¿También te levantas a las siete?",
+        "en": "Me too. And at weekends? Do you get up at seven then too?",
+        "you": "No, los fines de semana me levanto tarde.",
+        "keys": [
+          "tarde",
+          "levanto",
+          "nunca",
+          "siempre",
+          "veces",
+          "normalmente",
+          "duermo"
+        ],
+        "hint": "Los fines de semana me levanto …",
+        "note": "",
+        "completes": "weekend"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Como yo! Bueno, ¿más café?",
+      "en": "Just like me! So, more coffee?"
+    },
+    "words": [
+      "levanto",
+      "ducho",
+      "ceno"
+    ]
+  },
+  "guide": {
+    "intro": "Your morning and evening, how often you do things, and the order of your day.",
+    "notes": [
+      {
+        "title": "Me levanto: verbs with me",
+        "text": "Some verbs take me when you do them to yourself: levantarse (to get up), ducharse (to have a shower), vestirse (to get dressed), acostarse (to go to bed). The me goes just before the verb: “Me levanto”, “Me ducho”. When you ask a friend, me becomes te: “¿A qué hora te levantas?”.",
+        "examples": [
+          {
+            "es": "Me levanto a las siete",
+            "en": "I get up at seven"
+          },
+          {
+            "es": "Me ducho",
+            "en": "I have a shower"
+          },
+          {
+            "es": "¿A qué hora te levantas?",
+            "en": "What time do you get up?"
+          }
+        ]
+      },
+      {
+        "title": "Vuelvo, me acuesto, salgo: verbs that change",
+        "text": "Some verbs change in the middle when you say “I”: volver (to go back) gives vuelvo, acostarse gives me acuesto, vestirse gives me visto. You met empiezo in Unit 8. Salir (to leave, to go out) adds a g: salgo. And ver (to see, to watch) gives veo.",
+        "examples": [
+          {
+            "es": "Vuelvo a casa",
+            "en": "I go back home"
+          },
+          {
+            "es": "Me acuesto tarde",
+            "en": "I go to bed late"
+          },
+          {
+            "es": "Salgo de casa a las ocho",
+            "en": "I leave the house at eight"
+          }
+        ]
+      },
+      {
+        "title": "Siempre, nunca, a veces; and Spanish meal times",
+        "text": "Words for how often usually go before the verb: “Siempre desayuno en casa”, “Nunca veo la tele”. Nunca can also go after the verb, but then you need no in front: “No veo nunca la tele”. Spain eats late: lunch is around two and dinner around nine or ten. Comer means “to eat”, and also “to have lunch”: “Como a las dos”.",
+        "examples": [
+          {
+            "es": "Siempre desayuno en casa",
+            "en": "I always have breakfast at home"
+          },
+          {
+            "es": "Nunca veo la tele",
+            "en": "I never watch TV"
+          },
+          {
+            "es": "Como a las dos",
+            "en": "I have lunch at two"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Levanto",
+        "tip": "v sounds like a soft b: le-BAN-to."
+      },
+      {
+        "word": "Ceno",
+        "tip": "In Spain “ce” sounds like the “th” in “think”: THE-no."
+      },
+      {
+        "word": "Acuesto",
+        "tip": "“cue” sounds like the “kwe” in “quest”: a-KWES-to."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Lunch",
+        "spain": "La comida (comer)",
+        "latam": "El almuerzo (almorzar)",
+        "note": "In Spain “la comida” is lunch, the main meal of the day, at about two."
+      },
+      {
+        "en": "To have a shower",
+        "spain": "Ducharse",
+        "latam": "Ducharse (bañarse in Mexico)",
+        "note": ""
+      },
+      {
+        "en": "To watch TV",
+        "spain": "Ver la tele",
+        "latam": "Ver la tele (mirar tele in Argentina)",
+        "note": ""
+      }
+    ]
+  }
+}

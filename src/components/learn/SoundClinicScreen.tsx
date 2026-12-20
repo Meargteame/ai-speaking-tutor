@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { createContext, useContext, useRef, useState } from "react";
 import { Buddy } from "@/components/buddy/Buddy";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
@@ -10,6 +10,7 @@ import { listenMessage, scoreSpeech, useCanListen, useListen } from "@/lib/liste
 import { wordsOf, type Drill, type Word } from "@/lib/course";
 import { useActiveCourse, useCourseId } from "@/lib/courseStore";
 import { markDiagnosed, mastered, PASS, recordCheck, recordEar, recordSession, recordWord, resetSounds, useSounds, weak } from "@/lib/soundStore";
+import { useOpenPractice } from "@/lib/practiceClock";
 import { useRecorder } from "@/lib/recorder";
 import { norm, speak } from "@/lib/speak";
 import { toWav16k } from "@/lib/wav";
@@ -39,11 +40,15 @@ function Scores({ s }: { s: Scored }) {
   );
 }
 
+/** Counts the time up to an answer towards the daily goal. */
+const LogTime = createContext<() => void>(() => {});
+
 type Result = { kind: "right" | "other" | "miss"; heard: string; said?: string } | { kind: "error"; message: string };
 
 /** One word to practise: hear it, say it, and hear yourself next to the model. */
 function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; check: Drill["check"]; onResult?: (ok: boolean) => void }) {
   const { htmlLang: lang, locale } = useActiveCourse().meta;
+  const logTime = useContext(LogTime);
   const canListen = useCanListen();
   const { listen, listening } = useListen();
   const recorder = useRecorder();
@@ -72,6 +77,7 @@ function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; 
     const heard = r.alternatives[0] ?? "";
     const good = check === "phrase" ? scoreSpeech(word.es, r.alternatives).score >= 70 : heardWord(r.alternatives, word.es, accent);
     recordWord(word.es, good);
+    logTime();
     onResult?.(good);
     if (good) setResult({ kind: "right", heard });
     else if (other && heardWord(r.alternatives, other.es, accent)) setResult({ kind: "other", heard, said: other.es });
@@ -95,7 +101,7 @@ function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; 
         type="button"
         onClick={() => { void sayIt(); }}
         disabled={!canListen || listening}
-        className={cx("mt-4 inline-flex h-12 w-full items-center justify-center gap-2 rounded-2xl font-bold transition-[transform,box-shadow] active:translate-y-[3px] active:shadow-none disabled:opacity-60", listening ? "bg-success text-on-primary shadow-[0_4px_0_#157a44]" : "bg-primary text-on-primary shadow-[0_4px_0_#4a24a6]")}
+        className={cx("mt-4 inline-flex h-12 w-full items-center justify-center gap-2 rounded-2xl font-bold transition-[translate,box-shadow] enabled:hover:translate-x-[2px] enabled:hover:translate-y-[2px] enabled:active:translate-x-[3px] enabled:active:translate-y-[3px] enabled:active:shadow-none disabled:opacity-60", listening ? "bg-success text-on-primary shadow-[4px_4px_0_#157a44] enabled:hover:shadow-[2px_2px_0_#157a44]" : "bg-primary text-on-primary shadow-[4px_4px_0_#4a24a6] enabled:hover:shadow-[2px_2px_0_#4a24a6]")}
       >
         <Icon name="mic" size={20} /> {listening ? "Listening…" : `Say “${word.es}”`}
       </button>
@@ -144,18 +150,20 @@ function makeQuestions(d: Drill, n: number): Q[] {
 
 function EarQuestion({ q, onAnswer }: { q: Q; onAnswer: (ok: boolean) => void }) {
   const lang = useActiveCourse().meta.htmlLang;
+  const logTime = useContext(LogTime);
   const [picked, setPicked] = useState<string | null>(null);
   const pick = (w: Word) => {
     if (picked) return;
     setPicked(w.es);
     const ok = w.es === q.target.es;
     recordEar(q.target.es, ok);
+    logTime();
     onAnswer(ok);
   };
   return (
     <div className="rounded-[20px] border-2 border-line bg-surface p-5">
       <p className="font-display text-xl">Which word did you hear?</p>
-      <div className="mt-3 flex gap-2"><button type="button" onClick={() => speak(q.target.es)} className="inline-flex h-12 items-center gap-2 rounded-2xl bg-primary px-5 font-bold text-on-primary shadow-[0_4px_0_#4a24a6]"><Icon name="play" size={18} /> Play</button><button type="button" onClick={() => speak(q.target.es, true)} className="inline-flex h-12 items-center gap-2 rounded-2xl border-2 border-line px-4 font-bold"><Icon name="speed" size={18} /> Slow</button></div>
+      <div className="mt-3 flex gap-2"><button type="button" onClick={() => speak(q.target.es)} className="inline-flex h-12 items-center gap-2 rounded-2xl bg-primary px-5 font-bold text-on-primary shadow-[4px_4px_0_#4a24a6]"><Icon name="play" size={18} /> Play</button><button type="button" onClick={() => speak(q.target.es, true)} className="inline-flex h-12 items-center gap-2 rounded-2xl border-2 border-line px-4 font-bold"><Icon name="speed" size={18} /> Slow</button></div>
       <div className={cx("mt-4 grid gap-2", q.options.length > 2 ? "sm:grid-cols-3" : "sm:grid-cols-2")}>
         {q.options.map((o) => {
           const right = o.es === q.target.es;
@@ -363,6 +371,7 @@ function SoundClinicScreenFor() {
   const st = useSounds();
   const [view, setView] = useState<View>({ k: "home" });
   const [confirm, setConfirm] = useState(false);
+  const practice = useOpenPractice(view.k !== "home");
 
   const all = drills.filter((d) => d.id !== "twisters").flatMap(itemsOf);
   const total = drills.reduce((n, d) => n + wordsOf(d).length, 0);
@@ -387,7 +396,7 @@ function SoundClinicScreenFor() {
     return (
       <AppPage current="settings" wide>
         <Banner title="Sound clinic" kind="pip" mood="listen" pose="wave" note="Learn it, hear it, say it, use it, then check yourself." />
-        <Drilled key={d.id} drill={d} best={st.passed[d.id]} onBack={() => setView({ k: "home" })} onNext={idx < drills.length - 1 ? () => { setView({ k: "drill", id: drills[idx + 1].id }); window.scrollTo({ top: 0 }); } : undefined} />
+        <LogTime value={practice.log}><Drilled key={d.id} drill={d} best={st.passed[d.id]} onBack={() => setView({ k: "home" })} onNext={idx < drills.length - 1 ? () => { setView({ k: "drill", id: drills[idx + 1].id }); window.scrollTo({ top: 0 }); } : undefined} /></LogTime>
       </AppPage>
     );
   }
@@ -395,7 +404,7 @@ function SoundClinicScreenFor() {
     return (
       <AppPage current="settings" wide>
         <Banner title={view.diagnostic ? "Find my sounds" : "Quick session"} kind="pip" mood="listen" pose="wave" note={view.diagnostic ? "One word from each sound. It tells us where to start. Don’t worry about getting them wrong." : `${SESSION} words, about 3 minutes. Missed words come first.`} />
-        <Session items={view.items} diagnostic={view.diagnostic} onExit={() => setView({ k: "home" })} />
+        <LogTime value={practice.log}><Session items={view.items} diagnostic={view.diagnostic} onExit={() => setView({ k: "home" })} /></LogTime>
       </AppPage>
     );
   }
@@ -451,7 +460,7 @@ function SoundClinicScreenFor() {
             const ws = wordsOf(d);
             const m = ws.filter((w) => mastered(st.words[w.es])).length;
             return (
-              <button key={d.id} type="button" onClick={() => setView({ k: "drill", id: d.id })} className="rounded-[22px] border-2 border-line bg-surface p-4 text-left shadow-[0_4px_0_var(--color-line)] transition-[transform,box-shadow] hover:bg-primary-soft active:translate-y-[3px] active:shadow-none">
+              <button key={d.id} type="button" onClick={() => setView({ k: "drill", id: d.id })} className="rounded-[22px] border-2 border-line bg-surface p-4 text-left shadow-[4px_4px_0_var(--color-line)] transition-[translate,box-shadow] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--color-line)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none">
                 <div className="flex items-center justify-between gap-2"><span className="font-display text-xl">{d.title}</span><span className={cx("rounded-full px-2.5 py-0.5 text-xs font-bold", levelTone[d.level])}>{d.level}</span></div>
                 <p className="mt-1 text-ink-muted">{d.short}</p>
                 <div className="mt-3"><Bar value={m / ws.length} /></div>

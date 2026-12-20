@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Buddy } from "@/components/buddy/Buddy";
+import { Cast } from "@/components/buddy/Cast";
 import { Icon, type IconName } from "@/components/ui/Icon";
 import { Ring } from "@/components/ui/Ring";
 import { useLocale } from "@/hooks/useLocale";
@@ -32,7 +32,7 @@ export function AppHeader({ current }: { current?: NavKey }) {
   return (
     <header className={cx(pageClass, "flex items-center justify-between gap-3 pt-[calc(var(--safe-top)+1rem)] lg:pt-7")}>
       <Link href="/" className="-ml-1 flex min-h-tap items-center gap-1.5 rounded-full pr-2">
-        <Buddy kind="maya" blink={false} className="w-10 sm:w-11" />
+        <Cast kind="maya" mood="talk" className="w-10 sm:w-11" />
         <span className="font-display text-xl font-extrabold tracking-tight text-accent-ink sm:text-2xl">
           {t.app.name}
         </span>

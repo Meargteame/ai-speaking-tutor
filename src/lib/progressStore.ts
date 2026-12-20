@@ -35,7 +35,7 @@ export type Card = Phrase & {
 export type Saved = {
   unitsDone: number[];
   lessonsDone: Record<number, number>;
-  /** Minutes practised on each day. A day with an entry counts for the streak. */
+  /** Minutes practised on each day, exact to the second (so not whole numbers). A day with an entry counts for the streak. */
   days: Record<string, number>;
   streak: number;
   longest: number;
@@ -234,7 +234,8 @@ export const courseProgress = COURSES.filter((c) => c.meta.id !== DEFAULT_COURSE
 /* ---------- actions ---------- */
 
 /** Count practice today: adds minutes and moves the streak on. */
-function practise(s: Saved, minutes: number): Saved {
+function practise(s: Saved, time: number): Saved {
+  const minutes = Math.max(time, 1 / 60); // a day with practice always has an entry above 0
   const today = todayStr();
   const days = { ...s.days, [today]: (s.days[today] ?? 0) + minutes };
   let { streak, freezes } = s;
@@ -357,6 +358,11 @@ export function removeCard(es: string) {
   write({ ...s, cards });
 }
 
+/** Count practice that isn't a lesson, review or checkpoint (see practiceClock). */
+export function logPractice(minutes: number) {
+  write(practise(read(), minutes));
+}
+
 /** Finish a review session. */
 export function finishReview(minutes: number) {
   const s = read();
@@ -405,6 +411,9 @@ export const courseUnits = () => getCourse(activeCourseId()).units;
 /** The progress of the current course, with the learner's streak and settings (outside React). */
 export const getCurrentSaved = () => read();
 
+/** Minutes as shown: only full ones count. (The small extra absorbs rounding in sums of seconds.) */
+export const wholeMinutes = (m: number) => Math.floor(m + 1e-6);
+
 export type DayDot = { letter: string; ok: boolean; today: boolean };
 
 export function useSaved() {
@@ -451,7 +460,7 @@ export function useCourse() {
   const cards = Object.values(s.cards);
 
   const todayInfo = {
-    minutes: today ? (s.days[today] ?? 0) : 0,
+    minutes: today ? wholeMinutes(s.days[today] ?? 0) : 0,
     goal: s.dailyGoal,
     dueReview: due.length,
     streak,
@@ -471,7 +480,7 @@ export function useCourse() {
   const progress = {
     streak,
     longest: s.longest,
-    minutesSpoken: s.minutesSpoken,
+    minutesSpoken: wholeMinutes(s.minutesSpoken),
     phrasesLearned: cards.length,
     phrasesMastered: cards.filter((c) => c.stage >= 2).length,
     checkpointsPassed: s.unitsDone.length,

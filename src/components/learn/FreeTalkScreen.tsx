@@ -11,7 +11,8 @@ import { usePremium } from "@/lib/premium";
 import { cx } from "@/lib/cx";
 import { listenMessage, useCanListen, useListen } from "@/lib/listen";
 import { addFacts, forgetFact, getFacts, useFacts } from "@/lib/memory";
-import { addToReview } from "@/lib/progressStore";
+import { useOpenPractice } from "@/lib/practiceClock";
+import { addToReview, wholeMinutes } from "@/lib/progressStore";
 import { speak } from "@/lib/speak";
 import type { Scenario } from "@/lib/course";
 import { activeCourseId, useActiveCourse } from "@/lib/courseStore";
@@ -21,7 +22,6 @@ import { AppPage, AudioButtons, Banner, panel } from "./ui";
 type Fix = { youSaid: string; tryInstead: string; en: string; why: string };
 type Msg = { who: "lucia" | "you"; es: string; en?: string; fix?: Fix | null; live?: boolean };
 type Done = { reply: { es: string; en: string }; correction?: Fix | null; facts?: string[]; goalsMet?: string[] };
-const nowMs = () => Date.now();
 type Gate = "ok" | "sign-in" | "premium" | "down";
 
 const topicsWith = (partner: string): { id: string; label: string; blurb: string; icon: ClayIconName; tint: string }[] => [
@@ -77,7 +77,7 @@ export function FreeTalkScreen() {
   const [mode, setMode] = useState<"scenarios" | "open">("scenarios");
   const [ideas, setIdeas] = useState(false);
   const [confirmClear, setConfirmClear] = useState(false);
-  const startedAt = useRef(0);
+  const sessionMinutes = useRef(0);
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [typed, setTyped] = useState("");
   const [busy, setBusy] = useState(false);
@@ -86,6 +86,8 @@ export function FreeTalkScreen() {
   const [showEn, setShowEn] = useState(false);
   const [ended, setEnded] = useState(false);
   const end = useRef<HTMLDivElement>(null);
+  const practice = useOpenPractice(topic !== null && !ended);
+  const logTime = () => { sessionMinutes.current += practice.log(); };
 
   useEffect(() => { end.current?.scrollIntoView({ behavior: "smooth", block: "end" }); }, [msgs, busy]);
 
@@ -148,15 +150,17 @@ export function FreeTalkScreen() {
     }
   };
 
-  const begin = (t: string, sc: Scenario | null = null) => { setTopic(t); setScenario(sc); setGoals([]); setMsgs([]); setEnded(false); setIdeas(false); startedAt.current = nowMs(); void send(null, [], t, sc, []); };
+  const begin = (t: string, sc: Scenario | null = null) => { setTopic(t); setScenario(sc); setGoals([]); setMsgs([]); setEnded(false); setIdeas(false); sessionMinutes.current = 0; void send(null, [], t, sc, []); };
   const finish = () => {
+    logTime();
     const fx = msgs.flatMap((m) => (m.fix ? [m.fix] : []));
-    saveSession({ at: new Date().toISOString(), title: topic ?? "Free talk", scenario: scenario?.id ?? null, turns: msgs.filter((m) => m.who === "you").length, minutes: Math.max(1, Math.round((nowMs() - startedAt.current) / 60_000)), goalsMet: goals.length, goalsTotal: scenario?.goals.length ?? 0, fixes: fx });
+    saveSession({ at: new Date().toISOString(), title: topic ?? "Free talk", scenario: scenario?.id ?? null, turns: msgs.filter((m) => m.who === "you").length, minutes: sessionMinutes.current, goalsMet: goals.length, goalsTotal: scenario?.goals.length ?? 0, fixes: fx });
     setEnded(true);
   };
   const answer = (said: string) => {
     const text = said.trim();
     if (!text || busy || !topic) return;
+    logTime();
     const history = msgs;
     setMsgs([...history, { who: "you", es: text }]);
     setTyped("");
@@ -222,7 +226,7 @@ export function FreeTalkScreen() {
                 <li key={t} className="flex gap-2"><Icon name="check" size={20} strokeWidth={2.75} className="mt-0.5 shrink-0 text-success" />{t}</li>
               ))}
             </ul>
-            <Link href={!signedIn || gate === "sign-in" ? "/sign-in" : "/paywall"} className="mt-6 inline-flex h-12 items-center rounded-2xl bg-primary px-6 font-bold text-on-primary shadow-[0_4px_0_#4a24a6]">
+            <Link href={!signedIn || gate === "sign-in" ? "/sign-in" : "/paywall"} className="mt-6 inline-flex h-12 items-center rounded-2xl bg-primary px-6 font-bold text-on-primary shadow-[4px_4px_0_#4a24a6]">
               {!signedIn || gate === "sign-in" ? "Sign in" : "See Premium"}
             </Link>
           </section>
@@ -247,12 +251,12 @@ export function FreeTalkScreen() {
             <p className="text-ink-muted">{mode === "scenarios" ? `${meta.partner} plays a role. You have three goals to reach, in ${meta.language}.` : "No goals, just conversation."}</p>
             <div className="mt-3 grid gap-3 sm:grid-cols-2">
               {mode === "scenarios" ? scenarios.map((x) => (
-                <button key={x.id} type="button" onClick={() => begin(x.title, x)} className="flex items-center gap-4 rounded-[22px] border-2 border-line p-4 text-left shadow-[0_4px_0_var(--color-line)] transition-[transform,box-shadow] active:translate-y-[3px] active:shadow-none" style={{ background: x.tint }}>
+                <button key={x.id} type="button" onClick={() => begin(x.title, x)} className="flex items-center gap-4 rounded-[22px] border-2 border-line p-4 text-left shadow-[4px_4px_0_var(--color-line)] transition-[translate,box-shadow] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--color-line)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none" style={{ background: x.tint }}>
                   <ClayIcon name={x.icon} size={56} />
                   <span><span className="block font-display text-xl">{x.title}</span><span className="block text-ink-muted">{x.blurb}</span><span className="mt-1 block text-sm font-bold">{x.goals.length} goals</span></span>
                 </button>
               )) : topicsWith(meta.partner).map((t) => (
-                <button key={t.id} type="button" onClick={() => begin(t.id)} className="flex items-center gap-4 rounded-[22px] border-2 border-line p-4 text-left shadow-[0_4px_0_var(--color-line)] transition-[transform,box-shadow] active:translate-y-[3px] active:shadow-none" style={{ background: t.tint }}>
+                <button key={t.id} type="button" onClick={() => begin(t.id)} className="flex items-center gap-4 rounded-[22px] border-2 border-line p-4 text-left shadow-[4px_4px_0_var(--color-line)] transition-[translate,box-shadow] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--color-line)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none" style={{ background: t.tint }}>
                   <ClayIcon name={t.icon} size={56} />
                   <span><span className="block font-display text-xl">{t.label}</span><span className="block text-ink-muted">{t.blurb}</span></span>
                 </button>
@@ -267,7 +271,7 @@ export function FreeTalkScreen() {
                   <dl className="mt-3 grid grid-cols-3 gap-2 text-center">
                     <div className="rounded-xl bg-surface-2 py-3"><dt className="text-sm text-ink-muted">Conversations</dt><dd className="font-display text-3xl">{sessions.length}</dd></div>
                     <div className="rounded-xl bg-surface-2 py-3"><dt className="text-sm text-ink-muted">Turns in {meta.language}</dt><dd className="font-display text-3xl">{sessions.reduce((n, x) => n + x.turns, 0)}</dd></div>
-                    <div className="rounded-xl bg-surface-2 py-3"><dt className="text-sm text-ink-muted">Minutes</dt><dd className="font-display text-3xl">{sessions.reduce((n, x) => n + x.minutes, 0)}</dd></div>
+                    <div className="rounded-xl bg-surface-2 py-3"><dt className="text-sm text-ink-muted">Minutes</dt><dd className="font-display text-3xl">{wholeMinutes(sessions.reduce((n, x) => n + x.minutes, 0))}</dd></div>
                   </dl>
                   <ul className="mt-4 grid gap-2">
                     {sessions.slice(0, 5).map((x) => (
@@ -324,7 +328,7 @@ export function FreeTalkScreen() {
               </div>
             )}
             <form className="mt-4 flex items-center gap-2 border-t border-line pt-4" onSubmit={(e) => { e.preventDefault(); answer(typed); }}>
-              <button type="button" onClick={() => { void speakIt(); }} disabled={!canListen || listening || busy} aria-label="Speak" className={cx("grid size-14 shrink-0 place-items-center rounded-full text-on-primary shadow-[0_4px_0_#4a24a6] disabled:opacity-60", listening ? "bg-success" : "bg-primary")}>
+              <button type="button" onClick={() => { void speakIt(); }} disabled={!canListen || listening || busy} aria-label="Speak" className={cx("grid size-14 shrink-0 place-items-center rounded-full text-on-primary shadow-[0_4px_0_#4a24a6] transition-[translate,box-shadow] duration-fast enabled:hover:translate-y-[2px] enabled:hover:shadow-[0_2px_0_#4a24a6] enabled:active:translate-y-1 enabled:active:shadow-none disabled:opacity-60", listening ? "bg-success" : "bg-primary")}>
                 <Icon name="mic" size={24} />
               </button>
               <input value={typed} maxLength={300} onChange={(e) => setTyped(e.target.value)} lang={meta.htmlLang} placeholder={listening ? "Listening…" : `Or type in ${meta.language}…`} className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />

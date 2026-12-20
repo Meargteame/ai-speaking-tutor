@@ -1,0 +1,485 @@
+{
+  "id": 12,
+  "topic": "Free time and likes",
+  "unit": {
+    "title": "Free time and likes",
+    "goal": "Say what you like, agree and disagree, talk about your hobbies, and make plans",
+    "example": "Me gusta leer. ¿Y a ti?",
+    "canDo": "I can talk about what I like and make plans",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "What you like",
+      "phrases": [
+        {
+          "es": "Me gusta leer",
+          "en": "I like reading"
+        },
+        {
+          "es": "Me gusta el cine",
+          "en": "I like the cinema"
+        },
+        {
+          "es": "Me gustan los deportes",
+          "en": "I like sports"
+        },
+        {
+          "es": "No me gusta cocinar",
+          "en": "I do not like cooking"
+        },
+        {
+          "es": "¿Te gusta bailar?",
+          "en": "Do you like dancing?"
+        },
+        {
+          "es": "Me encanta la música",
+          "en": "I love music"
+        }
+      ],
+      "speak": {
+        "es": "Me encanta la música",
+        "en": "I love music"
+      },
+      "tip": "“Música” stresses the first syllable, where the accent is: MU-si-ca. The “c” in “encanta” is a hard k: en-CAN-ta. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oye, ¿qué te gusta hacer?",
+        "en": "Hey, what do you like doing?",
+        "accept": [
+          "me gusta _",
+          "me gustan _",
+          "me encanta _",
+          "me encantan _"
+        ],
+        "hint": "Me gusta …",
+        "tip": "Start with “Me gusta…”, then something you like: “Me gusta leer”.",
+        "reply": "¡Qué bien! A mí me gusta mucho el cine.",
+        "replyEn": "How nice! I really like the cinema."
+      }
+    },
+    {
+      "title": "Me too, me neither",
+      "phrases": [
+        {
+          "es": "Me gusta mucho",
+          "en": "I like it a lot"
+        },
+        {
+          "es": "A mí también",
+          "en": "Me too"
+        },
+        {
+          "es": "A mí tampoco",
+          "en": "Me neither"
+        },
+        {
+          "es": "A mí no",
+          "en": "I do not (like it)"
+        },
+        {
+          "es": "A mí sí",
+          "en": "I do (like it)"
+        },
+        {
+          "es": "¿Y a ti?",
+          "en": "And you? (Do you like it?)"
+        }
+      ],
+      "speak": {
+        "es": "Me gusta mucho. ¿Y a ti?",
+        "en": "I like it a lot. And you?"
+      },
+      "tip": "Say “gusta” with a hard g, as in “go”: GUS-ta. Then let your voice rise on “¿Y a ti?”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "No me gusta cocinar. ¿Y a ti?",
+        "en": "I do not like cooking. And you?",
+        "accept": [
+          "a mi tampoco",
+          "a mi si",
+          "tampoco",
+          "me gusta",
+          "me encanta",
+          "no me gusta"
+        ],
+        "hint": "A mí tampoco.",
+        "tip": "After “no me gusta”, agree with “A mí tampoco”, or disagree with “A mí sí”.",
+        "reply": "¡Ja, ja! Yo prefiero comer en un restaurante.",
+        "replyEn": "Ha ha! I prefer eating in a restaurant."
+      }
+    },
+    {
+      "title": "Hobbies",
+      "phrases": [
+        {
+          "es": "Juego al fútbol",
+          "en": "I play football"
+        },
+        {
+          "es": "Hago deporte",
+          "en": "I do sport"
+        },
+        {
+          "es": "Toco la guitarra",
+          "en": "I play the guitar"
+        },
+        {
+          "es": "Voy al gimnasio",
+          "en": "I go to the gym"
+        },
+        {
+          "es": "Salgo con amigos",
+          "en": "I go out with friends"
+        },
+        {
+          "es": "Sé nadar",
+          "en": "I can swim"
+        }
+      ],
+      "speak": {
+        "es": "Juego al fútbol y voy al gimnasio",
+        "en": "I play football and I go to the gym"
+      },
+      "tip": "“Juego” and “gimnasio” start with the same breathy sound from the throat, like a strong h: HUE-go, him-NA-sio. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué haces los fines de semana?",
+        "en": "What do you do at weekends?",
+        "accept": [
+          "juego _",
+          "hago _",
+          "toco _",
+          "voy a _",
+          "voy al _",
+          "salgo _",
+          "leo _",
+          "veo _",
+          "me gusta _",
+          "me encanta _",
+          "nado",
+          "bailo",
+          "cocino"
+        ],
+        "hint": "Los fines de semana juego al …",
+        "tip": "Say what you do: “Juego al fútbol”, “Voy al gimnasio”, “Salgo con amigos”…",
+        "reply": "¡Qué bien! Yo toco la guitarra.",
+        "replyEn": "How nice! I play the guitar."
+      }
+    },
+    {
+      "title": "Invitations",
+      "phrases": [
+        {
+          "es": "¿Quieres ir al cine?",
+          "en": "Do you want to go to the cinema?"
+        },
+        {
+          "es": "¡Qué buena idea!",
+          "en": "What a good idea!"
+        },
+        {
+          "es": "Me encantaría",
+          "en": "I would love to"
+        },
+        {
+          "es": "Otro día",
+          "en": "Another day"
+        },
+        {
+          "es": "¿Vamos a la playa?",
+          "en": "Shall we go to the beach?"
+        },
+        {
+          "es": "Prefiero ir al teatro",
+          "en": "I would rather go to the theatre"
+        }
+      ],
+      "speak": {
+        "es": "¡Qué buena idea! Me encantaría",
+        "en": "What a good idea! I would love to"
+      },
+      "tip": "“Idea” has three beats: i-DE-a. In “encantaría”, stress the í, and say the í and the a as two beats: en-can-ta-RÍ-a. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Quieres ir al cine el sábado?",
+        "en": "Do you want to go to the cinema on Saturday?",
+        "accept": [
+          "me encantaria",
+          "que buena idea",
+          "vale",
+          "claro",
+          "perfecto",
+          "no puedo",
+          "otro dia",
+          "prefiero _",
+          "estoy ocupada",
+          "estoy ocupado",
+          "vamos a _",
+          "vamos al _"
+        ],
+        "hint": "¡Qué buena idea! Me encantaría.",
+        "tip": "Say yes with “Me encantaría”, or no with “Lo siento, no puedo. Otro día”.",
+        "reply": "¡Vale! Luego hablamos.",
+        "replyEn": "Okay! We will talk later."
+      }
+    },
+    {
+      "title": "Free time review",
+      "phrases": [
+        {
+          "es": "Me gusta leer",
+          "en": "I like reading"
+        },
+        {
+          "es": "Me encanta la música",
+          "en": "I love music"
+        },
+        {
+          "es": "A mí también",
+          "en": "Me too"
+        },
+        {
+          "es": "A mí tampoco",
+          "en": "Me neither"
+        },
+        {
+          "es": "Juego al fútbol",
+          "en": "I play football"
+        },
+        {
+          "es": "¿Quieres ir al cine?",
+          "en": "Do you want to go to the cinema?"
+        }
+      ],
+      "speak": {
+        "es": "Me gusta leer. ¿Y a ti?",
+        "en": "I like reading. And you?"
+      },
+      "tip": "“Leer” has two e’s and you say both: le-ER. Let your voice rise on “¿Y a ti?”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "¿Qué te gusta hacer los fines de semana?",
+        "en": "What do you like doing at weekends?",
+        "accept": [
+          "me gusta _",
+          "me gustan _",
+          "me encanta _",
+          "juego _",
+          "hago _",
+          "toco _",
+          "voy a _",
+          "voy al _",
+          "salgo _"
+        ],
+        "hint": "Me gusta … y salgo con amigos.",
+        "tip": "Say what you like or what you do: “Me gusta leer”, “Juego al fútbol”…",
+        "reply": "¡Genial! ¿Quieres ir al cine el sábado?",
+        "replyEn": "Great! Do you want to go to the cinema on Saturday?"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Sé nadar",
+      "words": [
+        "puedo"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Planning the weekend",
+    "who": "your friend Marta",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "Your friend Marta calls you on a Friday evening in Barcelona. Tell her what you like doing, say if you like what she likes, accept her invitation, and suggest a plan for Sunday.",
+    "headline": "You can talk about what you like and make plans",
+    "tasks": [
+      {
+        "id": "likes",
+        "label": "Say what you like doing",
+        "doneWhen": "You said what you like or what you do in your free time"
+      },
+      {
+        "id": "agree",
+        "label": "Answer “¿Y a ti?”",
+        "doneWhen": "You said if you like it too"
+      },
+      {
+        "id": "accept",
+        "label": "Accept an invitation",
+        "doneWhen": "You said yes to her plan"
+      },
+      {
+        "id": "suggest",
+        "label": "Suggest a plan",
+        "doneWhen": "You suggested something to do on Sunday"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "¡Hola! ¿Qué tal? Oye, ¿qué te gusta hacer los fines de semana?",
+        "en": "Hi! How are you? Hey, what do you like doing at weekends?",
+        "you": "Me gusta leer y salgo con amigos.",
+        "keys": [
+          "gusta",
+          "gustan",
+          "encanta",
+          "juego",
+          "hago",
+          "toco",
+          "voy",
+          "salgo"
+        ],
+        "hint": "me gusta leer",
+        "note": "“Me gusta” goes with a verb or one thing; “me gustan” with more than one: “Me gustan los deportes”.",
+        "completes": "likes"
+      },
+      {
+        "waiter": "¡A mí me encanta el cine! ¿Y a ti?",
+        "en": "I love the cinema! And you?",
+        "you": "A mí también.",
+        "keys": [
+          "tambien",
+          "mi",
+          "gusta",
+          "encanta"
+        ],
+        "hint": "a mí también",
+        "note": "If you don’t like it, say “A mí no”.",
+        "completes": "agree"
+      },
+      {
+        "waiter": "¿Quieres ir al cine el sábado?",
+        "en": "Do you want to go to the cinema on Saturday?",
+        "you": "¡Qué buena idea! Me encantaría.",
+        "keys": [
+          "encantaria",
+          "idea",
+          "vale",
+          "claro",
+          "perfecto"
+        ],
+        "hint": "me encantaría",
+        "note": "Stress the í: en-can-ta-RÍ-a.",
+        "completes": "accept"
+      },
+      {
+        "waiter": "¡Genial! ¿Y el domingo? ¿Qué hacemos?",
+        "en": "Great! And on Sunday? What shall we do?",
+        "you": "¿Vamos a la playa?",
+        "keys": [
+          "vamos",
+          "quieres",
+          "prefiero",
+          "tomamos",
+          "quedamos",
+          "playa",
+          "teatro",
+          "museo"
+        ],
+        "hint": "¿vamos a la playa?",
+        "note": "“¿Vamos a…?” is a friendly “Shall we go to…?”",
+        "completes": "suggest"
+      }
+    ],
+    "closing": {
+      "waiter": "¡Me encanta! El sábado, cine, y el domingo, playa. ¡Hasta mañana!",
+      "en": "I love it! The cinema on Saturday and the beach on Sunday. See you tomorrow!"
+    },
+    "words": [
+      "gusta",
+      "también",
+      "encantaría"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you like, agreeing and disagreeing, hobbies and invitations.",
+    "notes": [
+      {
+        "title": "Me gusta, me gustan",
+        "text": "Spanish says what you like the other way round: “me gusta” means “it pleases me”. Use “me gusta” with one thing or with a verb: “Me gusta el cine”, “Me gusta leer”. Use “me gustan” with more than one thing: “Me gustan los deportes”. Put “no” in front for “don’t”: “No me gusta cocinar”. To ask a friend, change me to te: “¿Te gusta bailar?”. “Me encanta” (I love) works the same way.",
+        "examples": [
+          {
+            "es": "Me gusta leer",
+            "en": "I like reading"
+          },
+          {
+            "es": "Me gustan los deportes",
+            "en": "I like sports"
+          },
+          {
+            "es": "¿Te gusta bailar?",
+            "en": "Do you like dancing?"
+          }
+        ]
+      },
+      {
+        "title": "Me too, me neither",
+        "text": "When a friend says what they like, agree with “A mí también” (me too). When they say what they don’t like, agree with “A mí tampoco” (me neither). To disagree, say the opposite: “A mí no” after a yes, “A mí sí” after a no. Then ask back: “¿Y a ti?”. Mí has an accent here; without one, mi means “my”.",
+        "examples": [
+          {
+            "es": "A mí también",
+            "en": "Me too"
+          },
+          {
+            "es": "A mí tampoco",
+            "en": "Me neither"
+          },
+          {
+            "es": "A mí sí",
+            "en": "I do (like it)"
+          }
+        ]
+      },
+      {
+        "title": "Jugar, tocar, hacer",
+        "text": "English “play” is two Spanish verbs. Games and sports use jugar a: “Juego al fútbol” (a + el becomes al). Instruments use tocar: “Toco la guitarra”. For exercise in general, Spanish “does” sport: “Hago deporte”. And sé + a verb says you know how to do something: “Sé nadar” (I can swim).",
+        "examples": [
+          {
+            "es": "Juego al fútbol",
+            "en": "I play football"
+          },
+          {
+            "es": "Toco la guitarra",
+            "en": "I play the guitar"
+          },
+          {
+            "es": "Sé nadar",
+            "en": "I can swim"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Guitarra",
+        "tip": "The u after g is silent, so “gui” sounds like the “gi” in “give”. Then a rolled rr: gi-TA-rra."
+      },
+      {
+        "word": "Gimnasio",
+        "tip": "g before i is the breathy throat sound of j, like a strong h: him-NA-sio."
+      },
+      {
+        "word": "Me encantaría",
+        "tip": "The accent puts the stress on the í, and the í and the a are two beats: en-can-ta-RÍ-a."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Cool!",
+        "spain": "¡Qué guay!",
+        "latam": "¡Qué chévere! in Colombia and Venezuela, ¡qué padre! in Mexico, ¡qué bacán! in Chile and Peru",
+        "note": "“Guay” is very Spanish. People in Latin America understand it but don’t say it."
+      },
+      {
+        "en": "Football",
+        "spain": "El fútbol",
+        "latam": "El fútbol (el futbol in Mexico, stressed at the end)",
+        "note": ""
+      },
+      {
+        "en": "The swimming pool",
+        "spain": "La piscina",
+        "latam": "La piscina (la alberca in Mexico, la pileta in Argentina)",
+        "note": ""
+      }
+    ]
+  }
+}

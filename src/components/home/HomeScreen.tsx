@@ -24,7 +24,7 @@ export function HomeScreen() {
       <main className={cx(pageClass, "pb-8 lg:pb-20")}>
         <HomeHero mood={mood} />
         <div className="mt-5 grid gap-5 lg:mt-6 lg:grid-cols-12 lg:gap-6">
-          <CheckIn mood={mood} onMood={setMood} className="lg:col-span-7" />
+          <CheckIn mood={mood} onMood={(m) => m && setMood(m)} className="lg:col-span-7" />
           <WeekCard className="lg:col-span-5" />
         </div>
         <ScenarioGrid />

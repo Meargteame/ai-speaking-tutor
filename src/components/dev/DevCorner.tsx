@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Icon } from "@/components/ui/Icon";
-import { themes, useTheme } from "@/hooks/useTheme";
+// import { themes, useTheme } from "@/hooks/useTheme"; // dark mode switched off
 import { useLocale } from "@/hooks/useLocale";
 import { isLocale, localeNames, locales } from "@/lib/i18n";
 import { cx } from "@/lib/cx";
@@ -40,7 +40,7 @@ function SpeechSwitch() {
  */
 export function DevCorner() {
   const [open, setOpen] = useState(false);
-  const { theme, setTheme } = useTheme();
+  // const { theme, setTheme } = useTheme(); // dark mode switched off
   const { locale, setLocale, t } = useLocale();
 
   if (process.env.NEXT_PUBLIC_DEV_CORNER !== "on") return null;
@@ -54,6 +54,7 @@ export function DevCorner() {
           id="dev-corner-panel"
           className="w-64 rounded-lg border border-line bg-surface p-3 text-sm shadow-lg"
         >
+          {/* Dark mode is switched off for now.
           <fieldset>
             <legend className="mb-1 font-semibold text-ink-muted">{t.dev.theme}</legend>
             <div className="flex gap-1 rounded-full bg-surface-2 p-1">
@@ -73,8 +74,9 @@ export function DevCorner() {
               ))}
             </div>
           </fieldset>
+          */}
 
-          <label className="mt-3 block">
+          <label className="mt-0 block">
             <span className="mb-1 block font-semibold text-ink-muted">{t.dev.language}</span>
             <select
               value={locale}
