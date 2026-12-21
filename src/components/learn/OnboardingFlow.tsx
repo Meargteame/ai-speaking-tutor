@@ -8,7 +8,8 @@ import { Button, buttonClasses } from "@/components/ui/Button";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { useActiveCourse } from "@/lib/courseStore";
+import { COURSES } from "@/lib/course";
+import { setCourse, useActiveCourse } from "@/lib/courseStore";
 import { useAccount } from "@/lib/account";
 import { setPrefs, useCourse } from "@/lib/progressStore";
 import { useInstall } from "@/lib/install";
@@ -136,10 +137,12 @@ export function OnboardingFlow() {
             </Q>
           )}
           {step === "language" && (
-            <Q title="Which language do you want to learn?" note={`The first build covers ${meta.language}, level ${meta.level}.`}>
+            <Q title="Which language do you want to learn?" note={`${meta.language} starts at level ${meta.level}. You can switch course later from the course page.`}>
               <div role="radiogroup" className="grid gap-3">
-                <Choice on onClick={() => {}} title={meta.language} sub={`${meta.ownName} · ${meta.level} beginner`} />
-                {["French", "German"].filter((l) => l !== meta.language).map((l) => (
+                {COURSES.map(({ meta: m }) => (
+                  <Choice key={m.id} on={m.id === meta.id} onClick={() => setCourse(m.id)} title={m.language} sub={`${m.ownName} · ${m.level} beginner`} />
+                ))}
+                {["German"].filter((l) => !COURSES.some((c) => c.meta.language === l)).map((l) => (
                   <div key={l} className="flex min-h-14 items-center justify-between rounded-[20px] border-2 border-dashed border-line bg-surface-2 p-4 text-ink-muted"><span className="font-display text-xl">{l}</span><span className="text-sm">Coming soon</span></div>
                 ))}
               </div>

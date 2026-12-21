@@ -42,7 +42,7 @@ type Phase = "setup" | "play" | "result";
 
 /** The unit checkpoint: a short role-play, answered out loud. A challenge to win, not an exam to fail. */
 export function CheckpointScreen() {
-  const { current, lessonsFinished } = useCourse();
+  const { current, guestLessons } = useCourse();
   const course = useActiveCourse();
   const { signedIn, pending } = useAccount();
   const [lockedId, setLockedId] = useState<number | null>(null);
@@ -138,7 +138,7 @@ export function CheckpointScreen() {
   useLayoutEffect(() => () => { setPhase("setup"); setTurn(0); setMsgs([]); setDone([]); setHintShown(false); setBusy(false); setLockedId(null); setAi(false); setAiHint(""); setAiError(null); setFinished(false); setEvidence({}); setCorrections([]); setHintsUsed(0); setSkips(0); setStuck(0); }, []);
 
   const progress = phase === "setup" ? 0 : phase === "result" ? 1 : ai ? Math.min(0.95, 0.1 + done.length / checkpoint.tasks.length * 0.85) : (turn + 0.5) / t.length;
-  const gated = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT && phase === "setup";
+  const gated = !pending && !signedIn && guestLessons >= GUEST_LESSON_LIMIT && phase === "setup";
   const ready = !current || (current.lessonsDone >= current.lessons.length) || lockedId !== null;
   return (
     <div className="flex min-h-dvh flex-col">

@@ -105,7 +105,7 @@ export function buildLearnerModel(input: LearnerInput, today: string): LearnerMo
   const right = wordStats.reduce((n, w) => n + w.right, 0);
   const pronunciation = tries < MIN_EVIDENCE
     ? { id: "pronunciation" as const, score: null, evidence: tries, trend: null, note: "Try the sound clinic to see this." }
-    : skill("pronunciation", [(right / tries) * 100], tries, (s) => (s >= 80 ? "Your sounds are clear." : "Some Spanish sounds still trip you up."), "");
+    : skill("pronunciation", [(right / tries) * 100], tries, (s) => (s >= 80 ? "Your sounds are clear." : `Some ${input.course.meta.language} sounds still trip you up.`), "");
   for (const d of input.course.drills) {
     const words = wordsOf(d).map((w) => w.es.toLowerCase());
     const stats = words.map((w) => sounds.words[w]).filter(Boolean) as WordStat[];

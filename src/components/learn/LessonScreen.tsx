@@ -37,7 +37,7 @@ const sum = (list: number[]) => list.reduce((a, b) => a + b, 0);
 /** One lesson of the current unit: warm-up, practise, speak, wrap-up. You speak in every lesson. */
 export function LessonScreen() {
   usePreloadCast();
-  const { current, lessonsFinished } = useCourse();
+  const { current, guestLessons } = useCourse();
   const course = useActiveCourse();
   const { signedIn, pending } = useAccount();
   const liveIdx = Math.min(current?.lessonsDone ?? 0, (current?.lessons.length ?? 1) - 1);
@@ -66,7 +66,7 @@ export function LessonScreen() {
   const progress = (sum(share.slice(0, step)) + sub * (share[step] ?? 0)) / sum(share);
 
   // Guests get a few lessons; after that we ask them to make an account.
-  const gated = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT && step < 3;
+  const gated = !pending && !signedIn && guestLessons >= GUEST_LESSON_LIMIT && step < 3;
   const allDone = !current;
   const clock = usePracticeClock(!allDone && !pending && !gated && step < 3);
 
@@ -484,7 +484,7 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
 }
 
 function WrapUp({ c, missed, unitId, idx, title, nextTitle, takeMinutes }: { c: LessonContent; missed: string[]; unitId: number; idx: number; title: string; nextTitle?: string; takeMinutes: () => number }) {
-  const { lessonsFinished } = useCourse();
+  const { guestLessons } = useCourse();
   const { signedIn } = useAccount();
   const reminder = useReminder();
   // Chosen once, so the box doesn’t vanish after a tap.
@@ -499,7 +499,7 @@ function WrapUp({ c, missed, unitId, idx, title, nextTitle, takeMinutes }: { c: 
     completeLesson(unitId, idx, c.phrases, missed, m);
     sfx.win();
   }, [unitId, idx, c.phrases, missed, takeMinutes]);
-  const guestDone = !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT;
+  const guestDone = !signedIn && guestLessons >= GUEST_LESSON_LIMIT;
   return (
     <div className="flex h-dvh flex-col overflow-hidden bg-bg">
       <Confetti />

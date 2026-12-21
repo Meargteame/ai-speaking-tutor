@@ -431,6 +431,12 @@ export function lessonsFinished(s: Saved, units: Unit[] = courseUnits()) {
   return units.reduce((n, u) => n + (s.unitsDone.includes(u.id) ? u.lessons.length : Math.min(u.lessons.length, s.lessonsDone[u.id] ?? 0)), 0);
 }
 
+/** Lessons finished in every course together. The guest limit counts these, so switching course doesn't hand out new free lessons. */
+export function guestLessonsUsed(): number {
+  if (typeof window === "undefined") return 0;
+  return COURSES.reduce((n, c) => n + lessonsFinished({ ...initialSaved, ...(c.meta.id === DEFAULT_COURSE ? readMain() : readPart(c.meta.id)) }, c.units), 0);
+}
+
 /** Cards due on `today`, weakest first. */
 export function dueCards(s: Saved, today: string | null): Card[] {
   if (!today) return [];
@@ -443,6 +449,7 @@ export function dueCards(s: Saved, today: string | null): Card[] {
 export function useCourse() {
   const s = useSaved();
   const today = useToday();
+  const guestLessons = useSyncExternalStore(subscribe, guestLessonsUsed, () => 0);
   // Through the hook, not courseUnits(): while the page hydrates it must match the server (the default course).
   const baseUnits = getCourse(useCourseId()).units;
   const firstOpen = baseUnits.find((u) => !s.unitsDone.includes(u.id))?.id;
@@ -491,5 +498,5 @@ export function useCourse() {
 
   const days: DayDot[] = week.map((day) => ({ letter: letter(day), ok: (s.days[day] ?? 0) > 0, today: day === today }));
 
-  return { units, current, next, today: todayInfo, progress, days, goal: s.goal, onboarded: s.onboarded, lessonsFinished: lessonsFinished(s, baseUnits) };
+  return { units, current, next, today: todayInfo, progress, days, goal: s.goal, onboarded: s.onboarded, lessonsFinished: lessonsFinished(s, baseUnits), guestLessons };
 }

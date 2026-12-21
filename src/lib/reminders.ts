@@ -2,7 +2,8 @@
 
 import { useSyncExternalStore } from "react";
 import { rememberedAccount } from "@/lib/account";
-import { courseUnits, getCurrentSaved, GUEST_LESSON_LIMIT, lessonsFinished } from "@/lib/progressStore";
+import { activeCourseId } from "@/lib/courseStore";
+import { courseUnits, getCurrentSaved, GUEST_LESSON_LIMIT, guestLessonsUsed } from "@/lib/progressStore";
 import { activityOf } from "@/lib/reminderRules";
 
 /*
@@ -167,8 +168,8 @@ function activity() {
   const saved = getCurrentSaved();
   const a = activityOf(saved, courseUnits());
   // A guest who has used the free lessons needs an account for the next one, so remind them about reviews only.
-  const locked = !rememberedAccount() && lessonsFinished(saved) >= GUEST_LESSON_LIMIT;
-  return { timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone, ...a, next: locked && a.next === "lesson" ? null : a.next };
+  const locked = !rememberedAccount() && guestLessonsUsed() >= GUEST_LESSON_LIMIT;
+  return { timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone, course: activeCourseId(), ...a, next: locked && a.next === "lesson" ? null : a.next };
 }
 
 /** `keepalive` lets the request finish after the page closes (signing out, or leaving right after a lesson). */

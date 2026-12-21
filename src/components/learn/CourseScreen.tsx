@@ -51,10 +51,10 @@ const glyphs: IconName[] = ["sparkle", "mic", "chat", "hint"];
 type NodeState = "done" | "current" | "todo" | "locked";
 
 export function CourseScreen() {
-  const { units, onboarded, lessonsFinished } = useCourse();
+  const { units, onboarded, guestLessons } = useCourse();
   const { signedIn, pending } = useAccount();
   const welcomeHidden = useSyncExternalStore(subscribeWelcome, welcomeDismissed, () => true);
-  const guestOut = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT;
+  const guestOut = !pending && !signedIn && guestLessons >= GUEST_LESSON_LIMIT;
   // Start where the learner is: the current unit first, then what comes next, finished units last.
   const ordered = [...units.filter((u) => u.status === "current"), ...units.filter((u) => u.status === "locked")];
   const finished = units.filter((u) => u.status === "done");
