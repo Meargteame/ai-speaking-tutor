@@ -22,7 +22,7 @@ const helloDef: CheckpointDef = {
   ],
   turns: [
     { waiter: "¡Hola! Buenas tardes.", en: "Hi! Good afternoon.", you: "Hola, buenas tardes.", keys: ["hola", "buenas", "buenos"], completes: "greet" },
-    { waiter: "Me llamo Lucía. ¿Cómo te llamas?", en: "My name is Lucía. What is your name?", you: "Me llamo Ana. Mucho gusto.", keys: ["me llamo", "llamo", "soy"], hint: "me llamo…", completes: "name" },
+    { waiter: "Me llamo Lucía. ¿Cómo te llamas?", en: "My name is Lucía. What is your name?", you: "Me llamo Ana. Mucho gusto.", keys: ["me llamo", "llamo", "soy", "nombre"], hint: "me llamo…", completes: "name" },
     { waiter: "Mucho gusto. ¿De dónde eres?", en: "Nice to meet you. Where are you from?", you: "Soy de Kenia.", keys: ["soy de", "vivo en", "de"], hint: "soy de…", completes: "from" },
     { waiter: "¡Qué bien! Yo soy de Madrid.", en: "How nice! I am from Madrid.", you: "¿Qué tal?", keys: ["que tal", "como estas", "y tu"], completes: "ask" },
   ],
@@ -47,10 +47,10 @@ const cafeDef: CheckpointDef = {
   turns: [
     { waiter: "¡Hola! ¿Qué quieres?", en: "Hello! What would you like?", you: "Hola. Un café, por favor.", keys: ["cafe", "te", "agua"], completes: "drink" },
     { waiter: "Muy bien. ¿Y para comer?", en: "Very good. And to eat?", you: "Un bocadillo, por favor.", keys: ["bocadillo", "ensalada", "tortilla"], hint: "un bocadillo", completes: "food" },
-    { waiter: "Perfecto. Un café y un bocadillo.", en: "Perfect. A coffee and a sandwich.", you: "¿Cuánto cuesta?", keys: ["cuanto"], completes: "price" },
-    { waiter: "Son seis euros.", en: "That's six euros.", you: "La cuenta, por favor.", keys: ["cuenta", "tarjeta", "efectivo", "pago"], note: "Careful: “la cuenta”, not “el cuenta”.", completes: "pay" },
+    { waiter: "Perfecto. Un café y un bocadillo.", en: "Perfect. A coffee and a sandwich.", you: "¿Cuánto es?", keys: ["cuanto"], completes: "price" },
+    { waiter: "Son seis euros.", en: "That is six euros.", you: "Pago con tarjeta.", keys: ["cuenta", "tarjeta", "efectivo", "pago"], note: "Or “Pago en efectivo” for cash.", completes: "pay" },
   ],
-  closing: { waiter: "Claro, la cuenta. Aquí tiene.", en: "Of course, the bill. Here you are." },
+  closing: { waiter: "Muy bien. ¡Gracias!", en: "Very good. Thank you!" },
   words: ["bocadillo", "cuenta", "euros"],
 };
 

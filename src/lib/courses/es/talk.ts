@@ -4,7 +4,7 @@ import type { Scenario, TasteLine } from "@/lib/course/types";
 /** The example chat shown before free talk opens. */
 export const taste: TasteLine[] = [
   { who: "partner", es: "¡Hola! ¿Cómo te llamas?", en: "Hi! What’s your name?" },
-  { who: "you", es: "Me llamo Sam. Yo soy de Londres." },
+  { who: "you", es: "Me llamo Sam. Soy de Londres." },
   { who: "partner", es: "¡Mucho gusto, Sam! ¿Te gusta Londres?", en: "Nice to meet you, Sam! Do you like London?" },
 ];
 
@@ -21,10 +21,10 @@ export const scenarios: Scenario[] = [
   { id: "pharmacy", title: "At the pharmacy", blurb: "Say what hurts, ask for help", icon: "target", tint: "var(--tint-green)", role: "a kind pharmacist", setting: "The learner comes into your pharmacy feeling unwell.",
     goals: [{ id: "problem", label: "Say what is wrong" }, { id: "medicine", label: "Ask for something to help" }, { id: "price", label: "Ask how much it is" }],
     starters: ["Me duele la cabeza", "Necesito algo para el dolor", "¿Cuánto cuesta?", "Gracias"] },
-  { id: "colleague", title: "Meet a colleague", blurb: "Introduce yourself at work", icon: "briefcase", tint: "var(--tint-blue)", role: "a new colleague at a language exchange event", setting: "The learner meets you for the first time.",
+  { id: "colleague", title: "Meet a colleague", blurb: "Introduce yourself at work", icon: "briefcase", tint: "var(--tint-blue)", role: "a new colleague at work", setting: "The learner meets you for the first time.",
     goals: [{ id: "name", label: "Say your name" }, { id: "from", label: "Say where you are from or live" }, { id: "ask", label: "Ask the other person a question" }],
     starters: ["Me llamo…", "Soy de…", "Vivo en…", "¿Y tú?"] },
   { id: "way", title: "Ask the way", blurb: "Find a place in the city", icon: "chat", tint: "var(--tint-peach)", role: "a helpful passer-by", setting: "The learner stops you on the street, looking lost.",
     goals: [{ id: "ask", label: "Ask where a place is" }, { id: "far", label: "Ask if it is far" }, { id: "thanks", label: "Say thank you" }],
-    starters: ["Perdone, ¿dónde está la estación?", "¿Está lejos?", "A la derecha", "Muchas gracias"] },
+    starters: ["Perdone, ¿dónde está la estación?", "¿Está lejos?", "¿Está cerca?", "Muchas gracias"] },
 ];

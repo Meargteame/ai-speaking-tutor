@@ -6,7 +6,7 @@ export const drills: Drill[] = [
   {
     id: "u-ou", title: "U and OU", short: "tu or tout: two different words", level: "Essential", check: "word",
     tip: "French has two “oo” sounds, and they make different words. Ou is the English “oo” in “food”. U has no English twin: round your lips for “oo”, then say “ee” without moving them.",
-    steps: ["Say “ee” as in “see” and hold it.", "Without changing your tongue, push your lips forward into a tight circle: that is the French u.", "For ou, relax the tongue back: a plain English “oo”."],
+    steps: ["Say “ee” as in “see” and hold it.", "Without changing your tongue, push your lips forward into a tight circle: that is the French u.", "For ou, pull your tongue back: a plain English “oo”."],
     mistake: "Saying u as “oo”, so “tu” (you) sounds like “tout” (all), or as “you”.",
     items: [
       [{ es: "tu", en: "you" }, { es: "tout", en: "all" }],
@@ -33,8 +33,8 @@ export const drills: Drill[] = [
   },
   {
     id: "r", title: "The French R", short: "From the back of the throat", level: "Essential", check: "word",
-    tip: "The French r is made far back, where you say the g in “go”. The back of your tongue comes close to the soft palate and the air rubs through, like a very gentle gargle. The tip of the tongue stays down behind your bottom teeth.",
-    steps: ["Say “ga-ga-ga”, then keep the same place but don’t close it: let air rub through.", "Keep the tip of your tongue down, touching your bottom teeth.", "Start with “rue”, then try it in the middle of words: “Paris”, “merci”."],
+    tip: "The French r is made far back in the mouth, a little further back than the g in “go”. The back of your tongue comes close to the very back of the roof of your mouth and the air rubs through, like a very gentle gargle. The tip of the tongue stays down behind your bottom teeth.",
+    steps: ["Say “ga-ga-ga”, then move a little further back and don’t close it: let air rub through.", "Keep the tip of your tongue down, touching your bottom teeth.", "Start with “rue”, then try it in the middle of words: “Paris”, “merci”."],
     mistake: "Using the English r with the tongue curled up, or rolling it like Spanish.",
     items: [[{ es: "rue", en: "street" }], [{ es: "rouge", en: "red" }], [{ es: "Paris", en: "Paris" }], [{ es: "merci", en: "thank you" }], [{ es: "très", en: "very" }], [{ es: "quatre", en: "four" }]],
     sentences: [{ es: "Merci, très bien.", en: "Thanks, very well." }, { es: "La rue est rouge.", en: "The street is red." }, { es: "Je rentre à Paris.", en: "I’m going back to Paris." }],
@@ -71,7 +71,7 @@ export const drills: Drill[] = [
   },
   {
     id: "eu", title: "EU and Œ", short: "deux, sœur: the rounded “uh”", level: "Next", check: "word",
-    tip: "Eu and œu are like the “u” in “fur” (without any r), said with rounded lips. It is closed in “deux” and a little more open in “sœur” and “heure”.",
+    tip: "Eu and œu are like the “u” in “fur” (without any r), said with rounded lips. It is closed in “deux” and a little more open in “sœur” and “heure”. (The f is silent in œufs.)",
     steps: ["Say “ay” as in “café”, with no glide.", "Keep your tongue there and round your lips: that is “eu”.", "For “sœur”, open the mouth a little more."],
     mistake: "Saying “deux” as “doo” or “duh”, or “sœur” as “sir”.",
     items: [[{ es: "deux", en: "two" }], [{ es: "bleu", en: "blue" }], [{ es: "peu", en: "a little" }], [{ es: "heure", en: "hour" }], [{ es: "sœur", en: "sister" }], [{ es: "œuf", en: "egg" }]],
@@ -96,6 +96,6 @@ export const drills: Drill[] = [
       [{ es: "trois tortues trottaient", en: "three tortoises were trotting" }],
       [{ es: "petit à petit", en: "little by little" }],
     ],
-    sentences: [{ es: "les chaussettes de l'archiduchesse", en: "the archduchess’s socks" }, { es: "ton thé t'a-t-il ôté ta toux", en: "did your tea take away your cough" }],
+    sentences: [{ es: "Les chaussettes de l'archiduchesse sont-elles sèches? Archi-sèches!", en: "Are the archduchess’s socks dry? Very dry!" }, { es: "ton thé t'a-t-il ôté ta toux", en: "did your tea take away your cough" }],
   },
 ];

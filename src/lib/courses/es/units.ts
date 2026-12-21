@@ -16,6 +16,7 @@ export const meta: CourseMeta = {
   htmlLang: "es",
   variety: "Spain",
   partner: "Lucía",
+  partnerAbout: "29, from Madrid. She works in a bookshop and lives with her cat, Churro. She loves cooking, coffee with friends, walking in the park on Sundays and old films. She has a brother in Valencia",
   teach: {
     otherVariety: "Latin America",
     informal: "tú",

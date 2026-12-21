@@ -28,6 +28,8 @@ export type CourseMeta = {
   variety: string;
   /** The tutor's name in role-plays and free talk. */
   partner: string;
+  /** Who the partner is, for free talk: simple facts they can share about themselves, in words an A1 learner knows. */
+  partnerAbout: string;
   /** Language facts the AI prompts and the translator need. */
   teach: Teach;
 };
@@ -226,6 +228,8 @@ export type CourseData = {
   /** Story words with meanings, for tap-a-word. Lowercase, no punctuation. */
   glossary: Record<string, string>;
   drills: Drill[];
+  /** Sound clinic words the speech engine may write another way although they were said right ("vu" → "vue", "deux" → "2"). Keys and values as norm() writes them. */
+  heardAs: Record<string, string[]>;
   phrasebook: Category[];
   scenarios: Scenario[];
   /** A short example of free talk, shown to learners who can't open it yet. */

@@ -18,8 +18,12 @@ import { AppPage, AudioButtons, Banner, panel } from "./ui";
 
 /** Words heard, lowercase, punctuation removed. Accents are kept when `accent` is true. */
 const tokens = (s: string, accent: boolean) =>
-  (accent ? s.toLowerCase().normalize("NFC").replace(/[^a-záéíóúüñ0-9 ]/g, "") : norm(s)).split(" ").filter(Boolean);
-const heardWord = (alts: string[], word: string, accent: boolean) => alts.some((a) => tokens(a, accent).includes(accent ? word.toLowerCase().normalize("NFC") : norm(word)));
+  (accent ? s.toLowerCase().normalize("NFC").replace(/[^\p{L}0-9 ]/gu, "") : norm(s)).split(" ").filter(Boolean);
+/** Whether the engine heard `word`. Without accents, a spelling of the same sound counts too (`heardAs`: "vue" for "vu", "2" for "deux"). */
+const heardWord = (alts: string[], word: string, accent: boolean, heardAs: Record<string, string[]>) => {
+  const want = accent ? [word.toLowerCase().normalize("NFC")] : [norm(word), ...(heardAs[norm(word)] ?? [])];
+  return alts.some((a) => tokens(a, accent).some((t) => want.includes(t)));
+};
 
 type Scored = { score: number; words: { word: string; score: number; sounds: { sound: string; score: number }[] }[] };
 const tone = (n: number) => (n >= 80 ? "bg-success/15 text-success" : n >= 60 ? "bg-warning-soft text-warning" : "bg-danger/10 text-danger");
@@ -47,7 +51,7 @@ type Result = { kind: "right" | "other" | "miss"; heard: string; said?: string }
 
 /** One word to practise: hear it, say it, and hear yourself next to the model. */
 function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; check: Drill["check"]; onResult?: (ok: boolean) => void }) {
-  const { htmlLang: lang, locale } = useActiveCourse().meta;
+  const { meta: { htmlLang: lang, locale }, heardAs } = useActiveCourse();
   const logTime = useContext(LogTime);
   const canListen = useCanListen();
   const { listen, listening } = useListen();
@@ -75,12 +79,12 @@ function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; 
     })();
     if (!r.ok) { setResult({ kind: "error", message: listenMessage[r.reason] }); return; }
     const heard = r.alternatives[0] ?? "";
-    const good = check === "phrase" ? scoreSpeech(word.es, r.alternatives).score >= 70 : heardWord(r.alternatives, word.es, accent);
+    const good = check === "phrase" ? scoreSpeech(word.es, r.alternatives).score >= 70 : heardWord(r.alternatives, word.es, accent, heardAs);
     recordWord(word.es, good);
     logTime();
     onResult?.(good);
     if (good) setResult({ kind: "right", heard });
-    else if (other && heardWord(r.alternatives, other.es, accent)) setResult({ kind: "other", heard, said: other.es });
+    else if (other && heardWord(r.alternatives, other.es, accent, heardAs)) setResult({ kind: "other", heard, said: other.es });
     else setResult({ kind: "miss", heard });
   };
 

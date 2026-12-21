@@ -14,7 +14,7 @@ export const phrasebook: Category[] = [
   ] },
   { id: "around", title: "Getting around", phrases: [
     { es: "Où est la gare?", en: "Where is the station?" }, { es: "Pour aller au centre-ville?", en: "How do I get to the town centre?" }, { es: "C'est loin?", en: "Is it far?" },
-    { es: "Un aller-retour", en: "A return ticket" }, { es: "Le train part à quelle heure?", en: "What time does the train leave?" }, { es: "C'est combien, le taxi pour l'aéroport?", en: "How much is a taxi to the airport?" },
+    { es: "Un aller-retour", en: "A return (round-trip) ticket" }, { es: "Le train part à quelle heure?", en: "What time does the train leave?" }, { es: "C'est combien, le taxi pour l'aéroport?", en: "How much is a taxi to the airport?" },
     { es: "Vous pouvez vous arrêter ici, s'il vous plaît?", en: "Can you stop here, please?" }, { es: "Je suis perdu", en: "I’m lost", note: "Say perdue if you are a woman. It sounds the same." },
   ] },
   { id: "shop", title: "Shopping", phrases: [
@@ -23,7 +23,7 @@ export const phrasebook: Category[] = [
     { es: "Vous l'avez dans une autre taille?", en: "Do you have this in another size?" }, { es: "Je peux avoir un sac?", en: "Could I have a bag?" },
   ] },
   { id: "hotel", title: "Hotel", phrases: [
-    { es: "J'ai une réservation", en: "I have a reservation" }, { es: "Le petit-déjeuner est à quelle heure?", en: "What time is breakfast?" }, { es: "Quel est le mot de passe du wifi?", en: "What’s the wifi password?" },
+    { es: "J'ai une réservation", en: "I have a reservation" }, { es: "Le petit-déjeuner est à quelle heure?", en: "What time is breakfast?" }, { es: "Quel est le mot de passe du wifi?", en: "What’s the wifi password?", note: "Also: le code wifi." },
     { es: "Il fait très froid dans la chambre", en: "The room is very cold" }, { es: "J'ai besoin d'une serviette", en: "I need a towel" }, { es: "Je peux laisser mes bagages ici?", en: "Can I leave my bags here?" },
   ] },
   { id: "help", title: "Help and health", phrases: [

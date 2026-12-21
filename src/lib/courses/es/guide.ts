@@ -47,7 +47,7 @@ export const guides: Record<number, Guide> = {
     regional: [
       { en: "Where are you (all) from?", spain: "¿De dónde sois?", latam: "¿De dónde son?", note: "To a group of friends, Spain says vosotros; Latin America says ustedes." },
       { en: "Thank you", spain: "Gracias (GRA-thias)", latam: "Gracias (GRA-sias)", note: "In most of Spain, z, and c before e or i, sound like the th in “think”. In Latin America they sound like s. Both are right." },
-      { en: "Bye", spain: "Hasta luego", latam: "Chao", note: "In Spain, “hasta luego” is an everyday goodbye, even if you won’t see the person later." },
+      { en: "Bye", spain: "Hasta luego", latam: "Adiós / Nos vemos", note: "In Spain, “hasta luego” is an everyday goodbye, even if you won’t see the person later." },
     ],
   },
   2: {
@@ -65,12 +65,12 @@ export const guides: Record<number, Guide> = {
       },
       {
         title: "Usted: the polite “you”",
-        text: "Staff in cafés and shops speak to you with usted, the polite “you”, and it’s polite to use it back. “¿Qué desea?” (What would you like?), “Aquí tiene” (Here you are) and “Quédese con el cambio” (Keep the change) are all usted forms. To a friend you’d say “Aquí tienes” and “Quédate con el cambio”.",
+        text: "Staff in cafés and shops often speak to you with usted, the polite “you”, and it’s polite to use it back. In Spain many waiters use tú too (“¿Qué quieres?”). “¿Qué desea?” (What would you like?), “Aquí tiene” (Here you are) and “Quédese con el cambio” (Keep the change) are all usted forms. To a friend you’d say “Aquí tienes” and “Quédate con el cambio”.",
         examples: [p("Aquí tiene", "Here you are (polite)"), p("Aquí tienes", "Here you are (to a friend)"), p("Quédese con el cambio", "Keep the change (polite)")],
       },
       {
         title: "Es or son for prices?",
-        text: "“¿Cuánto es?” asks for the total. The answer uses son for more than one euro, because euros are plural: “Son seis euros”. For one euro: “Es un euro”. “Cuesta” means “it costs”: “Cuesta dos euros”.",
+        text: "“¿Cuánto es?” asks for the total. The answer uses son for more than one euro, because euros are plural: “Son seis euros”. For one euro: “Es un euro”. “Cuesta” means “it costs”: “Cuesta dos euros”. For more than one thing, say “cuestan”: “Los cafés cuestan seis euros”.",
         examples: [p("¿Cuánto es?", "How much is the total?"), p("Son seis euros", "That is six euros"), p("Cuesta dos euros", "It costs two euros")],
       },
     ],
@@ -96,7 +96,7 @@ export const guides: Record<number, Guide> = {
       },
       {
         title: "Está for where things are",
-        text: "To say where something is, Spanish always uses estar: “¿Dónde está la estación?”, “Está cerca”. Even a building that never moves “está” somewhere.",
+        text: "To say where a place or thing is, Spanish uses estar: “¿Dónde está la estación?”, “Está cerca”. Even a building that never moves “está” somewhere.",
         examples: [p("¿Dónde está el banco?", "Where is the bank?"), p("Está cerca", "It is near"), p("Está lejos", "It is far")],
       },
       {

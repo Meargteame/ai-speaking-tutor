@@ -44,7 +44,7 @@ const unit1Def: CheckpointDef = {
       you: "Je viens de Londres.",
       keys: ["viens", "suis", "habite"],
       hint: "Je viens de …",
-      note: "A woman says “Je suis anglaise”, a man “Je suis anglais”.",
+      note: "With most countries, de changes: du Brésil, du Mexique, d'Indonésie, des États-Unis.",
       completes: "from",
     },
     {
@@ -112,7 +112,7 @@ const unit3Def: CheckpointDef = {
   who: "a passer-by",
   kind: "pip",
   prop: "suitcase",
-  scene: "You are in Paris with your suitcase, and you need the train station. Stop a passer-by, ask the way, ask if it's far, choose how to travel, and check which way to go.",
+  scene: "You are in Paris with your suitcase, and you need the train station. A passer-by offers to help. Ask the way, ask if it's far, choose how to travel, and check which way to go.",
   headline: "You can ask the way and follow simple directions",
   tasks: [
     { id: "way", label: "Ask the way", doneWhen: "You asked where the station is" },
@@ -276,7 +276,7 @@ const unit6Def: CheckpointDef = {
   tasks: [
     { id: "checkin", label: "Check in", doneWhen: "You said you have a booking or asked for a room" },
     { id: "room", label: "Choose a room", doneWhen: "You chose a single or a double room" },
-    { id: "ask", label: "Ask about the hotel", doneWhen: "You asked about the wifi, the lift or breakfast" },
+    { id: "ask", label: "Ask about the hotel", doneWhen: "You asked about the wifi, the lift (elevator) or breakfast" },
     { id: "problem", label: "Report a problem", doneWhen: "You said what's wrong in the room" },
   ],
   turns: [

@@ -18,6 +18,7 @@ export const meta: CourseMeta = {
   htmlLang: "fr",
   variety: "France",
   partner: "Camille",
+  partnerAbout: "31, from Lyon. She is a nurse and lives with her dog, Biscotte. She loves the Sunday market, cycling by the river, baking bread and music. Her sister lives in Paris",
   teach: {
     otherVariety: "Canada (Québec)",
     informal: "tu",
@@ -37,5 +38,5 @@ export const units: Unit[] = [
   { id: 3, title: "Getting around", goal: "Ask for and understand simple directions", example: "Excusez-moi, où est la gare? Tournez à gauche.", canDo: "I can ask the way and follow simple directions", status: "locked", lessons: ["Places in town","Left and right","Asking the way","Transport","Directions review"], lessonsDone: 0, icon: "plane" },
   { id: 4, title: "At the market", goal: "Buy fruit, bread and cheese, ask the price, finish your order", example: "Un kilo de pommes, s'il vous plaît. C'est tout, merci.", canDo: "I can buy food at a market", status: "locked", lessons: ["Buying fruit","Asking what they have","Finishing your order","Market review"], lessonsDone: 0, icon: "chat" },
   { id: 5, title: "Days, times and making plans", goal: "Say the day and the time, and arrange to meet a friend", example: "Tu es libre samedi? On se retrouve à sept heures.", canDo: "I can make a plan to meet a friend", status: "locked", lessons: ["Today and tomorrow","Telling the time","Are you free?","Making a plan","Plans review"], lessonsDone: 0, icon: "chat" },
-  { id: 6, title: "Checking into a hotel", goal: "Check in, choose a room, ask about the hotel, report a problem", example: "J'ai une réservation. Où est l'ascenseur?", canDo: "I can check into a hotel and ask for help", status: "locked", lessons: ["At reception","Choosing a room","Key, wifi and lift","A problem in the room","Hotel review"], lessonsDone: 0, icon: "key" },
+  { id: 6, title: "Checking into a hotel", goal: "Check in, choose a room, ask about the hotel, report a problem", example: "J'ai une réservation. Où est l'ascenseur?", canDo: "I can check into a hotel and ask for help", status: "locked", lessons: ["At reception","Choosing a room","Key, wifi and lift (elevator)","A problem in the room","Hotel review"], lessonsDone: 0, icon: "key" },
 ];

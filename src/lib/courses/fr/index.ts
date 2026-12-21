@@ -3,10 +3,11 @@ import { checkpoints } from "./checkpoints";
 import { guides, phraseNotes } from "./guide";
 import { asks, defs, rules } from "./lessons";
 import { phrasebook } from "./phrasebook";
+import { heardAs } from "./heard";
 import { drills } from "./sounds";
 import { glossary, pictureWords, stories } from "./stories";
 import { scenarios, taste } from "./talk";
 import { meta, units } from "./units";
 
 /** French (France), A1. */
-export const french: CourseData = { meta, units, defs, asks, rules, checkpoints, guides, phraseNotes, stories, pictureWords, glossary, drills, phrasebook, scenarios, taste };
+export const french: CourseData = { meta, units, defs, asks, rules, checkpoints, guides, phraseNotes, stories, pictureWords, glossary, drills, heardAs, phrasebook, scenarios, taste };

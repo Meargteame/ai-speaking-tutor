@@ -18,11 +18,11 @@ export const drills: Drill[] = [
     mistake: "Using the English curled r, which Spanish doesn’t have at all.",
     items: [
       [{ es: "pero", en: "but" }, { es: "perro", en: "dog" }],
-      [{ es: "caro", en: "expensive" }, { es: "carro", en: "car" }],
+      [{ es: "caro", en: "expensive" }, { es: "carro", en: "cart" }],
       [{ es: "coro", en: "choir" }, { es: "corro", en: "I run" }],
       [{ es: "pera", en: "pear" }, { es: "perra", en: "female dog" }],
     ],
-    sentences: [{ es: "El perro corre rápido.", en: "The dog runs fast." }, { es: "Pero yo quiero otro carro.", en: "But I want another car." }, { es: "Para mí, la pera es cara.", en: "For me, the pear is expensive." }],
+    sentences: [{ es: "El perro corre rápido.", en: "The dog runs fast." }, { es: "Pero yo quiero otro perro.", en: "But I want another dog." }, { es: "Para mí, la pera es cara.", en: "For me, the pear is expensive." }],
   },
   {
     id: "bv", title: "B and V", short: "They sound the same", level: "Essential", check: "word",
@@ -30,7 +30,7 @@ export const drills: Drill[] = [
     steps: ["At the start of a phrase, close your lips fully: a normal b.", "Between vowels, let the lips almost touch and let air slip through.", "Keep your teeth away from your lip every time."],
     mistake: "Biting the lower lip for v, so “vaca” sounds like “vah-ca” with an English v.",
     items: [[{ es: "vaca", en: "cow" }], [{ es: "vino", en: "wine" }], [{ es: "uva", en: "grape" }], [{ es: "barco", en: "boat" }], [{ es: "lavar", en: "to wash" }], [{ es: "abuelo", en: "grandfather" }]],
-    sentences: [{ es: "La vaca bebe agua.", en: "The cow drinks water." }, { es: "Vivo en un barrio bonito.", en: "I live in a nice neighbourhood." }, { es: "Voy a la villa en bus.", en: "I’m going to the village by bus." }],
+    sentences: [{ es: "La vaca bebe agua.", en: "The cow drinks water." }, { es: "Vivo en un barrio bonito.", en: "I live in a nice neighbourhood." }, { es: "Voy a Valencia en autobús.", en: "I’m going to Valencia by bus." }],
   },
   {
     id: "h", title: "Silent H", short: "Written, never said", level: "Essential", check: "word",
@@ -47,12 +47,12 @@ export const drills: Drill[] = [
     mistake: "Stressing every syllable evenly, or using English stress patterns.",
     items: [
       [{ es: "está", en: "he/she is" }, { es: "esta", en: "this" }],
-      [{ es: "papá", en: "dad" }, { es: "papa", en: "potato" }],
-      [{ es: "bebé", en: "baby" }, { es: "bebe", en: "drinks" }],
+      [{ es: "papá", en: "dad" }, { es: "papa", en: "Pope" }],
+      [{ es: "bebé", en: "baby" }, { es: "bebe", en: "he/she drinks" }],
       [{ es: "canto", en: "I sing" }, { es: "cantó", en: "he/she sang" }],
       [{ es: "hablo", en: "I speak" }, { es: "habló", en: "he/she spoke" }],
     ],
-    sentences: [{ es: "Mi papá está aquí.", en: "My dad is here." }, { es: "Esta papa es grande.", en: "This potato is big." }, { es: "Ella habló y yo hablo.", en: "She spoke and I speak." }],
+    sentences: [{ es: "Mi papá está aquí.", en: "My dad is here." }, { es: "El papa está en Roma.", en: "The Pope is in Rome." }, { es: "Ella habló y yo hablo.", en: "She spoke and I speak." }],
   },
   {
     id: "jg", title: "J and G", short: "The throat sound", level: "Next", check: "word",
@@ -68,7 +68,7 @@ export const drills: Drill[] = [
     steps: ["Put the tongue tip just behind or between your teeth.", "Let it barely touch, don’t block the air.", "Practise “nada”, “todo”, “lado” slowly, then at speed."],
     mistake: "A hard English d in every position, which makes “nada” sound too sharp.",
     items: [[{ es: "nada", en: "nothing" }], [{ es: "todo", en: "all" }], [{ es: "lado", en: "side" }], [{ es: "miedo", en: "fear" }], [{ es: "ciudad", en: "city" }], [{ es: "verdad", en: "truth" }]],
-    sentences: [{ es: "Todo está dicho, nada más.", en: "Everything is said, nothing more." }, { es: "Vivo en una ciudad grande.", en: "I live in a big city." }, { es: "Dime la verdad, de verdad.", en: "Tell me the truth, really." }],
+    sentences: [{ es: "Todo está bien, nada más.", en: "Everything is fine, nothing more." }, { es: "Vivo en una ciudad grande.", en: "I live in a big city." }, { es: "Dime la verdad, de verdad.", en: "Tell me the truth, really." }],
   },
   {
     id: "ny", title: "Ñ and LL / Y", short: "The “ny” and “y” sounds", level: "Next", check: "word",
@@ -76,7 +76,7 @@ export const drills: Drill[] = [
     steps: ["For ñ, press the middle of your tongue to the roof of your mouth: “ny”.", "For ll and y, start like “yes”.", "Listen to the model, then match the pattern you hear."],
     mistake: "Saying ñ as a plain n (“mañana” becomes “manana”), or ll like the English l in “hello”.",
     items: [[{ es: "niño", en: "child" }], [{ es: "mañana", en: "tomorrow" }], [{ es: "señor", en: "sir" }], [{ es: "calle", en: "street" }], [{ es: "pollo", en: "chicken" }], [{ es: "llave", en: "key" }]],
-    sentences: [{ es: "Mañana el niño va a España.", en: "Tomorrow the boy goes to Spain." }, { es: "La calle es pequeña.", en: "The street is small." }, { es: "Quiero pollo con la llave.", en: "I want chicken with the key." }],
+    sentences: [{ es: "Mañana el niño va a España.", en: "Tomorrow the boy goes to Spain." }, { es: "La calle es pequeña.", en: "The street is small." }, { es: "Me llamo Yolanda y quiero pollo.", en: "My name is Yolanda and I want chicken." }],
   },
   {
     id: "cz", title: "C, Z and S", short: "Soft c, z, and plain s", level: "Next", check: "word",
@@ -84,7 +84,7 @@ export const drills: Drill[] = [
     steps: ["Choose your accent: Latin American (s) or Spain (th).", "Use it for c before e/i and for z.", "Keep s as a crisp s: “casa” is not “kaza”."],
     mistake: "Voicing s as z between vowels (“casa”, “mesa”).",
     items: [[{ es: "cena", en: "dinner" }], [{ es: "zapato", en: "shoe" }], [{ es: "gracias", en: "thanks" }], [{ es: "cero", en: "zero" }], [{ es: "casa", en: "house" }], [{ es: "azúcar", en: "sugar" }]],
-    sentences: [{ es: "Cenamos en casa, gracias.", en: "We eat dinner at home, thanks." }, { es: "Quiero azúcar y cereza.", en: "I want sugar and cherry." }, { es: "Los zapatos son de Zaragoza.", en: "The shoes are from Zaragoza." }],
+    sentences: [{ es: "Cenamos en casa, gracias.", en: "We eat dinner at home, thanks." }, { es: "Quiero azúcar y cerezas.", en: "I want sugar and cherries." }, { es: "Los zapatos son de Zaragoza.", en: "The shoes are from Zaragoza." }],
   },
   {
     id: "chqu", title: "CH, QU and GU", short: "Real ch, silent u", level: "Next", check: "word",
@@ -101,7 +101,7 @@ export const drills: Drill[] = [
     mistake: "Going fast too early and losing the sounds.",
     items: [
       [{ es: "tres tristes tigres", en: "three sad tigers" }],
-      [{ es: "pablito clavó un clavito", en: "little Pablo nailed a little nail" }],
+      [{ es: "Pablito clavó un clavito", en: "little Pablo nailed a little nail" }],
       [{ es: "el perro de San Roque no tiene rabo", en: "San Roque’s dog has no tail" }],
       [{ es: "poco a poco", en: "little by little" }],
     ],

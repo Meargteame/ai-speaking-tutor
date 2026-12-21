@@ -33,7 +33,7 @@ export const asks: Record<number, Ask[]> = {
     {
   q: "Tu viens d'où?",
   en: "Where are you from?",
-  accept: ["je viens de _", "je viens des _", "je viens du _", "viens de _", "je suis de _", "je suis _", "de _", "j habite a _"],
+  accept: ["je viens de _", "je viens des _", "je viens du _", "je viens d _", "viens de _", "je suis de _", "je suis _", "de _", "j habite a _"],
   hint: "Je viens de …",
   tip: "Say your city or country: “Je viens de…” or “Je suis de…”.",
   reply: "Super! Moi, je viens de Paris.",
@@ -51,7 +51,7 @@ export const asks: Record<number, Ask[]> = {
     {
   q: "Bonjour! Comment tu t'appelles, et tu viens d'où?",
   en: "Hello! What's your name, and where are you from?",
-  accept: ["je m appelle _", "moi c est _", "je viens de _", "je suis de _"],
+  accept: ["je m appelle _", "moi c est _", "je viens de _", "je viens du _", "je viens des _", "je viens d _", "je suis de _"],
   hint: "Je m'appelle … et je viens de …",
   tip: "Say your name and where you are from.",
   reply: "Enchantée! Bienvenue!",
@@ -80,7 +80,7 @@ export const asks: Record<number, Ask[]> = {
     {
   q: "Voilà votre café. Autre chose?",
   en: "Here is your coffee. Anything else?",
-  accept: ["combien", "c est combien", "c est combien", "ca fait combien", "combien ca fait"],
+  accept: ["combien", "c est combien", "ca fait combien", "combien ca fait"],
   hint: "Non, merci. C'est combien?",
   tip: "Ask the price: “C'est combien?” or “Ça fait combien?”",
   reply: "Ça fait deux euros.",
@@ -146,7 +146,7 @@ export const asks: Record<number, Ask[]> = {
   q: "Excusez-moi, où est la gare?",
   en: "Excuse me, where is the station?",
   accept: ["gauche", "droite", "tout droit", "loin", "pres", "metro", "bus", "pied"],
-  hint: "Allez tout droit, puis tournez à …",
+  hint: "Allez tout droit, et tournez à …",
   tip: "Help Maya: say “à gauche”, “à droite” or “tout droit”.",
   reply: "Merci beaucoup! Bonne journée!",
   replyEn: "Thank you very much! Have a good day!",
@@ -250,7 +250,7 @@ export const asks: Record<number, Ask[]> = {
     {
   q: "Une chambre simple ou double?",
   en: "A single or a double room?",
-  accept: ["simple", "double", "salle de bains", "vue sur la mer"],
+  accept: ["simple", "double", "salle de bains", "salle de bain", "vue sur la mer"],
   hint: "Une chambre double, s'il vous plaît.",
   tip: "Choose a room: “Une chambre simple” or “Une chambre double”.",
   reply: "Très bien. C'est quatre-vingts euros la nuit.",
@@ -261,7 +261,7 @@ export const asks: Record<number, Ask[]> = {
   en: "Here is your key. Do you have a question?",
   accept: ["wifi", "ascenseur", "petit dejeuner", "quelle heure", "ou est _", "non merci"],
   hint: "Oui. Quel est le code wifi?",
-  tip: "Ask about the wifi, the lift or breakfast.",
+  tip: "Ask about the wifi, the lift (elevator) or breakfast.",
   reply: "Bonne question! Tout est sur cette carte.",
   replyEn: "Good question! It's all on this card.",
 },
@@ -327,7 +327,7 @@ export const defs: Record<number, LessonDef[]> = {
 },
     {
   speak: p("Ça fait combien, s'il vous plaît?", "How much is the total, please?"),
-  tip: "“Combien” ends in a nasal sound: kohm-byeh(n), said through the nose, without a real n at the end. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+  tip: "“Combien” ends in a nasal sound: koh(n)-byeh(n), said through the nose, without a real n at the end. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
   phrases: [p("C'est combien?", "How much is it?"), p("Ça fait combien?", "How much is the total?"), p("Ça fait six euros", "That's six euros"), p("C'est deux euros", "It's two euros"), p("C'est très cher", "It's very expensive"), p("Ce n'est pas cher", "It's not expensive")],
 },
     {
@@ -372,7 +372,7 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Un kilo de pommes, s'il vous plaît", "A kilo of apples, please"),
   tip: "“Pommes” is one short syllable, POM. The -es at the end is silent. Hear it slowly, then try again.",
-  phrases: [p("Des pommes", "Some apples"), p("Des fraises", "Some strawberries"), p("Un kilo de pommes", "A kilo of apples"), p("Une barquette de fraises", "A punnet of strawberries"), p("Je voudrais des fraises", "I would like some strawberries"), p("C'est combien, le kilo?", "How much is it per kilo?")],
+  phrases: [p("Des pommes", "Some apples"), p("Des fraises", "Some strawberries"), p("Un kilo de pommes", "A kilo of apples"), p("Une barquette de fraises", "A small box of strawberries"), p("Je voudrais des fraises", "I would like some strawberries"), p("C'est combien, le kilo?", "How much is it per kilo?")],
 },
     {
   speak: p("Vous avez du fromage?", "Do you have any cheese?"),
@@ -420,7 +420,7 @@ export const defs: Record<number, LessonDef[]> = {
   6: [
     {
   speak: p("J'ai une réservation", "I have a booking"),
-  tip: "In “réservation”, the s between two vowels sounds like z, and the end is a soft nasal “syon” with no real n: ré-zer-va-SYON. Hear it slowly, then try again.",
+  tip: "In “réservation”, the s between two vowels sounds like z, and the end is a soft nasal “syon” with no real n: ray-zair-va-SYON. Hear it slowly, then try again.",
   phrases: [p("J'ai une réservation", "I have a booking"), p("Au nom de Smith", "In the name of Smith"), p("Pour une nuit", "For one night"), p("Pour deux nuits", "For two nights"), p("Voici mon passeport", "Here is my passport"), p("Vous avez une chambre?", "Do you have a room?")],
 },
     {
@@ -429,9 +429,9 @@ export const defs: Record<number, LessonDef[]> = {
   phrases: [p("Une chambre simple", "A single room"), p("Une chambre double", "A double room"), p("Avec salle de bains", "With a bathroom"), p("Avec vue sur la mer", "With a sea view"), p("Je voudrais une chambre double", "I would like a double room"), p("C'est combien, la nuit?", "How much is it per night?")],
 },
     {
-  speak: p("Où est l'ascenseur?", "Where is the lift?"),
+  speak: p("Où est l'ascenseur?", "Where is the lift (elevator)?"),
   tip: "Say “ascenseur” as a-sahn-SEUR: the c before e is an s, and “eu” is like the “ur” in “fur” with rounded lips. Let your voice rise at the end. Hear it slowly, then try again.",
-  phrases: [p("La clé", "The key"), p("Le code wifi", "The wifi code"), p("L'ascenseur", "The lift"), p("Où est l'ascenseur?", "Where is the lift?"), p("Quel est le code wifi?", "What is the wifi code?"), p("Le petit-déjeuner est à quelle heure?", "What time is breakfast?")],
+  phrases: [p("La clé", "The key"), p("Le code wifi", "The wifi code"), p("L'ascenseur", "The lift (elevator)"), p("Où est l'ascenseur?", "Where is the lift (elevator)?"), p("Quel est le code wifi?", "What is the wifi code?"), p("Le petit-déjeuner est à quelle heure?", "What time is breakfast?")],
 },
     {
   speak: p("Le chauffage ne marche pas", "The heating doesn't work"),
@@ -462,6 +462,7 @@ const alsoRight: Record<string, string[]> = {
   "Au revoir": ["Salut"],
   "Enchanté": ["Enchantée"],
   "Je suis anglais": ["anglaise"],
+  "Je suis perdu": ["perdue"],
   "Je viens de Londres": ["suis"],
   "Je paie par carte": ["paye"],
   "Je paie en espèces": ["paye", "liquide"],

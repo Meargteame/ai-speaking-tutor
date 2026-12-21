@@ -23,7 +23,7 @@ export const guides: Record<number, Guide> = {
       },
       {
         title: "Saying who you are",
-        text: "“Je m'appelle Paul” means “I call myself Paul”. It is the usual way to give your name. “Moi, c'est Léa” is shorter and friendlier. For where you are from, say “Je viens de…” (I come from…) or “Je suis de…” (I am from…). Before a vowel, de becomes d': “Tu viens d'où?”. “J'habite à Paris” tells people where you live now.",
+        text: "“Je m'appelle Paul” means “I call myself Paul”. It is the usual way to give your name. “Moi, c'est Léa” is shorter and friendlier. For where you are from, say “Je viens de…” (I come from…) or “Je suis de…” (I am from…). Before a vowel, de becomes d': “Tu viens d'où?”. With most countries, de changes too: du Brésil, du Mexique, du Vietnam, d'Indonésie, des États-Unis. “J'habite à Paris” tells people where you live now.",
         examples: [p("Je m'appelle Paul", "My name is Paul"), p("Je viens de Londres", "I'm from London"), p("J'habite à Paris", "I live in Paris")],
       },
       {
@@ -78,7 +78,7 @@ export const guides: Record<number, Guide> = {
         word: "Croissant",
         tip: "The r is soft, from the back of the throat, and the ending is a nasal sound with no t: krwa-SAHN. It is not the English “kruh-SONT”.",
       },
-      { word: "Combien", tip: "The ending is a nasal sound, said through the nose, without a real n: kohm-byeh(n)." },
+      { word: "Combien", tip: "The ending is a nasal sound, said through the nose, without a real n: koh(n)-byeh(n)." },
       { word: "Espèces", tip: "The c sounds like s, and the final -es is silent: ess-PESS." },
     ],
     regional: [
@@ -155,13 +155,13 @@ export const guides: Record<number, Guide> = {
     notes: [
       {
         title: "Du, des: “some”",
-        text: "French usually puts a little word before food where English says “some” or nothing at all. Use du before a masculine word: du pain (some bread), du fromage (some cheese). Use des before a plural word: des pommes (some apples), des fraises (some strawberries). Before a feminine word it is de la: de la salade (some salad). You can’t leave this word out in French.",
+        text: "French usually puts a little word before food where English says “some” or nothing at all. Use du before a masculine word: du pain (some bread), du fromage (some cheese). Use des before a plural word: des pommes (some apples), des fraises (some strawberries). Before a feminine word it is de la: de la confiture (some jam). Before a vowel, du and de la become de l': de l'eau (some water). You can't leave this word out in French.",
         examples: [p("Du pain", "Some bread"), p("Du fromage", "Some cheese"), p("Des fraises", "Some strawberries")],
       },
       {
         title: "Un kilo de, un morceau de",
-        text: "After an amount, use just de, never du or des. So it is “des pommes” (some apples) but “un kilo de pommes” (a kilo of apples). The same goes for “une barquette de fraises” (a punnet of strawberries) and “un morceau de comté” (a piece of Comté).",
-        examples: [p("Un kilo de pommes", "A kilo of apples"), p("Une barquette de fraises", "A punnet of strawberries"), p("Un morceau de comté", "A piece of Comté cheese")],
+        text: "After an amount, use just de, never du or des. So it is “des pommes” (some apples) but “un kilo de pommes” (a kilo of apples). The same goes for “une barquette de fraises” (a small box of strawberries) and “un morceau de comté” (a piece of Comté).",
+        examples: [p("Un kilo de pommes", "A kilo of apples"), p("Une barquette de fraises", "A small box of strawberries"), p("Un morceau de comté", "A piece of Comté cheese")],
       },
       {
         title: "Asking a question",
@@ -176,7 +176,7 @@ export const guides: Record<number, Guide> = {
     ],
     regional: [
       {
-        en: "A punnet of strawberries",
+        en: "A small box of strawberries",
         spain: "Une barquette de fraises",
         latam: "Un casseau de fraises",
         note: "Casseau is the everyday word in Québec for a small fruit basket.",
