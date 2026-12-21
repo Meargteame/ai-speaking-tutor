@@ -1,4 +1,5 @@
 import { createECDH } from "node:crypto";
+import { DEFAULT_COURSE, isCourseId, type CourseId } from "@/lib/course";
 import type { Activity } from "./reminderRules";
 
 /*
@@ -24,7 +25,7 @@ const DAY = /^\d{4}-\d{2}-\d{2}$/;
 const MAX_DUE_DAYS = 400;
 
 export type Subscription = { endpoint: string; keys: { p256dh: string; auth: string } };
-export type ReportedActivity = Activity & { timeZone: string };
+export type ReportedActivity = Activity & { timeZone: string; course: CourseId };
 
 /** The push service host of an https endpoint, whether or not we accept it (for logging refusals). */
 export function pushHost(endpoint: unknown): string | null {
@@ -118,5 +119,8 @@ export function parseActivity(v: Record<string, unknown>): ReportedActivity | nu
       if (n > 0) due[day] = n;
     }
   }
-  return { timeZone, practisedOn, due, next };
+  // Browsers from before courses send none: they were on the default course.
+  if (v.course != null && !isCourseId(v.course)) return null;
+  const course = isCourseId(v.course) ? v.course : DEFAULT_COURSE;
+  return { timeZone, practisedOn, due, next, course };
 }

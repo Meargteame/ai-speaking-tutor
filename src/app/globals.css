@@ -487,3 +487,6 @@
 
 /* Buddy animals: a still figure (blink={false}) runs no loops. */
 .pcat-still * { animation: none !important; }
+
+/* A learner of another course: hidden until the page is drawn in their course, so the default course does not flash by (courseStore.ts). */
+html[data-course]:not([data-course-ready]) body { visibility: hidden; }

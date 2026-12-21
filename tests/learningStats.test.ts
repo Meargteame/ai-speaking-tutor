@@ -73,3 +73,15 @@ test("no learners: everything empty, nothing divides by zero", () => {
   assert.ok(s.checkpoints.every((c) => c.avgScore === null && c.triesToPass === null));
   assert.ok(s.sounds.every((x) => x.accuracy === null));
 });
+
+test("another course's stats use its own units, stories and sounds", async () => {
+  const { getDraftCourse } = await import("../src/lib/course");
+  const fr = getDraftCourse("fr");
+  const learner: LearnerData = { saved: { unitsDone: [1], lessonsDone: { 2: 1 }, cards: {} }, premium: false, stories: { "1a": { tries: 1, best: 100, readAloud: 0, last: "" } } };
+  const s = summarizeLearning([learner], fr);
+  assert.equal(s.funnel[0].label, "Started French");
+  assert.equal(s.lessons.length, fr.units.length);
+  assert.equal(s.funnel.find((f) => f.label === "Finished 3 lessons")?.count, 1); // Unit 1's 5 lessons and 1 of Unit 2
+  assert.equal(s.stories.find((x) => x.id === "1a")?.title, "Meeting Léa");
+  assert.ok(s.sounds.some((x) => x.id === "u-ou"));
+});

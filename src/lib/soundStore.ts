@@ -1,7 +1,8 @@
 "use client";
 import { useSyncExternalStore } from "react";
+import { courseDoc } from "@/lib/courseDoc";
 
-/* How the learner is doing on each practice word. Kept on this device only. */
+/* How the learner is doing on each practice word, per course. Kept on this device and synced to the account. */
 export type WordStat = { tries: number; right: number; last: string };
 type Tally = { tries: number; right: number };
 type Store = {
@@ -16,25 +17,11 @@ type Store = {
   diagnosed: boolean;
 };
 
-const KEY = "talkly-sounds-v1";
 const fresh = (): Store => ({ words: {}, sessions: 0, ear: {}, passed: {}, daily: {}, diagnosed: false });
 const EMPTY: Store = fresh();
-let cache: Store | null = null;
-const subs = new Set<() => void>();
-
-function read(): Store {
-  if (cache) return cache;
-  try {
-    const v = JSON.parse(localStorage.getItem(KEY) ?? "null") as Store | null;
-    cache = v && typeof v === "object" && v.words ? { ...fresh(), ...v } : fresh();
-  } catch { cache = fresh(); }
-  return cache;
-}
-function write(next: Store) {
-  cache = next;
-  try { localStorage.setItem(KEY, JSON.stringify(next)); } catch { /* private mode */ }
-  subs.forEach((f) => f());
-}
+const doc = courseDoc<Store>("talkly-sounds-v1", "sounds", fresh, (v) => (v && typeof v === "object" && (v as Store).words ? { ...fresh(), ...(v as Store) } : fresh()));
+const read = () => doc.read();
+const write = (next: Store) => doc.write(next);
 
 const dayKey = () => new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 const bump = (t: Tally | undefined, ok: boolean): Tally => ({ tries: (t?.tries ?? 0) + 1, right: (t?.right ?? 0) + (ok ? 1 : 0) });
@@ -57,8 +44,8 @@ export const mastered = (w?: WordStat) => !!w && w.right >= 2;
 export const weak = (w?: WordStat) => !!w && w.tries > w.right;
 
 export function useSounds(): Store {
-  return useSyncExternalStore((cb) => { subs.add(cb); return () => { subs.delete(cb); }; }, () => (typeof window === "undefined" ? EMPTY : read()), () => EMPTY);
+  return useSyncExternalStore(doc.subscribe, () => doc.read(), () => EMPTY);
 }
 
-/** For syncing with the account (see learnerSync). */
-export const syncable = { ns: "sounds", get: () => read() as unknown, set: (d: unknown) => write(d as Store), clear: () => write(fresh()), subscribe: (cb: () => void) => { subs.add(cb); return () => { subs.delete(cb); }; } };
+/** For syncing with the account, one per course (see learnerSync). */
+export const syncables = doc.syncables;

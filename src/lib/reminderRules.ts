@@ -20,6 +20,8 @@ export type ReminderRow = {
   /** Review phrases due, counted by local date. */
   due: Record<string, number>;
   next: Next | null;
+  /** The course's language, as the title names it ("French"). */
+  language: string;
 };
 
 export type Reminder = {
@@ -98,7 +100,7 @@ export function reminderFor(row: ReminderRow, now: Date): Reminder | null {
   if (row.sentOn === date || row.practisedOn === date) return null;
   if (hour < row.hour || hour > row.hour + LATE_HOURS) return null;
   const due = dueBy(row.due, date);
-  const title = "Time for Spanish!";
+  const title = `Time for ${row.language}!`;
   if (due > 0) return { date, due, title, body: `${due} phrase${due === 1 ? " is" : "s are"} due for review.`, url: "/review" };
   if (row.next === "lesson") return { date, due, title, body: "Your next lesson is ready.", url: "/course" };
   if (row.next === "checkpoint") return { date, due, title, body: "Your checkpoint is ready.", url: "/course" };

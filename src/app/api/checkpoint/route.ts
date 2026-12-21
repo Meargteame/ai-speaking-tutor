@@ -1,11 +1,10 @@
 import { aiFailure, generate } from "@/lib/ai";
 import * as prompts from "@/lib/aiPrompts";
-import { PartnerLine } from "@/lib/aiSchemas";
+import { schemasFor } from "@/lib/aiSchemas";
 import { gradeTurn, speakerName, transcript, type Line } from "@/lib/engine/grade";
 import { runCheckpointTurn, type TurnDeps } from "@/lib/engine/checkpointGraph";
 import { aiGate } from "@/lib/usage";
-import { checkpoints } from "@/lib/mock/checkpoints";
-import { unitPhrases } from "@/lib/mock/lessons";
+import { getCourse } from "@/lib/course";
 
 /*
  * The AI checkpoint. Each turn runs a small LangGraph (engine/checkpointGraph.ts):
@@ -16,7 +15,7 @@ import { unitPhrases } from "@/lib/mock/lessons";
  * the client quietly falls back to the scripted checkpoint.
  */
 
-type Body = { unitId?: unknown; history?: unknown; said?: unknown; done?: unknown; facts?: unknown; mode?: unknown; stuck?: unknown };
+type Body = { course?: unknown; unitId?: unknown; history?: unknown; said?: unknown; done?: unknown; facts?: unknown; mode?: unknown; stuck?: unknown };
 
 const str = (v: unknown, max: number) => (typeof v === "string" && v.trim() ? v.trim().slice(0, max) : undefined);
 
@@ -24,7 +23,8 @@ export async function POST(request: Request) {
   let b: Body = {};
   try { b = (await request.json()) as Body; } catch { /* handled below */ }
   const unitId = typeof b.unitId === "number" ? b.unitId : NaN;
-  const cp = checkpoints[unitId];
+  const course = getCourse(typeof b.course === "string" ? b.course : null);
+  const cp = course.checkpoints[unitId];
   if (!cp) return Response.json({ error: "Unknown unit" }, { status: 400 });
 
   const history: Line[] = (Array.isArray(b.history) ? b.history : []).slice(-24).flatMap((m) => {
@@ -39,13 +39,13 @@ export async function POST(request: Request) {
   const stuck = typeof b.stuck === "number" && b.stuck >= 0 ? Math.min(10, Math.floor(b.stuck)) : 0;
   const gate = await aiGate();
   if (!gate.ok) return gate.response;
-  const vocab = unitPhrases(unitId).map((p) => p.es).join(" | ");
+  const vocab = course.unitPhrases(unitId).map((p) => p.es).join(" | ");
   const who = speakerName(cp);
 
   const deps: TurnDeps = {
-    grade: gradeTurn,
+    grade: (...a) => gradeTurn(course, ...a),
     reply: async (s) => {
-      const r = await generate(PartnerLine, prompts.checkpointPartner(cp, vocab, s.remaining, s.known, s.over, { simpler: s.simpler, retry: s.retry }),
+      const r = await generate(schemasFor(course.meta).PartnerLine, prompts.checkpointPartner(course.meta, cp, vocab, s.remaining, s.known, s.over, { simpler: s.simpler, retry: s.retry }),
         `Conversation so far:\n${transcript(s.history, who)}\n\n${s.said === null ? "Open the conversation with a friendly greeting." : s.said ? `<said>${s.said}</said>` : "(the learner skipped this turn)"}`,
         { name: "checkpoint_reply" });
       return { es: str(r.es, 300) ?? "", en: str(r.en, 300) ?? "", hint: str(r.hint, 80) ?? "" };

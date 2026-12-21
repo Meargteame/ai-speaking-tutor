@@ -9,7 +9,8 @@ import { buttonClasses } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon, type IconName } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { course, type Unit } from "@/lib/mock/course";
+import { COURSES, type CourseId, type Unit } from "@/lib/course";
+import { setCourse, useActiveCourse } from "@/lib/courseStore";
 import { GUEST_LESSON_LIMIT, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
 import { useDailyPlan } from "@/lib/dailyPlan";
@@ -32,24 +33,28 @@ function dismissWelcome() {
   welcomeSubs.forEach((f) => f());
 }
 const subscribeWelcome = (cb: () => void) => { welcomeSubs.add(cb); return () => { welcomeSubs.delete(cb); }; };
-const unitColour =["#6a3fd8", "#14816e", "#cf4a22", "#7a45e8", "#c93358"];
-/** Illustrations for each unit banner, drawn with Gemini and cut out to a transparent background. */
-const unitArt: Record<number, { src: string; w: number; h: number }> = {
-  1: { src: "/illustrations/unit-1-3d-clean.png", w: 604, h: 300 },
-  2: { src: "/illustrations/unit-2-3d-clean.png", w: 433, h: 300 },
-  3: { src: "/illustrations/unit-3-3d-clean.png", w: 519, h: 300 },
-};
-const unitShadow = ["#4a24a6", "#0c5a4c", "#8f2f10", "#4f27b0", "#8f1f3c"];
+const unitColour = ["#6a3fd8", "#14816e", "#cf4a22", "#7a45e8", "#c93358", "#1d6fc9"];
+type Art = { src: string; w: number; h: number };
+/**
+ * Illustrations for each unit banner, drawn with Gemini and cut out to a
+ * transparent background, by course: Units 1 and 2 have Spanish speech
+ * bubbles drawn in, so other courses only get the art without words.
+ */
+const hello: Art = { src: "/illustrations/unit-1-3d-clean.png", w: 604, h: 300 };
+const cafe: Art = { src: "/illustrations/unit-2-3d-clean.png", w: 433, h: 300 };
+const signpost: Art = { src: "/illustrations/unit-3-3d-clean.png", w: 519, h: 300 };
+const unitArtByCourse: Record<CourseId, Record<number, Art>> = { es: { 1: hello, 2: cafe, 3: signpost }, fr: { 3: signpost } };
+const unitShadow = ["#4a24a6", "#0c5a4c", "#8f2f10", "#4f27b0", "#8f1f3c", "#124a8a"];
 const wiggle = [0, -38, -58, -38, 0, 38, 58, 38];
 const glyphs: IconName[] = ["sparkle", "mic", "chat", "hint"];
 
 type NodeState = "done" | "current" | "todo" | "locked";
 
 export function CourseScreen() {
-  const { units, onboarded, lessonsFinished } = useCourse();
+  const { units, onboarded, guestLessons } = useCourse();
   const { signedIn, pending } = useAccount();
   const welcomeHidden = useSyncExternalStore(subscribeWelcome, welcomeDismissed, () => true);
-  const guestOut = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT;
+  const guestOut = !pending && !signedIn && guestLessons >= GUEST_LESSON_LIMIT;
   // Start where the learner is: the current unit first, then what comes next, finished units last.
   const ordered = [...units.filter((u) => u.status === "current"), ...units.filter((u) => u.status === "locked")];
   const finished = units.filter((u) => u.status === "done");
@@ -117,6 +122,8 @@ export function CourseScreen() {
 }
 
 function UnitPath({ u, i }: { u: Unit; i: number }) {
+  const { meta: course } = useActiveCourse();
+  const unitArt = unitArtByCourse[course.id];
   const locked = u.status === "locked";
   const nodes = [...u.lessons.map((l, k) => ({ label: l, kind: "lesson" as const, k })), { label: `Checkpoint: ${u.title}`, kind: "check" as const, k: u.lessons.length }];
   const state = (k: number): NodeState => (locked ? "locked" : k === u.lessonsDone ? "current" : k < u.lessonsDone ? "done" : "todo");
@@ -126,12 +133,12 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
           illustration peeks up from the bottom edge below it, cut off at about half height. */}
       <header
         className={cx("sticky top-3 z-10 overflow-hidden rounded-2xl px-5 pt-4 pb-5 text-[#ffffff]", unitArt[u.id] && "sm:min-h-[176px] sm:pr-[var(--art-pr)]")}
-        style={{ background: unitColour[i], boxShadow: `4px 4px 0 ${unitShadow[i]}`, ...(unitArt[u.id] && { "--art-pr": `${Math.round((unitArt[u.id].w * 184) / unitArt[u.id].h) + 32}px` }) } as CSSProperties}
+        style={{ background: unitColour[i % unitColour.length], boxShadow: `4px 4px 0 ${unitShadow[i % unitShadow.length]}`, ...(unitArt[u.id] && { "--art-pr": `${Math.round((unitArt[u.id].w * 184) / unitArt[u.id].h) + 32}px` }) } as CSSProperties}
       >
         <p className="flex items-center gap-2 font-display text-[15px] font-extrabold uppercase tracking-[0.05em] opacity-90"><Icon name="back" size={16} strokeWidth={2.75} /> {course.level} · Unit {u.id}</p>
         <h2 id={`u${u.id}`} className="mt-0.5 font-display text-2xl leading-tight text-balance">{u.title}</h2>
         {/* Outlined pressable button: the header's own colour inside a darker outline in the unit's shade, with thicker bottom and right edges as the ledge. Pressing collapses the ledge and moves the button down and right by the same amount. */}
-        <Link href={`/guide/${u.id}`} aria-label={`Unit ${u.id} guidebook`} className={cx("mt-3 inline-flex h-11 items-center gap-2 rounded-2xl border-2 border-r-[5px] border-b-[5px] px-3 font-display text-[16px] font-extrabold uppercase tracking-[0.04em] transition-[translate,border-width] duration-100 hover:translate-x-[1.5px] hover:translate-y-[1.5px] hover:border-r-[3.5px] hover:border-b-[3.5px] active:translate-x-[3px] active:translate-y-[3px] active:border-r-2 active:border-b-2 sm:px-4", unitArt[u.id] && "sm:absolute sm:top-4 sm:right-5 sm:z-[1] sm:mt-0")} style={{ borderColor: unitShadow[i] }}>
+        <Link href={`/guide/${u.id}`} aria-label={`Unit ${u.id} guidebook`} className={cx("mt-3 inline-flex h-11 items-center gap-2 rounded-2xl border-2 border-r-[5px] border-b-[5px] px-3 font-display text-[16px] font-extrabold uppercase tracking-[0.04em] transition-[translate,border-width] duration-100 hover:translate-x-[1.5px] hover:translate-y-[1.5px] hover:border-r-[3.5px] hover:border-b-[3.5px] active:translate-x-[3px] active:translate-y-[3px] active:border-r-2 active:border-b-2 sm:px-4", unitArt[u.id] && "sm:absolute sm:top-4 sm:right-5 sm:z-[1] sm:mt-0")} style={{ borderColor: unitShadow[i % unitShadow.length] }}>
           <Icon name="book" size={22} strokeWidth={2.75} /> <span className="pt-0.5">Guidebook</span>
         </Link>
         {unitArt[u.id] && (
@@ -148,7 +155,7 @@ function UnitPath({ u, i }: { u: Unit; i: number }) {
           const st = state(k);
           return (
             <li key={n.label} className="relative" style={{ transform: `translateX(${wiggle[k % wiggle.length]}px)` }}>
-              <PathNode state={st} check={n.kind === "check"} label={n.label} index={k + 1} glyph={glyphs[k % glyphs.length]} preview={!locked && n.kind === "check"} colour={unitColour[i]} shade={unitShadow[i]} />
+              <PathNode state={st} check={n.kind === "check"} label={n.label} index={k + 1} glyph={glyphs[k % glyphs.length]} preview={!locked && n.kind === "check"} colour={unitColour[i % unitColour.length]} shade={unitShadow[i % unitShadow.length]} />
               {k % 4 === 2 && (
                 <div className="absolute top-1/2 hidden -translate-y-1/2 sm:block" style={{ [k % 8 < 4 ? "left" : "right"]: "calc(100% + 56px)", width: 144 }}>
                   <span aria-hidden="true" style={{ position: "absolute", left: "50%", bottom: -18, width: 124, height: 62, transform: "translateX(-50%)", borderRadius: "50%", background: "var(--color-surface-2)" }} />
@@ -311,9 +318,12 @@ function TodayPlan() {
   );
 }
 
-/** A small drawn flag tile for the course language (Spanish): glossy, rounded, like the clay icons. */
-/** Spain, as a chunky tile: flat stripes and a simple emblem, a darker lip along the bottom, and a thick outline. */
-function FlagTile({ w = 48 }: { w?: number }) {
+/**
+ * A small drawn flag tile for a course's language, glossy and rounded like the
+ * clay icons: flat stripes (Spain gets a simple emblem), a darker lip along the
+ * bottom, and a thick outline.
+ */
+function FlagTile({ course, w = 48 }: { course: CourseId; w?: number }) {
   const id = useId();
   return (
     <svg width={w} height={w * 0.75} viewBox="0 0 48 36" aria-hidden="true" focusable="false" className="shrink-0">
@@ -321,12 +331,22 @@ function FlagTile({ w = 48 }: { w?: number }) {
         <clipPath id={`${id}f`}><rect x="1.5" y="1.5" width="45" height="33" rx="8" /></clipPath>
       </defs>
       <g clipPath={`url(#${id}f)`}>
-        <rect width="48" height="36" fill="#EA3D3D" />
-        <rect y="10" width="48" height="16" fill="#FFC83D" />
-        {/* emblem: a small shield with a crown */}
-        <rect x="11" y="13.5" width="6.5" height="9" rx="2" fill="#C62A2A" />
-        <rect x="11.75" y="11.5" width="5" height="2.4" rx="1" fill="#E89B1E" />
-        <rect x="12.6" y="15.5" width="3.3" height="2" rx="0.6" fill="#FFC83D" />
+        {course === "fr" ? (
+          <>
+            <rect width="16" height="36" fill="#2E5BD8" />
+            <rect x="16" width="16" height="36" fill="#FFFFFF" />
+            <rect x="32" width="16" height="36" fill="#EA3D3D" />
+          </>
+        ) : (
+          <>
+            <rect width="48" height="36" fill="#EA3D3D" />
+            <rect y="10" width="48" height="16" fill="#FFC83D" />
+            {/* emblem: a small shield with a crown */}
+            <rect x="11" y="13.5" width="6.5" height="9" rx="2" fill="#C62A2A" />
+            <rect x="11.75" y="11.5" width="5" height="2.4" rx="1" fill="#E89B1E" />
+            <rect x="12.6" y="15.5" width="3.3" height="2" rx="0.6" fill="#FFC83D" />
+          </>
+        )}
         {/* darker lip along the bottom */}
         <rect y="30" width="48" height="6" fill="#000" opacity="0.14" />
         <rect x="5" y="5" width="9" height="2.6" rx="1.3" fill="#fff" opacity="0.45" />
@@ -349,6 +369,7 @@ function Stat({ k, open, setOpen, label, children }: { k: Key; open: Key | null;
 /** The stats row. Each stat opens a small panel under it; click outside or press Esc to close. */
 function StatsBar() {
   const [open, setOpen] = useState<Key | null>(null);
+  const { meta: course } = useActiveCourse();
   const { today, progress } = useCourse();
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -365,7 +386,7 @@ function StatsBar() {
   return (
     <div ref={ref} className="relative">
       <div className="flex items-center justify-between gap-1" role="group" aria-label="Your stats">
-        <Stat open={open} setOpen={setOpen} k="lang" label={`Course: ${course.language}`}><FlagTile /></Stat>
+        <Stat open={open} setOpen={setOpen} k="lang" label={`Course: ${course.language}`}><FlagTile course={course.id} /></Stat>
         {today.showStreak && <Stat open={open} setOpen={setOpen} k="streak" label={`${today.streak} day streak`}><ClayIcon name="flame" size={40} className={today.practisedToday ? "animate-flicker" : undefined} /><span className="text-lg text-[#c05a10]">{today.streak}</span></Stat>}
         <Stat open={open} setOpen={setOpen} k="min" label={`${today.minutes} of ${today.goal} minutes today`}><ClayIcon name="mic" size={40} /><span className="text-lg text-accent-ink">{today.minutes}/{today.goal}</span></Stat>
         <Stat open={open} setOpen={setOpen} k="book" label={`${progress.phrasesLearned} phrases learned`}><ClayIcon name="book" size={40} /><span className="text-lg text-success">{progress.phrasesLearned}</span></Stat>
@@ -374,7 +395,20 @@ function StatsBar() {
       {open === "lang" && (
         <div className={pop} role="dialog" aria-label="My courses">
           <p className="text-[13px] uppercase tracking-[0.08em] text-ink-muted">My courses</p>
-          <div className="mt-3 flex items-center gap-3 rounded-xl bg-primary-soft p-3 ring-1 ring-primary"><FlagTile w={40} /><span className="text-accent-ink">{course.language}</span><Icon name="check" size={18} className="ml-auto text-accent-ink" strokeWidth={2.75} /></div>
+          <ul className="mt-3 grid gap-2">
+            {COURSES.map(({ meta: c }) => (
+              <li key={c.id}>
+                {c.id === course.id ? (
+                  <p className="flex items-center gap-3 rounded-xl bg-primary-soft p-3 ring-1 ring-primary"><FlagTile course={c.id} w={40} /><span className="text-accent-ink">{c.language}</span><Icon name="check" size={18} className="ml-auto text-accent-ink" strokeWidth={2.75} /><span className="sr-only">(current course)</span></p>
+                ) : (
+                  <button type="button" onClick={() => { setCourse(c.id); setOpen(null); }} className="flex w-full items-center gap-3 rounded-xl p-3 text-left ring-1 ring-line transition-colors hover:bg-surface-2">
+                    <FlagTile course={c.id} w={40} /><span>{c.language}</span><span lang={c.htmlLang} className="ml-auto text-[13px] font-bold text-ink-muted">{c.ownName}</span>
+                  </button>
+                )}
+              </li>
+            ))}
+          </ul>
+          {COURSES.length > 1 && <p className="mt-2 text-[13px] text-ink-muted">Your progress in each course is kept separately.</p>}
           <p className="mt-2 flex items-center gap-3 rounded-xl p-3 text-ink-muted">
             <span className="grid size-10 place-items-center rounded-lg border border-control"><Icon name="plus" size={20} /></span>
             More languages are coming soon

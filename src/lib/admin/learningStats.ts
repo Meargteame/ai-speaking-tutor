@@ -8,10 +8,9 @@ import type { Attempt } from "@/lib/checkpointStore";
 import type { Session } from "@/lib/talkStore";
 import type { StoryStat } from "@/lib/storyStore";
 import type { WordStat } from "@/lib/soundStore";
-import { units } from "@/lib/mock/course";
-import { stories } from "@/lib/mock/stories";
-import { drills, wordsOf } from "@/lib/mock/sounds";
+import { DEFAULT_COURSE, getCourse, wordsOf, type Course } from "@/lib/course";
 import { lessonsFinished } from "@/lib/engine/learner";
+
 
 export type LearnerData = {
   saved: Partial<Saved> | null;
@@ -38,12 +37,14 @@ const MIN_TRIES = 3;
 const norm = (s: string) => s.toLowerCase().replace(/[¡!¿?.,;:"“”]/g, "").replace(/\s+/g, " ").trim();
 const avg = (xs: number[]) => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : null);
 
-export function summarizeLearning(all: LearnerData[]): LearningStats {
+/** Stats for one course: give it each learner's data for that course (see learning.ts). */
+export function summarizeLearning(all: LearnerData[], course: Course = getCourse(DEFAULT_COURSE)): LearningStats {
+  const { units, stories, drills } = course;
   const saved = all.map((l) => ({ unitsDone: [], lessonsDone: {}, cards: {}, ...(l.saved ?? {}) }) as Saved);
-  const finished = saved.map((s) => lessonsFinished(s));
+  const finished = saved.map((s) => lessonsFinished(s, units));
 
   const funnel: Step[] = [
-    { label: "Signed up", count: all.length },
+    { label: course.meta.id === DEFAULT_COURSE ? "Signed up" : `Started ${course.meta.language}`, count: all.length },
     { label: "Finished a lesson", count: finished.filter((n) => n >= 1).length },
     { label: "Finished 3 lessons", count: finished.filter((n) => n >= 3).length },
     { label: `Passed Unit 1 checkpoint`, count: saved.filter((s) => s.unitsDone.includes(1)).length },

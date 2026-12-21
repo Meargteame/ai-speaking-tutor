@@ -1,6 +1,7 @@
 import { generate } from "@/lib/ai";
 import { speakAnswer, speakRepeat } from "@/lib/aiPrompts";
-import { SpeakJudge } from "@/lib/aiSchemas";
+import { schemasFor } from "@/lib/aiSchemas";
+import { getCourse } from "@/lib/course";
 import { fallbackVerdict, instantVerdict, type SpeakTask, type SpeakVerdict } from "@/lib/engine/speakCheck";
 import { aiGate } from "@/lib/usage";
 
@@ -11,6 +12,7 @@ import { aiGate } from "@/lib/usage";
  * Always answers 200 with a verdict, so a lesson never gets stuck.
  *
  *   POST { mode: "repeat", target, heard } | { mode: "answer", question, accept, heard }
+ *   (plus course: "es" | "fr", Spanish when missing)
  *   -> { ok, feedback, correction: { youSaid, tryInstead, why } | null, by }
  */
 
@@ -44,8 +46,9 @@ export async function POST(request: Request) {
   if (!gate.ok) return Response.json(fallbackVerdict(task)); // out of AI for today: the old rules still work
 
   try {
-    const system = task.mode === "repeat" ? speakRepeat(task.target) : speakAnswer(task.question, task.accept);
-    const j = await generate(SpeakJudge, system, `<said>${task.heard}</said>`, { name: "speak_check", maxTokens: 400, claude: JUDGE, fast: true });
+    const { meta } = getCourse(typeof b.course === "string" ? b.course : null);
+    const system = task.mode === "repeat" ? speakRepeat(meta, task.target) : speakAnswer(meta, task.question, task.accept);
+    const j = await generate(schemasFor(meta).SpeakJudge, system, `<said>${task.heard}</said>`, { name: "speak_check", maxTokens: 400, claude: JUDGE, fast: true });
     const c = j.correction;
     const correction = c && str(c.tryInstead, 200) && str(c.youSaid, 200).toLowerCase() !== str(c.tryInstead, 200).toLowerCase()
       ? { youSaid: str(c.youSaid, 200), tryInstead: str(c.tryInstead, 200), why: str(c.why, 200) } : null;

@@ -4,17 +4,18 @@ import Link from "next/link";
 import { buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { units } from "@/lib/mock/course";
-import { guideFor, phraseNotes } from "@/lib/mock/guidebook";
-import { lessonContent } from "@/lib/mock/lessons";
+import { useActiveCourse } from "@/lib/courseStore";
 import { speak } from "@/lib/speak";
 import { Banner, panel } from "./ui";
 
+
 /** A unit's guidebook: the grammar and sounds behind its phrases, Spain vs Latin America, and every phrase. The page wraps it in AppPage. */
 export function GuideScreen({ unitId }: { unitId: number }) {
+  const { units, guideFor, lessonContent, phraseNotes, meta } = useActiveCourse();
+  const other = meta.teach.otherVariety; // the regional table's second column (the first is meta.variety)
   const unit = units.find((u) => u.id === unitId);
   const guide = guideFor(unitId);
-  if (!unit || !guide) return null; // the page answers 404 before we get here
+  if (!unit || !guide) return null; // a unit this course doesn't have (the page answers 404 for units no course has)
 
   // The unit's phrases, lesson by lesson. Review lessons repeat earlier phrases, so each phrase shows once.
   const seen = new Set<string>();
@@ -49,7 +50,7 @@ export function GuideScreen({ unitId }: { unitId: number }) {
             <li key={s.word} className="flex items-start gap-3">
               <Play text={s.word} />
               <div>
-                <p lang="es" className="font-display text-xl text-accent-ink">{s.word}</p>
+                <p lang={meta.htmlLang} className="font-display text-xl text-accent-ink">{s.word}</p>
                 <p className="text-ink">{s.tip}</p>
               </div>
             </li>
@@ -58,17 +59,17 @@ export function GuideScreen({ unitId }: { unitId: number }) {
       </section>
 
       <section aria-labelledby="regional" className={cx(panel, "mt-8")}>
-        <h2 id="regional" className="font-display text-3xl">Spain and Latin America</h2>
-        <p className="mt-1 text-ink-muted">This course teaches the Spanish of Spain. People everywhere will understand you; here is what you’ll hear differently in Latin America.</p>
+        <h2 id="regional" className="font-display text-3xl">{meta.variety} and {other}</h2>
+        <p className="mt-1 text-ink-muted">This course teaches the {meta.language} of {meta.variety}. People everywhere will understand you; here is what you’ll hear differently in {other}.</p>
         <ul className="mt-4 grid gap-3">
           {guide.regional.map((r) => (
             <li key={r.en} className="rounded-2xl bg-surface-2 p-4">
               <p className="font-bold">{r.en}</p>
               <dl className="mt-2 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1">
-                <dt className="text-ink-muted">Spain</dt>
-                <dd lang="es">{r.spain}</dd>
-                <dt className="text-ink-muted">Latin America</dt>
-                <dd lang="es">{r.latam}</dd>
+                <dt className="text-ink-muted">{meta.variety}</dt>
+                <dd lang={meta.htmlLang}>{r.spain}</dd>
+                <dt className="text-ink-muted">{other}</dt>
+                <dd lang={meta.htmlLang}>{r.latam}</dd>
               </dl>
               {r.note && <p className="mt-2 text-[15px] text-ink">{r.note}</p>}
             </li>
@@ -107,11 +108,12 @@ export function GuideLoading() {
 }
 
 function PhraseRow({ es, en, note }: { es: string; en: string; note?: string }) {
+  const lang = useActiveCourse().meta.htmlLang;
   return (
     <li className="flex items-start gap-3">
       <Play text={es} />
       <div className="min-w-0">
-        <p lang="es" className="font-bold text-accent-ink">{es}</p>
+        <p lang={lang} className="font-bold text-accent-ink">{es}</p>
         <p className="text-ink-muted">{en}</p>
         {note && <p className="mt-1 text-[15px] text-ink"><span className="font-bold">Good to know:</span> {note}</p>}
       </div>

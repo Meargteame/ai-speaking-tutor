@@ -57,6 +57,17 @@ function badSubscription(raw: unknown) {
   return Response.json({ error: "This browser’s push keys aren’t valid." }, { status: 400 });
 }
 
+/**
+ * Records which course the reminder is for. On its own, so that a database
+ * without the column yet (db/2026-12-21-reminder-course.sql not run) still
+ * saves reminders; their titles then fall back to the default course.
+ */
+async function saveCourse(endpoint: string, course: string) {
+  await pool.query(`update "reminder" set "course" = $2 where "endpoint" = $1`, [endpoint, course]).catch((error: { code?: string }) => {
+    if (error.code !== "42703") console.error("reminders: saving the course failed", error); // 42703: column not added yet
+  });
+}
+
 /** Runs a query, turning a missing table into a clear message. */
 async function db<T>(run: () => Promise<T>): Promise<T | Response> {
   try {
@@ -89,6 +100,7 @@ export async function PUT(request: Request) {
     [sub.endpoint, JSON.stringify(sub.keys), uid, hour, activity.timeZone, activity.practisedOn, JSON.stringify(activity.due), activity.next],
   ));
   if (done instanceof Response) return done;
+  await saveCourse(sub.endpoint, activity.course);
   return Response.json({ ok: true });
 }
 
@@ -108,6 +120,7 @@ export async function PATCH(request: Request) {
   if (done instanceof Response) return done;
   // Not found: the server dropped it (the push service said it had expired). The browser subscribes again.
   if (!done.rowCount) return Response.json({ error: "Not found" }, { status: 404 });
+  await saveCourse(endpoint, activity.course);
   return Response.json({ ok: true });
 }
 

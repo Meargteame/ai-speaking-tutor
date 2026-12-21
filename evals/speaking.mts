@@ -20,7 +20,7 @@ mkdirSync(CACHE, { recursive: true });
 const useJudge = process.argv.includes("--judge");
 
 type Case = { id: string; q: string; accept?: string[]; target?: string; said: string; right: boolean; note: string };
-const drinks = ["cafe", "te", "agua"]; // as in src/lib/mock/lessons.ts
+const drinks = ["cafe", "te", "agua"]; // as in src/lib/courses/es/lessons.ts
 const CASES: Case[] = [
   { id: "from-ok", q: "¿De dónde eres?", accept: ["soy de _", "vivo en _"], said: "Soy de Etiopía.", right: true, note: "textbook answer" },
   { id: "from-vengo", q: "¿De dónde eres?", accept: ["soy de _", "vivo en _"], said: "Vengo de México.", right: true, note: "valid, not in the patterns" },

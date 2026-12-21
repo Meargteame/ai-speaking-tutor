@@ -13,13 +13,14 @@ import type { Card } from "@/lib/progressStore";
 import type { Session } from "@/lib/talkStore";
 import type { StoryStat } from "@/lib/storyStore";
 import type { WordStat } from "@/lib/soundStore";
-import { drills, wordsOf } from "@/lib/mock/sounds";
-import { glossary, stories } from "@/lib/mock/stories";
+import { wordsOf, type Course } from "@/lib/course";
 
 export type CardSource = "lesson" | "fix" | "star" | "sound" | "story" | "manual";
 export type Suggestion = { es: string; en: string; source: Exclude<CardSource, "lesson" | "manual">; why: string };
 
 export type ReviewInput = {
+  /** The course the cards belong to: its sound drills and stories are where suggestions come from. */
+  course: Course;
   cards: Record<string, Card>;
   /** Keys already suggested once (normalised), so a deleted card never comes back. */
   seen: string[];
@@ -64,7 +65,7 @@ export function suggestCards(input: ReviewInput, room: number = MAX_NEW_PER_DAY)
   for (const t of input.translations ?? []) if (t.star) offer({ es: t.es, en: t.en, source: "star", why: "You starred this translation" });
 
   // Sound words: missed at least twice and right less than half the time; worst first.
-  const meaning = new Map(drills.flatMap((d) => wordsOf(d).map((w) => [norm(w.es), w.en] as const)));
+  const meaning = new Map(input.course.drills.flatMap((d) => wordsOf(d).map((w) => [norm(w.es), w.en] as const)));
   const weakWords = Object.entries(input.soundWords ?? {})
     .filter(([, w]) => w.tries - w.right >= 2 && w.right / w.tries < 0.5)
     .sort(([, a], [, b]) => a.right / a.tries - b.right / b.tries);
@@ -76,10 +77,10 @@ export function suggestCards(input: ReviewInput, room: number = MAX_NEW_PER_DAY)
   // Stories not understood (best under 67%): their content words.
   for (const [id, st] of Object.entries(input.stories ?? {})) {
     if (st.tries === 0 || st.best >= 67) continue;
-    const story = stories.find((s) => s.id === id);
+    const story = input.course.stories.find((s) => s.id === id);
     if (!story) continue;
     const words = new Set(story.lines.flatMap((l) => norm(l.es).split(" ")));
-    for (const w of words) if (w.length >= 4 && glossary[w]) offer({ es: w, en: glossary[w], source: "story", why: `From “${story.title}”` });
+    for (const w of words) if (w.length >= 4 && input.course.glossary[w]) offer({ es: w, en: input.course.glossary[w], source: "story", why: `From “${story.title}”` });
   }
 
   return out.sort((a, b) => ORDER.indexOf(a.source) - ORDER.indexOf(b.source)).slice(0, room);

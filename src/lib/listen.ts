@@ -2,6 +2,8 @@
 
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { canRecord, startRecording, type Recorder, type Recording } from "@/lib/record";
+import { getCourse } from "@/lib/course";
+import { useCourseId } from "@/lib/courseStore";
 
 /*
  * Hearing what the learner says, in one of two ways:
@@ -138,11 +140,14 @@ async function transcribe(rec: Recording, lang: string): Promise<HeardResult> {
 }
 
 /**
- * Listen once in Spanish. Call `listen()` straight from a tap; it resolves
+ * Listen once, in the language of the learner's course unless `lang` says
+ * otherwise (a BCP 47 tag such as "fr-FR"). Call `listen()` straight from a tap; it resolves
  * with what was heard or why nothing was. `stop()` ends the answer early.
  * `checking` is true while the server works out what was said.
  */
-export function useListen(lang = "es-ES") {
+export function useListen(langOverride?: string) {
+  const courseId = useCourseId();
+  const lang = langOverride ?? getCourse(courseId).meta.locale;
   const [state, setState] = useState<"idle" | "listening" | "checking">("idle");
   const rec = useRef<Recognizer | null>(null);
   const recorder = useRef<Recorder | null>(null);

@@ -1,7 +1,7 @@
 import { headers } from "next/headers";
 import { auth } from "@/lib/auth";
 import { pool } from "@/lib/db";
-import { units } from "@/lib/mock/course";
+import { DEFAULT_COURSE, getCourse } from "@/lib/course";
 import { activityOf, type ProgressLike } from "@/lib/reminderRules";
 
 /*
@@ -38,10 +38,16 @@ export async function PUT(request: Request) {
     [id, JSON.stringify(data)],
   );
   // Practice on any device counts for the learner's daily reminders, even one without reminders on.
-  const activity = activityOf(data as ProgressLike, units);
+  // This document holds the default course's lessons and cards, so it says what is due only for a
+  // learner studying that course; for another course the browser reports that itself (/api/reminders).
+  const activity = activityOf(data as ProgressLike, getCourse(DEFAULT_COURSE).units);
+  const chosen = await pool.query<{ id: string | null }>(`select "data"->>'id' as id from "learnerData" where "userId" = $1 and "namespace" = 'course'`, [id]).then((r) => r.rows[0]?.id ?? null, () => null);
+  const onDefault = !chosen || chosen === DEFAULT_COURSE;
   await pool.query(
-    `update "reminder" set "practisedOn" = greatest("practisedOn", $2), "due" = $3, "next" = $4, "updatedAt" = now() where "userId" = $1`,
-    [id, activity.practisedOn, JSON.stringify(activity.due), activity.next],
+    onDefault
+      ? `update "reminder" set "practisedOn" = greatest("practisedOn", $2), "due" = $3, "next" = $4, "updatedAt" = now() where "userId" = $1`
+      : `update "reminder" set "practisedOn" = greatest("practisedOn", $2), "updatedAt" = now() where "userId" = $1`,
+    onDefault ? [id, activity.practisedOn, JSON.stringify(activity.due), activity.next] : [id, activity.practisedOn],
   ).catch((error: { code?: string }) => {
     if (error.code !== "42P01") console.error("progress: updating reminders failed", error); // 42P01: reminders not set up yet
   });

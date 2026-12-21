@@ -8,8 +8,32 @@ import { loadSettings, settings } from "@/lib/settings";
  * Daily AI allowance. Every AI request counts one against a subject: the
  * signed-in account, or a hash of the caller's IP for guests. Limits come from
  * the admin console's Settings (else env AI_LIMIT_GUEST / AI_LIMIT_FREE / AI_LIMIT_PREMIUM). If the database can't
- * be reached the request is allowed (and logged) rather than breaking learning.
+ * be reached, this server counts in memory with the same limits, so learning goes on but nobody gets unlimited calls.
+ * When today's AI spend reaches the stop point (budgetStopPercent of dailyBudgetUsd), AI calls pause until tomorrow.
  */
+
+/** Counts kept here while the database can't be reached: subject → calls today (UTC). */
+const offline = new Map<string, { day: string; calls: number }>();
+function countOffline(key: string) {
+  const day = new Date().toISOString().slice(0, 10);
+  const hit = offline.get(key);
+  const calls = hit && hit.day === day ? hit.calls + 1 : 1;
+  if (!hit || hit.day !== day) {
+    // A new day: start the memory over rather than let it grow.
+    for (const v of offline.values()) if (v.day !== day) { offline.clear(); break; }
+  }
+  offline.set(key, { day, calls });
+  return calls;
+}
+
+/** Today's AI spend, read at most once a minute (null when it can't be read). */
+let spend: { at: number; usd: number | null } = { at: 0, usd: null };
+async function spendToday() {
+  if (Date.now() - spend.at < 60_000) return spend.usd;
+  const usd = await pool.query<{ v: number }>(`select coalesce(sum("costUsd"), 0)::float v from "aiCall" where "at" >= current_date`).then((r) => r.rows[0].v, () => null);
+  spend = { at: Date.now(), usd };
+  return usd;
+}
 /** Calls a day per tier (console Settings, else env, else default). Await loadSettings() first in a request. */
 export const LIMITS = () => { const s = settings(); return { guest: s.aiLimitGuest, free: s.aiLimitFree, premium: s.aiLimitPremium }; };
 
@@ -37,17 +61,26 @@ export async function aiGate(pool_: "ai" | "speech" = "ai"): Promise<Gate> {
   }
   const limit = LIMITS()[tier] * (pool_ === "speech" ? SPEECH_FACTOR : 1);
   const key = pool_ === "speech" ? `${subject}|speech` : subject; // speech rows don’t match "u:<id>", so admin AI counts stay AI-only
-  try {
-    const { rows } = await pool.query<{ calls: number }>(
-      `insert into "aiUsage" ("subject", "day", "calls") values ($1, CURRENT_DATE, 1)
-       on conflict ("subject", "day") do update set "calls" = "aiUsage"."calls" + 1 returning "calls"`, [key]);
-    const used = rows[0]?.calls ?? 1;
+  const { dailyBudgetUsd, budgetStopPercent } = settings();
+  const spent = await spendToday();
+  if (spent !== null && spent >= (dailyBudgetUsd * budgetStopPercent) / 100) {
+    console.error(`usage: AI paused, ${spent.toFixed(2)} USD spent today (stop at ${budgetStopPercent}% of ${dailyBudgetUsd} USD)`);
+    return { ok: false, response: Response.json({ error: "paused", message: "AI practice is paused for the rest of today. Lessons and review still work." }, { status: 503 }) };
+  }
+  {
+    let used: number;
+    try {
+      const { rows } = await pool.query<{ calls: number }>(
+        `insert into "aiUsage" ("subject", "day", "calls") values ($1, CURRENT_DATE, 1)
+         on conflict ("subject", "day") do update set "calls" = "aiUsage"."calls" + 1 returning "calls"`, [key]);
+      used = rows[0]?.calls ?? 1;
+    } catch (e) {
+      console.error("usage: counting in memory,", e instanceof Error ? e.message : e);
+      used = countOffline(key);
+    }
     if (used > limit) {
       return { ok: false, response: Response.json({ error: "limit", tier, limit, message: pool_ === "speech" ? (tier === "guest" ? "You’ve used today’s speaking checks. Create a free account for more." : "You’ve used today’s speaking checks. They reset tomorrow.") : tier === "guest" ? "You’ve used today’s free tries. Create a free account for more." : tier === "free" ? "You’ve used today’s AI practice. It resets tomorrow, or go Premium for much more." : "You’ve reached today’s limit. It resets tomorrow." }, { status: 429 }) };
     }
     return { ok: true, subject, tier, used, limit };
-  } catch (e) {
-    console.error("usage:", e instanceof Error ? e.message : e);
-    return { ok: true, subject, tier, used: 0, limit };
   }
 }

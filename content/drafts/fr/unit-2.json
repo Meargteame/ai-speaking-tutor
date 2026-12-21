@@ -1,0 +1,492 @@
+{
+  "id": 2,
+  "topic": "At the café: Order food and drink, ask the price, pay. Lessons: Ordering a drink, Ordering food, Asking the price, Paying, Café review.\nThe same situation as the Spanish course's Unit 2, made natural for the French of France.",
+  "unit": {
+    "title": "At the café",
+    "goal": "Order food and drink, ask the price, pay",
+    "example": "Un café, s'il vous plaît. L'addition, s'il vous plaît.",
+    "canDo": "I can order at a café",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Ordering a drink",
+      "phrases": [
+        {
+          "es": "Un café",
+          "en": "A coffee"
+        },
+        {
+          "es": "Un thé",
+          "en": "A tea"
+        },
+        {
+          "es": "Un jus d'orange",
+          "en": "An orange juice"
+        },
+        {
+          "es": "S'il vous plaît",
+          "en": "Please"
+        },
+        {
+          "es": "Un café, s'il vous plaît",
+          "en": "A coffee, please"
+        },
+        {
+          "es": "Pour moi, un thé",
+          "en": "For me, a tea"
+        }
+      ],
+      "speak": {
+        "es": "Un café, s'il vous plaît",
+        "en": "A coffee, please"
+      },
+      "tip": "Say “s'il vous plaît” as three quick beats: seel-voo-PLEH. The final t is silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Qu'est-ce que vous prenez?",
+        "en": "Hello! What will you have?",
+        "accept": [
+          "cafe",
+          "the",
+          "jus",
+          "orange"
+        ],
+        "hint": "Un café, s'il vous plaît.",
+        "tip": "Choose a drink: “Un café”, “Un thé” or “Un jus d'orange”.",
+        "reply": "Très bien! Tout de suite.",
+        "replyEn": "Very good! Right away."
+      }
+    },
+    {
+      "title": "Ordering food",
+      "phrases": [
+        {
+          "es": "Un croissant",
+          "en": "A croissant"
+        },
+        {
+          "es": "Un croque-monsieur",
+          "en": "A toasted ham and cheese sandwich"
+        },
+        {
+          "es": "Une salade",
+          "en": "A salad"
+        },
+        {
+          "es": "Je voudrais un croissant",
+          "en": "I would like a croissant"
+        },
+        {
+          "es": "Je vais prendre une salade",
+          "en": "I'll have a salad"
+        },
+        {
+          "es": "Et pour moi, un croque-monsieur",
+          "en": "And for me, a toasted ham and cheese sandwich"
+        }
+      ],
+      "speak": {
+        "es": "Je voudrais un croissant",
+        "en": "I would like a croissant"
+      },
+      "tip": "In “voudrais”, the “ais” sounds like “eh” and the s is silent: voo-DREH. In “croissant”, don't say the final t: krwa-SAHN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Et pour manger?",
+        "en": "And to eat?",
+        "accept": [
+          "croissant",
+          "croque _",
+          "croque",
+          "salade"
+        ],
+        "hint": "Un croissant, s'il vous plaît.",
+        "tip": "Choose some food: “Un croissant”, “Un croque-monsieur” or “Une salade”.",
+        "reply": "Parfait!",
+        "replyEn": "Perfect!"
+      }
+    },
+    {
+      "title": "Asking the price",
+      "phrases": [
+        {
+          "es": "C'est combien?",
+          "en": "How much is it?"
+        },
+        {
+          "es": "Ça fait combien?",
+          "en": "How much is the total?"
+        },
+        {
+          "es": "Ça fait six euros",
+          "en": "That's six euros"
+        },
+        {
+          "es": "C'est deux euros",
+          "en": "It's two euros"
+        },
+        {
+          "es": "C'est très cher",
+          "en": "It's very expensive"
+        },
+        {
+          "es": "Ce n'est pas cher",
+          "en": "It's not expensive"
+        }
+      ],
+      "speak": {
+        "es": "Ça fait combien, s'il vous plaît?",
+        "en": "How much is the total, please?"
+      },
+      "tip": "“Combien” ends in a nasal sound: kohm-byeh(n), said through the nose, without a real n at the end. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Voilà votre café. Autre chose?",
+        "en": "Here is your coffee. Anything else?",
+        "accept": [
+          "combien",
+          "c est combien",
+          "c est combien",
+          "ca fait combien",
+          "combien ca fait"
+        ],
+        "hint": "Non, merci. C'est combien?",
+        "tip": "Ask the price: “C'est combien?” or “Ça fait combien?”",
+        "reply": "Ça fait deux euros.",
+        "replyEn": "That's two euros."
+      }
+    },
+    {
+      "title": "Paying",
+      "phrases": [
+        {
+          "es": "L'addition, s'il vous plaît",
+          "en": "The bill, please"
+        },
+        {
+          "es": "Je paie par carte",
+          "en": "I'll pay by card"
+        },
+        {
+          "es": "Je paie en espèces",
+          "en": "I'll pay in cash"
+        },
+        {
+          "es": "Je peux payer par carte?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "es": "Voilà",
+          "en": "Here you are"
+        },
+        {
+          "es": "Gardez la monnaie",
+          "en": "Keep the change"
+        }
+      ],
+      "speak": {
+        "es": "Je paie par carte",
+        "en": "I'll pay by card"
+      },
+      "tip": "“Paie” is one short sound, like “peh”. In “carte”, the r is soft, from the back of the throat: KART. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ça fait six euros. Par carte ou en espèces?",
+        "en": "That's six euros. By card or in cash?",
+        "accept": [
+          "carte",
+          "especes",
+          "liquide"
+        ],
+        "hint": "Je paie par carte.",
+        "tip": "Say how you will pay: “Je paie par carte” or “Je paie en espèces”.",
+        "reply": "Merci beaucoup! Bonne journée!",
+        "replyEn": "Thank you very much! Have a nice day!"
+      }
+    },
+    {
+      "title": "Café review",
+      "phrases": [
+        {
+          "es": "Un café, s'il vous plaît",
+          "en": "A coffee, please"
+        },
+        {
+          "es": "Je voudrais un croissant",
+          "en": "I would like a croissant"
+        },
+        {
+          "es": "Ça fait combien?",
+          "en": "How much is the total?"
+        },
+        {
+          "es": "L'addition, s'il vous plaît",
+          "en": "The bill, please"
+        },
+        {
+          "es": "Je paie par carte",
+          "en": "I'll pay by card"
+        },
+        {
+          "es": "Merci beaucoup",
+          "en": "Thank you very much"
+        }
+      ],
+      "speak": {
+        "es": "Un thé et un croissant, s'il vous plaît",
+        "en": "A tea and a croissant, please"
+      },
+      "tip": "“Et” is just “ay”: the t is silent. In “thé”, the h is silent too: just TAY. Keep it smooth, in one breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Vous désirez?",
+        "en": "Hello! What would you like?",
+        "accept": [
+          "cafe",
+          "the",
+          "jus",
+          "orange",
+          "croissant",
+          "croque _",
+          "croque",
+          "salade"
+        ],
+        "hint": "Un thé et un croissant, s'il vous plaît.",
+        "tip": "Order something: a drink, some food, or both.",
+        "reply": "Très bien! Tout de suite.",
+        "replyEn": "Very good! Right away."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "C'est combien?",
+      "Ça fait combien?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Je paie par carte",
+      "words": [
+        "paye"
+      ]
+    },
+    {
+      "phrase": "Je paie en espèces",
+      "words": [
+        "paye",
+        "liquide"
+      ]
+    },
+    {
+      "phrase": "Ça fait combien?",
+      "words": [
+        "C'est"
+      ]
+    },
+    {
+      "phrase": "C'est combien?",
+      "words": [
+        "Ça fait"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the café",
+    "who": "the waiter",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You are in a café in Paris. Order a drink and something to eat, ask how much it costs, and pay.",
+    "headline": "You can order at a café",
+    "tasks": [
+      {
+        "id": "drink",
+        "label": "Order a drink",
+        "doneWhen": "You named a drink"
+      },
+      {
+        "id": "food",
+        "label": "Order food",
+        "doneWhen": "You named something to eat"
+      },
+      {
+        "id": "price",
+        "label": "Ask the price",
+        "doneWhen": "You asked in French"
+      },
+      {
+        "id": "pay",
+        "label": "Pay",
+        "doneWhen": "You asked for the bill or said how you will pay"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bonjour! Qu'est-ce que vous prenez?",
+        "en": "Hello! What will you have?",
+        "you": "Bonjour. Un café, s'il vous plaît.",
+        "keys": [
+          "cafe",
+          "the",
+          "jus",
+          "orange"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "drink"
+      },
+      {
+        "waiter": "Très bien. Et pour manger?",
+        "en": "Very good. And to eat?",
+        "you": "Je voudrais un croissant.",
+        "keys": [
+          "croissant",
+          "croque",
+          "salade"
+        ],
+        "hint": "un croissant",
+        "note": "Careful: “une salade”, not “un salade”.",
+        "completes": "food"
+      },
+      {
+        "waiter": "Parfait. Un café et un croissant.",
+        "en": "Perfect. A coffee and a croissant.",
+        "you": "Ça fait combien?",
+        "keys": [
+          "combien"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "price"
+      },
+      {
+        "waiter": "Ça fait six euros.",
+        "en": "That's six euros.",
+        "you": "Je paie par carte.",
+        "keys": [
+          "addition",
+          "carte",
+          "especes",
+          "liquide",
+          "paie",
+          "paye",
+          "payer"
+        ],
+        "hint": "",
+        "note": "Careful: “par carte”, not “avec carte”.",
+        "completes": "pay"
+      }
+    ],
+    "closing": {
+      "waiter": "Merci beaucoup! Bonne journée!",
+      "en": "Thank you very much! Have a nice day!"
+    },
+    "words": [
+      "croissant",
+      "addition",
+      "carte",
+      "euros"
+    ]
+  },
+  "guide": {
+    "intro": "Ordering, asking the price and paying.",
+    "notes": [
+      {
+        "title": "Un, une, le, la, l'",
+        "text": "Every French noun is masculine or feminine, and the little words before it match. Masculine: un café (a coffee), le café (the coffee). Feminine: une salade (a salad), la salade (the salad). Before a vowel sound, le and la both shrink to l': l'addition (the bill). There is no easy rule, so learn each word together with its un or une.",
+        "examples": [
+          {
+            "es": "Un croissant",
+            "en": "A croissant"
+          },
+          {
+            "es": "Une salade",
+            "en": "A salad"
+          },
+          {
+            "es": "L'addition",
+            "en": "The bill"
+          }
+        ]
+      },
+      {
+        "title": "Vous: the polite “you”",
+        "text": "In a café, staff say vous to you, and you say vous back. That's why you say “s'il vous plaît” (please) and “Gardez la monnaie” (Keep the change). “Vous désirez?” (What would you like?) is vous too. To a friend you'd say “s'il te plaît” and “Garde la monnaie”. Always start with “Bonjour”: in France, ordering without it sounds rude.",
+        "examples": [
+          {
+            "es": "S'il vous plaît",
+            "en": "Please (polite)"
+          },
+          {
+            "es": "S'il te plaît",
+            "en": "Please (to a friend)"
+          },
+          {
+            "es": "Gardez la monnaie",
+            "en": "Keep the change (polite)"
+          }
+        ]
+      },
+      {
+        "title": "C'est combien? Ça fait combien?",
+        "text": "“C'est combien?” asks the price of one thing. “Ça fait combien?” asks for the total, and the answer often starts the same way: “Ça fait six euros”. To say “not”, French puts ne before the verb and pas after it: “C'est cher” (It's expensive), “Ce n'est pas cher” (It's not expensive).",
+        "examples": [
+          {
+            "es": "C'est combien?",
+            "en": "How much is it?"
+          },
+          {
+            "es": "Ça fait six euros",
+            "en": "That's six euros"
+          },
+          {
+            "es": "Ce n'est pas cher",
+            "en": "It's not expensive"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Croissant",
+        "tip": "The r is soft, from the back of the throat, and the ending is a nasal sound with no t: krwa-SAHN. It is not the English “kruh-SONT”."
+      },
+      {
+        "word": "Combien",
+        "tip": "The ending is a nasal sound, said through the nose, without a real n: kohm-byeh(n)."
+      },
+      {
+        "word": "Espèces",
+        "tip": "The c sounds like s, and the final -es is silent: ess-PESS."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The bill, please",
+        "spain": "L'addition, s'il vous plaît",
+        "latam": "La facture, s'il vous plaît",
+        "note": "In Québec “l'addition” is understood too."
+      },
+      {
+        "en": "I'll pay in cash",
+        "spain": "Je paie en espèces (or en liquide)",
+        "latam": "Je paie comptant",
+        "note": "In Belgium you will also hear “en liquide” or “cash”."
+      },
+      {
+        "en": "By card",
+        "spain": "Par carte",
+        "latam": "Débit ou crédit?",
+        "note": "In Québec the waiter often asks which card. In France people often say “la carte bleue” for a bank card."
+      },
+      {
+        "en": "A coffee",
+        "spain": "Un café",
+        "latam": "Un café",
+        "note": "Same words, different cup: in France “un café” is a small, strong espresso. In Québec it is usually a big filter coffee."
+      },
+      {
+        "en": "Money",
+        "spain": "Des euros",
+        "latam": "Des dollars (des piasses, in casual talk)",
+        "note": "Switzerland pays in francs, and much of West Africa in francs CFA."
+      }
+    ]
+  }
+}
