@@ -84,7 +84,7 @@ async function Alerts() {
         <div className="rounded-2xl border-2 border-line bg-surface p-5">
           <h2 className="font-display text-xl">What we watch</h2>
           <ul className="mt-3 grid gap-2 text-sm">
-            <li><strong>AI spend</strong>: warning at 80% of the ${t.dailyBudgetUsd.toFixed(2)} daily budget, critical over it (AI_DAILY_BUDGET_USD).</li>
+            <li><strong>AI spend</strong>: warning at 80% of the ${t.dailyBudgetUsd.toFixed(2)} daily budget, critical over it (AI_DAILY_BUDGET_USD). AI calls pause for the rest of the day at the stop point set in Settings (200% of the budget unless changed).</li>
             <li><strong>Failing calls</strong>: warning at {t.failRateWarn}%, critical at {t.failRateCritical}% of the last hour’s calls (from {t.minCallsForRate} calls).</li>
             <li><strong>Slow replies</strong>: the slowest 10% take over {t.slowP90Ms / 1000}s in the last hour.</li>
             <li><strong>A provider down</strong>: every one of 3+ calls to Claude or Gemini failed in the last 30 minutes.</li>

@@ -1,6 +1,7 @@
 import { spanish } from "@/lib/courses/es";
 import { french } from "@/lib/courses/fr";
 import { makeLessons } from "./practice";
+import { addDrafts, type DraftUnit } from "./withDrafts";
 import type { Course, CourseData, CourseId, Drill } from "./types";
 
 /*
@@ -25,6 +26,7 @@ function makeCourse(data: CourseData): Course {
   };
 }
 
+const data: Record<CourseId, CourseData> = { es: spanish, fr: french };
 const courses: Record<CourseId, Course> = { es: makeCourse(spanish), fr: makeCourse(french) };
 
 /**
@@ -53,6 +55,12 @@ export function getCourse(id?: string | null): Course {
 export function getDraftCourse(id: CourseId): Course {
   return courses[id];
 }
+
+/** A course with draft units added after its live ones, in memory: for the content tools only (see withDrafts.ts). */
+export function getCourseWithDrafts(id: CourseId, drafts: DraftUnit[]): Course {
+  return drafts.length ? makeCourse(addDrafts(data[id], drafts)) : courses[id];
+}
+export type { DraftUnit };
 
 /** Every word or pair a sound drill practises. */
 export const wordsOf = (d: Drill) => d.items.flat();

@@ -1,3 +1,4 @@
+import { AZURE_SPEECH_PER_HOUR, logCall } from "@/lib/aiLog";
 import { aiGate } from "@/lib/usage";
 
 /*
@@ -28,14 +29,18 @@ export async function POST(request: Request) {
   if (!gate.ok) return gate.response;
 
   const config = Buffer.from(JSON.stringify({ ReferenceText: text, GradingSystem: "HundredMark", Granularity: "Phoneme", Dimension: "Comprehensive" })).toString("base64");
+  const started = Date.now();
+  // 16 kHz, 16-bit mono WAV: 32,000 bytes a second. Azure bills by audio time.
+  const log = (ok: boolean, error?: string) => logCall({ feature: "pronounce", provider: "azure", model: "pronunciation-assessment", inputTokens: 0, outputTokens: 0, ms: Date.now() - started, ok, error, costUsd: (audio.byteLength / 32_000 / 3600) * AZURE_SPEECH_PER_HOUR });
   try {
     const res = await fetch(`https://${region}.stt.speech.microsoft.com/speech/recognition/conversation/cognitiveservices/v1?language=${lang}&format=detailed`, {
       method: "POST",
       headers: { "Ocp-Apim-Subscription-Key": key, "Content-Type": "audio/wav; codecs=audio/pcm; samplerate=16000", "Pronunciation-Assessment": config, Accept: "application/json" },
       body: audio,
     });
-    if (res.status === 401 || res.status === 403) return Response.json({ error: "not-configured" }, { status: 503 });
-    if (!res.ok) return Response.json({ error: "failed" }, { status: 502 });
+    if (res.status === 401 || res.status === 403) { log(false, `not configured (${res.status})`); return Response.json({ error: "not-configured" }, { status: 503 }); }
+    if (!res.ok) { log(false, `HTTP ${res.status}`); return Response.json({ error: "failed" }, { status: 502 }); }
+    log(true);
     const data = (await res.json()) as { RecognitionStatus?: string; NBest?: { PronunciationAssessment?: { AccuracyScore?: number }; Words?: Word[] }[] };
     const best = data.NBest?.[0];
     if (data.RecognitionStatus !== "Success" || !best) return Response.json({ error: "no-speech" }, { status: 422 });
@@ -45,7 +50,8 @@ export async function POST(request: Request) {
       sounds: (w.Phonemes ?? []).map((p) => ({ sound: p.Phoneme ?? "", score: Math.round(p.PronunciationAssessment?.AccuracyScore ?? 0) })),
     }));
     return Response.json({ score: Math.round(best.PronunciationAssessment?.AccuracyScore ?? 0), words });
-  } catch {
+  } catch (e) {
+    log(false, e instanceof Error ? e.message : "request failed");
     return Response.json({ error: "failed" }, { status: 502 });
   }
 }

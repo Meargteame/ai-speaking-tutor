@@ -9,6 +9,7 @@
  *                                record just these lines at normal speed, to listen to; the app's list stays as it is
  *   npm run audio                record everything that is missing (safe to re-run)
  *   npm run audio -- --course fr --dry    the same for another course (Spanish by default)
+ *   npm run audio -- --drafts    also record the draft units in content/drafts/<course>/ (they join the app's list when applied)
  *
  * Needs GOOGLE_API_KEY (or GEMINI_API_KEY) in .env.local. Writes MP3s to
  * public/audio/<course>/ and the list the app plays from to
@@ -26,14 +27,23 @@ import { Mp3Encoder } from "@breezystack/lamejs";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const load = (p) => import(pathToFileURL(join(root, p)).href);
 // Run with tsx (npm run audio), which reads the TypeScript course files and their @/ imports.
-const { getDraftCourse, isCourseId, DEFAULT_COURSE, speakerOf } = await load("src/lib/course/index.ts");
+const { getDraftCourse, getCourseWithDrafts, isCourseId, DEFAULT_COURSE, speakerOf } = await load("src/lib/course/index.ts");
 const { clipKey } = await load("src/lib/audioKey.ts");
 
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(`--${name}`);
 const courseId = args.includes("--course") ? args[args.indexOf("--course") + 1] : DEFAULT_COURSE;
 if (!isCourseId(courseId)) { console.error(`Unknown course “${courseId}”.`); process.exit(1); }
-const { meta, units, lessonContent, lessonPractice, guideFor, checkpointFor } = getDraftCourse(courseId);
+// Draft units in content/drafts/<course>/ that follow the live ones. Always read, so a normal run never deletes their
+// recordings; recorded only with --drafts, so their audio is ready when they go live. The app's clip list stays live-only.
+const liveUnits = getDraftCourse(courseId).units.length;
+const draftUnits = [];
+{
+  for (let id = getDraftCourse(courseId).units.length + 1; existsSync(join(root, "content", "drafts", courseId, `unit-${id}.json`)); id++) {
+    draftUnits.push(JSON.parse(readFileSync(join(root, "content", "drafts", courseId, `unit-${id}.json`), "utf8")));
+  }
+}
+const { meta, units, lessonContent, lessonPractice, guideFor, checkpointFor } = getCourseWithDrafts(courseId, draftUnits);
 
 const MODEL = "gemini-3.8-flash-tts";
 const KBPS = 48;
@@ -70,10 +80,11 @@ function add(raw, speeds, unit, who = "maya") {
   const text = raw.trim();
   if (!text) return;
   const key = clipKey(text);
-  const w = want.get(`${who}|${key}`) ?? { who, key, text, normal: false, slow: false, units: new Set() };
+  const w = want.get(`${who}|${key}`) ?? { who, key, text, normal: false, slow: false, units: new Set(), at: { normal: new Set(), slow: new Set() } };
   w.normal ||= !!speeds.normal;
   w.slow ||= !!speeds.slow;
   w.units.add(unit);
+  for (const s of ["normal", "slow"]) if (speeds[s]) w.at[s].add(unit); // which units need this speed
   want.set(`${who}|${key}`, w);
 }
 const bare = (w) => w.replace(/[¿?¡!,.]/g, ""); // as the Learn step speaks a tapped word
@@ -110,9 +121,12 @@ for (const u of units) {
 }
 
 const fileOf = (who, text, speed) => createHash("sha1").update(`${voiceId(who, styleOf(who, text))}|${speed}|${text}`).digest("hex").slice(0, 12);
-const jobs = [...want.values()].flatMap((w) =>
-  ["normal", "slow"].filter((s) => w[s]).map((speed) => ({ ...w, speed, file: fileOf(w.who, w.text, speed) })),
+const allJobs = [...want.values()].flatMap((w) =>
+  ["normal", "slow"].filter((s) => w[s]).map((speed) => ({ ...w, units: w.at[speed], speed, file: fileOf(w.who, w.text, speed) })),
 );
+const isLive = (j) => [...j.units].some((u) => u <= liveUnits);
+const jobs = flag("drafts") ? allJobs : allJobs.filter(isLive);
+const liveLines = [...want.values()].filter((w) => [...w.units].some((u) => u <= liveUnits)).length;
 const pathOf = (file) => join(OUT_DIR, `${file}.mp3`);
 
 /* ---------- 2. Dry run: size, time and cost ---------- */
@@ -122,7 +136,7 @@ const totalSeconds = jobs.reduce((n, j) => n + secondsOf(j), 0);
 const missing = jobs.filter((j) => !existsSync(pathOf(j.file)));
 // 25 audio tokens a second at $18 per million: Google's 2027 price. It is half that until the end of 2026.
 const usd = (s) => `$${((s * 25 * 18) / 1e6).toFixed(2)}`;
-console.log(`${meta.language}: ${want.size} lines → ${jobs.length} clips (${jobs.filter((j) => j.speed === "slow").length} slow), about ${Math.round(totalSeconds / 60)} min of audio, ~${Math.round((totalSeconds * KBPS) / 8 / 1024)} MB as MP3.`);
+console.log(`${meta.language}: ${new Set(jobs.map((j) => `${j.who}|${j.key}`)).size} lines → ${jobs.length} clips (${jobs.filter((j) => j.speed === "slow").length} slow), about ${Math.round(totalSeconds / 60)} min of audio, ~${Math.round((totalSeconds * KBPS) / 8 / 1024)} MB as MP3.`);
 console.log(`Missing: ${missing.length} clips, at most about ${usd(missing.reduce((n, j) => n + secondsOf(j), 0))} to record.`);
 if (flag("dry")) {
   for (const [who, c] of Object.entries(CAST)) console.log(`  ${who} (${c.voice}): ${jobs.filter((j) => j.who === who).length} clips`);
@@ -219,10 +233,10 @@ function mp3(pcm, rate) {
 function writeManifest() {
   const lines = { maya: {}, pip: {}, sunny: {}, momo: {} };
   const byUnit = {};
-  for (const j of jobs) {
-    if (!existsSync(pathOf(j.file))) continue;
+  for (const j of allJobs) {
+    if (!isLive(j) || !existsSync(pathOf(j.file))) continue;
     (lines[j.who][j.key] ??= [null, null])[j.speed === "slow" ? 1 : 0] = j.file;
-    for (const u of j.units) (byUnit[u] ??= []).push(j.file);
+    for (const u of j.units) if (u <= liveUnits) (byUnit[u] ??= []).push(j.file);
   }
   const sorted = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => a.localeCompare(b)));
   const { maya, ...cast } = lines;
@@ -282,7 +296,7 @@ if (stopped) {
   process.exitCode = 1;
 } else if (!only && !flag("sample") && !failed) {
   // A full, clean run: remove recordings of text the course no longer has (or of an older voice).
-  const keep = new Set(jobs.map((j) => `${j.file}.mp3`));
+  const keep = new Set(allJobs.map((j) => `${j.file}.mp3`));
   const stale = readdirSync(OUT_DIR).filter((f) => f.endsWith(".mp3") && !keep.has(f));
   for (const f of stale) rmSync(join(OUT_DIR, f));
   if (stale.length) console.log(`Removed ${stale.length} old recordings.`);
@@ -292,5 +306,5 @@ if (only) {
   process.exit();
 }
 const count = writeManifest();
-console.log(`Recorded ${done} new clip${done === 1 ? "" : "s"}${failed ? `, ${failed} failed (run again to retry)` : ""}. The app now has recordings for ${count} of ${want.size} lines.`);
+console.log(`Recorded ${done} new clip${done === 1 ? "" : "s"}${failed ? `, ${failed} failed (run again to retry)` : ""}. The app now has recordings for ${count} of ${liveLines} lines${draftUnits.length ? ` (draft Units ${liveUnits + 1}–${liveUnits + draftUnits.length} are recorded with --drafts and join the app's list when they go live)` : ""}.`);
 if (flag("sample") && done) console.log("Listen to the files above. Happy with the voices? Run `npm run audio` for the rest, or change one in CAST above.");
