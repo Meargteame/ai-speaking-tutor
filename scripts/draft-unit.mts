@@ -6,10 +6,14 @@
  *       writes content/drafts/es/unit-4.json, a draft for a person to review
  *   npm run content:draft -- --course fr 1
  *       a French unit; with no topic it mirrors the Spanish unit of that number
+ *   npm run content:draft -- --review content/drafts/es/unit-4.json
+ *       checks and reviews a draft already written (add --no-review for the free checks only)
  *   npm run content:draft -- --apply content/drafts/es/unit-4.json
  *       adds the reviewed draft to the course's files (src/lib/courses/<id>/);
  *       then run `npm test` (the content check)
  *
+ * Each draft is checked, then reviewed by Claude as a native-speaking teacher
+ * would (--no-review skips that). The findings go in unit-N.review.md beside it.
  * The draft is a starting point, not finished content: a speaker of the
  * language reads every line before it is applied. Needs ANTHROPIC_API_KEY.
  */
@@ -20,23 +24,35 @@ import { generate } from "@/lib/ai";
 import { flushAiLog } from "@/lib/aiLog";
 import { getCourse, getDraftCourse, isCourseId, type Course, type CourseId } from "@/lib/course";
 import { fitsPattern, heardAny } from "@/lib/speechMatch";
+import { norm } from "@/lib/textNorm";
 
 /* ---------- Which course ---------- */
 
 /** What the writer needs to know about each language, beyond the course itself. */
-const PROFILE: Record<CourseId, { language: string; variety: string; regional: string; extra: string }> = {
-  es: { language: "Spanish", variety: "the Spanish of Spain", regional: "where Spain and Latin America differ", extra: "" },
+const PROFILE: Record<CourseId, { language: string; variety: string; regional: string; extra: string; avoid: Record<string, string> }> = {
+  es: {
+    language: "Spanish",
+    variety: "the Spanish of Spain",
+    regional: "where Spain and Latin America differ",
+    extra: "- Use only words of Spain outside the guide's `latam` column: patata (not papa), coche (not carro), móvil (not celular), zumo (not jugo), billete (not boleto), ordenador (not computadora), piso (not departamento), conducir (not manejar).\n- Translate what the Spanish says: “Quiero…” is “I want…”, not “I would like…”.\n",
+    // Latin American words a draft for Spain shouldn't use (the guide's `latam` column may).
+    avoid: { papa: "patata (papa is the Pope in Spain)", papas: "patatas", carro: "coche", celular: "móvil", jugo: "zumo", boleto: "billete", computadora: "ordenador", departamento: "piso", manejar: "conducir", ahorita: "ahora", platicar: "hablar", lentes: "gafas", cuadra: "manzana", mesero: "camarero" },
+  },
   fr: {
     language: "French",
     variety: "the French of France",
     regional: "where France and Canada (Québec) differ, with Belgium, Switzerland or West Africa when it helps; put France in `spain` and the other in `latam`",
-    extra: "- Write questions and exclamations with no space before ? or ! (Ça va?), and the straight apostrophe (J'ai, l'eau). Accents always.\n- Give a feminine form in the English when it matters (Je suis fatigué / fatiguée).\n- In `accept` patterns and checkpoint `keys`, an apostrophe becomes a space, never nothing: \"c est combien\", \"j habite a _\", \"qu est ce que\" (not \"cest\", \"jhabite\").\n",
+    extra: "- Write questions and exclamations with no space before ? or ! (Ça va?), and the straight apostrophe (J'ai, l'eau). Accents always.\n- Give a feminine form in the English when it matters (Je suis fatigué / fatiguée), and accept both forms in `accept` and `alsoRight`.\n- In `accept` patterns and checkpoint `keys`, an apostrophe becomes a space, never nothing: \"c est combien\", \"j habite a _\", \"qu est ce que\" (not \"cest\", \"jhabite\").\n- With countries, de changes: du Brésil, d'Indonésie, des États-Unis. Answers about countries must accept de, du, des and d' (\"je viens d _\").\n- Waiters, shop and hotel staff and strangers say vous, and the learner says vous to them.\n",
+    // Québec words a draft for France shouldn't use (the guide's `latam` column may).
+    avoid: { char: "voiture", magasiner: "faire les courses", breuvage: "boisson", cellulaire: "portable", piastre: "euro", dépanneur: "épicerie" },
   },
 };
 
 const args = process.argv.slice(2);
 const flagAt = args.indexOf("--course");
 const courseId = flagAt >= 0 ? args.splice(flagAt, 2)[1] : "es";
+const noReviewAt = args.indexOf("--no-review");
+const noReview = noReviewAt >= 0 && !!args.splice(noReviewAt, 1);
 if (!isCourseId(courseId)) { console.error(`Unknown course “${courseId}”.`); process.exit(1); }
 const course: Course = getDraftCourse(courseId);
 const { units } = course;
@@ -121,6 +137,119 @@ function problems(d: Draft): string[] {
   return out;
 }
 
+/*
+ * Things a reviewer should look at, found in the live units by hand before
+ * these checks existed. They don't stop a draft from being applied.
+ */
+
+/** British words learners in Brazil, Mexico, Indonesia and Vietnam may not know, unless the American word is given too. */
+const BRITISH: [RegExp, string][] = [
+  [/\bpunnets?\b/i, "“small box”"],
+  [/\bthe lift\b(?! \(elevator\))/i, "“lift (elevator)” or “elevator”"],
+  [/\breturn ticket\b(?! \(round-trip\))/i, "“return (round-trip) ticket”"],
+  [/\bqueue\b/i, "“line”"],
+  [/\btrolley\b/i, "“cart”"],
+  [/\bfortnight\b/i, "“two weeks”"],
+  [/\bpetrol\b/i, "“gas (petrol)”"],
+  [/\bchemist'?s?\b/i, "“pharmacy”"],
+  [/\b(a|the|my|your) flat\b/i, "“apartment (flat)”"],
+  [/\btakeaway\b/i, "“to take away (to go)”"],
+];
+/** Fields that hold English. Everything else with text is in the course's language. */
+const ENGLISH = new Set(["en", "replyEn", "tip", "title", "goal", "canDo", "scene", "headline", "label", "doneWhen", "intro", "text", "note", "who", "topic"]);
+/** Fields in the course's language that the learner sees or says. `latam` is left out: it's meant for the other variety. */
+const TARGET = new Set(["es", "q", "reply", "waiter", "you", "hint", "spain", "word", "example"]);
+
+/** Every string in the draft with the path to it, e.g. ["lessons.2.phrases.4.en", "…"]. */
+function strings(v: unknown, path = ""): [string, string, string][] {
+  if (typeof v === "string") return [[path, path.split(".").filter((k) => !/^\d+$/.test(k)).pop() ?? "", v]];
+  if (!v || typeof v !== "object") return [];
+  return Object.entries(v).flatMap(([k, x]) => strings(x, path ? `${path}.${k}` : k));
+}
+/** Words as the learner writes them: lower case, accents kept. */
+const words = (s: string) => s.toLowerCase().normalize("NFC").split(/[^\p{L}']+/u).filter(Boolean);
+
+function warnings(d: Draft, known: string[]): string[] {
+  const out: string[] = [];
+  const all = strings(d);
+  for (const [path, field, s] of all) {
+    if (ENGLISH.has(field)) for (const [re, use] of BRITISH) if (re.test(s)) out.push(`${path}: “${s.match(re)![0]}” is British English; use ${use}`);
+    if (TARGET.has(field)) for (const w of words(s)) if (profile.avoid[w]) out.push(`${path}: “${w}” isn't how ${profile.variety} says it; use ${profile.avoid[w]}`);
+  }
+  // One phrase, one translation: the same words taught two ways confuse the learner.
+  const meanings = new Map<string, Set<string>>();
+  const phrases = [...d.lessons.flatMap((l) => [...l.phrases, l.speak]), ...d.guide.notes.flatMap((n) => n.examples)];
+  // A note in brackets ("(polite)", "(to a friend)") adds to a meaning; it isn't a second one.
+  const meaning = (en: string) => en.replace(/\s*\([^)]*\)/g, "").trim();
+  for (const p of phrases) meanings.set(norm(p.es), (meanings.get(norm(p.es)) ?? new Set()).add(meaning(p.en)));
+  for (const [es, ens] of meanings) if (ens.size > 1) out.push(`“${es}” is translated ${ens.size} ways: ${[...ens].map((e) => `“${e}”`).join(", ")}`);
+  // What the learner is shown to say should use only words they've met.
+  const vocab = new Set([...known, ...phrases.map((p) => p.es)].flatMap((s) => norm(s).split(" ")));
+  const unknown = (s: string) => [...new Set(norm(s.replace(/…/g, "")).split(" ").filter((w) => w && !/^\d+$/.test(w) && !vocab.has(w)))];
+  d.lessons.forEach((l, i) => { const u = unknown(l.ask.hint); if (u.length) out.push(`lesson ${i + 1} hint “${l.ask.hint}” uses words not taught: ${u.join(", ")}`); });
+  for (const t of d.checkpoint.turns) { const u = unknown(t.you); if (u.length) out.push(`checkpoint answer “${t.you}” uses words not taught: ${u.join(", ")}`); }
+  return out;
+}
+
+/* ---------- A second opinion: Claude reviews the draft ---------- */
+
+const Review = z.object({
+  issues: z.array(z.object({
+    where: z.string().describe("Where in the draft, e.g. “lesson 2, phrase 4” or “checkpoint, turn 3”"),
+    problem: z.string(),
+    fix: z.string().describe("The exact replacement text, or what to change"),
+    severity: z.enum(["error", "suggestion"]).describe("error: wrong (spelling, grammar, translation, wrong region, an answer marked wrong that is right); suggestion: could be better"),
+  })),
+  summary: z.string().describe("Two or three sentences: is this unit ready for a speaker's final read?"),
+});
+
+async function review(d: Draft, id: number, known: string[]) {
+  const system = `You review new units of Talkly, a ${profile.language} course for English speakers at level A1. It teaches ${profile.variety}. The learners are nervous adults in Brazil, Mexico, Indonesia and Vietnam, so the English must be simple and not British-only.
+You are a careful native speaker and language teacher. Check every line of the unit for:
+1. Errors: spelling, accents, grammar, agreement, wrong translations, wrong grammar explanations in the guide.
+2. Region: words or forms that aren't ${profile.variety} (outside the guide's \`latam\` column, which is for the other variety on purpose).
+3. Naturalness: would a speaker really say it this way, in this situation? Is the register right (formal with staff and strangers)?
+4. Level: words or grammar the learner hasn't been taught, in phrases they must say, hints and model answers.
+5. Answers: \`accept\` patterns and checkpoint \`keys\` that would mark a correct answer wrong (short answers, feminine forms, other natural ways to say it). Patterns are lower case with no accents or punctuation, and an apostrophe becomes a space.
+6. The checkpoint: each model answer must reply naturally to the line before it, and the closing line must fit the last answer.
+7. Consistency: the same phrase translated differently; a tip or note that contradicts the course.
+8. Pronunciation tips and respellings that would mislead an English speaker.
+Report only real problems, each with an exact fix. No praise. An empty list is fine.`;
+  const user = `Phrases already taught before this unit: ${known.join(" | ")}\n\nUnit ${id} to review:\n${JSON.stringify(d)}`;
+  console.log(`Reviewing Unit ${id} with Claude…`);
+  return generate(Review, system, user, { name: "content_review", maxTokens: 12000, claude: "claude-opus-5-5", effort: "medium" });
+}
+
+/** Writes the checks and the review beside the draft, as notes for the person who reads it. */
+function writeNotes(file: string, id: number, bad: string[], warn: string[], r: z.infer<typeof Review> | null) {
+  const list = (xs: string[]) => (xs.length ? xs.map((x) => `- ${x}`).join("\n") : "None.");
+  const errors = r?.issues.filter((i) => i.severity === "error") ?? [];
+  const ideas = r?.issues.filter((i) => i.severity === "suggestion") ?? [];
+  const issue = (i: z.infer<typeof Review>["issues"][number]) => `- **${i.where}:** ${i.problem}\n  Fix: ${i.fix}`;
+  const md = `# Unit ${id}: review notes
+
+Read these before applying \`${file}\`. The draft checks are automatic; the review is Claude's, so check it too.
+
+## Must fix (blocks applying)
+${list(bad)}
+
+## Automatic checks
+${list(warn)}
+
+## Review
+${r ? `${r.summary}\n\n### Errors\n${errors.length ? errors.map(issue).join("\n") : "None."}\n\n### Suggestions\n${ideas.length ? ideas.map(issue).join("\n") : "None."}` : "Not run."}
+`;
+  const out = file.replace(/\.json$/, ".review.md");
+  writeFileSync(out, md);
+  console.log(`\nNotes for the reviewer: ${out}${r ? ` (${errors.length} errors, ${ideas.length} suggestions from the review, ${warn.length} automatic warnings)` : ""}`);
+}
+
+/** Phrases the learner knows before unit `id`: the course's units, then drafts before it. */
+function knownBefore(id: number) {
+  const pending = pendingDrafts(id);
+  return [...units.filter((u) => u.id < id).flatMap((u) => course.unitPhrases(u.id)), ...pending.flatMap((dr) => dr.lessons.flatMap((l) => l.phrases))].map((p) => p.es);
+}
+
 /* ---------- Drafting ---------- */
 
 /** Drafts for units after the course's last one and before `before`, in order, with no gaps. */
@@ -142,7 +271,11 @@ Write a new unit in exactly the course's format. Rules:
 - "ask" is Maya, the tutor, asking a real question the learner answers in their own words. "accept" lists the word patterns that count as a good answer: lower case, no accents, no punctuation, "_" is any single word. Be generous: list every natural way to answer. "hint" is a model answer that matches one pattern; put "…" where the learner's own detail goes.
 - The checkpoint is a short role-play that uses only this unit's phrases: 4 tasks, one turn each, in a natural order. "keys" are words (lower case, no accents) any good answer would contain; "you" is a model answer containing one key.
 - The guide explains the grammar and sounds behind the phrases in 2 or 3 short notes, 2 or 3 sound tips, and ${profile.regional}.
-${profile.extra}- Plain, warm English. Short sentences. No jargon.
+- Every checkpoint model answer ("you") replies naturally to the line just before it, and the closing line fits the last answer.
+- In "accept" and "keys", also allow short answers (just the detail, like "de _") and feminine forms.
+- Hints and model answers use only words the learner has been taught.
+- Pronunciation respellings use plain English sounds ("ray-zair-va-SYON"), never letters with accents.
+${profile.extra}- Plain, warm English. Short sentences. No jargon. The learners are in Brazil, Mexico, Indonesia and Vietnam: no British-only words (punnet, lift, queue, return ticket); use the American word or give both ("lift (elevator)").
 Follow the style of the example unit exactly${courseId === "es" ? "" : `, but write in ${profile.language}: the example is from the Spanish course, for its format and tone only`}.`;
 
 async function draft(id: number, topic: string) {
@@ -187,6 +320,8 @@ ${JSON.stringify(example)}`;
   const bad = problems(d);
   console.log(`\nWrote ${file}: ${d.lessons.length} lessons, ${d.lessons.reduce((n, l) => n + l.phrases.length, 0)} phrases.`);
   console.log(bad.length ? `\nFix before applying:\n${bad.map((b) => `  - ${b}`).join("\n")}` : "\nIt passes the draft checks.");
+  const r = noReview ? null : await review(d, id, known);
+  writeNotes(file, id, bad, warnings(d, known), r);
   console.log(`\nNext: have a ${profile.language} speaker review it, then: npm run content:draft -- --course ${courseId} --apply ${file}`);
 }
 
@@ -276,8 +411,18 @@ function spanishUnit(id: number): string | null {
   return `${d.unit.title}: ${d.unit.goal}. Lessons: ${d.lessons.map((l) => l.title).join(", ")}.`;
 }
 
+/** Checks and reviews a draft already written (for example one drafted before the review step existed). */
+async function reviewFile(path: string) {
+  if (!existsSync(path)) throw new Error(`No draft at ${path}`);
+  const { id, ...raw } = JSON.parse(readFileSync(path, "utf8"));
+  const d = Draft.parse(raw);
+  const known = knownBefore(id);
+  writeNotes(path, id, problems(d), warnings(d, known), noReview ? null : await review(d, id, known));
+}
+
 try {
   if (args[0] === "--apply") apply(args[1] ?? "");
+  else if (args[0] === "--review") await reviewFile(args[1] ?? "");
   else {
     const id = Number(args[0]);
     const mirror = courseId === "es" ? null : spanishUnit(id);
