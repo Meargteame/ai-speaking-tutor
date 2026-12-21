@@ -1,5 +1,6 @@
 import { timingSafeEqual } from "node:crypto";
 import { sendNotification, WebPushError } from "web-push";
+import { getCourse } from "@/lib/course";
 import { pool } from "@/lib/db";
 import { reminderFor, type Reminder, type ReminderRow } from "@/lib/reminderRules";
 
@@ -22,7 +23,7 @@ const AT_ONCE = 8;
 /** How long a push service holds a reminder for a device that is switched off. */
 const TTL_SECONDS = 4 * 3600;
 
-type Row = ReminderRow & { endpoint: string; keys: { p256dh: string; auth: string }; userId: string | null };
+type Row = Omit<ReminderRow, "language"> & { endpoint: string; keys: { p256dh: string; auth: string }; userId: string | null; course: string | null };
 type Vapid = { subject: string; publicKey: string; privateKey: string };
 
 function authorized(request: Request, secret: string) {
@@ -123,13 +124,14 @@ async function run(request: Request) {
     let after = "";
     for (;;) {
       const { rows } = await pool.query<Row>(
-        `select "endpoint", "keys", "userId", "hour", "timeZone", "practisedOn", "sentOn", "due", "next"
+        `select "endpoint", "keys", "userId", "hour", "timeZone", "practisedOn", "sentOn", "due", "next",
+           to_jsonb("reminder")->>'course' as "course" -- null until db/2026-12-21-reminder-course.sql runs
          from "reminder" where "endpoint" > $1 order by "endpoint" limit $2`,
         [after, PAGE],
       );
       counts.checked += rows.length;
       const ready = rows.flatMap((row) => {
-        const reminder = reminderFor(row, now);
+        const reminder = reminderFor({ ...row, language: getCourse(row.course).meta.language }, now);
         return reminder ? [{ row, reminder }] : [];
       });
       await inParallel(ready, AT_ONCE, async ({ row, reminder }) => {

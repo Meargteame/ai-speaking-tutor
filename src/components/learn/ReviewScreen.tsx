@@ -6,7 +6,8 @@ import { Buddy } from "@/components/buddy/Buddy";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { intervalLabels } from "@/lib/mock/course";
+import { intervalLabels } from "@/lib/course";
+import { useActiveCourse } from "@/lib/courseStore";
 import { dueCards, finishReview, removeCard, reviewCard, useSaved, useToday, type Card } from "@/lib/progressStore";
 import { listenMessage, scoreSpeech, useCanListen, useListen } from "@/lib/listen";
 import { usePracticeClock } from "@/lib/practiceClock";
@@ -17,6 +18,7 @@ import { AppPage, AudioButtons, Banner, CantSpeakButton, Chip, SpeakingPaused, p
 
 /** Daily spaced repetition: a correct answer pushes a phrase further out, a miss brings it back tomorrow. */
 export function ReviewScreen() {
+  const lang = useActiveCourse().meta.htmlLang;
   const saved = useSaved();
   const today = useToday();
   const due = dueCards(saved, today);
@@ -109,7 +111,7 @@ export function ReviewScreen() {
             <ul className="mt-4 grid gap-1.5 border-t border-line pt-4">
               {log.map((l, k) => (
                 <li key={k} className="flex items-center justify-between gap-3">
-                  <span lang="es">{l.es}</span>
+                  <span lang={lang}>{l.es}</span>
                   <span className={cx("text-sm", l.ok ? "text-success" : "text-warning")}>{l.next}</span>
                 </li>
               ))}
@@ -125,6 +127,7 @@ export function ReviewScreen() {
 const FROM: Record<string, string> = { fix: "From free talk", star: "Starred translation", sound: "Sound clinic", story: "From a story", manual: "You added this" };
 
 function ReviewCard({ p, show, onShow, onRate, onRemove }: { p: Card; show: boolean; onShow: () => void; onRate: (ok: boolean) => void; onRemove: () => void }) {
+  const lang = useActiveCourse().meta.htmlLang;
   const canListen = useCanListen();
   const { listen, stop, listening, checking } = useListen();
   const { paused } = useSpeakingPause();
@@ -153,9 +156,9 @@ function ReviewCard({ p, show, onShow, onRate, onRemove }: { p: Card; show: bool
       <div className="mt-6 min-h-24" aria-live="polite">
         {show && (
           <>
-            <p lang="es" className="font-display text-3xl text-accent-ink">{p.es}</p>
+            <p lang={lang} className="font-display text-3xl text-accent-ink">{p.es}</p>
             <div className="mt-3 flex justify-center"><AudioButtons text={p.es} /></div>
-            {heard && <p className={cx("mt-3", heard.score >= 80 ? "text-success" : "text-warning")}>{heard.score >= 80 ? "You said it!" : "Not quite."} I heard <span lang="es">“{heard.text}”</span></p>}
+            {heard && <p className={cx("mt-3", heard.score >= 80 ? "text-success" : "text-warning")}>{heard.score >= 80 ? "You said it!" : "Not quite."} I heard <span lang={lang}>“{heard.text}”</span></p>}
           </>
         )}
         {problem && <p className="text-warning">{problem}</p>}

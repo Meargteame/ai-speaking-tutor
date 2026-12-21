@@ -44,12 +44,40 @@ export function AdminNav({ email, alerts = 0 }: { email: string; alerts?: number
 }
 
 /** 7 / 30 / 90 days, kept in the URL so every page and link shares it. */
-export function RangePicker({ value }: { value: number }) {
+/** The page's URL with one search parameter changed, keeping the others (range, course, filters). */
+function useHrefWith() {
   const path = usePathname();
+  const params = useSearchParams();
+  return (key: string, value: string) => {
+    const q = new URLSearchParams(params.toString());
+    q.set(key, value);
+    q.delete("page");
+    return `${path}?${q}`;
+  };
+}
+
+/** Which course the page's numbers are for. Shown only when learners can choose between courses. */
+export function CoursePicker({ value, courses }: { value: string; courses: { id: string; language: string }[] }) {
+  const hrefWith = useHrefWith();
+  if (courses.length < 2) return null;
+  return (
+    <div role="group" aria-label="Course" className="inline-flex rounded-xl border-2 border-line bg-surface p-1">
+      {courses.map((c) => (
+        <Link key={c.id} href={hrefWith("course", c.id)} aria-current={c.id === value ? "true" : undefined}
+          className={cx("rounded-lg px-3 py-1.5 text-sm font-bold", c.id === value ? "bg-primary text-on-primary" : "text-ink-muted hover:text-ink")}>
+          {c.language}
+        </Link>
+      ))}
+    </div>
+  );
+}
+
+export function RangePicker({ value }: { value: number }) {
+  const hrefWith = useHrefWith();
   return (
     <div role="group" aria-label="Time range" className="inline-flex rounded-xl border-2 border-line bg-surface p-1">
       {[7, 30, 90].map((d) => (
-        <Link key={d} href={`${path}?range=${d}`} aria-current={d === value ? "true" : undefined}
+        <Link key={d} href={hrefWith("range", String(d))} aria-current={d === value ? "true" : undefined}
           className={cx("rounded-lg px-3 py-1.5 text-sm font-bold", d === value ? "bg-primary text-on-primary" : "text-ink-muted hover:text-ink")}>
           {d} days
         </Link>

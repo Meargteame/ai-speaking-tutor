@@ -1,6 +1,5 @@
-import type { Ex, Pair, Phrase } from "@/lib/mock/course";
-import { phraseNotes } from "@/lib/mock/guidebook";
-import { norm } from "@/lib/speak";
+import type { Ex, Pair, Phrase } from "@/lib/course";
+import { norm } from "@/lib/textNorm";
 
 /*
  * "Explain my answer", built in: no AI. Every wrong option in a practice
@@ -37,7 +36,7 @@ const missingFrom = (target: string, given: string) => {
  * learner has met, this lesson's first; `tried` every pair they tried in a
  * match.
  */
-export function explain(ex: Ex, given: string | undefined, phrases: Phrase[], tried: Pair[] = []): Explanation {
+export function explain(ex: Ex, given: string | undefined, phrases: Phrase[], tried: Pair[] = [], phraseNotes: Record<string, string> = {}): Explanation {
   const byEn = (en: string) => phrases.find((x) => x.en === en);
   const byEs = (es: string) => phrases.find((x) => norm(x.es) === norm(es));
   let answer: string[] = [];

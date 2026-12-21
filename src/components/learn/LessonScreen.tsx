@@ -7,8 +7,9 @@ import { Cast, usePreloadCast, type CastMood } from "@/components/buddy/Cast";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import type { Ex, Pair } from "@/lib/mock/course";
-import { lessonContent, lessonPractice, secondTry, shaky, speakerOf, type Ask, type LessonContent } from "@/lib/mock/lessons";
+import type { Ex, Pair } from "@/lib/course";
+import { secondTry, shaky, speakerOf, type Ask, type LessonContent } from "@/lib/course";
+import { useActiveCourse } from "@/lib/courseStore";
 import { speak, speakAs } from "@/lib/speak";
 import { GUEST_LESSON_LIMIT, completeLesson, recordSpeaking, useCourse, wholeMinutes } from "@/lib/progressStore";
 import { usePracticeClock } from "@/lib/practiceClock";
@@ -22,7 +23,6 @@ import { sfx } from "@/lib/sfx";
 import { Confetti } from "@/components/ui/Confetti";
 import { pageClass } from "@/components/layout/AppNav";
 import { explain } from "@/lib/explain";
-import { phraseNotes } from "@/lib/mock/guidebook";
 import { Build, CheckCtx, Choose, Gap, Listen, Match, Pick, type CheckReg } from "./exercises";
 import { ReminderOffer, SignUpWall } from "./gates";
 import { useReminder } from "@/lib/reminders";
@@ -37,14 +37,15 @@ const sum = (list: number[]) => list.reduce((a, b) => a + b, 0);
 /** One lesson of the current unit: warm-up, practise, speak, wrap-up. You speak in every lesson. */
 export function LessonScreen() {
   usePreloadCast();
-  const { current, lessonsFinished } = useCourse();
+  const { current, guestLessons } = useCourse();
+  const course = useActiveCourse();
   const { signedIn, pending } = useAccount();
   const liveIdx = Math.min(current?.lessonsDone ?? 0, (current?.lessons.length ?? 1) - 1);
   const [locked, setLocked] = useState<{ unit: number; idx: number } | null>(null);
   const unitId = locked?.unit ?? current?.id ?? 1;
   const idx = locked?.idx ?? liveIdx;
   const title = current?.lessons[idx] ?? "Lesson";
-  const c = lessonContent(unitId, idx);
+  const c = course.lessonContent(unitId, idx);
   const hasWarm = c.warmUp.length > 0;
   const [stepRaw, setStep] = useState(0);
   const step = stepRaw === 0 && !hasWarm ? 1 : stepRaw; // the very first lesson has nothing to warm up
@@ -65,7 +66,7 @@ export function LessonScreen() {
   const progress = (sum(share.slice(0, step)) + sub * (share[step] ?? 0)) / sum(share);
 
   // Guests get a few lessons; after that we ask them to make an account.
-  const gated = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT && step < 3;
+  const gated = !pending && !signedIn && guestLessons >= GUEST_LESSON_LIMIT && step < 3;
   const allDone = !current;
   const clock = usePracticeClock(!allDone && !pending && !gated && step < 3);
 
@@ -96,7 +97,7 @@ export function LessonScreen() {
       ) : (
         <>
           {step === 0 && <WarmUp c={c} onProgress={setSub} onDone={next} />}
-          {step === 1 && <Practise c={c} unitId={unitId} idx={idx} onProgress={(n) => { lock(); setSub(n); }} onMissed={setMissed} onDone={next} />}
+          {step === 1 && <Practise key={course.meta.id} c={c} unitId={unitId} idx={idx} onProgress={(n) => { lock(); setSub(n); }} onMissed={setMissed} onDone={next} />}
           {step === 2 && <Speak c={c} onProgress={setSub} onDone={next} />}
         </>
       )}
@@ -105,6 +106,7 @@ export function LessonScreen() {
 }
 
 function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: number) => void; onDone: () => void }) {
+  const lang = useActiveCourse().meta.htmlLang;
   const [i, setI] = useState(0);
   const [show, setShow] = useState(false);
   const warmUp = c.warmUp;
@@ -118,7 +120,7 @@ function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: n
       <Coach say="Quick memory check! Do you remember this?" kind="maya" mood="think" />
       <h1 className="mt-6 font-display text-3xl">Say it out loud if you can</h1>
       <div className="mt-10 text-center">
-        <p lang="es" className="font-display text-4xl text-accent-ink">{p.es}</p>
+        <p lang={lang} className="font-display text-4xl text-accent-ink">{p.es}</p>
         <div className="mt-4 flex justify-center"><AudioButtons text={p.es} /></div>
         <p className="mt-6 min-h-8 text-2xl" aria-live="polite">{show ? p.en : ""}</p>
       </div>
@@ -138,7 +140,8 @@ const sentenceOf = (ex: Ex) => (ex.t === "build" ? ex.es : ex.t === "gap" ? ex.b
  * exercise is solved, not when it's seen.
  */
 function Practise({ c, unitId, idx, onProgress, onMissed, onDone }: { c: LessonContent; unitId: number; idx: number; onProgress: (n: number) => void; onMissed: (es: string[]) => void; onDone: () => void }) {
-  const [queue, setQueue] = useState<Item[]>(() => lessonPractice(unitId, idx).map((ex, n) => ({ ex, who: speakerOf(n) }))); // only grows, so the index is an exercise's id
+  const course = useActiveCourse();
+  const [queue, setQueue] = useState<Item[]>(() => course.lessonPractice(unitId, idx).map((ex, n) => ({ ex, who: speakerOf(n) }))); // only grows, so the index is an exercise's id
   const [total] = useState(queue.length);
   const [i, setI] = useState(0);
   const [res, setRes] = useState<null | boolean>(null);
@@ -151,7 +154,7 @@ function Practise({ c, unitId, idx, onProgress, onMissed, onDone }: { c: LessonC
   const voice = useRef<ReturnType<typeof setTimeout>>(undefined);
   useEffect(() => () => clearTimeout(voice.current), []);
   const cur = queue[i];
-  const why = res === false ? explain(cur.ex, given, c.known, tried) : null;
+  const why = res === false ? explain(cur.ex, given, c.known, tried, course.phraseNotes) : null;
 
   const solve = () => { setSolved(solved + 1); onProgress((solved + 1) / total); };
   const submit = (ok: boolean, answer?: string, slips: string[] = [], skipped = false) => {
@@ -199,7 +202,7 @@ function Practise({ c, unitId, idx, onProgress, onMissed, onDone }: { c: LessonC
   // A right answer adds what the exercise itself didn't show: the meaning of a phrase they only heard, the note on a new one.
   const [about] = cur.ex.ref;
   const means = cur.ex.t === "listen" || (cur.ex.t === "build" && cur.ex.heard) ? c.known.find((p) => p.es === about)?.en : undefined;
-  const note = cur.ex.fresh ? phraseNotes[about] : undefined;
+  const note = cur.ex.fresh ? course.phraseNotes[about] : undefined;
   const mood: CastMood = res === null ? "talk" : res ? "happy" : "sad";
   const props = { ex: cur.ex as never, done: res !== null, who: cur.who, mood, onSubmit: submit };
   const tone: Tone = res === null ? "idle" : res ? "right" : "wrong";
@@ -282,6 +285,7 @@ function Mic({ ref, label, listening, checking, disabled, onStart, onStop }: { r
 
 /** Repeat after the tutor: we listen, and check which words were heard. */
 function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgress: (n: number) => void; onNext: () => void; onDone: () => void }) {
+  const lang = useActiveCourse().meta.htmlLang;
   const canListen = useCanListen();
   const { listen, stop, listening, checking } = useListen();
   const { paused: pausedByUser } = useSpeakingPause();
@@ -333,7 +337,7 @@ function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgres
       detail={scored && (
         <>
           <p>{scored.label.tip}</p>
-          <p className="mt-1 text-sm">I heard: <span lang="es">“{scored.result.heard}”</span></p>
+          <p className="mt-1 text-sm">I heard: <span lang={lang}>“{scored.result.heard}”</span></p>
         </>
       )}
       left={!canGo && <Button variant="ghost" size="lg" disabled={listening || checking || selfRecording} onClick={() => { pauseSpeaking(); onDone(); }}>I can’t speak right now</Button>}
@@ -342,7 +346,7 @@ function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgres
       <Coach say={paused ? "Just listen this time. We’ll speak later!" : !result ? "Your turn! Say it out loud." : finished ? "Nice work!" : "Have another go."} kind="pip" mood={!result ? "listen" : finished ? "happy" : "sad"} tone="var(--tint-green)" />
       <h1 className="sr-only">Now say it</h1>
       <div className="mt-4 text-center">
-        <p lang="es" className="font-display text-4xl text-accent-ink">
+        <p lang={lang} className="font-display text-4xl text-accent-ink">
           {result ? result.words.map((w, i) => <span key={i} className={cx(!w.heard && "rounded bg-warning-soft px-1 text-warning underline decoration-wavy")}>{w.word}{i < result.words.length - 1 ? " " : ""}</span>) : phrase}
         </p>
         <p className="mt-1 text-ink-muted">{c.speak.en}</p>
@@ -369,6 +373,8 @@ function Repeat({ c, onProgress, onNext, onDone }: { c: LessonContent; onProgres
  * any country). Without a microphone, the learner types the answer instead.
  */
 function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number) => void; onDone: () => void }) {
+  const { meta } = useActiveCourse();
+  const lang = meta.htmlLang;
   const canListen = useCanListen();
   const { listen, stop, listening, checking } = useListen();
   const { paused } = useSpeakingPause();
@@ -425,10 +431,10 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
       title={ok ? "Great answer!" : "Not quite yet"}
       detail={shown && (
         <>
-          {ok ? <p><span lang="es">Maya: “{ask.reply}”</span> ({ask.replyEn})</p> : <p>{verdict?.by === "ai" && verdict.feedback ? verdict.feedback : ask.tip}</p>}
+          {ok ? <p><span lang={lang}>Maya: “{ask.reply}”</span> ({ask.replyEn})</p> : <p>{verdict?.by === "ai" && verdict.feedback ? verdict.feedback : ask.tip}</p>}
           {ok && verdict?.by === "ai" && verdict.feedback && <p className="mt-1">{verdict.feedback}</p>}
-          {verdict?.correction && <p className="mt-1">Try: <strong lang="es">“{verdict.correction.tryInstead}”</strong>{verdict.correction.why ? ` · ${verdict.correction.why}` : ""}</p>}
-          <p className="mt-1 text-sm">{shown.wrote ? "You wrote" : "I heard"}: <span lang="es">“{shown.text}”</span></p>
+          {verdict?.correction && <p className="mt-1">Try: <strong lang={lang}>“{verdict.correction.tryInstead}”</strong>{verdict.correction.why ? ` · ${verdict.correction.why}` : ""}</p>}
+          <p className="mt-1 text-sm">{shown.wrote ? "You wrote" : "I heard"}: <span lang={lang}>“{shown.text}”</span></p>
         </>
       )}
       left={!finished && !paused && (
@@ -445,12 +451,12 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
       <h1 className="sr-only">Now answer Maya</h1>
       <div className="mt-4 text-center">
         {!hint && <p className="text-ink-muted">Answer with your own details. Any name, place or choice counts.</p>}
-        <p lang="es" className="mt-1 font-display text-4xl text-balance text-accent-ink">{ask.q}</p>
+        <p lang={lang} className="mt-1 font-display text-4xl text-balance text-accent-ink">{ask.q}</p>
         <p className="mt-1 text-ink-muted">{ask.en}</p>
         <div className="mt-4 flex justify-center"><AudioButtons text={ask.q} /></div>
         {hint && !ok && (
           <p className="mt-4 rounded-2xl bg-primary-soft px-4 py-2.5">
-            Try saying <strong lang="es" className="text-accent-ink">“{example}”</strong>{example.includes("…") ? " with your own details" : ""}
+            Try saying <strong lang={lang} className="text-accent-ink">“{example}”</strong>{example.includes("…") ? " with your own details" : ""}
           </p>
         )}
         {paused ? (
@@ -464,7 +470,7 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
           <>
           {!online && <p className="mt-6 text-ink-muted">You’re offline, so type your answer this time.</p>}
           <form className={cx("flex gap-2", online ? "mt-6" : "mt-3")} onSubmit={(e) => { e.preventDefault(); if (typed.trim() && !judging) void check([typed.trim()], true); }}>
-            <input lang="es" value={typed} onChange={(e) => setTyped(e.target.value)} aria-label="Your answer in Spanish" placeholder="Type your answer in Spanish" autoComplete="off" className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
+            <input lang={lang} value={typed} onChange={(e) => setTyped(e.target.value)} aria-label={`Your answer in ${meta.language}`} placeholder={`Type your answer in ${meta.language}`} autoComplete="off" className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
             <Button type="submit" size="xl" disabled={!typed.trim()}>Send</Button>
           </form>
           </>
@@ -478,7 +484,7 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
 }
 
 function WrapUp({ c, missed, unitId, idx, title, nextTitle, takeMinutes }: { c: LessonContent; missed: string[]; unitId: number; idx: number; title: string; nextTitle?: string; takeMinutes: () => number }) {
-  const { lessonsFinished } = useCourse();
+  const { guestLessons } = useCourse();
   const { signedIn } = useAccount();
   const reminder = useReminder();
   // Chosen once, so the box doesn’t vanish after a tap.
@@ -493,7 +499,7 @@ function WrapUp({ c, missed, unitId, idx, title, nextTitle, takeMinutes }: { c: 
     completeLesson(unitId, idx, c.phrases, missed, m);
     sfx.win();
   }, [unitId, idx, c.phrases, missed, takeMinutes]);
-  const guestDone = !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT;
+  const guestDone = !signedIn && guestLessons >= GUEST_LESSON_LIMIT;
   return (
     <div className="flex h-dvh flex-col overflow-hidden bg-bg">
       <Confetti />

@@ -1,0 +1,504 @@
+{
+  "id": 1,
+  "topic": "Hello and introductions: Greet someone, say your name and where you are from. Lessons: Hello and goodbye, Your name, Where you are from, How are you?.\nThe same situation as the Spanish course's Unit 1, made natural for the French of France.",
+  "unit": {
+    "title": "Hello and introductions",
+    "goal": "Greet someone, say your name and where you are from",
+    "example": "Bonjour! Je m'appelle Paul. Je viens de Londres.",
+    "canDo": "I can greet someone and introduce myself",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Hello and goodbye",
+      "phrases": [
+        {
+          "es": "Bonjour",
+          "en": "Hello"
+        },
+        {
+          "es": "Salut",
+          "en": "Hi"
+        },
+        {
+          "es": "Bonsoir",
+          "en": "Good evening"
+        },
+        {
+          "es": "Au revoir",
+          "en": "Goodbye"
+        },
+        {
+          "es": "À bientôt",
+          "en": "See you soon"
+        },
+        {
+          "es": "Bonne journée",
+          "en": "Have a good day"
+        }
+      ],
+      "speak": {
+        "es": "Au revoir, à bientôt!",
+        "en": "Goodbye, see you soon!"
+      },
+      "tip": "Say “au revoir” as oh-ruh-VWAR, with a soft r from the back of the throat. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour!",
+        "en": "Hello!",
+        "accept": [
+          "bonjour",
+          "salut",
+          "bonsoir"
+        ],
+        "hint": "Bonjour!",
+        "tip": "Greet Maya back: “Bonjour” or “Salut”.",
+        "reply": "Bonjour! Bienvenue!",
+        "replyEn": "Hello! Welcome!"
+      }
+    },
+    {
+      "title": "Your name",
+      "phrases": [
+        {
+          "es": "Comment tu t'appelles?",
+          "en": "What's your name?"
+        },
+        {
+          "es": "Comment vous appelez-vous?",
+          "en": "What is your name? (polite)"
+        },
+        {
+          "es": "Je m'appelle Paul",
+          "en": "My name is Paul"
+        },
+        {
+          "es": "Moi, c'est Léa",
+          "en": "I'm Léa"
+        },
+        {
+          "es": "Enchanté",
+          "en": "Nice to meet you (a woman writes Enchantée)"
+        },
+        {
+          "es": "Et toi?",
+          "en": "And you?"
+        }
+      ],
+      "speak": {
+        "es": "Je m'appelle Paul",
+        "en": "My name is Paul"
+      },
+      "tip": "In “m'appelle” the last e is silent: ma-PELL. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Comment tu t'appelles?",
+        "en": "What's your name?",
+        "accept": [
+          "je m appelle _",
+          "m appelle _",
+          "moi c est _",
+          "c est _",
+          "je suis _"
+        ],
+        "hint": "Je m'appelle …",
+        "tip": "Say your name: “Je m'appelle…” or “Moi, c'est…”.",
+        "reply": "Enchantée! Moi, c'est Maya.",
+        "replyEn": "Nice to meet you! I'm Maya."
+      }
+    },
+    {
+      "title": "Where you are from",
+      "phrases": [
+        {
+          "es": "Tu viens d'où?",
+          "en": "Where are you from?"
+        },
+        {
+          "es": "Vous venez d'où?",
+          "en": "Where are you from? (polite)"
+        },
+        {
+          "es": "Je viens de Londres",
+          "en": "I'm from London"
+        },
+        {
+          "es": "Je suis de New York",
+          "en": "I'm from New York"
+        },
+        {
+          "es": "Je suis anglais",
+          "en": "I am English (anglaise for a woman)"
+        },
+        {
+          "es": "J'habite à Paris",
+          "en": "I live in Paris"
+        }
+      ],
+      "speak": {
+        "es": "Je viens de Londres",
+        "en": "I'm from London"
+      },
+      "tip": "In “viens” the “en” goes through your nose, with no real n sound: vyeh(n), never vee-ENS. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu viens d'où?",
+        "en": "Where are you from?",
+        "accept": [
+          "je viens de _",
+          "je viens des _",
+          "je viens du _",
+          "viens de _",
+          "je suis de _",
+          "je suis _",
+          "de _",
+          "j habite a _"
+        ],
+        "hint": "Je viens de …",
+        "tip": "Say your city or country: “Je viens de…” or “Je suis de…”.",
+        "reply": "Super! Moi, je viens de Paris.",
+        "replyEn": "Great! I'm from Paris."
+      }
+    },
+    {
+      "title": "How are you?",
+      "phrases": [
+        {
+          "es": "Ça va?",
+          "en": "How are you?"
+        },
+        {
+          "es": "Ça va bien, merci",
+          "en": "I'm fine, thanks"
+        },
+        {
+          "es": "Comment allez-vous?",
+          "en": "How are you? (polite)"
+        },
+        {
+          "es": "Très bien, merci",
+          "en": "Very well, thank you"
+        },
+        {
+          "es": "Pas mal",
+          "en": "Not bad"
+        },
+        {
+          "es": "Et vous?",
+          "en": "And you? (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Ça va bien, merci",
+        "en": "I'm fine, thanks"
+      },
+      "tip": "The ç is an s sound: sa va. In “merci”, say mair-SEE with a soft throat r. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Salut! Ça va?",
+        "en": "Hi! How are you?",
+        "accept": [
+          "ca va",
+          "bien",
+          "tres bien",
+          "pas mal",
+          "oui"
+        ],
+        "hint": "Ça va bien, merci. Et toi?",
+        "tip": "Say how you are: “Ça va bien”, “Très bien” or “Pas mal”.",
+        "reply": "Très bien, merci!",
+        "replyEn": "Very well, thanks!"
+      }
+    },
+    {
+      "title": "Introductions review",
+      "phrases": [
+        {
+          "es": "Bonjour",
+          "en": "Hello"
+        },
+        {
+          "es": "Je m'appelle Paul",
+          "en": "My name is Paul"
+        },
+        {
+          "es": "Enchanté",
+          "en": "Nice to meet you (a woman writes Enchantée)"
+        },
+        {
+          "es": "Tu viens d'où?",
+          "en": "Where are you from?"
+        },
+        {
+          "es": "Je viens de Londres",
+          "en": "I'm from London"
+        },
+        {
+          "es": "Au revoir",
+          "en": "Goodbye"
+        }
+      ],
+      "speak": {
+        "es": "Je m'appelle Paul et je viens de Londres",
+        "en": "My name is Paul and I'm from London"
+      },
+      "tip": "In “Paul” you say the l. In “Londres” the final s is silent: LON-druh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Comment tu t'appelles, et tu viens d'où?",
+        "en": "Hello! What's your name, and where are you from?",
+        "accept": [
+          "je m appelle _",
+          "moi c est _",
+          "je viens de _",
+          "je suis de _"
+        ],
+        "hint": "Je m'appelle … et je viens de …",
+        "tip": "Say your name and where you are from.",
+        "reply": "Enchantée! Bienvenue!",
+        "replyEn": "Nice to meet you! Welcome!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Comment tu t'appelles?",
+      "Comment vous appelez-vous?"
+    ],
+    [
+      "Tu viens d'où?",
+      "Vous venez d'où?"
+    ],
+    [
+      "Ça va?",
+      "Comment allez-vous?"
+    ],
+    [
+      "Et toi?",
+      "Et vous?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Bonjour",
+      "words": [
+        "Salut"
+      ]
+    },
+    {
+      "phrase": "Au revoir",
+      "words": [
+        "Salut"
+      ]
+    },
+    {
+      "phrase": "Enchanté",
+      "words": [
+        "Enchantée"
+      ]
+    },
+    {
+      "phrase": "Je suis anglais",
+      "words": [
+        "anglaise"
+      ]
+    },
+    {
+      "phrase": "Je viens de Londres",
+      "words": [
+        "suis"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Meeting someone new",
+    "who": "a traveller at your hostel",
+    "kind": "pip",
+    "prop": "suitcase",
+    "scene": "You have just arrived at a hostel in Paris. Another traveller says hello. Greet her, say your name and where you are from, then say goodbye.",
+    "headline": "You can greet someone and introduce yourself",
+    "tasks": [
+      {
+        "id": "greet",
+        "label": "Say hello",
+        "doneWhen": "You greeted her or said how you are"
+      },
+      {
+        "id": "name",
+        "label": "Say your name",
+        "doneWhen": "You told her your name"
+      },
+      {
+        "id": "from",
+        "label": "Say where you are from",
+        "doneWhen": "You named your city or country"
+      },
+      {
+        "id": "bye",
+        "label": "Say goodbye",
+        "doneWhen": "You said goodbye in French"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bonjour! Ça va?",
+        "en": "Hello! How are you?",
+        "you": "Bonjour! Ça va bien, merci.",
+        "keys": [
+          "bonjour",
+          "salut",
+          "bonsoir",
+          "ca va",
+          "bien",
+          "pas mal"
+        ],
+        "hint": "Bonjour! Ça va bien, merci.",
+        "note": "“Ça va?” asks how you are. Answer “Ça va bien”, “Très bien” or “Pas mal”.",
+        "completes": "greet"
+      },
+      {
+        "waiter": "Très bien, merci! Moi, c'est Léa. Comment tu t'appelles?",
+        "en": "Very well, thanks! I'm Léa. What's your name?",
+        "you": "Je m'appelle Paul.",
+        "keys": [
+          "appelle",
+          "moi",
+          "suis"
+        ],
+        "hint": "Je m'appelle …",
+        "note": "“Moi, c'est…” works too, and sounds friendly.",
+        "completes": "name"
+      },
+      {
+        "waiter": "Enchantée! Tu viens d'où?",
+        "en": "Nice to meet you! Where are you from?",
+        "you": "Je viens de Londres.",
+        "keys": [
+          "viens",
+          "suis",
+          "habite"
+        ],
+        "hint": "Je viens de …",
+        "note": "A woman says “Je suis anglaise”, a man “Je suis anglais”.",
+        "completes": "from"
+      },
+      {
+        "waiter": "Super! Bonne journée!",
+        "en": "Great! Have a good day!",
+        "you": "Au revoir, à bientôt!",
+        "keys": [
+          "revoir",
+          "bientot",
+          "salut",
+          "journee"
+        ],
+        "hint": "Au revoir, à bientôt!",
+        "note": "Between friends, “Salut” means both hi and bye.",
+        "completes": "bye"
+      }
+    ],
+    "closing": {
+      "waiter": "Salut! À bientôt!",
+      "en": "Bye! See you soon!"
+    },
+    "words": [
+      "enchantée",
+      "viens",
+      "bientôt"
+    ]
+  },
+  "guide": {
+    "intro": "Greeting people, saying your name and where you are from, and asking how someone is.",
+    "notes": [
+      {
+        "title": "Tu or vous?",
+        "text": "French has two words for “you”. Use tu with friends, family, children and people your age in relaxed places. Use vous with strangers, older people, shop staff and anyone you want to be polite with. Many questions come in two forms, one for each. If you are not sure, start with vous. The other person may then suggest tu.",
+        "examples": [
+          {
+            "es": "Comment tu t'appelles?",
+            "en": "What's your name? (to a friend)"
+          },
+          {
+            "es": "Comment vous appelez-vous?",
+            "en": "What is your name? (polite)"
+          },
+          {
+            "es": "Et toi? / Et vous?",
+            "en": "And you? (friend / polite)"
+          }
+        ]
+      },
+      {
+        "title": "Saying who you are",
+        "text": "“Je m'appelle Paul” means “I call myself Paul”. It is the usual way to give your name. “Moi, c'est Léa” is shorter and friendlier. For where you are from, say “Je viens de…” (I come from…) or “Je suis de…” (I am from…). Before a vowel, de becomes d': “Tu viens d'où?”. “J'habite à Paris” tells people where you live now.",
+        "examples": [
+          {
+            "es": "Je m'appelle Paul",
+            "en": "My name is Paul"
+          },
+          {
+            "es": "Je viens de Londres",
+            "en": "I'm from London"
+          },
+          {
+            "es": "J'habite à Paris",
+            "en": "I live in Paris"
+          }
+        ]
+      },
+      {
+        "title": "Enchanté or enchantée?",
+        "text": "Some describing words change for a woman. In writing you usually add an -e. “Enchanté” and “enchantée” sound exactly the same. “Anglais” and “anglaise” do not. In anglaise, you hear the s, like a z: an-GLEZ.",
+        "examples": [
+          {
+            "es": "Enchanté / Enchantée",
+            "en": "Nice to meet you (man / woman)"
+          },
+          {
+            "es": "Je suis anglais",
+            "en": "I am English (man)"
+          },
+          {
+            "es": "Je suis anglaise",
+            "en": "I am English (woman)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Bonjour",
+        "tip": "“on” goes through your nose, with no real n: bon-ZHOOR. The j is soft, like the s in “measure”."
+      },
+      {
+        "word": "Au revoir",
+        "tip": "The r is made at the back of the throat, a little like gargling softly: oh-ruh-VWAR."
+      },
+      {
+        "word": "Salut",
+        "tip": "The final t is silent. For the u, round your lips as for “oo”, then say “ee”: sa-LU."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Hi",
+        "spain": "Salut",
+        "latam": "Salut / Allô",
+        "note": "In Québec, “allô” is a friendly hello, not just for the phone."
+      },
+      {
+        "en": "Goodbye",
+        "spain": "Au revoir / Salut",
+        "latam": "Bonjour / Bye",
+        "note": "In Québec, “bonjour” can also mean goodbye when you leave a shop."
+      },
+      {
+        "en": "Tu or vous",
+        "spain": "Vous with strangers and older people",
+        "latam": "Tu is used much sooner and more widely",
+        "note": "In France, vous is safer at first. In Québec, people often say tu right away."
+      },
+      {
+        "en": "Greeting a friend",
+        "spain": "La bise: a light kiss on each cheek",
+        "latam": "La bise too: usually two kisses",
+        "note": "Belgium: often one kiss. Switzerland: often three. The number of kisses changes from region to region, even within France. A handshake is fine with people you don't know."
+      }
+    ]
+  }
+}

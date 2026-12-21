@@ -19,6 +19,7 @@ export const SETTINGS = {
   geminiPriceIn: { kind: "money", env: "GEMINI_PRICE_IN", def: null, min: 0, max: 1000 },
   geminiPriceOut: { kind: "money", env: "GEMINI_PRICE_OUT", def: null, min: 0, max: 1000 },
   dailyBudgetUsd: { kind: "money", env: "AI_DAILY_BUDGET_USD", def: 5, min: 0.01, max: 1_000_000 },
+  budgetStopPercent: { kind: "int", env: "AI_BUDGET_STOP_PERCENT", def: 200, min: 100, max: 10_000 },
   freeTalkOpen: { kind: "onoff", env: "FREE_TALK_OPEN", def: false },
   extraAdmins: { kind: "emails", env: null, def: [] },
 } as const satisfies Record<string, Def>;
@@ -28,12 +29,12 @@ export type SettingKey = keyof typeof SETTINGS;
 export const SETTING_LABELS: Record<SettingKey, string> = {
   aiLimitGuest: "Guest limit", aiLimitFree: "Free account limit", aiLimitPremium: "Premium limit",
   aiProvider: "AI provider", geminiPriceIn: "Gemini input price", geminiPriceOut: "Gemini output price",
-  dailyBudgetUsd: "Daily AI budget", freeTalkOpen: "Free talk for everyone", extraAdmins: "Admins",
+  dailyBudgetUsd: "Daily AI budget", budgetStopPercent: "Stop AI at", freeTalkOpen: "Free talk for everyone", extraAdmins: "Admins",
 };
 export type Values = {
   aiLimitGuest: number; aiLimitFree: number; aiLimitPremium: number;
   aiProvider: "auto" | "claude" | "gemini";
-  geminiPriceIn: number | null; geminiPriceOut: number | null; dailyBudgetUsd: number;
+  geminiPriceIn: number | null; geminiPriceOut: number | null; dailyBudgetUsd: number; budgetStopPercent: number;
   freeTalkOpen: boolean; extraAdmins: string[];
 };
 export type Source = "console" | "env" | "default";

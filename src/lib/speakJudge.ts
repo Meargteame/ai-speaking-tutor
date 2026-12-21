@@ -1,3 +1,4 @@
+import { activeCourseId } from "@/lib/courseStore";
 import { fallbackVerdict, instantVerdict, type SpeakTask, type SpeakVerdict } from "@/lib/engine/speakCheck";
 
 /**
@@ -13,7 +14,7 @@ export async function judgeSpeech(task: SpeakTask): Promise<SpeakVerdict> {
     const res = await fetch("/api/speak-check", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(task),
+      body: JSON.stringify({ ...task, course: activeCourseId() }),
       signal: AbortSignal.timeout(8000),
     });
     const v = (await res.json()) as Partial<SpeakVerdict>;

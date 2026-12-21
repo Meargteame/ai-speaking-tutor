@@ -14,6 +14,7 @@ import { pool } from "@/lib/db";
 import { buildLearnerModel } from "@/lib/engine/learner";
 import { suggestCards } from "@/lib/engine/review";
 import { planDay } from "@/lib/engine/plan";
+import { getCourse } from "@/lib/course";
 
 const BASE = process.env.E2E_BASE ?? "http://localhost:3001";
 const stamp = Date.now();
@@ -131,10 +132,10 @@ test("engine: learner model, review suggestions and daily plan from the stored d
   const today = new Date().toISOString().slice(0, 10);
   const saved = (await json(await call("/api/progress"))).data;
   const items = (await json(await call("/api/learner"))).items;
-  const model = buildLearnerModel({ saved, talk: items.talk.data, checkpoints: items.checkpoints.data }, today);
+  const model = buildLearnerModel({ course: getCourse("es"), saved, talk: items.talk.data, checkpoints: items.checkpoints.data }, today);
   assert.equal(Object.keys(model.skills).length, 6, "all six skills built");
   assert.ok(model.skills.conversation && model.skills.speaking, "conversation and speaking scored from synced data");
-  const cards = suggestCards({ cards: {}, seen: [], talk: items.talk.data });
+  const cards = suggestCards({ course: getCourse("es"), cards: {}, seen: [], talk: items.talk.data });
   assert.ok(cards.some((c) => c.source === "fix" && /estoy bien/i.test(c.es)), `the talk fix becomes a review card (${JSON.stringify(cards)})`);
   const plan = planDay({ dailyGoal: 10, dueReview: cards.length, reviewedToday: false, lesson: { unit: 1, title: "Next lesson" }, checkpoint: null, checkpointToday: true, focus: model.nextFocus, weakSound: null, story: null, premium: false, done: { sound: false, story: false, talk: false } });
   assert.ok(plan.length >= 1 && plan.length <= 4, `plan has 1–4 items (${plan.map((p) => p.kind)})`);

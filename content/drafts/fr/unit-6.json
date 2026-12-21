@@ -1,0 +1,483 @@
+{
+  "id": 6,
+  "topic": "Checking into a hotel: Check in, choose a room, ask about the hotel, report a problem. Lessons: At reception, Choosing a room, Key, wifi and lift, A problem in the room, Hotel review.\nThe same situation as the Spanish course's Unit 6, made natural for the French of France.",
+  "unit": {
+    "title": "Checking into a hotel",
+    "goal": "Check in, choose a room, ask about the hotel, report a problem",
+    "example": "J'ai une réservation. Où est l'ascenseur?",
+    "canDo": "I can check into a hotel and ask for help",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "At reception",
+      "phrases": [
+        {
+          "es": "J'ai une réservation",
+          "en": "I have a booking"
+        },
+        {
+          "es": "Au nom de Smith",
+          "en": "In the name of Smith"
+        },
+        {
+          "es": "Pour une nuit",
+          "en": "For one night"
+        },
+        {
+          "es": "Pour deux nuits",
+          "en": "For two nights"
+        },
+        {
+          "es": "Voici mon passeport",
+          "en": "Here is my passport"
+        },
+        {
+          "es": "Vous avez une chambre?",
+          "en": "Do you have a room?"
+        }
+      ],
+      "speak": {
+        "es": "J'ai une réservation",
+        "en": "I have a booking"
+      },
+      "tip": "In “réservation”, the s between two vowels sounds like z, and the end is a soft nasal “syon” with no real n: ré-zer-va-SYON. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonsoir! Bienvenue à l'hôtel. Vous avez une réservation?",
+        "en": "Good evening! Welcome to the hotel. Do you have a booking?",
+        "accept": [
+          "reservation",
+          "au nom de _",
+          "pour _ nuit",
+          "pour _ nuits",
+          "une chambre",
+          "oui",
+          "non"
+        ],
+        "hint": "Oui, j'ai une réservation au nom de …",
+        "tip": "Say you have a booking, and give your name: “J'ai une réservation au nom de …”",
+        "reply": "Parfait, je regarde.",
+        "replyEn": "Perfect, I'll have a look."
+      }
+    },
+    {
+      "title": "Choosing a room",
+      "phrases": [
+        {
+          "es": "Une chambre simple",
+          "en": "A single room"
+        },
+        {
+          "es": "Une chambre double",
+          "en": "A double room"
+        },
+        {
+          "es": "Avec salle de bains",
+          "en": "With a bathroom"
+        },
+        {
+          "es": "Avec vue sur la mer",
+          "en": "With a sea view"
+        },
+        {
+          "es": "Je voudrais une chambre double",
+          "en": "I would like a double room"
+        },
+        {
+          "es": "C'est combien, la nuit?",
+          "en": "How much is it per night?"
+        }
+      ],
+      "speak": {
+        "es": "Je voudrais une chambre double",
+        "en": "I would like a double room"
+      },
+      "tip": "In “chambre”, ch sounds like English sh, and “am” is a nasal sound with no m: SHAHN-bruh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Une chambre simple ou double?",
+        "en": "A single or a double room?",
+        "accept": [
+          "simple",
+          "double",
+          "salle de bains",
+          "vue sur la mer"
+        ],
+        "hint": "Une chambre double, s'il vous plaît.",
+        "tip": "Choose a room: “Une chambre simple” or “Une chambre double”.",
+        "reply": "Très bien. C'est quatre-vingts euros la nuit.",
+        "replyEn": "Very good. It's eighty euros a night."
+      }
+    },
+    {
+      "title": "Key, wifi and lift",
+      "phrases": [
+        {
+          "es": "La clé",
+          "en": "The key"
+        },
+        {
+          "es": "Le code wifi",
+          "en": "The wifi code"
+        },
+        {
+          "es": "L'ascenseur",
+          "en": "The lift"
+        },
+        {
+          "es": "Où est l'ascenseur?",
+          "en": "Where is the lift?"
+        },
+        {
+          "es": "Quel est le code wifi?",
+          "en": "What is the wifi code?"
+        },
+        {
+          "es": "Le petit-déjeuner est à quelle heure?",
+          "en": "What time is breakfast?"
+        }
+      ],
+      "speak": {
+        "es": "Où est l'ascenseur?",
+        "en": "Where is the lift?"
+      },
+      "tip": "Say “ascenseur” as a-sahn-SEUR: the c before e is an s, and “eu” is like the “ur” in “fur” with rounded lips. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Voici votre clé. Vous avez une question?",
+        "en": "Here is your key. Do you have a question?",
+        "accept": [
+          "wifi",
+          "ascenseur",
+          "petit dejeuner",
+          "quelle heure",
+          "ou est _",
+          "non merci"
+        ],
+        "hint": "Oui. Quel est le code wifi?",
+        "tip": "Ask about the wifi, the lift or breakfast.",
+        "reply": "Bonne question! Tout est sur cette carte.",
+        "replyEn": "Good question! It's all on this card."
+      }
+    },
+    {
+      "title": "A problem in the room",
+      "phrases": [
+        {
+          "es": "Il y a un problème",
+          "en": "There is a problem"
+        },
+        {
+          "es": "Le chauffage ne marche pas",
+          "en": "The heating doesn't work"
+        },
+        {
+          "es": "La douche ne marche pas",
+          "en": "The shower doesn't work"
+        },
+        {
+          "es": "Il n'y a pas de serviettes",
+          "en": "There are no towels"
+        },
+        {
+          "es": "C'est très bruyant",
+          "en": "It's very noisy"
+        },
+        {
+          "es": "Je peux changer de chambre?",
+          "en": "Can I change rooms?"
+        }
+      ],
+      "speak": {
+        "es": "Le chauffage ne marche pas",
+        "en": "The heating doesn't work"
+      },
+      "tip": "In “chauffage”, ch is sh, “au” is oh, and the g is soft like the s in “measure”: show-FAHZH. Keep “ne” short and light. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Réception, bonsoir! Il y a un problème?",
+        "en": "Reception, good evening! Is there a problem?",
+        "accept": [
+          "ne marche pas",
+          "marche pas",
+          "pas de _",
+          "bruyant",
+          "changer de chambre",
+          "probleme"
+        ],
+        "hint": "Oui, le chauffage ne marche pas.",
+        "tip": "Say what's wrong: “La douche ne marche pas” or “Il n'y a pas de serviettes”.",
+        "reply": "Oh, désolée! J'arrive tout de suite.",
+        "replyEn": "Oh, sorry! I'm coming right away."
+      }
+    },
+    {
+      "title": "Hotel review",
+      "phrases": [
+        {
+          "es": "J'ai une réservation",
+          "en": "I have a booking"
+        },
+        {
+          "es": "Pour deux nuits",
+          "en": "For two nights"
+        },
+        {
+          "es": "Je voudrais une chambre double",
+          "en": "I would like a double room"
+        },
+        {
+          "es": "Quel est le code wifi?",
+          "en": "What is the wifi code?"
+        },
+        {
+          "es": "La douche ne marche pas",
+          "en": "The shower doesn't work"
+        },
+        {
+          "es": "Vous pouvez m'aider?",
+          "en": "Can you help me?"
+        }
+      ],
+      "speak": {
+        "es": "J'ai une réservation pour deux nuits",
+        "en": "I have a booking for two nights"
+      },
+      "tip": "The s in “nuits” is silent, and “nuit” is one quick sound, like “nwee” with rounded lips: deu NWEE. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonsoir! Je peux vous aider?",
+        "en": "Good evening! Can I help you?",
+        "accept": [
+          "reservation",
+          "chambre",
+          "pour _ nuit",
+          "pour _ nuits",
+          "au nom de _"
+        ],
+        "hint": "Bonsoir. J'ai une réservation au nom de …",
+        "tip": "Check in: say you have a booking, or ask for a room.",
+        "reply": "Bienvenue! Voici votre clé.",
+        "replyEn": "Welcome! Here is your key."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "La clé",
+      "words": [
+        "clef"
+      ]
+    },
+    {
+      "phrase": "C'est très bruyant",
+      "words": [
+        "trop"
+      ]
+    },
+    {
+      "phrase": "Le chauffage ne marche pas",
+      "words": [
+        "fonctionne"
+      ]
+    },
+    {
+      "phrase": "La douche ne marche pas",
+      "words": [
+        "fonctionne"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Checking into a hotel",
+    "who": "the receptionist",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You arrive at a small hotel in Nice in the evening. Check in, choose a room, ask a question about the hotel, then call reception about a problem.",
+    "headline": "You can check into a hotel and ask for help",
+    "tasks": [
+      {
+        "id": "checkin",
+        "label": "Check in",
+        "doneWhen": "You said you have a booking or asked for a room"
+      },
+      {
+        "id": "room",
+        "label": "Choose a room",
+        "doneWhen": "You chose a single or a double room"
+      },
+      {
+        "id": "ask",
+        "label": "Ask about the hotel",
+        "doneWhen": "You asked about the wifi, the lift or breakfast"
+      },
+      {
+        "id": "problem",
+        "label": "Report a problem",
+        "doneWhen": "You said what's wrong in the room"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bonsoir! Bienvenue à l'hôtel. Je peux vous aider?",
+        "en": "Good evening! Welcome to the hotel. Can I help you?",
+        "you": "Bonsoir. J'ai une réservation au nom de Smith.",
+        "keys": [
+          "reservation",
+          "chambre",
+          "nom"
+        ],
+        "hint": "j'ai une réservation",
+        "note": "",
+        "completes": "checkin"
+      },
+      {
+        "waiter": "Parfait, je regarde. Une chambre simple ou double?",
+        "en": "Perfect, I'll have a look. A single or a double room?",
+        "you": "Une chambre double, s'il vous plaît.",
+        "keys": [
+          "simple",
+          "double"
+        ],
+        "hint": "une chambre double",
+        "note": "Careful: “une chambre”, not “un chambre”.",
+        "completes": "room"
+      },
+      {
+        "waiter": "Très bien. Voici votre clé. Vous avez une question?",
+        "en": "Very good. Here is your key. Do you have a question?",
+        "you": "Oui. Quel est le code wifi?",
+        "keys": [
+          "wifi",
+          "ascenseur",
+          "dejeuner",
+          "heure"
+        ],
+        "hint": "quel est le code wifi",
+        "note": "",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Tout est sur cette carte. … Réception, bonsoir! Il y a un problème?",
+        "en": "It's all on this card. … (Later) Reception, good evening! Is there a problem?",
+        "you": "Oui, la douche ne marche pas.",
+        "keys": [
+          "marche",
+          "fonctionne",
+          "pas",
+          "bruyant",
+          "probleme",
+          "changer"
+        ],
+        "hint": "la douche ne marche pas",
+        "note": "Careful: “la douche”, not “le douche”.",
+        "completes": "problem"
+      }
+    ],
+    "closing": {
+      "waiter": "Oh, désolée! J'arrive tout de suite.",
+      "en": "Oh, sorry! I'm coming right away."
+    },
+    "words": [
+      "réservation",
+      "chambre",
+      "clé"
+    ]
+  },
+  "guide": {
+    "intro": "Checking in, asking about the hotel, and saying when something is wrong.",
+    "notes": [
+      {
+        "title": "Ne … pas: when something doesn't work",
+        "text": "To say “not”, put ne before the verb and pas after it. “La douche marche” means “The shower works”. “La douche ne marche pas” means “The shower doesn't work”. You already know this from “Ce n'est pas cher” and “Je ne peux pas”. Before a vowel, ne becomes n'. In everyday speech, people often drop the ne: “Ça marche pas!” You will hear it a lot, but the full form is always right.",
+        "examples": [
+          {
+            "es": "Le chauffage ne marche pas",
+            "en": "The heating doesn't work"
+          },
+          {
+            "es": "Ce n'est pas cher",
+            "en": "It isn't expensive"
+          },
+          {
+            "es": "Ça marche pas",
+            "en": "It doesn't work (casual)"
+          }
+        ]
+      },
+      {
+        "title": "Il y a: there is, there are",
+        "text": "Il y a means both “there is” and “there are”. It never changes. To say “there isn't” or “there aren't”, wrap it in ne … pas: il n'y a pas. After pas, un, une and des become de: “Il y a des serviettes”, but “Il n'y a pas de serviettes”.",
+        "examples": [
+          {
+            "es": "Il y a un problème",
+            "en": "There is a problem"
+          },
+          {
+            "es": "Il n'y a pas de serviettes",
+            "en": "There are no towels"
+          },
+          {
+            "es": "Il n'y a pas de wifi",
+            "en": "There is no wifi"
+          }
+        ]
+      },
+      {
+        "title": "Je peux …? Vous pouvez …?",
+        "text": "“Je peux” means “I can”. Add a verb and make it a question to ask if you may do something: “Je peux changer de chambre?” “Vous pouvez” means “you can” (polite). Use it to ask someone to do something for you: “Vous pouvez m'aider?” Here m' means “me”. At reception you will often hear “Je peux vous aider?” (Can I help you?).",
+        "examples": [
+          {
+            "es": "Je peux changer de chambre?",
+            "en": "Can I change rooms?"
+          },
+          {
+            "es": "Je peux payer par carte?",
+            "en": "Can I pay by card?"
+          },
+          {
+            "es": "Vous pouvez m'aider?",
+            "en": "Can you help me?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Chambre",
+        "tip": "ch is like English sh, and “am” is a nasal sound: let the air go through your nose and don't close your lips for the m: SHAHN-bruh."
+      },
+      {
+        "word": "Ascenseur",
+        "tip": "c before e sounds like s, “en” is nasal, and “eu” is like the “ur” in “fur” with rounded lips: a-sahn-SEUR."
+      },
+      {
+        "word": "Il y a",
+        "tip": "Run it together into one quick sound: ee-lya. In fast speech people often just say “ya”: “Y a un problème”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Breakfast",
+        "spain": "Le petit-déjeuner",
+        "latam": "Le déjeuner (Québec, Belgium, Switzerland)",
+        "note": "In Québec, Belgium and Switzerland, “le déjeuner” is breakfast, and lunch is “le dîner”. In France, “le déjeuner” is lunch."
+      },
+      {
+        "en": "Eighty euros",
+        "spain": "Quatre-vingts euros",
+        "latam": "Quatre-vingts (Québec counts like France)",
+        "note": "Belgium and Switzerland also say septante (70) and nonante (90), and parts of Switzerland say huitante (80)."
+      },
+      {
+        "en": "Hello? (on the phone)",
+        "spain": "Allô?",
+        "latam": "Allô! (Québec, also in person)",
+        "note": "In France, “Allô” is only for the phone. In Québec, people also use it as a casual hello face to face."
+      },
+      {
+        "en": "The wifi",
+        "spain": "Le wifi (said “wee-fee”)",
+        "latam": "Le wifi (often said “why-fye”) or le sans-fil (Québec)",
+        "note": ""
+      }
+    ]
+  }
+}

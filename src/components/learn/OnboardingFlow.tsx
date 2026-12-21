@@ -8,6 +8,8 @@ import { Button, buttonClasses } from "@/components/ui/Button";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
+import { COURSES } from "@/lib/course";
+import { setCourse, useActiveCourse } from "@/lib/courseStore";
 import { useAccount } from "@/lib/account";
 import { setPrefs, useCourse } from "@/lib/progressStore";
 import { useInstall } from "@/lib/install";
@@ -56,17 +58,19 @@ function Sparkle({ x, y, size, delay, shape }: { x: string; y: string; size: num
   );
 }
 
-const stage: Record<Step, { bg: string; kind: BuddyKind; mood: BuddyMood; pose: "wave" | "cheer" | "rest"; say: string }> = {
+/** What Maya says at each step. `language` is the course's: "Spanish". */
+const stageFor = (language: string): Record<Step, { bg: string; kind: BuddyKind; mood: BuddyMood; pose: "wave" | "cheer" | "rest"; say: string }> => ({
   welcome: { bg: "var(--tint-blue)", kind: "maya", mood: "talk", pose: "wave", say: "Hi, I’m Maya! I’ll be your speaking buddy. Ready to talk?" },
   language: { bg: "var(--tint-green)", kind: "maya", mood: "smile", pose: "wave", say: "Great! First, let’s pick your language." },
-  goal: { bg: "var(--tint-peach)", kind: "sunny", mood: "think", pose: "wave", say: "Why Spanish? Tell me and I’ll pick the best situations for you." },
-  mic: { bg: "var(--tint-pink)", kind: "maya", mood: "listen", pose: "wave", say: "Let’s test your microphone. Say hello in Spanish!" },
+  goal: { bg: "var(--tint-peach)", kind: "sunny", mood: "think", pose: "wave", say: `Why ${language}? Tell me and I’ll pick the best situations for you.` },
+  mic: { bg: "var(--tint-pink)", kind: "maya", mood: "listen", pose: "wave", say: `Let’s test your microphone. Say hello in ${language}!` },
   habit: { bg: "var(--tint-yellow)", kind: "sunny", mood: "smile", pose: "wave", say: "Tiny steps win. A few minutes a day adds up fast." },
   install: { bg: "var(--tint-blue)", kind: "maya", mood: "grin", pose: "cheer", say: "You’re all set! Keep me on your home screen so I can wait for you." },
-};
+});
 
 /** About 2 minutes: language, goal, mic check, daily habit, install. Everyone starts at Unit 1 in V1. */
 export function OnboardingFlow() {
+  const { meta } = useActiveCourse();
   const [i, setI] = useState(0);
   const [native, setNative] = useState("English");
   const [goal, setGoal] = useState("travel");
@@ -75,7 +79,7 @@ export function OnboardingFlow() {
   const order: Step[] = ["welcome", "language", "goal", "mic", "habit", "install"];
   const step = order[i];
   const go = (d: number) => { setI(Math.max(0, Math.min(order.length - 1, i + d))); window.scrollTo({ top: 0 }); };
-  const st = stage[step];
+  const st = stageFor(meta.language)[step];
   const goalLabel = goals.find((g) => g.id === goal)?.label ?? "";
   // Opened from inside the app (signed in, or a course already started): leaving goes back to it, not to the landing page.
   const { signedIn } = useAccount();
@@ -133,10 +137,12 @@ export function OnboardingFlow() {
             </Q>
           )}
           {step === "language" && (
-            <Q title="Which language do you want to learn?" note="The first build covers Spanish, level A1.">
+            <Q title="Which language do you want to learn?" note={`${meta.language} starts at level ${meta.level}. You can switch course later from the course page.`}>
               <div role="radiogroup" className="grid gap-3">
-                <Choice on onClick={() => {}} title="Spanish" sub="Español · A1 beginner" />
-                {["French", "German"].map((l) => (
+                {COURSES.map(({ meta: m }) => (
+                  <Choice key={m.id} on={m.id === meta.id} onClick={() => setCourse(m.id)} title={m.language} sub={`${m.ownName} · ${m.level} beginner`} />
+                ))}
+                {["German"].filter((l) => !COURSES.some((c) => c.meta.language === l)).map((l) => (
                   <div key={l} className="flex min-h-14 items-center justify-between rounded-[20px] border-2 border-dashed border-line bg-surface-2 p-4 text-ink-muted"><span className="font-display text-xl">{l}</span><span className="text-sm">Coming soon</span></div>
                 ))}
               </div>
@@ -149,7 +155,7 @@ export function OnboardingFlow() {
             </Q>
           )}
           {step === "goal" && (
-            <Q title="What do you want Spanish for?" note="Your goal decides which situations come first.">
+            <Q title={`What do you want ${meta.language} for?`} note="Your goal decides which situations come first.">
               <div role="radiogroup" className="grid gap-3 sm:grid-cols-2">{goals.map((g) => <Choice key={g.id} on={goal === g.id} onClick={() => setGoal(g.id)} title={g.label} sub={g.sub} icon={g.icon} />)}</div>
             </Q>
           )}
@@ -173,7 +179,7 @@ export function OnboardingFlow() {
               <div className={cx(panel, "mt-4 flex items-center gap-4 p-5")} style={{ background: "var(--tint-yellow)" }}>
                 <Confetti />
                 <Buddy kind="maya" mood="grin" pose="cheer" prop="medal" className="w-24 shrink-0" />
-                <p className="text-lg"><strong className="font-display text-2xl">All set!</strong><br /> {goalLabel.toLowerCase()} Spanish, {mins} minutes a day. Your first lesson starts right away.</p>
+                <p className="text-lg"><strong className="font-display text-2xl">All set!</strong><br /> {goalLabel.toLowerCase()} {meta.language}, {mins} minutes a day. Your first lesson starts right away.</p>
               </div>
             </Q>
           )}
@@ -210,6 +216,9 @@ function Q({ title, note, children }: { title: string; note?: string; children: 
 }
 
 function MicCheck({ onReady }: { onReady: () => void }) {
+  const { units, meta } = useActiveCourse();
+  // The first sentence of Unit 1's example: "Hola, me llamo Ana".
+  const phrase = units[0].example.split(/[.!?]\s/)[0].replace(/[.!?]$/, "");
   const canListen = useCanListen();
   const { listen, stop, listening, checking } = useListen();
   const [heard, setHeard] = useState<string | null>(null);
@@ -227,7 +236,7 @@ function MicCheck({ onReady }: { onReady: () => void }) {
   return (
     <Q title="Check your microphone" note="Say one phrase so we know it works. This is also how speaking exercises will look.">
       <div className={cx(panel, "text-center")} style={{ background: state === "ok" ? "var(--tint-green)" : undefined }}>
-        <p lang="es" className="font-display text-4xl text-accent-ink">Hola, me llamo Ana</p>
+        <p lang={meta.htmlLang} className="font-display text-4xl text-accent-ink">{phrase}</p>
         <div aria-hidden="true" className="mx-auto mt-6 flex h-16 items-center justify-center gap-1.5">
           {heights.map((h, n) => (
             <span key={n} className={cx("w-2.5 rounded-full", state === "listening" ? "animate-bar bg-primary" : state === "ok" ? "bg-success" : "bg-control/60")} style={{ height: `${state === "listening" ? 100 : h * 0.5}%`, "--dur": `${0.5 + (n % 4) * 0.12}s`, "--delay": `${n * 0.05}s` } as CSSProperties} />
@@ -239,7 +248,7 @@ function MicCheck({ onReady }: { onReady: () => void }) {
               <Icon name={state === "ok" ? "check" : "mic"} size={40} />
             </button>
             <p className="mt-4 min-h-7 font-display text-xl" aria-live="polite">{checking ? "Checking…" : listening ? "Listening…" : state === "ok" ? "Great, we hear you!" : problem ?? "Tap and say the phrase"}</p>
-            {heard && <p className="text-ink-muted">I heard: <span lang="es">“{heard}”</span></p>}
+            {heard && <p className="text-ink-muted">I heard: <span lang={meta.htmlLang}>“{heard}”</span></p>}
           </>
         ) : (
           <p className="mt-4 rounded-2xl bg-surface-2 p-4 text-ink-muted">{listenMessage.unsupported} You can still do the lessons: speaking practice will let you skip ahead.</p>

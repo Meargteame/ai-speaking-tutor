@@ -5,6 +5,7 @@ import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { Ring } from "@/components/ui/Ring";
 import { cx } from "@/lib/cx";
+import { useActiveCourse } from "@/lib/courseStore";
 import { setPrefs, useCourse, useSaved, wholeMinutes } from "@/lib/progressStore";
 import { speak } from "@/lib/speak";
 import { levelOf } from "@/lib/level";
@@ -13,6 +14,7 @@ import { AppPage, Banner, Chip, panel } from "./ui";
 
 export function ProgressScreen() {
   const { progress, today, units, lessonsFinished } = useCourse();
+  const { meta } = useActiveCourse();
   const streakOn = today.showStreak;
   const setStreakOn = (v: boolean) => setPrefs({ showStreak: v });
   const p = progress;
@@ -32,7 +34,7 @@ export function ProgressScreen() {
       <Banner
         kind="maya" mood="grin" pose="cheer"
         title={p.streak > 1 ? `${p.streak} days in a row!` : p.streak === 1 ? "You practised today!" : "Your progress"}
-        note={done.length ? `You can now do ${done.length} thing${done.length > 1 ? "s" : ""} in Spanish. Keep going, every minute counts.` : `${p.phrasesLearned} phrases learned so far. Every minute counts.`}
+        note={done.length ? `You can now do ${done.length} thing${done.length > 1 ? "s" : ""} in ${meta.language}. Keep going, every minute counts.` : `${p.phrasesLearned} phrases learned so far. Every minute counts.`}
       />
 
       <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
@@ -63,7 +65,7 @@ export function ProgressScreen() {
           {weekMinutes > 0 && (
             <ShareCard data={{
               eyebrow: "My week",
-              title: `${weekMinutes} minutes practising Spanish`,
+              title: `${weekMinutes} minutes practising ${meta.language}`,
               lines: [`${activeDays} day${activeDays === 1 ? "" : "s"} practised`, `${p.phrasesLearned} phrases learned`, level.label],
             }} />
           )}
@@ -135,7 +137,7 @@ export function ProgressScreen() {
             <ul className="mt-4 grid gap-2">
               {weak.map((c) => (
                 <li key={c.es} className="flex items-center justify-between gap-3 rounded-xl bg-surface-2 px-4 py-3">
-                  <span><span lang="es" className="block text-accent-ink">{c.es}</span><span className="block text-sm text-ink-muted">{c.en}</span></span>
+                  <span><span lang={meta.htmlLang} className="block text-accent-ink">{c.es}</span><span className="block text-sm text-ink-muted">{c.en}</span></span>
                   <button type="button" onClick={() => speak(c.es)} aria-label={`Hear ${c.es}`} className="grid size-10 shrink-0 place-items-center rounded-full bg-surface ring-1 ring-line hover:bg-primary-soft"><Icon name="play" size={16} /></button>
                 </li>
               ))}

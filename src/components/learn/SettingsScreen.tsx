@@ -7,6 +7,7 @@ import { useLocale } from "@/hooks/useLocale";
 // Dark mode is switched off for now.
 // import { useThemePreference } from "@/hooks/useTheme";
 import { cx } from "@/lib/cx";
+import { useActiveCourse } from "@/lib/courseStore";
 import { localeNames, locales, type Locale } from "@/lib/i18n";
 import { useRouter } from "next/navigation";
 import { useAccount } from "@/lib/account";
@@ -170,6 +171,7 @@ function YourData({ email }: { email: string }) {
 }
 
 export function SettingsScreen() {
+  const { meta } = useActiveCourse();
   // const themePref = useThemePreference(); // dark mode switched off
   const { locale, setLocale } = useLocale();
   const { user, signedIn, pending } = useAccount();
@@ -215,7 +217,7 @@ export function SettingsScreen() {
 
           <section id="learning" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-learning">
             <h2 id="h-learning" className="mb-4 font-display text-2xl">Learning</h2>
-            <Row label="Course" hint="Spanish · A1 beginner · you speak English. More languages are coming."><span className="text-ink-muted">Spanish</span></Row>
+            <Row label="Course" hint={`${meta.language} · ${meta.level} beginner · you speak ${meta.forSpeakers}. More languages are coming.`}><span className="text-ink-muted">{meta.language}</span></Row>
             <Row label="Goal" hint="Why you’re learning" stack>
               <Chips label="Goal" value={saved.goal} onChange={(g) => setPrefs({ goal: g })} options={[["travel", "Travel"], ["work", "Work"], ["exam", "An exam"], ["abroad", "Moving abroad"], ["family", "Family"], ["school", "School"]].map(([v, l]) => ({ v, l }))} />
             </Row>
@@ -252,7 +254,7 @@ export function SettingsScreen() {
           </section>
 
           <section id="memory" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-memory">
-            <h2 id="h-memory" className="mb-1 font-display text-2xl">What Lucía remembers</h2>
+            <h2 id="h-memory" className="mb-1 font-display text-2xl">What {meta.partner} remembers</h2>
             <p className="mb-4 text-ink-muted">Small things you mention in a checkpoint, so she can ask about them next time. They stay on this device.</p>
             {facts.length === 0 ? <p className="text-ink-muted">Nothing yet.</p> : (
               <>

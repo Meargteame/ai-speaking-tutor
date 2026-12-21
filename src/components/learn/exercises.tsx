@@ -6,7 +6,8 @@ import type { BuddyKind } from "@/components/buddy/Buddy";
 import { Cast, type CastMood } from "@/components/buddy/Cast";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import type { Ex, Pair } from "@/lib/mock/course";
+import type { Ex, Pair } from "@/lib/course";
+import { useActiveCourse } from "@/lib/courseStore";
 import { sfx } from "@/lib/sfx";
 import { norm, speakAs } from "@/lib/speak";
 import { AudioButtons, Coach } from "./ui";
@@ -88,10 +89,11 @@ const Title = ({ children }: { children: React.ReactNode }) => <h2 className="fo
 
 /** A new phrase: tap it to see what it means. */
 function NewPhrase({ es, en, who }: { es: string; en: string; who: BuddyKind }) {
+  const lang = useActiveCourse().meta.htmlLang;
   const [open, setOpen] = useState(false);
   return (
     <span className="relative">
-      <button type="button" lang="es" aria-expanded={open} onClick={() => { setOpen(!open); if (!open) speakAs(who, es); }} className="text-left text-accent-ink underline decoration-2 decoration-dotted underline-offset-[6px]">{es}</button>
+      <button type="button" lang={lang} aria-expanded={open} onClick={() => { setOpen(!open); if (!open) speakAs(who, es); }} className="text-left text-accent-ink underline decoration-2 decoration-dotted underline-offset-[6px]">{es}</button>
       <span role="status">
         {open && <span className="animate-snap absolute top-full left-0 z-10 mt-2 w-max max-w-[min(260px,60vw)] rounded-[12px] bg-ink px-3.5 py-2 text-base text-bg">{en}</span>}
       </span>
@@ -101,6 +103,7 @@ function NewPhrase({ es, en, who }: { es: string; en: string; who: BuddyKind }) 
 
 /** A character says the phrase out loud as the exercise opens. `hidden`: only the sound, not the words. `meaning`: for a new phrase, what a tap shows. */
 function Says({ text, hidden, meaning, who, mood, done }: { text: string; hidden?: boolean; meaning?: string; who: BuddyKind; mood: CastMood; done: boolean }) {
+  const lang = useActiveCourse().meta.htmlLang;
   useEffect(() => {
     if (done) return;
     const t = setTimeout(() => speakAs(who, text), 350);
@@ -114,7 +117,7 @@ function Says({ text, hidden, meaning, who, mood, done }: { text: string; hidden
         say={hidden ? <AudioButtons text={text} who={who} /> : (
           <div className="flex items-center gap-3">
             <AudioButtons text={text} who={who} icons className="shrink-0" />
-            {meaning && !done ? <NewPhrase es={text} en={meaning} who={who} /> : <p lang="es" className="text-accent-ink">{text}</p>}
+            {meaning && !done ? <NewPhrase es={text} en={meaning} who={who} /> : <p lang={lang} className="text-accent-ink">{text}</p>}
           </div>
         )}
       />
@@ -129,10 +132,11 @@ function Shows({ who, mood, children }: { who: BuddyKind; mood: CastMood; childr
 
 /** `tip`: say that a new phrase can be tapped, the first time there is one. */
 export function Choose({ ex, done, who, mood, onSubmit, tip }: Props<Extract<Ex, { t: "choose" }>> & { tip: boolean }) {
+  const { meta } = useActiveCourse();
   return (
     <div>
       <Title>What does this mean?</Title>
-      {tip && <p className="mt-1 text-ink-muted">New to you? Tap the Spanish to see its meaning.</p>}
+      {tip && <p className="mt-1 text-ink-muted">New to you? Tap the {meta.language} to see its meaning.</p>}
       <Says text={ex.prompt} meaning={ex.fresh ? ex.answer : undefined} who={who} mood={mood} done={done} />
       <Options who={who} options={ex.options} answer={ex.answer} done={done} onSubmit={onSubmit} />
     </div>
@@ -142,18 +146,20 @@ export function Choose({ ex, done, who, mood, onSubmit, tip }: Props<Extract<Ex,
 /** Choose the Spanish for an English phrase: from picture cards, or from a list when there are no pictures. */
 export function Pick(props: Props<Extract<Ex, { t: "pick" }>>) {
   const { ex, done, who, mood, onSubmit } = props;
+  const { meta } = useActiveCourse();
   if (ex.options.every((o) => o.img)) return <PictureCards {...props} />;
   return (
     <div>
-      <Title>How do you say this in Spanish?</Title>
+      <Title>How do you say this in {meta.language}?</Title>
       <Shows who={who} mood={mood}>{ex.en}</Shows>
-      <Options who={who} options={ex.options.map((o) => o.es)} answer={ex.answer} done={done} onSubmit={onSubmit} lang="es" say />
+      <Options who={who} options={ex.options.map((o) => o.es)} answer={ex.answer} done={done} onSubmit={onSubmit} lang={meta.htmlLang} say />
     </div>
   );
 }
 
 /** Picture cards: tap one (it says its word), or press its number key. */
 function PictureCards({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "pick" }>>) {
+  const lang = useActiveCourse().meta.htmlLang;
   const title = "Tap the right picture";
   const [sel, setSel] = useState<string | null>(null);
   const choose = (es: string) => { setSel(es); speakAs(who, es); };
@@ -181,7 +187,7 @@ function PictureCards({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: 
               type="button"
               role="radio"
               aria-checked={sel === o.es}
-              lang="es"
+              lang={lang}
               disabled={done}
               onClick={() => choose(o.es)}
               className={cx(
@@ -204,16 +210,18 @@ function PictureCards({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: 
 }
 
 export function Listen({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "listen" }>>) {
+  const lang = useActiveCourse().meta.htmlLang;
   return (
     <div>
       <Title>Listen and choose what you heard</Title>
       <Says text={ex.audio} hidden who={who} mood={mood} done={done} />
-      <Options who={who} options={ex.options} answer={ex.answer} done={done} onSubmit={onSubmit} lang="es" />
+      <Options who={who} options={ex.options} answer={ex.answer} done={done} onSubmit={onSubmit} lang={lang} />
     </div>
   );
 }
 
 export function Gap({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "gap" }>>) {
+  const lang = useActiveCourse().meta.htmlLang;
   const [sel, setSel] = useState<string | null>(null);
   const line = !sel ? "border-control text-transparent" : !done ? "border-primary text-accent-ink" : sel === ex.answer ? "border-success text-success" : "border-danger text-danger";
   return (
@@ -221,7 +229,7 @@ export function Gap({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "g
       <Title>Fill the gap</Title>
       <p className="mt-3 text-ink-muted">{ex.en}</p>
       <Shows who={who} mood={mood}>
-        <p lang="es">
+        <p lang={lang}>
           {ex.before}
           <span key={sel ?? "none"} className={cx("inline-block min-w-28 border-b-2 px-2 text-center", sel && "animate-snap", line)}>{sel ?? "____"}</span>
           {ex.after}
@@ -229,7 +237,7 @@ export function Gap({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "g
       </Shows>
       <div className="mt-6 flex flex-wrap gap-3">
         {ex.options.map((o) => (
-          <button key={o} type="button" lang="es" disabled={done} aria-pressed={sel === o} onClick={() => { setSel(o); speakAs(who, o); }} className={cx(tile, "font-bold", look[done && o === ex.answer ? "right" : done && sel === o ? "wrong" : sel === o ? "selected" : "idle"])}>
+          <button key={o} type="button" lang={lang} disabled={done} aria-pressed={sel === o} onClick={() => { setSel(o); speakAs(who, o); }} className={cx(tile, "font-bold", look[done && o === ex.answer ? "right" : done && sel === o ? "wrong" : sel === o ? "selected" : "idle"])}>
             {o}
           </button>
         ))}
@@ -241,19 +249,20 @@ export function Gap({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "g
 
 /** Write the sentence with word tiles, from the English or (`heard`) by ear. Some don't belong. A tap says the word and moves it up, or back down. */
 export function Build({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "build" }>>) {
+  const { meta } = useActiveCourse();
   const [picked, setPicked] = useState<number[]>([]);
   const built = picked.map((i) => ex.tiles[i]).join(" ");
   const ok = ex.answers.includes(built);
   const check = () => onSubmit(ok, built, ex.ref.filter((es) => !` ${norm(built)} `.includes(` ${norm(es)} `)));
   return (
     <div>
-      <Title>{ex.heard ? "Tap what you hear" : "Write this in Spanish"}</Title>
+      <Title>{ex.heard ? "Tap what you hear" : `Write this in ${meta.language}`}</Title>
       {ex.heard
         ? <Says text={ex.es} hidden who={who} mood={mood} done={done} />
         : <Shows who={who} mood={mood}>{ex.en}</Shows>}
       {/* Ruled like paper, one line per row of tiles. Short answers need one line, except on phones. */}
       <div
-        lang="es"
+        lang={meta.htmlLang}
         role="group"
         aria-label="Your answer"
         aria-live="polite"
@@ -263,7 +272,7 @@ export function Build({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: 
           <button key={i} type="button" disabled={done} onClick={() => setPicked(picked.filter((p) => p !== i))} className={cx("animate-snap", tile, look[!done ? "idle" : ok ? "right" : "wrong"])}>{ex.tiles[i]}</button>
         ))}
       </div>
-      <div lang="es" className="mt-6 flex flex-wrap justify-center gap-x-2 gap-y-2.5">
+      <div lang={meta.htmlLang} className="mt-6 flex flex-wrap justify-center gap-x-2 gap-y-2.5">
         {ex.tiles.map((w, i) => {
           const used = picked.includes(i);
           return (
@@ -282,6 +291,7 @@ export function Build({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: 
  * makes room for its "Try again" tag.
  */
 export function Match({ ex, done, who, mood, onSubmit, tried, onTry, retry }: Props<Extract<Ex, { t: "match" }>> & { tried: Pair[]; onTry: (pair: Pair) => void; retry?: boolean }) {
+  const { meta } = useActiveCourse();
   const [left, setLeft] = useState<string | null>(null);
   const [good, setGood] = useState<string[]>([]); // Spanish side of pairs still glowing green
   const [bad, setBad] = useState<Pair | null>(null); // the wrong pair glowing red
@@ -326,14 +336,14 @@ export function Match({ ex, done, who, mood, onSubmit, tried, onTry, retry }: Pr
       <div className="flex items-end justify-between gap-3">
         <div className="min-w-0">
           <Title>Match the pairs</Title>
-          {!retry && <p className="mt-2 text-ink-muted">Tap a Spanish phrase, then its meaning.</p>}
+          {!retry && <p className="mt-2 text-ink-muted">Tap a {meta.language} phrase, then its meaning.</p>}
         </div>
         <Cast kind={who} mood={mood} className="-mt-4 w-16 shrink-0" />
       </div>
       {/* Filled column by column, so a row keeps one height even when a phrase takes two lines. */}
       <div className="mt-5 grid grid-flow-col grid-cols-2 gap-x-3 gap-y-2.5" style={{ gridTemplateRows: `repeat(${ex.pairs.length}, auto)` }}>
         {ex.pairs.map(([es]) => (
-          <button key={es} type="button" lang="es" disabled={done || matched.includes(es)} onClick={() => { setLeft(es); speakAs(who, es); }} className={cx(base, glow[good.includes(es) ? "good" : matched.includes(es) ? "matched" : left === es ? "selected" : bad?.[0] === es ? "bad" : "idle"])}>{es}</button>
+          <button key={es} type="button" lang={meta.htmlLang} disabled={done || matched.includes(es)} onClick={() => { setLeft(es); speakAs(who, es); }} className={cx(base, glow[good.includes(es) ? "good" : matched.includes(es) ? "matched" : left === es ? "selected" : bad?.[0] === es ? "bad" : "idle"])}>{es}</button>
         ))}
         {ex.right.map((en) => {
           const has = (list: string[]) => list.some((l) => ex.pairs.find((p) => p[0] === l)?.[1] === en);

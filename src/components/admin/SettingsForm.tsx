@@ -70,6 +70,7 @@ export function SettingsForm(p: Props) {
           <Field k="geminiPriceIn" label="Gemini input price" hint="US$ per million tokens, so Gemini spend is counted." p={p}>{num("geminiPriceIn", "0.0001")}</Field>
           <Field k="geminiPriceOut" label="Gemini output price" p={p}>{num("geminiPriceOut", "0.0001")}</Field>
           <Field k="dailyBudgetUsd" label="Daily AI budget (US$)" hint="Alerts at 80% and when it’s passed." p={p}>{num("dailyBudgetUsd", "0.01")}</Field>
+          <Field k="budgetStopPercent" label="Stop AI at (% of budget)" hint="AI calls pause for the rest of the day at this share of the budget; lessons and review keep working." p={p}>{num("budgetStopPercent", "1")}</Field>
         </div>
       </div>
 

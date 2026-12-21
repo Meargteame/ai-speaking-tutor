@@ -1,5 +1,5 @@
 /* Matching what was heard against what was expected. Plain functions, usable on the server and in the browser. */
-import { norm } from "@/lib/speak";
+import { norm } from "@/lib/textNorm";
 
 export type WordMark = { word: string; heard: boolean };
 export type Score = { score: number; heard: string; words: WordMark[] };
