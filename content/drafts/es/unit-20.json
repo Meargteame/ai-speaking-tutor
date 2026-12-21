@@ -2,10 +2,10 @@
   "id": 20,
   "topic": "Your last holiday",
   "unit": {
-    "title": "Your last holiday",
+    "title": "Your last vacation",
     "goal": "Tell the story of a trip: where you went, what you did, what went wrong and how it was",
     "example": "El verano pasado fui a Italia. ¡Fue un viaje increíble!",
-    "canDo": "I can tell the story of my last holiday",
+    "canDo": "I can tell the story of my last vacation",
     "icon": "plane"
   },
   "lessons": [
@@ -14,7 +14,7 @@
       "phrases": [
         {
           "es": "¿Adónde fuiste de vacaciones?",
-          "en": "Where did you go on holiday?"
+          "en": "Where did you go on vacation?"
         },
         {
           "es": "El verano pasado fui a Italia",
@@ -26,7 +26,7 @@
         },
         {
           "es": "Viajé en tren",
-          "en": "I travelled by train"
+          "en": "I traveled by train"
         },
         {
           "es": "Estuve una semana",
@@ -44,7 +44,7 @@
       "tip": "The “v” in “verano” is a soft “b”: be-RA-no. In “Italia” stress the “ta”: i-TA-lia. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Adónde fuiste de vacaciones el año pasado?",
-        "en": "Where did you go on holiday last year?",
+        "en": "Where did you go on vacation last year?",
         "accept": [
           "fui a _",
           "fui al _",
@@ -52,7 +52,8 @@
           "fuimos al _",
           "estuve en _",
           "estuvimos en _",
-          "viaje a _"
+          "viaje a _",
+          "viajamos a _"
         ],
         "hint": "Fui a … con mi familia.",
         "tip": "Start with “Fui a…”, then a place.",
@@ -95,7 +96,7 @@
       "tip": "The accents show the stress: co-MÍ, na-DÉ. Tap the “r” in “mar” once, quickly. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Qué hiciste en las vacaciones?",
-        "en": "What did you do in the holidays?",
+        "en": "What did you do on vacation?",
         "accept": [
           "trabaje",
           "comi",
@@ -140,7 +141,7 @@
         "hint": "Visité muchos museos y comí muy bien.",
         "tip": "Use past forms: “Visité…”, “Comí…”, “Hice…”, “Nadé…”.",
         "reply": "¡Qué envidia! Yo no fui de vacaciones.",
-        "replyEn": "I am so jealous! I did not go on holiday."
+        "replyEn": "I am so jealous! I did not go on vacation."
       }
     },
     {
@@ -186,7 +187,9 @@
           "llovio",
           "hizo _",
           "tuve _",
-          "tuvimos _"
+          "tuvimos _",
+          "llegue tarde",
+          "llegamos tarde"
         ],
         "hint": "Perdí el pasaporte.",
         "tip": "Say what went wrong: “Perdí…”, “Llovió mucho”, “El vuelo llegó tarde”.",
@@ -226,7 +229,7 @@
         "es": "Fue un viaje increíble",
         "en": "It was an amazing trip"
       },
-      "tip": "In Spain the “c” in “increíble” sounds like “th”, and the stress falls on the “í”: in-thre-Í-ble. Hear it slowly, then try again.",
+      "tip": "The “c” in “increíble” is a hard “k”, and the stress falls on the “í”: in-kre-Í-ble. Hear it slowly, then try again.",
       "ask": {
         "q": "¡Hola! ¿Qué tal el viaje?",
         "en": "Hi! How was the trip?",
@@ -248,7 +251,7 @@
       }
     },
     {
-      "title": "Holiday review",
+      "title": "Vacation review",
       "phrases": [
         {
           "es": "El verano pasado fui a Italia",
@@ -290,7 +293,9 @@
           "fuimos al _",
           "fue _",
           "estuve en _",
-          "viaje a _"
+          "viaje a _",
+          "estuvimos en _",
+          "viajamos a _"
         ],
         "hint": "Fui a … con mi familia. ¡Fue increíble!",
         "tip": "Say where you went: “Fui a…”, then how it was.",
@@ -350,12 +355,6 @@
       ]
     },
     {
-      "phrase": "Nadé en el mar",
-      "words": [
-        "la"
-      ]
-    },
-    {
       "phrase": "Después fuimos a Venecia",
       "words": [
         "luego"
@@ -369,12 +368,12 @@
     }
   ],
   "checkpoint": {
-    "title": "Back from holiday",
+    "title": "Back from vacation",
     "who": "your friend Carlos",
     "kind": "pip",
     "prop": "suitcase",
-    "scene": "You are back in Madrid after a holiday. Your friend Carlos meets you at a bar and wants to hear all about your trip. Tell him where you went, what you did, what went wrong, and how it was.",
-    "headline": "You can tell the story of your last holiday",
+    "scene": "You are back in Madrid after a vacation. Your friend Carlos meets you at a bar and wants to hear all about your trip. Tell him where you went, what you did, what went wrong, and how it was.",
+    "headline": "You can tell the story of your last vacation",
     "tasks": [
       {
         "id": "where",
@@ -399,8 +398,8 @@
     ],
     "turns": [
       {
-        "waiter": "¡Hola, Ana! ¡Ya has vuelto! ¿Adónde fuiste?",
-        "en": "Hi, Ana! You are back! Where did you go?",
+        "waiter": "¡Hola! ¡Ya has vuelto! ¿Adónde fuiste?",
+        "en": "Hi! You're back! Where did you go?",
         "you": "Fui a Italia, en avión.",
         "keys": [
           "fui",
@@ -427,10 +426,14 @@
           "fuimos",
           "vi",
           "visitamos",
-          "descansamos"
+          "descansamos",
+          "comimos",
+          "conocimos",
+          "hicimos",
+          "nadamos"
         ],
         "hint": "Visité…",
-        "note": "Stress the accented endings: visi-TÉ, co-MÍ, na-DÉ.",
+        "note": "Stress the accented endings: vi-si-TÉ, co-MÍ, na-DÉ.",
         "completes": "did"
       },
       {
@@ -439,12 +442,16 @@
         "you": "Perdí el tren y llovió mucho.",
         "keys": [
           "perdi",
+          "perdimos",
           "llego",
           "llovio",
           "hizo",
           "tuve",
+          "tuvimos",
           "problema",
-          "todo"
+          "todo",
+          "nada",
+          "bien"
         ],
         "hint": "Perdí…",
         "note": "",
@@ -460,7 +467,10 @@
           "increible",
           "pase",
           "bien",
-          "gusto"
+          "gusto",
+          "mal",
+          "fatal",
+          "regular"
         ],
         "hint": "Fue un viaje…",
         "note": "",
@@ -482,7 +492,7 @@
     "notes": [
       {
         "title": "More irregular past forms",
-        "text": "Some everyday verbs have their own preterite. Tener (to have): tuve, tuviste, tuvo, and “tuve que…” means I had to. Hacer: hice (I did, I made), hizo (he, she or it did). The weather uses hizo: “Hizo mal tiempo”, “Hizo calor”. Llover (to rain) gives llovió (it rained). For “we”, -ar verbs end in -amos, the same as the present: “visitamos”, “descansamos”. Words like ayer or el primer día tell you it’s the past.",
+        "text": "Some everyday verbs have their own preterite. Tener (to have): tuve, tuviste, tuvo, and “tuve que…” means I had to. Hacer: hice (I did, I made), hizo (he, she or it did). The weather uses hizo: “Hizo mal tiempo”, “Hizo calor”. Llover (to rain) gives llovió (it rained). For “we”, -ar verbs end in -amos, the same as the present: “visitamos”, “descansamos”. Words like ayer or el verano pasado tell you it’s the past.",
         "examples": [
           {
             "es": "Tuve que esperar tres horas",
@@ -514,7 +524,7 @@
       },
       {
         "title": "Primero, después, al final",
-        "text": "Story words put your trip in order: primero (first), después or luego (then, afterwards), al final (in the end). Before a masculine word, primero drops its -o: el primer día (the first day).",
+        "text": "Story words put your trip in order: primero (first), después or luego (then, afterwards), al final (in the end). Before a masculine singular noun, primero drops its -o: el primer día (the first day).",
         "examples": [
           {
             "es": "Primero fuimos a Roma",
@@ -542,7 +552,7 @@
       },
       {
         "word": "Increíble",
-        "tip": "In Spain the c sounds like th, and the í carries the stress: in-thre-Í-ble."
+        "tip": "The c is a hard k (it comes before r), and the í carries the stress: in-kre-Í-ble."
       }
     ],
     "regional": [

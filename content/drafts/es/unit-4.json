@@ -91,7 +91,7 @@
         "es": "¿Tiene pan?",
         "en": "Do you have bread?"
       },
-      "tip": "“Tiene” has two beats, not three: TIE-ne. Let your voice rise on “pan”. Hear it slowly, then try again.",
+      "tip": "“Tiene” has two beats, not three: TYEH-neh. Let your voice rise on “pan”. Hear it slowly, then try again.",
       "ask": {
         "q": "Buenos días. ¿Qué busca?",
         "en": "Good morning. What are you looking for?",
@@ -195,7 +195,7 @@
         "es": "Un kilo de tomates y una barra de pan, por favor",
         "en": "A kilo of tomatoes and a loaf of bread, please"
       },
-      "tip": "Link the words together: “barra-de-pan” flows as one. Roll the “rr” in “barra” with a quick tap of the tongue. Hear it slowly, then try again.",
+      "tip": "Link the words together: “barra-de-pan” flows as one. Roll the “rr” in “barra”: let the tip of your tongue tap several times, fast. Hear it slowly, then try again.",
       "ask": {
         "q": "¡Hola! ¿Qué le pongo?",
         "en": "Hi! What can I get you?",
@@ -256,7 +256,7 @@
       {
         "id": "price",
         "label": "Ask the price",
-        "doneWhen": "You asked in Spanish"
+        "doneWhen": "You asked how much it is"
       },
       {
         "id": "finish",
@@ -314,6 +314,7 @@
         "keys": [
           "nada",
           "todo",
+          "no gracias",
           "pago",
           "efectivo",
           "tarjeta"
@@ -338,7 +339,7 @@
     "notes": [
       {
         "title": "El, la, los, las",
-        "text": "For more than one thing, add -s to the noun: tomate becomes tomates. The word for “the” changes too. Masculine: el tomate, los tomates. Feminine: la manzana, las manzanas. So “los” and “las” are just the plural of “el” and “la”.",
+        "text": "For more than one thing, add -s to a noun that ends in a vowel: tomate becomes tomates. The word for “the” changes too. Masculine: el tomate, los tomates. Feminine: la manzana, las manzanas. So “los” and “las” are just the plural of “el” and “la”.",
         "examples": [
           {
             "es": "Los tomates",
@@ -398,7 +399,7 @@
       },
       {
         "word": "Barra",
-        "tip": "rr is a rolled r: tap the tip of your tongue fast behind your top teeth: BA-rra."
+        "tip": "rr is a rolled r: let the tip of your tongue tap several times, fast, on the ridge just behind your top teeth: BA-rra."
       },
       {
         "word": "Gracias",

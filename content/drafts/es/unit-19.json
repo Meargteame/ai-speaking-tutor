@@ -92,7 +92,7 @@
         },
         {
           "es": "El sábado fui al cine",
-          "en": "On Saturday I went to the cinema"
+          "en": "On Saturday I went to the movies"
         },
         {
           "es": "¿Con quién fuiste?",
@@ -113,9 +113,9 @@
       ],
       "speak": {
         "es": "El sábado fui al cine",
-        "en": "On Saturday I went to the cinema"
+        "en": "On Saturday I went to the movies"
       },
-      "tip": "“Fui” is one quick beat, like “fwee”. In Spain the “c” in “cine” sounds like “th”: THI-ne. Hear it slowly, then try again.",
+      "tip": "“Fui” is one quick beat, like “fwee”. In Spain the “c” in “cine” sounds like “th”: THEE-ne. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Adónde fuiste el sábado?",
         "en": "Where did you go on Saturday?",
@@ -126,8 +126,9 @@
           "fuimos al _",
           "estuve en _",
           "estuvimos en _",
+          "a _",
           "al _",
-          "a la _"
+          "en _"
         ],
         "hint": "Fui al cine con …",
         "tip": "Start with “Fui a…” or “Fui al…”, or say “Estuve en casa”.",
@@ -140,7 +141,7 @@
       "phrases": [
         {
           "es": "¿Qué tal el fin de semana?",
-          "en": "How was the weekend?"
+          "en": "How was your weekend?"
         },
         {
           "es": "Fue genial",
@@ -167,10 +168,10 @@
         "es": "Fue genial. Lo pasé muy bien.",
         "en": "It was great. I had a very good time."
       },
-      "tip": "The “g” in “genial” is a breathy sound from the throat: he-NIAL. Stress the end of “pasé”: pa-SÉ. Hear it slowly, then try again.",
+      "tip": "The “g” in “genial” is a breathy sound from the throat: he-NYAL. Stress the end of “pasé”: pa-SÉ. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Qué tal el fin de semana?",
-        "en": "How was the weekend?",
+        "en": "How was your weekend?",
         "accept": [
           "fue _",
           "lo pase _",
@@ -221,7 +222,7 @@
         "es": "La semana pasada estuve en Sevilla",
         "en": "Last week I was in Seville"
       },
-      "tip": "In “Sevilla” the “v” is a soft “b” and the “ll” sounds like a “y”: se-BI-ya. Hear it slowly, then try again.",
+      "tip": "In “Sevilla” the “v” is a soft “b” and the “ll” sounds like a “y”: se-BEE-ya. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Cuándo empezaste a estudiar español?",
         "en": "When did you start learning Spanish?",
@@ -255,7 +256,8 @@
           "el jueves",
           "el viernes",
           "el sabado",
-          "el domingo"
+          "el domingo",
+          "hace _"
         ],
         "hint": "Hace dos …",
         "tip": "Say when: “El año pasado”, “La semana pasada” or “Hace dos meses”.",
@@ -276,11 +278,11 @@
         },
         {
           "es": "El sábado fui al cine",
-          "en": "On Saturday I went to the cinema"
+          "en": "On Saturday I went to the movies"
         },
         {
           "es": "¿Qué tal el fin de semana?",
-          "en": "How was the weekend?"
+          "en": "How was your weekend?"
         },
         {
           "es": "Lo pasé muy bien",
@@ -293,12 +295,12 @@
       ],
       "speak": {
         "es": "El sábado fui al cine y lo pasé muy bien",
-        "en": "On Saturday I went to the cinema and I had a very good time"
+        "en": "On Saturday I went to the movies and I had a very good time"
       },
       "tip": "Say “fui al” as one smooth sound, fwee-AL, and stress the end of “pasé”: pa-SÉ. Hear it slowly, then try again.",
       "ask": {
         "q": "¡Hola! ¿Qué hiciste el fin de semana?",
-        "en": "Hi! What did you do at the weekend?",
+        "en": "Hi! What did you do over the weekend?",
         "accept": [
           "trabaje",
           "comi",
@@ -421,8 +423,8 @@
     ],
     "turns": [
       {
-        "waiter": "¡Buenos días, Ana! ¿Qué tal el fin de semana?",
-        "en": "Good morning, Ana! How was the weekend?",
+        "waiter": "¡Buenos días! ¿Qué tal el fin de semana?",
+        "en": "Good morning! How was your weekend?",
         "you": "Fue genial. Lo pasé muy bien.",
         "keys": [
           "fue",
@@ -431,21 +433,27 @@
           "bien",
           "mal",
           "aburrido",
-          "regular"
+          "regular",
+          "gusto",
+          "tranquilo",
+          "fatal"
         ],
         "hint": "Fue genial",
         "note": "",
         "completes": "how"
       },
       {
-        "waiter": "¡Qué bien! ¿Y adónde fuiste?",
-        "en": "How nice! And where did you go?",
+        "waiter": "¿Ah, sí? ¿Y adónde fuiste?",
+        "en": "Oh really? And where did you go?",
         "you": "El sábado fui a la playa.",
         "keys": [
           "fui",
           "fuimos",
           "estuve",
-          "estuvimos"
+          "estuvimos",
+          "al",
+          "a la",
+          "en casa"
         ],
         "hint": "Fui a…",
         "note": "“Fui” is I went; “fue” is it was.",
@@ -459,13 +467,26 @@
           "hice",
           "estuve",
           "fui",
+          "fuimos",
           "comi",
+          "comimos",
           "cene",
+          "cenamos",
           "trabaje",
           "volvi",
           "sali",
+          "salimos",
           "descanse",
           "levante",
+          "acoste",
+          "vi",
+          "lei",
+          "jugue",
+          "estudie",
+          "cocine",
+          "compre",
+          "dormi",
+          "visite",
           "nada"
         ],
         "hint": "No hice nada",
@@ -488,8 +509,8 @@
       }
     ],
     "closing": {
-      "waiter": "¡Fui a un concierto de flamenco! Te lo cuento con un café.",
-      "en": "I went to a flamenco concert! I will tell you all about it over a coffee."
+      "waiter": "¡Fui a un concierto de flamenco! ¡Fue genial!",
+      "en": "I went to a flamenco concert! It was great!"
     },
     "words": [
       "fui",
@@ -520,11 +541,11 @@
       },
       {
         "title": "Fui, hice, estuve",
-        "text": "The most common verbs are irregular, and they have no written accent. Ir (to go) and ser (to be) share the same forms, so “fui al cine” is I went to the cinema and “fue genial” is it was great. Hacer (to do): hice, hiciste, hizo. Estar (to be): estuve, estuviste, estuvo. For “we went”, say fuimos.",
+        "text": "The most common verbs are irregular, and they have no written accent. Ir (to go) and ser (to be) share the same forms, so “fui al cine” is I went to the movies and “fue genial” is it was great. Hacer (to do): hice, hiciste, hizo. Estar (to be): estuve, estuviste, estuvo. For “we went”, say fuimos.",
         "examples": [
           {
             "es": "El sábado fui al cine",
-            "en": "On Saturday I went to the cinema"
+            "en": "On Saturday I went to the movies"
           },
           {
             "es": "Fue genial",
@@ -546,7 +567,7 @@
         "examples": [
           {
             "es": "Hoy he comido en casa",
-            "en": "Today I have had lunch at home"
+            "en": "I had lunch at home today"
           },
           {
             "es": "Ayer comí con mi madre",
@@ -570,7 +591,7 @@
       },
       {
         "word": "Hiciste",
-        "tip": "The h is silent and, in Spain, the c sounds like th: i-THIS-te."
+        "tip": "The h is silent and, in Spain, the c sounds like th: ee-THEES-teh."
       }
     ],
     "regional": [

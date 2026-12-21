@@ -43,8 +43,8 @@
       },
       "tip": "The “h” is always silent, so “hoy” sounds like “oy” and “he” like the “e” in “bed”. Hear it slowly, then try again.",
       "ask": {
-        "q": "¡Hola, Ana! ¿Qué has hecho hoy?",
-        "en": "Hi, Ana! What have you done today?",
+        "q": "¡Hola! ¿Qué has hecho hoy?",
+        "en": "Hi! What have you done today?",
         "accept": [
           "he _",
           "hemos _",
@@ -140,7 +140,7 @@
         "es": "¿Has estado alguna vez en México?",
         "en": "Have you ever been to Mexico?"
       },
-      "tip": "In “México” the “x” sounds like the Spanish “j”, a breathy sound from the throat: MÉ-hi-co. Hear it slowly, then try again.",
+      "tip": "In “México” the “x” sounds like the Spanish “j”, a breathy sound from the throat: MEH-hee-koh. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Has estado alguna vez en España?",
         "en": "Have you ever been to Spain?",
@@ -153,7 +153,7 @@
           "dos veces",
           "_ veces"
         ],
-        "hint": "Sí, he estado en … dos veces.",
+        "hint": "No, nunca he estado en …",
         "tip": "Say “He estado…” or “Nunca he estado…”.",
         "reply": "¡Tienes que ir a Sevilla! Es muy bonita.",
         "replyEn": "You have to go to Seville! It is very beautiful."
@@ -180,7 +180,7 @@
         },
         {
           "es": "¡Qué bien!",
-          "en": "How nice!"
+          "en": "Great!"
         },
         {
           "es": "Mi hermana ha tenido un bebé",
@@ -343,8 +343,8 @@
     ],
     "turns": [
       {
-        "waiter": "¡Hola, Ana! ¿Qué tal? ¿Qué has hecho hoy?",
-        "en": "Hi, Ana! How are you? What have you done today?",
+        "waiter": "¡Hola! ¿Qué tal? ¿Qué has hecho hoy?",
+        "en": "Hi! How are you? What have you done today?",
         "you": "He trabajado mucho y he ido al gimnasio.",
         "keys": [
           "he",
@@ -388,8 +388,8 @@
         "completes": "ever"
       },
       {
-        "waiter": "¡Estás muy contenta hoy! ¿Qué te ha pasado?",
-        "en": "You are very happy today! What has happened?",
+        "waiter": "¡Qué buena cara tienes hoy! ¿Qué te ha pasado?",
+        "en": "You look great today! What has happened to you?",
         "you": "¡He encontrado trabajo!",
         "keys": [
           "encontrado",
@@ -403,7 +403,7 @@
     ],
     "closing": {
       "waiter": "¡Qué bien! ¡Enhorabuena! Hoy invito yo.",
-      "en": "How nice! Congratulations! It is my treat today."
+      "en": "Great! Congratulations! It is my treat today."
     },
     "words": [
       "hecho",
@@ -433,7 +433,7 @@
         ]
       },
       {
-        "title": "Hecho, visto and other short cuts",
+        "title": "Hecho, visto and other special forms",
         "text": "A few common verbs have their own form instead of -ado or -ido. Learn them as you meet them: hacer → hecho (done), ver → visto (seen), decir → dicho (said), escribir → escrito (written), volver → vuelto (come back), poner → puesto (put).",
         "examples": [
           {

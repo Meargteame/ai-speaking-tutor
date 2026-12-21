@@ -53,12 +53,19 @@
           "jubilada",
           "jubilado",
           "en paro",
-          "busco trabajo"
+          "busco trabajo",
+          "estudiante",
+          "profesora",
+          "profesor",
+          "medico",
+          "medica",
+          "camarero",
+          "camarera"
         ],
         "hint": "Soy …",
         "tip": "Say your job: “Soy profesora”, “Soy estudiante”…",
-        "reply": "¡Qué interesante!",
-        "replyEn": "How interesting!"
+        "reply": "¡Ah, muy bien!",
+        "replyEn": "Oh, very good!"
       }
     },
     {
@@ -155,10 +162,15 @@
         "en": "What is your address?",
         "accept": [
           "vivo en _",
+          "en la calle _",
+          "en la avenida _",
+          "en la plaza _",
+          "en el paseo _",
           "calle _",
           "avenida _",
           "plaza _",
-          "paseo _"
+          "paseo _",
+          "mi direccion es _"
         ],
         "hint": "Vivo en la calle …",
         "tip": "Start with “Vivo en la calle…”, then the street.",
@@ -265,8 +277,8 @@
         ],
         "hint": "Es muy interesante.",
         "tip": "Say what your job is like: “Es interesante” or “Es un poco aburrido”.",
-        "reply": "Yo soy profesora. ¡Me encanta mi trabajo!",
-        "replyEn": "I am a teacher. I love my job!"
+        "reply": "¡Ah, vale! Mi trabajo es interesante.",
+        "replyEn": "Oh, okay! My job is interesting."
       }
     }
   ],
@@ -353,8 +365,26 @@
           "es el",
           "movil",
           "telefono",
+          "cero",
+          "uno",
+          "dos",
+          "tres",
+          "cuatro",
+          "cinco",
           "seis",
-          "siete"
+          "siete",
+          "ocho",
+          "nueve",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
         ],
         "hint": "Mi número es el …",
         "note": "You can say a phone number one digit at a time: “seis, uno, dos…”.",
@@ -363,7 +393,7 @@
       {
         "waiter": "Gracias. ¿Y cuál es tu dirección?",
         "en": "Thanks. And what is your address?",
-        "you": "Vivo en la calle Mayor, número diez.",
+        "you": "Vivo en la calle Mayor, número cinco.",
         "keys": [
           "calle",
           "vivo",
@@ -391,7 +421,7 @@
     "notes": [
       {
         "title": "Soy profesora: no “a” before a job",
-        "text": "English says “I am a teacher”, but Spanish leaves out the “a”: “Soy profesora”, “Mi marido es médico”. Many jobs change for men and women: profesor and profesora, camarero and camarera, médico and médica. Jobs ending in -e or -ista stay the same: estudiante, periodista. The lessons use profesora because you are Ana; a man says “Soy profesor”.",
+        "text": "English says “I am a teacher”, but Spanish leaves out the “a”: “Soy profesora”, “Mi marido es médico”. Many jobs change for men and women: profesor and profesora, camarero and camarera, médico and médica. Most jobs ending in -e or -ista stay the same: estudiante, periodista. The lessons use profesora because you are Ana; a man says “Soy profesor”.",
         "examples": [
           {
             "es": "Soy profesora",
@@ -427,7 +457,7 @@
       },
       {
         "title": "Phone numbers and emails",
-        "text": "Spaniards often say a phone number in small groups, but you can always say it one digit at a time: seis, uno, dos… Start with “es el”: “Mi número es el seis, uno, dos…”. In an email address, @ is “arroba” and a dot is “punto”. If you don’t catch a name or a street, ask “¿Cómo se escribe?”.",
+        "text": "The numbers 0 to 9 are cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve. Spaniards often say a phone number in small groups, but you can always say it one digit at a time: seis, uno, dos… Start with “es el”: “Mi número es el seis, uno, dos…”. In an email address, @ is “arroba” and a dot is “punto”. If you don’t catch a name or a street, ask “¿Cómo se escribe?”.",
         "examples": [
           {
             "es": "¿Cuál es tu número de teléfono?",
@@ -440,6 +470,10 @@
           {
             "es": "¿Cómo se escribe?",
             "en": "How do you spell it?"
+          },
+          {
+            "es": "Cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve",
+            "en": "Zero, one, two, three, four, five, six, seven, eight, nine"
           }
         ]
       }

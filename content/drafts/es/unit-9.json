@@ -21,8 +21,8 @@
           "en": "She is short"
         },
         {
-          "es": "Es moreno",
-          "en": "He is dark-haired"
+          "es": "Es alta y morena",
+          "en": "She is tall and dark-haired"
         },
         {
           "es": "Tiene el pelo largo",
@@ -132,7 +132,14 @@
           "alto",
           "alta",
           "guapo",
-          "guapa"
+          "guapa",
+          "bajo",
+          "baja",
+          "moreno",
+          "morena",
+          "rubio",
+          "rubia",
+          "joven"
         ],
         "hint": "Es muy …",
         "tip": "Start with “Es muy…”, then a word like “simpático” or “divertida”.",
@@ -192,7 +199,10 @@
           "nerviosa",
           "nervioso",
           "enfadada",
-          "enfadado"
+          "enfadado",
+          "ocupada",
+          "ocupado",
+          "libre"
         ],
         "hint": "Estoy muy …",
         "tip": "Start with “Estoy…”: “Estoy contenta”, “Estoy cansada”…",
@@ -248,7 +258,17 @@
           "contento",
           "contentos",
           "ocupada",
-          "ocupados"
+          "ocupados",
+          "esta _",
+          "estan _",
+          "triste",
+          "tristes",
+          "nerviosa",
+          "nervioso",
+          "nerviosos",
+          "contentas",
+          "cansadas",
+          "ocupado"
         ],
         "hint": "Mi familia está muy bien, gracias.",
         "tip": "Say how they are: “Mi familia está bien, gracias”.",
@@ -332,7 +352,7 @@
       {
         "id": "looks",
         "label": "Say what she looks like",
-        "doneWhen": "You described her height or her hair colour"
+        "doneWhen": "You described her height, her hair color or her age"
       },
       {
         "id": "detail",
@@ -428,8 +448,8 @@
       }
     ],
     "closing": {
-      "waiter": "¡Vale! Alta, morena, con gafas y un poco nerviosa. ¡Seguro que la encuentro!",
-      "en": "Okay! Tall, dark-haired, with glasses and a bit nervous. I am sure I will find her!"
+      "waiter": "¡Vale! Alta, morena, con el pelo largo y un poco nerviosa. ¡Seguro que la encuentro!",
+      "en": "Okay! Tall, dark-haired, with long hair and a bit nervous. I am sure I will find her!"
     },
     "words": [
       "alta",
@@ -464,7 +484,7 @@
       },
       {
         "title": "Alto, alta, altos: describing words match",
-        "text": "Describing words match the person. For a man: alto, moreno, serio, trabajador. For a woman: alta, morena, seria, trabajadora. For more than one person, add -s: altos, altas. Words ending in -e stay the same for everyone: triste, joven, inteligente. Careful: simpático means nice or friendly, not “sympathetic”.",
+        "text": "Describing words match the person. For a man: alto, moreno, serio, trabajador. For a woman: alta, morena, seria, trabajadora. For more than one person, add -s (altos, altas), or -es after a consonant (trabajadores, jóvenes). Words ending in -e, and words like joven, are the same for a man or a woman: triste, inteligente, joven. Careful: simpático means nice or friendly, not “sympathetic”.",
         "examples": [
           {
             "es": "Es alto",

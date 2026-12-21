@@ -154,6 +154,14 @@ const BRITISH: [RegExp, string][] = [
   [/\bchemist'?s?\b/i, "“pharmacy”"],
   [/\b(a|the|my|your) flat\b/i, "“apartment (flat)”"],
   [/\btakeaway\b/i, "“to take away (to go)”"],
+  [/\bflatmates?\b/i, "“roommate”"],
+  [/(?<!real )\bestate agent/i, "“real estate agent”"],
+  [/\bcentres?\b/i, "“center”"],
+  [/\bcolours?\b/i, "“color”"],
+  [/\bfavourites?\b/i, "“favorite”"],
+  [/\btheatres?\b/i, "“theater”"],
+  [/\btravell(ed|ing|er)\b/i, "“traveled”, “traveling”"],
+  [/\bneighbours?\b/i, "“neighbor”"],
 ];
 /** Fields that hold English. Everything else with text is in the course's language. */
 const ENGLISH = new Set(["en", "replyEn", "tip", "title", "goal", "canDo", "scene", "headline", "label", "doneWhen", "intro", "text", "note", "who", "topic"]);

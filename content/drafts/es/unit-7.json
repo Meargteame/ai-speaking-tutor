@@ -52,7 +52,12 @@
           "hermanas",
           "no tengo",
           "hija unica",
-          "hijo unico"
+          "hijo unico",
+          "si",
+          "no",
+          "dos",
+          "uno",
+          "una"
         ],
         "hint": "Sí, tengo … hermanos.",
         "tip": "Say how many: “Tengo dos hermanos”, or “No tengo hermanos”.",
@@ -108,12 +113,27 @@
           "sesenta",
           "setenta",
           "ochenta",
-          "noventa"
+          "noventa",
+          "diez",
+          "dieciseis",
+          "diecisiete",
+          "dieciocho",
+          "diecinueve",
+          "veintiuno",
+          "veintidos",
+          "veintitres",
+          "veinticuatro",
+          "veinticinco",
+          "veintiseis",
+          "veintisiete",
+          "veintiocho",
+          "veintinueve",
+          "_ y _"
         ],
         "hint": "Tengo … años.",
         "tip": "Start with “Tengo…”, then your age and “años”.",
-        "reply": "¡Muy bien! Yo tengo veinticinco años.",
-        "replyEn": "Very good! I am twenty-five."
+        "reply": "¡Ah, vale! Yo tengo veinticinco años.",
+        "replyEn": "Ah, okay! I am twenty-five."
       }
     },
     {
@@ -167,7 +187,9 @@
           "novio",
           "novia",
           "marido",
-          "mi mujer"
+          "mi mujer",
+          "si",
+          "no"
         ],
         "hint": "No, estoy soltera.",
         "tip": "Say “Estoy casada” or “Estoy soltera”.",
@@ -225,7 +247,7 @@
           "mi padre"
         ],
         "hint": "Mi mejor amiga se llama …",
-        "tip": "Start with “Se llama…”, then the name.",
+        "tip": "Say “Se llama…” or “Mi mejor amiga se llama…”, then the name.",
         "reply": "¡Qué nombre tan bonito!",
         "replyEn": "What a lovely name!"
       }
@@ -281,7 +303,9 @@
           "mujer",
           "padres",
           "madre",
-          "padre"
+          "padre",
+          "si",
+          "no"
         ],
         "hint": "Sí, tengo … hermanos.",
         "tip": "Say who is in your family: “Tengo dos hermanos…”",
@@ -292,12 +316,6 @@
   ],
   "twins": [],
   "alsoRight": [
-    {
-      "phrase": "Estoy casada",
-      "words": [
-        "soy"
-      ]
-    },
     {
       "phrase": "Estoy soltera",
       "words": [
@@ -363,8 +381,8 @@
         "completes": "friend"
       },
       {
-        "waiter": "¡Mucho gusto, Marta! Esta es mi hermana, Laura. ¿Y tú, Ana? ¿Tienes hermanos?",
-        "en": "Nice to meet you, Marta! This is my sister, Laura. And you, Ana? Do you have any brothers or sisters?",
+        "waiter": "¡Mucho gusto! Esta es mi hermana, Laura. ¿Y tú? ¿Tienes hermanos?",
+        "en": "Nice to meet you! This is my sister, Laura. And you? Do you have any brothers or sisters?",
         "you": "Sí, tengo dos hermanos.",
         "keys": [
           "hermanos",
@@ -372,7 +390,11 @@
           "hermana",
           "hermanas",
           "tengo",
-          "hija unica"
+          "hija unica",
+          "hijo unico",
+          "si",
+          "no",
+          "dos"
         ],
         "hint": "Tengo … hermanos",
         "note": "“Hermanos” can mean brothers, or brothers and sisters together.",
@@ -381,14 +403,32 @@
       {
         "waiter": "¡Qué bien! Hoy es mi cumpleaños: tengo treinta años. ¿Y tú, cuántos años tienes?",
         "en": "How nice! It is my birthday today: I am thirty. And you, how old are you?",
-        "you": "Tengo veintiocho años.",
+        "you": "Tengo veinte años.",
         "keys": [
           "anos",
           "tengo",
           "veinte",
           "treinta",
           "cuarenta",
-          "cincuenta"
+          "cincuenta",
+          "diez",
+          "dieciseis",
+          "diecisiete",
+          "dieciocho",
+          "diecinueve",
+          "veintiuno",
+          "veintidos",
+          "veintitres",
+          "veinticuatro",
+          "veinticinco",
+          "veintiseis",
+          "veintisiete",
+          "veintiocho",
+          "veintinueve",
+          "sesenta",
+          "setenta",
+          "ochenta",
+          "noventa"
         ],
         "hint": "Tengo … años",
         "note": "Spanish uses “tener” for age: “Tengo treinta años”, not “Soy treinta”.",
@@ -411,7 +451,9 @@
           "mujer",
           "pareja",
           "novio",
-          "novia"
+          "novia",
+          "si",
+          "no"
         ],
         "hint": "Estoy …",
         "note": "A woman says “casada” or “soltera”; a man says “casado” or “soltero”.",
@@ -419,8 +461,8 @@
       }
     ],
     "closing": {
-      "waiter": "¡Genial! Ven, te presento a mis padres.",
-      "en": "Great! Come on, let me introduce you to my parents."
+      "waiter": "¡Ah, vale! Ven, te presento a mis padres.",
+      "en": "Ah, okay! Come on, let me introduce you to my parents."
     },
     "words": [
       "hermanos",

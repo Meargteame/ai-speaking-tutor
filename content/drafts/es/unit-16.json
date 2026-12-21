@@ -51,12 +51,13 @@
           "cabeza",
           "estomago",
           "garganta",
-          "aqui"
+          "aqui",
+          "pies"
         ],
         "hint": "Me duele la …",
         "tip": "Start with “Me duele…”, then the place: “Me duele la cabeza”.",
-        "reply": "¡Pobrecita! ¿Quieres un té?",
-        "replyEn": "Poor thing! Would you like a tea?"
+        "reply": "¡Vaya! ¿Quieres un té?",
+        "replyEn": "Oh dear! Would you like a tea?"
       }
     },
     {
@@ -80,7 +81,7 @@
         },
         {
           "es": "Estoy enferma",
-          "en": "I am ill"
+          "en": "I am sick"
         },
         {
           "es": "No me encuentro bien",
@@ -91,10 +92,10 @@
         "es": "No me encuentro bien. Tengo fiebre",
         "en": "I do not feel well. I have a fever"
       },
-      "tip": "Say the “ue” in “encuentro” as one quick beat: en-CUEN-tro. “Fiebre” has two beats: FIE-bre. Hear it slowly, then try again.",
+      "tip": "Say the “ue” in “encuentro” as one quick beat: en-KWEN-tro. “Fiebre” has two beats: FYEH-breh. Hear it slowly, then try again.",
       "ask": {
-        "q": "Hola, Ana. ¿Qué tal estás? Tienes mala cara.",
-        "en": "Hi, Ana. How are you? You do not look well.",
+        "q": "Hola, ¿qué tal estás? Tienes mala cara.",
+        "en": "Hi, how are you? You do not look well.",
         "accept": [
           "tengo _",
           "estoy _",
@@ -104,7 +105,14 @@
           "me duelen _",
           "mal",
           "enferma",
-          "enfermo"
+          "enfermo",
+          "fiebre",
+          "tos",
+          "gripe",
+          "resfriada",
+          "resfriado",
+          "constipada",
+          "constipado"
         ],
         "hint": "No me encuentro bien. Tengo …",
         "tip": "Say how you feel: “Tengo fiebre” or “Estoy resfriada”.",
@@ -154,7 +162,11 @@
           "hace _ semanas",
           "_ dias",
           "ayer",
-          "hoy"
+          "hoy",
+          "hace _ dia",
+          "hace _ semana",
+          "_ semana",
+          "esta manana"
         ],
         "hint": "Desde hace … días.",
         "tip": "Say since when: “Desde ayer” or “Desde hace dos días”.",
@@ -194,7 +206,7 @@
         "es": "¿Tiene algo para la tos?",
         "en": "Do you have anything for a cough?"
       },
-      "tip": "The “g” in “algo” is soft, a light version of the g in “go”: AL-go. Let your voice rise on “tos”. Hear it slowly, then try again.",
+      "tip": "The “g” in “algo” is like the g in “go”, but lighter: AL-go. Let your voice rise on “tos”. Hear it slowly, then try again.",
       "ask": {
         "q": "Buenos días. ¿Qué necesita?",
         "en": "Good morning. What do you need?",
@@ -263,9 +275,9 @@
           "mal"
         ],
         "hint": "No me encuentro bien. Tengo …",
-        "tip": "Say how you feel: “No me encuentro bien”, “Tengo fiebre” or “Estoy mejor”.",
-        "reply": "Gracias por contármelo. ¡Cuídate mucho!",
-        "replyEn": "Thanks for telling me. Take good care of yourself!"
+        "tip": "Say how you feel: “No me encuentro bien”, “Tengo fiebre” or “Estoy resfriada”.",
+        "reply": "Vale. ¡Cuídate mucho!",
+        "replyEn": "Okay. Take good care of yourself!"
       }
     }
   ],
@@ -275,7 +287,8 @@
       "phrase": "Estoy resfriada",
       "words": [
         "resfriado",
-        "constipada"
+        "constipada",
+        "constipado"
       ]
     },
     {
@@ -310,7 +323,7 @@
     "who": "the doctor",
     "kind": "pip",
     "prop": "heart",
-    "scene": "You fall ill during a stay in Zaragoza and see a doctor at the health centre. Say what is wrong, say since when, answer the doctor’s questions, and ask about the medicine.",
+    "scene": "You fall ill during a stay in Zaragoza and see a doctor at the health center. Say what is wrong, say since when, answer the doctor’s questions, and ask about the medicine.",
     "headline": "You can explain what is wrong at the doctor’s",
     "tasks": [
       {
@@ -351,7 +364,8 @@
           "resfriada",
           "resfriado",
           "enferma",
-          "enfermo"
+          "enfermo",
+          "mal"
         ],
         "hint": "me duele la garganta",
         "note": "",
@@ -379,7 +393,9 @@
         "keys": [
           "fiebre",
           "tos",
-          "tengo"
+          "tengo",
+          "si",
+          "no"
         ],
         "hint": "tengo fiebre",
         "note": "Fever and cough take tener: “Tengo fiebre”, “Tengo tos”.",
@@ -452,7 +468,7 @@
       },
       {
         "title": "Tener que, desde",
-        "text": "“Tener que” + a verb means “have to”: “Tengo que descansar” (I have to rest). The doctor uses the polite form: “Tiene que descansar”. To say how long you’ve been ill, use desde: “desde ayer” (since yesterday), “desde hace dos días” (for two days now).",
+        "text": "“Tener que” + a verb means “have to”: “Tengo que descansar” (I have to rest). The doctor uses the polite form: “Tiene que descansar”. To say how long you’ve been ill, use desde: “desde ayer” (since yesterday), “desde hace dos días” (for two days now). To a friend: “¡Que te mejores!”. The doctor, being polite, says “¡Que se mejore!”.",
         "examples": [
           {
             "es": "Tengo que descansar",
@@ -497,7 +513,7 @@
         "note": ""
       },
       {
-        "en": "The health centre",
+        "en": "The health center",
         "spain": "El centro de salud",
         "latam": "La clínica, el consultorio",
         "note": "In Spain you see your family doctor at the local “centro de salud”."

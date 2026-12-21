@@ -47,7 +47,11 @@
         "en": "What are you doing now?",
         "accept": [
           "estoy _",
-          "ahora _"
+          "ahora _",
+          "estudiando _",
+          "trabajando _",
+          "estudio _",
+          "trabajo _"
         ],
         "hint": "Estoy estudiando español.",
         "tip": "Say what you are doing: “Estoy…” plus a verb ending in -ando or -iendo.",
@@ -92,6 +96,7 @@
         "q": "Piensa en una foto de tu familia. ¿Qué hay en la foto?",
         "en": "Think of a photo of your family. What is in the photo?",
         "accept": [
+          "en la foto _",
           "hay _",
           "esta _",
           "estan _",
@@ -99,6 +104,7 @@
           "a la derecha _",
           "al fondo _",
           "parecen _",
+          "creo que _",
           "mi _"
         ],
         "hint": "A la izquierda está mi …",
@@ -128,7 +134,7 @@
         },
         {
           "es": "Me gusta sobre todo el cine",
-          "en": "I especially like the cinema"
+          "en": "I especially like movies"
         },
         {
           "es": "Además, me encanta la comida",
@@ -189,16 +195,18 @@
         "es": "Perdone, ¿puede repetir la pregunta?",
         "en": "Excuse me, can you repeat the question?"
       },
-      "tip": "In “pregunta” tap the r straight after the p, and make the g hard, as in “go”: pre-GUN-ta. Hear it slowly, then try again.",
+      "tip": "In “pregunta” tap the r straight after the p, and make the g hard, as in “go”: pre-GOON-ta. Hear it slowly, then try again.",
       "ask": {
-        "q": "¿Cuál es tu comida favorita? ¿Por qué?",
-        "en": "What is your favourite food? Why?",
+        "q": "¿Cuál es su comida favorita? ¿Por qué?",
+        "en": "What is your favorite food? Why?",
         "accept": [
           "dejeme pensar",
           "me gusta _",
           "me encanta _",
           "porque _",
-          "mi comida favorita es _"
+          "mi comida favorita es _",
+          "la _",
+          "el _"
         ],
         "hint": "Déjeme pensar… Me encanta la …",
         "tip": "Take a second with “Déjeme pensar…”, then answer: “Me encanta…”.",
@@ -291,7 +299,7 @@
     "who": "the examiner",
     "kind": "maya",
     "prop": "",
-    "scene": "It is exam day at a language school in Salamanca. The examiner asks you to talk about yourself, describe a photo, and do a short role-play at a train station ticket office.",
+    "scene": "It is exam day at a language school in Salamanca. The examiner asks you to talk about yourself, describe a photo (a family on the beach: two children on the right, a dog on the left, and the sea in the background), and do a short role-play at a train station ticket office.",
     "headline": "You can talk about yourself, describe a photo and do a role-play",
     "tasks": [
       {
@@ -332,8 +340,8 @@
         "completes": "talk"
       },
       {
-        "waiter": "Muy bien. Ahora mire esta foto: una familia en la playa, dos niños a la derecha, un perro a la izquierda y el mar al fondo. ¿Qué hay en la foto?",
-        "en": "Very good. Now look at this photo: a family on the beach, two children on the right, a dog on the left and the sea in the background. What is in the photo?",
+        "waiter": "Muy bien. Ahora mire esta foto. ¿Qué hay en la foto?",
+        "en": "Very good. Now look at this photo. What is in the photo? (A family on the beach: two children on the right, a dog on the left, and the sea in the background.)",
         "you": "En la foto hay una familia. Creo que están en la playa. Parecen contentos.",
         "keys": [
           "hay",
@@ -366,7 +374,7 @@
       },
       {
         "waiter": "¿Ida o ida y vuelta? ¿Para hoy o para mañana? ¿Y en qué tren, el de las diez o el de las once y media?",
-        "en": "One way or return? For today or tomorrow? And which train, the ten o'clock or the half past eleven?",
+        "en": "One way or round trip? For today or tomorrow? And which train, the 10:00 or the 11:30?",
         "you": "Perdone, ¿puede repetir la pregunta?",
         "keys": [
           "repetir",
@@ -384,8 +392,8 @@
       }
     ],
     "closing": {
-      "waiter": "Claro. Muy bien, aquí tiene su billete. ¡Y aquí termina el examen! Muchas gracias.",
-      "en": "Of course. Very good, here is your ticket. And that is the end of the exam! Thank you very much."
+      "waiter": "Claro. ¿Ida o ida y vuelta, y para hoy o para mañana? Bueno, lo dejamos aquí. Aquí termina el examen. ¡Muchas gracias!",
+      "en": "Of course. One way or round trip, and for today or tomorrow? Well, we will stop here. That is the end of the exam. Thank you very much!"
     },
     "words": [
       "foto",
@@ -466,7 +474,7 @@
     "sounds": [
       {
         "word": "Haciendo",
-        "tip": "The h is silent and, in Spain, c before i sounds like th: a-THIEN-do."
+        "tip": "The h is silent and, in Spain, c before i sounds like th: a-THYEN-do."
       },
       {
         "word": "Leyendo",
