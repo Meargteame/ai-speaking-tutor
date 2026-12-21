@@ -218,7 +218,7 @@ You are a careful native speaker and language teacher. Check every line of the u
 2. Region: words or forms that aren't ${profile.variety} (outside the guide's \`latam\` column, which is for the other variety on purpose).
 3. Naturalness: would a speaker really say it this way, in this situation? Is the register right (formal with staff and strangers)?
 4. Level: words or grammar the learner hasn't been taught, in phrases they must say, hints and model answers.
-5. Answers: \`accept\` patterns and checkpoint \`keys\` that would mark a correct answer wrong (short answers, feminine forms, other natural ways to say it). Patterns are lower case with no accents or punctuation, and an apostrophe becomes a space.
+5. Answers: \`accept\` patterns and checkpoint \`keys\` that would mark a correct answer wrong (short answers, feminine forms, other natural ways to say it). Patterns are lower case with no accents or punctuation, and an apostrophe becomes a space. A pattern or key matches as whole words ANYWHERE in the answer, not the whole answer: "j ai _ enfants" accepts "Oui, j'ai deux enfants et un chien", and "_" is one word. Before reporting a rejected answer, check that no pattern or key appears inside it. Prefixes never match ("veinti" does not match "veintiocho"). \`alsoRight\` only stops a word being offered as a wrong choice; it never builds a sentence.
 6. The checkpoint: each model answer must reply naturally to the line before it, and the closing line must fit the last answer.
 7. Consistency: the same phrase translated differently; a tip or note that contradicts the course.
 8. Pronunciation tips and respellings that would mislead an English speaker.

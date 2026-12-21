@@ -1,0 +1,562 @@
+{
+  "id": 9,
+  "topic": "Describing people: Say what people look like, what they are like and how they feel today. Lessons: Looks, Character, How someone feels, Asking about someone, People review.\nThe same situation as the Spanish course's Unit 9, made natural for the French of France.",
+  "unit": {
+    "title": "Describing people",
+    "goal": "Say what people look like, what they are like and how they feel today",
+    "example": "Il est grand et très sympa. Elle est fatiguée aujourd'hui.",
+    "canDo": "I can describe people and say how they feel",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Looks",
+      "phrases": [
+        {
+          "es": "Il est grand",
+          "en": "He is tall"
+        },
+        {
+          "es": "Elle est petite",
+          "en": "She is short"
+        },
+        {
+          "es": "Il a les cheveux bruns",
+          "en": "He has brown hair"
+        },
+        {
+          "es": "Elle a les cheveux longs",
+          "en": "She has long hair"
+        },
+        {
+          "es": "Elle a les yeux bleus",
+          "en": "She has blue eyes"
+        },
+        {
+          "es": "Il porte des lunettes",
+          "en": "He wears glasses"
+        }
+      ],
+      "speak": {
+        "es": "Elle a les yeux bleus",
+        "en": "She has blue eyes"
+      },
+      "tip": "In “les yeux”, the s joins the next word as a z sound: lay-ZYUH. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Et toi, tu es comment? Grand ou petit?",
+        "en": "And you, what do you look like? Tall or short?",
+        "accept": [
+          "je suis _",
+          "je suis tres _",
+          "je suis un peu _",
+          "j ai les cheveux _",
+          "j ai les yeux _",
+          "je porte des lunettes",
+          "grand",
+          "grande",
+          "petit",
+          "petite"
+        ],
+        "hint": "J'ai les yeux …",
+        "tip": "Say “Je suis grand / grande” or “J'ai les cheveux …”.",
+        "reply": "Ah, d'accord! Moi, j'ai les cheveux bruns.",
+        "replyEn": "Ah, OK! I have brown hair."
+      }
+    },
+    {
+      "title": "Character",
+      "phrases": [
+        {
+          "es": "Il est sympa",
+          "en": "He is nice"
+        },
+        {
+          "es": "Elle est gentille",
+          "en": "She is kind"
+        },
+        {
+          "es": "Il est drôle",
+          "en": "He is funny"
+        },
+        {
+          "es": "Elle est timide",
+          "en": "She is shy"
+        },
+        {
+          "es": "Il est très intelligent",
+          "en": "He is very smart"
+        },
+        {
+          "es": "Elle est un peu bavarde",
+          "en": "She is a bit chatty"
+        }
+      ],
+      "speak": {
+        "es": "Elle est gentille",
+        "en": "She is kind"
+      },
+      "tip": "The g in “gentille” is soft, like the s in “measure”, and “ille” sounds like “eey”: zhahn-TEEY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu as un ami ou une amie? Il est comment? Elle est comment?",
+        "en": "Do you have a friend? What is he or she like?",
+        "accept": [
+          "il est _",
+          "elle est _",
+          "il est tres _",
+          "elle est tres _",
+          "il est un peu _",
+          "elle est un peu _",
+          "sympa",
+          "gentil",
+          "gentille",
+          "drole",
+          "timide",
+          "intelligent",
+          "intelligente",
+          "bavard",
+          "bavarde"
+        ],
+        "hint": "Elle est très …",
+        "tip": "Say “Il est …” or “Elle est …”, then a word like sympa, drôle or timide.",
+        "reply": "Super! Tu as de la chance.",
+        "replyEn": "Great! You're lucky."
+      }
+    },
+    {
+      "title": "How someone feels",
+      "phrases": [
+        {
+          "es": "Je suis fatigué / fatiguée",
+          "en": "I'm tired"
+        },
+        {
+          "es": "Je suis content / contente",
+          "en": "I'm happy"
+        },
+        {
+          "es": "Il est malade",
+          "en": "He is sick"
+        },
+        {
+          "es": "Elle est un peu triste",
+          "en": "She is a bit sad"
+        },
+        {
+          "es": "Il est stressé aujourd'hui",
+          "en": "He is stressed today"
+        },
+        {
+          "es": "Ça ne va pas",
+          "en": "I'm not OK"
+        }
+      ],
+      "speak": {
+        "es": "Je suis fatigué / fatiguée",
+        "en": "I'm tired"
+      },
+      "tip": "“Fatigué” and “fatiguée” sound exactly the same: fa-tee-GAY. The u after the g is silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ça va aujourd'hui? Tu es fatigué?",
+        "en": "How are you today? Are you tired?",
+        "accept": [
+          "je suis _",
+          "je suis un peu _",
+          "je suis tres _",
+          "ca va",
+          "ca va bien",
+          "ca ne va pas",
+          "pas mal",
+          "oui",
+          "non",
+          "fatigue",
+          "fatiguee",
+          "content",
+          "contente",
+          "malade",
+          "triste",
+          "stresse",
+          "stressee"
+        ],
+        "hint": "Oui, je suis un peu …",
+        "tip": "Say how you feel: “Je suis fatigué / fatiguée”, “Je suis content / contente” or “Ça va bien”.",
+        "reply": "D'accord, merci!",
+        "replyEn": "OK, thank you!"
+      }
+    },
+    {
+      "title": "Asking about someone",
+      "phrases": [
+        {
+          "es": "Qui est-ce?",
+          "en": "Who's that?"
+        },
+        {
+          "es": "C'est qui?",
+          "en": "Who's that?"
+        },
+        {
+          "es": "C'est mon frère",
+          "en": "That's my brother"
+        },
+        {
+          "es": "Il est comment?",
+          "en": "What is he like?"
+        },
+        {
+          "es": "Comment va ta sœur?",
+          "en": "How is your sister?"
+        },
+        {
+          "es": "Elle va bien, merci",
+          "en": "She is well, thank you"
+        }
+      ],
+      "speak": {
+        "es": "Il est comment?",
+        "en": "What is he like?"
+      },
+      "tip": "The t at the end of “comment” is silent, and “ent” is a nasal sound through the nose: ko-MAHN. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "C'est qui, sur la photo?",
+        "en": "Who is that in the photo?",
+        "accept": [
+          "c est mon _",
+          "c est ma _",
+          "c est _",
+          "mon _",
+          "ma _",
+          "il s appelle _",
+          "elle s appelle _"
+        ],
+        "hint": "C'est mon …",
+        "tip": "Say “C'est mon …” or “C'est ma …”, like “C'est mon frère”.",
+        "reply": "Oh, c'est une belle photo!",
+        "replyEn": "Oh, that's a lovely photo!"
+      }
+    },
+    {
+      "title": "People review",
+      "phrases": [
+        {
+          "es": "Il est grand",
+          "en": "He is tall"
+        },
+        {
+          "es": "Elle a les yeux bleus",
+          "en": "She has blue eyes"
+        },
+        {
+          "es": "Elle est gentille",
+          "en": "She is kind"
+        },
+        {
+          "es": "Je suis fatigué / fatiguée",
+          "en": "I'm tired"
+        },
+        {
+          "es": "Il est comment?",
+          "en": "What is he like?"
+        },
+        {
+          "es": "Il est sympa et drôle",
+          "en": "He is nice and funny"
+        }
+      ],
+      "speak": {
+        "es": "Il est grand et très sympa",
+        "en": "He is tall and very nice"
+      },
+      "tip": "The d of “grand” stays silent, even before “et”: GRAHN ay. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Parle-moi d'un ami ou d'une amie. Il est comment? Elle est comment?",
+        "en": "Tell me about a friend. What is he or she like?",
+        "accept": [
+          "il est _",
+          "elle est _",
+          "il est tres _",
+          "elle est tres _",
+          "il est un peu _",
+          "elle est un peu _",
+          "il est _ et _",
+          "elle est _ et _",
+          "il a les cheveux _",
+          "elle a les cheveux _",
+          "il a les yeux _",
+          "elle a les yeux _",
+          "il porte des lunettes",
+          "elle porte des lunettes",
+          "grand",
+          "grande",
+          "petit",
+          "petite",
+          "sympa",
+          "gentil",
+          "gentille",
+          "drole",
+          "timide",
+          "intelligent",
+          "intelligente",
+          "bavard",
+          "bavarde"
+        ],
+        "hint": "Il est grand et très …",
+        "tip": "Say what your friend looks like and what they are like: “Il est …”, “Elle a les cheveux …”.",
+        "reply": "Super! Tu as de la chance.",
+        "replyEn": "Great! You're lucky."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Qui est-ce?",
+      "C'est qui?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Je suis fatigué / fatiguée",
+      "words": [
+        "fatigué",
+        "fatiguée"
+      ]
+    },
+    {
+      "phrase": "Je suis content / contente",
+      "words": [
+        "content",
+        "contente"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Describing a friend",
+    "who": "your friend Léa",
+    "kind": "pip",
+    "prop": "",
+    "scene": "You are in a café in Lyon with your friend Léa. She sees a photo of your brother on your phone. Say who it is, what he looks like, what he is like and how he feels today.",
+    "headline": "You can describe people and say how they feel",
+    "tasks": [
+      {
+        "id": "who",
+        "label": "Say who it is",
+        "doneWhen": "You said who is in the photo"
+      },
+      {
+        "id": "looks",
+        "label": "Say what he looks like",
+        "doneWhen": "You described his looks"
+      },
+      {
+        "id": "character",
+        "label": "Say what he is like",
+        "doneWhen": "You described his character"
+      },
+      {
+        "id": "feel",
+        "label": "Say how he feels today",
+        "doneWhen": "You said how he feels"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Salut! C'est qui, sur la photo?",
+        "en": "Hi! Who's that in the photo?",
+        "you": "C'est mon frère.",
+        "keys": [
+          "c est",
+          "mon",
+          "ma",
+          "frere",
+          "soeur",
+          "ami",
+          "amie",
+          "pere",
+          "mere",
+          "mari",
+          "femme",
+          "fils",
+          "fille",
+          "il s appelle",
+          "elle s appelle"
+        ],
+        "hint": "C'est mon …",
+        "note": "",
+        "completes": "who"
+      },
+      {
+        "waiter": "Ah, c'est ton frère! Il est comment? Il est grand?",
+        "en": "Ah, it's your brother! What does he look like? Is he tall?",
+        "you": "Oui, il est grand. Il a les cheveux bruns.",
+        "keys": [
+          "grand",
+          "grande",
+          "petit",
+          "petite",
+          "cheveux",
+          "yeux",
+          "lunettes"
+        ],
+        "hint": "Il est grand.",
+        "note": "",
+        "completes": "looks"
+      },
+      {
+        "waiter": "Et il est sympa?",
+        "en": "And is he nice?",
+        "you": "Oui, il est très sympa et drôle.",
+        "keys": [
+          "sympa",
+          "gentil",
+          "gentille",
+          "drole",
+          "timide",
+          "intelligent",
+          "intelligente",
+          "bavard",
+          "bavarde"
+        ],
+        "hint": "Il est très …",
+        "note": "",
+        "completes": "character"
+      },
+      {
+        "waiter": "Et aujourd'hui, il va bien?",
+        "en": "And today, is he well?",
+        "you": "Non, il est un peu fatigué aujourd'hui.",
+        "keys": [
+          "fatigue",
+          "fatiguee",
+          "content",
+          "contente",
+          "malade",
+          "triste",
+          "stresse",
+          "stressee",
+          "bien",
+          "ca va",
+          "ca ne va pas",
+          "va"
+        ],
+        "hint": "Il est un peu …",
+        "note": "Or “Il va bien, merci” if he is fine.",
+        "completes": "feel"
+      }
+    ],
+    "closing": {
+      "waiter": "Ah, d'accord! Il a l'air très sympa, ton frère.",
+      "en": "Ah, OK! Your brother seems very nice."
+    },
+    "words": [
+      "cheveux",
+      "sympa",
+      "fatigué"
+    ]
+  },
+  "guide": {
+    "intro": "Describing people: how they look, what they are like and how they feel today.",
+    "notes": [
+      {
+        "title": "Grand, grande: describing words change",
+        "text": "A describing word matches the person. For a man or a boy, use the plain form: il est grand. For a woman or a girl, you usually add -e: elle est grande. That is why you say “Je suis fatigué” if you are a man and “Je suis fatiguée” if you are a woman. Some words never change: sympa, and words that already end in -e, like timide, drôle, malade and triste. Gentil is special: it becomes gentille.",
+        "examples": [
+          {
+            "es": "Il est petit",
+            "en": "He is short"
+          },
+          {
+            "es": "Elle est petite",
+            "en": "She is short"
+          },
+          {
+            "es": "Il est gentil",
+            "en": "He is kind"
+          },
+          {
+            "es": "Elle est gentille",
+            "en": "She is kind"
+          },
+          {
+            "es": "Elle est timide",
+            "en": "She is shy"
+          }
+        ]
+      },
+      {
+        "title": "Il est or il a?",
+        "text": "Use être (je suis, il est, elle est) for size, character and feelings: il est grand, elle est drôle, je suis content. For hair and eyes, French uses avoir (j'ai, il a, elle a) with les: “Il a les cheveux bruns” is word for word “He has the brown hair”. It works like age: “J'ai vingt-cinq ans”. Cheveux and yeux are plural, so the describing word gets an -s too: les yeux bleus, les cheveux longs. You don't hear the -s.",
+        "examples": [
+          {
+            "es": "Il est grand",
+            "en": "He is tall"
+          },
+          {
+            "es": "Elle a les cheveux longs",
+            "en": "She has long hair"
+          },
+          {
+            "es": "Il a les yeux bleus",
+            "en": "He has blue eyes"
+          }
+        ]
+      },
+      {
+        "title": "Il est comment? or Comment va...?",
+        "text": "“Il est comment?” asks what someone is like: their looks or their character. The answer is “Il est grand” or “Il est sympa”. “Comment va ta sœur?” asks how someone is today, like “Ça va?”. The answer is “Elle va bien, merci” or “Elle est malade”. To ask who someone is, say “Qui est-ce?” or, more casually, “C'est qui?”.",
+        "examples": [
+          {
+            "es": "Il est comment?",
+            "en": "What is he like?"
+          },
+          {
+            "es": "Comment va ta sœur?",
+            "en": "How is your sister?"
+          },
+          {
+            "es": "C'est qui?",
+            "en": "Who's that?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Grand / grande",
+        "tip": "The d of grand is silent: GRAHN. Add the -e and the d comes back: GRAHND. Same with petit (puh-TEE) and petite (puh-TEET)."
+      },
+      {
+        "word": "Les yeux",
+        "tip": "The s of les joins the next word as a z sound: lay-ZYUH. Never say “lay yuh”."
+      },
+      {
+        "word": "Gentille",
+        "tip": "The g is soft, like the s in “measure”, and “ille” sounds like “eey”: zhahn-TEEY. Gentil, for a man, is zhahn-TEE."
+      }
+    ],
+    "regional": [
+      {
+        "en": "He is nice",
+        "spain": "Il est sympa",
+        "latam": "Il est fin (elle est fine)",
+        "note": "In Québec, fin means nice and kind. Sympa is understood everywhere."
+      },
+      {
+        "en": "She is chatty",
+        "spain": "Elle est bavarde",
+        "latam": "Elle est jaseuse",
+        "note": "Bavard / bavarde works in Québec too."
+      },
+      {
+        "en": "I'm exhausted",
+        "spain": "Je suis crevé / crevée",
+        "latam": "Je suis brûlé / brûlée",
+        "note": "Both are casual, for friends. “Je suis fatigué / fatiguée” works everywhere."
+      },
+      {
+        "en": "My girlfriend",
+        "spain": "Ma copine",
+        "latam": "Ma blonde",
+        "note": "In Québec, ma blonde means my girlfriend, whatever color her hair is."
+      }
+    ]
+  }
+}

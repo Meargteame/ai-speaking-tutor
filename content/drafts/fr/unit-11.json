@@ -1,0 +1,567 @@
+{
+  "id": 11,
+  "topic": "My day: Talk about your morning and evening, say how often you do things, and put your day in order. Lessons: Mornings, Afternoons and evenings, How often, First, then, Day review.\nThe same situation as the Spanish course's Unit 11, made natural for the French of France.",
+  "unit": {
+    "title": "My day",
+    "goal": "Talk about your morning and evening, say how often you do things, and put your day in order",
+    "example": "Je me lève à sept heures. D'abord, je prends une douche.",
+    "canDo": "I can talk about my day, from morning to night",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Mornings",
+      "phrases": [
+        {
+          "es": "Le matin",
+          "en": "In the morning"
+        },
+        {
+          "es": "Je me lève à sept heures",
+          "en": "I get up at seven"
+        },
+        {
+          "es": "Je prends une douche",
+          "en": "I take a shower"
+        },
+        {
+          "es": "Je prends le petit-déjeuner",
+          "en": "I have breakfast"
+        },
+        {
+          "es": "Je bois un café",
+          "en": "I drink a coffee"
+        },
+        {
+          "es": "Je pars à huit heures",
+          "en": "I leave at eight"
+        }
+      ],
+      "speak": {
+        "es": "Je me lève à sept heures",
+        "en": "I get up at seven"
+      },
+      "tip": "Keep “me” very short, like “muh”, and say “lève” like “lev”: zhuh muh LEV a set-TUR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu te lèves à quelle heure?",
+        "en": "What time do you get up?",
+        "accept": [
+          "je me leve a _ heures",
+          "je me leve a _ heure",
+          "je me leve a _ heures et demie",
+          "je me leve a _ heure et demie",
+          "a _ heures",
+          "a _ heure",
+          "a _ heures et demie",
+          "a _ heure et demie",
+          "je me leve a midi",
+          "a midi",
+          "_ heures",
+          "_ heures et demie",
+          "midi"
+        ],
+        "hint": "Je me lève à … heures.",
+        "tip": "Say the time you get up: “Je me lève à six heures”.",
+        "reply": "Très bien! Moi, je me lève à six heures.",
+        "replyEn": "Very good! I get up at six."
+      }
+    },
+    {
+      "title": "Afternoons and evenings",
+      "phrases": [
+        {
+          "es": "L'après-midi",
+          "en": "In the afternoon"
+        },
+        {
+          "es": "Le soir",
+          "en": "In the evening"
+        },
+        {
+          "es": "Je rentre à la maison",
+          "en": "I go home"
+        },
+        {
+          "es": "Je fais la cuisine",
+          "en": "I cook"
+        },
+        {
+          "es": "Je regarde la télé",
+          "en": "I watch TV"
+        },
+        {
+          "es": "Je me couche à onze heures",
+          "en": "I go to bed at eleven"
+        }
+      ],
+      "speak": {
+        "es": "Le soir, je regarde la télé",
+        "en": "In the evening, I watch TV"
+      },
+      "tip": "In “regarde” the e is soft and the r comes from the back of the throat: ruh-GARD. “Télé” is tay-LAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Qu'est-ce que tu fais le soir?",
+        "en": "What do you do in the evening?",
+        "accept": [
+          "je regarde la tele",
+          "je fais la cuisine",
+          "je rentre a la maison",
+          "je me couche a _ heures",
+          "je me couche a _ heure",
+          "le soir je regarde la tele",
+          "le soir je fais la cuisine",
+          "le soir je rentre a la maison",
+          "regarde la tele",
+          "fais la cuisine",
+          "la tele",
+          "la cuisine",
+          "je regarde _ _",
+          "je fais _ _"
+        ],
+        "hint": "Le soir, je fais la cuisine.",
+        "tip": "Say one thing you do: “Je regarde la télé” or “Je fais la cuisine”.",
+        "reply": "Super! Moi, je regarde la télé.",
+        "replyEn": "Great! I watch TV."
+      }
+    },
+    {
+      "title": "How often",
+      "phrases": [
+        {
+          "es": "Tous les jours",
+          "en": "Every day"
+        },
+        {
+          "es": "Souvent",
+          "en": "Often"
+        },
+        {
+          "es": "Parfois",
+          "en": "Sometimes"
+        },
+        {
+          "es": "Deux fois par semaine",
+          "en": "Twice a week"
+        },
+        {
+          "es": "Je fais du sport le samedi",
+          "en": "I exercise on Saturdays"
+        },
+        {
+          "es": "Je ne bois jamais de café",
+          "en": "I never drink coffee"
+        }
+      ],
+      "speak": {
+        "es": "Je fais du sport deux fois par semaine",
+        "en": "I exercise twice a week"
+      },
+      "tip": "“Fois” sounds like “fwah”, and the s is silent. “Semaine” is suh-MEN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu fais du sport?",
+        "en": "Do you exercise?",
+        "accept": [
+          "je fais du sport tous les jours",
+          "je fais du sport souvent",
+          "je fais du sport parfois",
+          "je fais souvent du sport",
+          "je fais parfois du sport",
+          "je fais du sport _ fois par semaine",
+          "je fais du sport le _",
+          "je ne fais jamais de sport",
+          "je ne fais pas de sport",
+          "tous les jours",
+          "souvent",
+          "parfois",
+          "jamais",
+          "_ fois par semaine",
+          "le _",
+          "oui _",
+          "non _",
+          "oui tous les jours",
+          "non jamais"
+        ],
+        "hint": "Oui, je fais du sport … fois par semaine.",
+        "tip": "Say how often: “souvent”, “parfois”, “tous les jours” or “deux fois par semaine”.",
+        "reply": "D'accord! Moi, je fais du sport le samedi.",
+        "replyEn": "OK! I exercise on Saturdays."
+      }
+    },
+    {
+      "title": "First, then",
+      "phrases": [
+        {
+          "es": "D'abord",
+          "en": "First"
+        },
+        {
+          "es": "Ensuite",
+          "en": "Then / Next"
+        },
+        {
+          "es": "Puis",
+          "en": "Then"
+        },
+        {
+          "es": "Enfin",
+          "en": "Finally"
+        },
+        {
+          "es": "D'abord, je prends une douche",
+          "en": "First, I take a shower"
+        },
+        {
+          "es": "Après le travail, je rentre à la maison",
+          "en": "After work, I go home"
+        }
+      ],
+      "speak": {
+        "es": "D'abord, je prends une douche",
+        "en": "First, I take a shower"
+      },
+      "tip": "“D'abord” is da-BOR: the final d is silent. In “prends” the d and s are silent too, and the “en” is said through the nose: PRAHN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Qu'est-ce que tu fais le matin?",
+        "en": "What do you do in the morning?",
+        "accept": [
+          "d abord _",
+          "ensuite _",
+          "puis _",
+          "enfin _",
+          "d abord je me leve",
+          "d abord je prends une douche",
+          "d abord je bois un cafe",
+          "d abord je prends le petit dejeuner",
+          "je me leve _ _ _",
+          "je prends une douche",
+          "je prends le petit dejeuner",
+          "je bois un cafe",
+          "je pars a _ heures",
+          "je prends _ _",
+          "je bois _ _"
+        ],
+        "hint": "D'abord, je me lève, ensuite je prends une douche.",
+        "tip": "Put two things in order: “D'abord, …, ensuite …”.",
+        "reply": "C'est parfait! Moi, d'abord, je bois un café.",
+        "replyEn": "That's perfect! First, I drink a coffee."
+      }
+    },
+    {
+      "title": "Day review",
+      "phrases": [
+        {
+          "es": "Je me lève à sept heures",
+          "en": "I get up at seven"
+        },
+        {
+          "es": "Je prends le petit-déjeuner",
+          "en": "I have breakfast"
+        },
+        {
+          "es": "D'abord, je prends une douche",
+          "en": "First, I take a shower"
+        },
+        {
+          "es": "Le soir, je regarde la télé",
+          "en": "In the evening, I watch TV"
+        },
+        {
+          "es": "Je me couche à onze heures",
+          "en": "I go to bed at eleven"
+        },
+        {
+          "es": "Je me lève tous les jours à sept heures",
+          "en": "I get up at seven every day"
+        }
+      ],
+      "speak": {
+        "es": "Je me lève tous les jours à sept heures",
+        "en": "I get up at seven every day"
+      },
+      "tip": "In “tous les jours” the s of “tous” is silent: too lay ZHOOR. The “j” is soft, like the s in “pleasure”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu te couches à quelle heure?",
+        "en": "What time do you go to bed?",
+        "accept": [
+          "je me couche a _ heures",
+          "je me couche a _ heure",
+          "je me couche a _ heures et demie",
+          "je me couche a _ heure et demie",
+          "je me couche a minuit",
+          "a _ heures",
+          "a _ heure",
+          "a _ heures et demie",
+          "a _ heure et demie",
+          "a minuit",
+          "_ heures",
+          "_ heures et demie",
+          "minuit"
+        ],
+        "hint": "Je me couche à … heures.",
+        "tip": "Say the time you go to bed: “Je me couche à onze heures”.",
+        "reply": "D'accord! Moi, je me couche à dix heures.",
+        "replyEn": "OK! I go to bed at ten."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Ensuite",
+      "Puis"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Ensuite",
+      "words": [
+        "Puis"
+      ]
+    },
+    {
+      "phrase": "Puis",
+      "words": [
+        "Ensuite"
+      ]
+    },
+    {
+      "phrase": "Parfois",
+      "words": [
+        "Quelquefois"
+      ]
+    },
+    {
+      "phrase": "Je regarde la télé",
+      "words": [
+        "télévision"
+      ]
+    },
+    {
+      "phrase": "Le soir, je regarde la télé",
+      "words": [
+        "télévision"
+      ]
+    },
+    {
+      "phrase": "Je rentre à la maison",
+      "words": [
+        "chez"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "My day",
+    "who": "your friend Léa",
+    "kind": "pip",
+    "prop": "coffee",
+    "scene": "You are having a coffee with your friend Léa in Lyon. She wants to know about your day. Say when you get up, put your morning in order, say what you do in the evening, and say how often you exercise.",
+    "headline": "You can talk about your day, from morning to night",
+    "tasks": [
+      {
+        "id": "morning",
+        "label": "Say when you get up",
+        "doneWhen": "You said a time"
+      },
+      {
+        "id": "order",
+        "label": "Put your morning in order",
+        "doneWhen": "You said what you do first, or two things in order"
+      },
+      {
+        "id": "evening",
+        "label": "Talk about your evening",
+        "doneWhen": "You said one thing you do in the evening"
+      },
+      {
+        "id": "often",
+        "label": "Say how often",
+        "doneWhen": "You said how often you exercise"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Salut! Alors, tu te lèves à quelle heure le matin?",
+        "en": "Hi! So, what time do you get up in the morning?",
+        "you": "Je me lève à sept heures.",
+        "keys": [
+          "leve",
+          "heure",
+          "heures",
+          "midi"
+        ],
+        "hint": "Je me lève à … heures.",
+        "note": "",
+        "completes": "morning"
+      },
+      {
+        "waiter": "Et ensuite, qu'est-ce que tu fais?",
+        "en": "And then, what do you do?",
+        "you": "D'abord, je prends une douche, ensuite je prends le petit-déjeuner.",
+        "keys": [
+          "d abord",
+          "ensuite",
+          "puis",
+          "enfin",
+          "douche",
+          "petit dejeuner",
+          "cafe",
+          "bois",
+          "pars",
+          "prends"
+        ],
+        "hint": "D'abord, je prends une douche.",
+        "note": "You can also say “puis” instead of “ensuite”.",
+        "completes": "order"
+      },
+      {
+        "waiter": "Et le soir?",
+        "en": "And in the evening?",
+        "you": "Le soir, je regarde la télé.",
+        "keys": [
+          "tele",
+          "television",
+          "cuisine",
+          "rentre",
+          "maison",
+          "couche",
+          "regarde",
+          "fais"
+        ],
+        "hint": "Le soir, je fais la cuisine.",
+        "note": "",
+        "completes": "evening"
+      },
+      {
+        "waiter": "Super! Et tu fais du sport?",
+        "en": "Great! And do you exercise?",
+        "you": "Oui, je fais du sport deux fois par semaine.",
+        "keys": [
+          "tous",
+          "souvent",
+          "parfois",
+          "quelquefois",
+          "fois",
+          "jamais",
+          "pas",
+          "lundi",
+          "mardi",
+          "mercredi",
+          "jeudi",
+          "vendredi",
+          "samedi",
+          "dimanche"
+        ],
+        "hint": "Oui, je fais du sport … fois par semaine.",
+        "note": "Or “Je fais souvent du sport”, or “Je ne fais jamais de sport”.",
+        "completes": "often"
+      }
+    ],
+    "closing": {
+      "waiter": "Super! Moi, je fais du sport le samedi. À bientôt!",
+      "en": "Great! I exercise on Saturdays. See you soon!"
+    },
+    "words": [
+      "d'abord",
+      "douche",
+      "semaine"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your day: your morning, your evening, how often you do things, and what comes first.",
+    "notes": [
+      {
+        "title": "Je me lève: verbs with “me”",
+        "text": "Some French verbs come with a little extra word that means “myself”. You say “Je me lève” (I get up, literally “I get myself up”) and “Je me couche” (I go to bed). With tu, “me” becomes “te”: “Tu te lèves à quelle heure?” You already know this pattern from “Je m'appelle”: before a vowel, me becomes m'.",
+        "examples": [
+          {
+            "es": "Je me lève à sept heures",
+            "en": "I get up at seven"
+          },
+          {
+            "es": "Tu te lèves à quelle heure?",
+            "en": "What time do you get up?"
+          },
+          {
+            "es": "Je me couche à onze heures",
+            "en": "I go to bed at eleven"
+          }
+        ]
+      },
+      {
+        "title": "How often: le samedi, jamais",
+        "text": "Put “le” before a day to mean “every”: “le samedi” is “on Saturdays”. Without “le”, “samedi” means just this Saturday, as in “Tu es libre samedi?”. To say “never”, put “ne” before the verb and “jamais” after it. Then du, de la and des become de, just like in “Il n'y a pas de serviettes”.",
+        "examples": [
+          {
+            "es": "Je fais du sport le samedi",
+            "en": "I exercise on Saturdays"
+          },
+          {
+            "es": "Je ne bois jamais de café",
+            "en": "I never drink coffee"
+          },
+          {
+            "es": "Je ne fais jamais de sport",
+            "en": "I never exercise"
+          }
+        ]
+      },
+      {
+        "title": "D'abord, ensuite, enfin",
+        "text": "These little words put your day in order. Start with “d'abord” (first), go on with “ensuite” or “puis” (then), and end with “enfin” (finally). Put them at the start of the sentence. “Après” means “after”: “Après le travail” is “after work”.",
+        "examples": [
+          {
+            "es": "D'abord, je prends une douche",
+            "en": "First, I take a shower"
+          },
+          {
+            "es": "Ensuite, je prends le petit-déjeuner",
+            "en": "Then, I have breakfast"
+          },
+          {
+            "es": "Enfin, je pars à huit heures",
+            "en": "Finally, I leave at eight"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Je me lève",
+        "tip": "Keep “je” and “me” very short, like “zhuh” and “muh”, and stress the end: zhuh muh LEV."
+      },
+      {
+        "word": "Petit-déjeuner",
+        "tip": "The t of “petit” is silent and the r at the end is silent too: puh-tee day-zhuh-NAY."
+      },
+      {
+        "word": "Parfois",
+        "tip": "“Fois” sounds like “fwah”, and the s is silent: par-FWAH."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Breakfast",
+        "spain": "Le petit-déjeuner",
+        "latam": "Le déjeuner (Québec, Belgium, Switzerland)",
+        "note": "The meal names shift by one: be careful when someone invites you."
+      },
+      {
+        "en": "Lunch",
+        "spain": "Le déjeuner",
+        "latam": "Le dîner (Québec, Belgium, Switzerland)",
+        "note": "In France, “le dîner” is the evening meal."
+      },
+      {
+        "en": "Dinner (evening meal)",
+        "spain": "Le dîner",
+        "latam": "Le souper (Québec, Belgium, Switzerland)",
+        "note": ""
+      },
+      {
+        "en": "Sometimes",
+        "spain": "Parfois",
+        "latam": "Des fois (very common in Québec)",
+        "note": "People in France say “des fois” too in casual talk; “parfois” works everywhere."
+      }
+    ]
+  }
+}

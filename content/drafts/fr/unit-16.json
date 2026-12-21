@@ -1,0 +1,558 @@
+{
+  "id": 16,
+  "topic": "Health: Say what hurts and how you feel, and get help at the doctor’s and the pharmacy. Lessons: Where it hurts, How you feel, At the doctor’s, At the pharmacy, Health review.\nThe same situation as the Spanish course's Unit 16, made natural for the French of France.",
+  "unit": {
+    "title": "Health",
+    "goal": "Say what hurts and how you feel, and get help at the doctor's and the pharmacy",
+    "example": "J'ai mal à la tête. Vous avez quelque chose pour la toux?",
+    "canDo": "I can say what hurts and get help at the doctor's and the pharmacy",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Where it hurts",
+      "phrases": [
+        {
+          "es": "J'ai mal à la tête",
+          "en": "I have a headache"
+        },
+        {
+          "es": "J'ai mal au ventre",
+          "en": "I have a stomachache"
+        },
+        {
+          "es": "J'ai mal à la gorge",
+          "en": "I have a sore throat"
+        },
+        {
+          "es": "J'ai mal au dos",
+          "en": "My back hurts"
+        },
+        {
+          "es": "Ça fait mal",
+          "en": "It hurts"
+        },
+        {
+          "es": "J'ai mal ici",
+          "en": "It hurts here"
+        }
+      ],
+      "speak": {
+        "es": "J'ai mal à la tête",
+        "en": "I have a headache"
+      },
+      "tip": "In “tête”, the ê sounds like the e in “bet”, and the last e is silent: TET. “Mal” is short, with the a of “father” but quicker: zhay MAL a la TET. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oh, ça ne va pas? Tu as mal où?",
+        "en": "Oh, you're not OK? Where does it hurt?",
+        "accept": [
+          "j ai mal a la _",
+          "j ai mal au _",
+          "j ai mal aux _",
+          "j ai mal ici",
+          "a la _",
+          "au _",
+          "aux _",
+          "ici",
+          "ca fait mal ici",
+          "j ai mal a l _",
+          "a l _"
+        ],
+        "hint": "J'ai mal à la tête.",
+        "tip": "Say where it hurts: “J'ai mal à la tête”, “J'ai mal au ventre” or “J'ai mal au dos”.",
+        "reply": "Oh non! Bois de l'eau et repose-toi.",
+        "replyEn": "Oh no! Drink some water and rest."
+      }
+    },
+    {
+      "title": "How you feel",
+      "phrases": [
+        {
+          "es": "Je suis malade",
+          "en": "I'm sick"
+        },
+        {
+          "es": "Je ne me sens pas bien",
+          "en": "I don't feel well"
+        },
+        {
+          "es": "J'ai de la fièvre",
+          "en": "I have a fever"
+        },
+        {
+          "es": "Je tousse",
+          "en": "I have a cough"
+        },
+        {
+          "es": "Je suis enrhumé / enrhumée",
+          "en": "I have a cold"
+        },
+        {
+          "es": "Je me sens mieux",
+          "en": "I feel better"
+        }
+      ],
+      "speak": {
+        "es": "Je ne me sens pas bien",
+        "en": "I don't feel well"
+      },
+      "tip": "The little words run together, and the s in “sens” and in “pas” is silent. “Sens” and “bien” are nasal sounds, said through the nose: zhuhn-muh SAHN pa BYAN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Salut! Comment tu te sens aujourd'hui?",
+        "en": "Hi! How are you feeling today?",
+        "accept": [
+          "je me sens mieux",
+          "je ne me sens pas bien",
+          "je me sens pas bien",
+          "je suis malade",
+          "je suis enrhume",
+          "je suis enrhumee",
+          "je suis fatigue",
+          "je suis fatiguee",
+          "j ai de la fievre",
+          "je tousse",
+          "j ai mal a la _",
+          "j ai mal au _",
+          "ca va mieux",
+          "ca ne va pas",
+          "pas bien",
+          "mieux",
+          "malade",
+          "enrhume",
+          "enrhumee"
+        ],
+        "hint": "Je suis enrhumé. Je tousse.",
+        "tip": "Say how you feel: “Je suis malade”, “Je tousse” or “Je me sens mieux”.",
+        "reply": "Oh là là! Bois un thé chaud et repose-toi bien!",
+        "replyEn": "Oh dear! Drink some hot tea and get plenty of rest!"
+      }
+    },
+    {
+      "title": "At the doctor's",
+      "phrases": [
+        {
+          "es": "Je voudrais un rendez-vous",
+          "en": "I'd like an appointment"
+        },
+        {
+          "es": "Je voudrais voir un médecin",
+          "en": "I'd like to see a doctor"
+        },
+        {
+          "es": "C'est urgent",
+          "en": "It's urgent"
+        },
+        {
+          "es": "Depuis quand?",
+          "en": "Since when?"
+        },
+        {
+          "es": "Depuis hier",
+          "en": "Since yesterday"
+        },
+        {
+          "es": "Depuis deux jours",
+          "en": "For two days"
+        }
+      ],
+      "speak": {
+        "es": "Je voudrais un rendez-vous",
+        "en": "I'd like an appointment"
+      },
+      "tip": "In “rendez-vous”, the z and the s are silent, and “ren” is a nasal sound said through the nose: rahn-day-VOO. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour. Vous avez mal depuis quand?",
+        "en": "Hello. How long have you been in pain?",
+        "accept": [
+          "depuis _",
+          "depuis _ _",
+          "depuis _ _ _",
+          "j ai mal depuis _",
+          "j ai mal depuis _ _",
+          "j ai mal depuis _ _ _",
+          "hier",
+          "aujourd hui",
+          "_ jours",
+          "ce matin",
+          "depuis hier",
+          "depuis ce matin",
+          "depuis aujourd hui"
+        ],
+        "hint": "Depuis … jours.",
+        "tip": "Say how long: “Depuis hier” or “Depuis deux jours”.",
+        "reply": "D'accord. Je vais vous examiner.",
+        "replyEn": "OK. I'm going to examine you."
+      }
+    },
+    {
+      "title": "At the pharmacy",
+      "phrases": [
+        {
+          "es": "Vous avez quelque chose pour la toux?",
+          "en": "Do you have something for a cough?"
+        },
+        {
+          "es": "Des pastilles pour la gorge",
+          "en": "Throat lozenges"
+        },
+        {
+          "es": "Une boîte de paracétamol, s'il vous plaît",
+          "en": "A box of paracetamol (acetaminophen), please"
+        },
+        {
+          "es": "J'ai une ordonnance",
+          "en": "I have a prescription"
+        },
+        {
+          "es": "Combien de fois par jour?",
+          "en": "How many times a day?"
+        },
+        {
+          "es": "Trois fois par jour",
+          "en": "Three times a day"
+        }
+      ],
+      "speak": {
+        "es": "Vous avez quelque chose pour la toux?",
+        "en": "Do you have something for a cough?"
+      },
+      "tip": "The x in “toux” is silent: TOO. Say “quelque chose” quickly, almost kel-kuh-SHOHZ, and let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Je peux vous aider?",
+        "en": "Hello! Can I help you?",
+        "accept": [
+          "vous avez quelque chose pour _ _",
+          "vous avez quelque chose pour _ _ _ _",
+          "vous avez quelque chose contre _ _",
+          "quelque chose pour _ _",
+          "quelque chose pour _ _ _ _",
+          "quelque chose pour la toux",
+          "vous avez des pastilles pour la gorge",
+          "des pastilles pour la gorge",
+          "une boite de paracetamol",
+          "une boite de paracetamol s il vous plait",
+          "du paracetamol",
+          "j ai une ordonnance",
+          "j ai mal a la _",
+          "j ai mal au _",
+          "je tousse",
+          "je suis enrhume",
+          "je suis enrhumee",
+          "j ai de la fievre",
+          "oui j ai une ordonnance",
+          "des pastilles",
+          "doliprane"
+        ],
+        "hint": "Vous avez quelque chose pour la toux?",
+        "tip": "Ask for something: “Vous avez quelque chose pour la toux?”, “Une boîte de paracétamol” or “J'ai une ordonnance”.",
+        "reply": "Oui, voici un sirop. Trois fois par jour.",
+        "replyEn": "Yes, here is a syrup. Three times a day."
+      }
+    },
+    {
+      "title": "Health review",
+      "phrases": [
+        {
+          "es": "J'ai mal à la tête",
+          "en": "I have a headache"
+        },
+        {
+          "es": "Je ne me sens pas bien",
+          "en": "I don't feel well"
+        },
+        {
+          "es": "J'ai de la fièvre",
+          "en": "I have a fever"
+        },
+        {
+          "es": "Je voudrais un rendez-vous",
+          "en": "I'd like an appointment"
+        },
+        {
+          "es": "Depuis deux jours",
+          "en": "For two days"
+        },
+        {
+          "es": "Vous avez quelque chose pour la toux?",
+          "en": "Do you have something for a cough?"
+        }
+      ],
+      "speak": {
+        "es": "J'ai mal à la gorge depuis deux jours",
+        "en": "I've had a sore throat for two days"
+      },
+      "tip": "The French r in “gorge” comes from the back of the throat, like a soft gargle: GORZH. For “deux”, say “duh” with your lips pushed forward. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour. Qu'est-ce qui ne va pas?",
+        "en": "Hello. What's wrong?",
+        "accept": [
+          "j ai mal a la _",
+          "j ai mal au _",
+          "j ai mal aux _",
+          "j ai mal a la _ depuis _",
+          "j ai mal a la _ depuis _ _",
+          "j ai mal au _ depuis _",
+          "j ai mal au _ depuis _ _",
+          "j ai mal ici",
+          "ca fait mal",
+          "je ne me sens pas bien",
+          "je me sens pas bien",
+          "je suis malade",
+          "j ai de la fievre",
+          "je tousse",
+          "je suis enrhume",
+          "je suis enrhumee",
+          "je tousse depuis _",
+          "je tousse depuis _ _",
+          "j ai de la fievre depuis _",
+          "j ai de la fievre depuis _ _"
+        ],
+        "hint": "J'ai mal à la gorge depuis … jours.",
+        "tip": "Say what hurts or how you feel, and since when: “J'ai mal à la tête depuis hier”.",
+        "reply": "Ce n'est pas grave. Reposez-vous bien.",
+        "replyEn": "It's not serious. Get plenty of rest."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Je suis malade",
+      "Je ne me sens pas bien"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Je suis enrhumé / enrhumée",
+      "words": [
+        "enrhumé",
+        "enrhumée"
+      ]
+    },
+    {
+      "phrase": "Je voudrais voir un médecin",
+      "words": [
+        "docteur"
+      ]
+    },
+    {
+      "phrase": "Vous avez quelque chose pour la toux?",
+      "words": [
+        "contre"
+      ]
+    },
+    {
+      "phrase": "J'ai mal ici",
+      "words": [
+        "là"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the pharmacy",
+    "who": "the pharmacist",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "You are on a trip to Paris and you feel sick, so you go into a pharmacy. Say how you feel, say what hurts and since when, and ask for something to help.",
+    "headline": "You can say what hurts and get help at the pharmacy",
+    "tasks": [
+      {
+        "id": "feel",
+        "label": "Say how you feel",
+        "doneWhen": "You said you feel sick or not well"
+      },
+      {
+        "id": "hurt",
+        "label": "Say what hurts",
+        "doneWhen": "You said where it hurts"
+      },
+      {
+        "id": "since",
+        "label": "Say since when",
+        "doneWhen": "You said how long it has hurt"
+      },
+      {
+        "id": "ask",
+        "label": "Ask for something",
+        "doneWhen": "You asked for something to help"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bonjour! Je peux vous aider?",
+        "en": "Hello! Can I help you?",
+        "you": "Bonjour. Je ne me sens pas bien.",
+        "keys": [
+          "sens",
+          "malade",
+          "fievre",
+          "tousse",
+          "enrhume",
+          "enrhumee",
+          "va",
+          "bien",
+          "fatigue",
+          "fatiguee"
+        ],
+        "hint": "Je ne me sens pas bien.",
+        "note": "Or “Je suis malade”.",
+        "completes": "feel"
+      },
+      {
+        "waiter": "Oh, je suis désolée. Vous avez mal où?",
+        "en": "Oh, I'm sorry. Where does it hurt?",
+        "you": "J'ai mal à la gorge.",
+        "keys": [
+          "mal",
+          "tete",
+          "ventre",
+          "gorge",
+          "dos",
+          "ici"
+        ],
+        "hint": "J'ai mal à la gorge.",
+        "note": "",
+        "completes": "hurt"
+      },
+      {
+        "waiter": "Depuis quand?",
+        "en": "Since when?",
+        "you": "Depuis deux jours.",
+        "keys": [
+          "depuis",
+          "hier",
+          "jours",
+          "jour",
+          "matin",
+          "aujourd"
+        ],
+        "hint": "Depuis … jours.",
+        "note": "Or “Depuis hier”.",
+        "completes": "since"
+      },
+      {
+        "waiter": "D'accord. Ce n'est pas grave.",
+        "en": "OK. It's not serious.",
+        "you": "Vous avez quelque chose pour la gorge?",
+        "keys": [
+          "quelque",
+          "pastilles",
+          "paracetamol",
+          "boite",
+          "ordonnance",
+          "doliprane"
+        ],
+        "hint": "Vous avez quelque chose pour la gorge?",
+        "note": "Or “Des pastilles pour la gorge, s'il vous plaît”.",
+        "completes": "ask"
+      }
+    ],
+    "closing": {
+      "waiter": "Voilà. Trois fois par jour.",
+      "en": "Here you go. Three times a day."
+    },
+    "words": [
+      "mal",
+      "depuis",
+      "pastilles"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what hurts and how you feel, and getting help at the doctor's and the pharmacy.",
+    "notes": [
+      {
+        "title": "J'ai mal à la, au, aux",
+        "text": "To say what hurts, use “J'ai mal à” and then the body part. À changes with the little word before the body part. With la, it stays: à la tête (the head). With le, à + le becomes au: au ventre (the stomach), au dos (the back). With les, à + les becomes aux: aux dents (the teeth). Before a vowel, use à l': à l'oreille (the ear). If you don't know the word, point and say “J'ai mal ici” (It hurts here).",
+        "examples": [
+          {
+            "es": "J'ai mal à la gorge",
+            "en": "I have a sore throat"
+          },
+          {
+            "es": "J'ai mal au dos",
+            "en": "My back hurts"
+          },
+          {
+            "es": "J'ai mal aux dents",
+            "en": "I have a toothache"
+          }
+        ]
+      },
+      {
+        "title": "Depuis: since and for",
+        "text": "Depuis means both “since” and “for” when you talk about time. English says “I've had a sore throat for two days”, but French keeps it simple and uses the present: “J'ai mal à la gorge depuis deux jours”. Doctors often ask “Depuis quand?” (Since when?). Answer with a time: depuis hier (since yesterday), depuis ce matin (since this morning), depuis deux jours (for two days).",
+        "examples": [
+          {
+            "es": "Je tousse depuis hier",
+            "en": "I've been coughing since yesterday"
+          },
+          {
+            "es": "J'ai de la fièvre depuis deux jours",
+            "en": "I've had a fever for two days"
+          },
+          {
+            "es": "Depuis quand?",
+            "en": "Since when?"
+          }
+        ]
+      },
+      {
+        "title": "Je me sens: how you feel",
+        "text": "“Je me sens” means “I feel”. Add bien (well) or mieux (better). To say “not”, put ne before the verb and pas after it: “Je ne me sens pas bien”. In everyday speech, French people often drop the ne: “Je me sens pas bien”. Both are fine. Some describing words change for a woman: a man says “Je suis enrhumé”, a woman says “Je suis enrhumée”. They sound exactly the same.",
+        "examples": [
+          {
+            "es": "Je ne me sens pas bien",
+            "en": "I don't feel well"
+          },
+          {
+            "es": "Je me sens mieux",
+            "en": "I feel better"
+          },
+          {
+            "es": "Je suis enrhumé / enrhumée",
+            "en": "I have a cold"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Tête",
+        "tip": "The ê sounds like the e in “bet”, and the last e is silent: TET."
+      },
+      {
+        "word": "Rendez-vous",
+        "tip": "The z and the s are silent, and “ren” is said through the nose: rahn-day-VOO."
+      },
+      {
+        "word": "Fièvre",
+        "tip": "Say “fee” and “yeah” together quickly, and finish with a soft “ruh” from the back of the throat: FYEV-ruh."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I don't feel well",
+        "spain": "Je ne me sens pas bien",
+        "latam": "Je file pas (Québec)",
+        "note": "In Québec, “Je file pas” is very common in everyday talk. “Je ne me sens pas bien” is understood everywhere."
+      },
+      {
+        "en": "Paracetamol (acetaminophen)",
+        "spain": "Du paracétamol (Doliprane)",
+        "latam": "De l'acétaminophène (Tylenol) in Québec",
+        "note": "Same medicine, different names. In France, people often ask for it by the brand name Doliprane."
+      },
+      {
+        "en": "A doctor",
+        "spain": "Un médecin",
+        "latam": "Un docteur (Québec)",
+        "note": "Both words work everywhere. In France you talk to the doctor as “Docteur”, and médecin is the usual word for the job."
+      },
+      {
+        "en": "Emergency number",
+        "spain": "Le 15 (or the 112)",
+        "latam": "Le 911 (Québec)",
+        "note": "In France, call 15 for medical emergencies, or 112 from any phone. For small problems, look for a pharmacy with a green cross; at night, the sign on the door tells you the nearest open one (la pharmacie de garde)."
+      }
+    ]
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "id": 15,
+  "topic": "At the restaurant: Book a table, order from the menu, say what you can’t eat, and ask for things during the meal. Lessons: Booking a table, The menu, Ordering, During the meal, Restaurant review.\nThe same situation as the Spanish course's Unit 15, made natural for the French of France.",
+  "unit": {
+    "title": "At the restaurant",
+    "goal": "Book a table, order from the menu, say what you can't eat, and ask for things during the meal",
+    "example": "Je voudrais réserver une table. Je ne mange pas de viande.",
+    "canDo": "I can book a table and order a meal at a restaurant",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Booking a table",
+      "phrases": [
+        {
+          "es": "Je voudrais réserver une table",
+          "en": "I'd like to book a table"
+        },
+        {
+          "es": "Une table pour deux personnes",
+          "en": "A table for two people"
+        },
+        {
+          "es": "Pour ce soir, à huit heures",
+          "en": "For tonight, at eight o'clock"
+        },
+        {
+          "es": "Vous avez une table pour quatre?",
+          "en": "Do you have a table for four?"
+        },
+        {
+          "es": "En terrasse, s'il vous plaît",
+          "en": "Outside on the terrace, please"
+        },
+        {
+          "es": "C'est à quel nom?",
+          "en": "What name is it under?"
+        }
+      ],
+      "speak": {
+        "es": "Je voudrais réserver une table",
+        "en": "I'd like to book a table"
+      },
+      "tip": "In “réserver” the s sounds like a z, and the end rhymes with “day”: ray-zair-VAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonsoir! C'est pour combien de personnes?",
+        "en": "Good evening! For how many people?",
+        "accept": [
+          "pour _ personnes",
+          "pour _ personne",
+          "_ personnes",
+          "_ personne",
+          "une table pour _",
+          "une table pour _ personnes",
+          "pour _",
+          "pour moi",
+          "je voudrais reserver une table pour _",
+          "deux",
+          "trois",
+          "quatre",
+          "cinq",
+          "six"
+        ],
+        "hint": "Pour … personnes, s'il vous plaît.",
+        "tip": "Say how many people: “Pour deux personnes”, “Pour quatre personnes”…",
+        "reply": "Parfait. C'est noté!",
+        "replyEn": "Perfect. Got it!"
+      }
+    },
+    {
+      "title": "The menu",
+      "phrases": [
+        {
+          "es": "La carte, s'il vous plaît",
+          "en": "The menu, please"
+        },
+        {
+          "es": "L'entrée",
+          "en": "The starter (appetizer)"
+        },
+        {
+          "es": "Le plat",
+          "en": "The main course"
+        },
+        {
+          "es": "Le dessert",
+          "en": "The dessert"
+        },
+        {
+          "es": "Quel est le plat du jour?",
+          "en": "What is today's special?"
+        },
+        {
+          "es": "Qu'est-ce que vous recommandez?",
+          "en": "What do you recommend?"
+        }
+      ],
+      "speak": {
+        "es": "Quel est le plat du jour?",
+        "en": "What is today's special?"
+      },
+      "tip": "The t at the end of “plat” is silent: PLA. “Jour” starts like the s in “measure”: ZHOOR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Voici la carte. Vous prenez une entrée ou un dessert?",
+        "en": "Here is the menu. Will you have a starter or a dessert?",
+        "accept": [
+          "entree",
+          "dessert",
+          "les deux",
+          "une entree",
+          "un dessert",
+          "l entree",
+          "le dessert",
+          "je vais prendre _",
+          "je voudrais _"
+        ],
+        "hint": "Une entrée, s'il vous plaît.",
+        "tip": "Choose: “Une entrée” or “Un dessert”.",
+        "reply": "Très bien. Le plat du jour, c'est le poulet.",
+        "replyEn": "Very good. Today's special is chicken."
+      }
+    },
+    {
+      "title": "Ordering",
+      "phrases": [
+        {
+          "es": "Je vais prendre le poulet",
+          "en": "I'll have the chicken"
+        },
+        {
+          "es": "Comme entrée, la soupe",
+          "en": "As a starter, the soup"
+        },
+        {
+          "es": "À point, s'il vous plaît",
+          "en": "Medium, please"
+        },
+        {
+          "es": "Je suis végétarien / végétarienne",
+          "en": "I'm vegetarian"
+        },
+        {
+          "es": "Je ne mange pas de viande",
+          "en": "I don't eat meat"
+        },
+        {
+          "es": "Il y a de la viande?",
+          "en": "Is there any meat in it?"
+        }
+      ],
+      "speak": {
+        "es": "Je ne mange pas de viande",
+        "en": "I don't eat meat"
+      },
+      "tip": "“Mange” ends with a soft zh, like the s in “measure”: MAHNZH. In “viande”, say vee-AHND, with the “an” through your nose. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Vous avez choisi?",
+        "en": "Have you decided?",
+        "accept": [
+          "je vais prendre _",
+          "je vais prendre le _",
+          "je vais prendre la _",
+          "je voudrais _",
+          "je voudrais le _",
+          "je voudrais la _",
+          "pour moi _",
+          "le plat du jour",
+          "poulet",
+          "soupe",
+          "salade",
+          "je suis vegetarien",
+          "je suis vegetarienne",
+          "je ne mange pas de viande",
+          "comme entree _"
+        ],
+        "hint": "Je vais prendre le …, s'il vous plaît.",
+        "tip": "Order a dish: “Je vais prendre le poulet”. You can add “Je ne mange pas de viande”.",
+        "reply": "Très bien, merci!",
+        "replyEn": "Very good, thank you!"
+      }
+    },
+    {
+      "title": "During the meal",
+      "phrases": [
+        {
+          "es": "Une carafe d'eau, s'il vous plaît",
+          "en": "A pitcher of tap water, please"
+        },
+        {
+          "es": "Encore du pain, s'il vous plaît",
+          "en": "More bread, please"
+        },
+        {
+          "es": "Un verre de vin rouge",
+          "en": "A glass of red wine"
+        },
+        {
+          "es": "Je n'ai pas de fourchette",
+          "en": "I don't have a fork"
+        },
+        {
+          "es": "C'est délicieux!",
+          "en": "It's delicious!"
+        },
+        {
+          "es": "C'est très bon",
+          "en": "It's very good"
+        }
+      ],
+      "speak": {
+        "es": "Une carafe d'eau, s'il vous plaît",
+        "en": "A pitcher of tap water, please"
+      },
+      "tip": "“D'eau” is one short sound: DOH. “Carafe” is ka-RAF, with the stress at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tout va bien?",
+        "en": "Is everything OK?",
+        "accept": [
+          "oui",
+          "tres bien",
+          "c est delicieux",
+          "delicieux",
+          "c est tres bon",
+          "tres bon",
+          "ca va",
+          "encore du pain",
+          "une carafe d eau",
+          "un verre de _",
+          "je n ai pas de _",
+          "il n y a pas de _"
+        ],
+        "hint": "Oui, c'est délicieux! Encore du pain, s'il vous plaît.",
+        "tip": "Say how the food is, and ask for something: “Encore du pain” or “Une carafe d'eau”.",
+        "reply": "Merci! Je reviens tout de suite.",
+        "replyEn": "Thank you! I'll be right back."
+      }
+    },
+    {
+      "title": "Restaurant review",
+      "phrases": [
+        {
+          "es": "Je voudrais réserver une table",
+          "en": "I'd like to book a table"
+        },
+        {
+          "es": "Une table pour deux personnes",
+          "en": "A table for two people"
+        },
+        {
+          "es": "Quel est le plat du jour?",
+          "en": "What is today's special?"
+        },
+        {
+          "es": "Je vais prendre le poulet",
+          "en": "I'll have the chicken"
+        },
+        {
+          "es": "Je ne mange pas de viande",
+          "en": "I don't eat meat"
+        },
+        {
+          "es": "C'est délicieux!",
+          "en": "It's delicious!"
+        }
+      ],
+      "speak": {
+        "es": "Une table pour deux personnes, s'il vous plaît",
+        "en": "A table for two people, please"
+      },
+      "tip": "In “personnes” the last s is silent: pair-SONN, with an o like in “not”. For “deux”, round your lips and say “duh”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonsoir! Vous avez une réservation?",
+        "en": "Good evening! Do you have a booking?",
+        "accept": [
+          "oui",
+          "non",
+          "j ai une reservation",
+          "au nom de _",
+          "une table pour _",
+          "pour _ personnes",
+          "pour _ personne",
+          "je voudrais une table",
+          "vous avez une table pour _"
+        ],
+        "hint": "Oui, j'ai une réservation au nom de …",
+        "tip": "Say yes and give your name: “J'ai une réservation au nom de…”. Or ask: “Vous avez une table pour deux?”",
+        "reply": "Très bien. Suivez-moi, s'il vous plaît.",
+        "replyEn": "Very good. Follow me, please."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "C'est délicieux!",
+      "C'est très bon"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Je suis végétarien / végétarienne",
+      "words": [
+        "végétarien",
+        "végétarienne"
+      ]
+    },
+    {
+      "phrase": "Comme entrée, la soupe",
+      "words": [
+        "En"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the restaurant",
+    "who": "the waiter",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You walk into a small restaurant in Lyon. Ask for a table, tell the waiter you don't eat meat, order your meal, and ask for something while you eat.",
+    "headline": "You can book a table and order a meal at a restaurant",
+    "tasks": [
+      {
+        "id": "table",
+        "label": "Ask for a table",
+        "doneWhen": "You asked for a table or said how many people"
+      },
+      {
+        "id": "diet",
+        "label": "Say what you can't eat",
+        "doneWhen": "You said you don't eat meat or that you are vegetarian"
+      },
+      {
+        "id": "order",
+        "label": "Order a dish",
+        "doneWhen": "You named a dish"
+      },
+      {
+        "id": "ask",
+        "label": "Ask for something during the meal",
+        "doneWhen": "You asked for water, bread, wine or a fork"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bonsoir! Vous avez une réservation?",
+        "en": "Good evening! Do you have a booking?",
+        "you": "Non. Vous avez une table pour deux personnes?",
+        "keys": [
+          "table",
+          "personnes",
+          "personne",
+          "pour",
+          "reserver",
+          "reservation",
+          "terrasse",
+          "deux",
+          "trois",
+          "quatre"
+        ],
+        "hint": "Une table pour deux, s'il vous plaît.",
+        "note": "Or “J'ai une réservation au nom de…” if you booked.",
+        "completes": "table"
+      },
+      {
+        "waiter": "Oui, bien sûr. Voici la carte. Le plat du jour, c'est le poulet.",
+        "en": "Yes, of course. Here is the menu. Today's special is chicken.",
+        "you": "Je ne mange pas de viande. Je suis végétarien.",
+        "keys": [
+          "viande",
+          "vegetarien",
+          "vegetarienne",
+          "mange"
+        ],
+        "hint": "Je ne mange pas de viande.",
+        "note": "A woman says “Je suis végétarienne”.",
+        "completes": "diet"
+      },
+      {
+        "waiter": "Pas de problème. La soupe, c'est sans viande. Vous avez choisi?",
+        "en": "No problem. The soup has no meat. Have you decided?",
+        "you": "Je vais prendre la soupe, s'il vous plaît.",
+        "keys": [
+          "prendre",
+          "voudrais",
+          "soupe",
+          "salade",
+          "plat",
+          "entree",
+          "dessert",
+          "moi"
+        ],
+        "hint": "Je vais prendre la soupe.",
+        "note": "",
+        "completes": "order"
+      },
+      {
+        "waiter": "Voilà votre soupe. Tout va bien?",
+        "en": "Here is your soup. Is everything OK?",
+        "you": "C'est délicieux! Une carafe d'eau, s'il vous plaît.",
+        "keys": [
+          "carafe",
+          "eau",
+          "pain",
+          "verre",
+          "vin",
+          "encore",
+          "fourchette"
+        ],
+        "hint": "Une carafe d'eau, s'il vous plaît.",
+        "note": "Or “Encore du pain, s'il vous plaît” for more bread.",
+        "completes": "ask"
+      }
+    ],
+    "closing": {
+      "waiter": "Avec plaisir! Tout de suite.",
+      "en": "With pleasure! Right away."
+    },
+    "words": [
+      "carte",
+      "viande",
+      "carafe"
+    ]
+  },
+  "guide": {
+    "intro": "Booking a table, reading the menu, ordering, saying what you don't eat, and asking for things during the meal.",
+    "notes": [
+      {
+        "title": "Je voudrais + an action",
+        "text": "You already know “Je voudrais un croissant” (I'd like a croissant). You can also put an action after je voudrais: “Je voudrais réserver une table” (I'd like to book a table). It works the same after je vais and je peux: “Je vais prendre le poulet” (I'll have the chicken), “Je peux payer par carte?” (Can I pay by card?). The second word stays in its basic form, the one you'd find in a dictionary: réserver, prendre, payer.",
+        "examples": [
+          {
+            "es": "Je voudrais réserver une table",
+            "en": "I'd like to book a table"
+          },
+          {
+            "es": "Je vais prendre la soupe",
+            "en": "I'll have the soup"
+          },
+          {
+            "es": "Je peux payer par carte?",
+            "en": "Can I pay by card?"
+          }
+        ]
+      },
+      {
+        "title": "Ne… pas de",
+        "text": "After ne… pas (not), the little words un, une, du, de la and des all become de. “Je mange de la viande” (I eat meat) becomes “Je ne mange pas de viande” (I don't eat meat). “J'ai une fourchette” becomes “Je n'ai pas de fourchette”. You saw this before with “Il n'y a pas de serviettes”. Before a vowel, de becomes d': “Je n'ai pas d'enfants”.",
+        "examples": [
+          {
+            "es": "Je ne mange pas de viande",
+            "en": "I don't eat meat"
+          },
+          {
+            "es": "Je n'ai pas de fourchette",
+            "en": "I don't have a fork"
+          },
+          {
+            "es": "Il n'y a pas de serviettes",
+            "en": "There are no towels"
+          }
+        ]
+      },
+      {
+        "title": "La carte, le menu, l'entrée",
+        "text": "Careful, these look like English words but mean something else. La carte is the list of all the dishes: ask for this one. Le menu is a set meal at a fixed price, for example a starter and a main course for 20 euros. L'entrée is the starter (appetizer), not the main course as in American English. The main course is le plat. Le plat du jour is today's special.",
+        "examples": [
+          {
+            "es": "La carte, s'il vous plaît",
+            "en": "The menu, please"
+          },
+          {
+            "es": "Comme entrée, la soupe",
+            "en": "As a starter, the soup"
+          },
+          {
+            "es": "Quel est le plat du jour?",
+            "en": "What is today's special?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Réserver",
+        "tip": "The s between two vowels sounds like z, and the end rhymes with “day”: ray-zair-VAY. The r at the end is silent."
+      },
+      {
+        "word": "Viande",
+        "tip": "The “an” goes through your nose, and the tongue never touches up for an n: vee-AHND. Say “mange” the same way: MAHNZH."
+      },
+      {
+        "word": "Végétarien / végétarienne",
+        "tip": "The g sounds like the s in “measure”: vay-zhay-ta-RYAN, with the end through your nose. The feminine ends with a clear n: vay-zhay-ta-RYEN."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Breakfast, lunch, dinner",
+        "spain": "Le petit-déjeuner, le déjeuner, le dîner",
+        "latam": "Le déjeuner, le dîner, le souper",
+        "note": "Careful: in Québec, Belgium and Switzerland, le dîner is lunch and le souper is the evening meal."
+      },
+      {
+        "en": "The bill (check)",
+        "spain": "L'addition",
+        "latam": "La facture",
+        "note": "“L'addition, s'il vous plaît” is understood everywhere."
+      },
+      {
+        "en": "The tip",
+        "spain": "Le pourboire",
+        "latam": "Le pourboire",
+        "note": "In France the service is included in the price, so a tip is small and optional. In Canada, people usually add about 15 percent."
+      },
+      {
+        "en": "To take away (to go)",
+        "spain": "À emporter",
+        "latam": "Pour emporter",
+        "note": "In Québec you also hear “pour apporter”."
+      }
+    ]
+  }
+}

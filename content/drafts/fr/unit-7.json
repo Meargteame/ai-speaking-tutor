@@ -1,0 +1,549 @@
+{
+  "id": 7,
+  "topic": "My family: Talk about your family, say how old people are, and introduce your friends. Lessons: Your family, How old?, Partners and children, Friends, Family review.\nThe same situation as the Spanish course's Unit 7, made natural for the French of France.",
+  "unit": {
+    "title": "My family",
+    "goal": "Talk about your family, say how old people are, and introduce your friends",
+    "example": "J'ai un frère et une sœur. Je te présente Léa.",
+    "canDo": "I can talk about my family and introduce my friends",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Your family",
+      "phrases": [
+        {
+          "es": "Mon père",
+          "en": "My father"
+        },
+        {
+          "es": "Ma mère",
+          "en": "My mother"
+        },
+        {
+          "es": "Mon frère",
+          "en": "My brother"
+        },
+        {
+          "es": "Ma sœur",
+          "en": "My sister"
+        },
+        {
+          "es": "J'ai un frère",
+          "en": "I have a brother"
+        },
+        {
+          "es": "J'ai deux sœurs",
+          "en": "I have two sisters"
+        }
+      ],
+      "speak": {
+        "es": "J'ai un frère",
+        "en": "I have a brother"
+      },
+      "tip": "The French r in “frère” is a soft sound at the back of the throat, almost like a light gargle. The “è” is like the e in “bed”: zhay uhn FREHR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu as des frères et sœurs?",
+        "en": "Do you have brothers and sisters?",
+        "accept": [
+          "j ai _ frere",
+          "j ai _ freres",
+          "j ai _ soeur",
+          "j ai _ soeurs",
+          "un frere",
+          "une soeur",
+          "_ freres",
+          "_ soeurs",
+          "pas de frere",
+          "pas de soeur",
+          "pas de freres",
+          "pas de soeurs",
+          "non"
+        ],
+        "hint": "J'ai un frère et … sœurs.",
+        "tip": "Say who you have: “J'ai un frère” or “J'ai deux sœurs”.",
+        "reply": "Ah, d'accord! Moi, j'ai une sœur.",
+        "replyEn": "Oh, OK! I have one sister."
+      }
+    },
+    {
+      "title": "How old?",
+      "phrases": [
+        {
+          "es": "Tu as quel âge?",
+          "en": "How old are you? (to a friend)"
+        },
+        {
+          "es": "Vous avez quel âge?",
+          "en": "How old are you? (polite)"
+        },
+        {
+          "es": "J'ai vingt-cinq ans",
+          "en": "I am twenty-five"
+        },
+        {
+          "es": "Elle a quel âge?",
+          "en": "How old is she?"
+        },
+        {
+          "es": "Il a dix ans",
+          "en": "He is ten"
+        },
+        {
+          "es": "Ma mère a soixante ans",
+          "en": "My mother is sixty"
+        }
+      ],
+      "speak": {
+        "es": "J'ai vingt-cinq ans",
+        "en": "I am twenty-five"
+      },
+      "tip": "In “vingt-cinq” you say the t, but in “ans” you don't say the s. Keep “ans” short and nasal, through your nose: zhay vant-SANK ahn. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Et toi, tu as quel âge?",
+        "en": "And you, how old are you?",
+        "accept": [
+          "j ai _ ans",
+          "j ai _ _ ans",
+          "j ai _ _ _ ans",
+          "_ ans",
+          "_ _ ans",
+          "_ _ _ ans",
+          "j ai _ an"
+        ],
+        "hint": "J'ai … ans.",
+        "tip": "Say your age: “J'ai … ans”. In French you “have” your years.",
+        "reply": "Ah, très bien! Moi, j'ai trente ans.",
+        "replyEn": "Oh, very good! I am thirty."
+      }
+    },
+    {
+      "title": "Partners and children",
+      "phrases": [
+        {
+          "es": "Mon mari",
+          "en": "My husband"
+        },
+        {
+          "es": "Ma femme",
+          "en": "My wife"
+        },
+        {
+          "es": "Je suis marié / mariée",
+          "en": "I am married"
+        },
+        {
+          "es": "J'ai deux enfants",
+          "en": "I have two children"
+        },
+        {
+          "es": "J'ai un fils et une fille",
+          "en": "I have a son and a daughter"
+        },
+        {
+          "es": "Je n'ai pas d'enfants",
+          "en": "I don't have children"
+        }
+      ],
+      "speak": {
+        "es": "J'ai deux enfants",
+        "en": "I have two children"
+      },
+      "tip": "Link “deux” to “enfants” with a z sound, and don't say the final t: zhay duh-zahn-FAHN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu as des enfants?",
+        "en": "Do you have children?",
+        "accept": [
+          "j ai _ enfant",
+          "j ai _ enfants",
+          "_ enfant",
+          "_ enfants",
+          "j ai _ fils",
+          "j ai _ fille",
+          "j ai _ filles",
+          "un fils",
+          "une fille",
+          "pas d enfants",
+          "pas d enfant",
+          "je n ai pas d enfants",
+          "non"
+        ],
+        "hint": "Oui, j'ai … enfants.",
+        "tip": "Say how many children you have: “J'ai deux enfants”, or “Je n'ai pas d'enfants”.",
+        "reply": "Ah, d'accord! Moi, j'ai une fille. Elle a dix ans.",
+        "replyEn": "Oh, OK! I have a daughter. She is ten."
+      }
+    },
+    {
+      "title": "Friends",
+      "phrases": [
+        {
+          "es": "Mon ami",
+          "en": "My friend (a man)"
+        },
+        {
+          "es": "Mon amie",
+          "en": "My friend (a woman)"
+        },
+        {
+          "es": "Voici mon ami Paul",
+          "en": "This is my friend Paul"
+        },
+        {
+          "es": "Je te présente Léa",
+          "en": "This is Léa (to a friend)"
+        },
+        {
+          "es": "Je vous présente ma femme",
+          "en": "This is my wife (polite)"
+        },
+        {
+          "es": "Il habite à Lyon",
+          "en": "He lives in Lyon"
+        }
+      ],
+      "speak": {
+        "es": "Je te présente Léa",
+        "en": "This is Léa"
+      },
+      "tip": "Keep “je” and “te” very short, like “zhuh” and “tuh”. Don't say the last e of “présente”: zhuh tuh pray-ZAHNT lay-AH. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oh, tu es avec quelqu'un! C'est qui?",
+        "en": "Oh, you're with someone! Who is it?",
+        "accept": [
+          "je te presente _",
+          "je vous presente _",
+          "voici mon _",
+          "voici ma _",
+          "c est mon _",
+          "c est ma _",
+          "mon ami _",
+          "mon amie _",
+          "mon _",
+          "ma _"
+        ],
+        "hint": "Je te présente mon ami …",
+        "tip": "Introduce your friend: “Je te présente …” or “Voici mon ami …”.",
+        "reply": "Enchantée! Moi, c'est Maya.",
+        "replyEn": "Nice to meet you! I'm Maya."
+      }
+    },
+    {
+      "title": "Family review",
+      "phrases": [
+        {
+          "es": "Voici ma famille",
+          "en": "This is my family"
+        },
+        {
+          "es": "J'ai un frère",
+          "en": "I have a brother"
+        },
+        {
+          "es": "Tu as quel âge?",
+          "en": "How old are you? (to a friend)"
+        },
+        {
+          "es": "J'ai vingt-cinq ans",
+          "en": "I am twenty-five"
+        },
+        {
+          "es": "J'ai deux enfants",
+          "en": "I have two children"
+        },
+        {
+          "es": "Je te présente Léa",
+          "en": "This is Léa (to a friend)"
+        }
+      ],
+      "speak": {
+        "es": "Voici ma famille",
+        "en": "This is my family"
+      },
+      "tip": "In “famille” the double l sounds like a y, and the last e is silent: vwa-SEE ma fa-MEEY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Parle-moi de ta famille!",
+        "en": "Tell me about your family!",
+        "accept": [
+          "j ai _",
+          "mon _",
+          "ma _",
+          "je suis marie",
+          "je suis mariee",
+          "voici _",
+          "je n ai pas _",
+          "il a _",
+          "elle a _"
+        ],
+        "hint": "J'ai … ans et j'ai un frère.",
+        "tip": "Say one or two things: your brothers and sisters, your age, your partner or your children.",
+        "reply": "Ah, super! Merci.",
+        "replyEn": "Oh, great! Thanks."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Tu as quel âge?",
+      "Vous avez quel âge?"
+    ],
+    [
+      "Mon ami",
+      "Mon amie"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Je suis marié / mariée",
+      "words": [
+        "marié",
+        "mariée"
+      ]
+    },
+    {
+      "phrase": "Mon ami",
+      "words": [
+        "copain"
+      ]
+    },
+    {
+      "phrase": "Mon amie",
+      "words": [
+        "copine"
+      ]
+    },
+    {
+      "phrase": "Ma femme",
+      "words": [
+        "épouse"
+      ]
+    },
+    {
+      "phrase": "Mon mari",
+      "words": [
+        "époux"
+      ]
+    },
+    {
+      "phrase": "Voici mon ami Paul",
+      "words": [
+        "copain"
+      ]
+    },
+    {
+      "phrase": "Je te présente Léa",
+      "words": [
+        "voici"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Meeting a friend",
+    "who": "your friend Camille",
+    "kind": "pip",
+    "prop": "heart",
+    "scene": "You meet your French friend Camille at a café in Lyon. Talk about your family, say how old you are, and introduce the friend who is with you.",
+    "headline": "You can talk about your family and introduce your friends",
+    "tasks": [
+      {
+        "id": "family",
+        "label": "Talk about your brothers and sisters",
+        "doneWhen": "You said if you have brothers or sisters"
+      },
+      {
+        "id": "age",
+        "label": "Say how old you are",
+        "doneWhen": "You said your age"
+      },
+      {
+        "id": "children",
+        "label": "Talk about your partner or children",
+        "doneWhen": "You said if you are married or have children"
+      },
+      {
+        "id": "friend",
+        "label": "Introduce your friend",
+        "doneWhen": "You introduced the person with you"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Salut! Ça va? Dis-moi, tu as des frères et sœurs?",
+        "en": "Hi! How are you? Tell me, do you have brothers and sisters?",
+        "you": "Ça va bien, merci. Oui, j'ai un frère et deux sœurs.",
+        "keys": [
+          "frere",
+          "freres",
+          "soeur",
+          "soeurs",
+          "pas",
+          "non"
+        ],
+        "hint": "J'ai un frère et … sœurs.",
+        "note": "No brothers or sisters? Say “Non, je n'ai pas de frères et sœurs”.",
+        "completes": "family"
+      },
+      {
+        "waiter": "D'accord! Et tu as quel âge?",
+        "en": "OK! And how old are you?",
+        "you": "J'ai vingt-cinq ans.",
+        "keys": [
+          "ans",
+          "an"
+        ],
+        "hint": "J'ai … ans.",
+        "note": "In French you “have” your years: “J'ai … ans”.",
+        "completes": "age"
+      },
+      {
+        "waiter": "Et tu as des enfants?",
+        "en": "And do you have children?",
+        "you": "Oui, je suis marié et j'ai deux enfants.",
+        "keys": [
+          "enfant",
+          "enfants",
+          "fils",
+          "fille",
+          "filles",
+          "marie",
+          "mariee",
+          "mari",
+          "femme",
+          "pas",
+          "non"
+        ],
+        "hint": "Oui, j'ai … enfants.",
+        "note": "Or “Je n'ai pas d'enfants”. A woman says “Je suis mariée”.",
+        "completes": "children"
+      },
+      {
+        "waiter": "Oh, c'est bien! Et c'est qui, avec toi?",
+        "en": "Oh, that's nice! And who is that with you?",
+        "you": "Je te présente mon amie Léa.",
+        "keys": [
+          "presente",
+          "voici",
+          "ami",
+          "amie",
+          "copain",
+          "copine",
+          "mon",
+          "ma"
+        ],
+        "hint": "Je te présente mon ami …",
+        "note": "You can also say “Voici mon ami …”.",
+        "completes": "friend"
+      }
+    ],
+    "closing": {
+      "waiter": "Enchantée! Moi, c'est Camille.",
+      "en": "Nice to meet you! I'm Camille."
+    },
+    "words": [
+      "frère",
+      "sœur",
+      "âge",
+      "enfants",
+      "ami"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your family, saying how old people are, and introducing your friends.",
+    "notes": [
+      {
+        "title": "Mon, ma: my",
+        "text": "Every noun in French is masculine or feminine, and the word for “my” matches it. Use mon for masculine words: mon père, mon frère, mon mari. Use ma for feminine words: ma mère, ma sœur, ma femme. Before a vowel sound, always use mon, even for a woman, because it is easier to say: mon amie (my friend, a woman). Mon ami and mon amie sound the same; only the spelling changes.",
+        "examples": [
+          {
+            "es": "Mon frère",
+            "en": "My brother"
+          },
+          {
+            "es": "Ma sœur",
+            "en": "My sister"
+          },
+          {
+            "es": "Mon amie",
+            "en": "My friend (a woman)"
+          }
+        ]
+      },
+      {
+        "title": "You “have” your age",
+        "text": "In French you don't “be” an age, you “have” it. J'ai vingt-cinq ans means “I have twenty-five years”. Always say ans (years) at the end; “J'ai vingt-cinq” alone sounds unfinished. For someone else, use il a (he has) or elle a (she has). It is the same verb as in “J'ai un frère” and “J'ai deux enfants”. To say you don't have something, un or des becomes de, or d' before a vowel: Je n'ai pas d'enfants.",
+        "examples": [
+          {
+            "es": "J'ai vingt-cinq ans",
+            "en": "I am twenty-five"
+          },
+          {
+            "es": "Elle a quel âge?",
+            "en": "How old is she?"
+          },
+          {
+            "es": "Je n'ai pas d'enfants",
+            "en": "I don't have children"
+          }
+        ]
+      },
+      {
+        "title": "Je te présente or je vous présente?",
+        "text": "To introduce someone to a friend, say “Je te présente …”. To a stranger, someone older, or a group of people, say “Je vous présente …”. If you are not sure, “Voici …” (This is …) works with everyone. The other person usually answers “Enchanté” or “Enchantée”.",
+        "examples": [
+          {
+            "es": "Je te présente Léa",
+            "en": "This is Léa (to a friend)"
+          },
+          {
+            "es": "Je vous présente ma femme",
+            "en": "This is my wife (polite)"
+          },
+          {
+            "es": "Voici mon ami Paul",
+            "en": "This is my friend Paul"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Sœur",
+        "tip": "The “œu” has no English match. Say “uh” with your lips rounded, as if for a kiss, then add a soft French r: SUHR."
+      },
+      {
+        "word": "Fils",
+        "tip": "In “fils” (son) the l is silent but the s is spoken: FEESS. Don't mix it up with “fille” (daughter): FEEY."
+      },
+      {
+        "word": "Deux enfants",
+        "tip": "Join the two words: the x of “deux” becomes a z sound before the vowel, and the final t of “enfants” is silent: duh-zahn-FAHN."
+      }
+    ],
+    "regional": [
+      {
+        "en": "My boyfriend / My girlfriend",
+        "spain": "Mon copain / Ma copine",
+        "latam": "Mon chum / Ma blonde",
+        "note": "In France, “mon copain / ma copine” often means “my boyfriend / my girlfriend”; “un copain” can also be just a friend. In Québec, “ma blonde” means “my girlfriend”, whatever her hair color."
+      },
+      {
+        "en": "My partner (husband or wife)",
+        "spain": "Mon mari / Ma femme",
+        "latam": "Mon conjoint / Ma conjointe",
+        "note": "Mari and femme are understood everywhere; in Québec, conjoint and conjointe are very common, married or not."
+      },
+      {
+        "en": "Seventy / Ninety",
+        "spain": "Soixante-dix / Quatre-vingt-dix",
+        "latam": "Septante / Nonante",
+        "note": "Belgium and Switzerland use septante and nonante, which makes ages like 75 or 92 much easier to say."
+      },
+      {
+        "en": "How old are you?",
+        "spain": "Tu as quel âge?",
+        "latam": "T'as quel âge?",
+        "note": "In everyday Québec speech “tu as” often shortens to “t'as”; people in France do this too when they talk fast."
+      }
+    ]
+  }
+}

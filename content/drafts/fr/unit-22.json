@@ -1,0 +1,564 @@
+{
+  "id": 22,
+  "topic": "Phone calls and errands: Make a phone call, leave a message, book an appointment, and sort things out at the post office and the bank. Lessons: On the phone, Messages, Appointments, Post office and bank, Calls and errands review.\nThe same situation as the Spanish course's Unit 22, made natural for the French of France.",
+  "unit": {
+    "title": "Phone calls and errands",
+    "goal": "Make a phone call, leave a message, book an appointment, and sort things out at the post office and the bank",
+    "example": "Allô, c'est Paul à l'appareil. Je voudrais prendre rendez-vous.",
+    "canDo": "I can make a phone call and run errands at the post office and the bank",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "On the phone",
+      "phrases": [
+        {
+          "es": "Allô?",
+          "en": "Hello? (on the phone)"
+        },
+        {
+          "es": "C'est Paul à l'appareil",
+          "en": "It's Paul speaking"
+        },
+        {
+          "es": "Qui est à l'appareil?",
+          "en": "Who's calling?"
+        },
+        {
+          "es": "Je voudrais parler à Madame Martin",
+          "en": "I'd like to speak to Mrs. Martin"
+        },
+        {
+          "es": "Ne quittez pas",
+          "en": "Please hold"
+        },
+        {
+          "es": "Je vous entends mal",
+          "en": "I can't hear you well"
+        }
+      ],
+      "speak": {
+        "es": "Allô, c'est Paul à l'appareil",
+        "en": "Hello, it's Paul speaking"
+      },
+      "tip": "Stress the end of each word: a-LO, then a-pa-RAY. The final “l” in “appareil” is soft, like a short y. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Allô? Qui est à l'appareil?",
+        "en": "Hello? Who's calling?",
+        "accept": [
+          "c est _ a l appareil",
+          "c est _",
+          "je m appelle _",
+          "moi c est _",
+          "_"
+        ],
+        "hint": "Allô, c'est … à l'appareil.",
+        "tip": "Say who you are: “C'est … à l'appareil.”",
+        "reply": "Ah, bonjour! Ne quittez pas.",
+        "replyEn": "Ah, hello! Please hold."
+      }
+    },
+    {
+      "title": "Messages",
+      "phrases": [
+        {
+          "es": "Elle n'est pas là",
+          "en": "She isn't here"
+        },
+        {
+          "es": "Vous voulez laisser un message?",
+          "en": "Would you like to leave a message?"
+        },
+        {
+          "es": "Je peux laisser un message?",
+          "en": "Can I leave a message?"
+        },
+        {
+          "es": "C'est de la part de qui?",
+          "en": "Who's calling?"
+        },
+        {
+          "es": "Elle peut me rappeler?",
+          "en": "Can she call me back?"
+        },
+        {
+          "es": "Je rappelle plus tard",
+          "en": "I'll call back later"
+        }
+      ],
+      "speak": {
+        "es": "Je peux laisser un message?",
+        "en": "Can I leave a message?"
+      },
+      "tip": "Say “laisser” as leh-SAY and “message” as meh-SAHZH, and let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Désolée, Madame Martin n'est pas là. Vous voulez laisser un message?",
+        "en": "Sorry, Mrs. Martin isn't here. Would you like to leave a message?",
+        "accept": [
+          "oui",
+          "non merci",
+          "elle peut me rappeler",
+          "il peut me rappeler",
+          "je rappelle plus tard",
+          "je peux laisser un message",
+          "oui merci",
+          "je rappelle _",
+          "non"
+        ],
+        "hint": "Non, merci. Je rappelle plus tard.",
+        "tip": "Say yes, ask her to call you back, or say you'll call back later.",
+        "reply": "D'accord, c'est noté. Bonne journée!",
+        "replyEn": "All right, I've got it. Have a nice day!"
+      }
+    },
+    {
+      "title": "Appointments",
+      "phrases": [
+        {
+          "es": "Je voudrais prendre rendez-vous",
+          "en": "I'd like to make an appointment"
+        },
+        {
+          "es": "Vous avez quelque chose mardi?",
+          "en": "Do you have anything on Tuesday?"
+        },
+        {
+          "es": "Mardi matin, c'est possible?",
+          "en": "Is Tuesday morning possible?"
+        },
+        {
+          "es": "Jeudi, ça vous va?",
+          "en": "Does Thursday work for you?"
+        },
+        {
+          "es": "Oui, ça me va",
+          "en": "Yes, that works for me"
+        },
+        {
+          "es": "Je dois annuler mon rendez-vous",
+          "en": "I need to cancel my appointment"
+        }
+      ],
+      "speak": {
+        "es": "Je voudrais prendre rendez-vous",
+        "en": "I'd like to make an appointment"
+      },
+      "tip": "In “rendez-vous” the z and the s are silent: rahn-day-VOO, with the “rahn” said through the nose. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Vous voulez venir quel jour?",
+        "en": "Hello! What day would you like to come?",
+        "accept": [
+          "lundi",
+          "mardi",
+          "mercredi",
+          "jeudi",
+          "vendredi",
+          "samedi",
+          "dimanche",
+          "demain",
+          "aujourd hui",
+          "_ matin c est possible",
+          "vous avez quelque chose _"
+        ],
+        "hint": "Mardi matin, c'est possible?",
+        "tip": "Name a day: “Mardi matin, c'est possible?” or “Vous avez quelque chose jeudi?”",
+        "reply": "Oui, c'est possible. À dix heures, ça vous va?",
+        "replyEn": "Yes, that's possible. Does ten o'clock work for you?"
+      }
+    },
+    {
+      "title": "Post office and bank",
+      "phrases": [
+        {
+          "es": "Je voudrais envoyer un colis",
+          "en": "I'd like to send a package"
+        },
+        {
+          "es": "Un timbre pour le Brésil, s'il vous plaît",
+          "en": "A stamp for Brazil, please"
+        },
+        {
+          "es": "Je voudrais ouvrir un compte",
+          "en": "I'd like to open an account"
+        },
+        {
+          "es": "Je voudrais retirer de l'argent",
+          "en": "I'd like to take out some money"
+        },
+        {
+          "es": "Le distributeur ne marche pas",
+          "en": "The ATM isn't working"
+        },
+        {
+          "es": "Ma carte est bloquée",
+          "en": "My card is blocked"
+        }
+      ],
+      "speak": {
+        "es": "Je voudrais envoyer un colis",
+        "en": "I'd like to send a package"
+      },
+      "tip": "Say “envoyer” as ahn-vwa-YAY, and “colis” as ko-LEE: the s is silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Je peux vous aider?",
+        "en": "Hello! Can I help you?",
+        "accept": [
+          "je voudrais envoyer un colis",
+          "envoyer un colis",
+          "un colis",
+          "un timbre pour le _",
+          "un timbre pour la _",
+          "un timbre pour l _",
+          "un timbre pour les _",
+          "un timbre",
+          "un timbre s il vous plait"
+        ],
+        "hint": "Un timbre pour …, s'il vous plaît.",
+        "tip": "Ask for a stamp for your country, or say you want to send a package.",
+        "reply": "Très bien. Voilà!",
+        "replyEn": "Very good. Here you are!"
+      }
+    },
+    {
+      "title": "Calls and errands review",
+      "phrases": [
+        {
+          "es": "C'est Paul à l'appareil",
+          "en": "It's Paul speaking"
+        },
+        {
+          "es": "Je peux laisser un message?",
+          "en": "Can I leave a message?"
+        },
+        {
+          "es": "Je rappelle plus tard",
+          "en": "I'll call back later"
+        },
+        {
+          "es": "Je voudrais prendre rendez-vous",
+          "en": "I'd like to make an appointment"
+        },
+        {
+          "es": "Je dois annuler mon rendez-vous",
+          "en": "I need to cancel my appointment"
+        },
+        {
+          "es": "Je voudrais envoyer un colis",
+          "en": "I'd like to send a package"
+        }
+      ],
+      "speak": {
+        "es": "Allô, je voudrais prendre rendez-vous, s'il vous plaît",
+        "en": "Hello, I'd like to make an appointment, please"
+      },
+      "tip": "Keep it smooth, in one breath: a-LO, zhuh voo-DRAY prahn-druh rahn-day-VOO. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Allô, bonjour! Je peux vous aider?",
+        "en": "Hello! Can I help you?",
+        "accept": [
+          "je voudrais prendre rendez vous",
+          "prendre rendez vous",
+          "un rendez vous",
+          "je voudrais un rendez vous",
+          "je peux laisser un message",
+          "laisser un message",
+          "je voudrais parler a _",
+          "je voudrais parler a madame _",
+          "je voudrais parler a monsieur _",
+          "parler a _",
+          "je peux changer mon rendez vous",
+          "changer mon rendez vous",
+          "je dois annuler mon rendez vous",
+          "annuler mon rendez vous"
+        ],
+        "hint": "Oui, je voudrais prendre rendez-vous, s'il vous plaît.",
+        "tip": "Say why you're calling: an appointment, a message, or someone you want to speak to.",
+        "reply": "Bien sûr. Un instant, s'il vous plaît.",
+        "replyEn": "Of course. One moment, please."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Qui est à l'appareil?",
+      "C'est de la part de qui?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Elle n'est pas là",
+      "words": [
+        "Il"
+      ]
+    },
+    {
+      "phrase": "Elle peut me rappeler?",
+      "words": [
+        "Il"
+      ]
+    },
+    {
+      "phrase": "Je voudrais parler à Madame Martin",
+      "words": [
+        "Monsieur"
+      ]
+    },
+    {
+      "phrase": "Mardi matin, c'est possible?",
+      "words": [
+        "soir",
+        "Lundi",
+        "Jeudi",
+        "Samedi",
+        "Demain"
+      ]
+    },
+    {
+      "phrase": "Jeudi, ça vous va?",
+      "words": [
+        "Lundi",
+        "Mardi",
+        "Samedi",
+        "Demain"
+      ]
+    },
+    {
+      "phrase": "Vous avez quelque chose mardi?",
+      "words": [
+        "lundi",
+        "jeudi",
+        "samedi",
+        "demain"
+      ]
+    },
+    {
+      "phrase": "Je dois annuler mon rendez-vous",
+      "words": [
+        "changer"
+      ]
+    },
+    {
+      "phrase": "Un timbre pour le Brésil, s'il vous plaît",
+      "words": [
+        "Mexique",
+        "Vietnam"
+      ]
+    },
+    {
+      "phrase": "C'est Paul à l'appareil",
+      "words": [
+        "Léa"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "On the phone",
+    "who": "the receptionist",
+    "kind": "momo",
+    "prop": "",
+    "scene": "You call an office in Lyon. Say who you are, ask to speak to Mrs. Martin, leave a message, and make an appointment.",
+    "headline": "You can make a phone call and book an appointment",
+    "tasks": [
+      {
+        "id": "name",
+        "label": "Say who's calling",
+        "doneWhen": "You said your name on the phone"
+      },
+      {
+        "id": "speak",
+        "label": "Ask for Mrs. Martin",
+        "doneWhen": "You asked to speak to her"
+      },
+      {
+        "id": "message",
+        "label": "Leave a message",
+        "doneWhen": "You asked her to call you back, left a message or said you'll call back"
+      },
+      {
+        "id": "appointment",
+        "label": "Make an appointment",
+        "doneWhen": "You named a day for your appointment"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Allô? Qui est à l'appareil?",
+        "en": "Hello? Who's calling?",
+        "you": "Bonjour, c'est Paul à l'appareil.",
+        "keys": [
+          "appareil",
+          "c est",
+          "appelle",
+          "moi c est",
+          "je suis"
+        ],
+        "hint": "C'est … à l'appareil.",
+        "note": "",
+        "completes": "name"
+      },
+      {
+        "waiter": "Bonjour! Je peux vous aider?",
+        "en": "Hello! Can I help you?",
+        "you": "Je voudrais parler à Madame Martin, s'il vous plaît.",
+        "keys": [
+          "parler",
+          "madame martin",
+          "martin"
+        ],
+        "hint": "Je voudrais parler à Madame Martin.",
+        "note": "",
+        "completes": "speak"
+      },
+      {
+        "waiter": "Désolée, elle n'est pas là. Vous voulez laisser un message?",
+        "en": "Sorry, she isn't here. Would you like to leave a message?",
+        "you": "Oui, merci. Elle peut me rappeler?",
+        "keys": [
+          "rappeler",
+          "rappelle",
+          "message",
+          "oui",
+          "plus tard"
+        ],
+        "hint": "Elle peut me rappeler?",
+        "note": "Or “Je rappelle plus tard” to call back yourself.",
+        "completes": "message"
+      },
+      {
+        "waiter": "D'accord, c'est noté. Et vous voulez prendre rendez-vous?",
+        "en": "All right, I've made a note. And would you like to make an appointment?",
+        "you": "Oui. Mardi matin, c'est possible?",
+        "keys": [
+          "lundi",
+          "mardi",
+          "mercredi",
+          "jeudi",
+          "vendredi",
+          "samedi",
+          "dimanche",
+          "demain",
+          "rendez vous",
+          "possible",
+          "quelque chose"
+        ],
+        "hint": "Mardi matin, c'est possible?",
+        "note": "",
+        "completes": "appointment"
+      }
+    ],
+    "closing": {
+      "waiter": "Très bien, à dix heures, alors. Bonne journée!",
+      "en": "Very good, at ten, then. Have a nice day!"
+    },
+    "words": [
+      "appareil",
+      "rappeler",
+      "rendez-vous"
+    ]
+  },
+  "guide": {
+    "intro": "Making phone calls, leaving messages, booking appointments, and running errands at the post office and the bank.",
+    "notes": [
+      {
+        "title": "Je voudrais + an action word",
+        "text": "To say what you'd like to do, put the action word straight after je voudrais. The action word keeps its basic form, the one you find in a dictionary: parler (to speak), envoyer (to send), ouvrir (to open), retirer (to take out). It works the same after je peux (I can) and je dois (I need to): je peux laisser, je dois annuler.",
+        "examples": [
+          {
+            "es": "Je voudrais envoyer un colis",
+            "en": "I'd like to send a package"
+          },
+          {
+            "es": "Je peux laisser un message?",
+            "en": "Can I leave a message?"
+          },
+          {
+            "es": "Je dois annuler mon rendez-vous",
+            "en": "I need to cancel my appointment"
+          }
+        ]
+      },
+      {
+        "title": "Me and vous go before the action word",
+        "text": "In French, small words like me (me) and vous (you) go just before the action word, not after it. “Elle peut me rappeler?” is word for word “She can me call back?”. “Ça me va” means “That works for me”, and “Ça vous va?” asks “Does that work for you?”. Staff say vous to you, and you say vous to them.",
+        "examples": [
+          {
+            "es": "Elle peut me rappeler?",
+            "en": "Can she call me back?"
+          },
+          {
+            "es": "Je peux vous aider?",
+            "en": "Can I help you?"
+          },
+          {
+            "es": "Jeudi, ça vous va?",
+            "en": "Does Thursday work for you?"
+          }
+        ]
+      },
+      {
+        "title": "Pour le Brésil, pour la France",
+        "text": "To say where a stamp or a package is going, use pour (for) and the country's little word. Most countries ending in -e take la: la France. Most others take le: le Brésil, le Vietnam. Le Mexique is an exception. A country starting with a vowel takes l': l'Indonésie. Plural countries take les: les États-Unis.",
+        "examples": [
+          {
+            "es": "Un timbre pour le Brésil, s'il vous plaît",
+            "en": "A stamp for Brazil, please"
+          },
+          {
+            "es": "Un timbre pour l'Indonésie, s'il vous plaît",
+            "en": "A stamp for Indonesia, please"
+          },
+          {
+            "es": "Un timbre pour les États-Unis, s'il vous plaît",
+            "en": "A stamp for the United States, please"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Appareil",
+        "tip": "The “eil” at the end sounds like “ay” with a soft y after it: a-pa-RAY. The l is not a real l sound."
+      },
+      {
+        "word": "Rendez-vous",
+        "tip": "The z and the s are silent, and “ren” is said through the nose: rahn-day-VOO."
+      },
+      {
+        "word": "Distributeur",
+        "tip": "For the French u, round your lips as for “oo” and say “ee”: dees-tree-bew-TUR."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Hello? (on the phone)",
+        "spain": "Allô?",
+        "latam": "Allô?",
+        "note": "In Québec, people also say “Allô!” to greet you in person, not just on the phone."
+      },
+      {
+        "en": "Please hold",
+        "spain": "Ne quittez pas",
+        "latam": "Un instant, s'il vous plaît",
+        "note": "“Un instant, s'il vous plaît” is understood everywhere."
+      },
+      {
+        "en": "An ATM",
+        "spain": "Un distributeur",
+        "latam": "Un guichet automatique",
+        "note": "In Belgium, people often call it “un Bancontact”."
+      },
+      {
+        "en": "A cell phone",
+        "spain": "Un portable",
+        "latam": "Un cellulaire (un cell)",
+        "note": "In Belgium you'll also hear “un GSM”."
+      },
+      {
+        "en": "Seventy (in phone numbers)",
+        "spain": "Soixante-dix",
+        "latam": "Soixante-dix (Québec); septante (Belgium, Switzerland)",
+        "note": "In France, phone numbers are read in pairs: 06 12 34 is “zéro six, douze, trente-quatre”."
+      }
+    ]
+  }
+}

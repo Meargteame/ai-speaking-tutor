@@ -1,0 +1,566 @@
+{
+  "id": 12,
+  "topic": "Free time and likes: Say what you like, agree and disagree, talk about your hobbies, and make plans. Lessons: What you like, Me too, me neither, Hobbies, Invitations, Free time review.\nThe same situation as the Spanish course's Unit 12, made natural for the French of France.",
+  "unit": {
+    "title": "Free time and likes",
+    "goal": "Say what you like, agree and disagree, talk about your hobbies, and make plans",
+    "example": "J'aime le cinéma. Moi aussi! Tu veux venir samedi?",
+    "canDo": "I can talk about what I like and invite a friend out",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "What you like",
+      "phrases": [
+        {
+          "es": "J'aime la musique",
+          "en": "I like music"
+        },
+        {
+          "es": "J'aime le cinéma",
+          "en": "I like movies"
+        },
+        {
+          "es": "Je n'aime pas le football",
+          "en": "I don't like soccer (football)"
+        },
+        {
+          "es": "J'adore lire",
+          "en": "I love reading"
+        },
+        {
+          "es": "Tu aimes le sport?",
+          "en": "Do you like sports?"
+        },
+        {
+          "es": "Qu'est-ce que tu aimes faire?",
+          "en": "What do you like to do?"
+        }
+      ],
+      "speak": {
+        "es": "J'aime la musique",
+        "en": "I like music"
+      },
+      "tip": "“J'aime” is one short word: zhem. The j sounds like the s in “measure”, and the e at the end of “aime” is silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Qu'est-ce que tu aimes faire?",
+        "en": "What do you like to do?",
+        "accept": [
+          "j aime _",
+          "j aime le _",
+          "j aime la _",
+          "j aime les _",
+          "j aime _ _",
+          "j adore _",
+          "j adore le _",
+          "j adore la _",
+          "j adore les _",
+          "j adore _ _",
+          "le _",
+          "la _",
+          "les _",
+          "lire",
+          "la musique",
+          "le cinema",
+          "le sport"
+        ],
+        "hint": "J'aime le …",
+        "tip": "Say what you like: “J'aime la musique” or “J'adore lire”.",
+        "reply": "Ah, super! Moi aussi.",
+        "replyEn": "Oh, great! Me too."
+      }
+    },
+    {
+      "title": "Me too, me neither",
+      "phrases": [
+        {
+          "es": "Moi aussi",
+          "en": "Me too"
+        },
+        {
+          "es": "Moi non plus",
+          "en": "Me neither"
+        },
+        {
+          "es": "Moi, non",
+          "en": "Not me / I don't"
+        },
+        {
+          "es": "Moi, si",
+          "en": "I do (after a “not”)"
+        },
+        {
+          "es": "Je suis d'accord",
+          "en": "I agree"
+        },
+        {
+          "es": "Je ne suis pas d'accord",
+          "en": "I don't agree"
+        }
+      ],
+      "speak": {
+        "es": "Moi non plus",
+        "en": "Me neither"
+      },
+      "tip": "Say it mwah noh PLU. The s of “plus” is silent here, and for the u, round your lips as if to whistle and say “ee”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Je n'aime pas le football. Et toi?",
+        "en": "I don't like soccer. What about you?",
+        "accept": [
+          "moi non plus",
+          "moi si",
+          "moi non",
+          "j aime le football",
+          "j adore le football",
+          "je n aime pas le football",
+          "je n aime pas _",
+          "j aime _",
+          "moi si j aime le football",
+          "moi non plus je n aime pas le football"
+        ],
+        "hint": "Moi non plus!",
+        "tip": "Agree with “Moi non plus”, or disagree with “Moi, si! J'aime le football.”",
+        "reply": "Ah, d'accord! Moi, j'aime le cinéma.",
+        "replyEn": "Oh, OK! I like movies."
+      }
+    },
+    {
+      "title": "Hobbies",
+      "phrases": [
+        {
+          "es": "Je joue au football",
+          "en": "I play soccer (football)"
+        },
+        {
+          "es": "Je joue de la guitare",
+          "en": "I play the guitar"
+        },
+        {
+          "es": "Je fais du vélo",
+          "en": "I go cycling"
+        },
+        {
+          "es": "Je fais de la natation",
+          "en": "I go swimming"
+        },
+        {
+          "es": "Je vais au cinéma",
+          "en": "I go to the movies"
+        },
+        {
+          "es": "Qu'est-ce que tu fais le week-end?",
+          "en": "What do you do on the weekend?"
+        }
+      ],
+      "speak": {
+        "es": "Je joue de la guitare",
+        "en": "I play the guitar"
+      },
+      "tip": "“Joue” sounds like zhoo, and the g in “guitare” is hard, like in “go”: ghee-TAR (the u is silent). Hear it slowly, then try again.",
+      "ask": {
+        "q": "Qu'est-ce que tu fais le week-end?",
+        "en": "What do you do on the weekend?",
+        "accept": [
+          "je fais du _",
+          "je fais de la _",
+          "je fais du sport",
+          "je joue au _",
+          "je joue a la _",
+          "je joue de la _",
+          "je joue du _",
+          "je vais au _",
+          "je vais a la _",
+          "je regarde la tele",
+          "le week end je _ _ _",
+          "le week end je _ _ _ _",
+          "j aime _",
+          "du _",
+          "de la _",
+          "au _"
+        ],
+        "hint": "Le week-end, je fais du …",
+        "tip": "Name a hobby: “Je fais du vélo”, “Je joue au football” or “Je vais au cinéma”.",
+        "reply": "C'est super! Moi, je fais de la natation.",
+        "replyEn": "That's great! I go swimming."
+      }
+    },
+    {
+      "title": "Invitations",
+      "phrases": [
+        {
+          "es": "Tu veux aller au cinéma?",
+          "en": "Do you want to go to the movies?"
+        },
+        {
+          "es": "Tu veux venir?",
+          "en": "Do you want to come?"
+        },
+        {
+          "es": "On va au restaurant?",
+          "en": "Should we go to a restaurant?"
+        },
+        {
+          "es": "Avec plaisir!",
+          "en": "I'd love to!"
+        },
+        {
+          "es": "Bonne idée!",
+          "en": "Good idea!"
+        },
+        {
+          "es": "Une autre fois, peut-être",
+          "en": "Maybe another time"
+        }
+      ],
+      "speak": {
+        "es": "Avec plaisir!",
+        "en": "I'd love to!"
+      },
+      "tip": "An s between two vowels sounds like z: a-vek pleh-ZEER. Keep the r soft, at the back of your throat. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu veux aller au cinéma samedi?",
+        "en": "Do you want to go to the movies on Saturday?",
+        "accept": [
+          "avec plaisir",
+          "bonne idee",
+          "oui",
+          "d accord",
+          "oui avec plaisir",
+          "oui d accord",
+          "desole je ne peux pas",
+          "desolee je ne peux pas",
+          "je ne peux pas",
+          "une autre fois",
+          "une autre fois peut etre",
+          "non merci",
+          "peut etre dimanche",
+          "a quelle heure"
+        ],
+        "hint": "Avec plaisir! À quelle heure?",
+        "tip": "Say yes with “Avec plaisir!” or “Bonne idée!”, or no with “Désolé, je ne peux pas.”",
+        "reply": "D'accord!",
+        "replyEn": "OK!"
+      }
+    },
+    {
+      "title": "Free time review",
+      "phrases": [
+        {
+          "es": "J'aime la musique",
+          "en": "I like music"
+        },
+        {
+          "es": "Moi aussi",
+          "en": "Me too"
+        },
+        {
+          "es": "Moi non plus",
+          "en": "Me neither"
+        },
+        {
+          "es": "Je fais du vélo",
+          "en": "I go cycling"
+        },
+        {
+          "es": "Tu veux aller au cinéma?",
+          "en": "Do you want to go to the movies?"
+        },
+        {
+          "es": "Avec plaisir!",
+          "en": "I'd love to!"
+        }
+      ],
+      "speak": {
+        "es": "Tu veux aller au cinéma samedi?",
+        "en": "Do you want to go to the movies on Saturday?"
+      },
+      "tip": "In “veux” the x is silent: round your lips and say vuh. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Qu'est-ce que tu aimes faire le week-end?",
+        "en": "What do you like to do on the weekend?",
+        "accept": [
+          "j aime _",
+          "j aime le _",
+          "j aime la _",
+          "j aime les _",
+          "j aime _ _",
+          "j adore _",
+          "j adore le _",
+          "j adore la _",
+          "j adore _ _",
+          "je fais du _",
+          "je fais de la _",
+          "je joue au _",
+          "je joue de la _",
+          "je vais au _",
+          "le _",
+          "la _",
+          "du _",
+          "de la _",
+          "au _",
+          "j adore les _",
+          "les _",
+          "je joue du _",
+          "lire"
+        ],
+        "hint": "Le week-end, j'aime …",
+        "tip": "Say what you like to do: “J'aime le cinéma” or “Je fais du vélo”.",
+        "reply": "Moi aussi! Tu veux venir avec moi samedi?",
+        "replyEn": "Me too! Do you want to come with me on Saturday?"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Moi, non",
+      "Moi non plus"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "J'aime la musique",
+      "words": [
+        "adore"
+      ]
+    },
+    {
+      "phrase": "J'aime le cinéma",
+      "words": [
+        "adore"
+      ]
+    },
+    {
+      "phrase": "J'adore lire",
+      "words": [
+        "aime"
+      ]
+    },
+    {
+      "phrase": "Je joue au football",
+      "words": [
+        "foot"
+      ]
+    },
+    {
+      "phrase": "Tu veux aller au cinéma?",
+      "words": [
+        "venir"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Weekend plans",
+    "who": "your friend Léa",
+    "kind": "pip",
+    "prop": "heart",
+    "scene": "You are at a café in Paris with your friend Léa. Say what you like, agree or disagree with her, talk about your weekend hobbies, and accept her invitation.",
+    "headline": "You can talk about what you like and make plans with a friend",
+    "tasks": [
+      {
+        "id": "like",
+        "label": "Say what you like",
+        "doneWhen": "You said something you like or love"
+      },
+      {
+        "id": "agree",
+        "label": "Agree or disagree",
+        "doneWhen": "You said “Moi non plus”, “Moi, si” or something similar"
+      },
+      {
+        "id": "hobby",
+        "label": "Talk about a hobby",
+        "doneWhen": "You named something you do on the weekend"
+      },
+      {
+        "id": "plan",
+        "label": "Accept the invitation",
+        "doneWhen": "You said yes to the invitation"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Salut! Qu'est-ce que tu aimes faire?",
+        "en": "Hi! What do you like to do?",
+        "you": "J'aime le cinéma.",
+        "keys": [
+          "aime",
+          "adore",
+          "musique",
+          "cinema",
+          "sport",
+          "lire",
+          "football"
+        ],
+        "hint": "J'aime le …",
+        "note": "",
+        "completes": "like"
+      },
+      {
+        "waiter": "Moi aussi! Mais je n'aime pas le football. Et toi?",
+        "en": "Me too! But I don't like soccer. What about you?",
+        "you": "Moi non plus!",
+        "keys": [
+          "plus",
+          "si",
+          "non",
+          "pas",
+          "aime",
+          "adore",
+          "accord"
+        ],
+        "hint": "",
+        "note": "Or “Moi, si! J'aime le football.” if you do like it.",
+        "completes": "agree"
+      },
+      {
+        "waiter": "Ah, d'accord! Qu'est-ce que tu fais le week-end?",
+        "en": "Oh, OK! What do you do on the weekend?",
+        "you": "Le week-end, je fais du vélo.",
+        "keys": [
+          "fais",
+          "joue",
+          "vais",
+          "velo",
+          "natation",
+          "guitare",
+          "football",
+          "cinema",
+          "sport",
+          "du",
+          "de",
+          "au"
+        ],
+        "hint": "Je fais du …",
+        "note": "",
+        "completes": "hobby"
+      },
+      {
+        "waiter": "C'est super! Tu veux aller au cinéma samedi?",
+        "en": "That's great! Do you want to go to the movies on Saturday?",
+        "you": "Avec plaisir! À quelle heure?",
+        "keys": [
+          "plaisir",
+          "idee",
+          "oui",
+          "accord",
+          "quelle"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "plan"
+      }
+    ],
+    "closing": {
+      "waiter": "À huit heures, devant le cinéma. À samedi!",
+      "en": "At eight o'clock, in front of the movie theater. See you Saturday!"
+    },
+    "words": [
+      "aime",
+      "plaisir",
+      "week-end"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you like, agreeing and disagreeing, talking about hobbies, and inviting a friend out.",
+    "notes": [
+      {
+        "title": "J'aime le cinéma: likes need le, la or les",
+        "text": "In English you say “I like music”. In French you need le, la or les (the) before the thing you like: “J'aime la musique”, “J'aime le cinéma”. To say you don't like something, put ne … pas around the verb. Ne becomes n' before a vowel: “Je n'aime pas le football”. After aime, adore and veux, the next verb stays in its basic form: “J'adore lire”, “Tu veux venir?”",
+        "examples": [
+          {
+            "es": "J'aime la musique",
+            "en": "I like music"
+          },
+          {
+            "es": "Je n'aime pas le football",
+            "en": "I don't like soccer (football)"
+          },
+          {
+            "es": "J'adore lire",
+            "en": "I love reading"
+          },
+          {
+            "es": "Tu veux aller au cinéma?",
+            "en": "Do you want to go to the movies?"
+          }
+        ]
+      },
+      {
+        "title": "Moi aussi, moi non plus, moi si",
+        "text": "To agree with a “yes” sentence, say “Moi aussi” (me too). To agree with a “not” sentence, say “Moi non plus” (me neither). To disagree, flip it. After a “yes” sentence, say “Moi, non” (not me). After a “not” sentence, say “Moi, si” (I do). Si is a special yes that answers a “not”.",
+        "examples": [
+          {
+            "es": "J'aime le cinéma. Moi aussi!",
+            "en": "I like movies. Me too!"
+          },
+          {
+            "es": "Je n'aime pas le football. Moi non plus.",
+            "en": "I don't like soccer. Me neither."
+          },
+          {
+            "es": "Je n'aime pas le football. Moi, si!",
+            "en": "I don't like soccer. I do!"
+          }
+        ]
+      },
+      {
+        "title": "Jouer au, jouer de, faire du",
+        "text": "For sports and games, use jouer à: à + le becomes au, so “Je joue au football”. For instruments, use jouer de: “Je joue de la guitare” (de + le becomes du). For many other activities, use faire du or faire de la: “Je fais du vélo”, “Je fais de la natation”. Places work the same way: “Je vais au cinéma”.",
+        "examples": [
+          {
+            "es": "Je joue au football",
+            "en": "I play soccer (football)"
+          },
+          {
+            "es": "Je joue de la guitare",
+            "en": "I play the guitar"
+          },
+          {
+            "es": "Je fais de la natation",
+            "en": "I go swimming"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "J'aime",
+        "tip": "One short sound: zhem. The j is like the s in “measure”, and the final e is silent."
+      },
+      {
+        "word": "Moi non plus",
+        "tip": "mwah noh PLU. Don't say the s of “plus”. For the u, round your lips as if to whistle and say “ee”."
+      },
+      {
+        "word": "Avec plaisir",
+        "tip": "The s between two vowels sounds like z: a-vek pleh-ZEER. Keep the r soft, at the back of your throat."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The weekend",
+        "spain": "Le week-end",
+        "latam": "La fin de semaine",
+        "note": "In Québec people avoid the English word. “Le week-end” is also used in Belgium and Switzerland."
+      },
+      {
+        "en": "Soccer (football)",
+        "spain": "Le football / le foot",
+        "latam": "Le soccer",
+        "note": "In Québec “le football” means American football."
+      },
+      {
+        "en": "I love it!",
+        "spain": "J'adore!",
+        "latam": "J'aime ça!",
+        "note": "“J'aime ça” is very common in Québec. “J'adore” is understood everywhere."
+      },
+      {
+        "en": "That's fun!",
+        "spain": "C'est super!",
+        "latam": "C'est le fun!",
+        "note": "“C'est le fun” is everyday Québec French. In France, say “C'est super!”"
+      }
+    ]
+  }
+}

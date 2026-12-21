@@ -1,0 +1,550 @@
+{
+  "id": 8,
+  "topic": "Work and studies: Say what you do and where, give your contact details, and describe your working day. Lessons: Jobs, Where you work and study, Contact details, Your working day, Work review.\nThe same situation as the Spanish course's Unit 8, made natural for the French of France.",
+  "unit": {
+    "title": "Work and studies",
+    "goal": "Say what you do and where, give your contact details, and describe your working day",
+    "example": "Je suis professeur. Je travaille dans un bureau.",
+    "canDo": "I can talk about my work and studies",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Jobs",
+      "phrases": [
+        {
+          "es": "Je suis professeur",
+          "en": "I'm a teacher"
+        },
+        {
+          "es": "Je suis étudiant / étudiante",
+          "en": "I'm a student"
+        },
+        {
+          "es": "Je suis infirmier / infirmière",
+          "en": "I'm a nurse"
+        },
+        {
+          "es": "Je suis ingénieur",
+          "en": "I'm an engineer"
+        },
+        {
+          "es": "Qu'est-ce que tu fais dans la vie?",
+          "en": "What do you do (for work)?"
+        },
+        {
+          "es": "Qu'est-ce que vous faites dans la vie?",
+          "en": "What do you do (for work)? (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Je suis étudiant",
+        "en": "I'm a student"
+      },
+      "tip": "In “étudiant” the final t is silent: ay-tew-DYAHN. In “étudiante” you say the t: ay-tew-DYAHNT. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Qu'est-ce que tu fais dans la vie?",
+        "en": "What do you do for work?",
+        "accept": [
+          "je suis _",
+          "je suis _ _",
+          "moi je suis _",
+          "_"
+        ],
+        "hint": "Je suis …",
+        "tip": "Say your job: “Je suis professeur”, or “Je suis étudiant / étudiante”.",
+        "reply": "Ah, super! C'est intéressant.",
+        "replyEn": "Oh, great! That's interesting."
+      }
+    },
+    {
+      "title": "Where you work and study",
+      "phrases": [
+        {
+          "es": "Je travaille dans un bureau",
+          "en": "I work in an office"
+        },
+        {
+          "es": "Je travaille dans un hôpital",
+          "en": "I work in a hospital"
+        },
+        {
+          "es": "Je travaille chez Renault",
+          "en": "I work at Renault"
+        },
+        {
+          "es": "J'étudie à l'université",
+          "en": "I study at the university"
+        },
+        {
+          "es": "Tu travailles où?",
+          "en": "Where do you work?"
+        },
+        {
+          "es": "Vous travaillez où?",
+          "en": "Where do you work? (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Je travaille dans un bureau",
+        "en": "I work in an office"
+      },
+      "tip": "In “travaille”, the “-ille” sounds like the y in “yes”, and the end is silent: zhuh tra-VYE. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu travailles où?",
+        "en": "Where do you work?",
+        "accept": [
+          "je travaille dans un _",
+          "je travaille dans une _",
+          "je travaille chez _",
+          "je travaille a _",
+          "je travaille a l _",
+          "j etudie a l universite",
+          "j etudie a _",
+          "dans un _",
+          "dans une _",
+          "chez _",
+          "a _",
+          "a l universite",
+          "je suis etudiant",
+          "je suis etudiante"
+        ],
+        "hint": "Je travaille chez …",
+        "tip": "Say where: “Je travaille dans un bureau” or “J'étudie à l'université”.",
+        "reply": "Ah, d'accord! C'est loin?",
+        "replyEn": "Oh, I see! Is it far?"
+      }
+    },
+    {
+      "title": "Contact details",
+      "phrases": [
+        {
+          "es": "Quel est ton numéro?",
+          "en": "What's your number?"
+        },
+        {
+          "es": "Quel est votre numéro de téléphone?",
+          "en": "What's your phone number? (polite)"
+        },
+        {
+          "es": "Quelle est votre adresse e-mail?",
+          "en": "What's your email address? (polite)"
+        },
+        {
+          "es": "C'est paul arobase gmail point com",
+          "en": "It's paul at gmail dot com"
+        },
+        {
+          "es": "Vous pouvez répéter?",
+          "en": "Can you say that again?"
+        },
+        {
+          "es": "Plus lentement, s'il vous plaît",
+          "en": "More slowly, please"
+        }
+      ],
+      "speak": {
+        "es": "Vous pouvez répéter?",
+        "en": "Can you say that again?"
+      },
+      "tip": "Both “é” in “répéter” sound like “ay”, and the final r is silent: voo poo-VAY ray-pay-TAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quelle est ton adresse e-mail?",
+        "en": "What's your email address?",
+        "accept": [
+          "c est _ arobase _ point _",
+          "c est _ point _ arobase _ point _",
+          "_ arobase _ point _",
+          "_ point _ arobase _ point _",
+          "mon adresse c est _ arobase _ point _",
+          "c est _ arobase _ point _ point _"
+        ],
+        "hint": "C'est … arobase gmail point com.",
+        "tip": "Spell it out: say “arobase” for @ and “point” for the dot.",
+        "reply": "Super, merci! À bientôt!",
+        "replyEn": "Great, thanks! Talk soon!"
+      }
+    },
+    {
+      "title": "Your working day",
+      "phrases": [
+        {
+          "es": "Je commence à neuf heures",
+          "en": "I start at nine"
+        },
+        {
+          "es": "Je finis à six heures",
+          "en": "I finish at six"
+        },
+        {
+          "es": "Je déjeune à midi",
+          "en": "I have lunch at noon"
+        },
+        {
+          "es": "Je travaille du lundi au vendredi",
+          "en": "I work Monday to Friday"
+        },
+        {
+          "es": "Je suis très occupé / occupée",
+          "en": "I'm very busy"
+        },
+        {
+          "es": "Tu commences à quelle heure?",
+          "en": "What time do you start?"
+        }
+      ],
+      "speak": {
+        "es": "Je commence à neuf heures",
+        "en": "I start at nine"
+      },
+      "tip": "In “neuf heures” the f joins the next word and sounds like a v: nuh-VUHR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu commences à quelle heure?",
+        "en": "What time do you start?",
+        "accept": [
+          "je commence a _ heures",
+          "je commence a _ heure",
+          "je commence a _ heures et demie",
+          "je commence a _ heures _",
+          "je commence a midi",
+          "a _ heures",
+          "a _ heure",
+          "a _ heures et demie",
+          "a midi",
+          "_ heures",
+          "_ heures et demie"
+        ],
+        "hint": "Je commence à … heures.",
+        "tip": "Say a time: “Je commence à neuf heures”.",
+        "reply": "Ah, d'accord! Bon courage!",
+        "replyEn": "I see! Good luck with it!"
+      }
+    },
+    {
+      "title": "Work review",
+      "phrases": [
+        {
+          "es": "Qu'est-ce que tu fais dans la vie?",
+          "en": "What do you do (for work)?"
+        },
+        {
+          "es": "Je suis étudiant / étudiante",
+          "en": "I'm a student"
+        },
+        {
+          "es": "Je travaille dans un bureau",
+          "en": "I work in an office"
+        },
+        {
+          "es": "Quelle est votre adresse e-mail?",
+          "en": "What's your email address? (polite)"
+        },
+        {
+          "es": "Je commence à neuf heures",
+          "en": "I start at nine"
+        },
+        {
+          "es": "J'aime mon travail",
+          "en": "I like my job"
+        }
+      ],
+      "speak": {
+        "es": "Je suis ingénieur et je travaille chez Renault",
+        "en": "I'm an engineer and I work at Renault"
+      },
+      "tip": "“Ingénieur” starts with a nasal sound, like “an” said through the nose, with no full n: an-zhay-NYUR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Qu'est-ce que tu fais dans la vie? Et tu travailles où?",
+        "en": "What do you do for work? And where do you work?",
+        "accept": [
+          "je suis _ et je travaille dans un _",
+          "je suis _ et je travaille dans une _",
+          "je suis _ et je travaille chez _",
+          "je suis _ et je travaille a _",
+          "je suis _ et j etudie a l universite",
+          "je suis _ je travaille dans un _",
+          "je suis _ je travaille chez _",
+          "je suis _",
+          "je travaille dans un _",
+          "je travaille dans une _",
+          "je travaille chez _",
+          "je travaille a _",
+          "j etudie a l universite"
+        ],
+        "hint": "Je suis … et je travaille dans un bureau.",
+        "tip": "Say your job and where you work: “Je suis … et je travaille …”.",
+        "reply": "Super! Moi, je suis professeur.",
+        "replyEn": "Great! I'm a teacher."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Qu'est-ce que tu fais dans la vie?",
+      "Qu'est-ce que vous faites dans la vie?"
+    ],
+    [
+      "Tu travailles où?",
+      "Vous travaillez où?"
+    ],
+    [
+      "Quel est ton numéro?",
+      "Quel est votre numéro de téléphone?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Je suis étudiant / étudiante",
+      "words": [
+        "étudiant",
+        "étudiante"
+      ]
+    },
+    {
+      "phrase": "Je suis infirmier / infirmière",
+      "words": [
+        "infirmier",
+        "infirmière"
+      ]
+    },
+    {
+      "phrase": "Je suis très occupé / occupée",
+      "words": [
+        "occupé",
+        "occupée"
+      ]
+    },
+    {
+      "phrase": "Je suis professeur",
+      "words": [
+        "professeure"
+      ]
+    },
+    {
+      "phrase": "Je suis ingénieur",
+      "words": [
+        "ingénieure"
+      ]
+    },
+    {
+      "phrase": "Quel est ton numéro?",
+      "words": [
+        "votre"
+      ]
+    },
+    {
+      "phrase": "Quelle est votre adresse e-mail?",
+      "words": [
+        "ton"
+      ]
+    },
+    {
+      "phrase": "Je finis à six heures",
+      "words": [
+        "termine"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Work and studies",
+    "who": "a new contact",
+    "kind": "pip",
+    "prop": "coffee",
+    "scene": "You are at a coffee break at a work event in Lyon. A friendly French woman starts chatting with you. Say what you do and where, talk about your working day, and give her your email.",
+    "headline": "You can talk about your work and studies",
+    "tasks": [
+      {
+        "id": "job",
+        "label": "Say what you do",
+        "doneWhen": "You named your job or said you're a student"
+      },
+      {
+        "id": "where",
+        "label": "Say where you work or study",
+        "doneWhen": "You said where you work or study"
+      },
+      {
+        "id": "day",
+        "label": "Say when you start",
+        "doneWhen": "You said a time"
+      },
+      {
+        "id": "contact",
+        "label": "Give your email",
+        "doneWhen": "You said your email address in French"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bonjour! Qu'est-ce que vous faites dans la vie?",
+        "en": "Hello! What do you do for work?",
+        "you": "Je suis ingénieur.",
+        "keys": [
+          "suis",
+          "professeur",
+          "professeure",
+          "etudiant",
+          "etudiante",
+          "infirmier",
+          "infirmiere",
+          "ingenieur",
+          "ingenieure"
+        ],
+        "hint": "Je suis …",
+        "note": "Or “Je suis étudiant / étudiante” if you study.",
+        "completes": "job"
+      },
+      {
+        "waiter": "Ah, super! Et vous travaillez où?",
+        "en": "Oh, great! And where do you work?",
+        "you": "Je travaille chez Renault.",
+        "keys": [
+          "travaille",
+          "chez",
+          "dans",
+          "bureau",
+          "hopital",
+          "etudie",
+          "universite"
+        ],
+        "hint": "Je travaille dans un bureau.",
+        "note": "Or “J'étudie à l'université” if you study.",
+        "completes": "where"
+      },
+      {
+        "waiter": "Ah, d'accord! Et vous commencez à quelle heure?",
+        "en": "Oh, I see! And what time do you start?",
+        "you": "Je commence à neuf heures.",
+        "keys": [
+          "commence",
+          "heures",
+          "heure",
+          "midi"
+        ],
+        "hint": "Je commence à … heures.",
+        "note": "",
+        "completes": "day"
+      },
+      {
+        "waiter": "Ah, d'accord! Quelle est votre adresse e-mail?",
+        "en": "Oh, I see! What's your email address?",
+        "you": "C'est paul arobase gmail point com.",
+        "keys": [
+          "arobase",
+          "point"
+        ],
+        "hint": "C'est … arobase gmail point com.",
+        "note": "Say “arobase” for @ and “point” for the dot.",
+        "completes": "contact"
+      }
+    ],
+    "closing": {
+      "waiter": "Super, merci! Moi, c'est Léa. À bientôt!",
+      "en": "Great, thanks! I'm Léa. Talk soon!"
+    },
+    "words": [
+      "travaille",
+      "commence",
+      "arobase"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you do, where you work or study, giving your phone number or email, and talking about your working day.",
+    "notes": [
+      {
+        "title": "Je suis professeur: no “a” before a job",
+        "text": "In English you say “I'm a teacher”. In French you drop the “a”: “Je suis professeur”, not “Je suis un professeur”. Many jobs change for a woman. Add -e: étudiant becomes étudiante, and the t is now said out loud. Some change more: infirmier becomes infirmière. For professeur and ingénieur you can say the same word or add -e: professeure, ingénieure. To ask someone's job, French says “What do you do in life?”: “Qu'est-ce que tu fais dans la vie?”",
+        "examples": [
+          {
+            "es": "Je suis professeur",
+            "en": "I'm a teacher"
+          },
+          {
+            "es": "Je suis étudiante",
+            "en": "I'm a student (woman)"
+          },
+          {
+            "es": "Je suis infirmier",
+            "en": "I'm a nurse (man)"
+          }
+        ]
+      },
+      {
+        "title": "Je travaille, tu travailles, vous travaillez",
+        "text": "Most action words end in -er: travailler (to work), commencer (to start), déjeuner (to have lunch). With je and tu, the endings are different on paper but sound the same: je travaille, tu travailles. The end is silent. With vous, the ending is -ez and sounds like “ay”: vous travaillez. A few words follow another pattern: finir (to finish) gives “je finis”, with a silent s.",
+        "examples": [
+          {
+            "es": "Je travaille dans un bureau",
+            "en": "I work in an office"
+          },
+          {
+            "es": "Tu commences à quelle heure?",
+            "en": "What time do you start?"
+          },
+          {
+            "es": "Vous travaillez où?",
+            "en": "Where do you work? (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Dans, chez or à?",
+        "text": "Use dans (in) for a kind of place: dans un bureau, dans un hôpital. Use chez (at) before the name of a company: chez Renault. Use à for school and study: à l'université. For days, “du … au …” means “from … to …”: du lundi au vendredi.",
+        "examples": [
+          {
+            "es": "Je travaille dans un hôpital",
+            "en": "I work in a hospital"
+          },
+          {
+            "es": "Je travaille chez Renault",
+            "en": "I work at Renault"
+          },
+          {
+            "es": "J'étudie à l'université",
+            "en": "I study at the university"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Travaille",
+        "tip": "The “-ille” sounds like the y in “yes”, and the end is silent: tra-VYE."
+      },
+      {
+        "word": "Ingénieur",
+        "tip": "Start with a nasal “an”, said through the nose, with no full n. The g is soft, like the s in “measure”: an-zhay-NYUR."
+      },
+      {
+        "word": "Neuf heures",
+        "tip": "The h is silent, so neuf joins the next word, and the f becomes a v: nuh-VUHR."
+      }
+    ],
+    "regional": [
+      {
+        "en": "An email",
+        "spain": "Un e-mail / un mail",
+        "latam": "Un courriel (Québec)",
+        "note": "In Québec, “courriel” is the everyday word. “E-mail” is understood everywhere."
+      },
+      {
+        "en": "A cell phone",
+        "spain": "Un portable",
+        "latam": "Un cellulaire, or un cell (Québec)",
+        "note": "In Belgium people say “un GSM”, and in Switzerland “un natel”."
+      },
+      {
+        "en": "To have lunch",
+        "spain": "Déjeuner",
+        "latam": "Dîner (Québec)",
+        "note": "In Québec, Belgium and Switzerland, “dîner” is the midday meal. In France, “dîner” is the evening meal."
+      },
+      {
+        "en": "My job (casual)",
+        "spain": "Mon boulot",
+        "latam": "Ma job (Québec)",
+        "note": "“Mon travail” works everywhere. In Québec, “job” is feminine: ma job."
+      }
+    ]
+  }
+}

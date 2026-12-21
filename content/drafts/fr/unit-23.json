@@ -1,0 +1,550 @@
+{
+  "id": 23,
+  "topic": "Instructions and advice: Give a friend directions, follow polite instructions, give advice and explain a recipe. Lessons: Directions for a friend, Polite instructions, Advice, Cooking, Instructions review.\nThe same situation as the Spanish course's Unit 23, made natural for the French of France.",
+  "unit": {
+    "title": "Instructions and advice",
+    "goal": "Give a friend directions, follow polite instructions, give advice and explain a recipe",
+    "example": "Tourne à gauche. Tu devrais te reposer.",
+    "canDo": "I can give directions, advice and simple instructions",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Directions for a friend",
+      "phrases": [
+        {
+          "es": "Tourne à gauche",
+          "en": "Turn left (to a friend)"
+        },
+        {
+          "es": "Va tout droit",
+          "en": "Go straight ahead (to a friend)"
+        },
+        {
+          "es": "Prends le métro",
+          "en": "Take the metro (subway)"
+        },
+        {
+          "es": "Descends à la gare",
+          "en": "Get off at the station"
+        },
+        {
+          "es": "Traverse la rue",
+          "en": "Cross the street"
+        },
+        {
+          "es": "Prends la deuxième à droite",
+          "en": "Take the second street on the right"
+        }
+      ],
+      "speak": {
+        "es": "Prends la deuxième à droite",
+        "en": "Take the second street on the right"
+      },
+      "tip": "In “deuxième” the x sounds like a z: duh-ZYEM. The s at the end of “prends” is silent: PRAHN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Je suis à la gare. Comment je vais chez toi?",
+        "en": "I'm at the station. How do I get to your place?",
+        "accept": [
+          "tourne a _",
+          "va tout droit",
+          "prends le _",
+          "prends la _",
+          "prends _ _",
+          "traverse la rue",
+          "descends a _",
+          "tournez a _",
+          "allez tout droit",
+          "prenez le _",
+          "prenez la _",
+          "tout droit",
+          "a gauche",
+          "a droite",
+          "a pied"
+        ],
+        "hint": "Prends le métro, puis tourne à droite.",
+        "tip": "Give Maya directions: “Prends le métro”, “Va tout droit” or “Tourne à gauche”.",
+        "reply": "Parfait, merci! À tout à l'heure!",
+        "replyEn": "Perfect, thanks! See you soon!"
+      }
+    },
+    {
+      "title": "Polite instructions",
+      "phrases": [
+        {
+          "es": "Entrez, s'il vous plaît",
+          "en": "Come in, please"
+        },
+        {
+          "es": "Asseyez-vous",
+          "en": "Have a seat"
+        },
+        {
+          "es": "Attendez ici, s'il vous plaît",
+          "en": "Wait here, please"
+        },
+        {
+          "es": "Remplissez ce formulaire",
+          "en": "Fill out this form"
+        },
+        {
+          "es": "Signez ici",
+          "en": "Sign here"
+        },
+        {
+          "es": "Suivez-moi",
+          "en": "Follow me"
+        }
+      ],
+      "speak": {
+        "es": "Asseyez-vous, s'il vous plaît",
+        "en": "Have a seat, please"
+      },
+      "tip": "Say “asseyez” in three quick parts: a-say-YAY, then “vous” like “voo”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu travailles à la réception. Un client arrive. Qu'est-ce que tu dis?",
+        "en": "You work at the reception desk. A guest arrives. What do you say?",
+        "accept": [
+          "entrez",
+          "asseyez vous",
+          "attendez ici",
+          "remplissez ce formulaire",
+          "remplissez _ _",
+          "signez ici",
+          "suivez moi"
+        ],
+        "hint": "Bonjour! Entrez, s'il vous plaît. Asseyez-vous.",
+        "tip": "Be polite and use vous: “Entrez”, “Asseyez-vous” or “Attendez ici”.",
+        "reply": "Merci beaucoup! C'est très gentil.",
+        "replyEn": "Thank you very much! That's very kind."
+      }
+    },
+    {
+      "title": "Advice",
+      "phrases": [
+        {
+          "es": "Tu devrais aller chez le médecin",
+          "en": "You should go to the doctor"
+        },
+        {
+          "es": "Tu devrais te reposer",
+          "en": "You should rest"
+        },
+        {
+          "es": "Il faut boire beaucoup d'eau",
+          "en": "You need to drink lots of water"
+        },
+        {
+          "es": "N'oublie pas ton passeport",
+          "en": "Don't forget your passport"
+        },
+        {
+          "es": "Ne travaille pas trop",
+          "en": "Don't work too hard"
+        },
+        {
+          "es": "Fais attention!",
+          "en": "Be careful!"
+        }
+      ],
+      "speak": {
+        "es": "Tu devrais aller chez le médecin",
+        "en": "You should go to the doctor"
+      },
+      "tip": "“Devrais” is duh-VRAY, with the r made at the back of the throat. In “médecin” the end is a nasal sound, like “san” without the n: mayd-SAN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Je suis fatiguée et j'ai mal à la tête. Qu'est-ce que je fais?",
+        "en": "I'm tired and I have a headache. What should I do?",
+        "accept": [
+          "tu devrais _",
+          "tu devrais _ _",
+          "tu devrais aller chez le medecin",
+          "il faut _",
+          "il faut _ _",
+          "ne travaille pas trop",
+          "vous devriez _",
+          "repose toi",
+          "dors",
+          "va chez _",
+          "bois _"
+        ],
+        "hint": "Tu devrais te reposer.",
+        "tip": "Give advice with “Tu devrais…” or “Il faut…”.",
+        "reply": "Bonne idée, merci!",
+        "replyEn": "Good idea, thanks!"
+      }
+    },
+    {
+      "title": "Cooking",
+      "phrases": [
+        {
+          "es": "Coupe les tomates",
+          "en": "Cut the tomatoes"
+        },
+        {
+          "es": "Ajoute du sel",
+          "en": "Add some salt"
+        },
+        {
+          "es": "Mélange bien",
+          "en": "Mix well"
+        },
+        {
+          "es": "Fais cuire dix minutes",
+          "en": "Cook it for ten minutes"
+        },
+        {
+          "es": "Il faut des œufs et du lait",
+          "en": "You need eggs and milk"
+        },
+        {
+          "es": "C'est facile!",
+          "en": "It's easy!"
+        }
+      ],
+      "speak": {
+        "es": "Fais cuire dix minutes",
+        "en": "Cook it for ten minutes"
+      },
+      "tip": "“Fais” sounds like “fay”. In “cuire” the ui is a quick “wee”: KWEER. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu fais une omelette comment?",
+        "en": "How do you make an omelette?",
+        "accept": [
+          "coupe _",
+          "coupe les _",
+          "ajoute _",
+          "ajoute du _",
+          "melange _",
+          "melange bien",
+          "fais cuire _",
+          "il faut _",
+          "d abord _",
+          "c est facile",
+          "oeufs"
+        ],
+        "hint": "D'abord, il faut des œufs. Ensuite, ajoute du sel et mélange bien.",
+        "tip": "Explain the steps: “D'abord…”, “Ajoute du sel”, “Mélange bien”.",
+        "reply": "Miam! Ça a l'air délicieux!",
+        "replyEn": "Yum! That sounds delicious!"
+      }
+    },
+    {
+      "title": "Instructions review",
+      "phrases": [
+        {
+          "es": "Tourne à gauche",
+          "en": "Turn left (to a friend)"
+        },
+        {
+          "es": "Va tout droit",
+          "en": "Go straight ahead (to a friend)"
+        },
+        {
+          "es": "Asseyez-vous",
+          "en": "Have a seat"
+        },
+        {
+          "es": "Suivez-moi",
+          "en": "Follow me"
+        },
+        {
+          "es": "Tu devrais aller chez le médecin",
+          "en": "You should go to the doctor"
+        },
+        {
+          "es": "Mélange bien",
+          "en": "Mix well"
+        }
+      ],
+      "speak": {
+        "es": "Va tout droit, puis tourne à gauche",
+        "en": "Go straight ahead, then turn left"
+      },
+      "tip": "The t at the end of “tout” and “droit” is silent: too DRWAH. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Je vais au musée ce week-end. Tu as un conseil?",
+        "en": "I'm going to the museum this weekend. Any advice?",
+        "accept": [
+          "tu devrais _",
+          "tu devrais _ _",
+          "il faut _",
+          "il faut _ _",
+          "n oublie pas _",
+          "fais attention",
+          "prends le _",
+          "prends la _",
+          "va tout droit",
+          "tourne a _",
+          "vous devriez _"
+        ],
+        "hint": "Tu devrais prendre le métro.",
+        "tip": "Give advice with “Tu devrais…”, or give directions.",
+        "reply": "Merci pour le conseil!",
+        "replyEn": "Thanks for the advice!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Tourne à gauche",
+      "Tournez à gauche"
+    ],
+    [
+      "Va tout droit",
+      "Allez tout droit"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Tourne à gauche",
+      "words": [
+        "Tournez"
+      ]
+    },
+    {
+      "phrase": "Va tout droit",
+      "words": [
+        "Allez"
+      ]
+    },
+    {
+      "phrase": "Prends le métro",
+      "words": [
+        "Prenez"
+      ]
+    },
+    {
+      "phrase": "Fais attention!",
+      "words": [
+        "Faites"
+      ]
+    },
+    {
+      "phrase": "Ajoute du sel",
+      "words": [
+        "Ajoutez"
+      ]
+    },
+    {
+      "phrase": "Mélange bien",
+      "words": [
+        "Mélangez"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Dinner at your place",
+    "who": "your friend Léa",
+    "kind": "pip",
+    "prop": "",
+    "scene": "Your friend Léa is coming to your place in Paris for dinner. She calls from the station. Tell her how to get to your place and give her some advice. When she arrives, explain how to make an omelette.",
+    "headline": "You can give directions, advice and simple instructions",
+    "tasks": [
+      {
+        "id": "directions",
+        "label": "Give directions",
+        "doneWhen": "You told Léa which way to go"
+      },
+      {
+        "id": "advice",
+        "label": "Give advice",
+        "doneWhen": "You gave advice with “Tu devrais…” or “Il faut…”"
+      },
+      {
+        "id": "ingredients",
+        "label": "Say what you need",
+        "doneWhen": "You named what you need for the recipe"
+      },
+      {
+        "id": "steps",
+        "label": "Explain a step",
+        "doneWhen": "You gave a cooking instruction"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Salut! Je suis à la gare. Comment je vais chez toi?",
+        "en": "Hi! I'm at the station. How do I get to your place?",
+        "you": "Prends le métro, puis tourne à droite.",
+        "keys": [
+          "prends",
+          "tourne",
+          "va",
+          "traverse",
+          "descends",
+          "droit",
+          "gauche",
+          "droite",
+          "prenez",
+          "tournez",
+          "allez"
+        ],
+        "hint": "Prends le métro, puis…",
+        "note": "To a friend, say tu: “Tourne”, “Va”, “Prends”.",
+        "completes": "directions"
+      },
+      {
+        "waiter": "D'accord, merci! Oh là là, je suis fatiguée et j'ai mal à la tête.",
+        "en": "Okay, thanks! Oh dear, I'm tired and I have a headache.",
+        "you": "Tu devrais te reposer.",
+        "keys": [
+          "devrais",
+          "faut",
+          "repose",
+          "attention",
+          "oublie",
+          "medecin",
+          "devriez",
+          "travaille",
+          "eau",
+          "bois"
+        ],
+        "hint": "Tu devrais…",
+        "note": "Or “Il faut boire beaucoup d'eau”.",
+        "completes": "advice"
+      },
+      {
+        "waiter": "Me voilà! Ça va mieux, merci. On fait une omelette? C'est difficile?",
+        "en": "Here I am! I feel better, thanks. Shall we make an omelette? Is it hard?",
+        "you": "Non, c'est facile! Il faut des œufs et du lait.",
+        "keys": [
+          "facile",
+          "faut",
+          "oeufs",
+          "oeuf",
+          "lait",
+          "sel"
+        ],
+        "hint": "Il faut des œufs…",
+        "note": "",
+        "completes": "ingredients"
+      },
+      {
+        "waiter": "Voilà les œufs et le lait. Et ensuite?",
+        "en": "Here are the eggs and the milk. And then?",
+        "you": "Ajoute du sel et mélange bien.",
+        "keys": [
+          "ajoute",
+          "melange",
+          "coupe",
+          "cuire",
+          "fais",
+          "ajoutez",
+          "melangez",
+          "coupez",
+          "faites"
+        ],
+        "hint": "Ajoute du sel…",
+        "note": "Then: “Fais cuire dix minutes.”",
+        "completes": "steps"
+      }
+    ],
+    "closing": {
+      "waiter": "Miam! Ça a l'air délicieux! Merci, chef!",
+      "en": "Yum! That looks delicious! Thanks, chef!"
+    },
+    "words": [
+      "tourne",
+      "devrais",
+      "mélange"
+    ]
+  },
+  "guide": {
+    "intro": "Giving directions, polite instructions, advice and simple recipe steps.",
+    "notes": [
+      {
+        "title": "Telling someone what to do",
+        "text": "To tell a friend what to do, take the tu form and drop tu. “Tu prends le métro” (you take the metro) becomes “Prends le métro!” (Take the metro!). With verbs ending in -er, like tourner and ajouter, you also drop the final s: “tu tournes” becomes “Tourne”. “Tu vas” becomes “Va”. To a stranger, a waiter or several people, drop vous instead: “Tournez”, “Allez”, “Prenez”. Some vous instructions come with a little extra word after a dash: “Asseyez-vous” (Have a seat), “Suivez-moi” (Follow me).",
+        "examples": [
+          {
+            "es": "Tourne à gauche",
+            "en": "Turn left (to a friend)"
+          },
+          {
+            "es": "Tournez à gauche",
+            "en": "Turn left (polite)"
+          },
+          {
+            "es": "Prends le métro",
+            "en": "Take the metro (to a friend)"
+          },
+          {
+            "es": "Prenez le métro",
+            "en": "Take the metro (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Giving advice: tu devrais, il faut",
+        "text": "“Tu devrais” means “you should”. Put a verb after it in its basic form, the one you find in the dictionary: “Tu devrais aller chez le médecin”. With se reposer (to rest), se becomes te when you talk to a friend: “Tu devrais te reposer” (You should rest). To a stranger, say “Vous devriez”. “Il faut” means “you need to” or “you have to”. It works with a verb, “Il faut boire beaucoup d'eau”, or with things, “Il faut des œufs et du lait” (You need eggs and milk). Il faut is the same for everyone, tu or vous.",
+        "examples": [
+          {
+            "es": "Tu devrais aller chez le médecin",
+            "en": "You should go to the doctor"
+          },
+          {
+            "es": "Il faut boire beaucoup d'eau",
+            "en": "You need to drink lots of water"
+          },
+          {
+            "es": "Il faut des œufs et du lait",
+            "en": "You need eggs and milk"
+          }
+        ]
+      },
+      {
+        "title": "Don't: ne … pas",
+        "text": "To say “don't”, put ne before the instruction and pas after it: “Ne travaille pas trop” (Don't work too hard). Before a vowel, ne becomes n': “N'oublie pas ton passeport” (Don't forget your passport). In everyday speech, people sometimes drop the ne, but it is always correct to say it.",
+        "examples": [
+          {
+            "es": "Ne travaille pas trop",
+            "en": "Don't work too hard"
+          },
+          {
+            "es": "N'oublie pas ton passeport",
+            "en": "Don't forget your passport"
+          },
+          {
+            "es": "Ne traverse pas la rue",
+            "en": "Don't cross the street"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Deuxième",
+        "tip": "The x sounds like a z, and the end rhymes with “gem” without the g: duh-ZYEM."
+      },
+      {
+        "word": "Asseyez-vous",
+        "tip": "Three quick parts, then “voo”: a-say-YAY-voo. The z at the end of asseyez is silent."
+      },
+      {
+        "word": "Des œufs",
+        "tip": "One egg is “un œuf”, with the f, and the n links in: uh-NUHF. Several eggs lose the f sound, and the s of des links in like a z: day-ZUH."
+      }
+    ],
+    "regional": [
+      {
+        "en": "At the traffic lights, turn right",
+        "spain": "Au feu, tourne à droite",
+        "latam": "Aux lumières, tourne à droite",
+        "note": "In Québec, traffic lights are “les lumières”. In France they are “le feu” or “les feux”."
+      },
+      {
+        "en": "Get off at the bus stop",
+        "spain": "Descends à l'arrêt de bus",
+        "latam": "Descends à l'arrêt d'autobus",
+        "note": "In Québec, people usually say “l'autobus” for a city bus. “Le bus” is understood everywhere."
+      },
+      {
+        "en": "You should go to the doctor",
+        "spain": "Tu devrais aller chez le médecin",
+        "latam": "Tu devrais aller voir le docteur",
+        "note": "In Québec, “le docteur” is very common in everyday speech. In France, “le médecin” is more usual."
+      }
+    ]
+  }
+}
