@@ -21,7 +21,7 @@ import { prices } from "@/lib/mock/data";
 export const wrap = "mx-auto w-full max-w-page px-5 md:px-10";
 export const band = "relative overflow-hidden rounded-[32px] border-2 border-line px-6 py-12 md:px-12 md:py-16";
 /** A plain white card with the site's solid shadow. */
-export const card = "rounded-[28px] border-2 border-line bg-surface p-7 shadow-[5px_5px_0_var(--color-line)]";
+export const card = "rounded-[28px] border-2 border-line bg-surface p-7";
 /** The heading size of a section inside a colored band. */
 export const bandTitle = "text-[clamp(2.1rem,3.8vw,3.25rem)] leading-[1.05] font-display font-bold tracking-[-0.01em]";
 
@@ -218,7 +218,7 @@ function Plan({ name, price, per, note, badge, items, cta, featured, variant = "
   name: string; price: string; per: string; note?: string; badge?: string; items: string[]; cta: string; featured?: boolean; variant?: "primary" | "secondary";
 }) {
   return (
-    <div className={cx("flex flex-col rounded-[28px] p-7", featured ? "relative overflow-hidden border-2 border-primary bg-primary-soft shadow-[5px_5px_0_var(--color-primary)]" : "border-2 border-line bg-surface shadow-[5px_5px_0_var(--color-line)]")}>
+    <div className={cx("flex flex-col rounded-[28px] p-7", featured ? "relative overflow-hidden border-2 border-primary bg-primary-soft" : "border-2 border-line bg-surface")}>
       <ClayIcon name={name === "Free" ? "mic" : name === "Yearly" ? "target" : "chart"} size={52} className="relative -ml-1 mb-5" />
       {featured && <span aria-hidden="true" className="halftone-corner" />}
       <div className="relative flex items-center justify-between">
@@ -242,7 +242,7 @@ export type QA = [question: string, answer: ReactNode];
 export function Faq({ id, title = "Frequently asked questions", items }: { id?: string; title?: string; items: QA[] }) {
   return (
     <section id={id} aria-label={title} className={cx(wrap, "scroll-mt-24")}>
-      <div className="grid gap-8 rounded-[32px] border-2 border-line bg-surface p-6 shadow-[5px_5px_0_var(--color-line)] md:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] md:p-12">
+      <div className="grid gap-8 rounded-[32px] border-2 border-line bg-surface p-6 md:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] md:p-12">
         <h2 className={bandTitle}>{title}</h2>
         <div className="flex flex-col gap-2">
           {items.map(([q, a]) => (

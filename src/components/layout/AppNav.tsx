@@ -39,7 +39,7 @@ export function AppHeader({ current }: { current?: NavKey }) {
       </Link>
 
       <nav aria-label={t.nav.label} className="hidden lg:block">
-        <ul className="flex items-center gap-1 rounded-full bg-surface p-1.5 shadow-lg">
+        <ul className="flex items-center gap-1 rounded-full bg-surface p-1.5">
           {navItems.map((item) => {
             const on = item.key === current;
             return (
@@ -62,7 +62,7 @@ export function AppHeader({ current }: { current?: NavKey }) {
       </nav>
 
       <div className="flex items-center gap-2">
-        <p className="inline-flex min-h-tap items-center gap-2 rounded-full bg-surface pr-4 pl-2.5 text-sm font-bold shadow-sm">
+        <p className="inline-flex min-h-tap items-center gap-2 rounded-full bg-surface pr-4 pl-2.5 text-sm font-bold">
           <Ring
             value={minutesToday.left / minutesToday.limit}
             size={26}

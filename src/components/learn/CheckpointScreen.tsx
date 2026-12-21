@@ -279,12 +279,12 @@ function Play(p: {
         })}
       </ul>
 
-      <section aria-label="Scene" className="overflow-hidden rounded-[28px] border-2 border-line shadow-[4px_4px_0_var(--color-line)]" style={{ background: checkpoint.tint }}>
+      <section aria-label="Scene" className="overflow-hidden rounded-[28px] border-2 border-line" style={{ background: checkpoint.tint }}>
         <div className="flex flex-wrap items-end gap-4 px-5 pt-6 sm:px-8">
           <div className={cx("w-28 shrink-0 sm:w-36", p.busy && "animate-bob")}>
             <Buddy kind={checkpoint.kind} mood={p.busy ? "think" : over ? "grin" : listening ? "listen" : "talk"} pose={over ? "cheer" : "wave"} prop={checkpoint.prop} className="w-full" />
           </div>
-          <div className="relative mb-4 min-w-[14rem] flex-1 rounded-[22px] border-2 border-line bg-surface px-5 py-4 shadow-[4px_4px_0_var(--color-line)]">
+          <div className="relative mb-4 min-w-[14rem] flex-1 rounded-[22px] border-2 border-line bg-surface px-5 py-4">
             <p className="text-sm font-bold text-ink-muted">{checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} says</p>
             <p lang="es" className="font-display text-3xl leading-tight sm:text-4xl">{lastWaiter?.es}</p>
             {lastWaiter?.en && <p className="mt-1 text-ink-muted">{lastWaiter.en}</p>}

@@ -102,7 +102,7 @@ export function OnboardingFlow() {
           <span aria-hidden="true" className="absolute -bottom-3 left-1/2 hidden h-6 w-[70%] -translate-x-1/2 rounded-[50%] bg-ink/10 blur-[2px] lg:block" />
           <div className="animate-bob"><Buddy kind={st.kind} mood={st.mood} pose={st.pose} className="w-full" /></div>
         </div>
-        <div className="relative order-1 flex-1 rounded-[22px] border-2 border-line bg-surface p-4 shadow-[4px_4px_0_var(--color-line)] lg:order-1 lg:flex-none lg:p-6" style={{ maxWidth: 420 }}>
+        <div className="relative order-1 flex-1 rounded-[22px] border-2 border-line bg-surface p-4 lg:order-1 lg:flex-none lg:p-6" style={{ maxWidth: 420 }}>
           <p className="mb-1 text-sm font-bold text-accent-ink">Maya</p>
           <p className="font-display text-xl leading-snug lg:text-2xl">{st.say}</p>
           <span aria-hidden="true" className="absolute top-1/2 -right-2.5 size-4 -translate-y-1/2 rotate-45 border-t-2 border-r-2 border-line bg-surface lg:top-auto lg:right-auto lg:-bottom-2.5 lg:left-1/2 lg:-translate-x-1/2 lg:border-t-0 lg:border-r-2 lg:border-b-2 lg:border-l-0" />
@@ -124,7 +124,7 @@ export function OnboardingFlow() {
             <Q title="Learn to speak, out loud." note="Set-up takes about three minutes.">
               <ul className="grid gap-3">
                 {perks.map((p, n) => (
-                  <li key={p.title} className="animate-rise flex items-center gap-4 rounded-[22px] border-2 border-line bg-surface p-4 shadow-[4px_4px_0_var(--color-line)]" style={{ animationDelay: `${0.1 + n * 0.1}s` }}>
+                  <li key={p.title} className="animate-rise flex items-center gap-4 rounded-[22px] border-2 border-line bg-surface p-4" style={{ animationDelay: `${0.1 + n * 0.1}s` }}>
                     <ClayIcon name={p.icon} size={56} />
                     <span><span className="block font-display text-2xl leading-tight">{p.title}</span><span className="text-ink-muted">{p.sub}</span></span>
                   </li>
@@ -265,7 +265,7 @@ function InstallStep() {
     return (
       <ol className={cx(panel, "grid gap-4 p-5")}>
         {[["Tap the Share button", "At the bottom of Safari"], ["Choose “Add to Home Screen”", "Scroll down in the share sheet"], ["Tap “Add”", "Maya will wait for you on your home screen"]].map(([t, d], k) => (
-          <li key={t} className="flex items-center gap-4"><span className="grid size-10 shrink-0 place-items-center rounded-full border-2 border-line font-display text-xl shadow-[0_3px_0_var(--color-line)]" style={{ background: ["var(--tint-blue)", "var(--tint-yellow)", "var(--tint-green)"][k] }}>{k + 1}</span><span><span className="block">{t}</span><span className="text-ink-muted">{d}</span></span></li>
+          <li key={t} className="flex items-center gap-4"><span className="grid size-10 shrink-0 place-items-center rounded-full border-2 border-line font-display text-xl" style={{ background: ["var(--tint-blue)", "var(--tint-yellow)", "var(--tint-green)"][k] }}>{k + 1}</span><span><span className="block">{t}</span><span className="text-ink-muted">{d}</span></span></li>
         ))}
       </ol>
     );

@@ -52,7 +52,7 @@ export function DevCorner() {
       {open && (
         <div
           id="dev-corner-panel"
-          className="w-64 rounded-lg border border-line bg-surface p-3 text-sm shadow-lg"
+          className="w-64 rounded-lg border border-line bg-surface p-3 text-sm"
         >
           {/* Dark mode is switched off for now.
           <fieldset>

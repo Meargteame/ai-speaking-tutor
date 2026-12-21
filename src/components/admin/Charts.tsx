@@ -49,7 +49,7 @@ export function BarChart({ title, note, data, format = "int", height = 168 }: { 
               </button>
             ))}
             {hover !== null && data[hover] && (
-              <div className="pointer-events-none absolute -top-2 z-10 -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-lg border-2 border-line bg-surface px-2.5 py-1.5 shadow-lg"
+              <div className="pointer-events-none absolute -top-2 z-10 -translate-x-1/2 -translate-y-full whitespace-nowrap rounded-lg border-2 border-line bg-surface px-2.5 py-1.5"
                 style={{ left: `${((hover + 0.5) / data.length) * 100}%` }}>
                 <p className="font-bold tabular-nums">{fmt(data[hover].value, format)}</p>
                 <p className="text-xs text-ink-muted">{data[hover].label}</p>

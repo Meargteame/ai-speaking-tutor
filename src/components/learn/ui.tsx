@@ -17,7 +17,7 @@ import { pauseSpeaking, useSpeakingPause } from "@/lib/speakingPause";
 import { useOnline } from "@/lib/online";
 import { Button } from "@/components/ui/Button";
 
-export const panel = "rounded-[24px] border-2 border-line bg-surface p-6 shadow-[4px_4px_0_var(--color-line)]";
+export const panel = "rounded-[24px] border-2 border-line bg-surface p-6";
 
 const sideItems: { key?: NavKey; href: string; clay?: ClayIconName; label: string }[] = [
   { key: "learn", href: "/course", clay: "target", label: "Learn" },
@@ -113,7 +113,7 @@ function AccountCard() {
 /** Phone top bar: logo, a streak flame and today's minutes, and your avatar. */
 function PhoneTop() {
   const { today } = useCourse();
-  const pill = "inline-flex h-11 items-center gap-1.5 rounded-2xl border-2 border-line bg-surface pr-3 pl-1.5 font-display text-lg font-extrabold tracking-[0.04em] shadow-[3px_3px_0_var(--color-line)]";
+  const pill = "inline-flex h-11 items-center gap-1.5 rounded-2xl border-2 border-line bg-surface pr-3 pl-1.5 font-display text-lg font-extrabold tracking-[0.04em]";
   return (
     <header className={cx(pageClass, "flex items-center justify-between gap-2 pt-[calc(var(--safe-top)+0.75rem)]")}>
       <Link href="/course" className="flex items-center gap-1 whitespace-nowrap">
@@ -134,7 +134,7 @@ export function Coach({ say, kind = "maya", mood = "talk", tone = "var(--color-s
   return (
     <div className="flex items-end gap-3">
       <Cast kind={kind} mood={mood} className="w-20 shrink-0 sm:w-24" />
-      <div className="relative mb-3 rounded-[22px] border-2 border-line px-5 py-3 font-display text-xl leading-snug text-balance shadow-[4px_4px_0_var(--color-line)] sm:text-2xl" style={{ background: tone }}>
+      <div className="relative mb-3 rounded-[22px] border-2 border-line px-5 py-3 font-display text-xl leading-snug text-balance sm:text-2xl" style={{ background: tone }}>
         {say}
         <span aria-hidden="true" className="absolute bottom-4 -left-2.5 size-4 rotate-45 border-b-2 border-l-2 border-line" style={{ background: tone }} />
       </div>
@@ -151,12 +151,45 @@ export function AppPage({ current, children, rail, wide }: { current: NavKey; ch
         <div className="lg:hidden"><PhoneTop /></div>
         <div className="flex flex-1 justify-center gap-6 px-5 pt-6 pb-10 md:px-8 lg:pt-8 xl:gap-8 xl:px-10">
           <main className="min-w-0 w-full" style={{ maxWidth: wide ? 1000 : 600 }}>{children}</main>
-          {rail && <aside aria-label="Your day" className="sticky top-8 hidden w-[300px] shrink-0 self-start min-[1120px]:block xl:w-[320px]">{rail}</aside>}
+          {rail && <Rail>{rail}</Rail>}
         </div>
         <TabBar current={current} />
       </div>
     </div>
   );
+}
+
+/**
+ * The right rail scrolls with the page, but stops once its bottom (scrolling down) or its
+ * top (scrolling up) is in view. A rail shorter than the screen just stays pinned at the top.
+ */
+function Rail({ children }: { children: ReactNode }) {
+  const ref = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const gap = 32;
+    let top = gap;
+    let lastY = window.scrollY;
+    const place = () => {
+      const y = window.scrollY;
+      const lowest = Math.min(gap, window.innerHeight - el.offsetHeight - gap);
+      top = Math.max(lowest, Math.min(gap, top - (y - lastY)));
+      lastY = y;
+      el.style.top = `${top}px`;
+    };
+    place();
+    window.addEventListener("scroll", place, { passive: true });
+    window.addEventListener("resize", place);
+    const ro = new ResizeObserver(place);
+    ro.observe(el);
+    return () => {
+      window.removeEventListener("scroll", place);
+      window.removeEventListener("resize", place);
+      ro.disconnect();
+    };
+  }, []);
+  return <aside ref={ref} aria-label="Your day" className="sticky hidden w-[300px] shrink-0 self-start min-[1120px]:block xl:w-[320px]" style={{ top: 32 }}>{children}</aside>;
 }
 
 export function PageTitle({ eyebrow, title, note, action }: { eyebrow?: string; title: string; note?: string; action?: ReactNode }) {
@@ -175,7 +208,7 @@ export function PageTitle({ eyebrow, title, note, action }: { eyebrow?: string; 
 /** A page header with a mascot: a coloured card, a big title and a friendly line. */
 export function Banner({ title, note, kind = "maya", mood = "smile", pose = "wave", action }: { title: string; note?: string; kind?: BuddyKind; mood?: BuddyMood; pose?: "wave" | "cheer" | "rest"; action?: ReactNode }) {
   return (
-    <section className="relative min-h-32 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[4px_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-7 py-6 pr-36 sm:pr-48">
+    <section className="relative min-h-32 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent px-7 py-6 pr-36 sm:pr-48">
       <div aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-7 w-32 sm:w-40">
         <Buddy kind={kind} mood={mood} pose={pose} look="flat" className="w-full" />
       </div>

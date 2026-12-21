@@ -39,7 +39,7 @@ export default function AnimalsPage() {
           </h2>
           <ul className="mt-4 grid gap-4" style={{ gridTemplateColumns: "repeat(auto-fill, minmax(140px, 1fr))" }}>
             {moods.map((mood) => (
-              <li key={mood} className={flat ? "rounded-card bg-primary p-3 text-on-primary" : "rounded-card bg-surface p-3 shadow-sm"}>
+              <li key={mood} className={flat ? "rounded-card bg-primary p-3 text-on-primary" : "rounded-card bg-surface p-3"}>
                 <svg viewBox="0 0 200 200" aria-hidden="true" className="block w-full overflow-visible">
                   <Critter species={species} mood={mood} flat={flat} />
                 </svg>

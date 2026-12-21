@@ -73,7 +73,7 @@ export function LevelTestScreen() {
       <main className={cx(pageClass, "grid gap-6 pt-5 pb-10 lg:grid-cols-12 lg:gap-8 lg:pt-8 lg:pb-20")}>
         <section aria-hidden="true" className={cx(sceneGround, "flex min-h-[330px] flex-col items-center justify-end px-6 pt-6 lg:col-span-6 lg:min-h-[560px]")}>
           <SceneDecor glowAt="50% 70%" />
-          <SpeechBubble tail="bottom" className="relative mb-5 max-w-md px-5 py-4 text-center shadow-lg lg:px-7 lg:py-5">
+          <SpeechBubble tail="bottom" className="relative mb-5 max-w-md px-5 py-4 text-center lg:px-7 lg:py-5">
             <p className="font-display text-md font-bold text-accent-ink">{format(c.tutorAsks, { name: learner.tutorName })}</p>
             <p lang="en" className="font-display text-2xl font-bold leading-snug lg:text-3xl">
               {l.prompt}
@@ -112,7 +112,7 @@ export function LevelTestScreen() {
                     <li
                       key={code}
                       aria-current={on ? "step" : undefined}
-                      className={cx("flex items-center gap-4 rounded-2xl px-4 py-2.5", on ? "bg-primary text-on-primary shadow-glow" : "bg-surface-2")}
+                      className={cx("flex items-center gap-4 rounded-2xl px-4 py-2.5", on ? "bg-primary text-on-primary" : "bg-surface-2")}
                     >
                       <span className={cx("w-9 font-display text-xl font-extrabold", !on && "text-accent-ink")}>{code.toUpperCase()}</span>
                       <span className="flex-1 font-bold">{l[code]}</span>

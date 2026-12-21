@@ -81,7 +81,7 @@ export function ReportScreen() {
               size={190}
               stroke={18}
               track="var(--color-surface)"
-              className="mb-6 rounded-full bg-surface/60 shadow-glow max-sm:scale-[0.82] lg:scale-110"
+              className="mb-6 rounded-full bg-surface/60 max-sm:scale-[0.82] lg:scale-110"
             >
               <span className="block font-display text-6xl font-extrabold leading-none">{report.overall}</span>
               <span className="block text-sm font-bold text-ink-muted">{r.outOf}</span>
@@ -108,7 +108,7 @@ export function ReportScreen() {
               const art = skillArt[skill];
               const score = report.scores[skill];
               return (
-                <li key={skill} className={cx("relative isolate overflow-clip rounded-card p-6 shadow-md", pastel[art.ground])}>
+                <li key={skill} className={cx("relative isolate overflow-clip rounded-card p-6", pastel[art.ground])}>
                   <h3 className="font-display text-2xl font-extrabold">{skillText[skill].label}</h3>
                   <p className="mt-2 font-display text-6xl font-extrabold leading-none">
                     {score}

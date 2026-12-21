@@ -2,7 +2,7 @@ import { Sparkle, SPARKLE_GOLD, SPARKLE_VIOLET } from "./Sparkle";
 
 /** Hero card ground: soft lavender gradient (literal class for Tailwind). */
 export const sceneGround =
-  "relative isolate overflow-clip rounded-3xl bg-[linear-gradient(160deg,var(--color-hero-from)_0%,var(--color-hero-to)_100%)] shadow-lg";
+  "relative isolate overflow-clip rounded-3xl bg-[linear-gradient(160deg,var(--color-hero-from)_0%,var(--color-hero-to)_100%)]";
 
 /**
  * The Buddy scenery behind characters: a glow, a hill to stand on and a few

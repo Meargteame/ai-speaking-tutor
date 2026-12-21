@@ -41,7 +41,7 @@ function InlineAction({ icon, onClick, children, expanded }: { icon: IconName; o
 function TutorAvatar({ convo, live }: { convo: MockConversationState; live?: boolean }) {
   const look = live ? mayaLook(convo.status, convo.speaking) : null;
   return (
-    <span className="grid size-12 shrink-0 place-items-center rounded-full bg-[linear-gradient(160deg,var(--color-hero-from),var(--color-hero-to))] shadow-sm">
+    <span className="grid size-12 shrink-0 place-items-center rounded-full bg-[linear-gradient(160deg,var(--color-hero-from),var(--color-hero-to))]">
       <Buddy kind="maya" mood={look?.mood ?? "smile"} blink={!!live} className="w-9" />
     </span>
   );
@@ -51,7 +51,7 @@ function TutorBubble({ turn, convo }: { turn: TutorTurn; convo: MockConversation
   return (
     <li className="flex items-end gap-3">
       <TutorAvatar convo={convo} />
-      <p lang="en" className="max-w-[85%] rounded-bubble rounded-bl-md bg-surface px-4 py-3 text-lg shadow-sm">
+      <p lang="en" className="max-w-[85%] rounded-bubble rounded-bl-md bg-surface px-4 py-3 text-lg">
         {turn.text}
       </p>
     </li>
@@ -74,7 +74,7 @@ function CurrentQuestion({
       <TutorAvatar convo={convo} live />
       <div className="min-w-0 flex-1">
         <p className="font-display text-md font-bold text-accent-ink">{format(c.tutorAsks, { name: convo.tutorName })}</p>
-        <div className="mt-1.5 rounded-bubble rounded-tl-md bg-surface px-5 py-4 shadow-md md:px-6 md:py-5">
+        <div className="mt-1.5 rounded-bubble rounded-tl-md bg-surface px-5 py-4 md:px-6 md:py-5">
           <p lang="en" className="font-display text-2xl font-bold leading-snug md:text-3xl md:leading-snug">
             {withFocusPhrase(turn.text, turn.focusPhrase)}
           </p>
@@ -201,7 +201,7 @@ export function Transcript({
         {status === "tutor-thinking" && (
           <li className="flex items-end gap-3">
             <TutorAvatar convo={convo} live />
-            <p className="flex items-center gap-1.5 rounded-bubble rounded-bl-md bg-surface px-5 py-4 shadow-sm">
+            <p className="flex items-center gap-1.5 rounded-bubble rounded-bl-md bg-surface px-5 py-4">
               <span className="sr-only">{format(c.thinking, { name: convo.tutorName })}</span>
               {[0, 1, 2].map((d) => (
                 <span key={d} aria-hidden="true" className="size-2.5 animate-dot rounded-full bg-accent-ink" style={{ animationDelay: `${d * 0.18}s` }} />

@@ -30,7 +30,7 @@ export function Stage({ convo, compact, className }: { convo: MockConversationSt
     <section
       aria-hidden="true"
       className={cx(
-        "relative isolate overflow-clip rounded-3xl bg-[linear-gradient(160deg,var(--color-hero-from),var(--color-hero-to))] shadow-lg",
+        "relative isolate overflow-clip rounded-3xl bg-[linear-gradient(160deg,var(--color-hero-from),var(--color-hero-to))]",
         compact ? "flex items-center gap-3 p-4" : "px-6 pt-6 pb-4",
         className,
       )}
@@ -56,7 +56,7 @@ export function Stage({ convo, compact, className }: { convo: MockConversationSt
         </>
       ) : (
         <>
-          <SpeechBubble tail="bottom" className="relative mx-auto w-fit max-w-full px-5 py-3 text-center shadow-md">
+          <SpeechBubble tail="bottom" className="relative mx-auto w-fit max-w-full px-5 py-3 text-center">
             <p className="font-display text-xl font-bold leading-snug">{line}</p>
           </SpeechBubble>
           <Buddy

@@ -16,10 +16,10 @@ function AppIcon({ className }: { className?: string }) {
   const { t } = useLocale();
   return (
     <figure className={cx("flex flex-col items-center gap-3", className)}>
-      <span className="grid aspect-square w-40 place-items-center rounded-[28%] bg-[linear-gradient(160deg,#FFFFFF,#E4D6FF)] shadow-glow lg:w-48">
+      <span className="grid aspect-square w-40 place-items-center rounded-[28%] bg-[linear-gradient(160deg,#FFFFFF,#E4D6FF)] lg:w-48">
         <Buddy kind="maya" mood="grin" className="w-[78%]" />
       </span>
-      <figcaption className="rounded-full bg-surface px-4 py-1.5 font-display text-lg font-bold shadow-sm">{t.app.name}</figcaption>
+      <figcaption className="rounded-full bg-surface px-4 py-1.5 font-display text-lg font-bold">{t.app.name}</figcaption>
     </figure>
   );
 }

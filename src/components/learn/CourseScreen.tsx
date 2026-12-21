@@ -56,7 +56,7 @@ export function CourseScreen() {
   return (
     <AppPage current="learn" rail={<Rail />}>
       {!onboarded && !welcomeHidden && ordered.length > 0 && (
-        <section className="relative mb-8 flex flex-wrap items-center gap-4 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[4px_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-5 pr-36 sm:pr-44">
+        <section className="relative mb-8 flex flex-wrap items-center gap-4 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent px-6 py-5 pr-36 sm:pr-44">
           <button
             type="button"
             aria-label="Dismiss"
@@ -74,7 +74,7 @@ export function CourseScreen() {
         </section>
       )}
       {guestOut && (
-        <section className="relative mb-8 flex flex-wrap items-center gap-4 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[4px_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-5 pr-36 sm:pr-44">
+        <section className="relative mb-8 flex flex-wrap items-center gap-4 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent px-6 py-5 pr-36 sm:pr-44">
           <div aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-7 w-32 sm:w-36"><Cast kind="maya" mood="happy" className="w-full" /></div>
           <div className="min-w-[12rem] flex-1">
             <h2 className="font-display text-3xl leading-tight">Keep your progress</h2>
@@ -84,7 +84,7 @@ export function CourseScreen() {
         </section>
       )}
       {ordered.length === 0 && (
-        <section className="mb-8 rounded-[28px] border-2 bg-primary text-on-primary border-transparent shadow-[4px_4px_0_color-mix(in_srgb,var(--color-primary)_70%,black)] px-6 py-8 text-center">
+        <section className="mb-8 rounded-[28px] border-2 bg-primary text-on-primary border-transparent px-6 py-8 text-center">
           <Cast kind="maya" mood="cheer" className="mx-auto w-40" />
           <h2 className="mt-3 font-display text-4xl text-balance">You finished level A1!</h2>
           <p className="mx-auto mt-2 max-w-[30rem] text-lg">Every unit is done. Look back at everything you can now do, or keep your phrases fresh with a review.</p>
@@ -216,9 +216,9 @@ function PathNode({ state, check, label, index, glyph, preview, colour, shade }:
 function Rail() {
   const { today, current, next, lessonsFinished } = useCourse();
   const quests = [
-    { icon: "mic" as const, t: `Practise for ${today.goal} minutes`, v: Math.min(today.minutes, today.goal), max: today.goal },
-    { icon: "book" as const, t: "Do your daily review", v: today.reviewed > 0 ? 1 : 0, max: 1 },
-    { icon: "target" as const, t: "Pass a checkpoint", v: today.checkpointsToday, max: 1 },
+    { tag: "Time spent speaking today", t: `Practise for ${today.goal} minutes`, v: Math.min(today.minutes, today.goal), max: today.goal },
+    { tag: "Keeps older phrases fresh", t: "Do your daily review", v: today.reviewed > 0 ? 1 : 0, max: 1 },
+    { tag: "Opens the next unit when you pass", t: "Pass a checkpoint", v: today.checkpointsToday, max: 1 },
   ];
   return (
     <div className="grid gap-4">
@@ -229,10 +229,8 @@ function Rail() {
       {current && next && (
         <section className={cx(panel, "p-5")} aria-labelledby="unlock">
           <h2 id="unlock" className="font-display text-xl">Unlock Unit {next.id}!</h2>
-          <div className="mt-3 flex items-center gap-4">
-            <ClayIcon name="target" size={56} />
-            <p className="text-ink">Pass the “{current.title}” checkpoint to open {next.title}.</p>
-          </div>
+          <p className={cx(tagText, "mt-3")}>One checkpoint left in this unit</p>
+          <p className="mt-0.5 text-ink">Pass the “{current.title}” checkpoint to open {next.title}.</p>
         </section>
       )}
 
@@ -245,10 +243,10 @@ function Rail() {
         </div>
         <ul className="mt-4 grid gap-5">
           {quests.map((q) => (
-            <li key={q.t} className="flex items-center gap-4">
-              <ClayIcon name={q.icon} size={48} />
-              <div className="min-w-0 flex-1">
-                <p>{q.t}</p>
+            <li key={q.t}>
+              <div className="min-w-0">
+                <p className={tagText}>{q.tag}</p>
+                <p className="mt-0.5">{q.t}</p>
                 <div className="mt-1.5 flex items-center gap-3">
                   <div role="progressbar" aria-label={q.t} aria-valuemin={0} aria-valuemax={q.max} aria-valuenow={q.v} className="h-3.5 flex-1 overflow-hidden rounded-full bg-surface-2">
                     <div className="h-full rounded-full bg-primary" style={{ width: `${Math.max(q.v ? 6 : 0, (q.v / q.max) * 100)}%` }} />
@@ -268,7 +266,10 @@ function Rail() {
   );
 }
 
-const PLAN_ICON: Record<PlanKind, "book" | "target" | "mic" | "chat"> = { review: "book", lesson: "target", checkpoint: "target", sound: "mic", story: "book", talk: "chat" };
+/** The small faded label that stands in for an icon on the right rail. */
+const tagText = "text-[13px] font-normal leading-snug text-faint";
+
+const PLAN_TAG: Record<PlanKind, string> = { review: "Go over phrases you’ve learned", lesson: "Learn new phrases", checkpoint: "Test what you know from this unit", sound: "Practice sounds that are tricky for you", story: "Read and listen to a short story", talk: "Have a free conversation" };
 
 /** Today's plan: a few steps picked for this learner that fill their daily minutes. */
 function TodayPlan() {
@@ -291,10 +292,9 @@ function TodayPlan() {
           {items.map((it) => (
             <li key={it.kind}>
               <Link href={it.href} className={cx("flex items-center gap-3 rounded-2xl p-2 transition-colors hover:bg-surface-2", it === next && "bg-primary-soft hover:bg-primary-soft")}>
-                <ClayIcon name={PLAN_ICON[it.kind]} size={40} />
                 <div className="min-w-0 flex-1">
+                  <p className={tagText}>{PLAN_TAG[it.kind]}</p>
                   <p className={cx("font-bold", it.done && "text-ink-muted line-through")}>{it.title}</p>
-                  <p className="text-sm text-ink-muted">{it.why} · {it.minutes} min</p>
                 </div>
                 {it.done ? <Icon name="check" size={20} className="text-success" /> : <Icon name="chevron" size={18} className="text-ink-muted" />}
               </Link>
@@ -366,9 +366,9 @@ function StatsBar() {
     <div ref={ref} className="relative">
       <div className="flex items-center justify-between gap-1" role="group" aria-label="Your stats">
         <Stat open={open} setOpen={setOpen} k="lang" label={`Course: ${course.language}`}><FlagTile /></Stat>
-        {today.showStreak && <Stat open={open} setOpen={setOpen} k="streak" label={`${today.streak} day streak`}><ClayIcon name="flame" size={40} className={today.practisedToday ? "animate-flicker" : undefined} /><span className="text-lg text-[#c05a10]">{today.streak}</span></Stat>}
-        <Stat open={open} setOpen={setOpen} k="min" label={`${today.minutes} of ${today.goal} minutes today`}><ClayIcon name="mic" size={40} /><span className="text-lg text-accent-ink">{today.minutes}/{today.goal}</span></Stat>
-        <Stat open={open} setOpen={setOpen} k="book" label={`${progress.phrasesLearned} phrases learned`}><ClayIcon name="book" size={40} /><span className="text-lg text-success">{progress.phrasesLearned}</span></Stat>
+        {today.showStreak && <Stat open={open} setOpen={setOpen} k="streak" label={`${today.streak} day streak`}><span className="flex flex-col items-start"><span className="text-lg leading-tight text-[#c05a10]">{today.streak}</span><span className={tagText}>day streak</span></span></Stat>}
+        <Stat open={open} setOpen={setOpen} k="min" label={`${today.minutes} of ${today.goal} minutes today`}><span className="flex flex-col items-start"><span className="text-lg leading-tight text-accent-ink">{today.minutes}/{today.goal}</span><span className={tagText}>min today</span></span></Stat>
+        <Stat open={open} setOpen={setOpen} k="book" label={`${progress.phrasesLearned} phrases learned`}><span className="flex flex-col items-start"><span className="text-lg leading-tight text-success">{progress.phrasesLearned}</span><span className={tagText}>phrases</span></span></Stat>
       </div>
 
       {open === "lang" && (

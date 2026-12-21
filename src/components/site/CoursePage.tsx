@@ -77,7 +77,7 @@ export function CoursePage() {
                     if (l !== level) return null;
                     const live = i < LIVE_UNITS;
                     return (
-                      <li key={title} className="flex items-center gap-4 rounded-[22px] border-2 border-line bg-surface px-5 py-4 shadow-[4px_4px_0_var(--color-line)]">
+                      <li key={title} className="flex items-center gap-4 rounded-[22px] border-2 border-line bg-surface px-5 py-4">
                         <span className={cx("grid size-11 shrink-0 place-items-center rounded-full font-display text-[18px] font-bold tabular-nums", live ? "bg-primary text-on-primary" : "bg-surface-2 text-ink-muted")}>{i + 1}</span>
                         <span className="min-w-0">
                           <span className="block text-[17px] leading-snug font-bold">{title}</span>
