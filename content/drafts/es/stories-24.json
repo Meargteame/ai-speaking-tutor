@@ -1,0 +1,405 @@
+{
+  "unit": 24,
+  "stories": [
+    {
+      "title": "What do you think of Madrid?",
+      "intro": "Carlos asks Ana what she thinks of the big city.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Carlos",
+          "es": "¿Qué te parece Madrid?",
+          "en": "What do you think of Madrid?"
+        },
+        {
+          "who": "Ana",
+          "es": "Me gusta mucho. Me parece interesante.",
+          "en": "I like it a lot. I find it interesting."
+        },
+        {
+          "who": "Carlos",
+          "es": "Madrid es más grande que Sevilla.",
+          "en": "Madrid is bigger than Seville."
+        },
+        {
+          "who": "Ana",
+          "es": "Es verdad. Hay muchos parques.",
+          "en": "That's true. There are lots of parks."
+        },
+        {
+          "who": "Carlos",
+          "es": "Sí, y hay mucho tráfico.",
+          "en": "Yes, and there is a lot of traffic."
+        },
+        {
+          "who": "Ana",
+          "es": "Lo peor es el ruido.",
+          "en": "The worst thing is the noise."
+        },
+        {
+          "who": "Carlos",
+          "es": "Tienes razón. ¿Y lo mejor?",
+          "en": "You're right. And the best thing?"
+        },
+        {
+          "who": "Ana",
+          "es": "Lo mejor es la comida.",
+          "en": "The best thing is the food."
+        },
+        {
+          "who": "Carlos",
+          "es": "Estoy de acuerdo. ¿Tomamos un café?",
+          "en": "I agree. Shall we have a coffee?"
+        },
+        {
+          "who": "Ana",
+          "es": "¡Qué buena idea!",
+          "en": "What a good idea!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ana think of Madrid?",
+          "options": [
+            "She finds it boring",
+            "She finds it interesting",
+            "She does not like it"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which city is bigger, according to Carlos?",
+          "options": [
+            "Madrid",
+            "Seville",
+            "They are the same size"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the worst thing, for Ana?",
+          "options": [
+            "The food",
+            "The parks",
+            "The noise"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Carlos suggest at the end?",
+          "options": [
+            "Having a coffee",
+            "Going to the movies",
+            "Taking the bus"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A weekend in Valencia",
+      "intro": "Ana and Lucía plan a weekend trip and buy their train tickets.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "¿Qué planes tienes este fin de semana?",
+          "en": "What plans do you have this weekend?"
+        },
+        {
+          "who": "Lucía",
+          "es": "No sé. ¿Vamos a Sevilla?",
+          "en": "I don't know. Shall we go to Seville?"
+        },
+        {
+          "who": "Ana",
+          "es": "Prefiero ir a Valencia.",
+          "en": "I'd rather go to Valencia."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Por qué? Sevilla es muy bonita.",
+          "en": "Why? Seville is very pretty."
+        },
+        {
+          "who": "Ana",
+          "es": "Valencia es tan bonita como Sevilla.",
+          "en": "Valencia is as pretty as Seville."
+        },
+        {
+          "who": "Lucía",
+          "es": "Es verdad. ¿Vamos en autobús?",
+          "en": "That's true. Shall we go by bus?"
+        },
+        {
+          "who": "Ana",
+          "es": "No, el tren es más rápido que el autobús.",
+          "en": "No, the train is faster than the bus."
+        },
+        {
+          "who": "Lucía",
+          "es": "Creo que es caro.",
+          "en": "I think it's expensive."
+        },
+        {
+          "who": "Ana",
+          "es": "Depende. Hoy es menos caro.",
+          "en": "It depends. Today it's less expensive."
+        },
+        {
+          "who": "Empleado",
+          "es": "Buenos días.",
+          "en": "Good morning."
+        },
+        {
+          "who": "Ana",
+          "es": "Hola. Dos para Valencia, por favor.",
+          "en": "Hello. Two to Valencia, please."
+        },
+        {
+          "who": "Empleado",
+          "es": "Son veinte euros.",
+          "en": "That's twenty euros."
+        },
+        {
+          "who": "Ana",
+          "es": "¿A qué hora sale el tren?",
+          "en": "What time does the train leave?"
+        },
+        {
+          "who": "Empleado",
+          "es": "A las nueve.",
+          "en": "At nine."
+        },
+        {
+          "who": "Ana",
+          "es": "Vale, perfecto. Pago con tarjeta.",
+          "en": "OK, perfect. I'll pay by card."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Lucía suggest going?",
+          "options": [
+            "Valencia",
+            "Seville",
+            "Madrid"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Ana want to take the train?",
+          "options": [
+            "It is faster than the bus",
+            "There is no bus",
+            "Lucía likes trains"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much do they pay?",
+          "options": [
+            "Six euros",
+            "Ten euros",
+            "Twenty euros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time does the train leave?",
+          "options": [
+            "At eight",
+            "At nine",
+            "At five"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "parece",
+      "meaning": "seems (from parecer); ¿qué te parece? = what do you think?"
+    },
+    {
+      "word": "madrid",
+      "meaning": "Madrid (a city)"
+    },
+    {
+      "word": "gusta",
+      "meaning": "pleases (from gustar); me gusta = I like"
+    },
+    {
+      "word": "interesante",
+      "meaning": "interesting"
+    },
+    {
+      "word": "grande",
+      "meaning": "big"
+    },
+    {
+      "word": "que",
+      "meaning": "than"
+    },
+    {
+      "word": "sevilla",
+      "meaning": "Seville (a city)"
+    },
+    {
+      "word": "verdad",
+      "meaning": "truth; es verdad = that's true"
+    },
+    {
+      "word": "hay",
+      "meaning": "there is, there are"
+    },
+    {
+      "word": "muchos",
+      "meaning": "many, lots of"
+    },
+    {
+      "word": "parques",
+      "meaning": "parks"
+    },
+    {
+      "word": "tráfico",
+      "meaning": "traffic"
+    },
+    {
+      "word": "lo",
+      "meaning": "the (thing); lo peor = the worst thing"
+    },
+    {
+      "word": "peor",
+      "meaning": "worst, worse"
+    },
+    {
+      "word": "ruido",
+      "meaning": "noise"
+    },
+    {
+      "word": "tienes",
+      "meaning": "you have (from tener)"
+    },
+    {
+      "word": "razón",
+      "meaning": "reason; tienes razón = you're right"
+    },
+    {
+      "word": "mejor",
+      "meaning": "best, better"
+    },
+    {
+      "word": "comida",
+      "meaning": "food"
+    },
+    {
+      "word": "acuerdo",
+      "meaning": "agreement; estoy de acuerdo = I agree"
+    },
+    {
+      "word": "tomamos",
+      "meaning": "we have, we take (from tomar)"
+    },
+    {
+      "word": "buena",
+      "meaning": "good"
+    },
+    {
+      "word": "idea",
+      "meaning": "idea"
+    },
+    {
+      "word": "planes",
+      "meaning": "plans"
+    },
+    {
+      "word": "este",
+      "meaning": "this"
+    },
+    {
+      "word": "fin",
+      "meaning": "end; fin de semana = weekend"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "sé",
+      "meaning": "I know (from saber)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "we go, shall we go (from ir)"
+    },
+    {
+      "word": "prefiero",
+      "meaning": "I prefer (from preferir)"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "bonita",
+      "meaning": "pretty"
+    },
+    {
+      "word": "valencia",
+      "meaning": "Valencia (a city)"
+    },
+    {
+      "word": "tan",
+      "meaning": "as; tan ... como = as ... as"
+    },
+    {
+      "word": "como",
+      "meaning": "as"
+    },
+    {
+      "word": "rápido",
+      "meaning": "fast"
+    },
+    {
+      "word": "creo",
+      "meaning": "I think (from creer)"
+    },
+    {
+      "word": "depende",
+      "meaning": "it depends (from depender)"
+    },
+    {
+      "word": "hoy",
+      "meaning": "today"
+    },
+    {
+      "word": "personas",
+      "meaning": "people"
+    },
+    {
+      "word": "veinte",
+      "meaning": "twenty"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "nueve",
+      "meaning": "nine"
+    },
+    {
+      "word": "vale",
+      "meaning": "OK"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    }
+  ]
+}

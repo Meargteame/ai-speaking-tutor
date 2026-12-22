@@ -1,0 +1,344 @@
+{
+  "unit": 22,
+  "stories": [
+    {
+      "title": "A message for Madame Martin",
+      "intro": "Ana calls an office to speak to Madame Martin.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Réceptionniste",
+          "es": "Allô? Bonjour!",
+          "en": "Hello? Good morning!"
+        },
+        {
+          "who": "Ana",
+          "es": "Bonjour. Je voudrais parler à Madame Martin.",
+          "en": "Hello. I'd like to speak to Madame Martin."
+        },
+        {
+          "who": "Réceptionniste",
+          "es": "C'est de la part de qui?",
+          "en": "Who's calling, please?"
+        },
+        {
+          "who": "Ana",
+          "es": "C'est Ana à l'appareil.",
+          "en": "This is Ana speaking."
+        },
+        {
+          "who": "Réceptionniste",
+          "es": "Désolée, elle n'est pas là.",
+          "en": "Sorry, she isn't here."
+        },
+        {
+          "who": "Ana",
+          "es": "Je vous entends mal. Vous pouvez répéter?",
+          "en": "I can't hear you well. Can you repeat that?"
+        },
+        {
+          "who": "Réceptionniste",
+          "es": "Elle n'est pas là. Vous voulez laisser un message?",
+          "en": "She isn't here. Do you want to leave a message?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui. Elle peut me rappeler ce soir?",
+          "en": "Yes. Can she call me back this evening?"
+        },
+        {
+          "who": "Réceptionniste",
+          "es": "D'accord, ce soir. Quel est votre numéro?",
+          "en": "All right, this evening. What's your number?"
+        },
+        {
+          "who": "Ana",
+          "es": "C'est le 06 12 34 56 78. Merci beaucoup, bonne journée!",
+          "en": "It's 06 12 34 56 78. Thank you very much, have a good day!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who does Ana want to speak to?",
+          "options": [
+            "Madame Martin",
+            "Léa",
+            "Hugo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is Madame Martin there?",
+          "options": [
+            "Yes, she answers",
+            "No, she isn't there",
+            "She is on the way"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Ana ask the receptionist to repeat?",
+          "options": [
+            "She is in a hurry",
+            "She can't hear well",
+            "She doesn't know the name"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When should Madame Martin call Ana back?",
+          "options": [
+            "Tomorrow morning",
+            "On Monday",
+            "This evening"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "A problem at the bank",
+      "intro": "Ana goes into a bank because she needs some cash.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Employé",
+          "es": "Bonjour, madame. Je peux vous aider?",
+          "en": "Hello, ma'am. Can I help you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Bonjour. Je voudrais retirer de l'argent.",
+          "en": "Hello. I'd like to withdraw some money."
+        },
+        {
+          "who": "Employé",
+          "es": "Le distributeur est à gauche, madame.",
+          "en": "The ATM is on the left, ma'am."
+        },
+        {
+          "who": "Ana",
+          "es": "Le distributeur ne marche pas.",
+          "en": "The ATM isn't working."
+        },
+        {
+          "who": "Employé",
+          "es": "Ah bon? Vous avez votre carte?",
+          "en": "Really? Do you have your card?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, voilà.",
+          "en": "Yes, here it is."
+        },
+        {
+          "who": "Employé",
+          "es": "Il y a un problème. Votre carte est bloquée.",
+          "en": "There's a problem. Your card is blocked."
+        },
+        {
+          "who": "Ana",
+          "es": "Oh non! Vous pouvez m'aider?",
+          "en": "Oh no! Can you help me?"
+        },
+        {
+          "who": "Employé",
+          "es": "Oui. Vous avez votre passeport?",
+          "en": "Yes. Do you have your passport?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, voici mon passeport.",
+          "en": "Yes, here's my passport."
+        },
+        {
+          "who": "Employé",
+          "es": "Merci. Voilà, votre carte marche maintenant.",
+          "en": "Thank you. There you go, your card works now."
+        },
+        {
+          "who": "Ana",
+          "es": "Merci beaucoup! Je vais au distributeur.",
+          "en": "Thank you very much! I'm going to the ATM."
+        },
+        {
+          "who": "Employé",
+          "es": "Bonne journée, madame!",
+          "en": "Have a good day, ma'am!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ana want to do at the bank?",
+          "options": [
+            "Send a package",
+            "Withdraw money",
+            "Open an account"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the problem?",
+          "options": [
+            "Her card is blocked",
+            "She lost her passport",
+            "The bank is closed"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does the clerk ask Ana for?",
+          "options": [
+            "Her phone number",
+            "Her address",
+            "Her passport"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the ATM?",
+          "options": [
+            "On the left",
+            "On the right",
+            "Next to the station"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Employé",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "parler",
+      "meaning": "to speak"
+    },
+    {
+      "word": "part",
+      "meaning": "behalf (de la part de qui = who's calling)"
+    },
+    {
+      "word": "qui",
+      "meaning": "who"
+    },
+    {
+      "word": "l'appareil",
+      "meaning": "the phone (à l'appareil = speaking)"
+    },
+    {
+      "word": "elle",
+      "meaning": "she"
+    },
+    {
+      "word": "là",
+      "meaning": "there, here (present)"
+    },
+    {
+      "word": "entends",
+      "meaning": "hear (from entendre)"
+    },
+    {
+      "word": "pouvez",
+      "meaning": "can (from pouvoir, vous form)"
+    },
+    {
+      "word": "répéter",
+      "meaning": "to repeat"
+    },
+    {
+      "word": "voulez",
+      "meaning": "want (from vouloir, vous form)"
+    },
+    {
+      "word": "laisser",
+      "meaning": "to leave"
+    },
+    {
+      "word": "message",
+      "meaning": "message"
+    },
+    {
+      "word": "peut",
+      "meaning": "can (from pouvoir, she form)"
+    },
+    {
+      "word": "me",
+      "meaning": "me"
+    },
+    {
+      "word": "rappeler",
+      "meaning": "to call back"
+    },
+    {
+      "word": "aider",
+      "meaning": "to help"
+    },
+    {
+      "word": "retirer",
+      "meaning": "to withdraw"
+    },
+    {
+      "word": "l'argent",
+      "meaning": "the money"
+    },
+    {
+      "word": "distributeur",
+      "meaning": "ATM, cash machine"
+    },
+    {
+      "word": "bon",
+      "meaning": "good (ah bon = really?)"
+    },
+    {
+      "word": "bloquée",
+      "meaning": "blocked"
+    },
+    {
+      "word": "dommage",
+      "meaning": "pity (quel dommage = what a pity)"
+    },
+    {
+      "word": "m'aider",
+      "meaning": "help me"
+    },
+    {
+      "word": "vais",
+      "meaning": "am going (from aller)"
+    },
+    {
+      "word": "numéro",
+      "meaning": "number (phone number)"
+    },
+    {
+      "word": "06",
+      "meaning": "zero six"
+    },
+    {
+      "word": "12",
+      "meaning": "twelve"
+    },
+    {
+      "word": "34",
+      "meaning": "thirty-four"
+    },
+    {
+      "word": "56",
+      "meaning": "fifty-six"
+    },
+    {
+      "word": "78",
+      "meaning": "seventy-eight"
+    },
+    {
+      "word": "maintenant",
+      "meaning": "now"
+    }
+  ]
+}

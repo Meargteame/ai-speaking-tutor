@@ -18,7 +18,7 @@
         },
         {
           "es": "Me gusta el cine",
-          "en": "I like the cinema"
+          "en": "I like movies"
         },
         {
           "es": "Me gustan los deportes",
@@ -54,7 +54,7 @@
         "hint": "Me gusta …",
         "tip": "Start with “Me gusta…”, then something you like: “Me gusta leer”.",
         "reply": "¡Qué bien! A mí me gusta mucho el cine.",
-        "replyEn": "How nice! I really like the cinema."
+        "replyEn": "How nice! I really like movies."
       }
     },
     {
@@ -112,11 +112,11 @@
       "phrases": [
         {
           "es": "Juego al fútbol",
-          "en": "I play football"
+          "en": "I play soccer"
         },
         {
           "es": "Hago deporte",
-          "en": "I do sport"
+          "en": "I exercise"
         },
         {
           "es": "Toco la guitarra",
@@ -137,12 +137,12 @@
       ],
       "speak": {
         "es": "Juego al fútbol y voy al gimnasio",
-        "en": "I play football and I go to the gym"
+        "en": "I play soccer and I go to the gym"
       },
-      "tip": "“Juego” and “gimnasio” start with the same breathy sound from the throat, like a strong h: HUE-go, him-NA-sio. Hear it slowly, then try again.",
+      "tip": "“Juego” and “gimnasio” start with the same breathy sound from the throat, like a strong h: HWEH-go, him-NA-sio. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Qué haces los fines de semana?",
-        "en": "What do you do at weekends?",
+        "en": "What do you do on weekends?",
         "accept": [
           "juego _",
           "hago _",
@@ -156,7 +156,8 @@
           "me encanta _",
           "nado",
           "bailo",
-          "cocino"
+          "cocino",
+          "los fines de semana _"
         ],
         "hint": "Los fines de semana juego al …",
         "tip": "Say what you do: “Juego al fútbol”, “Voy al gimnasio”, “Salgo con amigos”…",
@@ -169,7 +170,7 @@
       "phrases": [
         {
           "es": "¿Quieres ir al cine?",
-          "en": "Do you want to go to the cinema?"
+          "en": "Do you want to go to the movies?"
         },
         {
           "es": "¡Qué buena idea!",
@@ -189,7 +190,7 @@
         },
         {
           "es": "Prefiero ir al teatro",
-          "en": "I would rather go to the theatre"
+          "en": "I would rather go to the theater"
         }
       ],
       "speak": {
@@ -199,7 +200,7 @@
       "tip": "“Idea” has three beats: i-DE-a. In “encantaría”, stress the í, and say the í and the a as two beats: en-can-ta-RÍ-a. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Quieres ir al cine el sábado?",
-        "en": "Do you want to go to the cinema on Saturday?",
+        "en": "Do you want to go to the movies on Saturday?",
         "accept": [
           "me encantaria",
           "que buena idea",
@@ -212,7 +213,9 @@
           "estoy ocupada",
           "estoy ocupado",
           "vamos a _",
-          "vamos al _"
+          "vamos al _",
+          "lo siento",
+          "si"
         ],
         "hint": "¡Qué buena idea! Me encantaría.",
         "tip": "Say yes with “Me encantaría”, or no with “Lo siento, no puedo. Otro día”.",
@@ -241,11 +244,11 @@
         },
         {
           "es": "Juego al fútbol",
-          "en": "I play football"
+          "en": "I play soccer"
         },
         {
           "es": "¿Quieres ir al cine?",
-          "en": "Do you want to go to the cinema?"
+          "en": "Do you want to go to the movies?"
         }
       ],
       "speak": {
@@ -255,7 +258,7 @@
       "tip": "“Leer” has two e’s and you say both: le-ER. Let your voice rise on “¿Y a ti?”. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Qué te gusta hacer los fines de semana?",
-        "en": "What do you like doing at weekends?",
+        "en": "What do you like doing on weekends?",
         "accept": [
           "me gusta _",
           "me gustan _",
@@ -265,24 +268,21 @@
           "toco _",
           "voy a _",
           "voy al _",
-          "salgo _"
+          "salgo _",
+          "me encantan _",
+          "leo _",
+          "veo _",
+          "los fines de semana _"
         ],
         "hint": "Me gusta … y salgo con amigos.",
         "tip": "Say what you like or what you do: “Me gusta leer”, “Juego al fútbol”…",
-        "reply": "¡Genial! ¿Quieres ir al cine el sábado?",
-        "replyEn": "Great! Do you want to go to the cinema on Saturday?"
+        "reply": "¡Genial! A mí me gusta mucho leer.",
+        "replyEn": "Great! I really like reading."
       }
     }
   ],
   "twins": [],
-  "alsoRight": [
-    {
-      "phrase": "Sé nadar",
-      "words": [
-        "puedo"
-      ]
-    }
-  ],
+  "alsoRight": [],
   "checkpoint": {
     "title": "Planning the weekend",
     "who": "your friend Marta",
@@ -315,7 +315,7 @@
     "turns": [
       {
         "waiter": "¡Hola! ¿Qué tal? Oye, ¿qué te gusta hacer los fines de semana?",
-        "en": "Hi! How are you? Hey, what do you like doing at weekends?",
+        "en": "Hi! How are you? Hey, what do you like doing on weekends?",
         "you": "Me gusta leer y salgo con amigos.",
         "keys": [
           "gusta",
@@ -333,7 +333,7 @@
       },
       {
         "waiter": "¡A mí me encanta el cine! ¿Y a ti?",
-        "en": "I love the cinema! And you?",
+        "en": "I love movies! And you?",
         "you": "A mí también.",
         "keys": [
           "tambien",
@@ -347,7 +347,7 @@
       },
       {
         "waiter": "¿Quieres ir al cine el sábado?",
-        "en": "Do you want to go to the cinema on Saturday?",
+        "en": "Do you want to go to the movies on Saturday?",
         "you": "¡Qué buena idea! Me encantaría.",
         "keys": [
           "encantaria",
@@ -380,8 +380,8 @@
       }
     ],
     "closing": {
-      "waiter": "¡Me encanta! El sábado, cine, y el domingo, playa. ¡Hasta mañana!",
-      "en": "I love it! The cinema on Saturday and the beach on Sunday. See you tomorrow!"
+      "waiter": "¡Perfecto! El sábado, cine, y el domingo, tu plan. ¡Hasta mañana!",
+      "en": "Perfect! The movies on Saturday and your plan on Sunday. See you tomorrow!"
     },
     "words": [
       "gusta",
@@ -430,11 +430,11 @@
       },
       {
         "title": "Jugar, tocar, hacer",
-        "text": "English “play” is two Spanish verbs. Games and sports use jugar a: “Juego al fútbol” (a + el becomes al). Instruments use tocar: “Toco la guitarra”. For exercise in general, Spanish “does” sport: “Hago deporte”. And sé + a verb says you know how to do something: “Sé nadar” (I can swim).",
+        "text": "English “play” is two Spanish verbs. Games and sports use jugar a: “Juego al fútbol” (a + el becomes al). Instruments use tocar: “Toco la guitarra”. For exercise in general, Spanish says “I do sport”: “Hago deporte”. And sé + a verb says you know how to do something: “Sé nadar” (I can swim).",
         "examples": [
           {
             "es": "Juego al fútbol",
-            "en": "I play football"
+            "en": "I play soccer"
           },
           {
             "es": "Toco la guitarra",
@@ -469,7 +469,7 @@
         "note": "“Guay” is very Spanish. People in Latin America understand it but don’t say it."
       },
       {
-        "en": "Football",
+        "en": "Soccer",
         "spain": "El fútbol",
         "latam": "El fútbol (el futbol in Mexico, stressed at the end)",
         "note": ""

@@ -1,0 +1,342 @@
+{
+  "unit": 11,
+  "stories": [
+    {
+      "title": "A tired morning",
+      "intro": "Ana meets her friend Léa at a café in the morning.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Salut, Léa! Ça va?",
+          "en": "Hi, Léa! How are you?"
+        },
+        {
+          "who": "Léa",
+          "es": "Ça ne va pas. Je suis fatiguée.",
+          "en": "Not great. I'm tired."
+        },
+        {
+          "who": "Ana",
+          "es": "Tu commences à quelle heure?",
+          "en": "What time do you start?"
+        },
+        {
+          "who": "Léa",
+          "es": "Je commence à huit heures. Je me lève à six heures.",
+          "en": "I start at eight. I get up at six."
+        },
+        {
+          "who": "Ana",
+          "es": "Moi, je me lève à sept heures.",
+          "en": "I get up at seven."
+        },
+        {
+          "who": "Léa",
+          "es": "Et tu bois un café le matin?",
+          "en": "And do you drink coffee in the morning?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, tous les jours. Et toi?",
+          "en": "Yes, every day. And you?"
+        },
+        {
+          "who": "Léa",
+          "es": "Non, je ne bois jamais de café.",
+          "en": "No, I never drink coffee."
+        },
+        {
+          "who": "Ana",
+          "es": "Pour toi, un thé?",
+          "en": "A tea for you?"
+        },
+        {
+          "who": "Léa",
+          "es": "Oui, merci!",
+          "en": "Yes, thanks!"
+        },
+        {
+          "who": "Ana",
+          "es": "Un thé et un café, s'il vous plaît.",
+          "en": "A tea and a coffee, please."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How is Léa?",
+          "options": [
+            "Tired",
+            "Very happy",
+            "Sick"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time does Léa get up?",
+          "options": [
+            "At seven",
+            "At six",
+            "At eight"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who drinks coffee every day?",
+          "options": [
+            "Léa",
+            "Ana",
+            "Nobody"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Ana order for Léa?",
+          "options": [
+            "A coffee",
+            "An orange juice",
+            "A tea"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "A busy evening",
+      "intro": "Hugo wants to see Ana, but she has a busy week.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Hugo",
+          "es": "Ana, tu es libre ce soir?",
+          "en": "Ana, are you free tonight?"
+        },
+        {
+          "who": "Ana",
+          "es": "Désolée, je ne peux pas. Je travaille demain.",
+          "en": "Sorry, I can't. I'm working tomorrow."
+        },
+        {
+          "who": "Hugo",
+          "es": "Tu finis à quelle heure?",
+          "en": "What time do you finish?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je finis à six heures. Je suis très occupée.",
+          "en": "I finish at six. I'm very busy."
+        },
+        {
+          "who": "Hugo",
+          "es": "Et le soir?",
+          "en": "And in the evening?"
+        },
+        {
+          "who": "Ana",
+          "es": "D'abord, je rentre à la maison.",
+          "en": "First, I go home."
+        },
+        {
+          "who": "Hugo",
+          "es": "Et ensuite?",
+          "en": "And then?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ensuite, je fais la cuisine. Puis je regarde la télé.",
+          "en": "Then I cook. Then I watch TV."
+        },
+        {
+          "who": "Ana",
+          "es": "Enfin, je me couche à onze heures.",
+          "en": "Finally, I go to bed at eleven."
+        },
+        {
+          "who": "Hugo",
+          "es": "Tu fais du sport?",
+          "en": "Do you play sports?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, deux fois par semaine. Et toi?",
+          "en": "Yes, twice a week. And you?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Je fais du sport le samedi. Tu es libre samedi?",
+          "en": "I play sports on Saturdays. Are you free on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, je suis libre!",
+          "en": "Yes, I'm free!"
+        },
+        {
+          "who": "Hugo",
+          "es": "On se retrouve à neuf heures, devant le musée?",
+          "en": "Shall we meet at nine, in front of the museum?"
+        },
+        {
+          "who": "Ana",
+          "es": "D'accord, à samedi!",
+          "en": "OK, see you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why can't Ana go out tonight?",
+          "options": [
+            "She works tomorrow",
+            "She is sick",
+            "She is at the museum"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana do first in the evening?",
+          "options": [
+            "She watches TV",
+            "She goes home",
+            "She plays sports"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When does Hugo play sports?",
+          "options": [
+            "Every day",
+            "On Mondays",
+            "On Saturdays"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the station",
+            "In front of the museum",
+            "At Ana's house"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "fatiguée",
+      "meaning": "tired (feminine)"
+    },
+    {
+      "word": "commences",
+      "meaning": "you start (from commencer)"
+    },
+    {
+      "word": "commence",
+      "meaning": "I start (from commencer)"
+    },
+    {
+      "word": "me",
+      "meaning": "myself (je me lève = I get up)"
+    },
+    {
+      "word": "lève",
+      "meaning": "get up (from se lever)"
+    },
+    {
+      "word": "bois",
+      "meaning": "drink (from boire)"
+    },
+    {
+      "word": "matin",
+      "meaning": "morning"
+    },
+    {
+      "word": "tous",
+      "meaning": "all, every (tous les jours = every day)"
+    },
+    {
+      "word": "jours",
+      "meaning": "days"
+    },
+    {
+      "word": "jamais",
+      "meaning": "never (ne... jamais)"
+    },
+    {
+      "word": "finis",
+      "meaning": "finish (from finir)"
+    },
+    {
+      "word": "occupée",
+      "meaning": "busy (feminine)"
+    },
+    {
+      "word": "d'abord",
+      "meaning": "first"
+    },
+    {
+      "word": "rentre",
+      "meaning": "go back, come home (from rentrer)"
+    },
+    {
+      "word": "maison",
+      "meaning": "house, home"
+    },
+    {
+      "word": "ensuite",
+      "meaning": "then, next"
+    },
+    {
+      "word": "fais",
+      "meaning": "do, make (from faire)"
+    },
+    {
+      "word": "cuisine",
+      "meaning": "cooking (faire la cuisine = to cook)"
+    },
+    {
+      "word": "regarde",
+      "meaning": "watch (from regarder)"
+    },
+    {
+      "word": "télé",
+      "meaning": "TV"
+    },
+    {
+      "word": "enfin",
+      "meaning": "finally"
+    },
+    {
+      "word": "couche",
+      "meaning": "go to bed (from se coucher)"
+    },
+    {
+      "word": "onze",
+      "meaning": "eleven"
+    },
+    {
+      "word": "sport",
+      "meaning": "sport, sports"
+    },
+    {
+      "word": "parfois",
+      "meaning": "sometimes"
+    },
+    {
+      "word": "fois",
+      "meaning": "times (deux fois = twice)"
+    },
+    {
+      "word": "semaine",
+      "meaning": "week"
+    },
+    {
+      "word": "neuf",
+      "meaning": "nine"
+    }
+  ]
+}

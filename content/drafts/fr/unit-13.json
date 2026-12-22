@@ -1,0 +1,523 @@
+{
+  "id": 13,
+  "topic": "Weather, months and dates: Talk about the weather and the seasons, and say dates and birthdays. Lessons: The weather, Seasons and months, Dates and birthdays, Talking about the weather, Weather review.\nThe same situation as the Spanish course's Unit 13, made natural for the French of France.",
+  "unit": {
+    "title": "Weather, months and dates",
+    "goal": "Talk about the weather and the seasons, and say dates and birthdays",
+    "example": "Il fait beau. Mon anniversaire, c'est le douze mars.",
+    "canDo": "I can talk about the weather and say dates and birthdays",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "The weather",
+      "phrases": [
+        {
+          "es": "Quel temps fait-il?",
+          "en": "What's the weather like?"
+        },
+        {
+          "es": "Il fait beau",
+          "en": "The weather is nice"
+        },
+        {
+          "es": "Il fait chaud",
+          "en": "It's hot"
+        },
+        {
+          "es": "Il fait froid",
+          "en": "It's cold"
+        },
+        {
+          "es": "Il pleut",
+          "en": "It's raining"
+        },
+        {
+          "es": "Il y a du soleil",
+          "en": "It's sunny"
+        }
+      ],
+      "speak": {
+        "es": "Il fait beau",
+        "en": "The weather is nice"
+      },
+      "tip": "Say “fait” like “feh”, with a silent t, and “beau” like “boh”: eel feh BOH. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quel temps fait-il chez toi aujourd'hui?",
+        "en": "What's the weather like where you are today?",
+        "accept": [
+          "il fait _",
+          "il fait tres _",
+          "il fait un peu _",
+          "il pleut",
+          "il y a du soleil",
+          "il y a du _",
+          "beau",
+          "chaud",
+          "froid",
+          "pleut",
+          "soleil"
+        ],
+        "hint": "Il fait beau.",
+        "tip": "Say the weather: “Il fait beau”, “Il fait chaud”, “Il fait froid” or “Il pleut”.",
+        "reply": "Ah, d'accord! Ici, il pleut.",
+        "replyEn": "Oh, OK! Here, it's raining."
+      }
+    },
+    {
+      "title": "Seasons and months",
+      "phrases": [
+        {
+          "es": "Le printemps",
+          "en": "Spring"
+        },
+        {
+          "es": "L'été",
+          "en": "Summer"
+        },
+        {
+          "es": "L'hiver",
+          "en": "Winter"
+        },
+        {
+          "es": "En été, il fait chaud",
+          "en": "In summer, it's hot"
+        },
+        {
+          "es": "L'automne",
+          "en": "Fall"
+        },
+        {
+          "es": "Ma saison préférée, c'est l'été",
+          "en": "My favorite season is summer"
+        }
+      ],
+      "speak": {
+        "es": "En été, il fait chaud",
+        "en": "In summer, it's hot"
+      },
+      "tip": "Join “en” and “été” into one smooth word: keep the nose sound in “en”, then add an n: ahn-nay-TAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quelle est ta saison préférée?",
+        "en": "What's your favorite season?",
+        "accept": [
+          "ma saison preferee c est l _",
+          "ma saison preferee c est le printemps",
+          "c est l _",
+          "c est le printemps",
+          "j aime l _",
+          "j aime le printemps",
+          "l ete",
+          "l hiver",
+          "l automne",
+          "le printemps",
+          "ete",
+          "hiver",
+          "automne",
+          "printemps"
+        ],
+        "hint": "Ma saison préférée, c'est l'été.",
+        "tip": "Name a season: “l'été”, “l'hiver”, “le printemps” or “l'automne”.",
+        "reply": "Ah, j'adore le printemps!",
+        "replyEn": "Oh, I love spring!"
+      }
+    },
+    {
+      "title": "Dates and birthdays",
+      "phrases": [
+        {
+          "es": "On est le combien?",
+          "en": "What's the date?"
+        },
+        {
+          "es": "On est le trois mai",
+          "en": "It's May third"
+        },
+        {
+          "es": "Le premier janvier",
+          "en": "January first"
+        },
+        {
+          "es": "C'est quand, ton anniversaire?",
+          "en": "When is your birthday?"
+        },
+        {
+          "es": "Mon anniversaire, c'est le douze mars",
+          "en": "My birthday is March twelfth"
+        },
+        {
+          "es": "Joyeux anniversaire!",
+          "en": "Happy birthday!"
+        }
+      ],
+      "speak": {
+        "es": "Joyeux anniversaire!",
+        "en": "Happy birthday!"
+      },
+      "tip": "“Joyeux” starts with a soft zh sound, like the s in “pleasure”: zhwa-YUH. Then “anniversaire” is ah-nee-vair-SAIR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "C'est quand, ton anniversaire?",
+        "en": "When is your birthday?",
+        "accept": [
+          "mon anniversaire c est le _ _",
+          "mon anniversaire c est le _ _ _",
+          "mon anniversaire c est le _ _ _ _",
+          "c est le _ _",
+          "c est le _ _ _",
+          "c est le _ _ _ _",
+          "le _ _",
+          "le _ _ _",
+          "le _ _ _ _",
+          "mon anniversaire c est le premier _",
+          "c est le premier _",
+          "le premier _"
+        ],
+        "hint": "Mon anniversaire, c'est le douze mars.",
+        "tip": "Say “C'est le” and then your date, like “le douze mars”.",
+        "reply": "Ah, super! C'est noté.",
+        "replyEn": "Oh, great! Got it."
+      }
+    },
+    {
+      "title": "Talking about the weather",
+      "phrases": [
+        {
+          "es": "Il fait très chaud aujourd'hui",
+          "en": "It's very hot today"
+        },
+        {
+          "es": "Il fait un peu froid",
+          "en": "It's a bit cold"
+        },
+        {
+          "es": "Il neige",
+          "en": "It's snowing"
+        },
+        {
+          "es": "Il y a du vent",
+          "en": "It's windy"
+        },
+        {
+          "es": "Il fait vingt degrés",
+          "en": "It's twenty degrees"
+        },
+        {
+          "es": "Quel beau temps!",
+          "en": "What lovely weather!"
+        }
+      ],
+      "speak": {
+        "es": "Il y a du vent",
+        "en": "It's windy"
+      },
+      "tip": "Say “il y a” fast, like one word: eel-YA. In “vent” the t is silent and the n goes into your nose: vahn. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Il fait chaud chez toi, en ce moment?",
+        "en": "Is it hot where you are right now?",
+        "accept": [
+          "oui il fait _",
+          "oui il fait tres _",
+          "non il fait _",
+          "non il fait un peu _",
+          "il fait _",
+          "il fait tres _",
+          "il fait un peu _",
+          "il fait _ degres",
+          "il fait _ _ degres",
+          "il pleut",
+          "il neige",
+          "il y a du _",
+          "oui",
+          "non",
+          "chaud",
+          "froid"
+        ],
+        "hint": "Oui, il fait très chaud.",
+        "tip": "Say “Oui” or “Non”, then the weather: “il fait très chaud”, “il fait un peu froid”.",
+        "reply": "Ah, ici il fait un peu froid!",
+        "replyEn": "Oh, here it's a bit cold!"
+      }
+    },
+    {
+      "title": "Weather review",
+      "phrases": [
+        {
+          "es": "Quel temps fait-il?",
+          "en": "What's the weather like?"
+        },
+        {
+          "es": "Il fait beau",
+          "en": "The weather is nice"
+        },
+        {
+          "es": "Il pleut",
+          "en": "It's raining"
+        },
+        {
+          "es": "En été, il fait chaud",
+          "en": "In summer, it's hot"
+        },
+        {
+          "es": "C'est quand, ton anniversaire?",
+          "en": "When is your birthday?"
+        },
+        {
+          "es": "Mon anniversaire, c'est le douze mars",
+          "en": "My birthday is March twelfth"
+        }
+      ],
+      "speak": {
+        "es": "Aujourd'hui, il fait beau et chaud",
+        "en": "Today, the weather is nice and hot"
+      },
+      "tip": "Keep it smooth in one breath, and don't say the t in “fait” or “et”: oh-zhoor-DWEE, eel feh BOH ay SHOH. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quel temps fait-il en été chez toi?",
+        "en": "What's the weather like in summer where you live?",
+        "accept": [
+          "en ete il fait _",
+          "en ete il fait tres _",
+          "en ete il pleut",
+          "en ete il y a du soleil",
+          "il fait _",
+          "il fait tres _",
+          "il fait un peu _",
+          "il pleut",
+          "il y a du _",
+          "beau",
+          "chaud",
+          "froid",
+          "soleil"
+        ],
+        "hint": "En été, il fait très chaud.",
+        "tip": "Start with “En été,” and say the weather: “il fait chaud”, “il pleut”.",
+        "reply": "Ah, d'accord! Ici, en été, il fait beau.",
+        "replyEn": "Oh, OK! Here, in summer, the weather is nice."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Il fait beau",
+      "Il y a du soleil"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Joyeux anniversaire!",
+      "words": [
+        "bon"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Weather and birthdays",
+    "who": "your friend Léa",
+    "kind": "pip",
+    "prop": "heart",
+    "scene": "You are on a video call with your friend Léa in Paris. Talk about the weather, say your favorite season, say when your birthday is, and wish her a happy birthday.",
+    "headline": "You can talk about the weather and say dates and birthdays",
+    "tasks": [
+      {
+        "id": "weather",
+        "label": "Say what the weather is like",
+        "doneWhen": "You described the weather where you are"
+      },
+      {
+        "id": "season",
+        "label": "Name your favorite season",
+        "doneWhen": "You named a season"
+      },
+      {
+        "id": "birthday",
+        "label": "Say when your birthday is",
+        "doneWhen": "You said a date"
+      },
+      {
+        "id": "wish",
+        "label": "Wish Léa a happy birthday",
+        "doneWhen": "You said “Joyeux anniversaire!”"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Salut! Ici, il pleut. Et chez toi, quel temps fait-il?",
+        "en": "Hi! Here, it's raining. And where you are, what's the weather like?",
+        "you": "Il fait beau et chaud.",
+        "keys": [
+          "beau",
+          "chaud",
+          "froid",
+          "pleut",
+          "neige",
+          "soleil",
+          "vent",
+          "degres",
+          "fait"
+        ],
+        "hint": "Il fait beau.",
+        "note": "Or “Il fait froid”, “Il pleut”, “Il y a du soleil”.",
+        "completes": "weather"
+      },
+      {
+        "waiter": "Super! Quelle est ta saison préférée?",
+        "en": "Great! What's your favorite season?",
+        "you": "Ma saison préférée, c'est l'été.",
+        "keys": [
+          "ete",
+          "hiver",
+          "printemps",
+          "automne"
+        ],
+        "hint": "C'est l'été.",
+        "note": "Or “l'hiver”, “le printemps”, “l'automne”.",
+        "completes": "season"
+      },
+      {
+        "waiter": "J'adore le printemps! Et c'est quand, ton anniversaire?",
+        "en": "I love spring! And when is your birthday?",
+        "you": "Mon anniversaire, c'est le douze mars.",
+        "keys": [
+          "janvier",
+          "fevrier",
+          "mars",
+          "avril",
+          "mai",
+          "juin",
+          "juillet",
+          "aout",
+          "septembre",
+          "octobre",
+          "novembre",
+          "decembre",
+          "premier",
+          "anniversaire"
+        ],
+        "hint": "Mon anniversaire, c'est le douze mars.",
+        "note": "Say your own date, like “le premier mai”.",
+        "completes": "birthday"
+      },
+      {
+        "waiter": "C'est noté! Et mon anniversaire, c'est demain!",
+        "en": "Got it! And my birthday is tomorrow!",
+        "you": "Joyeux anniversaire!",
+        "keys": [
+          "joyeux",
+          "anniversaire",
+          "bon"
+        ],
+        "hint": "Joyeux anniversaire!",
+        "note": "“Bon anniversaire!” is also right.",
+        "completes": "wish"
+      }
+    ],
+    "closing": {
+      "waiter": "Merci beaucoup! À bientôt!",
+      "en": "Thank you so much! See you soon!"
+    },
+    "words": [
+      "anniversaire",
+      "saison",
+      "temps"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about the weather and the seasons, and saying dates and birthdays.",
+    "notes": [
+      {
+        "title": "Il fait, il pleut, il y a",
+        "text": "French talks about the weather with “il”. Here “il” means “it”, not “he”. Most weather words follow “il fait”: il fait beau (the weather is nice), il fait chaud (it's hot), il fait froid (it's cold). Rain and snow have their own short verbs: il pleut (it's raining), il neige (it's snowing). For sun and wind, use “il y a du”: il y a du soleil, il y a du vent. To make it stronger or softer, add “très” (very) or “un peu” (a bit): il fait très chaud, il fait un peu froid.",
+        "examples": [
+          {
+            "es": "Il fait beau",
+            "en": "The weather is nice"
+          },
+          {
+            "es": "Il pleut",
+            "en": "It's raining"
+          },
+          {
+            "es": "Il y a du vent",
+            "en": "It's windy"
+          }
+        ]
+      },
+      {
+        "title": "Seasons and months",
+        "text": "Say “en” for “in” with most seasons and all months: en été (in summer), en hiver (in winter), en automne (in fall), en juillet (in July). Spring is different: “au printemps” (in spring). Été, hiver and automne start with a vowel sound, so “le” becomes “l'”: l'été, l'hiver, l'automne. Months and seasons start with a small letter in French: mars, juillet, l'été. The twelve months are: janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre.",
+        "examples": [
+          {
+            "es": "En été, il fait chaud",
+            "en": "In summer, it's hot"
+          },
+          {
+            "es": "En juillet",
+            "en": "In July"
+          },
+          {
+            "es": "Au printemps",
+            "en": "In spring"
+          }
+        ]
+      },
+      {
+        "title": "Saying the date",
+        "text": "In French the date is “le” + number + month: le trois mai (May third), le douze mars (March twelfth). Use plain numbers like trois and douze, not “third” or “twelfth”. The only exception is the first day of the month: le premier (the first), as in le premier janvier. To ask the date, say “On est le combien?” The answer starts with “On est”: on est le trois mai.",
+        "examples": [
+          {
+            "es": "On est le trois mai",
+            "en": "It's May third"
+          },
+          {
+            "es": "Le premier janvier",
+            "en": "January first"
+          },
+          {
+            "es": "Mon anniversaire, c'est le douze mars",
+            "en": "My birthday is March twelfth"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Il pleut",
+        "tip": "The “eu” is like the “u” in “hurt”, but with your lips round, and the t is silent: eel PLUH."
+      },
+      {
+        "word": "Printemps",
+        "tip": "The p and s at the end are silent, and both “in” and “em” go into your nose: pran-TAHN."
+      },
+      {
+        "word": "Joyeux anniversaire",
+        "tip": "“Joyeux” starts with zh, like the s in “pleasure”. The x joins the next word with a z sound: zhwa-yuh-zah-nee-vair-SAIR."
+      }
+    ],
+    "regional": [
+      {
+        "en": "It's cold",
+        "spain": "Il fait froid",
+        "latam": "Il fait frette (Québec)",
+        "note": "“Frette” is casual and very common in Québec. “Il fait froid” works everywhere."
+      },
+      {
+        "en": "It's raining",
+        "spain": "Il pleut",
+        "latam": "Il pleut / Il mouille (Québec)",
+        "note": "“Il mouille” is casual in Québec. In Belgium, “il drache” means it's pouring rain."
+      },
+      {
+        "en": "Happy birthday!",
+        "spain": "Joyeux anniversaire!",
+        "latam": "Bonne fête! (Québec)",
+        "note": "In Québec, “Bonne fête!” is the usual birthday wish. In France, “fête” is more for a name day or a party."
+      },
+      {
+        "en": "The seasons",
+        "spain": "Le printemps, l'été, l'automne, l'hiver",
+        "latam": "La saison sèche, la saison des pluies (West Africa)",
+        "note": "In much of West Africa, people talk about the dry season and the rainy season more than the four seasons."
+      }
+    ]
+  }
+}

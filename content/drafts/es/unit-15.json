@@ -14,7 +14,7 @@
       "phrases": [
         {
           "es": "Quiero reservar una mesa",
-          "en": "I would like to book a table"
+          "en": "I want to book a table"
         },
         {
           "es": "¿Tienen mesa para dos?",
@@ -39,9 +39,9 @@
       ],
       "speak": {
         "es": "Quiero reservar una mesa para esta noche",
-        "en": "I would like to book a table for tonight"
+        "en": "I want to book a table for tonight"
       },
-      "tip": "Roll the “r” at the start of “reservar”, and make the one at the end a light tap: rre-ser-BAR. Hear it slowly, then try again.",
+      "tip": "Roll the “r” at the start of “reservar”. The other two are light taps: rre-ser-BAR. Hear it slowly, then try again.",
       "ask": {
         "q": "Buenas noches. ¿Para cuántas personas?",
         "en": "Good evening. For how many people?",
@@ -103,8 +103,8 @@
         ],
         "hint": "El menú del día, por favor.",
         "tip": "Choose: “La carta, por favor” or “El menú del día”.",
-        "reply": "Muy bien. Hoy de primero hay sopa o ensalada.",
-        "replyEn": "Very good. Today for the first course there is soup or salad."
+        "reply": "Muy bien. Ahora mismo.",
+        "replyEn": "Very good. Right away."
       }
     },
     {
@@ -156,9 +156,7 @@
           "pescado",
           "pollo",
           "verduras",
-          "lentejas",
-          "soy vegetariana",
-          "soy vegetariano"
+          "lentejas"
         ],
         "hint": "De primero, la …",
         "tip": "Choose a dish: “De primero, la sopa”.",
@@ -218,8 +216,8 @@
         ],
         "hint": "Todo muy bien, gracias. Está muy rico.",
         "tip": "Say “Está muy rico”, or ask for something: “¿Me trae más pan?”",
-        "reply": "¡Me alegro! ¿Quiere postre?",
-        "replyEn": "I am glad! Would you like dessert?"
+        "reply": "Muy bien. Ahora mismo vengo.",
+        "replyEn": "Very good. I will be right back."
       }
     },
     {
@@ -227,7 +225,7 @@
       "phrases": [
         {
           "es": "Quiero reservar una mesa",
-          "en": "I would like to book a table"
+          "en": "I want to book a table"
         },
         {
           "es": "¿Qué me recomienda?",
@@ -252,7 +250,7 @@
       ],
       "speak": {
         "es": "Quiero reservar una mesa para dos",
-        "en": "I would like to book a table for two"
+        "en": "I want to book a table for two"
       },
       "tip": "“Quiero” starts with a hard k: KIE-ro. Then roll the “r” at the start of “reservar”: rre-ser-BAR. Hear it slowly, then try again.",
       "ask": {
@@ -266,7 +264,6 @@
           "tarta",
           "natillas",
           "arroz con leche",
-          "que hay de postre",
           "quisiera _",
           "quiero _",
           "cafe",
@@ -275,7 +272,7 @@
           "la cuenta"
         ],
         "hint": "De postre, …, por favor.",
-        "tip": "Choose a dessert, ask “¿Qué hay de postre?”, or say “No, gracias. La cuenta, por favor”.",
+        "tip": "Choose a dessert, or say “No, gracias. La cuenta, por favor”.",
         "reply": "¡Muy bien! Ahora mismo.",
         "replyEn": "Very good! Right away."
       }
@@ -369,16 +366,21 @@
         "completes": "table"
       },
       {
-        "waiter": "Sí, aquí. Hoy tenemos el menú del día. ¿Qué van a tomar de primero?",
-        "en": "Yes, here. Today we have the set menu of the day. What will you have for the first course?",
+        "waiter": "Sí, por aquí. Hoy tenemos el menú del día. ¿Qué van a tomar de primero?",
+        "en": "Yes, this way. Today we have the set menu of the day. What will you have for the first course?",
         "you": "De primero, la sopa.",
         "keys": [
           "primero",
           "sopa",
           "ensalada",
           "gazpacho",
+          "tortilla",
+          "lentejas",
+          "verduras",
+          "paella",
           "quisiera",
-          "quiero"
+          "quiero",
+          "para mi"
         ],
         "hint": "de primero, la sopa",
         "note": "“Quisiera” is a polite “I would like”: “Quisiera la sopa”.",
@@ -411,7 +413,6 @@
           "pan",
           "falta",
           "fria",
-          "cuenta",
           "bien"
         ],
         "hint": "está muy rico",
@@ -420,8 +421,8 @@
       }
     ],
     "closing": {
-      "waiter": "¡Ahora mismo! Que aproveche.",
-      "en": "Right away! Enjoy your meal."
+      "waiter": "Muy bien, ahora mismo. ¡Que aproveche!",
+      "en": "Very good, right away. Enjoy your meal!"
     },
     "words": [
       "mesa",

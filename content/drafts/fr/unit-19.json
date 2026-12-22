@@ -1,0 +1,581 @@
+{
+  "id": 19,
+  "topic": "Last weekend: Say what you did yesterday and last weekend, where you went and how it was. Lessons: Yesterday, Where you went, How was it?, When it happened, Weekend review.\nThe same situation as the Spanish course's Unit 19, made natural for the French of France.",
+  "unit": {
+    "title": "Last weekend",
+    "goal": "Say what you did yesterday and last weekend, where you went and how it was",
+    "example": "Samedi dernier, je suis allé à la plage. C'était super!",
+    "canDo": "I can talk about what I did last weekend",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Yesterday",
+      "phrases": [
+        {
+          "es": "Hier",
+          "en": "Yesterday"
+        },
+        {
+          "es": "Hier soir",
+          "en": "Last night"
+        },
+        {
+          "es": "Hier, j'ai travaillé",
+          "en": "Yesterday, I worked"
+        },
+        {
+          "es": "J'ai regardé un film",
+          "en": "I watched a movie"
+        },
+        {
+          "es": "J'ai fait la cuisine",
+          "en": "I cooked"
+        },
+        {
+          "es": "Qu'est-ce que tu as fait hier?",
+          "en": "What did you do yesterday?"
+        }
+      ],
+      "speak": {
+        "es": "Hier soir, j'ai regardé un film",
+        "en": "Last night, I watched a movie"
+      },
+      "tip": "“Hier” is one quick syllable, and the h is silent: yair. In “regardé”, the end sounds like “day”: ruh-gar-DAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Qu'est-ce que tu as fait hier?",
+        "en": "What did you do yesterday?",
+        "accept": [
+          "j ai _",
+          "j ai _ _",
+          "j ai _ _ _",
+          "hier j ai _",
+          "hier soir j ai _",
+          "je suis alle _",
+          "je suis allee _",
+          "je suis reste a la maison",
+          "je suis restee a la maison",
+          "travaille",
+          "regarde",
+          "mange",
+          "fait",
+          "pris",
+          "bu"
+        ],
+        "hint": "Hier soir, j'ai regardé un film.",
+        "tip": "Say one thing you did: “J'ai travaillé”, “J'ai regardé un film” or “J'ai fait la cuisine”.",
+        "reply": "Ah, d'accord! Moi, j'ai fait la cuisine.",
+        "replyEn": "Oh, OK! I cooked."
+      }
+    },
+    {
+      "title": "Where you went",
+      "phrases": [
+        {
+          "es": "Je suis allé / allée au cinéma",
+          "en": "I went to the movies"
+        },
+        {
+          "es": "Je suis allé / allée à la plage",
+          "en": "I went to the beach"
+        },
+        {
+          "es": "Je suis allé / allée chez mes parents",
+          "en": "I went to my parents' place"
+        },
+        {
+          "es": "Je suis resté / restée à la maison",
+          "en": "I stayed at home"
+        },
+        {
+          "es": "Tu es allé / allée où?",
+          "en": "Where did you go?"
+        },
+        {
+          "es": "Avec des amis",
+          "en": "With some friends"
+        }
+      ],
+      "speak": {
+        "es": "Je suis allé au cinéma",
+        "en": "I went to the movies"
+      },
+      "tip": "“Allé” and “allée” sound the same: a-LAY. Say “suis” like “swee” and link it with a z: zhuh swee-za-LAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu es allé où, samedi?",
+        "en": "Where did you go on Saturday?",
+        "accept": [
+          "je suis alle _",
+          "je suis allee _",
+          "je suis alle _ _",
+          "je suis allee _ _",
+          "je suis alle _ _ _",
+          "je suis allee _ _ _",
+          "je suis reste a la maison",
+          "je suis restee a la maison",
+          "au _",
+          "a la _",
+          "a _",
+          "chez _",
+          "chez mes parents",
+          "a la maison"
+        ],
+        "hint": "Je suis allé au cinéma.",
+        "tip": "Say where you went: “Je suis allé au cinéma” or “Je suis allée à la plage”. Or say “Je suis resté à la maison”.",
+        "reply": "Ah, d'accord! Moi, je suis allée chez mes parents.",
+        "replyEn": "Oh, OK! I went to my parents' place."
+      }
+    },
+    {
+      "title": "How was it?",
+      "phrases": [
+        {
+          "es": "C'était comment?",
+          "en": "How was it?"
+        },
+        {
+          "es": "C'était super!",
+          "en": "It was great!"
+        },
+        {
+          "es": "C'était bien",
+          "en": "It was good"
+        },
+        {
+          "es": "C'était un peu ennuyeux",
+          "en": "It was a bit boring"
+        },
+        {
+          "es": "Il a fait beau",
+          "en": "The weather was nice"
+        },
+        {
+          "es": "Je me suis bien amusé / amusée",
+          "en": "I had a good time"
+        }
+      ],
+      "speak": {
+        "es": "C'était super!",
+        "en": "It was great!"
+      },
+      "tip": "“C'était” is say-TAY: the t at the end is silent. “Super” is sue-PAIR: say “ee” with your lips rounded for the u. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Et ton week-end, c'était comment?",
+        "en": "And how was your weekend?",
+        "accept": [
+          "c etait _",
+          "c etait _ _",
+          "c etait un peu _",
+          "c etait tres _",
+          "super",
+          "bien",
+          "tres bien",
+          "pas mal",
+          "genial",
+          "nul",
+          "ennuyeux",
+          "il a fait beau",
+          "je me suis bien amuse",
+          "je me suis bien amusee"
+        ],
+        "hint": "C'était super!",
+        "tip": "Say how it was: “C'était super!”, “C'était bien” or “C'était un peu ennuyeux”.",
+        "reply": "Ah, d'accord! Moi, je suis restée à la maison.",
+        "replyEn": "Oh, OK! I stayed at home."
+      }
+    },
+    {
+      "title": "When it happened",
+      "phrases": [
+        {
+          "es": "Le week-end dernier",
+          "en": "Last weekend"
+        },
+        {
+          "es": "Samedi dernier",
+          "en": "Last Saturday"
+        },
+        {
+          "es": "La semaine dernière",
+          "en": "Last week"
+        },
+        {
+          "es": "Il y a deux jours",
+          "en": "Two days ago"
+        },
+        {
+          "es": "Avant-hier",
+          "en": "The day before yesterday"
+        },
+        {
+          "es": "Le week-end dernier, je suis allé / allée à la plage",
+          "en": "Last weekend, I went to the beach"
+        }
+      ],
+      "speak": {
+        "es": "La semaine dernière, j'ai travaillé",
+        "en": "Last week, I worked"
+      },
+      "tip": "“Dernière” is dair-NYAIR, with the r soft in the back of the throat. “Semaine” is suh-MEN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu as mangé au restaurant quand?",
+        "en": "When did you eat at a restaurant?",
+        "accept": [
+          "hier",
+          "hier soir",
+          "avant hier",
+          "_ dernier",
+          "_ derniere",
+          "samedi dernier",
+          "le week end dernier",
+          "la semaine derniere",
+          "il y a _ jours",
+          "il y a _ _",
+          "il y a _ semaines",
+          "j ai mange au restaurant _",
+          "j ai mange au restaurant _ _",
+          "aujourd hui",
+          "lundi",
+          "mardi",
+          "mercredi",
+          "jeudi",
+          "vendredi",
+          "samedi",
+          "dimanche",
+          "ce matin",
+          "ce week end"
+        ],
+        "hint": "Samedi dernier.",
+        "tip": "Say when: “Hier”, “Samedi dernier”, “La semaine dernière” or “Il y a deux jours”.",
+        "reply": "Ah, et c'était bon?",
+        "replyEn": "Oh, and was it good?"
+      }
+    },
+    {
+      "title": "Weekend review",
+      "phrases": [
+        {
+          "es": "Qu'est-ce que tu as fait le week-end dernier?",
+          "en": "What did you do last weekend?"
+        },
+        {
+          "es": "Samedi dernier, je suis allé / allée à la plage",
+          "en": "Last Saturday, I went to the beach"
+        },
+        {
+          "es": "Je suis resté / restée à la maison",
+          "en": "I stayed at home"
+        },
+        {
+          "es": "Hier soir, j'ai regardé un film",
+          "en": "Last night, I watched a movie"
+        },
+        {
+          "es": "C'était comment?",
+          "en": "How was it?"
+        },
+        {
+          "es": "Il a fait beau",
+          "en": "The weather was nice"
+        }
+      ],
+      "speak": {
+        "es": "Le week-end dernier, je suis allé à la plage",
+        "en": "Last weekend, I went to the beach"
+      },
+      "tip": "Link “suis” and “allé” with a z sound: swee-za-LAY. Say “plage” like plazh, soft like the s in “measure”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Qu'est-ce que tu as fait le week-end dernier?",
+        "en": "What did you do last weekend?",
+        "accept": [
+          "je suis alle _",
+          "je suis allee _",
+          "je suis alle _ _",
+          "je suis allee _ _",
+          "je suis alle _ _ _",
+          "je suis allee _ _ _",
+          "je suis reste a la maison",
+          "je suis restee a la maison",
+          "j ai _",
+          "j ai _ _",
+          "j ai _ _ _",
+          "samedi je suis alle _",
+          "samedi je suis allee _",
+          "c etait _",
+          "il a fait beau"
+        ],
+        "hint": "Je suis allé au cinéma. C'était super!",
+        "tip": "Say where you went or what you did, and how it was: “Je suis allé au cinéma. C'était super!”",
+        "reply": "Ah, d'accord! Moi, j'ai regardé un film.",
+        "replyEn": "Oh, OK! I watched a movie."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Je suis allé / allée au cinéma",
+      "words": [
+        "allé",
+        "allée"
+      ]
+    },
+    {
+      "phrase": "Je suis allé / allée à la plage",
+      "words": [
+        "allé",
+        "allée"
+      ]
+    },
+    {
+      "phrase": "Je suis allé / allée chez mes parents",
+      "words": [
+        "allé",
+        "allée"
+      ]
+    },
+    {
+      "phrase": "Je suis resté / restée à la maison",
+      "words": [
+        "resté",
+        "restée"
+      ]
+    },
+    {
+      "phrase": "Tu es allé / allée où?",
+      "words": [
+        "allé",
+        "allée"
+      ]
+    },
+    {
+      "phrase": "Je me suis bien amusé / amusée",
+      "words": [
+        "amusé",
+        "amusée"
+      ]
+    },
+    {
+      "phrase": "Le week-end dernier, je suis allé / allée à la plage",
+      "words": [
+        "allé",
+        "allée"
+      ]
+    },
+    {
+      "phrase": "Samedi dernier, je suis allé / allée à la plage",
+      "words": [
+        "allé",
+        "allée"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Last weekend",
+    "who": "your friend Léa",
+    "kind": "pip",
+    "prop": "coffee",
+    "scene": "It's Monday morning. You meet your friend Léa at a café in Paris. Tell her what you did yesterday, where you went last weekend and how it was. Then ask about her weekend.",
+    "headline": "You can talk about what you did last weekend",
+    "tasks": [
+      {
+        "id": "yesterday",
+        "label": "Say what you did yesterday",
+        "doneWhen": "You said one thing you did"
+      },
+      {
+        "id": "where",
+        "label": "Say where you went",
+        "doneWhen": "You said where you went, or that you stayed at home"
+      },
+      {
+        "id": "how",
+        "label": "Say how it was",
+        "doneWhen": "You said how it was"
+      },
+      {
+        "id": "ask",
+        "label": "Ask about her weekend",
+        "doneWhen": "You asked Léa a question in French"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Salut! Ça va? Qu'est-ce que tu as fait hier?",
+        "en": "Hi! How are you? What did you do yesterday?",
+        "you": "Ça va bien, merci. Hier soir, j'ai regardé un film.",
+        "keys": [
+          "ai",
+          "regarde",
+          "travaille",
+          "fait",
+          "cuisine",
+          "film",
+          "mange",
+          "alle",
+          "allee",
+          "reste",
+          "restee"
+        ],
+        "hint": "hier soir, j'ai regardé un film",
+        "note": "Or “Hier, j'ai travaillé” or “J'ai fait la cuisine”.",
+        "completes": "yesterday"
+      },
+      {
+        "waiter": "Ah, d'accord! Et le week-end dernier, qu'est-ce que tu as fait?",
+        "en": "Oh, OK! And last weekend, what did you do?",
+        "you": "Samedi dernier, je suis allé à la plage avec des amis.",
+        "keys": [
+          "alle",
+          "allee",
+          "reste",
+          "restee",
+          "plage",
+          "cinema",
+          "chez",
+          "parents",
+          "maison"
+        ],
+        "hint": "je suis allé à la plage",
+        "note": "Women say “allée”. Or “Je suis resté / restée à la maison”.",
+        "completes": "where"
+      },
+      {
+        "waiter": "Ah bon? C'était comment?",
+        "en": "Really? How was it?",
+        "you": "C'était super! Il a fait beau.",
+        "keys": [
+          "etait",
+          "super",
+          "bien",
+          "ennuyeux",
+          "beau",
+          "amuse",
+          "amusee",
+          "genial",
+          "mal"
+        ],
+        "hint": "c'était super",
+        "note": "Or “C'était bien” or “C'était un peu ennuyeux”.",
+        "completes": "how"
+      },
+      {
+        "waiter": "Ah, je vois!",
+        "en": "Oh, I see!",
+        "you": "Et toi, qu'est-ce que tu as fait le week-end dernier?",
+        "keys": [
+          "toi",
+          "fait",
+          "ou",
+          "comment",
+          "week"
+        ],
+        "hint": "et toi?",
+        "note": "",
+        "completes": "ask"
+      }
+    ],
+    "closing": {
+      "waiter": "Moi, je suis restée à la maison. C'était un peu ennuyeux!",
+      "en": "I stayed at home. It was a bit boring!"
+    },
+    "words": [
+      "hier",
+      "dernier",
+      "c'était"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about the past: what you did, where you went, how it was and when.",
+    "notes": [
+      {
+        "title": "J'ai or je suis?",
+        "text": "To say what you did, most verbs use j'ai plus a past form: j'ai travaillé (I worked), j'ai regardé (I watched), j'ai fait (I did, I made). A few verbs about going and staying use je suis instead: je suis allé (I went), je suis resté (I stayed). With je suis, a woman adds an extra e: allée, restée. You can't hear the e, so it only matters in writing. You also say je me suis bien amusé (I had a good time); a woman writes amusée.",
+        "examples": [
+          {
+            "es": "Hier, j'ai travaillé",
+            "en": "Yesterday, I worked"
+          },
+          {
+            "es": "Je suis allé au cinéma",
+            "en": "I went to the movies (a man)"
+          },
+          {
+            "es": "Je suis restée à la maison",
+            "en": "I stayed at home (a woman)"
+          }
+        ]
+      },
+      {
+        "title": "C'était: it was",
+        "text": "To say how something was, use c'était plus a describing word: c'était super (it was great), c'était bien (it was good). To ask, say “C'était comment?” For the weather, use il a fait: il fait beau (the weather is nice) becomes il a fait beau (the weather was nice).",
+        "examples": [
+          {
+            "es": "C'était comment?",
+            "en": "How was it?"
+          },
+          {
+            "es": "C'était un peu ennuyeux",
+            "en": "It was a bit boring"
+          },
+          {
+            "es": "Il a fait beau",
+            "en": "The weather was nice"
+          }
+        ]
+      },
+      {
+        "title": "Dernier, dernière and il y a",
+        "text": "Dernier means “last”. It comes after the word, and it changes with it: samedi dernier and le week-end dernier, but la semaine dernière, because semaine is feminine. For “ago”, put il y a in front of the time: il y a deux jours (two days ago). These are the same words as “there is”.",
+        "examples": [
+          {
+            "es": "Samedi dernier",
+            "en": "Last Saturday"
+          },
+          {
+            "es": "La semaine dernière",
+            "en": "Last week"
+          },
+          {
+            "es": "Il y a deux jours",
+            "en": "Two days ago"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Hier",
+        "tip": "One quick syllable, and the h is silent: yair."
+      },
+      {
+        "word": "C'était",
+        "tip": "The t at the end is silent: say-TAY."
+      },
+      {
+        "word": "Dernière",
+        "tip": "The r is soft, in the back of the throat: dair-NYAIR. Dernier sounds like dair-NYAY."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The weekend",
+        "spain": "Le week-end",
+        "latam": "La fin de semaine (Québec)",
+        "note": "In Québec people avoid the English word and say “la fin de semaine”."
+      },
+      {
+        "en": "It was fun!",
+        "spain": "C'était super!",
+        "latam": "C'était le fun! (Québec)",
+        "note": "“C'était super!” is understood everywhere."
+      },
+      {
+        "en": "I cooked",
+        "spain": "J'ai fait la cuisine",
+        "latam": "J'ai fait à manger (Québec)",
+        "note": "“J'ai fait à manger” is also common in France, Belgium and West Africa."
+      }
+    ]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "unit": 12,
+  "stories": [
+    {
+      "title": "A movie on Saturday",
+      "intro": "Carlos meets Ana and has an idea for the weekend.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Carlos",
+          "es": "Hola, Ana. ¿Qué tal?",
+          "en": "Hi, Ana. How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Muy bien, gracias. ¿Y tú?",
+          "en": "Very well, thanks. And you?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Estoy bien. ¿Te gusta el cine?",
+          "en": "I'm fine. Do you like the movies?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, me gusta mucho.",
+          "en": "Yes, I like them a lot."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Quieres ir al cine el sábado?",
+          "en": "Do you want to go to the movies on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "¡Qué buena idea! ¿A qué hora quedamos?",
+          "en": "What a good idea! What time shall we meet?"
+        },
+        {
+          "who": "Carlos",
+          "es": "A las ocho.",
+          "en": "At eight."
+        },
+        {
+          "who": "Ana",
+          "es": "Vale, perfecto.",
+          "en": "OK, perfect."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Dónde quedamos?",
+          "en": "Where shall we meet?"
+        },
+        {
+          "who": "Ana",
+          "es": "En la plaza.",
+          "en": "In the square."
+        },
+        {
+          "who": "Carlos",
+          "es": "Vale. Hasta el sábado.",
+          "en": "OK. See you on Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Does Ana like the movies?",
+          "options": [
+            "No, not at all",
+            "Yes, a lot",
+            "She does not say"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When are they going to the movies?",
+          "options": [
+            "On Saturday",
+            "Today",
+            "On Monday"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time do they meet?",
+          "options": [
+            "At two",
+            "At five",
+            "At eight"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where do they meet?",
+          "options": [
+            "At the station",
+            "In the square",
+            "At the bank"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Beach or theater?",
+      "intro": "Lucía and Carlos want to make plans with Ana for tomorrow.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Lucía",
+          "es": "Hola, Ana. ¿Estás libre mañana?",
+          "en": "Hi, Ana. Are you free tomorrow?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, estoy libre.",
+          "en": "Yes, I'm free."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Vamos a la playa?",
+          "en": "Shall we go to the beach?"
+        },
+        {
+          "who": "Ana",
+          "es": "Lo siento, no sé nadar.",
+          "en": "I'm sorry, I can't swim."
+        },
+        {
+          "who": "Carlos",
+          "es": "A mí no me gusta la playa.",
+          "en": "I don't like the beach."
+        },
+        {
+          "who": "Carlos",
+          "es": "Prefiero ir al teatro.",
+          "en": "I prefer to go to the theater."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Te gusta el teatro, Ana?",
+          "en": "Do you like the theater, Ana?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, me gusta mucho. ¿Y a ti?",
+          "en": "Yes, I like it a lot. And you?"
+        },
+        {
+          "who": "Lucía",
+          "es": "A mí también.",
+          "en": "Me too."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿A qué hora quedamos?",
+          "en": "What time shall we meet?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Por la tarde, a las siete.",
+          "en": "In the evening, at seven."
+        },
+        {
+          "who": "Ana",
+          "es": "Vale, perfecto. Y después, ¿tomamos un café?",
+          "en": "OK, perfect. And afterwards, shall we have a coffee?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Me encantaría.",
+          "en": "I'd love to."
+        },
+        {
+          "who": "Lucía",
+          "es": "Hasta mañana, Ana.",
+          "en": "See you tomorrow, Ana."
+        },
+        {
+          "who": "Ana",
+          "es": "Hasta mañana.",
+          "en": "See you tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Lucía suggest?",
+          "options": [
+            "Go to the beach",
+            "Go to the gym",
+            "Play soccer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why doesn't Ana want to go to the beach?",
+          "options": [
+            "She is busy",
+            "She can't swim",
+            "She is tired"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Carlos prefer to go?",
+          "options": [
+            "To the movies",
+            "To the beach",
+            "To the theater"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time do they meet?",
+          "options": [
+            "At eight",
+            "At seven",
+            "At nine"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "gusta",
+      "meaning": "pleases (me gusta = I like; te gusta = you like)"
+    },
+    {
+      "word": "cine",
+      "meaning": "movies, movie theater"
+    },
+    {
+      "word": "quieres",
+      "meaning": "you want (from querer)"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "buena",
+      "meaning": "good"
+    },
+    {
+      "word": "idea",
+      "meaning": "idea"
+    },
+    {
+      "word": "quedamos",
+      "meaning": "we meet (from quedar)"
+    },
+    {
+      "word": "ocho",
+      "meaning": "eight"
+    },
+    {
+      "word": "vale",
+      "meaning": "OK"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "plaza",
+      "meaning": "square"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "libre",
+      "meaning": "free"
+    },
+    {
+      "word": "mañana",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "vamos",
+      "meaning": "shall we go, we go (from ir)"
+    },
+    {
+      "word": "playa",
+      "meaning": "beach"
+    },
+    {
+      "word": "lo",
+      "meaning": "it (in lo siento = I'm sorry)"
+    },
+    {
+      "word": "siento",
+      "meaning": "I feel (lo siento = I'm sorry)"
+    },
+    {
+      "word": "sé",
+      "meaning": "I know how to (from saber)"
+    },
+    {
+      "word": "nadar",
+      "meaning": "to swim"
+    },
+    {
+      "word": "prefiero",
+      "meaning": "I prefer (from preferir)"
+    },
+    {
+      "word": "teatro",
+      "meaning": "theater"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon, evening (por la tarde = in the afternoon or evening)"
+    },
+    {
+      "word": "siete",
+      "meaning": "seven"
+    },
+    {
+      "word": "después",
+      "meaning": "afterwards, then"
+    },
+    {
+      "word": "tomamos",
+      "meaning": "shall we have, we have (from tomar)"
+    },
+    {
+      "word": "encantaría",
+      "meaning": "I'd love to (me encantaría)"
+    }
+  ]
+}

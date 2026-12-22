@@ -6,36 +6,31 @@ import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { listenMessage, scoreSpeech, useCanListen, useListen, type Score } from "@/lib/listen";
-import type { PictureWord, Story } from "@/lib/course";
+import type { PictureWord, Story, Voice } from "@/lib/course";
 import { useActiveCourse, useCourseId } from "@/lib/courseStore";
 import { useOpenPractice } from "@/lib/practiceClock";
 import { addToReview, useCourse } from "@/lib/progressStore";
-import { norm, speak } from "@/lib/speak";
+import { norm, speak, speakAs, stopSpeaking } from "@/lib/speak";
 import { recordQuiz, recordReadAloud, resetStories, understood, useStories, type StoryStat } from "@/lib/storyStore";
 import { AppPage, Banner, panel } from "./ui";
 
 const pill = (on: boolean) => cx("h-11 rounded-full border-2 px-5 font-bold transition-colors duration-fast disabled:opacity-50", on ? "border-primary bg-primary text-on-primary" : "border-line bg-surface text-ink-muted hover:bg-surface-2 hover:text-ink");
-const SPEEDS = [{ r: 0.65, l: "Slow" }, { r: 0.85, l: "Normal" }, { r: 1, l: "Fast" }] as const;
+/** Slow plays the slow recordings, Normal the normal ones, Fast the normal ones a fifth quicker. */
+const SPEEDS = [{ slow: true, faster: 1, l: "Slow" }, { slow: false, faster: 1, l: "Normal" }, { slow: false, faster: 1.2, l: "Fast" }] as const;
 const bare = (w: string) => w.replace(/[¿?¡!,.]/g, "").toLowerCase();
 
-/** Speak lines one after another. Returns a function that stops it. */
-function playLines(lines: string[], locale: string, rate: number, onLine: (i: number) => void, onEnd: () => void) {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) { onEnd(); return () => {}; }
+/** Say lines one after another, each in its character's recorded voice. Returns a function that stops it. */
+function playLines(lines: { voice: Voice; text: string }[], speed: (typeof SPEEDS)[number], onLine: (i: number) => void, onEnd: () => void) {
   let stopped = false;
-  window.speechSynthesis.cancel();
   const next = (i: number) => {
     if (stopped) return;
     if (i >= lines.length) { onLine(-1); onEnd(); return; }
     onLine(i);
-    const u = new SpeechSynthesisUtterance(lines[i]);
-    u.lang = locale;
-    u.rate = rate;
-    u.onend = () => next(i + 1);
-    u.onerror = () => next(i + 1);
-    window.speechSynthesis.speak(u);
+    speakAs(lines[i].voice, lines[i].text, speed.slow, () => next(i + 1), speed.faster);
   };
   next(0);
-  return () => { stopped = true; window.speechSynthesis.cancel(); onLine(-1); onEnd(); };
+  // Stopping reports the interrupted line's end, so mark it stopped first or the next line would start.
+  return () => { stopped = true; stopSpeaking(); onLine(-1); onEnd(); };
 }
 
 const stat = (id: string, all: Record<string, StoryStat>) => all[id];
@@ -68,7 +63,8 @@ function ReadLine({ text, onScore }: { text: string; onScore: (pct: number) => v
 
 /** Read a story: tap any word, listen at your speed, read it aloud, then answer questions. */
 function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story; onBack: () => void; onNext: () => void }) {
-  const { glossary, meta } = useActiveCourse();
+  const { glossary, meta, storyVoices } = useActiveCourse();
+  const voiceOf = (who: string): Voice => storyVoices[who] ?? "maya";
   const all = useStories();
   const [playing, setPlaying] = useState(false);
   const [now, setNow] = useState(-1);
@@ -89,8 +85,10 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
     stop.current?.();
     setHide(withoutText);
     setPlaying(true);
-    stop.current = playLines(story.lines.map((l) => l.es), meta.locale, SPEEDS[speed].r, (i) => { practice.touch(); setNow(i); }, () => setPlaying(false));
+    stop.current = playLines(story.lines.map((l) => ({ voice: voiceOf(l.who), text: l.es })), SPEEDS[speed], (i) => { practice.touch(); setNow(i); }, () => setPlaying(false));
   };
+  /** One line or word on its own: stops the story first, so the two never talk over each other. */
+  const hear = (who: Voice, text: string, slow = false) => { stop.current?.(); speakAs(who, text, slow); };
   const answered = Object.keys(picked).length;
   const total = story.questions.length;
   const right = story.questions.filter((q, i) => picked[i] === q.answer).length;
@@ -135,8 +133,8 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
                   <p className="text-[12px] font-bold tracking-[0.08em] text-ink-muted uppercase">{l.who}</p>
                   {hide
                     ? <p className="text-ink-muted" aria-label="Text hidden while you listen">••• •••</p>
-                    : <p lang={meta.htmlLang} className="text-xl leading-relaxed">{l.es.split(" ").map((w, k) => <button key={k} type="button" onClick={() => { setWord(bare(w)); speak(bare(w), true); }} className={cx("mr-1 rounded-md px-0.5 hover:bg-primary-soft", word === bare(w) && "bg-primary-soft underline")}>{w}</button>)}</p>}
-                  {!hide && <button type="button" onClick={() => speak(l.es)} className="mt-1 inline-flex items-center gap-1 text-sm font-bold text-accent-ink"><Icon name="play" size={12} /> Hear the line</button>}
+                    : <p lang={meta.htmlLang} className="text-xl leading-relaxed">{l.es.split(" ").map((w, k) => <button key={k} type="button" onClick={() => { setWord(bare(w)); hear("maya", bare(w), true); }} className={cx("mr-1 rounded-md px-0.5 hover:bg-primary-soft", word === bare(w) && "bg-primary-soft underline")}>{w}</button>)}</p>}
+                  {!hide && <button type="button" onClick={() => hear(voiceOf(l.who), l.es)} className="mt-1 inline-flex items-center gap-1 text-sm font-bold text-accent-ink"><Icon name="play" size={12} /> Hear the line</button>}
                   {english && <p className="mt-1 text-sm text-ink-muted">{l.en}</p>}
                   {aloud && !hide && <ReadLine text={l.es} onScore={(v) => { practice.log(); onScore(i, v); }} />}
                 </div>
@@ -153,7 +151,7 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
             <span lang={meta.htmlLang} className="font-display text-2xl">{word}</span>
             <span className="text-lg">{meaning ?? "No translation saved for this word yet."}</span>
             <span className="ml-auto flex gap-2">
-              <Button variant="secondary" size="md" onClick={() => speak(word, true)}><Icon name="play" size={14} /> Hear</Button>
+              <Button variant="secondary" size="md" onClick={() => hear("maya", word, true)}><Icon name="play" size={14} /> Hear</Button>
               {meaning && (saved.includes(word) ? <span className="self-center text-success">Saved</span> : <Button size="md" onClick={() => { addToReview({ es: word, en: meaning }); setSaved((s) => [...s, word]); }}><Icon name="plus" size={14} /> Save</Button>)}
               <button type="button" aria-label="Close" onClick={() => setWord(null)} className="grid size-10 place-items-center rounded-full hover:bg-surface-2">✕</button>
             </span>

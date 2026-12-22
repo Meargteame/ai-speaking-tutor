@@ -41,7 +41,7 @@
         "es": "Vamos a comer fuera",
         "en": "We are going to eat out"
       },
-      "tip": "The “v” in “vamos” sounds like a soft “b”: BA-mos. Stress the start of “fuera”: FUE-ra. Hear it slowly, then try again.",
+      "tip": "The “v” in “vamos” sounds like a soft “b”: BA-mos. Stress the start of “fuera”: FWEH-ra. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Qué vas a hacer hoy?",
         "en": "What are you going to do today?",
@@ -87,7 +87,7 @@
         "es": "Este fin de semana voy a viajar",
         "en": "I am going to travel this weekend"
       },
-      "tip": "The “j” in “viajar” is a breathy sound from the throat, and the “v” is a soft “b”: bia-HAR. Hear it slowly, then try again.",
+      "tip": "The “j” in “viajar” is a breathy sound from the throat, and the “v” is a soft “b”: bya-HAR. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Cuándo vas a viajar a España?",
         "en": "When are you going to travel to Spain?",
@@ -116,7 +116,20 @@
           "en septiembre",
           "en octubre",
           "en noviembre",
-          "en diciembre"
+          "en diciembre",
+          "el lunes",
+          "el martes",
+          "el miercoles",
+          "el jueves",
+          "el viernes",
+          "el sabado",
+          "el domingo",
+          "hoy",
+          "proxima",
+          "este invierno",
+          "este otono",
+          "esta primavera",
+          "el ano"
         ],
         "hint": "El año que viene, en …",
         "tip": "Say when: “La semana que viene”, “El año que viene”, “En agosto”…",
@@ -179,7 +192,7 @@
       "phrases": [
         {
           "es": "¿Adónde vas de vacaciones?",
-          "en": "Where are you going on holiday?"
+          "en": "Where are you going on vacation?"
         },
         {
           "es": "Voy a ir a la playa",
@@ -215,7 +228,11 @@
           "vamos a _",
           "voy al _",
           "vamos al _",
-          "a la playa"
+          "a la playa",
+          "a _",
+          "al _",
+          "me gustaria _",
+          "quiero _"
         ],
         "hint": "Voy a ir a … con mi familia.",
         "tip": "Start with “Voy a ir a…”, then a place.",
@@ -255,16 +272,19 @@
         "es": "La semana que viene voy a viajar",
         "en": "I am going to travel next week"
       },
-      "tip": "“Que” sounds like “keh”, never “kway”, and “viene” has two beats: BIE-ne. Hear it slowly, then try again.",
+      "tip": "“Que” sounds like “keh”, never “kway”, and “viene” has two beats: BYEH-neh. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Qué vas a hacer en vacaciones?",
-        "en": "What are you going to do in the holidays?",
+        "en": "What are you going to do on your vacation?",
         "accept": [
           "voy a _",
           "vamos a _",
           "quiero _",
           "me gustaria _",
-          "pienso _"
+          "pienso _",
+          "me encantaria _",
+          "voy al _",
+          "vamos al _"
         ],
         "hint": "Voy a viajar con mi familia.",
         "tip": "Say your plan: “Voy a…”, “Quiero…” or “Me gustaría…”.",
@@ -331,11 +351,11 @@
     }
   ],
   "checkpoint": {
-    "title": "Holiday plans",
+    "title": "Vacation plans",
     "who": "your colleague Marta",
     "kind": "maya",
     "prop": "suitcase",
-    "scene": "It is Friday afternoon at your office in Valencia. Your colleague Marta asks about your holiday plans. Tell her where you are going, when, who with, and for how long.",
+    "scene": "It is Friday afternoon at your office in Valencia. Your colleague Marta asks about your vacation plans. Tell her where you are going, when, who with, and for how long.",
     "headline": "You can talk about your plans",
     "tasks": [
       {
@@ -361,15 +381,18 @@
     ],
     "turns": [
       {
-        "waiter": "¡Hola, Ana! ¿Qué vas a hacer en vacaciones?",
-        "en": "Hi, Ana! What are you going to do in the holidays?",
+        "waiter": "¡Hola! ¿Qué vas a hacer en vacaciones?",
+        "en": "Hi! What are you going to do on your vacation?",
         "you": "Voy a ir a la playa.",
         "keys": [
           "voy",
           "vamos",
           "ir",
           "viajar",
-          "playa"
+          "playa",
+          "al",
+          "quiero",
+          "gustaria"
         ],
         "hint": "Voy a ir a…",
         "note": "“Voy a” + a verb: “Voy a ir”, “Voy a viajar”.",
@@ -388,7 +411,30 @@
           "verano",
           "agosto",
           "julio",
-          "fin"
+          "fin",
+          "ano",
+          "hoy",
+          "lunes",
+          "martes",
+          "miercoles",
+          "jueves",
+          "viernes",
+          "sabado",
+          "domingo",
+          "enero",
+          "febrero",
+          "marzo",
+          "abril",
+          "mayo",
+          "junio",
+          "septiembre",
+          "octubre",
+          "noviembre",
+          "diciembre",
+          "invierno",
+          "primavera",
+          "otono",
+          "proxima"
         ],
         "hint": "La semana que viene",
         "note": "",
@@ -416,7 +462,11 @@
           "semanas",
           "dias",
           "mes",
-          "estar"
+          "estar",
+          "dia",
+          "meses",
+          "noche",
+          "noches"
         ],
         "hint": "Voy a estar…",
         "note": "",
@@ -498,7 +548,7 @@
       },
       {
         "word": "Viajar",
-        "tip": "The j is a breathy sound from the throat, and the stress is at the end: bia-HAR."
+        "tip": "The j is a breathy sound from the throat, and the stress is at the end: bya-HAR."
       },
       {
         "word": "Gustaría",

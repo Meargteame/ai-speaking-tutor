@@ -1,0 +1,340 @@
+{
+  "unit": 17,
+  "stories": [
+    {
+      "title": "Not yet",
+      "intro": "Ana meets her friend Lucía in the afternoon.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Lucía",
+          "es": "Hola, Ana. ¿Qué tal?",
+          "en": "Hi, Ana. How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Estoy cansada.",
+          "en": "I'm tired."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Qué has hecho hoy?",
+          "en": "What have you done today?"
+        },
+        {
+          "who": "Ana",
+          "es": "He trabajado mucho. Y he ido al gimnasio.",
+          "en": "I've worked a lot. And I've been to the gym."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Ya has comido?",
+          "en": "Have you eaten yet?"
+        },
+        {
+          "who": "Ana",
+          "es": "Todavía no. ¿Y tú?",
+          "en": "Not yet. And you?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Todavía no he comido. ¿Tomamos un bocadillo?",
+          "en": "I haven't eaten yet. Shall we have a sandwich?"
+        },
+        {
+          "who": "Ana",
+          "es": "¡Qué buena idea!",
+          "en": "What a good idea!"
+        },
+        {
+          "who": "Lucía",
+          "es": "¡Vamos!",
+          "en": "Let's go!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Ana feel?",
+          "options": [
+            "Tired",
+            "Sad",
+            "Angry"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What has Ana done today?",
+          "options": [
+            "She has been to the beach",
+            "She has worked a lot and gone to the gym",
+            "She has done nothing"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Has Lucía eaten yet?",
+          "options": [
+            "Yes, at home",
+            "Yes, a salad",
+            "No, not yet"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they decide to do?",
+          "options": [
+            "Go to the movies",
+            "Have a sandwich",
+            "Go home"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Have you tried paella?",
+      "intro": "Ana and Carlos are having dinner at a restaurant.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Carlos",
+          "es": "Ana, ¿has probado la paella?",
+          "en": "Ana, have you tried paella?"
+        },
+        {
+          "who": "Ana",
+          "es": "No, nunca. ¿Y tú?",
+          "en": "No, never. And you?"
+        },
+        {
+          "who": "Carlos",
+          "es": "He comido paella muchas veces. Me gusta mucho.",
+          "en": "I've eaten paella many times. I like it a lot."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Has estado alguna vez en México?",
+          "en": "Have you ever been to Mexico?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Sí, he estado dos veces. ¿Y tú?",
+          "en": "Yes, I've been twice. And you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Nunca he estado en México.",
+          "en": "I've never been to Mexico."
+        },
+        {
+          "who": "Ana",
+          "es": "Perdone, ¿qué me recomienda?",
+          "en": "Excuse me, what do you recommend?"
+        },
+        {
+          "who": "Camarera",
+          "es": "La paella. ¡Está muy buena!",
+          "en": "The paella. It's really good!"
+        },
+        {
+          "who": "Ana",
+          "es": "Quisiera la paella, por favor.",
+          "en": "I'd like the paella, please."
+        },
+        {
+          "who": "Carlos",
+          "es": "Y para mí, una ensalada.",
+          "en": "And for me, a salad."
+        },
+        {
+          "who": "Ana",
+          "es": "¿No quieres paella?",
+          "en": "Don't you want paella?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Hoy he comido paella en casa.",
+          "en": "I had paella at home today."
+        },
+        {
+          "who": "Camarera",
+          "es": "Aquí tiene la paella.",
+          "en": "Here's the paella."
+        },
+        {
+          "who": "Ana",
+          "es": "¡Está muy buena! Ya he probado la paella.",
+          "en": "It's delicious! Now I've tried paella."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Had Ana tried paella before tonight?",
+          "options": [
+            "Yes, many times",
+            "Yes, once",
+            "No, never"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How many times has Carlos been to Mexico?",
+          "options": [
+            "Never",
+            "Twice",
+            "Many times"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Carlos order?",
+          "options": [
+            "A salad",
+            "Paella",
+            "Soup"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why doesn't Carlos order paella?",
+          "options": [
+            "He doesn't like it",
+            "He had paella at home today",
+            "It is too expensive"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Camarera",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "has",
+      "meaning": "you have (from haber, used to say what you have done)"
+    },
+    {
+      "word": "hecho",
+      "meaning": "done (from hacer)"
+    },
+    {
+      "word": "hoy",
+      "meaning": "today"
+    },
+    {
+      "word": "he",
+      "meaning": "I have (from haber, used to say what I have done)"
+    },
+    {
+      "word": "trabajado",
+      "meaning": "worked (from trabajar)"
+    },
+    {
+      "word": "ido",
+      "meaning": "gone, been (from ir)"
+    },
+    {
+      "word": "gimnasio",
+      "meaning": "gym"
+    },
+    {
+      "word": "ya",
+      "meaning": "already, yet; now"
+    },
+    {
+      "word": "comido",
+      "meaning": "eaten (from comer)"
+    },
+    {
+      "word": "todavía",
+      "meaning": "still, yet"
+    },
+    {
+      "word": "tomamos",
+      "meaning": "shall we have (from tomar)"
+    },
+    {
+      "word": "buena",
+      "meaning": "good"
+    },
+    {
+      "word": "idea",
+      "meaning": "idea"
+    },
+    {
+      "word": "vale",
+      "meaning": "OK"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's go (from ir)"
+    },
+    {
+      "word": "probado",
+      "meaning": "tried, tasted (from probar)"
+    },
+    {
+      "word": "paella",
+      "meaning": "paella (a Spanish rice dish)"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "veces",
+      "meaning": "times"
+    },
+    {
+      "word": "gusta",
+      "meaning": "(it) pleases; me gusta = I like it (from gustar)"
+    },
+    {
+      "word": "estado",
+      "meaning": "been (from estar)"
+    },
+    {
+      "word": "alguna",
+      "meaning": "some; alguna vez = ever"
+    },
+    {
+      "word": "vez",
+      "meaning": "time, occasion"
+    },
+    {
+      "word": "méxico",
+      "meaning": "Mexico"
+    },
+    {
+      "word": "recomienda",
+      "meaning": "you recommend (from recomendar, polite)"
+    },
+    {
+      "word": "quisiera",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "quieres",
+      "meaning": "you want (from querer)"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "encanta",
+      "meaning": "(it) delights; me encanta = I love it (from encantar)"
+    }
+  ]
+}

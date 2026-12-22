@@ -43,7 +43,7 @@ const draftUnits = [];
     draftUnits.push(JSON.parse(readFileSync(join(root, "content", "drafts", courseId, `unit-${id}.json`), "utf8")));
   }
 }
-const { meta, units, lessonContent, lessonPractice, guideFor, checkpointFor } = getCourseWithDrafts(courseId, draftUnits);
+const { meta, units, lessonContent, lessonPractice, guideFor, checkpointFor, stories, storyVoices } = getCourseWithDrafts(courseId, draftUnits);
 
 const MODEL = "gemini-3.8-flash-tts";
 const KBPS = 48;
@@ -120,11 +120,19 @@ for (const u of units) {
   add(cp.closing.waiter, SLOW, u.id, cp.kind);
 }
 
+// Stories: every line in its character's voice (normal and slow), and every word in Maya's for tap-a-word.
+for (const s of stories) {
+  for (const l of s.lines) {
+    add(l.es, BOTH, s.unit, storyVoices[l.who] ?? "maya");
+    for (const w of l.es.split(" ")) add(bare(w), NORMAL, s.unit);
+  }
+}
+
 const fileOf = (who, text, speed) => createHash("sha1").update(`${voiceId(who, styleOf(who, text))}|${speed}|${text}`).digest("hex").slice(0, 12);
 const allJobs = [...want.values()].flatMap((w) =>
-  ["normal", "slow"].filter((s) => w[s]).map((speed) => ({ ...w, units: w.at[speed], speed, file: fileOf(w.who, w.text, speed) })),
+  ["normal", "slow"].filter((s) => w[s]).map((speed) => ({ ...w, need: w.at[speed], speed, file: fileOf(w.who, w.text, speed) })),
 );
-const isLive = (j) => [...j.units].some((u) => u <= liveUnits);
+const isLive = (j) => [...j.need].some((u) => u <= liveUnits);
 const jobs = flag("drafts") ? allJobs : allJobs.filter(isLive);
 const liveLines = [...want.values()].filter((w) => [...w.units].some((u) => u <= liveUnits)).length;
 const pathOf = (file) => join(OUT_DIR, `${file}.mp3`);
@@ -140,7 +148,7 @@ console.log(`${meta.language}: ${new Set(jobs.map((j) => `${j.who}|${j.key}`)).s
 console.log(`Missing: ${missing.length} clips, at most about ${usd(missing.reduce((n, j) => n + secondsOf(j), 0))} to record.`);
 if (flag("dry")) {
   for (const [who, c] of Object.entries(CAST)) console.log(`  ${who} (${c.voice}): ${jobs.filter((j) => j.who === who).length} clips`);
-  for (const u of units) console.log(`  Unit ${u.id}: ${jobs.filter((j) => j.units.has(u.id)).length} clips`);
+  for (const u of units) console.log(`  Unit ${u.id}: ${jobs.filter((j) => j.need.has(u.id)).length} clips`);
   process.exit(0);
 }
 

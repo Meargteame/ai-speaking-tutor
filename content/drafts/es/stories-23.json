@@ -1,0 +1,442 @@
+{
+  "unit": 23,
+  "stories": [
+    {
+      "title": "Come to my house",
+      "intro": "Lucía invites Ana to her house and explains how to get there.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Lucía",
+          "es": "Ana, ven a mi casa mañana.",
+          "en": "Ana, come to my house tomorrow."
+        },
+        {
+          "who": "Ana",
+          "es": "¡Qué buena idea! ¿Cuál es tu dirección?",
+          "en": "What a good idea! What's your address?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Vivo en la calle Mayor.",
+          "en": "I live on Calle Mayor."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Está cerca del metro?",
+          "en": "Is it near the subway?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Sí. Coge el metro y baja en la tercera parada.",
+          "en": "Yes. Take the subway and get off at the third stop."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Y después?",
+          "en": "And then?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Cruza la plaza y sigue todo recto.",
+          "en": "Cross the square and keep going straight ahead."
+        },
+        {
+          "who": "Lucía",
+          "es": "Luego toma la primera calle a la derecha.",
+          "en": "Then take the first street on the right."
+        },
+        {
+          "who": "Ana",
+          "es": "¿A qué hora quedamos?",
+          "en": "What time shall we meet?"
+        },
+        {
+          "who": "Lucía",
+          "es": "A las ocho.",
+          "en": "At eight."
+        },
+        {
+          "who": "Ana",
+          "es": "Vale, perfecto. ¡Hasta mañana!",
+          "en": "OK, perfect. See you tomorrow!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Lucía live?",
+          "options": [
+            "On Calle Mayor",
+            "Next to the beach",
+            "In the train station"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "At which subway stop does Ana get off?",
+          "options": [
+            "The first",
+            "The second",
+            "The third"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Ana do after crossing the square?",
+          "options": [
+            "She turns left",
+            "She keeps going straight ahead",
+            "She takes a taxi"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time do they meet?",
+          "options": [
+            "At two",
+            "At eight",
+            "At nine thirty"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A tortilla for Ana",
+      "intro": "Ana wants to make a tortilla, and Carlos tells her how.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Carlos",
+          "es": "Hola, Ana. ¿Qué vas a hacer?",
+          "en": "Hi, Ana. What are you going to do?"
+        },
+        {
+          "who": "Ana",
+          "es": "Voy a cocinar una tortilla.",
+          "en": "I'm going to cook a tortilla."
+        },
+        {
+          "who": "Ana",
+          "es": "Nunca he hecho una tortilla.",
+          "en": "I have never made a tortilla."
+        },
+        {
+          "who": "Carlos",
+          "es": "No te preocupes. Primero corta las patatas.",
+          "en": "Don't worry. First cut the potatoes."
+        },
+        {
+          "who": "Ana",
+          "es": "Vale. ¿Y después?",
+          "en": "OK. And then?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Bate los huevos.",
+          "en": "Beat the eggs."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Cuántos huevos?",
+          "en": "How many eggs?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Cuatro huevos.",
+          "en": "Four eggs."
+        },
+        {
+          "who": "Carlos",
+          "es": "Luego pon aceite en la sartén.",
+          "en": "Then put oil in the frying pan."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Y la sal?",
+          "en": "And the salt?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Añade un poco de sal.",
+          "en": "Add a little salt."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Y ahora?",
+          "en": "And now?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Espera cinco minutos. ¡Ya está!",
+          "en": "Wait five minutes. That's it!"
+        },
+        {
+          "who": "Ana",
+          "es": "¡Está muy rico! ¿Te gusta?",
+          "en": "It's delicious! Do you like it?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Sí, me gusta mucho.",
+          "en": "Yes, I like it a lot."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana cooking?",
+          "options": [
+            "A salad",
+            "A tortilla",
+            "A soup"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Ana do first?",
+          "options": [
+            "She cuts the potatoes",
+            "She adds salt",
+            "She waits five minutes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How many eggs does she use?",
+          "options": [
+            "Two",
+            "Six",
+            "Four"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Does Carlos like the tortilla?",
+          "options": [
+            "Yes, a lot",
+            "No, it is cold",
+            "He doesn't try it"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "ven",
+      "meaning": "come (command, from venir)"
+    },
+    {
+      "word": "mi",
+      "meaning": "my"
+    },
+    {
+      "word": "casa",
+      "meaning": "house, home"
+    },
+    {
+      "word": "mañana",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "buena",
+      "meaning": "good"
+    },
+    {
+      "word": "idea",
+      "meaning": "idea"
+    },
+    {
+      "word": "cuál",
+      "meaning": "what, which"
+    },
+    {
+      "word": "tu",
+      "meaning": "your"
+    },
+    {
+      "word": "dirección",
+      "meaning": "address"
+    },
+    {
+      "word": "calle",
+      "meaning": "street"
+    },
+    {
+      "word": "mayor",
+      "meaning": "Mayor (a street name; main)"
+    },
+    {
+      "word": "del",
+      "meaning": "of the (de + el)"
+    },
+    {
+      "word": "metro",
+      "meaning": "subway"
+    },
+    {
+      "word": "coge",
+      "meaning": "take (command, from coger)"
+    },
+    {
+      "word": "baja",
+      "meaning": "get off (command, from bajar)"
+    },
+    {
+      "word": "tercera",
+      "meaning": "third"
+    },
+    {
+      "word": "parada",
+      "meaning": "stop"
+    },
+    {
+      "word": "después",
+      "meaning": "then, afterwards"
+    },
+    {
+      "word": "cruza",
+      "meaning": "cross (command, from cruzar)"
+    },
+    {
+      "word": "plaza",
+      "meaning": "square"
+    },
+    {
+      "word": "sigue",
+      "meaning": "keep going (command, from seguir)"
+    },
+    {
+      "word": "toma",
+      "meaning": "take (command, from tomar)"
+    },
+    {
+      "word": "primera",
+      "meaning": "first"
+    },
+    {
+      "word": "quedamos",
+      "meaning": "we meet (from quedar)"
+    },
+    {
+      "word": "ocho",
+      "meaning": "eight"
+    },
+    {
+      "word": "vale",
+      "meaning": "OK"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "vas",
+      "meaning": "you go, you are going (from ir)"
+    },
+    {
+      "word": "hacer",
+      "meaning": "to do, to make"
+    },
+    {
+      "word": "cocinar",
+      "meaning": "to cook"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "he",
+      "meaning": "I have (from haber)"
+    },
+    {
+      "word": "hecho",
+      "meaning": "made, done (from hacer)"
+    },
+    {
+      "word": "preocupes",
+      "meaning": "worry (no te preocupes = don't worry, from preocuparse)"
+    },
+    {
+      "word": "primero",
+      "meaning": "first"
+    },
+    {
+      "word": "corta",
+      "meaning": "cut (command, from cortar)"
+    },
+    {
+      "word": "patatas",
+      "meaning": "potatoes"
+    },
+    {
+      "word": "bate",
+      "meaning": "beat (command, from batir)"
+    },
+    {
+      "word": "los",
+      "meaning": "the (plural)"
+    },
+    {
+      "word": "huevos",
+      "meaning": "eggs"
+    },
+    {
+      "word": "cuántos",
+      "meaning": "how many"
+    },
+    {
+      "word": "pon",
+      "meaning": "put (command, from poner)"
+    },
+    {
+      "word": "aceite",
+      "meaning": "oil"
+    },
+    {
+      "word": "sartén",
+      "meaning": "frying pan"
+    },
+    {
+      "word": "sal",
+      "meaning": "salt"
+    },
+    {
+      "word": "añade",
+      "meaning": "add (command, from añadir)"
+    },
+    {
+      "word": "ahora",
+      "meaning": "now"
+    },
+    {
+      "word": "espera",
+      "meaning": "wait (command, from esperar)"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "minutos",
+      "meaning": "minutes"
+    },
+    {
+      "word": "ya",
+      "meaning": "already (ya está = that's it)"
+    },
+    {
+      "word": "rico",
+      "meaning": "tasty, delicious"
+    },
+    {
+      "word": "gusta",
+      "meaning": "is pleasing (te gusta = you like, from gustar)"
+    }
+  ]
+}

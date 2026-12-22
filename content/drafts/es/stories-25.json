@@ -1,0 +1,389 @@
+{
+  "unit": 25,
+  "stories": [
+    {
+      "title": "The beach photo",
+      "intro": "Ana is studying Spanish at home, and Lucía shows her a photo to describe.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Lucía",
+          "es": "¿Qué estás haciendo?",
+          "en": "What are you doing?"
+        },
+        {
+          "who": "Ana",
+          "es": "Estoy estudiando español.",
+          "en": "I'm studying Spanish."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Qué hay en la foto?",
+          "en": "What's in the photo?"
+        },
+        {
+          "who": "Ana",
+          "es": "En la foto hay una familia. Creo que están en la playa.",
+          "en": "There's a family in the photo. I think they're at the beach."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Por qué?",
+          "en": "Why?"
+        },
+        {
+          "who": "Ana",
+          "es": "Al fondo está el mar.",
+          "en": "The sea is in the background."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Y a la izquierda?",
+          "en": "And on the left?"
+        },
+        {
+          "who": "Ana",
+          "es": "No sé cómo se dice.",
+          "en": "I don't know how to say it."
+        },
+        {
+          "who": "Lucía",
+          "es": "Un perro. A la izquierda hay un perro.",
+          "en": "A dog. There's a dog on the left."
+        },
+        {
+          "who": "Ana",
+          "es": "Muchas gracias, Lucía.",
+          "en": "Thank you very much, Lucía."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana doing at the start?",
+          "options": [
+            "Cooking dinner",
+            "Studying Spanish",
+            "Watching TV"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Ana think the family is?",
+          "options": [
+            "At the beach",
+            "At the station",
+            "At the museum"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Ana think so?",
+          "options": [
+            "The children are swimming",
+            "It is very hot",
+            "The sea is in the background"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is on the left of the photo?",
+          "options": [
+            "Two children",
+            "A dog",
+            "A car"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "The speaking exam",
+      "intro": "Ana is in her Spanish speaking exam with an examiner.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Mujer",
+          "es": "Hola. ¿Cómo te llamas?",
+          "en": "Hello. What's your name?"
+        },
+        {
+          "who": "Ana",
+          "es": "Me llamo Ana y soy de Kenia.",
+          "en": "My name is Ana and I'm from Kenya."
+        },
+        {
+          "who": "Mujer",
+          "es": "¿A qué te dedicas?",
+          "en": "What do you do for a living?"
+        },
+        {
+          "who": "Ana",
+          "es": "Trabajo en una oficina en Madrid.",
+          "en": "I work in an office in Madrid."
+        },
+        {
+          "who": "Mujer",
+          "es": "¿Qué te parece Madrid?",
+          "en": "What do you think of Madrid?"
+        },
+        {
+          "who": "Ana",
+          "es": "¿Puede repetir la pregunta?",
+          "en": "Can you repeat the question?"
+        },
+        {
+          "who": "Mujer",
+          "es": "¿Te gusta Madrid?",
+          "en": "Do you like Madrid?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, me gusta mucho. Lo mejor es la comida.",
+          "en": "Yes, I like it a lot. The best thing is the food."
+        },
+        {
+          "who": "Mujer",
+          "es": "¿Y lo peor?",
+          "en": "And the worst thing?"
+        },
+        {
+          "who": "Ana",
+          "es": "Lo peor es el ruido. Hay mucho tráfico.",
+          "en": "The worst thing is the noise. There's a lot of traffic."
+        },
+        {
+          "who": "Mujer",
+          "es": "¿Qué hiciste ayer?",
+          "en": "What did you do yesterday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Déjeme pensar. Ayer fui al cine.",
+          "en": "Let me think. Yesterday I went to the movies."
+        },
+        {
+          "who": "Mujer",
+          "es": "¿Te gustó?",
+          "en": "Did you like it?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, me gustó mucho. Fue genial.",
+          "en": "Yes, I liked it a lot. It was great."
+        },
+        {
+          "who": "Mujer",
+          "es": "Muy bien, Ana. Ya está.",
+          "en": "Very good, Ana. That's it."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Ana work?",
+          "options": [
+            "In an office",
+            "In a hospital",
+            "At home"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana ask the examiner?",
+          "options": [
+            "To speak louder",
+            "To repeat the question",
+            "To give her a pen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the worst thing about Madrid for Ana?",
+          "options": [
+            "The food",
+            "The weather",
+            "The noise"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Ana do yesterday?",
+          "options": [
+            "She went to the beach",
+            "She stayed at home",
+            "She went to the movies"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "haciendo",
+      "meaning": "doing (from hacer)"
+    },
+    {
+      "word": "estudiando",
+      "meaning": "studying (from estudiar)"
+    },
+    {
+      "word": "hay",
+      "meaning": "there is, there are"
+    },
+    {
+      "word": "foto",
+      "meaning": "photo"
+    },
+    {
+      "word": "familia",
+      "meaning": "family"
+    },
+    {
+      "word": "creo",
+      "meaning": "I think (from creer)"
+    },
+    {
+      "word": "que",
+      "meaning": "that"
+    },
+    {
+      "word": "están",
+      "meaning": "they are (from estar)"
+    },
+    {
+      "word": "playa",
+      "meaning": "beach"
+    },
+    {
+      "word": "fondo",
+      "meaning": "background (al fondo: in the background)"
+    },
+    {
+      "word": "mar",
+      "meaning": "sea"
+    },
+    {
+      "word": "sé",
+      "meaning": "I know (from saber)"
+    },
+    {
+      "word": "se",
+      "meaning": "impersonal one/you (cómo se dice: how you say it, how it's said)"
+    },
+    {
+      "word": "dice",
+      "meaning": "says (from decir)"
+    },
+    {
+      "word": "perro",
+      "meaning": "dog"
+    },
+    {
+      "word": "dedicas",
+      "meaning": "you do for a living (from dedicarse)"
+    },
+    {
+      "word": "trabajo",
+      "meaning": "I work (from trabajar)"
+    },
+    {
+      "word": "oficina",
+      "meaning": "office"
+    },
+    {
+      "word": "madrid",
+      "meaning": "Madrid (a city)"
+    },
+    {
+      "word": "parece",
+      "meaning": "seems (from parecer); ¿qué te parece?: what do you think of"
+    },
+    {
+      "word": "puede",
+      "meaning": "can you (from poder, polite)"
+    },
+    {
+      "word": "repetir",
+      "meaning": "to repeat"
+    },
+    {
+      "word": "pregunta",
+      "meaning": "question"
+    },
+    {
+      "word": "gusta",
+      "meaning": "pleases (te gusta: you like; me gusta: I like)"
+    },
+    {
+      "word": "lo",
+      "meaning": "the (lo mejor: the best thing)"
+    },
+    {
+      "word": "mejor",
+      "meaning": "best"
+    },
+    {
+      "word": "comida",
+      "meaning": "food"
+    },
+    {
+      "word": "peor",
+      "meaning": "worst"
+    },
+    {
+      "word": "ruido",
+      "meaning": "noise"
+    },
+    {
+      "word": "tráfico",
+      "meaning": "traffic"
+    },
+    {
+      "word": "hiciste",
+      "meaning": "you did (from hacer)"
+    },
+    {
+      "word": "déjeme",
+      "meaning": "let me (from dejar, polite)"
+    },
+    {
+      "word": "pensar",
+      "meaning": "to think"
+    },
+    {
+      "word": "ayer",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "fui",
+      "meaning": "I went (from ir)"
+    },
+    {
+      "word": "cine",
+      "meaning": "movies, movie theater"
+    },
+    {
+      "word": "gustó",
+      "meaning": "pleased (¿te gustó?: did you like it?)"
+    },
+    {
+      "word": "fue",
+      "meaning": "it was (from ser)"
+    },
+    {
+      "word": "genial",
+      "meaning": "great"
+    },
+    {
+      "word": "ya",
+      "meaning": "already (ya está: that's it)"
+    }
+  ]
+}

@@ -163,8 +163,8 @@
         ],
         "hint": "Sí, estoy libre por la …",
         "tip": "Say if you are free: “Estoy libre” or “Estoy ocupada”.",
-        "reply": "¡Vale! Gracias.",
-        "replyEn": "Okay! Thanks."
+        "reply": "¡Ah, vale!",
+        "replyEn": "Oh, okay!"
       }
     },
     {
@@ -209,12 +209,10 @@
           "perfecto",
           "claro",
           "a las _",
-          "a la una",
-          "no puedo",
-          "lo siento"
+          "a la una"
         ],
         "hint": "Vale, a las …",
-        "tip": "Say yes with “Vale, perfecto”, or no with “Lo siento, no puedo”.",
+        "tip": "Say yes: “Vale, perfecto” or “Vale, a las …”.",
         "reply": "¡Perfecto! Hasta mañana.",
         "replyEn": "Perfect! See you tomorrow."
       }
@@ -260,10 +258,7 @@
           "a las _ y media",
           "a la una",
           "las _",
-          "la una",
-          "por la manana",
-          "por la tarde",
-          "por la noche"
+          "la una"
         ],
         "hint": "A las …, por la tarde.",
         "tip": "Say a time: “A las ocho” or “A la una”.",
@@ -297,8 +292,8 @@
     "tasks": [
       {
         "id": "free",
-        "label": "Say if you are free",
-        "doneWhen": "You said you are free or busy"
+        "label": "Say you are free",
+        "doneWhen": "You said you are free"
       },
       {
         "id": "plan",
@@ -323,12 +318,11 @@
         "you": "Sí, estoy libre por la tarde.",
         "keys": [
           "libre",
-          "ocupada",
-          "ocupado",
-          "si"
+          "si",
+          "vale"
         ],
         "hint": "Sí, estoy libre por la …",
-        "note": "“Libre” is the same for everyone. A man says “ocupado”, a woman “ocupada”.",
+        "note": "“Libre” is the same for everyone.",
         "completes": "free"
       },
       {
@@ -368,7 +362,7 @@
           "hasta",
           "adios"
         ],
-        "hint": "",
+        "hint": "Vale, perfecto. Hasta …",
         "note": "",
         "completes": "agree"
       }
@@ -424,7 +418,7 @@
       },
       {
         "title": "“Shall we…?” with -amos",
-        "text": "Words ending in -amos mean “we”: tomamos (we have), quedamos (we meet). Ask them as a question and they become a friendly suggestion: “¿Tomamos un café?” means “Shall we have a coffee?”. Quedar is the everyday word for meeting up with friends. One more thing: a woman says “Estoy ocupada” and a man says “Estoy ocupado”, just like cansada and cansado.",
+        "text": "Verbs ending in -amos mean “we”: tomamos (we have, for food and drink), quedamos (we meet). Ask them as a question and they become a friendly suggestion: “¿Tomamos un café?” means “Shall we have a coffee?”. Quedar is the everyday word for meeting up with friends. One more thing: a woman says “Estoy ocupada” and a man says “Estoy ocupado”, just like cansada and cansado.",
         "examples": [
           {
             "es": "¿Tomamos un café?",

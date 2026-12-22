@@ -1,0 +1,592 @@
+{
+  "id": 24,
+  "topic": "Opinions and comparisons: Give your opinion, agree and disagree, compare places and describe your town. Lessons: What you think, Agreeing, Comparing, Your town, Opinions review.\nThe same situation as the Spanish course's Unit 24, made natural for the French of France.",
+  "unit": {
+    "title": "Opinions and comparisons",
+    "goal": "Give your opinion, agree and disagree, compare places and describe your town",
+    "example": "À mon avis, Lyon est moins cher que Paris. Qu'est-ce que tu en penses?",
+    "canDo": "I can give my opinion, agree or disagree, and describe my town",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "What you think",
+      "phrases": [
+        {
+          "es": "Qu'est-ce que tu en penses?",
+          "en": "What do you think (of it)?"
+        },
+        {
+          "es": "Je pense que c'est bien",
+          "en": "I think it's good"
+        },
+        {
+          "es": "À mon avis, c'est trop cher",
+          "en": "In my opinion, it's too expensive"
+        },
+        {
+          "es": "Je trouve ça intéressant",
+          "en": "I find that interesting"
+        },
+        {
+          "es": "C'est génial!",
+          "en": "It's great!"
+        },
+        {
+          "es": "Ce n'est pas terrible",
+          "en": "It's not great"
+        }
+      ],
+      "speak": {
+        "es": "Je trouve ça intéressant",
+        "en": "I find that interesting"
+      },
+      "tip": "“Ça” sounds like “sa”. In “intéressant” the first part is a nasal “an”, and the final t is silent: an-tay-ray-SAHN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu apprends le français. Qu'est-ce que tu en penses?",
+        "en": "You're learning French. What do you think of it?",
+        "accept": [
+          "je pense que c est _",
+          "je pense que c est tres _",
+          "je pense que c est un peu _",
+          "je trouve ca _",
+          "je trouve ca tres _",
+          "je trouve ca un peu _",
+          "a mon avis c est _",
+          "a mon avis c est tres _",
+          "a mon avis c est un peu _",
+          "c est _",
+          "c est tres _",
+          "c est un peu _",
+          "c est genial",
+          "ce n est pas terrible",
+          "ce n est pas _",
+          "j aime",
+          "j adore",
+          "j aime beaucoup",
+          "genial",
+          "super",
+          "interessant",
+          "difficile",
+          "facile"
+        ],
+        "hint": "Je trouve ça intéressant!",
+        "tip": "Give your opinion: “Je trouve ça …”, “C'est génial!” or “Je pense que c'est …”.",
+        "reply": "Ah, d'accord! Le français, c'est une belle langue.",
+        "replyEn": "Ah, OK! French is a beautiful language."
+      }
+    },
+    {
+      "title": "Agreeing",
+      "phrases": [
+        {
+          "es": "Je suis d'accord avec toi",
+          "en": "I agree with you"
+        },
+        {
+          "es": "Tu as raison",
+          "en": "You're right"
+        },
+        {
+          "es": "C'est vrai",
+          "en": "That's true"
+        },
+        {
+          "es": "Je ne pense pas",
+          "en": "I don't think so"
+        },
+        {
+          "es": "Pas du tout!",
+          "en": "Not at all!"
+        },
+        {
+          "es": "Je ne suis pas sûr / sûre",
+          "en": "I'm not sure"
+        }
+      ],
+      "speak": {
+        "es": "Tu as raison",
+        "en": "You're right"
+      },
+      "tip": "The s in “raison” sounds like a z, and the end is a nasal “ohn” with no n sound: ray-ZOHN. Make the r softly in your throat. Hear it slowly, then try again.",
+      "ask": {
+        "q": "À mon avis, le français, c'est facile! Tu es d'accord?",
+        "en": "In my opinion, French is easy! Do you agree?",
+        "accept": [
+          "je suis d accord",
+          "je suis d accord avec toi",
+          "je ne suis pas d accord",
+          "je ne suis pas d accord avec toi",
+          "tu as raison",
+          "c est vrai",
+          "je ne pense pas",
+          "pas du tout",
+          "je ne suis pas sur",
+          "je ne suis pas sure",
+          "oui",
+          "non",
+          "moi aussi",
+          "moi non",
+          "oui tu as raison",
+          "non pas du tout",
+          "d accord"
+        ],
+        "hint": "Je ne suis pas d'accord!",
+        "tip": "Agree or disagree: “Tu as raison”, “Je suis d'accord avec toi” or “Je ne pense pas”.",
+        "reply": "Ha ha! En tout cas, ton français est très bien!",
+        "replyEn": "Ha ha! Anyway, your French is very good!"
+      }
+    },
+    {
+      "title": "Comparing",
+      "phrases": [
+        {
+          "es": "Paris est plus grand que Lyon",
+          "en": "Paris is bigger than Lyon"
+        },
+        {
+          "es": "Lyon est moins cher que Paris",
+          "en": "Lyon is less expensive than Paris"
+        },
+        {
+          "es": "Le train est plus rapide que le bus",
+          "en": "The train is faster than the bus"
+        },
+        {
+          "es": "C'est aussi beau que Paris",
+          "en": "It's as beautiful as Paris"
+        },
+        {
+          "es": "C'est mieux",
+          "en": "It's better"
+        },
+        {
+          "es": "Je préfère la campagne",
+          "en": "I prefer the countryside"
+        }
+      ],
+      "speak": {
+        "es": "Paris est plus grand que Lyon",
+        "en": "Paris is bigger than Lyon"
+      },
+      "tip": "Don't say the s in “Paris” and “plus”, or the d in “grand”: pa-REE ay plu grahn kuh lee-OHN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu préfères la ville ou la campagne?",
+        "en": "Do you prefer the city or the countryside?",
+        "accept": [
+          "je prefere la ville",
+          "je prefere la campagne",
+          "je prefere la _",
+          "la ville",
+          "la campagne",
+          "la _",
+          "j aime la _",
+          "j adore la _",
+          "la ville c est mieux",
+          "la campagne c est mieux",
+          "la _ c est mieux",
+          "c est mieux",
+          "la _ c est plus _",
+          "c est plus _"
+        ],
+        "hint": "Je préfère la campagne, c'est plus calme.",
+        "tip": "Choose one: “Je préfère la ville” or “Je préfère la campagne”.",
+        "reply": "Ah, intéressant! Moi, je préfère la mer!",
+        "replyEn": "Ah, interesting! I prefer the sea myself!"
+      }
+    },
+    {
+      "title": "Your town",
+      "phrases": [
+        {
+          "es": "Ma ville est petite",
+          "en": "My town is small"
+        },
+        {
+          "es": "J'habite dans une grande ville",
+          "en": "I live in a big city"
+        },
+        {
+          "es": "Il y a beaucoup de restaurants",
+          "en": "There are lots of restaurants"
+        },
+        {
+          "es": "Il n'y a pas de métro",
+          "en": "There's no subway (metro)"
+        },
+        {
+          "es": "C'est une ville très animée",
+          "en": "It's a very lively city"
+        },
+        {
+          "es": "C'est près de la mer",
+          "en": "It's near the sea"
+        }
+      ],
+      "speak": {
+        "es": "C'est une ville très animée",
+        "en": "It's a very lively city"
+      },
+      "tip": "In “ville” the double l is a normal l, not a y sound: VEEL. “Animée” ends with an “ay” sound: a-nee-MAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Et ta ville, elle est comment?",
+        "en": "And your town, what's it like?",
+        "accept": [
+          "ma ville est _",
+          "ma ville est tres _",
+          "ma ville est un peu _",
+          "elle est _",
+          "elle est tres _",
+          "elle est un peu _",
+          "c est une _ ville",
+          "c est une ville _",
+          "c est une ville tres _",
+          "c est _",
+          "c est tres _",
+          "c est un peu _",
+          "il y a _",
+          "il y a beaucoup de _",
+          "il n y a pas de _",
+          "j habite dans une _ ville",
+          "j habite dans une ville _",
+          "c est pres de la mer",
+          "petite",
+          "grande",
+          "calme",
+          "animee"
+        ],
+        "hint": "Ma ville est … et il y a beaucoup de restaurants.",
+        "tip": "Describe your town: “Ma ville est …”, “Il y a beaucoup de …” or “C'est près de la mer”.",
+        "reply": "Ça a l'air super! J'aimerais la visiter un jour.",
+        "replyEn": "That sounds great! I'd like to visit it one day."
+      }
+    },
+    {
+      "title": "Opinions review",
+      "phrases": [
+        {
+          "es": "Qu'est-ce que tu en penses?",
+          "en": "What do you think (of it)?"
+        },
+        {
+          "es": "À mon avis, c'est trop cher",
+          "en": "In my opinion, it's too expensive"
+        },
+        {
+          "es": "Tu as raison",
+          "en": "You're right"
+        },
+        {
+          "es": "Lyon est moins cher que Paris",
+          "en": "Lyon is less expensive than Paris"
+        },
+        {
+          "es": "C'est une ville très animée",
+          "en": "It's a very lively city"
+        },
+        {
+          "es": "Il y a beaucoup de restaurants",
+          "en": "There are lots of restaurants"
+        }
+      ],
+      "speak": {
+        "es": "À mon avis, Lyon est moins cher que Paris",
+        "en": "In my opinion, Lyon is less expensive than Paris"
+      },
+      "tip": "Link “mon” and “avis”: mo-na-VEE. “Moins” is a nasal “mwan”, and “cher” sounds like “share”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu aimes ta ville? Qu'est-ce que tu en penses?",
+        "en": "Do you like your town? What do you think of it?",
+        "accept": [
+          "j aime ma ville",
+          "j adore ma ville",
+          "je n aime pas ma ville",
+          "j aime beaucoup ma ville",
+          "a mon avis c est _",
+          "a mon avis c est une ville _",
+          "a mon avis c est une ville tres _",
+          "je pense que c est _",
+          "je trouve ca _",
+          "je trouve ca tres _",
+          "c est une ville _",
+          "c est une ville tres _",
+          "c est une _ ville",
+          "c est _",
+          "c est tres _",
+          "c est genial",
+          "ce n est pas terrible",
+          "ma ville est _",
+          "ma ville est tres _",
+          "il y a beaucoup de _",
+          "il n y a pas de _",
+          "oui",
+          "non"
+        ],
+        "hint": "À mon avis, c'est une ville très animée!",
+        "tip": "Say what you think of your town: “J'aime ma ville”, “À mon avis, c'est …” or “Il y a beaucoup de …”.",
+        "reply": "Ah, intéressant! Moi, j'aime beaucoup ma ville.",
+        "replyEn": "Ah, interesting! I really like my town."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Qu'est-ce que tu en penses?",
+      "words": [
+        "vous",
+        "pensez"
+      ]
+    },
+    {
+      "phrase": "Je suis d'accord avec toi",
+      "words": [
+        "vous"
+      ]
+    },
+    {
+      "phrase": "Je pense que c'est bien",
+      "words": [
+        "trouve"
+      ]
+    },
+    {
+      "phrase": "Je ne suis pas sûr / sûre",
+      "words": [
+        "sûr",
+        "sûre"
+      ]
+    },
+    {
+      "phrase": "Le train est plus rapide que le bus",
+      "words": [
+        "métro"
+      ]
+    },
+    {
+      "phrase": "Je préfère la campagne",
+      "words": [
+        "ville",
+        "mer"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Coffee with a friend in Lyon",
+    "who": "your friend Léa",
+    "kind": "pip",
+    "prop": "coffee",
+    "scene": "You're having a coffee on a café terrace in Lyon with your friend Léa. Say what you think of Lyon, agree or disagree with her, compare Lyon and Paris, and describe your town.",
+    "headline": "You can give your opinion, agree or disagree, and describe your town",
+    "tasks": [
+      {
+        "id": "opinion",
+        "label": "Give your opinion",
+        "doneWhen": "You said what you think of Lyon"
+      },
+      {
+        "id": "agree",
+        "label": "Agree or disagree",
+        "doneWhen": "You agreed or disagreed with Léa"
+      },
+      {
+        "id": "compare",
+        "label": "Compare two cities",
+        "doneWhen": "You said which city you prefer, or compared them"
+      },
+      {
+        "id": "town",
+        "label": "Describe your town",
+        "doneWhen": "You said what your town is like"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Alors, tu aimes Lyon? Qu'est-ce que tu en penses?",
+        "en": "So, do you like Lyon? What do you think of it?",
+        "you": "C'est génial! Je trouve ça très intéressant.",
+        "keys": [
+          "genial",
+          "pense",
+          "trouve",
+          "avis",
+          "terrible",
+          "interessant",
+          "aime",
+          "adore",
+          "bien",
+          "beau",
+          "belle",
+          "super",
+          "magnifique",
+          "joli",
+          "jolie",
+          "anime",
+          "animee",
+          "calme"
+        ],
+        "hint": "C'est génial!",
+        "note": "Or “Ce n'est pas terrible” if you don't like it.",
+        "completes": "opinion"
+      },
+      {
+        "waiter": "À mon avis, Lyon est moins cher que Paris. Tu es d'accord?",
+        "en": "In my opinion, Lyon is less expensive than Paris. Do you agree?",
+        "you": "Oui, tu as raison.",
+        "keys": [
+          "accord",
+          "raison",
+          "vrai",
+          "pense",
+          "pas du tout",
+          "sur",
+          "sure",
+          "oui",
+          "non"
+        ],
+        "hint": "Oui, tu as raison.",
+        "note": "Or “Je ne suis pas d'accord” to disagree.",
+        "completes": "agree"
+      },
+      {
+        "waiter": "Et tu préfères Lyon ou Paris?",
+        "en": "And do you prefer Lyon or Paris?",
+        "you": "Je préfère Lyon, c'est plus calme.",
+        "keys": [
+          "prefere",
+          "plus",
+          "moins",
+          "aussi",
+          "mieux",
+          "lyon",
+          "paris"
+        ],
+        "hint": "Je préfère …",
+        "note": "",
+        "completes": "compare"
+      },
+      {
+        "waiter": "Ah, d'accord! Et ta ville, elle est comment?",
+        "en": "Ah, OK! And your town, what's it like?",
+        "you": "Ma ville est petite. Il y a beaucoup de restaurants.",
+        "keys": [
+          "ville",
+          "il y a",
+          "il n y a pas",
+          "petite",
+          "petit",
+          "grande",
+          "grand",
+          "animee",
+          "anime",
+          "calme",
+          "mer",
+          "est"
+        ],
+        "hint": "Ma ville est …",
+        "note": "",
+        "completes": "town"
+      }
+    ],
+    "closing": {
+      "waiter": "Ça a l'air super! J'aimerais la visiter un jour.",
+      "en": "That sounds great! I'd like to visit it one day."
+    },
+    "words": [
+      "avis",
+      "raison",
+      "plus",
+      "moins",
+      "animée"
+    ]
+  },
+  "guide": {
+    "intro": "Giving your opinion, agreeing and disagreeing, comparing places and describing your town.",
+    "notes": [
+      {
+        "title": "Saying what you think",
+        "text": "There are three easy ways to start an opinion: “Je pense que…” (I think that…), “Je trouve ça…” (I find that…) and “À mon avis…” (In my opinion…). The little word “en” in “Qu'est-ce que tu en penses?” means “of it”. You don't need to change it. To a stranger or someone you say vous to, ask “Qu'est-ce que vous en pensez?” “Tu as raison” means “You're right”, but word for word it is “you have reason”: French uses avoir (to have) here.",
+        "examples": [
+          {
+            "es": "Je pense que c'est bien",
+            "en": "I think it's good"
+          },
+          {
+            "es": "Qu'est-ce que vous en pensez?",
+            "en": "What do you think of it? (polite)"
+          },
+          {
+            "es": "Je ne suis pas d'accord avec toi",
+            "en": "I don't agree with you"
+          }
+        ]
+      },
+      {
+        "title": "Plus, moins, aussi… que",
+        "text": "To compare, put plus (more), moins (less) or aussi (as) before the describing word, and que (than, as) after it. The describing word still matches: ville is feminine, so “Ma ville est plus petite”. After “c'est”, “better” is one word: mieux (“C'est mieux”). Don't say “plus bien”.",
+        "examples": [
+          {
+            "es": "Lyon est moins cher que Paris",
+            "en": "Lyon is less expensive than Paris"
+          },
+          {
+            "es": "Ma ville est plus petite que Paris",
+            "en": "My town is smaller than Paris"
+          },
+          {
+            "es": "C'est mieux",
+            "en": "It's better"
+          }
+        ]
+      },
+      {
+        "title": "Beaucoup de, pas de",
+        "text": "After beaucoup (a lot) and after “il n'y a pas” (there isn't), use just de. Never du, de la or des. Say “beaucoup de restaurants” and “pas de métro”. Before a vowel, de becomes d': “beaucoup d'amis”, “pas d'internet”.",
+        "examples": [
+          {
+            "es": "Il y a beaucoup de restaurants",
+            "en": "There are lots of restaurants"
+          },
+          {
+            "es": "Il n'y a pas de métro",
+            "en": "There's no subway (metro)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "À mon avis",
+        "tip": "Link the n of “mon” to “avis”, and don't say the final s: a mo-na-VEE."
+      },
+      {
+        "word": "Moins",
+        "tip": "Start with a w sound and end with a nasal “an”. Don't say the n or the s: MWAN."
+      },
+      {
+        "word": "Ville",
+        "tip": "The double l is a plain l, not a y sound: VEEL."
+      }
+    ],
+    "regional": [
+      {
+        "en": "It's great!",
+        "spain": "C'est génial!",
+        "latam": "C'est le fun! (Québec)",
+        "note": "“C'est génial!” and “C'est super!” work everywhere."
+      },
+      {
+        "en": "It's not great",
+        "spain": "Ce n'est pas terrible",
+        "latam": "C'est pas fort (Québec)",
+        "note": "In everyday speech, people in France and Québec often drop the ne: “C'est pas terrible”."
+      },
+      {
+        "en": "Lots of restaurants",
+        "spain": "Beaucoup de restaurants",
+        "latam": "Pas mal de restaurants (Québec)",
+        "note": "In Québec, “pas mal de” means “quite a lot of”. People in France say it too, but less often."
+      }
+    ]
+  }
+}

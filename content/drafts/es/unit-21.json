@@ -51,7 +51,8 @@
           "en un pueblo",
           "en una ciudad",
           "en el campo",
-          "en el centro"
+          "en el centro",
+          "en _"
         ],
         "hint": "Vivía en un pueblo de …",
         "tip": "Start with “Vivía en…”, then a place.",
@@ -80,11 +81,11 @@
         },
         {
           "es": "Antes no había móviles",
-          "en": "There were no mobile phones before"
+          "en": "There were no cell phones before"
         },
         {
           "es": "Ya no vivo allí",
-          "en": "I do not live there any more"
+          "en": "I don't live there anymore"
         }
       ],
       "speak": {
@@ -100,7 +101,8 @@
           "trabajabamos",
           "estudiaba",
           "era _",
-          "vivia _"
+          "vivia _",
+          "en _"
         ],
         "hint": "Antes trabajaba en un …",
         "tip": "Start with “Antes trabajaba…” or “Antes estudiaba…”.",
@@ -125,7 +127,7 @@
         },
         {
           "es": "El colegio estaba cerca",
-          "en": "The school was near"
+          "en": "The school was close by"
         },
         {
           "es": "Mi profesora era muy simpática",
@@ -148,7 +150,11 @@
           "era _",
           "tenia _",
           "habia _",
-          "estaba _"
+          "estaba _",
+          "muy _",
+          "grande",
+          "pequena",
+          "bonita"
         ],
         "hint": "Mi casa era muy …",
         "tip": "Describe it with “Era…”: “Era muy grande”, “Era pequeña”.",
@@ -249,7 +255,7 @@
         },
         {
           "es": "Ya no vivo allí",
-          "en": "I do not live there any more"
+          "en": "I don't live there anymore"
         },
         {
           "es": "Mi casa era muy grande",
@@ -385,6 +391,20 @@
         "cuando",
         "era"
       ]
+    },
+    {
+      "phrase": "Iba al colegio andando",
+      "words": [
+        "caminando",
+        "pie",
+        "escuela"
+      ]
+    },
+    {
+      "phrase": "El colegio estaba cerca",
+      "words": [
+        "escuela"
+      ]
     }
   ],
   "checkpoint": {
@@ -425,7 +445,9 @@
           "vivia",
           "viviamos",
           "pueblo",
-          "ciudad"
+          "ciudad",
+          "campo",
+          "en"
         ],
         "hint": "Vivía en…",
         "note": "",
@@ -439,7 +461,11 @@
           "era",
           "tenia",
           "habia",
-          "estaba"
+          "estaba",
+          "muy",
+          "grande",
+          "pequena",
+          "bonita"
         ],
         "hint": "Era muy…",
         "note": "For what something was like, use “era”: “Era muy grande”.",
@@ -462,15 +488,34 @@
           "visitaba",
           "ayudaba",
           "estaba",
-          "hacia"
+          "hacia",
+          "nadabamos",
+          "veiamos",
+          "vivia",
+          "viviamos",
+          "visitabamos",
+          "viajaba",
+          "viajabamos",
+          "trabajaba",
+          "estudiaba",
+          "gustaba",
+          "haciamos",
+          "estabamos",
+          "pasaba",
+          "pasabamos",
+          "salia",
+          "saliamos",
+          "cocinaba",
+          "bailaba",
+          "tocaba"
         ],
         "hint": "Jugaba…",
         "note": "Habits in the past end in -aba or -ía: “jugaba”, “leía”.",
         "completes": "habits"
       },
       {
-        "waiter": "¿Y todavía vives en ese pueblo?",
-        "en": "And do you still live in that village?",
+        "waiter": "¿Y todavía vives allí?",
+        "en": "And do you still live there?",
         "you": "No, ya no vivo allí. Ahora vivo en Madrid.",
         "keys": [
           "ya no",
@@ -484,8 +529,8 @@
       }
     ],
     "closing": {
-      "waiter": "¡Qué bonito! Me encanta escuchar tus historias. ¿Un poco más de café?",
-      "en": "How lovely! I love hearing your stories. A little more coffee?"
+      "waiter": "¡Qué interesante! Me encanta escuchar tus historias. ¿Un poco más de café?",
+      "en": "How interesting! I love hearing your stories. A little more coffee?"
     },
     "words": [
       "pequeña",
@@ -528,13 +573,13 @@
           },
           {
             "es": "El sábado fui al cine",
-            "en": "On Saturday I went to the cinema"
+            "en": "On Saturday I went to the movies"
           }
         ]
       },
       {
         "title": "Antes, ahora, ya no",
-        "text": "Antes (before, in the past) and ahora (now) help you compare: “Antes trabajaba en un banco. Ahora trabajo en casa.” Ya no means not any more: “Ya no vivo allí”. One more thing: a man says “cuando era pequeño” and “de pequeño”; a woman says “pequeña”.",
+        "text": "Antes (before, in the past) and ahora (now) help you compare: “Antes trabajaba en un banco. Ahora trabajo en casa.” Ya no means not anymore: “Ya no vivo allí”. One more thing: a man says “cuando era pequeño” and “de pequeño”; a woman says “pequeña”.",
         "examples": [
           {
             "es": "Antes trabajaba en un banco",
@@ -542,7 +587,7 @@
           },
           {
             "es": "Ya no vivo allí",
-            "en": "I do not live there any more"
+            "en": "I don't live there anymore"
           },
           {
             "es": "Cuando era pequeño",
@@ -573,7 +618,7 @@
         "note": "“Pequeña” is understood everywhere, but in much of Latin America “chica” or “niña” is more usual."
       },
       {
-        "en": "A mobile phone",
+        "en": "A cell phone",
         "spain": "Un móvil",
         "latam": "Un celular",
         "note": ""

@@ -1,0 +1,445 @@
+{
+  "unit": 21,
+  "stories": [
+    {
+      "title": "A house in a village",
+      "intro": "Over coffee, Lucía asks Ana about her childhood.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Lucía",
+          "es": "Ana, ¿dónde vivías de pequeña?",
+          "en": "Ana, where did you live as a child?"
+        },
+        {
+          "who": "Ana",
+          "es": "Vivía en un pueblo de Inglaterra.",
+          "en": "I lived in a village in England."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Cómo era tu casa?",
+          "en": "What was your house like?"
+        },
+        {
+          "who": "Ana",
+          "es": "Mi casa era muy grande. Tenía un perro.",
+          "en": "My house was very big. I had a dog."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Qué hacías de pequeña?",
+          "en": "What did you do as a child?"
+        },
+        {
+          "who": "Ana",
+          "es": "Jugaba en la calle con mi hermano.",
+          "en": "I played in the street with my brother."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Y el colegio?",
+          "en": "And school?"
+        },
+        {
+          "who": "Ana",
+          "es": "El colegio estaba cerca. Iba al colegio andando.",
+          "en": "The school was close. I walked to school."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Y ahora?",
+          "en": "And now?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ya no vivo allí. Ahora vivo en Londres.",
+          "en": "I don't live there anymore. Now I live in London."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Ana live as a child?",
+          "options": [
+            "In a village",
+            "In Madrid",
+            "In a hotel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What animal did Ana have?",
+          "options": [
+            "A cat",
+            "A dog",
+            "A horse"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How did Ana get to school?",
+          "options": [
+            "By bus",
+            "By car",
+            "On foot"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where does Ana live now?",
+          "options": [
+            "In London",
+            "In the same village",
+            "In Seville"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Summers at the beach",
+      "intro": "On a hot day, Ana and Sofía talk about when they were little.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sofía",
+          "es": "Hoy hace mucho calor.",
+          "en": "It's very hot today."
+        },
+        {
+          "who": "Ana",
+          "es": "Sí. Cuando era pequeña, siempre íbamos a la playa.",
+          "en": "Yes. When I was little, we always went to the beach."
+        },
+        {
+          "who": "Sofía",
+          "es": "¿Con quién?",
+          "en": "Who with?"
+        },
+        {
+          "who": "Ana",
+          "es": "Con mi familia. Mi padre, mi madre y mi hermano.",
+          "en": "With my family. My father, my mother and my brother."
+        },
+        {
+          "who": "Sofía",
+          "es": "¿Qué hacías en verano?",
+          "en": "What did you do in the summer?"
+        },
+        {
+          "who": "Ana",
+          "es": "Jugaba en la playa con mi hermano.",
+          "en": "I played on the beach with my brother."
+        },
+        {
+          "who": "Sofía",
+          "es": "Yo vivía en un pueblo. No había playa.",
+          "en": "I lived in a village. There was no beach."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Y qué hacías?",
+          "en": "And what did you do?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Los domingos comíamos con mis abuelos. Mi abuela cocinaba muy bien.",
+          "en": "On Sundays we ate with my grandparents. My grandmother cooked very well."
+        },
+        {
+          "who": "Ana",
+          "es": "¡Qué bien! Y ahora, ¿te gusta la playa?",
+          "en": "How nice! And now, do you like the beach?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Me gusta mucho. Quiero aprender a nadar.",
+          "en": "I like it a lot. I want to learn to swim."
+        },
+        {
+          "who": "Ana",
+          "es": "¡Yo sé nadar! ¿Vamos a la playa el sábado?",
+          "en": "I can swim! Shall we go to the beach on Saturday?"
+        },
+        {
+          "who": "Sofía",
+          "es": "¡Qué buena idea! ¿A qué hora quedamos?",
+          "en": "What a good idea! What time shall we meet?"
+        },
+        {
+          "who": "Ana",
+          "es": "A las ocho de la mañana.",
+          "en": "At eight in the morning."
+        },
+        {
+          "who": "Sofía",
+          "es": "Vale, perfecto. Hasta el sábado.",
+          "en": "Okay, perfect. See you on Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Ana always go as a child?",
+          "options": [
+            "To the beach",
+            "To the mountains",
+            "To the museum"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who did Sofía eat with on Sundays?",
+          "options": [
+            "Her teacher",
+            "Her grandparents",
+            "Her brother"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Sofía want to learn?",
+          "options": [
+            "To cook",
+            "To dance",
+            "To swim"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will they meet?",
+          "options": [
+            "On Sunday at night",
+            "On Saturday at eight in the morning",
+            "On Monday at two"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "vivías",
+      "meaning": "you lived, used to live (from vivir)"
+    },
+    {
+      "word": "pequeña",
+      "meaning": "little, small (a child, female)"
+    },
+    {
+      "word": "vivía",
+      "meaning": "I lived, used to live (from vivir)"
+    },
+    {
+      "word": "pueblo",
+      "meaning": "village, small town"
+    },
+    {
+      "word": "era",
+      "meaning": "was, I was (from ser)"
+    },
+    {
+      "word": "tu",
+      "meaning": "your"
+    },
+    {
+      "word": "casa",
+      "meaning": "house, home"
+    },
+    {
+      "word": "grande",
+      "meaning": "big"
+    },
+    {
+      "word": "tenía",
+      "meaning": "I had (from tener)"
+    },
+    {
+      "word": "perro",
+      "meaning": "dog"
+    },
+    {
+      "word": "hacías",
+      "meaning": "you did, used to do (from hacer)"
+    },
+    {
+      "word": "jugaba",
+      "meaning": "I played, used to play (from jugar)"
+    },
+    {
+      "word": "calle",
+      "meaning": "street"
+    },
+    {
+      "word": "mi",
+      "meaning": "my"
+    },
+    {
+      "word": "mis",
+      "meaning": "my (plural)"
+    },
+    {
+      "word": "hermano",
+      "meaning": "brother"
+    },
+    {
+      "word": "colegio",
+      "meaning": "school"
+    },
+    {
+      "word": "estaba",
+      "meaning": "was (from estar)"
+    },
+    {
+      "word": "iba",
+      "meaning": "I went, used to go (from ir)"
+    },
+    {
+      "word": "andando",
+      "meaning": "walking, on foot"
+    },
+    {
+      "word": "ahora",
+      "meaning": "now"
+    },
+    {
+      "word": "ya",
+      "meaning": "already; ya no = not anymore"
+    },
+    {
+      "word": "allí",
+      "meaning": "there"
+    },
+    {
+      "word": "hace",
+      "meaning": "it is (weather, from hacer)"
+    },
+    {
+      "word": "calor",
+      "meaning": "heat; hace calor = it's hot"
+    },
+    {
+      "word": "hoy",
+      "meaning": "today"
+    },
+    {
+      "word": "cuando",
+      "meaning": "when"
+    },
+    {
+      "word": "siempre",
+      "meaning": "always"
+    },
+    {
+      "word": "íbamos",
+      "meaning": "we went, used to go (from ir)"
+    },
+    {
+      "word": "playa",
+      "meaning": "beach"
+    },
+    {
+      "word": "quién",
+      "meaning": "who, whom"
+    },
+    {
+      "word": "familia",
+      "meaning": "family"
+    },
+    {
+      "word": "padre",
+      "meaning": "father"
+    },
+    {
+      "word": "madre",
+      "meaning": "mother"
+    },
+    {
+      "word": "verano",
+      "meaning": "summer"
+    },
+    {
+      "word": "había",
+      "meaning": "there was, there were (from haber)"
+    },
+    {
+      "word": "los",
+      "meaning": "the (plural); los domingos = on Sundays"
+    },
+    {
+      "word": "domingos",
+      "meaning": "Sundays"
+    },
+    {
+      "word": "comíamos",
+      "meaning": "we ate, used to eat (from comer)"
+    },
+    {
+      "word": "abuelos",
+      "meaning": "grandparents"
+    },
+    {
+      "word": "abuela",
+      "meaning": "grandmother"
+    },
+    {
+      "word": "cocinaba",
+      "meaning": "she cooked, used to cook (from cocinar)"
+    },
+    {
+      "word": "gusta",
+      "meaning": "pleases; te gusta = you like (from gustar)"
+    },
+    {
+      "word": "aprender",
+      "meaning": "to learn"
+    },
+    {
+      "word": "sé",
+      "meaning": "I know how to, I can (from saber)"
+    },
+    {
+      "word": "nadar",
+      "meaning": "to swim"
+    },
+    {
+      "word": "vamos",
+      "meaning": "shall we go, we go (from ir)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "buena",
+      "meaning": "good"
+    },
+    {
+      "word": "idea",
+      "meaning": "idea"
+    },
+    {
+      "word": "quedamos",
+      "meaning": "we meet, shall we meet (from quedar)"
+    },
+    {
+      "word": "ocho",
+      "meaning": "eight"
+    },
+    {
+      "word": "mañana",
+      "meaning": "morning; por la mañana = in the morning"
+    },
+    {
+      "word": "vale",
+      "meaning": "okay"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    }
+  ]
+}

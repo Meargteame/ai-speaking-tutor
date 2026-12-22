@@ -1,0 +1,370 @@
+{
+  "unit": 8,
+  "stories": [
+    {
+      "title": "What do you do?",
+      "intro": "Ana meets Carlos and they talk about work and studies.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Hola, me llamo Ana. ¿Cómo te llamas?",
+          "en": "Hi, my name is Ana. What's your name?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Soy Carlos. Mucho gusto.",
+          "en": "I'm Carlos. Nice to meet you."
+        },
+        {
+          "who": "Ana",
+          "es": "Encantada. ¿A qué te dedicas?",
+          "en": "Nice to meet you. What do you do?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Soy médico. Trabajo en un hospital.",
+          "en": "I'm a doctor. I work in a hospital."
+        },
+        {
+          "who": "Ana",
+          "es": "¿A qué hora empiezas?",
+          "en": "What time do you start?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Empiezo a las ocho. ¿Y tú?",
+          "en": "I start at eight. And you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Soy estudiante. Estudio español en la universidad. Empiezo a las nueve.",
+          "en": "I'm a student. I study Spanish at the university. I start at nine."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Tu universidad está cerca?",
+          "en": "Is your university near?"
+        },
+        {
+          "who": "Ana",
+          "es": "No, está lejos. Voy en autobús.",
+          "en": "No, it's far. I go by bus."
+        },
+        {
+          "who": "Carlos",
+          "es": "Hasta luego, Ana.",
+          "en": "See you later, Ana."
+        },
+        {
+          "who": "Ana",
+          "es": "Adiós, Carlos.",
+          "en": "Goodbye, Carlos."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Carlos's job?",
+          "options": [
+            "He is a teacher",
+            "He is a doctor",
+            "He is a waiter"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time does Carlos start work?",
+          "options": [
+            "At eight",
+            "At nine",
+            "At five"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana study?",
+          "options": [
+            "English",
+            "Medicine",
+            "Spanish"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Ana get to the university?",
+          "options": [
+            "By bus",
+            "By taxi",
+            "By train"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A long working day",
+      "intro": "After work, Ana chats with Sofía, her new neighbor.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sofía",
+          "es": "Buenas tardes, Ana. ¿Qué tal?",
+          "en": "Good afternoon, Ana. How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Más o menos. Estoy cansada.",
+          "en": "So-so. I'm tired."
+        },
+        {
+          "who": "Sofía",
+          "es": "¿Dónde trabajas?",
+          "en": "Where do you work?"
+        },
+        {
+          "who": "Ana",
+          "es": "Trabajo en una oficina, de lunes a viernes.",
+          "en": "I work in an office, Monday to Friday."
+        },
+        {
+          "who": "Sofía",
+          "es": "¿A qué hora empiezas?",
+          "en": "What time do you start?"
+        },
+        {
+          "who": "Ana",
+          "es": "Empiezo a las nueve. Termino a las cinco.",
+          "en": "I start at nine. I finish at five."
+        },
+        {
+          "who": "Sofía",
+          "es": "¿Tu trabajo es interesante?",
+          "en": "Is your job interesting?"
+        },
+        {
+          "who": "Ana",
+          "es": "No, es un poco aburrido. ¿Y tú?",
+          "en": "No, it's a bit boring. And you?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Soy profesora. Mi trabajo es interesante.",
+          "en": "I'm a teacher. My job is interesting."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Estás libre el sábado?",
+          "en": "Are you free on Saturday?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Sí, estoy libre. ¿Tomamos un café?",
+          "en": "Yes, I'm free. Shall we have a coffee?"
+        },
+        {
+          "who": "Ana",
+          "es": "Vale, perfecto. ¿Cuál es tu número de teléfono?",
+          "en": "Okay, perfect. What's your phone number?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Te doy mi número. Seis, dos, ocho, cinco, nueve.",
+          "en": "I'll give you my number. Six, two, eight, five, nine."
+        },
+        {
+          "who": "Ana",
+          "es": "¿A qué hora quedamos?",
+          "en": "What time shall we meet?"
+        },
+        {
+          "who": "Sofía",
+          "es": "A las cinco y media. Hasta el sábado.",
+          "en": "At five thirty. See you on Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Ana feel?",
+          "options": [
+            "Very well",
+            "Tired",
+            "Busy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Ana work?",
+          "options": [
+            "In a hospital",
+            "At home",
+            "In an office"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Ana think of her job?",
+          "options": [
+            "It is a bit boring",
+            "It is very interesting",
+            "It is very expensive"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When will they meet?",
+          "options": [
+            "On Monday at nine",
+            "On Saturday at five thirty",
+            "On Friday at eight"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "dedicas",
+      "meaning": "you do for a living (from dedicarse, in ¿A qué te dedicas?)"
+    },
+    {
+      "word": "médico",
+      "meaning": "doctor"
+    },
+    {
+      "word": "trabajo",
+      "meaning": "I work (from trabajar); also job"
+    },
+    {
+      "word": "hospital",
+      "meaning": "hospital"
+    },
+    {
+      "word": "empiezas",
+      "meaning": "you start (from empezar)"
+    },
+    {
+      "word": "empiezo",
+      "meaning": "I start (from empezar)"
+    },
+    {
+      "word": "ocho",
+      "meaning": "eight"
+    },
+    {
+      "word": "estudiante",
+      "meaning": "student"
+    },
+    {
+      "word": "estudio",
+      "meaning": "I study (from estudiar)"
+    },
+    {
+      "word": "universidad",
+      "meaning": "university"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "libre",
+      "meaning": "free"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "tomamos",
+      "meaning": "we have, we take (from tomar)"
+    },
+    {
+      "word": "vale",
+      "meaning": "okay"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "trabajas",
+      "meaning": "you work (from trabajar)"
+    },
+    {
+      "word": "oficina",
+      "meaning": "office"
+    },
+    {
+      "word": "lunes",
+      "meaning": "Monday"
+    },
+    {
+      "word": "viernes",
+      "meaning": "Friday"
+    },
+    {
+      "word": "nueve",
+      "meaning": "nine"
+    },
+    {
+      "word": "termino",
+      "meaning": "I finish (from terminar)"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "interesante",
+      "meaning": "interesting"
+    },
+    {
+      "word": "aburrido",
+      "meaning": "boring"
+    },
+    {
+      "word": "profesora",
+      "meaning": "teacher (woman)"
+    },
+    {
+      "word": "mi",
+      "meaning": "my"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "cuál",
+      "meaning": "what, which"
+    },
+    {
+      "word": "tu",
+      "meaning": "your"
+    },
+    {
+      "word": "número",
+      "meaning": "number"
+    },
+    {
+      "word": "teléfono",
+      "meaning": "phone"
+    },
+    {
+      "word": "doy",
+      "meaning": "I give (from dar)"
+    },
+    {
+      "word": "quedamos",
+      "meaning": "we meet (from quedar)"
+    },
+    {
+      "word": "media",
+      "meaning": "half (y media, thirty)"
+    }
+  ]
+}

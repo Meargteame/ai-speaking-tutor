@@ -1,0 +1,357 @@
+{
+  "unit": 13,
+  "stories": [
+    {
+      "title": "A rainy day",
+      "intro": "Ana calls Léa on a cold, rainy day to make plans.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Salut Léa! Ça va?",
+          "en": "Hi Léa! How are you?"
+        },
+        {
+          "who": "Léa",
+          "es": "Ça va bien, merci. Quel temps fait-il?",
+          "en": "I'm fine, thanks. What's the weather like?"
+        },
+        {
+          "who": "Ana",
+          "es": "Il pleut et il fait froid.",
+          "en": "It's raining and it's cold."
+        },
+        {
+          "who": "Léa",
+          "es": "Oh non! Tu veux aller au cinéma?",
+          "en": "Oh no! Do you want to go to the movies?"
+        },
+        {
+          "who": "Ana",
+          "es": "Bonne idée! À quelle heure?",
+          "en": "Good idea! At what time?"
+        },
+        {
+          "who": "Léa",
+          "es": "À sept heures. On se retrouve au café?",
+          "en": "At seven. Shall we meet at the café?"
+        },
+        {
+          "who": "Ana",
+          "es": "D'accord. Et demain?",
+          "en": "Okay. And tomorrow?"
+        },
+        {
+          "who": "Léa",
+          "es": "Demain, il y a du soleil.",
+          "en": "Tomorrow, it'll be sunny."
+        },
+        {
+          "who": "Ana",
+          "es": "Je suis contente!",
+          "en": "I'm happy!"
+        },
+        {
+          "who": "Léa",
+          "es": "À ce soir!",
+          "en": "See you tonight!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the weather like today?",
+          "options": [
+            "Rainy and cold",
+            "Sunny and hot",
+            "Snowy and windy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where do they want to go?",
+          "options": [
+            "To the museum",
+            "To the movies",
+            "To the station"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where do they meet?",
+          "options": [
+            "In front of the museum",
+            "At the station",
+            "At the café"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What will the weather be like tomorrow?",
+          "options": [
+            "Rainy",
+            "Sunny",
+            "Snowy"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Léa's birthday",
+      "intro": "Hugo checks the date and remembers something important.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Hugo",
+          "es": "Ana, on est le combien aujourd'hui?",
+          "en": "Ana, what's the date today?"
+        },
+        {
+          "who": "Ana",
+          "es": "On est le trois mai.",
+          "en": "It's May third."
+        },
+        {
+          "who": "Hugo",
+          "es": "Le trois mai? C'est l'anniversaire de Léa!",
+          "en": "May third? It's Léa's birthday!"
+        },
+        {
+          "who": "Ana",
+          "es": "Ah oui! Elle a quel âge?",
+          "en": "Oh yes! How old is she?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Elle a vingt-cinq ans.",
+          "en": "She's twenty-five."
+        },
+        {
+          "who": "Léa",
+          "es": "Salut! Ça va?",
+          "en": "Hi! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Joyeux anniversaire, Léa!",
+          "en": "Happy birthday, Léa!"
+        },
+        {
+          "who": "Léa",
+          "es": "Merci beaucoup! Je suis contente.",
+          "en": "Thank you very much! I'm happy."
+        },
+        {
+          "who": "Hugo",
+          "es": "Tu es libre ce soir? On va au restaurant?",
+          "en": "Are you free tonight? Shall we go to a restaurant?"
+        },
+        {
+          "who": "Léa",
+          "es": "Avec plaisir! À quelle heure?",
+          "en": "I'd love to! At what time?"
+        },
+        {
+          "who": "Ana",
+          "es": "À huit heures et demie.",
+          "en": "At eight thirty."
+        },
+        {
+          "who": "Léa",
+          "es": "Et toi, Hugo, c'est quand, ton anniversaire?",
+          "en": "And you, Hugo, when is your birthday?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Mon anniversaire, c'est le premier janvier.",
+          "en": "My birthday is January first."
+        },
+        {
+          "who": "Léa",
+          "es": "En hiver! Il fait froid et il neige!",
+          "en": "In winter! It's cold and snowy!"
+        },
+        {
+          "who": "Hugo",
+          "es": "Oui, c'est l'hiver. Ma saison préférée, c'est l'été!",
+          "en": "Yes, it's winter. But my favorite season is summer!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the date today?",
+          "options": [
+            "January first",
+            "May third",
+            "March twelfth"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Léa?",
+          "options": [
+            "Ten",
+            "Sixty",
+            "Twenty-five"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time do they go to the restaurant?",
+          "options": [
+            "At eight thirty",
+            "At noon",
+            "At three"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Hugo's favorite season?",
+          "options": [
+            "Winter",
+            "Summer",
+            "Fall"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "temps",
+      "meaning": "weather"
+    },
+    {
+      "word": "fait-il",
+      "meaning": "does it make (from faire); quel temps fait-il? = what's the weather like?"
+    },
+    {
+      "word": "pleut",
+      "meaning": "it rains (from pleuvoir)"
+    },
+    {
+      "word": "froid",
+      "meaning": "cold"
+    },
+    {
+      "word": "veux",
+      "meaning": "you want (from vouloir)"
+    },
+    {
+      "word": "aller",
+      "meaning": "to go"
+    },
+    {
+      "word": "cinéma",
+      "meaning": "movies, movie theater"
+    },
+    {
+      "word": "idée",
+      "meaning": "idea"
+    },
+    {
+      "word": "soleil",
+      "meaning": "sun"
+    },
+    {
+      "word": "contente",
+      "meaning": "happy (feminine)"
+    },
+    {
+      "word": "aujourd'hui",
+      "meaning": "today"
+    },
+    {
+      "word": "trois",
+      "meaning": "three, third (in dates)"
+    },
+    {
+      "word": "mai",
+      "meaning": "May"
+    },
+    {
+      "word": "l'anniversaire",
+      "meaning": "the birthday"
+    },
+    {
+      "word": "anniversaire",
+      "meaning": "birthday"
+    },
+    {
+      "word": "elle",
+      "meaning": "she"
+    },
+    {
+      "word": "âge",
+      "meaning": "age"
+    },
+    {
+      "word": "vingt-cinq",
+      "meaning": "twenty-five"
+    },
+    {
+      "word": "ans",
+      "meaning": "years (old)"
+    },
+    {
+      "word": "joyeux",
+      "meaning": "happy (in greetings)"
+    },
+    {
+      "word": "restaurant",
+      "meaning": "restaurant"
+    },
+    {
+      "word": "plaisir",
+      "meaning": "pleasure"
+    },
+    {
+      "word": "quand",
+      "meaning": "when"
+    },
+    {
+      "word": "ton",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "premier",
+      "meaning": "first"
+    },
+    {
+      "word": "janvier",
+      "meaning": "January"
+    },
+    {
+      "word": "hiver",
+      "meaning": "winter"
+    },
+    {
+      "word": "neige",
+      "meaning": "it snows (from neiger)"
+    },
+    {
+      "word": "ma",
+      "meaning": "my"
+    },
+    {
+      "word": "saison",
+      "meaning": "season"
+    },
+    {
+      "word": "préférée",
+      "meaning": "favorite (feminine)"
+    },
+    {
+      "word": "l'été",
+      "meaning": "summer"
+    },
+    {
+      "word": "l'hiver",
+      "meaning": "winter (the winter)"
+    }
+  ]
+}

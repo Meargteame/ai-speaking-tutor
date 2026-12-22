@@ -1,0 +1,332 @@
+{
+  "unit": 6,
+  "stories": [
+    {
+      "title": "A room for two nights",
+      "intro": "Ana arrives at her hotel in the afternoon.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Buenas tardes. Tengo una reserva a nombre de Ana.",
+          "en": "Good afternoon. I have a reservation under the name Ana."
+        },
+        {
+          "who": "Empleado",
+          "es": "Sí, una habitación individual para dos noches.",
+          "en": "Yes, a single room for two nights."
+        },
+        {
+          "who": "Ana",
+          "es": "¿El desayuno está incluido?",
+          "en": "Is breakfast included?"
+        },
+        {
+          "who": "Empleado",
+          "es": "Sí, claro.",
+          "en": "Yes, of course."
+        },
+        {
+          "who": "Ana",
+          "es": "¿A qué hora es el desayuno?",
+          "en": "What time is breakfast?"
+        },
+        {
+          "who": "Empleado",
+          "es": "A las ocho.",
+          "en": "At eight."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Hay wifi?",
+          "en": "Is there Wi-Fi?"
+        },
+        {
+          "who": "Empleado",
+          "es": "Sí. Aquí tiene la llave.",
+          "en": "Yes. Here is the key."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Dónde está el ascensor?",
+          "en": "Where is the elevator?"
+        },
+        {
+          "who": "Empleado",
+          "es": "Está a la derecha.",
+          "en": "It is on the right."
+        },
+        {
+          "who": "Ana",
+          "es": "Muchas gracias.",
+          "en": "Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What kind of room does Ana have?",
+          "options": [
+            "A double room",
+            "A single room",
+            "No room"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "For how many nights?",
+          "options": [
+            "Two nights",
+            "One night",
+            "Six nights"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time is breakfast?",
+          "options": [
+            "At one",
+            "At five thirty",
+            "At eight"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the elevator?",
+          "options": [
+            "On the right",
+            "On the left",
+            "Far away"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "The shower does not work",
+      "intro": "Pablo goes down to the hotel reception at night with a problem.",
+      "hero": "Pablo",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Pablo",
+          "es": "Buenas noches. ¿Puede ayudarme?",
+          "en": "Good evening. Can you help me?"
+        },
+        {
+          "who": "Mujer",
+          "es": "Sí, claro.",
+          "en": "Yes, of course."
+        },
+        {
+          "who": "Pablo",
+          "es": "La ducha no funciona.",
+          "en": "The shower doesn't work."
+        },
+        {
+          "who": "Mujer",
+          "es": "¿Hay agua caliente?",
+          "en": "Is there hot water?"
+        },
+        {
+          "who": "Pablo",
+          "es": "No, no hay agua caliente.",
+          "en": "No, there is no hot water."
+        },
+        {
+          "who": "Mujer",
+          "es": "Lo siento. Hay una habitación doble en la primera planta.",
+          "en": "I'm sorry. There is a double room on the second floor."
+        },
+        {
+          "who": "Pablo",
+          "es": "¿Cuánto cuesta?",
+          "en": "How much does it cost?"
+        },
+        {
+          "who": "Mujer",
+          "es": "No cuesta más.",
+          "en": "It doesn't cost more."
+        },
+        {
+          "who": "Pablo",
+          "es": "Vale, perfecto.",
+          "en": "Okay, perfect."
+        },
+        {
+          "who": "Mujer",
+          "es": "Aquí tiene la llave. El ascensor está a la izquierda.",
+          "en": "Here is the key. The elevator is on the left."
+        },
+        {
+          "who": "Pablo",
+          "es": "Necesito una toalla, por favor.",
+          "en": "I need a towel, please."
+        },
+        {
+          "who": "Mujer",
+          "es": "Sí, claro. Aquí tiene.",
+          "en": "Yes, of course. Here you are."
+        },
+        {
+          "who": "Pablo",
+          "es": "Muchas gracias. Buenas noches.",
+          "en": "Thank you very much. Good night."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Pablo's problem?",
+          "options": [
+            "The Wi-Fi doesn't work",
+            "The shower doesn't work",
+            "He has no key"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the new room?",
+          "options": [
+            "On the second floor",
+            "Next to the station",
+            "In another hotel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much more does the new room cost?",
+          "options": [
+            "Six euros",
+            "Two euros",
+            "Nothing more"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What else does Pablo need?",
+          "options": [
+            "A coffee",
+            "A towel",
+            "A taxi"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "tengo",
+      "meaning": "I have (from tener)"
+    },
+    {
+      "word": "reserva",
+      "meaning": "reservation"
+    },
+    {
+      "word": "nombre",
+      "meaning": "name"
+    },
+    {
+      "word": "habitación",
+      "meaning": "room"
+    },
+    {
+      "word": "individual",
+      "meaning": "single"
+    },
+    {
+      "word": "noches",
+      "meaning": "nights"
+    },
+    {
+      "word": "desayuno",
+      "meaning": "breakfast"
+    },
+    {
+      "word": "incluido",
+      "meaning": "included"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course"
+    },
+    {
+      "word": "ocho",
+      "meaning": "eight"
+    },
+    {
+      "word": "hay",
+      "meaning": "there is, is there (from haber)"
+    },
+    {
+      "word": "wifi",
+      "meaning": "Wi-Fi"
+    },
+    {
+      "word": "llave",
+      "meaning": "key"
+    },
+    {
+      "word": "ascensor",
+      "meaning": "elevator"
+    },
+    {
+      "word": "puede",
+      "meaning": "can you (from poder)"
+    },
+    {
+      "word": "ayudarme",
+      "meaning": "help me"
+    },
+    {
+      "word": "ducha",
+      "meaning": "shower"
+    },
+    {
+      "word": "funciona",
+      "meaning": "works (from funcionar)"
+    },
+    {
+      "word": "caliente",
+      "meaning": "hot"
+    },
+    {
+      "word": "lo",
+      "meaning": "it (in lo siento)"
+    },
+    {
+      "word": "siento",
+      "meaning": "I'm sorry (from sentir)"
+    },
+    {
+      "word": "doble",
+      "meaning": "double"
+    },
+    {
+      "word": "primera",
+      "meaning": "first"
+    },
+    {
+      "word": "planta",
+      "meaning": "floor (primera planta = the floor above the ground floor, US second floor)"
+    },
+    {
+      "word": "vale",
+      "meaning": "okay"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "necesito",
+      "meaning": "I need (from necesitar)"
+    },
+    {
+      "word": "toalla",
+      "meaning": "towel"
+    }
+  ]
+}

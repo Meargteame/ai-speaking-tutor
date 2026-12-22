@@ -1,0 +1,513 @@
+{
+  "id": 17,
+  "topic": "What have you done?: Say what you have done today, what you haven’t done yet, and what you have done in your life. Lessons: Today, Already, not yet, Experiences, News, Past review.\nThe same situation as the Spanish course's Unit 17, made natural for the French of France.",
+  "unit": {
+    "title": "What have you done?",
+    "goal": "Say what you have done today, what you haven't done yet, and what you have done in your life",
+    "example": "J'ai travaillé. Je n'ai pas encore mangé.",
+    "canDo": "I can say what I have done today, what I haven't done yet, and what I have done in my life",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Today",
+      "phrases": [
+        {
+          "es": "J'ai travaillé",
+          "en": "I worked"
+        },
+        {
+          "es": "J'ai mangé au restaurant",
+          "en": "I ate at a restaurant"
+        },
+        {
+          "es": "J'ai pris le métro",
+          "en": "I took the metro"
+        },
+        {
+          "es": "Je suis allé / allée au musée",
+          "en": "I went to the museum"
+        },
+        {
+          "es": "Ce matin, j'ai bu un café",
+          "en": "This morning, I drank a coffee"
+        },
+        {
+          "es": "Qu'est-ce que tu as fait aujourd'hui?",
+          "en": "What did you do today?"
+        }
+      ],
+      "speak": {
+        "es": "J'ai pris le métro",
+        "en": "I took the metro"
+      },
+      "tip": "In “pris” the s is silent: zhay PREE luh may-TROH. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Salut! Qu'est-ce que tu as fait aujourd'hui?",
+        "en": "Hi! What did you do today?",
+        "accept": [
+          "j ai _",
+          "je suis alle _",
+          "je suis allee _",
+          "j ai travaille",
+          "j ai mange",
+          "j ai pris",
+          "j ai bu",
+          "au musee",
+          "au restaurant",
+          "le metro",
+          "au cafe"
+        ],
+        "hint": "J'ai travaillé et j'ai …",
+        "tip": "Start with “J'ai” and a word like travaillé, mangé or pris. Or say “Je suis allé” (a woman says “allée”).",
+        "reply": "Très bien! Moi, j'ai travaillé.",
+        "replyEn": "Very good! I worked."
+      }
+    },
+    {
+      "title": "Already, not yet",
+      "phrases": [
+        {
+          "es": "J'ai déjà mangé",
+          "en": "I've already eaten"
+        },
+        {
+          "es": "Je n'ai pas encore mangé",
+          "en": "I haven't eaten yet"
+        },
+        {
+          "es": "Tu as déjà mangé?",
+          "en": "Have you eaten yet?"
+        },
+        {
+          "es": "Pas encore",
+          "en": "Not yet"
+        },
+        {
+          "es": "J'ai déjà fini",
+          "en": "I've already finished"
+        },
+        {
+          "es": "Tu as fini?",
+          "en": "Have you finished?"
+        }
+      ],
+      "speak": {
+        "es": "Je n'ai pas encore mangé",
+        "en": "I haven't eaten yet"
+      },
+      "tip": "The s of “pas” joins the next word: pah-zahn-KOR. “Mangé” ends in a clear ay: mahn-ZHAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Il est midi. Tu as déjà mangé?",
+        "en": "It's noon. Have you eaten yet?",
+        "accept": [
+          "oui",
+          "non",
+          "deja",
+          "pas encore",
+          "j ai deja mange",
+          "je n ai pas encore mange",
+          "je n ai pas encore"
+        ],
+        "hint": "Non, pas encore.",
+        "tip": "Say “Oui, j'ai déjà mangé” or “Non, pas encore”.",
+        "reply": "Moi, je n'ai pas encore mangé. On va au restaurant?",
+        "replyEn": "I haven't eaten yet. Shall we go to a restaurant?"
+      }
+    },
+    {
+      "title": "Experiences",
+      "phrases": [
+        {
+          "es": "Une fois",
+          "en": "Once"
+        },
+        {
+          "es": "Jamais",
+          "en": "Never"
+        },
+        {
+          "es": "Tu es déjà allé / allée à Paris?",
+          "en": "Have you ever been to Paris?"
+        },
+        {
+          "es": "Je suis allé / allée à Paris une fois",
+          "en": "I went to Paris once"
+        },
+        {
+          "es": "Je ne suis jamais allé / allée en France",
+          "en": "I've never been to France"
+        },
+        {
+          "es": "J'ai déjà mangé des escargots",
+          "en": "I've eaten snails before"
+        }
+      ],
+      "speak": {
+        "es": "Je suis allé à Paris une fois",
+        "en": "I went to Paris once"
+      },
+      "tip": "Join “suis” and “allé”: swee-za-LAY. “Fois” sounds like FWAH. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu as déjà mangé des escargots?",
+        "en": "Have you ever eaten snails?",
+        "accept": [
+          "oui",
+          "non",
+          "jamais",
+          "une fois",
+          "deja",
+          "pas encore",
+          "j ai deja mange",
+          "je n ai jamais mange"
+        ],
+        "hint": "Non, jamais!",
+        "tip": "Say “Oui, une fois”, “Oui, j'ai déjà mangé des escargots” or “Non, jamais”.",
+        "reply": "Moi, une fois. C'est délicieux!",
+        "replyEn": "I have, once. It's delicious!"
+      }
+    },
+    {
+      "title": "News",
+      "phrases": [
+        {
+          "es": "Quoi de neuf?",
+          "en": "What's new?"
+        },
+        {
+          "es": "J'ai trouvé un appartement",
+          "en": "I found an apartment"
+        },
+        {
+          "es": "J'ai commencé un nouveau travail",
+          "en": "I started a new job"
+        },
+        {
+          "es": "Ma sœur a eu un bébé",
+          "en": "My sister had a baby"
+        },
+        {
+          "es": "Ah bon?",
+          "en": "Really?"
+        },
+        {
+          "es": "Félicitations!",
+          "en": "Congratulations!"
+        }
+      ],
+      "speak": {
+        "es": "Ma sœur a eu un bébé",
+        "en": "My sister had a baby"
+      },
+      "tip": "“Eu” is one short sound, the u of “tu”: say ee with your lips rounded. “Bébé” is bay-BAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Salut! Quoi de neuf?",
+        "en": "Hi! What's new?",
+        "accept": [
+          "j ai _",
+          "je suis alle _",
+          "je suis allee _",
+          "a eu _",
+          "j ai trouve",
+          "j ai commence"
+        ],
+        "hint": "J'ai trouvé un appartement!",
+        "tip": "Share some news: start with “J'ai trouvé…” or “J'ai commencé…”.",
+        "reply": "Ah bon? Félicitations!",
+        "replyEn": "Really? Congratulations!"
+      }
+    },
+    {
+      "title": "Past review",
+      "phrases": [
+        {
+          "es": "Qu'est-ce que tu as fait aujourd'hui?",
+          "en": "What did you do today?"
+        },
+        {
+          "es": "J'ai travaillé",
+          "en": "I worked"
+        },
+        {
+          "es": "Je n'ai pas encore mangé",
+          "en": "I haven't eaten yet"
+        },
+        {
+          "es": "Je ne suis jamais allé / allée en France",
+          "en": "I've never been to France"
+        },
+        {
+          "es": "Quoi de neuf?",
+          "en": "What's new?"
+        },
+        {
+          "es": "Félicitations!",
+          "en": "Congratulations!"
+        }
+      ],
+      "speak": {
+        "es": "Aujourd'hui, j'ai travaillé et j'ai pris le métro",
+        "en": "Today, I worked and I took the metro"
+      },
+      "tip": "The t of “et” is silent: tra-va-YAY ay zhay PREE. Keep it smooth, in one breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Alors, qu'est-ce que tu as fait aujourd'hui?",
+        "en": "So, what did you do today?",
+        "accept": [
+          "j ai _",
+          "je suis alle _",
+          "je suis allee _",
+          "j ai travaille",
+          "j ai mange",
+          "j ai pris",
+          "j ai bu",
+          "je n ai pas encore _",
+          "au musee",
+          "au restaurant",
+          "le metro"
+        ],
+        "hint": "Aujourd'hui, j'ai …",
+        "tip": "Say one or two things you did: “J'ai travaillé”, “J'ai pris le métro”, “Je suis allé au musée”.",
+        "reply": "Super! À bientôt!",
+        "replyEn": "Great! See you soon!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Je suis allé / allée au musée",
+      "words": [
+        "allé",
+        "allée"
+      ]
+    },
+    {
+      "phrase": "Tu es déjà allé / allée à Paris?",
+      "words": [
+        "allé",
+        "allée"
+      ]
+    },
+    {
+      "phrase": "Je suis allé / allée à Paris une fois",
+      "words": [
+        "allé",
+        "allée"
+      ]
+    },
+    {
+      "phrase": "Je ne suis jamais allé / allée en France",
+      "words": [
+        "allé",
+        "allée"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Catching up with a friend",
+    "who": "your friend Léa",
+    "kind": "pip",
+    "prop": "coffee",
+    "scene": "You meet your friend Léa at a café in Paris after a long day. Tell her what you did today, say what you haven't done yet, talk about something you've done in your life, and share your news.",
+    "headline": "You can say what you have done",
+    "tasks": [
+      {
+        "id": "today",
+        "label": "Say what you did today",
+        "doneWhen": "You said one thing you did today"
+      },
+      {
+        "id": "notyet",
+        "label": "Say what you haven't done yet",
+        "doneWhen": "You said whether you've eaten yet"
+      },
+      {
+        "id": "experience",
+        "label": "Talk about an experience",
+        "doneWhen": "You said if you've ever eaten snails"
+      },
+      {
+        "id": "news",
+        "label": "Share your news",
+        "doneWhen": "You told Léa something new"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Salut! Qu'est-ce que tu as fait aujourd'hui?",
+        "en": "Hi! What did you do today?",
+        "you": "J'ai travaillé et j'ai pris le métro.",
+        "keys": [
+          "j ai",
+          "je suis alle",
+          "je suis allee",
+          "travaille",
+          "mange",
+          "pris",
+          "bu",
+          "alle",
+          "allee",
+          "musee",
+          "restaurant",
+          "metro"
+        ],
+        "hint": "J'ai travaillé et j'ai …",
+        "note": "A woman says “Je suis allée au musée”.",
+        "completes": "today"
+      },
+      {
+        "waiter": "Moi, j'ai déjà mangé. Et toi, tu as déjà mangé?",
+        "en": "I've already eaten. And you, have you eaten yet?",
+        "you": "Non, pas encore.",
+        "keys": [
+          "pas encore",
+          "deja",
+          "n ai pas",
+          "oui",
+          "non",
+          "mange"
+        ],
+        "hint": "Non, pas encore.",
+        "note": "Or “Oui, j'ai déjà mangé.”",
+        "completes": "notyet"
+      },
+      {
+        "waiter": "Ah, d'accord. Et tu as déjà mangé des escargots?",
+        "en": "Ah, OK. And have you ever eaten snails?",
+        "you": "Non, jamais!",
+        "keys": [
+          "jamais",
+          "une fois",
+          "deja",
+          "oui",
+          "non",
+          "escargots"
+        ],
+        "hint": "Non, jamais!",
+        "note": "Or “Oui, une fois.”",
+        "completes": "experience"
+      },
+      {
+        "waiter": "Moi, une fois. C'est délicieux! Et alors, quoi de neuf?",
+        "en": "I have, once. It's delicious! So, what's new?",
+        "you": "J'ai trouvé un appartement!",
+        "keys": [
+          "trouve",
+          "commence",
+          "a eu",
+          "j ai",
+          "appartement",
+          "travail",
+          "bebe"
+        ],
+        "hint": "J'ai trouvé …",
+        "note": "Or “J'ai commencé un nouveau travail!”",
+        "completes": "news"
+      }
+    ],
+    "closing": {
+      "waiter": "Ah bon? Félicitations!",
+      "en": "Really? Congratulations!"
+    },
+    "words": [
+      "travaillé",
+      "pas encore",
+      "jamais",
+      "félicitations"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you did today, what you have or haven't done yet, and what you have done in your life.",
+    "notes": [
+      {
+        "title": "J'ai + a past word",
+        "text": "To talk about the past, say J'ai (I have) and then a past form of the action. Many actions end in -er, and their past form ends in -é: travailler (to work) becomes travaillé, manger (to eat) becomes mangé. Some past forms are different, so learn them one by one: pris (took), bu (drank), fait (did), fini (finished), eu (had). One sentence covers both “I worked” and “I have worked”. For someone else, change J'ai to tu as, il a or elle a: “Tu as fini?”, “Ma sœur a eu un bébé”.",
+        "examples": [
+          {
+            "es": "J'ai travaillé",
+            "en": "I worked"
+          },
+          {
+            "es": "J'ai pris le métro",
+            "en": "I took the metro"
+          },
+          {
+            "es": "Qu'est-ce que tu as fait aujourd'hui?",
+            "en": "What did you do today?"
+          }
+        ]
+      },
+      {
+        "title": "Je suis allé / allée",
+        "text": "A few actions use je suis instead of j'ai. The most useful one is aller (to go): “Je suis allé au musée”, I went to the museum. A woman writes allée, with an extra e. It sounds exactly the same, so you only see the difference in writing. For a question, say “Tu es allé?” or “Tu es allée?”.",
+        "examples": [
+          {
+            "es": "Je suis allé au musée",
+            "en": "I went to the museum (a man)"
+          },
+          {
+            "es": "Je suis allée au musée",
+            "en": "I went to the museum (a woman)"
+          },
+          {
+            "es": "Tu es déjà allé à Paris?",
+            "en": "Have you ever been to Paris?"
+          }
+        ]
+      },
+      {
+        "title": "Déjà, pas encore, jamais",
+        "text": "These little words go between j'ai (or je suis) and the past word. Déjà means already, or ever in a question. For “not”, put n' before ai and pas after it, just like “Je n'ai pas d'enfants”. Pas encore means not yet. For never, use jamais in place of pas: “Je n'ai jamais mangé”. With je suis, put ne before suis: “Je ne suis jamais allé”. As short answers, “Pas encore” and “Jamais” work on their own.",
+        "examples": [
+          {
+            "es": "J'ai déjà mangé",
+            "en": "I've already eaten"
+          },
+          {
+            "es": "Je n'ai pas encore mangé",
+            "en": "I haven't eaten yet"
+          },
+          {
+            "es": "Je ne suis jamais allé en France",
+            "en": "I've never been to France"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "J'ai",
+        "tip": "Say zhay, like the zh sound in “measure” plus ay. It is different from je (zhuh): “j'ai mangé” (zhay mahn-ZHAY) is the past, “je mange” (zhuh MAHNZH) is now."
+      },
+      {
+        "word": "Travaillé",
+        "tip": "The ill sounds like an English y, and the é is a clear ay: tra-va-YAY."
+      },
+      {
+        "word": "Déjà",
+        "tip": "Two short sounds, with the j like the s in “measure”: day-ZHAH."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I had lunch",
+        "spain": "J'ai déjeuné",
+        "latam": "J'ai dîné",
+        "note": "In Québec, Belgium and Switzerland, le déjeuner is breakfast, le dîner is lunch and le souper is the evening meal. In France: le petit-déjeuner, le déjeuner, le dîner."
+      },
+      {
+        "en": "A job",
+        "spain": "Un travail (un boulot, casual)",
+        "latam": "Un travail (une job, casual)",
+        "note": "In Québec, the casual word job is feminine: “J'ai une nouvelle job!”."
+      },
+      {
+        "en": "An apartment",
+        "spain": "Un appartement",
+        "latam": "Un appartement (un logement)",
+        "note": "In Québec, people often name an apartment by its rooms: “un quatre et demi” is an apartment with four rooms and a bathroom."
+      }
+    ]
+  }
+}

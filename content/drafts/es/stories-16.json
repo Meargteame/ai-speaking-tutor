@@ -1,0 +1,371 @@
+{
+  "unit": 16,
+  "stories": [
+    {
+      "title": "Something for the cough",
+      "intro": "Ana feels ill and goes to the pharmacy.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Buenos días. No me encuentro bien.",
+          "en": "Good morning. I don't feel well."
+        },
+        {
+          "who": "Empleado",
+          "es": "¿Qué te pasa?",
+          "en": "What's wrong?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tengo tos y me duele la garganta.",
+          "en": "I have a cough and my throat hurts."
+        },
+        {
+          "who": "Empleado",
+          "es": "¿Desde cuándo?",
+          "en": "Since when?"
+        },
+        {
+          "who": "Ana",
+          "es": "Desde ayer. ¿Tiene algo para la tos?",
+          "en": "Since yesterday. Do you have anything for a cough?"
+        },
+        {
+          "who": "Empleado",
+          "es": "Sí, claro. Aquí tienes.",
+          "en": "Yes, of course. Here you go."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Cuántas veces al día?",
+          "en": "How many times a day?"
+        },
+        {
+          "who": "Empleado",
+          "es": "Tres veces al día.",
+          "en": "Three times a day."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Cuánto es?",
+          "en": "How much is it?"
+        },
+        {
+          "who": "Empleado",
+          "es": "Son seis euros. ¡Que te mejores!",
+          "en": "It's six euros. Get well soon!"
+        },
+        {
+          "who": "Ana",
+          "es": "Muchas gracias. Adiós.",
+          "en": "Thank you very much. Goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What hurts Ana?",
+          "options": [
+            "Her throat",
+            "Her feet",
+            "Her stomach"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Since when has Ana been ill?",
+          "options": [
+            "Since last week",
+            "Since yesterday",
+            "Since this morning"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How often should she take it?",
+          "options": [
+            "Once a day",
+            "Every hour",
+            "Three times a day"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much does it cost?",
+          "options": [
+            "Two euros",
+            "Six euros",
+            "Ten euros"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "At the doctor's",
+      "intro": "Ana is ill. She asks for an appointment and then sees the doctor.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Buenos días. Necesito una cita.",
+          "en": "Good morning. I need an appointment."
+        },
+        {
+          "who": "Mujer",
+          "es": "¿Para hoy?",
+          "en": "For today?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, por favor. Estoy enferma.",
+          "en": "Yes, please. I'm sick."
+        },
+        {
+          "who": "Mujer",
+          "es": "Vale. Hoy a las cinco y media.",
+          "en": "Okay. Today at five thirty."
+        },
+        {
+          "who": "Médico",
+          "es": "Hola, Ana. ¿Qué te duele?",
+          "en": "Hello, Ana. What hurts?"
+        },
+        {
+          "who": "Ana",
+          "es": "Me duele la cabeza y tengo fiebre.",
+          "en": "My head hurts and I have a fever."
+        },
+        {
+          "who": "Médico",
+          "es": "¿Desde cuándo?",
+          "en": "Since when?"
+        },
+        {
+          "who": "Ana",
+          "es": "Desde hace dos días.",
+          "en": "For two days."
+        },
+        {
+          "who": "Médico",
+          "es": "¿Tienes tos?",
+          "en": "Do you have a cough?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, un poco. ¿Tengo gripe?",
+          "en": "Yes, a little. Do I have the flu?"
+        },
+        {
+          "who": "Médico",
+          "es": "Sí, tienes gripe. Tienes que descansar.",
+          "en": "Yes, you have the flu. You have to rest."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Necesito receta?",
+          "en": "Do I need a prescription?"
+        },
+        {
+          "who": "Médico",
+          "es": "Sí, claro. Aquí tienes. Una pastilla cada ocho horas.",
+          "en": "Yes, of course. Here you go. One pill every eight hours."
+        },
+        {
+          "who": "Ana",
+          "es": "Muchas gracias. Hasta luego.",
+          "en": "Thank you very much. See you later."
+        },
+        {
+          "who": "Médico",
+          "es": "¡Que te mejores!",
+          "en": "Get well soon!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is Ana's appointment?",
+          "options": [
+            "Tomorrow morning",
+            "Today at five thirty",
+            "On Saturday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How long has Ana been ill?",
+          "options": [
+            "Two days",
+            "One week",
+            "One hour"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana have?",
+          "options": [
+            "A sore foot",
+            "Nothing serious",
+            "The flu"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How often must she take a pill?",
+          "options": [
+            "Once a day",
+            "Every eight hours",
+            "Every two hours"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Médico",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "encuentro",
+      "meaning": "I feel (from encontrarse)"
+    },
+    {
+      "word": "pasa",
+      "meaning": "happens; qué te pasa = what's wrong (from pasar)"
+    },
+    {
+      "word": "tengo",
+      "meaning": "I have (from tener)"
+    },
+    {
+      "word": "tos",
+      "meaning": "cough"
+    },
+    {
+      "word": "duele",
+      "meaning": "hurts (from doler)"
+    },
+    {
+      "word": "garganta",
+      "meaning": "throat"
+    },
+    {
+      "word": "desde",
+      "meaning": "since"
+    },
+    {
+      "word": "cuándo",
+      "meaning": "when"
+    },
+    {
+      "word": "ayer",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "algo",
+      "meaning": "something"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course"
+    },
+    {
+      "word": "cuántas",
+      "meaning": "how many"
+    },
+    {
+      "word": "veces",
+      "meaning": "times"
+    },
+    {
+      "word": "día",
+      "meaning": "day"
+    },
+    {
+      "word": "que",
+      "meaning": "that; que te mejores = get well soon; tienes que = you have to"
+    },
+    {
+      "word": "mejores",
+      "meaning": "you get better (from mejorar)"
+    },
+    {
+      "word": "necesito",
+      "meaning": "I need (from necesitar)"
+    },
+    {
+      "word": "cita",
+      "meaning": "appointment"
+    },
+    {
+      "word": "hoy",
+      "meaning": "today"
+    },
+    {
+      "word": "enferma",
+      "meaning": "sick, ill"
+    },
+    {
+      "word": "vale",
+      "meaning": "okay"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "media",
+      "meaning": "half; y media = thirty"
+    },
+    {
+      "word": "cabeza",
+      "meaning": "head"
+    },
+    {
+      "word": "fiebre",
+      "meaning": "fever"
+    },
+    {
+      "word": "hace",
+      "meaning": "ago; desde hace = for (from hacer)"
+    },
+    {
+      "word": "tienes",
+      "meaning": "you have (from tener)"
+    },
+    {
+      "word": "gripe",
+      "meaning": "flu"
+    },
+    {
+      "word": "descansar",
+      "meaning": "to rest"
+    },
+    {
+      "word": "receta",
+      "meaning": "prescription"
+    },
+    {
+      "word": "pastilla",
+      "meaning": "pill"
+    },
+    {
+      "word": "cada",
+      "meaning": "every"
+    },
+    {
+      "word": "ocho",
+      "meaning": "eight"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours"
+    }
+  ]
+}

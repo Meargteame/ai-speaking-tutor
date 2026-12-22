@@ -1,0 +1,354 @@
+{
+  "unit": 14,
+  "stories": [
+    {
+      "title": "A blue T-shirt",
+      "intro": "Ana is in a clothes store and wants a new T-shirt.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Buenos días. Busco una camiseta.",
+          "en": "Good morning. I'm looking for a T-shirt."
+        },
+        {
+          "who": "Vendedor",
+          "es": "¿Esta camiseta roja?",
+          "en": "This red T-shirt?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí. ¿La tiene en azul?",
+          "en": "Yes. Do you have it in blue?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Sí, claro. ¿Qué talla usa?",
+          "en": "Yes, of course. What size do you wear?"
+        },
+        {
+          "who": "Ana",
+          "es": "Uso la talla treinta y ocho.",
+          "en": "I wear a size thirty-eight."
+        },
+        {
+          "who": "Vendedor",
+          "es": "Aquí tiene.",
+          "en": "Here you go."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Dónde están los probadores?",
+          "en": "Where are the fitting rooms?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Están a la derecha.",
+          "en": "They are on the right."
+        },
+        {
+          "who": "Ana",
+          "es": "Me queda bien. ¿Cuánto cuesta?",
+          "en": "It fits me well. How much is it?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Cuesta veinte euros.",
+          "en": "It costs twenty euros."
+        },
+        {
+          "who": "Ana",
+          "es": "Me la llevo. Pago con tarjeta.",
+          "en": "I'll take it. I'll pay by card."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana looking for?",
+          "options": [
+            "A dress",
+            "A T-shirt",
+            "Shoes"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What color does Ana ask for?",
+          "options": [
+            "Blue",
+            "Red",
+            "Black"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What size does Ana wear?",
+          "options": [
+            "Size 20",
+            "Size 30",
+            "Size 38"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Ana pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "She doesn't buy anything"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "The right dress",
+      "intro": "Ana and her friend Lucía look at dresses in a store.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Empleado",
+          "es": "Buenas tardes.",
+          "en": "Good afternoon."
+        },
+        {
+          "who": "Ana",
+          "es": "Buenas tardes. Solo estoy mirando, gracias.",
+          "en": "Good afternoon. I'm just looking, thanks."
+        },
+        {
+          "who": "Lucía",
+          "es": "Ana, ese vestido es muy bonito.",
+          "en": "Ana, that dress is very pretty."
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, es muy bonito. Es demasiado caro.",
+          "en": "Yes, it's very pretty. It's too expensive."
+        },
+        {
+          "who": "Lucía",
+          "es": "Este es más barato.",
+          "en": "This one is cheaper."
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, y este es más bonito que ese.",
+          "en": "Yes, and this one is prettier than that one."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Puedo probármelo?",
+          "en": "Can I try it on?"
+        },
+        {
+          "who": "Empleado",
+          "es": "Sí, claro. Los probadores están a la izquierda.",
+          "en": "Yes, of course. The fitting rooms are on the left."
+        },
+        {
+          "who": "Ana",
+          "es": "Lucía, ¿qué tal me queda?",
+          "en": "Lucía, how does it look on me?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Te queda un poco pequeño.",
+          "en": "It's a little small on you."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Tiene una talla más grande?",
+          "en": "Do you have a bigger size?"
+        },
+        {
+          "who": "Empleado",
+          "es": "Sí, en azul. Aquí tiene.",
+          "en": "Yes, in blue. Here you go."
+        },
+        {
+          "who": "Ana",
+          "es": "Me queda bien. Me gusta mucho.",
+          "en": "It fits me well. I like it a lot."
+        },
+        {
+          "who": "Ana",
+          "es": "Me lo llevo. ¿Puedo pagar con tarjeta?",
+          "en": "I'll take it. Can I pay by card?"
+        },
+        {
+          "who": "Empleado",
+          "es": "Sí, claro.",
+          "en": "Yes, of course."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why doesn't Ana want the first dress?",
+          "options": [
+            "It is too expensive",
+            "It is too small",
+            "It is black"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where are the fitting rooms?",
+          "options": [
+            "On the right",
+            "On the left",
+            "On the first floor"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Lucía say about the dress?",
+          "options": [
+            "It is too big",
+            "It is ugly",
+            "It is a little small"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What color is the bigger dress?",
+          "options": [
+            "Blue",
+            "Red",
+            "Black"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "busco",
+      "meaning": "I'm looking for (from buscar)"
+    },
+    {
+      "word": "camiseta",
+      "meaning": "T-shirt"
+    },
+    {
+      "word": "esta",
+      "meaning": "this"
+    },
+    {
+      "word": "roja",
+      "meaning": "red"
+    },
+    {
+      "word": "azul",
+      "meaning": "blue"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course (in sí, claro)"
+    },
+    {
+      "word": "talla",
+      "meaning": "size (clothes)"
+    },
+    {
+      "word": "usa",
+      "meaning": "you wear, formal (from usar)"
+    },
+    {
+      "word": "uso",
+      "meaning": "I wear (from usar)"
+    },
+    {
+      "word": "treinta",
+      "meaning": "thirty"
+    },
+    {
+      "word": "ocho",
+      "meaning": "eight"
+    },
+    {
+      "word": "están",
+      "meaning": "they are (from estar)"
+    },
+    {
+      "word": "los",
+      "meaning": "the (masculine plural)"
+    },
+    {
+      "word": "probadores",
+      "meaning": "fitting rooms"
+    },
+    {
+      "word": "queda",
+      "meaning": "fits, looks (from quedar)"
+    },
+    {
+      "word": "veinte",
+      "meaning": "twenty"
+    },
+    {
+      "word": "llevo",
+      "meaning": "I take (from llevar); me lo llevo = I'll take it; llevar also = to wear"
+    },
+    {
+      "word": "solo",
+      "meaning": "just, only"
+    },
+    {
+      "word": "mirando",
+      "meaning": "looking (from mirar)"
+    },
+    {
+      "word": "ese",
+      "meaning": "that (one)"
+    },
+    {
+      "word": "vestido",
+      "meaning": "dress"
+    },
+    {
+      "word": "bonito",
+      "meaning": "pretty"
+    },
+    {
+      "word": "demasiado",
+      "meaning": "too (much)"
+    },
+    {
+      "word": "este",
+      "meaning": "this (one)"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "que",
+      "meaning": "than"
+    },
+    {
+      "word": "probármelo",
+      "meaning": "try it on (from probarse)"
+    },
+    {
+      "word": "pequeño",
+      "meaning": "small"
+    },
+    {
+      "word": "grande",
+      "meaning": "big"
+    },
+    {
+      "word": "gusta",
+      "meaning": "is pleasing; me gusta = I like (from gustar)"
+    },
+    {
+      "word": "lo",
+      "meaning": "it"
+    }
+  ]
+}

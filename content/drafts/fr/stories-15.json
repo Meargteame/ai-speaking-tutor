@@ -1,0 +1,332 @@
+{
+  "unit": 15,
+  "stories": [
+    {
+      "title": "A table for tonight",
+      "intro": "Ana stops by a restaurant to book a table.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Bonjour! Je voudrais réserver une table.",
+          "en": "Hello! I'd like to book a table."
+        },
+        {
+          "who": "Serveur",
+          "es": "Oui, pour quand?",
+          "en": "Yes, for when?"
+        },
+        {
+          "who": "Ana",
+          "es": "Pour ce soir, à huit heures.",
+          "en": "For tonight, at eight o'clock."
+        },
+        {
+          "who": "Serveur",
+          "es": "Pour combien de personnes?",
+          "en": "For how many people?"
+        },
+        {
+          "who": "Ana",
+          "es": "Une table pour deux personnes, s'il vous plaît.",
+          "en": "A table for two, please."
+        },
+        {
+          "who": "Serveur",
+          "es": "D'accord. C'est à quel nom?",
+          "en": "All right. What name is it under?"
+        },
+        {
+          "who": "Ana",
+          "es": "Au nom de Smith.",
+          "en": "Under the name Smith."
+        },
+        {
+          "who": "Serveur",
+          "es": "En terrasse?",
+          "en": "On the terrace?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, en terrasse, s'il vous plaît.",
+          "en": "Yes, on the terrace, please."
+        },
+        {
+          "who": "Serveur",
+          "es": "Très bien. À ce soir!",
+          "en": "Very good. See you tonight!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is the table for?",
+          "options": [
+            "Tonight at eight",
+            "Tomorrow at noon",
+            "Saturday at seven"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How many people is the table for?",
+          "options": [
+            "Four",
+            "Two",
+            "Six"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What name is the booking under?",
+          "options": [
+            "Martin",
+            "Hugo",
+            "Smith"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where does Ana want to sit?",
+          "options": [
+            "Inside",
+            "On the terrace",
+            "Near the bathrooms"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "No meat, please",
+      "intro": "Ana and Hugo are having dinner at a restaurant.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Serveur",
+          "es": "Bonsoir! Voici la carte.",
+          "en": "Good evening! Here's the menu."
+        },
+        {
+          "who": "Ana",
+          "es": "Merci. Quel est le plat du jour?",
+          "en": "Thank you. What's today's special?"
+        },
+        {
+          "who": "Serveur",
+          "es": "Le poulet, avec une salade.",
+          "en": "The chicken, with a salad."
+        },
+        {
+          "who": "Ana",
+          "es": "Je suis végétarienne. Je ne mange pas de viande.",
+          "en": "I'm a vegetarian. I don't eat meat."
+        },
+        {
+          "who": "Serveur",
+          "es": "Comme entrée, la soupe? Il n'y a pas de viande.",
+          "en": "The soup as a starter? There's no meat in it."
+        },
+        {
+          "who": "Ana",
+          "es": "D'accord. Et comme plat, une salade.",
+          "en": "All right. And a salad as my main course."
+        },
+        {
+          "who": "Hugo",
+          "es": "Moi, je vais prendre le poulet.",
+          "en": "I'll have the chicken."
+        },
+        {
+          "who": "Hugo",
+          "es": "Et un verre de vin rouge, s'il vous plaît.",
+          "en": "And a glass of red wine, please."
+        },
+        {
+          "who": "Serveur",
+          "es": "Très bien. Et une carafe d'eau?",
+          "en": "Very good. And a pitcher of water?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, merci. Et encore du pain, s'il vous plaît.",
+          "en": "Yes, thank you. And more bread, please."
+        },
+        {
+          "who": "Hugo",
+          "es": "Excusez-moi, je n'ai pas de fourchette.",
+          "en": "Excuse me, I don't have a fork."
+        },
+        {
+          "who": "Serveur",
+          "es": "Oh, désolé! Voilà.",
+          "en": "Oh, sorry! Here you go."
+        },
+        {
+          "who": "Ana",
+          "es": "Oh, c'est délicieux, la soupe!",
+          "en": "Oh, the soup is delicious!"
+        },
+        {
+          "who": "Hugo",
+          "es": "Le poulet aussi. C'est très bon.",
+          "en": "The chicken too. It's very good."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is today's special?",
+          "options": [
+            "Soup",
+            "Chicken with salad",
+            "Cheese"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why doesn't Ana order the special?",
+          "options": [
+            "She doesn't eat meat",
+            "It's too expensive",
+            "She isn't hungry"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Hugo not have?",
+          "options": [
+            "Bread",
+            "A glass",
+            "A fork"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Hugo drink?",
+          "options": [
+            "Red wine",
+            "Orange juice",
+            "Coffee"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "réserver",
+      "meaning": "to book, to reserve"
+    },
+    {
+      "word": "table",
+      "meaning": "table"
+    },
+    {
+      "word": "quand",
+      "meaning": "when"
+    },
+    {
+      "word": "combien de",
+      "meaning": "how many"
+    },
+    {
+      "word": "personnes",
+      "meaning": "people"
+    },
+    {
+      "word": "smith",
+      "meaning": "Smith (a name)"
+    },
+    {
+      "word": "terrasse",
+      "meaning": "terrace, outdoor seating"
+    },
+    {
+      "word": "plat",
+      "meaning": "dish, main course"
+    },
+    {
+      "word": "jour",
+      "meaning": "day (plat du jour: today's special)"
+    },
+    {
+      "word": "poulet",
+      "meaning": "chicken"
+    },
+    {
+      "word": "végétarienne",
+      "meaning": "vegetarian (woman)"
+    },
+    {
+      "word": "mange",
+      "meaning": "eat (from manger)"
+    },
+    {
+      "word": "viande",
+      "meaning": "meat"
+    },
+    {
+      "word": "comme",
+      "meaning": "as, for (a course)"
+    },
+    {
+      "word": "entrée",
+      "meaning": "starter, appetizer"
+    },
+    {
+      "word": "soupe",
+      "meaning": "soup"
+    },
+    {
+      "word": "vais",
+      "meaning": "am going to (from aller)"
+    },
+    {
+      "word": "prendre",
+      "meaning": "to have, to take"
+    },
+    {
+      "word": "verre",
+      "meaning": "glass"
+    },
+    {
+      "word": "vin",
+      "meaning": "wine"
+    },
+    {
+      "word": "rouge",
+      "meaning": "red"
+    },
+    {
+      "word": "carafe",
+      "meaning": "pitcher, carafe"
+    },
+    {
+      "word": "d'eau",
+      "meaning": "of water"
+    },
+    {
+      "word": "encore",
+      "meaning": "more, again"
+    },
+    {
+      "word": "n'ai",
+      "meaning": "don't have (from avoir, with ne)"
+    },
+    {
+      "word": "fourchette",
+      "meaning": "fork"
+    },
+    {
+      "word": "délicieux",
+      "meaning": "delicious"
+    },
+    {
+      "word": "bon",
+      "meaning": "good"
+    }
+  ]
+}

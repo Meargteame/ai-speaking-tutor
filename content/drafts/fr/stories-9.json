@@ -1,0 +1,342 @@
+{
+  "unit": 9,
+  "stories": [
+    {
+      "title": "Who's that?",
+      "intro": "Ana and Léa see a man in front of the museum.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Léa",
+          "es": "Ana, c'est qui, devant le musée?",
+          "en": "Ana, who's that in front of the museum?"
+        },
+        {
+          "who": "Ana",
+          "es": "C'est mon frère! Il habite à Lyon.",
+          "en": "That's my brother! He lives in Lyon."
+        },
+        {
+          "who": "Léa",
+          "es": "Il est grand! Il est comment?",
+          "en": "He's tall! What's he like?"
+        },
+        {
+          "who": "Ana",
+          "es": "Il est sympa et drôle.",
+          "en": "He's nice and funny."
+        },
+        {
+          "who": "Léa",
+          "es": "Il a quel âge?",
+          "en": "How old is he?"
+        },
+        {
+          "who": "Ana",
+          "es": "Il a vingt-cinq ans. Il est ingénieur.",
+          "en": "He's twenty-five. He's an engineer."
+        },
+        {
+          "who": "Léa",
+          "es": "Il est marié?",
+          "en": "Is he married?"
+        },
+        {
+          "who": "Ana",
+          "es": "Non, il n'est pas marié.",
+          "en": "No, he isn't married."
+        },
+        {
+          "who": "Léa",
+          "es": "Il est libre ce soir?",
+          "en": "Is he free tonight?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ah, Léa! Peut-être!",
+          "en": "Oh, Léa! Maybe!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is the man in front of the museum?",
+          "options": [
+            "Ana's brother",
+            "Léa's husband",
+            "A waiter"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does he live?",
+          "options": [
+            "In Paris",
+            "In London",
+            "In Lyon"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How old is he?",
+          "options": [
+            "Ten",
+            "Twenty-five",
+            "Sixty"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Léa ask at the end?",
+          "options": [
+            "If he is free tonight",
+            "If he has children",
+            "Where he works"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A friend at the station",
+      "intro": "Léa is sick. She calls Ana and asks her to meet her friend Paul at the station.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Léa",
+          "es": "Allô, Ana? Ça ne va pas. Je suis malade.",
+          "en": "Hello, Ana? I'm not well. I'm sick."
+        },
+        {
+          "who": "Ana",
+          "es": "Oh non! Désolée, Léa.",
+          "en": "Oh no! I'm sorry, Léa."
+        },
+        {
+          "who": "Léa",
+          "es": "Mon ami Paul arrive à la gare à trois heures. Tu es libre?",
+          "en": "My friend Paul arrives at the station at three o'clock. Are you free?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, je suis libre. Il est comment?",
+          "en": "Yes, I'm free. What does he look like?"
+        },
+        {
+          "who": "Léa",
+          "es": "Il est grand. Il a les cheveux bruns.",
+          "en": "He's tall. He has brown hair."
+        },
+        {
+          "who": "Ana",
+          "es": "Il porte des lunettes?",
+          "en": "Does he wear glasses?"
+        },
+        {
+          "who": "Léa",
+          "es": "Oui. Il est sympa. Il est un peu timide.",
+          "en": "Yes. He's nice. He's a little shy."
+        },
+        {
+          "who": "Ana",
+          "es": "D'accord. Je vais à la gare.",
+          "en": "Okay. I'm going to the station."
+        },
+        {
+          "who": "Ana",
+          "es": "Bonjour! Excusez-moi, c'est vous, Paul?",
+          "en": "Hello! Excuse me, are you Paul?"
+        },
+        {
+          "who": "Paul",
+          "es": "Oui, je m'appelle Paul. Et vous?",
+          "en": "Yes, my name is Paul. And you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Moi, c'est Ana. Je suis une amie de Léa.",
+          "en": "I'm Ana. I'm a friend of Léa's."
+        },
+        {
+          "who": "Paul",
+          "es": "Enchanté! Léa va bien?",
+          "en": "Nice to meet you! Is Léa okay?"
+        },
+        {
+          "who": "Ana",
+          "es": "Elle est malade. Elle est un peu triste.",
+          "en": "She's sick. She's a little sad."
+        },
+        {
+          "who": "Paul",
+          "es": "Oh non! Un croissant pour Léa, peut-être?",
+          "en": "Oh no! A croissant for Léa, maybe?"
+        },
+        {
+          "who": "Ana",
+          "es": "D'accord! Le café est près d'ici.",
+          "en": "Okay! The café is near here."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why can't Léa go to the station?",
+          "options": [
+            "She is working",
+            "She is sick",
+            "She is lost"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Paul look like?",
+          "options": [
+            "Short with blue eyes",
+            "He has long hair",
+            "Tall, brown hair, glasses"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Paul like?",
+          "options": [
+            "A little shy",
+            "Very chatty",
+            "Very stressed"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Paul suggest getting for Léa?",
+          "options": [
+            "A coffee",
+            "A croissant",
+            "A salad"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Paul",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "qui",
+      "meaning": "who"
+    },
+    {
+      "word": "frère",
+      "meaning": "brother"
+    },
+    {
+      "word": "habite",
+      "meaning": "lives (from habiter)"
+    },
+    {
+      "word": "grand",
+      "meaning": "tall"
+    },
+    {
+      "word": "sympa",
+      "meaning": "nice, friendly"
+    },
+    {
+      "word": "drôle",
+      "meaning": "funny"
+    },
+    {
+      "word": "âge",
+      "meaning": "age"
+    },
+    {
+      "word": "vingt-cinq",
+      "meaning": "twenty-five"
+    },
+    {
+      "word": "ans",
+      "meaning": "years (old)"
+    },
+    {
+      "word": "ingénieur",
+      "meaning": "engineer"
+    },
+    {
+      "word": "marié",
+      "meaning": "married"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "malade",
+      "meaning": "sick"
+    },
+    {
+      "word": "ami",
+      "meaning": "friend (male)"
+    },
+    {
+      "word": "amie",
+      "meaning": "friend (female)"
+    },
+    {
+      "word": "trois",
+      "meaning": "three"
+    },
+    {
+      "word": "cheveux",
+      "meaning": "hair"
+    },
+    {
+      "word": "bruns",
+      "meaning": "brown (hair)"
+    },
+    {
+      "word": "porte",
+      "meaning": "wears (from porter)"
+    },
+    {
+      "word": "lunettes",
+      "meaning": "glasses"
+    },
+    {
+      "word": "peu",
+      "meaning": "un peu = a little"
+    },
+    {
+      "word": "timide",
+      "meaning": "shy"
+    },
+    {
+      "word": "vais",
+      "meaning": "I go, I'm going (from aller)"
+    },
+    {
+      "word": "appelez-vous",
+      "meaning": "comment vous appelez-vous = what is your name"
+    },
+    {
+      "word": "enchanté",
+      "meaning": "nice to meet you"
+    },
+    {
+      "word": "elle",
+      "meaning": "she"
+    },
+    {
+      "word": "triste",
+      "meaning": "sad"
+    },
+    {
+      "word": "arrive",
+      "meaning": "arrives (from arriver)"
+    }
+  ]
+}

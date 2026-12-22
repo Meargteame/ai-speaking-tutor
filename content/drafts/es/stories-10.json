@@ -1,0 +1,361 @@
+{
+  "unit": 10,
+  "stories": [
+    {
+      "title": "Where are my keys?",
+      "intro": "Ana is about to leave the apartment, but she can't find her keys.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "¿Dónde están mis llaves?",
+          "en": "Where are my keys?"
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Están encima de la mesa?",
+          "en": "Are they on the table?"
+        },
+        {
+          "who": "Ana",
+          "es": "No, no están.",
+          "en": "No, they aren't."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Debajo de la cama?",
+          "en": "Under the bed?"
+        },
+        {
+          "who": "Ana",
+          "es": "No. Estoy un poco nerviosa.",
+          "en": "No. I'm a little nervous."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Y en el salón?",
+          "en": "And in the living room?"
+        },
+        {
+          "who": "Ana",
+          "es": "¡Sí! Al lado de la ventana.",
+          "en": "Yes! Next to the window."
+        },
+        {
+          "who": "Carlos",
+          "es": "¡Muy bien!",
+          "en": "Great!"
+        },
+        {
+          "who": "Ana",
+          "es": "Muchas gracias. Voy a la estación.",
+          "en": "Thank you very much. I'm going to the station."
+        },
+        {
+          "who": "Carlos",
+          "es": "Hasta luego, Ana.",
+          "en": "See you later, Ana."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana looking for?",
+          "options": [
+            "Her phone",
+            "Her keys",
+            "Her bag"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Ana feel?",
+          "options": [
+            "A little nervous",
+            "Very happy",
+            "Bored"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where are the keys?",
+          "options": [
+            "Under the bed",
+            "On the table",
+            "Next to the window in the living room"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is Ana going?",
+          "options": [
+            "To the station",
+            "To the bank",
+            "To the museum"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "An apartment downtown",
+      "intro": "Ana is looking for an apartment to rent and talks to the owner of one.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Buenos días. Busco un piso.",
+          "en": "Good morning. I'm looking for an apartment."
+        },
+        {
+          "who": "Mujer",
+          "es": "Hola. Tengo un piso en el centro.",
+          "en": "Hello. I have an apartment downtown."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Cuántas habitaciones tiene?",
+          "en": "How many rooms does it have?"
+        },
+        {
+          "who": "Mujer",
+          "es": "Tiene dos dormitorios y una terraza.",
+          "en": "It has two bedrooms and a terrace."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Está amueblado?",
+          "en": "Is it furnished?"
+        },
+        {
+          "who": "Mujer",
+          "es": "Sí. Hay un sofá en el salón.",
+          "en": "Yes. There is a sofa in the living room."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Está cerca del metro?",
+          "en": "Is it near the subway?"
+        },
+        {
+          "who": "Mujer",
+          "es": "Sí, está muy cerca.",
+          "en": "Yes, it's very near."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Cuánto es el alquiler?",
+          "en": "How much is the rent?"
+        },
+        {
+          "who": "Mujer",
+          "es": "Es barato. Es un poco ruidoso.",
+          "en": "It's cheap. It's a little noisy."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Es luminoso?",
+          "en": "Is it bright?"
+        },
+        {
+          "who": "Mujer",
+          "es": "Sí, es muy luminoso.",
+          "en": "Yes, it's very bright."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Puedo verlo?",
+          "en": "Can I see it?"
+        },
+        {
+          "who": "Mujer",
+          "es": "Sí, claro. ¿Mañana a las cinco?",
+          "en": "Yes, of course. Tomorrow at five?"
+        },
+        {
+          "who": "Ana",
+          "es": "Vale, perfecto. Hasta mañana.",
+          "en": "Okay, perfect. See you tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is the apartment?",
+          "options": [
+            "Far from the city",
+            "Downtown",
+            "Next to the station"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many bedrooms does it have?",
+          "options": [
+            "Two",
+            "One",
+            "Five"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the bad thing about the apartment?",
+          "options": [
+            "It is very expensive",
+            "It is dark",
+            "It is a little noisy"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will Ana see the apartment?",
+          "options": [
+            "Today at eight",
+            "Tomorrow at five",
+            "On Saturday morning"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "están",
+      "meaning": "they are (from estar)"
+    },
+    {
+      "word": "mis",
+      "meaning": "my (plural)"
+    },
+    {
+      "word": "llaves",
+      "meaning": "keys"
+    },
+    {
+      "word": "encima",
+      "meaning": "on top (encima de: on)"
+    },
+    {
+      "word": "mesa",
+      "meaning": "table"
+    },
+    {
+      "word": "debajo",
+      "meaning": "underneath (debajo de: under)"
+    },
+    {
+      "word": "cama",
+      "meaning": "bed"
+    },
+    {
+      "word": "nerviosa",
+      "meaning": "nervous (said of a woman)"
+    },
+    {
+      "word": "salón",
+      "meaning": "living room"
+    },
+    {
+      "word": "lado",
+      "meaning": "side (al lado de: next to)"
+    },
+    {
+      "word": "ventana",
+      "meaning": "window"
+    },
+    {
+      "word": "busco",
+      "meaning": "I'm looking for (from buscar)"
+    },
+    {
+      "word": "piso",
+      "meaning": "apartment"
+    },
+    {
+      "word": "tengo",
+      "meaning": "I have (from tener)"
+    },
+    {
+      "word": "centro",
+      "meaning": "center, downtown"
+    },
+    {
+      "word": "cuántas",
+      "meaning": "how many (feminine)"
+    },
+    {
+      "word": "habitaciones",
+      "meaning": "rooms"
+    },
+    {
+      "word": "dormitorios",
+      "meaning": "bedrooms"
+    },
+    {
+      "word": "terraza",
+      "meaning": "terrace"
+    },
+    {
+      "word": "amueblado",
+      "meaning": "furnished"
+    },
+    {
+      "word": "hay",
+      "meaning": "there is, there are (from haber)"
+    },
+    {
+      "word": "sofá",
+      "meaning": "sofa"
+    },
+    {
+      "word": "del",
+      "meaning": "of the (de + el)"
+    },
+    {
+      "word": "metro",
+      "meaning": "subway"
+    },
+    {
+      "word": "alquiler",
+      "meaning": "rent"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "ruidoso",
+      "meaning": "noisy"
+    },
+    {
+      "word": "luminoso",
+      "meaning": "bright, full of light"
+    },
+    {
+      "word": "verlo",
+      "meaning": "to see it (ver + lo)"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course"
+    },
+    {
+      "word": "mañana",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "vale",
+      "meaning": "okay"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    }
+  ]
+}

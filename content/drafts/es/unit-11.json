@@ -18,7 +18,7 @@
         },
         {
           "es": "Me ducho",
-          "en": "I have a shower"
+          "en": "I take a shower"
         },
         {
           "es": "Desayuno en casa",
@@ -39,9 +39,9 @@
       ],
       "speak": {
         "es": "Me levanto a las siete y me ducho",
-        "en": "I get up at seven and I have a shower"
+        "en": "I get up at seven and I take a shower"
       },
-      "tip": "The “v” in “levanto” is a soft “b”: le-BAN-to. The “ch” in “ducho” sounds as in “church”: DU-cho. Hear it slowly, then try again.",
+      "tip": "The “v” in “levanto” is a soft “b”: le-BAN-to. The “ch” in “ducho” sounds as in “church”: DOO-cho. Hear it slowly, then try again.",
       "ask": {
         "q": "¿A qué hora te levantas?",
         "en": "What time do you get up?",
@@ -91,7 +91,7 @@
         "es": "Ceno a las nueve y me acuesto tarde",
         "en": "I have dinner at nine and I go to bed late"
       },
-      "tip": "In Spain “ce” sounds like the “th” in “think”: THE-no. “Acuesto” has the “kw” of “quest”: a-KWES-to. Hear it slowly, then try again.",
+      "tip": "In Spain “ce” sounds like the “th” in “think”: THEH-no. “Acuesto” has the “kw” of “quest”: a-KWES-to. Hear it slowly, then try again.",
       "ask": {
         "q": "¿A qué hora cenas?",
         "en": "What time do you have dinner?",
@@ -125,7 +125,7 @@
         },
         {
           "es": "Me ducho todos los días",
-          "en": "I have a shower every day"
+          "en": "I take a shower every day"
         },
         {
           "es": "Normalmente como a las dos",
@@ -133,18 +133,20 @@
         },
         {
           "es": "Los fines de semana me levanto tarde",
-          "en": "At weekends I get up late"
+          "en": "On weekends I get up late"
         }
       ],
       "speak": {
         "es": "Me ducho todos los días",
-        "en": "I have a shower every day"
+        "en": "I take a shower every day"
       },
-      "tip": "“Días” has two beats with the stress on the “í”: DÍ-as. The “d” in “todos” is soft, close to the “th” in “this”. Hear it slowly, then try again.",
+      "tip": "“Días” has two beats with the stress on the “í”: DEE-as. The “d” in “todos” is soft, close to the “th” in “this”. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Desayunas todos los días?",
         "en": "Do you have breakfast every day?",
         "accept": [
+          "si",
+          "no",
           "siempre",
           "nunca",
           "a veces",
@@ -164,7 +166,7 @@
       "phrases": [
         {
           "es": "Primero me ducho",
-          "en": "First I have a shower"
+          "en": "First I take a shower"
         },
         {
           "es": "Después desayuno",
@@ -191,7 +193,7 @@
         "es": "Luego voy al trabajo en autobús",
         "en": "Then I go to work by bus"
       },
-      "tip": "“Luego” starts with a quick “lw” sound: LWE-go. “Autobús” is stressed at the end: au-to-BÚS. Hear it slowly, then try again.",
+      "tip": "“Luego” starts with a quick “lw” sound: LWEH-go. “Autobús” is stressed at the end: ow-toh-BOOS. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Qué haces por la mañana?",
         "en": "What do you do in the morning?",
@@ -302,11 +304,11 @@
     }
   ],
   "checkpoint": {
-    "title": "Coffee with a flatmate",
-    "who": "your flatmate Elena",
+    "title": "Coffee with a roommate",
+    "who": "your roommate Elena",
     "kind": "maya",
     "prop": "coffee",
-    "scene": "You have just moved into a shared flat in Granada. Over a morning coffee, your new flatmate Elena asks about your day, so you can share the bathroom and the kitchen.",
+    "scene": "You have just moved into a shared apartment in Granada. Over a morning coffee, your new roommate Elena asks about your day, so you can share the bathroom and the kitchen.",
     "headline": "You can talk about your daily routine",
     "tasks": [
       {
@@ -316,8 +318,8 @@
       },
       {
         "id": "shower",
-        "label": "Say when you have a shower",
-        "doneWhen": "You said when you have a shower"
+        "label": "Say when you take a shower",
+        "doneWhen": "You said when you take a shower"
       },
       {
         "id": "dinner",
@@ -327,7 +329,7 @@
       {
         "id": "weekend",
         "label": "Talk about your weekends",
-        "doneWhen": "You said what you do at weekends"
+        "doneWhen": "You said what you do on weekends"
       }
     ],
     "turns": [
@@ -347,7 +349,7 @@
       },
       {
         "waiter": "Vale. Yo me levanto a las ocho. ¿Te duchas por la mañana o por la noche?",
-        "en": "Okay. I get up at eight. Do you have a shower in the morning or at night?",
+        "en": "Okay. I get up at eight. Do you take a shower in the morning or at night?",
         "you": "Me ducho por la mañana, a las siete y media.",
         "keys": [
           "ducho",
@@ -360,8 +362,8 @@
         "completes": "shower"
       },
       {
-        "waiter": "Perfecto: tú primero y luego yo. ¿Y a qué hora cenas?",
-        "en": "Perfect: you first and then me. And what time do you have dinner?",
+        "waiter": "Perfecto, así no hay problema con el baño. ¿Y a qué hora cenas?",
+        "en": "Perfect, so there’s no problem with the bathroom. And what time do you have dinner?",
         "you": "Normalmente ceno a las nueve.",
         "keys": [
           "ceno",
@@ -374,8 +376,8 @@
         "completes": "dinner"
       },
       {
-        "waiter": "Yo también. ¿Y los fines de semana? ¿También te levantas a las siete?",
-        "en": "Me too. And at weekends? Do you get up at seven then too?",
+        "waiter": "Yo también. ¿Y los fines de semana? ¿Te levantas a la misma hora?",
+        "en": "Me too. And on weekends? Do you get up at the same time?",
         "you": "No, los fines de semana me levanto tarde.",
         "keys": [
           "tarde",
@@ -384,7 +386,10 @@
           "siempre",
           "veces",
           "normalmente",
-          "duermo"
+          "duermo",
+          "las",
+          "no",
+          "si"
         ],
         "hint": "Los fines de semana me levanto …",
         "note": "",
@@ -406,7 +411,7 @@
     "notes": [
       {
         "title": "Me levanto: verbs with me",
-        "text": "Some verbs take me when you do them to yourself: levantarse (to get up), ducharse (to have a shower), vestirse (to get dressed), acostarse (to go to bed). The me goes just before the verb: “Me levanto”, “Me ducho”. When you ask a friend, me becomes te: “¿A qué hora te levantas?”.",
+        "text": "Some verbs take me when you do them to yourself: levantarse (to get up), ducharse (to take a shower), vestirse (to get dressed), acostarse (to go to bed). The me goes just before the verb: “Me levanto”, “Me ducho”. When you ask a friend, me becomes te: “¿A qué hora te levantas?”.",
         "examples": [
           {
             "es": "Me levanto a las siete",
@@ -414,7 +419,7 @@
           },
           {
             "es": "Me ducho",
-            "en": "I have a shower"
+            "en": "I take a shower"
           },
           {
             "es": "¿A qué hora te levantas?",
@@ -424,7 +429,7 @@
       },
       {
         "title": "Vuelvo, me acuesto, salgo: verbs that change",
-        "text": "Some verbs change in the middle when you say “I”: volver (to go back) gives vuelvo, acostarse gives me acuesto, vestirse gives me visto. You met empiezo in Unit 8. Salir (to leave, to go out) adds a g: salgo. And ver (to see, to watch) gives veo.",
+        "text": "Some verbs change in the middle when you say “I”: volver (to go back) gives vuelvo, acostarse gives me acuesto, vestirse gives me visto. You met empiezo in Unit 8. Salir (to leave, to go out) adds a g: salgo. And ver (to see, to watch) gives veo. And a + el becomes al: “Voy al trabajo” (but “Voy a la estación”).",
         "examples": [
           {
             "es": "Vuelvo a casa",
@@ -466,7 +471,7 @@
       },
       {
         "word": "Ceno",
-        "tip": "In Spain “ce” sounds like the “th” in “think”: THE-no."
+        "tip": "In Spain “ce” sounds like the “th” in “think”: THEH-no."
       },
       {
         "word": "Acuesto",
@@ -481,7 +486,7 @@
         "note": "In Spain “la comida” is lunch, the main meal of the day, at about two."
       },
       {
-        "en": "To have a shower",
+        "en": "To take a shower",
         "spain": "Ducharse",
         "latam": "Ducharse (bañarse in Mexico)",
         "note": ""

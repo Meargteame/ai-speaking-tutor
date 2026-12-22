@@ -3,9 +3,9 @@
   "topic": "My home",
   "unit": {
     "title": "My home",
-    "goal": "Name the rooms, describe your home, say where things are, and ask about a flat to rent",
+    "goal": "Name the rooms, describe your home, say where things are, and ask about an apartment to rent",
     "example": "Mi piso tiene dos dormitorios. Está en el centro.",
-    "canDo": "I can describe my home and ask about a flat",
+    "canDo": "I can describe my home and ask about an apartment",
     "icon": "key"
   },
   "lessons": [
@@ -34,12 +34,12 @@
         },
         {
           "es": "Mi piso tiene dos dormitorios",
-          "en": "My flat has two bedrooms"
+          "en": "My apartment has two bedrooms"
         }
       ],
       "speak": {
         "es": "Mi piso tiene dos dormitorios",
-        "en": "My flat has two bedrooms"
+        "en": "My apartment has two bedrooms"
       },
       "tip": "Tap each “r” in “dormitorios” once, and stress the “to”: dor-mi-TO-rios. Hear it slowly, then try again.",
       "ask": {
@@ -53,12 +53,14 @@
           "dos",
           "tres",
           "cuatro",
-          "cinco"
+          "cinco",
+          "uno",
+          "seis"
         ],
         "hint": "Mi casa tiene … dormitorios.",
         "tip": "Say how many: “Tiene dos dormitorios”.",
         "reply": "¡Qué bien! Mi piso es pequeño: tiene un dormitorio.",
-        "replyEn": "How nice! My flat is small: it has one bedroom."
+        "replyEn": "How nice! My apartment is small: it has one bedroom."
       }
     },
     {
@@ -66,7 +68,7 @@
       "phrases": [
         {
           "es": "Vivo en un piso",
-          "en": "I live in a flat"
+          "en": "I live in an apartment"
         },
         {
           "es": "Es grande",
@@ -82,7 +84,7 @@
         },
         {
           "es": "Está en el centro",
-          "en": "It is in the centre"
+          "en": "It is in the center"
         },
         {
           "es": "Es un poco ruidoso",
@@ -91,7 +93,7 @@
       ],
       "speak": {
         "es": "Vivo en un piso en el centro",
-        "en": "I live in a flat in the centre"
+        "en": "I live in an apartment in the center"
       },
       "tip": "In Spain the “c” in “centro” sounds like the “th” in “think”: THEN-tro. Both “v”s in “vivo” sound like a soft “b”: BI-bo. Hear it slowly, then try again.",
       "ask": {
@@ -114,10 +116,10 @@
           "piso",
           "en el centro"
         ],
-        "hint": "Es pequeña y muy …",
+        "hint": "Es grande y muy …",
         "tip": "Describe it: “Es grande”, “Es pequeña”… Casa is feminine, piso is masculine.",
-        "reply": "¡Qué bien! Yo vivo en el centro y es un poco ruidoso.",
-        "replyEn": "How nice! I live in the centre and it is a bit noisy."
+        "reply": "Mi piso está en el centro. Es un poco ruidoso.",
+        "replyEn": "My apartment is in the center. It is a bit noisy."
       }
     },
     {
@@ -155,7 +157,7 @@
       "tip": "Stress the end of “sofá” and “está”: so-FÁ, es-TÁ. The “v” in “ventana” is a soft “b”: ben-TA-na. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Qué hay en tu salón?",
-        "en": "What is there in your living room?",
+        "en": "What is in your living room?",
         "accept": [
           "hay _",
           "sofa",
@@ -173,11 +175,11 @@
       }
     },
     {
-      "title": "Renting a flat",
+      "title": "Renting an apartment",
       "phrases": [
         {
           "es": "Busco un piso",
-          "en": "I am looking for a flat"
+          "en": "I am looking for an apartment"
         },
         {
           "es": "¿Cuánto es el alquiler?",
@@ -202,7 +204,7 @@
       ],
       "speak": {
         "es": "Busco un piso en el centro",
-        "en": "I am looking for a flat in the centre"
+        "en": "I am looking for an apartment in the center"
       },
       "tip": "The “s” in “piso” and “busco” is always a clear “s”, never a “z”: BUS-co, PI-so. Hear it slowly, then try again.",
       "ask": {
@@ -222,8 +224,8 @@
         ],
         "hint": "Busco un piso con … dormitorios.",
         "tip": "Say what you want: “Busco un piso…”",
-        "reply": "Muy bien. Tengo uno perfecto en el centro.",
-        "replyEn": "Very good. I have a perfect one in the centre."
+        "reply": "Muy bien. Tengo un piso perfecto en el centro.",
+        "replyEn": "Very good. I have a perfect apartment in the center."
       }
     },
     {
@@ -231,15 +233,15 @@
       "phrases": [
         {
           "es": "Vivo en un piso",
-          "en": "I live in a flat"
+          "en": "I live in an apartment"
         },
         {
           "es": "Mi piso tiene dos dormitorios",
-          "en": "My flat has two bedrooms"
+          "en": "My apartment has two bedrooms"
         },
         {
           "es": "Está en el centro",
-          "en": "It is in the centre"
+          "en": "It is in the center"
         },
         {
           "es": "Hay un sofá en el salón",
@@ -256,7 +258,7 @@
       ],
       "speak": {
         "es": "Mi piso tiene dos dormitorios y está en el centro",
-        "en": "My flat has two bedrooms and it is in the centre"
+        "en": "My apartment has two bedrooms and it is in the center"
       },
       "tip": "Say “y está” as one smooth sound, like “yes-TÁ”, with the stress at the end. Hear it slowly, then try again.",
       "ask": {
@@ -264,16 +266,14 @@
         "en": "Where do you live?",
         "accept": [
           "vivo en _",
-          "en un piso",
-          "en una casa",
-          "en el centro",
+          "en _",
           "piso",
           "casa"
         ],
         "hint": "Vivo en un piso en …",
         "tip": "Start with “Vivo en…”.",
         "reply": "¡Qué bien! Yo vivo en un piso en el centro.",
-        "replyEn": "How nice! I live in a flat in the centre."
+        "replyEn": "How nice! I live in an apartment in the center."
       }
     }
   ],
@@ -293,17 +293,17 @@
     }
   ],
   "checkpoint": {
-    "title": "Viewing a flat",
-    "who": "the estate agent",
+    "title": "Viewing an apartment",
+    "who": "the real estate agent",
     "kind": "pip",
     "prop": "key",
-    "scene": "You want to rent a flat in Valencia, and you go into an estate agent’s office. Say what you are looking for, ask about the rooms and the rent, and ask to see the flat.",
-    "headline": "You can describe a home and ask about a flat",
+    "scene": "You want to rent an apartment in Valencia, and you go into a real estate office. Say what you are looking for, ask about the rooms and the rent, and ask to see the apartment.",
+    "headline": "You can describe a home and ask about an apartment",
     "tasks": [
       {
         "id": "look",
         "label": "Say what you are looking for",
-        "doneWhen": "You said you are looking for a flat"
+        "doneWhen": "You said you are looking for an apartment"
       },
       {
         "id": "rooms",
@@ -317,7 +317,7 @@
       },
       {
         "id": "see",
-        "label": "Ask to see the flat",
+        "label": "Ask to see the apartment",
         "doneWhen": "You asked if you can see it"
       }
     ],
@@ -338,7 +338,7 @@
       },
       {
         "waiter": "Muy bien. Tengo un piso muy bonito en la calle Colón. Es muy luminoso.",
-        "en": "Very good. I have a very nice flat on Calle Colón. It is very bright.",
+        "en": "Very good. I have a very nice apartment on Calle Colón. It is very bright.",
         "you": "¿Cuántas habitaciones tiene?",
         "keys": [
           "habitaciones",
@@ -355,7 +355,7 @@
       {
         "waiter": "Tiene dos habitaciones, un salón y una terraza. Y está amueblado.",
         "en": "It has two bedrooms, a living room and a terrace. And it is furnished.",
-        "you": "¡Qué bien! ¿Cuánto es el alquiler?",
+        "you": "Vale. ¿Cuánto es el alquiler?",
         "keys": [
           "cuanto",
           "alquiler",
@@ -376,7 +376,7 @@
           "visitar"
         ],
         "hint": "¿Puedo verlo?",
-        "note": "“Verlo” means “see it”: the “lo” is the flat.",
+        "note": "“Verlo” means “see it”: the “lo” is the apartment.",
         "completes": "see"
       }
     ],
@@ -391,7 +391,7 @@
     ]
   },
   "guide": {
-    "intro": "The rooms in your home, what it is like, where things are, and renting a flat.",
+    "intro": "The rooms in your home, what it is like, where things are, and renting an apartment.",
     "notes": [
       {
         "title": "Hay or está?",
@@ -431,11 +431,11 @@
       },
       {
         "title": "Piso, casa and habitación",
-        "text": "In Spanish towns most people live in a piso (a flat). A casa is a house, but casa also means home: “Trabajo en casa”. A habitación is a room, but in a flat advert it usually means a bedroom: “un piso de dos habitaciones” has two bedrooms. Describe your home with es (es grande, es luminoso), but say where it is with está: “Está en el centro”.",
+        "text": "In Spanish towns most people live in a piso (an apartment). A casa is a house, but casa also means home: “Trabajo en casa”. A habitación is a room, but in an apartment ad it usually means a bedroom: “un piso de dos habitaciones” has two bedrooms. Describe your home with es (es grande, es luminoso), but say where it is with está: “Está en el centro”.",
         "examples": [
           {
             "es": "Vivo en un piso",
-            "en": "I live in a flat"
+            "en": "I live in an apartment"
           },
           {
             "es": "Es muy luminoso",
@@ -443,7 +443,7 @@
           },
           {
             "es": "Está en el centro",
-            "en": "It is in the centre"
+            "en": "It is in the center"
           }
         ]
       }
@@ -464,7 +464,7 @@
     ],
     "regional": [
       {
-        "en": "A flat",
+        "en": "An apartment",
         "spain": "Un piso",
         "latam": "Un departamento (un apartamento in some countries)",
         "note": ""

@@ -1,0 +1,326 @@
+{
+  "unit": 14,
+  "stories": [
+    {
+      "title": "A blue shirt",
+      "intro": "Ana is in a clothing store and wants a new shirt.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Bonjour! Je cherche une chemise.",
+          "en": "Hello! I'm looking for a shirt."
+        },
+        {
+          "who": "Vendeuse",
+          "es": "Bonjour! Quelle taille?",
+          "en": "Hello! What size?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je fais du quarante.",
+          "en": "I'm a size forty."
+        },
+        {
+          "who": "Vendeuse",
+          "es": "Voilà, une chemise en noir.",
+          "en": "Here you go, a shirt in black."
+        },
+        {
+          "who": "Ana",
+          "es": "Vous l'avez en bleu?",
+          "en": "Do you have it in blue?"
+        },
+        {
+          "who": "Vendeuse",
+          "es": "Oui, voilà, en bleu.",
+          "en": "Yes, here it is, in blue."
+        },
+        {
+          "who": "Ana",
+          "es": "C'est joli! Je peux l'essayer?",
+          "en": "It's pretty! Can I try it on?"
+        },
+        {
+          "who": "Vendeuse",
+          "es": "Oui, les cabines sont à droite.",
+          "en": "Yes, the fitting rooms are on the right."
+        },
+        {
+          "who": "Ana",
+          "es": "Ça me va bien. C'est combien?",
+          "en": "It fits me well. How much is it?"
+        },
+        {
+          "who": "Vendeuse",
+          "es": "C'est vingt-cinq euros.",
+          "en": "It's twenty-five euros."
+        },
+        {
+          "who": "Ana",
+          "es": "Ce n'est pas cher. Je la prends!",
+          "en": "That's not expensive. I'll take it!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana looking for?",
+          "options": [
+            "A shirt",
+            "A dress",
+            "Shoes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What color does Ana want?",
+          "options": [
+            "Black",
+            "Red",
+            "Blue"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where are the fitting rooms?",
+          "options": [
+            "On the left",
+            "On the right",
+            "Straight ahead"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is the shirt?",
+          "options": [
+            "Six euros",
+            "Twenty-five euros",
+            "Forty euros"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A sweater for the winter",
+      "intro": "On a cold day, Ana goes shopping for a sweater with her friend Léa.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Il fait froid aujourd'hui. Je cherche un pull.",
+          "en": "It's cold today. I'm looking for a sweater."
+        },
+        {
+          "who": "Léa",
+          "es": "Bonne idée! En rouge?",
+          "en": "Good idea! In red?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, en rouge!",
+          "en": "Yes, in red!"
+        },
+        {
+          "who": "Vendeur",
+          "es": "Bonjour! Quelle taille?",
+          "en": "Hello! What size?"
+        },
+        {
+          "who": "Ana",
+          "es": "Bonjour! Je fais du quarante. Vous avez un pull en rouge?",
+          "en": "Hello! I'm a size forty. Do you have a sweater in red?"
+        },
+        {
+          "who": "Vendeur",
+          "es": "Oui, voilà. Et aussi en bleu.",
+          "en": "Yes, here you go. And also in blue."
+        },
+        {
+          "who": "Ana",
+          "es": "Je peux l'essayer? Où sont les cabines?",
+          "en": "Can I try it on? Where are the fitting rooms?"
+        },
+        {
+          "who": "Vendeur",
+          "es": "Oui, les cabines sont à gauche.",
+          "en": "Yes, the fitting rooms are on the left."
+        },
+        {
+          "who": "Ana",
+          "es": "C'est trop petit. Vous l'avez en plus grand?",
+          "en": "It's too small. Do you have it in a bigger size?"
+        },
+        {
+          "who": "Vendeur",
+          "es": "En rouge, non. En bleu, oui.",
+          "en": "In red, no. In blue, yes."
+        },
+        {
+          "who": "Ana",
+          "es": "Léa, ça me va bien, le bleu?",
+          "en": "Léa, does the blue one look good on me?"
+        },
+        {
+          "who": "Léa",
+          "es": "Oui, c'est joli!",
+          "en": "Yes, it's pretty!"
+        },
+        {
+          "who": "Ana",
+          "es": "D'accord, le bleu. Je le prends.",
+          "en": "OK, the blue one. I'll take it."
+        },
+        {
+          "who": "Vendeur",
+          "es": "Très bien. Ça fait vingt-cinq euros.",
+          "en": "Great. That's twenty-five euros."
+        },
+        {
+          "who": "Ana",
+          "es": "Je paie par carte.",
+          "en": "I'm paying by card."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the weather like?",
+          "options": [
+            "It's cold",
+            "It's hot",
+            "It's raining"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is wrong with the red sweater?",
+          "options": [
+            "It's too expensive",
+            "It's too big",
+            "It's too small"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which sweater does Ana buy?",
+          "options": [
+            "The red one",
+            "The blue one",
+            "She buys nothing"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Ana pay?",
+          "options": [
+            "In cash",
+            "Léa pays",
+            "By card"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "cherche",
+      "meaning": "am looking for (from chercher)"
+    },
+    {
+      "word": "chemise",
+      "meaning": "shirt"
+    },
+    {
+      "word": "taille",
+      "meaning": "size"
+    },
+    {
+      "word": "fais",
+      "meaning": "am, wear (a size) (from faire)"
+    },
+    {
+      "word": "quarante",
+      "meaning": "forty"
+    },
+    {
+      "word": "noir",
+      "meaning": "black"
+    },
+    {
+      "word": "l'avez",
+      "meaning": "have it (l' = it, from avoir)"
+    },
+    {
+      "word": "bleu",
+      "meaning": "blue"
+    },
+    {
+      "word": "joli",
+      "meaning": "pretty"
+    },
+    {
+      "word": "l'essayer",
+      "meaning": "try it on (l' = it, from essayer)"
+    },
+    {
+      "word": "cabines",
+      "meaning": "fitting rooms"
+    },
+    {
+      "word": "me",
+      "meaning": "me, on me"
+    },
+    {
+      "word": "vingt-cinq",
+      "meaning": "twenty-five"
+    },
+    {
+      "word": "pull",
+      "meaning": "sweater"
+    },
+    {
+      "word": "froid",
+      "meaning": "cold"
+    },
+    {
+      "word": "aujourd'hui",
+      "meaning": "today"
+    },
+    {
+      "word": "idée",
+      "meaning": "idea"
+    },
+    {
+      "word": "rouge",
+      "meaning": "red"
+    },
+    {
+      "word": "trop",
+      "meaning": "too"
+    },
+    {
+      "word": "petit",
+      "meaning": "small"
+    },
+    {
+      "word": "plus",
+      "meaning": "more (plus grand = bigger)"
+    },
+    {
+      "word": "grand",
+      "meaning": "big"
+    },
+    {
+      "word": "préfère",
+      "meaning": "prefer (from préférer)"
+    },
+    {
+      "word": "celui-ci",
+      "meaning": "this one (masculine)"
+    }
+  ]
+}

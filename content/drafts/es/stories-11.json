@@ -1,0 +1,396 @@
+{
+  "unit": 11,
+  "stories": [
+    {
+      "title": "A tired morning",
+      "intro": "Lucía meets Ana, who looks tired, and asks about her day.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Lucía",
+          "es": "Hola, Ana. ¿Qué tal?",
+          "en": "Hi, Ana. How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Más o menos. Estoy cansada.",
+          "en": "So-so. I'm tired."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿A qué hora te levantas?",
+          "en": "What time do you get up?"
+        },
+        {
+          "who": "Ana",
+          "es": "Me levanto a las siete.",
+          "en": "I get up at seven."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Y después?",
+          "en": "And then?"
+        },
+        {
+          "who": "Ana",
+          "es": "Primero me ducho. Después desayuno en casa.",
+          "en": "First I shower. Then I have breakfast at home."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Y por la noche?",
+          "en": "And at night?"
+        },
+        {
+          "who": "Ana",
+          "es": "A veces me acuesto tarde. Veo la tele.",
+          "en": "Sometimes I go to bed late. I watch TV."
+        },
+        {
+          "who": "Lucía",
+          "es": "Hoy, nada de tele.",
+          "en": "No TV today, then."
+        },
+        {
+          "who": "Ana",
+          "es": "Vale, hoy leo un libro.",
+          "en": "Okay, today I'll read a book."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time does Ana get up?",
+          "options": [
+            "At seven",
+            "At nine",
+            "At five"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana do first in the morning?",
+          "options": [
+            "She has breakfast",
+            "She showers",
+            "She watches TV"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Ana have breakfast?",
+          "options": [
+            "At a café",
+            "At work",
+            "At home"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What will Ana do tonight?",
+          "options": [
+            "Read a book",
+            "Watch TV",
+            "Go to the station"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "When are you free?",
+      "intro": "Carlos wants to meet Ana, but she has a busy week.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Carlos",
+          "es": "Hola, Ana. ¿Estás libre mañana?",
+          "en": "Hi, Ana. Are you free tomorrow?"
+        },
+        {
+          "who": "Ana",
+          "es": "No, mañana trabajo. Trabajo de lunes a viernes.",
+          "en": "No, I work tomorrow. I work Monday to Friday."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿A qué hora empiezas?",
+          "en": "What time do you start?"
+        },
+        {
+          "who": "Ana",
+          "es": "Empiezo a las nueve. Termino a las cinco.",
+          "en": "I start at nine. I finish at five."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Y después?",
+          "en": "And after that?"
+        },
+        {
+          "who": "Ana",
+          "es": "Después vuelvo a casa.",
+          "en": "After that I go back home."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Tomamos un café a las cinco y media?",
+          "en": "Shall we have a coffee at five thirty?"
+        },
+        {
+          "who": "Ana",
+          "es": "Lo siento, no puedo. Mañana por la tarde estoy ocupada.",
+          "en": "I'm sorry, I can't. I'm busy tomorrow afternoon."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Y el sábado?",
+          "en": "And on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Los fines de semana me levanto tarde.",
+          "en": "On weekends I get up late."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Quedamos a la una?",
+          "en": "Shall we meet at one?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, claro. ¿Dónde?",
+          "en": "Yes, of course. Where?"
+        },
+        {
+          "who": "Carlos",
+          "es": "En la plaza.",
+          "en": "In the square."
+        },
+        {
+          "who": "Ana",
+          "es": "Vale, perfecto. Hasta el sábado.",
+          "en": "Okay, perfect. See you Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time does Ana start work?",
+          "options": [
+            "At five",
+            "At nine",
+            "At seven"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Ana have coffee tomorrow?",
+          "options": [
+            "She is busy",
+            "She is sick",
+            "She is on vacation"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When do they meet?",
+          "options": [
+            "Monday at nine",
+            "Saturday at one",
+            "Friday at five"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where do they meet?",
+          "options": [
+            "At the station",
+            "At the bank",
+            "In the square"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "levantas",
+      "meaning": "you get up (from levantarse)"
+    },
+    {
+      "word": "levanto",
+      "meaning": "I get up (from levantarse)"
+    },
+    {
+      "word": "siete",
+      "meaning": "seven"
+    },
+    {
+      "word": "después",
+      "meaning": "then, after that"
+    },
+    {
+      "word": "primero",
+      "meaning": "first"
+    },
+    {
+      "word": "ducho",
+      "meaning": "I shower (from ducharse)"
+    },
+    {
+      "word": "desayuno",
+      "meaning": "I have breakfast (from desayunar)"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "noche",
+      "meaning": "night"
+    },
+    {
+      "word": "veces",
+      "meaning": "times (a veces = sometimes)"
+    },
+    {
+      "word": "acuesto",
+      "meaning": "I go to bed (from acostarse)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "late"
+    },
+    {
+      "word": "veo",
+      "meaning": "I watch, I see (from ver)"
+    },
+    {
+      "word": "tele",
+      "meaning": "TV"
+    },
+    {
+      "word": "hoy",
+      "meaning": "today"
+    },
+    {
+      "word": "nada",
+      "meaning": "nothing (nada de tele = no TV)"
+    },
+    {
+      "word": "vale",
+      "meaning": "okay"
+    },
+    {
+      "word": "leo",
+      "meaning": "I read (from leer)"
+    },
+    {
+      "word": "libro",
+      "meaning": "book"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "libre",
+      "meaning": "free"
+    },
+    {
+      "word": "mañana",
+      "meaning": "tomorrow; morning (la mañana)"
+    },
+    {
+      "word": "trabajo",
+      "meaning": "I work (from trabajar)"
+    },
+    {
+      "word": "lunes",
+      "meaning": "Monday"
+    },
+    {
+      "word": "viernes",
+      "meaning": "Friday"
+    },
+    {
+      "word": "empiezas",
+      "meaning": "you start (from empezar)"
+    },
+    {
+      "word": "empiezo",
+      "meaning": "I start (from empezar)"
+    },
+    {
+      "word": "nueve",
+      "meaning": "nine"
+    },
+    {
+      "word": "termino",
+      "meaning": "I finish (from terminar)"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "vuelvo",
+      "meaning": "I go back (from volver)"
+    },
+    {
+      "word": "tomamos",
+      "meaning": "we have, we take (from tomar); ¿Tomamos…? = shall we have…?"
+    },
+    {
+      "word": "media",
+      "meaning": "half (y media = half past)"
+    },
+    {
+      "word": "lo",
+      "meaning": "it (lo siento = I'm sorry)"
+    },
+    {
+      "word": "siento",
+      "meaning": "I feel (lo siento = I'm sorry)"
+    },
+    {
+      "word": "ocupada",
+      "meaning": "busy (said by a woman)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "los",
+      "meaning": "the (plural)"
+    },
+    {
+      "word": "fines",
+      "meaning": "ends (fines de semana = weekends)"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "quedamos",
+      "meaning": "shall we meet (from quedar)"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course"
+    },
+    {
+      "word": "plaza",
+      "meaning": "square"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    }
+  ]
+}

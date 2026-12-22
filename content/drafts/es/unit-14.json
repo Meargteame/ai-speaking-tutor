@@ -3,7 +3,7 @@
   "topic": "Shopping for clothes",
   "unit": {
     "title": "Shopping for clothes",
-    "goal": "Ask for clothes in your colour and size, try them on, compare and choose",
+    "goal": "Ask for clothes in your color and size, try them on, compare and choose",
     "example": "¿Lo tiene en azul?",
     "canDo": "I can shop for clothes",
     "icon": "key"
@@ -18,7 +18,7 @@
         },
         {
           "es": "Unos pantalones",
-          "en": "A pair of trousers"
+          "en": "A pair of pants"
         },
         {
           "es": "Un vestido",
@@ -33,15 +33,15 @@
           "en": "A pair of shoes"
         },
         {
-          "es": "Busco una camiseta",
-          "en": "I am looking for a T-shirt"
+          "es": "Solo estoy mirando, gracias",
+          "en": "I am just looking, thanks"
         }
       ],
       "speak": {
         "es": "Hola, busco una chaqueta",
         "en": "Hello, I am looking for a jacket"
       },
-      "tip": "“Ch” sounds as in “church”, and “qu” is a hard k: cha-KE-ta. Hear it slowly, then try again.",
+      "tip": "“Ch” sounds as in “church”, and “qu” is a hard k: cha-KEH-ta. Hear it slowly, then try again.",
       "ask": {
         "q": "¡Hola! ¿Busca algo?",
         "en": "Hello! Are you looking for something?",
@@ -51,9 +51,7 @@
           "pantalones",
           "vestido",
           "chaqueta",
-          "zapatos",
-          "solo estoy mirando",
-          "estoy mirando"
+          "zapatos"
         ],
         "hint": "Sí, busco una …",
         "tip": "Say what you are looking for: “Busco una camiseta”.",
@@ -62,7 +60,7 @@
       }
     },
     {
-      "title": "Colours and sizes",
+      "title": "Colors and sizes",
       "phrases": [
         {
           "es": "La camiseta roja",
@@ -96,7 +94,7 @@
       "tip": "In “talla”, the “ll” sounds like y: TA-ya. Let your voice rise at the end, on “grande”. Hear it slowly, then try again.",
       "ask": {
         "q": "¿De qué color la quiere?",
-        "en": "What colour would you like it in?",
+        "en": "What color would you like it in?",
         "accept": [
           "rojo",
           "roja",
@@ -111,10 +109,17 @@
           "gris",
           "rosa",
           "marron",
-          "naranja"
+          "naranja",
+          "negros",
+          "negras",
+          "rojos",
+          "rojas",
+          "azules",
+          "blancos",
+          "blancas"
         ],
         "hint": "En azul, por favor.",
-        "tip": "Name a colour: “roja”, “negra”, “azul”…",
+        "tip": "Name a color: “roja”, “negra”, “azul”…",
         "reply": "Muy bien. ¿Y qué talla usa?",
         "replyEn": "Very good. And what size do you take?"
       }
@@ -151,7 +156,7 @@
         "es": "Me queda bien. Me lo llevo",
         "en": "It fits me well. I will take it"
       },
-      "tip": "“Queda” starts with a hard k: KE-da. The “ll” in “llevo” sounds like y: me lo YE-bo. Hear it slowly, then try again.",
+      "tip": "“Queda” starts with a hard k: KEH-da. The “ll” in “llevo” sounds like y: me lo YE-bo. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Qué tal le queda?",
         "en": "How does it fit you?",
@@ -168,8 +173,8 @@
         ],
         "hint": "Me queda bien. Me lo llevo.",
         "tip": "Say how it fits: “Me queda bien” or “Me queda pequeño”.",
-        "reply": "Vale. También tenemos otras tallas.",
-        "replyEn": "Okay. We also have other sizes."
+        "reply": "Muy bien. ¿Algo más?",
+        "replyEn": "Very good. Anything else?"
       }
     },
     {
@@ -204,7 +209,7 @@
         "es": "Prefiero esta. Es más barata",
         "en": "I prefer this one. It is cheaper"
       },
-      "tip": "The “r” in “prefiero” and “barata” is one quick tap of the tongue: pre-FIE-ro, ba-RA-ta. Hear it slowly, then try again.",
+      "tip": "The “r” in “prefiero” and “barata” is one quick tap of the tongue: pre-FYEH-ro, ba-RA-ta. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Prefiere esta camiseta o esa?",
         "en": "Do you prefer this T-shirt or that one?",
@@ -274,8 +279,8 @@
         ],
         "hint": "Sí, busco unos …",
         "tip": "Say what you are looking for, or “Solo estoy mirando, gracias”.",
-        "reply": "Muy bien. Si necesita algo, aquí estoy.",
-        "replyEn": "Very good. If you need anything, I am here."
+        "reply": "Muy bien. Están aquí, a la izquierda.",
+        "replyEn": "Very good. They are here, on the left."
       }
     }
   ],
@@ -334,10 +339,10 @@
   ],
   "checkpoint": {
     "title": "Shopping for clothes",
-    "who": "the shop assistant",
+    "who": "the salesperson",
     "kind": "maya",
     "prop": "",
-    "scene": "You are in a clothes shop in the centre of Madrid. Say what you are looking for, ask for another colour, ask to try it on, and buy it.",
+    "scene": "You are in a clothing store in the center of Madrid. Say what you are looking for, ask for another color, ask to try it on, and buy it.",
     "headline": "You can buy clothes in a shop",
     "tasks": [
       {
@@ -347,8 +352,8 @@
       },
       {
         "id": "colour",
-        "label": "Ask for another colour or size",
-        "doneWhen": "You asked for a colour or a size"
+        "label": "Ask for another color or size",
+        "doneWhen": "You asked for a color or a size"
       },
       {
         "id": "try",
@@ -426,7 +431,7 @@
     ],
     "closing": {
       "waiter": "¡Le queda genial! Puede pagar en la caja. ¡Gracias!",
-      "en": "It looks great on you! You can pay at the till. Thank you!"
+      "en": "It looks great on you! You can pay at the checkout. Thank you!"
     },
     "words": [
       "talla",
@@ -435,11 +440,11 @@
     ]
   },
   "guide": {
-    "intro": "Clothes, colours and sizes, trying things on and choosing.",
+    "intro": "Clothes, colors and sizes, trying things on and choosing.",
     "notes": [
       {
-        "title": "Colours match",
-        "text": "Colours go after the noun and match it, like other describing words: “la camiseta roja”, “el vestido rojo”, “los zapatos negros”. Colours that end in -e or a consonant, like verde and azul, stay the same for masculine and feminine; for more than one they add -s or -es: “los zapatos azules”.",
+        "title": "Colors match",
+        "text": "Colors go after the noun and match it, like other describing words: “la camiseta roja”, “el vestido rojo”, “los zapatos negros”. Colors that end in -e or a consonant, like verde and azul, stay the same for masculine and feminine; for more than one they add -s or -es: “los zapatos azules”.",
         "examples": [
           {
             "es": "La camiseta roja",
@@ -475,7 +480,7 @@
       },
       {
         "title": "Lo and la: it",
-        "text": "Spanish “it” goes before the verb and matches the thing: lo for el vestido, la for la camiseta. “¿Lo tiene en azul?” asks about the dress, “¿La tiene en azul?” about the T-shirt, and “Me lo llevo” means “I’ll take it”. For more than one thing, use los or las: “¿Los tiene en azul?” (the shoes). After a verb ending in -r, it joins the end of the verb: “¿Puedo probármelo?” (Can I try it on?).",
+        "text": "Spanish “it” goes before the verb and matches the thing: lo for el vestido, la for la camiseta. “¿Lo tiene en azul?” asks about the dress, “¿La tiene en azul?” about the T-shirt, and “Me lo llevo” means “I will take it”. For more than one thing, use los or las: “¿Los tiene en azul?” (the shoes). After a verb ending in -r, it joins the end of the verb: “¿Puedo probármelo?” (Can I try it on?).",
         "examples": [
           {
             "es": "¿Lo tiene en azul?",

@@ -1,0 +1,534 @@
+{
+  "id": 14,
+  "topic": "Shopping for clothes: Ask for clothes in your color and size, try them on, compare and choose. Lessons: Clothes, Colors and sizes, Trying it on, Choosing, Clothes review.\nThe same situation as the Spanish course's Unit 14, made natural for the French of France.",
+  "unit": {
+    "title": "Shopping for clothes",
+    "goal": "Ask for clothes in your color and size, try them on, compare and choose",
+    "example": "Je cherche une chemise. Vous l'avez en bleu?",
+    "canDo": "I can buy clothes in a shop",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Clothes",
+      "phrases": [
+        {
+          "es": "Une chemise",
+          "en": "A shirt"
+        },
+        {
+          "es": "Un pantalon",
+          "en": "A pair of pants (trousers)"
+        },
+        {
+          "es": "Une robe",
+          "en": "A dress"
+        },
+        {
+          "es": "Un pull",
+          "en": "A sweater"
+        },
+        {
+          "es": "Je cherche une chemise",
+          "en": "I'm looking for a shirt"
+        },
+        {
+          "es": "Vous avez des chaussures?",
+          "en": "Do you have shoes?"
+        }
+      ],
+      "speak": {
+        "es": "Je cherche une chemise",
+        "en": "I'm looking for a shirt"
+      },
+      "tip": "In French, “ch” sounds like English “sh”. And the “e” in “chemise” is short and soft: zhuh SHAIRSH ewn shuh-MEEZ. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Je peux vous aider?",
+        "en": "Hello! Can I help you?",
+        "accept": [
+          "chemise",
+          "pantalon",
+          "robe",
+          "pull",
+          "chaussures",
+          "je cherche _ _",
+          "je voudrais _ _",
+          "vous avez _ _"
+        ],
+        "hint": "Je cherche un pull, s'il vous plaît.",
+        "tip": "Say what you are looking for: “Je cherche une robe” or “Je cherche un pull”.",
+        "reply": "Très bien. Venez, c'est par ici.",
+        "replyEn": "Very good. Come, it's this way."
+      }
+    },
+    {
+      "title": "Colors and sizes",
+      "phrases": [
+        {
+          "es": "En noir",
+          "en": "In black"
+        },
+        {
+          "es": "En bleu",
+          "en": "In blue"
+        },
+        {
+          "es": "En rouge",
+          "en": "In red"
+        },
+        {
+          "es": "Vous l'avez en blanc?",
+          "en": "Do you have it in white?"
+        },
+        {
+          "es": "Quelle taille?",
+          "en": "What size?"
+        },
+        {
+          "es": "Je fais du quarante",
+          "en": "I'm a size 40"
+        }
+      ],
+      "speak": {
+        "es": "Vous l'avez en bleu?",
+        "en": "Do you have it in blue?"
+      },
+      "tip": "For “bleu”, say “uh” with your lips pushed out round: BLUH. Let your voice rise at the end: voo la-vay ahn BLUH? Hear it slowly, then try again.",
+      "ask": {
+        "q": "Vous faites quelle taille?",
+        "en": "What size are you?",
+        "accept": [
+          "je fais du _",
+          "je fais du _ _",
+          "du _",
+          "du _ _",
+          "taille _",
+          "taille _ _",
+          "je fais _",
+          "je fais _ _",
+          "trente six",
+          "trente huit",
+          "quarante",
+          "m",
+          "s",
+          "l",
+          "xl"
+        ],
+        "hint": "Je fais du …",
+        "tip": "Say your size: “Je fais du quarante” or “Je fais du M”.",
+        "reply": "D'accord, je regarde.",
+        "replyEn": "Okay, I'll have a look."
+      }
+    },
+    {
+      "title": "Trying it on",
+      "phrases": [
+        {
+          "es": "Je peux l'essayer?",
+          "en": "Can I try it on?"
+        },
+        {
+          "es": "Où sont les cabines?",
+          "en": "Where are the fitting rooms?"
+        },
+        {
+          "es": "C'est trop petit",
+          "en": "It's too small"
+        },
+        {
+          "es": "C'est trop grand",
+          "en": "It's too big"
+        },
+        {
+          "es": "Ça me va bien",
+          "en": "It fits me well"
+        },
+        {
+          "es": "Vous l'avez en plus grand?",
+          "en": "Do you have it in a bigger size?"
+        }
+      ],
+      "speak": {
+        "es": "Je peux l'essayer?",
+        "en": "Can I try it on?"
+      },
+      "tip": "Round your lips for “peux”, like “puh”. Then “essayer” is three soft beats with the stress at the end: zhuh puh leh-say-YAY? Hear it slowly, then try again.",
+      "ask": {
+        "q": "Alors, ça vous va?",
+        "en": "So, does it fit you?",
+        "accept": [
+          "ca me va",
+          "ca me va bien",
+          "trop petit",
+          "trop grand",
+          "c est trop _",
+          "en plus grand",
+          "oui",
+          "non",
+          "parfait"
+        ],
+        "hint": "C'est trop petit.",
+        "tip": "Say how it fits: “Ça me va bien”, “C'est trop petit” or “C'est trop grand”.",
+        "reply": "D'accord! Je suis là si vous avez besoin.",
+        "replyEn": "Okay! I'm here if you need me."
+      }
+    },
+    {
+      "title": "Choosing",
+      "phrases": [
+        {
+          "es": "Je préfère celui-ci",
+          "en": "I prefer this one (for un pull, un pantalon)"
+        },
+        {
+          "es": "Je préfère celle-ci",
+          "en": "I prefer this one (for une robe, une chemise)"
+        },
+        {
+          "es": "C'est joli",
+          "en": "It's pretty"
+        },
+        {
+          "es": "Je le prends",
+          "en": "I'll take it (for un pull, un pantalon)"
+        },
+        {
+          "es": "Je la prends",
+          "en": "I'll take it (for une robe, une chemise)"
+        },
+        {
+          "es": "Je vais réfléchir",
+          "en": "I'll think about it"
+        }
+      ],
+      "speak": {
+        "es": "Je préfère celle-ci",
+        "en": "I prefer this one"
+      },
+      "tip": "Put the weight on the end of each word: pray-FAIR, then sel-SEE. The “c” in “celle” is a soft s: zhuh pray-FAIR sel-SEE. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Alors, vous préférez le pull noir ou le pull bleu?",
+        "en": "So, do you prefer the black sweater or the blue sweater?",
+        "accept": [
+          "celui ci",
+          "celui la",
+          "je prefere _ _",
+          "le noir",
+          "le bleu",
+          "noir",
+          "bleu",
+          "je le prends",
+          "je vais reflechir"
+        ],
+        "hint": "Je préfère le bleu. Je le prends.",
+        "tip": "Choose one: “Je préfère le noir” or “Je préfère le bleu”, or say “Je vais réfléchir”.",
+        "reply": "Très bien, d'accord!",
+        "replyEn": "Very good, okay!"
+      }
+    },
+    {
+      "title": "Clothes review",
+      "phrases": [
+        {
+          "es": "Je cherche une chemise",
+          "en": "I'm looking for a shirt"
+        },
+        {
+          "es": "Vous l'avez en bleu?",
+          "en": "Do you have it in blue?"
+        },
+        {
+          "es": "Je fais du quarante",
+          "en": "I'm a size 40"
+        },
+        {
+          "es": "Je peux l'essayer?",
+          "en": "Can I try it on?"
+        },
+        {
+          "es": "C'est trop petit",
+          "en": "It's too small"
+        },
+        {
+          "es": "Je le prends",
+          "en": "I'll take it"
+        }
+      ],
+      "speak": {
+        "es": "Je cherche un pull noir, s'il vous plaît",
+        "en": "I'm looking for a black sweater, please"
+      },
+      "tip": "In “pull”, say “ee” with your lips rounded: pewl. “Noir” is one quick beat: nwahr. Keep it smooth, in one breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Qu'est-ce que vous cherchez?",
+        "en": "Hello! What are you looking for?",
+        "accept": [
+          "chemise",
+          "pantalon",
+          "robe",
+          "pull",
+          "chaussures",
+          "je cherche _ _",
+          "je voudrais _ _",
+          "vous avez _ _"
+        ],
+        "hint": "Je cherche une robe en bleu.",
+        "tip": "Say what you want, and add a color: “Je cherche un pull noir.”",
+        "reply": "Très bien. Vous faites quelle taille?",
+        "replyEn": "Very good. What size are you?"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Je préfère celui-ci",
+      "Je préfère celle-ci"
+    ],
+    [
+      "Je le prends",
+      "Je la prends"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Je préfère celui-ci",
+      "words": [
+        "celle-ci",
+        "celui-là"
+      ]
+    },
+    {
+      "phrase": "Je préfère celle-ci",
+      "words": [
+        "celui-ci",
+        "celle-là"
+      ]
+    },
+    {
+      "phrase": "Je le prends",
+      "words": [
+        "la"
+      ]
+    },
+    {
+      "phrase": "Je la prends",
+      "words": [
+        "le"
+      ]
+    },
+    {
+      "phrase": "C'est joli",
+      "words": [
+        "beau"
+      ]
+    },
+    {
+      "phrase": "Où sont les cabines?",
+      "words": [
+        "cabines d'essayage"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Shopping for clothes",
+    "who": "the shop assistant",
+    "kind": "sunny",
+    "prop": "",
+    "scene": "You are in a clothes shop in Paris. Say what you're looking for, give your size and a color, try it on, and choose.",
+    "headline": "You can buy clothes in a shop",
+    "tasks": [
+      {
+        "id": "clothes",
+        "label": "Ask for clothes",
+        "doneWhen": "You named something to wear"
+      },
+      {
+        "id": "size",
+        "label": "Give your size or color",
+        "doneWhen": "You said your size or asked for a color"
+      },
+      {
+        "id": "try",
+        "label": "Try it on",
+        "doneWhen": "You asked to try it on or where the fitting rooms are"
+      },
+      {
+        "id": "choose",
+        "label": "Choose",
+        "doneWhen": "You said you'll take it or you'll think about it"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bonjour! Je peux vous aider?",
+        "en": "Hello! Can I help you?",
+        "you": "Bonjour. Je cherche un pull, s'il vous plaît.",
+        "keys": [
+          "chemise",
+          "pantalon",
+          "robe",
+          "pull",
+          "chaussures",
+          "cherche",
+          "voudrais"
+        ],
+        "hint": "",
+        "note": "Or “Je cherche une chemise” for a shirt.",
+        "completes": "clothes"
+      },
+      {
+        "waiter": "Très bien. Vous faites quelle taille?",
+        "en": "Very good. What size are you?",
+        "you": "Je fais du quarante. Vous l'avez en bleu?",
+        "keys": [
+          "fais",
+          "du",
+          "taille",
+          "quarante",
+          "noir",
+          "bleu",
+          "rouge",
+          "blanc"
+        ],
+        "hint": "Je fais du …",
+        "note": "You can also say just your size: “Du quarante.”",
+        "completes": "size"
+      },
+      {
+        "waiter": "Voilà, un pull bleu, en quarante.",
+        "en": "Here you are, a blue sweater, in size 40.",
+        "you": "Merci. Je peux l'essayer?",
+        "keys": [
+          "essayer",
+          "cabines",
+          "cabine"
+        ],
+        "hint": "",
+        "note": "Or “Où sont les cabines?” to find the fitting rooms.",
+        "completes": "try"
+      },
+      {
+        "waiter": "Bien sûr, les cabines sont à droite. … Alors, ça vous va?",
+        "en": "Of course, the fitting rooms are on the right. … So, does it fit you?",
+        "you": "Oui, ça me va bien. Je le prends.",
+        "keys": [
+          "prends",
+          "reflechir",
+          "prefere"
+        ],
+        "hint": "",
+        "note": "Or “Je la prends” for a dress or a shirt.",
+        "completes": "choose"
+      }
+    ],
+    "closing": {
+      "waiter": "Parfait! C'est très joli. Bonne journée!",
+      "en": "Perfect! It's very pretty. Have a nice day!"
+    },
+    "words": [
+      "pull",
+      "taille",
+      "essayer",
+      "cabines"
+    ]
+  },
+  "guide": {
+    "intro": "Asking for clothes in your color and size, trying them on and choosing.",
+    "notes": [
+      {
+        "title": "Le, la, l': saying “it”",
+        "text": "In French, “it” goes before the verb, not after. Use le for a masculine word (un pull, un pantalon) and la for a feminine word (une robe, une chemise). Before a vowel sound, both become l': “Vous l'avez en bleu?” (Do you have it in blue?), “Je peux l'essayer?” (Can I try it on?).",
+        "examples": [
+          {
+            "es": "Je le prends",
+            "en": "I'll take it (un pull)"
+          },
+          {
+            "es": "Je la prends",
+            "en": "I'll take it (une robe)"
+          },
+          {
+            "es": "Je peux l'essayer?",
+            "en": "Can I try it on?"
+          }
+        ]
+      },
+      {
+        "title": "Celui-ci or celle-ci?",
+        "text": "“This one” matches the clothes too. Say celui-ci for a masculine word (un pull, un pantalon) and celle-ci for a feminine word (une robe, une chemise). Change -ci to -là for “that one”: celui-là, celle-là. To name the color, say “Je préfère le noir” (I prefer the black one) or “Je préfère le bleu” for un pull or un pantalon.",
+        "examples": [
+          {
+            "es": "Je préfère celui-ci",
+            "en": "I prefer this one (un pull)"
+          },
+          {
+            "es": "Je préfère celle-ci",
+            "en": "I prefer this one (une robe)"
+          },
+          {
+            "es": "Je préfère le bleu",
+            "en": "I prefer the blue one"
+          }
+        ]
+      },
+      {
+        "title": "Colors and sizes",
+        "text": "A color comes after the clothes: un pull noir (a black sweater). “En” means “in”, and the color never changes after it: en noir, en bleu, en blanc. For sizes, say “Je fais du” and the number: France uses European sizes like 38, 40 or 42. Letters work too: “Je fais du M”.",
+        "examples": [
+          {
+            "es": "Un pull noir",
+            "en": "A black sweater"
+          },
+          {
+            "es": "Vous l'avez en blanc?",
+            "en": "Do you have it in white?"
+          },
+          {
+            "es": "Je fais du quarante",
+            "en": "I'm a size 40"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Chemise",
+        "tip": "ch sounds like English sh, and the first e is short and soft: shuh-MEEZ."
+      },
+      {
+        "word": "Bleu",
+        "tip": "Say “uh” with your lips pushed out round, as if to whistle: BLUH."
+      },
+      {
+        "word": "Pull",
+        "tip": "Say “ee”, then round your lips without moving your tongue: pewl. The two l's sound like one."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A sweater",
+        "spain": "Un pull",
+        "latam": "Un chandail (Québec)",
+        "note": "Pull is short for pull-over. People in Québec understand it too."
+      },
+      {
+        "en": "Shoes",
+        "spain": "Des chaussures",
+        "latam": "Des souliers (Québec)",
+        "note": "Chaussures is understood everywhere."
+      },
+      {
+        "en": "To go clothes shopping",
+        "spain": "Faire du shopping, faire les magasins",
+        "latam": "Magasiner (Québec)",
+        "note": ""
+      },
+      {
+        "en": "Clothing sizes",
+        "spain": "European sizes: du 38, du 40",
+        "latam": "North American sizes in Québec: du 8, du 10, du M",
+        "note": "Belgium and Switzerland use the same sizes as France."
+      }
+    ]
+  }
+}

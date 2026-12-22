@@ -26,7 +26,7 @@
         },
         {
           "es": "Sigue todo recto",
-          "en": "Go straight on"
+          "en": "Go straight ahead"
         },
         {
           "es": "Toma la primera calle a la derecha",
@@ -76,7 +76,7 @@
         },
         {
           "es": "Rellene este formulario",
-          "en": "Fill in this form (polite)"
+          "en": "Fill out this form (polite)"
         },
         {
           "es": "Firme aquí",
@@ -93,7 +93,7 @@
       ],
       "speak": {
         "es": "Rellene este formulario, por favor",
-        "en": "Fill in this form, please (polite)"
+        "en": "Fill out this form, please (polite)"
       },
       "tip": "“Rellene” starts with a rolled r, and the ll sounds like y: rre-YE-ne. Hear it slowly, then try again.",
       "ask": {
@@ -104,12 +104,15 @@
           "a las _",
           "no tengo",
           "si tengo",
-          "tengo hora"
+          "tengo hora",
+          "si",
+          "no",
+          "a nombre de _"
         ],
         "hint": "Sí, tengo una cita a las …",
         "tip": "Say if you have an appointment: “Sí, tengo una cita a las…”",
-        "reply": "Muy bien. Siéntese y espere un momento, por favor.",
-        "replyEn": "Very good. Sit down and wait a moment, please."
+        "reply": "Vale. Siéntese y espere un momento, por favor.",
+        "replyEn": "Okay. Sit down and wait a moment, please."
       }
     },
     {
@@ -157,7 +160,9 @@
           "haz _",
           "descansa",
           "duerme",
-          "no te preocupes"
+          "no te preocupes",
+          "toma _",
+          "bebe _"
         ],
         "hint": "Deberías dormir más.",
         "tip": "Give advice: “Deberías…” or “Tienes que…”, then a verb.",
@@ -200,7 +205,7 @@
       "tip": "In Spain “aceite” has a “th” sound in the middle: a-THEI-te. “Sartén” stresses the end: sar-TÉN. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Cómo se hace una tortilla de patatas?",
-        "en": "How do you make a potato omelette?",
+        "en": "How do you make a potato omelet?",
         "accept": [
           "primero _",
           "corta _",
@@ -226,7 +231,7 @@
         },
         {
           "es": "Sigue todo recto",
-          "en": "Go straight on"
+          "en": "Go straight ahead"
         },
         {
           "es": "Cruza la plaza",
@@ -247,7 +252,7 @@
       ],
       "speak": {
         "es": "Sigue todo recto y cruza la plaza",
-        "en": "Go straight on and cross the square"
+        "en": "Go straight ahead and cross the square"
       },
       "tip": "Roll the r at the start of “recto”, but tap it once in “cruza”. In Spain the z is a “th”: CRU-tha. Hear it slowly, then try again.",
       "ask": {
@@ -265,8 +270,8 @@
         ],
         "hint": "No te preocupes. Deberías dormir más.",
         "tip": "Calm her down, “No te preocupes”, then give advice: “Deberías…”",
-        "reply": "Vale, gracias. ¡Eres muy simpática!",
-        "replyEn": "Okay, thanks. You are very nice!"
+        "reply": "Vale, gracias. ¡Eres un sol!",
+        "replyEn": "Okay, thanks. You're a star!"
       }
     }
   ],
@@ -302,7 +307,7 @@
     "who": "your friend Carlos",
     "kind": "sunny",
     "prop": "",
-    "scene": "Your friend Carlos has just moved to Seville. Tell him how to get to your flat, show him how to make a tortilla, give him some advice, and cheer him up.",
+    "scene": "Your friend Carlos has just moved to Seville. Tell him how to get to your apartment, show him how to make a tortilla, give him some advice, and cheer him up.",
     "headline": "You can give a friend directions, instructions and advice",
     "tasks": [
       {
@@ -329,7 +334,7 @@
     "turns": [
       {
         "waiter": "¡Hola! Estoy en la estación de Santa Justa. ¿Cómo voy a tu piso?",
-        "en": "Hi! I am at Santa Justa station. How do I get to your flat?",
+        "en": "Hi! I am at Santa Justa station. How do I get to your apartment?",
         "you": "Coge el autobús y baja en la tercera parada.",
         "keys": [
           "coge",
@@ -396,7 +401,8 @@
           "quedamos",
           "vamos",
           "quieres",
-          "ven"
+          "ven",
+          "tomamos"
         ],
         "hint": "No te preocupes.",
         "note": "",
@@ -404,8 +410,8 @@
       }
     ],
     "closing": {
-      "waiter": "¡Gracias! ¡Eres una amiga genial!",
-      "en": "Thanks! You are a great friend!"
+      "waiter": "¡Gracias! ¡Eres genial!",
+      "en": "Thanks! You're great!"
     },
     "words": [
       "coge",
@@ -418,7 +424,7 @@
     "notes": [
       {
         "title": "Commands for a friend",
-        "text": "To tell a friend what to do, use the “he/she” form of the present: toma (take), coge (take), sigue (carry on), cruza (cross), corta (cut), espera (wait). A few common ones are short and irregular: pon (put), ven (come), haz (do, make) and sal (go out). “No te preocupes” (don’t worry) is a fixed phrase: learn it whole.",
+        "text": "To tell a friend what to do, use the “he/she” form of the present: toma (take), coge (take), sigue (carry on), cruza (cross), corta (cut), espera (wait). A few common ones are short and irregular: pon (put), ven (come), haz (do, make) and sal (go out). Careful: “sal” is also the word for salt. “No te preocupes” (don’t worry) is a fixed phrase: learn it whole.",
         "examples": [
           {
             "es": "Coge el metro",
@@ -426,7 +432,7 @@
           },
           {
             "es": "Sigue todo recto",
-            "en": "Go straight on"
+            "en": "Go straight ahead"
           },
           {
             "es": "Pon aceite en la sartén",
@@ -440,7 +446,7 @@
       },
       {
         "title": "Polite commands with usted",
-        "text": "To a stranger, a receptionist or a doctor, swap the vowel at the end. -ar verbs end in -e: pase, espere, firme, rellene. -er and -ir verbs end in -a: vuelva. Little words like se join the end: “siéntese” (sit down). You met “Gire a la derecha” and “Perdone” in Unit 3: they are usted commands too. Compare “Espere un momento” (polite) with “Espera cinco minutos” (to a friend).",
+        "text": "To a stranger, a receptionist or a doctor, swap the vowel at the end. -ar verbs end in -e: pase, espere, firme, rellene. -er and -ir verbs end in -a: vuelva. Little words like se join the end: “siéntese” (sit down). You already met “Gire a la derecha” and “Perdone”: they are usted commands too. Compare “Espere un momento” (polite) with “Espera cinco minutos” (to a friend).",
         "examples": [
           {
             "es": "Pase, por favor",
@@ -511,7 +517,7 @@
         "note": ""
       },
       {
-        "en": "Fill in this form",
+        "en": "Fill out this form",
         "spain": "Rellene este formulario",
         "latam": "Llene este formulario",
         "note": ""

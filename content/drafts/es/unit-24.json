@@ -56,7 +56,10 @@
           "es bonita",
           "es grande",
           "es interesante",
-          "es cara"
+          "es cara",
+          "es caro",
+          "es barato",
+          "es barata"
         ],
         "hint": "Me parece muy …",
         "tip": "Give your opinion: “Me parece…” or “Creo que es…”.",
@@ -108,7 +111,9 @@
           "es verdad",
           "creo que _",
           "para mi _",
-          "me parece _"
+          "me parece _",
+          "si",
+          "no"
         ],
         "hint": "Depende. Para mí es un poco …",
         "tip": "Agree or disagree: “Estoy de acuerdo” or “No estoy de acuerdo”.",
@@ -199,7 +204,7 @@
         "es": "Mi ciudad es tranquila y hay muchos parques",
         "en": "My city is quiet and there are lots of parks"
       },
-      "tip": "In Spain “ciudad” starts with a “th” sound, and the final d is very soft, almost silent: thiu-DAD. Hear it slowly, then try again.",
+      "tip": "In Spain “ciudad” starts with a “th” sound, and the final d is very soft, almost silent: thyoo-DAD. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Cómo es tu ciudad?",
         "en": "What is your city like?",
@@ -215,12 +220,15 @@
           "es grande",
           "es pequena",
           "es bonita",
-          "es ruidosa"
+          "es ruidosa",
+          "mi pueblo es _",
+          "es pequeno",
+          "es ruidoso"
         ],
         "hint": "Es muy … y hay muchos parques.",
         "tip": "Describe it: “Es muy…”, “Hay mucho…”, “Lo mejor es…”.",
-        "reply": "¡Qué bien! Me gustaría visitarla.",
-        "replyEn": "How nice! I would like to visit it."
+        "reply": "¡Qué interesante! Me gustaría visitarla.",
+        "replyEn": "How interesting! I would like to visit it."
       }
     },
     {
@@ -267,7 +275,7 @@
           "creo que _",
           "para mi _"
         ],
-        "hint": "Para mí es mejor el campo. Es más tranquilo.",
+        "hint": "Para mí es mejor la ciudad. Es más interesante.",
         "tip": "Give your opinion and a reason: “Para mí es mejor… Es más…”.",
         "reply": "Interesante. ¡Depende de la persona!",
         "replyEn": "Interesting. It depends on the person!"
@@ -381,7 +389,10 @@
           "acuerdo",
           "razon",
           "depende",
-          "verdad"
+          "verdad",
+          "creo que no",
+          "creo que si",
+          "no"
         ],
         "hint": "(No) estoy de acuerdo.",
         "note": "",
@@ -390,7 +401,7 @@
       {
         "waiter": "Entonces, ¿dónde vivo?",
         "en": "So, where should I live?",
-        "you": "Yo prefiero Valencia. Lo mejor es la playa.",
+        "you": "Prefiero Valencia. Lo mejor es la playa.",
         "keys": [
           "prefiero",
           "deberias",
@@ -399,14 +410,14 @@
           "valencia",
           "madrid"
         ],
-        "hint": "Yo prefiero …",
+        "hint": "Prefiero …",
         "note": "",
         "completes": "prefer"
       }
     ],
     "closing": {
-      "waiter": "Vale, gracias. ¡Lo voy a pensar!",
-      "en": "Okay, thanks. I am going to think about it!"
+      "waiter": "Vale, gracias. ¡Me lo voy a pensar!",
+      "en": "Okay, thanks. I'll think about it!"
     },
     "words": [
       "acuerdo",
@@ -459,7 +470,7 @@
       },
       {
         "title": "Mejor, peor and lo mejor",
-        "text": "Good and bad have their own words for comparing: mejor (better) and peor (worse), not “más bueno” or “más malo”. Mayor (older) and menor (younger) work the same way for people: “Mi hermana es mayor”. “Lo mejor” means “the best thing” and “lo peor” “the worst thing”.",
+        "text": "Good and bad have their own words for comparing: mejor (better) and peor (worse), not “más bueno” or “más malo”. Mayor (older) and menor (younger) work the same way for people: “Mi hermano es menor que yo”. “Lo mejor” means “the best thing” and “lo peor” “the worst thing”.",
         "examples": [
           {
             "es": "El metro es mejor",
@@ -470,8 +481,8 @@
             "en": "It is worse than before"
           },
           {
-            "es": "Mi hermano es menor",
-            "en": "My brother is younger"
+            "es": "Mi hermano es menor que yo",
+            "en": "My brother is younger than me"
           },
           {
             "es": "Lo mejor es la comida",
@@ -491,14 +502,14 @@
       },
       {
         "word": "Ciudad",
-        "tip": "In Spain: thiu-DAD, with a final d so soft it almost disappears."
+        "tip": "In Spain: thyoo-DAD, with a final d so soft it almost disappears."
       }
     ],
     "regional": [
       {
         "en": "Okay",
         "spain": "Vale",
-        "latam": "Está bien (dale in Argentina, órale in Mexico)",
+        "latam": "Está bien (dale in Argentina, sale in Mexico)",
         "note": "In Spain “vale” is everywhere: to agree, to say yes, or to end a conversation."
       },
       {

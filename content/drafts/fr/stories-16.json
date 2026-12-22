@@ -1,0 +1,334 @@
+{
+  "unit": 16,
+  "stories": [
+    {
+      "title": "A sore throat",
+      "intro": "Ana has a cold and goes to the pharmacy.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Bonjour, madame. Je suis enrhumée.",
+          "en": "Hello, ma'am. I have a cold."
+        },
+        {
+          "who": "Pharmacienne",
+          "es": "Bonjour. Vous avez de la fièvre?",
+          "en": "Hello. Do you have a fever?"
+        },
+        {
+          "who": "Ana",
+          "es": "Non. Je tousse et j'ai mal à la gorge.",
+          "en": "No. I'm coughing and I have a sore throat."
+        },
+        {
+          "who": "Pharmacienne",
+          "es": "Depuis quand?",
+          "en": "How long have you had it?"
+        },
+        {
+          "who": "Ana",
+          "es": "Depuis deux jours.",
+          "en": "For two days."
+        },
+        {
+          "who": "Pharmacienne",
+          "es": "Voilà des pastilles pour la gorge.",
+          "en": "Here are some throat lozenges."
+        },
+        {
+          "who": "Ana",
+          "es": "Combien de fois par jour?",
+          "en": "How many times a day?"
+        },
+        {
+          "who": "Pharmacienne",
+          "es": "Trois fois par jour.",
+          "en": "Three times a day."
+        },
+        {
+          "who": "Ana",
+          "es": "C'est combien?",
+          "en": "How much is it?"
+        },
+        {
+          "who": "Pharmacienne",
+          "es": "C'est six euros.",
+          "en": "It's six euros."
+        },
+        {
+          "who": "Ana",
+          "es": "Merci beaucoup! Au revoir.",
+          "en": "Thank you very much! Goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with Ana?",
+          "options": [
+            "She has a cough and a sore throat",
+            "She has a backache",
+            "She has a broken leg"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How long has she been sick?",
+          "options": [
+            "Since yesterday",
+            "For two days",
+            "For a week"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does the pharmacist give her?",
+          "options": [
+            "Bandages",
+            "Eye drops",
+            "Throat lozenges"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much does it cost?",
+          "options": [
+            "Six euros",
+            "Twelve euros",
+            "Two euros"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "At the doctor's",
+      "intro": "Ana feels sick and goes to see a doctor.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Bonjour. Je voudrais voir un médecin. C'est urgent.",
+          "en": "Hello. I'd like to see a doctor. It's urgent."
+        },
+        {
+          "who": "Réceptionniste",
+          "es": "C'est à quel nom?",
+          "en": "What's your name?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ana. Je ne me sens pas bien.",
+          "en": "Ana. I don't feel well."
+        },
+        {
+          "who": "Réceptionniste",
+          "es": "D'accord. C'est à droite, madame.",
+          "en": "All right. It's on the right, ma'am."
+        },
+        {
+          "who": "Médecin",
+          "es": "Bonjour, madame. Ça ne va pas?",
+          "en": "Hello, ma'am. You're not feeling well?"
+        },
+        {
+          "who": "Ana",
+          "es": "Non. J'ai mal au ventre et j'ai mal à la tête.",
+          "en": "No. I have a stomachache and a headache."
+        },
+        {
+          "who": "Médecin",
+          "es": "Depuis quand?",
+          "en": "How long have you had it?"
+        },
+        {
+          "who": "Ana",
+          "es": "Depuis hier.",
+          "en": "Since yesterday."
+        },
+        {
+          "who": "Médecin",
+          "es": "Vous avez de la fièvre?",
+          "en": "Do you have a fever?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui. Je suis très fatiguée.",
+          "en": "Yes. I'm very tired."
+        },
+        {
+          "who": "Médecin",
+          "es": "Voici une ordonnance. Une boîte de paracétamol. Trois fois par jour.",
+          "en": "Here's a prescription. A box of acetaminophen. Three times a day."
+        },
+        {
+          "who": "Ana",
+          "es": "La pharmacie, c'est loin?",
+          "en": "Is the pharmacy far?"
+        },
+        {
+          "who": "Médecin",
+          "es": "Non, c'est près d'ici. C'est à cinq minutes.",
+          "en": "No, it's near here. It's five minutes away."
+        },
+        {
+          "who": "Ana",
+          "es": "Merci beaucoup. Au revoir!",
+          "en": "Thank you very much. Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does Ana see the doctor?",
+          "options": [
+            "Her back hurts",
+            "She has a stomachache and a headache",
+            "Her foot hurts"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Since when has she been sick?",
+          "options": [
+            "Since yesterday",
+            "Since Monday",
+            "For two weeks"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Ana feel?",
+          "options": [
+            "Happy",
+            "Very tired",
+            "Bored"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the pharmacy?",
+          "options": [
+            "Very far away",
+            "It is closed",
+            "Five minutes away"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Pharmacienne",
+      "gender": "f"
+    },
+    {
+      "name": "Médecin",
+      "gender": "m"
+    },
+    {
+      "name": "Réceptionniste",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "enrhumée",
+      "meaning": "having a cold (feminine)"
+    },
+    {
+      "word": "fièvre",
+      "meaning": "fever"
+    },
+    {
+      "word": "tousse",
+      "meaning": "cough (from tousser): je tousse, I'm coughing"
+    },
+    {
+      "word": "gorge",
+      "meaning": "throat"
+    },
+    {
+      "word": "depuis",
+      "meaning": "since, for (time)"
+    },
+    {
+      "word": "quand",
+      "meaning": "when"
+    },
+    {
+      "word": "jours",
+      "meaning": "days"
+    },
+    {
+      "word": "pastilles",
+      "meaning": "lozenges"
+    },
+    {
+      "word": "fois",
+      "meaning": "times (how often)"
+    },
+    {
+      "word": "jour",
+      "meaning": "day"
+    },
+    {
+      "word": "trois",
+      "meaning": "three"
+    },
+    {
+      "word": "voir",
+      "meaning": "to see"
+    },
+    {
+      "word": "médecin",
+      "meaning": "doctor"
+    },
+    {
+      "word": "urgent",
+      "meaning": "urgent"
+    },
+    {
+      "word": "me",
+      "meaning": "myself (with sens: je me sens, I feel)"
+    },
+    {
+      "word": "sens",
+      "meaning": "feel (from se sentir)"
+    },
+    {
+      "word": "ventre",
+      "meaning": "stomach, belly"
+    },
+    {
+      "word": "tête",
+      "meaning": "head"
+    },
+    {
+      "word": "hier",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "fatiguée",
+      "meaning": "tired (feminine)"
+    },
+    {
+      "word": "ordonnance",
+      "meaning": "prescription"
+    },
+    {
+      "word": "boîte",
+      "meaning": "box"
+    },
+    {
+      "word": "paracétamol",
+      "meaning": "acetaminophen (paracetamol)"
+    },
+    {
+      "word": "pharmacie",
+      "meaning": "pharmacy"
+    }
+  ]
+}

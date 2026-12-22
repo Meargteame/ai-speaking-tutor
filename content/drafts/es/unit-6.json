@@ -93,7 +93,7 @@
         "es": "Una habitación doble, por favor",
         "en": "A double room, please"
       },
-      "tip": "The “h” in “habitación” is silent, and in Spain “ci” sounds like “th”: a-bi-ta-THION. Hear it slowly, then try again.",
+      "tip": "The “h” in “habitación” is silent, and in Spain “ci” sounds like the “th” in “think”: a-bi-ta-THYON. Hear it slowly, then try again.",
       "ask": {
         "q": "¿Quiere una habitación individual o doble?",
         "en": "Would you like a single or a double room?",
@@ -108,7 +108,7 @@
       }
     },
     {
-      "title": "Key, wifi and lift",
+      "title": "Key, wifi and elevator",
       "phrases": [
         {
           "es": "La llave, por favor",
@@ -124,11 +124,11 @@
         },
         {
           "es": "¿Dónde está el ascensor?",
-          "en": "Where is the lift?"
+          "en": "Where is the elevator?"
         },
         {
           "es": "Está en la primera planta",
-          "en": "It is on the first floor"
+          "en": "It is on the first floor (one floor up)"
         },
         {
           "es": "Está a la derecha",
@@ -137,9 +137,9 @@
       ],
       "speak": {
         "es": "¿Dónde está el ascensor?",
-        "en": "Where is the lift?"
+        "en": "Where is the elevator?"
       },
-      "tip": "In Spain the “c” in “ascensor” sounds like “th”: as-then-SOR. Hear it slowly, then try again.",
+      "tip": "In Spain the “c” in “ascensor” sounds like the “th” in “think”: as-thehn-SOR. Hear it slowly, then try again.",
       "ask": {
         "q": "Aquí tiene la llave. ¿Necesita algo más?",
         "en": "Here is the key. Do you need anything else?",
@@ -150,12 +150,13 @@
           "desayuno",
           "nada mas",
           "no gracias",
-          "eso es todo"
+          "eso es todo",
+          "internet"
         ],
         "hint": "Sí. ¿Hay wifi?",
-        "tip": "Ask about the wifi or the lift, or say “Nada más, gracias”.",
-        "reply": "¡Claro! Aquí tiene. Buenas noches.",
-        "replyEn": "Of course! Here you are. Good night."
+        "tip": "Ask about the wifi or the elevator, or say “Nada más, gracias”.",
+        "reply": "Muy bien. Si necesita algo, llame a recepción.",
+        "replyEn": "Very good. If you need anything, call reception."
       }
     },
     {
@@ -192,8 +193,8 @@
       },
       "tip": "The “h” in “hay” is silent, so “hay” sounds like the English word “eye”. Hear it slowly, then try again.",
       "ask": {
-        "q": "Recepción, buenas noches. ¿Qué pasa?",
-        "en": "Reception, good evening. What is wrong?",
+        "q": "Recepción, buenas noches. ¿Hay algún problema?",
+        "en": "Reception, good evening. Is there a problem?",
         "accept": [
           "no funciona",
           "no hay",
@@ -240,7 +241,7 @@
         "es": "Tengo una reserva para dos noches",
         "en": "I have a booking for two nights"
       },
-      "tip": "Keep it smooth in one breath, and stress the middle of each long word: re-SER-va, NO-ches. Hear it slowly, then try again.",
+      "tip": "Keep it smooth in one breath, and stress the second-to-last syllable: re-SER-va, NO-ches. Hear it slowly, then try again.",
       "ask": {
         "q": "¡Hola, buenas noches! ¿En qué puedo ayudarle?",
         "en": "Hello, good evening! How can I help you?",
@@ -254,8 +255,8 @@
         ],
         "hint": "Tengo una reserva para dos noches.",
         "tip": "Say you have a booking, or ask for a room.",
-        "reply": "Muy bien. ¿A nombre de quién?",
-        "replyEn": "Very good. In whose name?"
+        "reply": "Muy bien. Un momento, por favor.",
+        "replyEn": "Very good. One moment, please."
       }
     }
   ],
@@ -295,7 +296,7 @@
       {
         "id": "ask",
         "label": "Ask about the hotel",
-        "doneWhen": "You asked about the wifi, the lift or breakfast"
+        "doneWhen": "You asked about the wifi, the elevator or breakfast"
       },
       {
         "id": "problem",
@@ -311,9 +312,11 @@
         "keys": [
           "reserva",
           "nombre",
-          "habitacion"
+          "habitacion",
+          "llamo",
+          "soy"
         ],
-        "hint": "",
+        "hint": "Tengo una reserva",
         "note": "",
         "completes": "booking"
       },
@@ -345,8 +348,8 @@
         "completes": "ask"
       },
       {
-        "waiter": "Recepción, buenas noches. ¿Qué pasa?",
-        "en": "Reception, good evening. What is wrong?",
+        "waiter": "Recepción, buenas noches. ¿Hay algún problema?",
+        "en": "Reception, good evening. Is there a problem?",
         "you": "La ducha no funciona.",
         "keys": [
           "funciona",
@@ -356,7 +359,7 @@
           "ayudarme"
         ],
         "hint": "no funciona",
-        "note": "The “h” in “hay” is silent: it sounds like “eye”.",
+        "note": "Name the thing first, then say “no funciona”.",
         "completes": "problem"
       }
     ],
@@ -431,7 +434,7 @@
       },
       {
         "word": "Habitación",
-        "tip": "The h is silent. In Spain “ci” sounds like “th”, and the accent puts the stress at the end: a-bi-ta-THION."
+        "tip": "The h is silent. In Spain “ci” sounds like the “th” in “think”, and the accent puts the stress at the end: a-bi-ta-THYON."
       },
       {
         "word": "Llave",
@@ -446,7 +449,7 @@
         "note": ""
       },
       {
-        "en": "The lift",
+        "en": "The elevator",
         "spain": "El ascensor",
         "latam": "El ascensor (el elevador in Mexico)",
         "note": ""
@@ -465,8 +468,8 @@
       },
       {
         "en": "Wifi",
-        "spain": "El wifi, said “GUI-fi”",
-        "latam": "El wifi, said “UAI-fai”",
+        "spain": "El wifi, said “WEE-fee” (often almost “GWEE-fee”)",
+        "latam": "El wifi, said “WHY-fy”",
         "note": "Spaniards usually say it the Spanish way. In Latin America it often sounds like English."
       }
     ]

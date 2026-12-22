@@ -1,0 +1,510 @@
+{
+  "id": 10,
+  "topic": "My home: Name the rooms, describe your home, say where things are, and ask about an apartment to rent. Lessons: Rooms, What it is like, Where things are, Renting an apartment, Home review.\nThe same situation as the Spanish course's Unit 10, made natural for the French of France.",
+  "unit": {
+    "title": "My home",
+    "goal": "Name the rooms, describe your home, say where things are, and ask about an apartment to rent",
+    "example": "J'habite dans un appartement. C'est combien, le loyer?",
+    "canDo": "I can talk about my home and ask about an apartment to rent",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "Rooms",
+      "phrases": [
+        {
+          "es": "La cuisine",
+          "en": "The kitchen"
+        },
+        {
+          "es": "Le salon",
+          "en": "The living room"
+        },
+        {
+          "es": "La chambre",
+          "en": "The bedroom"
+        },
+        {
+          "es": "Le balcon",
+          "en": "The balcony"
+        },
+        {
+          "es": "J'ai deux chambres",
+          "en": "I have two bedrooms"
+        },
+        {
+          "es": "Il y a une cuisine et un salon",
+          "en": "There is a kitchen and a living room"
+        }
+      ],
+      "speak": {
+        "es": "Il y a une cuisine et un salon",
+        "en": "There is a kitchen and a living room"
+      },
+      "tip": "Say “Il y a” as one quick word: eel-YA. In “cuisine”, the “cui” is a fast kwee: kwee-ZEEN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Chez toi, il y a combien de chambres?",
+        "en": "At your place, how many bedrooms are there?",
+        "accept": [
+          "j ai _ chambres",
+          "j ai une chambre",
+          "il y a _ chambres",
+          "il y a une chambre",
+          "_ chambres",
+          "une chambre",
+          "_ chambre"
+        ],
+        "hint": "J'ai … chambres.",
+        "tip": "Say how many bedrooms: “J'ai deux chambres” or “Il y a une chambre”.",
+        "reply": "Ah, très bien!",
+        "replyEn": "Ah, very good!"
+      }
+    },
+    {
+      "title": "What it is like",
+      "phrases": [
+        {
+          "es": "J'habite dans un appartement",
+          "en": "I live in an apartment"
+        },
+        {
+          "es": "J'habite dans une maison",
+          "en": "I live in a house"
+        },
+        {
+          "es": "C'est grand",
+          "en": "It's big"
+        },
+        {
+          "es": "C'est petit",
+          "en": "It's small"
+        },
+        {
+          "es": "C'est très calme",
+          "en": "It's very quiet"
+        },
+        {
+          "es": "C'est lumineux",
+          "en": "It's bright (full of light)"
+        }
+      ],
+      "speak": {
+        "es": "J'habite dans un appartement",
+        "en": "I live in an apartment"
+      },
+      "tip": "Link “dans un” into one sound: dahn-ZUHN. In “appartement”, the t at the end is silent and “ment” is a soft nasal sound: a-par-tuh-MAHN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tu habites dans une maison ou dans un appartement?",
+        "en": "Do you live in a house or in an apartment?",
+        "accept": [
+          "j habite dans un appartement",
+          "j habite dans une maison",
+          "dans un appartement",
+          "dans une maison",
+          "un appartement",
+          "une maison",
+          "appartement",
+          "maison"
+        ],
+        "hint": "J'habite dans un appartement.",
+        "tip": "Say where you live: “J'habite dans un appartement” or “J'habite dans une maison”.",
+        "reply": "Ah, c'est bien!",
+        "replyEn": "Ah, that's nice!"
+      }
+    },
+    {
+      "title": "Where things are",
+      "phrases": [
+        {
+          "es": "Où est la cuisine?",
+          "en": "Where is the kitchen?"
+        },
+        {
+          "es": "La cuisine est à droite",
+          "en": "The kitchen is on the right"
+        },
+        {
+          "es": "À côté du salon",
+          "en": "Next to the living room"
+        },
+        {
+          "es": "La chambre est en face",
+          "en": "The bedroom is opposite (across from here)"
+        },
+        {
+          "es": "Sur la table",
+          "en": "On the table"
+        },
+        {
+          "es": "Les clés sont sur la table",
+          "en": "The keys are on the table"
+        }
+      ],
+      "speak": {
+        "es": "Les clés sont sur la table",
+        "en": "The keys are on the table"
+      },
+      "tip": "For “sur”, round your lips as if to say “oo”, then say “ee” without moving them. “Les clés” is lay KLAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Chez toi, où est la cuisine?",
+        "en": "At your place, where is the kitchen?",
+        "accept": [
+          "la cuisine est a _",
+          "la cuisine est a cote du _",
+          "la cuisine est a cote de la _",
+          "la cuisine est en face",
+          "elle est a _",
+          "elle est a cote du _",
+          "elle est en face",
+          "c est a _",
+          "c est en face",
+          "a gauche",
+          "a droite",
+          "a cote du _",
+          "a cote de la _",
+          "a cote de l _",
+          "a cote de _",
+          "en face",
+          "en face du _",
+          "en face de la _"
+        ],
+        "hint": "La cuisine est à côté du …",
+        "tip": "Say where it is: “à gauche”, “à droite”, “en face” or “à côté du salon”.",
+        "reply": "Ah, d'accord!",
+        "replyEn": "Ah, okay!"
+      }
+    },
+    {
+      "title": "Renting an apartment",
+      "phrases": [
+        {
+          "es": "Je cherche un appartement",
+          "en": "I'm looking for an apartment"
+        },
+        {
+          "es": "Un appartement à louer",
+          "en": "An apartment for rent"
+        },
+        {
+          "es": "C'est combien, le loyer?",
+          "en": "How much is the rent?"
+        },
+        {
+          "es": "Huit cents euros par mois",
+          "en": "Eight hundred euros a month"
+        },
+        {
+          "es": "C'est meublé?",
+          "en": "Is it furnished?"
+        },
+        {
+          "es": "Je peux visiter l'appartement?",
+          "en": "Can I see the apartment?"
+        }
+      ],
+      "speak": {
+        "es": "Je cherche un appartement",
+        "en": "I'm looking for an apartment"
+      },
+      "tip": "The “ch” in “cherche” is an English “sh”, twice: zhuh SHAIRSH. The “j” in “Je” is like the “s” in “measure”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bonjour! Je peux vous aider?",
+        "en": "Hello! Can I help you?",
+        "accept": [
+          "je cherche un appartement",
+          "je cherche une maison",
+          "je cherche un _",
+          "je voudrais un appartement",
+          "je voudrais une maison",
+          "un appartement",
+          "une maison",
+          "appartement",
+          "maison"
+        ],
+        "hint": "Bonjour, je cherche un appartement.",
+        "tip": "Say what you are looking for: “Je cherche un appartement”.",
+        "reply": "Très bien! J'ai un appartement à louer près d'ici.",
+        "replyEn": "Very good! I have an apartment for rent near here."
+      }
+    },
+    {
+      "title": "Home review",
+      "phrases": [
+        {
+          "es": "Il y a une cuisine et un salon",
+          "en": "There is a kitchen and a living room"
+        },
+        {
+          "es": "J'habite dans un appartement",
+          "en": "I live in an apartment"
+        },
+        {
+          "es": "C'est très calme",
+          "en": "It's very quiet"
+        },
+        {
+          "es": "Les clés sont sur la table",
+          "en": "The keys are on the table"
+        },
+        {
+          "es": "C'est combien, le loyer?",
+          "en": "How much is the rent?"
+        },
+        {
+          "es": "Je peux visiter l'appartement?",
+          "en": "Can I see the apartment?"
+        }
+      ],
+      "speak": {
+        "es": "J'ai deux chambres et un balcon",
+        "en": "I have two bedrooms and a balcony"
+      },
+      "tip": "Don't say the “s” in “deux” or in “chambres”: duh SHAHM-bruh. “Et” is just “ay”, with no t sound. Hear it slowly, then try again.",
+      "ask": {
+        "q": "C'est comment, chez toi?",
+        "en": "What is your place like?",
+        "accept": [
+          "c est grand",
+          "c est petit",
+          "c est calme",
+          "c est tres calme",
+          "c est lumineux",
+          "c est _",
+          "c est tres _",
+          "il est _",
+          "il est tres _",
+          "elle est _",
+          "il y a _ _",
+          "il y a _ _ et _ _",
+          "j ai _ chambres",
+          "j ai une chambre",
+          "j habite dans un appartement",
+          "j habite dans une maison",
+          "grand",
+          "petit",
+          "calme",
+          "lumineux"
+        ],
+        "hint": "C'est très calme. Il y a un balcon.",
+        "tip": "Describe your home: “C'est grand”, “C'est petit”, “C'est très calme” or “Il y a un balcon”.",
+        "reply": "Ah, c'est super!",
+        "replyEn": "Ah, that's great!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "C'est grand",
+      "words": [
+        "Il",
+        "est"
+      ]
+    },
+    {
+      "phrase": "C'est petit",
+      "words": [
+        "Il",
+        "est"
+      ]
+    },
+    {
+      "phrase": "C'est très calme",
+      "words": [
+        "Il",
+        "est"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Renting an apartment",
+    "who": "the rental agent",
+    "kind": "momo",
+    "prop": "key",
+    "scene": "You are at a rental agency in Lyon. Say what you are looking for, ask the rent, ask if it is furnished, and ask to see the apartment.",
+    "headline": "You can ask about an apartment to rent",
+    "tasks": [
+      {
+        "id": "look",
+        "label": "Say what you are looking for",
+        "doneWhen": "You said you are looking for an apartment or a house"
+      },
+      {
+        "id": "rent",
+        "label": "Ask the rent",
+        "doneWhen": "You asked how much the rent is"
+      },
+      {
+        "id": "furnished",
+        "label": "Ask if it is furnished",
+        "doneWhen": "You asked in French if it is furnished"
+      },
+      {
+        "id": "visit",
+        "label": "Ask to see it",
+        "doneWhen": "You asked if you can see the apartment"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bonjour! Je peux vous aider?",
+        "en": "Hello! Can I help you?",
+        "you": "Bonjour, je cherche un appartement.",
+        "keys": [
+          "cherche",
+          "appartement",
+          "maison",
+          "voudrais"
+        ],
+        "hint": "je cherche un appartement",
+        "note": "",
+        "completes": "look"
+      },
+      {
+        "waiter": "Très bien! J'ai un appartement à louer près d'ici. Il y a deux chambres, une cuisine et un salon.",
+        "en": "Very good! I have an apartment for rent near here. There are two bedrooms, a kitchen and a living room.",
+        "you": "C'est combien, le loyer?",
+        "keys": [
+          "combien",
+          "loyer"
+        ],
+        "hint": "c'est combien",
+        "note": "",
+        "completes": "rent"
+      },
+      {
+        "waiter": "Huit cents euros par mois. C'est très calme et lumineux.",
+        "en": "Eight hundred euros a month. It's very quiet and bright.",
+        "you": "C'est meublé?",
+        "keys": [
+          "meuble",
+          "meublee"
+        ],
+        "hint": "c'est meublé",
+        "note": "Let your voice rise at the end, like a question.",
+        "completes": "furnished"
+      },
+      {
+        "waiter": "Oui, c'est meublé. Et il y a aussi un balcon.",
+        "en": "Yes, it's furnished. And there is also a balcony.",
+        "you": "Je peux visiter l'appartement?",
+        "keys": [
+          "visiter",
+          "visite",
+          "voir"
+        ],
+        "hint": "je peux visiter",
+        "note": "",
+        "completes": "visit"
+      }
+    ],
+    "closing": {
+      "waiter": "Oui, bien sûr! Voilà la clé.",
+      "en": "Yes, of course! Here is the key."
+    },
+    "words": [
+      "louer",
+      "loyer",
+      "meublé"
+    ]
+  },
+  "guide": {
+    "intro": "Naming the rooms, describing your home, saying where things are and asking about an apartment to rent.",
+    "notes": [
+      {
+        "title": "Il y a: there is, there are",
+        "text": "“Il y a” means both “there is” and “there are”. It never changes, for one thing or for many. Use it to list what is in your home. To say “at your place” or “at home”, French uses chez: “chez toi” (at your place), “chez moi” (at my place).",
+        "examples": [
+          {
+            "es": "Il y a une cuisine et un salon",
+            "en": "There is a kitchen and a living room"
+          },
+          {
+            "es": "Il y a deux chambres",
+            "en": "There are two bedrooms"
+          },
+          {
+            "es": "Chez toi, il y a un balcon?",
+            "en": "At your place, is there a balcony?"
+          }
+        ]
+      },
+      {
+        "title": "C'est grand or Il est grand?",
+        "text": "“C'est” (it's) is the easy way to describe your home, and the word after it does not change: “C'est grand”, “C'est petit”. You can also say il or elle. Appartement is masculine, so it's il: “Il est grand”. Maison is feminine, so it's elle, and the describing word often adds an e: “Elle est petite”.",
+        "examples": [
+          {
+            "es": "C'est très calme",
+            "en": "It's very quiet"
+          },
+          {
+            "es": "L'appartement? Il est grand",
+            "en": "The apartment? It's big"
+          },
+          {
+            "es": "La maison? Elle est petite",
+            "en": "The house? It's small"
+          }
+        ]
+      },
+      {
+        "title": "À côté du salon",
+        "text": "“À côté de” means “next to”. De + le joins into du: “à côté du salon”. With la it stays apart: “à côté de la cuisine”. Before a vowel it's de l': “à côté de l'ascenseur”. “En face” means “opposite” or “across from here”.",
+        "examples": [
+          {
+            "es": "À côté du salon",
+            "en": "Next to the living room"
+          },
+          {
+            "es": "À côté de la cuisine",
+            "en": "Next to the kitchen"
+          },
+          {
+            "es": "La chambre est en face",
+            "en": "The bedroom is opposite"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Cuisine",
+        "tip": "“cui” is one fast sound, like a quick kwee, and the s sounds like z: kwee-ZEEN."
+      },
+      {
+        "word": "Lumineux",
+        "tip": "For “lu”, round your lips for “oo” and say “ee”. The x is silent and “eux” is like the u in “fur” with no r: lu-mee-NUH."
+      },
+      {
+        "word": "Loyer",
+        "tip": "“oy” sounds like “wa”, and the r at the end is silent: lwa-YAY."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A one-bedroom apartment",
+        "spain": "Un T2 (or un F2)",
+        "latam": "Un 3 et demi (3 ½)",
+        "note": "In France you count the main rooms (living room + bedroom = T2). In Québec you count every room, and the bathroom is the “half”."
+      },
+      {
+        "en": "The street-level floor",
+        "spain": "Le rez-de-chaussée",
+        "latam": "Le premier étage",
+        "note": "In France, “le premier étage” is one floor up (the American second floor). In Québec it is the street-level floor, like in the US."
+      },
+      {
+        "en": "Furnished",
+        "spain": "Meublé",
+        "latam": "Meublé or semi-meublé",
+        "note": "In Québec, “semi-meublé” means it comes with only a fridge and a stove."
+      },
+      {
+        "en": "An apartment building",
+        "spain": "Un immeuble",
+        "latam": "Un bloc (or un immeuble)",
+        "note": "In Québec, people often say “un bloc” for an apartment building. In France it's always “un immeuble”."
+      }
+    ]
+  }
+}

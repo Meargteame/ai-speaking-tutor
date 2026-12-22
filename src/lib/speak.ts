@@ -79,13 +79,14 @@ export const speak = (text: string, slow = false, onEnd?: () => void) => speakAs
 
 /**
  * Say `text` in the course's language in a character's voice, normal or slow. `onEnd` runs
- * when it has finished, or right away if this browser can't speak.
+ * when it has finished, or right away if this browser can't speak. `faster` speeds the
+ * playback up (1.2 is a fifth faster).
  */
-export function speakAs(who: BuddyKind, text: string, slow = false, onEnd?: () => void) {
+export function speakAs(who: BuddyKind, text: string, slow = false, onEnd?: () => void, faster = 1) {
   if (typeof window === "undefined") { onEnd?.(); return; }
   stopSpeaking();
   const clip = clipFor(text, slow, who);
-  if (!clip) { browserVoice(who, text, slow, onEnd); return; }
+  if (!clip) { browserVoice(who, text, slow, onEnd, faster); return; }
 
   // One shared element: once a tap has started it, iPhones let it play again without a tap.
   const a = (player ??= new Audio());
@@ -100,21 +101,21 @@ export function speakAs(who: BuddyKind, text: string, slow = false, onEnd?: () =
     if (over || pending !== finish) return; // a newer line took over
     over = true;
     pending = null;
-    browserVoice(who, text, slow, onEnd);
+    browserVoice(who, text, slow, onEnd, faster);
   };
   pending = finish;
   a.onended = finish;
   a.onerror = fallBack;
   a.src = `${audioDir(activeCourseId())}${clip.file}.mp3`;
-  a.playbackRate = clip.rate;
+  a.playbackRate = clip.rate * faster;
   a.play().catch(fallBack);
 }
 
-function browserVoice(who: BuddyKind, text: string, slow: boolean, onEnd?: () => void) {
+function browserVoice(who: BuddyKind, text: string, slow: boolean, onEnd?: () => void, faster = 1) {
   if (!("speechSynthesis" in window)) { onEnd?.(); return; }
   const u = new SpeechSynthesisUtterance(text);
   u.lang = getCourse(activeCourseId()).meta.locale;
-  u.rate = slow ? 0.55 : 0.9;
+  u.rate = (slow ? 0.55 : 0.9) * faster;
   u.pitch = PITCH[who];
   if (onEnd) { u.onend = () => onEnd(); u.onerror = () => onEnd(); }
   window.speechSynthesis.cancel();

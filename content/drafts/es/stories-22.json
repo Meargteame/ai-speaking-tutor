@@ -1,0 +1,371 @@
+{
+  "unit": 22,
+  "stories": [
+    {
+      "title": "A message for Carlos",
+      "intro": "Ana phones to speak to Carlos.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Mujer",
+          "es": "¿Diga?",
+          "en": "Hello?"
+        },
+        {
+          "who": "Ana",
+          "es": "Hola, soy Ana. ¿Está Carlos?",
+          "en": "Hi, it's Ana. Is Carlos there?"
+        },
+        {
+          "who": "Mujer",
+          "es": "Lo siento, ahora no está.",
+          "en": "I'm sorry, he's not here right now."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Puedo dejar un mensaje?",
+          "en": "Can I leave a message?"
+        },
+        {
+          "who": "Mujer",
+          "es": "Sí, claro. Un momento.",
+          "en": "Yes, of course. One moment."
+        },
+        {
+          "who": "Ana",
+          "es": "Mañana estoy libre por la tarde.",
+          "en": "Tomorrow I'm free in the afternoon."
+        },
+        {
+          "who": "Mujer",
+          "es": "¿Puede repetir, por favor?",
+          "en": "Can you repeat that, please?"
+        },
+        {
+          "who": "Ana",
+          "es": "Mañana, por la tarde. Estoy libre.",
+          "en": "Tomorrow, in the afternoon. I'm free."
+        },
+        {
+          "who": "Mujer",
+          "es": "Vale, perfecto. Hasta luego.",
+          "en": "Okay, perfect. Bye."
+        },
+        {
+          "who": "Ana",
+          "es": "Muchas gracias. Adiós.",
+          "en": "Thank you very much. Goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who does Ana want to talk to?",
+          "options": [
+            "Carlos",
+            "Her mother",
+            "A doctor"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is Carlos there?",
+          "options": [
+            "Yes, he answers the phone",
+            "No, he is not there right now",
+            "Yes, but he is busy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does the woman ask Ana to do?",
+          "options": [
+            "Call later",
+            "Pay",
+            "Repeat"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When is Ana free?",
+          "options": [
+            "Today in the morning",
+            "Tomorrow afternoon",
+            "Saturday night"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A lost card",
+      "intro": "Ana goes to the bank because she has lost her card.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Buenos días. ¿Puede ayudarme?",
+          "en": "Good morning. Can you help me?"
+        },
+        {
+          "who": "Empleado",
+          "es": "Sí, claro. ¿Qué le pasa?",
+          "en": "Yes, of course. What's wrong?"
+        },
+        {
+          "who": "Ana",
+          "es": "He perdido mi tarjeta.",
+          "en": "I lost my card."
+        },
+        {
+          "who": "Empleado",
+          "es": "Vale. ¿Dónde?",
+          "en": "Okay. Where?"
+        },
+        {
+          "who": "Ana",
+          "es": "No sé. Ayer estuve en el tren.",
+          "en": "I don't know. Yesterday I was on the train."
+        },
+        {
+          "who": "Empleado",
+          "es": "¿Cómo se llama?",
+          "en": "What is your name?"
+        },
+        {
+          "who": "Ana",
+          "es": "Me llamo Ana. Vivo en la calle Mayor.",
+          "en": "My name is Ana. I live on Calle Mayor."
+        },
+        {
+          "who": "Empleado",
+          "es": "Un momento. La semana que viene tiene una tarjeta.",
+          "en": "One moment. Next week you'll have a card."
+        },
+        {
+          "who": "Ana",
+          "es": "Vale. Mi marido tiene una tarjeta. ¿Dónde hay un cajero?",
+          "en": "Okay. My husband has a card. Where's an ATM?"
+        },
+        {
+          "who": "Empleado",
+          "es": "Lo siento, el cajero no funciona.",
+          "en": "I'm sorry, the ATM isn't working."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Hay otro cajero cerca?",
+          "en": "Is there another ATM nearby?"
+        },
+        {
+          "who": "Empleado",
+          "es": "Sí, en la plaza. Está a la izquierda.",
+          "en": "Yes, in the square. It's on the left."
+        },
+        {
+          "who": "Ana",
+          "es": "Muchas gracias. Adiós.",
+          "en": "Thank you very much. Goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What has Ana lost?",
+          "options": [
+            "Her keys",
+            "Her card",
+            "Her passport"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where was Ana yesterday?",
+          "options": [
+            "On the train",
+            "At the beach",
+            "At the museum"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When will Ana have a card again?",
+          "options": [
+            "Today",
+            "Tomorrow morning",
+            "Next week"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the other ATM?",
+          "options": [
+            "In the square",
+            "At the station",
+            "At the hotel"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "diga",
+      "meaning": "hello? (answering the phone; from decir)"
+    },
+    {
+      "word": "lo",
+      "meaning": "it (in lo siento)"
+    },
+    {
+      "word": "siento",
+      "meaning": "I'm sorry (from sentir)"
+    },
+    {
+      "word": "ahora",
+      "meaning": "now"
+    },
+    {
+      "word": "dejar",
+      "meaning": "to leave"
+    },
+    {
+      "word": "mensaje",
+      "meaning": "message"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course"
+    },
+    {
+      "word": "momento",
+      "meaning": "moment"
+    },
+    {
+      "word": "mañana",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "libre",
+      "meaning": "free"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "puede",
+      "meaning": "can you (formal; from poder)"
+    },
+    {
+      "word": "repetir",
+      "meaning": "to repeat"
+    },
+    {
+      "word": "vale",
+      "meaning": "okay"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "ayudarme",
+      "meaning": "to help me"
+    },
+    {
+      "word": "le",
+      "meaning": "to you (formal)"
+    },
+    {
+      "word": "pasa",
+      "meaning": "happens (from pasar); qué le pasa = what's wrong"
+    },
+    {
+      "word": "he",
+      "meaning": "I have (from haber)"
+    },
+    {
+      "word": "perdido",
+      "meaning": "lost (from perder)"
+    },
+    {
+      "word": "mi",
+      "meaning": "my"
+    },
+    {
+      "word": "pena",
+      "meaning": "shame, pity"
+    },
+    {
+      "word": "sé",
+      "meaning": "I know (from saber)"
+    },
+    {
+      "word": "ayer",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "estuve",
+      "meaning": "I was (from estar)"
+    },
+    {
+      "word": "se",
+      "meaning": "yourself (in cómo se llama)"
+    },
+    {
+      "word": "llama",
+      "meaning": "you are called (formal; from llamarse)"
+    },
+    {
+      "word": "calle",
+      "meaning": "street"
+    },
+    {
+      "word": "mayor",
+      "meaning": "Mayor (a street name)"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "que",
+      "meaning": "that (in la semana que viene)"
+    },
+    {
+      "word": "viene",
+      "meaning": "comes (from venir); la semana que viene = next week"
+    },
+    {
+      "word": "hay",
+      "meaning": "there is"
+    },
+    {
+      "word": "cajero",
+      "meaning": "ATM, cash machine"
+    },
+    {
+      "word": "funciona",
+      "meaning": "works (from funcionar)"
+    },
+    {
+      "word": "otro",
+      "meaning": "another"
+    },
+    {
+      "word": "plaza",
+      "meaning": "square"
+    },
+    {
+      "word": "tengo",
+      "meaning": "I have (from tener)"
+    },
+    {
+      "word": "marido",
+      "meaning": "husband"
+    }
+  ]
+}

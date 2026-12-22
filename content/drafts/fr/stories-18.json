@@ -1,0 +1,373 @@
+{
+  "unit": 18,
+  "stories": [
+    {
+      "title": "Plans for the weekend",
+      "intro": "Léa asks Ana about her weekend.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Léa",
+          "es": "Salut Ana! Qu'est-ce que tu vas faire ce week-end?",
+          "en": "Hi Ana! What are you going to do this weekend?"
+        },
+        {
+          "who": "Ana",
+          "es": "Samedi, je vais visiter le musée.",
+          "en": "On Saturday, I'm going to visit the museum."
+        },
+        {
+          "who": "Ana",
+          "es": "Tu veux venir?",
+          "en": "Do you want to come?"
+        },
+        {
+          "who": "Léa",
+          "es": "Désolée, je ne peux pas. Je travaille samedi.",
+          "en": "Sorry, I can't. I'm working on Saturday."
+        },
+        {
+          "who": "Ana",
+          "es": "Et dimanche?",
+          "en": "And Sunday?"
+        },
+        {
+          "who": "Léa",
+          "es": "Dimanche, je suis libre. On va faire du vélo?",
+          "en": "On Sunday I'm free. Shall we go for a bike ride?"
+        },
+        {
+          "who": "Ana",
+          "es": "Bonne idée! On se retrouve à quelle heure?",
+          "en": "Good idea! What time shall we meet?"
+        },
+        {
+          "who": "Léa",
+          "es": "À neuf heures, au café?",
+          "en": "At nine o'clock, at the café?"
+        },
+        {
+          "who": "Ana",
+          "es": "D'accord, à dimanche!",
+          "en": "OK, see you Sunday!"
+        },
+        {
+          "who": "Léa",
+          "es": "À dimanche!",
+          "en": "See you Sunday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana going to do on Saturday?",
+          "options": [
+            "Visit the museum",
+            "Go to the movies",
+            "Stay at home"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why can't Léa come on Saturday?",
+          "options": [
+            "She is sick",
+            "She is working",
+            "She is on vacation"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What will they do on Sunday?",
+          "options": [
+            "Go swimming",
+            "Eat at a restaurant",
+            "Go for a bike ride"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When and where will they meet?",
+          "options": [
+            "At nine, at the café",
+            "At noon, at the station",
+            "At seven, at the museum"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Hugo's vacation",
+      "intro": "Hugo meets Ana and tells her his news.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Hugo",
+          "es": "Salut Ana! Quoi de neuf?",
+          "en": "Hi Ana! What's new?"
+        },
+        {
+          "who": "Ana",
+          "es": "Salut Hugo! Je suis un peu fatiguée. Et toi?",
+          "en": "Hi Hugo! I'm a little tired. And you?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Moi, je suis content. Je vais partir en vacances!",
+          "en": "I'm happy. I'm going on vacation!"
+        },
+        {
+          "who": "Ana",
+          "es": "Ah bon? Quand?",
+          "en": "Really? When?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Je pars lundi. Je vais prendre le train.",
+          "en": "I'm leaving on Monday. I'm going to take the train."
+        },
+        {
+          "who": "Ana",
+          "es": "Tu vas où?",
+          "en": "Where are you going?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Je vais à Lyon. Je vais voir ma famille.",
+          "en": "I'm going to Lyon. I'm going to see my family."
+        },
+        {
+          "who": "Ana",
+          "es": "C'est super! Tu vas rester combien de jours?",
+          "en": "That's great! How many days are you going to stay?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Je vais rester une semaine. Et toi, qu'est-ce que tu voudrais faire?",
+          "en": "I'm going to stay a week. And you, what would you like to do?"
+        },
+        {
+          "who": "Ana",
+          "es": "J'aimerais voyager. Un jour, peut-être.",
+          "en": "I would like to travel. One day, maybe."
+        },
+        {
+          "who": "Hugo",
+          "es": "Tu es libre la semaine prochaine?",
+          "en": "Are you free next week?"
+        },
+        {
+          "who": "Ana",
+          "es": "Non, je travaille. Peut-être l'année prochaine.",
+          "en": "No, I'm working. Maybe next year."
+        },
+        {
+          "who": "Hugo",
+          "es": "Tu veux venir à Lyon l'année prochaine? C'est très joli en été!",
+          "en": "Do you want to come to Lyon next year? It's very pretty in the summer!"
+        },
+        {
+          "who": "Ana",
+          "es": "Bonne idée! L'année prochaine, je vais aller à Lyon. Bon voyage, Hugo!",
+          "en": "Good idea! Next year, I'm going to go to Lyon. Have a good trip, Hugo!"
+        },
+        {
+          "who": "Hugo",
+          "es": "Merci, Ana! À bientôt!",
+          "en": "Thanks, Ana! See you soon!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is Hugo leaving?",
+          "options": [
+            "On Saturday",
+            "On Monday",
+            "Next year"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How is Hugo going to travel?",
+          "options": [
+            "By bus",
+            "By bike",
+            "By train"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How long is Hugo going to stay in Lyon?",
+          "options": [
+            "A week",
+            "Two days",
+            "One night"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana decide at the end?",
+          "options": [
+            "To go with Hugo on Monday",
+            "To go to Lyon next year",
+            "To stay at home all summer"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "vas",
+      "meaning": "you go / are going (from aller)"
+    },
+    {
+      "word": "faire",
+      "meaning": "to do"
+    },
+    {
+      "word": "week-end",
+      "meaning": "weekend"
+    },
+    {
+      "word": "vais",
+      "meaning": "I go / am going (from aller)"
+    },
+    {
+      "word": "visiter",
+      "meaning": "to visit"
+    },
+    {
+      "word": "veux",
+      "meaning": "you want (from vouloir)"
+    },
+    {
+      "word": "venir",
+      "meaning": "to come"
+    },
+    {
+      "word": "vélo",
+      "meaning": "bike"
+    },
+    {
+      "word": "idée",
+      "meaning": "idea"
+    },
+    {
+      "word": "neuf",
+      "meaning": "nine; new (in quoi de neuf)"
+    },
+    {
+      "word": "peu",
+      "meaning": "little (un peu = a little)"
+    },
+    {
+      "word": "fatiguée",
+      "meaning": "tired (feminine)"
+    },
+    {
+      "word": "content",
+      "meaning": "happy, glad"
+    },
+    {
+      "word": "partir",
+      "meaning": "to leave"
+    },
+    {
+      "word": "vacances",
+      "meaning": "vacation"
+    },
+    {
+      "word": "bon",
+      "meaning": "good (ah bon = really?)"
+    },
+    {
+      "word": "quand",
+      "meaning": "when"
+    },
+    {
+      "word": "pars",
+      "meaning": "I leave / I'm leaving (from partir)"
+    },
+    {
+      "word": "lundi",
+      "meaning": "Monday, on Monday"
+    },
+    {
+      "word": "prendre",
+      "meaning": "to take"
+    },
+    {
+      "word": "train",
+      "meaning": "train"
+    },
+    {
+      "word": "voir",
+      "meaning": "to see"
+    },
+    {
+      "word": "ma",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "famille",
+      "meaning": "family"
+    },
+    {
+      "word": "rester",
+      "meaning": "to stay"
+    },
+    {
+      "word": "jours",
+      "meaning": "days"
+    },
+    {
+      "word": "semaine",
+      "meaning": "week"
+    },
+    {
+      "word": "j'aimerais",
+      "meaning": "I would like (from aimer)"
+    },
+    {
+      "word": "voyager",
+      "meaning": "to travel"
+    },
+    {
+      "word": "jour",
+      "meaning": "day"
+    },
+    {
+      "word": "prochaine",
+      "meaning": "next"
+    },
+    {
+      "word": "l'année",
+      "meaning": "the year"
+    },
+    {
+      "word": "joli",
+      "meaning": "pretty"
+    },
+    {
+      "word": "été",
+      "meaning": "summer"
+    },
+    {
+      "word": "voyage",
+      "meaning": "trip"
+    },
+    {
+      "word": "super",
+      "meaning": "great"
+    },
+    {
+      "word": "aller",
+      "meaning": "to go"
+    }
+  ]
+}

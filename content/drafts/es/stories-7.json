@@ -1,0 +1,333 @@
+{
+  "unit": 7,
+  "stories": [
+    {
+      "title": "My best friend",
+      "intro": "Ana meets Carlos and introduces her friend Lucía.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Carlos",
+          "es": "Hola, Ana. ¿Qué tal?",
+          "en": "Hi, Ana. How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Muy bien, gracias. Esta es mi amiga Lucía.",
+          "en": "Very well, thanks. This is my friend Lucía."
+        },
+        {
+          "who": "Carlos",
+          "es": "Mucho gusto. Soy Carlos.",
+          "en": "Nice to meet you. I'm Carlos."
+        },
+        {
+          "who": "Lucía",
+          "es": "Encantada. ¿De dónde eres?",
+          "en": "Nice to meet you. Where are you from?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Soy de Sevilla. ¿Y tú?",
+          "en": "I'm from Seville. And you?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Soy de Sevilla y vivo en Londres.",
+          "en": "I'm from Seville and I live in London."
+        },
+        {
+          "who": "Ana",
+          "es": "Lucía es mi mejor amiga.",
+          "en": "Lucía is my best friend."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Tomamos un café?",
+          "en": "Shall we have a coffee?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Vale, perfecto.",
+          "en": "Okay, perfect."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Lucía?",
+          "options": [
+            "Ana's sister",
+            "Ana's best friend",
+            "Carlos's wife"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is Carlos from?",
+          "options": [
+            "Seville",
+            "London",
+            "Kenya"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Lucía live?",
+          "options": [
+            "In Seville",
+            "In Kenya",
+            "In London"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Carlos suggest?",
+          "options": [
+            "Having a coffee",
+            "Taking a taxi",
+            "Going to the museum"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "This is my family",
+      "intro": "Ana shows Sofía a photo of her family.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Hola, Sofía. Esta es mi familia.",
+          "en": "Hi, Sofía. This is my family."
+        },
+        {
+          "who": "Sofía",
+          "es": "¿Tienes hermanos?",
+          "en": "Do you have brothers and sisters?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, tengo dos hermanos. Mi hermana tiene veinte años.",
+          "en": "Yes, I have two siblings. My sister is twenty."
+        },
+        {
+          "who": "Sofía",
+          "es": "¿Y tu hermano?",
+          "en": "And your brother?"
+        },
+        {
+          "who": "Ana",
+          "es": "Mi hermano tiene dieciocho años.",
+          "en": "My brother is eighteen."
+        },
+        {
+          "who": "Sofía",
+          "es": "¿Y tú? ¿Cuántos años tienes?",
+          "en": "And you? How old are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tengo treinta años. Estoy soltera. ¿Y tú?",
+          "en": "I'm thirty. I'm single. And you?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Estoy casada. Mi marido se llama Luis.",
+          "en": "I'm married. My husband's name is Luis."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Tienes hijos?",
+          "en": "Do you have children?"
+        },
+        {
+          "who": "Sofía",
+          "es": "No, no tengo hijos.",
+          "en": "No, I don't have children."
+        },
+        {
+          "who": "Luis",
+          "es": "Hola, Sofía. Buenas tardes.",
+          "en": "Hi, Sofía. Good afternoon."
+        },
+        {
+          "who": "Sofía",
+          "es": "Luis, esta es mi amiga Ana.",
+          "en": "Luis, this is my friend Ana."
+        },
+        {
+          "who": "Luis",
+          "es": "Mucho gusto, Ana.",
+          "en": "Nice to meet you, Ana."
+        },
+        {
+          "who": "Ana",
+          "es": "Encantada. Hasta luego, Sofía.",
+          "en": "Nice to meet you. See you later, Sofía."
+        },
+        {
+          "who": "Sofía",
+          "es": "Adiós, Ana. Hasta luego.",
+          "en": "Bye, Ana. See you later."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How old is Ana's sister?",
+          "options": [
+            "Eighteen",
+            "Twenty",
+            "Thirty"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Ana?",
+          "options": [
+            "Thirty",
+            "Twenty",
+            "Sixty-five"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who is Luis?",
+          "options": [
+            "Ana's brother",
+            "Sofía's son",
+            "Sofía's husband"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Does Sofía have children?",
+          "options": [
+            "Yes, two",
+            "No, she doesn't",
+            "Yes, one son"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luis",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "esta",
+      "meaning": "this (for a woman or feminine thing)"
+    },
+    {
+      "word": "mi",
+      "meaning": "my"
+    },
+    {
+      "word": "amiga",
+      "meaning": "friend (female)"
+    },
+    {
+      "word": "sevilla",
+      "meaning": "Seville (a city in Spain)"
+    },
+    {
+      "word": "mejor",
+      "meaning": "best"
+    },
+    {
+      "word": "tomamos",
+      "meaning": "we have, shall we have (from tomar)"
+    },
+    {
+      "word": "vale",
+      "meaning": "okay"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "familia",
+      "meaning": "family"
+    },
+    {
+      "word": "tienes",
+      "meaning": "you have (from tener)"
+    },
+    {
+      "word": "hermanos",
+      "meaning": "brothers and sisters, siblings"
+    },
+    {
+      "word": "tengo",
+      "meaning": "I have (from tener)"
+    },
+    {
+      "word": "hermana",
+      "meaning": "sister"
+    },
+    {
+      "word": "veinte",
+      "meaning": "twenty"
+    },
+    {
+      "word": "años",
+      "meaning": "years (for age)"
+    },
+    {
+      "word": "tu",
+      "meaning": "your"
+    },
+    {
+      "word": "hermano",
+      "meaning": "brother"
+    },
+    {
+      "word": "dieciocho",
+      "meaning": "eighteen"
+    },
+    {
+      "word": "cuántos",
+      "meaning": "how many"
+    },
+    {
+      "word": "treinta",
+      "meaning": "thirty"
+    },
+    {
+      "word": "soltera",
+      "meaning": "single (a woman)"
+    },
+    {
+      "word": "casada",
+      "meaning": "married (a woman)"
+    },
+    {
+      "word": "marido",
+      "meaning": "husband"
+    },
+    {
+      "word": "se",
+      "meaning": "himself, herself (in se llama, is called)"
+    },
+    {
+      "word": "llama",
+      "meaning": "is called (from llamarse)"
+    },
+    {
+      "word": "hijos",
+      "meaning": "children, sons"
+    },
+    {
+      "word": "luis",
+      "meaning": "Luis (a name)"
+    }
+  ]
+}
