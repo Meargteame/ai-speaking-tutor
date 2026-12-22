@@ -1929,7 +1929,7 @@ These little words go between j'ai and the past word. Déjà means already, or e
 - [ ] Léa: Salut Ana! Ça va?  —  _Hi Ana! How are you?_
 - [ ] Ana: Ça va bien, merci. Et toi?  —  _I'm fine, thanks. And you?_
 - [ ] Léa: Pas mal. Qu'est-ce que tu as fait aujourd'hui?  —  _Not bad. What did you do today?_
-- [ ] Ana: Ce matin, j'ai bu un café. Ensuite, je suis allée au musée.  —  _This morning, I had a coffee. Then I went to the museum._
+- [ ] Ana: Ce matin, j'ai bu un café. Ensuite, j'ai visité le musée.  —  _This morning, I had a coffee. Then I visited the museum._
 - [ ] Léa: C'est bien! Moi, j'ai travaillé. Je suis fatiguée.  —  _That's nice! I worked. I'm tired._
 - [ ] Ana: Tu as déjà mangé?  —  _Have you eaten yet?_
 - [ ] Léa: Pas encore. Et toi?  —  _Not yet. And you?_
