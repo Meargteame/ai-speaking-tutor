@@ -4,7 +4,13 @@
  * all greetings, so it has none.
  */
 
-import type { PictureWord, Story } from "@/lib/course/types";
+import type { PictureWord, Story, Voice } from "@/lib/course/types";
+
+/** Ana, the learner's usual hero, is Maya. Other women are Momo; Pablo, the other hero, is Pip; other men are Sunny. */
+export const storyVoices: Record<string, Voice> = {
+  Ana: "maya", Lucía: "momo", Sofía: "momo", Mujer: "momo",
+  Pablo: "pip", Carlos: "sunny", Camarero: "sunny", Hombre: "sunny", Empleado: "sunny", Vendedor: "sunny",
+};
 
 export const stories: Story[] = [
   {

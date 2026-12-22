@@ -43,7 +43,7 @@ const draftUnits = [];
     draftUnits.push(JSON.parse(readFileSync(join(root, "content", "drafts", courseId, `unit-${id}.json`), "utf8")));
   }
 }
-const { meta, units, lessonContent, lessonPractice, guideFor, checkpointFor } = getCourseWithDrafts(courseId, draftUnits);
+const { meta, units, lessonContent, lessonPractice, guideFor, checkpointFor, stories, storyVoices } = getCourseWithDrafts(courseId, draftUnits);
 
 const MODEL = "gemini-3.8-flash-tts";
 const KBPS = 48;
@@ -118,6 +118,14 @@ for (const u of units) {
   const cp = checkpointFor(u.id);
   for (const t of cp.turns) add(t.waiter, SLOW, u.id, cp.kind);
   add(cp.closing.waiter, SLOW, u.id, cp.kind);
+}
+
+// Stories: every line in its character's voice (normal and slow), and every word in Maya's for tap-a-word.
+for (const s of stories) {
+  for (const l of s.lines) {
+    add(l.es, BOTH, s.unit, storyVoices[l.who] ?? "maya");
+    for (const w of l.es.split(" ")) add(bare(w), NORMAL, s.unit);
+  }
 }
 
 const fileOf = (who, text, speed) => createHash("sha1").update(`${voiceId(who, styleOf(who, text))}|${speed}|${text}`).digest("hex").slice(0, 12);

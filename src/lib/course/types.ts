@@ -154,6 +154,8 @@ export type Guide = { intro: string; notes: GuideNote[]; sounds: GuideSound[]; r
 
 /* ---------- Stories ---------- */
 
+/** The four recorded voices (one per tutor character). */
+export type Voice = "maya" | "pip" | "sunny" | "momo";
 export type StoryLine = { who: string; es: string; en: string };
 export type Question = { q: string; options: string[]; answer: number };
 export type Story = { id: string; unit: number; level: 1 | 2; minutes: number; title: string; intro: string; hero: string; lines: StoryLine[]; questions: Question[] };
@@ -224,6 +226,8 @@ export type CourseData = {
   /** "Good to know" notes for single phrases, keyed by the phrase as the lessons write it. */
   phraseNotes: Record<string, string>;
   stories: Story[];
+  /** Which recorded voice each story character speaks in. Every speaker in `stories` needs one, and no two speakers in one story share a voice. */
+  storyVoices: Record<string, Voice>;
   pictureWords: Record<number, PictureWord[]>;
   /** Story words with meanings, for tap-a-word. Lowercase, no punctuation. */
   glossary: Record<string, string>;

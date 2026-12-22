@@ -4,7 +4,13 @@
  * Ana, the stories' traveller, is in France this time.
  */
 
-import type { PictureWord, Story } from "@/lib/course/types";
+import type { PictureWord, Story, Voice } from "@/lib/course/types";
+
+/** Ana, the learner's usual hero, is Maya. Other women are Momo; Hugo, the other hero, is Pip; other men are Sunny. */
+export const storyVoices: Record<string, Voice> = {
+  Ana: "maya", Léa: "momo", "Madame Martin": "momo", Femme: "momo", Vendeuse: "momo", Réceptionniste: "momo",
+  Hugo: "pip", Homme: "sunny", Serveur: "sunny", Vendeur: "sunny",
+};
 
 export const stories: Story[] = [
   {
