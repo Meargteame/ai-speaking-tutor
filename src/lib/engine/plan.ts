@@ -1,10 +1,10 @@
 /**
- * The daily plan: 3–4 things to do today that add up to the learner's daily
+ * The daily plan: up to 3 things to do today, sized to the learner's daily
  * minutes. Pure: the caller passes what it knows, this decides.
  *
  * Order: review what is due, then the path (next lesson, or the checkpoint
- * once a unit's lessons are done), then the learner model's focus, then
- * fill-ins until the minutes are covered.
+ * once a unit's lessons are done), then, only while the
+ * daily minutes aren't covered, the learner model's focus and fill-ins.
  */
 import type { SkillId } from "./learner";
 
@@ -29,7 +29,7 @@ export type PlanInput = {
   done: { sound: boolean; story: boolean; talk: boolean };
 };
 
-export const MAX_ITEMS = 4;
+export const MAX_ITEMS = 3;
 export const MINUTES: Record<PlanKind, number> = { review: 3, lesson: 10, checkpoint: 8, sound: 5, story: 5, talk: 10 };
 
 export function reviewMinutes(due: number) {
@@ -73,20 +73,18 @@ export function planDay(p: PlanInput): PlanItem[] {
     add({ kind: "lesson", href: "/lesson", minutes: MINUTES.lesson, done: false, title: p.lesson.title, why: `Next on your path in Unit ${p.lesson.unit}` });
   }
 
-  // 3. What the learner model says needs work.
+  // 3. What the learner model says needs work, if there is still time for it.
+  const extra = (i: PlanItem | null) => { if (total() < p.dailyGoal) add(i); };
   const focusWhy = "Your weakest skill right now";
   switch (p.focus) {
-    case "pronunciation": add(make.sound(focusWhy)); break;
-    case "listening": add(make.story(focusWhy)); break;
-    case "conversation": add(make.talk(focusWhy) ?? make.story()); break;
-    case "speaking": add(make.talk(focusWhy) ?? make.sound(focusWhy)); break;
+    case "pronunciation": extra(make.sound(focusWhy)); break;
+    case "listening": extra(make.story(focusWhy)); break;
+    case "conversation": extra(make.talk(focusWhy) ?? make.story()); break;
+    case "speaking": extra(make.talk(focusWhy) ?? make.sound(focusWhy)); break;
     default: break;
   }
 
   // 4. Fill until the daily minutes are covered.
-  for (const k of ["sound", "story", "talk"] as const) {
-    if (total() >= p.dailyGoal) break;
-    add(make[k]());
-  }
+  for (const k of ["sound", "story", "talk"] as const) extra(make[k]());
   return items;
 }

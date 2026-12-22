@@ -44,6 +44,8 @@ export type Saved = {
   cards: Record<string, Card>;
   reviewedOn: string | null;
   checkpointsOn: Record<string, number>;
+  /** Lessons finished per day, replays included. */
+  lessonsOn: Record<string, number>;
   /** Recent speaking results, 0–100, newest last. */
   speaking: number[];
   goal: string;
@@ -75,6 +77,7 @@ export const initialSaved: Saved = {
   cards: {},
   reviewedOn: null,
   checkpointsOn: {},
+  lessonsOn: {},
   speaking: [],
   goal: "travel",
   dailyGoal: 10,
@@ -130,7 +133,7 @@ export function streakAlive(s: Saved, today: string | null): boolean {
  * (KEY:fr), synced as the learner area "progress:fr". `read` puts the two
  * together for the current course, and `write` takes them apart again.
  */
-const COURSE_FIELDS = ["unitsDone", "lessonsDone", "cards", "reviewedOn", "checkpointsOn", "speaking", "autoSeen", "autoAdded"] as const;
+const COURSE_FIELDS = ["unitsDone", "lessonsDone", "cards", "reviewedOn", "checkpointsOn", "lessonsOn", "speaking", "autoSeen", "autoAdded"] as const;
 type CourseFields = Pick<Saved, (typeof COURSE_FIELDS)[number]>;
 const courseFields = (s: Partial<Saved>): CourseFields => Object.fromEntries(COURSE_FIELDS.map((k) => [k, s[k] ?? initialSaved[k]])) as CourseFields;
 const courseKey = (c: CourseId) => `${KEY}:${c}`;
@@ -291,8 +294,10 @@ function schedule(cards: Record<string, Card>, phrases: Phrase[], missed: Set<st
 export function completeLesson(unitId: number, idx: number, phrases: Phrase[], missed: string[], minutes: number) {
   const s = read();
   const isNext = (s.lessonsDone[unitId] ?? 0) === idx;
+  const today = todayStr();
   write(practise({
     ...s,
+    lessonsOn: { [today]: (s.lessonsOn[today] ?? 0) + 1 },
     lessonsDone: isNext ? { ...s.lessonsDone, [unitId]: idx + 1 } : s.lessonsDone,
     cards: schedule(s.cards, phrases, new Set(missed)),
   }, minutes));
@@ -479,6 +484,7 @@ export function useCourse() {
     practisedToday: !!today && s.lastDay === today,
     reviewed: today && s.reviewedOn === today ? 1 : 0,
     checkpointsToday: today ? (s.checkpointsOn[today] ?? 0) : 0,
+    lessonsToday: today ? (s.lessonsOn[today] ?? 0) : 0,
   };
 
   const week = today ? Array.from({ length: 7 }, (_, k) => addDays(today, k - 6)) : [];

@@ -142,6 +142,33 @@ export function Coach({ say, kind = "maya", mood = "talk", tone = "var(--color-s
   );
 }
 
+/**
+ * The right rail. It moves with the page until its far edge is in view, then holds there: its bottom on the
+ * way down, its top on the way up. CSS sticky can only hold one edge, so the sticky offset follows the scroll.
+ */
+function RightRail({ children }: { children: ReactNode }) {
+  const ref = useRef<HTMLElement>(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const gap = 32;
+    let top = gap;
+    let last = window.scrollY;
+    const place = () => {
+      const lowest = Math.min(gap, window.innerHeight - el.offsetHeight - gap);
+      top = Math.max(lowest, Math.min(gap, top - (window.scrollY - last)));
+      last = window.scrollY;
+      el.style.top = `${top}px`;
+    };
+    const size = new ResizeObserver(place);
+    size.observe(el);
+    window.addEventListener("scroll", place, { passive: true });
+    window.addEventListener("resize", place);
+    return () => { size.disconnect(); window.removeEventListener("scroll", place); window.removeEventListener("resize", place); };
+  }, []);
+  return <aside ref={ref} aria-label="Your day" className="sticky top-8 hidden w-[300px] shrink-0 self-start min-[1120px]:block xl:w-[320px]">{children}</aside>;
+}
+
 /** An app page: left sidebar (desktop), content column, optional right rail, phone header and tab bar. */
 export function AppPage({ current, children, rail, wide }: { current: NavKey; children: ReactNode; rail?: ReactNode; wide?: boolean }) {
   return (
@@ -151,7 +178,7 @@ export function AppPage({ current, children, rail, wide }: { current: NavKey; ch
         <div className="lg:hidden"><PhoneTop /></div>
         <div className="flex flex-1 justify-center gap-6 px-5 pt-6 pb-10 md:px-8 lg:pt-8 xl:gap-8 xl:px-10">
           <main className="min-w-0 w-full" style={{ maxWidth: wide ? 1000 : 600 }}>{children}</main>
-          {rail && <aside aria-label="Your day" className="sticky top-8 hidden w-[300px] shrink-0 self-start min-[1120px]:block xl:w-[320px]">{rail}</aside>}
+          {rail && <RightRail>{rail}</RightRail>}
         </div>
         <TabBar current={current} />
       </div>
