@@ -27,7 +27,7 @@ const units: [level: "A1" | "A2", title: string][] = [
   ["A2", "Shopping for clothes"], ["A2", "At the restaurant"], ["A2", "Health"], ["A2", "What have you done?"],
   ["A2", "Plans and the future"], ["A2", "Last weekend"], ["A2", "Your last holiday"], ["A2", "When I was little"],
   ["A2", "Phone calls and errands"], ["A2", "Instructions and advice"], ["A2", "Opinions and comparisons"],
-  ["A2", "Putting it all together"],
+  ["A2", "Keep talking"],
 ];
 
 const examTasks: [string, string][] = [

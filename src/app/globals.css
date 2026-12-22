@@ -355,6 +355,22 @@
   animation: bob 3.2s ease-in-out infinite;
   transform-origin: 50% 100%;
 }
+/* The ring round the lesson to do next, on the course path. */
+@keyframes ring-fade {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.15; }
+}
+@utility animate-ring {
+  animation: ring-fade 2s ease-in-out infinite;
+}
+/* The course path's "We are here" sign: a small push toward the lesson; --nudge says which way and how far. */
+@keyframes nudge {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(var(--nudge, 4px)); }
+}
+@utility animate-nudge {
+  animation: nudge 1.4s ease-in-out infinite;
+}
 @utility animate-wave {
   animation: wave var(--duration-loop) var(--ease-standard) infinite;
   transform-box: fill-box;

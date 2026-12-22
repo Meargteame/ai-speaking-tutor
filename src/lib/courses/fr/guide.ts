@@ -27,6 +27,11 @@ export const guides: Record<number, Guide> = {
         examples: [p("Je m'appelle Paul", "My name is Paul"), p("Je viens de Londres", "I'm from London"), p("J'habite à Paris", "I live in Paris")],
       },
       {
+        title: "Je m'appelle, j'habite: dropping a letter",
+        text: "Short words like je, me, te and de lose their e before a vowel sound or a silent h. You write an apostrophe instead: je me appelle becomes je m'appelle, and je habite becomes j'habite. The two words are then said as one: zha-BEET.",
+        examples: [p("Je m'appelle Paul", "My name is Paul"), p("J'habite à Paris", "I live in Paris"), p("Tu viens d'où?", "Where are you from?")],
+      },
+      {
         title: "Enchanté or enchantée?",
         text: "Some describing words change for a woman. In writing you usually add an -e. “Enchanté” and “enchantée” sound exactly the same. “Anglais” and “anglaise” do not. In anglaise, you hear the s, like a z: an-GLEZ.",
         examples: [p("Enchanté / Enchantée", "Nice to meet you (man / woman)"), p("Je suis anglais", "I am English (man)"), p("Je suis anglaise", "I am English (woman)")],
@@ -123,6 +128,11 @@ export const guides: Record<number, Guide> = {
         examples: [p("Tournez à gauche", "Turn left"), p("Allez tout droit", "Go straight ahead"), p("Excusez-moi, où est la gare?", "Excuse me, where is the station?")],
       },
       {
+        title: "Au, à la, aux: to the…",
+        text: "To say where you are going, use à (to). À + le joins into au, and à + les into aux. À la and à l' stay as they are: au musée, à la gare, à l'hôtel, aux toilettes. “Je vais” means “I'm going”.",
+        examples: [p("Je vais à la gare", "I am going to the station"), p("Je vais au musée", "I am going to the museum"), p("Je vais aux toilettes", "I am going to the restroom")],
+      },
+      {
         title: "Droite or droit?",
         text: "These two look almost the same, but they mean different things. “À droite” means on the right. “Tout droit” means straight ahead. Listen for the end: in droite you hear the t, in droit you don't. Also listen for “à” or “tout” in front: it tells you which one it is.",
         examples: [p("Tournez à droite", "Turn right"), p("Allez tout droit", "Go straight ahead")],
@@ -151,7 +161,7 @@ export const guides: Record<number, Guide> = {
     ],
   },
   4: {
-    intro: "Buying fruit, bread and cheese, asking what they have, and finishing your order.",
+    intro: "Buying fruit, bread and cheese, asking what they have, understanding bigger prices and finishing your order.",
     notes: [
       {
         title: "Du, des: “some”",
@@ -167,6 +177,11 @@ export const guides: Record<number, Guide> = {
         title: "Asking a question",
         text: "The easiest way to ask a yes-or-no question is to say a normal sentence and let your voice rise at the end. “Vous avez du fromage.” means “You have cheese.” Say it with a rising voice and it becomes “Do you have any cheese?” To ask “what?”, start with “Qu'est-ce que”: “Qu'est-ce que vous avez?” (What do you have?)",
         examples: [p("Vous avez du fromage?", "Do you have any cheese?"), p("Qu'est-ce que vous avez?", "What do you have?"), p("C'est combien, le kilo?", "How much is it per kilo?")],
+      },
+      {
+        title: "Numbers 70 to 99",
+        text: "From 70 on, French counts in sums. Seventy is soixante-dix (sixty-ten), seventy-one is soixante et onze and seventy-five is soixante-quinze (sixty-fifteen). Eighty is quatre-vingts (four twenties), eighty-five is quatre-vingt-cinq, and ninety is quatre-vingt-dix (four twenties and ten). Quatre-vingts drops its s when another number follows. In Belgium and Switzerland you'll also hear septante (70) and nonante (90).",
+        examples: [p("Soixante-dix", "Seventy"), p("Quatre-vingts", "Eighty"), p("Quatre-vingt-dix", "Ninety")],
       },
     ],
     sounds: [
@@ -202,7 +217,7 @@ export const guides: Record<number, Guide> = {
     ],
   },
   5: {
-    intro: "Saying the day and the time, and making a plan to meet a friend.",
+    intro: "Saying the day and the time, saying what you're going to do, and making a plan to meet a friend.",
     notes: [
       {
         title: "On: the everyday “we”",
@@ -218,6 +233,11 @@ export const guides: Record<number, Guide> = {
         title: "Days: no “on”, no capital",
         text: "Days of the week start with a small letter in French: lundi, samedi. You don't need a word for “on”: just say the day. “Tu es libre samedi?” means “Are you free on Saturday?”. To say goodbye until that day, use à: “À samedi!” (See you Saturday!). A woman writes “Désolée” with an extra e, but it sounds the same.",
         examples: [p("Tu es libre samedi?", "Are you free on Saturday?"), p("Peut-être dimanche?", "Maybe Sunday?"), p("D'accord, à samedi!", "OK, see you Saturday!")],
+      },
+      {
+        title: "Je vais + an action: plans",
+        text: "To say what you are going to do, use aller (to go) and then the action in its basic form, the one you find in a dictionary: je vais travailler (I'm going to work), tu vas travailler (you're going to work). You already know je vais from “Je vais à la gare”. To ask about plans, say “Qu'est-ce que tu vas faire?”.",
+        examples: [p("Je vais travailler", "I'm going to work"), p("Qu'est-ce que tu vas faire?", "What are you going to do?"), p("Tu vas travailler demain?", "Are you going to work tomorrow?")],
       },
     ],
     sounds: [
@@ -295,9 +315,9 @@ export const guides: Record<number, Guide> = {
     intro: "Talking about your family, saying how old people are, and introducing your friends.",
     notes: [
       {
-        title: "Mon, ma: my",
-        text: "Every noun in French is masculine or feminine, and the word for “my” matches it. Use mon for masculine words: mon père, mon frère, mon mari. Use ma for feminine words: ma mère, ma sœur, ma femme. Before a vowel sound, always use mon, even for a woman, because it is easier to say: mon amie (my friend, a woman). Mon ami and mon amie sound the same; only the spelling changes.",
-        examples: [p("Mon frère", "My brother"), p("Ma sœur", "My sister"), p("Mon amie", "My friend (a woman)")],
+        title: "Mon, ma, mes: my",
+        text: "Every noun in French is masculine or feminine, and the word for “my” matches it. Use mon for masculine words: mon père, mon frère, mon mari. Use ma for feminine words: ma mère, ma sœur, ma femme. Before a vowel sound, always use mon, even for a woman, because it is easier to say: mon amie (my friend, a woman). Mon ami and mon amie sound the same; only the spelling changes. For more than one, use mes, whether the words are masculine or feminine: mes parents, mes frères.",
+        examples: [p("Mon frère", "My brother"), p("Ma sœur", "My sister"), p("Mon amie", "My friend (a woman)"), p("Mes parents", "My parents")],
       },
       {
         title: "You “have” your age",
@@ -392,8 +412,8 @@ export const guides: Record<number, Guide> = {
     intro: "Describing people: how they look, what they are like and how they feel today.",
     notes: [
       {
-        title: "Grand, grande: describing words change",
-        text: "A describing word matches the person. For a man or a boy, use the plain form: il est grand. For a woman or a girl, you usually add -e: elle est grande. That is why you say “Je suis fatigué” if you are a man and “Je suis fatiguée” if you are a woman. Some words never change: sympa, and words that already end in -e, like timide, drôle, malade and triste. Gentil is special: it becomes gentille.",
+        title: "Grand, grande: endings you can hear",
+        text: "A describing word matches the person. For a man or a boy, use the plain form: il est grand. For a woman or a girl, you usually add -e: elle est grande. That is why you say “Je suis fatigué” if you are a man and “Je suis fatiguée” if you are a woman. Some words never change: sympa, and words that already end in -e, like timide, drôle, malade and triste. Gentil is special: it becomes gentille. Often you can hear the change: grand sounds like GRAHN but grande like GRAHND. With fatigué and fatiguée you can't hear it.",
         examples: [p("Il est petit", "He is short"), p("Elle est petite", "She is short"), p("Il est gentil", "He is kind"), p("Elle est gentille", "She is kind"), p("Elle est timide", "She is shy")],
       },
       {
@@ -428,8 +448,8 @@ export const guides: Record<number, Guide> = {
     intro: "Naming the rooms, describing your home, saying where things are and asking about an apartment to rent.",
     notes: [
       {
-        title: "Il y a: there is, there are",
-        text: "“Il y a” means both “there is” and “there are”. It never changes, for one thing or for many. Use it to list what is in your home. To say “at your place” or “at home”, French uses chez: “chez toi” (at your place), “chez moi” (at my place).",
+        title: "Il y a or c'est?",
+        text: "Use il y a (there is, there are) to say what exists. It never changes, for one thing or for many. Use c'est (it is) to say what something is like: “Il y a un balcon. C'est très grand.” To say “at your place” or “at home”, French uses chez: chez toi, chez moi.",
         examples: [p("Il y a une cuisine et un salon", "There is a kitchen and a living room"), p("Il y a deux chambres", "There are two bedrooms"), p("Chez toi, il y a un balcon?", "At your place, is there a balcony?")],
       },
       {
@@ -438,9 +458,9 @@ export const guides: Record<number, Guide> = {
         examples: [p("C'est très calme", "It's very quiet"), p("L'appartement? Il est grand", "The apartment? It's big"), p("La maison? Elle est petite", "The house? It's small")],
       },
       {
-        title: "À côté du salon",
-        text: "“À côté de” means “next to”. De + le joins into du: “à côté du salon”. With la it stays apart: “à côté de la cuisine”. Before a vowel it's de l': “à côté de l'ascenseur”. “En face” means “opposite” or “across from here”.",
-        examples: [p("À côté du salon", "Next to the living room"), p("À côté de la cuisine", "Next to the kitchen"), p("La chambre est en face", "The bedroom is opposite")],
+        title: "Sur, sous, à côté de",
+        text: "Sur means on and sous means under: sur la table, sous la table. “À côté de” means “next to”. De + le joins into du: “à côté du salon”. With la it stays apart: “à côté de la cuisine”. Before a vowel it's de l': “à côté de l'ascenseur”. “En face” means “opposite” or “across from here”.",
+        examples: [p("Les clés sont sur la table", "The keys are on the table"), p("Les clés sont sous la table", "The keys are under the table"), p("À côté du salon", "Next to the living room"), p("La chambre est en face", "The bedroom is opposite")],
       },
     ],
     sounds: [
@@ -471,7 +491,7 @@ export const guides: Record<number, Guide> = {
     ],
   },
   11: {
-    intro: "Talking about your day: your morning, your evening, how often you do things, and what comes first.",
+    intro: "Talking about your day: your morning, your evening, how often you do things, what comes first, and what you did yesterday.",
     notes: [
       {
         title: "Je me lève: verbs with “me”",
@@ -487,6 +507,11 @@ export const guides: Record<number, Guide> = {
         title: "D'abord, ensuite, enfin",
         text: "These little words put your day in order. Start with “d'abord” (first), go on with “ensuite” or “puis” (then), and end with “enfin” (finally). Put them at the start of the sentence. “Après” means “after”: “Après le travail” is “after work”.",
         examples: [p("D'abord, je prends une douche", "First, I take a shower"), p("Ensuite, je prends le petit-déjeuner", "Then, I have breakfast"), p("Enfin, je pars à huit heures", "Finally, I leave at eight")],
+      },
+      {
+        title: "Your first past: j'ai + a past word",
+        text: "To say what you did, use j'ai (I have) and a past form of the action. With many actions that end in -er, the past form ends in -é: travailler becomes travaillé, regarder becomes regardé. Faire is special: j'ai fait. Unit 17 has much more on the past.",
+        examples: [p("Hier, j'ai travaillé", "Yesterday, I worked"), p("J'ai regardé un film", "I watched a movie"), p("J'ai fait la cuisine", "I cooked")],
       },
     ],
     sounds: [
@@ -548,7 +573,7 @@ export const guides: Record<number, Guide> = {
     ],
   },
   13: {
-    intro: "Talking about the weather and the seasons, and saying dates and birthdays.",
+    intro: "Talking about the weather and the seasons, saying dates and birthdays, and saying what the weather was like.",
     notes: [
       {
         title: "Il fait, il pleut, il y a",
@@ -564,6 +589,11 @@ export const guides: Record<number, Guide> = {
         title: "Saying the date",
         text: "In French the date is “le” + number + month: le trois mai (May third), le douze mars (March twelfth). Use plain numbers like trois and douze, not “third” or “twelfth”. The only exception is the first day of the month: le premier (the first), as in le premier janvier. To ask the date, say “On est le combien?” The answer starts with “On est”: on est le trois mai.",
         examples: [p("On est le trois mai", "It's May third"), p("Le premier janvier", "January first"), p("Mon anniversaire, c'est le douze mars", "My birthday is March twelfth")],
+      },
+      {
+        title: "Il a fait beau, c'était: weather that is over",
+        text: "For weather that is over, il fait becomes il a fait: il a fait beau (the weather was nice). Il pleut becomes il a plu, and il neige becomes il a neigé. To say how something was, use c'était: c'était super (it was great). To ask, say “C'était comment?”",
+        examples: [p("Il a fait beau", "The weather was nice"), p("Il a plu", "It rained"), p("C'était super!", "It was great!")],
       },
     ],
     sounds: [
@@ -602,9 +632,9 @@ export const guides: Record<number, Guide> = {
     intro: "Asking for clothes in your color and size, trying them on and choosing.",
     notes: [
       {
-        title: "Le, la, l': saying “it”",
-        text: "In French, “it” goes before the verb, not after. Use le for a masculine word (un pull, un pantalon) and la for a feminine word (une robe, une chemise). Before a vowel sound, both become l': “Vous l'avez en bleu?” (Do you have it in blue?), “Je peux l'essayer?” (Can I try it on?).",
-        examples: [p("Je le prends", "I'll take it (un pull)"), p("Je la prends", "I'll take it (une robe)"), p("Je peux l'essayer?", "Can I try it on?")],
+        title: "Le, la, les: “it” and “them”",
+        text: "In French, “it” goes before the verb, not after. Use le for a masculine word (un pull, un pantalon) and la for a feminine word (une robe, une chemise). Before a vowel sound, both become l': “Vous l'avez en bleu?” (Do you have it in blue?), “Je peux l'essayer?” (Can I try it on?). For more than one thing, use les: “Je les prends” (I'll take them).",
+        examples: [p("Je le prends", "I'll take it (un pull)"), p("Je la prends", "I'll take it (une robe)"), p("Je peux l'essayer?", "Can I try it on?"), p("Je les prends", "I'll take them")],
       },
       {
         title: "Celui-ci or celle-ci?",
@@ -615,6 +645,11 @@ export const guides: Record<number, Guide> = {
         title: "Colors and sizes",
         text: "A color comes after the clothes: un pull noir (a black sweater). “En” means “in”, and the color never changes after it: en noir, en bleu, en blanc. For sizes, say “Je fais du” and the number: France uses European sizes like 38, 40 or 42. Letters work too: “Je fais du M”.",
         examples: [p("Un pull noir", "A black sweater"), p("Vous l'avez en blanc?", "Do you have it in white?"), p("Je fais du quarante", "I'm a size 40")],
+      },
+      {
+        title: "Trop and plus",
+        text: "Trop means too: c'est trop petit (it's too small). Plus means more: “en plus grand” is “in a bigger size”. Both come before the describing word.",
+        examples: [p("C'est trop grand", "It's too big"), p("Vous l'avez en plus grand?", "Do you have it in a bigger size?")],
       },
     ],
     sounds: [
@@ -651,6 +686,11 @@ export const guides: Record<number, Guide> = {
         title: "La carte, le menu, l'entrée",
         text: "Careful, these look like English words but mean something else. La carte is the list of all the dishes: ask for this one. Le menu is a set meal at a fixed price, for example a starter and a main course for 20 euros. L'entrée is the starter (appetizer), not the main course as in American English. The main course is le plat. Le plat du jour is today's special.",
         examples: [p("La carte, s'il vous plaît", "The menu, please"), p("Comme entrée, la soupe", "As a starter, the soup"), p("Quel est le plat du jour?", "What is today's special?")],
+      },
+      {
+        title: "Vous pourriez…? Could you…?",
+        text: "To ask a waiter for something politely, say “Vous pourriez…?” (Could you…?) and then an action in its basic form: “Vous pourriez apporter du pain?” It is even softer than “Vous pouvez…?” (Can you…?).",
+        examples: [p("Vous pourriez apporter du pain?", "Could you bring some bread?"), p("Vous pouvez répéter?", "Can you say that again?")],
       },
     ],
     sounds: [
@@ -738,14 +778,9 @@ export const guides: Record<number, Guide> = {
         examples: [p("J'ai travaillé", "I worked"), p("J'ai pris le métro", "I took the metro"), p("Qu'est-ce que tu as fait aujourd'hui?", "What did you do today?")],
       },
       {
-        title: "Je suis allé / allée",
-        text: "A few actions use je suis instead of j'ai. The most useful one is aller (to go): “Je suis allé au musée”, I went to the museum. A woman writes allée, with an extra e. It sounds exactly the same, so you only see the difference in writing. For a question, say “Tu es allé?” or “Tu es allée?”.",
-        examples: [p("Je suis allé au musée", "I went to the museum (a man)"), p("Je suis allée au musée", "I went to the museum (a woman)"), p("Tu es déjà allé à Paris?", "Have you ever been to Paris?")],
-      },
-      {
         title: "Déjà, pas encore, jamais",
-        text: "These little words go between j'ai (or je suis) and the past word. Déjà means already, or ever in a question. For “not”, put n' before ai and pas after it, just like “Je n'ai pas d'enfants”. Pas encore means not yet. For never, use jamais in place of pas: “Je n'ai jamais mangé”. With je suis, put ne before suis: “Je ne suis jamais allé”. As short answers, “Pas encore” and “Jamais” work on their own.",
-        examples: [p("J'ai déjà mangé", "I've already eaten"), p("Je n'ai pas encore mangé", "I haven't eaten yet"), p("Je ne suis jamais allé en France", "I've never been to France")],
+        text: "These little words go between j'ai and the past word. Déjà means already, or ever in a question. For “not”, put n' before ai and pas after it, just like “Je n'ai pas d'enfants”. Pas encore means not yet. For never, use jamais in place of pas: “Je n'ai jamais mangé ça”. As short answers, “Pas encore” and “Jamais” work on their own.",
+        examples: [p("J'ai déjà mangé", "I've already eaten"), p("Je n'ai pas encore fini", "I haven't finished yet"), p("Je n'ai jamais mangé ça", "I've never eaten that")],
       },
     ],
     sounds: [
@@ -781,14 +816,14 @@ export const guides: Record<number, Guide> = {
     intro: "Saying what you are going to do, when you will do it, and what you would like to do one day.",
     notes: [
       {
-        title: "Je vais + an action",
-        text: "To talk about the future, use aller (to go) and then an action word: “Je vais travailler” (I'm going to work). You already know “Je vais à la gare” (I'm going to the station). Now add an action instead of a place. Only the form of aller changes: je vais, tu vas, on va. The action word stays the same. For a trip that is already fixed, French often uses the present: “Je pars lundi” (I'm leaving on Monday).",
-        examples: [p("Je vais rester à la maison", "I'm going to stay at home"), p("Qu'est-ce que tu vas faire?", "What are you going to do?"), p("On va faire du vélo", "We're going to go cycling")],
+        title: "Aller + an action, in every person",
+        text: "To talk about the future, use aller (to go) and then the action: je vais partir (I'm going to leave). Only aller changes: je vais, tu vas, il / elle / on va, nous allons, vous allez, ils / elles vont. The action word stays the same. For a trip that is already fixed, French often uses the present: “Je pars lundi” (I'm leaving on Monday).",
+        examples: [p("Je vais rester à la maison", "I'm going to stay at home"), p("On va visiter le musée", "We're going to visit the museum"), p("Ils vont venir", "They're going to come")],
       },
       {
-        title: "Je voudrais, j'aimerais: wishes",
+        title: "J'aimerais, je voudrais: wishes",
         text: "You know “Je voudrais un croissant” (I would like a croissant). Put an action after it and it becomes a wish: “Je voudrais voyager” (I would like to travel). “J'aimerais” means the same and sounds a little more dreamy. Both are soft and polite. Use them for things you hope to do, not for fixed plans.",
-        examples: [p("Je voudrais apprendre le français", "I would like to learn French"), p("J'aimerais aller en France", "I'd like to go to France"), p("Un jour, peut-être", "One day, maybe")],
+        examples: [p("J'aimerais aller au Canada", "I'd like to go to Canada"), p("Je voudrais apprendre à nager", "I'd like to learn to swim"), p("Un jour, peut-être", "One day, maybe")],
       },
       {
         title: "Saying when",
@@ -823,12 +858,17 @@ export const guides: Record<number, Guide> = {
     ],
   },
   19: {
-    intro: "Talking about the past: what you did, where you went, how it was and when.",
+    intro: "Talking about your weekend: where you went, when you came and went, your morning, and when it all happened.",
     notes: [
       {
-        title: "J'ai or je suis?",
-        text: "To say what you did, most verbs use j'ai plus a past form: j'ai travaillé (I worked), j'ai regardé (I watched), j'ai fait (I did, I made). A few verbs about going and staying use je suis instead: je suis allé (I went), je suis resté (I stayed). With je suis, a woman adds an extra e: allée, restée. You can't hear the e, so it only matters in writing. You also say je me suis bien amusé (I had a good time); a woman writes amusée.",
-        examples: [p("Hier, j'ai travaillé", "Yesterday, I worked"), p("Je suis allé au cinéma", "I went to the movies (a man)"), p("Je suis restée à la maison", "I stayed at home (a woman)")],
+        title: "Je suis allé: verbs that use être",
+        text: "Most verbs use j'ai in the past, but verbs about going, coming and staying use je suis instead: je suis allé (I went), je suis arrivé (I arrived), je suis parti (I left), je suis resté (I stayed), je suis rentré (I got home). The past word then matches the person: a woman writes allée, arrivée, restée, and with elle it is “elle est partie”. You can't hear the extra e.",
+        examples: [p("Je suis allé / allée au cinéma", "I went to the movies"), p("Je suis arrivé / arrivée hier", "I arrived yesterday"), p("Elle est partie", "She left")],
+      },
+      {
+        title: "Verbs with “me” in the past",
+        text: "Verbs with me also use être: je me lève becomes je me suis levé, and tu te lèves becomes tu t'es levé. The little word stays before suis or es. A woman writes levée, promenée, amusée.",
+        examples: [p("Je me suis levé / levée tard", "I got up late"), p("Je me suis promené / promenée", "I went for a walk"), p("Je me suis bien amusé / amusée", "I had a good time")],
       },
       {
         title: "C'était: it was",
@@ -875,6 +915,11 @@ export const guides: Record<number, Guide> = {
         text: "In everyday French, people say on for “we”. It uses the same verb form as il and elle: on a visité, on a mangé. It is simpler and very common. To say how something was, use c'était: “C'était magnifique!”, “C'était trop court!”.",
         examples: [p("On a visité la ville", "We visited the city"), p("Ensuite, on a mangé au restaurant", "Then we ate at a restaurant"), p("C'était magnifique!", "It was beautiful!")],
       },
+      {
+        title: "C'était, il faisait, il y avait: setting the scene",
+        text: "When you tell a story, use these three to paint the background: c'était (it was) for how things were, il faisait for the weather and il y avait (there was, there were) for what was there. The actions stay with j'ai or je suis: “J'ai visité la ville. Il faisait chaud.”",
+        examples: [p("C'était magnifique!", "It was beautiful!"), p("Il faisait chaud", "It was hot"), p("Il y avait un musée", "There was a museum")],
+      },
     ],
     sounds: [
       { word: "Allé / allée", tip: "Both sound the same: a-LAY. The extra e for a woman is only in writing." },
@@ -917,8 +962,8 @@ export const guides: Record<number, Guide> = {
         examples: [p("C'était très calme", "It was very quiet"), p("Il y avait un parc", "There was a park"), p("Il n'y avait pas d'internet", "There was no internet")],
       },
       {
-        title: "Je suis allé or j'allais?",
-        text: "Use je suis allé / allée for one time, a thing that happened once: “Samedi dernier, je suis allé à la plage”. Use j'allais or on allait for a habit, something you did again and again: “Le week-end, on allait à la plage”. To compare then and now, put avant (before) and maintenant (now) at the start of the sentence.",
+        title: "J'ai fait or je faisais?",
+        text: "Use j'ai or je suis for one time, a thing that happened once: “Hier, j'ai travaillé”, “Samedi dernier, je suis allé à la plage”. Use the -ais form for a habit, something you did again and again: “Je jouais au football”, “Le week-end, on allait à la plage”. To compare then and now, put avant (before) and maintenant (now) at the start of the sentence.",
         examples: [p("Samedi dernier, je suis allé / allée à la plage", "Last Saturday, I went to the beach"), p("Le week-end, on allait à la plage", "On weekends, we used to go to the beach"), p("Avant, j'habitais à Lyon. Maintenant, j'habite à Paris.", "Before, I lived in Lyon. Now I live in Paris.")],
       },
     ],
@@ -955,6 +1000,11 @@ export const guides: Record<number, Guide> = {
   22: {
     intro: "Making phone calls, leaving messages, booking appointments, and running errands at the post office and the bank.",
     notes: [
+      {
+        title: "Phone phrases",
+        text: "The phone has its own French. Answer with “Allô?”. Say who you are with “C'est … à l'appareil”, and ask who is calling with “Qui est à l'appareil?” or, more formally, “C'est de la part de qui?”. “Ne quittez pas” means “please hold”.",
+        examples: [p("C'est Paul à l'appareil", "It's Paul speaking"), p("Ne quittez pas", "Please hold"), p("C'est de la part de qui?", "Who's calling?")],
+      },
       {
         title: "Je voudrais + an action word",
         text: "To say what you'd like to do, put the action word straight after je voudrais. The action word keeps its basic form, the one you find in a dictionary: parler (to speak), envoyer (to send), ouvrir (to open), retirer (to take out). It works the same after je peux (I can) and je dois (I need to): je peux laisser, je dois annuler.",
@@ -1078,22 +1128,27 @@ export const guides: Record<number, Guide> = {
     ],
   },
   25: {
-    intro: "Saying what is happening now, describing a photo, talking about yourself and keeping the conversation going when you are stuck.",
+    intro: "Keeping a conversation going when you don't know a word: asking again, saying it another way, buying time and saying what you see.",
     notes: [
+      {
+        title: "C'est un truc pour…: describe the word",
+        text: "When you don't know a word, don't stop: describe the thing. “Truc” is a friendly word for “thing”: “C'est un truc pour ouvrir les bouteilles”. “C'est comme…” (it's like) compares it to something you know, and “C'est une personne qui…” (it's a person who) describes a job or a person.",
+        examples: [p("C'est un truc pour ouvrir les bouteilles", "It's a thing for opening bottles"), p("C'est comme une chaise", "It's like a chair"), p("C'est une personne qui travaille dans un hôpital", "It's a person who works in a hospital")],
+      },
       {
         title: "En train de: happening right now",
         text: "French has one present tense, so “je travaille” can mean “I work” or “I'm working”. To show that something is happening right now, use “être en train de” plus the action: “Je suis en train de travailler” (I'm working right now). Use your form of être: je suis, il est, elle est, ils sont. Before a vowel, de becomes d': “en train d'apprendre”.",
-        examples: [p("Je suis en train de travailler", "I'm working (right now)"), p("Elle est en train de lire", "She's reading"), p("Je suis en train d'apprendre le français", "I'm learning French (right now)")],
+        examples: [p("Je suis en train de travailler", "I'm working (right now)"), p("Les enfants sont en train de jouer", "The children are playing"), p("Je suis en train d'apprendre le français", "I'm learning French (right now)")],
+      },
+      {
+        title: "Buying time",
+        text: "French speakers fill pauses with small words, and you can too. “Alors…” (so…) and “Voyons…” (let's see…) give you a second to think. If you need longer, say “Un instant, s'il vous plaît”. To hear something again, say “Vous pouvez répéter?”, or to a friend “Tu peux répéter?”.",
+        examples: [p("Alors... voyons...", "So... let's see..."), p("Un instant, s'il vous plaît", "One moment, please"), p("Vous pouvez répéter?", "Can you say that again?")],
       },
       {
         title: "Describing a photo",
         text: "Start with “Sur la photo, il y a…” (In the photo, there is…). Then say where things are: à gauche (on the left), à droite (on the right), au milieu (in the middle), au fond (in the background). “On voit” means “you can see”. To say how people look, use “avoir l'air” plus a describing word, and make the word match the people: “Ils ont l'air contents”, but for women or girls “Elles ont l'air contentes”.",
         examples: [p("À gauche, il y a un homme", "On the left, there's a man"), p("Au fond, on voit la mer", "In the background, you can see the sea"), p("Elles ont l'air contentes", "They look happy (women)")],
-      },
-      {
-        title: "Depuis: for how long",
-        text: "English says “I have been learning”, but French uses the present tense with depuis: “J'apprends le français depuis un an”. Depuis plus a time tells how long. When you say where you are from, de changes with the country: du Brésil, du Mexique, d'Indonésie, des États-Unis. For Vietnam, say du Vietnam.",
-        examples: [p("J'apprends le français depuis un an", "I've been learning French for a year"), p("Je viens du Brésil", "I'm from Brazil"), p("Je viens d'Indonésie", "I'm from Indonesia")],
       },
     ],
     sounds: [
@@ -1112,13 +1167,6 @@ export const guides: Record<number, Guide> = {
         en: "One moment, please",
         spain: "Un instant, s'il vous plaît / Un moment, s'il vous plaît",
         latam: "Une minute, s'il vous plaît / Un instant, s'il vous plaît",
-        note: "In Belgium and Switzerland you also hear “Un instant, s'il vous plaît”, the same as in France.",
-      },
-      {
-        en: "Official French tests (optional)",
-        spain: "Le DELF A1",
-        latam: "Le DELF, or the TEF Canada and TCF Canada for moving to Canada",
-        note: "The DELF is the same in every country. If you ever want a certificate, the photo, the self-introduction and the questions in this unit are common tasks in it.",
       },
     ],
   },

@@ -8,8 +8,7 @@ Every unit has 4 or 5 lessons of six phrases (the last lesson reviews the unit),
 a phrase to say out loud and a question from Maya in each lesson, a spoken
 checkpoint role-play, and a guide with the grammar and sounds behind the phrases.
 
-All 25 units are live. The app calls Unit 25 "Putting it all together"; the
-outline calls that slot "Keep talking", which has not been applied.
+All 25 units are live and follow the Spanish outline.
 
 Grammar by the end: present tense (regular, irregular, reflexive), ser,
 estar and hay, gustar and doler, possessives and demonstratives, the perfect
@@ -22,7 +21,7 @@ infinitive, estar + gerund, tener que / hay que / deberías, the imperative
 1. **Hello and introductions**: greetings, me llamo, soy de, vivo en, hablo, ¿qué tal?
 2. **At the café**: un/una, quiero, por favor, ¿cuánto es?, la cuenta, pagar
 3. **Getting around**: places, a la derecha, todo recto, ¿dónde está?, transport, un billete
-4. **Shopping at the market**: el/la/los/las, un kilo de, ¿tiene…?, ¿algo más?, nada más
+4. **Shopping at the market**: el/la/los/las, un kilo de, ¿tiene…?, numbers 1–10 and prices, ¿algo más?, nada más
 5. **Days, times and making plans**: days, la hora, por la mañana, ¿estás libre?, ¿quedamos…?
 6. **Checking into a hotel**: tengo una reserva, una habitación doble, ¿hay…?, no funciona, necesito
 
@@ -60,7 +59,7 @@ Each lesson lists the phrases it was built around; the course files have the fin
 1. Rooms: la cocina, el salón, el dormitorio, el cuarto de baño, la terraza, mi piso tiene dos dormitorios
 2. What it's like: vivo en un piso, es grande, es pequeño, es muy luminoso, está en el centro, es un poco ruidoso
 3. Where things are: el sofá, la cama, la mesa, encima de la mesa, al lado de la ventana, debajo de la cama
-4. Renting a flat: busco un piso, ¿cuánto es el alquiler?, ¿está amueblado?, ¿cuántas habitaciones tiene?, ¿puedo verlo?
+4. Renting: busco un piso, ¿cuánto es el alquiler?, ¿está amueblado?, ¿cuántas habitaciones tiene?, ¿puedo verlo?
 5. Home review
 - Guide: hay vs está (hay un sofá / el sofá está en el salón); encima de, debajo de, al lado de (+ del); piso and casa.
 
@@ -150,7 +149,7 @@ Each lesson lists the phrases it was built around; the course files have the fin
 1. Childhood: cuando era pequeña, vivía en un pueblo, jugaba en la calle, tenía un perro, iba al colegio andando
 2. Then and now: antes trabajaba en un banco, ahora trabajo en casa, antes no había móviles, ya no vivo allí
 3. Describing the past: mi casa era muy grande, mi profesora era muy simpática, el colegio estaba cerca, era muy feliz
-4. What we used to do: siempre íbamos a la playa, los domingos comíamos con mis abuelos, de pequeña me gustaba…
+4. What you used to do: siempre íbamos a la playa, los domingos comíamos con mis abuelos, de pequeña me gustaba…
 5. Childhood review
 - Guide: -aba and -ía; era, iba, veía; imperfect for habits and descriptions, preterite for one event; antes, ahora, ya no.
 
@@ -178,10 +177,10 @@ Each lesson lists the phrases it was built around; the course files have the fin
 5. Opinions review
 - Guide: creo que / me parece; más… que, menos… que, tan… como; mejor, peor, mayor, menor; lo mejor.
 
-**25. Putting it all together** · icon chat · checkpoint: Maya, a final check (no prop)
-1. What's happening: ¿qué estás haciendo?, estoy estudiando, está comiendo, están hablando, la mujer está esperando el autobús
-2. Describing a photo: en la foto hay…, a la izquierda hay…, al fondo hay…, creo que están en un parque, parecen contentos
-3. Talking about yourself: además, porque, por eso, pero, también, sobre todo
-4. When you're stuck: ¿puede repetir la pregunta?, ¿cómo se dice … en español?, ¿qué significa…?, no sé cómo se dice, déjeme pensar
+**25. Keep talking** · icon chat · checkpoint: Maya, a new neighbor who talks fast (no prop)
+1. Ask again: no entiendo, ¿puede repetir, por favor?, ¿puede hablar más despacio?, ¿qué significa esta palabra?
+2. Around the word: no sé cómo se dice, es una cosa para…, es como…, es una persona que…
+3. Buying time: pues…, a ver…, déjeme pensar, un momento, es una buena pregunta
+4. Describing what you see: en la foto hay…, al fondo está…, están hablando, parecen contentos
 5. Final review
-- Guide: estar + -ando/-iendo (leyendo); hay and está in a picture; parecer; linking words for a short talk.
+- Guide: asking again; talking around a word; buying time; hay, está and -ando/-iendo in a picture; linking words.

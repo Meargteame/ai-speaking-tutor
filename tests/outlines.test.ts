@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { COURSES } from "@/lib/course";
 import { loadOutline, loadSpine, outlineTopic } from "../scripts/outline";
 
 const COUNTS: Record<string, [a1: number, a2: number]> = {
@@ -42,6 +43,35 @@ for (const id of DETAILED) {
       assert.ok(u.lessons && u.checkpoint && u.guidePoints?.length, `Unit ${u.n}`);
       assert.equal(u.lessons.at(-1)!.title, "Review", `Unit ${u.n} ends with a review`);
     }
+  });
+}
+
+// The live courses follow their outline: titles, lessons, anchor phrases and checkpoint characters.
+const tidy = (s: string) => s.toLowerCase().replace(/’/g, "'").replace(/…/g, "...").replace(/\s+([?!])/g, "$1");
+/** "Je suis allé / allée au musée" teaches both written forms. */
+const written = (s: string) => {
+  const m = /^(.*?)(\S+) \/ (\S+)(.*)$/.exec(s);
+  return m ? [s, m[1] + m[2] + m[4], m[1] + m[3] + m[4]] : [s];
+};
+
+for (const id of ["es", "fr"]) {
+  test(`${id}: the live course follows its outline and the spine`, () => {
+    const course = COURSES.find((c) => c.meta.id === id)!;
+    const { units } = loadOutline(id);
+    assert.deepEqual(course.units.map((u) => tidy(u.title)), units.map((u) => tidy(u.title)));
+    units.forEach((planned, i) => {
+      const u = course.units[i], slot = spine.slots[planned.slot! - 1], checkpoint = course.checkpointFor(u.id);
+      assert.deepEqual([checkpoint.kind, checkpoint.prop, u.icon], [slot.character, slot.prop, slot.icon], `Unit ${u.id}'s checkpoint and icon`);
+      // Where the outline has no lesson detail, the spine's themes name the lessons. Each unit ends with a review.
+      const lessons = planned.lessons?.map((l) => l.title) ?? slot.lessons;
+      assert.equal(u.lessons.length, lessons.length, `Unit ${u.id}'s number of lessons`);
+      assert.deepEqual(u.lessons.slice(0, -1).map(tidy), lessons.slice(0, -1).map(tidy), `Unit ${u.id}'s lessons`);
+      assert.match(u.lessons.at(-1)!, /review$/i, `Unit ${u.id} ends with a review`);
+      planned.lessons?.forEach((lesson, k) => {
+        const taught = new Set(course.lessonContent(u.id, k).phrases.flatMap((p) => written(tidy(p.es))));
+        for (const [phrase] of lesson.anchors) assert.ok(taught.has(tidy(phrase)), `Unit ${u.id}, lesson ${k + 1} teaches “${phrase}”`);
+      });
+    });
   });
 }
 
