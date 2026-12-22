@@ -1221,8 +1221,8 @@ export const stories: Story[] = [
   },
   {
     id: "25b", unit: 25, level: 2, minutes: 3, hero: "Ana",
-    title: "The speaking exam",
-    intro: "Ana has her French speaking exam with Madame Martin.",
+    title: "The final chat",
+    intro: "Ana has a last French chat with her teacher, Madame Martin.",
     lines: [
       { who: "Madame Martin", es: "Bonjour. Entrez, s'il vous plaît. Asseyez-vous.", en: "Hello. Come in, please. Have a seat." },
       { who: "Ana", es: "Bonjour, madame. Merci.", en: "Hello, ma'am. Thank you." },

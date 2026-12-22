@@ -1213,10 +1213,10 @@ const unit24Def: CheckpointDef = {
 };
 
 const unit25Def: CheckpointDef = {
-  title: "The DELE A2 speaking test",
-  who: "the examiner",
+  title: "The final speaking check",
+  who: "your teacher",
   kind: "maya",
-  scene: "It is exam day at a language school in Salamanca. The examiner asks you to talk about yourself, describe a photo (a family on the beach: two children on the right, a dog on the left, and the sea in the background), and do a short role-play at a train station ticket office.",
+  scene: "It is your last day at a language school in Salamanca. Your teacher asks you to talk about yourself, describe a photo (a family on the beach: two children on the right, a dog on the left, and the sea in the background), and do a short role-play at a train station ticket office.",
   headline: "You can talk about yourself, describe a photo and do a role-play",
   tasks: [
     { id: "talk", label: "Talk about yourself", doneWhen: "You said where you are from, where you live or what you do" },
@@ -1231,7 +1231,7 @@ const unit25Def: CheckpointDef = {
       you: "Me llamo Ana y soy de Kenia. Vivo en Madrid y trabajo en una oficina.",
       keys: ["soy", "vivo", "trabajo", "estudio", "me llamo"],
       hint: "Me llamo … y soy de …",
-      note: "Join your sentences with y, pero, porque and también: the examiner listens for them.",
+      note: "Join your sentences with y, pero, porque and también: they make you sound much more natural.",
       completes: "talk",
     },
     {
@@ -1257,13 +1257,13 @@ const unit25Def: CheckpointDef = {
       you: "Perdone, ¿puede repetir la pregunta?",
       keys: ["repetir", "despacio", "ida", "vuelta", "hoy", "manana", "diez", "once"],
       hint: "¿Puede repetir la pregunta?",
-      note: "Asking the examiner to repeat is allowed, and it is good Spanish too.",
+      note: "Asking someone to repeat is always allowed, and it is good Spanish too.",
       completes: "stuck",
     },
   ],
   closing: {
-    waiter: "Claro. ¿Ida o ida y vuelta, y para hoy o para mañana? Bueno, lo dejamos aquí. Aquí termina el examen. ¡Muchas gracias!",
-    en: "Of course. One way or round trip, and for today or tomorrow? Well, we will stop here. That is the end of the exam. Thank you very much!",
+    waiter: "Claro. ¿Ida o ida y vuelta, y para hoy o para mañana? Bueno, lo dejamos aquí. ¡Muchas gracias!",
+    en: "Of course. One way or round trip, and for today or tomorrow? Well, we will stop here. Thank you very much!",
   },
   words: ["foto", "parecen", "pregunta"],
   tint: "var(--tint-pink)",

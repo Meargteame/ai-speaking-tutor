@@ -1293,10 +1293,10 @@ const unit24Def: CheckpointDef = {
 };
 
 const unit25Def: CheckpointDef = {
-  title: "The speaking exam",
-  who: "the examiner",
+  title: "The final speaking check",
+  who: "your teacher",
   kind: "maya",
-  scene: "You are taking a French speaking exam in Paris. The examiner asks you to introduce yourself, describe a photo and say what the people are doing. If you don't understand a word, don't stop: ask!",
+  scene: "It is your last lesson at a language school in Paris. Your teacher asks you to introduce yourself, describe a photo and say what the people are doing. If you don't understand a word, don't stop: ask!",
   headline: "You can describe a photo, talk about yourself and keep going when you are stuck",
   tasks: [
     { id: "intro", label: "Introduce yourself", doneWhen: "You said your name or where you are from" },

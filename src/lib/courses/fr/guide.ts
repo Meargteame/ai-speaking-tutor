@@ -1115,10 +1115,10 @@ export const guides: Record<number, Guide> = {
         note: "In Belgium and Switzerland you also hear “Un instant, s'il vous plaît”, the same as in France.",
       },
       {
-        en: "The French exam",
+        en: "Official French tests (optional)",
         spain: "Le DELF A1",
         latam: "Le DELF, or the TEF Canada and TCF Canada for moving to Canada",
-        note: "The DELF is the same in every country. The photo, the self-introduction and the questions in this unit are common exam tasks.",
+        note: "The DELF is the same in every country. If you ever want a certificate, the photo, the self-introduction and the questions in this unit are common tasks in it.",
       },
     ],
   },

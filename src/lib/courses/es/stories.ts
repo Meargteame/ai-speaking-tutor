@@ -999,8 +999,8 @@ export const stories: Story[] = [
       { who: "Ana", es: "Con mi amiga Marta. Lo pasé muy bien.", en: "With my friend Marta. I had a great time." },
       { who: "Carlos", es: "¿Qué hiciste?", en: "What did you do?" },
       { who: "Ana", es: "Fuimos al museo y a la plaza.", en: "We went to the museum and to the square." },
-      { who: "Carlos", es: "¿Has probado la paella?", en: "Have you tried paella?" },
-      { who: "Ana", es: "Sí, he comido paella dos veces. Me gustó mucho.", en: "Yes, I ate paella twice. I liked it a lot." },
+      { who: "Carlos", es: "¿Has probado la tortilla?", en: "Have you tried the tortilla?" },
+      { who: "Ana", es: "Sí, he comido tortilla dos veces. Me gustó mucho.", en: "Yes, I ate tortilla twice. I liked it a lot." },
       { who: "Carlos", es: "¡Qué bien! Nunca he estado en Sevilla.", en: "How nice! I have never been to Seville." },
       { who: "Ana", es: "¿Y tú? ¿Qué tal el fin de semana?", en: "And you? How was your weekend?" },
       { who: "Carlos", es: "Más o menos. Trabajé mucho.", en: "So-so. I worked a lot." },
@@ -1013,7 +1013,7 @@ export const stories: Story[] = [
       { q: "Where was Ana last week?", options: ["In London", "In Seville", "At home"], answer: 1 },
       { q: "Who did Ana travel with?", options: ["Carlos", "Her mother", "Her friend Marta"], answer: 2 },
       { q: "What did Carlos do on the weekend?", options: ["He worked a lot", "He went to Sevilla", "He went to the beach"], answer: 0 },
-      { q: "What does Ana suggest at the end?", options: ["Going to the movies tonight", "Going to Seville next month", "Eating paella tomorrow"], answer: 1 },
+      { q: "What does Ana suggest at the end?", options: ["Going to the movies tonight", "Going to Seville next month", "Eating tortilla tomorrow"], answer: 1 },
     ],
   },
   {
@@ -1296,8 +1296,8 @@ export const stories: Story[] = [
   },
   {
     id: "25b", unit: 25, level: 2, minutes: 3, hero: "Ana",
-    title: "The speaking exam",
-    intro: "Ana is in her Spanish speaking exam with an examiner.",
+    title: "The final chat",
+    intro: "Ana has a last Spanish chat with her teacher.",
     lines: [
       { who: "Mujer", es: "Hola. ¿Cómo te llamas?", en: "Hello. What's your name?" },
       { who: "Ana", es: "Me llamo Ana y soy de Kenia.", en: "My name is Ana and I'm from Kenya." },
@@ -1317,7 +1317,7 @@ export const stories: Story[] = [
     ],
     questions: [
       { q: "Where does Ana work?", options: ["In an office", "In a hospital", "At home"], answer: 0 },
-      { q: "What does Ana ask the examiner?", options: ["To speak louder", "To repeat the question", "To give her a pen"], answer: 1 },
+      { q: "What does Ana ask her teacher?", options: ["To speak louder", "To repeat the question", "To give her a pen"], answer: 1 },
       { q: "What is the worst thing about Madrid for Ana?", options: ["The food", "The weather", "The noise"], answer: 2 },
       { q: "What did Ana do yesterday?", options: ["She went to the beach", "She stayed at home", "She went to the movies"], answer: 2 },
     ],

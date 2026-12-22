@@ -887,7 +887,7 @@ export const guides: Record<number, Guide> = {
     ],
   },
   25: {
-    intro: "Saying what is happening, describing a photo, a short talk about yourself, and what to say when you are stuck: everything for the DELE A2 speaking test.",
+    intro: "Saying what is happening, describing a photo, a short talk about yourself, and what to say when you are stuck: everything you need to keep a real conversation going.",
     notes: [
       {
         title: "Estar + -ando, -iendo: happening now",
@@ -901,7 +901,7 @@ export const guides: Record<number, Guide> = {
       },
       {
         title: "Linking words for a short talk",
-        text: "In the exam you talk about yourself for a minute or two. Join your sentences: y (and), también (also), pero (but), porque (because), por eso (that is why), además (besides) and sobre todo (especially). If a word won’t come, say what the thing is for, “Es una cosa para cocinar”, or take a moment with “Déjeme pensar”.",
+        text: "When you talk about yourself for a minute or two, join your sentences: y (and), también (also), pero (but), porque (because), por eso (that is why), además (besides) and sobre todo (especially). If a word won’t come, say what the thing is for, “Es una cosa para cocinar”, or take a moment with “Déjeme pensar”.",
         examples: [p("Vivo en Madrid porque trabajo allí", "I live in Madrid because I work there"), p("Por eso estudio español", "That is why I study Spanish"), p("Además, me encanta la comida", "Besides, I love the food"), p("Déjeme pensar", "Let me think (polite)")],
       },
     ],
