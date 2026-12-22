@@ -29,7 +29,7 @@ test("funnel counts each step", () => {
 
 test("lesson drop-off: a passed unit counts every lesson", () => {
   const s = summarizeLearning([newbie, midway, starter]);
-  assert.deepEqual(s.lessons[0].steps.map((x) => x.count), [2, 1, 1, 1]);
+  assert.deepEqual(s.lessons[0].steps.map((x) => x.count), [2, 1, 1, 1, 1]);
   assert.deepEqual(s.lessons[1].steps.map((x) => x.count), [1, 1, 0, 0, 0]);
 });
 

@@ -14,7 +14,8 @@
     "content:stories": "tsx --env-file=.env.local scripts/draft-stories.mts",
     "eval": "tsx --env-file=.env.local evals/run-grader.ts",
     "test": "tsx --test tests/*.test.ts",
-    "test:e2e": "tsx --env-file=.env.local --test --test-concurrency=1 tests/e2e/*.e2e.mts"
+    "test:e2e": "tsx --env-file=.env.local --test --test-concurrency=1 tests/e2e/*.e2e.mts",
+    "content:export": "tsx scripts/export-review.mts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",
@@ -24,6 +25,7 @@
     "@langchain/langgraph": "^1.8.1",
     "@vercel/blob": "^2.9.0",
     "better-auth": "^1.7.30",
+    "country-flag-icons": "^1.6.20",
     "next": "16.5.1",
     "pg": "^8.23.1",
     "react": "19.3.1",

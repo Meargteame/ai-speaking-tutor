@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { BuddyKind } from "@/components/buddy/Buddy";
 import { Cast, usePreloadCast, type CastMood } from "@/components/buddy/Cast";
 import { Button, buttonClasses } from "@/components/ui/Button";
@@ -34,17 +35,41 @@ import { AudioButtons, CantSpeakButton, Coach, SpeakingPaused, panel } from "./u
 const SHARE = [10, 70, 20];
 const sum = (list: number[]) => list.reduce((a, b) => a + b, 0);
 
-/** One lesson of the current unit: warm-up, practise, speak, wrap-up. You speak in every lesson. */
+/**
+ * One lesson: warm-up, practise, speak, wrap-up. You speak in every lesson.
+ * /lesson is the next one on the path; /lesson?unit=2&lesson=3 does a learnt
+ * one again. The address is read in the browser, inside Suspense.
+ */
 export function LessonScreen() {
+  return (
+    <Suspense fallback={<p className="p-8 text-center text-ink-muted">Loading your lesson…</p>}>
+      <FromAddress />
+    </Suspense>
+  );
+}
+
+function FromAddress() {
+  const params = useSearchParams();
+  const unit = Number(params.get("unit"));
+  const lesson = Number(params.get("lesson"));
+  // Keyed, so moving from one lesson to another starts it from the beginning.
+  return <Lesson key={`${unit}-${lesson}`} unit={unit} lesson={lesson} />;
+}
+
+function Lesson({ unit, lesson }: { unit: number; lesson: number }) {
   usePreloadCast();
-  const { current, guestLessons } = useCourse();
+  const { units, current, guestLessons } = useCourse();
   const course = useActiveCourse();
   const { signedIn, pending } = useAccount();
   const liveIdx = Math.min(current?.lessonsDone ?? 0, (current?.lessons.length ?? 1) - 1);
   const [locked, setLocked] = useState<{ unit: number; idx: number } | null>(null);
-  const unitId = locked?.unit ?? current?.id ?? 1;
-  const idx = locked?.idx ?? liveIdx;
-  const title = current?.lessons[idx] ?? "Lesson";
+  // A lesson to do again: only one the learner has finished, otherwise the next one opens.
+  const asked = units.find((u) => u.id === unit);
+  const replay = asked && Number.isInteger(lesson) && lesson >= 1 && lesson <= asked.lessonsDone ? asked : undefined;
+  const unitId = locked?.unit ?? replay?.id ?? current?.id ?? 1;
+  const idx = locked?.idx ?? (replay ? lesson - 1 : liveIdx);
+  const inUnit = units.find((u) => u.id === unitId);
+  const title = inUnit?.lessons[idx] ?? "Lesson";
   const c = course.lessonContent(unitId, idx);
   const hasWarm = c.warmUp.length > 0;
   const [stepRaw, setStep] = useState(0);
@@ -67,11 +92,13 @@ export function LessonScreen() {
 
   // Guests get a few lessons; after that we ask them to make an account.
   const gated = !pending && !signedIn && guestLessons >= GUEST_LESSON_LIMIT && step < 3;
-  const allDone = !current;
+  const allDone = !current && !replay;
   const clock = usePracticeClock(!allDone && !pending && !gated && step < 3);
 
-  if (step === 3 && current && !allDone) {
-    return <WrapUp c={c} missed={missed} unitId={unitId} idx={idx} title={title} nextTitle={current.lessons[idx + 1]} takeMinutes={clock.take} />;
+  if (step === 3 && !allDone) {
+    // After a replay there's no "next" to name: the path carries on where it was.
+    const then = replay ? null : inUnit?.lessons[idx + 1] ? `Next: ${inUnit.lessons[idx + 1]}` : "Next: the unit checkpoint";
+    return <WrapUp c={c} missed={missed} unitId={unitId} idx={idx} title={title} then={then} takeMinutes={clock.take} />;
   }
 
   const blocked = allDone || pending || gated;
@@ -483,7 +510,7 @@ function Answer({ ask, onProgress, onDone }: { ask: Ask; onProgress: (n: number)
   );
 }
 
-function WrapUp({ c, missed, unitId, idx, title, nextTitle, takeMinutes }: { c: LessonContent; missed: string[]; unitId: number; idx: number; title: string; nextTitle?: string; takeMinutes: () => number }) {
+function WrapUp({ c, missed, unitId, idx, title, then, takeMinutes }: { c: LessonContent; missed: string[]; unitId: number; idx: number; title: string; then: string | null; takeMinutes: () => number }) {
   const { guestLessons } = useCourse();
   const { signedIn } = useAccount();
   const reminder = useReminder();
@@ -513,7 +540,7 @@ function WrapUp({ c, missed, unitId, idx, title, nextTitle, takeMinutes }: { c: 
           <p className="mt-2 text-ink-muted">
             {guestDone
               ? `You’ve used your ${GUEST_LESSON_LIMIT} free lessons. Create a free account to save your progress and carry on.`
-              : `${title} · ${nextTitle ? `Next: ${nextTitle}` : "Next: the unit checkpoint"}${minutes === null ? "" : ` · ${wholeMinutes(minutes) || "under 1"} min`}`}
+              : [title, then, minutes === null ? null : `${wholeMinutes(minutes) || "under 1"} min`].filter(Boolean).join(" · ")}
           </p>
           {offerReminder && <ReminderOffer className="mt-5 sm:mt-8" />}
         </div>

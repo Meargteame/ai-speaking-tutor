@@ -794,7 +794,7 @@ export const stories: Story[] = [
       { who: "Léa", es: "Salut Ana! Ça va?", en: "Hi Ana! How are you?" },
       { who: "Ana", es: "Ça va bien, merci. Et toi?", en: "I'm fine, thanks. And you?" },
       { who: "Léa", es: "Pas mal. Qu'est-ce que tu as fait aujourd'hui?", en: "Not bad. What did you do today?" },
-      { who: "Ana", es: "Ce matin, j'ai bu un café. Ensuite, je suis allée au musée.", en: "This morning, I had a coffee. Then I went to the museum." },
+      { who: "Ana", es: "Ce matin, j'ai bu un café. Ensuite, j'ai visité le musée.", en: "This morning, I had a coffee. Then I visited the museum." },
       { who: "Léa", es: "C'est bien! Moi, j'ai travaillé. Je suis fatiguée.", en: "That's nice! I worked. I'm tired." },
       { who: "Ana", es: "Tu as déjà mangé?", en: "Have you eaten yet?" },
       { who: "Léa", es: "Pas encore. Et toi?", en: "Not yet. And you?" },
@@ -1221,8 +1221,8 @@ export const stories: Story[] = [
   },
   {
     id: "25b", unit: 25, level: 2, minutes: 3, hero: "Ana",
-    title: "The speaking exam",
-    intro: "Ana has her French speaking exam with Madame Martin.",
+    title: "The final chat",
+    intro: "Ana has a last French chat with her teacher, Madame Martin.",
     lines: [
       { who: "Madame Martin", es: "Bonjour. Entrez, s'il vous plaît. Asseyez-vous.", en: "Hello. Come in, please. Have a seat." },
       { who: "Ana", es: "Bonjour, madame. Merci.", en: "Hello, ma'am. Thank you." },

@@ -123,7 +123,7 @@ export const guides: Record<number, Guide> = {
     ],
   },
   4: {
-    intro: "Buying fruit, bread and cheese, and finishing your order.",
+    intro: "Buying fruit, bread and cheese, understanding prices and finishing your order.",
     notes: [
       {
         title: "El, la, los, las",
@@ -139,6 +139,11 @@ export const guides: Record<number, Guide> = {
         title: "¿Tiene…? Do you have…?",
         text: "Spanish has no extra word like “do” for questions. Just say the words and let your voice rise: “¿Tiene pan?” (Do you have bread?). Tiene is the polite usted form, right for a stallholder. To a friend you’d say “¿Tienes pan?”",
         examples: [p("¿Tiene pan?", "Do you have bread? (polite)"), p("¿Tienes pan?", "Do you have bread? (to a friend)"), p("Sí, claro", "Yes, of course")],
+      },
+      {
+        title: "Prices: numbers and euros",
+        text: "The first ten numbers: uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez. Before a thing, uno becomes un: “un euro”. For a price, say the euros, then the cents: “un euro cincuenta”, or “cuatro euros con cincuenta”. With more than one euro, start with son: “Son ocho euros”.",
+        examples: [p("Uno, dos, tres", "One, two, three"), p("Un euro cincuenta", "One euro fifty"), p("Son ocho euros", "That is eight euros")],
       },
     ],
     sounds: [
@@ -887,27 +892,37 @@ export const guides: Record<number, Guide> = {
     ],
   },
   25: {
-    intro: "Saying what is happening, describing a photo, a short talk about yourself, and what to say when you are stuck: everything for the DELE A2 speaking test.",
+    intro: "Keeping a conversation going when you don't know a word: asking again, saying it another way, buying time and saying what you see.",
     notes: [
       {
-        title: "Estar + -ando, -iendo: happening now",
-        text: "To say what is happening right now, use estar and the -ando or -iendo form of the verb. -ar verbs take -ando (hablar, hablando); -er and -ir verbs take -iendo (comer, comiendo). Leer becomes “leyendo”. In a photo, this is how you say what people are doing.",
-        examples: [p("¿Qué estás haciendo?", "What are you doing?"), p("Estoy estudiando español", "I am studying Spanish"), p("El hombre está leyendo un libro", "The man is reading a book"), p("Están hablando por teléfono", "They are talking on the phone")],
+        title: "Asking again",
+        text: "If you miss something, ask. “¿Puede repetir, por favor?” and “¿Puede hablar más despacio?” use the polite usted, for people you don't know. To a friend, say “¿Puedes repetir?”. For a new word, ask “¿Qué significa esta palabra?”, and to find one, “¿Cómo se dice esto en español?”.",
+        examples: [p("¿Puede repetir, por favor?", "Can you repeat that, please?"), p("¿Qué significa esta palabra?", "What does this word mean?"), p("No entiendo", "I do not understand")],
       },
       {
-        title: "Describing a photo: hay, está, parecen",
-        text: "Start with what you see, using hay (there is, there are) with un, una or a number: “hay un perro”, “hay dos niños”. Use está with el, la or mi: “el mar está al fondo”, “mi madre está a la izquierda”. Then guess: “Creo que están en la playa”. “Parecen contentos” means “they look happy”. For places in the picture: a la derecha, a la izquierda, al fondo (in the background).",
-        examples: [p("En la foto hay una familia", "In the photo there is a family"), p("A la izquierda hay un perro", "On the left there is a dog"), p("Al fondo está el mar", "In the background is the sea"), p("Parecen contentos", "They look happy")],
+        title: "Es una cosa para…: describe the word",
+        text: "When a word is missing, don't stop: describe the thing. “Es una cosa para…” plus a verb says what it is for. “Es como…” (it is like) compares it with something you know, and “Es una persona que…” (it is a person who) describes a job or a person.",
+        examples: [p("Es una cosa para abrir botellas", "It is a thing for opening bottles"), p("Es como un autobús, pero más pequeño", "It is like a bus, but smaller"), p("Es una persona que trabaja en un hospital", "It is a person who works in a hospital")],
       },
       {
-        title: "Linking words for a short talk",
-        text: "In the exam you talk about yourself for a minute or two. Join your sentences: y (and), también (also), pero (but), porque (because), por eso (that is why), además (besides) and sobre todo (especially). If a word won’t come, say what the thing is for, “Es una cosa para cocinar”, or take a moment with “Déjeme pensar”.",
-        examples: [p("Vivo en Madrid porque trabajo allí", "I live in Madrid because I work there"), p("Por eso estudio español", "That is why I study Spanish"), p("Además, me encanta la comida", "Besides, I love the food"), p("Déjeme pensar", "Let me think (polite)")],
+        title: "Buying time",
+        text: "Spanish speakers fill pauses with small words, and you can too. “Pues…” (well…) and “A ver…” (let's see…) give you a second to think. If you need longer, say “Déjeme pensar” or “Un momento”. A woman who isn't sure says “No estoy segura”, a man “No estoy seguro”.",
+        examples: [p("Pues...", "Well..."), p("A ver...", "Let's see..."), p("Déjeme pensar", "Let me think (polite)")],
+      },
+      {
+        title: "Describing what you see: hay, está, -ando",
+        text: "Start with hay (there is, there are) and un, una or a number: “hay un perro”. Use está with el, la or mi: “el mar está al fondo”. For what people are doing right now, use está or están with the -ando or -iendo form: hablar gives hablando, comer gives comiendo, and leer becomes leyendo.",
+        examples: [p("A la izquierda hay un perro", "On the left there is a dog"), p("El hombre está leyendo un libro", "The man is reading a book"), p("Están hablando por teléfono", "They are talking on the phone"), p("Creo que están en la playa", "I think they are on the beach")],
+      },
+      {
+        title: "Linking words",
+        text: "To keep talking, join your sentences: y (and), también (also), pero (but), porque (because), por eso (that is why), además (besides) and sobre todo (especially).",
+        examples: [p("Vivo en Madrid porque trabajo allí", "I live in Madrid because I work there"), p("Por eso estudio español", "That is why I study Spanish"), p("Además, me encanta la comida", "Besides, I love the food")],
       },
     ],
     sounds: [
+      { word: "Déjeme", tip: "The j is a breathy sound from the back of the throat, like a strong h: DE-he-me." },
       { word: "Haciendo", tip: "The h is silent and, in Spain, c before i sounds like th: a-THYEN-do." },
-      { word: "Leyendo", tip: "The y sounds like the y in “yes”: le-YEN-do." },
       {
         word: "Porque / ¿Por qué?",
         tip: "“Porque” (because) is one word stressed at the start: POR-ke. “¿Por qué?” (why?) is two words stressed at the end: por-KÉ.",

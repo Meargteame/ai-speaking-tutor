@@ -1,39 +1,14 @@
-# Talkly Spanish: the course to DELE A2
+# Talkly Spanish: the course plan
 
-The plan for the whole course, from the first "Hola" to the level of the
-DELE A2 exam (Instituto Cervantes). Units 1–3 are live; Units 4–6 and 7–25
-are drafts in `content/drafts/`, waiting for a Spanish speaker to review them
-before `npm run content:draft -- --apply`.
+The lesson-by-lesson plan for the Spanish of Spain, from the first "Hola" to the
+end of A2. The order shared by every language, and each language's grammar
+order, are in [`outlines/`](outlines/README.md).
 
-The course teaches the Spanish of Spain. Every unit has 4 or 5 lessons of six
-phrases (the last lesson reviews the unit), a phrase to say out loud and a
-question from Maya in each lesson, a spoken checkpoint role-play, and a guide
-with the grammar and sounds behind the phrases.
+Every unit has 4 or 5 lessons of six phrases (the last lesson reviews the unit),
+a phrase to say out loud and a question from Maya in each lesson, a spoken
+checkpoint role-play, and a guide with the grammar and sounds behind the phrases.
 
-## What DELE A2 asks for, and where the course teaches it
-
-DELE A2 has four parts: reading, listening, writing and speaking. The speaking
-part has three tasks: a short talk about yourself and your life, describing a
-photo, and a role-play in an everyday situation (a shop, a restaurant, a
-doctor's, a ticket office). The lessons and checkpoints train exactly these.
-
-| A2 can-do (Instituto Cervantes) | Units |
-| --- | --- |
-| Introduce yourself and others: name, age, origin, family, job, contact details | 1, 7, 8 |
-| Describe people, places and your home | 9, 10, 24, 25 |
-| Talk about your day, habits and free time; say what you like | 5, 11, 12 |
-| Shop, order food and drink, check in, ask prices, pay, complain | 2, 4, 6, 14, 15 |
-| Find your way and use transport | 3, 20, 23 |
-| Talk about the weather, dates and seasons | 13 |
-| Explain symptoms at the doctor's and the pharmacy | 16 |
-| Make, accept and refuse invitations and plans | 5, 12, 18 |
-| Talk about what you have done and your experiences | 17 |
-| Tell what happened: last weekend, your last holiday | 19, 20 |
-| Describe how things used to be | 21 |
-| Phone calls, messages, appointments, the post office and the bank | 22 |
-| Give and understand instructions and advice | 23 |
-| Give an opinion, agree and disagree, compare | 24 |
-| Describe a photo; keep talking when you don't know a word | 25 |
+All 25 units are live and follow the Spanish outline.
 
 Grammar by the end: present tense (regular, irregular, reflexive), ser,
 estar and hay, gustar and doler, possessives and demonstratives, the perfect
@@ -41,23 +16,18 @@ estar and hay, gustar and doler, possessives and demonstratives, the perfect
 infinitive, estar + gerund, tener que / hay que / deberías, the imperative
 (tú and usted), lo/la/le in common phrases, comparisons.
 
-**Not in the lesson format:** the exam's writing tasks (a short email or text
-of 60–80 words) and longer reading texts. The stories screen
-(`src/lib/mock/stories.ts`) is the natural place to add exam-style reading
-and listening for Units 7–25.
+## Units 1–6
 
-## Units 1–6 (done or in review)
-
-1. **Hello and introductions** (live): greetings, me llamo, soy de, vivo en, hablo, ¿qué tal?
-2. **At the café** (live): un/una, quiero, por favor, ¿cuánto es?, la cuenta, pagar
-3. **Getting around** (live): places, a la derecha, todo recto, ¿dónde está?, transport, un billete
-4. **Shopping at the market** (draft): el/la/los/las, un kilo de, ¿tiene…?, ¿algo más?, nada más
-5. **Days, times and making plans** (draft): days, la hora, por la mañana, ¿estás libre?, ¿quedamos…?
-6. **Checking into a hotel** (draft): tengo una reserva, una habitación doble, ¿hay…?, no funciona, necesito
+1. **Hello and introductions**: greetings, me llamo, soy de, vivo en, hablo, ¿qué tal?
+2. **At the café**: un/una, quiero, por favor, ¿cuánto es?, la cuenta, pagar
+3. **Getting around**: places, a la derecha, todo recto, ¿dónde está?, transport, un billete
+4. **Shopping at the market**: el/la/los/las, un kilo de, ¿tiene…?, numbers 1–10 and prices, ¿algo más?, nada más
+5. **Days, times and making plans**: days, la hora, por la mañana, ¿estás libre?, ¿quedamos…?
+6. **Checking into a hotel**: tengo una reserva, una habitación doble, ¿hay…?, no funciona, necesito
 
 ## Units 7–25
 
-Each lesson lists the phrases it is built around; the draft has the final six.
+Each lesson lists the phrases it was built around; the course files have the final six.
 
 ### A1 (Units 7–13)
 
@@ -89,7 +59,7 @@ Each lesson lists the phrases it is built around; the draft has the final six.
 1. Rooms: la cocina, el salón, el dormitorio, el cuarto de baño, la terraza, mi piso tiene dos dormitorios
 2. What it's like: vivo en un piso, es grande, es pequeño, es muy luminoso, está en el centro, es un poco ruidoso
 3. Where things are: el sofá, la cama, la mesa, encima de la mesa, al lado de la ventana, debajo de la cama
-4. Renting a flat: busco un piso, ¿cuánto es el alquiler?, ¿está amueblado?, ¿cuántas habitaciones tiene?, ¿puedo verlo?
+4. Renting: busco un piso, ¿cuánto es el alquiler?, ¿está amueblado?, ¿cuántas habitaciones tiene?, ¿puedo verlo?
 5. Home review
 - Guide: hay vs está (hay un sofá / el sofá está en el salón); encima de, debajo de, al lado de (+ del); piso and casa.
 
@@ -179,7 +149,7 @@ Each lesson lists the phrases it is built around; the draft has the final six.
 1. Childhood: cuando era pequeña, vivía en un pueblo, jugaba en la calle, tenía un perro, iba al colegio andando
 2. Then and now: antes trabajaba en un banco, ahora trabajo en casa, antes no había móviles, ya no vivo allí
 3. Describing the past: mi casa era muy grande, mi profesora era muy simpática, el colegio estaba cerca, era muy feliz
-4. What we used to do: siempre íbamos a la playa, los domingos comíamos con mis abuelos, de pequeña me gustaba…
+4. What you used to do: siempre íbamos a la playa, los domingos comíamos con mis abuelos, de pequeña me gustaba…
 5. Childhood review
 - Guide: -aba and -ía; era, iba, veía; imperfect for habits and descriptions, preterite for one event; antes, ahora, ya no.
 
@@ -207,10 +177,10 @@ Each lesson lists the phrases it is built around; the draft has the final six.
 5. Opinions review
 - Guide: creo que / me parece; más… que, menos… que, tan… como; mejor, peor, mayor, menor; lo mejor.
 
-**25. Ready for the exam** · icon chat · checkpoint: Maya, a DELE A2 speaking examiner (no prop)
-1. What's happening: ¿qué estás haciendo?, estoy estudiando, está comiendo, están hablando, la mujer está esperando el autobús
-2. Describing a photo: en la foto hay…, a la izquierda hay…, al fondo hay…, creo que están en un parque, parecen contentos
-3. Talking about yourself: además, porque, por eso, pero, también, sobre todo
-4. When you're stuck: ¿puede repetir la pregunta?, ¿cómo se dice … en español?, ¿qué significa…?, no sé cómo se dice, déjeme pensar
-5. Exam review
-- Guide: estar + -ando/-iendo (leyendo); hay and está in a picture; parecer; linking words for a short talk.
+**25. Keep talking** · icon chat · checkpoint: Maya, a new neighbor who talks fast (no prop)
+1. Ask again: no entiendo, ¿puede repetir, por favor?, ¿puede hablar más despacio?, ¿qué significa esta palabra?
+2. Around the word: no sé cómo se dice, es una cosa para…, es como…, es una persona que…
+3. Buying time: pues…, a ver…, déjeme pensar, un momento, es una buena pregunta
+4. Describing what you see: en la foto hay…, al fondo está…, están hablando, parecen contentos
+5. Final review
+- Guide: asking again; talking around a word; buying time; hay, está and -ando/-iendo in a picture; linking words.
