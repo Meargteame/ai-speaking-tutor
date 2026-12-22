@@ -57,9 +57,9 @@ Tip: In “Paul” you say the l. In “Londres” the final s is silent: LON-dr
 ### Checkpoint: Meeting someone new
 - [ ] Bonjour! Ça va?  —  _Hello! How are you?_
   - Learner says: Bonjour! Ça va bien, merci.
-- [ ] Très bien, merci! Moi, c'est Léa. Comment tu t'appelles?  —  _Very well, thanks! I'm Léa. What's your name?_
+- [ ] Très bien, merci! Moi, c'est Hugo. Comment tu t'appelles?  —  _Very well, thanks! I'm Hugo. What's your name?_
   - Learner says: Je m'appelle Paul.
-- [ ] Enchantée! Tu viens d'où?  —  _Nice to meet you! Where are you from?_
+- [ ] Enchanté! Tu viens d'où?  —  _Nice to meet you! Where are you from?_
   - Learner says: Je viens de Londres.
 - [ ] Super! Bonne journée!  —  _Great! Have a good day!_
   - Learner says: Au revoir, à bientôt!
@@ -75,6 +75,11 @@ French has two words for “you”. Use tu with friends, family, children and pe
 - [ ] Je m'appelle Paul  —  _My name is Paul_
 - [ ] Je viens de Londres  —  _I'm from London_
 - [ ] J'habite à Paris  —  _I live in Paris_
+**Je m'appelle, j'habite: dropping a letter**
+Short words like je, me, te and de lose their e before a vowel sound or a silent h. You write an apostrophe instead: je me appelle becomes je m'appelle, and je habite becomes j'habite. The two words are then said as one: zha-BEET.
+- [ ] Je m'appelle Paul  —  _My name is Paul_
+- [ ] J'habite à Paris  —  _I live in Paris_
+- [ ] Tu viens d'où?  —  _Where are you from?_
 **Enchanté or enchantée?**
 Some describing words change for a woman. In writing you usually add an -e. “Enchanté” and “enchantée” sound exactly the same. “Anglais” and “anglaise” do not. In anglaise, you hear the s, like a z: an-GLEZ.
 - [ ] Enchanté / Enchantée  —  _Nice to meet you (man / woman)_
@@ -120,7 +125,7 @@ Comments:
 - [ ] Un jus d'orange  —  _An orange juice_
 - [ ] S'il vous plaît  —  _Please_
 - [ ] Un café, s'il vous plaît  —  _A coffee, please_
-- [ ] Pour moi, un thé  —  _For me, a tea_
+- [ ] Pour moi, un jus d'orange  —  _For me, an orange juice_
 Tip: Say “s'il vous plaît” as three quick beats: seel-voo-PLEH. The final t is silent. Hear it slowly, then try again.
 
 ### Lesson 2
@@ -130,7 +135,7 @@ Tip: Say “s'il vous plaît” as three quick beats: seel-voo-PLEH. The final t
 - [ ] Une salade  —  _A salad_
 - [ ] Je voudrais un croissant  —  _I would like a croissant_
 - [ ] Je vais prendre une salade  —  _I'll have a salad_
-- [ ] Et pour moi, un croque-monsieur  —  _And for me, a toasted ham and cheese sandwich_
+- [ ] Et pour moi, un sandwich  —  _And for me, a sandwich_
 Tip: In “voudrais”, the “ais” sounds like “eh” and the s is silent: voo-DREH. In “croissant”, don't say the final t: krwa-SAHN. Hear it slowly, then try again.
 
 ### Lesson 3
@@ -263,10 +268,10 @@ Tip: In “prends”, the n, d and s are silent: push the vowel through your nos
 
 ### Lesson 5
 - [ ] Excusez-moi, où est la pharmacie?  —  _Excuse me, where is the pharmacy?_
-- [ ] Excusez-moi  —  _Excuse me_
-- [ ] Où est la gare?  —  _Where is the station?_
+- [ ] Excusez-moi, où est la gare?  —  _Excuse me, where is the station?_
 - [ ] C'est loin?  —  _Is it far?_
 - [ ] Tournez à gauche  —  _Turn left_
+- [ ] Tournez à droite  —  _Turn right_
 - [ ] Allez tout droit  —  _Go straight ahead_
 - [ ] Je prends le métro  —  _I take the metro_
 Tip: “ph” is an f sound, and the stress is light on the last part: far-ma-SEE. Hear it slowly, then try again.
@@ -292,6 +297,11 @@ When someone gives you directions, they usually use the polite vous form. It oft
 - [ ] Tournez à gauche  —  _Turn left_
 - [ ] Allez tout droit  —  _Go straight ahead_
 - [ ] Excusez-moi, où est la gare?  —  _Excuse me, where is the station?_
+**Au, à la, aux: to the…**
+To say where you are going, use à (to). À + le joins into au, and à + les into aux. À la and à l' stay as they are: au musée, à la gare, à l'hôtel, aux toilettes. “Je vais” means “I'm going”.
+- [ ] Je vais à la gare  —  _I am going to the station_
+- [ ] Je vais au musée  —  _I am going to the museum_
+- [ ] Je vais aux toilettes  —  _I am going to the restroom_
 **Droite or droit?**
 These two look almost the same, but they mean different things. “À droite” means on the right. “Tout droit” means straight ahead. Listen for the end: in droite you hear the t, in droit you don't. Also listen for “à” or “tout” in front: it tells you which one it is.
 - [ ] Tournez à droite  —  _Turn right_
@@ -331,7 +341,7 @@ Comments:
 - [ ] Des fraises  —  _Some strawberries_
 - [ ] Un kilo de pommes  —  _A kilo of apples_
 - [ ] Une barquette de fraises  —  _A small box of strawberries_
-- [ ] Je voudrais des fraises  —  _I would like some strawberries_
+- [ ] Je voudrais du pain  —  _I would like some bread_
 - [ ] C'est combien, le kilo?  —  _How much is it per kilo?_
 Tip: “Pommes” is one short syllable, POM. The -es at the end is silent. Hear it slowly, then try again.
 
@@ -346,6 +356,16 @@ Tip: “Pommes” is one short syllable, POM. The -es at the end is silent. Hear
 Tip: Join “vous” and “avez”: the s becomes a z sound, voo-za-VAY. Let your voice rise at the end. Hear it slowly, then try again.
 
 ### Lesson 3
+- [ ] Ça fait soixante-quinze euros  —  _That's seventy-five euros_
+- [ ] Soixante-dix  —  _Seventy_
+- [ ] Quatre-vingts  —  _Eighty_
+- [ ] Quatre-vingt-dix  —  _Ninety_
+- [ ] Ça fait soixante-quinze euros  —  _That's seventy-five euros_
+- [ ] C'est quatre-vingt-cinq euros  —  _It's eighty-five euros_
+- [ ] C'est très cher  —  _It's very expensive_
+Tip: Seventy-five is “sixty-fifteen”: swah-sahnt-KANZ. Link it to “euros” with a z sound: kahn-zuh-ROH. Hear it slowly, then try again.
+
+### Lesson 4
 - [ ] C'est tout, merci  —  _That's all, thank you_
 - [ ] Et avec ça?  —  _Anything else?_
 - [ ] Et aussi une baguette  —  _And a baguette too_
@@ -355,12 +375,12 @@ Tip: Join “vous” and “avez”: the s becomes a z sound, voo-za-VAY. Let yo
 - [ ] Ça fait douze euros  —  _That's twelve euros_
 Tip: The t at the end of “tout” is silent: say TOO. “C'est” sounds like “say”. Hear it slowly, then try again.
 
-### Lesson 4
+### Lesson 5
 - [ ] Une baguette et du fromage, s'il vous plaît  —  _A baguette and some cheese, please_
 - [ ] Un kilo de pommes, s'il vous plaît  —  _A kilo of apples, please_
 - [ ] Vous avez du fromage?  —  _Do you have any cheese?_
 - [ ] Une baguette, s'il vous plaît  —  _A baguette, please_
-- [ ] C'est combien, le kilo?  —  _How much is it per kilo?_
+- [ ] Ça fait soixante-quinze euros  —  _That's seventy-five euros_
 - [ ] C'est tout, merci  —  _That's all, thank you_
 - [ ] Ça fait combien en tout?  —  _How much is that altogether?_
 Tip: For “du”, round your lips as if to say “oo”, then say “ee”. Keep it all in one smooth breath. Hear it slowly, then try again.
@@ -370,10 +390,12 @@ Tip: For “du”, round your lips as if to say “oo”, then say “ee”. Kee
   - Learner says: Bonjour. Un kilo de pommes, s'il vous plaît.
 - [ ] Voilà, un kilo de pommes. Et avec ça?  —  _Here you are, a kilo of apples. Anything else?_
   - Learner says: Vous avez du fromage?
-- [ ] Oui, bien sûr! Voilà un morceau de comté. Et avec ça?  —  _Yes, of course! Here is a piece of Comté. Anything else?_
+- [ ] Oui, bien sûr! Voilà un grand morceau de comté. Et avec ça?  —  _Yes, of course! Here is a big piece of Comté. Anything else?_
   - Learner says: C'est tout, merci.
 - [ ] Très bien.  —  _Very good._
   - Learner says: Ça fait combien en tout?
+- [ ] En tout, ça fait soixante-quinze euros.  —  _Altogether, that's seventy-five euros._
+  - Learner says: Voilà, soixante-quinze euros.
 
 ### Guide
 **Du, des: “some”**
@@ -391,6 +413,11 @@ The easiest way to ask a yes-or-no question is to say a normal sentence and let 
 - [ ] Vous avez du fromage?  —  _Do you have any cheese?_
 - [ ] Qu'est-ce que vous avez?  —  _What do you have?_
 - [ ] C'est combien, le kilo?  —  _How much is it per kilo?_
+**Numbers 70 to 99**
+From 70 on, French counts in sums. Seventy is soixante-dix (sixty-ten), seventy-one is soixante et onze and seventy-five is soixante-quinze (sixty-fifteen). Eighty is quatre-vingts (four twenties), eighty-five is quatre-vingt-cinq, and ninety is quatre-vingt-dix (four twenties and ten). Quatre-vingts drops its s when another number follows. In Belgium and Switzerland you'll also hear septante (70) and nonante (90).
+- [ ] Soixante-dix  —  _Seventy_
+- [ ] Quatre-vingts  —  _Eighty_
+- [ ] Quatre-vingt-dix  —  _Ninety_
 - Sound: Pommes: One short syllable, POM. The -es at the end is silent, so “pomme” and “pommes” sound the same.
 - Sound: Du: Round your lips as if to say “oo”, then try to say “ee” without moving them. It is not “doo”.
 - Sound: Fromage: The r is a soft sound at the back of the throat. The g sounds like the s in “measure”: fro-MAZH.
@@ -427,7 +454,7 @@ Comments:
 - [ ] Aujourd'hui, on est lundi  —  _Today is Monday_
 - [ ] Aujourd'hui  —  _Today_
 - [ ] Demain  —  _Tomorrow_
-- [ ] Lundi  —  _Monday_
+- [ ] On est lundi  —  _It's Monday_
 - [ ] Samedi  —  _Saturday_
 - [ ] On est quel jour?  —  _What day is it?_
 - [ ] Aujourd'hui, on est lundi  —  _Today is Monday_
@@ -455,18 +482,18 @@ Tip: In “libre”, the final e is almost silent: LEEBR. Make the r soft, at th
 
 ### Lesson 4
 - [ ] On se retrouve à quelle heure?  —  _What time shall we meet?_
-- [ ] On se retrouve où?  —  _Where shall we meet?_
+- [ ] Qu'est-ce que tu vas faire?  —  _What are you going to do?_
+- [ ] Je vais travailler  —  _I'm going to work_
+- [ ] On se retrouve au café?  —  _Shall we meet at the café?_
 - [ ] On se retrouve à quelle heure?  —  _What time shall we meet?_
 - [ ] Devant le musée  —  _In front of the museum_
-- [ ] Au café  —  _At the café_
-- [ ] D'accord  —  _OK_
-- [ ] À samedi!  —  _See you Saturday!_
+- [ ] D'accord, à samedi!  —  _OK, see you Saturday!_
 Tip: “On” is a nasal sound: say it through your nose and don't touch the n. In “heure”, the h is silent: just ER with rounded lips. Hear it slowly, then try again.
 
 ### Lesson 5
 - [ ] À sept heures, devant le musée  —  _At seven o'clock, in front of the museum_
 - [ ] Tu es libre samedi?  —  _Are you free on Saturday?_
-- [ ] Oui, je suis libre  —  _Yes, I'm free_
+- [ ] Je vais travailler  —  _I'm going to work_
 - [ ] Désolé, je ne peux pas  —  _Sorry, I can't (a woman writes Désolée)_
 - [ ] On se retrouve à quelle heure?  —  _What time shall we meet?_
 - [ ] À sept heures  —  _At seven o'clock_
@@ -476,7 +503,9 @@ Tip: The p in “sept” is silent, and the t joins onto “heures”: seh-TER. 
 ### Checkpoint: Meeting a friend
 - [ ] Salut! Ça va? Tu es libre samedi?  —  _Hi! How are you? Are you free on Saturday?_
   - Learner says: Oui, je suis libre.
-- [ ] Super! On se retrouve à quelle heure?  —  _Great! What time shall we meet?_
+- [ ] Super! Et aujourd'hui, qu'est-ce que tu vas faire?  —  _Great! And what are you going to do today?_
+  - Learner says: Je vais travailler.
+- [ ] D'accord. Et samedi, on se retrouve à quelle heure?  —  _OK. And on Saturday, what time shall we meet?_
   - Learner says: À sept heures.
 - [ ] D'accord. On se retrouve où?  —  _OK. Where shall we meet?_
   - Learner says: Devant le musée.
@@ -499,6 +528,11 @@ Days of the week start with a small letter in French: lundi, samedi. You don't n
 - [ ] Tu es libre samedi?  —  _Are you free on Saturday?_
 - [ ] Peut-être dimanche?  —  _Maybe Sunday?_
 - [ ] D'accord, à samedi!  —  _OK, see you Saturday!_
+**Je vais + an action: plans**
+To say what you are going to do, use aller (to go) and then the action in its basic form, the one you find in a dictionary: je vais travailler (I'm going to work), tu vas travailler (you're going to work). You already know je vais from “Je vais à la gare”. To ask about plans, say “Qu'est-ce que tu vas faire?”.
+- [ ] Je vais travailler  —  _I'm going to work_
+- [ ] Qu'est-ce que tu vas faire?  —  _What are you going to do?_
+- [ ] Tu vas travailler demain?  —  _Are you going to work tomorrow?_
 - Sound: Aujourd'hui: Three beats: oh-zhoor-DWEE. The j is soft, like the s in “measure”, and the stress is on the last part.
 - Sound: Trois heures: The h is silent, so the last letter of the number joins on: trois heures sounds like trwa-ZER, sept heures like seh-TER, huit heures like wee-TER.
 - Sound: Lundi: “Un” is a nasal sound: say it through your nose and don't touch the n. Then a light “dee”: lun-DEE.
@@ -551,11 +585,11 @@ Tip: In “réservation”, the s between two vowels sounds like z, and the end 
 Tip: In “chambre”, ch sounds like English sh, and “am” is a nasal sound with no m: SHAHN-bruh. Hear it slowly, then try again.
 
 ### Lesson 3
-- [ ] Où est l'ascenseur?  —  _Where is the lift (elevator)?_
+- [ ] Où est l'ascenseur?  —  _Where is the elevator?_
 - [ ] La clé  —  _The key_
 - [ ] Le code wifi  —  _The wifi code_
-- [ ] L'ascenseur  —  _The lift (elevator)_
-- [ ] Où est l'ascenseur?  —  _Where is the lift (elevator)?_
+- [ ] L'ascenseur  —  _The elevator_
+- [ ] Où est l'ascenseur?  —  _Where is the elevator?_
 - [ ] Quel est le code wifi?  —  _What is the wifi code?_
 - [ ] Le petit-déjeuner est à quelle heure?  —  _What time is breakfast?_
 Tip: Say “ascenseur” as a-sahn-SEUR: the c before e is an s, and “eu” is like the “ur” in “fur” with rounded lips. Let your voice rise at the end. Hear it slowly, then try again.
@@ -566,7 +600,7 @@ Tip: Say “ascenseur” as a-sahn-SEUR: the c before e is an s, and “eu” is
 - [ ] Le chauffage ne marche pas  —  _The heating doesn't work_
 - [ ] La douche ne marche pas  —  _The shower doesn't work_
 - [ ] Il n'y a pas de serviettes  —  _There are no towels_
-- [ ] C'est très bruyant  —  _It's very noisy_
+- [ ] Vous pouvez m'aider?  —  _Can you help me?_
 - [ ] Je peux changer de chambre?  —  _Can I change rooms?_
 Tip: In “chauffage”, ch is sh, “au” is oh, and the g is soft like the s in “measure”: show-FAHZH. Keep “ne” short and light. Hear it slowly, then try again.
 
@@ -655,7 +689,7 @@ Tip: The French r in “frère” is a soft sound at the back of the throat, alm
 - [ ] J'ai vingt-cinq ans  —  _I am twenty-five_
 - [ ] Elle a quel âge?  —  _How old is she?_
 - [ ] Il a dix ans  —  _He is ten_
-- [ ] Ma mère a soixante ans  —  _My mother is sixty_
+- [ ] Ma mère a soixante-douze ans  —  _My mother is seventy-two_
 Tip: In “vingt-cinq” you say the t, but in “ans” you don't say the s. Keep “ans” short and nasal, through your nose: zhay vant-SANK ahn. Hear it slowly, then try again.
 
 ### Lesson 3
@@ -699,11 +733,12 @@ Tip: In “famille” the double l sounds like a y, and the last e is silent: vw
   - Learner says: Je te présente mon amie Léa.
 
 ### Guide
-**Mon, ma: my**
-Every noun in French is masculine or feminine, and the word for “my” matches it. Use mon for masculine words: mon père, mon frère, mon mari. Use ma for feminine words: ma mère, ma sœur, ma femme. Before a vowel sound, always use mon, even for a woman, because it is easier to say: mon amie (my friend, a woman). Mon ami and mon amie sound the same; only the spelling changes.
+**Mon, ma, mes: my**
+Every noun in French is masculine or feminine, and the word for “my” matches it. Use mon for masculine words: mon père, mon frère, mon mari. Use ma for feminine words: ma mère, ma sœur, ma femme. Before a vowel sound, always use mon, even for a woman, because it is easier to say: mon amie (my friend, a woman). Mon ami and mon amie sound the same; only the spelling changes. For more than one, use mes, whether the words are masculine or feminine: mes parents, mes frères.
 - [ ] Mon frère  —  _My brother_
 - [ ] Ma sœur  —  _My sister_
 - [ ] Mon amie  —  _My friend (a woman)_
+- [ ] Mes parents  —  _My parents_
 **You “have” your age**
 In French you don't “be” an age, you “have” it. J'ai vingt-cinq ans means “I have twenty-five years”. Always say ans (years) at the end; “J'ai vingt-cinq” alone sounds unfinished. For someone else, use il a (he has) or elle a (she has). It is the same verb as in “J'ai un frère” and “J'ai deux enfants”. To say you don't have something, un or des becomes de, or d' before a vowel: Je n'ai pas d'enfants.
 - [ ] J'ai vingt-cinq ans  —  _I am twenty-five_
@@ -776,7 +811,7 @@ Tip: In “travaille”, the “-ille” sounds like the y in “yes”, and the
 ### Lesson 3
 - [ ] Vous pouvez répéter?  —  _Can you say that again?_
 - [ ] Quel est ton numéro?  —  _What's your number?_
-- [ ] Quel est votre numéro de téléphone?  —  _What's your phone number? (polite)_
+- [ ] Quel est votre numéro?  —  _What's your number? (polite)_
 - [ ] Quelle est votre adresse e-mail?  —  _What's your email address? (polite)_
 - [ ] C'est paul arobase gmail point com  —  _It's paul at gmail dot com_
 - [ ] Vous pouvez répéter?  —  _Can you say that again?_
@@ -884,7 +919,7 @@ Tip: In “les yeux”, the s joins the next word as a z sound: lay-ZYUH. Hear i
 - [ ] Il est sympa  —  _He is nice_
 - [ ] Elle est gentille  —  _She is kind_
 - [ ] Il est drôle  —  _He is funny_
-- [ ] Elle est timide  —  _She is shy_
+- [ ] Elle est un peu timide  —  _She is a bit shy_
 - [ ] Il est très intelligent  —  _He is very smart_
 - [ ] Elle est un peu bavarde  —  _She is a bit chatty_
 Tip: The g in “gentille” is soft, like the s in “measure”, and “ille” sounds like “eey”: zhahn-TEEY. Hear it slowly, then try again.
@@ -895,7 +930,7 @@ Tip: The g in “gentille” is soft, like the s in “measure”, and “ille�
 - [ ] Je suis content / contente  —  _I'm happy_
 - [ ] Il est malade  —  _He is sick_
 - [ ] Elle est un peu triste  —  _She is a bit sad_
-- [ ] Il est stressé aujourd'hui  —  _He is stressed today_
+- [ ] Elle est contente  —  _She is happy_
 - [ ] Ça ne va pas  —  _I'm not OK_
 Tip: “Fatigué” and “fatiguée” sound exactly the same: fa-tee-GAY. The u after the g is silent. Hear it slowly, then try again.
 
@@ -919,8 +954,8 @@ Tip: The t at the end of “comment” is silent, and “ent” is a nasal sound
 - [ ] Il est sympa et drôle  —  _He is nice and funny_
 Tip: The d of “grand” stays silent, even before “et”: GRAHN ay. Hear it slowly, then try again.
 
-### Checkpoint: Describing a friend
-- [ ] Salut! C'est qui, sur la photo?  —  _Hi! Who's that in the photo?_
+### Checkpoint: Finding your brother
+- [ ] Salut! Je vais à la gare. C'est qui, sur la photo?  —  _Hi! I'm going to the station. Who's that in the photo?_
   - Learner says: C'est mon frère.
 - [ ] Ah, c'est ton frère! Il est comment? Il est grand?  —  _Ah, it's your brother! What does he look like? Is he tall?_
   - Learner says: Oui, il est grand. Il a les cheveux bruns.
@@ -930,8 +965,8 @@ Tip: The d of “grand” stays silent, even before “et”: GRAHN ay. Hear it 
   - Learner says: Non, il est un peu fatigué aujourd'hui.
 
 ### Guide
-**Grand, grande: describing words change**
-A describing word matches the person. For a man or a boy, use the plain form: il est grand. For a woman or a girl, you usually add -e: elle est grande. That is why you say “Je suis fatigué” if you are a man and “Je suis fatiguée” if you are a woman. Some words never change: sympa, and words that already end in -e, like timide, drôle, malade and triste. Gentil is special: it becomes gentille.
+**Grand, grande: endings you can hear**
+A describing word matches the person. For a man or a boy, use the plain form: il est grand. For a woman or a girl, you usually add -e: elle est grande. That is why you say “Je suis fatigué” if you are a man and “Je suis fatiguée” if you are a woman. Some words never change: sympa, and words that already end in -e, like timide, drôle, malade and triste. Gentil is special: it becomes gentille. Often you can hear the change: grand sounds like GRAHN but grande like GRAHND. With fatigué and fatiguée you can't hear it.
 - [ ] Il est petit  —  _He is short_
 - [ ] Elle est petite  —  _She is short_
 - [ ] Il est gentil  —  _He is kind_
@@ -1023,7 +1058,7 @@ Tip: For “sur”, round your lips as if to say “oo”, then say “ee” wit
 - [ ] C'est combien, le loyer?  —  _How much is the rent?_
 - [ ] Huit cents euros par mois  —  _Eight hundred euros a month_
 - [ ] C'est meublé?  —  _Is it furnished?_
-- [ ] Je peux visiter l'appartement?  —  _Can I see the apartment?_
+- [ ] Je peux visiter?  —  _Can I see it?_
 Tip: The “ch” in “cherche” is an English “sh”, twice: zhuh SHAIRSH. The “j” in “Je” is like the “s” in “measure”. Hear it slowly, then try again.
 
 ### Lesson 5
@@ -1033,7 +1068,7 @@ Tip: The “ch” in “cherche” is an English “sh”, twice: zhuh SHAIRSH. 
 - [ ] C'est très calme  —  _It's very quiet_
 - [ ] Les clés sont sur la table  —  _The keys are on the table_
 - [ ] C'est combien, le loyer?  —  _How much is the rent?_
-- [ ] Je peux visiter l'appartement?  —  _Can I see the apartment?_
+- [ ] Je peux visiter?  —  _Can I see it?_
 Tip: Don't say the “s” in “deux” or in “chambres”: duh SHAHM-bruh. “Et” is just “ay”, with no t sound. Hear it slowly, then try again.
 
 ### Checkpoint: Renting an apartment
@@ -1047,8 +1082,8 @@ Tip: Don't say the “s” in “deux” or in “chambres”: duh SHAHM-bruh. �
   - Learner says: Je peux visiter l'appartement?
 
 ### Guide
-**Il y a: there is, there are**
-“Il y a” means both “there is” and “there are”. It never changes, for one thing or for many. Use it to list what is in your home. To say “at your place” or “at home”, French uses chez: “chez toi” (at your place), “chez moi” (at my place).
+**Il y a or c'est?**
+Use il y a (there is, there are) to say what exists. It never changes, for one thing or for many. Use c'est (it is) to say what something is like: “Il y a un balcon. C'est très grand.” To say “at your place” or “at home”, French uses chez: chez toi, chez moi.
 - [ ] Il y a une cuisine et un salon  —  _There is a kitchen and a living room_
 - [ ] Il y a deux chambres  —  _There are two bedrooms_
 - [ ] Chez toi, il y a un balcon?  —  _At your place, is there a balcony?_
@@ -1057,10 +1092,11 @@ Tip: Don't say the “s” in “deux” or in “chambres”: duh SHAHM-bruh. �
 - [ ] C'est très calme  —  _It's very quiet_
 - [ ] L'appartement? Il est grand  —  _The apartment? It's big_
 - [ ] La maison? Elle est petite  —  _The house? It's small_
-**À côté du salon**
-“À côté de” means “next to”. De + le joins into du: “à côté du salon”. With la it stays apart: “à côté de la cuisine”. Before a vowel it's de l': “à côté de l'ascenseur”. “En face” means “opposite” or “across from here”.
+**Sur, sous, à côté de**
+Sur means on and sous means under: sur la table, sous la table. “À côté de” means “next to”. De + le joins into du: “à côté du salon”. With la it stays apart: “à côté de la cuisine”. Before a vowel it's de l': “à côté de l'ascenseur”. “En face” means “opposite” or “across from here”.
+- [ ] Les clés sont sur la table  —  _The keys are on the table_
+- [ ] Les clés sont sous la table  —  _The keys are under the table_
 - [ ] À côté du salon  —  _Next to the living room_
-- [ ] À côté de la cuisine  —  _Next to the kitchen_
 - [ ] La chambre est en face  —  _The bedroom is opposite_
 - Sound: Cuisine: “cui” is one fast sound, like a quick kwee, and the s sounds like z: kwee-ZEEN.
 - Sound: Lumineux: For “lu”, round your lips for “oo” and say “ee”. The x is silent and “eux” is like the u in “fur” with no r: lu-mee-NUH.
@@ -1113,39 +1149,39 @@ Comments:
 Tip: Keep “me” very short, like “muh”, and say “lève” like “lev”: zhuh muh LEV a set-TUR. Hear it slowly, then try again.
 
 ### Lesson 2
-- [ ] Le soir, je regarde la télé  —  _In the evening, I watch TV_
-- [ ] L'après-midi  —  _In the afternoon_
-- [ ] Le soir  —  _In the evening_
-- [ ] Je rentre à la maison  —  _I go home_
-- [ ] Je fais la cuisine  —  _I cook_
+- [ ] Je fais du sport deux fois par semaine  —  _I exercise twice a week_
 - [ ] Je regarde la télé  —  _I watch TV_
 - [ ] Je me couche à onze heures  —  _I go to bed at eleven_
-Tip: In “regarde” the e is soft and the r comes from the back of the throat: ruh-GARD. “Télé” is tay-LAY. Hear it slowly, then try again.
-
-### Lesson 3
-- [ ] Je fais du sport deux fois par semaine  —  _I exercise twice a week_
 - [ ] Tous les jours  —  _Every day_
 - [ ] Souvent  —  _Often_
 - [ ] Parfois  —  _Sometimes_
-- [ ] Deux fois par semaine  —  _Twice a week_
-- [ ] Je fais du sport le samedi  —  _I exercise on Saturdays_
-- [ ] Je ne bois jamais de café  —  _I never drink coffee_
+- [ ] Je fais du sport deux fois par semaine  —  _I exercise twice a week_
 Tip: “Fois” sounds like “fwah”, and the s is silent. “Semaine” is suh-MEN. Hear it slowly, then try again.
 
-### Lesson 4
+### Lesson 3
 - [ ] D'abord, je prends une douche  —  _First, I take a shower_
 - [ ] D'abord  —  _First_
 - [ ] Ensuite  —  _Then / Next_
 - [ ] Puis  —  _Then_
 - [ ] Enfin  —  _Finally_
 - [ ] D'abord, je prends une douche  —  _First, I take a shower_
-- [ ] Après le travail, je rentre à la maison  —  _After work, I go home_
+- [ ] Après le travail, je rentre  —  _After work, I go home_
 Tip: “D'abord” is da-BOR: the final d is silent. In “prends” the d and s are silent too, and the “en” is said through the nose: PRAHN. Hear it slowly, then try again.
+
+### Lesson 4
+- [ ] Hier soir, j'ai regardé un film  —  _Last night, I watched a movie_
+- [ ] Hier  —  _Yesterday_
+- [ ] Hier soir  —  _Last night_
+- [ ] Hier, j'ai travaillé  —  _Yesterday, I worked_
+- [ ] J'ai regardé un film  —  _I watched a movie_
+- [ ] J'ai fait la cuisine  —  _I cooked_
+- [ ] Qu'est-ce que tu as fait hier?  —  _What did you do yesterday?_
+Tip: “Hier” is one quick syllable, and the h is silent: yair. In “regardé”, the end sounds like “day”: ruh-gar-DAY. Hear it slowly, then try again.
 
 ### Lesson 5
 - [ ] Je me lève tous les jours à sept heures  —  _I get up at seven every day_
 - [ ] Je me lève à sept heures  —  _I get up at seven_
-- [ ] Je prends le petit-déjeuner  —  _I have breakfast_
+- [ ] Hier, j'ai travaillé  —  _Yesterday, I worked_
 - [ ] D'abord, je prends une douche  —  _First, I take a shower_
 - [ ] Le soir, je regarde la télé  —  _In the evening, I watch TV_
 - [ ] Je me couche à onze heures  —  _I go to bed at eleven_
@@ -1161,6 +1197,8 @@ Tip: In “tous les jours” the s of “tous” is silent: too lay ZHOOR. The �
   - Learner says: Le soir, je regarde la télé.
 - [ ] Super! Et tu fais du sport?  —  _Great! And do you exercise?_
   - Learner says: Oui, je fais du sport deux fois par semaine.
+- [ ] Et hier, qu'est-ce que tu as fait?  —  _And what did you do yesterday?_
+  - Learner says: Hier, j'ai travaillé et j'ai fait la cuisine.
 
 ### Guide
 **Je me lève: verbs with “me”**
@@ -1178,6 +1216,11 @@ These little words put your day in order. Start with “d'abord” (first), go o
 - [ ] D'abord, je prends une douche  —  _First, I take a shower_
 - [ ] Ensuite, je prends le petit-déjeuner  —  _Then, I have breakfast_
 - [ ] Enfin, je pars à huit heures  —  _Finally, I leave at eight_
+**Your first past: j'ai + a past word**
+To say what you did, use j'ai (I have) and a past form of the action. With many actions that end in -er, the past form ends in -é: travailler becomes travaillé, regarder becomes regardé. Faire is special: j'ai fait. Unit 17 has much more on the past.
+- [ ] Hier, j'ai travaillé  —  _Yesterday, I worked_
+- [ ] J'ai regardé un film  —  _I watched a movie_
+- [ ] J'ai fait la cuisine  —  _I cooked_
 - Sound: Je me lève: Keep “je” and “me” very short, like “zhuh” and “muh”, and stress the end: zhuh muh LEV.
 - Sound: Petit-déjeuner: The t of “petit” is silent and the r at the end is silent too: puh-tee day-zhuh-NAY.
 - Sound: Parfois: “Fois” sounds like “fwah”, and the s is silent: par-FWAH.
@@ -1244,7 +1287,7 @@ Tip: Say it mwah noh PLU. The s of “plus” is silent here, and for the u, rou
 - [ ] Je joue de la guitare  —  _I play the guitar_
 - [ ] Je fais du vélo  —  _I go cycling_
 - [ ] Je fais de la natation  —  _I go swimming_
-- [ ] Je vais au cinéma  —  _I go to the movies_
+- [ ] J'ai joué au tennis hier  —  _I played tennis yesterday_
 - [ ] Qu'est-ce que tu fais le week-end?  —  _What do you do on the weekend?_
 Tip: “Joue” sounds like zhoo, and the g in “guitare” is hard, like in “go”: ghee-TAR (the u is silent). Hear it slowly, then try again.
 
@@ -1255,18 +1298,18 @@ Tip: “Joue” sounds like zhoo, and the g in “guitare” is hard, like in �
 - [ ] On va au restaurant?  —  _Should we go to a restaurant?_
 - [ ] Avec plaisir!  —  _I'd love to!_
 - [ ] Bonne idée!  —  _Good idea!_
-- [ ] Une autre fois, peut-être  —  _Maybe another time_
+- [ ] Une autre fois  —  _Another time_
 Tip: An s between two vowels sounds like z: a-vek pleh-ZEER. Keep the r soft, at the back of your throat. Hear it slowly, then try again.
 
 ### Lesson 5
-- [ ] Tu veux aller au cinéma samedi?  —  _Do you want to go to the movies on Saturday?_
-- [ ] J'aime la musique  —  _I like music_
+- [ ] Tu veux venir samedi?  —  _Do you want to come on Saturday?_
+- [ ] J'aime le cinéma  —  _I like movies_
 - [ ] Moi aussi  —  _Me too_
 - [ ] Moi non plus  —  _Me neither_
 - [ ] Je fais du vélo  —  _I go cycling_
-- [ ] Tu veux aller au cinéma?  —  _Do you want to go to the movies?_
+- [ ] Tu veux venir?  —  _Do you want to come?_
 - [ ] Avec plaisir!  —  _I'd love to!_
-Tip: In “veux” the x is silent: round your lips and say vuh. Let your voice rise at the end, like a question. Hear it slowly, then try again.
+Tip: In “veux” the x is silent: round your lips and say vuh. “Venir” is vuh-NEER. Let your voice rise at the end, like a question. Hear it slowly, then try again.
 
 ### Checkpoint: Weekend plans
 - [ ] Salut! Qu'est-ce que tu aimes faire?  —  _Hi! What do you like to do?_
@@ -1346,8 +1389,8 @@ Tip: Say “fait” like “feh”, with a silent t, and “beau” like “boh�
 ### Lesson 2
 - [ ] En été, il fait chaud  —  _In summer, it's hot_
 - [ ] Le printemps  —  _Spring_
-- [ ] L'été  —  _Summer_
-- [ ] L'hiver  —  _Winter_
+- [ ] En mars  —  _In March_
+- [ ] En hiver  —  _In winter_
 - [ ] En été, il fait chaud  —  _In summer, it's hot_
 - [ ] L'automne  —  _Fall_
 - [ ] Ma saison préférée, c'est l'été  —  _My favorite season is summer_
@@ -1359,37 +1402,37 @@ Tip: Join “en” and “été” into one smooth word: keep the nose sound in 
 - [ ] On est le trois mai  —  _It's May third_
 - [ ] Le premier janvier  —  _January first_
 - [ ] C'est quand, ton anniversaire?  —  _When is your birthday?_
-- [ ] Mon anniversaire, c'est le douze mars  —  _My birthday is March twelfth_
+- [ ] C'est le douze mars  —  _It's March twelfth_
 - [ ] Joyeux anniversaire!  —  _Happy birthday!_
 Tip: “Joyeux” starts with a soft zh sound, like the s in “pleasure”: zhwa-YUH. Then “anniversaire” is ah-nee-vair-SAIR. Hear it slowly, then try again.
 
 ### Lesson 4
-- [ ] Il y a du vent  —  _It's windy_
-- [ ] Il fait très chaud aujourd'hui  —  _It's very hot today_
-- [ ] Il fait un peu froid  —  _It's a bit cold_
-- [ ] Il neige  —  _It's snowing_
-- [ ] Il y a du vent  —  _It's windy_
-- [ ] Il fait vingt degrés  —  _It's twenty degrees_
-- [ ] Quel beau temps!  —  _What lovely weather!_
-Tip: Say “il y a” fast, like one word: eel-YA. In “vent” the t is silent and the n goes into your nose: vahn. Hear it slowly, then try again.
+- [ ] Le week-end dernier, il a fait beau  —  _Last weekend, the weather was nice_
+- [ ] Il a fait beau  —  _The weather was nice_
+- [ ] Il a fait froid  —  _It was cold_
+- [ ] Il a plu  —  _It rained_
+- [ ] C'était super!  —  _It was great!_
+- [ ] C'était comment?  —  _How was it?_
+- [ ] Le week-end dernier  —  _Last weekend_
+Tip: Say “il a fait” as three quick sounds: eel ah FEH. “Beau” is just “boh”. Hear it slowly, then try again.
 
 ### Lesson 5
 - [ ] Aujourd'hui, il fait beau et chaud  —  _Today, the weather is nice and hot_
 - [ ] Quel temps fait-il?  —  _What's the weather like?_
 - [ ] Il fait beau  —  _The weather is nice_
 - [ ] Il pleut  —  _It's raining_
-- [ ] En été, il fait chaud  —  _In summer, it's hot_
+- [ ] Il a fait beau  —  _The weather was nice_
 - [ ] C'est quand, ton anniversaire?  —  _When is your birthday?_
-- [ ] Mon anniversaire, c'est le douze mars  —  _My birthday is March twelfth_
+- [ ] C'est le douze mars  —  _It's March twelfth_
 Tip: Keep it smooth in one breath, and don't say the t in “fait” or “et”: oh-zhoor-DWEE, eel feh BOH ay SHOH. Hear it slowly, then try again.
 
 ### Checkpoint: Weather and birthdays
-- [ ] Salut! Ici, il pleut. Et chez toi, quel temps fait-il?  —  _Hi! Here, it's raining. And where you are, what's the weather like?_
+- [ ] Salut! Je fais ma valise. Chez toi, quel temps fait-il?  —  _Hi! I'm packing my suitcase. What's the weather like where you are?_
   - Learner says: Il fait beau et chaud.
-- [ ] Super! Quelle est ta saison préférée?  —  _Great! What's your favorite season?_
-  - Learner says: Ma saison préférée, c'est l'été.
-- [ ] J'adore le printemps! Et c'est quand, ton anniversaire?  —  _I love spring! And when is your birthday?_
-  - Learner says: Mon anniversaire, c'est le douze mars.
+- [ ] Super! Et le week-end dernier, il a fait beau?  —  _Great! And last weekend, was the weather nice?_
+  - Learner says: Non, il a plu.
+- [ ] D'accord! Et c'est quand, ton anniversaire?  —  _OK! And when is your birthday?_
+  - Learner says: C'est le douze mars.
 - [ ] C'est noté! Et mon anniversaire, c'est demain!  —  _Got it! And my birthday is tomorrow!_
   - Learner says: Joyeux anniversaire!
 
@@ -1409,6 +1452,11 @@ In French the date is “le” + number + month: le trois mai (May third), le do
 - [ ] On est le trois mai  —  _It's May third_
 - [ ] Le premier janvier  —  _January first_
 - [ ] Mon anniversaire, c'est le douze mars  —  _My birthday is March twelfth_
+**Il a fait beau, c'était: weather that is over**
+For weather that is over, il fait becomes il a fait: il a fait beau (the weather was nice). Il pleut becomes il a plu, and il neige becomes il a neigé. To say how something was, use c'était: c'était super (it was great). To ask, say “C'était comment?”
+- [ ] Il a fait beau  —  _The weather was nice_
+- [ ] Il a plu  —  _It rained_
+- [ ] C'était super!  —  _It was great!_
 - Sound: Il pleut: The “eu” is like the “u” in “hurt”, but with your lips round, and the t is silent: eel PLUH.
 - Sound: Printemps: The p and s at the end are silent, and both “in” and “em” go into your nose: pran-TAHN.
 - Sound: Joyeux anniversaire: “Joyeux” starts with zh, like the s in “pleasure”. The x joins the next word with a z sound: zhwa-yuh-zah-nee-vair-SAIR.
@@ -1461,9 +1509,9 @@ Tip: In French, “ch” sounds like English “sh”. And the “e” in “che
 ### Lesson 2
 - [ ] Vous l'avez en bleu?  —  _Do you have it in blue?_
 - [ ] En noir  —  _In black_
-- [ ] En bleu  —  _In blue_
+- [ ] En blanc  —  _In white_
 - [ ] En rouge  —  _In red_
-- [ ] Vous l'avez en blanc?  —  _Do you have it in white?_
+- [ ] Vous l'avez en bleu?  —  _Do you have it in blue?_
 - [ ] Quelle taille?  —  _What size?_
 - [ ] Je fais du quarante  —  _I'm a size 40_
 Tip: For “bleu”, say “uh” with your lips pushed out round: BLUH. Let your voice rise at the end: voo la-vay ahn BLUH? Hear it slowly, then try again.
@@ -1509,11 +1557,12 @@ Tip: In “pull”, say “ee” with your lips rounded: pewl. “Noir” is one
   - Learner says: Oui, ça me va bien. Je le prends.
 
 ### Guide
-**Le, la, l': saying “it”**
-In French, “it” goes before the verb, not after. Use le for a masculine word (un pull, un pantalon) and la for a feminine word (une robe, une chemise). Before a vowel sound, both become l': “Vous l'avez en bleu?” (Do you have it in blue?), “Je peux l'essayer?” (Can I try it on?).
+**Le, la, les: “it” and “them”**
+In French, “it” goes before the verb, not after. Use le for a masculine word (un pull, un pantalon) and la for a feminine word (une robe, une chemise). Before a vowel sound, both become l': “Vous l'avez en bleu?” (Do you have it in blue?), “Je peux l'essayer?” (Can I try it on?). For more than one thing, use les: “Je les prends” (I'll take them).
 - [ ] Je le prends  —  _I'll take it (un pull)_
 - [ ] Je la prends  —  _I'll take it (une robe)_
 - [ ] Je peux l'essayer?  —  _Can I try it on?_
+- [ ] Je les prends  —  _I'll take them_
 **Celui-ci or celle-ci?**
 “This one” matches the clothes too. Say celui-ci for a masculine word (un pull, un pantalon) and celle-ci for a feminine word (une robe, une chemise). Change -ci to -là for “that one”: celui-là, celle-là. To name the color, say “Je préfère le noir” (I prefer the black one) or “Je préfère le bleu” for un pull or un pantalon.
 - [ ] Je préfère celui-ci  —  _I prefer this one (un pull)_
@@ -1524,6 +1573,10 @@ A color comes after the clothes: un pull noir (a black sweater). “En” means 
 - [ ] Un pull noir  —  _A black sweater_
 - [ ] Vous l'avez en blanc?  —  _Do you have it in white?_
 - [ ] Je fais du quarante  —  _I'm a size 40_
+**Trop and plus**
+Trop means too: c'est trop petit (it's too small). Plus means more: “en plus grand” is “in a bigger size”. Both come before the describing word.
+- [ ] C'est trop grand  —  _It's too big_
+- [ ] Vous l'avez en plus grand?  —  _Do you have it in a bigger size?_
 - Sound: Chemise: ch sounds like English sh, and the first e is short and soft: shuh-MEEZ.
 - Sound: Bleu: Say “uh” with your lips pushed out round, as if to whistle: BLUH.
 - Sound: Pull: Say “ee”, then round your lips without moving your tongue: pewl. The two l's sound like one.
@@ -1567,8 +1620,8 @@ Comments:
 ### Lesson 1
 - [ ] Je voudrais réserver une table  —  _I'd like to book a table_
 - [ ] Je voudrais réserver une table  —  _I'd like to book a table_
-- [ ] Une table pour deux personnes  —  _A table for two people_
-- [ ] Pour ce soir, à huit heures  —  _For tonight, at eight o'clock_
+- [ ] Pour deux personnes  —  _For two people_
+- [ ] Pour ce soir  —  _For tonight_
 - [ ] Vous avez une table pour quatre?  —  _Do you have a table for four?_
 - [ ] En terrasse, s'il vous plaît  —  _Outside on the terrace, please_
 - [ ] C'est à quel nom?  —  _What name is it under?_
@@ -1580,7 +1633,7 @@ Tip: In “réserver” the s sounds like a z, and the end rhymes with “day”
 - [ ] L'entrée  —  _The starter (appetizer)_
 - [ ] Le plat  —  _The main course_
 - [ ] Le dessert  —  _The dessert_
-- [ ] Quel est le plat du jour?  —  _What is today's special?_
+- [ ] Le plat du jour  —  _Today's special_
 - [ ] Qu'est-ce que vous recommandez?  —  _What do you recommend?_
 Tip: The t at the end of “plat” is silent: PLA. “Jour” starts like the s in “measure”: ZHOOR. Hear it slowly, then try again.
 
@@ -1596,8 +1649,8 @@ Tip: “Mange” ends with a soft zh, like the s in “measure”: MAHNZH. In �
 
 ### Lesson 4
 - [ ] Une carafe d'eau, s'il vous plaît  —  _A pitcher of tap water, please_
-- [ ] Une carafe d'eau, s'il vous plaît  —  _A pitcher of tap water, please_
-- [ ] Encore du pain, s'il vous plaît  —  _More bread, please_
+- [ ] Une carafe d'eau  —  _A pitcher of tap water_
+- [ ] Vous pourriez apporter du pain?  —  _Could you bring some bread?_
 - [ ] Un verre de vin rouge  —  _A glass of red wine_
 - [ ] Je n'ai pas de fourchette  —  _I don't have a fork_
 - [ ] C'est délicieux!  —  _It's delicious!_
@@ -1607,7 +1660,7 @@ Tip: “D'eau” is one short sound: DOH. “Carafe” is ka-RAF, with the stres
 ### Lesson 5
 - [ ] Une table pour deux personnes, s'il vous plaît  —  _A table for two people, please_
 - [ ] Je voudrais réserver une table  —  _I'd like to book a table_
-- [ ] Une table pour deux personnes  —  _A table for two people_
+- [ ] Pour deux personnes  —  _For two people_
 - [ ] Quel est le plat du jour?  —  _What is today's special?_
 - [ ] Je vais prendre le poulet  —  _I'll have the chicken_
 - [ ] Je ne mange pas de viande  —  _I don't eat meat_
@@ -1640,6 +1693,10 @@ Careful, these look like English words but mean something else. La carte is the 
 - [ ] La carte, s'il vous plaît  —  _The menu, please_
 - [ ] Comme entrée, la soupe  —  _As a starter, the soup_
 - [ ] Quel est le plat du jour?  —  _What is today's special?_
+**Vous pourriez…? Could you…?**
+To ask a waiter for something politely, say “Vous pourriez…?” (Could you…?) and then an action in its basic form: “Vous pourriez apporter du pain?” It is even softer than “Vous pouvez…?” (Can you…?).
+- [ ] Vous pourriez apporter du pain?  —  _Could you bring some bread?_
+- [ ] Vous pouvez répéter?  —  _Can you say that again?_
 - Sound: Réserver: The s between two vowels sounds like z, and the end rhymes with “day”: ray-zair-VAY. The r at the end is silent.
 - Sound: Viande: The “an” goes through your nose, and the tongue never touches up for an n: vee-AHND. Say “mange” the same way: MAHNZH.
 - Sound: Végétarien / végétarienne: The g sounds like the s in “measure”: vay-zhay-ta-RYAN, with the end through your nose. The feminine ends with a clear n: vay-zhay-ta-RYEN.
@@ -1724,14 +1781,14 @@ Tip: The x in “toux” is silent: TOO. Say “quelque chose” quickly, almost
 - [ ] Je ne me sens pas bien  —  _I don't feel well_
 - [ ] J'ai de la fièvre  —  _I have a fever_
 - [ ] Je voudrais un rendez-vous  —  _I'd like an appointment_
-- [ ] Depuis deux jours  —  _For two days_
+- [ ] Depuis hier  —  _Since yesterday_
 - [ ] Vous avez quelque chose pour la toux?  —  _Do you have something for a cough?_
 Tip: The French r in “gorge” comes from the back of the throat, like a soft gargle: GORZH. For “deux”, say “duh” with your lips pushed forward. Hear it slowly, then try again.
 
 ### Checkpoint: At the pharmacy
 - [ ] Bonjour! Je peux vous aider?  —  _Hello! Can I help you?_
   - Learner says: Bonjour. Je ne me sens pas bien.
-- [ ] Oh, je suis désolée. Vous avez mal où?  —  _Oh, I'm sorry. Where does it hurt?_
+- [ ] Oh, je suis désolé. Vous avez mal où?  —  _Oh, I'm sorry. Where does it hurt?_
   - Learner says: J'ai mal à la gorge.
 - [ ] Depuis quand?  —  _Since when?_
   - Learner says: Depuis deux jours.
@@ -1798,8 +1855,8 @@ Comments:
 - [ ] J'ai travaillé  —  _I worked_
 - [ ] J'ai mangé au restaurant  —  _I ate at a restaurant_
 - [ ] J'ai pris le métro  —  _I took the metro_
-- [ ] Je suis allé / allée au musée  —  _I went to the museum_
-- [ ] Ce matin, j'ai bu un café  —  _This morning, I drank a coffee_
+- [ ] J'ai visité le musée  —  _I visited the museum_
+- [ ] J'ai bu un café  —  _I drank a coffee_
 - [ ] Qu'est-ce que tu as fait aujourd'hui?  —  _What did you do today?_
 Tip: In “pris” the s is silent: zhay PREE luh may-TROH. Hear it slowly, then try again.
 
@@ -1809,19 +1866,19 @@ Tip: In “pris” the s is silent: zhay PREE luh may-TROH. Hear it slowly, then
 - [ ] Je n'ai pas encore mangé  —  _I haven't eaten yet_
 - [ ] Tu as déjà mangé?  —  _Have you eaten yet?_
 - [ ] Pas encore  —  _Not yet_
-- [ ] J'ai déjà fini  —  _I've already finished_
+- [ ] Je n'ai pas encore fini  —  _I haven't finished yet_
 - [ ] Tu as fini?  —  _Have you finished?_
 Tip: The s of “pas” joins the next word: pah-zahn-KOR. “Mangé” ends in a clear ay: mahn-ZHAY. Hear it slowly, then try again.
 
 ### Lesson 3
-- [ ] Je suis allé à Paris une fois  —  _I went to Paris once_
-- [ ] Une fois  —  _Once_
+- [ ] J'ai visité Paris une fois  —  _I've visited Paris once_
 - [ ] Jamais  —  _Never_
-- [ ] Tu es déjà allé / allée à Paris?  —  _Have you ever been to Paris?_
-- [ ] Je suis allé / allée à Paris une fois  —  _I went to Paris once_
-- [ ] Je ne suis jamais allé / allée en France  —  _I've never been to France_
+- [ ] Une fois  —  _Once_
+- [ ] Tu as déjà visité Paris?  —  _Have you ever visited Paris?_
+- [ ] Je n'ai jamais mangé ça  —  _I've never eaten that_
+- [ ] J'ai vu la mer  —  _I've seen the sea_
 - [ ] J'ai déjà mangé des escargots  —  _I've eaten snails before_
-Tip: Join “suis” and “allé”: swee-za-LAY. “Fois” sounds like FWAH. Hear it slowly, then try again.
+Tip: “Visité” has a z sound: vee-zee-TAY. In French, “Paris” ends with “ree”: the s is silent. Hear it slowly, then try again.
 
 ### Lesson 4
 - [ ] Ma sœur a eu un bébé  —  _My sister had a baby_
@@ -1836,9 +1893,9 @@ Tip: “Eu” is one short sound, the u of “tu”: say ee with your lips round
 ### Lesson 5
 - [ ] Aujourd'hui, j'ai travaillé et j'ai pris le métro  —  _Today, I worked and I took the metro_
 - [ ] Qu'est-ce que tu as fait aujourd'hui?  —  _What did you do today?_
-- [ ] J'ai travaillé  —  _I worked_
-- [ ] Je n'ai pas encore mangé  —  _I haven't eaten yet_
-- [ ] Je ne suis jamais allé / allée en France  —  _I've never been to France_
+- [ ] J'ai déjà mangé  —  _I've already eaten_
+- [ ] Je n'ai pas encore fini  —  _I haven't finished yet_
+- [ ] J'ai vu la mer  —  _I've seen the sea_
 - [ ] Quoi de neuf?  —  _What's new?_
 - [ ] Félicitations!  —  _Congratulations!_
 Tip: The t of “et” is silent: tra-va-YAY ay zhay PREE. Keep it smooth, in one breath. Hear it slowly, then try again.
@@ -1859,16 +1916,11 @@ To talk about the past, say J'ai (I have) and then a past form of the action. Ma
 - [ ] J'ai travaillé  —  _I worked_
 - [ ] J'ai pris le métro  —  _I took the metro_
 - [ ] Qu'est-ce que tu as fait aujourd'hui?  —  _What did you do today?_
-**Je suis allé / allée**
-A few actions use je suis instead of j'ai. The most useful one is aller (to go): “Je suis allé au musée”, I went to the museum. A woman writes allée, with an extra e. It sounds exactly the same, so you only see the difference in writing. For a question, say “Tu es allé?” or “Tu es allée?”.
-- [ ] Je suis allé au musée  —  _I went to the museum (a man)_
-- [ ] Je suis allée au musée  —  _I went to the museum (a woman)_
-- [ ] Tu es déjà allé à Paris?  —  _Have you ever been to Paris?_
 **Déjà, pas encore, jamais**
-These little words go between j'ai (or je suis) and the past word. Déjà means already, or ever in a question. For “not”, put n' before ai and pas after it, just like “Je n'ai pas d'enfants”. Pas encore means not yet. For never, use jamais in place of pas: “Je n'ai jamais mangé”. With je suis, put ne before suis: “Je ne suis jamais allé”. As short answers, “Pas encore” and “Jamais” work on their own.
+These little words go between j'ai and the past word. Déjà means already, or ever in a question. For “not”, put n' before ai and pas after it, just like “Je n'ai pas d'enfants”. Pas encore means not yet. For never, use jamais in place of pas: “Je n'ai jamais mangé ça”. As short answers, “Pas encore” and “Jamais” work on their own.
 - [ ] J'ai déjà mangé  —  _I've already eaten_
-- [ ] Je n'ai pas encore mangé  —  _I haven't eaten yet_
-- [ ] Je ne suis jamais allé en France  —  _I've never been to France_
+- [ ] Je n'ai pas encore fini  —  _I haven't finished yet_
+- [ ] Je n'ai jamais mangé ça  —  _I've never eaten that_
 - Sound: J'ai: Say zhay, like the zh sound in “measure” plus ay. It is different from je (zhuh): “j'ai mangé” (zhay mahn-ZHAY) is the past, “je mange” (zhuh MAHNZH) is now.
 - Sound: Travaillé: The ill sounds like an English y, and the é is a clear ay: tra-va-YAY.
 - Sound: Déjà: Two short sounds, with the j like the s in “measure”: day-ZHAH.
@@ -1907,17 +1959,17 @@ Comments:
 
 ---
 
-## Unit 18: Plans and the future
+## Unit 18: Plans and wishes
 
 ### Lesson 1
-- [ ] Je vais visiter le musée  —  _I'm going to visit the museum_
-- [ ] Je vais travailler  —  _I'm going to work_
+- [ ] On va visiter le musée  —  _We're going to visit the museum_
+- [ ] Je vais partir en vacances  —  _I'm going on vacation_
+- [ ] On va visiter le musée  —  _We're going to visit the museum_
+- [ ] Ils vont venir  —  _They're going to come_
 - [ ] Je vais manger au restaurant  —  _I'm going to eat at a restaurant_
-- [ ] Je vais visiter le musée  —  _I'm going to visit the museum_
 - [ ] Je vais rester à la maison  —  _I'm going to stay at home_
-- [ ] On va faire du vélo  —  _We're going to go cycling_
 - [ ] Qu'est-ce que tu vas faire?  —  _What are you going to do?_
-Tip: “Vais” sounds like “vay”. In “visiter” and “musée”, the s between two vowels sounds like z: vee-zee-TAY, mew-ZAY. Hear it slowly, then try again.
+Tip: “On va” is ohn-VAH: the “on” goes through your nose. “Visiter” and “musée” both have a z sound: vee-zee-TAY, mew-ZAY. Hear it slowly, then try again.
 
 ### Lesson 2
 - [ ] Ce week-end, je vais faire du vélo  —  _This weekend, I'm going to go cycling_
@@ -1930,18 +1982,18 @@ Tip: “Vais” sounds like “vay”. In “visiter” and “musée”, the s 
 Tip: Say “week-end” the French way, with the stress at the end: wee-KEND. Then “vélo” is vay-LO. Hear it slowly, then try again.
 
 ### Lesson 3
-- [ ] J'aimerais aller en France  —  _I'd like to go to France_
+- [ ] J'aimerais aller au Canada  —  _I'd like to go to Canada_
 - [ ] Je voudrais voyager  —  _I would like to travel_
 - [ ] J'aimerais voyager  —  _I'd like to travel_
-- [ ] J'aimerais aller en France  —  _I'd like to go to France_
-- [ ] Je voudrais apprendre le français  —  _I would like to learn French_
+- [ ] J'aimerais aller au Canada  —  _I'd like to go to Canada_
+- [ ] Je voudrais apprendre à nager  —  _I'd like to learn to swim_
 - [ ] Qu'est-ce que tu voudrais faire?  —  _What would you like to do?_
 - [ ] Un jour, peut-être  —  _One day, maybe_
-Tip: “J'aimerais” is zhem-RAY: the j is soft, like the s in “measure”. In “en France”, don't say the n: it just makes the vowel nasal, ahn FRAHNSS. Hear it slowly, then try again.
+Tip: “J'aimerais” is zhem-RAY. Run “aller au” together: a-LAY oh. “Canada” is ka-na-DA, with every syllable even. Hear it slowly, then try again.
 
 ### Lesson 4
-- [ ] Je vais partir en vacances  —  _I'm going to go on vacation_
-- [ ] Je vais partir en vacances  —  _I'm going to go on vacation (holiday)_
+- [ ] Je vais partir en vacances  —  _I'm going on vacation_
+- [ ] Je vais partir en vacances  —  _I'm going on vacation_
 - [ ] Je pars lundi  —  _I'm leaving on Monday_
 - [ ] Je vais prendre le train  —  _I'm going to take the train_
 - [ ] Je vais rester une semaine  —  _I'm going to stay for a week_
@@ -1951,11 +2003,11 @@ Tip: In “vacances”, the “an” is nasal: don't say the n. The end is just 
 
 ### Lesson 5
 - [ ] La semaine prochaine, je vais partir en vacances  —  _Next week, I'm going to go on vacation_
-- [ ] Je vais visiter le musée  —  _I'm going to visit the museum_
+- [ ] Je vais partir en vacances  —  _I'm going on vacation_
 - [ ] Qu'est-ce que tu vas faire?  —  _What are you going to do?_
 - [ ] Ce week-end  —  _This weekend_
 - [ ] La semaine prochaine  —  _Next week_
-- [ ] J'aimerais aller en France  —  _I'd like to go to France_
+- [ ] J'aimerais aller au Canada  —  _I'd like to go to Canada_
 - [ ] Bon voyage!  —  _Have a good trip!_
 Tip: “Prochaine” is pro-SHEN: the ch sounds like sh. Keep it smooth, one breath for the whole sentence. Hear it slowly, then try again.
 
@@ -1967,18 +2019,18 @@ Tip: “Prochaine” is pro-SHEN: the ch sounds like sh. Keep it smooth, one bre
 - [ ] Ah bon? Super! Tu vas où?  —  _Really? Great! Where are you going?_
   - Learner says: Je vais voir ma famille.
 - [ ] C'est bien! Et un jour, qu'est-ce que tu voudrais faire?  —  _That's nice! And one day, what would you like to do?_
-  - Learner says: J'aimerais aller en France.
+  - Learner says: J'aimerais aller au Canada.
 
 ### Guide
-**Je vais + an action**
-To talk about the future, use aller (to go) and then an action word: “Je vais travailler” (I'm going to work). You already know “Je vais à la gare” (I'm going to the station). Now add an action instead of a place. Only the form of aller changes: je vais, tu vas, on va. The action word stays the same. For a trip that is already fixed, French often uses the present: “Je pars lundi” (I'm leaving on Monday).
+**Aller + an action, in every person**
+To talk about the future, use aller (to go) and then the action: je vais partir (I'm going to leave). Only aller changes: je vais, tu vas, il / elle / on va, nous allons, vous allez, ils / elles vont. The action word stays the same. For a trip that is already fixed, French often uses the present: “Je pars lundi” (I'm leaving on Monday).
 - [ ] Je vais rester à la maison  —  _I'm going to stay at home_
-- [ ] Qu'est-ce que tu vas faire?  —  _What are you going to do?_
-- [ ] On va faire du vélo  —  _We're going to go cycling_
-**Je voudrais, j'aimerais: wishes**
+- [ ] On va visiter le musée  —  _We're going to visit the museum_
+- [ ] Ils vont venir  —  _They're going to come_
+**J'aimerais, je voudrais: wishes**
 You know “Je voudrais un croissant” (I would like a croissant). Put an action after it and it becomes a wish: “Je voudrais voyager” (I would like to travel). “J'aimerais” means the same and sounds a little more dreamy. Both are soft and polite. Use them for things you hope to do, not for fixed plans.
-- [ ] Je voudrais apprendre le français  —  _I would like to learn French_
-- [ ] J'aimerais aller en France  —  _I'd like to go to France_
+- [ ] J'aimerais aller au Canada  —  _I'd like to go to Canada_
+- [ ] Je voudrais apprendre à nager  —  _I'd like to learn to swim_
 - [ ] Un jour, peut-être  —  _One day, maybe_
 **Saying when**
 Put the time at the start or the end: “Ce week-end, je vais faire du vélo”. Prochain means next. With a feminine word it becomes prochaine: la semaine prochaine (next week), l'année prochaine (next year). Dans + a time means “in” from now: “dans deux jours” (in two days).
@@ -2025,34 +2077,34 @@ Comments:
 ## Unit 19: Last weekend
 
 ### Lesson 1
-- [ ] Hier soir, j'ai regardé un film  —  _Last night, I watched a movie_
-- [ ] Hier  —  _Yesterday_
-- [ ] Hier soir  —  _Last night_
-- [ ] Hier, j'ai travaillé  —  _Yesterday, I worked_
-- [ ] J'ai regardé un film  —  _I watched a movie_
-- [ ] J'ai fait la cuisine  —  _I cooked_
-- [ ] Qu'est-ce que tu as fait hier?  —  _What did you do yesterday?_
-Tip: “Hier” is one quick syllable, and the h is silent: yair. In “regardé”, the end sounds like “day”: ruh-gar-DAY. Hear it slowly, then try again.
-
-### Lesson 2
 - [ ] Je suis allé au cinéma  —  _I went to the movies_
 - [ ] Je suis allé / allée au cinéma  —  _I went to the movies_
 - [ ] Je suis allé / allée à la plage  —  _I went to the beach_
 - [ ] Je suis allé / allée chez mes parents  —  _I went to my parents' place_
-- [ ] Je suis resté / restée à la maison  —  _I stayed at home_
+- [ ] Je suis allé / allée au musée  —  _I went to the museum_
 - [ ] Tu es allé / allée où?  —  _Where did you go?_
 - [ ] Avec des amis  —  _With some friends_
 Tip: “Allé” and “allée” sound the same: a-LAY. Say “suis” like “swee” and link it with a z: zhuh swee-za-LAY. Hear it slowly, then try again.
 
+### Lesson 2
+- [ ] Je suis arrivé hier  —  _I arrived yesterday_
+- [ ] Je suis resté / restée à la maison  —  _I stayed at home_
+- [ ] Je suis arrivé / arrivée hier  —  _I arrived yesterday_
+- [ ] Elle est partie  —  _She left_
+- [ ] Il est parti  —  _He left_
+- [ ] Je suis rentré / rentrée tard  —  _I got home late_
+- [ ] Tu es arrivé / arrivée quand?  —  _When did you arrive?_
+Tip: “Arrivé” and “arrivée” sound the same: a-ree-VAY. “Hier” is one quick sound: yair. Hear it slowly, then try again.
+
 ### Lesson 3
-- [ ] C'était super!  —  _It was great!_
-- [ ] C'était comment?  —  _How was it?_
-- [ ] C'était super!  —  _It was great!_
-- [ ] C'était bien  —  _It was good_
-- [ ] C'était un peu ennuyeux  —  _It was a bit boring_
-- [ ] Il a fait beau  —  _The weather was nice_
+- [ ] Je me suis levé tard  —  _I got up late_
+- [ ] Je me suis levé / levée tard  —  _I got up late_
+- [ ] Je me suis promené / promenée  —  _I went for a walk_
 - [ ] Je me suis bien amusé / amusée  —  _I had a good time_
-Tip: “C'était” is say-TAY: the t at the end is silent. “Super” is sue-PAIR: say “ee” with your lips rounded for the u. Hear it slowly, then try again.
+- [ ] Je me suis couché / couchée tard  —  _I went to bed late_
+- [ ] Je me suis reposé / reposée  —  _I rested_
+- [ ] Ce matin, j'ai bu un café  —  _This morning, I drank a coffee_
+Tip: Say “je me suis” quickly: zhuh muh SWEE. “Levé” is luh-VAY, and the d of “tard” is silent: TAR. Hear it slowly, then try again.
 
 ### Lesson 4
 - [ ] La semaine dernière, j'ai travaillé  —  _Last week, I worked_
@@ -2067,29 +2119,34 @@ Tip: “Dernière” is dair-NYAIR, with the r soft in the back of the throat. �
 ### Lesson 5
 - [ ] Le week-end dernier, je suis allé à la plage  —  _Last weekend, I went to the beach_
 - [ ] Qu'est-ce que tu as fait le week-end dernier?  —  _What did you do last weekend?_
-- [ ] Samedi dernier, je suis allé / allée à la plage  —  _Last Saturday, I went to the beach_
+- [ ] Je suis allé / allée au cinéma  —  _I went to the movies_
 - [ ] Je suis resté / restée à la maison  —  _I stayed at home_
+- [ ] Je me suis bien amusé / amusée  —  _I had a good time_
 - [ ] Hier soir, j'ai regardé un film  —  _Last night, I watched a movie_
 - [ ] C'était comment?  —  _How was it?_
-- [ ] Il a fait beau  —  _The weather was nice_
 Tip: Link “suis” and “allé” with a z sound: swee-za-LAY. Say “plage” like plazh, soft like the s in “measure”. Hear it slowly, then try again.
 
 ### Checkpoint: Last weekend
-- [ ] Salut! Ça va? Qu'est-ce que tu as fait hier?  —  _Hi! How are you? What did you do yesterday?_
-  - Learner says: Ça va bien, merci. Hier soir, j'ai regardé un film.
-- [ ] Ah, d'accord! Et le week-end dernier, qu'est-ce que tu as fait?  —  _Oh, OK! And last weekend, what did you do?_
+- [ ] Salut! Ça va? Qu'est-ce que tu as fait le week-end dernier?  —  _Hi! How are you? What did you do last weekend?_
   - Learner says: Samedi dernier, je suis allé à la plage avec des amis.
-- [ ] Ah bon? C'était comment?  —  _Really? How was it?_
-  - Learner says: C'était super! Il a fait beau.
+- [ ] Ah, sympa! Et dimanche, tu t'es levé à quelle heure?  —  _Oh, nice! And on Sunday, what time did you get up?_
+  - Learner says: Je me suis levé tard.
+- [ ] Et c'était comment?  —  _And how was it?_
+  - Learner says: C'était super! Je me suis bien amusé.
 - [ ] Ah, je vois!  —  _Oh, I see!_
   - Learner says: Et toi, qu'est-ce que tu as fait le week-end dernier?
 
 ### Guide
-**J'ai or je suis?**
-To say what you did, most verbs use j'ai plus a past form: j'ai travaillé (I worked), j'ai regardé (I watched), j'ai fait (I did, I made). A few verbs about going and staying use je suis instead: je suis allé (I went), je suis resté (I stayed). With je suis, a woman adds an extra e: allée, restée. You can't hear the e, so it only matters in writing. You also say je me suis bien amusé (I had a good time); a woman writes amusée.
-- [ ] Hier, j'ai travaillé  —  _Yesterday, I worked_
-- [ ] Je suis allé au cinéma  —  _I went to the movies (a man)_
-- [ ] Je suis restée à la maison  —  _I stayed at home (a woman)_
+**Je suis allé: verbs that use être**
+Most verbs use j'ai in the past, but verbs about going, coming and staying use je suis instead: je suis allé (I went), je suis arrivé (I arrived), je suis parti (I left), je suis resté (I stayed), je suis rentré (I got home). The past word then matches the person: a woman writes allée, arrivée, restée, and with elle it is “elle est partie”. You can't hear the extra e.
+- [ ] Je suis allé / allée au cinéma  —  _I went to the movies_
+- [ ] Je suis arrivé / arrivée hier  —  _I arrived yesterday_
+- [ ] Elle est partie  —  _She left_
+**Verbs with “me” in the past**
+Verbs with me also use être: je me lève becomes je me suis levé, and tu te lèves becomes tu t'es levé. The little word stays before suis or es. A woman writes levée, promenée, amusée.
+- [ ] Je me suis levé / levée tard  —  _I got up late_
+- [ ] Je me suis promené / promenée  —  _I went for a walk_
+- [ ] Je me suis bien amusé / amusée  —  _I had a good time_
 **C'était: it was**
 To say how something was, use c'était plus a describing word: c'était super (it was great), c'était bien (it was good). To ask, say “C'était comment?” For the weather, use il a fait: il fait beau (the weather is nice) becomes il a fait beau (the weather was nice).
 - [ ] C'était comment?  —  _How was it?_
@@ -2154,7 +2211,7 @@ Tip: The s at the end of “pris” is silent: PREE. “L'avion” ends in a nas
 - [ ] J'ai pris beaucoup de photos  —  _I took lots of photos_
 - [ ] J'ai visité des musées  —  _I visited museums_
 - [ ] On a visité la ville  —  _We visited the city_
-- [ ] J'ai goûté la cuisine locale  —  _I tried the local food_
+- [ ] On a goûté la cuisine locale  —  _We tried the local food_
 - [ ] J'ai fait une randonnée  —  _I went on a hike_
 - [ ] Je me suis baigné / baignée  —  _I went swimming_
 - [ ] J'ai pris beaucoup de photos  —  _I took lots of photos_
@@ -2173,7 +2230,7 @@ Tip: “Plu” has the French u sound: say “ee”, but keep your lips rounded 
 ### Lesson 4
 - [ ] Ensuite, on a mangé au restaurant  —  _Then we ate at a restaurant_
 - [ ] Le premier jour  —  _On the first day_
-- [ ] Le dernier jour  —  _On the last day_
+- [ ] Il faisait chaud  —  _It was hot_
 - [ ] D'abord, j'ai pris l'avion  —  _First, I took the plane_
 - [ ] Ensuite, on a mangé au restaurant  —  _Then we ate at a restaurant_
 - [ ] C'était magnifique!  —  _It was beautiful!_
@@ -2182,10 +2239,10 @@ Tip: Join “on a” into one: ohn-NA, with the first part through your nose. �
 
 ### Lesson 5
 - [ ] Je suis allé / allée en Espagne avec ma famille  —  _I went to Spain with my family_
-- [ ] Je suis allé / allée en Espagne  —  _I went to Spain_
+- [ ] Je suis parti / partie en vacances  —  _I went on vacation_
 - [ ] J'ai pris l'avion  —  _I took the plane_
 - [ ] J'ai pris beaucoup de photos  —  _I took lots of photos_
-- [ ] Mon vol a eu du retard  —  _My flight was delayed_
+- [ ] J'ai raté le train  —  _I missed the train_
 - [ ] C'était magnifique!  —  _It was beautiful!_
 - [ ] J'ai adoré!  —  _I loved it!_
 Tip: “Allé” and “allée” sound the same: a-LAY. Link “en Espagne” into one: ahn-ness-PANY. Hear it slowly, then try again.
@@ -2216,6 +2273,11 @@ In everyday French, people say on for “we”. It uses the same verb form as il
 - [ ] On a visité la ville  —  _We visited the city_
 - [ ] Ensuite, on a mangé au restaurant  —  _Then we ate at a restaurant_
 - [ ] C'était magnifique!  —  _It was beautiful!_
+**C'était, il faisait, il y avait: setting the scene**
+When you tell a story, use these three to paint the background: c'était (it was) for how things were, il faisait for the weather and il y avait (there was, there were) for what was there. The actions stay with j'ai or je suis: “J'ai visité la ville. Il faisait chaud.”
+- [ ] C'était magnifique!  —  _It was beautiful!_
+- [ ] Il faisait chaud  —  _It was hot_
+- [ ] Il y avait un musée  —  _There was a museum_
 - Sound: Allé / allée: Both sound the same: a-LAY. The extra e for a woman is only in writing.
 - Sound: Retard: The French r comes from the back of the throat, a little like gargling. The d at the end is silent: ruh-TAR.
 - Sound: Randonnée: The first part is nasal: say “rahn” through your nose, with no hard n. Then doh-NAY: rahn-doh-NAY.
@@ -2291,7 +2353,7 @@ Tip: Say “il y avait” as one quick word: eel-ya-VAY. The t at the end is sil
 - [ ] Je jouais au football  —  _I used to play soccer_
 - [ ] Je jouais avec mon frère  —  _I used to play with my brother_
 - [ ] J'allais à l'école à pied  —  _I used to walk to school_
-- [ ] Le week-end, on allait à la plage  —  _On weekends, we used to go to the beach_
+- [ ] On allait à la plage  —  _We used to go to the beach_
 - [ ] Tous les étés, on allait chez mes grands-parents  —  _Every summer, we went to my grandparents' house_
 - [ ] Je regardais beaucoup la télé  —  _I used to watch a lot of TV_
 Tip: “Jouais” is two quick sounds, zhoo-AY, with a silent s. Keep the j soft, like the s in “measure”. Hear it slowly, then try again.
@@ -2299,7 +2361,7 @@ Tip: “Jouais” is two quick sounds, zhoo-AY, with a silent s. Keep the j soft
 ### Lesson 5
 - [ ] Quand j'étais petit, j'habitais dans une maison  —  _When I was little, I lived in a house_
 - [ ] Quand j'étais petit / petite  —  _When I was little_
-- [ ] J'habitais dans une maison  —  _I lived in a house_
+- [ ] J'avais un chien  —  _I had a dog_
 - [ ] Avant, j'habitais à Lyon  —  _Before, I lived in Lyon_
 - [ ] C'était très calme  —  _It was very quiet_
 - [ ] Je jouais au football  —  _I used to play soccer_
@@ -2307,7 +2369,7 @@ Tip: “Jouais” is two quick sounds, zhoo-AY, with a silent s. Keep the j soft
 Tip: The d in “quand” is silent, and “j'étais” follows right on: kahn zhay-TAY. Keep one breath for the whole sentence. Hear it slowly, then try again.
 
 ### Checkpoint: When I was little
-- [ ] Quand tu étais petit ou petite, tu habitais où?  —  _When you were little, where did you live?_
+- [ ] Oh, c'est toi sur la photo? Quand tu étais petit ou petite, tu habitais où?  —  _Oh, is that you in the photo? When you were little, where did you live?_
   - Learner says: Quand j'étais petit, j'habitais à Lyon.
 - [ ] Ah bon? Et c'était comment?  —  _Oh really? And what was it like?_
   - Learner says: C'était très calme. Il y avait un parc.
@@ -2327,8 +2389,8 @@ You already know c'est (it is), il y a (there is) and j'ai (I have). To describe
 - [ ] C'était très calme  —  _It was very quiet_
 - [ ] Il y avait un parc  —  _There was a park_
 - [ ] Il n'y avait pas d'internet  —  _There was no internet_
-**Je suis allé or j'allais?**
-Use je suis allé / allée for one time, a thing that happened once: “Samedi dernier, je suis allé à la plage”. Use j'allais or on allait for a habit, something you did again and again: “Le week-end, on allait à la plage”. To compare then and now, put avant (before) and maintenant (now) at the start of the sentence.
+**J'ai fait or je faisais?**
+Use j'ai or je suis for one time, a thing that happened once: “Hier, j'ai travaillé”, “Samedi dernier, je suis allé à la plage”. Use the -ais form for a habit, something you did again and again: “Je jouais au football”, “Le week-end, on allait à la plage”. To compare then and now, put avant (before) and maintenant (now) at the start of the sentence.
 - [ ] Samedi dernier, je suis allé / allée à la plage  —  _Last Saturday, I went to the beach_
 - [ ] Le week-end, on allait à la plage  —  _On weekends, we used to go to the beach_
 - [ ] Avant, j'habitais à Lyon. Maintenant, j'habite à Paris.  —  _Before, I lived in Lyon. Now I live in Paris._
@@ -2398,7 +2460,7 @@ Tip: Say “laisser” as leh-SAY and “message” as meh-SAHZH, and let your v
 - [ ] Mardi matin, c'est possible?  —  _Is Tuesday morning possible?_
 - [ ] Jeudi, ça vous va?  —  _Does Thursday work for you?_
 - [ ] Oui, ça me va  —  _Yes, that works for me_
-- [ ] Je dois annuler mon rendez-vous  —  _I need to cancel my appointment_
+- [ ] Je dois annuler  —  _I need to cancel_
 Tip: In “rendez-vous” the z and the s are silent: rahn-day-VOO, with the “rahn” said through the nose. Hear it slowly, then try again.
 
 ### Lesson 4
@@ -2417,7 +2479,7 @@ Tip: Say “envoyer” as ahn-vwa-YAY, and “colis” as ko-LEE: the s is silen
 - [ ] Je peux laisser un message?  —  _Can I leave a message?_
 - [ ] Je rappelle plus tard  —  _I'll call back later_
 - [ ] Je voudrais prendre rendez-vous  —  _I'd like to make an appointment_
-- [ ] Je dois annuler mon rendez-vous  —  _I need to cancel my appointment_
+- [ ] Je dois annuler  —  _I need to cancel_
 - [ ] Je voudrais envoyer un colis  —  _I'd like to send a package_
 Tip: Keep it smooth, in one breath: a-LO, zhuh voo-DRAY prahn-druh rahn-day-VOO. Hear it slowly, then try again.
 
@@ -2432,6 +2494,11 @@ Tip: Keep it smooth, in one breath: a-LO, zhuh voo-DRAY prahn-druh rahn-day-VOO.
   - Learner says: Oui. Mardi matin, c'est possible?
 
 ### Guide
+**Phone phrases**
+The phone has its own French. Answer with “Allô?”. Say who you are with “C'est … à l'appareil”, and ask who is calling with “Qui est à l'appareil?” or, more formally, “C'est de la part de qui?”. “Ne quittez pas” means “please hold”.
+- [ ] C'est Paul à l'appareil  —  _It's Paul speaking_
+- [ ] Ne quittez pas  —  _Please hold_
+- [ ] C'est de la part de qui?  —  _Who's calling?_
 **Je voudrais + an action word**
 To say what you'd like to do, put the action word straight after je voudrais. The action word keeps its basic form, the one you find in a dictionary: parler (to speak), envoyer (to send), ouvrir (to open), retirer (to take out). It works the same after je peux (I can) and je dois (I need to): je peux laisser, je dois annuler.
 - [ ] Je voudrais envoyer un colis  —  _I'd like to send a package_
@@ -2508,7 +2575,7 @@ Tip: Say “asseyez” in three quick parts: a-say-YAY, then “vous” like “
 - [ ] Tu devrais aller chez le médecin  —  _You should go to the doctor_
 - [ ] Tu devrais aller chez le médecin  —  _You should go to the doctor_
 - [ ] Tu devrais te reposer  —  _You should rest_
-- [ ] Il faut boire beaucoup d'eau  —  _You need to drink lots of water_
+- [ ] Il faut boire de l'eau  —  _You need to drink water_
 - [ ] N'oublie pas ton passeport  —  _Don't forget your passport_
 - [ ] Ne travaille pas trop  —  _Don't work too hard_
 - [ ] Fais attention!  —  _Be careful!_
@@ -2526,18 +2593,18 @@ Tip: “Fais” sounds like “fay”. In “cuire” the ui is a quick “wee�
 
 ### Lesson 5
 - [ ] Va tout droit, puis tourne à gauche  —  _Go straight ahead, then turn left_
-- [ ] Tourne à gauche  —  _Turn left (to a friend)_
+- [ ] Prends le métro  —  _Take the metro (subway)_
 - [ ] Va tout droit  —  _Go straight ahead (to a friend)_
 - [ ] Asseyez-vous  —  _Have a seat_
 - [ ] Suivez-moi  —  _Follow me_
-- [ ] Tu devrais aller chez le médecin  —  _You should go to the doctor_
+- [ ] Tu devrais te reposer  —  _You should rest_
 - [ ] Mélange bien  —  _Mix well_
 Tip: The t at the end of “tout” and “droit” is silent: too DRWAH. Hear it slowly, then try again.
 
 ### Checkpoint: Dinner at your place
 - [ ] Salut! Je suis à la gare. Comment je vais chez toi?  —  _Hi! I'm at the station. How do I get to your place?_
   - Learner says: Prends le métro, puis tourne à droite.
-- [ ] D'accord, merci! Oh là là, je suis fatiguée et j'ai mal à la tête.  —  _Okay, thanks! Oh dear, I'm tired and I have a headache._
+- [ ] D'accord, merci! Oh là là, je suis fatigué et j'ai mal à la tête.  —  _Okay, thanks! Oh dear, I'm tired and I have a headache._
   - Learner says: Tu devrais te reposer.
 - [ ] Me voilà! Ça va mieux, merci. On fait une omelette? C'est difficile?  —  _Here I am! I feel better, thanks. Shall we make an omelette? Is it hard?_
   - Learner says: Non, c'est facile! Il faut des œufs et du lait.
@@ -2647,15 +2714,15 @@ Tip: In “ville” the double l is a normal l, not a y sound: VEEL. “Animée�
 - [ ] Tu as raison  —  _You're right_
 - [ ] Lyon est moins cher que Paris  —  _Lyon is less expensive than Paris_
 - [ ] C'est une ville très animée  —  _It's a very lively city_
-- [ ] Il y a beaucoup de restaurants  —  _There are lots of restaurants_
+- [ ] C'est mieux  —  _It's better_
 Tip: Link “mon” and “avis”: mo-na-VEE. “Moins” is a nasal “mwan”, and “cher” sounds like “share”. Hear it slowly, then try again.
 
-### Checkpoint: Coffee with a friend in Lyon
+### Checkpoint: Choosing a city
 - [ ] Alors, tu aimes Lyon? Qu'est-ce que tu en penses?  —  _So, do you like Lyon? What do you think of it?_
   - Learner says: C'est génial! Je trouve ça très intéressant.
 - [ ] À mon avis, Lyon est moins cher que Paris. Tu es d'accord?  —  _In my opinion, Lyon is less expensive than Paris. Do you agree?_
   - Learner says: Oui, tu as raison.
-- [ ] Et tu préfères Lyon ou Paris?  —  _And do you prefer Lyon or Paris?_
+- [ ] Alors, pour habiter, c'est mieux, Lyon ou Paris?  —  _So, to live in, which is better, Lyon or Paris?_
   - Learner says: Je préfère Lyon, c'est plus calme.
 - [ ] Ah, d'accord! Et ta ville, elle est comment?  —  _Ah, OK! And your town, what's it like?_
   - Learner says: Ma ville est petite. Il y a beaucoup de restaurants.
@@ -2712,19 +2779,39 @@ Comments:
 
 ---
 
-## Unit 25: Putting it all together
+## Unit 25: Keep talking
 
 ### Lesson 1
-- [ ] Je suis en train de travailler  —  _I'm working (right now)_
-- [ ] Qu'est-ce qui se passe?  —  _What's happening?_
-- [ ] Je suis en train de travailler  —  _I'm working (right now)_
-- [ ] Il est en train de manger  —  _He's eating_
-- [ ] Elle est en train de lire  —  _She's reading_
-- [ ] Ils sont en train de jouer  —  _They're playing_
-- [ ] Qu'est-ce que tu es en train de faire?  —  _What are you doing (right now)?_
-Tip: Say “en train de” as one quick chunk: ahn-TRAN-duh. Don't close your mouth on the n sounds; let the air go through your nose. Hear it slowly, then try again.
+- [ ] Je ne comprends pas. Vous pouvez répéter?  —  _I don't understand. Can you say that again?_
+- [ ] Vous pouvez répéter?  —  _Can you say that again?_
+- [ ] Ça veut dire quoi?  —  _What does that mean?_
+- [ ] Comment on dit ça en français?  —  _How do you say that in French?_
+- [ ] Plus lentement, s'il vous plaît  —  _More slowly, please_
+- [ ] Je ne comprends pas  —  _I don't understand_
+- [ ] Je ne sais pas  —  _I don't know_
+Tip: In “comprends”, the d and s are silent: kohm-PRAHN. Let your voice rise at the end of the question: ray-pay-TAY? Hear it slowly, then try again.
 
 ### Lesson 2
+- [ ] C'est un truc pour ouvrir les bouteilles  —  _It's a thing for opening bottles_
+- [ ] C'est un truc pour ouvrir les bouteilles  —  _It's a thing for opening bottles_
+- [ ] C'est comme une chaise  —  _It's like a chair_
+- [ ] Je cherche le mot  —  _I'm looking for the word_
+- [ ] C'est pour la cuisine  —  _It's for the kitchen_
+- [ ] C'est une personne qui travaille dans un hôpital  —  _It's a person who works in a hospital_
+- [ ] C'est comme un bus, mais plus petit  —  _It's like a bus, but smaller_
+Tip: “Truc” is a friendly word for “thing”: say “trook” with rounded lips. “Bouteilles” ends with a soft y sound: boo-TAY. Hear it slowly, then try again.
+
+### Lesson 3
+- [ ] Alors, voyons... un instant  —  _So, let's see... one moment_
+- [ ] Alors...  —  _So..._
+- [ ] Voyons...  —  _Let's see..._
+- [ ] Un instant, s'il vous plaît  —  _One moment, please_
+- [ ] Attendez  —  _Wait (polite)_
+- [ ] C'est une bonne question  —  _That's a good question_
+- [ ] Je réfléchis  —  _I'm thinking_
+Tip: “Alors” is ah-LOR and “voyons” is vwah-YOHN, with the end through your nose. Take your time: a pause is fine. Hear it slowly, then try again.
+
+### Lesson 4
 - [ ] Sur la photo, il y a une famille  —  _In the photo, there's a family_
 - [ ] Sur la photo, il y a une famille  —  _In the photo, there's a family_
 - [ ] À gauche, il y a un homme  —  _On the left, there's a man_
@@ -2734,62 +2821,47 @@ Tip: Say “en train de” as one quick chunk: ahn-TRAN-duh. Don't close your mo
 - [ ] Ils ont l'air contents  —  _They look happy_
 Tip: “Il y a” runs together like one word: eel-YA. And “photo” has its stress at the end: fo-TOH. Hear it slowly, then try again.
 
-### Lesson 3
-- [ ] J'apprends le français depuis un an  —  _I've been learning French for a year_
-- [ ] Je me présente  —  _Let me introduce myself_
-- [ ] Je viens du Brésil  —  _I'm from Brazil_
-- [ ] Je parle anglais et un peu français  —  _I speak English and a little French_
-- [ ] J'apprends le français depuis un an  —  _I've been learning French for a year_
-- [ ] J'apprends le français pour le travail  —  _I'm learning French for work_
-- [ ] Pendant mon temps libre, j'aime lire  —  _In my free time, I like to read_
-Tip: Say “depuis” as duh-PWEE, and link “un an” into one word: uh-NAHN. The final n is not said, only the nose sound. Hear it slowly, then try again.
-
-### Lesson 4
-- [ ] Je ne comprends pas  —  _I don't understand_
-- [ ] Je ne comprends pas  —  _I don't understand_
-- [ ] Je ne sais pas  —  _I don't know_
-- [ ] Ça veut dire quoi?  —  _What does that mean?_
-- [ ] Comment on dit ça en français?  —  _How do you say that in French?_
-- [ ] Je cherche le mot  —  _I'm looking for the word_
-- [ ] Un instant, s'il vous plaît  —  _One moment, please_
-Tip: In “comprends”, the d and s are silent: kohm-PRAHN. Run “je ne” together fast: zhuhn. Hear it slowly, then try again.
-
 ### Lesson 5
 - [ ] Sur la photo, les enfants sont en train de jouer  —  _In the photo, the children are playing_
-- [ ] Qu'est-ce que tu es en train de faire?  —  _What are you doing (right now)?_
+- [ ] Vous pouvez répéter?  —  _Can you say that again?_
+- [ ] Comment on dit ça en français?  —  _How do you say that in French?_
+- [ ] C'est un truc pour ouvrir les bouteilles  —  _It's a thing for opening bottles_
+- [ ] Un instant, s'il vous plaît  —  _One moment, please_
 - [ ] Sur la photo, il y a une famille  —  _In the photo, there's a family_
 - [ ] Ils ont l'air contents  —  _They look happy_
-- [ ] J'apprends le français depuis un an  —  _I've been learning French for a year_
-- [ ] Je ne comprends pas  —  _I don't understand_
-- [ ] Comment on dit ça en français?  —  _How do you say that in French?_
 Tip: Link “les enfants” with a z sound: lay-zahn-FAHN. Then keep going smoothly into “sont en train de jouer”: sohn-tahn-TRAN-duh-zhoo-AY. Hear it slowly, then try again.
 
-### Checkpoint: The final speaking check
-- [ ] Bonjour! Présentez-vous, s'il vous plaît.  —  _Hello! Please introduce yourself._
-  - Learner says: Bonjour! Je me présente: je m'appelle Paul, je viens du Brésil.
-- [ ] Merci. Maintenant, regardez la photo. Qu'est-ce qu'il y a?  —  _Thank you. Now look at the photo. What is there?_
-  - Learner says: Sur la photo, il y a une famille.
-- [ ] Très bien. Et les enfants, qu'est-ce qu'ils sont en train de faire?  —  _Very good. And the children, what are they doing?_
-  - Learner says: Ils sont en train de jouer.
-- [ ] Bien. Et la famille, elle a l'air épanouie?  —  _Good. And the family, do they look fulfilled?_
-  - Learner says: Je ne comprends pas. Ça veut dire quoi?
+### Checkpoint: Meeting your neighbor
+- [ ] Bonjour! Je suis votre voisine, madame Morel. Ça fait longtemps que vous habitez dans l'immeuble?  —  _Hello! I'm your neighbor, Mrs. Morel. Have you lived in the building long?_
+  - Learner says: Vous pouvez répéter, s'il vous plaît?
+- [ ] Bien sûr! Il est spacieux, votre appartement?  —  _Of course! Is your apartment spacious?_
+  - Learner says: Spacieux? Ça veut dire quoi?
+- [ ] Ça veut dire « très grand ». Et qu'est-ce que vous aimez dans le quartier?  —  _It means “very big”. And what do you like about the neighborhood?_
+  - Learner says: Alors... voyons... un instant.
+- [ ] Prenez votre temps! Et vous avez besoin de quelque chose pour la cuisine?  —  _Take your time! And do you need anything for the kitchen?_
+  - Learner says: Oui! C'est un truc pour ouvrir les bouteilles.
 
 ### Guide
+**C'est un truc pour…: describe the word**
+When you don't know a word, don't stop: describe the thing. “Truc” is a friendly word for “thing”: “C'est un truc pour ouvrir les bouteilles”. “C'est comme…” (it's like) compares it to something you know, and “C'est une personne qui…” (it's a person who) describes a job or a person.
+- [ ] C'est un truc pour ouvrir les bouteilles  —  _It's a thing for opening bottles_
+- [ ] C'est comme une chaise  —  _It's like a chair_
+- [ ] C'est une personne qui travaille dans un hôpital  —  _It's a person who works in a hospital_
 **En train de: happening right now**
 French has one present tense, so “je travaille” can mean “I work” or “I'm working”. To show that something is happening right now, use “être en train de” plus the action: “Je suis en train de travailler” (I'm working right now). Use your form of être: je suis, il est, elle est, ils sont. Before a vowel, de becomes d': “en train d'apprendre”.
 - [ ] Je suis en train de travailler  —  _I'm working (right now)_
-- [ ] Elle est en train de lire  —  _She's reading_
+- [ ] Les enfants sont en train de jouer  —  _The children are playing_
 - [ ] Je suis en train d'apprendre le français  —  _I'm learning French (right now)_
+**Buying time**
+French speakers fill pauses with small words, and you can too. “Alors…” (so…) and “Voyons…” (let's see…) give you a second to think. If you need longer, say “Un instant, s'il vous plaît”. To hear something again, say “Vous pouvez répéter?”, or to a friend “Tu peux répéter?”.
+- [ ] Alors... voyons...  —  _So... let's see..._
+- [ ] Un instant, s'il vous plaît  —  _One moment, please_
+- [ ] Vous pouvez répéter?  —  _Can you say that again?_
 **Describing a photo**
 Start with “Sur la photo, il y a…” (In the photo, there is…). Then say where things are: à gauche (on the left), à droite (on the right), au milieu (in the middle), au fond (in the background). “On voit” means “you can see”. To say how people look, use “avoir l'air” plus a describing word, and make the word match the people: “Ils ont l'air contents”, but for women or girls “Elles ont l'air contentes”.
 - [ ] À gauche, il y a un homme  —  _On the left, there's a man_
 - [ ] Au fond, on voit la mer  —  _In the background, you can see the sea_
 - [ ] Elles ont l'air contentes  —  _They look happy (women)_
-**Depuis: for how long**
-English says “I have been learning”, but French uses the present tense with depuis: “J'apprends le français depuis un an”. Depuis plus a time tells how long. When you say where you are from, de changes with the country: du Brésil, du Mexique, d'Indonésie, des États-Unis. For Vietnam, say du Vietnam.
-- [ ] J'apprends le français depuis un an  —  _I've been learning French for a year_
-- [ ] Je viens du Brésil  —  _I'm from Brazil_
-- [ ] Je viens d'Indonésie  —  _I'm from Indonesia_
 - Sound: En train de: Say it as one quick chunk: ahn-TRAN-duh. Don't close your mouth on the n; let the air go through your nose.
 - Sound: Il y a: It runs together like one word: eel-YA. You will hear it all the time when people describe things.
 - Sound: Comprends: The d and s are silent: kohm-PRAHN. In fast speech “je ne comprends pas” becomes zhuhn-kohm-PRAHN-pah.

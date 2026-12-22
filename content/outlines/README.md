@@ -39,22 +39,15 @@ Runs beside the units and never blocks speaking: hiragana first (with slots
 reading, for recognition only. The learner chooses romaji, kana, or kanji with
 furigana.
 
-## Where `fr.json` differs from the live French course
+## What is live
 
-The live French course follows the Spanish grammar order. The outline is the
-better order for French and has **not** been applied: no lesson or recording has
-changed.
+The Spanish and French courses follow their outlines: the same unit titles,
+lesson themes and checkpoint characters, and in French the anchor phrases too.
+`tests/outlines.test.ts` checks this, so change the outline and the course
+together.
 
-| Topic | Live course | Outline |
-|---|---|---|
-| Numbers 70–99 | no lesson teaches them | Unit 4 |
-| "Je vais" + action for plans | Unit 18 | Unit 5 (again in 18) |
-| Past with j'ai | Unit 17 | from Unit 11 |
-| Past with je suis | from Unit 17 | Unit 19 |
-| Unit 25 | "Putting it all together" | "Keep talking" |
-
-Spanish is the same course as `es.json` except Unit 25, which the app calls
-"Putting it all together".
+New and reworded lines have no recording until `npm run audio` is run. Until
+then the app reads them with the browser's voice.
 
 ## Before lessons can be generated for a new language
 

@@ -44,14 +44,24 @@ Tip: Keep “de” short and soft, almost “the”. Hear it slowly, then try ag
 - [ ] ¿Y tú?  —  _And you?_
 Tip: Let your voice rise on “¿Y tú?”, like a question. Hear it slowly, then try again.
 
+### Lesson 5
+- [ ] Hola, me llamo Ana. Soy de Kenia.  —  _Hello, my name is Ana. I am from Kenya._
+- [ ] Buenos días  —  _Good morning_
+- [ ] Me llamo Ana  —  _My name is Ana_
+- [ ] ¿Cómo te llamas?  —  _What is your name?_
+- [ ] ¿De dónde eres?  —  _Where are you from?_
+- [ ] Soy de Kenia  —  _I am from Kenya_
+- [ ] ¿Qué tal?  —  _How are you?_
+Tip: Run “me llamo” together: me-YA-mo. Hear it slowly, then try again.
+
 ### Checkpoint: Hello and introductions
 - [ ] ¡Hola! Buenas tardes.  —  _Hi! Good afternoon._
   - Learner says: Hola, buenas tardes.
-- [ ] Me llamo Lucía. ¿Cómo te llamas?  —  _My name is Lucía. What is your name?_
+- [ ] Me llamo Diego. ¿Cómo te llamas?  —  _My name is Diego. What is your name?_
   - Learner says: Me llamo Ana. Mucho gusto.
 - [ ] Mucho gusto. ¿De dónde eres?  —  _Nice to meet you. Where are you from?_
   - Learner says: Soy de Kenia.
-- [ ] ¡Qué bien! Yo soy de Madrid.  —  _How nice! I am from Madrid._
+- [ ] ¡Qué bien! Yo soy de Sevilla.  —  _How nice! I am from Seville._
   - Learner says: ¿Qué tal?
 
 ### Guide
@@ -382,6 +392,16 @@ Tip: Stress the middle of “tomates”: to-MA-tes. The last “e” is a short,
 Tip: “Tiene” has two beats, not three: TYEH-neh. Let your voice rise on “pan”. Hear it slowly, then try again.
 
 ### Lesson 3
+- [ ] Son cuatro euros con cincuenta  —  _That is four euros fifty_
+- [ ] Uno, dos, tres  —  _One, two, three_
+- [ ] Cuatro, cinco, seis  —  _Four, five, six_
+- [ ] Siete, ocho, nueve, diez  —  _Seven, eight, nine, ten_
+- [ ] Un euro cincuenta  —  _One euro fifty_
+- [ ] Son ocho euros  —  _That is eight euros_
+- [ ] ¿Tiene cambio?  —  _Do you have change?_
+Tip: “Cuatro” is KWA-tro, with one quick tapped r. Hear it slowly, then try again.
+
+### Lesson 4
 - [ ] Nada más, gracias  —  _Nothing else, thanks_
 - [ ] ¿Cuánto cuesta el kilo?  —  _How much is a kilo?_
 - [ ] Dos euros el kilo  —  _Two euros a kilo_
@@ -391,14 +411,14 @@ Tip: “Tiene” has two beats, not three: TYEH-neh. Let your voice rise on “p
 - [ ] Una bolsa, por favor  —  _A bag, please_
 Tip: In Spain the “c” in “gracias” sounds like the “th” in “think”: GRA-thias. Hear it slowly, then try again.
 
-### Lesson 4
+### Lesson 5
 - [ ] Un kilo de tomates y una barra de pan, por favor  —  _A kilo of tomatoes and a loaf of bread, please_
 - [ ] Un kilo de tomates  —  _A kilo of tomatoes_
 - [ ] ¿Tiene pan?  —  _Do you have bread?_
 - [ ] ¿Cuánto cuesta el kilo?  —  _How much is a kilo?_
 - [ ] Nada más, gracias  —  _Nothing else, thanks_
 - [ ] Una bolsa, por favor  —  _A bag, please_
-- [ ] Pago en efectivo  —  _I pay in cash_
+- [ ] Son ocho euros  —  _That is eight euros_
 Tip: Link the words together: “barra-de-pan” flows as one. Roll the “rr” in “barra”: let the tip of your tongue tap several times, fast. Hear it slowly, then try again.
 
 ### Checkpoint: At the market
@@ -427,6 +447,11 @@ Spanish has no extra word like “do” for questions. Just say the words and le
 - [ ] ¿Tiene pan?  —  _Do you have bread? (polite)_
 - [ ] ¿Tienes pan?  —  _Do you have bread? (to a friend)_
 - [ ] Sí, claro  —  _Yes, of course_
+**Prices: numbers and euros**
+The first ten numbers: uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez. Before a thing, uno becomes un: “un euro”. For a price, say the euros, then the cents: “un euro cincuenta”, or “cuatro euros con cincuenta”. With more than one euro, start with son: “Son ocho euros”.
+- [ ] Uno, dos, tres  —  _One, two, three_
+- [ ] Un euro cincuenta  —  _One euro fifty_
+- [ ] Son ocho euros  —  _That is eight euros_
 - Sound: Naranjas: j is a breathy sound from the back of the throat, like a strong h: na-RAN-has.
 - Sound: Barra: rr is a rolled r: let the tip of your tongue tap several times, fast, on the ridge just behind your top teeth: BA-rra.
 - Sound: Gracias: In Spain, c before i or e sounds like the “th” in “think”: GRA-thias.
@@ -2772,89 +2797,97 @@ Comments:
 
 ---
 
-## Unit 25: Putting it all together
+## Unit 25: Keep talking
 
 ### Lesson 1
-- [ ] La mujer está esperando el autobús  —  _The woman is waiting for the bus_
-- [ ] ¿Qué estás haciendo?  —  _What are you doing?_
-- [ ] Estoy estudiando español  —  _I am studying Spanish_
-- [ ] Marta está comiendo  —  _Marta is eating_
-- [ ] Están hablando por teléfono  —  _They are talking on the phone_
-- [ ] La mujer está esperando el autobús  —  _The woman is waiting for the bus_
-- [ ] El hombre está leyendo un libro  —  _The man is reading a book_
-Tip: Stress the -ando ending, es-pe-RAN-do, with one quick tapped r. Hear it slowly, then try again.
+- [ ] Perdone, ¿puede repetir la pregunta?  —  _Excuse me, can you repeat the question?_
+- [ ] ¿Puede repetir, por favor?  —  _Can you repeat that, please?_
+- [ ] ¿Puede hablar más despacio?  —  _Can you speak more slowly?_
+- [ ] No entiendo  —  _I do not understand_
+- [ ] ¿Puede repetir la pregunta?  —  _Can you repeat the question?_
+- [ ] ¿Qué significa esta palabra?  —  _What does this word mean?_
+- [ ] ¿Cómo se dice esto en español?  —  _How do you say this in Spanish?_
+Tip: In “pregunta” tap the r straight after the p, and make the g hard, as in “go”: pre-GOON-ta. Hear it slowly, then try again.
 
 ### Lesson 2
+- [ ] No sé cómo se dice. Es una cosa para cocinar.  —  _I do not know how to say it. It is a thing for cooking._
+- [ ] No sé cómo se dice  —  _I do not know how to say it_
+- [ ] Es una cosa para cocinar  —  _It is a thing for cooking_
+- [ ] Es una cosa para abrir botellas  —  _It is a thing for opening bottles_
+- [ ] Es como un autobús, pero más pequeño  —  _It is like a bus, but smaller_
+- [ ] Es una persona que trabaja en un hospital  —  _It is a person who works in a hospital_
+- [ ] Busco la palabra  —  _I am looking for the word_
+Tip: In Spain the c in “cocinar” before i sounds like “th”: ko-thee-NAR. Hear it slowly, then try again.
+
+### Lesson 3
+- [ ] Pues... déjeme pensar.  —  _Well... let me think._
+- [ ] Déjeme pensar  —  _Let me think (polite)_
+- [ ] Pues...  —  _Well..._
+- [ ] A ver...  —  _Let's see..._
+- [ ] Un momento  —  _One moment_
+- [ ] Es una buena pregunta  —  _That is a good question_
+- [ ] No estoy segura  —  _I am not sure_
+Tip: In “déjeme” the j is a breathy h from the throat: DE-he-me. Hear it slowly, then try again.
+
+### Lesson 4
 - [ ] En la foto hay una familia. Parecen contentos.  —  _In the photo there is a family. They look happy._
 - [ ] En la foto hay una familia  —  _In the photo there is a family_
 - [ ] A la derecha hay dos niños  —  _On the right there are two children_
-- [ ] A la izquierda hay un perro  —  _On the left there is a dog_
 - [ ] Al fondo está el mar  —  _In the background is the sea_
-- [ ] Creo que están en la playa  —  _I think they are on the beach_
+- [ ] Están hablando por teléfono  —  _They are talking on the phone_
+- [ ] La mujer está esperando el autobús  —  _The woman is waiting for the bus_
 - [ ] Parecen contentos  —  _They look happy_
 Tip: In Spain the c in “parecen” sounds like “th”: pa-RE-then. The h in “hay” is silent: it sounds like “eye”. Hear it slowly, then try again.
 
-### Lesson 3
-- [ ] Vivo en Madrid porque trabajo allí  —  _I live in Madrid because I work there_
-- [ ] Vivo en Madrid porque trabajo allí  —  _I live in Madrid because I work there_
-- [ ] Por eso estudio español  —  _That is why I study Spanish_
-- [ ] Pero me gusta mucho  —  _But I like it a lot_
-- [ ] También hablo inglés  —  _I also speak English_
-- [ ] Me gusta sobre todo el cine  —  _I especially like movies_
-- [ ] Además, me encanta la comida  —  _Besides, I love the food_
-Tip: “Porque” is one word with the stress at the start: POR-ke. In “allí” the ll sounds like y: a-YÍ. Hear it slowly, then try again.
-
-### Lesson 4
-- [ ] Perdone, ¿puede repetir la pregunta?  —  _Excuse me, can you repeat the question?_
-- [ ] ¿Puede repetir la pregunta?  —  _Can you repeat the question?_
-- [ ] ¿Cómo se dice esto en español?  —  _How do you say this in Spanish?_
-- [ ] ¿Qué significa esta palabra?  —  _What does this word mean?_
-- [ ] No sé cómo se dice  —  _I do not know how to say it_
-- [ ] Déjeme pensar  —  _Let me think (polite)_
-- [ ] Es una cosa para cocinar  —  _It is a thing for cooking_
-Tip: In “pregunta” tap the r straight after the p, and make the g hard, as in “go”: pre-GOON-ta. Hear it slowly, then try again.
-
 ### Lesson 5
 - [ ] Hola, me llamo Ana y soy de Kenia  —  _Hello, my name is Ana and I am from Kenya_
-- [ ] Me llamo Ana y soy de Kenia  —  _My name is Ana and I am from Kenya_
-- [ ] Por eso estudio español  —  _That is why I study Spanish_
-- [ ] En la foto hay una familia  —  _In the photo there is a family_
-- [ ] Creo que están en la playa  —  _I think they are on the beach_
-- [ ] Quería dos billetes para Sevilla  —  _I would like two tickets to Seville_
 - [ ] ¿Puede repetir la pregunta?  —  _Can you repeat the question?_
+- [ ] Es una cosa para cocinar  —  _It is a thing for cooking_
+- [ ] Déjeme pensar  —  _Let me think (polite)_
+- [ ] En la foto hay una familia  —  _In the photo there is a family_
+- [ ] Por eso estudio español  —  _That is why I study Spanish_
+- [ ] Además, me encanta la comida  —  _Besides, I love the food_
 Tip: Say it in one smooth breath, joining the words: me-YA-mo-A-na-i-SOY-de-KE-nia. Hear it slowly, then try again.
 
-### Checkpoint: The final speaking check
-- [ ] Buenos días. Para empezar, hábleme un poco de usted: ¿de dónde es, dónde vive y a qué se dedica?  —  _Good morning. To start, tell me a little about yourself: where are you from, where do you live and what do you do?_
-  - Learner says: Me llamo Ana y soy de Kenia. Vivo en Madrid y trabajo en una oficina.
-- [ ] Muy bien. Ahora mire esta foto. ¿Qué hay en la foto?  —  _Very good. Now look at this photo. What is in the photo? (A family on the beach: two children on the right, a dog on the left, and the sea in the background.)_
-  - Learner says: En la foto hay una familia. Creo que están en la playa. Parecen contentos.
-- [ ] Ahora imagine que está en la estación de tren. Yo trabajo en la taquilla. Buenos días, ¿qué desea?  —  _Now imagine you are at the train station. I work at the ticket office. Good morning, what would you like?_
-  - Learner says: Buenos días. Quería un billete para Sevilla, por favor.
-- [ ] ¿Ida o ida y vuelta? ¿Para hoy o para mañana? ¿Y en qué tren, el de las diez o el de las once y media?  —  _One way or round trip? For today or tomorrow? And which train, the 10:00 or the 11:30?_
-  - Learner says: Perdone, ¿puede repetir la pregunta?
+### Checkpoint: Meeting your neighbor
+- [ ] ¡Hola! Soy su vecina, la señora Vega. ¿Hace mucho que vive en el edificio?  —  _Hello! I am your neighbor, Mrs. Vega. Have you lived in the building long?_
+  - Learner says: Perdone, ¿puede repetir, por favor?
+- [ ] ¡Claro! ¿Su piso es acogedor?  —  _Of course! Is your apartment cozy?_
+  - Learner says: ¿Acogedor? ¿Qué significa esta palabra?
+- [ ] Significa «cómodo y bonito». ¿Y qué le gusta del barrio?  —  _It means “comfortable and nice”. And what do you like about the neighborhood?_
+  - Learner says: Pues... a ver... un momento.
+- [ ] ¡Sin prisa! ¿Necesita algo para la cocina?  —  _No rush! Do you need anything for the kitchen?_
+  - Learner says: ¡Sí! Es una cosa para abrir botellas.
 
 ### Guide
-**Estar + -ando, -iendo: happening now**
-To say what is happening right now, use estar and the -ando or -iendo form of the verb. -ar verbs take -ando (hablar, hablando); -er and -ir verbs take -iendo (comer, comiendo). Leer becomes “leyendo”. In a photo, this is how you say what people are doing.
-- [ ] ¿Qué estás haciendo?  —  _What are you doing?_
-- [ ] Estoy estudiando español  —  _I am studying Spanish_
+**Asking again**
+If you miss something, ask. “¿Puede repetir, por favor?” and “¿Puede hablar más despacio?” use the polite usted, for people you don't know. To a friend, say “¿Puedes repetir?”. For a new word, ask “¿Qué significa esta palabra?”, and to find one, “¿Cómo se dice esto en español?”.
+- [ ] ¿Puede repetir, por favor?  —  _Can you repeat that, please?_
+- [ ] ¿Qué significa esta palabra?  —  _What does this word mean?_
+- [ ] No entiendo  —  _I do not understand_
+**Es una cosa para…: describe the word**
+When a word is missing, don't stop: describe the thing. “Es una cosa para…” plus a verb says what it is for. “Es como…” (it is like) compares it with something you know, and “Es una persona que…” (it is a person who) describes a job or a person.
+- [ ] Es una cosa para abrir botellas  —  _It is a thing for opening bottles_
+- [ ] Es como un autobús, pero más pequeño  —  _It is like a bus, but smaller_
+- [ ] Es una persona que trabaja en un hospital  —  _It is a person who works in a hospital_
+**Buying time**
+Spanish speakers fill pauses with small words, and you can too. “Pues…” (well…) and “A ver…” (let's see…) give you a second to think. If you need longer, say “Déjeme pensar” or “Un momento”. A woman who isn't sure says “No estoy segura”, a man “No estoy seguro”.
+- [ ] Pues...  —  _Well..._
+- [ ] A ver...  —  _Let's see..._
+- [ ] Déjeme pensar  —  _Let me think (polite)_
+**Describing what you see: hay, está, -ando**
+Start with hay (there is, there are) and un, una or a number: “hay un perro”. Use está with el, la or mi: “el mar está al fondo”. For what people are doing right now, use está or están with the -ando or -iendo form: hablar gives hablando, comer gives comiendo, and leer becomes leyendo.
+- [ ] A la izquierda hay un perro  —  _On the left there is a dog_
 - [ ] El hombre está leyendo un libro  —  _The man is reading a book_
 - [ ] Están hablando por teléfono  —  _They are talking on the phone_
-**Describing a photo: hay, está, parecen**
-Start with what you see, using hay (there is, there are) with un, una or a number: “hay un perro”, “hay dos niños”. Use está with el, la or mi: “el mar está al fondo”, “mi madre está a la izquierda”. Then guess: “Creo que están en la playa”. “Parecen contentos” means “they look happy”. For places in the picture: a la derecha, a la izquierda, al fondo (in the background).
-- [ ] En la foto hay una familia  —  _In the photo there is a family_
-- [ ] A la izquierda hay un perro  —  _On the left there is a dog_
-- [ ] Al fondo está el mar  —  _In the background is the sea_
-- [ ] Parecen contentos  —  _They look happy_
-**Linking words for a short talk**
-When you talk about yourself for a minute or two, join your sentences: y (and), también (also), pero (but), porque (because), por eso (that is why), además (besides) and sobre todo (especially). If a word won’t come, say what the thing is for, “Es una cosa para cocinar”, or take a moment with “Déjeme pensar”.
+- [ ] Creo que están en la playa  —  _I think they are on the beach_
+**Linking words**
+To keep talking, join your sentences: y (and), también (also), pero (but), porque (because), por eso (that is why), además (besides) and sobre todo (especially).
 - [ ] Vivo en Madrid porque trabajo allí  —  _I live in Madrid because I work there_
 - [ ] Por eso estudio español  —  _That is why I study Spanish_
 - [ ] Además, me encanta la comida  —  _Besides, I love the food_
-- [ ] Déjeme pensar  —  _Let me think (polite)_
+- Sound: Déjeme: The j is a breathy sound from the back of the throat, like a strong h: DE-he-me.
 - Sound: Haciendo: The h is silent and, in Spain, c before i sounds like th: a-THYEN-do.
-- Sound: Leyendo: The y sounds like the y in “yes”: le-YEN-do.
 - Sound: Porque / ¿Por qué?: “Porque” (because) is one word stressed at the start: POR-ke. “¿Por qué?” (why?) is two words stressed at the end: por-KÉ.
 
 ### Story: The beach photo

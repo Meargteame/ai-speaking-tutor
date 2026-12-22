@@ -20,6 +20,7 @@ export const asks: Record<number, Ask[]> = {
     { q: "Me llamo Maya. ¿Cómo te llamas?", en: "My name is Maya. What is your name?", accept: ["me llamo _", "soy _", "mi nombre es _"], hint: "Me llamo …", tip: "Start with “Me llamo…”, then your name.", reply: "¡Mucho gusto!", replyEn: "Nice to meet you!", own: "name" },
     { q: "¿De dónde eres?", en: "Where are you from?", accept: ["soy de _", "de _", "vivo en _"], hint: "Soy de …", tip: "Start with “Soy de…”, then your country.", reply: "¡Qué bien!", replyEn: "How nice!" },
     { q: "¡Hola! ¿Qué tal?", en: "Hi! How are you?", accept: ["bien", "mas o menos", "estoy _", "cansado", "cansada", "regular", "mal"], hint: "Muy bien, gracias. ¿Y tú?", tip: "Say how you are: “Muy bien”, “Más o menos”…", reply: "Yo estoy muy bien, gracias.", replyEn: "I am very well, thank you." },
+    { q: "¡Hola! Soy Maya. ¿Cómo te llamas y de dónde eres?", en: "Hi! I am Maya. What is your name and where are you from?", accept: ["me llamo _", "soy _", "mi nombre es _"], hint: "Me llamo … y soy de …", tip: "Give your name, then your country: “Me llamo… y soy de…”.", reply: "¡Mucho gusto! Hasta luego.", replyEn: "Nice to meet you! See you later.", own: "name" },
   ],
   2: [
     { q: "¡Hola! ¿Qué quieres beber?", en: "Hi! What would you like to drink?", accept: drinks, hint: "Un café, por favor.", tip: "Choose a drink: “Un café”, “Un té” or “Un agua”.", reply: "¡Muy bien! Ahora mismo.", replyEn: "Very good! Right away." },
@@ -53,6 +54,15 @@ export const asks: Record<number, Ask[]> = {
   tip: "Ask if they have something: “¿Tiene pan?” or “¿Tiene queso?”",
   reply: "Sí, claro. Aquí tiene.",
   replyEn: "Yes, of course. Here you are.",
+},
+    {
+  q: "Son cuatro euros con cincuenta, por favor.",
+  en: "That is four euros fifty, please.",
+  accept: ["aqui tiene", "tarjeta", "efectivo", "tiene cambio", "gracias"],
+  hint: "Aquí tiene.",
+  tip: "Hand over the money: “Aquí tiene”.",
+  reply: "Gracias. Aquí tiene el cambio.",
+  replyEn: "Thank you. Here is your change.",
 },
     {
   q: "Un kilo de tomates. ¿Algo más?",
@@ -1015,13 +1025,31 @@ export const asks: Record<number, Ask[]> = {
   ],
   25: [
     {
-  q: "¿Qué estás haciendo ahora?",
-  en: "What are you doing now?",
-  accept: ["estoy _", "ahora _", "estudiando _", "trabajando _", "estudio _", "trabajo _"],
-  hint: "Estoy estudiando español.",
-  tip: "Say what you are doing: “Estoy…” plus a verb ending in -ando or -iendo.",
-  reply: "¡Qué bien! Yo estoy trabajando.",
-  replyEn: "Great! I am working.",
+  q: "¿Tiene algún pasatiempo curioso?",
+  en: "Do you have an unusual hobby?",
+  accept: ["no entiendo", "repetir", "despacio", "que significa", "como se dice"],
+  hint: "No entiendo. ¿Puede repetir, por favor?",
+  tip: "Not sure what you heard? Ask for it again: “¿Puede repetir, por favor?”",
+  reply: "¡Claro! ¿Qué le gusta hacer en su tiempo libre?",
+  replyEn: "Of course! What do you like to do in your free time?",
+},
+    {
+  q: "¿Qué busca en la cocina?",
+  en: "What are you looking for in the kitchen?",
+  accept: ["es una cosa para _", "es como _", "no se como se dice", "busco la palabra"],
+  hint: "No sé cómo se dice. Es una cosa para abrir botellas.",
+  tip: "Say what it is for: “Es una cosa para…” (it's a thing for…).",
+  reply: "¡Ah, un abridor!",
+  replyEn: "Oh, a bottle opener!",
+},
+    {
+  q: "¿Cuál es su comida favorita? ¿Por qué?",
+  en: "What is your favorite food? Why?",
+  accept: ["pues", "a ver", "un momento", "dejeme pensar", "me gusta _", "me encanta _", "porque _", "mi comida favorita es _", "la _", "el _"],
+  hint: "Pues... déjeme pensar. Me encanta la …",
+  tip: "Buy a second with “Pues…” or “Déjeme pensar”, then answer: “Me encanta…”.",
+  reply: "¡Mmm! ¡Buena elección!",
+  replyEn: "Mmm! Good choice!",
 },
     {
   q: "Piensa en una foto de tu familia. ¿Qué hay en la foto?",
@@ -1031,24 +1059,6 @@ export const asks: Record<number, Ask[]> = {
   tip: "Say who is where: “A la izquierda está mi madre”, “Al fondo hay…”.",
   reply: "¡Qué foto tan bonita!",
   replyEn: "What a lovely photo!",
-},
-    {
-  q: "¿Por qué estudias español?",
-  en: "Why are you studying Spanish?",
-  accept: ["porque _", "para _", "me gusta _", "me encanta _", "quiero _", "por mi _"],
-  hint: "Porque me encanta …",
-  tip: "Give a reason with “porque”: “Porque me gusta…”, “Porque quiero…”.",
-  reply: "¡Qué bien! Y hablas muy bien.",
-  replyEn: "Great! And you speak very well.",
-},
-    {
-  q: "¿Cuál es su comida favorita? ¿Por qué?",
-  en: "What is your favorite food? Why?",
-  accept: ["dejeme pensar", "me gusta _", "me encanta _", "porque _", "mi comida favorita es _", "la _", "el _"],
-  hint: "Déjeme pensar… Me encanta la …",
-  tip: "Take a second with “Déjeme pensar…”, then answer: “Me encanta…”.",
-  reply: "¡Mmm! ¡Buena elección!",
-  replyEn: "Mmm! Good choice!",
 },
     {
   q: "Para empezar, hábleme un poco de usted. ¿A qué se dedica?",
@@ -1068,6 +1078,7 @@ export const defs: Record<number, LessonDef[]> = {
     { speak: p("Me llamo Ana. Mucho gusto.", "My name is Ana. Nice to meet you."), tip: "The double “ll” in “llamo” sounds like a “y”: YA-mo. Hear it slowly, then try again.", phrases: [p("Me llamo Ana", "My name is Ana"), p("¿Cómo te llamas?", "What is your name?"), p("Soy Carlos", "I am Carlos"), p("Mucho gusto", "Nice to meet you"), p("Encantada", "Pleased to meet you"), p("¿Y tú?", "And you?")] },
     { speak: p("Soy de Kenia", "I am from Kenya"), tip: "Keep “de” short and soft, almost “the”. Hear it slowly, then try again.", phrases: [p("¿De dónde eres?", "Where are you from?"), p("Soy de Kenia", "I am from Kenya"), p("Soy de Inglaterra", "I am from England"), p("Vivo en Londres", "I live in London"), p("Hablo inglés", "I speak English"), p("Hablo un poco de español", "I speak a little Spanish")] },
     { speak: p("Muy bien, gracias. ¿Y tú?", "Very well, thank you. And you?"), tip: "Let your voice rise on “¿Y tú?”, like a question. Hear it slowly, then try again.", phrases: [p("¿Qué tal?", "How are you?"), p("Muy bien, gracias", "Very well, thank you"), p("Estoy bien", "I am well"), p("Más o menos", "So-so"), p("Estoy cansada", "I am tired"), p("¿Y tú?", "And you?")] },
+    { speak: p("Hola, me llamo Ana. Soy de Kenia.", "Hello, my name is Ana. I am from Kenya."), tip: "Run “me llamo” together: me-YA-mo. Hear it slowly, then try again.", phrases: [p("Buenos días", "Good morning"), p("Me llamo Ana", "My name is Ana"), p("¿Cómo te llamas?", "What is your name?"), p("¿De dónde eres?", "Where are you from?"), p("Soy de Kenia", "I am from Kenya"), p("¿Qué tal?", "How are you?")] },
   ],
   2: [
     { speak: p("Un café, por favor", "A coffee, please"), tip: "The stress falls on the last syllable of “café”: ca-FÉ. Hear it slowly, then try again.", phrases: [p("Un café", "A coffee"), p("Un té", "A tea"), p("Un agua", "A water"), p("Por favor", "Please"), p("Un café, por favor", "A coffee, please"), p("Para mí, un té", "For me, a tea")] },
@@ -1095,6 +1106,11 @@ export const defs: Record<number, LessonDef[]> = {
   phrases: [p("¿Tiene tomates?", "Do you have tomatoes?"), p("¿Tiene pan?", "Do you have bread?"), p("Una barra de pan", "A loaf of bread"), p("Un poco de queso", "A little cheese"), p("Sí, claro", "Yes, of course"), p("No, lo siento", "No, sorry")],
 },
     {
+  speak: p("Son cuatro euros con cincuenta", "That is four euros fifty"),
+  tip: "“Cuatro” is KWA-tro, with one quick tapped r. Hear it slowly, then try again.",
+  phrases: [p("Uno, dos, tres", "One, two, three"), p("Cuatro, cinco, seis", "Four, five, six"), p("Siete, ocho, nueve, diez", "Seven, eight, nine, ten"), p("Un euro cincuenta", "One euro fifty"), p("Son ocho euros", "That is eight euros"), p("¿Tiene cambio?", "Do you have change?")],
+},
+    {
   speak: p("Nada más, gracias", "Nothing else, thanks"),
   tip: "In Spain the “c” in “gracias” sounds like the “th” in “think”: GRA-thias. Hear it slowly, then try again.",
   phrases: [p("¿Cuánto cuesta el kilo?", "How much is a kilo?"), p("Dos euros el kilo", "Two euros a kilo"), p("¿Algo más?", "Anything else?"), p("Nada más, gracias", "Nothing else, thanks"), p("Eso es todo", "That is all"), p("Una bolsa, por favor", "A bag, please")],
@@ -1102,7 +1118,7 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Un kilo de tomates y una barra de pan, por favor", "A kilo of tomatoes and a loaf of bread, please"),
   tip: "Link the words together: “barra-de-pan” flows as one. Roll the “rr” in “barra”: let the tip of your tongue tap several times, fast. Hear it slowly, then try again.",
-  phrases: [p("Un kilo de tomates", "A kilo of tomatoes"), p("¿Tiene pan?", "Do you have bread?"), p("¿Cuánto cuesta el kilo?", "How much is a kilo?"), p("Nada más, gracias", "Nothing else, thanks"), p("Una bolsa, por favor", "A bag, please"), p("Pago en efectivo", "I pay in cash")],
+  phrases: [p("Un kilo de tomates", "A kilo of tomatoes"), p("¿Tiene pan?", "Do you have bread?"), p("¿Cuánto cuesta el kilo?", "How much is a kilo?"), p("Nada más, gracias", "Nothing else, thanks"), p("Una bolsa, por favor", "A bag, please"), p("Son ocho euros", "That is eight euros")],
 },
   ],
   5: [
@@ -1647,29 +1663,29 @@ export const defs: Record<number, LessonDef[]> = {
   ],
   25: [
     {
-  speak: p("La mujer está esperando el autobús", "The woman is waiting for the bus"),
-  tip: "Stress the -ando ending, es-pe-RAN-do, with one quick tapped r. Hear it slowly, then try again.",
-  phrases: [p("¿Qué estás haciendo?", "What are you doing?"), p("Estoy estudiando español", "I am studying Spanish"), p("Marta está comiendo", "Marta is eating"), p("Están hablando por teléfono", "They are talking on the phone"), p("La mujer está esperando el autobús", "The woman is waiting for the bus"), p("El hombre está leyendo un libro", "The man is reading a book")],
+  speak: p("Perdone, ¿puede repetir la pregunta?", "Excuse me, can you repeat the question?"),
+  tip: "In “pregunta” tap the r straight after the p, and make the g hard, as in “go”: pre-GOON-ta. Hear it slowly, then try again.",
+  phrases: [p("¿Puede repetir, por favor?", "Can you repeat that, please?"), p("¿Puede hablar más despacio?", "Can you speak more slowly?"), p("No entiendo", "I do not understand"), p("¿Puede repetir la pregunta?", "Can you repeat the question?"), p("¿Qué significa esta palabra?", "What does this word mean?"), p("¿Cómo se dice esto en español?", "How do you say this in Spanish?")],
+},
+    {
+  speak: p("No sé cómo se dice. Es una cosa para cocinar.", "I do not know how to say it. It is a thing for cooking."),
+  tip: "In Spain the c in “cocinar” before i sounds like “th”: ko-thee-NAR. Hear it slowly, then try again.",
+  phrases: [p("No sé cómo se dice", "I do not know how to say it"), p("Es una cosa para cocinar", "It is a thing for cooking"), p("Es una cosa para abrir botellas", "It is a thing for opening bottles"), p("Es como un autobús, pero más pequeño", "It is like a bus, but smaller"), p("Es una persona que trabaja en un hospital", "It is a person who works in a hospital"), p("Busco la palabra", "I am looking for the word")],
+},
+    {
+  speak: p("Pues... déjeme pensar.", "Well... let me think."),
+  tip: "In “déjeme” the j is a breathy h from the throat: DE-he-me. Hear it slowly, then try again.",
+  phrases: [p("Déjeme pensar", "Let me think (polite)"), p("Pues...", "Well..."), p("A ver...", "Let's see..."), p("Un momento", "One moment"), p("Es una buena pregunta", "That is a good question"), p("No estoy segura", "I am not sure")],
 },
     {
   speak: p("En la foto hay una familia. Parecen contentos.", "In the photo there is a family. They look happy."),
   tip: "In Spain the c in “parecen” sounds like “th”: pa-RE-then. The h in “hay” is silent: it sounds like “eye”. Hear it slowly, then try again.",
-  phrases: [p("En la foto hay una familia", "In the photo there is a family"), p("A la derecha hay dos niños", "On the right there are two children"), p("A la izquierda hay un perro", "On the left there is a dog"), p("Al fondo está el mar", "In the background is the sea"), p("Creo que están en la playa", "I think they are on the beach"), p("Parecen contentos", "They look happy")],
-},
-    {
-  speak: p("Vivo en Madrid porque trabajo allí", "I live in Madrid because I work there"),
-  tip: "“Porque” is one word with the stress at the start: POR-ke. In “allí” the ll sounds like y: a-YÍ. Hear it slowly, then try again.",
-  phrases: [p("Vivo en Madrid porque trabajo allí", "I live in Madrid because I work there"), p("Por eso estudio español", "That is why I study Spanish"), p("Pero me gusta mucho", "But I like it a lot"), p("También hablo inglés", "I also speak English"), p("Me gusta sobre todo el cine", "I especially like movies"), p("Además, me encanta la comida", "Besides, I love the food")],
-},
-    {
-  speak: p("Perdone, ¿puede repetir la pregunta?", "Excuse me, can you repeat the question?"),
-  tip: "In “pregunta” tap the r straight after the p, and make the g hard, as in “go”: pre-GOON-ta. Hear it slowly, then try again.",
-  phrases: [p("¿Puede repetir la pregunta?", "Can you repeat the question?"), p("¿Cómo se dice esto en español?", "How do you say this in Spanish?"), p("¿Qué significa esta palabra?", "What does this word mean?"), p("No sé cómo se dice", "I do not know how to say it"), p("Déjeme pensar", "Let me think (polite)"), p("Es una cosa para cocinar", "It is a thing for cooking")],
+  phrases: [p("En la foto hay una familia", "In the photo there is a family"), p("A la derecha hay dos niños", "On the right there are two children"), p("Al fondo está el mar", "In the background is the sea"), p("Están hablando por teléfono", "They are talking on the phone"), p("La mujer está esperando el autobús", "The woman is waiting for the bus"), p("Parecen contentos", "They look happy")],
 },
     {
   speak: p("Hola, me llamo Ana y soy de Kenia", "Hello, my name is Ana and I am from Kenya"),
   tip: "Say it in one smooth breath, joining the words: me-YA-mo-A-na-i-SOY-de-KE-nia. Hear it slowly, then try again.",
-  phrases: [p("Me llamo Ana y soy de Kenia", "My name is Ana and I am from Kenya"), p("Por eso estudio español", "That is why I study Spanish"), p("En la foto hay una familia", "In the photo there is a family"), p("Creo que están en la playa", "I think they are on the beach"), p("Quería dos billetes para Sevilla", "I would like two tickets to Seville"), p("¿Puede repetir la pregunta?", "Can you repeat the question?")],
+  phrases: [p("¿Puede repetir la pregunta?", "Can you repeat the question?"), p("Es una cosa para cocinar", "It is a thing for cooking"), p("Déjeme pensar", "Let me think (polite)"), p("En la foto hay una familia", "In the photo there is a family"), p("Por eso estudio español", "That is why I study Spanish"), p("Además, me encanta la comida", "Besides, I love the food")],
 },
   ],
 };
@@ -1685,7 +1701,7 @@ const pictures: Record<string, string> = {
 };
 
 /** Phrases an English speaker could translate the same way. Never a wrong answer for each other. */
-const twins: [string, string][] = [["Mucho gusto", "Encantada"], ["¿Cuánto cuesta?", "¿Cuánto es?"], ["Nada más, gracias", "Eso es todo"], ["¿Qué fecha es hoy?", "¿Qué día es hoy?"]];
+const twins: [string, string][] = [["Mucho gusto", "Encantada"], ["¿Cuánto cuesta?", "¿Cuánto es?"], ["Nada más, gracias", "Eso es todo"], ["¿Qué fecha es hoy?", "¿Qué día es hoy?"], ["Pues...", "A ver..."]];
 
 /** Words that would also make a right sentence, so they are never offered as wrong ones. */
 const alsoRight: Record<string, string[]> = {
@@ -1800,9 +1816,10 @@ const alsoRight: Record<string, string[]> = {
   "Creo que es caro": ["pienso"],
   "Tienes razón": ["tiene"],
   "La mujer está esperando el autobús": ["al"],
-  "Creo que están en la playa": ["pienso"],
   "¿Puede repetir la pregunta?": ["puedes"],
-  "Quería dos billetes para Sevilla": ["quiero", "quisiera", "a"],
+  "¿Tiene cambio?": ["tienes"],
+  "Son ocho euros": ["cuesta"],
+  "No estoy segura": ["seguro"],
 };
 
 /** Words learners really do mix up, the likeliest first: the best wrong answers, once they have been taught. */
