@@ -23,12 +23,18 @@ export function priceOf(model: string): { in: number; out: number } | null {
   return null;
 }
 
-export function costOf(model: string, inputTokens: number, outputTokens: number): number | null {
+/**
+ * Dollars for one call. `inputTokens` counts every input token, cached ones included.
+ * Claude bills a cached read at a tenth of the input price and a cache write at 1.25 times.
+ */
+export function costOf(model: string, inputTokens: number, outputTokens: number, cacheRead = 0, cacheWrite = 0): number | null {
   const p = priceOf(model);
-  return p ? (inputTokens * p.in + outputTokens * p.out) / 1_000_000 : null;
+  if (!p) return null;
+  const plain = Math.max(0, inputTokens - cacheRead - cacheWrite);
+  return (plain * p.in + cacheRead * p.in * 0.1 + cacheWrite * p.in * 1.25 + outputTokens * p.out) / 1_000_000;
 }
 
-export type CallRow = { feature: string; provider: string; model: string; inputTokens: number; outputTokens: number; ms: number; ok: boolean; error?: string; /** For services billed by time, not tokens. */ costUsd?: number | null };
+export type CallRow = { feature: string; provider: string; model: string; inputTokens: number; outputTokens: number; /** Input tokens read from or written to the prompt cache (already counted in inputTokens). */ cacheRead?: number; cacheWrite?: number; ms: number; ok: boolean; error?: string; /** For services billed by time, not tokens. */ costUsd?: number | null };
 
 /** Azure pronunciation assessment, US dollars per audio hour (standard speech-to-text rate; check it against your Azure bill). */
 export const AZURE_SPEECH_PER_HOUR = 1;
@@ -38,7 +44,7 @@ let warned = false;
 const pending = new Set<Promise<unknown>>();
 
 export function logCall(r: CallRow) {
-  const cost = r.costUsd !== undefined ? r.costUsd : costOf(r.model, r.inputTokens, r.outputTokens);
+  const cost = r.costUsd !== undefined ? r.costUsd : costOf(r.model, r.inputTokens, r.outputTokens, r.cacheRead, r.cacheWrite);
   if (process.env.AI_LOG_DEBUG) console.log("aiLog", JSON.stringify({ ...r, costUsd: cost }));
   if (!process.env.DATABASE_URL) return;
   const write = pool.query(
