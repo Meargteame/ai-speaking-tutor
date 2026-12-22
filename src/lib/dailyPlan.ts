@@ -6,13 +6,12 @@ import { useStories } from "@/lib/storyStore";
 import { useSessions } from "@/lib/talkStore";
 import { usePremium } from "@/lib/premium";
 import { useLearnerModel } from "@/lib/learnerModel";
-import { drills } from "@/lib/mock/sounds";
-import { stories } from "@/lib/mock/stories";
+import { useActiveCourse } from "@/lib/courseStore";
 import { planDay, type PlanItem } from "@/lib/engine/plan";
 
 /** Today's plan for this learner, or null until the date is known (client only). */
 export function useDailyPlan(): { items: PlanItem[]; goal: number; minutesToday: number } | null {
-  const course = useCourse(), saved = useSaved(), today = useToday(), sounds = useSounds(), storyStats = useStories(), talk = useSessions(), premium = usePremium(), model = useLearnerModel();
+  const { drills, stories } = useActiveCourse(), course = useCourse(), saved = useSaved(), today = useToday(), sounds = useSounds(), storyStats = useStories(), talk = useSessions(), premium = usePremium(), model = useLearnerModel();
   return useMemo(() => {
     if (!today || !model) return null;
     const cur = course.current;
@@ -39,5 +38,5 @@ export function useDailyPlan(): { items: PlanItem[]; goal: number; minutesToday:
       },
     });
     return { items, goal: saved.dailyGoal, minutesToday: course.today.minutes };
-  }, [course, saved, today, sounds, storyStats, talk, premium, model]);
+  }, [drills, stories, course, saved, today, sounds, storyStats, talk, premium, model]);
 }

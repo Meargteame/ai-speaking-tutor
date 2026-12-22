@@ -1,10 +1,12 @@
 "use client";
-import { syncable as checkpoints } from "@/lib/checkpointStore";
+import { syncables as checkpoints } from "@/lib/checkpointStore";
+import { syncable as course } from "@/lib/courseStore";
 import { syncable as memory } from "@/lib/memory";
-import { syncable as sounds } from "@/lib/soundStore";
-import { syncable as stories } from "@/lib/storyStore";
-import { syncable as talk } from "@/lib/talkStore";
-import { syncable as translations } from "@/lib/translateStore";
+import { courseProgress } from "@/lib/progressStore";
+import { syncables as sounds } from "@/lib/soundStore";
+import { syncables as stories } from "@/lib/storyStore";
+import { syncables as talk } from "@/lib/talkStore";
+import { syncables as translations } from "@/lib/translateStore";
 
 /*
  * Keeps the device-only learner stores in step with the account.
@@ -12,7 +14,8 @@ import { syncable as translations } from "@/lib/translateStore";
  * a new device loads the account's data, and the newer side wins per area.
  */
 export type Syncable = { ns: string; get: () => unknown; set: (d: unknown) => void; clear: () => void; subscribe: (cb: () => void) => () => void };
-const all: Syncable[] = [sounds, stories, translations, talk, checkpoints, memory];
+// The course choice first, so the right course's data is on screen. Course areas come once per course (see learnerAreas).
+const all: Syncable[] = [course, memory, ...courseProgress, ...sounds, ...stories, ...translations, ...talk, ...checkpoints];
 
 const META = "talkly-sync-meta";
 const readMeta = (): Record<string, number> => { try { return JSON.parse(localStorage.getItem(META) ?? "{}") as Record<string, number>; } catch { return {}; } };

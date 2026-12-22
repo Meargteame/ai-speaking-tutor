@@ -1,0 +1,101 @@
+/** The sound clinic: French sounds that English speakers tend to get wrong (u/ou, nasal vowels, the r). */
+
+import type { Drill } from "@/lib/course/types";
+
+export const drills: Drill[] = [
+  {
+    id: "u-ou", title: "U and OU", short: "tu or tout: two different words", level: "Essential", check: "word",
+    tip: "French has two “oo” sounds, and they make different words. Ou is the English “oo” in “food”. U has no English twin: round your lips for “oo”, then say “ee” without moving them.",
+    steps: ["Say “ee” as in “see” and hold it.", "Without changing your tongue, push your lips forward into a tight circle: that is the French u.", "For ou, pull your tongue back: a plain English “oo”."],
+    mistake: "Saying u as “oo”, so “tu” (you) sounds like “tout” (all), or as “you”.",
+    items: [
+      [{ es: "tu", en: "you" }, { es: "tout", en: "all" }],
+      [{ es: "rue", en: "street" }, { es: "roue", en: "wheel" }],
+      [{ es: "dessus", en: "on top" }, { es: "dessous", en: "underneath" }],
+      [{ es: "vu", en: "seen" }, { es: "vous", en: "you (polite)" }],
+      [{ es: "lu", en: "read" }, { es: "loup", en: "wolf" }],
+    ],
+    sentences: [{ es: "Tu as vu la rue?", en: "Did you see the street?" }, { es: "Vous avez tout lu.", en: "You have read everything." }, { es: "Le loup est en dessous.", en: "The wolf is underneath." }],
+  },
+  {
+    id: "nasal", title: "Nasal vowels", short: "an, on, in: through the nose", level: "Essential", check: "word",
+    tip: "When a vowel is followed by n or m in the same syllable, the air goes through your nose and you don’t say the n at all. There are three main ones: an/en (“vent”), on (“bon”), and in/ain (“vin”). They make different words.",
+    steps: ["Say “ah” and let some air come out through your nose: that is an, as in “vent”.", "Round your lips for “oh” and do the same: that is on, as in “bon”.", "Smile a little for “eh” and do the same: that is in, as in “vin”. Never close it with an n."],
+    mistake: "Saying the n out loud (“bon” as “bonn”), which turns “bon” into “bonne”.",
+    items: [
+      [{ es: "vin", en: "wine" }, { es: "vent", en: "wind" }],
+      [{ es: "bon", en: "good" }, { es: "banc", en: "bench" }],
+      [{ es: "pain", en: "bread" }, { es: "pont", en: "bridge" }],
+      [{ es: "long", en: "long" }, { es: "lent", en: "slow" }],
+      [{ es: "bon", en: "good" }, { es: "bonne", en: "good (feminine)" }],
+    ],
+    sentences: [{ es: "Le pain est bon.", en: "The bread is good." }, { es: "Un vin blanc, s'il vous plaît.", en: "A white wine, please." }, { es: "Il y a du vent sur le pont.", en: "It’s windy on the bridge." }],
+  },
+  {
+    id: "r", title: "The French R", short: "From the back of the throat", level: "Essential", check: "word",
+    tip: "The French r is made far back in the mouth, a little further back than the g in “go”. The back of your tongue comes close to the very back of the roof of your mouth and the air rubs through, like a very gentle gargle. The tip of the tongue stays down behind your bottom teeth.",
+    steps: ["Say “ga-ga-ga”, then move a little further back and don’t close it: let air rub through.", "Keep the tip of your tongue down, touching your bottom teeth.", "Start with “rue”, then try it in the middle of words: “Paris”, “merci”."],
+    mistake: "Using the English r with the tongue curled up, or rolling it like Spanish.",
+    items: [[{ es: "rue", en: "street" }], [{ es: "rouge", en: "red" }], [{ es: "Paris", en: "Paris" }], [{ es: "merci", en: "thank you" }], [{ es: "très", en: "very" }], [{ es: "quatre", en: "four" }]],
+    sentences: [{ es: "Merci, très bien.", en: "Thanks, very well." }, { es: "La rue est rouge.", en: "The street is red." }, { es: "Je rentre à Paris.", en: "I’m going back to Paris." }],
+  },
+  {
+    id: "silent", title: "Silent endings", short: "Written, not said", level: "Essential", check: "word",
+    tip: "Most final consonants are silent in French, and so is a final e: “petit” is “puh-TEE”, “trois” is “TRWAH”. The common exceptions are c, r, f and l (think of the word “careful”): “avec”, “bonjour”, “neuf”, “sel”. But the r of -er is silent in verbs and most longer words (“parler”, “premier”), and so is c after n (“blanc”).",
+    steps: ["Look at the last letter. Is it c, r, f or l? Usually say it (not in -er verbs like “manger”, or c after n like “blanc”).", "Anything else (s, t, d, x, z, e): stop on the vowel before it.", "Stress the last sounded syllable, lightly."],
+    mistake: "Saying every letter: “Paris” with an s, “beaucoup” with a p.",
+    items: [[{ es: "petit", en: "small" }], [{ es: "beaucoup", en: "a lot" }], [{ es: "trois", en: "three" }], [{ es: "grand", en: "big" }], [{ es: "avec", en: "with" }], [{ es: "bonjour", en: "hello" }]],
+    sentences: [{ es: "Merci beaucoup.", en: "Thank you very much." }, { es: "Un petit café avec du lait.", en: "A small coffee with milk." }, { es: "Trois grands croissants.", en: "Three big croissants." }],
+  },
+  {
+    id: "e", title: "É, È and E", short: "le or les: the vowel matters", level: "Next", check: "word",
+    tip: "É (and -er, -ez at the end) is a tight “ay” with no glide, as in “café”. È and ê are an open “eh”, as in “mère”. A plain e at the end of a short word is a soft “uh”: “le” (the) is not “les” (the, plural).",
+    steps: ["For é, smile and say “ay” without sliding into “ee”.", "For è, open your mouth a little more: “eh”.", "For le, round your lips and say a short “uh”."],
+    mistake: "Gliding é into “ay-ee”, or saying “le” and “les” the same, which changes singular and plural.",
+    items: [
+      [{ es: "le", en: "the" }, { es: "les", en: "the (plural)" }],
+      [{ es: "de", en: "of" }, { es: "des", en: "some" }],
+      [{ es: "café", en: "coffee" }],
+      [{ es: "père", en: "father" }],
+      [{ es: "été", en: "summer" }],
+    ],
+    sentences: [{ es: "Le café est très bon.", en: "The coffee is very good." }, { es: "Mon père aime l'été.", en: "My father loves summer." }, { es: "Les enfants de ma mère.", en: "My mother’s children." }],
+  },
+  {
+    id: "liaison", title: "Linking words", short: "les amis: lay-za-MEE", level: "Next", check: "phrase",
+    tip: "A silent final consonant wakes up when the next word starts with a vowel, and the two words run together. The s or x sounds like z: “les amis” is “lay-za-MEE”, “vous avez” is “voo-za-VAY”.",
+    steps: ["Spot a silent consonant before a word that starts with a vowel (or a silent h).", "Move that consonant to the start of the next word.", "Say the two words as one: no pause between them."],
+    mistake: "Pausing between the words, or saying the s as a hiss instead of a z.",
+    items: [[{ es: "les amis", en: "the friends" }], [{ es: "vous avez", en: "you have" }], [{ es: "un hôtel", en: "a hotel" }], [{ es: "deux enfants", en: "two children" }], [{ es: "ils ont", en: "they have" }]],
+    sentences: [{ es: "Vous avez des enfants?", en: "Do you have children?" }, { es: "Mes amis sont ici.", en: "My friends are here." }, { es: "C'est un petit hôtel.", en: "It’s a small hotel." }],
+  },
+  {
+    id: "eu", title: "EU and Œ", short: "deux, sœur: the rounded “uh”", level: "Next", check: "word",
+    tip: "Eu and œu are like the “u” in “fur” (without any r), said with rounded lips. It is closed in “deux” and a little more open in “sœur” and “heure”. (The f is silent in œufs.)",
+    steps: ["Say “ay” as in “café”, with no glide.", "Keep your tongue there and round your lips: that is “eu”.", "For “sœur”, open the mouth a little more."],
+    mistake: "Saying “deux” as “doo” or “duh”, or “sœur” as “sir”.",
+    items: [[{ es: "deux", en: "two" }], [{ es: "bleu", en: "blue" }], [{ es: "peu", en: "a little" }], [{ es: "heure", en: "hour" }], [{ es: "sœur", en: "sister" }], [{ es: "œuf", en: "egg" }]],
+    sentences: [{ es: "Deux œufs, s'il vous plaît.", en: "Two eggs, please." }, { es: "Ma sœur a les yeux bleus.", en: "My sister has blue eyes." }, { es: "Il est deux heures.", en: "It’s two o’clock." }],
+  },
+  {
+    id: "h", title: "Silent H and TH", short: "hôtel is “oh-TEL”", level: "Next", check: "word",
+    tip: "The letter h is never pronounced in French, and th is just t. Start straight on the vowel: “hôtel” is “oh-TEL”, “thé” is “tay”. A few words still act as if the h were a consonant: no l' and no linking (“le haricot”, “les | héros”).",
+    steps: ["Look at the word and ignore the h.", "For th, say a plain t, never the English “th”.", "Ch is different: it is “sh”, as in “chat” (cat)."],
+    mistake: "Breathing out an English h (“hhh-otel”) or using the English th in “thé”.",
+    items: [[{ es: "hôtel", en: "hotel" }], [{ es: "homme", en: "man" }], [{ es: "heure", en: "hour" }], [{ es: "thé", en: "tea" }], [{ es: "théâtre", en: "theatre" }], [{ es: "habiter", en: "to live" }]],
+    sentences: [{ es: "Un thé à l'hôtel.", en: "A tea at the hotel." }, { es: "Cet homme habite ici.", en: "This man lives here." }, { es: "Le théâtre ouvre à huit heures.", en: "The theatre opens at eight." }],
+  },
+  {
+    id: "twisters", title: "Tongue twisters", short: "Put it all together", level: "Challenge", check: "phrase",
+    tip: "Short twisters are the fastest way to build rhythm. Start slowly with the Slow button, then speed up. Getting the words right, even slowly, is a win.",
+    steps: ["Listen slowly, twice.", "Say it slowly, getting every word right.", "Say it again a little faster. Don’t rush until it is easy."],
+    mistake: "Going fast too early and losing the sounds.",
+    items: [
+      [{ es: "un chasseur sachant chasser", en: "a hunter who knows how to hunt" }],
+      [{ es: "si six scies scient six cyprès", en: "if six saws saw six cypresses" }],
+      [{ es: "trois tortues trottaient", en: "three tortoises were trotting" }],
+      [{ es: "petit à petit", en: "little by little" }],
+    ],
+    sentences: [{ es: "Les chaussettes de l'archiduchesse sont-elles sèches? Archi-sèches!", en: "Are the archduchess’s socks dry? Very dry!" }, { es: "ton thé t'a-t-il ôté ta toux", en: "did your tea take away your cough" }],
+  },
+];

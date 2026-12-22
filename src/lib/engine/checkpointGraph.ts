@@ -1,5 +1,5 @@
 import { Annotation, END, START, StateGraph } from "@langchain/langgraph";
-import type { CheckpointDef } from "@/lib/mock/checkpoints";
+import type { CheckpointDef } from "@/lib/course";
 import type { Correction, Graded, Line } from "./grade";
 
 /*

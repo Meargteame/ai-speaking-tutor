@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
-    "audio": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/make-audio.mjs",
+    "audio": "tsx --env-file=.env.local scripts/make-audio.mjs",
     "db:migrate": "node --env-file=.env.local scripts/migrate.mjs",
     "content:draft": "tsx --env-file=.env.local scripts/draft-unit.mts",
     "eval": "tsx --env-file=.env.local evals/run-grader.ts",

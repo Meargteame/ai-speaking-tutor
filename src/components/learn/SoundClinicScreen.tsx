@@ -7,7 +7,8 @@ import { Icon } from "@/components/ui/Icon";
 import { useNow } from "@/lib/clock";
 import { cx } from "@/lib/cx";
 import { listenMessage, scoreSpeech, useCanListen, useListen } from "@/lib/listen";
-import { drills, wordsOf, type Drill, type Word } from "@/lib/mock/sounds";
+import { wordsOf, type Drill, type Word } from "@/lib/course";
+import { useActiveCourse, useCourseId } from "@/lib/courseStore";
 import { markDiagnosed, mastered, PASS, recordCheck, recordEar, recordSession, recordWord, resetSounds, useSounds, weak } from "@/lib/soundStore";
 import { useOpenPractice } from "@/lib/practiceClock";
 import { useRecorder } from "@/lib/recorder";
@@ -17,20 +18,25 @@ import { AppPage, AudioButtons, Banner, panel } from "./ui";
 
 /** Words heard, lowercase, punctuation removed. Accents are kept when `accent` is true. */
 const tokens = (s: string, accent: boolean) =>
-  (accent ? s.toLowerCase().normalize("NFC").replace(/[^a-záéíóúüñ0-9 ]/g, "") : norm(s)).split(" ").filter(Boolean);
-const heardWord = (alts: string[], word: string, accent: boolean) => alts.some((a) => tokens(a, accent).includes(accent ? word.toLowerCase().normalize("NFC") : norm(word)));
+  (accent ? s.toLowerCase().normalize("NFC").replace(/[^\p{L}0-9 ]/gu, "") : norm(s)).split(" ").filter(Boolean);
+/** Whether the engine heard `word`. Without accents, a spelling of the same sound counts too (`heardAs`: "vue" for "vu", "2" for "deux"). */
+const heardWord = (alts: string[], word: string, accent: boolean, heardAs: Record<string, string[]>) => {
+  const want = accent ? [word.toLowerCase().normalize("NFC")] : [norm(word), ...(heardAs[norm(word)] ?? [])];
+  return alts.some((a) => tokens(a, accent).some((t) => want.includes(t)));
+};
 
 type Scored = { score: number; words: { word: string; score: number; sounds: { sound: string; score: number }[] }[] };
 const tone = (n: number) => (n >= 80 ? "bg-success/15 text-success" : n >= 60 ? "bg-warning-soft text-warning" : "bg-danger/10 text-danger");
 
 /** Per-sound scores from Azure, shown as chips. Hidden entirely if scoring isn't set up. */
 function Scores({ s }: { s: Scored }) {
+  const lang = useActiveCourse().meta.htmlLang;
   return (
     <div className="mt-2 rounded-xl bg-surface-2 px-3 py-2">
       <p className="font-bold">Sound score: {s.score}/100</p>
       {s.words.map((w) => (
         <div key={w.word} className="mt-1 flex flex-wrap items-center gap-1.5">
-          <span lang="es" className="text-sm text-ink-muted">{w.word}</span>
+          <span lang={lang} className="text-sm text-ink-muted">{w.word}</span>
           {w.sounds.map((p, i) => <span key={i} className={cx("rounded-full px-2 py-0.5 text-sm font-bold", tone(p.score))} title={`${p.score}/100`}>{p.sound} {p.score}</span>)}
         </div>
       ))}
@@ -45,6 +51,7 @@ type Result = { kind: "right" | "other" | "miss"; heard: string; said?: string }
 
 /** One word to practise: hear it, say it, and hear yourself next to the model. */
 function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; check: Drill["check"]; onResult?: (ok: boolean) => void }) {
+  const { meta: { htmlLang: lang, locale }, heardAs } = useActiveCourse();
   const logTime = useContext(LogTime);
   const canListen = useCanListen();
   const { listen, listening } = useListen();
@@ -66,18 +73,18 @@ function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; 
       const wav = raw && (await toWav16k(raw));
       if (!wav) return;
       try {
-        const res = await fetch(`/api/pronounce?text=${encodeURIComponent(word.es)}`, { method: "POST", body: wav });
+        const res = await fetch(`/api/pronounce?text=${encodeURIComponent(word.es)}&lang=${locale}`, { method: "POST", body: wav });
         if (res.ok) setScored((await res.json()) as Scored);
       } catch { /* offline */ }
     })();
     if (!r.ok) { setResult({ kind: "error", message: listenMessage[r.reason] }); return; }
     const heard = r.alternatives[0] ?? "";
-    const good = check === "phrase" ? scoreSpeech(word.es, r.alternatives).score >= 70 : heardWord(r.alternatives, word.es, accent);
+    const good = check === "phrase" ? scoreSpeech(word.es, r.alternatives).score >= 70 : heardWord(r.alternatives, word.es, accent, heardAs);
     recordWord(word.es, good);
     logTime();
     onResult?.(good);
     if (good) setResult({ kind: "right", heard });
-    else if (other && heardWord(r.alternatives, other.es, accent)) setResult({ kind: "other", heard, said: other.es });
+    else if (other && heardWord(r.alternatives, other.es, accent, heardAs)) setResult({ kind: "other", heard, said: other.es });
     else setResult({ kind: "miss", heard });
   };
 
@@ -90,7 +97,7 @@ function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; 
 
   return (
     <div className="rounded-[20px] border-2 border-line bg-surface p-4">
-      <p lang="es" className="font-display text-4xl text-accent-ink">{word.es}</p>
+      <p lang={lang} className="font-display text-4xl text-accent-ink">{word.es}</p>
       <p className="text-ink-muted">{word.en}</p>
       <div className="mt-3"><AudioButtons text={word.es} /></div>
 
@@ -146,6 +153,7 @@ function makeQuestions(d: Drill, n: number): Q[] {
 }
 
 function EarQuestion({ q, onAnswer }: { q: Q; onAnswer: (ok: boolean) => void }) {
+  const lang = useActiveCourse().meta.htmlLang;
   const logTime = useContext(LogTime);
   const [picked, setPicked] = useState<string | null>(null);
   const pick = (w: Word) => {
@@ -164,13 +172,13 @@ function EarQuestion({ q, onAnswer }: { q: Q; onAnswer: (ok: boolean) => void })
         {q.options.map((o) => {
           const right = o.es === q.target.es;
           return (
-            <button key={o.es} type="button" onClick={() => pick(o)} disabled={!!picked} lang="es" className={cx("rounded-2xl border-2 px-4 py-3 text-left text-xl transition-colors", !picked && "border-line hover:bg-primary-soft", picked && right && "border-success bg-success/15", picked === o.es && !right && "border-danger bg-danger-soft", picked && !right && picked !== o.es && "border-line opacity-60")}>
+            <button key={o.es} type="button" onClick={() => pick(o)} disabled={!!picked} lang={lang} className={cx("rounded-2xl border-2 px-4 py-3 text-left text-xl transition-colors", !picked && "border-line hover:bg-primary-soft", picked && right && "border-success bg-success/15", picked === o.es && !right && "border-danger bg-danger-soft", picked && !right && picked !== o.es && "border-line opacity-60")}>
               {o.es}<span className="block text-sm text-ink-muted">{o.en}</span>
             </button>
           );
         })}
       </div>
-      {picked && <p role="status" className="mt-3 font-bold">{picked === q.target.es ? "Yes, that’s it." : <>It was <span lang="es" className="text-accent-ink">{q.target.es}</span>. Listen once more and notice the difference.</>}</p>}
+      {picked && <p role="status" className="mt-3 font-bold">{picked === q.target.es ? "Yes, that’s it." : <>It was <span lang={lang} className="text-accent-ink">{q.target.es}</span>. Listen once more and notice the difference.</>}</p>}
     </div>
   );
 }
@@ -254,6 +262,7 @@ const stages = ["Learn", "Hear it", "Say it", "In sentences", "Check"] as const;
 type Stage = (typeof stages)[number];
 
 function Drilled({ drill, best, onBack, onNext }: { drill: Drill; best?: number; onBack: () => void; onNext?: () => void }) {
+  const lang = useActiveCourse().meta.htmlLang;
   const [stage, setStage] = useState<Stage>("Learn");
   const list: readonly Stage[] = drill.check === "phrase" ? stages.filter((x) => x !== "Hear it" && x !== "In sentences") : stages;
   const go = (x: Stage) => { setStage(x); };
@@ -277,7 +286,7 @@ function Drilled({ drill, best, onBack, onNext }: { drill: Drill; best?: number;
             <div><h3 className="font-display text-xl">How to make it</h3><ol className="mt-2 grid gap-2">{drill.steps.map((t, i) => <li key={i} className="flex gap-3"><span className="grid size-7 shrink-0 place-items-center rounded-full bg-surface-2 font-display">{i + 1}</span><span>{t}</span></li>)}</ol></div>
             <div className="rounded-2xl bg-surface-2 px-4 py-3"><h3 className="font-display text-xl">Common mistake</h3><p className="mt-1 text-ink">{drill.mistake}</p></div>
           </div>
-          <div className="mt-5"><h3 className="font-display text-xl">Hear the words</h3><ul className="mt-2 flex flex-wrap gap-2">{drill.items.flat().map((w) => <li key={w.es}><button type="button" lang="es" onClick={() => speak(w.es, true)} className="rounded-full border-2 border-line bg-surface px-4 py-1.5 font-bold hover:bg-primary-soft">{w.es} <span className="font-normal text-ink-muted">{w.en}</span></button></li>)}</ul></div>
+          <div className="mt-5"><h3 className="font-display text-xl">Hear the words</h3><ul className="mt-2 flex flex-wrap gap-2">{drill.items.flat().map((w) => <li key={w.es}><button type="button" lang={lang} onClick={() => speak(w.es, true)} className="rounded-full border-2 border-line bg-surface px-4 py-1.5 font-bold hover:bg-primary-soft">{w.es} <span className="font-normal text-ink-muted">{w.en}</span></button></li>)}</ul></div>
         </section>
       )}
       {stage === "Hear it" && <HearStage drill={drill} />}
@@ -305,6 +314,7 @@ function Drilled({ drill, best, onBack, onNext }: { drill: Drill; best?: number;
 
 /* ---------- quick session and diagnostic ---------- */
 function Session({ items, diagnostic, onExit }: { items: Item[]; diagnostic?: boolean; onExit: () => void }) {
+  const lang = useActiveCourse().meta.htmlLang;
   const [i, setI] = useState(0);
   const [got, setGot] = useState<Record<string, boolean>>({});
   if (i >= items.length) {
@@ -314,7 +324,7 @@ function Session({ items, diagnostic, onExit }: { items: Item[]; diagnostic?: bo
         <Buddy kind="pip" mood="grin" pose="cheer" className="mx-auto w-28" />
         <h2 className="mt-2 font-display text-3xl">{right} of {items.length} sounded right</h2>
         <p className="mt-1 text-ink-muted">{diagnostic ? "That gives us your starting point. Your plan is ready." : right === items.length ? "Clean sweep. Come back tomorrow to keep it fresh." : "The ones you missed come back first next time."}</p>
-        <ul className="mt-4 flex flex-wrap justify-center gap-2">{items.map((x) => <li key={x.word.es} lang="es" className={cx("rounded-full px-3 py-1 font-bold", got[x.word.es] ? "bg-success/15 text-success" : "bg-warning-soft text-warning")}>{x.word.es}</li>)}</ul>
+        <ul className="mt-4 flex flex-wrap justify-center gap-2">{items.map((x) => <li key={x.word.es} lang={lang} className={cx("rounded-full px-3 py-1 font-bold", got[x.word.es] ? "bg-success/15 text-success" : "bg-warning-soft text-warning")}>{x.word.es}</li>)}</ul>
         <div className="mt-6 flex justify-center"><Button size="xl" onClick={onExit}>{diagnostic ? "See my plan" : "Back to sounds"}</Button></div>
       </section>
     );
@@ -355,7 +365,13 @@ function History({ daily }: { daily: Record<string, { tries: number; right: numb
 }
 
 /** Practise the Spanish sounds English speakers most often get wrong. */
+/** Starts afresh when the learner switches course: what was open may not exist in the other one. */
 export function SoundClinicScreen() {
+  return <SoundClinicScreenFor key={useCourseId()} />;
+}
+
+function SoundClinicScreenFor() {
+  const { drills } = useActiveCourse();
   const st = useSounds();
   const [view, setView] = useState<View>({ k: "home" });
   const [confirm, setConfirm] = useState(false);

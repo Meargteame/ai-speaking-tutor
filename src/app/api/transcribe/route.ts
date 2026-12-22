@@ -1,4 +1,5 @@
 import { clientAddress, rateLimiter } from "@/lib/rateLimit";
+import { logCall } from "@/lib/aiLog";
 import { aiGate } from "@/lib/usage";
 
 /*
@@ -13,7 +14,7 @@ import { aiGate } from "@/lib/usage";
 
 const ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/interactions";
 const MODEL = "gemini-transcribe-1";
-const LANGS = new Set(["es-ES"]);
+const LANGS = new Set(["es-ES", "fr-FR"]); // the courses' locales (src/lib/courses/*/units.ts)
 const MAX_BYTES = 1024 * 1024; // ~30 s of 16 kHz mono WAV; the app stops recording at 15 s
 
 /** Formats we accept: how to recognise the file, and the type Gemini knows it by. */
@@ -60,6 +61,9 @@ export async function POST(request: Request) {
   const gate = await aiGate("speech"); // daily speaking allowance, counted in the database
   if (!gate.ok) return gate.response;
 
+  const started = Date.now();
+  // Counted and timed in the AI log; the cost is left blank because this API's usage isn't reported in tokens here.
+  const log = (ok: boolean, error?: string) => logCall({ feature: "transcribe", provider: "gemini", model: MODEL, inputTokens: 0, outputTokens: 0, ms: Date.now() - started, ok, error, costUsd: null });
   let res: Response;
   try {
     res = await fetch(ENDPOINT, {
@@ -74,12 +78,14 @@ export async function POST(request: Request) {
     });
   } catch (error) {
     console.error("transcribe: request to Gemini failed", error);
+    log(false, error instanceof Error ? error.message : "request failed");
     return Response.json({ error: "Speech checking had a problem. Try again." }, { status: 502 });
   }
 
   const data = (await res.json().catch(() => ({}))) as Interaction;
   if (!res.ok) {
     console.error(`transcribe: Gemini returned ${res.status}`, data.error?.code, data.error?.message);
+    log(false, `HTTP ${res.status}`);
     if (res.status === 401 || res.status === 402 || res.status === 403) return Response.json({ error: "Speech checking isn’t set up yet." }, { status: 503 });
     if (res.status === 429) return Response.json({ error: "Speech checking is busy. Try again in a minute." }, { status: 429 });
     if (res.status === 400) return Response.json({ error: "Couldn’t hear that recording. Try again." }, { status: 422 });
@@ -90,5 +96,6 @@ export async function POST(request: Request) {
     console.error(`transcribe: interaction ended as ${data.status}`);
     return Response.json({ error: "Speech checking had a problem. Try again." }, { status: 502 });
   }
+  log(true);
   return Response.json({ text });
 }

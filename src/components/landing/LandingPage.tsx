@@ -13,7 +13,7 @@ import { band, Cta, Faq, SectionHead, SiteShell, wrap, type QA } from "@/compone
 import { useAccount } from "@/lib/account";
 import { cx } from "@/lib/cx";
 import { scenarios } from "@/lib/mock/data";
-import { scenarios as talkScenarios } from "@/lib/mock/talkScenarios";
+import { scenarios as talkScenarios } from "@/lib/courses/es/talk";
 import type { ScenarioKey } from "@/lib/mock/types";
 
 /*
@@ -252,7 +252,7 @@ function Ways() {
 
 /* ---------- 8. product band: what a free talk with Lucía ends with ---------- */
 // An example of the real end-of-talk summary in FreeTalkScreen: turns, the
-// scenario's goals (from talkScenarios), and fixes in the same shape.
+// scenario's goals (from the Spanish course's talk scenarios), and fixes in the same shape.
 const sampleTalk = {
   turns: 9,
   scenario: talkScenarios.find((s) => s.id === "restaurant") ?? talkScenarios[0],

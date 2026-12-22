@@ -1,10 +1,12 @@
 import { AiError, generate } from "@/lib/ai";
-import { TRANSLATE } from "@/lib/aiPrompts";
-import { TranslationLesson } from "@/lib/aiSchemas";
+import { translate } from "@/lib/aiPrompts";
+import { schemasFor } from "@/lib/aiSchemas";
+import { getCourse } from "@/lib/course";
 import { aiGate } from "@/lib/usage";
 
 /*
- * English → Spanish for the translator screen, as a small lesson.
+ * English → the course's language for the translator screen, as a small lesson.
+ * The body names the course ({ text, course }); without one it's Spanish.
  * Goes through the shared AI layer (Claude, with Gemini as backup).
  */
 
@@ -51,18 +53,20 @@ function toLesson(j: Record<string, unknown>): Lesson | null {
 }
 
 export async function POST(request: Request) {
-  let text = "";
+  let text = "", courseId: string | null = null;
   try {
-    const body = (await request.json()) as { text?: unknown };
+    const body = (await request.json()) as { text?: unknown; course?: unknown };
     text = typeof body.text === "string" ? body.text.trim() : "";
+    courseId = typeof body.course === "string" ? body.course : null;
   } catch { /* handled below */ }
+  const { meta } = getCourse(courseId);
   if (!text) return Response.json({ error: "Type something in English first." }, { status: 400 });
   if (text.length > MAX_CHARS) return Response.json({ error: `Keep it under ${MAX_CHARS} characters.` }, { status: 400 });
 
   const gate = await aiGate();
   if (!gate.ok) return gate.response;
   try {
-    const out = await generate(TranslationLesson, TRANSLATE, `<text>${text}</text>`, { name: "translation", maxTokens: 6000 });
+    const out = await generate(schemasFor(meta).TranslationLesson, translate(meta), `<text>${text}</text>`, { name: "translation", maxTokens: 6000 });
     const lesson = toLesson(out as unknown as Record<string, unknown>);
     if (!lesson) return Response.json({ error: "No translation came back. Try again." }, { status: 502 });
     return Response.json({ spanish: lesson.spanish, lesson });

@@ -6,7 +6,8 @@ import "@/lib/install"; // starts listening for the browser's install prompt as 
 import { clearLearner, startLearnerSync } from "@/lib/learnerSync";
 import { useAutoReview } from "@/lib/reviewEngine";
 import { clearDevice, getSaved, onSavedChange, replaceSaved, useCourse, type Saved } from "@/lib/progressStore";
-import { units } from "@/lib/mock/course";
+import { COURSES } from "@/lib/course";
+import { CourseReady, onCourseChange, useCourseId } from "@/lib/courseStore";
 import { checkReminder, reportActivity, showDueBadge, turnOffReminders } from "@/lib/reminders";
 import { unitAudio } from "@/lib/speak";
 
@@ -92,7 +93,7 @@ export function AppServices() {
 
   useOfflineReady();
   useReminderUpkeep();
-  return null;
+  return <CourseReady />;
 }
 
 /*
@@ -113,12 +114,14 @@ function useReminderUpkeep() {
     const now = () => { if (timer) { clearTimeout(timer); timer = undefined; void reportActivity(true); } };
     const onHide = () => { if (document.visibilityState === "hidden") now(); };
     const off = onSavedChange(soon);
+    const offCourse = onCourseChange(soon); // the reminder names the course's language
     window.addEventListener("online", soon);
     window.addEventListener("pagehide", now);
     document.addEventListener("visibilitychange", onHide);
     return () => {
       now();
       off();
+      offCourse();
       window.removeEventListener("online", soon);
       window.removeEventListener("pagehide", now);
       document.removeEventListener("visibilitychange", onHide);
@@ -130,7 +133,7 @@ function useReminderUpkeep() {
 
 const SAVED_KEY = "talkly-offline-saved";
 /** Pages that should open without a connection. */
-const OFFLINE_PAGES = ["/course", "/lesson", "/review", "/checkpoint", "/progress", ...units.map((u) => `/guide/${u.id}`)];
+const OFFLINE_PAGES = ["/course", "/lesson", "/review", "/checkpoint", "/progress", ...new Set(COURSES.flatMap((c) => c.units.map((u) => `/guide/${u.id}`)))];
 
 /*
  * Offline lessons. The service worker (public/sw.js) keeps pages and course
@@ -141,6 +144,7 @@ const OFFLINE_PAGES = ["/course", "/lesson", "/review", "/checkpoint", "/progres
  */
 function useOfflineReady() {
   const { current, onboarded, lessonsFinished } = useCourse();
+  const courseId = useCourseId();
   const unit = current?.id ?? null;
   const learning = onboarded || lessonsFinished > 0; // visitors who never start a lesson don't download the course
 
@@ -153,14 +157,15 @@ function useOfflineReady() {
   useEffect(() => {
     if (process.env.NODE_ENV !== "production" || !("serviceWorker" in navigator) || !learning) return;
     let stop = false;
-    void navigator.serviceWorker.ready.then((reg) => {
+    void navigator.serviceWorker.ready.then(async (reg) => {
       if (stop || !navigator.onLine || !reg.active) return;
-      const mark = `${unit ?? "done"}|${new Date().toDateString()}`;
+      const mark = `${courseId}|${unit ?? "done"}|${new Date().toDateString()}`;
       if (localStorage.getItem(SAVED_KEY) === mark) return;
-      const audio = unit === null ? [] : [...unitAudio(unit), ...unitAudio(unit + 1)];
+      const audio = unit === null ? [] : [...(await unitAudio(unit)), ...(await unitAudio(unit + 1))];
+      if (stop || !reg.active) return;
       reg.active.postMessage({ type: "save", pages: OFFLINE_PAGES, audio });
       localStorage.setItem(SAVED_KEY, mark);
     });
     return () => { stop = true; };
-  }, [unit, learning]);
+  }, [unit, learning, courseId]);
 }

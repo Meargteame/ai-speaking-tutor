@@ -7,11 +7,10 @@ import { pageClass } from "@/components/layout/AppNav";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { units as allUnits } from "@/lib/mock/course";
-import { checkpointFor, type CheckpointDef } from "@/lib/mock/checkpoints";
+import type { CheckpointDef } from "@/lib/course";
+import { activeCourseId, useActiveCourse } from "@/lib/courseStore";
 import { addFacts, getFacts } from "@/lib/memory";
 import { attemptsFor, saveAttempt, scoreOf, useAttempts, type Attempt } from "@/lib/checkpointStore";
-import { unitPhrases } from "@/lib/mock/lessons";
 import { GUEST_LESSON_LIMIT, addToReview, passCheckpoint, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
 import { heardAny, listenMessage, useCanListen, useListen } from "@/lib/listen";
@@ -34,7 +33,7 @@ async function callAI(unitId: number, history: Msg[], said: string | null, done:
     const res = await fetch("/api/checkpoint", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ unitId, history: history.map((m) => ({ who: m.who, es: m.es })), said, done, facts: getFacts(), mode, stuck }),
+      body: JSON.stringify({ course: activeCourseId(), unitId, history: history.map((m) => ({ who: m.who, es: m.es })), said, done, facts: getFacts(), mode, stuck }),
     });
     return res.ok ? ((await res.json()) as AiTurn) : null;
   } catch { return null; }
@@ -43,11 +42,12 @@ type Phase = "setup" | "play" | "result";
 
 /** The unit checkpoint: a short role-play, answered out loud. A challenge to win, not an exam to fail. */
 export function CheckpointScreen() {
-  const { current, lessonsFinished } = useCourse();
+  const { current, guestLessons } = useCourse();
+  const course = useActiveCourse();
   const { signedIn, pending } = useAccount();
   const [lockedId, setLockedId] = useState<number | null>(null);
   const uid = lockedId ?? current?.id ?? 1;
-  const checkpoint = checkpointFor(uid);
+  const checkpoint = course.checkpointFor(uid);
   const [phase, setPhase] = useState<Phase>("setup");
   const [turn, setTurn] = useState(0);
   const [msgs, setMsgs] = useState<Msg[]>([]);
@@ -138,7 +138,7 @@ export function CheckpointScreen() {
   useLayoutEffect(() => () => { setPhase("setup"); setTurn(0); setMsgs([]); setDone([]); setHintShown(false); setBusy(false); setLockedId(null); setAi(false); setAiHint(""); setAiError(null); setFinished(false); setEvidence({}); setCorrections([]); setHintsUsed(0); setSkips(0); setStuck(0); }, []);
 
   const progress = phase === "setup" ? 0 : phase === "result" ? 1 : ai ? Math.min(0.95, 0.1 + done.length / checkpoint.tasks.length * 0.85) : (turn + 0.5) / t.length;
-  const gated = !pending && !signedIn && lessonsFinished >= GUEST_LESSON_LIMIT && phase === "setup";
+  const gated = !pending && !signedIn && guestLessons >= GUEST_LESSON_LIMIT && phase === "setup";
   const ready = !current || (current.lessonsDone >= current.lessons.length) || lockedId !== null;
   return (
     <div className="flex min-h-dvh flex-col">
@@ -164,6 +164,7 @@ export function CheckpointScreen() {
 }
 
 function Setup({ cp: checkpoint, uid, mode, onMode, ready, starting, onStart }: { cp: CheckpointDef; uid: number; mode: Attempt["mode"]; onMode: (m: Attempt["mode"]) => void; ready: boolean; starting: boolean; onStart: () => void }) {
+  const lang = useActiveCourse().meta.htmlLang;
   const history = attemptsFor(useAttempts(), uid);
   const best = history.reduce((m, a) => Math.max(m, a.score), 0);
   const last = history[history.length - 1];
@@ -206,7 +207,7 @@ function Setup({ cp: checkpoint, uid, mode, onMode, ready, starting, onStart }: 
         ))}
       </div>
       <h2 className="mt-6 font-display text-xl">Warm up with the words</h2>
-      <p lang="es" className="mt-2 flex flex-wrap gap-2">{checkpoint.words.map((w) => <button key={w} type="button" onClick={() => speak(w, true)} className="rounded-full bg-surface-2 px-3.5 py-1.5 font-bold hover:bg-primary-soft">{w}</button>)}</p>
+      <p lang={lang} className="mt-2 flex flex-wrap gap-2">{checkpoint.words.map((w) => <button key={w} type="button" onClick={() => speak(w, true)} className="rounded-full bg-surface-2 px-3.5 py-1.5 font-bold hover:bg-primary-soft">{w}</button>)}</p>
       <h2 className="mt-6 font-display text-xl">How it works</h2>
       <ul className="mt-2 grid gap-1.5 text-ink-muted">
         <li>• {checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} speaks slowly and only uses words from this unit.</li>
@@ -227,6 +228,7 @@ function Play(p: {
   onHint: () => void; onAnswer: (said: string) => void; onSkip: () => void; onFinish: () => void;
 }) {
   const checkpoint = p.cp;
+  const { meta } = useActiveCourse();
   const cur = checkpoint.turns[Math.min(p.turn, checkpoint.turns.length - 1)];
   const canListen = useCanListen();
   const { listen, stop, listening, checking } = useListen();
@@ -286,7 +288,7 @@ function Play(p: {
           </div>
           <div className="relative mb-4 min-w-[14rem] flex-1 rounded-[22px] border-2 border-line bg-surface px-5 py-4">
             <p className="text-sm font-bold text-ink-muted">{checkpoint.who.charAt(0).toUpperCase() + checkpoint.who.slice(1)} says</p>
-            <p lang="es" className="font-display text-3xl leading-tight sm:text-4xl">{lastWaiter?.es}</p>
+            <p lang={meta.htmlLang} className="font-display text-3xl leading-tight sm:text-4xl">{lastWaiter?.es}</p>
             {lastWaiter?.en && <p className="mt-1 text-ink-muted">{lastWaiter.en}</p>}
             {lastWaiter && <button type="button" onClick={() => speakAs(checkpoint.kind, lastWaiter.es, true)} className="mt-2 inline-flex items-center gap-1.5 text-[15px] font-bold text-accent-ink"><Icon name="play" size={14} /> Hear it again</button>}
             <span aria-hidden="true" className="absolute bottom-6 -left-2.5 size-4 rotate-45 border-b-2 border-l-2 border-line bg-surface" />
@@ -298,7 +300,7 @@ function Play(p: {
             <ul className="mb-4 grid max-h-40 gap-2 overflow-y-auto" aria-live="polite">
               {earlier.map((m, i) => (
                 <li key={i} className={cx("max-w-[88%] rounded-2xl px-4 py-2", m.who === "you" ? "justify-self-end bg-primary text-on-primary" : "justify-self-start bg-surface-2")}>
-                  <span lang="es">{m.es}</span>
+                  <span lang={meta.htmlLang}>{m.es}</span>
                   {m.note && <span className="mt-0.5 block text-sm opacity-90">{m.note}</span>}
                 </li>
               ))}
@@ -307,7 +309,7 @@ function Play(p: {
           )}
           {!over ? (
             <div className="grid justify-items-center gap-3">
-              {!p.challenge && p.hint && (p.ai ? p.aiHint : true) && <p className="w-full rounded-2xl bg-primary-soft px-4 py-2.5 text-center">Try saying <strong lang="es" className="text-accent-ink">“{p.ai ? p.aiHint : cur.hint ?? cur.you}”</strong></p>}
+              {!p.challenge && p.hint && (p.ai ? p.aiHint : true) && <p className="w-full rounded-2xl bg-primary-soft px-4 py-2.5 text-center">Try saying <strong lang={meta.htmlLang} className="text-accent-ink">“{p.ai ? p.aiHint : cur.hint ?? cur.you}”</strong></p>}
               {p.aiError && <p role="status" className="w-full rounded-2xl bg-warning-soft px-4 py-2.5 text-center text-ink">{p.aiError}</p>}
               {problem && <p role="status" className="w-full rounded-2xl bg-warning-soft px-4 py-2.5 text-center text-ink">{problem}</p>}
               {!typing ? (
@@ -319,9 +321,9 @@ function Play(p: {
                 </>
               ) : (
                 <>
-                  {paused || !online ? <SpeakingPaused className="w-full" note="Type your answers in Spanish for now." /> : <p className="text-ink-muted">{listenMessage.unsupported} Type your answers in Spanish instead.</p>}
+                  {paused || !online ? <SpeakingPaused className="w-full" note={`Type your answers in ${meta.language} for now.`} /> : <p className="text-ink-muted">{listenMessage.unsupported} Type your answers in {meta.language} instead.</p>}
                   <form className="flex w-full gap-2" onSubmit={(e) => { e.preventDefault(); if (typed.trim()) check([typed.trim()], true); }}>
-                    <input lang="es" value={typed} onChange={(e) => setTyped(e.target.value)} disabled={p.busy} aria-label="Your answer in Spanish" placeholder="Type your answer in Spanish" autoComplete="off" className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
+                    <input lang={meta.htmlLang} value={typed} onChange={(e) => setTyped(e.target.value)} disabled={p.busy} aria-label={`Your answer in ${meta.language}`} placeholder={`Type your answer in ${meta.language}`} autoComplete="off" className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
                     <Button type="submit" size="xl" disabled={p.busy || !typed.trim()}>Send</Button>
                   </form>
                 </>
@@ -342,6 +344,7 @@ function Play(p: {
 }
 
 function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evidence, corrections, takeMinutes, onRetry }: { cp: CheckpointDef; uid: number; mode: Attempt["mode"]; hints: number; skips: number; ai: boolean; done: string[]; msgs: Msg[]; evidence: Record<string, string>; corrections: Correction[]; takeMinutes: () => number; onRetry: () => void }) {
+  const course = useActiveCourse();
   const n = done.length;
   const total = checkpoint.tasks.length;
   const { current } = useCourse();
@@ -366,7 +369,7 @@ function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evide
     saveAttempt(uid, { at: new Date().toISOString(), mode, tasks: n, total, hints, skips, fixes: corrections.length, turns: msgs.filter((m) => m.who === "you" && m.es !== "…").length, minutes: (took.current ??= takeMinutes()), score: sc.total, ai });
   }, [uid, mode, n, total, hints, skips, corrections.length, msgs, takeMinutes, sc.total, ai]);
   const [addedAll, setAddedAll] = useState(false);
-  const nextId = uid < allUnits.length ? uid + 1 : null;
+  const nextId = uid < course.units.length ? uid + 1 : null;
   const kind = n === total ? (counts ? "all" : "preview") : n >= 2 ? "most" : "few";
   const head = {
     all: { t: `Unit complete! ${checkpoint.headline}`, d: nextId ? `Nice work. Unit ${nextId} is unlocked.` : "Nice work. You finished the whole level.", mood: "grin" as const },
@@ -395,7 +398,7 @@ function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evide
             const ok = done.includes(k.id);
             return (
               <li key={k.id} className={cx("flex items-center gap-3 rounded-xl px-4 py-2.5", ok ? "bg-success-soft text-success" : "bg-surface-2 text-ink-muted")}>
-                <Icon name={ok ? "check" : "plus"} size={18} strokeWidth={2.75} /> <span>{k.label}{ok && evidence[k.id] && <span lang="es" className="block text-sm font-normal opacity-80">“{evidence[k.id]}”</span>}</span>
+                <Icon name={ok ? "check" : "plus"} size={18} strokeWidth={2.75} /> <span>{k.label}{ok && evidence[k.id] && <span lang={course.meta.htmlLang} className="block text-sm font-normal opacity-80">“{evidence[k.id]}”</span>}</span>
                 <span className="ml-auto text-sm">{ok ? "Done" : "Not yet"}</span>
               </li>
             );
@@ -415,10 +418,10 @@ function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evide
           {n < total && <li className="rounded-xl bg-surface-2 px-4 py-3"><strong>Finish the missing tasks.</strong> Review this unit’s phrases, then try again.</li>}
           {hints > 0 && mode === "guided" && <li className="rounded-xl bg-surface-2 px-4 py-3"><strong>You used {hints} {hints === 1 ? "hint" : "hints"}.</strong> Next time try Challenge mode for the full 20 points.</li>}
           {corrections.length > 0 && <li className="rounded-xl bg-surface-2 px-4 py-3"><strong>Add your fixes to review</strong> so they come back before you forget them.</li>}
-          {n === total && hints === 0 && corrections.length === 0 && <li className="rounded-xl bg-surface-2 px-4 py-3"><strong>Clean run.</strong> Talk about this topic freely with Lucía in Free talk.</li>}
+          {n === total && hints === 0 && corrections.length === 0 && <li className="rounded-xl bg-surface-2 px-4 py-3"><strong>Clean run.</strong> Talk about this topic freely with {course.meta.partner} in Free talk.</li>}
           <li className="rounded-xl bg-surface-2 px-4 py-3"><strong>Sounds tripped you up?</strong> <Link href="/sound-clinic" className="font-bold text-accent-ink underline">Open the Sound clinic</Link>.</li>
         </ul>
-        <div className="mt-4">{addedAll ? <span className="text-success">All of this unit’s phrases are in your review.</span> : <Button variant="secondary" size="lg" onClick={() => { unitPhrases(uid).forEach((ph) => addToReview(ph)); setAddedAll(true); }}>Add this unit’s phrases to review</Button>}</div>
+        <div className="mt-4">{addedAll ? <span className="text-success">All of this unit’s phrases are in your review.</span> : <Button variant="secondary" size="lg" onClick={() => { course.unitPhrases(uid).forEach((ph) => addToReview(ph)); setAddedAll(true); }}>Add this unit’s phrases to review</Button>}</div>
       </section>
 
       {corrections.length > 0 && (
@@ -435,10 +438,10 @@ function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evide
         <section className={panel} aria-labelledby="rep-title">
           <h2 id="rep-title" className="font-display text-2xl">What you said</h2>
           <ul className="mt-3 grid gap-2">
-            {said.map((m, i) => <li key={i} lang="es" className="rounded-xl bg-surface-2 px-4 py-2.5">“{m.es}”</li>)}
+            {said.map((m, i) => <li key={i} lang={course.meta.htmlLang} className="rounded-xl bg-surface-2 px-4 py-2.5">“{m.es}”</li>)}
           </ul>
           <h3 className="mt-5 font-display text-lg">Words from this unit</h3>
-          <p lang="es" className="mt-2 flex flex-wrap gap-2">{checkpoint.words.map((w) => <Chip key={w} tone="blue">{w}</Chip>)}</p>
+          <p lang={course.meta.htmlLang} className="mt-2 flex flex-wrap gap-2">{checkpoint.words.map((w) => <Chip key={w} tone="blue">{w}</Chip>)}</p>
         </section>
       )}
     </div>
@@ -446,13 +449,14 @@ function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evide
 }
 
 function FixRow({ c }: { c: Correction }) {
+  const lang = useActiveCourse().meta.htmlLang;
   const [added, setAdded] = useState(false);
   return (
     <li className="rounded-xl bg-surface-2 px-4 py-3">
       <p className="text-sm text-ink-muted">You said</p>
-      <p lang="es" className="line-through decoration-danger/60">{c.youSaid}</p>
+      <p lang={lang} className="line-through decoration-danger/60">{c.youSaid}</p>
       <p className="mt-2 text-sm text-ink-muted">Try instead</p>
-      <p lang="es" className="text-lg text-accent-ink">{c.tryInstead} <span className="text-sm text-ink-muted">· {c.en}</span></p>
+      <p lang={lang} className="text-lg text-accent-ink">{c.tryInstead} <span className="text-sm text-ink-muted">· {c.en}</span></p>
       <p className="mt-1 text-ink">{c.why}</p>
       <div className="mt-2">
         {added

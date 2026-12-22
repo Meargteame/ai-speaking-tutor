@@ -3,10 +3,13 @@ import { listLearners, sortOf } from "@/lib/admin/learners";
 import { featureName } from "@/lib/admin/ai";
 import { getLearning } from "@/lib/admin/learning";
 import type { Attempt } from "@/lib/checkpointStore";
+import { courseOf } from "@/lib/admin/access";
+import { areaFor } from "@/lib/learnerAreas";
 
 /*
  * The tables behind the admin CSV downloads (/admin/export/<kind>). Each takes
- * the range in days, plus the request URL for extra filters (learners: q, sort).
+ * the range in days, plus the request URL for extra filters (learners: q, sort;
+ * learners and checkpoints: course).
  */
 
 const MAX_ROWS = 50_000;
@@ -14,7 +17,7 @@ export type Csv = { header: string[]; rows: (string | number | boolean | Date | 
 
 export const EXPORTS: Record<string, (days: number, url: URL) => Promise<Csv>> = {
   async learners(days, url) {
-    const { rows } = await listLearners({ q: url.searchParams.get("q") ?? "", sort: sortOf(url.searchParams.get("sort")), page: 1, days, pageSize: MAX_ROWS });
+    const { rows } = await listLearners({ q: url.searchParams.get("q") ?? "", sort: sortOf(url.searchParams.get("sort")), page: 1, days, pageSize: MAX_ROWS, course: courseOf(url.searchParams.get("course") ?? undefined) });
     return {
       header: ["id", "name", "email", "joined", "last_active", "longest_streak", "minutes_spoken", "lessons", "units", "premium", `ai_calls_${days}d`],
       rows: rows.map((r) => [r.id, r.name, r.email, r.joined, r.lastActive, r.streak, Math.round(r.minutes * 10) / 10, r.lessons, r.units, r.premium, r.aiCalls]),
@@ -28,9 +31,10 @@ export const EXPORTS: Record<string, (days: number, url: URL) => Promise<Csv>> =
       rows: rows.map((r) => [r.at, featureName(r.feature), r.provider, r.model, r.inputTokens, r.outputTokens, r.ms, r.ok, r.error, r.costUsd]),
     };
   },
-  async checkpoints(days) {
+  async checkpoints(days, url) {
+    const area = areaFor("checkpoints", courseOf(url.searchParams.get("course") ?? undefined));
     const { rows } = await pool.query<{ userId: string; email: string; data: Record<string, Attempt[]> }>(`select d."userId", u."email", d."data"
-      from "learnerData" d join "user" u on u."id" = d."userId" where d."namespace" = 'checkpoints'`);
+      from "learnerData" d join "user" u on u."id" = d."userId" where d."namespace" = $1`, [area]);
     const since = Date.now() - days * 86_400_000;
     const out: Csv["rows"] = [];
     for (const r of rows) {

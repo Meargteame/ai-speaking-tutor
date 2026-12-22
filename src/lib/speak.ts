@@ -1,6 +1,7 @@
 import type { BuddyKind } from "@/components/buddy/Buddy";
-import recorded from "@/lib/audio/clips.json";
 import { clipKey } from "@/lib/audioKey";
+import { getCourse, type CourseId } from "@/lib/course";
+import { activeCourseId, onCourseChange } from "@/lib/courseStore";
 
 /*
  * The characters' voices. Course phrases play from recordings made once with
@@ -8,13 +9,36 @@ import { clipKey } from "@/lib/audioKey";
  * same on every device and work offline. A line a character has no recording
  * of plays in Maya's voice; anything not recorded at all (translator results,
  * the learner's own name) falls back to the browser's speech voice.
+ *
+ * Each course has its own recordings (clips.json for Spanish, clips.<id>.json
+ * for the others, in public/audio/<id>/), and speaks in its own language.
+ * Only the learner's course's list is downloaded, when the app starts or the
+ * course changes; until it arrives, lines play in the browser's voice.
  */
 
 type Lines = Record<string, (string | null)[]>;
 /** `clips` is Maya's voice, `cast` the others'. */
 type Clips = { voice: string | null; clips: Lines; cast?: Partial<Record<BuddyKind, Lines>>; units: Record<string, string[]> };
-const manifest = recorded as Clips;
-const AUDIO = "/audio/es/";
+const sources: Record<CourseId, () => Promise<{ default: unknown }>> = {
+  es: () => import("@/lib/audio/clips.json"),
+  fr: () => import("@/lib/audio/clips.fr.json"),
+};
+const NONE: Clips = { voice: null, clips: {}, units: {} };
+const manifests: Partial<Record<CourseId, Clips>> = {};
+const loading: Partial<Record<CourseId, Promise<Clips>>> = {};
+/** A course's list of recordings, downloaded once. */
+function loadManifest(c: CourseId): Promise<Clips> {
+  return (loading[c] ??= sources[c]().then(
+    (m) => (manifests[c] = m.default as Clips),
+    () => { delete loading[c]; return NONE; }, // offline or a failed download: try again next time
+  ));
+}
+const manifestOf = (c: CourseId) => manifests[c] ?? (void loadManifest(c), NONE);
+if (typeof window !== "undefined") {
+  void loadManifest(activeCourseId());
+  onCourseChange(() => void loadManifest(activeCourseId()));
+}
+const audioDir = (c: CourseId) => `/audio/${c}/`;
 /** Keeps the characters apart in the browser's voice too. */
 const PITCH: Record<BuddyKind, number> = { maya: 1, pip: 0.7, sunny: 1.4, momo: 1.15 };
 
@@ -22,6 +46,7 @@ function clipFor(text: string, slow: boolean, who: BuddyKind): { file: string; r
   const k = clipKey(text);
   // Match cards and tapped words drop the question marks: fall back to the question's recording.
   const find = (lines?: Lines) => lines?.[k] ?? lines?.[k.endsWith("?") ? k.slice(0, -1) : `${k}?`];
+  const manifest = manifestOf(activeCourseId());
   const entry = find(manifest.cast?.[who]) ?? find(manifest.clips);
   if (!entry) return null;
   const [normal, slowed] = entry;
@@ -30,9 +55,10 @@ function clipFor(text: string, slow: boolean, who: BuddyKind): { file: string; r
   return normal ? { file: normal, rate: 1 } : slowed ? { file: slowed, rate: 1 } : null;
 }
 
-/** Paths of every recording a unit uses, to keep that unit ready offline. */
-export function unitAudio(unitId: number): string[] {
-  return (manifest.units[String(unitId)] ?? []).map((f) => `${AUDIO}${f}.mp3`);
+/** Paths of every recording a unit of the current course uses, to keep that unit ready offline. */
+export async function unitAudio(unitId: number): Promise<string[]> {
+  const c = activeCourseId();
+  return ((await loadManifest(c)).units[String(unitId)] ?? []).map((f) => `${audioDir(c)}${f}.mp3`);
 }
 
 let player: HTMLAudioElement | null = null;
@@ -52,7 +78,7 @@ export function stopSpeaking() {
 export const speak = (text: string, slow = false, onEnd?: () => void) => speakAs("maya", text, slow, onEnd);
 
 /**
- * Say `text` in Spanish in a character's voice, normal or slow. `onEnd` runs
+ * Say `text` in the course's language in a character's voice, normal or slow. `onEnd` runs
  * when it has finished, or right away if this browser can't speak.
  */
 export function speakAs(who: BuddyKind, text: string, slow = false, onEnd?: () => void) {
@@ -79,7 +105,7 @@ export function speakAs(who: BuddyKind, text: string, slow = false, onEnd?: () =
   pending = finish;
   a.onended = finish;
   a.onerror = fallBack;
-  a.src = `${AUDIO}${clip.file}.mp3`;
+  a.src = `${audioDir(activeCourseId())}${clip.file}.mp3`;
   a.playbackRate = clip.rate;
   a.play().catch(fallBack);
 }
@@ -87,7 +113,7 @@ export function speakAs(who: BuddyKind, text: string, slow = false, onEnd?: () =
 function browserVoice(who: BuddyKind, text: string, slow: boolean, onEnd?: () => void) {
   if (!("speechSynthesis" in window)) { onEnd?.(); return; }
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = "es-ES";
+  u.lang = getCourse(activeCourseId()).meta.locale;
   u.rate = slow ? 0.55 : 0.9;
   u.pitch = PITCH[who];
   if (onEnd) { u.onend = () => onEnd(); u.onerror = () => onEnd(); }
@@ -95,7 +121,4 @@ function browserVoice(who: BuddyKind, text: string, slow: boolean, onEnd?: () =>
   window.speechSynthesis.speak(u);
 }
 
-/** Compare typed answers loosely: ignore case, accents and punctuation. */
-export function norm(s: string) {
-  return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim();
-}
+export { norm } from "@/lib/textNorm";
