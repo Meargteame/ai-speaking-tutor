@@ -106,6 +106,10 @@ for (const u of course.units) {
   rows.push({ unit: u.id, title: u.title, problems: [...new Set(p)] });
 }
 
+// The phrasebook is not tied to a unit: its English must be American too.
+const book = course.phrasebook.flatMap((c) => c.phrases.map((x) => x.en));
+for (const t of book) for (const [re, use] of BRITISH) if (re.test(t)) rows[0].problems.push(`phrasebook: British English in “${t.slice(0, 60)}”: use ${use}`);
+
 const total = rows.reduce((n, r) => n + r.problems.length, 0);
 console.log(`${course.meta.language}: ${course.units.length} units, ${total} problems\n`);
 for (const r of rows) console.log(`Unit ${String(r.unit).padStart(2)}  ${r.problems.length === 0 ? "ok" : `${String(r.problems.length).padStart(3)} problems`}  ${r.title}`);
