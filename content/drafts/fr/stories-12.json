@@ -1,0 +1,312 @@
+{
+  "unit": 12,
+  "stories": [
+    {
+      "title": "A movie on Saturday",
+      "intro": "Ana and Léa talk about what they like.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Léa",
+          "es": "Salut Ana! Ça va?",
+          "en": "Hi Ana! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ça va bien, merci. Et toi?",
+          "en": "I'm fine, thanks. And you?"
+        },
+        {
+          "who": "Léa",
+          "es": "Très bien. Tu aimes le sport?",
+          "en": "Very well. Do you like sports?"
+        },
+        {
+          "who": "Ana",
+          "es": "Non, je n'aime pas le football.",
+          "en": "No, I don't like soccer."
+        },
+        {
+          "who": "Léa",
+          "es": "Moi non plus! J'aime le cinéma.",
+          "en": "Me neither! I like movies."
+        },
+        {
+          "who": "Ana",
+          "es": "Moi aussi! Je vais souvent au cinéma.",
+          "en": "Me too! I often go to the movies."
+        },
+        {
+          "who": "Léa",
+          "es": "Tu veux aller au cinéma samedi?",
+          "en": "Do you want to go to the movies on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Avec plaisir! On se retrouve à quelle heure?",
+          "en": "I'd love to! What time shall we meet?"
+        },
+        {
+          "who": "Léa",
+          "es": "À sept heures, devant le cinéma?",
+          "en": "At seven, in front of the movie theater?"
+        },
+        {
+          "who": "Ana",
+          "es": "D'accord, à samedi!",
+          "en": "OK, see you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Does Ana like soccer?",
+          "options": [
+            "Yes, she loves it",
+            "No, she doesn't",
+            "She plays it every day"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What do both of them like?",
+          "options": [
+            "Movies",
+            "Soccer",
+            "Swimming"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When are they going out?",
+          "options": [
+            "Tonight",
+            "On Monday",
+            "On Saturday"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where do they meet?",
+          "options": [
+            "In front of the movie theater",
+            "At the station",
+            "At the museum"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Lunch on Sunday",
+      "intro": "Ana and Hugo talk about their weekends.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Hugo",
+          "es": "Salut Ana! Qu'est-ce que tu fais le week-end?",
+          "en": "Hi Ana! What do you do on the weekend?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je fais du vélo le samedi. Et toi?",
+          "en": "I go cycling on Saturdays. And you?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Moi, je joue au football.",
+          "en": "I play soccer."
+        },
+        {
+          "who": "Ana",
+          "es": "Ah, je n'aime pas le football.",
+          "en": "Oh, I don't like soccer."
+        },
+        {
+          "who": "Hugo",
+          "es": "Moi, si! Et je joue de la guitare.",
+          "en": "I do! And I play the guitar."
+        },
+        {
+          "who": "Ana",
+          "es": "De la guitare? Super! J'aime la musique.",
+          "en": "The guitar? Great! I like music."
+        },
+        {
+          "who": "Hugo",
+          "es": "Tu es libre samedi? On va au restaurant?",
+          "en": "Are you free on Saturday? Shall we go to a restaurant?"
+        },
+        {
+          "who": "Ana",
+          "es": "Désolée, je ne peux pas. Je fais du vélo.",
+          "en": "Sorry, I can't. I'm going cycling."
+        },
+        {
+          "who": "Hugo",
+          "es": "Peut-être dimanche?",
+          "en": "Maybe Sunday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, je suis libre. Bonne idée!",
+          "en": "Yes, I'm free. Good idea!"
+        },
+        {
+          "who": "Hugo",
+          "es": "On se retrouve à quelle heure?",
+          "en": "What time shall we meet?"
+        },
+        {
+          "who": "Ana",
+          "es": "À midi, devant le restaurant?",
+          "en": "At noon, in front of the restaurant?"
+        },
+        {
+          "who": "Hugo",
+          "es": "D'accord! Et après, je joue de la guitare pour toi!",
+          "en": "OK! And afterwards, I'll play the guitar for you!"
+        },
+        {
+          "who": "Ana",
+          "es": "Avec plaisir! À dimanche!",
+          "en": "I'd love that! See you Sunday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ana do on Saturdays?",
+          "options": [
+            "She plays soccer",
+            "She goes cycling",
+            "She goes swimming"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What instrument does Hugo play?",
+          "options": [
+            "The guitar",
+            "The piano",
+            "He doesn't play any"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why can't Ana go out on Saturday?",
+          "options": [
+            "She is working",
+            "She is sick",
+            "She is going cycling"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When do they meet?",
+          "options": [
+            "Sunday at noon",
+            "Saturday at seven",
+            "Monday at noon"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "aimes",
+      "meaning": "you like (from aimer)"
+    },
+    {
+      "word": "sport",
+      "meaning": "sports"
+    },
+    {
+      "word": "n'aime",
+      "meaning": "don't like (ne + aime, from aimer)"
+    },
+    {
+      "word": "football",
+      "meaning": "soccer"
+    },
+    {
+      "word": "plus",
+      "meaning": "non plus = neither"
+    },
+    {
+      "word": "aime",
+      "meaning": "I like (from aimer)"
+    },
+    {
+      "word": "j'aime",
+      "meaning": "I like (je + aime, from aimer)"
+    },
+    {
+      "word": "cinéma",
+      "meaning": "movies, movie theater"
+    },
+    {
+      "word": "vais",
+      "meaning": "I go (from aller)"
+    },
+    {
+      "word": "souvent",
+      "meaning": "often"
+    },
+    {
+      "word": "veux",
+      "meaning": "you want (from vouloir)"
+    },
+    {
+      "word": "aller",
+      "meaning": "to go"
+    },
+    {
+      "word": "plaisir",
+      "meaning": "pleasure; avec plaisir = I'd love to"
+    },
+    {
+      "word": "fais",
+      "meaning": "you do, I do (from faire)"
+    },
+    {
+      "word": "week-end",
+      "meaning": "weekend"
+    },
+    {
+      "word": "vélo",
+      "meaning": "bike; faire du vélo = to go cycling"
+    },
+    {
+      "word": "joue",
+      "meaning": "I play (from jouer)"
+    },
+    {
+      "word": "si",
+      "meaning": "yes (I do), after a negative"
+    },
+    {
+      "word": "guitare",
+      "meaning": "guitar"
+    },
+    {
+      "word": "musique",
+      "meaning": "music"
+    },
+    {
+      "word": "restaurant",
+      "meaning": "restaurant"
+    },
+    {
+      "word": "idée",
+      "meaning": "idea"
+    },
+    {
+      "word": "après",
+      "meaning": "afterwards, after"
+    }
+  ]
+}

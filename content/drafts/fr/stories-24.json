@@ -1,0 +1,425 @@
+{
+  "unit": 24,
+  "stories": [
+    {
+      "title": "Paris or Lyon?",
+      "intro": "Hugo and Ana talk about Lyon, the city where Hugo used to live.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Hugo",
+          "es": "Tu es déjà allée à Lyon?",
+          "en": "Have you ever been to Lyon?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, une fois. C'était super!",
+          "en": "Yes, once. It was great!"
+        },
+        {
+          "who": "Hugo",
+          "es": "Avant, j'habitais à Lyon. Maintenant, j'habite à Paris.",
+          "en": "I used to live in Lyon. Now I live in Paris."
+        },
+        {
+          "who": "Ana",
+          "es": "Paris est plus grand que Lyon.",
+          "en": "Paris is bigger than Lyon."
+        },
+        {
+          "who": "Hugo",
+          "es": "C'est vrai, et Lyon est moins cher que Paris.",
+          "en": "That's true, and Lyon is cheaper than Paris."
+        },
+        {
+          "who": "Ana",
+          "es": "Et c'est aussi beau que Paris?",
+          "en": "And is it as beautiful as Paris?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Oui! À mon avis, c'est mieux.",
+          "en": "Yes! In my opinion, it's better."
+        },
+        {
+          "who": "Ana",
+          "es": "Je ne suis pas sûre.",
+          "en": "I'm not sure."
+        },
+        {
+          "who": "Hugo",
+          "es": "Il y a beaucoup de restaurants. C'est une ville très animée.",
+          "en": "There are lots of restaurants. It's a very lively city."
+        },
+        {
+          "who": "Ana",
+          "es": "On va à Lyon la semaine prochaine? Je vais voir!",
+          "en": "Shall we go to Lyon next week? I'll see for myself!"
+        },
+        {
+          "who": "Hugo",
+          "es": "Bonne idée! D'accord!",
+          "en": "Good idea! OK!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Hugo live before?",
+          "options": [
+            "In Lyon",
+            "In Paris",
+            "In London"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which city is cheaper, according to Hugo?",
+          "options": [
+            "Paris",
+            "Lyon",
+            "They cost the same"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Hugo say about Lyon?",
+          "options": [
+            "It's boring",
+            "It's too expensive",
+            "It's a very lively city"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they decide to do?",
+          "options": [
+            "Go to Lyon next week",
+            "Stay at home",
+            "Move to London"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A small town by the sea",
+      "intro": "Léa asks Ana about her hometown.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Léa",
+          "es": "Ana, elle est comment, ta ville?",
+          "en": "Ana, what's your town like?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ma ville est petite. C'est près de la mer.",
+          "en": "My town is small. It's near the sea."
+        },
+        {
+          "who": "Léa",
+          "es": "Ah, c'est joli! C'est très calme?",
+          "en": "Oh, that's nice! Is it very quiet?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, c'est très calme. Il n'y a pas de métro.",
+          "en": "Yes, it's very quiet. There's no subway."
+        },
+        {
+          "who": "Léa",
+          "es": "Moi, je préfère la campagne. Paris est très bruyant.",
+          "en": "Me, I prefer the countryside. Paris is very noisy."
+        },
+        {
+          "who": "Ana",
+          "es": "Je ne suis pas d'accord. Paris, c'est génial!",
+          "en": "I don't agree. Paris is awesome!"
+        },
+        {
+          "who": "Léa",
+          "es": "Et le train, c'est rapide?",
+          "en": "And is the train fast?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, le train est plus rapide que le bus.",
+          "en": "Yes, the train is faster than the bus."
+        },
+        {
+          "who": "Léa",
+          "es": "Et il y a beaucoup de restaurants?",
+          "en": "And are there lots of restaurants?"
+        },
+        {
+          "who": "Ana",
+          "es": "Non, il y a un petit restaurant et la plage.",
+          "en": "No, there's one small restaurant and the beach."
+        },
+        {
+          "who": "Léa",
+          "es": "La plage! J'aimerais aller dans ta ville.",
+          "en": "The beach! I'd like to go to your town."
+        },
+        {
+          "who": "Ana",
+          "es": "Tu veux venir en été?",
+          "en": "Do you want to come in the summer?"
+        },
+        {
+          "who": "Léa",
+          "es": "Avec plaisir! En été, il fait chaud.",
+          "en": "I'd love to! In the summer, it's hot."
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, et on va à la plage tous les jours!",
+          "en": "Yes, and we'll go to the beach every day!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana's town like?",
+          "options": [
+            "Big and busy",
+            "Small and near the sea",
+            "Far from the sea"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Ana's town not have?",
+          "options": [
+            "A subway",
+            "A beach",
+            "A restaurant"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Léa say about Paris?",
+          "options": [
+            "It's cheap",
+            "It's quiet",
+            "It's very noisy"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will Léa visit Ana's town?",
+          "options": [
+            "In the winter",
+            "In the summer",
+            "Tomorrow"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "déjà",
+      "meaning": "already, ever"
+    },
+    {
+      "word": "allée",
+      "meaning": "gone (from aller, feminine)"
+    },
+    {
+      "word": "fois",
+      "meaning": "time (once = une fois)"
+    },
+    {
+      "word": "c'était",
+      "meaning": "it was (from être)"
+    },
+    {
+      "word": "avant",
+      "meaning": "before"
+    },
+    {
+      "word": "j'habitais",
+      "meaning": "I used to live (from habiter)"
+    },
+    {
+      "word": "maintenant",
+      "meaning": "now"
+    },
+    {
+      "word": "plus",
+      "meaning": "more (plus grand = bigger)"
+    },
+    {
+      "word": "grand",
+      "meaning": "big"
+    },
+    {
+      "word": "vrai",
+      "meaning": "true"
+    },
+    {
+      "word": "moins",
+      "meaning": "less (moins cher = cheaper)"
+    },
+    {
+      "word": "beau",
+      "meaning": "beautiful"
+    },
+    {
+      "word": "avis",
+      "meaning": "opinion"
+    },
+    {
+      "word": "mieux",
+      "meaning": "better"
+    },
+    {
+      "word": "sûre",
+      "meaning": "sure (feminine)"
+    },
+    {
+      "word": "restaurants",
+      "meaning": "restaurants"
+    },
+    {
+      "word": "restaurant",
+      "meaning": "restaurant"
+    },
+    {
+      "word": "ville",
+      "meaning": "town, city"
+    },
+    {
+      "word": "animée",
+      "meaning": "lively"
+    },
+    {
+      "word": "semaine",
+      "meaning": "week"
+    },
+    {
+      "word": "prochaine",
+      "meaning": "next"
+    },
+    {
+      "word": "plaisir",
+      "meaning": "pleasure (avec plaisir = I'd love to)"
+    },
+    {
+      "word": "idée",
+      "meaning": "idea"
+    },
+    {
+      "word": "elle",
+      "meaning": "she, it"
+    },
+    {
+      "word": "ta",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "ma",
+      "meaning": "my"
+    },
+    {
+      "word": "petite",
+      "meaning": "small (feminine)"
+    },
+    {
+      "word": "petit",
+      "meaning": "small"
+    },
+    {
+      "word": "bon",
+      "meaning": "good (ah bon = really?)"
+    },
+    {
+      "word": "calme",
+      "meaning": "quiet, calm"
+    },
+    {
+      "word": "préfère",
+      "meaning": "prefer (from préférer)"
+    },
+    {
+      "word": "campagne",
+      "meaning": "countryside"
+    },
+    {
+      "word": "génial",
+      "meaning": "awesome, great"
+    },
+    {
+      "word": "trop",
+      "meaning": "too"
+    },
+    {
+      "word": "chez",
+      "meaning": "at the home of (chez moi = where I live)"
+    },
+    {
+      "word": "plage",
+      "meaning": "beach"
+    },
+    {
+      "word": "j'aimerais",
+      "meaning": "I would like (from aimer)"
+    },
+    {
+      "word": "aller",
+      "meaning": "to go"
+    },
+    {
+      "word": "dans",
+      "meaning": "in, to"
+    },
+    {
+      "word": "veux",
+      "meaning": "want (from vouloir)"
+    },
+    {
+      "word": "venir",
+      "meaning": "to come"
+    },
+    {
+      "word": "été",
+      "meaning": "summer"
+    },
+    {
+      "word": "chaud",
+      "meaning": "hot"
+    },
+    {
+      "word": "tous",
+      "meaning": "every, all"
+    },
+    {
+      "word": "jours",
+      "meaning": "days"
+    },
+    {
+      "word": "vais",
+      "meaning": "I'm going to (vais + verb)"
+    },
+    {
+      "word": "voir",
+      "meaning": "to see"
+    },
+    {
+      "word": "joli",
+      "meaning": "pretty"
+    },
+    {
+      "word": "train",
+      "meaning": "train"
+    },
+    {
+      "word": "rapide",
+      "meaning": "fast"
+    }
+  ]
+}

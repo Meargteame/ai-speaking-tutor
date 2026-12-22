@@ -1,0 +1,361 @@
+{
+  "unit": 15,
+  "stories": [
+    {
+      "title": "A table for tonight",
+      "intro": "Ana calls a restaurant to book a table.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Camarero",
+          "es": "Buenas tardes.",
+          "en": "Good afternoon."
+        },
+        {
+          "who": "Ana",
+          "es": "Hola, quiero reservar una mesa.",
+          "en": "Hello, I want to book a table."
+        },
+        {
+          "who": "Camarero",
+          "es": "¿Para cuándo?",
+          "en": "For when?"
+        },
+        {
+          "who": "Ana",
+          "es": "Para esta noche, a las nueve y media.",
+          "en": "For tonight, at nine thirty."
+        },
+        {
+          "who": "Camarero",
+          "es": "¿Para cuántas personas?",
+          "en": "For how many people?"
+        },
+        {
+          "who": "Ana",
+          "es": "Para cuatro personas. Una mesa en la terraza, por favor.",
+          "en": "For four people. A table on the terrace, please."
+        },
+        {
+          "who": "Camarero",
+          "es": "Sí, claro. ¿Cómo se llama?",
+          "en": "Yes, of course. What's your name?"
+        },
+        {
+          "who": "Ana",
+          "es": "Me llamo Ana.",
+          "en": "My name is Ana."
+        },
+        {
+          "who": "Camarero",
+          "es": "Vale, perfecto. Hasta esta noche.",
+          "en": "Okay, perfect. See you tonight."
+        },
+        {
+          "who": "Ana",
+          "es": "Muchas gracias. Adiós.",
+          "en": "Thank you very much. Goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ana want?",
+          "options": [
+            "To book a table",
+            "To pay the check",
+            "To buy a ticket"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "At what time is the table?",
+          "options": [
+            "At eight",
+            "At two",
+            "At nine thirty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How many people is the table for?",
+          "options": [
+            "Two",
+            "Four",
+            "Six"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Ana want the table?",
+          "options": [
+            "On the terrace",
+            "In the kitchen",
+            "Next to the bar"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "The set menu",
+      "intro": "Ana and Lucía have dinner at a restaurant.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "¿Tienen mesa para dos?",
+          "en": "Do you have a table for two?"
+        },
+        {
+          "who": "Camarero",
+          "es": "Sí, claro. Una mesa en la terraza.",
+          "en": "Yes, of course. A table on the terrace."
+        },
+        {
+          "who": "Lucía",
+          "es": "El menú del día, por favor.",
+          "en": "The set menu, please."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Qué hay de primero?",
+          "en": "What's for the first course?"
+        },
+        {
+          "who": "Camarero",
+          "es": "Sopa o ensalada.",
+          "en": "Soup or salad."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Y de segundo?",
+          "en": "And for the main course?"
+        },
+        {
+          "who": "Camarero",
+          "es": "Pescado o pollo.",
+          "en": "Fish or chicken."
+        },
+        {
+          "who": "Ana",
+          "es": "Soy vegetariana. ¿Qué me recomienda?",
+          "en": "I'm vegetarian. What do you recommend?"
+        },
+        {
+          "who": "Camarero",
+          "es": "De segundo, una tortilla.",
+          "en": "For the main course, a Spanish omelet."
+        },
+        {
+          "who": "Ana",
+          "es": "Vale, perfecto. Y de primero, una ensalada.",
+          "en": "Okay, perfect. And for the first course, a salad."
+        },
+        {
+          "who": "Lucía",
+          "es": "Soy alérgica a los frutos secos.",
+          "en": "I'm allergic to nuts."
+        },
+        {
+          "who": "Camarero",
+          "es": "El pescado no tiene frutos secos.",
+          "en": "The fish doesn't have nuts."
+        },
+        {
+          "who": "Lucía",
+          "es": "Para mí, la sopa y el pescado.",
+          "en": "For me, the soup and the fish."
+        },
+        {
+          "who": "Ana",
+          "es": "Para beber, agua. ¿La bebida está incluida?",
+          "en": "To drink, water. Is the drink included?"
+        },
+        {
+          "who": "Camarero",
+          "es": "Sí, está incluida.",
+          "en": "Yes, it's included."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why doesn't Ana order fish or chicken?",
+          "options": [
+            "She is allergic to fish",
+            "She is vegetarian",
+            "She is not hungry"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Ana have for the main course?",
+          "options": [
+            "Chicken",
+            "Soup",
+            "A Spanish omelet"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Lucía allergic to?",
+          "options": [
+            "Nuts",
+            "Fish",
+            "Bread"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is the drink included?",
+          "options": [
+            "No, it costs two euros",
+            "Yes, it is included",
+            "Only the coffee"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "reservar",
+      "meaning": "to book, to reserve"
+    },
+    {
+      "word": "mesa",
+      "meaning": "table"
+    },
+    {
+      "word": "cuándo",
+      "meaning": "when"
+    },
+    {
+      "word": "esta",
+      "meaning": "this"
+    },
+    {
+      "word": "noche",
+      "meaning": "night"
+    },
+    {
+      "word": "nueve",
+      "meaning": "nine"
+    },
+    {
+      "word": "media",
+      "meaning": "half (thirty, with times)"
+    },
+    {
+      "word": "cuántas",
+      "meaning": "how many"
+    },
+    {
+      "word": "personas",
+      "meaning": "people"
+    },
+    {
+      "word": "terraza",
+      "meaning": "terrace"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course"
+    },
+    {
+      "word": "se",
+      "meaning": "yourself (in ¿Cómo se llama?)"
+    },
+    {
+      "word": "llama",
+      "meaning": "is called; you are called (formal, from llamarse)"
+    },
+    {
+      "word": "vale",
+      "meaning": "okay"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "tienen",
+      "meaning": "you have (plural/formal, from tener)"
+    },
+    {
+      "word": "menú",
+      "meaning": "set menu"
+    },
+    {
+      "word": "del",
+      "meaning": "of the"
+    },
+    {
+      "word": "día",
+      "meaning": "day"
+    },
+    {
+      "word": "hay",
+      "meaning": "there is, there are"
+    },
+    {
+      "word": "primero",
+      "meaning": "first course"
+    },
+    {
+      "word": "sopa",
+      "meaning": "soup"
+    },
+    {
+      "word": "segundo",
+      "meaning": "main course, second course"
+    },
+    {
+      "word": "pescado",
+      "meaning": "fish"
+    },
+    {
+      "word": "pollo",
+      "meaning": "chicken"
+    },
+    {
+      "word": "vegetariana",
+      "meaning": "vegetarian (woman)"
+    },
+    {
+      "word": "recomienda",
+      "meaning": "you recommend (from recomendar)"
+    },
+    {
+      "word": "alérgica",
+      "meaning": "allergic (woman)"
+    },
+    {
+      "word": "los",
+      "meaning": "the (plural)"
+    },
+    {
+      "word": "frutos",
+      "meaning": "fruits (in frutos secos, nuts)"
+    },
+    {
+      "word": "secos",
+      "meaning": "dry (in frutos secos, nuts)"
+    },
+    {
+      "word": "beber",
+      "meaning": "to drink"
+    },
+    {
+      "word": "bebida",
+      "meaning": "drink"
+    },
+    {
+      "word": "incluida",
+      "meaning": "included"
+    }
+  ]
+}

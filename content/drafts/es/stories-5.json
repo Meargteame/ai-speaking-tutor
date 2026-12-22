@@ -1,0 +1,284 @@
+{
+  "unit": 5,
+  "stories": [
+    {
+      "title": "Coffee tomorrow",
+      "intro": "Lucía meets Ana and wants to have coffee with her.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Lucía",
+          "es": "Hola, Ana. ¿Qué tal?",
+          "en": "Hi, Ana. How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Muy bien, gracias. ¿Y tú?",
+          "en": "Very well, thanks. And you?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Estoy bien. ¿Tomamos un café?",
+          "en": "I'm fine. Shall we have a coffee?"
+        },
+        {
+          "who": "Ana",
+          "es": "Lo siento, no puedo. Estoy ocupada.",
+          "en": "I'm sorry, I can't. I'm busy."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Quedamos mañana?",
+          "en": "Shall we meet tomorrow?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, claro. ¿A qué hora quedamos?",
+          "en": "Yes, of course. What time shall we meet?"
+        },
+        {
+          "who": "Lucía",
+          "es": "A las cinco, por la tarde.",
+          "en": "At five, in the afternoon."
+        },
+        {
+          "who": "Ana",
+          "es": "Vale, perfecto. ¿Dónde?",
+          "en": "OK, perfect. Where?"
+        },
+        {
+          "who": "Lucía",
+          "es": "En la plaza.",
+          "en": "In the square."
+        },
+        {
+          "who": "Ana",
+          "es": "Hasta mañana, Lucía.",
+          "en": "See you tomorrow, Lucía."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why can't Ana have coffee today?",
+          "options": [
+            "She is busy",
+            "She is tired",
+            "She has no money"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When do they decide to meet?",
+          "options": [
+            "Today",
+            "Tomorrow",
+            "On Monday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "At what time will they meet?",
+          "options": [
+            "At eight in the morning",
+            "At one",
+            "At five in the afternoon"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the station",
+            "In the square",
+            "At the museum"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Saturday at the museum",
+      "intro": "Pablo wants to go to the museum with Sofía on Saturday.",
+      "hero": "Pablo",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Pablo",
+          "es": "Hola, Sofía. ¿Qué tal?",
+          "en": "Hi, Sofía. How are you?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Más o menos. Estoy cansada.",
+          "en": "So-so. I'm tired."
+        },
+        {
+          "who": "Pablo",
+          "es": "Vale. ¿Estás libre el sábado?",
+          "en": "OK. Are you free on Saturday?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Por la mañana estoy ocupada.",
+          "en": "I'm busy in the morning."
+        },
+        {
+          "who": "Pablo",
+          "es": "¿Y por la tarde?",
+          "en": "And in the afternoon?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Por la tarde estoy libre.",
+          "en": "I'm free in the afternoon."
+        },
+        {
+          "who": "Pablo",
+          "es": "¿Quedamos en el museo?",
+          "en": "Shall we meet at the museum?"
+        },
+        {
+          "who": "Sofía",
+          "es": "¿Está lejos?",
+          "en": "Is it far?"
+        },
+        {
+          "who": "Pablo",
+          "es": "No, está cerca de la estación.",
+          "en": "No, it's near the station."
+        },
+        {
+          "who": "Sofía",
+          "es": "Vale. ¿A qué hora quedamos?",
+          "en": "OK. What time shall we meet?"
+        },
+        {
+          "who": "Pablo",
+          "es": "¿A la una?",
+          "en": "At one?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Lo siento, no puedo. ¿A las cinco y media?",
+          "en": "I'm sorry, I can't. At half past five?"
+        },
+        {
+          "who": "Pablo",
+          "es": "Vale, perfecto. ¿Y tomamos un café?",
+          "en": "OK, perfect. And shall we have a coffee?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Sí, claro. Hasta el sábado, Pablo.",
+          "en": "Yes, of course. See you on Saturday, Pablo."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How is Sofía today?",
+          "options": [
+            "Very well",
+            "Tired",
+            "Busy at the bank"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When is Sofía busy on Saturday?",
+          "options": [
+            "In the morning",
+            "In the afternoon",
+            "At night"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the museum?",
+          "options": [
+            "Far from the city",
+            "Next to the pharmacy",
+            "Near the station"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time do they agree to meet?",
+          "options": [
+            "At one",
+            "At half past five",
+            "At eight"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "tomamos",
+      "meaning": "shall we have, we have (from tomar)"
+    },
+    {
+      "word": "lo",
+      "meaning": "it (in lo siento)"
+    },
+    {
+      "word": "siento",
+      "meaning": "I'm sorry (lo siento, from sentir)"
+    },
+    {
+      "word": "ocupada",
+      "meaning": "busy (said by a woman)"
+    },
+    {
+      "word": "quedamos",
+      "meaning": "shall we meet, we meet (from quedar)"
+    },
+    {
+      "word": "mañana",
+      "meaning": "tomorrow; morning (por la mañana)"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course (sí, claro)"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "vale",
+      "meaning": "OK"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "plaza",
+      "meaning": "square"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "libre",
+      "meaning": "free"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "media",
+      "meaning": "half (y media, half past)"
+    }
+  ]
+}

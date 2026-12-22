@@ -1,0 +1,385 @@
+{
+  "unit": 13,
+  "stories": [
+    {
+      "title": "A sunny day",
+      "intro": "It is a hot day, and Ana and Lucía make plans.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Lucía",
+          "es": "Hola, Ana. ¿Qué tal?",
+          "en": "Hi, Ana. How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Muy bien, gracias. Hoy hace sol.",
+          "en": "Very well, thanks. It's sunny today."
+        },
+        {
+          "who": "Lucía",
+          "es": "Sí, hace mucho calor.",
+          "en": "Yes, it's very hot."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Vamos a la playa?",
+          "en": "Shall we go to the beach?"
+        },
+        {
+          "who": "Lucía",
+          "es": "¡Qué buena idea! ¿A qué hora quedamos?",
+          "en": "What a good idea! What time shall we meet?"
+        },
+        {
+          "who": "Ana",
+          "es": "A las cinco.",
+          "en": "At five."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Qué tiempo hace mañana?",
+          "en": "What's the weather going to be like tomorrow?"
+        },
+        {
+          "who": "Ana",
+          "es": "Mañana llueve.",
+          "en": "It's going to rain tomorrow."
+        },
+        {
+          "who": "Lucía",
+          "es": "Vale, perfecto. Hoy a las cinco.",
+          "en": "Okay, perfect. Today at five."
+        },
+        {
+          "who": "Ana",
+          "es": "Hasta luego, Lucía.",
+          "en": "See you later, Lucía."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the weather like today?",
+          "options": [
+            "It is cold and snowing",
+            "It is sunny and very hot",
+            "It is raining"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where do they want to go?",
+          "options": [
+            "To the beach",
+            "To the museum",
+            "To the station"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time do they meet?",
+          "options": [
+            "At eight",
+            "At two",
+            "At five"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What will the weather be like tomorrow?",
+          "options": [
+            "It will rain",
+            "It will be very hot",
+            "It will snow"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A birthday tomorrow",
+      "intro": "Ana asks Carlos about the date and finds out something.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Carlos, ¿qué fecha es hoy?",
+          "en": "Carlos, what's the date today?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Hoy es tres de junio.",
+          "en": "Today is June third."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Cuándo es tu cumpleaños?",
+          "en": "When is your birthday?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Mañana es mi cumpleaños.",
+          "en": "Tomorrow is my birthday."
+        },
+        {
+          "who": "Ana",
+          "es": "¡Mañana! ¿Cuántos años tienes?",
+          "en": "Tomorrow! How old are you?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Tengo treinta años. ¿Y tu cumpleaños?",
+          "en": "I'm thirty. And your birthday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Mi cumpleaños es el doce de mayo.",
+          "en": "My birthday is May twelfth."
+        },
+        {
+          "who": "Carlos",
+          "es": "En primavera. Me gusta mucho la primavera.",
+          "en": "In the spring. I really like spring."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Estás libre mañana?",
+          "en": "Are you free tomorrow?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Sí, estoy libre por la tarde.",
+          "en": "Yes, I'm free in the afternoon."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Quieres ir al cine?",
+          "en": "Do you want to go to the movies?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Prefiero ir al teatro.",
+          "en": "I'd rather go to the theater."
+        },
+        {
+          "who": "Ana",
+          "es": "Vale, perfecto. ¿A qué hora quedamos?",
+          "en": "Okay, perfect. What time shall we meet?"
+        },
+        {
+          "who": "Carlos",
+          "es": "A las ocho. Hasta mañana, Ana.",
+          "en": "At eight. See you tomorrow, Ana."
+        },
+        {
+          "who": "Ana",
+          "es": "¡Hasta mañana! ¡Y feliz cumpleaños!",
+          "en": "See you tomorrow! And happy birthday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the date today?",
+          "options": [
+            "May twelfth",
+            "June third",
+            "January first"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Carlos?",
+          "options": [
+            "Eighteen",
+            "Sixty-five",
+            "Thirty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When is Ana's birthday?",
+          "options": [
+            "May twelfth",
+            "Tomorrow",
+            "June third"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Carlos want to go?",
+          "options": [
+            "To the movies",
+            "To the theater",
+            "To the beach"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "hoy",
+      "meaning": "today"
+    },
+    {
+      "word": "hace",
+      "meaning": "it is (weather; from hacer)"
+    },
+    {
+      "word": "sol",
+      "meaning": "sun"
+    },
+    {
+      "word": "calor",
+      "meaning": "heat"
+    },
+    {
+      "word": "vamos",
+      "meaning": "shall we go, we go (from ir)"
+    },
+    {
+      "word": "playa",
+      "meaning": "beach"
+    },
+    {
+      "word": "buena",
+      "meaning": "good"
+    },
+    {
+      "word": "idea",
+      "meaning": "idea"
+    },
+    {
+      "word": "quedamos",
+      "meaning": "we meet (from quedar)"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "tiempo",
+      "meaning": "weather"
+    },
+    {
+      "word": "mañana",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "llueve",
+      "meaning": "it rains (from llover)"
+    },
+    {
+      "word": "vale",
+      "meaning": "okay"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "fecha",
+      "meaning": "date"
+    },
+    {
+      "word": "junio",
+      "meaning": "June"
+    },
+    {
+      "word": "cuándo",
+      "meaning": "when"
+    },
+    {
+      "word": "tu",
+      "meaning": "your"
+    },
+    {
+      "word": "cumpleaños",
+      "meaning": "birthday"
+    },
+    {
+      "word": "mi",
+      "meaning": "my"
+    },
+    {
+      "word": "feliz",
+      "meaning": "happy"
+    },
+    {
+      "word": "cuántos",
+      "meaning": "how many"
+    },
+    {
+      "word": "años",
+      "meaning": "years"
+    },
+    {
+      "word": "tienes",
+      "meaning": "you have (from tener)"
+    },
+    {
+      "word": "tengo",
+      "meaning": "I have (from tener)"
+    },
+    {
+      "word": "treinta",
+      "meaning": "thirty"
+    },
+    {
+      "word": "doce",
+      "meaning": "twelve"
+    },
+    {
+      "word": "mayo",
+      "meaning": "May"
+    },
+    {
+      "word": "primavera",
+      "meaning": "spring"
+    },
+    {
+      "word": "gusta",
+      "meaning": "it pleases, I like (from gustar)"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "libre",
+      "meaning": "free"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon (por la tarde: in the afternoon)"
+    },
+    {
+      "word": "quieres",
+      "meaning": "you want (from querer)"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "cine",
+      "meaning": "movies, movie theater"
+    },
+    {
+      "word": "prefiero",
+      "meaning": "I prefer (from preferir)"
+    },
+    {
+      "word": "teatro",
+      "meaning": "theater"
+    },
+    {
+      "word": "ocho",
+      "meaning": "eight"
+    }
+  ]
+}

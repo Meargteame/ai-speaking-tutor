@@ -1,0 +1,277 @@
+{
+  "unit": 4,
+  "stories": [
+    {
+      "title": "Tomatoes and oranges",
+      "intro": "Ana buys fruit and vegetables at a market stall.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Buenos días.",
+          "en": "Good morning."
+        },
+        {
+          "who": "Vendedor",
+          "es": "Hola, buenos días.",
+          "en": "Hello, good morning."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Tiene tomates?",
+          "en": "Do you have tomatoes?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Sí, claro.",
+          "en": "Yes, of course."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Cuánto cuesta el kilo?",
+          "en": "How much is a kilo?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Dos euros el kilo.",
+          "en": "Two euros a kilo."
+        },
+        {
+          "who": "Ana",
+          "es": "Quiero un kilo de tomates, por favor.",
+          "en": "I want a kilo of tomatoes, please."
+        },
+        {
+          "who": "Vendedor",
+          "es": "¿Algo más?",
+          "en": "Anything else?"
+        },
+        {
+          "who": "Ana",
+          "es": "Y un kilo de naranjas.",
+          "en": "And a kilo of oranges."
+        },
+        {
+          "who": "Vendedor",
+          "es": "Son cuatro euros.",
+          "en": "That's four euros."
+        },
+        {
+          "who": "Ana",
+          "es": "Aquí tiene. Muchas gracias.",
+          "en": "Here you go. Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ana ask for first?",
+          "options": [
+            "Bread",
+            "Tomatoes",
+            "Cheese"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is a kilo of tomatoes?",
+          "options": [
+            "Two euros",
+            "Six euros",
+            "Ten euros"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What else does Ana buy?",
+          "options": [
+            "A kilo of apples",
+            "A bag",
+            "A kilo of oranges"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much does Ana pay in total?",
+          "options": [
+            "Two euros",
+            "Four euros",
+            "Nothing"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Bread and cheese",
+      "intro": "Pablo buys bread and cheese at the market in the afternoon.",
+      "hero": "Pablo",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Mujer",
+          "es": "Buenas tardes. ¿Qué tal?",
+          "en": "Good afternoon. How are you?"
+        },
+        {
+          "who": "Pablo",
+          "es": "Muy bien, gracias. ¿Tiene pan?",
+          "en": "Very well, thanks. Do you have bread?"
+        },
+        {
+          "who": "Mujer",
+          "es": "Sí, claro.",
+          "en": "Yes, of course."
+        },
+        {
+          "who": "Pablo",
+          "es": "Una barra de pan, por favor.",
+          "en": "A baguette, please."
+        },
+        {
+          "who": "Mujer",
+          "es": "¿Algo más?",
+          "en": "Anything else?"
+        },
+        {
+          "who": "Pablo",
+          "es": "Un poco de queso. ¿Tiene tomates?",
+          "en": "A little cheese. Do you have tomatoes?"
+        },
+        {
+          "who": "Mujer",
+          "es": "No, lo siento.",
+          "en": "No, I'm sorry."
+        },
+        {
+          "who": "Pablo",
+          "es": "¿Cuánto es?",
+          "en": "How much is it?"
+        },
+        {
+          "who": "Mujer",
+          "es": "Son seis euros.",
+          "en": "That's six euros."
+        },
+        {
+          "who": "Pablo",
+          "es": "¿Puedo pagar con tarjeta?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "who": "Mujer",
+          "es": "No, lo siento. En efectivo, por favor.",
+          "en": "No, I'm sorry. In cash, please."
+        },
+        {
+          "who": "Pablo",
+          "es": "Sí, claro. Aquí tiene. Quédese con el cambio.",
+          "en": "Yes, of course. Here you go. Keep the change."
+        },
+        {
+          "who": "Mujer",
+          "es": "Muchas gracias. Hasta luego.",
+          "en": "Thank you very much. See you later."
+        },
+        {
+          "who": "Pablo",
+          "es": "Adiós.",
+          "en": "Goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Pablo buy?",
+          "options": [
+            "Bread and cheese",
+            "Tomatoes and oranges",
+            "Coffee and tea"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Does the woman have tomatoes?",
+          "options": [
+            "Yes, two kilos",
+            "Yes, very cheap ones",
+            "No, she doesn't"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Pablo pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "He doesn't pay"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Pablo say about the change?",
+          "options": [
+            "He wants it back",
+            "She can keep it",
+            "He has no money"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "tomates",
+      "meaning": "tomatoes"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course (sí, claro)"
+    },
+    {
+      "word": "kilo",
+      "meaning": "kilo"
+    },
+    {
+      "word": "algo",
+      "meaning": "something, anything"
+    },
+    {
+      "word": "medio",
+      "meaning": "half"
+    },
+    {
+      "word": "naranjas",
+      "meaning": "oranges"
+    },
+    {
+      "word": "pan",
+      "meaning": "bread"
+    },
+    {
+      "word": "barra",
+      "meaning": "stick, long loaf (una barra de pan = a baguette)"
+    },
+    {
+      "word": "queso",
+      "meaning": "cheese"
+    },
+    {
+      "word": "lo",
+      "meaning": "it (in lo siento)"
+    },
+    {
+      "word": "siento",
+      "meaning": "I'm sorry (lo siento, from sentir)"
+    },
+    {
+      "word": "quédese",
+      "meaning": "keep (polite command, from quedarse)"
+    },
+    {
+      "word": "cambio",
+      "meaning": "change (money)"
+    }
+  ]
+}

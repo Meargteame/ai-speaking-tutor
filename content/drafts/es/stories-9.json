@@ -1,0 +1,370 @@
+{
+  "unit": 9,
+  "stories": [
+    {
+      "title": "What is your brother like?",
+      "intro": "Ana meets her friend Lucía and asks about Lucía's brother.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Hola, Lucía. ¿Qué tal?",
+          "en": "Hi, Lucía. How are you?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Muy bien, gracias. ¿Y tú?",
+          "en": "Very well, thanks. And you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Estoy bien. ¿Cómo es tu hermano?",
+          "en": "I'm fine. What is your brother like?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Es alto y moreno. Lleva gafas.",
+          "en": "He is tall and dark-haired. He wears glasses."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Cuántos años tiene?",
+          "en": "How old is he?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Tiene treinta años. Es médico.",
+          "en": "He is thirty. He is a doctor."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Es un poco serio?",
+          "en": "Is he a bit serious?"
+        },
+        {
+          "who": "Lucía",
+          "es": "No, es muy divertido.",
+          "en": "No, he's a lot of fun."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Quedamos mañana con tu hermano?",
+          "en": "Shall we meet up with your brother tomorrow?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Vale, perfecto. ¿A las ocho?",
+          "en": "Okay, perfect. At eight?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, a las ocho. Hasta mañana.",
+          "en": "Yes, at eight. See you tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Lucía's brother look like?",
+          "options": [
+            "Short with long hair",
+            "Tall and dark-haired, with glasses",
+            "Blond with blue eyes"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Lucía's brother?",
+          "options": [
+            "Thirty",
+            "Eighteen",
+            "Sixty-five"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is he like?",
+          "options": [
+            "Very serious",
+            "Shy",
+            "Very fun"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will they meet?",
+          "options": [
+            "Tomorrow at eight",
+            "Today at five",
+            "On Saturday"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A nervous first day",
+      "intro": "Ana is with her friend Carlos when she sees her friend Sofía, who starts a new job tomorrow.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Hola, Sofía. ¿Estás bien?",
+          "en": "Hi, Sofía. Are you okay?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Más o menos. Estoy nerviosa.",
+          "en": "So-so. I'm nervous."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Qué te pasa?",
+          "en": "What's wrong?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Mañana empiezo en el hospital. Soy un poco tímida.",
+          "en": "Tomorrow I start at the hospital. I'm a bit shy."
+        },
+        {
+          "who": "Ana",
+          "es": "Eres muy simpática, Sofía. Este es mi amigo Carlos.",
+          "en": "You are very nice, Sofía. This is my friend Carlos."
+        },
+        {
+          "who": "Carlos",
+          "es": "Mucho gusto, Sofía.",
+          "en": "Nice to meet you, Sofía."
+        },
+        {
+          "who": "Sofía",
+          "es": "Encantada. ¿A qué te dedicas?",
+          "en": "Nice to meet you. What do you do?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Soy médico. Trabajo en un hospital.",
+          "en": "I'm a doctor. I work in a hospital."
+        },
+        {
+          "who": "Sofía",
+          "es": "¿Dónde está?",
+          "en": "Where is it?"
+        },
+        {
+          "who": "Carlos",
+          "es": "En la calle Mayor.",
+          "en": "On Calle Mayor."
+        },
+        {
+          "who": "Sofía",
+          "es": "¡Es mi hospital! Empiezo mañana.",
+          "en": "That's my hospital! I start tomorrow."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿A qué hora empiezas?",
+          "en": "What time do you start?"
+        },
+        {
+          "who": "Sofía",
+          "es": "A las nueve.",
+          "en": "At nine."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Tomamos un café mañana a las ocho?",
+          "en": "Shall we have a coffee tomorrow at eight?"
+        },
+        {
+          "who": "Sofía",
+          "es": "Vale, perfecto. Estoy contenta.",
+          "en": "Okay, perfect. I'm happy."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Sofía feel at first?",
+          "options": [
+            "Angry",
+            "Nervous",
+            "Tired"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is she nervous?",
+          "options": [
+            "She starts at the hospital tomorrow",
+            "She lost her phone",
+            "Her brother is sad"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Carlos's job?",
+          "options": [
+            "Waiter",
+            "Teacher",
+            "Doctor"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do Carlos and Sofía plan?",
+          "options": [
+            "Dinner on Saturday",
+            "A coffee tomorrow at eight",
+            "A train trip"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "tu",
+      "meaning": "your"
+    },
+    {
+      "word": "hermano",
+      "meaning": "brother"
+    },
+    {
+      "word": "alto",
+      "meaning": "tall"
+    },
+    {
+      "word": "moreno",
+      "meaning": "dark-haired"
+    },
+    {
+      "word": "lleva",
+      "meaning": "he wears (from llevar)"
+    },
+    {
+      "word": "gafas",
+      "meaning": "glasses"
+    },
+    {
+      "word": "cuántos",
+      "meaning": "how many"
+    },
+    {
+      "word": "años",
+      "meaning": "years"
+    },
+    {
+      "word": "treinta",
+      "meaning": "thirty"
+    },
+    {
+      "word": "médico",
+      "meaning": "doctor"
+    },
+    {
+      "word": "serio",
+      "meaning": "serious"
+    },
+    {
+      "word": "divertido",
+      "meaning": "fun"
+    },
+    {
+      "word": "quedamos",
+      "meaning": "shall we meet (from quedar)"
+    },
+    {
+      "word": "mañana",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "vale",
+      "meaning": "okay"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "ocho",
+      "meaning": "eight"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "nerviosa",
+      "meaning": "nervous"
+    },
+    {
+      "word": "pasa",
+      "meaning": "is happening (from pasar); ¿Qué te pasa? = What's wrong?"
+    },
+    {
+      "word": "empiezo",
+      "meaning": "I start (from empezar)"
+    },
+    {
+      "word": "hospital",
+      "meaning": "hospital"
+    },
+    {
+      "word": "tímida",
+      "meaning": "shy"
+    },
+    {
+      "word": "simpática",
+      "meaning": "nice, friendly"
+    },
+    {
+      "word": "este",
+      "meaning": "this"
+    },
+    {
+      "word": "mi",
+      "meaning": "my"
+    },
+    {
+      "word": "amigo",
+      "meaning": "friend"
+    },
+    {
+      "word": "dedicas",
+      "meaning": "you do for a living (from dedicarse)"
+    },
+    {
+      "word": "trabajo",
+      "meaning": "I work (from trabajar)"
+    },
+    {
+      "word": "calle",
+      "meaning": "street"
+    },
+    {
+      "word": "mayor",
+      "meaning": "main (calle Mayor = Main Street)"
+    },
+    {
+      "word": "empiezas",
+      "meaning": "you start (from empezar)"
+    },
+    {
+      "word": "nueve",
+      "meaning": "nine"
+    },
+    {
+      "word": "tomamos",
+      "meaning": "shall we have (from tomar)"
+    },
+    {
+      "word": "contenta",
+      "meaning": "happy"
+    }
+  ]
+}

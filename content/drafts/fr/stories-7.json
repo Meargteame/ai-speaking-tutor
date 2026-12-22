@@ -1,0 +1,313 @@
+{
+  "unit": 7,
+  "stories": [
+    {
+      "title": "Brothers and sisters",
+      "intro": "Léa and Ana are chatting about their families.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Léa",
+          "es": "Tu as un frère, Ana?",
+          "en": "Do you have a brother, Ana?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, j'ai un frère et une sœur.",
+          "en": "Yes, I have a brother and a sister."
+        },
+        {
+          "who": "Léa",
+          "es": "Il a quel âge?",
+          "en": "How old is he?"
+        },
+        {
+          "who": "Ana",
+          "es": "Il a dix ans.",
+          "en": "He's ten."
+        },
+        {
+          "who": "Léa",
+          "es": "Et elle? Elle a quel âge?",
+          "en": "What about her? How old is she?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ma sœur a vingt-cinq ans. Elle habite à Lyon.",
+          "en": "My sister is twenty-five. She lives in Lyon."
+        },
+        {
+          "who": "Léa",
+          "es": "Et toi, tu es mariée?",
+          "en": "And you, are you married?"
+        },
+        {
+          "who": "Ana",
+          "es": "Non. Et toi?",
+          "en": "No. And you?"
+        },
+        {
+          "who": "Léa",
+          "es": "Oui, je suis mariée. J'ai un fils et une fille.",
+          "en": "Yes, I'm married. I have a son and a daughter."
+        },
+        {
+          "who": "Ana",
+          "es": "Ah, c'est bien!",
+          "en": "Oh, that's nice!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What brothers and sisters does Ana have?",
+          "options": [
+            "Two brothers",
+            "A brother and a sister",
+            "Three sisters"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Ana's brother?",
+          "options": [
+            "Ten",
+            "Twenty-five",
+            "Sixty"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Ana's sister live?",
+          "options": [
+            "In Paris",
+            "In London",
+            "In Lyon"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What children does Léa have?",
+          "options": [
+            "A son and a daughter",
+            "Two sons",
+            "She has no children"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Meet my friend Hugo",
+      "intro": "Ana meets Madame Martin and introduces her friend Hugo.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Madame Martin",
+          "es": "Bonjour, Ana! Comment allez-vous?",
+          "en": "Hello, Ana! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Très bien, merci. Et vous?",
+          "en": "Very well, thank you. And you?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Pas mal, merci.",
+          "en": "Not bad, thanks."
+        },
+        {
+          "who": "Ana",
+          "es": "Je vous présente mon ami Hugo.",
+          "en": "Let me introduce my friend Hugo."
+        },
+        {
+          "who": "Hugo",
+          "es": "Bonjour, madame. Enchanté.",
+          "en": "Hello, ma'am. Nice to meet you."
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Enchantée. Vous venez d'où?",
+          "en": "Nice to meet you. Where are you from?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Je viens de Londres. J'habite à Paris.",
+          "en": "I'm from London. I live in Paris."
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Et votre famille? Elle habite à Paris?",
+          "en": "And your family? Do they live in Paris?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Non, ma famille habite à Londres.",
+          "en": "No, my family lives in London."
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Vous avez des enfants?",
+          "en": "Do you have children?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Non, je n'ai pas d'enfants. Et vous?",
+          "en": "No, I don't have children. And you?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Oui, j'ai un fils et une fille. Mon fils a dix ans.",
+          "en": "Yes, I have a son and a daughter. My son is ten."
+        },
+        {
+          "who": "Ana",
+          "es": "Mon frère a dix ans aussi!",
+          "en": "My brother is ten too!"
+        },
+        {
+          "who": "Hugo",
+          "es": "Au revoir, madame. Bonne journée!",
+          "en": "Goodbye, ma'am. Have a good day!"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Au revoir! À bientôt!",
+          "en": "Goodbye! See you soon!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who does Ana introduce to Madame Martin?",
+          "options": [
+            "Her brother",
+            "Her husband",
+            "Her friend Hugo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where does Hugo's family live?",
+          "options": [
+            "In London",
+            "In Paris",
+            "In Lyon"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Does Hugo have children?",
+          "options": [
+            "Yes, two",
+            "No, he doesn't",
+            "Yes, a daughter"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Madame Martin's son?",
+          "options": [
+            "Six",
+            "Twenty-five",
+            "Ten"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "as",
+      "meaning": "you have (from avoir)"
+    },
+    {
+      "word": "frère",
+      "meaning": "brother"
+    },
+    {
+      "word": "sœur",
+      "meaning": "sister"
+    },
+    {
+      "word": "âge",
+      "meaning": "age"
+    },
+    {
+      "word": "dix",
+      "meaning": "ten"
+    },
+    {
+      "word": "ans",
+      "meaning": "years (old)"
+    },
+    {
+      "word": "elle",
+      "meaning": "she; it (for la famille)"
+    },
+    {
+      "word": "ma",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "vingt-cinq",
+      "meaning": "twenty-five"
+    },
+    {
+      "word": "habite",
+      "meaning": "lives (from habiter)"
+    },
+    {
+      "word": "mariée",
+      "meaning": "married (feminine)"
+    },
+    {
+      "word": "fils",
+      "meaning": "son"
+    },
+    {
+      "word": "fille",
+      "meaning": "daughter"
+    },
+    {
+      "word": "présente",
+      "meaning": "introduce (from présenter); je vous présente = let me introduce"
+    },
+    {
+      "word": "ami",
+      "meaning": "friend (male)"
+    },
+    {
+      "word": "enchanté",
+      "meaning": "nice to meet you (said by a man)"
+    },
+    {
+      "word": "venez",
+      "meaning": "you come (from venir)"
+    },
+    {
+      "word": "londres",
+      "meaning": "London"
+    },
+    {
+      "word": "famille",
+      "meaning": "family"
+    },
+    {
+      "word": "n'ai",
+      "meaning": "don't have (from avoir, with pas)"
+    },
+    {
+      "word": "d'enfants",
+      "meaning": "(any) children"
+    },
+    {
+      "word": "enfants",
+      "meaning": "children"
+    }
+  ]
+}

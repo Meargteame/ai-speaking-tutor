@@ -1,0 +1,322 @@
+{
+  "unit": 10,
+  "stories": [
+    {
+      "title": "Ana's apartment",
+      "intro": "Léa is staying for a few days in Ana's apartment.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Léa",
+          "es": "Salut Ana! C'est ton appartement?",
+          "en": "Hi Ana! Is this your apartment?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, j'habite dans un appartement. C'est petit.",
+          "en": "Yes, I live in an apartment. It's small."
+        },
+        {
+          "who": "Léa",
+          "es": "Non, c'est grand! Et c'est lumineux.",
+          "en": "No, it's big! And it's bright."
+        },
+        {
+          "who": "Ana",
+          "es": "Il y a une cuisine et un salon.",
+          "en": "There's a kitchen and a living room."
+        },
+        {
+          "who": "Léa",
+          "es": "Où est la cuisine?",
+          "en": "Where is the kitchen?"
+        },
+        {
+          "who": "Ana",
+          "es": "La cuisine est à droite, à côté du salon.",
+          "en": "The kitchen is on the right, next to the living room."
+        },
+        {
+          "who": "Léa",
+          "es": "Et la chambre?",
+          "en": "And the bedroom?"
+        },
+        {
+          "who": "Ana",
+          "es": "La chambre est en face.",
+          "en": "The bedroom is across from it."
+        },
+        {
+          "who": "Léa",
+          "es": "C'est très calme. Où sont les clés?",
+          "en": "It's very quiet. Where are the keys?"
+        },
+        {
+          "who": "Ana",
+          "es": "Les clés sont sur la table.",
+          "en": "The keys are on the table."
+        },
+        {
+          "who": "Léa",
+          "es": "Merci beaucoup, Ana!",
+          "en": "Thank you very much, Ana!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Ana live?",
+          "options": [
+            "In a house",
+            "In an apartment",
+            "In a hotel"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the kitchen?",
+          "options": [
+            "On the right, next to the living room",
+            "On the left, next to the bedroom",
+            "On the balcony"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Léa say about the apartment?",
+          "options": [
+            "It's dark and small",
+            "It's big and bright",
+            "It's noisy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where are the keys?",
+          "options": [
+            "In the kitchen",
+            "In Léa's bag",
+            "On the table"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "An apartment to rent",
+      "intro": "Ana is looking for an apartment and talks to Madame Martin.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Bonjour, madame. Je cherche un appartement.",
+          "en": "Hello, ma'am. I'm looking for an apartment."
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Bonjour! J'ai un appartement à louer.",
+          "en": "Hello! I have an apartment for rent."
+        },
+        {
+          "who": "Ana",
+          "es": "C'est combien, le loyer?",
+          "en": "How much is the rent?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Huit cents euros par mois.",
+          "en": "Eight hundred euros a month."
+        },
+        {
+          "who": "Ana",
+          "es": "C'est meublé?",
+          "en": "Is it furnished?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Oui, c'est meublé. Il y a deux chambres.",
+          "en": "Yes, it's furnished. There are two bedrooms."
+        },
+        {
+          "who": "Ana",
+          "es": "Et il y a un balcon?",
+          "en": "And is there a balcony?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Oui, avec vue sur la mer!",
+          "en": "Yes, with a view of the sea!"
+        },
+        {
+          "who": "Ana",
+          "es": "C'est loin du métro?",
+          "en": "Is it far from the metro?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Non, le métro est à cinq minutes.",
+          "en": "No, the metro is five minutes away."
+        },
+        {
+          "who": "Ana",
+          "es": "C'est bruyant?",
+          "en": "Is it noisy?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Non, c'est très calme. Et c'est lumineux.",
+          "en": "No, it's very quiet. And it's bright."
+        },
+        {
+          "who": "Ana",
+          "es": "Je peux visiter l'appartement?",
+          "en": "Can I see the apartment?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Oui. Demain, à midi?",
+          "en": "Yes. Tomorrow, at noon?"
+        },
+        {
+          "who": "Ana",
+          "es": "D'accord, à demain!",
+          "en": "Okay, see you tomorrow!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana looking for?",
+          "options": [
+            "A hotel room",
+            "An apartment",
+            "A job"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is the rent?",
+          "options": [
+            "800 euros a month",
+            "600 euros a month",
+            "80 euros a week"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How many bedrooms are there?",
+          "options": [
+            "One",
+            "Three",
+            "Two"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will Ana see the apartment?",
+          "options": [
+            "Today at eight",
+            "Tomorrow at noon",
+            "Saturday at seven"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "ton",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "appartement",
+      "meaning": "apartment"
+    },
+    {
+      "word": "dans",
+      "meaning": "in"
+    },
+    {
+      "word": "petit",
+      "meaning": "small"
+    },
+    {
+      "word": "grand",
+      "meaning": "big"
+    },
+    {
+      "word": "lumineux",
+      "meaning": "bright, full of light"
+    },
+    {
+      "word": "cuisine",
+      "meaning": "kitchen"
+    },
+    {
+      "word": "salon",
+      "meaning": "living room"
+    },
+    {
+      "word": "côté",
+      "meaning": "side (à côté de = next to)"
+    },
+    {
+      "word": "face",
+      "meaning": "en face = across, opposite"
+    },
+    {
+      "word": "calme",
+      "meaning": "quiet, calm"
+    },
+    {
+      "word": "clés",
+      "meaning": "keys"
+    },
+    {
+      "word": "table",
+      "meaning": "table"
+    },
+    {
+      "word": "cherche",
+      "meaning": "am looking for (from chercher)"
+    },
+    {
+      "word": "louer",
+      "meaning": "to rent (à louer = for rent)"
+    },
+    {
+      "word": "loyer",
+      "meaning": "rent"
+    },
+    {
+      "word": "cents",
+      "meaning": "hundred"
+    },
+    {
+      "word": "mois",
+      "meaning": "month"
+    },
+    {
+      "word": "meublé",
+      "meaning": "furnished"
+    },
+    {
+      "word": "chambres",
+      "meaning": "bedrooms"
+    },
+    {
+      "word": "balcon",
+      "meaning": "balcony"
+    },
+    {
+      "word": "visiter",
+      "meaning": "to visit, to see (a place)"
+    },
+    {
+      "word": "l'appartement",
+      "meaning": "the apartment"
+    }
+  ]
+}

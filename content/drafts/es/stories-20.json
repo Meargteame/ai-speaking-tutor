@@ -1,0 +1,442 @@
+{
+  "unit": 20,
+  "stories": [
+    {
+      "title": "A trip to Italy",
+      "intro": "Lucía asks Ana about her vacation.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Lucía",
+          "es": "Hola, Ana. ¿Qué tal el viaje?",
+          "en": "Hi, Ana. How was the trip?"
+        },
+        {
+          "who": "Ana",
+          "es": "Fue un viaje increíble.",
+          "en": "It was an amazing trip."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Adónde fuiste de vacaciones?",
+          "en": "Where did you go on vacation?"
+        },
+        {
+          "who": "Ana",
+          "es": "Fui a Italia con mi hermana.",
+          "en": "I went to Italy with my sister."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Qué hiciste allí?",
+          "en": "What did you do there?"
+        },
+        {
+          "who": "Ana",
+          "es": "Visité muchos museos y comí muy bien.",
+          "en": "I visited lots of museums and ate very well."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Fuiste en avión?",
+          "en": "Did you go by plane?"
+        },
+        {
+          "who": "Ana",
+          "es": "No, viajé en tren.",
+          "en": "No, I traveled by train."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Cuándo volviste?",
+          "en": "When did you get back?"
+        },
+        {
+          "who": "Ana",
+          "es": "El sábado. Estuve una semana y hice muchas fotos.",
+          "en": "On Saturday. I was there for a week and I took lots of photos."
+        },
+        {
+          "who": "Lucía",
+          "es": "¡Qué bien!",
+          "en": "How nice!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Ana go?",
+          "options": [
+            "Italy",
+            "Mexico",
+            "Peru"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who did Ana go with?",
+          "options": [
+            "Her mother",
+            "Her sister",
+            "Her husband"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How did Ana travel?",
+          "options": [
+            "By plane",
+            "By car",
+            "By train"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How long was Ana there?",
+          "options": [
+            "Two days",
+            "A week",
+            "A month"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A trip that went wrong",
+      "intro": "Sofía asks Pablo about his vacation in Seville.",
+      "hero": "Pablo",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sofía",
+          "es": "Hola, Pablo. ¿Qué tal las vacaciones?",
+          "en": "Hi, Pablo. How was your vacation?"
+        },
+        {
+          "who": "Pablo",
+          "es": "Más o menos.",
+          "en": "So-so."
+        },
+        {
+          "who": "Sofía",
+          "es": "¿Qué te ha pasado?",
+          "en": "What happened to you?"
+        },
+        {
+          "who": "Pablo",
+          "es": "El vuelo llegó tarde.",
+          "en": "The flight arrived late."
+        },
+        {
+          "who": "Pablo",
+          "es": "Tuve que esperar tres horas.",
+          "en": "I had to wait three hours."
+        },
+        {
+          "who": "Sofía",
+          "es": "¡Qué pena! ¿Adónde fuiste?",
+          "en": "What a shame! Where did you go?"
+        },
+        {
+          "who": "Pablo",
+          "es": "Fui a Sevilla con mi hermano.",
+          "en": "I went to Seville with my brother."
+        },
+        {
+          "who": "Sofía",
+          "es": "¿Qué tiempo hizo?",
+          "en": "What was the weather like?"
+        },
+        {
+          "who": "Pablo",
+          "es": "El primer día llovió mucho.",
+          "en": "On the first day it rained a lot."
+        },
+        {
+          "who": "Pablo",
+          "es": "Y después perdí el pasaporte.",
+          "en": "And then I lost my passport."
+        },
+        {
+          "who": "Sofía",
+          "es": "¡No! ¿Y el pasaporte?",
+          "en": "No! And the passport?"
+        },
+        {
+          "who": "Pablo",
+          "es": "Al final todo salió bien.",
+          "en": "In the end everything turned out fine."
+        },
+        {
+          "who": "Sofía",
+          "es": "¿Te gustó Sevilla?",
+          "en": "Did you like Seville?"
+        },
+        {
+          "who": "Pablo",
+          "es": "Sí, conocí a gente muy simpática.",
+          "en": "Yes, I met very nice people."
+        },
+        {
+          "who": "Pablo",
+          "es": "Lo pasé muy bien.",
+          "en": "I had a great time."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What happened with the flight?",
+          "options": [
+            "It was cancelled",
+            "It was very cheap",
+            "It arrived late"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How long did Pablo have to wait?",
+          "options": [
+            "Three hours",
+            "One hour",
+            "Two days"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What was the weather like on the first day?",
+          "options": [
+            "It was very hot",
+            "It rained a lot",
+            "It snowed"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Pablo lose?",
+          "options": [
+            "His keys",
+            "His phone",
+            "His passport"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "viaje",
+      "meaning": "trip"
+    },
+    {
+      "word": "fue",
+      "meaning": "it was (from ser)"
+    },
+    {
+      "word": "increíble",
+      "meaning": "amazing, incredible"
+    },
+    {
+      "word": "fuiste",
+      "meaning": "you went (from ir)"
+    },
+    {
+      "word": "vacaciones",
+      "meaning": "vacation"
+    },
+    {
+      "word": "fui",
+      "meaning": "I went (from ir)"
+    },
+    {
+      "word": "italia",
+      "meaning": "Italy"
+    },
+    {
+      "word": "mi",
+      "meaning": "my"
+    },
+    {
+      "word": "hermana",
+      "meaning": "sister"
+    },
+    {
+      "word": "hiciste",
+      "meaning": "you did (from hacer)"
+    },
+    {
+      "word": "allí",
+      "meaning": "there"
+    },
+    {
+      "word": "visité",
+      "meaning": "I visited (from visitar)"
+    },
+    {
+      "word": "muchos",
+      "meaning": "many, lots of"
+    },
+    {
+      "word": "museos",
+      "meaning": "museums"
+    },
+    {
+      "word": "comí",
+      "meaning": "I ate (from comer)"
+    },
+    {
+      "word": "avión",
+      "meaning": "plane"
+    },
+    {
+      "word": "viajé",
+      "meaning": "I traveled (from viajar)"
+    },
+    {
+      "word": "estuviste",
+      "meaning": "you were, you stayed (from estar)"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "hice",
+      "meaning": "I did, I took (from hacer)"
+    },
+    {
+      "word": "fotos",
+      "meaning": "photos"
+    },
+    {
+      "word": "ha",
+      "meaning": "has (from haber)"
+    },
+    {
+      "word": "pasado",
+      "meaning": "happened (from pasar)"
+    },
+    {
+      "word": "vuelo",
+      "meaning": "flight"
+    },
+    {
+      "word": "llegó",
+      "meaning": "it arrived (from llegar)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "late"
+    },
+    {
+      "word": "tuve",
+      "meaning": "I had (from tener)"
+    },
+    {
+      "word": "que",
+      "meaning": "to (in tener que, have to)"
+    },
+    {
+      "word": "esperar",
+      "meaning": "to wait"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours"
+    },
+    {
+      "word": "pena",
+      "meaning": "shame, pity"
+    },
+    {
+      "word": "sevilla",
+      "meaning": "Seville (a city)"
+    },
+    {
+      "word": "hermano",
+      "meaning": "brother"
+    },
+    {
+      "word": "tiempo",
+      "meaning": "weather"
+    },
+    {
+      "word": "hizo",
+      "meaning": "it was (weather, from hacer)"
+    },
+    {
+      "word": "primer",
+      "meaning": "first"
+    },
+    {
+      "word": "día",
+      "meaning": "day"
+    },
+    {
+      "word": "llovió",
+      "meaning": "it rained (from llover)"
+    },
+    {
+      "word": "después",
+      "meaning": "then, afterwards"
+    },
+    {
+      "word": "perdí",
+      "meaning": "I lost (from perder)"
+    },
+    {
+      "word": "pasaporte",
+      "meaning": "passport"
+    },
+    {
+      "word": "final",
+      "meaning": "end (al final, in the end)"
+    },
+    {
+      "word": "salió",
+      "meaning": "it turned out (from salir)"
+    },
+    {
+      "word": "gustó",
+      "meaning": "you liked, it pleased (from gustar)"
+    },
+    {
+      "word": "conocí",
+      "meaning": "I met (from conocer)"
+    },
+    {
+      "word": "gente",
+      "meaning": "people"
+    },
+    {
+      "word": "simpática",
+      "meaning": "nice, friendly"
+    },
+    {
+      "word": "lo",
+      "meaning": "it (in lo pasé bien, I had a good time)"
+    },
+    {
+      "word": "pasé",
+      "meaning": "I spent, I had (from pasar)"
+    },
+    {
+      "word": "cuándo",
+      "meaning": "when"
+    },
+    {
+      "word": "volviste",
+      "meaning": "you came back (from volver)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "estuve",
+      "meaning": "I was (from estar)"
+    }
+  ]
+}

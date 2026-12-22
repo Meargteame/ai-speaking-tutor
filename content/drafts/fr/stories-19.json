@@ -1,0 +1,374 @@
+{
+  "unit": 19,
+  "stories": [
+    {
+      "title": "A day at the beach",
+      "intro": "On Monday, Ana and Léa talk about their weekend.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Léa",
+          "es": "Salut Ana! Qu'est-ce que tu as fait le week-end dernier?",
+          "en": "Hi Ana! What did you do last weekend?"
+        },
+        {
+          "who": "Ana",
+          "es": "Samedi dernier, je suis allée à la plage.",
+          "en": "Last Saturday, I went to the beach."
+        },
+        {
+          "who": "Léa",
+          "es": "Ah bon? C'était comment?",
+          "en": "Really? How was it?"
+        },
+        {
+          "who": "Ana",
+          "es": "C'était super! Il a fait beau.",
+          "en": "It was great! The weather was nice."
+        },
+        {
+          "who": "Ana",
+          "es": "Et toi? Tu es allée où?",
+          "en": "And you? Where did you go?"
+        },
+        {
+          "who": "Léa",
+          "es": "Je suis restée à la maison.",
+          "en": "I stayed home."
+        },
+        {
+          "who": "Léa",
+          "es": "J'ai regardé un film. C'était un peu ennuyeux.",
+          "en": "I watched a movie. It was a bit boring."
+        },
+        {
+          "who": "Ana",
+          "es": "Ce week-end, on va à la plage?",
+          "en": "Shall we go to the beach this weekend?"
+        },
+        {
+          "who": "Léa",
+          "es": "Bonne idée! Tu es libre samedi?",
+          "en": "Good idea! Are you free on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, je suis libre. À samedi!",
+          "en": "Yes, I'm free. See you Saturday!"
+        },
+        {
+          "who": "Léa",
+          "es": "D'accord, à samedi!",
+          "en": "OK, see you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Ana go last Saturday?",
+          "options": [
+            "To the museum",
+            "To the movies",
+            "To the beach"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What was the weather like?",
+          "options": [
+            "It was nice",
+            "It rained",
+            "It snowed"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Léa do last weekend?",
+          "options": [
+            "She went to the beach",
+            "She stayed home and watched a movie",
+            "She went to a restaurant"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What do Ana and Léa plan to do?",
+          "options": [
+            "Go to the beach on Saturday",
+            "Watch a movie at home",
+            "Go to the museum on Monday"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A tired Monday",
+      "intro": "Ana meets Hugo on Monday at lunchtime and they talk about the weekend.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Hugo",
+          "es": "Bonjour Ana! Quoi de neuf?",
+          "en": "Hi Ana! What's new?"
+        },
+        {
+          "who": "Ana",
+          "es": "Salut Hugo! Je suis très fatiguée.",
+          "en": "Hi Hugo! I'm very tired."
+        },
+        {
+          "who": "Hugo",
+          "es": "Ah bon? Qu'est-ce que tu as fait hier?",
+          "en": "Really? What did you do yesterday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Hier soir, je suis allée au cinéma avec des amis.",
+          "en": "Last night, I went to the movies with friends."
+        },
+        {
+          "who": "Hugo",
+          "es": "C'était comment?",
+          "en": "How was it?"
+        },
+        {
+          "who": "Ana",
+          "es": "C'était bien. Ensuite, j'ai mangé au restaurant.",
+          "en": "It was good. Then I ate at a restaurant."
+        },
+        {
+          "who": "Ana",
+          "es": "Et toi? Qu'est-ce que tu as fait le week-end dernier?",
+          "en": "And you? What did you do last weekend?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Je suis allé chez mes parents, à Lyon.",
+          "en": "I went to my parents' place, in Lyon."
+        },
+        {
+          "who": "Ana",
+          "es": "Il a fait beau?",
+          "en": "Was the weather nice?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Non, il a fait froid.",
+          "en": "No, it was cold."
+        },
+        {
+          "who": "Hugo",
+          "es": "Je suis resté à la maison avec mon frère.",
+          "en": "I stayed in with my brother."
+        },
+        {
+          "who": "Hugo",
+          "es": "On a fait la cuisine. C'était super!",
+          "en": "We cooked. It was great!"
+        },
+        {
+          "who": "Ana",
+          "es": "Tu as déjà mangé aujourd'hui?",
+          "en": "Have you eaten yet today?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Pas encore. On va au restaurant?",
+          "en": "Not yet. Shall we go to a restaurant?"
+        },
+        {
+          "who": "Ana",
+          "es": "Avec plaisir! Il est midi.",
+          "en": "I'd love to! It's noon."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Ana feel?",
+          "options": [
+            "Happy",
+            "Very tired",
+            "Sick"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where did Ana go last night?",
+          "options": [
+            "To the movies with friends",
+            "To the beach",
+            "To her parents' place"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What was the weather like in Lyon?",
+          "options": [
+            "Sunny",
+            "Hot",
+            "Cold"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do Ana and Hugo decide to do?",
+          "options": [
+            "Go to the movies",
+            "Go to a restaurant",
+            "Cook at home"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "as",
+      "meaning": "you have (from avoir), used to talk about the past"
+    },
+    {
+      "word": "week-end",
+      "meaning": "weekend"
+    },
+    {
+      "word": "dernier",
+      "meaning": "last"
+    },
+    {
+      "word": "allée",
+      "meaning": "gone (from aller, feminine)"
+    },
+    {
+      "word": "plage",
+      "meaning": "beach"
+    },
+    {
+      "word": "bon",
+      "meaning": "good; ah bon = really?"
+    },
+    {
+      "word": "c'était",
+      "meaning": "it was (from être)"
+    },
+    {
+      "word": "beau",
+      "meaning": "nice (weather); il a fait beau = the weather was nice"
+    },
+    {
+      "word": "restée",
+      "meaning": "stayed (from rester, feminine)"
+    },
+    {
+      "word": "maison",
+      "meaning": "house; à la maison = at home"
+    },
+    {
+      "word": "regardé",
+      "meaning": "watched (from regarder)"
+    },
+    {
+      "word": "film",
+      "meaning": "movie"
+    },
+    {
+      "word": "peu",
+      "meaning": "little; un peu = a bit"
+    },
+    {
+      "word": "ennuyeux",
+      "meaning": "boring"
+    },
+    {
+      "word": "idée",
+      "meaning": "idea"
+    },
+    {
+      "word": "neuf",
+      "meaning": "new; quoi de neuf = what's new"
+    },
+    {
+      "word": "fatiguée",
+      "meaning": "tired (feminine)"
+    },
+    {
+      "word": "hier",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "cinéma",
+      "meaning": "movies, movie theater"
+    },
+    {
+      "word": "amis",
+      "meaning": "friends"
+    },
+    {
+      "word": "ensuite",
+      "meaning": "then, next"
+    },
+    {
+      "word": "mangé",
+      "meaning": "eaten (from manger)"
+    },
+    {
+      "word": "restaurant",
+      "meaning": "restaurant"
+    },
+    {
+      "word": "allé",
+      "meaning": "gone (from aller)"
+    },
+    {
+      "word": "chez",
+      "meaning": "at the home of"
+    },
+    {
+      "word": "mes",
+      "meaning": "my (plural)"
+    },
+    {
+      "word": "parents",
+      "meaning": "parents"
+    },
+    {
+      "word": "froid",
+      "meaning": "cold"
+    },
+    {
+      "word": "resté",
+      "meaning": "stayed (from rester)"
+    },
+    {
+      "word": "frère",
+      "meaning": "brother"
+    },
+    {
+      "word": "cuisine",
+      "meaning": "cooking; faire la cuisine = to cook"
+    },
+    {
+      "word": "déjà",
+      "meaning": "already, yet"
+    },
+    {
+      "word": "aujourd'hui",
+      "meaning": "today"
+    },
+    {
+      "word": "encore",
+      "meaning": "yet; pas encore = not yet"
+    },
+    {
+      "word": "plaisir",
+      "meaning": "pleasure; avec plaisir = I'd love to"
+    },
+    {
+      "word": "on",
+      "meaning": "we (informal); on a fait = we did/made"
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "unit": 8,
+  "stories": [
+    {
+      "title": "What do you do?",
+      "intro": "Ana meets Hugo at a party one evening.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Hugo",
+          "es": "Bonsoir! Comment tu t'appelles?",
+          "en": "Good evening! What's your name?"
+        },
+        {
+          "who": "Ana",
+          "es": "Moi, c'est Ana. Et toi?",
+          "en": "I'm Ana. And you?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Je m'appelle Hugo. Enchanté.",
+          "en": "My name is Hugo. Nice to meet you."
+        },
+        {
+          "who": "Ana",
+          "es": "Qu'est-ce que tu fais dans la vie?",
+          "en": "What do you do for a living?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Je suis ingénieur. Je travaille chez Renault. Et toi?",
+          "en": "I'm an engineer. I work at Renault. And you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je suis infirmière. Je travaille dans un hôpital.",
+          "en": "I'm a nurse. I work in a hospital."
+        },
+        {
+          "who": "Hugo",
+          "es": "Tu es libre samedi?",
+          "en": "Are you free on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, je suis libre.",
+          "en": "Yes, I'm free."
+        },
+        {
+          "who": "Hugo",
+          "es": "Quelle est ton adresse e-mail?",
+          "en": "What's your email address?"
+        },
+        {
+          "who": "Ana",
+          "es": "C'est ana arobase gmail point com.",
+          "en": "It's ana at gmail dot com."
+        },
+        {
+          "who": "Hugo",
+          "es": "Merci! À samedi!",
+          "en": "Thanks! See you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Hugo do?",
+          "options": [
+            "He is a teacher",
+            "He is an engineer",
+            "He is a nurse"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Ana work?",
+          "options": [
+            "At the university",
+            "In a hospital",
+            "At Renault"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Is Ana free on Saturday?",
+          "options": [
+            "No, she works",
+            "She doesn't know",
+            "Yes, she is free"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Hugo ask Ana for?",
+          "options": [
+            "Her email address",
+            "Her passport",
+            "Her room key"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A busy week",
+      "intro": "Léa introduces her friend Thomas to Ana, and they try to find a day to meet.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Léa",
+          "es": "Salut, Ana! Je te présente Thomas.",
+          "en": "Hi, Ana! This is Thomas."
+        },
+        {
+          "who": "Ana",
+          "es": "Enchantée, Thomas.",
+          "en": "Nice to meet you, Thomas."
+        },
+        {
+          "who": "Thomas",
+          "es": "Enchanté! Qu'est-ce que tu fais dans la vie?",
+          "en": "Nice to meet you! What do you do for a living?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je suis infirmière. Je travaille dans un hôpital.",
+          "en": "I'm a nurse. I work in a hospital."
+        },
+        {
+          "who": "Thomas",
+          "es": "Tu commences à quelle heure?",
+          "en": "What time do you start?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je commence à sept heures. Je finis à six heures.",
+          "en": "I start at seven. I finish at six."
+        },
+        {
+          "who": "Léa",
+          "es": "Elle est très occupée!",
+          "en": "She's very busy!"
+        },
+        {
+          "who": "Thomas",
+          "es": "Moi, je travaille dans un bureau, du lundi au vendredi.",
+          "en": "I work in an office, Monday to Friday."
+        },
+        {
+          "who": "Léa",
+          "es": "Tu es libre samedi, Ana?",
+          "en": "Are you free on Saturday, Ana?"
+        },
+        {
+          "who": "Ana",
+          "es": "Désolée, je ne peux pas. Je travaille samedi.",
+          "en": "Sorry, I can't. I work on Saturday."
+        },
+        {
+          "who": "Thomas",
+          "es": "Peut-être dimanche?",
+          "en": "Maybe Sunday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oui, je suis libre dimanche!",
+          "en": "Yes, I'm free on Sunday!"
+        },
+        {
+          "who": "Léa",
+          "es": "On se retrouve où?",
+          "en": "Where shall we meet?"
+        },
+        {
+          "who": "Thomas",
+          "es": "Au café, à midi?",
+          "en": "At the café, at noon?"
+        },
+        {
+          "who": "Ana",
+          "es": "D'accord, à dimanche!",
+          "en": "OK, see you Sunday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana's job?",
+          "options": [
+            "She is a nurse",
+            "She is an engineer",
+            "She is a student"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time does Ana start work?",
+          "options": [
+            "At nine",
+            "At seven",
+            "At noon"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Ana meet on Saturday?",
+          "options": [
+            "She is sick",
+            "She is on vacation",
+            "She works"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet on Sunday?",
+          "options": [
+            "At the museum",
+            "At the café",
+            "At the station"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Thomas",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "enchanté",
+      "meaning": "nice to meet you (said by a man)"
+    },
+    {
+      "word": "fais",
+      "meaning": "do (from faire, with tu)"
+    },
+    {
+      "word": "dans",
+      "meaning": "in"
+    },
+    {
+      "word": "vie",
+      "meaning": "life (dans la vie = for a living)"
+    },
+    {
+      "word": "ingénieur",
+      "meaning": "engineer"
+    },
+    {
+      "word": "chez",
+      "meaning": "at (a company)"
+    },
+    {
+      "word": "renault",
+      "meaning": "Renault (a car company)"
+    },
+    {
+      "word": "étudiante",
+      "meaning": "student (woman)"
+    },
+    {
+      "word": "j'étudie",
+      "meaning": "I study (from étudier)"
+    },
+    {
+      "word": "l'université",
+      "meaning": "the university"
+    },
+    {
+      "word": "ton",
+      "meaning": "your (with tu)"
+    },
+    {
+      "word": "adresse",
+      "meaning": "address"
+    },
+    {
+      "word": "e-mail",
+      "meaning": "email"
+    },
+    {
+      "word": "arobase",
+      "meaning": "at sign (@)"
+    },
+    {
+      "word": "gmail",
+      "meaning": "Gmail (an email service)"
+    },
+    {
+      "word": "point",
+      "meaning": "dot"
+    },
+    {
+      "word": "com",
+      "meaning": "com (in an email address)"
+    },
+    {
+      "word": "te",
+      "meaning": "to you (with tu)"
+    },
+    {
+      "word": "présente",
+      "meaning": "introduce (from présenter); je te présente = this is"
+    },
+    {
+      "word": "infirmière",
+      "meaning": "nurse (woman)"
+    },
+    {
+      "word": "hôpital",
+      "meaning": "hospital"
+    },
+    {
+      "word": "commences",
+      "meaning": "start (from commencer, with tu)"
+    },
+    {
+      "word": "commence",
+      "meaning": "start (from commencer, with je)"
+    },
+    {
+      "word": "finis",
+      "meaning": "finish (from finir, with je)"
+    },
+    {
+      "word": "elle",
+      "meaning": "she"
+    },
+    {
+      "word": "occupée",
+      "meaning": "busy (woman)"
+    },
+    {
+      "word": "bureau",
+      "meaning": "office"
+    },
+    {
+      "word": "lundi",
+      "meaning": "Monday"
+    },
+    {
+      "word": "vendredi",
+      "meaning": "Friday"
+    },
+    {
+      "word": "thomas",
+      "meaning": "Thomas (a name)"
+    }
+  ]
+}

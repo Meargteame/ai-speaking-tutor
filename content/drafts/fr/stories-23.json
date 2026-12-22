@@ -1,0 +1,361 @@
+{
+  "unit": 23,
+  "stories": [
+    {
+      "title": "Léa's soup",
+      "intro": "Ana is having dinner at Léa's apartment.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Léa",
+          "es": "Voilà la soupe.",
+          "en": "Here's the soup."
+        },
+        {
+          "who": "Ana",
+          "es": "Merci. Oh, c'est délicieux!",
+          "en": "Thanks. Oh, it's delicious!"
+        },
+        {
+          "who": "Léa",
+          "es": "Merci! C'est facile!",
+          "en": "Thanks! It's easy!"
+        },
+        {
+          "who": "Ana",
+          "es": "Ah bon? Comment tu fais?",
+          "en": "Really? How do you make it?"
+        },
+        {
+          "who": "Léa",
+          "es": "D'abord, coupe les tomates.",
+          "en": "First, cut the tomatoes."
+        },
+        {
+          "who": "Ana",
+          "es": "Et ensuite?",
+          "en": "And then?"
+        },
+        {
+          "who": "Léa",
+          "es": "Ensuite, ajoute du sel et mélange bien.",
+          "en": "Then add some salt and mix well."
+        },
+        {
+          "who": "Ana",
+          "es": "Et puis?",
+          "en": "And after that?"
+        },
+        {
+          "who": "Léa",
+          "es": "Fais cuire dix minutes. C'est tout!",
+          "en": "Cook it for ten minutes. That's all!"
+        },
+        {
+          "who": "Ana",
+          "es": "Super! Ce soir, je fais la cuisine!",
+          "en": "Great! Tonight, I'm cooking!"
+        },
+        {
+          "who": "Léa",
+          "es": "Bonne idée!",
+          "en": "Good idea!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Léa serve?",
+          "options": [
+            "Soup",
+            "Salad",
+            "Chicken"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "According to Léa, what do you cut first?",
+          "options": [
+            "Apples",
+            "Tomatoes",
+            "Cheese"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How long does it cook?",
+          "options": [
+            "Five minutes",
+            "Two hours",
+            "Ten minutes"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What will Ana do tonight?",
+          "options": [
+            "Go to the movies",
+            "Cook",
+            "Watch TV"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Going to the doctor",
+      "intro": "Ana is sick, and Hugo tells her where to go.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Hugo",
+          "es": "Salut Ana! Ça va?",
+          "en": "Hi Ana! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ça ne va pas. J'ai mal à la gorge.",
+          "en": "Not good. I have a sore throat."
+        },
+        {
+          "who": "Hugo",
+          "es": "Depuis quand?",
+          "en": "Since when?"
+        },
+        {
+          "who": "Ana",
+          "es": "Depuis deux jours. Et je tousse.",
+          "en": "For two days. And I'm coughing."
+        },
+        {
+          "who": "Hugo",
+          "es": "Tu devrais aller chez le médecin.",
+          "en": "You should go to the doctor."
+        },
+        {
+          "who": "Ana",
+          "es": "D'accord. C'est loin?",
+          "en": "Okay. Is it far?"
+        },
+        {
+          "who": "Hugo",
+          "es": "Non, c'est à cinq minutes à pied. Va tout droit, puis tourne à gauche.",
+          "en": "No, it's five minutes on foot. Go straight ahead, then turn left."
+        },
+        {
+          "who": "Ana",
+          "es": "Merci, Hugo!",
+          "en": "Thanks, Hugo!"
+        },
+        {
+          "who": "Réceptionniste",
+          "es": "Bonjour. Entrez, s'il vous plaît.",
+          "en": "Hello. Come in, please."
+        },
+        {
+          "who": "Ana",
+          "es": "Bonjour. Je voudrais voir un médecin.",
+          "en": "Hello. I'd like to see a doctor."
+        },
+        {
+          "who": "Réceptionniste",
+          "es": "Remplissez ce formulaire. Signez ici.",
+          "en": "Fill out this form. Sign here."
+        },
+        {
+          "who": "Ana",
+          "es": "Voilà.",
+          "en": "Here you go."
+        },
+        {
+          "who": "Réceptionniste",
+          "es": "Merci. Asseyez-vous et attendez ici, s'il vous plaît.",
+          "en": "Thank you. Have a seat and wait here, please."
+        },
+        {
+          "who": "Ana",
+          "es": "Merci beaucoup, madame.",
+          "en": "Thank you very much, ma'am."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with Ana?",
+          "options": [
+            "A headache",
+            "A sore back",
+            "A sore throat"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How long has she been sick?",
+          "options": [
+            "Since yesterday",
+            "For two days",
+            "For a week"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Hugo tell her to go?",
+          "options": [
+            "Straight ahead, then left",
+            "Right, then straight ahead",
+            "Take the metro"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does the receptionist ask Ana to do first?",
+          "options": [
+            "Pay by card",
+            "Show her passport",
+            "Fill out a form and sign"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "soupe",
+      "meaning": "soup"
+    },
+    {
+      "word": "délicieux",
+      "meaning": "delicious"
+    },
+    {
+      "word": "facile",
+      "meaning": "easy"
+    },
+    {
+      "word": "bon",
+      "meaning": "good (ah bon = really?)"
+    },
+    {
+      "word": "fais",
+      "meaning": "make, do (from faire)"
+    },
+    {
+      "word": "d'abord",
+      "meaning": "first"
+    },
+    {
+      "word": "coupe",
+      "meaning": "cut (instruction, from couper)"
+    },
+    {
+      "word": "tomates",
+      "meaning": "tomatoes"
+    },
+    {
+      "word": "ensuite",
+      "meaning": "then, next"
+    },
+    {
+      "word": "ajoute",
+      "meaning": "add (instruction, from ajouter)"
+    },
+    {
+      "word": "sel",
+      "meaning": "salt"
+    },
+    {
+      "word": "mélange",
+      "meaning": "mix (instruction, from mélanger)"
+    },
+    {
+      "word": "cuire",
+      "meaning": "to cook (faire cuire = cook)"
+    },
+    {
+      "word": "dix",
+      "meaning": "ten"
+    },
+    {
+      "word": "cuisine",
+      "meaning": "cooking (faire la cuisine = to cook)"
+    },
+    {
+      "word": "idée",
+      "meaning": "idea"
+    },
+    {
+      "word": "gorge",
+      "meaning": "throat"
+    },
+    {
+      "word": "depuis",
+      "meaning": "since, for"
+    },
+    {
+      "word": "quand",
+      "meaning": "when"
+    },
+    {
+      "word": "jours",
+      "meaning": "days"
+    },
+    {
+      "word": "tousse",
+      "meaning": "cough (from tousser)"
+    },
+    {
+      "word": "devrais",
+      "meaning": "should (from devoir)"
+    },
+    {
+      "word": "aller",
+      "meaning": "to go"
+    },
+    {
+      "word": "chez",
+      "meaning": "to (someone's place)"
+    },
+    {
+      "word": "médecin",
+      "meaning": "doctor"
+    },
+    {
+      "word": "pied",
+      "meaning": "foot (à pied = on foot)"
+    },
+    {
+      "word": "tourne",
+      "meaning": "turn (instruction, from tourner)"
+    },
+    {
+      "word": "entrez",
+      "meaning": "come in (from entrer)"
+    },
+    {
+      "word": "voir",
+      "meaning": "to see"
+    },
+    {
+      "word": "remplissez",
+      "meaning": "fill out (from remplir)"
+    },
+    {
+      "word": "formulaire",
+      "meaning": "form"
+    },
+    {
+      "word": "signez",
+      "meaning": "sign (from signer)"
+    },
+    {
+      "word": "asseyez-vous",
+      "meaning": "sit down, have a seat"
+    },
+    {
+      "word": "attendez",
+      "meaning": "wait (from attendre)"
+    }
+  ]
+}

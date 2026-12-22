@@ -1,0 +1,417 @@
+{
+  "unit": 25,
+  "stories": [
+    {
+      "title": "The family photo",
+      "intro": "Léa finds Ana at home describing a photo.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Léa",
+          "es": "Salut Ana! Qu'est-ce que tu es en train de faire?",
+          "en": "Hi Ana! What are you doing?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je regarde une photo.",
+          "en": "I'm looking at a photo."
+        },
+        {
+          "who": "Léa",
+          "es": "Sur la photo, il y a quoi?",
+          "en": "What's in the photo?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sur la photo, il y a une famille. Au fond, on voit la mer.",
+          "en": "In the photo, there's a family. In the background, you can see the sea."
+        },
+        {
+          "who": "Léa",
+          "es": "Et à gauche?",
+          "en": "And on the left?"
+        },
+        {
+          "who": "Ana",
+          "es": "À gauche, il y a un homme. Il porte des lunettes.",
+          "en": "On the left, there's a man. He's wearing glasses."
+        },
+        {
+          "who": "Léa",
+          "es": "Et les enfants?",
+          "en": "And the children?"
+        },
+        {
+          "who": "Ana",
+          "es": "Les enfants sont en train de jouer. Ils ont l'air contents.",
+          "en": "The children are playing. They look happy."
+        },
+        {
+          "who": "Léa",
+          "es": "C'est qui, l'homme?",
+          "en": "Who's the man?"
+        },
+        {
+          "who": "Ana",
+          "es": "C'est mon père! C'est ma famille.",
+          "en": "It's my father! It's my family."
+        },
+        {
+          "who": "Léa",
+          "es": "C'est génial! Ils ont l'air sympa.",
+          "en": "That's great! They look nice."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is in the photo?",
+          "options": [
+            "A family",
+            "A house",
+            "A bus"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What can you see in the background?",
+          "options": [
+            "A park",
+            "The sea",
+            "A train station"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What are the children doing?",
+          "options": [
+            "Eating",
+            "Sleeping",
+            "Playing"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who is the man with glasses?",
+          "options": [
+            "Léa's husband",
+            "Ana's father",
+            "A waiter"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "The speaking exam",
+      "intro": "Ana has her French speaking exam with Madame Martin.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Madame Martin",
+          "es": "Bonjour. Entrez, s'il vous plaît. Asseyez-vous.",
+          "en": "Hello. Come in, please. Have a seat."
+        },
+        {
+          "who": "Ana",
+          "es": "Bonjour, madame. Merci.",
+          "en": "Hello, ma'am. Thank you."
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Comment vous appelez-vous?",
+          "en": "What's your name?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je m'appelle Ana. Je viens du Brésil.",
+          "en": "My name is Ana. I'm from Brazil."
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Qu'est-ce que vous faites dans la vie?",
+          "en": "What do you do for a living?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je suis infirmière. Je travaille dans un hôpital.",
+          "en": "I'm a nurse. I work in a hospital."
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Et le français? C'est depuis quand?",
+          "en": "And French? How long have you been learning it?"
+        },
+        {
+          "who": "Ana",
+          "es": "J'apprends le français depuis un an, pour le travail.",
+          "en": "I've been learning French for a year, for work."
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Et pendant votre temps libre, qu'est-ce que vous faites?",
+          "en": "And in your free time, what do you do?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je ne comprends pas. Vous pouvez répéter, s'il vous plaît?",
+          "en": "I don't understand. Can you repeat that, please?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Pendant votre temps libre, qu'est-ce que vous faites?",
+          "en": "In your free time, what do you do?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ah! Un instant, je cherche le mot. J'adore lire!",
+          "en": "Ah! One moment, I'm looking for the word. I love reading!"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Très bien, Ana. C'est tout, merci.",
+          "en": "Very good, Ana. That's all, thank you."
+        },
+        {
+          "who": "Ana",
+          "es": "Merci beaucoup, madame. Au revoir!",
+          "en": "Thank you very much, ma'am. Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Ana from?",
+          "options": [
+            "Spain",
+            "England",
+            "Brazil"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Ana's job?",
+          "options": [
+            "A nurse",
+            "A teacher",
+            "An engineer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How long has Ana been learning French?",
+          "options": [
+            "Two years",
+            "One year",
+            "One week"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Ana ask Madame Martin to do?",
+          "options": [
+            "Call her later",
+            "Repeat the question",
+            "Speak English"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "faire",
+      "meaning": "to do (verb)"
+    },
+    {
+      "word": "train",
+      "meaning": "en train de = in the middle of (doing)"
+    },
+    {
+      "word": "travailler",
+      "meaning": "to work (verb)"
+    },
+    {
+      "word": "photo",
+      "meaning": "photo"
+    },
+    {
+      "word": "famille",
+      "meaning": "family"
+    },
+    {
+      "word": "fond",
+      "meaning": "au fond = in the background"
+    },
+    {
+      "word": "voit",
+      "meaning": "sees (from voir); on voit = you can see"
+    },
+    {
+      "word": "homme",
+      "meaning": "man"
+    },
+    {
+      "word": "l'homme",
+      "meaning": "the man"
+    },
+    {
+      "word": "porte",
+      "meaning": "wears (from porter)"
+    },
+    {
+      "word": "lunettes",
+      "meaning": "glasses"
+    },
+    {
+      "word": "enfants",
+      "meaning": "children"
+    },
+    {
+      "word": "jouer",
+      "meaning": "to play (verb)"
+    },
+    {
+      "word": "ils",
+      "meaning": "they"
+    },
+    {
+      "word": "ont",
+      "meaning": "have (from avoir)"
+    },
+    {
+      "word": "l'air",
+      "meaning": "avoir l'air = to look, to seem"
+    },
+    {
+      "word": "contents",
+      "meaning": "happy"
+    },
+    {
+      "word": "qui",
+      "meaning": "who"
+    },
+    {
+      "word": "père",
+      "meaning": "father"
+    },
+    {
+      "word": "ma",
+      "meaning": "my"
+    },
+    {
+      "word": "génial",
+      "meaning": "great"
+    },
+    {
+      "word": "sympa",
+      "meaning": "nice, friendly"
+    },
+    {
+      "word": "entrez",
+      "meaning": "come in (from entrer)"
+    },
+    {
+      "word": "asseyez-vous",
+      "meaning": "sit down, have a seat"
+    },
+    {
+      "word": "appelez-vous",
+      "meaning": "comment vous appelez-vous = what's your name"
+    },
+    {
+      "word": "brésil",
+      "meaning": "Brazil"
+    },
+    {
+      "word": "faites",
+      "meaning": "do (from faire)"
+    },
+    {
+      "word": "dans",
+      "meaning": "in"
+    },
+    {
+      "word": "vie",
+      "meaning": "life; dans la vie = for a living"
+    },
+    {
+      "word": "infirmière",
+      "meaning": "nurse (woman)"
+    },
+    {
+      "word": "hôpital",
+      "meaning": "hospital"
+    },
+    {
+      "word": "français",
+      "meaning": "French (language)"
+    },
+    {
+      "word": "depuis",
+      "meaning": "since, for (time)"
+    },
+    {
+      "word": "quand",
+      "meaning": "when"
+    },
+    {
+      "word": "j'apprends",
+      "meaning": "I learn, I'm learning (from apprendre)"
+    },
+    {
+      "word": "an",
+      "meaning": "year"
+    },
+    {
+      "word": "travail",
+      "meaning": "work, job"
+    },
+    {
+      "word": "pendant",
+      "meaning": "during, in"
+    },
+    {
+      "word": "temps",
+      "meaning": "time; temps libre = free time"
+    },
+    {
+      "word": "comprends",
+      "meaning": "understand (from comprendre)"
+    },
+    {
+      "word": "pouvez",
+      "meaning": "can (from pouvoir)"
+    },
+    {
+      "word": "répéter",
+      "meaning": "to repeat (verb)"
+    },
+    {
+      "word": "instant",
+      "meaning": "moment"
+    },
+    {
+      "word": "cherche",
+      "meaning": "am looking for (from chercher)"
+    },
+    {
+      "word": "mot",
+      "meaning": "word"
+    },
+    {
+      "word": "j'adore",
+      "meaning": "I love (from adorer)"
+    },
+    {
+      "word": "lire",
+      "meaning": "to read (verb)"
+    },
+    {
+      "word": "regarde",
+      "meaning": "look at (from regarder)"
+    }
+  ]
+}

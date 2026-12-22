@@ -1,0 +1,417 @@
+{
+  "unit": 18,
+  "stories": [
+    {
+      "title": "A plan for Saturday",
+      "intro": "Lucía asks Ana about her weekend.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Lucía",
+          "es": "Hola, Ana. ¿Qué planes tienes?",
+          "en": "Hi, Ana. What plans do you have?"
+        },
+        {
+          "who": "Ana",
+          "es": "Este fin de semana voy a descansar.",
+          "en": "This weekend I'm going to rest."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Y el sábado?",
+          "en": "And on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "El sábado estoy libre.",
+          "en": "On Saturday I'm free."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Quieres ir al cine?",
+          "en": "Do you want to go to the movies?"
+        },
+        {
+          "who": "Ana",
+          "es": "¡Qué buena idea! ¿A qué hora?",
+          "en": "What a good idea! What time?"
+        },
+        {
+          "who": "Lucía",
+          "es": "A las ocho.",
+          "en": "At eight."
+        },
+        {
+          "who": "Ana",
+          "es": "Vale, perfecto.",
+          "en": "Okay, perfect."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Y después vamos a comer fuera?",
+          "en": "And afterwards, shall we eat out?"
+        },
+        {
+          "who": "Ana",
+          "es": "Me encantaría. Hasta el sábado.",
+          "en": "I'd love to. See you on Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana going to do this weekend?",
+          "options": [
+            "Work a lot",
+            "Rest",
+            "Travel to Peru"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When is Ana free?",
+          "options": [
+            "On Saturday",
+            "On Monday",
+            "Tonight"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time do they meet?",
+          "options": [
+            "At two",
+            "At nine thirty",
+            "At eight"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What will they do after the movies?",
+          "options": [
+            "Go to the gym",
+            "Eat out",
+            "Go to the beach"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Vacation plans",
+      "intro": "Carlos and Ana talk about their vacation and future plans.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Carlos",
+          "es": "Hola, Ana. ¿Adónde vas de vacaciones?",
+          "en": "Hi, Ana. Where are you going on vacation?"
+        },
+        {
+          "who": "Ana",
+          "es": "Voy a ir a la playa.",
+          "en": "I'm going to go to the beach."
+        },
+        {
+          "who": "Carlos",
+          "es": "¡Qué bien! ¿Con quién vas?",
+          "en": "Great! Who are you going with?"
+        },
+        {
+          "who": "Ana",
+          "es": "Voy con mi familia.",
+          "en": "I'm going with my family."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Cuándo vas?",
+          "en": "When are you going?"
+        },
+        {
+          "who": "Ana",
+          "es": "El mes que viene. Vamos a alquilar un coche.",
+          "en": "Next month. We're going to rent a car."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Y cuántos días?",
+          "en": "And for how many days?"
+        },
+        {
+          "who": "Ana",
+          "es": "Voy a estar dos semanas. ¿Y tú?",
+          "en": "I'm going to be there for two weeks. And you?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Yo no voy a viajar. Voy a estudiar.",
+          "en": "I'm not going to travel. I'm going to study."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Vas a estudiar? ¿Y el trabajo?",
+          "en": "You're going to study? And your job?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Pienso cambiar de trabajo.",
+          "en": "I'm thinking of changing jobs."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Y el año que viene?",
+          "en": "And next year?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Me gustaría ir a Perú.",
+          "en": "I'd like to go to Peru."
+        },
+        {
+          "who": "Ana",
+          "es": "¡Qué buena idea! Nunca he estado en Perú.",
+          "en": "What a good idea! I've never been to Peru."
+        },
+        {
+          "who": "Carlos",
+          "es": "Quiero viajar más. Hasta luego, Ana.",
+          "en": "I want to travel more. See you later, Ana."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Ana going on vacation?",
+          "options": [
+            "To the beach",
+            "To Peru",
+            "To the museum"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How long will Ana be away?",
+          "options": [
+            "One night",
+            "Two days",
+            "Two weeks"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Carlos thinking of doing?",
+          "options": [
+            "Learning to swim",
+            "Changing jobs",
+            "Becoming a teacher"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where would Carlos like to go next year?",
+          "options": [
+            "To England",
+            "To Peru",
+            "To Kenya"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "planes",
+      "meaning": "plans"
+    },
+    {
+      "word": "tienes",
+      "meaning": "you have (from tener)"
+    },
+    {
+      "word": "este",
+      "meaning": "this"
+    },
+    {
+      "word": "fin",
+      "meaning": "end (fin de semana: weekend)"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "descansar",
+      "meaning": "to rest"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "libre",
+      "meaning": "free"
+    },
+    {
+      "word": "quieres",
+      "meaning": "you want (from querer)"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "cine",
+      "meaning": "movies, movie theater"
+    },
+    {
+      "word": "buena",
+      "meaning": "good"
+    },
+    {
+      "word": "idea",
+      "meaning": "idea"
+    },
+    {
+      "word": "ocho",
+      "meaning": "eight"
+    },
+    {
+      "word": "vale",
+      "meaning": "okay"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "después",
+      "meaning": "afterwards, later"
+    },
+    {
+      "word": "vamos",
+      "meaning": "we go, we're going (from ir)"
+    },
+    {
+      "word": "comer",
+      "meaning": "to eat"
+    },
+    {
+      "word": "fuera",
+      "meaning": "out, outside"
+    },
+    {
+      "word": "encantaría",
+      "meaning": "would love (me encantaría: I'd love to)"
+    },
+    {
+      "word": "vas",
+      "meaning": "you go, you're going (from ir)"
+    },
+    {
+      "word": "vacaciones",
+      "meaning": "vacation"
+    },
+    {
+      "word": "playa",
+      "meaning": "beach"
+    },
+    {
+      "word": "quién",
+      "meaning": "who"
+    },
+    {
+      "word": "mi",
+      "meaning": "my"
+    },
+    {
+      "word": "familia",
+      "meaning": "family"
+    },
+    {
+      "word": "cuándo",
+      "meaning": "when"
+    },
+    {
+      "word": "mes",
+      "meaning": "month"
+    },
+    {
+      "word": "que",
+      "meaning": "that (que viene: next)"
+    },
+    {
+      "word": "viene",
+      "meaning": "comes (from venir; que viene: next)"
+    },
+    {
+      "word": "alquilar",
+      "meaning": "to rent"
+    },
+    {
+      "word": "coche",
+      "meaning": "car"
+    },
+    {
+      "word": "cuántos",
+      "meaning": "how many"
+    },
+    {
+      "word": "estar",
+      "meaning": "to be, to stay"
+    },
+    {
+      "word": "semanas",
+      "meaning": "weeks"
+    },
+    {
+      "word": "salir",
+      "meaning": "to go out"
+    },
+    {
+      "word": "estudiar",
+      "meaning": "to study"
+    },
+    {
+      "word": "trabajo",
+      "meaning": "job, work"
+    },
+    {
+      "word": "pienso",
+      "meaning": "I'm thinking of (from pensar)"
+    },
+    {
+      "word": "cambiar",
+      "meaning": "to change"
+    },
+    {
+      "word": "año",
+      "meaning": "year"
+    },
+    {
+      "word": "gustaría",
+      "meaning": "would like (me gustaría: I'd like)"
+    },
+    {
+      "word": "perú",
+      "meaning": "Peru"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "he",
+      "meaning": "I have (from haber)"
+    },
+    {
+      "word": "estado",
+      "meaning": "been (from estar)"
+    },
+    {
+      "word": "viajar",
+      "meaning": "to travel"
+    }
+  ]
+}

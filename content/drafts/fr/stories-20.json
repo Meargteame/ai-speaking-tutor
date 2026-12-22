@@ -1,0 +1,414 @@
+{
+  "unit": 20,
+  "stories": [
+    {
+      "title": "Back from Spain",
+      "intro": "Léa meets Ana after Ana's vacation.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Léa",
+          "es": "Salut Ana! Quoi de neuf?",
+          "en": "Hi Ana! What's new?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je suis partie en vacances avec ma famille.",
+          "en": "I went on vacation with my family."
+        },
+        {
+          "who": "Léa",
+          "es": "Ah bon? Tu es partie où?",
+          "en": "Really? Where did you go?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je suis allée en Espagne. Je suis restée une semaine.",
+          "en": "I went to Spain. I stayed a week."
+        },
+        {
+          "who": "Léa",
+          "es": "C'était comment?",
+          "en": "How was it?"
+        },
+        {
+          "who": "Ana",
+          "es": "C'était super! Il a fait beau tous les jours.",
+          "en": "It was great! The weather was nice every day."
+        },
+        {
+          "who": "Léa",
+          "es": "Qu'est-ce que tu as fait?",
+          "en": "What did you do?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je me suis baignée et j'ai goûté la cuisine locale.",
+          "en": "I went swimming and I tried the local food."
+        },
+        {
+          "who": "Ana",
+          "es": "Le dernier jour, j'ai raté le train!",
+          "en": "On the last day, I missed the train!"
+        },
+        {
+          "who": "Léa",
+          "es": "Quel dommage!",
+          "en": "What a shame!"
+        },
+        {
+          "who": "Ana",
+          "es": "Pas de problème. J'ai pris le bus!",
+          "en": "No problem. I took the bus!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who did Ana go on vacation with?",
+          "options": [
+            "Her friends",
+            "Her family",
+            "Nobody, she went alone"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where did Ana go?",
+          "options": [
+            "Spain",
+            "England",
+            "Lyon"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Ana do there?",
+          "options": [
+            "She went to the movies",
+            "She worked",
+            "She swam and tried the local food"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What happened on the last day?",
+          "options": [
+            "She missed the train",
+            "She lost her passport",
+            "It rained"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A trip with problems",
+      "intro": "Hugo asks Ana about her weekend away in Paris.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Hugo",
+          "es": "Salut Ana! Ça va?",
+          "en": "Hi Ana! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Pas mal. Je suis un peu fatiguée.",
+          "en": "Not bad. I'm a little tired."
+        },
+        {
+          "who": "Hugo",
+          "es": "Qu'est-ce que tu as fait le week-end dernier?",
+          "en": "What did you do last weekend?"
+        },
+        {
+          "who": "Ana",
+          "es": "Je suis allée à Paris avec des amis.",
+          "en": "I went to Paris with some friends."
+        },
+        {
+          "who": "Hugo",
+          "es": "Tu as pris le train?",
+          "en": "Did you take the train?"
+        },
+        {
+          "who": "Ana",
+          "es": "Non, j'ai pris l'avion. Mon vol a eu du retard.",
+          "en": "No, I took the plane. My flight was delayed."
+        },
+        {
+          "who": "Hugo",
+          "es": "Ah bon?",
+          "en": "Really?"
+        },
+        {
+          "who": "Ana",
+          "es": "Et ma valise n'est pas arrivée!",
+          "en": "And my suitcase didn't arrive!"
+        },
+        {
+          "who": "Hugo",
+          "es": "Quel dommage! Il a fait beau?",
+          "en": "What a shame! Was the weather nice?"
+        },
+        {
+          "who": "Ana",
+          "es": "Non, il a plu tous les jours.",
+          "en": "No, it rained every day."
+        },
+        {
+          "who": "Hugo",
+          "es": "C'était un peu ennuyeux?",
+          "en": "Was it a bit boring?"
+        },
+        {
+          "who": "Ana",
+          "es": "Non! On a visité la ville et des musées. C'était magnifique!",
+          "en": "No! We visited the city and some museums. It was wonderful!"
+        },
+        {
+          "who": "Hugo",
+          "es": "Et ta valise?",
+          "en": "And your suitcase?"
+        },
+        {
+          "who": "Ana",
+          "es": "Elle est arrivée le dernier jour!",
+          "en": "It arrived on the last day!"
+        },
+        {
+          "who": "Hugo",
+          "es": "Le dernier jour? Oh non!",
+          "en": "On the last day? Oh no!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Ana go?",
+          "options": [
+            "Spain",
+            "Paris",
+            "Lyon"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How did Ana travel?",
+          "options": [
+            "By plane",
+            "By train",
+            "By bus"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What was the weather like?",
+          "options": [
+            "Sunny every day",
+            "It snowed",
+            "It rained every day"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When did Ana's suitcase arrive?",
+          "options": [
+            "On the first day",
+            "On the last day",
+            "It never arrived"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "neuf",
+      "meaning": "new (in quoi de neuf, what's new)"
+    },
+    {
+      "word": "partie",
+      "meaning": "gone, left (from partir, feminine)"
+    },
+    {
+      "word": "vacances",
+      "meaning": "vacation"
+    },
+    {
+      "word": "ma",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "famille",
+      "meaning": "family"
+    },
+    {
+      "word": "bon",
+      "meaning": "good (ah bon? = really?)"
+    },
+    {
+      "word": "allée",
+      "meaning": "gone, went (from aller, feminine)"
+    },
+    {
+      "word": "espagne",
+      "meaning": "Spain"
+    },
+    {
+      "word": "restée",
+      "meaning": "stayed (from rester, feminine)"
+    },
+    {
+      "word": "semaine",
+      "meaning": "week"
+    },
+    {
+      "word": "c'était",
+      "meaning": "it was (from être)"
+    },
+    {
+      "word": "beau",
+      "meaning": "nice (weather), beautiful"
+    },
+    {
+      "word": "tous",
+      "meaning": "all, every"
+    },
+    {
+      "word": "jours",
+      "meaning": "days"
+    },
+    {
+      "word": "as",
+      "meaning": "you have (from avoir)"
+    },
+    {
+      "word": "me",
+      "meaning": "myself"
+    },
+    {
+      "word": "baignée",
+      "meaning": "swam, bathed (from se baigner, feminine)"
+    },
+    {
+      "word": "goûté",
+      "meaning": "tasted, tried (from goûter)"
+    },
+    {
+      "word": "cuisine",
+      "meaning": "food, cooking"
+    },
+    {
+      "word": "locale",
+      "meaning": "local"
+    },
+    {
+      "word": "dernier",
+      "meaning": "last"
+    },
+    {
+      "word": "jour",
+      "meaning": "day"
+    },
+    {
+      "word": "raté",
+      "meaning": "missed (from rater)"
+    },
+    {
+      "word": "train",
+      "meaning": "train"
+    },
+    {
+      "word": "dommage",
+      "meaning": "shame, pity"
+    },
+    {
+      "word": "pris",
+      "meaning": "took (from prendre)"
+    },
+    {
+      "word": "fatiguée",
+      "meaning": "tired (feminine)"
+    },
+    {
+      "word": "peu",
+      "meaning": "little (un peu = a little)"
+    },
+    {
+      "word": "l'avion",
+      "meaning": "the plane"
+    },
+    {
+      "word": "vol",
+      "meaning": "flight"
+    },
+    {
+      "word": "eu",
+      "meaning": "had (from avoir)"
+    },
+    {
+      "word": "retard",
+      "meaning": "delay"
+    },
+    {
+      "word": "valise",
+      "meaning": "suitcase"
+    },
+    {
+      "word": "arrivée",
+      "meaning": "arrived (from arriver, feminine)"
+    },
+    {
+      "word": "plu",
+      "meaning": "rained (from pleuvoir)"
+    },
+    {
+      "word": "ennuyeux",
+      "meaning": "boring"
+    },
+    {
+      "word": "visité",
+      "meaning": "visited (from visiter)"
+    },
+    {
+      "word": "ville",
+      "meaning": "city, town"
+    },
+    {
+      "word": "magnifique",
+      "meaning": "wonderful, magnificent"
+    },
+    {
+      "word": "ta",
+      "meaning": "your (feminine, informal)"
+    },
+    {
+      "word": "elle",
+      "meaning": "she, it"
+    },
+    {
+      "word": "musées",
+      "meaning": "museums"
+    },
+    {
+      "word": "amis",
+      "meaning": "friends"
+    },
+    {
+      "word": "on",
+      "meaning": "we (informal), one"
+    },
+    {
+      "word": "problème",
+      "meaning": "problem (pas de problème = no problem)"
+    },
+    {
+      "word": "week-end",
+      "meaning": "weekend"
+    }
+  ]
+}

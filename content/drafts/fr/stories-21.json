@@ -1,0 +1,369 @@
+{
+  "unit": 21,
+  "stories": [
+    {
+      "title": "Who is in the photo?",
+      "intro": "Léa shows Ana an old photo, and they talk about when they were little.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Léa, c'est qui?",
+          "en": "Léa, who's that?"
+        },
+        {
+          "who": "Léa",
+          "es": "C'est mon frère. Quand j'étais petite, j'habitais à Lyon.",
+          "en": "It's my brother. When I was little, I lived in Lyon."
+        },
+        {
+          "who": "Ana",
+          "es": "C'était comment?",
+          "en": "What was it like?"
+        },
+        {
+          "who": "Léa",
+          "es": "C'était très calme. Il y avait un parc.",
+          "en": "It was very quiet. There was a park."
+        },
+        {
+          "who": "Ana",
+          "es": "Tu jouais au parc?",
+          "en": "Did you play in the park?"
+        },
+        {
+          "who": "Léa",
+          "es": "Oui, je jouais avec mon frère tous les jours.",
+          "en": "Yes, I played with my brother every day."
+        },
+        {
+          "who": "Ana",
+          "es": "Moi, j'avais un chien. Je jouais avec mon chien!",
+          "en": "I had a dog. I played with my dog!"
+        },
+        {
+          "who": "Léa",
+          "es": "Moi, j'étais timide. Mon frère, non!",
+          "en": "I was shy. Not my brother!"
+        },
+        {
+          "who": "Ana",
+          "es": "Il est drôle?",
+          "en": "Is he funny?"
+        },
+        {
+          "who": "Léa",
+          "es": "Oui, très drôle. Maintenant, il habite à Paris.",
+          "en": "Yes, very funny. Now he lives in Paris."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is in the photo?",
+          "options": [
+            "Léa's father",
+            "Léa's brother",
+            "Léa's husband"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where did Léa live when she was little?",
+          "options": [
+            "In Lyon",
+            "In Paris",
+            "In London"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Ana have when she was little?",
+          "options": [
+            "A dog",
+            "A bike",
+            "A guitar"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Léa's brother live now?",
+          "options": [
+            "In Lyon",
+            "In London",
+            "In Paris"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "The old house",
+      "intro": "Madame Martin shows Ana and Hugo the house where she grew up.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Madame Martin",
+          "es": "Voici la maison. Quand j'étais petite, j'habitais ici.",
+          "en": "Here is the house. When I was little, I lived here."
+        },
+        {
+          "who": "Ana",
+          "es": "C'est joli! Et la ville, c'était comment, avant?",
+          "en": "It's pretty! And the town, what was it like before?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "C'était une petite ville, très calme.",
+          "en": "It was a small town, very quiet."
+        },
+        {
+          "who": "Hugo",
+          "es": "Et maintenant, c'est très bruyant!",
+          "en": "And now it's very noisy!"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Oui, ça a beaucoup changé.",
+          "en": "Yes, it has changed a lot."
+        },
+        {
+          "who": "Ana",
+          "es": "Il y avait un parc?",
+          "en": "Was there a park?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Oui, à côté de la maison. Je jouais au football.",
+          "en": "Yes, next to the house. I played soccer."
+        },
+        {
+          "who": "Hugo",
+          "es": "Moi aussi, je jouais au football!",
+          "en": "I played soccer too!"
+        },
+        {
+          "who": "Ana",
+          "es": "Et l'école, c'est loin?",
+          "en": "And the school, is it far?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Non, c'est à cinq minutes. J'allais à l'école à pied.",
+          "en": "No, it's five minutes away. I walked to school."
+        },
+        {
+          "who": "Hugo",
+          "es": "Et le week-end?",
+          "en": "And on weekends?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Le week-end, on allait à la plage.",
+          "en": "On weekends, we went to the beach."
+        },
+        {
+          "who": "Ana",
+          "es": "Et la télé?",
+          "en": "And TV?"
+        },
+        {
+          "who": "Madame Martin",
+          "es": "Non, je ne regardais jamais la télé!",
+          "en": "No, I never watched TV!"
+        },
+        {
+          "who": "Hugo",
+          "es": "Moi, je regardais beaucoup la télé!",
+          "en": "I watched a lot of TV!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Madame Martin live when she was little?",
+          "options": [
+            "In this house",
+            "In Lyon",
+            "In a big apartment"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the town like now?",
+          "options": [
+            "Very quiet",
+            "Very noisy",
+            "Very cold"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How did Madame Martin go to school?",
+          "options": [
+            "By bus",
+            "By metro",
+            "On foot"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where did she go on weekends?",
+          "options": [
+            "To the beach",
+            "To the movies",
+            "To the museum"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "qui",
+      "meaning": "who"
+    },
+    {
+      "word": "frère",
+      "meaning": "brother"
+    },
+    {
+      "word": "quand",
+      "meaning": "when"
+    },
+    {
+      "word": "j'étais",
+      "meaning": "I was (from être, past)"
+    },
+    {
+      "word": "petite",
+      "meaning": "little, small (feminine)"
+    },
+    {
+      "word": "j'habitais",
+      "meaning": "I lived, I used to live (from habiter)"
+    },
+    {
+      "word": "c'était",
+      "meaning": "it was (from être, past)"
+    },
+    {
+      "word": "calme",
+      "meaning": "quiet, calm"
+    },
+    {
+      "word": "avait",
+      "meaning": "had; il y avait = there was (from avoir)"
+    },
+    {
+      "word": "parc",
+      "meaning": "park"
+    },
+    {
+      "word": "jouais",
+      "meaning": "played, used to play (from jouer)"
+    },
+    {
+      "word": "tous",
+      "meaning": "all, every"
+    },
+    {
+      "word": "jours",
+      "meaning": "days"
+    },
+    {
+      "word": "j'avais",
+      "meaning": "I had (from avoir, past)"
+    },
+    {
+      "word": "chien",
+      "meaning": "dog"
+    },
+    {
+      "word": "timide",
+      "meaning": "shy"
+    },
+    {
+      "word": "drôle",
+      "meaning": "funny"
+    },
+    {
+      "word": "maintenant",
+      "meaning": "now"
+    },
+    {
+      "word": "habite",
+      "meaning": "lives (from habiter)"
+    },
+    {
+      "word": "ma",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "maison",
+      "meaning": "house"
+    },
+    {
+      "word": "joli",
+      "meaning": "pretty"
+    },
+    {
+      "word": "avant",
+      "meaning": "before"
+    },
+    {
+      "word": "ville",
+      "meaning": "town, city"
+    },
+    {
+      "word": "changé",
+      "meaning": "changed (from changer)"
+    },
+    {
+      "word": "côté",
+      "meaning": "side; à côté de = next to"
+    },
+    {
+      "word": "football",
+      "meaning": "soccer"
+    },
+    {
+      "word": "l'école",
+      "meaning": "the school"
+    },
+    {
+      "word": "j'allais",
+      "meaning": "I went, I used to go (from aller)"
+    },
+    {
+      "word": "pied",
+      "meaning": "foot; à pied = on foot"
+    },
+    {
+      "word": "week-end",
+      "meaning": "weekend"
+    },
+    {
+      "word": "allait",
+      "meaning": "went, used to go (from aller)"
+    },
+    {
+      "word": "plage",
+      "meaning": "beach"
+    },
+    {
+      "word": "télé",
+      "meaning": "TV"
+    },
+    {
+      "word": "regardais",
+      "meaning": "watched, used to watch (from regarder)"
+    },
+    {
+      "word": "jamais",
+      "meaning": "never"
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "unit": 19,
+  "stories": [
+    {
+      "title": "A weekend at the movies",
+      "intro": "On Monday, Lucía asks Ana about her weekend.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Lucía",
+          "es": "Hola, Ana. ¿Qué tal el fin de semana?",
+          "en": "Hi, Ana. How was your weekend?"
+        },
+        {
+          "who": "Ana",
+          "es": "Fue genial. ¿Y tú?",
+          "en": "It was great. And you?"
+        },
+        {
+          "who": "Lucía",
+          "es": "Fue muy aburrido. Estuve en casa.",
+          "en": "It was very boring. I was at home."
+        },
+        {
+          "who": "Ana",
+          "es": "¡Qué pena!",
+          "en": "What a shame!"
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Adónde fuiste?",
+          "en": "Where did you go?"
+        },
+        {
+          "who": "Ana",
+          "es": "El sábado fui al cine con mi hermana.",
+          "en": "On Saturday I went to the movies with my sister."
+        },
+        {
+          "who": "Lucía",
+          "es": "¿Te gustó?",
+          "en": "Did you like it?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, me gustó mucho. Después volví a casa.",
+          "en": "Yes, I liked it a lot. Then I went back home."
+        },
+        {
+          "who": "Lucía",
+          "es": "Este fin de semana, ¿quieres ir al cine?",
+          "en": "This weekend, do you want to go to the movies?"
+        },
+        {
+          "who": "Ana",
+          "es": "¡Qué buena idea! Vale, perfecto.",
+          "en": "What a great idea! OK, perfect."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How was Ana's weekend?",
+          "options": [
+            "Great",
+            "Very boring",
+            "She was sick"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where was Lucía during the weekend?",
+          "options": [
+            "At the beach",
+            "At home",
+            "In Seville"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who did Ana go to the movies with?",
+          "options": [
+            "Her mother",
+            "Lucía",
+            "Her sister"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they plan for this weekend?",
+          "options": [
+            "To stay at home",
+            "To go to the beach",
+            "To go to the movies"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "A week in Seville",
+      "intro": "Carlos asks Ana where she was last week.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Carlos",
+          "es": "Hola, Ana. ¿Dónde estuviste la semana pasada?",
+          "en": "Hi, Ana. Where were you last week?"
+        },
+        {
+          "who": "Ana",
+          "es": "La semana pasada estuve en Sevilla.",
+          "en": "Last week I was in Seville."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Con quién fuiste?",
+          "en": "Who did you go with?"
+        },
+        {
+          "who": "Ana",
+          "es": "Con mi amiga Marta. Lo pasé muy bien.",
+          "en": "With my friend Marta. I had a great time."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Qué hiciste?",
+          "en": "What did you do?"
+        },
+        {
+          "who": "Ana",
+          "es": "Fuimos al museo y a la plaza.",
+          "en": "We went to the museum and to the square."
+        },
+        {
+          "who": "Carlos",
+          "es": "¿Has probado la paella?",
+          "en": "Have you tried paella?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sí, he comido paella dos veces. Me gustó mucho.",
+          "en": "Yes, I ate paella twice. I liked it a lot."
+        },
+        {
+          "who": "Carlos",
+          "es": "¡Qué bien! Nunca he estado en Sevilla.",
+          "en": "How nice! I have never been to Seville."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Y tú? ¿Qué tal el fin de semana?",
+          "en": "And you? How was your weekend?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Más o menos. Trabajé mucho.",
+          "en": "So-so. I worked a lot."
+        },
+        {
+          "who": "Ana",
+          "es": "¡Qué pena! ¿Estás libre el mes que viene?",
+          "en": "What a shame! Are you free next month?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Sí, estoy libre.",
+          "en": "Yes, I am free."
+        },
+        {
+          "who": "Ana",
+          "es": "¿Vamos a Sevilla? Voy a ir con Marta.",
+          "en": "Shall we go to Seville? I'm going with Marta."
+        },
+        {
+          "who": "Carlos",
+          "es": "¡Qué buena idea! Me encantaría.",
+          "en": "What a great idea! I would love to."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where was Ana last week?",
+          "options": [
+            "In London",
+            "In Seville",
+            "At home"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who did Ana travel with?",
+          "options": [
+            "Carlos",
+            "Her mother",
+            "Her friend Marta"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Carlos do on the weekend?",
+          "options": [
+            "He worked a lot",
+            "He went to Sevilla",
+            "He went to the beach"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana suggest at the end?",
+          "options": [
+            "Going to the movies tonight",
+            "Going to Seville next month",
+            "Eating paella tomorrow"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "fin",
+      "meaning": "end (fin de semana = weekend)"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "fue",
+      "meaning": "it was (from ser)"
+    },
+    {
+      "word": "genial",
+      "meaning": "great"
+    },
+    {
+      "word": "aburrido",
+      "meaning": "boring"
+    },
+    {
+      "word": "estuve",
+      "meaning": "I was (from estar)"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "pena",
+      "meaning": "shame, pity"
+    },
+    {
+      "word": "fuiste",
+      "meaning": "you went (from ir)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "fui",
+      "meaning": "I went (from ir)"
+    },
+    {
+      "word": "cine",
+      "meaning": "movies, movie theater"
+    },
+    {
+      "word": "mi",
+      "meaning": "my"
+    },
+    {
+      "word": "hermana",
+      "meaning": "sister"
+    },
+    {
+      "word": "gustó",
+      "meaning": "liked, pleased (from gustar)"
+    },
+    {
+      "word": "después",
+      "meaning": "then, afterwards"
+    },
+    {
+      "word": "volví",
+      "meaning": "I went back (from volver)"
+    },
+    {
+      "word": "este",
+      "meaning": "this"
+    },
+    {
+      "word": "quieres",
+      "meaning": "you want (from querer)"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "buena",
+      "meaning": "good"
+    },
+    {
+      "word": "idea",
+      "meaning": "idea"
+    },
+    {
+      "word": "vale",
+      "meaning": "OK"
+    },
+    {
+      "word": "perfecto",
+      "meaning": "perfect"
+    },
+    {
+      "word": "estuviste",
+      "meaning": "you were (from estar)"
+    },
+    {
+      "word": "pasada",
+      "meaning": "last, past"
+    },
+    {
+      "word": "sevilla",
+      "meaning": "Seville (a city in Spain)"
+    },
+    {
+      "word": "quién",
+      "meaning": "who"
+    },
+    {
+      "word": "amiga",
+      "meaning": "friend (female)"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "lo",
+      "meaning": "it (lo pasé bien = I had a good time)"
+    },
+    {
+      "word": "pasé",
+      "meaning": "I spent, I had (from pasar)"
+    },
+    {
+      "word": "hiciste",
+      "meaning": "you did (from hacer)"
+    },
+    {
+      "word": "fuimos",
+      "meaning": "we went (from ir)"
+    },
+    {
+      "word": "plaza",
+      "meaning": "square"
+    },
+    {
+      "word": "has",
+      "meaning": "you have (from haber, helper verb)"
+    },
+    {
+      "word": "probado",
+      "meaning": "tried, tasted (from probar)"
+    },
+    {
+      "word": "paella",
+      "meaning": "paella (a rice dish)"
+    },
+    {
+      "word": "comí",
+      "meaning": "I ate (from comer)"
+    },
+    {
+      "word": "veces",
+      "meaning": "times"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "he",
+      "meaning": "I have (from haber, helper verb)"
+    },
+    {
+      "word": "estado",
+      "meaning": "been (from estar)"
+    },
+    {
+      "word": "trabajé",
+      "meaning": "I worked (from trabajar)"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "libre",
+      "meaning": "free"
+    },
+    {
+      "word": "mes",
+      "meaning": "month"
+    },
+    {
+      "word": "que",
+      "meaning": "that (el mes que viene = next month)"
+    },
+    {
+      "word": "viene",
+      "meaning": "comes (from venir)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "shall we go, we go (from ir)"
+    },
+    {
+      "word": "encantaría",
+      "meaning": "would love (from encantar)"
+    },
+    {
+      "word": "comido",
+      "meaning": "eaten (from comer)"
+    }
+  ]
+}
