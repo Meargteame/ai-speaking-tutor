@@ -15,7 +15,8 @@
     "eval": "tsx --env-file=.env.local evals/run-grader.ts",
     "test": "tsx --test tests/*.test.ts",
     "test:e2e": "tsx --env-file=.env.local --test --test-concurrency=1 tests/e2e/*.e2e.mts",
-    "content:export": "tsx scripts/export-review.mts"
+    "content:export": "tsx scripts/export-review.mts",
+    "content:eval": "tsx scripts/eval-content.mts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.20.0",

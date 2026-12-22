@@ -8,10 +8,10 @@ import type { CheckpointDef } from "@/lib/course/types";
 
 const unit1Def: CheckpointDef = {
   title: "Meeting someone new",
-  who: "a traveller at your hostel",
+  who: "a traveler at your hostel",
   kind: "pip",
   prop: "suitcase",
-  scene: "You have just arrived at a hostel in Paris. Another traveller says hello. Greet her, say your name and where you are from, then say goodbye.",
+  scene: "You have just arrived at a hostel in Paris. Another traveler says hello. Greet her, say your name and where you are from, then say goodbye.",
   headline: "You can greet someone and introduce yourself",
   tasks: [
     { id: "greet", label: "Say hello", doneWhen: "You greeted her or said how you are" },

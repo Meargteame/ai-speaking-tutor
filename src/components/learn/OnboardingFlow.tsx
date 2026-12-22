@@ -20,7 +20,7 @@ const goals: { id: string; label: string; sub: string; icon: ClayIconName }[] = 
   { id: "travel", label: "Travel", sub: "Hotels, transport, ordering food", icon: "plane" },
   { id: "work", label: "Work", sub: "Meetings, emails, introductions", icon: "briefcase" },
   { id: "exam", label: "An exam", sub: "Structured practice and checkpoints", icon: "target" },
-  { id: "abroad", label: "Moving abroad", sub: "Daily life, forms, neighbours", icon: "key" },
+  { id: "abroad", label: "Moving abroad", sub: "Daily life, forms, neighbors", icon: "key" },
   { id: "family", label: "Family", sub: "Talk with people you love", icon: "smalltalk" },
   { id: "school", label: "School", sub: "Class topics and homework", icon: "book" },
 ];
