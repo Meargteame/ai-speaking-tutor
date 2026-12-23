@@ -1,0 +1,553 @@
+{
+  "id": 16,
+  "topic": "Shopping for clothes (level A2)\nGrammar for this unit: passt mir, gefällt mir; comparison.\nThe learner should be able to say: I can ask for a color and size; I can try things on; I can choose.\nCheckpoint role-play (get it done, played by maya): Buying a piece of clothing in a shop: asking for a size and color, trying it on and choosing between two items.\nThe guide covers: Passen and gefallen take the dative: Die Jacke passt mir, Das Kleid gefällt mir; Comparison adds -er: größer, kleiner, billiger; gut becomes besser and gern becomes lieber; Use Sie with shop staff: Kann ich Ihnen helfen?.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Clothes: Ich suche eine Jacke (I am looking for a jacket); Das ist ein schönes Hemd (That is a nice shirt); Haben Sie auch Schuhe? (Do you also have shoes?)\n2. Colors and sizes: Haben Sie das in Blau? (Do you have this in blue?); Ich trage Größe M (I wear a size medium); Haben Sie das eine Nummer größer? (Do you have this one size bigger?)\n3. Trying it on: Kann ich das anprobieren? (Can I try this on?); Wo ist die Umkleidekabine? (Where is the fitting room?); Die Hose passt mir gut (The pants fit me well); Das ist zu eng (This is too tight)\n4. Choosing: Das gefällt mir besser (I like this one better); Das ist billiger (This is cheaper); Ich nehme die Jacke (I'll take the jacket)\n5. Review: Haben Sie das in Blau? (Do you have this in blue?); Kann ich das anprobieren? (Can I try this on?); Ich nehme die Jacke (I'll take the jacket)",
+  "unit": {
+    "title": "Shopping for clothes",
+    "goal": "Ask for a color and size, try things on, and choose",
+    "example": "Haben Sie das in Blau? Ich nehme die Jacke.",
+    "canDo": "I can ask for a color and size, try things on and choose",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Clothes",
+      "phrases": [
+        {
+          "es": "Ich suche eine Jacke",
+          "en": "I am looking for a jacket"
+        },
+        {
+          "es": "Das ist ein schönes Hemd",
+          "en": "That is a nice shirt"
+        },
+        {
+          "es": "Haben Sie auch Schuhe?",
+          "en": "Do you also have shoes?"
+        },
+        {
+          "es": "Die Jacke, das Hemd, der Schuh",
+          "en": "The jacket, the shirt, the shoe"
+        },
+        {
+          "es": "Kann ich Ihnen helfen?",
+          "en": "Can I help you?"
+        },
+        {
+          "es": "Ich schaue nur, danke",
+          "en": "I'm just looking, thanks"
+        }
+      ],
+      "speak": {
+        "es": "Ich suche eine Jacke",
+        "en": "I am looking for a jacket"
+      },
+      "tip": "The “ch” in “suche” comes from the back of the throat, like the end of “loch”: ZOO-kheh. The J in “Jacke” sounds like an English y: YAH-keh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Tag! Kann ich Ihnen helfen?",
+        "en": "Hello! Can I help you?",
+        "accept": [
+          "ich suche eine _",
+          "ich suche einen _",
+          "ich suche ein _",
+          "ich suche _",
+          "eine _",
+          "einen _",
+          "ein _",
+          "jacke",
+          "hemd",
+          "schuhe",
+          "ich schaue nur"
+        ],
+        "hint": "Ja, ich suche eine …",
+        "tip": "Say what you are looking for: “Ich suche eine Jacke”, or “Ich schaue nur, danke”.",
+        "reply": "Gern. Die Jacken sind hier links.",
+        "replyEn": "Gladly. The jackets are here on the left."
+      }
+    },
+    {
+      "title": "Colors and sizes",
+      "phrases": [
+        {
+          "es": "Haben Sie das in Blau?",
+          "en": "Do you have this in blue?"
+        },
+        {
+          "es": "Haben Sie das in Schwarz?",
+          "en": "Do you have this in black?"
+        },
+        {
+          "es": "Ich trage Größe M",
+          "en": "I wear a size medium"
+        },
+        {
+          "es": "Welche Größe tragen Sie?",
+          "en": "What size do you wear?"
+        },
+        {
+          "es": "Haben Sie das eine Nummer größer?",
+          "en": "Do you have this one size bigger?"
+        },
+        {
+          "es": "Die Farbe, die Größe, die Nummer",
+          "en": "The color, the size, the number"
+        }
+      ],
+      "speak": {
+        "es": "Haben Sie das eine Nummer größer?",
+        "en": "Do you have this one size bigger?"
+      },
+      "tip": "For the ö in “größer”, say “ay” but round your lips as if you say “oo”. The ß is a sharp s: GRUR-ser. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Welche Größe tragen Sie?",
+        "en": "What size do you wear?",
+        "accept": [
+          "ich trage grosse _",
+          "ich trage _",
+          "grosse _",
+          "ich habe grosse _",
+          "s",
+          "m",
+          "l",
+          "xl",
+          "36",
+          "38",
+          "40",
+          "42",
+          "44",
+          "sechsunddreissig",
+          "achtunddreissig",
+          "vierzig",
+          "zweiundvierzig",
+          "vierundvierzig"
+        ],
+        "hint": "Ich trage Größe …",
+        "tip": "Say your size: “Ich trage Größe M” or “Größe 40”.",
+        "reply": "Gut. Hier, bitte.",
+        "replyEn": "Good. Here you are."
+      }
+    },
+    {
+      "title": "Trying it on",
+      "phrases": [
+        {
+          "es": "Kann ich das anprobieren?",
+          "en": "Can I try this on?"
+        },
+        {
+          "es": "Wo ist die Umkleidekabine?",
+          "en": "Where is the fitting room?"
+        },
+        {
+          "es": "Die Hose passt mir gut",
+          "en": "The pants fit me well"
+        },
+        {
+          "es": "Das ist zu eng",
+          "en": "This is too tight"
+        },
+        {
+          "es": "Das ist zu groß",
+          "en": "This is too big"
+        },
+        {
+          "es": "Die Hose, die Umkleidekabine",
+          "en": "The pants, the fitting room"
+        }
+      ],
+      "speak": {
+        "es": "Kann ich das anprobieren?",
+        "en": "Can I try this on?"
+      },
+      "tip": "Put the stress on the first part, “an”, and make “ie” a long ee: AHN-pro-bee-ren. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Und? Wie passt die Hose?",
+        "en": "So? How do the pants fit?",
+        "accept": [
+          "passt mir gut",
+          "passt mir sehr gut",
+          "passt mir nicht",
+          "passt gut",
+          "passt nicht",
+          "sie passt _",
+          "zu eng",
+          "zu gross",
+          "zu klein",
+          "gut",
+          "sehr gut",
+          "nicht gut"
+        ],
+        "hint": "Die Hose passt mir gut.",
+        "tip": "Say how they fit: “Die Hose passt mir gut” or “Das ist zu eng”.",
+        "reply": "Danke! Ich habe auch andere Größen.",
+        "replyEn": "Thanks! I also have other sizes."
+      }
+    },
+    {
+      "title": "Choosing",
+      "phrases": [
+        {
+          "es": "Das gefällt mir besser",
+          "en": "I like this one better"
+        },
+        {
+          "es": "Das ist billiger",
+          "en": "This is cheaper"
+        },
+        {
+          "es": "Ich nehme die Jacke",
+          "en": "I'll take the jacket"
+        },
+        {
+          "es": "Welche Jacke gefällt Ihnen?",
+          "en": "Which jacket do you like?"
+        },
+        {
+          "es": "Die blaue Jacke ist schöner",
+          "en": "The blue jacket is nicer"
+        },
+        {
+          "es": "Ich nehme lieber das Hemd",
+          "en": "I'd rather take the shirt"
+        }
+      ],
+      "speak": {
+        "es": "Das gefällt mir besser",
+        "en": "I like this one better"
+      },
+      "tip": "The ä in “gefällt” sounds like the e in “bed”: ge-FELT. In “besser” the end is a soft “uh”: BESS-uh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Die blaue Jacke oder die schwarze Jacke? Welche gefällt Ihnen besser?",
+        "en": "The blue jacket or the black jacket? Which one do you like better?",
+        "accept": [
+          "die blaue",
+          "die schwarze",
+          "blaue",
+          "schwarze",
+          "blau",
+          "schwarz",
+          "gefallt mir besser",
+          "ich nehme die _",
+          "ich nehme lieber die _",
+          "die _ ist schoner",
+          "die _ jacke"
+        ],
+        "hint": "Die blaue Jacke gefällt mir besser.",
+        "tip": "Choose one: “Die blaue Jacke gefällt mir besser” or “Ich nehme die schwarze Jacke”.",
+        "reply": "Gute Wahl! Die Farbe ist sehr schön.",
+        "replyEn": "Good choice! The color is very nice."
+      }
+    },
+    {
+      "title": "Shopping review",
+      "phrases": [
+        {
+          "es": "Haben Sie das in Blau?",
+          "en": "Do you have this in blue?"
+        },
+        {
+          "es": "Ich trage Größe M",
+          "en": "I wear a size medium"
+        },
+        {
+          "es": "Kann ich das anprobieren?",
+          "en": "Can I try this on?"
+        },
+        {
+          "es": "Das ist zu eng",
+          "en": "This is too tight"
+        },
+        {
+          "es": "Das gefällt mir besser",
+          "en": "I like this one better"
+        },
+        {
+          "es": "Ich nehme die Jacke",
+          "en": "I'll take the jacket"
+        }
+      ],
+      "speak": {
+        "es": "Ich nehme die Jacke in Blau",
+        "en": "I'll take the jacket in blue"
+      },
+      "tip": "The h in “nehme” is silent and the e is long: NAY-meh. “Blau” rhymes with “now”: BLOW. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Tag! Was suchen Sie?",
+        "en": "Hello! What are you looking for?",
+        "accept": [
+          "ich suche eine _",
+          "ich suche einen _",
+          "ich suche ein _",
+          "ich suche _",
+          "eine _",
+          "einen _",
+          "ein _",
+          "jacke",
+          "hemd",
+          "hose",
+          "schuhe"
+        ],
+        "hint": "Ich suche eine Jacke in …",
+        "tip": "Say what you want, and add a color if you like: “Ich suche eine Jacke in Blau”.",
+        "reply": "Gern. Welche Größe tragen Sie?",
+        "replyEn": "Gladly. What size do you wear?"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Das ist zu eng",
+      "words": [
+        "Es"
+      ]
+    },
+    {
+      "phrase": "Das ist zu groß",
+      "words": [
+        "Es"
+      ]
+    },
+    {
+      "phrase": "Das ist billiger",
+      "words": [
+        "Es"
+      ]
+    },
+    {
+      "phrase": "Das gefällt mir besser",
+      "words": [
+        "Es"
+      ]
+    },
+    {
+      "phrase": "Das ist ein schönes Hemd",
+      "words": [
+        "Es"
+      ]
+    },
+    {
+      "phrase": "Kann ich das anprobieren?",
+      "words": [
+        "es"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Shopping for clothes",
+    "who": "the shop assistant",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You are in a clothes shop in Munich. Ask for a jacket in a color you like, give your size, try it on, and choose between two jackets.",
+    "headline": "You can ask for a color and size, try things on and choose",
+    "tasks": [
+      {
+        "id": "color",
+        "label": "Ask for a color",
+        "doneWhen": "You named a color in German"
+      },
+      {
+        "id": "size",
+        "label": "Give your size",
+        "doneWhen": "You said your size"
+      },
+      {
+        "id": "try",
+        "label": "Ask to try it on",
+        "doneWhen": "You asked to try it on or asked for the fitting room"
+      },
+      {
+        "id": "choose",
+        "label": "Choose one",
+        "doneWhen": "You said which jacket you like better or which one you'll take"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Guten Tag! Kann ich Ihnen helfen?",
+        "en": "Hello! Can I help you?",
+        "you": "Ja, ich suche eine Jacke in Blau.",
+        "keys": [
+          "blau",
+          "blaue",
+          "schwarz",
+          "schwarze"
+        ],
+        "hint": "Ich suche eine Jacke in …",
+        "note": "Or “Ich suche eine Jacke in Schwarz.”",
+        "completes": "color"
+      },
+      {
+        "waiter": "Gern. Wir haben die Jacke in Blau und in Schwarz. Welche Größe tragen Sie?",
+        "en": "Gladly. We have the jacket in blue and in black. What size do you wear?",
+        "you": "Ich trage Größe M.",
+        "keys": [
+          "grosse",
+          "nummer",
+          "s",
+          "m",
+          "l",
+          "xl",
+          "36",
+          "38",
+          "40",
+          "42",
+          "44",
+          "sechsunddreissig",
+          "achtunddreissig",
+          "vierzig",
+          "zweiundvierzig",
+          "vierundvierzig"
+        ],
+        "hint": "Ich trage Größe …",
+        "note": "Or give a number: “Ich trage Größe 40.”",
+        "completes": "size"
+      },
+      {
+        "waiter": "Hier, bitte: eine blaue Jacke und eine schwarze Jacke, beide in M.",
+        "en": "Here you are: a blue jacket and a black jacket, both in medium.",
+        "you": "Danke. Kann ich das anprobieren?",
+        "keys": [
+          "anprobieren",
+          "umkleidekabine"
+        ],
+        "hint": "Kann ich das anprobieren?",
+        "note": "Or ask “Wo ist die Umkleidekabine?”",
+        "completes": "try"
+      },
+      {
+        "waiter": "Natürlich. Die Umkleidekabine ist hier rechts. Und? Welche Jacke gefällt Ihnen besser?",
+        "en": "Of course. The fitting room is here on the right. So? Which jacket do you like better?",
+        "you": "Die blaue Jacke gefällt mir besser. Ich nehme die blaue Jacke.",
+        "keys": [
+          "nehme",
+          "gefallt",
+          "besser",
+          "lieber",
+          "blaue",
+          "schwarze",
+          "schoner",
+          "billiger"
+        ],
+        "hint": "Die blaue Jacke gefällt mir besser.",
+        "note": "Or “Ich nehme die schwarze Jacke.”",
+        "completes": "choose"
+      }
+    ],
+    "closing": {
+      "waiter": "Gute Wahl! Die Farbe ist sehr schön.",
+      "en": "Good choice! The color is very nice."
+    },
+    "words": [
+      "die Größe",
+      "die Umkleidekabine",
+      "anprobieren"
+    ]
+  },
+  "guide": {
+    "intro": "Asking for a color and size, trying things on, and choosing between two things.",
+    "notes": [
+      {
+        "title": "Passt mir, gefällt mir",
+        "text": "With passen (to fit) and gefallen (to please), the clothes come first. You add mir, which means “me” or “to me”. “Die Jacke passt mir” means “The jacket fits me”. “Das Kleid gefällt mir” means “The dress pleases me”, so “I like the dress”. For more than one thing, add -n: “Die Schuhe passen mir”. To ask a customer, use Ihnen instead of mir. To ask a friend, use dir.",
+        "examples": [
+          {
+            "es": "Die Hose passt mir gut",
+            "en": "The pants fit me well"
+          },
+          {
+            "es": "Das Kleid gefällt mir",
+            "en": "I like the dress"
+          },
+          {
+            "es": "Welche Jacke gefällt Ihnen?",
+            "en": "Which jacket do you like?"
+          },
+          {
+            "es": "Gefällt dir die Jacke?",
+            "en": "Do you like the jacket? (to a friend)"
+          }
+        ]
+      },
+      {
+        "title": "Bigger, cheaper, better",
+        "text": "To compare two things, add -er to the describing word, just like English: klein becomes kleiner, billig becomes billiger, schön becomes schöner. Some short words also get an umlaut: groß becomes größer. Two words change completely. Gut (good) becomes besser (better). Gern (gladly) becomes lieber (rather): “Ich nehme lieber das Hemd” means “I'd rather take the shirt”.",
+        "examples": [
+          {
+            "es": "Haben Sie das eine Nummer größer?",
+            "en": "Do you have this one size bigger?"
+          },
+          {
+            "es": "Das ist billiger",
+            "en": "This is cheaper"
+          },
+          {
+            "es": "Das gefällt mir besser",
+            "en": "I like this one better"
+          },
+          {
+            "es": "Ich nehme lieber das Hemd",
+            "en": "I'd rather take the shirt"
+          }
+        ]
+      },
+      {
+        "title": "Sie in the shop",
+        "text": "Shop staff are strangers, so they say Sie to you, and you say Sie back. “Kann ich Ihnen helfen?” means “Can I help you?”. Ihnen is the form of Sie that goes with helfen, passen and gefallen. You answer with “Haben Sie…?” to ask for something. Save du for friends who shop with you.",
+        "examples": [
+          {
+            "es": "Kann ich Ihnen helfen?",
+            "en": "Can I help you?"
+          },
+          {
+            "es": "Welche Größe tragen Sie?",
+            "en": "What size do you wear?"
+          },
+          {
+            "es": "Haben Sie das in Blau?",
+            "en": "Do you have this in blue?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Größe",
+        "tip": "For ö, say “ay” but round your lips as if for “oo”. The ß is a sharp s: GRUR-seh."
+      },
+      {
+        "word": "Umkleidekabine",
+        "tip": "Say it in small parts: OOM-kly-deh-ka-bee-neh. “ei” sounds like “eye”, and “ie” is a long ee."
+      },
+      {
+        "word": "Gefällt",
+        "tip": "The ä sounds like the e in “bed”, and the stress is on the second part: ge-FELT."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Hello (when you walk into a shop)",
+        "spain": "Guten Tag",
+        "latam": "Grüß Gott (Austria), Grüezi (Switzerland)",
+        "note": "“Guten Tag” is understood everywhere."
+      },
+      {
+        "en": "The size",
+        "spain": "Die Größe",
+        "latam": "Die Größe (Austria), die Grösse (Switzerland)",
+        "note": "Switzerland never writes ß. It writes ss instead, but the word sounds the same."
+      },
+      {
+        "en": "A bag (for your shopping)",
+        "spain": "Die Tüte",
+        "latam": "Das Sackerl (Austria), das Säckli (Switzerland)",
+        "note": "At the till, staff may ask if you need one."
+      },
+      {
+        "en": "A warm winter hat",
+        "spain": "Die Mütze",
+        "latam": "Die Haube (Austria), die Kappe (Switzerland)",
+        "note": ""
+      }
+    ]
+  }
+}

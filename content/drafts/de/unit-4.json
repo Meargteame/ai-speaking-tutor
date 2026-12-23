@@ -1,0 +1,520 @@
+{
+  "id": 4,
+  "topic": "At the market (level A1)\nGrammar for this unit: plurals; numbers; wie viel kostet?.\nThe learner should be able to say: I can ask for food by amount; I can understand a price; I can finish an order.\nCheckpoint role-play (get it done, played by momo): Buying fruit and cheese at a market stall and understanding the total (Momo, the stall owner).\nThe guide covers: Most plurals change the ending: der Apfel, die Äpfel; learn the plural with the noun; Numbers 1 to 20, then tens: zwanzig, dreißig; Prices: Euro and Cent, with a comma: 2,50 is zwei Euro fünfzig.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Buying food: Ein Kilo Äpfel, bitte (A kilo of apples, please); Zwei Kilo Kartoffeln, bitte (Two kilos of potatoes, please); Fünf Bananen, bitte (Five bananas, please); Ein Pfund Tomaten, bitte (A pound of tomatoes, please)\n2. Asking what they have: Haben Sie Erdbeeren? (Do you have strawberries?); Haben Sie auch Käse? (Do you also have cheese?); Was ist das? (What is that?); Ist das aus der Region? (Is that local?)\n3. Prices and numbers: Was kosten die Äpfel? (How much are the apples?); Zwei Euro das Kilo (Two euros a kilo); Zehn, zwanzig, dreißig (Ten, twenty, thirty); Das ist günstig (That's cheap)\n4. Finishing the order: Sonst noch etwas? (Anything else?); Das ist alles, danke (That's all, thanks); Das macht zwölf Euro (That's twelve euros); Stimmt so (Keep the change)\n5. Review: Ein Kilo Äpfel, bitte (A kilo of apples, please); Haben Sie Erdbeeren? (Do you have strawberries?); Was kosten die Äpfel? (How much are the apples?); Das ist alles, danke (That's all, thanks)",
+  "unit": {
+    "title": "At the market",
+    "goal": "Buy food by amount, ask the price, finish an order",
+    "example": "Ein Kilo Äpfel, bitte. Was kosten die Äpfel?",
+    "canDo": "I can ask for food by amount, understand a price and finish an order",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Buying food",
+      "phrases": [
+        {
+          "es": "Der Apfel, die Äpfel",
+          "en": "The apple, the apples"
+        },
+        {
+          "es": "Ein Kilo Äpfel, bitte",
+          "en": "A kilo of apples, please"
+        },
+        {
+          "es": "Zwei Kilo Kartoffeln, bitte",
+          "en": "Two kilos of potatoes, please"
+        },
+        {
+          "es": "Fünf Bananen, bitte",
+          "en": "Five bananas, please"
+        },
+        {
+          "es": "Ein Pfund Tomaten, bitte",
+          "en": "A pound of tomatoes, please"
+        },
+        {
+          "es": "Ich möchte drei Äpfel",
+          "en": "I would like three apples"
+        }
+      ],
+      "speak": {
+        "es": "Ein Kilo Äpfel, bitte",
+        "en": "A kilo of apples, please"
+      },
+      "tip": "The ä in “Äpfel” sounds like the e in “bed”. Then press p and f together, quickly: EP-fel. “Kilo” is KEE-lo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Tag! Was möchten Sie?",
+        "en": "Hello! What would you like?",
+        "accept": [
+          "kilo _",
+          "_ kilo _",
+          "1 kilo _",
+          "2 kilo _",
+          "pfund _",
+          "_ pfund _",
+          "apfel",
+          "kartoffeln",
+          "bananen",
+          "tomaten",
+          "_ apfel",
+          "_ bananen",
+          "_ tomaten",
+          "_ kartoffeln",
+          "5 bananen",
+          "3 apfel",
+          "ich mochte _ _"
+        ],
+        "hint": "Ein Kilo Äpfel, bitte.",
+        "tip": "Ask for some food by amount: “Ein Kilo Äpfel” or “Fünf Bananen”.",
+        "reply": "Sehr gut! Hier, bitte.",
+        "replyEn": "Very good! Here you are."
+      }
+    },
+    {
+      "title": "Asking what they have",
+      "phrases": [
+        {
+          "es": "Haben Sie Erdbeeren?",
+          "en": "Do you have strawberries?"
+        },
+        {
+          "es": "Die Erdbeere, die Erdbeeren",
+          "en": "The strawberry, the strawberries"
+        },
+        {
+          "es": "Haben Sie auch Käse?",
+          "en": "Do you also have cheese?"
+        },
+        {
+          "es": "Ein Stück Käse, bitte",
+          "en": "A piece of cheese, please"
+        },
+        {
+          "es": "Was ist das?",
+          "en": "What is that?"
+        },
+        {
+          "es": "Ist das aus der Region?",
+          "en": "Is that local?"
+        }
+      ],
+      "speak": {
+        "es": "Haben Sie auch Käse?",
+        "en": "Do you also have cheese?"
+      },
+      "tip": "“Auch” ends with a soft scrape at the back of the throat, like a quiet cat hiss: OWKH. “Käse” is KAY-zuh, with the s like a z. Let your voice go up at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Was suchen Sie?",
+        "en": "Hi! What are you looking for?",
+        "accept": [
+          "haben sie _",
+          "haben sie auch _",
+          "erdbeeren",
+          "kase",
+          "_ kase",
+          "stuck kase",
+          "ein stuck kase",
+          "was ist das",
+          "ist das aus der region",
+          "region"
+        ],
+        "hint": "Haben Sie Erdbeeren?",
+        "tip": "Ask what they have: “Haben Sie Erdbeeren?” or “Haben Sie auch Käse?”",
+        "reply": "Ja, natürlich!",
+        "replyEn": "Yes, of course!"
+      }
+    },
+    {
+      "title": "Prices and numbers",
+      "phrases": [
+        {
+          "es": "Was kosten die Äpfel?",
+          "en": "How much are the apples?"
+        },
+        {
+          "es": "Wie viel kostet der Käse?",
+          "en": "How much is the cheese?"
+        },
+        {
+          "es": "Zwei Euro das Kilo",
+          "en": "Two euros a kilo"
+        },
+        {
+          "es": "Drei Euro fünfzig",
+          "en": "Three euros fifty"
+        },
+        {
+          "es": "Zehn, zwanzig, dreißig",
+          "en": "Ten, twenty, thirty"
+        },
+        {
+          "es": "Das ist günstig",
+          "en": "That's cheap"
+        }
+      ],
+      "speak": {
+        "es": "Zehn, zwanzig, dreißig",
+        "en": "Ten, twenty, thirty"
+      },
+      "tip": "German z is always “ts”, like in “cats”: TSAYN, TSVAN-tsikh. The -ig at the end is a soft hiss, like the h in “huge”: DRY-sikh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Möchten Sie Äpfel?",
+        "en": "Hi! Would you like apples?",
+        "accept": [
+          "was kosten _",
+          "was kosten die _",
+          "was kostet _",
+          "was kostet der _",
+          "was kostet die _",
+          "was kostet das",
+          "wie viel kosten _",
+          "wie viel kosten die _",
+          "wie viel kostet _",
+          "wie viel kostet der _",
+          "wie viel kostet das",
+          "wieviel kostet _",
+          "wieviel kosten die _"
+        ],
+        "hint": "Was kosten die Äpfel?",
+        "tip": "Ask the price: “Was kosten die Äpfel?” or “Wie viel kostet …?”",
+        "reply": "Zwei Euro das Kilo.",
+        "replyEn": "Two euros a kilo."
+      }
+    },
+    {
+      "title": "Finishing the order",
+      "phrases": [
+        {
+          "es": "Sonst noch etwas?",
+          "en": "Anything else?"
+        },
+        {
+          "es": "Und ein Stück Käse, bitte",
+          "en": "And a piece of cheese, please"
+        },
+        {
+          "es": "Das ist alles, danke",
+          "en": "That's all, thanks"
+        },
+        {
+          "es": "Das macht zwölf Euro",
+          "en": "That's twelve euros"
+        },
+        {
+          "es": "Hier, bitte",
+          "en": "Here you are"
+        },
+        {
+          "es": "Stimmt so",
+          "en": "Keep the change"
+        }
+      ],
+      "speak": {
+        "es": "Das ist alles, danke",
+        "en": "That's all, thanks"
+      },
+      "tip": "The a in “alles” and “danke” is short and open, like a quick “ah”: AH-les, DAHN-kuh. The e at the end is a soft “uh”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "So, ein Kilo Äpfel. Sonst noch etwas?",
+        "en": "So, a kilo of apples. Anything else?",
+        "accept": [
+          "das ist alles",
+          "das ist alles danke",
+          "alles",
+          "alles danke",
+          "nein danke",
+          "und _",
+          "und _ _",
+          "und ein stuck kase",
+          "ein stuck kase",
+          "_ kilo _",
+          "fund _"
+        ],
+        "hint": "Das ist alles, danke.",
+        "tip": "Finish your order: “Das ist alles, danke”, or add one more thing with “Und …”.",
+        "reply": "Gut. Das macht zwölf Euro.",
+        "replyEn": "Good. That's twelve euros."
+      }
+    },
+    {
+      "title": "Market review",
+      "phrases": [
+        {
+          "es": "Ein Kilo Äpfel, bitte",
+          "en": "A kilo of apples, please"
+        },
+        {
+          "es": "Haben Sie Erdbeeren?",
+          "en": "Do you have strawberries?"
+        },
+        {
+          "es": "Was kosten die Äpfel?",
+          "en": "How much are the apples?"
+        },
+        {
+          "es": "Das ist alles, danke",
+          "en": "That's all, thanks"
+        },
+        {
+          "es": "Das macht zwölf Euro",
+          "en": "That's twelve euros"
+        },
+        {
+          "es": "Ein Kilo Äpfel und ein Stück Käse, bitte",
+          "en": "A kilo of apples and a piece of cheese, please"
+        }
+      ],
+      "speak": {
+        "es": "Ein Kilo Äpfel und ein Stück Käse, bitte",
+        "en": "A kilo of apples and a piece of cheese, please"
+      },
+      "tip": "“Äpfel” is EP-fel, “Käse” is KAY-zuh. For “Stück”, round your lips as for “oo” but say “ee”: SHTUEK. Say the whole order in one smooth breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Tag! Was möchten Sie?",
+        "en": "Hello! What would you like?",
+        "accept": [
+          "kilo _",
+          "_ kilo _",
+          "1 kilo _",
+          "2 kilo _",
+          "pfund _",
+          "_ pfund _",
+          "apfel",
+          "kartoffeln",
+          "bananen",
+          "tomaten",
+          "erdbeeren",
+          "kase",
+          "stuck kase",
+          "_ apfel",
+          "_ bananen",
+          "_ tomaten",
+          "haben sie _",
+          "haben sie auch _",
+          "ich mochte _ _"
+        ],
+        "hint": "Ein Kilo Äpfel und ein Stück Käse, bitte.",
+        "tip": "Ask for some food by amount, or ask what they have.",
+        "reply": "Sehr gut! Sonst noch etwas?",
+        "replyEn": "Very good! Anything else?"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Wie viel kostet der Käse?",
+      "words": [
+        "Was"
+      ]
+    },
+    {
+      "phrase": "Was kosten die Äpfel?",
+      "words": [
+        "Wie viel"
+      ]
+    },
+    {
+      "phrase": "Das ist günstig",
+      "words": [
+        "billig"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the market",
+    "who": "Momo, the stall owner",
+    "kind": "momo",
+    "prop": "",
+    "scene": "You are at a market stall in Munich. Momo sells fruit and cheese. Buy some fruit and a piece of cheese, finish your order, then listen for the total and pay.",
+    "headline": "You can buy food at a market and understand the price",
+    "tasks": [
+      {
+        "id": "fruit",
+        "label": "Buy some fruit",
+        "doneWhen": "You asked for fruit by amount"
+      },
+      {
+        "id": "cheese",
+        "label": "Buy some cheese",
+        "doneWhen": "You asked for cheese"
+      },
+      {
+        "id": "finish",
+        "label": "Finish your order",
+        "doneWhen": "You said that's all"
+      },
+      {
+        "id": "pay",
+        "label": "Understand the total and pay",
+        "doneWhen": "You paid or answered the price"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Guten Tag! Was möchten Sie?",
+        "en": "Hello! What would you like?",
+        "you": "Guten Tag. Ein Kilo Äpfel, bitte.",
+        "keys": [
+          "apfel",
+          "bananen",
+          "erdbeeren",
+          "tomaten",
+          "kilo",
+          "pfund"
+        ],
+        "hint": "Ein Kilo Äpfel, bitte.",
+        "note": "",
+        "completes": "fruit"
+      },
+      {
+        "waiter": "Sehr gut. Sonst noch etwas?",
+        "en": "Very good. Anything else?",
+        "you": "Und ein Stück Käse, bitte.",
+        "keys": [
+          "kase"
+        ],
+        "hint": "Und ein Stück Käse, bitte.",
+        "note": "You can also ask: “Haben Sie auch Käse?”",
+        "completes": "cheese"
+      },
+      {
+        "waiter": "Hier, bitte. Ein Stück Käse. Sonst noch etwas?",
+        "en": "Here you are. A piece of cheese. Anything else?",
+        "you": "Das ist alles, danke.",
+        "keys": [
+          "alles",
+          "nein"
+        ],
+        "hint": "Das ist alles, danke.",
+        "note": "",
+        "completes": "finish"
+      },
+      {
+        "waiter": "Gut. Das macht neun Euro fünfzig.",
+        "en": "Good. That's nine euros fifty.",
+        "you": "Hier, bitte. Zehn Euro. Stimmt so.",
+        "keys": [
+          "hier",
+          "stimmt",
+          "zehn",
+          "10",
+          "karte",
+          "euro"
+        ],
+        "hint": "Hier, bitte. Stimmt so.",
+        "note": "Neun Euro fünfzig is 9,50 €. Give ten euros and say “Stimmt so” to keep the change.",
+        "completes": "pay"
+      }
+    ],
+    "closing": {
+      "waiter": "Vielen Dank! Tschüss!",
+      "en": "Thank you very much! Bye!"
+    },
+    "words": [
+      "Äpfel",
+      "Käse",
+      "Kilo",
+      "Euro"
+    ]
+  },
+  "guide": {
+    "intro": "Buying food by amount, asking the price and finishing an order.",
+    "notes": [
+      {
+        "title": "One apple, two apples: plurals",
+        "text": "German plurals don't just add an s. Most change the ending, and some also add an umlaut: der Apfel, die Äpfel. Many words add -n or -en: die Banane, die Bananen; die Tomate, die Tomaten; die Kartoffel, die Kartoffeln; die Erdbeere, die Erdbeeren. The good news: the plural word for “the” is always die. Learn each noun with its plural, like a pair. After an amount you use the plural: “Ein Kilo Äpfel” (a kilo of apples). German has no “of” here. One more thing: a German Pfund is 500 grams, half a kilo.",
+        "examples": [
+          {
+            "es": "Der Apfel, die Äpfel",
+            "en": "The apple, the apples"
+          },
+          {
+            "es": "Die Banane, die Bananen",
+            "en": "The banana, the bananas"
+          },
+          {
+            "es": "Ein Pfund Tomaten, bitte",
+            "en": "A pound (500 grams) of tomatoes, please"
+          }
+        ]
+      },
+      {
+        "title": "Numbers 1 to 20, then tens",
+        "text": "Learn 1 to 12 by heart: eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf. From 13 to 19, add zehn: dreizehn (13), vierzehn (14), fünfzehn (15). The tens end in -zig: zwanzig (20), vierzig (40), fünfzig (50). Only 30 ends in -ßig: dreißig. When you count, say “eins”. Before a noun, say “ein”: “ein Kilo”.",
+        "examples": [
+          {
+            "es": "Zehn, zwanzig, dreißig",
+            "en": "Ten, twenty, thirty"
+          },
+          {
+            "es": "Das macht zwölf Euro",
+            "en": "That's twelve euros"
+          },
+          {
+            "es": "Ich möchte drei Äpfel",
+            "en": "I would like three apples"
+          }
+        ]
+      },
+      {
+        "title": "Prices: Euro and Cent",
+        "text": "Germany writes prices with a comma, not a point: 2,50 €. You say the euros, then the cents: “zwei Euro fünfzig”. You don't need to say “Cent” after the euros. Euro doesn't change: one euro, two euros are “ein Euro, zwei Euro”. To ask the price of one thing, say “Was kostet der Käse?”. For more than one thing, say “Was kosten die Äpfel?”.",
+        "examples": [
+          {
+            "es": "Drei Euro fünfzig",
+            "en": "Three euros fifty (3,50 €)"
+          },
+          {
+            "es": "Zwei Euro das Kilo",
+            "en": "Two euros a kilo"
+          },
+          {
+            "es": "Was kosten die Äpfel?",
+            "en": "How much are the apples?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Äpfel",
+        "tip": "ä sounds like the e in “bed”. Say p and f together, fast, like one sound: EP-fel."
+      },
+      {
+        "word": "Zwanzig",
+        "tip": "z is always “ts”, like in “cats”, and w sounds like v. The -ig at the end is a soft hiss, like the h in “huge”: TSVAN-tsikh."
+      },
+      {
+        "word": "Fünf",
+        "tip": "For ü, round your lips as if you say “oo”, then say “ee” without moving them: FUENF."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Potatoes",
+        "spain": "Die Kartoffeln",
+        "latam": "Die Erdäpfel (Austria), die Kartoffeln (Switzerland)",
+        "note": "Everyone understands Kartoffeln."
+      },
+      {
+        "en": "Tomatoes",
+        "spain": "Die Tomaten",
+        "latam": "Die Paradeiser (Austria), die Tomaten (Switzerland)",
+        "note": "In Vienna you will see Paradeiser on market signs."
+      },
+      {
+        "en": "Hello (at a shop or stall)",
+        "spain": "Guten Tag",
+        "latam": "Grüß Gott (Austria), Grüezi (Switzerland)",
+        "note": "Guten Tag works everywhere."
+      },
+      {
+        "en": "Money",
+        "spain": "Der Euro, der Cent",
+        "latam": "Der Euro (Austria), der Franken and der Rappen (Switzerland)",
+        "note": "Switzerland does not use the euro."
+      }
+    ]
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "id": 8,
+  "topic": "My family (level A1)\nGrammar for this unit: mein/meine; haben; age with sein.\nThe learner should be able to say: I can talk about my family; I can say ages; I can introduce friends.\nCheckpoint role-play (meet someone, played by momo): Chatting about your family and introducing a friend to someone new (Momo).\nThe guide covers: Mein for der/das words, meine for die words and plurals: mein Bruder, meine Schwester; Age uses sein, not haben: Ich bin dreißig (Jahre alt); Ich habe einen Bruder: after haben, ein becomes einen for masculine words.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Your family: Das ist meine Mutter (This is my mother); Das ist mein Vater (This is my father); Ich habe einen Bruder (I have a brother); Ich habe eine Schwester (I have a sister)\n2. How old?: Wie alt bist du? (How old are you?); Ich bin dreißig Jahre alt (I'm thirty years old); Meine Schwester ist zwölf (My sister is twelve); Er ist fünf (He is five)\n3. Partners and children: Das ist mein Mann (This is my husband); Das ist meine Frau (This is my wife); Ich habe zwei Kinder (I have two children); Ich bin verheiratet (I'm married)\n4. Friends: Das ist mein Freund Jan (This is my friend Jan); Das ist meine Freundin Lena (This is my friend Lena); Darf ich vorstellen? (May I introduce you?); Wir sind Freunde (We are friends)\n5. Review: Ich habe einen Bruder (I have a brother); Wie alt bist du? (How old are you?); Ich habe zwei Kinder (I have two children); Das ist mein Freund Jan (This is my friend Jan)",
+  "unit": {
+    "title": "My family",
+    "goal": "Talk about your family, say ages and introduce friends",
+    "example": "Das ist meine Mutter. Ich habe einen Bruder.",
+    "canDo": "I can talk about my family, say ages and introduce friends",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Your family",
+      "phrases": [
+        {
+          "es": "Das ist meine Mutter",
+          "en": "This is my mother"
+        },
+        {
+          "es": "Das ist mein Vater",
+          "en": "This is my father"
+        },
+        {
+          "es": "Ich habe einen Bruder",
+          "en": "I have a brother"
+        },
+        {
+          "es": "Ich habe eine Schwester",
+          "en": "I have a sister"
+        },
+        {
+          "es": "Hast du Geschwister?",
+          "en": "Do you have brothers or sisters?"
+        },
+        {
+          "es": "Die Mutter, der Vater, die Geschwister",
+          "en": "The mother, the father, the brothers and sisters"
+        }
+      ],
+      "speak": {
+        "es": "Ich habe einen Bruder",
+        "en": "I have a brother"
+      },
+      "tip": "In “Bruder”, the u is long like in “food”, and the -er at the end is a soft “uh”: BROO-duh. “Ich” is a soft hiss, like a quiet cat, not “ick”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hast du Geschwister?",
+        "en": "Do you have brothers or sisters?",
+        "accept": [
+          "ich habe einen bruder",
+          "ich habe eine schwester",
+          "einen bruder",
+          "eine schwester",
+          "_ bruder",
+          "_ schwester",
+          "_ schwestern",
+          "_ geschwister",
+          "keine geschwister",
+          "nein"
+        ],
+        "hint": "Ja, ich habe einen Bruder.",
+        "tip": "Say “Ich habe einen Bruder” or “Ich habe eine Schwester”.",
+        "reply": "Schön! Ich habe eine Schwester.",
+        "replyEn": "Nice! I have a sister."
+      }
+    },
+    {
+      "title": "How old?",
+      "phrases": [
+        {
+          "es": "Wie alt bist du?",
+          "en": "How old are you?"
+        },
+        {
+          "es": "Wie alt sind Sie?",
+          "en": "How old are you? (polite)"
+        },
+        {
+          "es": "Ich bin dreißig Jahre alt",
+          "en": "I'm thirty years old"
+        },
+        {
+          "es": "Meine Schwester ist zwölf",
+          "en": "My sister is twelve"
+        },
+        {
+          "es": "Er ist fünf",
+          "en": "He is five"
+        },
+        {
+          "es": "Das Jahr, die Jahre",
+          "en": "The year, the years"
+        }
+      ],
+      "speak": {
+        "es": "Ich bin dreißig Jahre alt",
+        "en": "I'm thirty years old"
+      },
+      "tip": "“ß” is a sharp s, and in Germany the -ig at the end sounds like the soft hiss in “ich”: DRY-sikh. The j in “Jahre” sounds like an English y: YAH-ruh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wie alt bist du?",
+        "en": "How old are you?",
+        "accept": [
+          "ich bin _ jahre alt",
+          "ich bin _",
+          "_ jahre alt",
+          "_ jahre",
+          "_"
+        ],
+        "hint": "Ich bin … Jahre alt.",
+        "tip": "Say your age: “Ich bin … Jahre alt”, or just the number.",
+        "reply": "Sehr gut! Ich bin dreißig.",
+        "replyEn": "Very good! I'm thirty."
+      }
+    },
+    {
+      "title": "Partners and children",
+      "phrases": [
+        {
+          "es": "Das ist mein Mann",
+          "en": "This is my husband"
+        },
+        {
+          "es": "Das ist meine Frau",
+          "en": "This is my wife"
+        },
+        {
+          "es": "Ich bin verheiratet",
+          "en": "I'm married"
+        },
+        {
+          "es": "Ich habe zwei Kinder",
+          "en": "I have two children"
+        },
+        {
+          "es": "Haben Sie Kinder?",
+          "en": "Do you have children? (polite)"
+        },
+        {
+          "es": "Der Mann, die Frau, das Kind",
+          "en": "The husband, the wife, the child"
+        }
+      ],
+      "speak": {
+        "es": "Ich bin verheiratet",
+        "en": "I'm married"
+      },
+      "tip": "The v in “verheiratet” sounds like an English f, and “ei” sounds like “eye”: fair-HYE-rah-tet. Put the stress on HYE. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hast du Kinder?",
+        "en": "Do you have children?",
+        "accept": [
+          "ich habe _ kinder",
+          "_ kinder",
+          "ich habe ein kind",
+          "ein kind",
+          "keine kinder",
+          "nein",
+          "ja"
+        ],
+        "hint": "Ja, ich habe … Kinder.",
+        "tip": "Say “Ich habe zwei Kinder”, “Ich habe ein Kind” or “Nein”.",
+        "reply": "Ich habe zwei Kinder.",
+        "replyEn": "I have two children."
+      }
+    },
+    {
+      "title": "Friends",
+      "phrases": [
+        {
+          "es": "Das ist mein Freund Jan",
+          "en": "This is my friend Jan"
+        },
+        {
+          "es": "Das ist meine Freundin Lena",
+          "en": "This is my friend Lena"
+        },
+        {
+          "es": "Darf ich vorstellen?",
+          "en": "May I introduce you?"
+        },
+        {
+          "es": "Jan, das ist Lena",
+          "en": "Jan, this is Lena"
+        },
+        {
+          "es": "Wir sind Freunde",
+          "en": "We are friends"
+        },
+        {
+          "es": "Der Freund, die Freundin, die Freunde",
+          "en": "The friend (male), the friend (female), the friends"
+        }
+      ],
+      "speak": {
+        "es": "Darf ich vorstellen?",
+        "en": "May I introduce you?"
+      },
+      "tip": "The v in “vorstellen” sounds like f, and “st” at the start of a word part sounds like “sht”: FOR-shteh-len. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Wer ist das?",
+        "en": "Hi! Who is that?",
+        "accept": [
+          "das ist mein freund _",
+          "das ist meine freundin _",
+          "mein freund _",
+          "meine freundin _",
+          "mein freund",
+          "meine freundin",
+          "das ist _",
+          "wir sind freunde"
+        ],
+        "hint": "Das ist mein Freund …",
+        "tip": "Introduce a friend: “Das ist mein Freund …” or “Das ist meine Freundin …”.",
+        "reply": "Hallo! Freut mich!",
+        "replyEn": "Hi! Nice to meet you!"
+      }
+    },
+    {
+      "title": "Family review",
+      "phrases": [
+        {
+          "es": "Ich habe einen Bruder",
+          "en": "I have a brother"
+        },
+        {
+          "es": "Das ist meine Mutter",
+          "en": "This is my mother"
+        },
+        {
+          "es": "Wie alt bist du?",
+          "en": "How old are you?"
+        },
+        {
+          "es": "Ich bin verheiratet",
+          "en": "I'm married"
+        },
+        {
+          "es": "Ich habe zwei Kinder",
+          "en": "I have two children"
+        },
+        {
+          "es": "Das ist mein Freund Jan",
+          "en": "This is my friend Jan"
+        }
+      ],
+      "speak": {
+        "es": "Ich habe einen Bruder und eine Schwester",
+        "en": "I have a brother and a sister"
+      },
+      "tip": "In “Schwester”, “sch” is “sh” and the w sounds like an English v: SHVES-tuh. The d at the end of “und” sounds like t: oont. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Und deine Familie?",
+        "en": "And your family?",
+        "accept": [
+          "ich habe einen bruder",
+          "ich habe eine schwester",
+          "einen bruder",
+          "eine schwester",
+          "_ bruder",
+          "_ schwester",
+          "_ schwestern",
+          "ich habe _ kinder",
+          "_ kinder",
+          "ein kind",
+          "ich bin verheiratet",
+          "meine mutter",
+          "mein vater",
+          "mein mann",
+          "meine frau",
+          "keine geschwister"
+        ],
+        "hint": "Ich habe einen Bruder und eine Schwester.",
+        "tip": "Talk about your family: brothers, sisters, a partner or children.",
+        "reply": "Sehr schön!",
+        "replyEn": "Very nice!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Wie alt bist du?",
+      "Wie alt sind Sie?"
+    ]
+  ],
+  "alsoRight": [],
+  "checkpoint": {
+    "title": "My family",
+    "who": "Momo",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "You are at a party in Berlin and meet Momo. Chat about your family, say how old you are, and introduce your friend.",
+    "headline": "You can talk about your family, say ages and introduce friends",
+    "tasks": [
+      {
+        "id": "siblings",
+        "label": "Talk about brothers and sisters",
+        "doneWhen": "You said if you have a brother or a sister"
+      },
+      {
+        "id": "age",
+        "label": "Say your age",
+        "doneWhen": "You said how old you are"
+      },
+      {
+        "id": "children",
+        "label": "Talk about a partner or children",
+        "doneWhen": "You said if you have children or are married"
+      },
+      {
+        "id": "friend",
+        "label": "Introduce a friend",
+        "doneWhen": "You introduced your friend to Momo"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hallo! Ich bin Momo. Hast du Geschwister?",
+        "en": "Hi! I'm Momo. Do you have brothers or sisters?",
+        "you": "Hallo! Ja, ich habe einen Bruder.",
+        "keys": [
+          "bruder",
+          "schwester",
+          "schwestern",
+          "geschwister",
+          "nein"
+        ],
+        "hint": "Ich habe einen Bruder.",
+        "note": "Or “Ich habe eine Schwester”.",
+        "completes": "siblings"
+      },
+      {
+        "waiter": "Schön! Ich habe eine Schwester. Sie ist zwölf. Wie alt bist du?",
+        "en": "Nice! I have a sister. She is twelve. How old are you?",
+        "you": "Ich bin dreißig Jahre alt.",
+        "keys": [
+          "bin",
+          "jahre",
+          "alt",
+          "zwanzig",
+          "dreissig",
+          "20",
+          "30"
+        ],
+        "hint": "Ich bin … Jahre alt.",
+        "note": "",
+        "completes": "age"
+      },
+      {
+        "waiter": "Ich bin auch dreißig. Hast du Kinder?",
+        "en": "I'm thirty too. Do you have children?",
+        "you": "Ja, ich habe zwei Kinder.",
+        "keys": [
+          "kinder",
+          "kind",
+          "verheiratet",
+          "mann",
+          "frau",
+          "nein"
+        ],
+        "hint": "Ich habe zwei Kinder.",
+        "note": "Or “Ich bin verheiratet”.",
+        "completes": "children"
+      },
+      {
+        "waiter": "Sehr schön! Und wer ist das?",
+        "en": "Very nice! And who is that?",
+        "you": "Das ist meine Freundin Lena.",
+        "keys": [
+          "freund",
+          "freundin",
+          "freunde",
+          "vorstellen"
+        ],
+        "hint": "Das ist mein Freund …",
+        "note": "For a male friend: “Das ist mein Freund Jan”.",
+        "completes": "friend"
+      }
+    ],
+    "closing": {
+      "waiter": "Hallo, Lena! Freut mich!",
+      "en": "Hi, Lena! Nice to meet you!"
+    },
+    "words": [
+      "Geschwister",
+      "Kinder",
+      "Freundin"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your family, saying ages and introducing friends.",
+    "notes": [
+      {
+        "title": "Mein or meine?",
+        "text": "“Mein” and “meine” mean “my”. Use mein with der and das words: der Vater, so “mein Vater”; das Kind, so “mein Kind”. Use meine with die words: die Mutter, so “meine Mutter”. Use meine for plurals too, even if the word is a der word: die Freunde, so “meine Freunde”. Learn each word with its der, die or das, and you will know which one to use.",
+        "examples": [
+          {
+            "es": "Das ist mein Bruder",
+            "en": "This is my brother"
+          },
+          {
+            "es": "Das ist meine Schwester",
+            "en": "This is my sister"
+          },
+          {
+            "es": "Das ist mein Kind",
+            "en": "This is my child"
+          },
+          {
+            "es": "Das sind meine Kinder",
+            "en": "These are my children"
+          }
+        ]
+      },
+      {
+        "title": "Age uses sein, not haben",
+        "text": "In German you say how old you are with sein (to be), just like in English: “Ich bin dreißig.” Never say “Ich habe dreißig Jahre”, even if your own language uses “have” for age. “Jahre alt” (years old) is optional. To ask a friend or a child, say “Wie alt bist du?”. To ask a stranger or an older person, say “Wie alt sind Sie?”.",
+        "examples": [
+          {
+            "es": "Ich bin dreißig Jahre alt",
+            "en": "I'm thirty years old"
+          },
+          {
+            "es": "Ich bin dreißig",
+            "en": "I'm thirty"
+          },
+          {
+            "es": "Meine Schwester ist zwölf",
+            "en": "My sister is twelve"
+          },
+          {
+            "es": "Wie alt sind Sie?",
+            "en": "How old are you? (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Ich habe einen Bruder",
+        "text": "After haben (to have), ein changes to einen for der words: der Bruder, so “Ich habe einen Bruder”. You saw this at the café: “Ich möchte einen Kaffee.” Die words keep eine, and das words keep ein: “Ich habe eine Schwester”, “Ich habe ein Kind”. For more than one, there is no ein at all: “Ich habe zwei Kinder.”",
+        "examples": [
+          {
+            "es": "Ich habe einen Bruder",
+            "en": "I have a brother"
+          },
+          {
+            "es": "Ich habe eine Schwester",
+            "en": "I have a sister"
+          },
+          {
+            "es": "Ich habe ein Kind",
+            "en": "I have a child"
+          },
+          {
+            "es": "Ich habe zwei Kinder",
+            "en": "I have two children"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Bruder",
+        "tip": "The u is long, like in “food”, and the -er at the end is a soft “uh”: BROO-duh."
+      },
+      {
+        "word": "Dreißig",
+        "tip": "ß is a sharp s, “ei” sounds like “eye”, and in Germany the -ig at the end is the soft hiss from “ich”: DRY-sikh."
+      },
+      {
+        "word": "Schwester",
+        "tip": "“sch” is “sh”, and the w sounds like an English v: SHVES-tuh."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Thirty",
+        "spain": "Dreißig (ends with a soft hiss: DRY-sikh)",
+        "latam": "Austria: dreißig (often DRY-sik, with a k sound); Switzerland: dreissig",
+        "note": "Switzerland never writes ß. It always writes ss instead."
+      },
+      {
+        "en": "Hello (when you meet someone)",
+        "spain": "Hallo, Guten Tag",
+        "latam": "Austria: Servus, Grüß Gott; Switzerland: Grüezi, Hoi",
+        "note": "“Hallo” is understood everywhere."
+      },
+      {
+        "en": "The boy",
+        "spain": "Der Junge",
+        "latam": "Austria and Switzerland: der Bub",
+        "note": "You also hear “der Bub” in the south of Germany."
+      }
+    ]
+  }
+}

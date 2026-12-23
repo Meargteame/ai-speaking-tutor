@@ -1,0 +1,481 @@
+{
+  "id": 3,
+  "topic": "Getting around (level A1)\nGrammar for this unit: wo ist?; zum/zur as whole phrases; Sie commands.\nThe learner should be able to say: I can ask where a place is; I can follow simple directions.\nCheckpoint role-play (find out, played by pip): Asking a passer-by the way to the station (Pip), then understanding the directions.\nThe guide covers: Wo ist der Bahnhof? The word before the noun (der, die, das) shows its gender; Zum and zur mean 'to the': learn zum Bahnhof, zur Post as whole phrases; Directions use the Sie command: Gehen Sie geradeaus.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Places in town: Wo ist der Bahnhof? (Where is the train station?); Wo ist die Bank? (Where is the bank?); Wo ist das Hotel? (Where is the hotel?); Wo ist die Toilette? (Where is the restroom?)\n2. Left and right: Links (Left); Rechts (Right); Gehen Sie geradeaus (Go straight ahead); Biegen Sie links ab (Turn left)\n3. Asking the way: Entschuldigung (Excuse me); Wie komme ich zum Bahnhof? (How do I get to the station?); Wie komme ich zur Post? (How do I get to the post office?); Ist es weit von hier? (Is it far from here?)\n4. Transport: Ein Ticket nach Hamburg, bitte (A ticket to Hamburg, please); Wo ist die U-Bahn? (Where is the subway?); Welcher Bus fährt zum Flughafen? (Which bus goes to the airport?); Von welchem Gleis fährt der Zug? (Which platform does the train leave from?)\n5. Review: Entschuldigung, wo ist der Bahnhof? (Excuse me, where is the train station?); Gehen Sie geradeaus (Go straight ahead); Biegen Sie links ab (Turn left); Wie komme ich zur Post? (How do I get to the post office?)",
+  "unit": {
+    "title": "Getting around",
+    "goal": "Ask where places are, ask the way, and follow simple directions",
+    "example": "Wo ist der Bahnhof? Gehen Sie geradeaus.",
+    "canDo": "I can ask where a place is and follow simple directions",
+    "icon": "plane"
+  },
+  "lessons": [
+    {
+      "title": "Places in town",
+      "phrases": [
+        {
+          "es": "Wo ist der Bahnhof?",
+          "en": "Where is the train station?"
+        },
+        {
+          "es": "Wo ist die Bank?",
+          "en": "Where is the bank?"
+        },
+        {
+          "es": "Wo ist das Hotel?",
+          "en": "Where is the hotel?"
+        },
+        {
+          "es": "Wo ist die Toilette?",
+          "en": "Where is the restroom?"
+        },
+        {
+          "es": "Wo ist die Post?",
+          "en": "Where is the post office?"
+        },
+        {
+          "es": "Wo ist das Café?",
+          "en": "Where is the café?"
+        }
+      ],
+      "speak": {
+        "es": "Wo ist der Bahnhof?",
+        "en": "Where is the train station?"
+      },
+      "tip": "“Wo” starts with a v sound: voh. In “Bahnhof” the first h is silent and just makes the a long. The second h is said: voh ist dair BAHN-hohf. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Du bist in Berlin. Was suchst du?",
+        "en": "You are in Berlin. What are you looking for?",
+        "accept": [
+          "wo ist der _",
+          "wo ist die _",
+          "wo ist das _",
+          "bahnhof",
+          "bank",
+          "hotel",
+          "toilette",
+          "post",
+          "cafe"
+        ],
+        "hint": "Wo ist die Bank?",
+        "tip": "Ask for a place: “Wo ist der Bahnhof?”, “Wo ist die Bank?” or “Wo ist das Hotel?”",
+        "reply": "Gute Frage! Wir finden es zusammen.",
+        "replyEn": "Good question! We will find it together."
+      }
+    },
+    {
+      "title": "Left and right",
+      "phrases": [
+        {
+          "es": "Links",
+          "en": "Left"
+        },
+        {
+          "es": "Rechts",
+          "en": "Right"
+        },
+        {
+          "es": "Gehen Sie geradeaus",
+          "en": "Go straight ahead"
+        },
+        {
+          "es": "Biegen Sie links ab",
+          "en": "Turn left"
+        },
+        {
+          "es": "Biegen Sie rechts ab",
+          "en": "Turn right"
+        },
+        {
+          "es": "Die erste Straße links",
+          "en": "The first street on the left"
+        }
+      ],
+      "speak": {
+        "es": "Biegen Sie links ab",
+        "en": "Turn left"
+      },
+      "tip": "“ie” sounds like “ee”, so “Biegen” is BEE-gen and “Sie” is zee. The b at the end of “ab” sounds like a p: BEE-gen zee links AP. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Entschuldigung! Ich suche den Bahnhof. Links oder rechts?",
+        "en": "Excuse me! I'm looking for the train station. Left or right?",
+        "accept": [
+          "links",
+          "rechts",
+          "geradeaus"
+        ],
+        "hint": "Biegen Sie links ab.",
+        "tip": "Give a direction: “Links”, “Rechts” or “Gehen Sie geradeaus”.",
+        "reply": "Danke schön!",
+        "replyEn": "Thank you very much!"
+      }
+    },
+    {
+      "title": "Asking the way",
+      "phrases": [
+        {
+          "es": "Entschuldigung",
+          "en": "Excuse me"
+        },
+        {
+          "es": "Wie komme ich zum Bahnhof?",
+          "en": "How do I get to the train station?"
+        },
+        {
+          "es": "Wie komme ich zur Post?",
+          "en": "How do I get to the post office?"
+        },
+        {
+          "es": "Wie komme ich zum Hotel?",
+          "en": "How do I get to the hotel?"
+        },
+        {
+          "es": "Ist es weit von hier?",
+          "en": "Is it far from here?"
+        },
+        {
+          "es": "Es ist nicht weit",
+          "en": "It is not far"
+        }
+      ],
+      "speak": {
+        "es": "Wie komme ich zur Post?",
+        "en": "How do I get to the post office?"
+      },
+      "tip": "“zur” starts with a ts sound, like the end of “cats”: tsoor. “ich” is not “ick”: make a soft hiss, like the h in “huge”: vee KOM-meh ish tsoor POST. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Du bist in Berlin. Wohin möchtest du?",
+        "en": "You are in Berlin. Where would you like to go?",
+        "accept": [
+          "wie komme ich zum _",
+          "wie komme ich zur _",
+          "wo ist der _",
+          "wo ist die _",
+          "wo ist das _",
+          "zum _",
+          "zur _",
+          "bahnhof",
+          "post",
+          "hotel",
+          "bank"
+        ],
+        "hint": "Entschuldigung, wie komme ich zum Bahnhof?",
+        "tip": "Ask the way: “Wie komme ich zum Bahnhof?” or “Wie komme ich zur Post?”",
+        "reply": "Gehen Sie geradeaus. Es ist nicht weit.",
+        "replyEn": "Go straight ahead. It is not far."
+      }
+    },
+    {
+      "title": "Transport",
+      "phrases": [
+        {
+          "es": "Ein Ticket nach Hamburg, bitte",
+          "en": "A ticket to Hamburg, please"
+        },
+        {
+          "es": "Wo ist die U-Bahn?",
+          "en": "Where is the subway?"
+        },
+        {
+          "es": "Wo ist die Bushaltestelle?",
+          "en": "Where is the bus stop?"
+        },
+        {
+          "es": "Welcher Bus fährt zum Flughafen?",
+          "en": "Which bus goes to the airport?"
+        },
+        {
+          "es": "Von welchem Gleis fährt der Zug?",
+          "en": "Which platform does the train leave from?"
+        },
+        {
+          "es": "Der Zug fährt von Gleis drei",
+          "en": "The train leaves from platform three"
+        }
+      ],
+      "speak": {
+        "es": "Ein Ticket nach Hamburg, bitte",
+        "en": "A ticket to Hamburg, please"
+      },
+      "tip": "In “nach” the ch is a soft scrape at the back of the throat, a little like a cat's hiss: nahkh. “Ticket” is close to English: TIK-et. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Tag! Wohin möchten Sie fahren?",
+        "en": "Good afternoon! Where would you like to go?",
+        "accept": [
+          "ein ticket nach _",
+          "ein ticket nach _ bitte",
+          "ticket nach _",
+          "nach _",
+          "hamburg",
+          "berlin"
+        ],
+        "hint": "Ein Ticket nach …, bitte.",
+        "tip": "Name a city: “Ein Ticket nach Hamburg, bitte.”",
+        "reply": "Gern. Der Zug fährt von Gleis drei.",
+        "replyEn": "Sure. The train leaves from platform three."
+      }
+    },
+    {
+      "title": "Getting around review",
+      "phrases": [
+        {
+          "es": "Entschuldigung, wo ist der Bahnhof?",
+          "en": "Excuse me, where is the train station?"
+        },
+        {
+          "es": "Gehen Sie geradeaus",
+          "en": "Go straight ahead"
+        },
+        {
+          "es": "Biegen Sie links ab",
+          "en": "Turn left"
+        },
+        {
+          "es": "Wie komme ich zur Post?",
+          "en": "How do I get to the post office?"
+        },
+        {
+          "es": "Ist es weit von hier?",
+          "en": "Is it far from here?"
+        },
+        {
+          "es": "Vielen Dank",
+          "en": "Thanks a lot"
+        }
+      ],
+      "speak": {
+        "es": "Entschuldigung, wo ist der Bahnhof?",
+        "en": "Excuse me, where is the train station?"
+      },
+      "tip": "Stress “Entschuldigung” on the second part, and say “sch” like English sh: ent-SHOOL-di-goong. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Kann ich Ihnen helfen?",
+        "en": "Hello! Can I help you?",
+        "accept": [
+          "wo ist der _",
+          "wo ist die _",
+          "wo ist das _",
+          "wie komme ich zum _",
+          "wie komme ich zur _",
+          "zum _",
+          "zur _",
+          "bahnhof",
+          "post",
+          "bank",
+          "hotel",
+          "toilette"
+        ],
+        "hint": "Entschuldigung, wo ist der Bahnhof?",
+        "tip": "Ask where a place is, or how to get there.",
+        "reply": "Gehen Sie geradeaus und biegen Sie links ab.",
+        "replyEn": "Go straight ahead and turn left."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Biegen Sie links ab",
+      "words": [
+        "rechts"
+      ]
+    },
+    {
+      "phrase": "Biegen Sie rechts ab",
+      "words": [
+        "links"
+      ]
+    },
+    {
+      "phrase": "Die erste Straße links",
+      "words": [
+        "rechts"
+      ]
+    },
+    {
+      "phrase": "Ein Ticket nach Hamburg, bitte",
+      "words": [
+        "Berlin"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Asking the way",
+    "who": "a passer-by",
+    "kind": "pip",
+    "prop": "suitcase",
+    "scene": "You are in Berlin with your suitcase, and you need the train station. Ask a passer-by the way, ask if it is far, check the directions, and say thank you.",
+    "headline": "You can ask the way and follow simple directions",
+    "tasks": [
+      {
+        "id": "ask",
+        "label": "Ask the way to the station",
+        "doneWhen": "You asked where the train station is, or how to get there"
+      },
+      {
+        "id": "far",
+        "label": "Ask if it is far",
+        "doneWhen": "You asked if it is far from here"
+      },
+      {
+        "id": "check",
+        "label": "Check the direction",
+        "doneWhen": "You said the direction back: left"
+      },
+      {
+        "id": "thanks",
+        "label": "Say thank you",
+        "doneWhen": "You thanked the passer-by"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hallo! Kann ich Ihnen helfen?",
+        "en": "Hello! Can I help you?",
+        "you": "Entschuldigung, wo ist der Bahnhof?",
+        "keys": [
+          "bahnhof"
+        ],
+        "hint": "Wo ist der Bahnhof?",
+        "note": "Or “Wie komme ich zum Bahnhof?”",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Der Bahnhof? Gehen Sie geradeaus.",
+        "en": "The train station? Go straight ahead.",
+        "you": "Ist es weit von hier?",
+        "keys": [
+          "weit"
+        ],
+        "hint": "Ist es weit?",
+        "note": "",
+        "completes": "far"
+      },
+      {
+        "waiter": "Nein, es ist nicht weit. Dann biegen Sie links ab.",
+        "en": "No, it is not far. Then turn left.",
+        "you": "Links? Gut, danke.",
+        "keys": [
+          "links"
+        ],
+        "hint": "Links?",
+        "note": "Say the direction back to check you understood.",
+        "completes": "check"
+      },
+      {
+        "waiter": "Ja, links. Und dann die erste Straße rechts.",
+        "en": "Yes, left. And then the first street on the right.",
+        "you": "Die erste Straße rechts. Vielen Dank!",
+        "keys": [
+          "danke",
+          "dank"
+        ],
+        "hint": "Vielen Dank!",
+        "note": "Or just “Danke schön!”",
+        "completes": "thanks"
+      }
+    ],
+    "closing": {
+      "waiter": "Gern! Tschüss!",
+      "en": "You're welcome! Bye!"
+    },
+    "words": [
+      "der Bahnhof",
+      "geradeaus",
+      "links",
+      "weit"
+    ]
+  },
+  "guide": {
+    "intro": "Asking where places are, asking the way, and following simple directions.",
+    "notes": [
+      {
+        "title": "Der, die, das: the word before the noun",
+        "text": "Every German noun has a gender, and the little word before it shows which one. Der is for masculine words, die for feminine and das for neuter: der Bahnhof, die Bank, das Hotel. You can't always guess the gender from the meaning, so learn each noun with its word. From this unit: der Bahnhof, der Flughafen, der Zug, der Bus, die Bank, die Post, die Toilette, die U-Bahn, die Bushaltestelle, die Straße, das Hotel, das Café, das Ticket, das Gleis.",
+        "examples": [
+          {
+            "es": "Wo ist der Bahnhof?",
+            "en": "Where is the train station?"
+          },
+          {
+            "es": "Wo ist die Post?",
+            "en": "Where is the post office?"
+          },
+          {
+            "es": "Wo ist das Hotel?",
+            "en": "Where is the hotel?"
+          }
+        ]
+      },
+      {
+        "title": "Zum and zur mean “to the”",
+        "text": "When you ask the way, der and das change to zum, and die changes to zur. So der Bahnhof becomes zum Bahnhof, das Hotel becomes zum Hotel, and die Post becomes zur Post. For now, learn them as whole phrases: zum Bahnhof, zum Hotel, zum Flughafen, zur Post. For a city, use nach: nach Hamburg.",
+        "examples": [
+          {
+            "es": "Wie komme ich zum Bahnhof?",
+            "en": "How do I get to the train station?"
+          },
+          {
+            "es": "Wie komme ich zur Post?",
+            "en": "How do I get to the post office?"
+          },
+          {
+            "es": "Welcher Bus fährt zum Flughafen?",
+            "en": "Which bus goes to the airport?"
+          }
+        ]
+      },
+      {
+        "title": "Directions use the Sie command",
+        "text": "To tell a stranger what to do, put the verb first and Sie right after it: “Gehen Sie geradeaus” (Go straight ahead). Some verbs have a small extra part that jumps to the end: biegen … ab means “turn”, so you hear “Biegen Sie links ab” (Turn left). People in the street use Sie with you, and you say Sie to them too.",
+        "examples": [
+          {
+            "es": "Gehen Sie geradeaus",
+            "en": "Go straight ahead"
+          },
+          {
+            "es": "Biegen Sie links ab",
+            "en": "Turn left"
+          },
+          {
+            "es": "Biegen Sie rechts ab",
+            "en": "Turn right"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Bahnhof",
+        "tip": "The h after a is silent and just makes the a long. The h in “hof” is said: BAHN-hohf."
+      },
+      {
+        "word": "Zum, zur",
+        "tip": "z is always a ts sound, like the end of “cats”: tsoom, tsoor."
+      },
+      {
+        "word": "Straße",
+        "tip": "st at the start of a word sounds like sht, and ß is a sharp s: SHTRAH-seh."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A ticket",
+        "spain": "Ein Ticket (or eine Fahrkarte)",
+        "latam": "Ein Ticket (in Switzerland also ein Billett)",
+        "note": "“Ein Ticket” is understood everywhere."
+      },
+      {
+        "en": "The restroom",
+        "spain": "Die Toilette",
+        "latam": "Die Toilette (often das WC, said vay-TSAY)",
+        "note": "You see WC on signs in Germany too."
+      },
+      {
+        "en": "Excuse me",
+        "spain": "Entschuldigung",
+        "latam": "Entschuldigung (in Swiss German you may hear Exgüsi)",
+        "note": "“Entschuldigung” works everywhere."
+      }
+    ]
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "id": 14,
+  "topic": "Free time and likes (level A1)\nGrammar for this unit: gern; mögen; gefallen as whole phrases.\nThe learner should be able to say: I can say what I like; I can agree; I can invite someone.\nCheckpoint role-play (make plans, played by momo): Making weekend plans with a friend (du): sharing likes and agreeing on an activity.\nThe guide covers: Gern after the verb says you like doing it: Ich spiele gern Fußball; Mögen is irregular (ich mag, du magst) and goes with nouns: Ich mag Hunde; Gefallen works the other way round: Der Film gefällt mir.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. What you like: Ich höre gern Musik (I like listening to music); Ich mag Hunde (I like dogs); Ich esse nicht gern Fisch (I don't like eating fish); Der Film gefällt mir (I like the movie)\n2. Me too, me neither: Ich auch (Me too); Ich nicht (Not me); Ich auch nicht (Me neither)\n3. Hobbies: Ich spiele Fußball (I play soccer); Ich spiele Gitarre (I play the guitar); Ich fahre gern Fahrrad (I like riding my bike)\n4. Invitations: Hast du Lust ins Kino zu gehen? (Do you feel like going to the movies?); Gern, ich komme mit! (Gladly, I'll come along!); Leider habe ich keine Zeit (Unfortunately I don't have time); Vielleicht ein anderes Mal (Maybe another time)\n5. Review: Ich höre gern Musik (I like listening to music); Ich auch (Me too); Hast du Lust ins Kino zu gehen? (Do you feel like going to the movies?)",
+  "unit": {
+    "title": "Free time and likes",
+    "goal": "Say what you like, agree with a friend, and invite someone out",
+    "example": "Ich höre gern Musik. Hast du Lust ins Kino zu gehen?",
+    "canDo": "I can say what I like, agree with someone, and invite a friend",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "What you like",
+      "phrases": [
+        {
+          "es": "Ich höre gern Musik",
+          "en": "I like listening to music"
+        },
+        {
+          "es": "Ich mag Hunde",
+          "en": "I like dogs"
+        },
+        {
+          "es": "Ich esse nicht gern Fisch",
+          "en": "I don't like eating fish"
+        },
+        {
+          "es": "Der Film gefällt mir",
+          "en": "I like the movie"
+        },
+        {
+          "es": "Was machst du gern?",
+          "en": "What do you like doing?"
+        },
+        {
+          "es": "Der Hund, die Musik, der Film",
+          "en": "The dog, the music, the movie"
+        }
+      ],
+      "speak": {
+        "es": "Ich höre gern Musik",
+        "en": "I like listening to music"
+      },
+      "tip": "For the ö in “höre”, say “ay” and round your lips as if for “oo”: HUH-ruh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Was machst du gern?",
+        "en": "What do you like doing?",
+        "accept": [
+          "ich _ gern _",
+          "ich _ gern",
+          "ich _ gern _ _",
+          "ich mag _",
+          "ich mag _ _",
+          "gern _",
+          "_ gern _",
+          "musik",
+          "ich hore gern musik",
+          "ich sehe gern fern"
+        ],
+        "hint": "Ich höre gern Musik.",
+        "tip": "Say something you like doing: “Ich höre gern Musik” or “Ich sehe gern fern”.",
+        "reply": "Super! Das ist schön.",
+        "replyEn": "Great! That's nice."
+      }
+    },
+    {
+      "title": "Me too, me neither",
+      "phrases": [
+        {
+          "es": "Ich auch",
+          "en": "Me too"
+        },
+        {
+          "es": "Ich nicht",
+          "en": "Not me"
+        },
+        {
+          "es": "Ich auch nicht",
+          "en": "Me neither"
+        },
+        {
+          "es": "Ich mag keine Katzen",
+          "en": "I don't like cats"
+        },
+        {
+          "es": "Wirklich?",
+          "en": "Really?"
+        },
+        {
+          "es": "Die Katze, die Katzen",
+          "en": "The cat, the cats"
+        }
+      ],
+      "speak": {
+        "es": "Ich auch nicht",
+        "en": "Me neither"
+      },
+      "tip": "The ch in “ich” is soft: put your tongue where it is for the y in “yes” and breathe out. The ch in “auch” is rougher, from the back of the throat, after an “ow” sound. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ich esse nicht gern Fisch. Und du?",
+        "en": "I don't like eating fish. And you?",
+        "accept": [
+          "ich auch nicht",
+          "auch nicht",
+          "ich esse auch nicht gern fisch",
+          "ich esse gern fisch",
+          "ich esse nicht gern fisch",
+          "ich mag fisch",
+          "ich mag keinen fisch",
+          "ich mag keine fische",
+          "ich esse gern _",
+          "ich _ gern fisch"
+        ],
+        "hint": "Ich auch nicht.",
+        "tip": "Agree with “Ich auch nicht”, or disagree with “Ich esse gern Fisch”.",
+        "reply": "Aha, interessant!",
+        "replyEn": "Oh, interesting!"
+      }
+    },
+    {
+      "title": "Hobbies",
+      "phrases": [
+        {
+          "es": "Ich spiele Fußball",
+          "en": "I play soccer"
+        },
+        {
+          "es": "Ich spiele Gitarre",
+          "en": "I play the guitar"
+        },
+        {
+          "es": "Ich fahre gern Fahrrad",
+          "en": "I like riding my bike"
+        },
+        {
+          "es": "Ich schwimme gern",
+          "en": "I like swimming"
+        },
+        {
+          "es": "Was machst du am Wochenende?",
+          "en": "What do you do on the weekend?"
+        },
+        {
+          "es": "Der Fußball, die Gitarre, das Fahrrad",
+          "en": "The soccer ball, the guitar, the bike"
+        }
+      ],
+      "speak": {
+        "es": "Ich fahre gern Fahrrad",
+        "en": "I like riding my bike"
+      },
+      "tip": "Make the a in “fahre” long, like “father”: FAH-ruh. A d at the end of a word sounds like t, so “Fahrrad” is FAR-raht. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Was machst du am Wochenende?",
+        "en": "What do you do on the weekend?",
+        "accept": [
+          "ich spiele _",
+          "ich spiele gern _",
+          "ich spiele _ _",
+          "ich _ gern",
+          "ich _ gern _",
+          "ich fahre gern fahrrad",
+          "ich fahre fahrrad",
+          "am wochenende _ ich _",
+          "am wochenende _ ich gern _",
+          "am wochenende _ ich gern",
+          "fussball",
+          "gitarre",
+          "fahrrad"
+        ],
+        "hint": "Am Wochenende spiele ich …",
+        "tip": "Name a hobby: “Ich spiele Fußball”, “Ich spiele Gitarre” or “Ich schwimme gern”.",
+        "reply": "Cool! Das klingt gut.",
+        "replyEn": "Cool! That sounds good."
+      }
+    },
+    {
+      "title": "Invitations",
+      "phrases": [
+        {
+          "es": "Hast du Lust ins Kino zu gehen?",
+          "en": "Do you feel like going to the movies?"
+        },
+        {
+          "es": "Gern, ich komme mit!",
+          "en": "Gladly, I'll come along!"
+        },
+        {
+          "es": "Leider habe ich keine Zeit",
+          "en": "Unfortunately I don't have time"
+        },
+        {
+          "es": "Vielleicht ein anderes Mal",
+          "en": "Maybe another time"
+        },
+        {
+          "es": "Gute Idee!",
+          "en": "Good idea!"
+        },
+        {
+          "es": "Die Lust, das Kino, die Idee, das Mal",
+          "en": "The desire, the movie theater, the idea, the time (occasion)"
+        }
+      ],
+      "speak": {
+        "es": "Hast du Lust ins Kino zu gehen?",
+        "en": "Do you feel like going to the movies?"
+      },
+      "tip": "German z sounds like “ts”, as in “cats”: “zu” is TSOO. The u in “Lust” is short, like “oo” in “book”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hast du Lust ins Kino zu gehen?",
+        "en": "Do you feel like going to the movies?",
+        "accept": [
+          "gern ich komme mit",
+          "ich komme mit",
+          "gern",
+          "ja gern",
+          "sehr gern",
+          "ja",
+          "gute idee",
+          "ja gute idee",
+          "leider habe ich keine zeit",
+          "ich habe keine zeit",
+          "keine zeit",
+          "leider nicht",
+          "vielleicht ein anderes mal",
+          "nein danke"
+        ],
+        "hint": "Gern, ich komme mit!",
+        "tip": "Say yes with “Gern, ich komme mit!” or no with “Leider habe ich keine Zeit”.",
+        "reply": "Alles klar!",
+        "replyEn": "All right!"
+      }
+    },
+    {
+      "title": "Free time review",
+      "phrases": [
+        {
+          "es": "Ich höre gern Musik",
+          "en": "I like listening to music"
+        },
+        {
+          "es": "Ich auch",
+          "en": "Me too"
+        },
+        {
+          "es": "Hast du Lust ins Kino zu gehen?",
+          "en": "Do you feel like going to the movies?"
+        },
+        {
+          "es": "Der Film gefällt mir",
+          "en": "I like the movie"
+        },
+        {
+          "es": "Ich spiele Fußball",
+          "en": "I play soccer"
+        },
+        {
+          "es": "Gern, ich komme mit!",
+          "en": "Gladly, I'll come along!"
+        }
+      ],
+      "speak": {
+        "es": "Der Film gefällt mir",
+        "en": "I like the movie"
+      },
+      "tip": "Stress the second part of “gefällt”: guh-FELT. The ä sounds like the e in “bet”, and “mir” sounds like “meer”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ich höre gern Musik. Und du?",
+        "en": "I like listening to music. And you?",
+        "accept": [
+          "ich auch",
+          "ich nicht",
+          "ich auch gern",
+          "ja ich auch",
+          "ich hore auch gern musik",
+          "ich hore gern musik",
+          "ich hore nicht gern musik",
+          "ich mag musik",
+          "ich _ gern _",
+          "ich _ gern",
+          "ja"
+        ],
+        "hint": "Ich auch!",
+        "tip": "Agree with “Ich auch”, or say “Ich nicht” and what you like.",
+        "reply": "Aha, interessant!",
+        "replyEn": "Oh, interesting!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Ich nicht",
+      "Ich auch nicht"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Gern, ich komme mit!",
+      "words": [
+        "Ja",
+        "Sehr"
+      ]
+    },
+    {
+      "phrase": "Hast du Lust ins Kino zu gehen?",
+      "words": [
+        "heute",
+        "morgen"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Weekend plans",
+    "who": "your friend Momo",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "It is Friday in Berlin. Your friend Momo calls you. Say what you like, agree with Momo, and invite Momo to do something on Saturday.",
+    "headline": "You can make weekend plans with a friend",
+    "tasks": [
+      {
+        "id": "like",
+        "label": "Say what you like",
+        "doneWhen": "You said something you like doing"
+      },
+      {
+        "id": "agree",
+        "label": "Agree with Momo",
+        "doneWhen": "You said you like it too, or that you don't"
+      },
+      {
+        "id": "invite",
+        "label": "Invite Momo",
+        "doneWhen": "You asked Momo to do something with you"
+      },
+      {
+        "id": "time",
+        "label": "Agree on a time",
+        "doneWhen": "You said yes to the time"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hallo! Was machst du gern am Wochenende?",
+        "en": "Hi! What do you like doing on the weekend?",
+        "you": "Ich fahre gern Fahrrad.",
+        "keys": [
+          "gern",
+          "mag",
+          "spiele",
+          "fahre",
+          "schwimme",
+          "hore",
+          "musik",
+          "fussball",
+          "gitarre",
+          "fahrrad"
+        ],
+        "hint": "Ich … gern …",
+        "note": "Or “Ich spiele Fußball” or “Ich höre gern Musik”.",
+        "completes": "like"
+      },
+      {
+        "waiter": "Cool! Ich höre gern Musik. Und du?",
+        "en": "Cool! I like listening to music. And you?",
+        "you": "Ich auch!",
+        "keys": [
+          "auch",
+          "nicht",
+          "gern",
+          "mag"
+        ],
+        "hint": "Ich auch!",
+        "note": "Or “Ich nicht” if you don't.",
+        "completes": "agree"
+      },
+      {
+        "waiter": "Super! Am Samstag habe ich Zeit.",
+        "en": "Great! I have time on Saturday.",
+        "you": "Hast du Lust ins Kino zu gehen?",
+        "keys": [
+          "lust",
+          "kino",
+          "wollen",
+          "gehen"
+        ],
+        "hint": "Hast du Lust …?",
+        "note": "Or “Wollen wir ins Kino gehen?”",
+        "completes": "invite"
+      },
+      {
+        "waiter": "Gute Idee! Um sieben Uhr?",
+        "en": "Good idea! At seven o'clock?",
+        "you": "Ja, gern!",
+        "keys": [
+          "gern",
+          "ja",
+          "idee",
+          "sieben",
+          "7",
+          "mit"
+        ],
+        "hint": "",
+        "note": "Or “Gern, ich komme mit!”",
+        "completes": "time"
+      }
+    ],
+    "closing": {
+      "waiter": "Super! Dann um sieben am Bahnhof. Bis dann!",
+      "en": "Great! Then at seven at the train station. See you then!"
+    },
+    "words": [
+      "gern",
+      "Lust",
+      "Kino"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you like, agreeing with a friend, and inviting someone out.",
+    "notes": [
+      {
+        "title": "Gern: I like doing it",
+        "text": "To say you like doing something, use the normal verb and put gern right after it. “Ich spiele Fußball” means “I play soccer”. “Ich spiele gern Fußball” means “I like playing soccer”. For something you don't like doing, put nicht before gern: “Ich esse nicht gern Fisch”. You can also use gern alone to say yes to an invitation: “Gern!” (Gladly!).",
+        "examples": [
+          {
+            "es": "Ich höre gern Musik",
+            "en": "I like listening to music"
+          },
+          {
+            "es": "Ich spiele gern Fußball",
+            "en": "I like playing soccer"
+          },
+          {
+            "es": "Ich esse nicht gern Fisch",
+            "en": "I don't like eating fish"
+          }
+        ]
+      },
+      {
+        "title": "Mögen: I like it",
+        "text": "To say you like a thing, an animal or a person, use mögen with a noun. It is irregular: ich mag (I like), du magst (you like). For “I don't like”, use keine before a plural noun: “Ich mag keine Katzen”. Be careful: “Ich mag” (I like) is not “Ich möchte” (I would like), which you use to order at a café.",
+        "examples": [
+          {
+            "es": "Ich mag Hunde",
+            "en": "I like dogs"
+          },
+          {
+            "es": "Magst du Katzen?",
+            "en": "Do you like cats?"
+          },
+          {
+            "es": "Ich mag keine Katzen",
+            "en": "I don't like cats"
+          }
+        ]
+      },
+      {
+        "title": "Gefallen: it pleases me",
+        "text": "Gefallen works the other way round. The thing you like comes first, and you are “mir” (to me). “Der Film gefällt mir” really means “The movie pleases me”. It works like “Mir ist kalt”, which you already know. Use it for things you see or try, like a movie or an apartment.",
+        "examples": [
+          {
+            "es": "Der Film gefällt mir",
+            "en": "I like the movie"
+          },
+          {
+            "es": "Die Wohnung gefällt mir",
+            "en": "I like the apartment"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Ich mag",
+        "tip": "A g at the end of a word sounds like k, so “mag” is MAHK, with a long “ah”."
+      },
+      {
+        "word": "Gefällt mir",
+        "tip": "Stress the second part: guh-FELT. The ä sounds like the e in “bet”, and “mir” sounds like “meer”."
+      },
+      {
+        "word": "Zu",
+        "tip": "German z always sounds like “ts”, as in “cats”: TSOO. Same in “Zeit”: TSITE."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The bike",
+        "spain": "Das Fahrrad",
+        "latam": "Austria: das Fahrrad (also das Radl); Switzerland: das Velo",
+        "note": "In Switzerland “Velo” is the everyday word."
+      },
+      {
+        "en": "Soccer",
+        "spain": "Fußball",
+        "latam": "Austria: Fußball; Switzerland: Fussball",
+        "note": "Switzerland never uses ß and always writes ss instead."
+      },
+      {
+        "en": "Bye! (to a friend)",
+        "spain": "Tschüss!",
+        "latam": "Austria: Servus! or Baba!; Switzerland: Tschau! or Ciao!",
+        "note": "In Austria “Servus” means both hi and bye among friends."
+      }
+    ]
+  }
+}

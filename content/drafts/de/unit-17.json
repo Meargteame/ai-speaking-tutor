@@ -1,0 +1,529 @@
+{
+  "id": 17,
+  "topic": "At the restaurant (level A2)\nGrammar for this unit: ich hätte gern; könnten Sie…?.\nThe learner should be able to say: I can book a table; I can order a meal; I can ask for things.\nCheckpoint role-play (get it done, played by sunny): Booking a table by phone and then ordering a meal at the restaurant, with Sie to the waiter.\nThe guide covers: Ich hätte gern... is the polite way to order: Ich hätte gern eine Suppe; Könnten Sie...? is a polite request: Könnten Sie mir die Karte bringen?; In Germany you ask for the bill with Zahlen, bitte, and you usually say the total when you pay.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Booking a table: Ich möchte einen Tisch reservieren (I would like to reserve a table); Für vier Personen, um acht Uhr (For four people, at eight o'clock); Haben Sie einen Tisch am Fenster? (Do you have a table by the window?)\n2. The menu: Könnte ich die Speisekarte haben? (Could I have the menu?); Was empfehlen Sie? (What do you recommend?); Ich bin Vegetarier (I am a vegetarian); Was ist die Tagessuppe? (What is the soup of the day?)\n3. Ordering: Ich hätte gern das Schnitzel (I would like the schnitzel); Dazu ein Wasser, bitte (With that a water, please); Als Nachtisch nehme ich ein Eis (For dessert I'll have an ice cream)\n4. During the meal: Könnten Sie mir bitte Brot bringen? (Could you bring me some bread, please?); Es schmeckt sehr gut (It tastes very good); Zahlen, bitte (The check, please)\n5. Review: Ich möchte einen Tisch reservieren (I would like to reserve a table); Ich hätte gern das Schnitzel (I would like the schnitzel); Zahlen, bitte (The check, please)",
+  "unit": {
+    "title": "At the restaurant (level A2)",
+    "goal": "Book a table, order a meal and ask for things politely",
+    "example": "Ich hätte gern das Schnitzel. Könnten Sie mir bitte Brot bringen?",
+    "canDo": "I can book a table, order a meal and ask for things",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Booking a table",
+      "phrases": [
+        {
+          "es": "Ich möchte einen Tisch reservieren",
+          "en": "I would like to reserve a table"
+        },
+        {
+          "es": "Für vier Personen, um acht Uhr",
+          "en": "For four people, at eight o'clock"
+        },
+        {
+          "es": "Haben Sie einen Tisch am Fenster?",
+          "en": "Do you have a table by the window?"
+        },
+        {
+          "es": "Für morgen Abend",
+          "en": "For tomorrow evening"
+        },
+        {
+          "es": "Auf welchen Namen?",
+          "en": "Under what name?"
+        },
+        {
+          "es": "Die Person, die Personen",
+          "en": "The person, the people"
+        }
+      ],
+      "speak": {
+        "es": "Ich möchte einen Tisch reservieren",
+        "en": "I would like to reserve a table"
+      },
+      "tip": "In “reservieren” the v sounds like an English v, the s sounds like z, and “ie” is a long ee: ray-zer-VEE-ren. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Restaurant Linde, guten Tag. Für wie viele Personen?",
+        "en": "Restaurant Linde, hello. For how many people?",
+        "accept": [
+          "fur _ personen",
+          "fur _ person",
+          "fur _",
+          "_ personen",
+          "wir sind _",
+          "zu zweit",
+          "zu dritt",
+          "zu viert",
+          "einen tisch fur _"
+        ],
+        "hint": "Für … Personen, um acht Uhr.",
+        "tip": "Say how many people: “Für vier Personen” or “Für zwei Personen”.",
+        "reply": "Gut. Und auf welchen Namen?",
+        "replyEn": "Good. And under what name?"
+      }
+    },
+    {
+      "title": "The menu",
+      "phrases": [
+        {
+          "es": "Könnte ich die Speisekarte haben?",
+          "en": "Could I have the menu?"
+        },
+        {
+          "es": "Was empfehlen Sie?",
+          "en": "What do you recommend?"
+        },
+        {
+          "es": "Ich bin Vegetarier",
+          "en": "I am a vegetarian (said by a man)"
+        },
+        {
+          "es": "Ich bin Vegetarierin",
+          "en": "I am a vegetarian (said by a woman)"
+        },
+        {
+          "es": "Was ist die Tagessuppe?",
+          "en": "What is the soup of the day?"
+        },
+        {
+          "es": "Ist das ohne Fleisch?",
+          "en": "Is that without meat? (das Fleisch, the meat)"
+        }
+      ],
+      "speak": {
+        "es": "Könnte ich die Speisekarte haben?",
+        "en": "Could I have the menu?"
+      },
+      "tip": "In “Speisekarte”, “sp” at the start sounds like shp, and “ei” sounds like the word eye: SHPY-zeh-kar-teh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hier ist die Speisekarte. Haben Sie eine Frage?",
+        "en": "Here is the menu. Do you have a question?",
+        "accept": [
+          "was empfehlen sie",
+          "empfehlen",
+          "was ist die tagessuppe",
+          "tagessuppe",
+          "ich bin vegetarier",
+          "ich bin vegetarierin",
+          "vegetarier",
+          "vegetarierin",
+          "ist das ohne fleisch",
+          "ohne fleisch",
+          "nein danke"
+        ],
+        "hint": "Ja. Was ist die Tagessuppe?",
+        "tip": "Ask a question, like “Was empfehlen Sie?”, or say “Ich bin Vegetarier” (a woman says “Vegetarierin”).",
+        "reply": "Heute ist es eine Tomatensuppe. Sie ist ohne Fleisch.",
+        "replyEn": "Today it is a tomato soup. It has no meat."
+      }
+    },
+    {
+      "title": "Ordering",
+      "phrases": [
+        {
+          "es": "Ich hätte gern das Schnitzel",
+          "en": "I would like the schnitzel"
+        },
+        {
+          "es": "Ich hätte gern eine Suppe",
+          "en": "I would like a soup"
+        },
+        {
+          "es": "Dazu ein Wasser, bitte",
+          "en": "With that a water, please"
+        },
+        {
+          "es": "Als Nachtisch nehme ich ein Eis",
+          "en": "For dessert I'll have an ice cream"
+        },
+        {
+          "es": "Für mich auch, bitte",
+          "en": "For me too, please"
+        },
+        {
+          "es": "Das Schnitzel, der Nachtisch, das Eis",
+          "en": "The schnitzel, the dessert, the ice cream"
+        }
+      ],
+      "speak": {
+        "es": "Ich hätte gern das Schnitzel",
+        "en": "I would like the schnitzel"
+      },
+      "tip": "“ä” in “hätte” sounds like the e in “bed”, and “tz” in “Schnitzel” is ts, like in “cats”: ikh HET-teh gairn dass SHNIT-sel. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Was hätten Sie gern?",
+        "en": "What would you like?",
+        "accept": [
+          "ich hatte gern _",
+          "ich hatte gern _ _",
+          "ich hatte gerne _ _",
+          "ich nehme _ _",
+          "ich nehme _",
+          "fur mich _ _",
+          "schnitzel",
+          "suppe",
+          "tagessuppe",
+          "salat",
+          "fisch",
+          "eis"
+        ],
+        "hint": "Ich hätte gern …, bitte.",
+        "tip": "Order a dish: “Ich hätte gern das Schnitzel” or “Ich hätte gern eine Suppe”.",
+        "reply": "Sehr gern. Und zu trinken?",
+        "replyEn": "Certainly. And to drink?"
+      }
+    },
+    {
+      "title": "During the meal",
+      "phrases": [
+        {
+          "es": "Könnten Sie mir bitte Brot bringen?",
+          "en": "Could you bring me some bread, please?"
+        },
+        {
+          "es": "Könnten Sie mir noch ein Wasser bringen?",
+          "en": "Could you bring me another water?"
+        },
+        {
+          "es": "Könnten Sie mir das Salz bringen?",
+          "en": "Could you bring me the salt?"
+        },
+        {
+          "es": "Das Brot, das Salz, die Gabel",
+          "en": "The bread, the salt, the fork"
+        },
+        {
+          "es": "Es schmeckt sehr gut",
+          "en": "It tastes very good"
+        },
+        {
+          "es": "Zahlen, bitte",
+          "en": "The check, please"
+        }
+      ],
+      "speak": {
+        "es": "Könnten Sie mir bitte Brot bringen?",
+        "en": "Could you bring me some bread, please?"
+      },
+      "tip": "In “bringen” the “ng” is like in “singer”, with no hard g after it: BRING-en. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Schmeckt es Ihnen?",
+        "en": "Do you like the food? (Does it taste good to you?)",
+        "accept": [
+          "es schmeckt sehr gut",
+          "es schmeckt gut",
+          "schmeckt",
+          "sehr gut",
+          "gut",
+          "ja _ gut",
+          "sehr lecker",
+          "lecker",
+          "das war lecker"
+        ],
+        "hint": "Ja, es schmeckt sehr gut.",
+        "tip": "Say how it tastes: “Es schmeckt sehr gut.”",
+        "reply": "Das freut mich!",
+        "replyEn": "I'm glad!"
+      }
+    },
+    {
+      "title": "Restaurant review",
+      "phrases": [
+        {
+          "es": "Ich möchte einen Tisch reservieren",
+          "en": "I would like to reserve a table"
+        },
+        {
+          "es": "Was empfehlen Sie?",
+          "en": "What do you recommend?"
+        },
+        {
+          "es": "Ich hätte gern das Schnitzel",
+          "en": "I would like the schnitzel"
+        },
+        {
+          "es": "Könnten Sie mir bitte Brot bringen?",
+          "en": "Could you bring me some bread, please?"
+        },
+        {
+          "es": "Es schmeckt sehr gut",
+          "en": "It tastes very good"
+        },
+        {
+          "es": "Zahlen, bitte",
+          "en": "The check, please"
+        }
+      ],
+      "speak": {
+        "es": "Ich hätte gern das Schnitzel und ein Wasser, bitte",
+        "en": "I would like the schnitzel and a water, please"
+      },
+      "tip": "Keep it smooth: one breath for the whole order. The d at the end of “und” sounds like t: oont. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Abend! Haben Sie reserviert?",
+        "en": "Good evening! Do you have a reservation?",
+        "accept": [
+          "ja _",
+          "ich habe reserviert",
+          "auf den namen _",
+          "nein",
+          "ich mochte einen tisch reservieren",
+          "einen tisch fur _",
+          "fur _ personen",
+          "_ personen",
+          "haben sie einen tisch frei",
+          "haben sie einen tisch am fenster"
+        ],
+        "hint": "Ja, auf den Namen …",
+        "tip": "Say you booked: “Ja, auf den Namen …”, or ask for a table: “Für zwei Personen, bitte.”",
+        "reply": "Sehr gut. Ihr Tisch ist am Fenster.",
+        "replyEn": "Very good. Your table is by the window."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Ich bin Vegetarier",
+      "Ich bin Vegetarierin"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Ich hätte gern das Schnitzel",
+      "words": [
+        "gerne"
+      ]
+    },
+    {
+      "phrase": "Ich hätte gern eine Suppe",
+      "words": [
+        "gerne"
+      ]
+    },
+    {
+      "phrase": "Könnte ich die Speisekarte haben?",
+      "words": [
+        "Karte"
+      ]
+    },
+    {
+      "phrase": "Könnten Sie mir bitte Brot bringen?",
+      "words": [
+        "Können"
+      ]
+    },
+    {
+      "phrase": "Es schmeckt sehr gut",
+      "words": [
+        "lecker"
+      ]
+    },
+    {
+      "phrase": "Als Nachtisch nehme ich ein Eis",
+      "words": [
+        "Dessert"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the restaurant",
+    "who": "the waiter",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You call Restaurant Linde in Berlin to book a table. That evening you go there: order a meal, ask the waiter for something, and pay. Use Sie with the waiter.",
+    "headline": "You can book a table, order a meal and ask for things",
+    "tasks": [
+      {
+        "id": "book",
+        "label": "Book a table",
+        "doneWhen": "You asked for a table or said how many people"
+      },
+      {
+        "id": "order",
+        "label": "Order a meal",
+        "doneWhen": "You named a dish"
+      },
+      {
+        "id": "ask",
+        "label": "Ask for something",
+        "doneWhen": "You asked the waiter politely to bring something"
+      },
+      {
+        "id": "pay",
+        "label": "Pay",
+        "doneWhen": "You asked for the check"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Restaurant Linde, guten Tag. Was kann ich für Sie tun?",
+        "en": "Restaurant Linde, hello. What can I do for you?",
+        "you": "Guten Tag. Ich möchte einen Tisch reservieren. Für vier Personen, um acht Uhr.",
+        "keys": [
+          "reservieren",
+          "tisch",
+          "personen",
+          "person",
+          "fur"
+        ],
+        "hint": "Ich möchte einen Tisch reservieren. Für … Personen, um … Uhr.",
+        "note": "Say how many people and when: “Für zwei Personen, um sieben Uhr.”",
+        "completes": "book"
+      },
+      {
+        "waiter": "Guten Abend! Hier ist die Speisekarte. Was hätten Sie gern?",
+        "en": "Good evening! Here is the menu. What would you like?",
+        "you": "Ich hätte gern das Schnitzel.",
+        "keys": [
+          "hatte",
+          "nehme",
+          "schnitzel",
+          "suppe",
+          "tagessuppe",
+          "salat",
+          "fisch"
+        ],
+        "hint": "Ich hätte gern …",
+        "note": "Or “Ich hätte gern eine Suppe.”",
+        "completes": "order"
+      },
+      {
+        "waiter": "Hier ist Ihr Schnitzel. Guten Appetit!",
+        "en": "Here is your schnitzel. Enjoy your meal!",
+        "you": "Danke. Könnten Sie mir bitte Brot bringen?",
+        "keys": [
+          "konnten",
+          "konnen",
+          "bringen",
+          "brot",
+          "salz",
+          "wasser"
+        ],
+        "hint": "Könnten Sie mir bitte … bringen?",
+        "note": "Or ask for the salt: “Könnten Sie mir das Salz bringen?”",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Natürlich, hier ist das Brot. Schmeckt es Ihnen?",
+        "en": "Of course, here is the bread. Do you like the food?",
+        "you": "Ja, es schmeckt sehr gut. Zahlen, bitte.",
+        "keys": [
+          "zahlen",
+          "rechnung"
+        ],
+        "hint": "Ja, sehr gut. Zahlen, bitte.",
+        "note": "“Die Rechnung, bitte” works too.",
+        "completes": "pay"
+      }
+    ],
+    "closing": {
+      "waiter": "Das freut mich! Das macht vierundzwanzig Euro.",
+      "en": "I'm glad! That's twenty-four euros."
+    },
+    "words": [
+      "reservieren",
+      "Schnitzel",
+      "Brot",
+      "Zahlen"
+    ]
+  },
+  "guide": {
+    "intro": "Booking a table, ordering politely, asking for things and paying.",
+    "notes": [
+      {
+        "title": "Ich hätte gern: the polite way to order",
+        "text": "“Ich hätte gern …” means “I would like …”. Hätte comes from haben (to have), so word for word it is “I would have gladly”. It sounds softer and more polite than “Ich nehme …” (I'll have …). Gern comes right after hätte, and then the thing you want: “Ich hätte gern eine Suppe.” The waiter often asks the same way: “Was hätten Sie gern?” You may also hear gerne with an e. It means the same.",
+        "examples": [
+          {
+            "es": "Ich hätte gern eine Suppe",
+            "en": "I would like a soup"
+          },
+          {
+            "es": "Ich hätte gern das Schnitzel",
+            "en": "I would like the schnitzel"
+          },
+          {
+            "es": "Was hätten Sie gern?",
+            "en": "What would you like?"
+          }
+        ]
+      },
+      {
+        "title": "Könnten Sie …? A polite request",
+        "text": "“Könnten Sie …?” means “Could you …?”. It is more polite than “Können Sie …?” (Can you …?). In a yes/no question, könnten comes first. The action word, like bringen (to bring), goes to the very end. Mir means “to me” or “me”. To ask for something for yourself, say “Könnte ich … haben?” (Could I have …?).",
+        "examples": [
+          {
+            "es": "Könnten Sie mir die Karte bringen?",
+            "en": "Could you bring me the menu?"
+          },
+          {
+            "es": "Könnten Sie mir bitte Brot bringen?",
+            "en": "Could you bring me some bread, please?"
+          },
+          {
+            "es": "Könnte ich die Speisekarte haben?",
+            "en": "Could I have the menu?"
+          }
+        ]
+      },
+      {
+        "title": "Paying: Zahlen, bitte",
+        "text": "In Germany the waiter does not bring the bill on their own. You ask for it: “Zahlen, bitte” (literally “Pay, please”) or “Die Rechnung, bitte”. The waiter often asks “Zusammen oder getrennt?” (Together or separately?) and pays you at the table. When you pay, say the total you want to give, with the tip added. A tip of about 5 to 10 percent is usual. If the bill is 18 euros, you can give 20 and say “Zwanzig, bitte” or “Stimmt so” (Keep the change).",
+        "examples": [
+          {
+            "es": "Zahlen, bitte",
+            "en": "The check, please"
+          },
+          {
+            "es": "Zusammen, bitte",
+            "en": "Together, please"
+          },
+          {
+            "es": "Zwanzig Euro, bitte. Stimmt so",
+            "en": "Twenty euros, please. Keep the change"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Könnten",
+        "tip": "For ö, say the e in “her”, but round your lips as if you were saying “oh”. Don't let it slide into “kon”: KERN-ten, with no r sound."
+      },
+      {
+        "word": "Zahlen",
+        "tip": "German z always sounds like ts, as in “cats”, and the ah is long: TSAH-len."
+      },
+      {
+        "word": "Nachtisch",
+        "tip": "ch after a is a rough sound in the back of the throat, like the end of Scottish “loch”. The sch is sh: NAKH-tish."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Dessert",
+        "spain": "Der Nachtisch",
+        "latam": "Austria: die Nachspeise. Switzerland: das Dessert",
+        "note": "Dessert is understood everywhere."
+      },
+      {
+        "en": "A bread roll",
+        "spain": "Das Brötchen",
+        "latam": "Austria: die Semmel. Switzerland: das Brötli",
+        "note": "In many restaurants a basket of bread or rolls costs extra."
+      },
+      {
+        "en": "Schnitzel",
+        "spain": "Das Schnitzel (often pork)",
+        "latam": "Austria: das Wiener Schnitzel (always veal)",
+        "note": "In Germany a pork version is called “Schnitzel Wiener Art”."
+      },
+      {
+        "en": "The tip",
+        "spain": "About 5 to 10 percent, said when you pay",
+        "latam": "Austria: the same. Switzerland: service is included, so people just round up a little",
+        "note": ""
+      }
+    ]
+  }
+}

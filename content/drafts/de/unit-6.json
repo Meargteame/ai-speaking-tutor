@@ -1,0 +1,517 @@
+{
+  "id": 6,
+  "topic": "Days, times and making plans (level A1)\nGrammar for this unit: the time; time-first sentences as whole phrases.\nThe learner should be able to say: I can say the day and time; I can arrange to meet.\nCheckpoint role-play (make plans, played by pip): Arranging to meet a friend this week: day, time and place (Pip).\nThe guide covers: Time first, then the verb: Am Freitag habe ich Zeit; learn these as whole phrases; Telling time: halb vier means half past three; Germans say Uhr for o'clock and often use the 24-hour clock.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Days: Heute ist Montag (Today is Monday); Morgen ist Dienstag (Tomorrow is Tuesday); Am Freitag (On Friday); Am Wochenende (At the weekend)\n2. Telling the time: Wie spät ist es? (What time is it?); Es ist drei Uhr (It's three o'clock); Es ist halb vier (It's half past three); Um acht Uhr (At eight o'clock)\n3. Are you free?: Hast du Zeit? (Do you have time?); Hast du morgen Zeit? (Are you free tomorrow?); Am Samstag habe ich Zeit (I'm free on Saturday); Heute Abend kann ich nicht (I can't tonight)\n4. Making a plan: Wollen wir ins Kino gehen? (Shall we go to the movies?); Um sieben Uhr? (At seven o'clock?); Wo treffen wir uns? (Where shall we meet?); Bis dann! (See you then!)\n5. Review: Hast du morgen Zeit? (Are you free tomorrow?); Am Samstag habe ich Zeit (I'm free on Saturday); Um sieben Uhr? (At seven o'clock?); Bis dann! (See you then!)",
+  "unit": {
+    "title": "Days, times and making plans",
+    "goal": "Say the day and the time, and arrange to meet a friend",
+    "example": "Hast du morgen Zeit? Um sieben Uhr? Bis dann!",
+    "canDo": "I can say the day and time, and I can arrange to meet",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Days",
+      "phrases": [
+        {
+          "es": "Heute ist Montag",
+          "en": "Today is Monday"
+        },
+        {
+          "es": "Morgen ist Dienstag",
+          "en": "Tomorrow is Tuesday"
+        },
+        {
+          "es": "Welcher Tag ist heute?",
+          "en": "What day is it today?"
+        },
+        {
+          "es": "Am Freitag",
+          "en": "On Friday"
+        },
+        {
+          "es": "Am Wochenende",
+          "en": "On the weekend"
+        },
+        {
+          "es": "Der Samstag, der Sonntag, das Wochenende",
+          "en": "Saturday, Sunday, the weekend"
+        }
+      ],
+      "speak": {
+        "es": "Heute ist Montag",
+        "en": "Today is Monday"
+      },
+      "tip": "In “heute” the eu sounds like “oy” in “boy”, and the final e is a soft “uh”: HOY-tuh. The g at the end of “Montag” sounds like k: MOHN-tahk. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Welcher Tag ist heute?",
+        "en": "Hi! What day is it today?",
+        "accept": [
+          "heute ist _",
+          "montag",
+          "dienstag",
+          "mittwoch",
+          "donnerstag",
+          "freitag",
+          "samstag",
+          "sonnabend",
+          "sonntag"
+        ],
+        "hint": "Heute ist …",
+        "tip": "Say the day: “Heute ist Montag” or just the day, like “Freitag”.",
+        "reply": "Danke! Sehr gut.",
+        "replyEn": "Thanks! Very good."
+      }
+    },
+    {
+      "title": "Telling the time",
+      "phrases": [
+        {
+          "es": "Wie spät ist es?",
+          "en": "What time is it?"
+        },
+        {
+          "es": "Es ist drei Uhr",
+          "en": "It's three o'clock"
+        },
+        {
+          "es": "Es ist halb vier",
+          "en": "It's half past three"
+        },
+        {
+          "es": "Um acht Uhr",
+          "en": "At eight o'clock"
+        },
+        {
+          "es": "Die Uhr, die Zeit",
+          "en": "The clock, the time"
+        },
+        {
+          "es": "Es ist zwanzig Uhr",
+          "en": "It's eight p.m. (20:00)"
+        }
+      ],
+      "speak": {
+        "es": "Es ist halb vier",
+        "en": "It's half past three"
+      },
+      "tip": "The b at the end of “halb” sounds like p: HALP. “Vier” sounds like the English word “fear”: es ist HALP feer. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Entschuldigung, wie spät ist es?",
+        "en": "Excuse me, what time is it?",
+        "accept": [
+          "es ist _ uhr",
+          "es ist _ uhr _",
+          "_ uhr",
+          "es ist halb _",
+          "halb _",
+          "es ist _"
+        ],
+        "hint": "Es ist … Uhr.",
+        "tip": "Say the time: “Es ist drei Uhr” or “Es ist halb vier”.",
+        "reply": "Danke schön!",
+        "replyEn": "Thank you!"
+      }
+    },
+    {
+      "title": "Are you free?",
+      "phrases": [
+        {
+          "es": "Hast du Zeit?",
+          "en": "Do you have time?"
+        },
+        {
+          "es": "Hast du morgen Zeit?",
+          "en": "Are you free tomorrow?"
+        },
+        {
+          "es": "Am Samstag habe ich Zeit",
+          "en": "I'm free on Saturday"
+        },
+        {
+          "es": "Ja, ich habe Zeit",
+          "en": "Yes, I'm free"
+        },
+        {
+          "es": "Morgen habe ich keine Zeit",
+          "en": "I'm not free tomorrow"
+        },
+        {
+          "es": "Heute Abend kann ich nicht",
+          "en": "I can't tonight"
+        }
+      ],
+      "speak": {
+        "es": "Am Samstag habe ich Zeit",
+        "en": "I'm free on Saturday"
+      },
+      "tip": "“Zeit” starts with a ts sound, like the end of “cats”: TSITE. In “habe” the final e is a soft “uh”: HAH-buh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Hast du am Samstag Zeit?",
+        "en": "Hi! Are you free on Saturday?",
+        "accept": [
+          "ja",
+          "ja ich habe zeit",
+          "ich habe zeit",
+          "am samstag habe ich zeit",
+          "ja am samstag habe ich zeit",
+          "ja gern",
+          "gern",
+          "gerne",
+          "nein",
+          "am samstag kann ich nicht",
+          "ich kann nicht",
+          "am samstag habe ich keine zeit",
+          "ich habe keine zeit",
+          "keine zeit"
+        ],
+        "hint": "Ja, am Samstag habe ich Zeit.",
+        "tip": "Say yes or no: “Am Samstag habe ich Zeit” or “Am Samstag kann ich nicht”.",
+        "reply": "Alles klar!",
+        "replyEn": "All right!"
+      }
+    },
+    {
+      "title": "Making a plan",
+      "phrases": [
+        {
+          "es": "Wollen wir ins Kino gehen?",
+          "en": "Shall we go to the movies? (das Kino)"
+        },
+        {
+          "es": "Ja, gern!",
+          "en": "Yes, I'd love to!"
+        },
+        {
+          "es": "Um sieben Uhr?",
+          "en": "At seven o'clock?"
+        },
+        {
+          "es": "Wo treffen wir uns?",
+          "en": "Where shall we meet?"
+        },
+        {
+          "es": "Am Bahnhof",
+          "en": "At the station"
+        },
+        {
+          "es": "Bis dann!",
+          "en": "See you then!"
+        }
+      ],
+      "speak": {
+        "es": "Wo treffen wir uns?",
+        "en": "Where shall we meet?"
+      },
+      "tip": "German w sounds like English v: VOH. The u in “uns” is short, like “oo” in “book”: OONS. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Wollen wir ins Kino gehen?",
+        "en": "Hi! Shall we go to the movies?",
+        "accept": [
+          "ja gern",
+          "ja gerne",
+          "gern",
+          "gerne",
+          "ja",
+          "gute idee",
+          "ja gern um _ uhr",
+          "ja gerne um _ uhr",
+          "ja um _ uhr",
+          "um _ uhr",
+          "um halb _",
+          "ja gern um halb _",
+          "wo treffen wir uns",
+          "ja gern wo treffen wir uns",
+          "am _ habe ich zeit"
+        ],
+        "hint": "Ja, gern! Um … Uhr?",
+        "tip": "Say yes and suggest a time: “Ja, gern! Um sieben Uhr?”",
+        "reply": "Super! Bis dann!",
+        "replyEn": "Great! See you then!"
+      }
+    },
+    {
+      "title": "Plans review",
+      "phrases": [
+        {
+          "es": "Hast du morgen Zeit?",
+          "en": "Are you free tomorrow?"
+        },
+        {
+          "es": "Am Samstag habe ich Zeit",
+          "en": "I'm free on Saturday"
+        },
+        {
+          "es": "Um sieben Uhr?",
+          "en": "At seven o'clock?"
+        },
+        {
+          "es": "Wo treffen wir uns?",
+          "en": "Where shall we meet?"
+        },
+        {
+          "es": "Am Bahnhof",
+          "en": "At the station"
+        },
+        {
+          "es": "Bis dann!",
+          "en": "See you then!"
+        }
+      ],
+      "speak": {
+        "es": "Hast du morgen Zeit?",
+        "en": "Are you free tomorrow?"
+      },
+      "tip": "In “morgen” the r is soft, almost silent: MAW-gun. Let your voice rise at the end, because it's a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Hast du am Wochenende Zeit?",
+        "en": "Hi! Are you free on the weekend?",
+        "accept": [
+          "am _ habe ich zeit",
+          "ja am _ habe ich zeit",
+          "am wochenende habe ich zeit",
+          "ja ich habe zeit",
+          "ich habe zeit",
+          "ja",
+          "am _",
+          "samstag",
+          "sonntag",
+          "nein",
+          "am wochenende kann ich nicht",
+          "am _ kann ich nicht",
+          "ich kann nicht",
+          "ich habe keine zeit"
+        ],
+        "hint": "Ja, am Samstag habe ich Zeit.",
+        "tip": "Say which day you're free: “Am Samstag habe ich Zeit” or “Am Sonntag habe ich Zeit”.",
+        "reply": "Toll! Dann gehen wir ins Kino.",
+        "replyEn": "Great! Then let's go to the movies."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Ja, gern!",
+      "words": [
+        "gerne"
+      ]
+    },
+    {
+      "phrase": "Bis dann!",
+      "words": [
+        "später",
+        "bald"
+      ]
+    },
+    {
+      "phrase": "Wollen wir ins Kino gehen?",
+      "words": [
+        "Sollen"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Making plans",
+    "who": "Pip, your friend",
+    "kind": "pip",
+    "prop": "",
+    "scene": "Your friend Pip calls and wants to go to the movies this week. Agree on a day, a time and a place to meet, then say goodbye. Pip is a friend, so you both say du.",
+    "headline": "You can arrange to meet a friend",
+    "tasks": [
+      {
+        "id": "day",
+        "label": "Say which day you're free",
+        "doneWhen": "You named a day"
+      },
+      {
+        "id": "time",
+        "label": "Suggest a time",
+        "doneWhen": "You said a time"
+      },
+      {
+        "id": "place",
+        "label": "Say where to meet",
+        "doneWhen": "You named a place"
+      },
+      {
+        "id": "bye",
+        "label": "Say goodbye",
+        "doneWhen": "You said goodbye in German"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hallo! Wollen wir ins Kino gehen? Hast du morgen Zeit?",
+        "en": "Hi! Shall we go to the movies? Are you free tomorrow?",
+        "you": "Morgen habe ich keine Zeit. Am Samstag habe ich Zeit.",
+        "keys": [
+          "montag",
+          "dienstag",
+          "mittwoch",
+          "donnerstag",
+          "freitag",
+          "samstag",
+          "sonnabend",
+          "sonntag",
+          "morgen",
+          "heute",
+          "wochenende"
+        ],
+        "hint": "Am … habe ich Zeit.",
+        "note": "Or say yes: “Ja, morgen habe ich Zeit.”",
+        "completes": "day"
+      },
+      {
+        "waiter": "Super! Und um wie viel Uhr?",
+        "en": "Great! And at what time?",
+        "you": "Um sieben Uhr?",
+        "keys": [
+          "uhr",
+          "halb",
+          "um"
+        ],
+        "hint": "Um … Uhr?",
+        "note": "Germans often use the 24-hour clock: “Um neunzehn Uhr” is 7 p.m.",
+        "completes": "time"
+      },
+      {
+        "waiter": "Gut! Wo treffen wir uns?",
+        "en": "Good! Where shall we meet?",
+        "you": "Am Bahnhof.",
+        "keys": [
+          "bahnhof",
+          "kino",
+          "cafe",
+          "hotel",
+          "post",
+          "bank",
+          "bushaltestelle",
+          "am",
+          "im"
+        ],
+        "hint": "Am Bahnhof.",
+        "note": "",
+        "completes": "place"
+      },
+      {
+        "waiter": "Perfekt! Am Bahnhof, um sieben Uhr.",
+        "en": "Perfect! At the station, at seven o'clock.",
+        "you": "Super! Bis dann!",
+        "keys": [
+          "bis",
+          "tschuss",
+          "dann"
+        ],
+        "hint": "",
+        "note": "“Tschüss!” works too.",
+        "completes": "bye"
+      }
+    ],
+    "closing": {
+      "waiter": "Bis dann! Tschüss!",
+      "en": "See you then! Bye!"
+    },
+    "words": [
+      "Samstag",
+      "Uhr",
+      "Bahnhof"
+    ]
+  },
+  "guide": {
+    "intro": "Saying the day and the time, and making plans with a friend.",
+    "notes": [
+      {
+        "title": "Time first, then the verb",
+        "text": "In a German sentence, the verb is always the second piece. You can start with a time word, like “am Samstag”, “morgen” or “heute Abend”. Then the verb comes right after it, and “ich” moves behind the verb: “Am Freitag habe ich Zeit” (I'm free on Friday). It sounds backwards in English, so learn these as whole phrases. Just swap in a new day or time.",
+        "examples": [
+          {
+            "es": "Am Samstag habe ich Zeit",
+            "en": "I'm free on Saturday"
+          },
+          {
+            "es": "Morgen habe ich keine Zeit",
+            "en": "I'm not free tomorrow"
+          },
+          {
+            "es": "Heute Abend kann ich nicht",
+            "en": "I can't tonight"
+          }
+        ]
+      },
+      {
+        "title": "Telling the time",
+        "text": "“Uhr” means o'clock: “Es ist drei Uhr” (It's three o'clock). For half past, Germans count toward the next hour. So “halb vier” means “half to four”, which is half past three. To say when something happens, put “um” before the time: “um acht Uhr” (at eight o'clock). Germans also often use the 24-hour clock, especially for trains, movies and work: “zwanzig Uhr” is 8 p.m.",
+        "examples": [
+          {
+            "es": "Es ist drei Uhr",
+            "en": "It's three o'clock"
+          },
+          {
+            "es": "Es ist halb vier",
+            "en": "It's half past three"
+          },
+          {
+            "es": "Um acht Uhr",
+            "en": "At eight o'clock"
+          },
+          {
+            "es": "Es ist zwanzig Uhr",
+            "en": "It's eight p.m. (20:00)"
+          }
+        ]
+      },
+      {
+        "title": "Am Freitag, am Wochenende",
+        "text": "All the days are “der” words: der Montag, der Freitag, der Samstag. The weekend is “das Wochenende”. To say “on” a day, use “am”: “am Freitag” (on Friday), “am Wochenende” (on the weekend). These plans are for friends, so you say “du”: “Hast du Zeit?” To a stranger or your boss, you would say “Haben Sie Zeit?”",
+        "examples": [
+          {
+            "es": "Am Freitag",
+            "en": "On Friday"
+          },
+          {
+            "es": "Am Wochenende",
+            "en": "On the weekend"
+          },
+          {
+            "es": "Hast du morgen Zeit?",
+            "en": "Are you free tomorrow?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Heute",
+        "tip": "eu sounds like “oy” in “boy”, and the final e is a soft “uh”: HOY-tuh."
+      },
+      {
+        "word": "Zeit",
+        "tip": "z is a ts sound, like the end of “cats”, and ei sounds like English “eye”: TSITE."
+      },
+      {
+        "word": "Halb",
+        "tip": "A b at the end of a word sounds like p: HALP. The same happens with g in “Montag”: MOHN-tahk."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Saturday",
+        "spain": "Samstag (in the north and east also Sonnabend)",
+        "latam": "Samstag",
+        "note": "Samstag is understood everywhere."
+      },
+      {
+        "en": "Bye! / See you!",
+        "spain": "Tschüss! / Bis dann!",
+        "latam": "Servus! or Baba! (Austria); Ciao! or Tschüss! (Switzerland)",
+        "note": "“Bis dann!” works in all three countries."
+      },
+      {
+        "en": "Do you have time?",
+        "spain": "Hast du Zeit?",
+        "latam": "Hast du Zeit? (Austria); Häsch Ziit? (spoken Swiss German)",
+        "note": "The Swiss speak Swiss German day to day. They all understand “Hast du Zeit?”"
+      }
+    ]
+  }
+}

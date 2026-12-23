@@ -1,0 +1,536 @@
+{
+  "id": 24,
+  "topic": "When I was little (level A2)\nGrammar for this unit: früher; war, hatte; konnte, musste.\nThe learner should be able to say: I can describe my childhood; I can compare then and now.\nCheckpoint role-play (meet someone, played by momo): You meet someone new (Momo) at a family party and talk about your childhood and how things changed.\nThe guide covers: Past of sein and haben, plus modals: ich war, ich hatte, ich konnte, ich musste; früher means 'in the past' and contrasts with jetzt: Früher habe ich in einem Dorf gewohnt, jetzt wohne ich in der Stadt; als Kind: when I was a child.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Childhood: Ich bin in einem Dorf aufgewachsen (I grew up in a village); Als Kind war ich sehr schüchtern (As a child I was very shy); Wir hatten einen Hund (We had a dog)\n2. Then and now: Früher habe ich in einem Dorf gewohnt (I used to live in a village); Jetzt wohne ich in der Stadt (Now I live in the city); Früher war alles ruhiger (Everything used to be quieter)\n3. Describing the past: Die Schule war weit weg (School was far away); Mein Lehrer war sehr nett (My teacher was very nice); Unser Haus hatte einen großen Garten (Our house had a big garden)\n4. What you used to do: Ich konnte schon früh schwimmen (I could swim at an early age); Ich musste jeden Tag früh aufstehen (I had to get up early every day); Wir haben oft draußen gespielt (We often played outside); Ich durfte nicht lange fernsehen (I wasn't allowed to watch TV for long)\n5. Review: Wo bist du aufgewachsen? (Where did you grow up?); Früher war alles ruhiger (Everything used to be quieter); Ich konnte schon früh schwimmen (I could swim at an early age)",
+  "unit": {
+    "title": "When I was little",
+    "goal": "Describe your childhood and compare then and now",
+    "example": "Als Kind war ich sehr schüchtern. Früher war alles ruhiger.",
+    "canDo": "I can describe my childhood and compare then and now",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Childhood",
+      "phrases": [
+        {
+          "es": "Ich bin in einem Dorf aufgewachsen",
+          "en": "I grew up in a village"
+        },
+        {
+          "es": "Als Kind war ich sehr schüchtern",
+          "en": "As a child I was very shy"
+        },
+        {
+          "es": "Wir hatten einen Hund",
+          "en": "We had a dog"
+        },
+        {
+          "es": "Ich hatte viele Freunde",
+          "en": "I had a lot of friends"
+        },
+        {
+          "es": "Wo bist du aufgewachsen?",
+          "en": "Where did you grow up?"
+        },
+        {
+          "es": "Das Dorf, das Kind, die Kindheit",
+          "en": "The village, the child, childhood"
+        }
+      ],
+      "speak": {
+        "es": "Ich bin in einem Dorf aufgewachsen",
+        "en": "I grew up in a village"
+      },
+      "tip": "In “aufgewachsen”, au sounds like “ow” in “how”, w sounds like an English v, and chs sounds like “ks”: OWF-ge-vak-sen. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wo bist du aufgewachsen?",
+        "en": "Where did you grow up?",
+        "accept": [
+          "ich bin in _ aufgewachsen",
+          "ich bin in _ _ aufgewachsen",
+          "ich bin in einem dorf aufgewachsen",
+          "ich bin in der stadt aufgewachsen",
+          "in _",
+          "in _ _",
+          "in einem dorf",
+          "in der stadt",
+          "aufgewachsen",
+          "dorf",
+          "stadt"
+        ],
+        "hint": "Ich bin in … aufgewachsen.",
+        "tip": "Say where you grew up: “Ich bin in … aufgewachsen.”",
+        "reply": "Ah, schön! Ich bin in Hamburg aufgewachsen.",
+        "replyEn": "Oh, nice! I grew up in Hamburg."
+      }
+    },
+    {
+      "title": "Then and now",
+      "phrases": [
+        {
+          "es": "Früher habe ich in einem Dorf gewohnt",
+          "en": "I used to live in a village"
+        },
+        {
+          "es": "Jetzt wohne ich in der Stadt",
+          "en": "Now I live in the city"
+        },
+        {
+          "es": "Früher war alles ruhiger",
+          "en": "Everything used to be quieter"
+        },
+        {
+          "es": "Heute ist alles anders",
+          "en": "Today everything is different"
+        },
+        {
+          "es": "Früher hatte ich ein Fahrrad",
+          "en": "I used to have a bike"
+        },
+        {
+          "es": "Das Leben, der Unterschied",
+          "en": "Life, the difference"
+        }
+      ],
+      "speak": {
+        "es": "Früher war alles ruhiger",
+        "en": "Everything used to be quieter"
+      },
+      "tip": "For ü in “früher”, say “ee” while rounding your lips as for “oo”. The h is silent and the -er at the end is a soft “uh”: FREE-uh (with round lips), ROO-ig-uh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wo wohnst du jetzt?",
+        "en": "Where do you live now?",
+        "accept": [
+          "jetzt wohne ich in _",
+          "jetzt wohne ich in _ _",
+          "ich wohne jetzt in _",
+          "ich wohne jetzt in _ _",
+          "ich wohne in _",
+          "ich wohne in _ _",
+          "jetzt wohne ich in der stadt",
+          "ich wohne in der stadt",
+          "ich wohne in einem dorf",
+          "in _",
+          "in _ _",
+          "in der stadt",
+          "in einem dorf"
+        ],
+        "hint": "Jetzt wohne ich in ….",
+        "tip": "Say where you live now: “Jetzt wohne ich in …”",
+        "reply": "Schön! Früher habe ich in Köln gewohnt.",
+        "replyEn": "Nice! I used to live in Cologne."
+      }
+    },
+    {
+      "title": "Describing the past",
+      "phrases": [
+        {
+          "es": "Die Schule war weit weg",
+          "en": "School was far away"
+        },
+        {
+          "es": "Mein Lehrer war sehr nett",
+          "en": "My teacher was very nice"
+        },
+        {
+          "es": "Meine Lehrerin war streng",
+          "en": "My teacher was strict"
+        },
+        {
+          "es": "Unser Haus hatte einen großen Garten",
+          "en": "Our house had a big garden"
+        },
+        {
+          "es": "Wie war deine Schule?",
+          "en": "What was your school like?"
+        },
+        {
+          "es": "Die Schule, der Garten, das Haus",
+          "en": "The school, the garden, the house"
+        }
+      ],
+      "speak": {
+        "es": "Unser Haus hatte einen großen Garten",
+        "en": "Our house had a big garden"
+      },
+      "tip": "In “großen”, ß is a sharp s, never a z: GROH-sen. In “Garten”, keep the r soft, at the back of the throat: GAR-ten. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wie war deine Schule?",
+        "en": "What was your school like?",
+        "accept": [
+          "die schule war _",
+          "die schule war sehr _",
+          "meine schule war _",
+          "meine schule war sehr _",
+          "sie war _",
+          "sie war sehr _",
+          "sie war weit weg",
+          "die schule war weit weg",
+          "weit weg",
+          "sehr _",
+          "mein lehrer war _",
+          "mein lehrer war sehr _",
+          "meine lehrerin war _",
+          "meine lehrerin war sehr _",
+          "gut",
+          "schon",
+          "nett",
+          "klein",
+          "gross",
+          "toll",
+          "streng"
+        ],
+        "hint": "Die Schule war ….",
+        "tip": "Describe your school: “Die Schule war …” or talk about your teacher.",
+        "reply": "Interessant! Meine Schule war sehr klein.",
+        "replyEn": "Interesting! My school was very small."
+      }
+    },
+    {
+      "title": "What you used to do",
+      "phrases": [
+        {
+          "es": "Ich konnte schon früh schwimmen",
+          "en": "I could swim at an early age"
+        },
+        {
+          "es": "Ich musste jeden Tag früh aufstehen",
+          "en": "I had to get up early every day"
+        },
+        {
+          "es": "Wir haben oft draußen gespielt",
+          "en": "We often played outside"
+        },
+        {
+          "es": "Ich durfte nicht lange fernsehen",
+          "en": "I wasn't allowed to watch TV for long"
+        },
+        {
+          "es": "Was hast du als Kind gern gemacht?",
+          "en": "What did you like doing as a child?"
+        },
+        {
+          "es": "Das Spiel, der Fernseher",
+          "en": "The game, the TV"
+        }
+      ],
+      "speak": {
+        "es": "Ich musste jeden Tag früh aufstehen",
+        "en": "I had to get up early every day"
+      },
+      "tip": "In “musste”, the u is short like “oo” in “book” and the ss is a sharp s: MOOS-te. In “aufstehen”, st sounds like “sht”: OWF-shtay-en. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Was hast du als Kind gern gemacht?",
+        "en": "What did you like doing as a child?",
+        "accept": [
+          "ich habe gern _ gespielt",
+          "ich habe oft _ gespielt",
+          "ich habe _ gespielt",
+          "wir haben oft draussen gespielt",
+          "wir haben _ gespielt",
+          "wir haben oft _ gespielt",
+          "draussen gespielt",
+          "_ gespielt",
+          "ich habe gern _",
+          "ich bin gern _ gefahren",
+          "ich bin gern geschwommen",
+          "ich bin oft geschwommen",
+          "ich konnte _",
+          "ich konnte schon fruh schwimmen",
+          "ich habe gern fussball gespielt",
+          "ich habe gern gitarre gespielt",
+          "fussball",
+          "gitarre",
+          "schwimmen",
+          "fahrrad"
+        ],
+        "hint": "Ich habe gern … gespielt.",
+        "tip": "Say what you liked to do: “Ich habe gern … gespielt” or “Wir haben oft draußen gespielt.”",
+        "reply": "Schön! Ich habe als Kind oft Fußball gespielt.",
+        "replyEn": "Nice! As a child I often played soccer (football)."
+      }
+    },
+    {
+      "title": "Childhood review",
+      "phrases": [
+        {
+          "es": "Wo bist du aufgewachsen?",
+          "en": "Where did you grow up?"
+        },
+        {
+          "es": "Ich bin in einem Dorf aufgewachsen",
+          "en": "I grew up in a village"
+        },
+        {
+          "es": "Als Kind war ich sehr schüchtern",
+          "en": "As a child I was very shy"
+        },
+        {
+          "es": "Früher war alles ruhiger",
+          "en": "Everything used to be quieter"
+        },
+        {
+          "es": "Ich konnte schon früh schwimmen",
+          "en": "I could swim at an early age"
+        },
+        {
+          "es": "Jetzt wohne ich in der Stadt",
+          "en": "Now I live in the city"
+        }
+      ],
+      "speak": {
+        "es": "Früher habe ich in einem Dorf gewohnt, jetzt wohne ich in der Stadt",
+        "en": "I used to live in a village, now I live in the city"
+      },
+      "tip": "Make a short pause at the comma. In “gewohnt”, w sounds like an English v and the o is long: ge-VOHNT. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wie warst du als Kind?",
+        "en": "What were you like as a child?",
+        "accept": [
+          "als kind war ich _",
+          "als kind war ich sehr _",
+          "als kind war ich ein bisschen _",
+          "ich war als kind _",
+          "ich war als kind sehr _",
+          "ich war _",
+          "ich war sehr _",
+          "ich war ein bisschen _",
+          "sehr _",
+          "ein bisschen _",
+          "schuchtern",
+          "lustig",
+          "ruhig",
+          "nett",
+          "freundlich"
+        ],
+        "hint": "Als Kind war ich sehr ….",
+        "tip": "Describe yourself as a child: “Als Kind war ich …”",
+        "reply": "Wirklich? Ich war als Kind sehr lustig.",
+        "replyEn": "Really? As a child I was very funny."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Jetzt wohne ich in der Stadt",
+      "words": [
+        "Heute"
+      ]
+    },
+    {
+      "phrase": "Heute ist alles anders",
+      "words": [
+        "Jetzt"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At a family party",
+    "who": "Momo, someone new",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "You are at a family party in Germany. You meet Momo for the first time. Say where you grew up, what you were like as a child and what you liked to do, then compare then and now.",
+    "headline": "You can describe your childhood and compare then and now",
+    "tasks": [
+      {
+        "id": "grewup",
+        "label": "Say where you grew up",
+        "doneWhen": "You named a place where you grew up"
+      },
+      {
+        "id": "child",
+        "label": "Describe yourself as a child",
+        "doneWhen": "You said what you were like as a child"
+      },
+      {
+        "id": "played",
+        "label": "Say what you did as a child",
+        "doneWhen": "You said what you played, could do or had to do"
+      },
+      {
+        "id": "nowthen",
+        "label": "Compare then and now",
+        "doneWhen": "You said where you live now or how things have changed"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hallo, ich bin Momo. Freut mich! Wo bist du aufgewachsen?",
+        "en": "Hi, I'm Momo. Nice to meet you! Where did you grow up?",
+        "you": "Freut mich! Ich bin in einem Dorf aufgewachsen.",
+        "keys": [
+          "aufgewachsen",
+          "dorf",
+          "stadt",
+          "in"
+        ],
+        "hint": "Ich bin in … aufgewachsen.",
+        "note": "",
+        "completes": "grewup"
+      },
+      {
+        "waiter": "Ich auch! Wie warst du als Kind?",
+        "en": "Me too! What were you like as a child?",
+        "you": "Als Kind war ich sehr schüchtern.",
+        "keys": [
+          "war",
+          "schuchtern",
+          "lustig",
+          "ruhig",
+          "nett",
+          "freundlich"
+        ],
+        "hint": "Als Kind war ich sehr …",
+        "note": "",
+        "completes": "child"
+      },
+      {
+        "waiter": "Wirklich? Und was hast du als Kind gern gemacht?",
+        "en": "Really? And what did you like doing as a child?",
+        "you": "Wir haben oft draußen gespielt.",
+        "keys": [
+          "gespielt",
+          "draussen",
+          "konnte",
+          "musste",
+          "schwimmen",
+          "geschwommen",
+          "gefahren",
+          "fussball",
+          "gitarre",
+          "fahrrad"
+        ],
+        "hint": "Ich habe gern … gespielt.",
+        "note": "Or “Ich konnte schon früh schwimmen.”",
+        "completes": "played"
+      },
+      {
+        "waiter": "Schön! Und wo wohnst du jetzt?",
+        "en": "Nice! And where do you live now?",
+        "you": "Jetzt wohne ich in der Stadt. Früher war alles ruhiger.",
+        "keys": [
+          "wohne",
+          "jetzt",
+          "heute",
+          "stadt",
+          "in",
+          "fruher",
+          "anders",
+          "ruhiger"
+        ],
+        "hint": "Jetzt wohne ich in …",
+        "note": "Add “Früher war alles ruhiger” to compare then and now.",
+        "completes": "nowthen"
+      }
+    ],
+    "closing": {
+      "waiter": "Ja, heute ist alles anders. Prost!",
+      "en": "Yes, today everything is different. Cheers!"
+    },
+    "words": [
+      "aufgewachsen",
+      "Kind",
+      "früher"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your childhood and comparing then and now.",
+    "notes": [
+      {
+        "title": "War and hatte: was and had",
+        "text": "For most verbs, spoken German uses the perfect tense you already know: “Ich bin in einem Dorf aufgewachsen”, “Wir haben oft draußen gespielt”. But sein (to be) and haben (to have) usually use a short past form instead: war (was) and hatte (had). The ich form and the er/sie/es form are the same, with no -t at the end: ich war, er war, ich hatte, sie hatte. For wir, add -en: wir waren, wir hatten. To a friend: du warst, du hattest.",
+        "examples": [
+          {
+            "es": "Als Kind war ich sehr schüchtern",
+            "en": "As a child I was very shy"
+          },
+          {
+            "es": "Wir hatten einen Hund",
+            "en": "We had a dog"
+          },
+          {
+            "es": "Die Schule war weit weg",
+            "en": "School was far away"
+          }
+        ]
+      },
+      {
+        "title": "Konnte, musste, durfte: could, had to, was allowed to",
+        "text": "Können, müssen and dürfen also use a short past form. They lose the dots on the vowel and add -te: können becomes konnte (could), müssen becomes musste (had to), dürfen becomes durfte (was allowed to). Again, ich and er/sie/es are the same. As in the present, the second verb goes to the very end of the sentence, in its basic form.",
+        "examples": [
+          {
+            "es": "Ich konnte schon früh schwimmen",
+            "en": "I could swim at an early age"
+          },
+          {
+            "es": "Ich musste jeden Tag früh aufstehen",
+            "en": "I had to get up early every day"
+          },
+          {
+            "es": "Ich durfte nicht lange fernsehen",
+            "en": "I wasn't allowed to watch TV for long"
+          }
+        ]
+      },
+      {
+        "title": "Früher, jetzt and als Kind",
+        "text": "Früher means “in the past” or “before”, and it pairs nicely with jetzt (now) or heute (today) to compare. Als Kind means “as a child” or “when I was a child”. If you start a sentence with one of these words, the verb still comes second, so ich moves after the verb: “Früher habe ich…”, “Jetzt wohne ich…”, “Als Kind war ich…”.",
+        "examples": [
+          {
+            "es": "Früher habe ich in einem Dorf gewohnt",
+            "en": "I used to live in a village"
+          },
+          {
+            "es": "Jetzt wohne ich in der Stadt",
+            "en": "Now I live in the city"
+          },
+          {
+            "es": "Früher war alles ruhiger",
+            "en": "Everything used to be quieter"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Früher",
+        "tip": "Say “ee” with your lips rounded as for “oo”. The h is silent and -er is a soft “uh”: FREE-uh, with round lips."
+      },
+      {
+        "word": "Schüchtern",
+        "tip": "sch is “sh”, ü is “ee” with round lips, and ch is a soft hiss, like a cat: SHEEKH-tern."
+      },
+      {
+        "word": "Aufgewachsen",
+        "tip": "au is “ow” as in “how”, w is an English v, and chs sounds like “ks”: OWF-ge-vak-sen."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I was (in speech)",
+        "spain": "Ich war",
+        "latam": "Ich bin gewesen (Austria and Switzerland)",
+        "note": "In Austria, Switzerland and southern Germany, people often use the perfect tense even for sein. Both are correct, and everyone understands “ich war”."
+      },
+      {
+        "en": "Primary school",
+        "spain": "Die Grundschule",
+        "latam": "Die Volksschule (Austria); die Primarschule (Switzerland)",
+        "note": ""
+      },
+      {
+        "en": "To watch TV",
+        "spain": "Fernsehen",
+        "latam": "Fernsehen or fernschauen (Austria); fernsehen (Switzerland)",
+        "note": ""
+      },
+      {
+        "en": "A bike",
+        "spain": "Das Fahrrad",
+        "latam": "Das Fahrrad or das Radl (Austria); das Velo (Switzerland)",
+        "note": "“Das Fahrrad” is understood everywhere."
+      }
+    ]
+  }
+}

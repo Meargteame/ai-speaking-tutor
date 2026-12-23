@@ -1,0 +1,516 @@
+{
+  "id": 11,
+  "topic": "My home (level A1)\nGrammar for this unit: es gibt; location as whole phrases.\nThe learner should be able to say: I can describe my home; I can say where things are; I can ask about a rental.\nCheckpoint role-play (find out, played by pip): Asking a landlord (Sie) about a flat to rent, with Pip, and finding out the rooms, rent and what is included.\nThe guide covers: Es gibt means there is or there are, and it takes the accusative: Es gibt einen Balkon; Learn each noun with its article: der Flur, die Küche, das Bad; Wo ist...? and Das ist... name where things are as whole phrases for now.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Rooms: Das ist die Küche (This is the kitchen); Das Bad ist klein (The bathroom is small); Es gibt zwei Zimmer (There are two rooms); Wir haben einen Balkon (We have a balcony)\n2. What it is like: Die Wohnung ist hell (The apartment is bright); Das Wohnzimmer ist groß (The living room is big); Es ist ruhig hier (It is quiet here)\n3. Where things are: Wo ist der Schlüssel? (Where is the key?); Er ist im Flur (It is in the hallway); Die Lampe ist neben dem Sofa (The lamp is next to the sofa)\n4. Renting: Gibt es einen Aufzug? (Is there an elevator?); Wie hoch ist die Miete? (How much is the rent?); Ist das mit Nebenkosten? (Does that include utilities?); Wann kann ich einziehen? (When can I move in?)\n5. Review: Es gibt zwei Zimmer (There are two rooms); Wo ist der Schlüssel? (Where is the key?); Wie hoch ist die Miete? (How much is the rent?)",
+  "unit": {
+    "title": "My home",
+    "goal": "Describe your home, say where things are, and ask about a flat to rent",
+    "example": "Es gibt zwei Zimmer. Wie hoch ist die Miete?",
+    "canDo": "I can describe my home, say where things are and ask about a rental",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "Rooms",
+      "phrases": [
+        {
+          "es": "Das ist die Küche",
+          "en": "This is the kitchen"
+        },
+        {
+          "es": "Das ist das Schlafzimmer",
+          "en": "This is the bedroom"
+        },
+        {
+          "es": "Das Bad ist klein",
+          "en": "The bathroom is small"
+        },
+        {
+          "es": "Es gibt zwei Zimmer",
+          "en": "There are two rooms"
+        },
+        {
+          "es": "Wir haben einen Balkon",
+          "en": "We have a balcony"
+        },
+        {
+          "es": "Die Küche, das Bad, der Flur",
+          "en": "The kitchen, the bathroom, the hallway"
+        }
+      ],
+      "speak": {
+        "es": "Es gibt zwei Zimmer",
+        "en": "There are two rooms"
+      },
+      "tip": "Zwei and Zimmer both start with a ts sound, like the end of “cats”: tsvy TSIM-mer. Gibt sounds like “gipt”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wie viele Zimmer gibt es bei dir?",
+        "en": "How many rooms are there at your place?",
+        "accept": [
+          "es gibt _ zimmer",
+          "es gibt ein zimmer",
+          "ich habe _ zimmer",
+          "ich habe ein zimmer",
+          "wir haben _ zimmer",
+          "meine wohnung hat _ zimmer",
+          "_ zimmer",
+          "ein zimmer",
+          "eins",
+          "zwei",
+          "drei",
+          "vier",
+          "funf",
+          "sechs",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "hint": "Es gibt … Zimmer.",
+        "tip": "Say how many rooms: “Es gibt zwei Zimmer” or just “Drei Zimmer”.",
+        "reply": "Schön, danke!",
+        "replyEn": "Nice, thanks!"
+      }
+    },
+    {
+      "title": "What it is like",
+      "phrases": [
+        {
+          "es": "Die Wohnung ist hell",
+          "en": "The apartment is bright"
+        },
+        {
+          "es": "Das Wohnzimmer ist groß",
+          "en": "The living room is big"
+        },
+        {
+          "es": "Es ist ruhig hier",
+          "en": "It is quiet here"
+        },
+        {
+          "es": "Das Schlafzimmer ist dunkel",
+          "en": "The bedroom is dark"
+        },
+        {
+          "es": "Meine Wohnung ist schön",
+          "en": "My apartment is nice"
+        },
+        {
+          "es": "Die Wohnung, das Wohnzimmer",
+          "en": "The apartment, the living room"
+        }
+      ],
+      "speak": {
+        "es": "Das Wohnzimmer ist groß",
+        "en": "The living room is big"
+      },
+      "tip": "W sounds like an English v, and z like ts: VOHN-tsim-mer. In groß, the ß is a sharp s after a long o: grohs. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wie ist deine Wohnung?",
+        "en": "What is your apartment like?",
+        "accept": [
+          "meine wohnung ist _",
+          "meine wohnung ist sehr _",
+          "die wohnung ist _",
+          "die wohnung ist sehr _",
+          "sie ist _",
+          "sie ist sehr _",
+          "sie ist _ und _",
+          "meine wohnung ist _ und _",
+          "das wohnzimmer ist _",
+          "es ist _ hier",
+          "es ist sehr _ hier",
+          "hell",
+          "ruhig",
+          "gross",
+          "klein",
+          "dunkel",
+          "schon",
+          "sehr _"
+        ],
+        "hint": "Meine Wohnung ist …",
+        "tip": "Describe it with one word: hell, ruhig, groß, klein or schön.",
+        "reply": "Das klingt schön!",
+        "replyEn": "That sounds nice!"
+      }
+    },
+    {
+      "title": "Where things are",
+      "phrases": [
+        {
+          "es": "Wo ist der Schlüssel?",
+          "en": "Where is the key?"
+        },
+        {
+          "es": "Er ist im Flur",
+          "en": "It is in the hallway"
+        },
+        {
+          "es": "Der Schlüssel ist auf dem Tisch",
+          "en": "The key is on the table"
+        },
+        {
+          "es": "Sie ist in der Küche",
+          "en": "It is in the kitchen"
+        },
+        {
+          "es": "Die Lampe ist neben dem Sofa",
+          "en": "The lamp is next to the sofa"
+        },
+        {
+          "es": "Die Lampe, das Sofa, der Tisch",
+          "en": "The lamp, the sofa, the table"
+        }
+      ],
+      "speak": {
+        "es": "Die Lampe ist neben dem Sofa",
+        "en": "The lamp is next to the sofa"
+      },
+      "tip": "At the start of a word, German s sounds like z: ZOH-fa. Neben is NAY-ben, and dem sounds like “dame”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wo ist dein Schlüssel?",
+        "en": "Where is your key?",
+        "accept": [
+          "er ist im _",
+          "er ist in der _",
+          "er ist auf dem _",
+          "er ist neben dem _",
+          "der schlussel ist im _",
+          "der schlussel ist in der _",
+          "der schlussel ist auf dem _",
+          "der schlussel ist neben dem _",
+          "mein schlussel ist im _",
+          "mein schlussel ist in der _",
+          "mein schlussel ist auf dem _",
+          "mein schlussel ist neben dem _",
+          "im _",
+          "in der _",
+          "auf dem _",
+          "neben dem _",
+          "er ist hier",
+          "hier"
+        ],
+        "hint": "Er ist im …",
+        "tip": "Say where it is: “Er ist im Flur” or “Auf dem Tisch”.",
+        "reply": "Ah, gut!",
+        "replyEn": "Ah, good!"
+      }
+    },
+    {
+      "title": "Renting",
+      "phrases": [
+        {
+          "es": "Ist die Wohnung noch frei?",
+          "en": "Is the apartment still available?"
+        },
+        {
+          "es": "Gibt es einen Aufzug?",
+          "en": "Is there an elevator?"
+        },
+        {
+          "es": "Wie hoch ist die Miete?",
+          "en": "How much is the rent?"
+        },
+        {
+          "es": "Ist das mit Nebenkosten?",
+          "en": "Does that include utilities?"
+        },
+        {
+          "es": "Wann kann ich einziehen?",
+          "en": "When can I move in?"
+        },
+        {
+          "es": "Die Miete, die Nebenkosten",
+          "en": "The rent, the utilities"
+        }
+      ],
+      "speak": {
+        "es": "Wann kann ich einziehen?",
+        "en": "When can I move in?"
+      },
+      "tip": "In einziehen, ei sounds like “eye”, z like ts, and ie like a long “ee”: EYEN-tsee-en. A question with wann goes down at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Die Wohnung ist noch frei. Haben Sie Fragen?",
+        "en": "The apartment is still available. Do you have any questions?",
+        "accept": [
+          "wie hoch ist die miete",
+          "ja wie hoch ist die miete",
+          "gibt es einen aufzug",
+          "ja gibt es einen aufzug",
+          "gibt es einen balkon",
+          "ja gibt es einen balkon",
+          "ist das mit nebenkosten",
+          "ja ist das mit nebenkosten",
+          "wann kann ich einziehen",
+          "ja wann kann ich einziehen",
+          "was kostet die wohnung",
+          "was kostet das",
+          "miete",
+          "aufzug",
+          "nebenkosten",
+          "einziehen"
+        ],
+        "hint": "Ja. Wie hoch ist die Miete?",
+        "tip": "Ask the landlord one question: about the rent, the elevator or when you can move in.",
+        "reply": "Gute Frage! Kommen Sie, ich zeige Ihnen alles.",
+        "replyEn": "Good question! Come, I'll show you everything."
+      }
+    },
+    {
+      "title": "Home review",
+      "phrases": [
+        {
+          "es": "Es gibt zwei Zimmer",
+          "en": "There are two rooms"
+        },
+        {
+          "es": "Das Wohnzimmer ist groß",
+          "en": "The living room is big"
+        },
+        {
+          "es": "Wo ist der Schlüssel?",
+          "en": "Where is the key?"
+        },
+        {
+          "es": "Er ist im Flur",
+          "en": "It is in the hallway"
+        },
+        {
+          "es": "Wie hoch ist die Miete?",
+          "en": "How much is the rent?"
+        },
+        {
+          "es": "Wann kann ich einziehen?",
+          "en": "When can I move in?"
+        }
+      ],
+      "speak": {
+        "es": "Es gibt zwei Zimmer und einen Balkon",
+        "en": "There are two rooms and a balcony"
+      },
+      "tip": "Start zwei and Zimmer with ts: tsvy TSIM-mer. Say einen as EYE-nen, and keep the whole sentence in one smooth breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Erzähl mal: Wie ist deine Wohnung?",
+        "en": "Tell me: what is your apartment like?",
+        "accept": [
+          "es gibt _ zimmer",
+          "es gibt ein zimmer",
+          "es gibt _ zimmer das wohnzimmer ist _",
+          "es gibt _ zimmer und das wohnzimmer ist _",
+          "es gibt _ zimmer und einen balkon",
+          "wir haben einen balkon",
+          "ich habe _ zimmer",
+          "wir haben _ zimmer",
+          "meine wohnung ist _",
+          "meine wohnung ist sehr _",
+          "die wohnung ist _",
+          "sie ist _",
+          "das wohnzimmer ist _",
+          "das bad ist _",
+          "es ist _ hier",
+          "_ zimmer",
+          "hell",
+          "ruhig",
+          "gross",
+          "klein",
+          "schon"
+        ],
+        "hint": "Es gibt … Zimmer. Das Wohnzimmer ist groß.",
+        "tip": "Say how many rooms there are and what one room is like.",
+        "reply": "Das klingt toll!",
+        "replyEn": "That sounds great!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Ist das mit Nebenkosten?",
+      "words": [
+        "inklusive"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Asking about a flat",
+    "who": "the landlord",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You are looking at an apartment to rent in Leipzig. Pip is the landlord. Use Sie with him. Ask if the apartment is still available, find out what it has, and ask about the rent and what it includes.",
+    "headline": "You can ask about a rental",
+    "tasks": [
+      {
+        "id": "free",
+        "label": "Ask if it is available",
+        "doneWhen": "You asked if the apartment is still available"
+      },
+      {
+        "id": "rooms",
+        "label": "Ask what there is",
+        "doneWhen": "You asked about a balcony or an elevator"
+      },
+      {
+        "id": "rent",
+        "label": "Ask the rent",
+        "doneWhen": "You asked how much the rent is"
+      },
+      {
+        "id": "included",
+        "label": "Ask what is included",
+        "doneWhen": "You asked if the utilities are included"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Guten Tag! Kommen Sie herein. Das ist die Wohnung.",
+        "en": "Hello! Come in. This is the apartment.",
+        "you": "Guten Tag. Ist die Wohnung noch frei?",
+        "keys": [
+          "frei"
+        ],
+        "hint": "Ist die Wohnung noch frei?",
+        "note": "",
+        "completes": "free"
+      },
+      {
+        "waiter": "Ja, sie ist noch frei. Es gibt zwei Zimmer, eine Küche und ein Bad.",
+        "en": "Yes, it is still available. There are two rooms, a kitchen and a bathroom.",
+        "you": "Gibt es einen Balkon?",
+        "keys": [
+          "balkon",
+          "aufzug"
+        ],
+        "hint": "Gibt es einen Balkon?",
+        "note": "Or ask “Gibt es einen Aufzug?” for an elevator.",
+        "completes": "rooms"
+      },
+      {
+        "waiter": "Ja, wir haben einen Balkon. Und es ist ruhig hier.",
+        "en": "Yes, we have a balcony. And it is quiet here.",
+        "you": "Schön! Wie hoch ist die Miete?",
+        "keys": [
+          "miete",
+          "kostet"
+        ],
+        "hint": "Wie hoch ist die Miete?",
+        "note": "",
+        "completes": "rent"
+      },
+      {
+        "waiter": "Die Miete ist achthundert Euro im Monat.",
+        "en": "The rent is eight hundred euros a month.",
+        "you": "Ist das mit Nebenkosten?",
+        "keys": [
+          "nebenkosten",
+          "inklusive"
+        ],
+        "hint": "Ist das mit Nebenkosten?",
+        "note": "You can also say “Ist das inklusive?”",
+        "completes": "included"
+      }
+    ],
+    "closing": {
+      "waiter": "Ja, das ist mit Nebenkosten. Sie können am Montag einziehen!",
+      "en": "Yes, that includes utilities. You can move in on Monday!"
+    },
+    "words": [
+      "die Miete",
+      "die Nebenkosten",
+      "der Balkon"
+    ]
+  },
+  "guide": {
+    "intro": "Describing your home, saying where things are and asking about a flat (apartment) to rent.",
+    "notes": [
+      {
+        "title": "Es gibt: there is, there are",
+        "text": "“Es gibt” means “there is” or “there are”. It works for one thing or many: “Es gibt zwei Zimmer” (There are two rooms). After es gibt, a der word changes: der Balkon becomes einen Balkon. Die and das words stay the same: eine Küche, ein Bad. The same change happens after “Wir haben” and “Ich habe”. To ask a question, swap the first two words: “Gibt es einen Aufzug?” (Is there an elevator?).",
+        "examples": [
+          {
+            "es": "Es gibt einen Balkon",
+            "en": "There is a balcony"
+          },
+          {
+            "es": "Es gibt zwei Zimmer",
+            "en": "There are two rooms"
+          },
+          {
+            "es": "Gibt es einen Aufzug?",
+            "en": "Is there an elevator?"
+          }
+        ]
+      },
+      {
+        "title": "Learn each noun with der, die or das",
+        "text": "Every German noun is der, die or das, and there is often no rule to guess it. So learn the word and its article together: der Flur, die Küche, das Bad. It helps later too. When you say “it”, use er for a der word and sie for a die word: “Wo ist der Schlüssel? Er ist im Flur.” For a das word, say es: “Wo ist das Sofa? Es ist im Wohnzimmer.”",
+        "examples": [
+          {
+            "es": "Der Flur, die Küche, das Bad",
+            "en": "The hallway, the kitchen, the bathroom"
+          },
+          {
+            "es": "Wo ist der Schlüssel? Er ist im Flur.",
+            "en": "Where is the key? It is in the hallway."
+          },
+          {
+            "es": "Wo ist die Lampe? Sie ist in der Küche.",
+            "en": "Where is the lamp? It is in the kitchen."
+          }
+        ]
+      },
+      {
+        "title": "Wo ist…? and whole place phrases",
+        "text": "Ask “Wo ist…?” (Where is…?) and answer with a whole place phrase. For now, learn these as fixed chunks: im Flur (in the hallway), in der Küche (in the kitchen), auf dem Tisch (on the table), neben dem Sofa (next to the sofa). The little words change after in, auf and neben, and a later unit shows why. To show a room, say “Das ist…”: “Das ist die Küche.”",
+        "examples": [
+          {
+            "es": "Der Schlüssel ist auf dem Tisch",
+            "en": "The key is on the table"
+          },
+          {
+            "es": "Die Lampe ist neben dem Sofa",
+            "en": "The lamp is next to the sofa"
+          },
+          {
+            "es": "Das ist das Schlafzimmer",
+            "en": "This is the bedroom"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Küche",
+        "tip": "For ü, say “ee” but round your lips as if to say “oo”. The ch after it is a soft hiss, like the h in “huge”: KUE-hhe."
+      },
+      {
+        "word": "Schlüssel",
+        "tip": "sch is “sh”, and ü is “ee” with round lips. The ss is a sharp s: SHLUE-sel."
+      },
+      {
+        "word": "Zimmer",
+        "tip": "German z is always ts, like the end of “cats”: TSIM-mer. The same in zwei (tsvy) and Wohnzimmer (VOHN-tsim-mer)."
+      }
+    ],
+    "regional": [
+      {
+        "en": "An elevator",
+        "spain": "Der Aufzug",
+        "latam": "Der Lift (Austria and Switzerland)",
+        "note": "People in Germany understand Lift too."
+      },
+      {
+        "en": "The hallway",
+        "spain": "Der Flur",
+        "latam": "Das Vorzimmer (Austria), der Gang (Switzerland)",
+        "note": ""
+      },
+      {
+        "en": "Utilities",
+        "spain": "Die Nebenkosten",
+        "latam": "Die Betriebskosten (Austria), die Nebenkosten (Switzerland)",
+        "note": "In Germany, ads often show the Kaltmiete (rent without utilities) and the Warmmiete (rent with utilities)."
+      }
+    ]
+  }
+}

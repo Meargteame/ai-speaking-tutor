@@ -1,0 +1,557 @@
+{
+  "id": 26,
+  "topic": "Instructions and advice (level A2)\nGrammar for this unit: du and Sie commands; du solltest.\nThe learner should be able to say: I can give and follow directions; I can give advice.\nCheckpoint role-play (find out, played by sunny): A friend (Sunny) asks you for directions to the station, then for advice, and you find out what she needs.\nThe guide covers: Commands: du drops the -st (Geh geradeaus!), Sie keeps the verb first (Gehen Sie geradeaus!); Advice with du solltest: Du solltest mehr schlafen; Cooking: separable verbs in commands: Schneide die Zwiebel; Mach den Herd an.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Directions for a friend: Geh geradeaus und dann links (Go straight and then left); Nimm die zweite Straße rechts (Take the second street on the right); Der Bahnhof ist neben der Post (The station is next to the post office)\n2. Polite instructions: Gehen Sie bitte geradeaus (Please go straight ahead); Nehmen Sie die U-Bahn (Take the subway); Warten Sie bitte hier (Please wait here); Bitte füllen Sie das Formular aus (Please fill out the form)\n3. Advice: Du solltest mehr schlafen (You should sleep more); Du solltest zum Arzt gehen (You should go to the doctor); Trink viel Wasser (Drink lots of water)\n4. Cooking: Schneide die Zwiebel (Cut the onion); Gib das Salz in die Suppe (Put the salt in the soup); Rühr alles gut um (Stir everything well); Koch die Nudeln zehn Minuten (Cook the pasta for ten minutes)\n5. Review: Geh geradeaus und dann links (Go straight and then left); Nehmen Sie die U-Bahn (Take the subway); Du solltest mehr schlafen (You should sleep more)",
+  "unit": {
+    "title": "Instructions and advice (level A2)",
+    "goal": "Give and follow directions, give advice, and follow a recipe",
+    "example": "Geh geradeaus und dann links. Du solltest mehr schlafen.",
+    "canDo": "I can give and follow directions, and I can give advice",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Directions for a friend",
+      "phrases": [
+        {
+          "es": "Geh geradeaus und dann links",
+          "en": "Go straight and then left"
+        },
+        {
+          "es": "Nimm die zweite Straße rechts",
+          "en": "Take the second street on the right"
+        },
+        {
+          "es": "Bieg an der Ampel links ab",
+          "en": "Turn left at the traffic light"
+        },
+        {
+          "es": "Geh bis zur Kreuzung",
+          "en": "Go as far as the intersection"
+        },
+        {
+          "es": "Der Bahnhof ist neben der Post",
+          "en": "The station is next to the post office"
+        },
+        {
+          "es": "Die Straße, die Ampel, die Kreuzung",
+          "en": "The street, the traffic light, the intersection"
+        }
+      ],
+      "speak": {
+        "es": "Nimm die zweite Straße rechts",
+        "en": "Take the second street on the right"
+      },
+      "tip": "“Straße” starts with “sht”, and ß is a sharp s: SHTRAH-seh. “Zweite” starts with a ts sound: TSVY-teh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ich bin am Café. Wie komme ich zu dir?",
+        "en": "I'm at the café. How do I get to you?",
+        "accept": [
+          "geh geradeaus",
+          "geh _",
+          "geradeaus",
+          "links",
+          "rechts",
+          "nimm die erste strasse",
+          "nimm die zweite strasse",
+          "nimm die _ strasse _",
+          "bieg _ ab",
+          "bieg an der ampel _ ab",
+          "geh bis zur kreuzung"
+        ],
+        "hint": "Geh geradeaus und dann …",
+        "tip": "Give a direction to a friend with du: “Geh geradeaus” or “Nimm die zweite Straße rechts”.",
+        "reply": "Super, danke! Bis gleich!",
+        "replyEn": "Great, thanks! See you soon!"
+      }
+    },
+    {
+      "title": "Polite instructions",
+      "phrases": [
+        {
+          "es": "Gehen Sie bitte geradeaus",
+          "en": "Please go straight ahead"
+        },
+        {
+          "es": "Nehmen Sie die U-Bahn",
+          "en": "Take the subway"
+        },
+        {
+          "es": "Steigen Sie an der zweiten Haltestelle aus",
+          "en": "Get off at the second stop"
+        },
+        {
+          "es": "Warten Sie bitte hier",
+          "en": "Please wait here"
+        },
+        {
+          "es": "Bitte füllen Sie das Formular aus",
+          "en": "Please fill out the form"
+        },
+        {
+          "es": "Das Formular, die Haltestelle",
+          "en": "The form, the stop"
+        }
+      ],
+      "speak": {
+        "es": "Bitte füllen Sie das Formular aus",
+        "en": "Please fill out the form"
+      },
+      "tip": "For the ü in “füllen”, say “ee” and round your lips as if for “oo”. “Formular” has the stress at the end: for-moo-LAHR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Entschuldigung, wie komme ich zum Bahnhof?",
+        "en": "Excuse me, how do I get to the station?",
+        "accept": [
+          "gehen sie _",
+          "gehen sie bitte geradeaus",
+          "gehen sie geradeaus",
+          "nehmen sie die _",
+          "nehmen sie die u bahn",
+          "nehmen sie die ubahn",
+          "biegen sie _ ab",
+          "steigen sie _ aus",
+          "geradeaus",
+          "links",
+          "rechts",
+          "u bahn",
+          "ubahn"
+        ],
+        "hint": "Nehmen Sie die U-Bahn.",
+        "tip": "This is a stranger, so use Sie: “Gehen Sie bitte geradeaus” or “Nehmen Sie die U-Bahn”.",
+        "reply": "Vielen Dank! Sehr freundlich.",
+        "replyEn": "Thank you very much! Very kind."
+      }
+    },
+    {
+      "title": "Advice",
+      "phrases": [
+        {
+          "es": "Du solltest mehr schlafen",
+          "en": "You should sleep more"
+        },
+        {
+          "es": "Du solltest zum Arzt gehen",
+          "en": "You should go to the doctor"
+        },
+        {
+          "es": "Trink viel Wasser",
+          "en": "Drink lots of water"
+        },
+        {
+          "es": "Mach eine Pause",
+          "en": "Take a break"
+        },
+        {
+          "es": "Sie sollten mehr Sport machen",
+          "en": "You should do more sports (polite)"
+        },
+        {
+          "es": "Die Pause, der Rat",
+          "en": "The break, the advice"
+        }
+      ],
+      "speak": {
+        "es": "Du solltest mehr schlafen",
+        "en": "You should sleep more"
+      },
+      "tip": "An s before a vowel sounds like z: ZOL-test. “Schl” is “shl”: SHLAH-fen. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ich bin immer so müde. Was soll ich tun?",
+        "en": "I'm always so tired. What should I do?",
+        "accept": [
+          "du solltest _",
+          "du solltest _ _",
+          "du solltest _ _ _",
+          "du solltest mehr _",
+          "du solltest mehr schlafen",
+          "mehr schlafen",
+          "schlafen",
+          "trink viel wasser",
+          "trink _",
+          "mach eine pause",
+          "sie sollten _ _"
+        ],
+        "hint": "Du solltest mehr …",
+        "tip": "Give advice with “Du solltest…” and put the verb at the end: “Du solltest mehr schlafen.”",
+        "reply": "Gute Idee! Heute gehe ich früh ins Bett.",
+        "replyEn": "Good idea! Today I'm going to bed early."
+      }
+    },
+    {
+      "title": "Cooking",
+      "phrases": [
+        {
+          "es": "Mach den Herd an",
+          "en": "Turn on the stove"
+        },
+        {
+          "es": "Schneide die Zwiebel",
+          "en": "Cut the onion"
+        },
+        {
+          "es": "Koch die Nudeln zehn Minuten",
+          "en": "Cook the pasta for ten minutes"
+        },
+        {
+          "es": "Gib das Salz in die Suppe",
+          "en": "Put the salt in the soup"
+        },
+        {
+          "es": "Rühr alles gut um",
+          "en": "Stir everything well"
+        },
+        {
+          "es": "Die Zwiebel, die Nudeln, der Herd",
+          "en": "The onion, the pasta, the stove"
+        }
+      ],
+      "speak": {
+        "es": "Schneide die Zwiebel",
+        "en": "Cut the onion"
+      },
+      "tip": "“Schn” is “shn” and “ei” sounds like “eye”: SHNY-deh. “Zwiebel” starts with ts, and “ie” is a long “ee”: TSVEE-bel. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ich koche heute Nudeln. Was mache ich zuerst?",
+        "en": "I'm cooking pasta today. What do I do first?",
+        "accept": [
+          "mach den herd an",
+          "mach zuerst den herd an",
+          "mach _ herd an",
+          "koch die nudeln",
+          "koch die nudeln _ minuten",
+          "koch _ nudeln",
+          "zehn minuten",
+          "10 minuten",
+          "schneide die zwiebel",
+          "gib _ salz _",
+          "gib das salz in die suppe",
+          "ruhr alles gut um"
+        ],
+        "hint": "Mach zuerst den Herd an.",
+        "tip": "Give a cooking step with a du command: “Mach den Herd an” or “Koch die Nudeln zehn Minuten”.",
+        "reply": "Okay! Und dann koche ich die Nudeln zehn Minuten.",
+        "replyEn": "Okay! And then I'll cook the pasta for ten minutes."
+      }
+    },
+    {
+      "title": "Instructions review",
+      "phrases": [
+        {
+          "es": "Geh geradeaus und dann links",
+          "en": "Go straight and then left"
+        },
+        {
+          "es": "Nimm die zweite Straße rechts",
+          "en": "Take the second street on the right"
+        },
+        {
+          "es": "Nehmen Sie die U-Bahn",
+          "en": "Take the subway"
+        },
+        {
+          "es": "Du solltest mehr schlafen",
+          "en": "You should sleep more"
+        },
+        {
+          "es": "Trink viel Wasser",
+          "en": "Drink lots of water"
+        },
+        {
+          "es": "Koch die Nudeln zehn Minuten",
+          "en": "Cook the pasta for ten minutes"
+        }
+      ],
+      "speak": {
+        "es": "Geh geradeaus und dann links",
+        "en": "Go straight and then left"
+      },
+      "tip": "“Geradeaus” has four parts, and “au” sounds like “ow” in “now”: geh-RAH-deh-OWSS. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ich bin so gestresst. Was soll ich tun?",
+        "en": "I'm so stressed. What should I do?",
+        "accept": [
+          "du solltest _",
+          "du solltest _ _",
+          "du solltest _ _ _",
+          "du solltest mehr schlafen",
+          "mehr schlafen",
+          "mach eine pause",
+          "trink viel wasser",
+          "trink _",
+          "sie sollten _ _"
+        ],
+        "hint": "Mach eine Pause und trink viel Wasser.",
+        "tip": "Give advice: “Du solltest…”, or a du command like “Mach eine Pause”.",
+        "reply": "Danke, das mache ich!",
+        "replyEn": "Thanks, I'll do that!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Geh geradeaus und dann links",
+      "words": [
+        "Gehe"
+      ]
+    },
+    {
+      "phrase": "Bieg an der Ampel links ab",
+      "words": [
+        "Biege"
+      ]
+    },
+    {
+      "phrase": "Trink viel Wasser",
+      "words": [
+        "Trinke"
+      ]
+    },
+    {
+      "phrase": "Mach eine Pause",
+      "words": [
+        "Mache"
+      ]
+    },
+    {
+      "phrase": "Mach den Herd an",
+      "words": [
+        "Mache"
+      ]
+    },
+    {
+      "phrase": "Schneide die Zwiebel",
+      "words": [
+        "Schneid"
+      ]
+    },
+    {
+      "phrase": "Koch die Nudeln zehn Minuten",
+      "words": [
+        "Koche",
+        "10"
+      ]
+    },
+    {
+      "phrase": "Gib das Salz in die Suppe",
+      "words": [
+        "Tu"
+      ]
+    },
+    {
+      "phrase": "Rühr alles gut um",
+      "words": [
+        "Rühre"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Helping a friend",
+    "who": "your friend Sunny",
+    "kind": "sunny",
+    "prop": "",
+    "scene": "You meet your friend Sunny in the street in Berlin. She needs to get to the station. Tell her the way and where the station is. Then find out how she feels and give her some advice.",
+    "headline": "You can give directions and advice to a friend",
+    "tasks": [
+      {
+        "id": "way",
+        "label": "Tell her the way",
+        "doneWhen": "You gave a direction with a du command"
+      },
+      {
+        "id": "where",
+        "label": "Say where the station is",
+        "doneWhen": "You said where the station is, or gave the next step"
+      },
+      {
+        "id": "ask",
+        "label": "Find out what she needs",
+        "doneWhen": "You asked her a question in German"
+      },
+      {
+        "id": "advice",
+        "label": "Give advice",
+        "doneWhen": "You gave advice with “Du solltest…” or a du command"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hallo! Entschuldigung, wie komme ich zum Bahnhof?",
+        "en": "Hi! Excuse me, how do I get to the station?",
+        "you": "Geh geradeaus und dann links.",
+        "keys": [
+          "geh",
+          "gehe",
+          "geradeaus",
+          "links",
+          "rechts",
+          "nimm",
+          "bieg",
+          "biege",
+          "strasse",
+          "kreuzung"
+        ],
+        "hint": "Geh geradeaus und dann …",
+        "note": "She is your friend, so use du: “Geh…”, not “Gehen Sie…”.",
+        "completes": "way"
+      },
+      {
+        "waiter": "Okay, links. Und dann? Ist es weit von hier?",
+        "en": "Okay, left. And then? Is it far from here?",
+        "you": "Nein, es ist nicht weit. Der Bahnhof ist neben der Post.",
+        "keys": [
+          "neben",
+          "post",
+          "nimm",
+          "strasse",
+          "ampel",
+          "kreuzung",
+          "bahnhof"
+        ],
+        "hint": "Der Bahnhof ist neben …",
+        "note": "Or give the next step: “Nimm die zweite Straße rechts.”",
+        "completes": "where"
+      },
+      {
+        "waiter": "Super, danke! Aber ich fühle mich nicht gut.",
+        "en": "Great, thanks! But I don't feel well.",
+        "you": "Oh! Hast du Fieber?",
+        "keys": [
+          "hast",
+          "bist",
+          "fieber",
+          "kopfschmerzen",
+          "krank",
+          "erkaltet",
+          "mude",
+          "was",
+          "wie"
+        ],
+        "hint": "Hast du …?",
+        "note": "Or “Hast du Kopfschmerzen?” or “Bist du krank?”",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Nein, kein Fieber. Aber ich bin immer so müde. Was soll ich tun?",
+        "en": "No, no fever. But I'm always so tired. What should I do?",
+        "you": "Du solltest mehr schlafen.",
+        "keys": [
+          "solltest",
+          "sollten",
+          "schlafen",
+          "trink",
+          "trinke",
+          "mach",
+          "mache",
+          "pause",
+          "wasser",
+          "arzt"
+        ],
+        "hint": "Du solltest mehr …",
+        "note": "Or “Trink viel Wasser” or “Mach eine Pause”.",
+        "completes": "advice"
+      }
+    ],
+    "closing": {
+      "waiter": "Gute Idee! Heute gehe ich früh ins Bett. Danke, tschüss!",
+      "en": "Good idea! Today I'm going to bed early. Thanks, bye!"
+    },
+    "words": [
+      "geradeaus",
+      "neben",
+      "solltest"
+    ]
+  },
+  "guide": {
+    "intro": "Telling a friend or a stranger where to go, giving advice, and following a recipe.",
+    "notes": [
+      {
+        "title": "Commands: du and Sie",
+        "text": "To tell a friend what to do, start from the du form and drop the -st ending and the word du: du gehst becomes “Geh!”, du machst becomes “Mach!”. Verbs that change e to i keep the i: du nimmst becomes “Nimm!”, du gibst becomes “Gib!”. To a stranger, staff or an older person, use Sie. Keep the whole verb first and put Sie right after it: “Gehen Sie geradeaus!” Add bitte to sound friendly. You may also hear an extra -e, as in “Gehe” or “Mache”. It means the same thing.",
+        "examples": [
+          {
+            "es": "Geh geradeaus und dann links",
+            "en": "Go straight and then left (to a friend)"
+          },
+          {
+            "es": "Gehen Sie bitte geradeaus",
+            "en": "Please go straight ahead (polite)"
+          },
+          {
+            "es": "Nimm die zweite Straße rechts",
+            "en": "Take the second street on the right (to a friend)"
+          }
+        ]
+      },
+      {
+        "title": "Advice with du solltest",
+        "text": "“Du solltest…” means “You should…”. It works like “Du sollst…” from the health unit. Solltest is the second element, and the main verb goes to the very end. To a stranger or someone older, say “Sie sollten…”. You can also give friendly advice with a simple du command: “Trink viel Wasser.”",
+        "examples": [
+          {
+            "es": "Du solltest mehr schlafen",
+            "en": "You should sleep more"
+          },
+          {
+            "es": "Du solltest zum Arzt gehen",
+            "en": "You should go to the doctor"
+          },
+          {
+            "es": "Sie sollten mehr Sport machen",
+            "en": "You should do more sports (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Two-part verbs in commands",
+        "text": "Some verbs have a small front part, like an (anmachen, to turn on) or um (umrühren, to stir). In a command, the verb goes first and the small part goes to the end of the sentence. This works with du and with Sie.",
+        "examples": [
+          {
+            "es": "Mach den Herd an",
+            "en": "Turn on the stove"
+          },
+          {
+            "es": "Rühr alles gut um",
+            "en": "Stir everything well"
+          },
+          {
+            "es": "Bitte füllen Sie das Formular aus",
+            "en": "Please fill out the form"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Straße",
+        "tip": "St at the start of a word sounds like “sht”, and ß is a sharp s: SHTRAH-seh."
+      },
+      {
+        "word": "Geradeaus",
+        "tip": "Four parts, stress on the second, and au sounds like “ow” in “now”: geh-RAH-deh-OWSS."
+      },
+      {
+        "word": "Zwiebel",
+        "tip": "Z is a ts sound, w sounds like v, and ie is a long “ee”: TSVEE-bel."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The traffic light",
+        "spain": "Die Ampel",
+        "latam": "Die Ampel (Austria); das Lichtsignal (Switzerland)",
+        "note": "Die Ampel is understood everywhere."
+      },
+      {
+        "en": "The onion",
+        "spain": "Die Zwiebel",
+        "latam": "Der Zwiebel (Austria, often); die Zwiebel (Switzerland)",
+        "note": "Same word, but many Austrians make it masculine."
+      },
+      {
+        "en": "The pasta",
+        "spain": "Die Nudeln",
+        "latam": "Die Nudeln (Austria); die Teigwaren (Switzerland)",
+        "note": "In Swiss shops and on menus you will often read Teigwaren."
+      }
+    ]
+  }
+}

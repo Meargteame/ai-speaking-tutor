@@ -1,0 +1,510 @@
+{
+  "id": 10,
+  "topic": "Describing people (level A1)\nGrammar for this unit: sein and haben; adjectives after sein.\nThe learner should be able to say: I can say what someone looks like and is like; I can say how someone feels.\nCheckpoint role-play (tell me about, played by sunny): Telling a friend about someone they are about to meet, looks, character and mood (Sunny).\nThe guide covers: Sein and haben do the work: Er ist groß, Sie hat blaue Augen; After sein the adjective does not change: sie ist nett, er ist nett; Wie ist er? asks about character; Wie sieht er aus? asks about looks.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Looks: Er ist groß (He is tall); Sie ist klein (She is short); Sie hat lange Haare (She has long hair); Er hat blaue Augen (He has blue eyes)\n2. Character: Sie ist nett (She is nice); Er ist lustig (He is funny); Sie ist sehr freundlich (She is very friendly); Er ist ein bisschen schüchtern (He is a little shy)\n3. How someone feels: Ich bin müde (I'm tired); Mir ist kalt (I'm cold); Er ist traurig (He is sad); Sie ist gestresst (She is stressed)\n4. Asking about someone: Wie sieht er aus? (What does he look like?); Wie ist sie? (What is she like?); Wie ist dein Chef? (What's your boss like?); Er ist ziemlich nett (He is pretty nice)\n5. Review: Er ist groß (He is tall); Sie hat lange Haare (She has long hair); Sie ist sehr freundlich (She is very friendly); Wie ist sie? (What is she like?)",
+  "unit": {
+    "title": "Describing people",
+    "goal": "Say what someone looks like, what they are like and how they feel",
+    "example": "Er ist groß. Sie ist sehr nett.",
+    "canDo": "I can say what someone looks like and is like, and how someone feels",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Looks",
+      "phrases": [
+        {
+          "es": "Er ist groß",
+          "en": "He is tall"
+        },
+        {
+          "es": "Sie ist klein",
+          "en": "She is short"
+        },
+        {
+          "es": "Sie hat lange Haare",
+          "en": "She has long hair"
+        },
+        {
+          "es": "Er hat kurze Haare",
+          "en": "He has short hair"
+        },
+        {
+          "es": "Er hat blaue Augen",
+          "en": "He has blue eyes"
+        },
+        {
+          "es": "Die Haare, das Auge, die Augen",
+          "en": "The hair, the eye, the eyes"
+        }
+      ],
+      "speak": {
+        "es": "Sie hat lange Haare",
+        "en": "She has long hair"
+      },
+      "tip": "In “lange” the ng is soft, like in “singer”, with no hard g: LAHNG-uh. In “Haare” the r is very soft, almost silent: HAH-ruh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bist du groß oder klein?",
+        "en": "Are you tall or short?",
+        "accept": [
+          "gross",
+          "klein",
+          "ich bin gross",
+          "ich bin klein",
+          "ich bin sehr gross",
+          "ich bin sehr klein",
+          "ich bin ein bisschen gross",
+          "ich bin ein bisschen klein",
+          "ich bin nicht gross",
+          "ich bin nicht klein",
+          "sehr gross",
+          "sehr klein"
+        ],
+        "hint": "Ich bin groß.",
+        "tip": "Say “Ich bin groß” (I am tall) or “Ich bin klein” (I am short).",
+        "reply": "Super! Ich bin klein.",
+        "replyEn": "Great! I'm short."
+      }
+    },
+    {
+      "title": "Character",
+      "phrases": [
+        {
+          "es": "Sie ist nett",
+          "en": "She is nice"
+        },
+        {
+          "es": "Er ist lustig",
+          "en": "He is funny"
+        },
+        {
+          "es": "Sie ist sehr freundlich",
+          "en": "She is very friendly"
+        },
+        {
+          "es": "Er ist ein bisschen schüchtern",
+          "en": "He is a little shy"
+        },
+        {
+          "es": "Er ist ruhig",
+          "en": "He is quiet"
+        },
+        {
+          "es": "Sie ist intelligent",
+          "en": "She is smart"
+        }
+      ],
+      "speak": {
+        "es": "Sie ist sehr freundlich",
+        "en": "She is very friendly"
+      },
+      "tip": "In “freundlich” the eu sounds like “oy” in “boy”, and the ch at the end is a soft hiss, like the h in “huge”: FROYNT-lish. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bist du lustig oder schüchtern?",
+        "en": "Are you funny or shy?",
+        "accept": [
+          "lustig",
+          "schuchtern",
+          "nett",
+          "freundlich",
+          "ruhig",
+          "intelligent",
+          "ich bin _",
+          "ich bin sehr _",
+          "ich bin ein bisschen _",
+          "ich bin nicht _",
+          "sehr _",
+          "ein bisschen _"
+        ],
+        "hint": "Ich bin sehr lustig.",
+        "tip": "Say what you are like: “Ich bin lustig” or “Ich bin ein bisschen schüchtern”.",
+        "reply": "Super! Ich bin auch lustig.",
+        "replyEn": "Great! I'm funny too."
+      }
+    },
+    {
+      "title": "How someone feels",
+      "phrases": [
+        {
+          "es": "Ich bin müde",
+          "en": "I'm tired"
+        },
+        {
+          "es": "Mir ist kalt",
+          "en": "I'm cold"
+        },
+        {
+          "es": "Mir ist warm",
+          "en": "I'm warm"
+        },
+        {
+          "es": "Er ist traurig",
+          "en": "He is sad"
+        },
+        {
+          "es": "Sie ist gestresst",
+          "en": "She is stressed"
+        },
+        {
+          "es": "Ich bin glücklich",
+          "en": "I'm happy"
+        }
+      ],
+      "speak": {
+        "es": "Ich bin müde",
+        "en": "I'm tired"
+      },
+      "tip": "For the ü in “müde”, say “ee” but round your lips as if for “oo”. It is close to MEW-duh, not “moo-duh”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wie geht's? Bist du müde?",
+        "en": "How are you? Are you tired?",
+        "accept": [
+          "ja",
+          "mude",
+          "ich bin mude",
+          "ich bin sehr mude",
+          "ich bin ein bisschen mude",
+          "ich bin nicht mude",
+          "gestresst",
+          "ich bin gestresst",
+          "ich bin ein bisschen gestresst",
+          "glucklich",
+          "ich bin glucklich",
+          "traurig",
+          "ich bin traurig",
+          "mir ist kalt",
+          "mir ist warm",
+          "gut danke",
+          "sehr gut danke"
+        ],
+        "hint": "Ja, ich bin ein bisschen müde.",
+        "tip": "Say how you feel: “Ich bin müde”, “Ich bin glücklich” or “Mir ist kalt”.",
+        "reply": "Ich auch. Ich möchte einen Kaffee!",
+        "replyEn": "Me too. I'd like a coffee!"
+      }
+    },
+    {
+      "title": "Asking about someone",
+      "phrases": [
+        {
+          "es": "Wie sieht er aus?",
+          "en": "What does he look like?"
+        },
+        {
+          "es": "Wie ist sie?",
+          "en": "What is she like?"
+        },
+        {
+          "es": "Wie ist dein Chef?",
+          "en": "What's your boss like?"
+        },
+        {
+          "es": "Er ist ziemlich nett",
+          "en": "He is pretty nice"
+        },
+        {
+          "es": "Der Chef, die Chefin",
+          "en": "The boss (man), the boss (woman)"
+        },
+        {
+          "es": "Wie sieht deine Freundin aus?",
+          "en": "What does your (girl)friend look like?"
+        }
+      ],
+      "speak": {
+        "es": "Wie sieht er aus?",
+        "en": "What does he look like?"
+      },
+      "tip": "W sounds like v, and the s in “sieht” sounds like z; the h is silent. “aus” rhymes with “house”: vee ZEET air OWSS. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wie ist dein Chef?",
+        "en": "What's your boss like?",
+        "accept": [
+          "nett",
+          "lustig",
+          "freundlich",
+          "ruhig",
+          "intelligent",
+          "schuchtern",
+          "er ist _",
+          "sie ist _",
+          "er ist sehr _",
+          "sie ist sehr _",
+          "er ist ziemlich _",
+          "sie ist ziemlich _",
+          "er ist ein bisschen _",
+          "sie ist ein bisschen _",
+          "mein chef ist _",
+          "meine chefin ist _",
+          "sehr _",
+          "ziemlich _"
+        ],
+        "hint": "Er ist ziemlich nett.",
+        "tip": "Say what your boss is like: “Er ist …”, or “Sie ist …” for a woman.",
+        "reply": "Super! Meine Chefin ist auch sehr nett.",
+        "replyEn": "Great! My boss is very nice too."
+      }
+    },
+    {
+      "title": "Describing people review",
+      "phrases": [
+        {
+          "es": "Er ist groß",
+          "en": "He is tall"
+        },
+        {
+          "es": "Sie hat lange Haare",
+          "en": "She has long hair"
+        },
+        {
+          "es": "Sie ist sehr freundlich",
+          "en": "She is very friendly"
+        },
+        {
+          "es": "Wie ist sie?",
+          "en": "What is she like?"
+        },
+        {
+          "es": "Wie sieht er aus?",
+          "en": "What does he look like?"
+        },
+        {
+          "es": "Ich bin müde",
+          "en": "I'm tired"
+        }
+      ],
+      "speak": {
+        "es": "Er ist groß und sehr freundlich",
+        "en": "He is tall and very friendly"
+      },
+      "tip": "Keep it smooth, in one breath. Stress GROHS and FROYNT, and make the end of “freundlich” a soft hiss. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wie sieht dein Freund aus?",
+        "en": "What does your friend look like?",
+        "accept": [
+          "gross",
+          "klein",
+          "er ist _",
+          "sie ist _",
+          "er ist sehr _",
+          "sie ist sehr _",
+          "er hat _ haare",
+          "sie hat _ haare",
+          "er hat _ augen",
+          "sie hat _ augen",
+          "er ist _ und hat _ haare",
+          "sie ist _ und hat _ haare",
+          "_ haare",
+          "_ augen"
+        ],
+        "hint": "Er ist … und hat … Haare.",
+        "tip": "Say what your friend looks like: “Er ist groß”, “Sie hat lange Haare”, “Er hat blaue Augen”.",
+        "reply": "Super! Und wie ist er?",
+        "replyEn": "Great! And what is he like?"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Wie ist dein Chef?",
+      "words": [
+        "Ihr"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Telling a friend about someone",
+    "who": "your friend Sunny",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You are in a café in Berlin with your friend Sunny. Your friend Jan is coming soon, and Sunny has never met him. Tell Sunny what Jan looks like, what he is like, and how he feels today.",
+    "headline": "You can say what someone looks like and is like, and how someone feels",
+    "tasks": [
+      {
+        "id": "looks",
+        "label": "Say if he is tall or short",
+        "doneWhen": "You said tall or short"
+      },
+      {
+        "id": "hair",
+        "label": "Describe his hair or eyes",
+        "doneWhen": "You described his hair or eyes"
+      },
+      {
+        "id": "character",
+        "label": "Say what he is like",
+        "doneWhen": "You named a character word, like nett or lustig"
+      },
+      {
+        "id": "mood",
+        "label": "Say how he feels today",
+        "doneWhen": "You said how he feels"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Jan kommt gleich, oder? Wie sieht er aus?",
+        "en": "Jan is coming soon, right? What does he look like?",
+        "you": "Er ist groß.",
+        "keys": [
+          "gross",
+          "klein"
+        ],
+        "hint": "Er ist groß.",
+        "note": "",
+        "completes": "looks"
+      },
+      {
+        "waiter": "Okay. Und die Haare? Hat er lange Haare?",
+        "en": "Okay. And his hair? Does he have long hair?",
+        "you": "Er hat kurze Haare und blaue Augen.",
+        "keys": [
+          "haare",
+          "augen",
+          "lange",
+          "kurze",
+          "blaue"
+        ],
+        "hint": "Er hat kurze Haare.",
+        "note": "",
+        "completes": "hair"
+      },
+      {
+        "waiter": "Super. Und wie ist er?",
+        "en": "Great. And what is he like?",
+        "you": "Er ist sehr nett und lustig.",
+        "keys": [
+          "nett",
+          "lustig",
+          "freundlich",
+          "schuchtern",
+          "ruhig",
+          "intelligent"
+        ],
+        "hint": "Er ist sehr nett.",
+        "note": "Or “Er ist ein bisschen schüchtern” if he is shy.",
+        "completes": "character"
+      },
+      {
+        "waiter": "Toll! Und heute? Ist er müde?",
+        "en": "Great! And today? Is he tired?",
+        "you": "Ja, er ist ein bisschen gestresst.",
+        "keys": [
+          "mude",
+          "gestresst",
+          "traurig",
+          "glucklich",
+          "kalt",
+          "warm",
+          "gut"
+        ],
+        "hint": "Er ist ein bisschen müde.",
+        "note": "Or “Er ist glücklich” if he is happy.",
+        "completes": "mood"
+      }
+    ],
+    "closing": {
+      "waiter": "Oh, dann möchte er einen Kaffee! Ah, da ist er! Hallo, Jan!",
+      "en": "Oh, then he'd like a coffee! Ah, there he is! Hello, Jan!"
+    },
+    "words": [
+      "groß",
+      "Haare",
+      "nett",
+      "gestresst"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what someone looks like, what they are like and how they feel.",
+    "notes": [
+      {
+        "title": "Sein and haben do the work",
+        "text": "You need just two verbs to describe people. Use sein (to be) for size, character and mood: ich bin, du bist, er ist, sie ist. Use haben (to have) for hair and eyes: ich habe, du hast, er hat, sie hat. You already know haben from “Ich habe Hunger” and “Hast du Zeit?”. One special case: for cold and warm, German says “Mir ist kalt” (literally “To me it is cold”). “Ich bin kalt” sounds like you are a cold, unfriendly person!",
+        "examples": [
+          {
+            "es": "Er ist groß",
+            "en": "He is tall"
+          },
+          {
+            "es": "Sie hat blaue Augen",
+            "en": "She has blue eyes"
+          },
+          {
+            "es": "Mir ist kalt",
+            "en": "I'm cold"
+          }
+        ]
+      },
+      {
+        "title": "After sein, the adjective stays the same",
+        "text": "After ist, bin or bist, the describing word never changes. It is the same for a man, a woman, or you: er ist nett, sie ist nett, ich bin nett. Before a noun it does take an ending: lange Haare (long hair), blaue Augen (blue eyes). For now, learn those as whole phrases.",
+        "examples": [
+          {
+            "es": "Sie ist nett",
+            "en": "She is nice"
+          },
+          {
+            "es": "Er ist nett",
+            "en": "He is nice"
+          },
+          {
+            "es": "Er hat kurze Haare",
+            "en": "He has short hair"
+          }
+        ]
+      },
+      {
+        "title": "Wie ist er? or Wie sieht er aus?",
+        "text": "“Wie ist er?” asks about character: What is he like? The answer is nett, lustig, ruhig… “Wie sieht er aus?” asks about looks: What does he look like? The answer is groß, klein, lange Haare… Notice that aus goes to the very end. To a friend, say dein Chef or deine Chefin (your boss). To a stranger, say Ihr Chef.",
+        "examples": [
+          {
+            "es": "Wie ist sie?",
+            "en": "What is she like?"
+          },
+          {
+            "es": "Wie sieht er aus?",
+            "en": "What does he look like?"
+          },
+          {
+            "es": "Wie ist dein Chef?",
+            "en": "What's your boss like?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Groß",
+        "tip": "ß sounds like ss, and the o is long, like in “go”: GROHS."
+      },
+      {
+        "word": "Müde",
+        "tip": "Say “ee” but round your lips as if for “oo”: close to MEW-duh, not “moo-duh”."
+      },
+      {
+        "word": "Freundlich",
+        "tip": "eu sounds like “oy” in “boy”, and the ch at the end is a soft hiss, like the h in “huge”: FROYNT-lish."
+      }
+    ],
+    "regional": [
+      {
+        "en": "He is tall",
+        "spain": "Er ist groß",
+        "latam": "Er ist groß (Austria); Er ist gross (Switzerland)",
+        "note": "Switzerland never writes ß. It always writes ss instead: gross, heissen."
+      },
+      {
+        "en": "I'm cold",
+        "spain": "Mir ist kalt",
+        "latam": "Mir ist kalt (Austria); Mir isch chalt (Swiss German)",
+        "note": "In Switzerland people speak Swiss German dialect every day, but “Mir ist kalt” is understood everywhere."
+      },
+      {
+        "en": "I'm tired",
+        "spain": "Ich bin müde",
+        "latam": "Ich bin müde (Austria); I bi müed (Swiss German)",
+        "note": "“Ich bin müde” works in all three countries."
+      }
+    ]
+  }
+}

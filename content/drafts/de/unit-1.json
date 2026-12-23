@@ -1,0 +1,532 @@
+{
+  "id": 1,
+  "topic": "Hello and introductions (level A1)\nGrammar for this unit: ich heiße, ich komme aus; du and Sie; verb endings.\nThe learner should be able to say: I can greet someone; I can say my name and where I am from; I can ask how someone is.\nCheckpoint role-play (meet someone, played by pip): Meeting a traveler at your hostel (Pip), greeting, names and where you are from.\nThe guide covers: Du or Sie: du for friends and young people, Sie for strangers and staff; Verb endings change: ich heiße, du heißt, Sie heißen; Nouns always start with a capital letter.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Hello and goodbye: Hallo (Hi); Guten Morgen (Good morning); Guten Tag (Hello (daytime)); Tschüss (Bye)\n2. Your name: Wie heißt du? (What's your name?); Wie heißen Sie? (What's your name? (polite)); Ich heiße Anna (My name is Anna); Freut mich (Nice to meet you)\n3. Where you are from: Woher kommst du? (Where are you from?); Woher kommen Sie? (Where are you from? (polite)); Ich komme aus England (I'm from England); Ich wohne in Berlin (I live in Berlin)\n4. How are you?: Wie geht's? (How are you?); Gut, danke (Fine, thanks); Und dir? (And you?); Wie geht es Ihnen? (How are you? (polite))\n5. Review: Hallo (Hi); Ich heiße Anna (My name is Anna); Woher kommst du? (Where are you from?); Gut, danke. Und Ihnen? (Fine, thanks. And you? (polite))",
+  "unit": {
+    "title": "Hello and introductions",
+    "goal": "Greet people, say your name and where you are from, and ask how someone is",
+    "example": "Hallo! Ich heiße Anna. Ich komme aus England.",
+    "canDo": "I can greet someone, say my name and where I am from, and ask how someone is",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Hello and goodbye",
+      "phrases": [
+        {
+          "es": "Hallo",
+          "en": "Hi"
+        },
+        {
+          "es": "Guten Morgen",
+          "en": "Good morning"
+        },
+        {
+          "es": "Guten Tag",
+          "en": "Hello (daytime)"
+        },
+        {
+          "es": "Guten Abend",
+          "en": "Good evening"
+        },
+        {
+          "es": "Tschüss",
+          "en": "Bye"
+        },
+        {
+          "es": "Auf Wiedersehen",
+          "en": "Goodbye (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Guten Morgen",
+        "en": "Good morning"
+      },
+      "tip": "Say “Guten” like GOO-ten, with a long oo. The r in “Morgen” is soft, made at the back of the throat: GOO-ten MOR-gen. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Guten Morgen!",
+        "en": "Hi! Good morning!",
+        "accept": [
+          "hallo",
+          "guten morgen",
+          "morgen",
+          "guten tag",
+          "guten abend",
+          "hallo guten morgen",
+          "hallo guten tag"
+        ],
+        "hint": "Hallo! Guten Morgen!",
+        "tip": "Greet Maya back: “Hallo” or “Guten Morgen”.",
+        "reply": "Hallo! Ich bin Maya.",
+        "replyEn": "Hi! I'm Maya."
+      }
+    },
+    {
+      "title": "Your name",
+      "phrases": [
+        {
+          "es": "Wie heißt du?",
+          "en": "What's your name?"
+        },
+        {
+          "es": "Wie heißen Sie?",
+          "en": "What's your name? (polite)"
+        },
+        {
+          "es": "Ich heiße Anna",
+          "en": "My name is Anna"
+        },
+        {
+          "es": "Ich bin Tom",
+          "en": "I'm Tom"
+        },
+        {
+          "es": "Und du?",
+          "en": "And you?"
+        },
+        {
+          "es": "Freut mich",
+          "en": "Nice to meet you"
+        }
+      ],
+      "speak": {
+        "es": "Ich heiße Anna",
+        "en": "My name is Anna"
+      },
+      "tip": "“ei” sounds like the English word “eye”, and ß is a sharp s. The ch in “ich” is a soft hiss, like a cat: ikh HYE-suh AH-nah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Ich heiße Maya. Wie heißt du?",
+        "en": "Hi! My name is Maya. What's your name?",
+        "accept": [
+          "ich heisse _",
+          "ich heisse _ _",
+          "ich bin _",
+          "ich bin _ _",
+          "heisse _",
+          "_",
+          "_ _",
+          "hallo ich heisse _",
+          "hallo ich bin _"
+        ],
+        "hint": "Ich heiße … .",
+        "tip": "Say your name: “Ich heiße …” or “Ich bin …”.",
+        "reply": "Freut mich!",
+        "replyEn": "Nice to meet you!"
+      }
+    },
+    {
+      "title": "Where you are from",
+      "phrases": [
+        {
+          "es": "Woher kommst du?",
+          "en": "Where are you from?"
+        },
+        {
+          "es": "Woher kommen Sie?",
+          "en": "Where are you from? (polite)"
+        },
+        {
+          "es": "Ich komme aus England",
+          "en": "I'm from England"
+        },
+        {
+          "es": "Ich komme aus Mexiko",
+          "en": "I'm from Mexico"
+        },
+        {
+          "es": "Ich wohne in Berlin",
+          "en": "I live in Berlin"
+        },
+        {
+          "es": "Wo wohnst du?",
+          "en": "Where do you live?"
+        }
+      ],
+      "speak": {
+        "es": "Ich komme aus England",
+        "en": "I'm from England"
+      },
+      "tip": "“aus” rhymes with “house”, and the d at the end of “England” sounds like a t: ikh KOM-muh ows ENG-lant. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Woher kommst du?",
+        "en": "Where are you from?",
+        "accept": [
+          "ich komme aus _",
+          "ich komme aus _ _",
+          "komme aus _",
+          "aus _",
+          "aus _ _",
+          "ich bin aus _",
+          "_",
+          "_ _"
+        ],
+        "hint": "Ich komme aus … .",
+        "tip": "Say where you are from: “Ich komme aus …”.",
+        "reply": "Oh, toll!",
+        "replyEn": "Oh, great!"
+      }
+    },
+    {
+      "title": "How are you?",
+      "phrases": [
+        {
+          "es": "Wie geht's?",
+          "en": "How are you?"
+        },
+        {
+          "es": "Wie geht es Ihnen?",
+          "en": "How are you? (polite)"
+        },
+        {
+          "es": "Gut, danke",
+          "en": "Fine, thanks"
+        },
+        {
+          "es": "Sehr gut, danke",
+          "en": "Very well, thanks"
+        },
+        {
+          "es": "Und dir?",
+          "en": "And you?"
+        },
+        {
+          "es": "Und Ihnen?",
+          "en": "And you? (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Gut, danke. Und dir?",
+        "en": "Fine, thanks. And you?"
+      },
+      "tip": "“Gut” has a long oo, like “goot”. “dir” sounds like “deer”, with a very soft r: goot, DAN-kuh. oont deer? Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Wie geht's?",
+        "en": "Hi! How are you?",
+        "accept": [
+          "gut",
+          "gut danke",
+          "danke gut",
+          "sehr gut",
+          "sehr gut danke",
+          "gut danke und dir",
+          "sehr gut danke und dir",
+          "gut und dir",
+          "gut danke und du",
+          "es geht"
+        ],
+        "hint": "Gut, danke. Und dir?",
+        "tip": "Say how you are: “Gut, danke” or “Sehr gut, danke”. Then ask back: “Und dir?”",
+        "reply": "Mir geht's auch gut, danke!",
+        "replyEn": "I'm fine too, thanks!"
+      }
+    },
+    {
+      "title": "Hello review",
+      "phrases": [
+        {
+          "es": "Hallo",
+          "en": "Hi"
+        },
+        {
+          "es": "Ich heiße Anna",
+          "en": "My name is Anna"
+        },
+        {
+          "es": "Woher kommst du?",
+          "en": "Where are you from?"
+        },
+        {
+          "es": "Gut, danke. Und Ihnen?",
+          "en": "Fine, thanks. And you? (polite)"
+        },
+        {
+          "es": "Freut mich",
+          "en": "Nice to meet you"
+        },
+        {
+          "es": "Tschüss",
+          "en": "Bye"
+        }
+      ],
+      "speak": {
+        "es": "Hallo, ich heiße Anna. Ich komme aus England.",
+        "en": "Hi, my name is Anna. I'm from England."
+      },
+      "tip": "Make a short pause after “Anna”, then keep “Ich komme aus England” smooth, in one breath: ikh KOM-muh ows ENG-lant. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Wie heißt du und woher kommst du?",
+        "en": "Hi! What's your name and where are you from?",
+        "accept": [
+          "ich heisse _ ich komme aus _",
+          "ich heisse _ und ich komme aus _",
+          "ich bin _ ich komme aus _",
+          "ich bin _ und ich komme aus _",
+          "ich heisse _",
+          "ich bin _",
+          "ich komme aus _",
+          "aus _",
+          "_ aus _",
+          "_"
+        ],
+        "hint": "Ich heiße … . Ich komme aus … .",
+        "tip": "Say your name and where you are from: “Ich heiße …” and “Ich komme aus …”.",
+        "reply": "Freut mich! Willkommen!",
+        "replyEn": "Nice to meet you! Welcome!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Wie heißt du?",
+      "Wie heißen Sie?"
+    ],
+    [
+      "Woher kommst du?",
+      "Woher kommen Sie?"
+    ],
+    [
+      "Wie geht's?",
+      "Wie geht es Ihnen?"
+    ],
+    [
+      "Und dir?",
+      "Und Ihnen?"
+    ],
+    [
+      "Und du?",
+      "Und dir?"
+    ],
+    [
+      "Tschüss",
+      "Auf Wiedersehen"
+    ],
+    [
+      "Hallo",
+      "Guten Tag"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Ich heiße Anna",
+      "words": [
+        "bin"
+      ]
+    },
+    {
+      "phrase": "Ich bin Tom",
+      "words": [
+        "heiße"
+      ]
+    },
+    {
+      "phrase": "Gut, danke",
+      "words": [
+        "Sehr"
+      ]
+    },
+    {
+      "phrase": "Und dir?",
+      "words": [
+        "du"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the hostel",
+    "who": "Pip, a traveler",
+    "kind": "pip",
+    "prop": "suitcase",
+    "scene": "You are at a hostel in Berlin. It is evening. Another traveler, Pip, sits down next to you and says hello. Greet Pip, ask how Pip is, then say your name and where you are from.",
+    "headline": "You can greet someone and introduce yourself",
+    "tasks": [
+      {
+        "id": "greet",
+        "label": "Say hello",
+        "doneWhen": "You greeted Pip in German"
+      },
+      {
+        "id": "how",
+        "label": "Ask how Pip is",
+        "doneWhen": "You said how you are and asked Pip back"
+      },
+      {
+        "id": "name",
+        "label": "Say your name",
+        "doneWhen": "You told Pip your name"
+      },
+      {
+        "id": "from",
+        "label": "Say where you are from",
+        "doneWhen": "You said where you come from"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hallo!",
+        "en": "Hi!",
+        "you": "Hallo! Guten Abend!",
+        "keys": [
+          "hallo",
+          "guten",
+          "abend",
+          "tag",
+          "morgen"
+        ],
+        "hint": "Hallo! Guten Abend!",
+        "note": "",
+        "completes": "greet"
+      },
+      {
+        "waiter": "Ich bin Pip. Wie geht's?",
+        "en": "I'm Pip. How are you?",
+        "you": "Gut, danke. Und dir?",
+        "keys": [
+          "dir",
+          "du",
+          "gehts",
+          "geht"
+        ],
+        "hint": "Gut, danke. Und dir?",
+        "note": "Pip is a traveler your age, so say du: “Und dir?”, not “Und Ihnen?”.",
+        "completes": "how"
+      },
+      {
+        "waiter": "Sehr gut, danke! Wie heißt du?",
+        "en": "Very well, thanks! What's your name?",
+        "you": "Ich heiße Anna. Freut mich!",
+        "keys": [
+          "heisse",
+          "bin",
+          "ich",
+          "freut"
+        ],
+        "hint": "Ich heiße … .",
+        "note": "Or “Ich bin …”.",
+        "completes": "name"
+      },
+      {
+        "waiter": "Freut mich! Woher kommst du?",
+        "en": "Nice to meet you! Where are you from?",
+        "you": "Ich komme aus Mexiko.",
+        "keys": [
+          "aus",
+          "komme",
+          "mexiko",
+          "england"
+        ],
+        "hint": "Ich komme aus … .",
+        "note": "",
+        "completes": "from"
+      }
+    ],
+    "closing": {
+      "waiter": "Oh, toll! Ich komme aus England.",
+      "en": "Oh, great! I'm from England."
+    },
+    "words": [
+      "Guten Abend",
+      "Ich heiße",
+      "Ich komme aus"
+    ]
+  },
+  "guide": {
+    "intro": "Greeting people, saying your name and where you are from, and asking how someone is.",
+    "notes": [
+      {
+        "title": "Du or Sie?",
+        "text": "German has two words for “you”. Say du to friends, family, children and young people, like other travelers at a hostel. Say Sie to strangers, staff in shops and hotels, and older people. Sie always starts with a capital letter, and so does Ihnen (“Und Ihnen?”). If you are not sure, start with Sie. People will tell you if they want du.",
+        "examples": [
+          {
+            "es": "Wie heißt du?",
+            "en": "What's your name? (to a friend)"
+          },
+          {
+            "es": "Wie heißen Sie?",
+            "en": "What's your name? (polite)"
+          },
+          {
+            "es": "Und dir?",
+            "en": "And you? (to a friend)"
+          },
+          {
+            "es": "Und Ihnen?",
+            "en": "And you? (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Verb endings change",
+        "text": "The end of a German verb changes with the person. With ich, the verb ends in -e. With du, it ends in -st (or just -t after ß). With Sie, it ends in -en. Learn the three together: ich heiße, du heißt, Sie heißen.",
+        "examples": [
+          {
+            "es": "Ich heiße Anna",
+            "en": "My name is Anna"
+          },
+          {
+            "es": "Woher kommst du?",
+            "en": "Where are you from?"
+          },
+          {
+            "es": "Woher kommen Sie?",
+            "en": "Where are you from? (polite)"
+          },
+          {
+            "es": "Ich wohne in Berlin",
+            "en": "I live in Berlin"
+          }
+        ]
+      },
+      {
+        "title": "Nouns start with a capital letter",
+        "text": "In German, every noun starts with a capital letter, not only names. That is why you write “Guten Morgen” and “Guten Tag”. Every noun also has a little word before it: der, die or das. Learn each noun together with it.",
+        "examples": [
+          {
+            "es": "der Morgen",
+            "en": "the morning"
+          },
+          {
+            "es": "der Tag",
+            "en": "the day"
+          },
+          {
+            "es": "der Abend",
+            "en": "the evening"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Ich",
+        "tip": "The ch is a soft hiss, like a cat, or like the h in “huge” said strongly: ikh. Don't say “ick” or “itch”."
+      },
+      {
+        "word": "Heiße",
+        "tip": "ei sounds like the English word “eye”, and ß is a sharp s. The e at the end is short and soft: HYE-suh."
+      },
+      {
+        "word": "Woher",
+        "tip": "German w sounds like an English v: voh-HAIR. Same in “Wie”: vee."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Hello (daytime)",
+        "spain": "Guten Tag",
+        "latam": "Grüß Gott (Austria), Grüezi (Switzerland)",
+        "note": "Guten Tag is understood everywhere."
+      },
+      {
+        "en": "Hi",
+        "spain": "Hallo",
+        "latam": "Servus (Austria), Hoi or Sali (Switzerland)",
+        "note": "In the north of Germany many people say “Moin”. Servus is also used in the south of Germany."
+      },
+      {
+        "en": "Bye",
+        "spain": "Tschüss",
+        "latam": "Baba or Servus (Austria), Tschau or Ade (Switzerland)",
+        "note": "Auf Wiedersehen is polite and works everywhere."
+      }
+    ]
+  }
+}

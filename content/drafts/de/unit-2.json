@@ -1,0 +1,523 @@
+{
+  "id": 2,
+  "topic": "At the café (level A1)\nGrammar for this unit: ich möchte; einen/eine/ein as whole phrases.\nThe learner should be able to say: I can order a drink and food; I can ask the price; I can pay.\nCheckpoint role-play (get it done, played by sunny): Ordering a drink and a snack at a café counter and paying (Sunny, the server).\nThe guide covers: Every noun has a gender: der, die or das; ein/eine/ein is the same idea; After ich möchte, ein Kaffee becomes einen Tee for masculine words: learn them as whole phrases; Always add bitte; it keeps you polite with staff.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Ordering a drink: Ein Kaffee, bitte (A coffee, please); Ich möchte einen Tee (I'd like a tea); Eine Cola, bitte (A cola, please); Ein Wasser, bitte (A water, please)\n2. Ordering food: Ich möchte ein Brötchen (I'd like a bread roll); Einen Kuchen, bitte (A cake, please); Eine Brezel, bitte (A pretzel, please); Ein Stück Apfelkuchen, bitte (A piece of apple cake, please)\n3. Asking the price: Was kostet das? (How much is that?); Wie viel macht das? (How much is that altogether?); Das macht vier Euro (That's four euros); Das macht sieben Euro (That's seven euros)\n4. Paying: Die Rechnung, bitte (The check, please); Zusammen oder getrennt? (Together or separate?); Kann ich mit Karte zahlen? (Can I pay by card?); Stimmt so (Keep the change)\n5. Review: Ein Kaffee, bitte (A coffee, please); Ich möchte ein Brötchen (I'd like a bread roll); Was kostet das? (How much is that?); Die Rechnung, bitte (The check, please)",
+  "unit": {
+    "title": "At the café",
+    "goal": "Order a drink and food, ask the price, pay",
+    "example": "Ein Kaffee, bitte. Die Rechnung, bitte.",
+    "canDo": "I can order a drink and food, ask the price and pay",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Ordering a drink",
+      "phrases": [
+        {
+          "es": "Ein Kaffee, bitte",
+          "en": "A coffee, please"
+        },
+        {
+          "es": "Ich möchte einen Tee",
+          "en": "I'd like a tea"
+        },
+        {
+          "es": "Eine Cola, bitte",
+          "en": "A cola, please"
+        },
+        {
+          "es": "Ein Wasser, bitte",
+          "en": "A water, please"
+        },
+        {
+          "es": "Ich möchte einen Kaffee",
+          "en": "I'd like a coffee"
+        },
+        {
+          "es": "Ich möchte ein Wasser",
+          "en": "I'd like a water"
+        }
+      ],
+      "speak": {
+        "es": "Ich möchte einen Tee",
+        "en": "I'd like a tea"
+      },
+      "tip": "The ö in “möchte” is an “eh” said with your lips rounded, as if for “oo”. The ch is a soft hiss, like the h in “huge”. “Tee” is a long TAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Was möchten Sie trinken?",
+        "en": "Hello! What would you like to drink?",
+        "accept": [
+          "kaffee",
+          "tee",
+          "cola",
+          "wasser",
+          "ein kaffee",
+          "einen kaffee",
+          "einen tee",
+          "ein tee",
+          "eine cola",
+          "ein wasser",
+          "ich mochte _ kaffee",
+          "ich mochte _ tee",
+          "ich mochte _ cola",
+          "ich mochte _ wasser"
+        ],
+        "hint": "Ein Kaffee, bitte.",
+        "tip": "Choose a drink: der Kaffee, der Tee, die Cola or das Wasser. Say “Ein Kaffee, bitte” or “Ich möchte einen Tee”.",
+        "reply": "Sehr gut! Kommt sofort.",
+        "replyEn": "Very good! Coming right up."
+      }
+    },
+    {
+      "title": "Ordering food",
+      "phrases": [
+        {
+          "es": "Ich möchte ein Brötchen",
+          "en": "I'd like a bread roll"
+        },
+        {
+          "es": "Einen Kuchen, bitte",
+          "en": "A cake, please"
+        },
+        {
+          "es": "Eine Brezel, bitte",
+          "en": "A pretzel, please"
+        },
+        {
+          "es": "Ein Stück Apfelkuchen, bitte",
+          "en": "A piece of apple cake, please"
+        },
+        {
+          "es": "Ich möchte eine Brezel",
+          "en": "I'd like a pretzel"
+        },
+        {
+          "es": "Ein Kaffee und ein Brötchen, bitte",
+          "en": "A coffee and a bread roll, please"
+        }
+      ],
+      "speak": {
+        "es": "Ich möchte ein Brötchen",
+        "en": "I'd like a bread roll"
+      },
+      "tip": "In “Brötchen”, round your lips for the ö, then end with a soft hiss, like the h in “huge”, not a hard k: BRUHT-hyen. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Und zu essen?",
+        "en": "And to eat?",
+        "accept": [
+          "brotchen",
+          "kuchen",
+          "brezel",
+          "apfelkuchen",
+          "stuck apfelkuchen",
+          "ein brotchen",
+          "einen kuchen",
+          "ein kuchen",
+          "eine brezel",
+          "ein stuck apfelkuchen",
+          "ich mochte _ brotchen",
+          "ich mochte _ kuchen",
+          "ich mochte _ brezel"
+        ],
+        "hint": "Eine Brezel, bitte.",
+        "tip": "Choose some food: das Brötchen, der Kuchen, die Brezel or das Stück (piece) of der Apfelkuchen (apple cake).",
+        "reply": "Perfekt!",
+        "replyEn": "Perfect!"
+      }
+    },
+    {
+      "title": "Asking the price",
+      "phrases": [
+        {
+          "es": "Was kostet das?",
+          "en": "How much is that?"
+        },
+        {
+          "es": "Wie viel macht das?",
+          "en": "How much is that altogether?"
+        },
+        {
+          "es": "Das macht vier Euro",
+          "en": "That's four euros"
+        },
+        {
+          "es": "Das macht sieben Euro",
+          "en": "That's seven euros"
+        },
+        {
+          "es": "Was kostet ein Kaffee?",
+          "en": "How much is a coffee?"
+        },
+        {
+          "es": "Was kostet die Brezel?",
+          "en": "How much is the pretzel?"
+        }
+      ],
+      "speak": {
+        "es": "Was kostet das?",
+        "en": "How much is that?"
+      },
+      "tip": "The w in “was” is a v sound: VAHS. A question that starts with a question word goes down at the end, not up: vahs KOS-tet dahs. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hier, bitte. Ein Kaffee und eine Brezel.",
+        "en": "Here you go. A coffee and a pretzel.",
+        "accept": [
+          "was kostet das",
+          "wie viel macht das",
+          "wieviel macht das",
+          "wie viel kostet das",
+          "wieviel kostet das",
+          "was macht das",
+          "was kostet _",
+          "was kostet _ _"
+        ],
+        "hint": "Danke. Was kostet das?",
+        "tip": "Ask the price: “Was kostet das?” or “Wie viel macht das?” Prices are in der Euro.",
+        "reply": "Das macht vier Euro.",
+        "replyEn": "That's four euros."
+      }
+    },
+    {
+      "title": "Paying",
+      "phrases": [
+        {
+          "es": "Die Rechnung, bitte",
+          "en": "The check, please"
+        },
+        {
+          "es": "Zusammen oder getrennt?",
+          "en": "Together or separate?"
+        },
+        {
+          "es": "Kann ich mit Karte zahlen?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "es": "Stimmt so",
+          "en": "Keep the change"
+        },
+        {
+          "es": "Zusammen, bitte",
+          "en": "Together, please"
+        },
+        {
+          "es": "Getrennt, bitte",
+          "en": "Separately, please"
+        }
+      ],
+      "speak": {
+        "es": "Kann ich mit Karte zahlen?",
+        "en": "Can I pay by card?"
+      },
+      "tip": "The z in “zahlen” is a “ts” sound, like the end of “cats”: TSAH-len. A yes-or-no question goes up at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Das macht sieben Euro. Zusammen oder getrennt?",
+        "en": "That's seven euros. Together or separate?",
+        "accept": [
+          "zusammen",
+          "getrennt",
+          "zusammen bitte",
+          "getrennt bitte"
+        ],
+        "hint": "Zusammen, bitte.",
+        "tip": "Say “Zusammen, bitte” to pay for everyone, or “Getrennt, bitte” to pay just for yourself. To pay by die Karte (card), ask “Kann ich mit Karte zahlen?”",
+        "reply": "Gut. Sieben Euro, bitte.",
+        "replyEn": "Good. Seven euros, please."
+      }
+    },
+    {
+      "title": "Café review",
+      "phrases": [
+        {
+          "es": "Ein Kaffee, bitte",
+          "en": "A coffee, please"
+        },
+        {
+          "es": "Ich möchte ein Brötchen",
+          "en": "I'd like a bread roll"
+        },
+        {
+          "es": "Was kostet das?",
+          "en": "How much is that?"
+        },
+        {
+          "es": "Die Rechnung, bitte",
+          "en": "The check, please"
+        },
+        {
+          "es": "Kann ich mit Karte zahlen?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "es": "Danke schön",
+          "en": "Thank you very much"
+        }
+      ],
+      "speak": {
+        "es": "Ein Kaffee und ein Brötchen, bitte",
+        "en": "A coffee and a bread roll, please"
+      },
+      "tip": "“Und” sounds like “oont”: a d at the end of a German word sounds like t. Say the whole order in one smooth breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Tag! Was möchten Sie?",
+        "en": "Good afternoon! What would you like?",
+        "accept": [
+          "kaffee",
+          "tee",
+          "cola",
+          "wasser",
+          "brotchen",
+          "kuchen",
+          "brezel",
+          "apfelkuchen",
+          "ich mochte _ _",
+          "_ _ bitte"
+        ],
+        "hint": "Ein Kaffee und ein Brötchen, bitte.",
+        "tip": "Order something: a drink, some food, or both. Use “Ich möchte…” or just the thing and “bitte”.",
+        "reply": "Sehr gut! Kommt sofort.",
+        "replyEn": "Very good! Coming right up."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Was kostet das?",
+      "Wie viel macht das?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Was kostet das?",
+      "words": [
+        "Wie viel"
+      ]
+    },
+    {
+      "phrase": "Wie viel macht das?",
+      "words": [
+        "Was",
+        "kostet"
+      ]
+    },
+    {
+      "phrase": "Das macht vier Euro",
+      "words": [
+        "kostet"
+      ]
+    },
+    {
+      "phrase": "Das macht sieben Euro",
+      "words": [
+        "kostet"
+      ]
+    },
+    {
+      "phrase": "Kann ich mit Karte zahlen?",
+      "words": [
+        "bezahlen"
+      ]
+    },
+    {
+      "phrase": "Danke schön",
+      "words": [
+        "sehr"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the café",
+    "who": "the server",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You are at the counter of a café in Berlin. Order a drink and something to eat, ask how much it is, and pay.",
+    "headline": "You can order a drink and food, ask the price and pay",
+    "tasks": [
+      {
+        "id": "drink",
+        "label": "Order a drink",
+        "doneWhen": "You named a drink"
+      },
+      {
+        "id": "food",
+        "label": "Order food",
+        "doneWhen": "You named something to eat"
+      },
+      {
+        "id": "price",
+        "label": "Ask the price",
+        "doneWhen": "You asked in German"
+      },
+      {
+        "id": "pay",
+        "label": "Pay",
+        "doneWhen": "You asked to pay by card, asked for the check, or said “Stimmt so”"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hallo! Was möchten Sie trinken?",
+        "en": "Hello! What would you like to drink?",
+        "you": "Hallo. Ein Kaffee, bitte.",
+        "keys": [
+          "kaffee",
+          "tee",
+          "cola",
+          "wasser"
+        ],
+        "hint": "Ein Kaffee, bitte.",
+        "note": "Or “Ich möchte einen Tee”: say “bitte” to stay polite.",
+        "completes": "drink"
+      },
+      {
+        "waiter": "Sehr gut. Und zu essen?",
+        "en": "Very good. And to eat?",
+        "you": "Ich möchte eine Brezel.",
+        "keys": [
+          "brotchen",
+          "kuchen",
+          "brezel",
+          "apfelkuchen"
+        ],
+        "hint": "Eine Brezel, bitte.",
+        "note": "Remember the whole phrases: ein Brötchen, einen Kuchen, eine Brezel.",
+        "completes": "food"
+      },
+      {
+        "waiter": "Perfekt. Ein Kaffee und eine Brezel.",
+        "en": "Perfect. A coffee and a pretzel.",
+        "you": "Danke. Was kostet das?",
+        "keys": [
+          "kostet",
+          "viel",
+          "macht"
+        ],
+        "hint": "Was kostet das?",
+        "note": "Or “Wie viel macht das?” for the total.",
+        "completes": "price"
+      },
+      {
+        "waiter": "Das macht vier Euro.",
+        "en": "That's four euros.",
+        "you": "Kann ich mit Karte zahlen?",
+        "keys": [
+          "karte",
+          "zahlen",
+          "bezahlen",
+          "rechnung",
+          "stimmt"
+        ],
+        "hint": "Kann ich mit Karte zahlen?",
+        "note": "If you give a little more and don't want the change back, say “Stimmt so”.",
+        "completes": "pay"
+      }
+    ],
+    "closing": {
+      "waiter": "Ja, natürlich. Danke schön!",
+      "en": "Yes, of course. Thank you very much!"
+    },
+    "words": [
+      "der Kaffee",
+      "die Brezel",
+      "die Karte"
+    ]
+  },
+  "guide": {
+    "intro": "Ordering a drink and food, asking the price and paying.",
+    "notes": [
+      {
+        "title": "Der, die, das and ein, eine, ein",
+        "text": "Every German noun has a gender: der, die or das (all three mean “the”). The word for “a” follows the same idea: ein for der words, eine for die words, ein for das words. You can't always guess the gender, so learn each noun with its little word: der Kaffee, die Cola, das Wasser.",
+        "examples": [
+          {
+            "es": "Der Kaffee → ein Kaffee",
+            "en": "The coffee → a coffee"
+          },
+          {
+            "es": "Die Brezel → eine Brezel",
+            "en": "The pretzel → a pretzel"
+          },
+          {
+            "es": "Das Brötchen → ein Brötchen",
+            "en": "The bread roll → a bread roll"
+          }
+        ]
+      },
+      {
+        "title": "Ein Kaffee or einen Kaffee?",
+        "text": "After “Ich möchte”, a der word changes ein to einen: “Ich möchte einen Kaffee”. Die and das words don't change: “Ich möchte eine Cola”, “Ich möchte ein Wasser”. Don't worry about the rule yet. Learn each order as a whole phrase. When you order with just the thing and “bitte”, you'll hear both “Ein Kaffee, bitte” and “Einen Kaffee, bitte”. Both are fine.",
+        "examples": [
+          {
+            "es": "Ich möchte einen Tee",
+            "en": "I'd like a tea"
+          },
+          {
+            "es": "Einen Kuchen, bitte",
+            "en": "A cake, please"
+          },
+          {
+            "es": "Ich möchte ein Brötchen",
+            "en": "I'd like a bread roll"
+          }
+        ]
+      },
+      {
+        "title": "Always add bitte",
+        "text": "Bitte means “please”. Add it to every order and request, and you will always sound polite with staff. Staff say Sie to you (“Was möchten Sie?”), and you say Sie back. Bitte also means “here you go” when someone hands you something. Say thank you with “Danke” or “Danke schön”.",
+        "examples": [
+          {
+            "es": "Ein Wasser, bitte",
+            "en": "A water, please"
+          },
+          {
+            "es": "Die Rechnung, bitte",
+            "en": "The check, please"
+          },
+          {
+            "es": "Danke schön",
+            "en": "Thank you very much"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Möchte",
+        "tip": "For the ö, say “eh” with your lips rounded as if for “oo”. The ch is a soft hiss, like the h in “huge”: MUHSH-teh."
+      },
+      {
+        "word": "Kuchen",
+        "tip": "After a, o or u, ch is a rough breath from the back of your throat, like clearing it gently, never a k: KOO-khen."
+      },
+      {
+        "word": "Zahlen",
+        "tip": "German z is always a “ts” sound, like the end of “cats”: TSAH-len. Zusammen is the same: tsoo-ZAH-men."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A bread roll",
+        "spain": "Ein Brötchen",
+        "latam": "Eine Semmel (Austria), ein Weggli or ein Brötli (Switzerland)",
+        "note": "In the south of Germany you will also hear die Semmel."
+      },
+      {
+        "en": "The check, please",
+        "spain": "Die Rechnung, bitte",
+        "latam": "Zahlen, bitte (Austria), Zahlen, bitte (Switzerland)",
+        "note": "“Zahlen, bitte” (Pay, please) is also common in Germany. Both work everywhere."
+      },
+      {
+        "en": "Thank you",
+        "spain": "Danke",
+        "latam": "Danke (Austria), Merci (Switzerland)",
+        "note": "Swiss German speakers often say “Merci”, from French."
+      },
+      {
+        "en": "A coffee",
+        "spain": "Ein Kaffee",
+        "latam": "Ein Kaffee or eine Melange (Austria), ein Kaffee or ein Kafi (Switzerland)",
+        "note": "In Vienna, cafés have many kinds of coffee. A Melange is like a cappuccino. “Ein Kaffee, bitte” works everywhere."
+      }
+    ]
+  }
+}

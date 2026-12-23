@@ -1,0 +1,526 @@
+{
+  "id": 7,
+  "topic": "Checking into a hotel (level A1)\nGrammar for this unit: ich habe, gibt es…?; nicht and kein.\nThe learner should be able to say: I can check in; I can choose a room; I can report a problem.\nCheckpoint role-play (get it done, played by pip): Checking in and reporting a problem with the room at hotel reception (Pip, the receptionist).\nThe guide covers: Ich habe for what you have, es gibt for what exists: Gibt es einen Aufzug?; Nicht negates a verb (es funktioniert nicht), kein negates a noun (kein Wasser); Hotel staff use Sie; you answer with Sie too.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. At reception: Ich habe ein Zimmer reserviert (I have a room reserved); Mein Name ist Müller (My name is Müller); Für zwei Nächte (For two nights); Hier ist mein Pass (Here is my passport)\n2. Choosing a room: Haben Sie ein Einzelzimmer? (Do you have a single room?); Ich möchte ein Doppelzimmer (I'd like a double room); Gibt es einen Balkon? (Is there a balcony?); Ist das Frühstück inklusive? (Is breakfast included?)\n3. Keys, wifi and elevator: Hier ist Ihr Schlüssel (Here is your key); Wo ist der Aufzug? (Where is the elevator?); Wie ist das WLAN-Passwort? (What's the wifi password?); Frühstück gibt es ab sieben Uhr (Breakfast is from seven o'clock)\n4. A problem in the room: Es gibt kein warmes Wasser (There's no hot water); Die Heizung funktioniert nicht (The heating doesn't work); Das WLAN geht nicht (The wifi isn't working); Können Sie mir helfen? (Can you help me?)\n5. Review: Ich habe ein Zimmer reserviert (I have a room reserved); Gibt es einen Balkon? (Is there a balcony?); Wo ist der Aufzug? (Where is the elevator?); Es gibt kein warmes Wasser (There's no hot water)",
+  "unit": {
+    "title": "Checking into a hotel",
+    "goal": "Check in, choose a room and report a problem",
+    "example": "Ich habe ein Zimmer reserviert. Die Heizung funktioniert nicht.",
+    "canDo": "I can check in, choose a room and report a problem",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "At reception",
+      "phrases": [
+        {
+          "es": "Ich habe ein Zimmer reserviert",
+          "en": "I have a room reserved"
+        },
+        {
+          "es": "Mein Name ist Müller",
+          "en": "My name is Müller"
+        },
+        {
+          "es": "Für zwei Nächte",
+          "en": "For two nights"
+        },
+        {
+          "es": "Für eine Nacht",
+          "en": "For one night"
+        },
+        {
+          "es": "Hier ist mein Pass",
+          "en": "Here is my passport"
+        },
+        {
+          "es": "Das Zimmer, der Pass, die Nacht",
+          "en": "The room, the passport, the night"
+        }
+      ],
+      "speak": {
+        "es": "Ich habe ein Zimmer reserviert",
+        "en": "I have a room reserved"
+      },
+      "tip": "In “reserviert” the first s buzzes like a z, the v sounds like an English v, and the stress is at the end: ray-zair-VEERT. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Willkommen! Für wie viele Nächte?",
+        "en": "Welcome! For how many nights?",
+        "accept": [
+          "fur _ nachte",
+          "fur eine nacht",
+          "fur 1 nacht",
+          "fur _ nacht",
+          "_ nachte",
+          "eine nacht",
+          "1 nacht",
+          "ich habe ein zimmer reserviert fur _ nachte",
+          "ich habe ein zimmer reserviert fur eine nacht"
+        ],
+        "hint": "Für … Nächte.",
+        "tip": "Say how many nights: “Für zwei Nächte” or “Für eine Nacht”.",
+        "reply": "Wunderbar. Ihren Pass, bitte.",
+        "replyEn": "Wonderful. Your passport, please."
+      }
+    },
+    {
+      "title": "Choosing a room",
+      "phrases": [
+        {
+          "es": "Haben Sie ein Einzelzimmer?",
+          "en": "Do you have a single room?"
+        },
+        {
+          "es": "Ich möchte ein Doppelzimmer",
+          "en": "I would like a double room"
+        },
+        {
+          "es": "Gibt es einen Balkon?",
+          "en": "Is there a balcony?"
+        },
+        {
+          "es": "Ist das Frühstück inklusive?",
+          "en": "Is breakfast included?"
+        },
+        {
+          "es": "Was kostet das Zimmer?",
+          "en": "How much is the room?"
+        },
+        {
+          "es": "Das Doppelzimmer, der Balkon",
+          "en": "The double room, the balcony"
+        }
+      ],
+      "speak": {
+        "es": "Gibt es einen Balkon?",
+        "en": "Is there a balcony?"
+      },
+      "tip": "The b at the end of “gibt” sounds like a p: GIPT. In “Balkon” the stress is at the end: bal-KOHN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Tag! Möchten Sie ein Einzelzimmer oder ein Doppelzimmer?",
+        "en": "Hello! Would you like a single room or a double room?",
+        "accept": [
+          "ich mochte ein einzelzimmer",
+          "ich mochte ein doppelzimmer",
+          "ein einzelzimmer",
+          "ein doppelzimmer",
+          "einzelzimmer",
+          "doppelzimmer",
+          "haben sie ein einzelzimmer",
+          "haben sie ein doppelzimmer"
+        ],
+        "hint": "Ich möchte ein Doppelzimmer, bitte.",
+        "tip": "Choose a room: “Ich möchte ein Einzelzimmer” or “Ich möchte ein Doppelzimmer”.",
+        "reply": "Sehr gut. Das Zimmer ist frei.",
+        "replyEn": "Very good. The room is available."
+      }
+    },
+    {
+      "title": "Keys, wifi and elevator",
+      "phrases": [
+        {
+          "es": "Hier ist Ihr Schlüssel",
+          "en": "Here is your key"
+        },
+        {
+          "es": "Wo ist der Aufzug?",
+          "en": "Where is the elevator?"
+        },
+        {
+          "es": "Der Aufzug ist links",
+          "en": "The elevator is on the left"
+        },
+        {
+          "es": "Wie ist das WLAN-Passwort?",
+          "en": "What's the wifi password?"
+        },
+        {
+          "es": "Frühstück gibt es ab sieben Uhr",
+          "en": "Breakfast is from seven o'clock"
+        },
+        {
+          "es": "Der Schlüssel, das WLAN",
+          "en": "The key, the wifi"
+        }
+      ],
+      "speak": {
+        "es": "Wo ist der Aufzug?",
+        "en": "Where is the elevator?"
+      },
+      "tip": "“Au” sounds like “ow” in “how”, and z is “ts”: OWF-tsook. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hier ist Ihr Schlüssel. Haben Sie noch eine Frage?",
+        "en": "Here is your key. Do you have another question?",
+        "accept": [
+          "wo ist der aufzug",
+          "wie ist das wlan passwort",
+          "wie ist das wlanpasswort",
+          "wie ist das passwort",
+          "ist das fruhstuck inklusive",
+          "aufzug",
+          "wlan",
+          "passwort",
+          "fruhstuck"
+        ],
+        "hint": "Wie ist das WLAN-Passwort?",
+        "tip": "Ask about the elevator or the wifi: “Wo ist der Aufzug?” or “Wie ist das WLAN-Passwort?”",
+        "reply": "Gern! Der Aufzug ist links, und das Passwort ist hier.",
+        "replyEn": "Sure! The elevator is on the left, and the password is here."
+      }
+    },
+    {
+      "title": "A problem in the room",
+      "phrases": [
+        {
+          "es": "Es gibt kein warmes Wasser",
+          "en": "There's no hot water"
+        },
+        {
+          "es": "Die Heizung funktioniert nicht",
+          "en": "The heating doesn't work"
+        },
+        {
+          "es": "Das WLAN geht nicht",
+          "en": "The wifi isn't working"
+        },
+        {
+          "es": "Der Schlüssel funktioniert nicht",
+          "en": "The key doesn't work"
+        },
+        {
+          "es": "Das Zimmer ist sehr kalt",
+          "en": "The room is very cold"
+        },
+        {
+          "es": "Können Sie mir helfen?",
+          "en": "Can you help me?"
+        }
+      ],
+      "speak": {
+        "es": "Die Heizung funktioniert nicht",
+        "en": "The heating doesn't work"
+      },
+      "tip": "“Ei” sounds like “eye” and z is “ts”: HIGH-tsoong. Then: foonk-tsyo-NEERT. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Rezeption, guten Abend. Was ist das Problem?",
+        "en": "Reception, good evening. What's the problem?",
+        "accept": [
+          "es gibt kein warmes wasser",
+          "kein warmes wasser",
+          "kein wasser",
+          "die heizung funktioniert nicht",
+          "die heizung geht nicht",
+          "heizung",
+          "das wlan geht nicht",
+          "das wlan funktioniert nicht",
+          "wlan",
+          "der schlussel funktioniert nicht",
+          "schlussel",
+          "das zimmer ist sehr kalt",
+          "kalt",
+          "funktioniert nicht",
+          "geht nicht",
+          "konnen sie mir helfen"
+        ],
+        "hint": "Die Heizung funktioniert nicht.",
+        "tip": "Say what's wrong: “Es gibt kein warmes Wasser” or “Das WLAN geht nicht”.",
+        "reply": "Oh, das tut mir leid! Ich komme sofort.",
+        "replyEn": "Oh, I'm sorry! I'm coming right away."
+      }
+    },
+    {
+      "title": "Hotel review",
+      "phrases": [
+        {
+          "es": "Ich habe ein Zimmer reserviert",
+          "en": "I have a room reserved"
+        },
+        {
+          "es": "Hier ist mein Pass",
+          "en": "Here is my passport"
+        },
+        {
+          "es": "Gibt es einen Balkon?",
+          "en": "Is there a balcony?"
+        },
+        {
+          "es": "Wo ist der Aufzug?",
+          "en": "Where is the elevator?"
+        },
+        {
+          "es": "Es gibt kein warmes Wasser",
+          "en": "There's no hot water"
+        },
+        {
+          "es": "Können Sie mir helfen?",
+          "en": "Can you help me?"
+        }
+      ],
+      "speak": {
+        "es": "Es gibt kein warmes Wasser",
+        "en": "There's no hot water"
+      },
+      "tip": "German w sounds like an English v: es GIPT kine VAR-mes VAS-ser. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Abend! Willkommen im Hotel. Haben Sie reserviert?",
+        "en": "Good evening! Welcome to the hotel. Do you have a reservation?",
+        "accept": [
+          "ja ich habe ein zimmer reserviert",
+          "ich habe ein zimmer reserviert",
+          "ja ich habe reserviert",
+          "ich habe reserviert",
+          "mein name ist _",
+          "ja mein name ist _",
+          "reserviert",
+          "ja"
+        ],
+        "hint": "Ja, ich habe ein Zimmer reserviert. Mein Name ist …",
+        "tip": "Say you have a room reserved, and give your name: “Mein Name ist …”.",
+        "reply": "Wunderbar! Hier ist Ihr Schlüssel.",
+        "replyEn": "Wonderful! Here is your key."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Die Heizung funktioniert nicht",
+      "Der Schlüssel funktioniert nicht"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Wo ist der Aufzug?",
+      "words": [
+        "Lift",
+        "Fahrstuhl"
+      ]
+    },
+    {
+      "phrase": "Für zwei Nächte",
+      "words": [
+        "2"
+      ]
+    },
+    {
+      "phrase": "Frühstück gibt es ab sieben Uhr",
+      "words": [
+        "7"
+      ]
+    },
+    {
+      "phrase": "Die Heizung funktioniert nicht",
+      "words": [
+        "geht"
+      ]
+    },
+    {
+      "phrase": "Das WLAN geht nicht",
+      "words": [
+        "funktioniert"
+      ]
+    },
+    {
+      "phrase": "Der Schlüssel funktioniert nicht",
+      "words": [
+        "geht"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the hotel",
+    "who": "the receptionist",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You arrive at a hotel in Munich in the evening. Check in at reception, say how many nights you are staying, and ask a question. Later, something in your room doesn't work: call reception and report the problem.",
+    "headline": "You can check in at a hotel and report a problem",
+    "tasks": [
+      {
+        "id": "checkin",
+        "label": "Check in",
+        "doneWhen": "You said you have a room reserved or gave your name"
+      },
+      {
+        "id": "nights",
+        "label": "Say how many nights",
+        "doneWhen": "You said how many nights you are staying"
+      },
+      {
+        "id": "ask",
+        "label": "Ask a question",
+        "doneWhen": "You asked about the elevator, the wifi or breakfast"
+      },
+      {
+        "id": "problem",
+        "label": "Report a problem",
+        "doneWhen": "You said what doesn't work in your room"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Guten Abend! Willkommen im Hotel. Haben Sie reserviert?",
+        "en": "Good evening! Welcome to the hotel. Do you have a reservation?",
+        "you": "Ja, ich habe ein Zimmer reserviert. Mein Name ist Müller.",
+        "keys": [
+          "reserviert",
+          "name",
+          "heisse",
+          "ja"
+        ],
+        "hint": "Ich habe ein Zimmer reserviert. Mein Name ist …",
+        "note": "Use your own name: “Mein Name ist …”.",
+        "completes": "checkin"
+      },
+      {
+        "waiter": "Danke. Für wie viele Nächte?",
+        "en": "Thank you. For how many nights?",
+        "you": "Für zwei Nächte.",
+        "keys": [
+          "nachte",
+          "nacht"
+        ],
+        "hint": "Für … Nächte.",
+        "note": "For one night, say “Für eine Nacht”.",
+        "completes": "nights"
+      },
+      {
+        "waiter": "Sehr gut. Hier ist Ihr Schlüssel. Haben Sie noch eine Frage?",
+        "en": "Very good. Here is your key. Do you have another question?",
+        "you": "Wo ist der Aufzug?",
+        "keys": [
+          "aufzug",
+          "lift",
+          "fahrstuhl",
+          "wlan",
+          "passwort",
+          "fruhstuck"
+        ],
+        "hint": "Wie ist das WLAN-Passwort?",
+        "note": "",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Der Aufzug ist links. … (Später, am Telefon) Rezeption, guten Abend. Was ist das Problem?",
+        "en": "The elevator is on the left. … (Later, on the phone) Reception, good evening. What's the problem?",
+        "you": "Die Heizung funktioniert nicht. Können Sie mir helfen?",
+        "keys": [
+          "nicht",
+          "kein",
+          "kalt",
+          "helfen"
+        ],
+        "hint": "Es gibt kein warmes Wasser.",
+        "note": "Or “Das WLAN geht nicht” if the wifi isn't working.",
+        "completes": "problem"
+      }
+    ],
+    "closing": {
+      "waiter": "Oh, das tut mir leid! Ich komme sofort.",
+      "en": "Oh, I'm sorry! I'm coming right away."
+    },
+    "words": [
+      "das Zimmer",
+      "der Schlüssel",
+      "die Heizung"
+    ]
+  },
+  "guide": {
+    "intro": "Checking in, choosing a room, asking about the hotel and saying what's wrong.",
+    "notes": [
+      {
+        "title": "Ich habe and es gibt",
+        "text": "Use “ich habe” (I have) for what you have: “Ich habe ein Zimmer reserviert” (I have a room reserved). Use “es gibt” (there is) for what exists in a place. To ask, put “gibt” first: “Gibt es einen Aufzug?” (Is there an elevator?). After “es gibt”, a der word changes ein to einen, just like in “Ich möchte einen Tee”: der Balkon → einen Balkon, der Aufzug → einen Aufzug. Das and die words stay the same: ein Zimmer, eine Nacht.",
+        "examples": [
+          {
+            "es": "Ich habe ein Zimmer reserviert",
+            "en": "I have a room reserved"
+          },
+          {
+            "es": "Gibt es einen Aufzug?",
+            "en": "Is there an elevator?"
+          },
+          {
+            "es": "Gibt es einen Balkon?",
+            "en": "Is there a balcony?"
+          }
+        ]
+      },
+      {
+        "title": "Nicht or kein?",
+        "text": "Both mean “not” or “no”, but they do different jobs. “Nicht” says that something doesn't happen. It comes after the verb, often at the end: “Die Heizung funktioniert nicht” (The heating doesn't work). “Kein” goes in front of a noun. It means “no” or “not a”: “Es gibt kein warmes Wasser” (There's no hot water). Kein changes like ein: ein Wasser → kein Wasser, eine Zeit → keine Zeit. You already know it from “Morgen habe ich keine Zeit”.",
+        "examples": [
+          {
+            "es": "Die Heizung funktioniert nicht",
+            "en": "The heating doesn't work"
+          },
+          {
+            "es": "Das WLAN geht nicht",
+            "en": "The wifi isn't working"
+          },
+          {
+            "es": "Es gibt kein warmes Wasser",
+            "en": "There's no hot water"
+          },
+          {
+            "es": "Morgen habe ich keine Zeit",
+            "en": "Tomorrow I have no time"
+          }
+        ]
+      },
+      {
+        "title": "Sie at the hotel",
+        "text": "Hotel staff speak to you with Sie, the polite “you”, and you answer with Sie too. Sie always has a capital S. Its forms are capitalized too: “Ihr Schlüssel” (your key). For your own things, say “mein”: “mein Pass” (my passport). With a friend you use du: “Hast du Zeit?”",
+        "examples": [
+          {
+            "es": "Hier ist Ihr Schlüssel",
+            "en": "Here is your key"
+          },
+          {
+            "es": "Haben Sie ein Einzelzimmer?",
+            "en": "Do you have a single room?"
+          },
+          {
+            "es": "Können Sie mir helfen?",
+            "en": "Can you help me?"
+          },
+          {
+            "es": "Hier ist mein Pass",
+            "en": "Here is my passport"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Schlüssel",
+        "tip": "sch is “sh”. For ü, say “ee”, then round your lips as if for “oo”: SHLEW-sel."
+      },
+      {
+        "word": "Nächte",
+        "tip": "ä is like the e in “bed”. After it, ch is a soft breath at the top of the mouth, like a cat's hiss: NEKH-tuh."
+      },
+      {
+        "word": "Frühstück",
+        "tip": "Both ü sounds are “ee” with round lips. st at the start of a word part sounds like “sht”: FREW-shtewk."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The elevator",
+        "spain": "Der Aufzug (also der Fahrstuhl)",
+        "latam": "Austria and Switzerland: der Lift",
+        "note": "All three words are understood everywhere."
+      },
+      {
+        "en": "Hello (at reception)",
+        "spain": "Guten Tag",
+        "latam": "Austria: Grüß Gott · Switzerland: Grüezi",
+        "note": "“Guten Tag” works in every country."
+      },
+      {
+        "en": "Breakfast",
+        "spain": "Das Frühstück",
+        "latam": "Das Frühstück (Swiss German speakers also say “Zmorge”)",
+        "note": "On hotel signs you will see “Frühstück” everywhere."
+      }
+    ]
+  }
+}

@@ -1,0 +1,549 @@
+{
+  "id": 18,
+  "topic": "Health (level A2)\nGrammar for this unit: tut weh; Schmerzen; sollen.\nThe learner should be able to say: I can say what hurts; I can get help at a doctor's or pharmacy.\nCheckpoint role-play (pass it on, played by pip): Describing symptoms to a doctor (Sie), then passing the doctor's advice on to a friend.\nThe guide covers: Say what hurts with ... tut weh: Der Kopf tut weh, Meine Füße tun weh; or use Ich habe Kopfschmerzen; Sollen gives advice: Sie sollen viel trinken (you should drink a lot); In Germany you get medicine at the Apotheke and many drugs need a Rezept from the doctor.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Where it hurts: Mein Kopf tut weh (My head hurts); Mir tut der Rücken weh (My back hurts); Ich habe Bauchschmerzen (I have a stomachache); Meine Füße tun weh (My feet hurt)\n2. How you feel: Ich fühle mich nicht gut (I don't feel well); Mir ist schlecht (I feel sick); Ich habe Fieber (I have a fever)\n3. At the doctor's: Ich habe einen Termin um zehn (I have an appointment at ten); Seit gestern habe ich Husten (I have had a cough since yesterday); Was soll ich tun? (What should I do?); Sie sollen im Bett bleiben (You should stay in bed)\n4. At the pharmacy: Haben Sie etwas gegen Kopfschmerzen? (Do you have something for headaches?); Ich habe ein Rezept (I have a prescription); Wie oft muss ich das nehmen? (How often do I have to take this?)\n5. Review: Mein Kopf tut weh (My head hurts); Ich habe Fieber (I have a fever); Haben Sie etwas gegen Kopfschmerzen? (Do you have something for headaches?)",
+  "unit": {
+    "title": "Health",
+    "goal": "Say what hurts and get help at a doctor's or pharmacy",
+    "example": "Mein Kopf tut weh. Haben Sie etwas gegen Kopfschmerzen?",
+    "canDo": "I can say what hurts and get help at a doctor's or pharmacy",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Where it hurts",
+      "phrases": [
+        {
+          "es": "Mein Kopf tut weh",
+          "en": "My head hurts"
+        },
+        {
+          "es": "Mir tut der Rücken weh",
+          "en": "My back hurts"
+        },
+        {
+          "es": "Ich habe Bauchschmerzen",
+          "en": "I have a stomachache"
+        },
+        {
+          "es": "Meine Füße tun weh",
+          "en": "My feet hurt"
+        },
+        {
+          "es": "Ich habe Kopfschmerzen",
+          "en": "I have a headache"
+        },
+        {
+          "es": "Der Kopf, der Rücken, der Bauch, der Fuß",
+          "en": "The head, the back, the stomach, the foot"
+        }
+      ],
+      "speak": {
+        "es": "Mein Kopf tut weh",
+        "en": "My head hurts"
+      },
+      "tip": "In “tut weh”, the w is an English v sound, and “weh” rhymes with “say”: mine KOPF toot VAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Du siehst nicht gut aus. Was tut dir weh?",
+        "en": "You don't look well. What hurts?",
+        "accept": [
+          "mein kopf tut weh",
+          "_ tut weh",
+          "_ _ tut weh",
+          "_ _ tun weh",
+          "mir tut _ _ weh",
+          "mir tun _ _ weh",
+          "ich habe _",
+          "kopf",
+          "rucken",
+          "bauch",
+          "fusse",
+          "kopfschmerzen",
+          "bauchschmerzen",
+          "ruckenschmerzen"
+        ],
+        "hint": "Mein Kopf tut weh.",
+        "tip": "Say what hurts: “Mein Kopf tut weh” or “Ich habe Bauchschmerzen”.",
+        "reply": "Oh nein! Das tut mir leid.",
+        "replyEn": "Oh no! I'm sorry."
+      }
+    },
+    {
+      "title": "How you feel",
+      "phrases": [
+        {
+          "es": "Ich fühle mich nicht gut",
+          "en": "I don't feel well"
+        },
+        {
+          "es": "Mir ist schlecht",
+          "en": "I feel sick"
+        },
+        {
+          "es": "Ich habe Fieber",
+          "en": "I have a fever"
+        },
+        {
+          "es": "Ich bin krank",
+          "en": "I am sick"
+        },
+        {
+          "es": "Ich bin erkältet",
+          "en": "I have a cold"
+        },
+        {
+          "es": "Das Fieber, die Erkältung",
+          "en": "The fever, the cold"
+        }
+      ],
+      "speak": {
+        "es": "Ich fühle mich nicht gut",
+        "en": "I don't feel well"
+      },
+      "tip": "For the ü in “fühle”, round your lips as if to say “oo”, then say “ee”. “Ich”, “mich” and “nicht” end in a soft hiss, like a cat, never a k: ish, mish, nisht. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Du siehst müde aus. Wie geht's dir heute?",
+        "en": "Hi! You look tired. How are you today?",
+        "accept": [
+          "ich fuhle mich nicht gut",
+          "nicht gut",
+          "mir ist schlecht",
+          "mir ist _",
+          "ich habe fieber",
+          "ich habe _",
+          "ich bin krank",
+          "ich bin erkaltet",
+          "ich bin _",
+          "krank",
+          "fieber",
+          "schlecht",
+          "erkaltet",
+          "gut danke",
+          "sehr gut danke",
+          "gut"
+        ],
+        "hint": "Ich fühle mich nicht gut. Ich habe Fieber.",
+        "tip": "Say how you feel: “Ich fühle mich nicht gut”, “Mir ist schlecht” or “Ich habe Fieber”.",
+        "reply": "Oh, das tut mir leid!",
+        "replyEn": "Oh, I'm sorry!"
+      }
+    },
+    {
+      "title": "At the doctor's",
+      "phrases": [
+        {
+          "es": "Ich habe einen Termin um zehn",
+          "en": "I have an appointment at ten"
+        },
+        {
+          "es": "Seit gestern habe ich Husten",
+          "en": "I have had a cough since yesterday"
+        },
+        {
+          "es": "Was soll ich tun?",
+          "en": "What should I do?"
+        },
+        {
+          "es": "Sie sollen im Bett bleiben",
+          "en": "You should stay in bed"
+        },
+        {
+          "es": "Sie sollen viel trinken",
+          "en": "You should drink a lot"
+        },
+        {
+          "es": "Der Arzt, die Ärztin, der Termin, der Husten",
+          "en": "The doctor (man), the doctor (woman), the appointment, the cough"
+        }
+      ],
+      "speak": {
+        "es": "Seit gestern habe ich Husten",
+        "en": "I have had a cough since yesterday"
+      },
+      "tip": "An s before a vowel sounds like an English z, and ei sounds like “eye”: “seit” is ZITE. The g in “gestern” is always hard, as in “get”: ZITE GES-tern. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Tag! Seit wann haben Sie Husten?",
+        "en": "Hello! Since when have you had a cough?",
+        "accept": [
+          "seit gestern habe ich husten",
+          "seit _",
+          "seit _ _",
+          "seit _ habe ich husten",
+          "gestern",
+          "heute",
+          "montag"
+        ],
+        "hint": "Seit … habe ich Husten.",
+        "tip": "Say since when: “Seit gestern” or “Seit Montag”.",
+        "reply": "Sie sollen im Bett bleiben und viel trinken.",
+        "replyEn": "You should stay in bed and drink a lot."
+      }
+    },
+    {
+      "title": "At the pharmacy",
+      "phrases": [
+        {
+          "es": "Haben Sie etwas gegen Kopfschmerzen?",
+          "en": "Do you have something for headaches?"
+        },
+        {
+          "es": "Haben Sie etwas gegen Husten?",
+          "en": "Do you have something for a cough?"
+        },
+        {
+          "es": "Ich habe ein Rezept",
+          "en": "I have a prescription"
+        },
+        {
+          "es": "Wie oft muss ich das nehmen?",
+          "en": "How often do I have to take this?"
+        },
+        {
+          "es": "Dreimal am Tag",
+          "en": "Three times a day"
+        },
+        {
+          "es": "Die Apotheke, das Rezept, die Tablette",
+          "en": "The pharmacy, the prescription, the pill"
+        }
+      ],
+      "speak": {
+        "es": "Haben Sie etwas gegen Kopfschmerzen?",
+        "en": "Do you have something for headaches?"
+      },
+      "tip": "In “Kopf”, say both p and f together, like “pf” in “cupful”. Then “schm” is “shm”, and z is “ts”: KOPF-shmer-tsen. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Tag! Was kann ich für Sie tun?",
+        "en": "Hello! What can I do for you?",
+        "accept": [
+          "haben sie etwas gegen _",
+          "etwas gegen _",
+          "gegen _",
+          "ich habe ein rezept",
+          "rezept",
+          "kopfschmerzen",
+          "husten",
+          "fieber",
+          "bauchschmerzen"
+        ],
+        "hint": "Haben Sie etwas gegen …?",
+        "tip": "Ask for something: “Haben Sie etwas gegen Husten?” or say “Ich habe ein Rezept”.",
+        "reply": "Ja, natürlich. Nehmen Sie das dreimal am Tag.",
+        "replyEn": "Yes, of course. Take this three times a day."
+      }
+    },
+    {
+      "title": "Health review",
+      "phrases": [
+        {
+          "es": "Mein Kopf tut weh",
+          "en": "My head hurts"
+        },
+        {
+          "es": "Ich habe Fieber",
+          "en": "I have a fever"
+        },
+        {
+          "es": "Was soll ich tun?",
+          "en": "What should I do?"
+        },
+        {
+          "es": "Haben Sie etwas gegen Kopfschmerzen?",
+          "en": "Do you have something for headaches?"
+        },
+        {
+          "es": "Du sollst viel trinken",
+          "en": "You should drink a lot"
+        },
+        {
+          "es": "Gute Besserung!",
+          "en": "Get well soon!"
+        }
+      ],
+      "speak": {
+        "es": "Mein Kopf tut weh und ich habe Fieber",
+        "en": "My head hurts and I have a fever"
+      },
+      "tip": "In “Fieber”, ie is a long “ee”, and the -er at the end is a soft “uh”: FEE-buh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hallo! Was ist los? Du siehst krank aus.",
+        "en": "Hi! What's wrong? You look sick.",
+        "accept": [
+          "_ tut weh",
+          "_ _ tut weh",
+          "_ _ tun weh",
+          "mir tut _ _ weh",
+          "ich habe _",
+          "ich fuhle mich nicht gut",
+          "mir ist schlecht",
+          "ich bin krank",
+          "ich bin erkaltet",
+          "fieber",
+          "kopfschmerzen",
+          "bauchschmerzen",
+          "husten",
+          "krank",
+          "erkaltet"
+        ],
+        "hint": "Mein Kopf tut weh und ich habe Fieber.",
+        "tip": "Say what hurts or how you feel: “Mein Kopf tut weh”, “Ich habe Fieber”.",
+        "reply": "Oh nein! Du sollst im Bett bleiben. Gute Besserung!",
+        "replyEn": "Oh no! You should stay in bed. Get well soon!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Mein Kopf tut weh",
+      "Ich habe Kopfschmerzen"
+    ],
+    [
+      "Mir ist schlecht",
+      "Ich bin krank"
+    ],
+    [
+      "Sie sollen viel trinken",
+      "Du sollst viel trinken"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Mein Kopf tut weh",
+      "words": [
+        "Der"
+      ]
+    },
+    {
+      "phrase": "Ich fühle mich nicht gut",
+      "words": [
+        "schlecht"
+      ]
+    },
+    {
+      "phrase": "Sie sollen viel trinken",
+      "words": [
+        "müssen"
+      ]
+    },
+    {
+      "phrase": "Wie oft muss ich das nehmen?",
+      "words": [
+        "soll"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the doctor's",
+    "who": "the doctor, then your friend Lena",
+    "kind": "pip",
+    "prop": "heart",
+    "scene": "You are at the doctor's in Munich. Say what hurts, say since when, and ask what to do. Then your friend Lena calls: she has a cold too, so pass on the doctor's advice.",
+    "headline": "You can say what hurts and get help at a doctor's",
+    "tasks": [
+      {
+        "id": "hurts",
+        "label": "Say what hurts",
+        "doneWhen": "You said what hurts or how you feel"
+      },
+      {
+        "id": "since",
+        "label": "Say since when",
+        "doneWhen": "You said since when, like “Seit gestern”"
+      },
+      {
+        "id": "ask",
+        "label": "Ask what to do",
+        "doneWhen": "You asked the doctor what you should do"
+      },
+      {
+        "id": "friend",
+        "label": "Pass on the advice",
+        "doneWhen": "You told Lena what she should do, with du"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Guten Tag! Wie geht es Ihnen?",
+        "en": "Hello! How are you?",
+        "you": "Nicht gut. Mein Kopf tut weh.",
+        "keys": [
+          "weh",
+          "kopfschmerzen",
+          "bauchschmerzen",
+          "ruckenschmerzen",
+          "fieber",
+          "husten",
+          "schlecht",
+          "krank",
+          "erkaltet",
+          "nicht"
+        ],
+        "hint": "Mein Kopf tut weh.",
+        "note": "",
+        "completes": "hurts"
+      },
+      {
+        "waiter": "Oh, das tut mir leid. Seit wann haben Sie das?",
+        "en": "Oh, I'm sorry. Since when have you had that?",
+        "you": "Seit gestern. Ich habe auch Fieber.",
+        "keys": [
+          "seit",
+          "gestern",
+          "heute",
+          "montag",
+          "dienstag",
+          "mittwoch",
+          "donnerstag",
+          "freitag",
+          "samstag",
+          "sonntag",
+          "wochenende"
+        ],
+        "hint": "Seit gestern.",
+        "note": "",
+        "completes": "since"
+      },
+      {
+        "waiter": "Ich verstehe. Sie sind erkältet.",
+        "en": "I see. You have a cold.",
+        "you": "Was soll ich tun?",
+        "keys": [
+          "soll",
+          "tun"
+        ],
+        "hint": "Was soll ich tun?",
+        "note": "The doctor answers: “Sie sollen im Bett bleiben und viel trinken.” (You should stay in bed and drink a lot.)",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Hallo, hier ist Lena! Ich bin auch erkältet. Was soll ich tun?",
+        "en": "Hi, it's Lena! I have a cold too. What should I do?",
+        "you": "Du sollst im Bett bleiben und viel trinken.",
+        "keys": [
+          "sollst",
+          "sollen",
+          "bett",
+          "trinken"
+        ],
+        "hint": "Du sollst viel trinken.",
+        "note": "Lena is a friend, so say du: “Du sollst”, not “Sie sollen”.",
+        "completes": "friend"
+      }
+    ],
+    "closing": {
+      "waiter": "Gute Idee! Danke. Gute Besserung!",
+      "en": "Good idea! Thanks. Get well soon!"
+    },
+    "words": [
+      "weh",
+      "Fieber",
+      "sollst"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what hurts, how you feel, and getting help at the doctor's and the pharmacy.",
+    "notes": [
+      {
+        "title": "Two ways to say what hurts",
+        "text": "Use tut weh (hurts) with the body part: “Mein Kopf tut weh” (My head hurts). For more than one thing, use tun weh: “Meine Füße tun weh” (My feet hurt). You can also start with mir (to me): “Mir tut der Rücken weh” (My back hurts). The verb still comes second. Or say “Ich habe … Schmerzen” (I have … pain): join the body part and Schmerzen into one word. Der Kopf becomes Kopfschmerzen (a headache), der Bauch becomes Bauchschmerzen (a stomachache). Die Schmerzen means pain.",
+        "examples": [
+          {
+            "es": "Mein Kopf tut weh",
+            "en": "My head hurts"
+          },
+          {
+            "es": "Meine Füße tun weh",
+            "en": "My feet hurt"
+          },
+          {
+            "es": "Mir tut der Rücken weh",
+            "en": "My back hurts"
+          },
+          {
+            "es": "Ich habe Bauchschmerzen",
+            "en": "I have a stomachache"
+          }
+        ]
+      },
+      {
+        "title": "Sollen: giving advice",
+        "text": "Sollen means “should”. It gives advice, often the doctor's. Sollen is the second element, and the other verb goes to the very end of the sentence. To a doctor or stranger it is “Sie sollen”. To a friend it is “du sollst”. To ask for advice, say “Was soll ich tun?” (What should I do?).",
+        "examples": [
+          {
+            "es": "Sie sollen viel trinken",
+            "en": "You should drink a lot"
+          },
+          {
+            "es": "Sie sollen im Bett bleiben",
+            "en": "You should stay in bed"
+          },
+          {
+            "es": "Du sollst viel trinken",
+            "en": "You should drink a lot (to a friend)"
+          },
+          {
+            "es": "Was soll ich tun?",
+            "en": "What should I do?"
+          }
+        ]
+      },
+      {
+        "title": "Die Apotheke and das Rezept",
+        "text": "In Germany you buy medicine at die Apotheke (the pharmacy), even simple pills for a headache. Supermarkets do not sell them. Many medicines need das Rezept (the prescription) from der Arzt or die Ärztin (the doctor). For the doctor, you usually need der Termin (an appointment) first. At the pharmacy, ask “Haben Sie etwas gegen …?” (Do you have something for …?).",
+        "examples": [
+          {
+            "es": "Ich habe einen Termin um zehn",
+            "en": "I have an appointment at ten"
+          },
+          {
+            "es": "Ich habe ein Rezept",
+            "en": "I have a prescription"
+          },
+          {
+            "es": "Haben Sie etwas gegen Husten?",
+            "en": "Do you have something for a cough?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Tut weh",
+        "tip": "The w is an English v sound, and “weh” rhymes with “say”: toot VAY."
+      },
+      {
+        "word": "Füße",
+        "tip": "For ü, round your lips for “oo”, then say “ee”. ß is a sharp s, like in “kiss”. Then a soft “uh” at the end: say “FEE-suh” with rounded lips."
+      },
+      {
+        "word": "Kopfschmerzen",
+        "tip": "Say p and f together, like “pf” in “cupful”. Then “sch” is “sh” and z is “ts”: KOPF-shmer-tsen."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I have a cold",
+        "spain": "Ich bin erkältet",
+        "latam": "Austria: Ich bin verkühlt. Switzerland: Ich bin erkältet",
+        "note": "Everyone understands “Ich bin erkältet”."
+      },
+      {
+        "en": "The doctor's office",
+        "spain": "Die Praxis",
+        "latam": "Austria: die Ordination. Switzerland: die Praxis",
+        "note": ""
+      },
+      {
+        "en": "The hospital",
+        "spain": "Das Krankenhaus",
+        "latam": "Austria and Switzerland: das Spital (also das Krankenhaus)",
+        "note": ""
+      },
+      {
+        "en": "Get well soon!",
+        "spain": "Gute Besserung!",
+        "latam": "Gute Besserung!",
+        "note": "The same in all three countries."
+      }
+    ]
+  }
+}

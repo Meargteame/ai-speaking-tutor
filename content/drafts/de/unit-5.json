@@ -1,0 +1,566 @@
+{
+  "id": 5,
+  "topic": "Ordering and having (level A1)\nGrammar for this unit: the accusative (der → den, ein → einen).\nCheckpoint role-play: Getting a table and ordering a full meal at a restaurant (Sunny, the waiter).\nThe guide covers: The accusative: for the thing you order or have, der becomes den and ein becomes einen; die, das and eine stay the same; Learn the pairs as phrases: ich nehme den Salat, ich nehme einen Kaffee; Ich hätte gern is a polite, natural way to order.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Getting a table: Einen Tisch für zwei, bitte (A table for two, please); Haben Sie einen Tisch frei? (Do you have a table free?); Ich habe reserviert (I have a reservation); Die Speisekarte, bitte (The menu, please)\n2. Ordering: Ich nehme den Salat (I'll have the salad); Ich hätte gern die Suppe (I'd like the soup); Ich nehme das Schnitzel (I'll have the schnitzel); Und einen Kaffee, bitte (And a coffee, please)\n3. Choosing and asking: Was empfehlen Sie? (What do you recommend?); Ich habe Hunger (I'm hungry); Ich habe Durst (I'm thirsty); Ich trinke ein Bier (I'll drink a beer)\n4. Enjoying the meal: Guten Appetit! (Enjoy your meal!); Prost! (Cheers!); Das war lecker (That was delicious); Zahlen, bitte (The check, please)\n5. Review: Einen Tisch für zwei, bitte (A table for two, please); Ich nehme den Salat (I'll have the salad); Ich hätte gern die Suppe (I'd like the soup); Die Rechnung, bitte (The check, please)",
+  "unit": {
+    "title": "At the restaurant",
+    "goal": "Get a table, order a meal, enjoy it and pay",
+    "example": "Einen Tisch für zwei, bitte. Ich nehme den Salat.",
+    "canDo": "I can get a table and order a full meal at a restaurant",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Getting a table",
+      "phrases": [
+        {
+          "es": "Einen Tisch für zwei, bitte",
+          "en": "A table for two, please"
+        },
+        {
+          "es": "Haben Sie einen Tisch frei?",
+          "en": "Do you have a table free?"
+        },
+        {
+          "es": "Ich habe reserviert",
+          "en": "I have a reservation"
+        },
+        {
+          "es": "Auf den Namen Tom",
+          "en": "Under the name Tom"
+        },
+        {
+          "es": "Der Tisch, die Speisekarte",
+          "en": "The table, the menu"
+        },
+        {
+          "es": "Die Speisekarte, bitte",
+          "en": "The menu, please"
+        }
+      ],
+      "speak": {
+        "es": "Haben Sie einen Tisch frei?",
+        "en": "Do you have a table free?"
+      },
+      "tip": "“Tisch” sounds like the English “dish”, but with a t: TISH. “Frei” rhymes with “fry”. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Abend! Für wie viele Personen?",
+        "en": "Good evening! For how many people?",
+        "accept": [
+          "einen tisch fur _",
+          "ein tisch fur _",
+          "fur _",
+          "fur _ personen",
+          "_ personen",
+          "haben sie einen tisch frei",
+          "ich habe reserviert",
+          "zwei",
+          "2",
+          "drei",
+          "3",
+          "vier",
+          "4",
+          "funf",
+          "5",
+          "sechs",
+          "6"
+        ],
+        "hint": "Einen Tisch für …, bitte.",
+        "tip": "Say how many people: “Für zwei” or “Einen Tisch für zwei, bitte”.",
+        "reply": "Sehr gut. Hier ist Ihr Tisch.",
+        "replyEn": "Very good. Here is your table."
+      }
+    },
+    {
+      "title": "Ordering",
+      "phrases": [
+        {
+          "es": "Was nehmen Sie?",
+          "en": "What will you have?"
+        },
+        {
+          "es": "Ich nehme den Salat",
+          "en": "I'll have the salad"
+        },
+        {
+          "es": "Ich hätte gern die Suppe",
+          "en": "I'd like the soup"
+        },
+        {
+          "es": "Ich nehme das Schnitzel",
+          "en": "I'll have the schnitzel"
+        },
+        {
+          "es": "Ich hätte gern einen Tee",
+          "en": "I'd like a tea"
+        },
+        {
+          "es": "Und einen Kaffee, bitte",
+          "en": "And a coffee, please"
+        }
+      ],
+      "speak": {
+        "es": "Ich hätte gern die Suppe",
+        "en": "I'd like the soup"
+      },
+      "tip": "The “ä” in “hätte” sounds like the e in “bet”: HET-uh. An s at the start of a word sounds like a z, so “Suppe” is ZOO-puh, with a short oo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Abend! Was nehmen Sie?",
+        "en": "Good evening! What will you have?",
+        "accept": [
+          "ich nehme _ _",
+          "ich nehme _",
+          "ich hatte gern _ _",
+          "ich hatte gern _",
+          "ich mochte _ _",
+          "ich mochte _",
+          "_ _ bitte",
+          "salat",
+          "suppe",
+          "schnitzel",
+          "kaffee",
+          "tee",
+          "wasser",
+          "cola"
+        ],
+        "hint": "Ich nehme das Schnitzel, bitte.",
+        "tip": "Order something: “Ich nehme den Salat”, “Ich hätte gern die Suppe” or “Ich nehme das Schnitzel”.",
+        "reply": "Sehr gut! Gern.",
+        "replyEn": "Very good! With pleasure."
+      }
+    },
+    {
+      "title": "Choosing and asking",
+      "phrases": [
+        {
+          "es": "Was empfehlen Sie?",
+          "en": "What do you recommend?"
+        },
+        {
+          "es": "Ich empfehle den Fisch",
+          "en": "I recommend the fish"
+        },
+        {
+          "es": "Ich habe Hunger",
+          "en": "I'm hungry"
+        },
+        {
+          "es": "Ich habe Durst",
+          "en": "I'm thirsty"
+        },
+        {
+          "es": "Ich trinke ein Bier",
+          "en": "I'll drink a beer"
+        },
+        {
+          "es": "Ich trinke einen Wein",
+          "en": "I'll drink a wine"
+        }
+      ],
+      "speak": {
+        "es": "Was empfehlen Sie?",
+        "en": "What do you recommend?"
+      },
+      "tip": "“Was” sounds like “vass”. In “empfehlen”, say p and f together, lips closed then open: em-PFAY-len. “Sie” sounds like “zee”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Und du? Hast du Hunger oder Durst?",
+        "en": "And you? Are you hungry or thirsty?",
+        "accept": [
+          "ich habe hunger",
+          "ich habe durst",
+          "ich habe hunger und durst",
+          "ich habe durst und hunger",
+          "hunger",
+          "durst",
+          "hunger und durst",
+          "ich trinke _ _",
+          "ich trinke _"
+        ],
+        "hint": "Ich habe Hunger.",
+        "tip": "Say how you feel: “Ich habe Hunger” or “Ich habe Durst”.",
+        "reply": "Ich auch!",
+        "replyEn": "Me too!"
+      }
+    },
+    {
+      "title": "Enjoying the meal",
+      "phrases": [
+        {
+          "es": "Guten Appetit!",
+          "en": "Enjoy your meal!"
+        },
+        {
+          "es": "Danke, gleichfalls",
+          "en": "Thanks, you too"
+        },
+        {
+          "es": "Prost!",
+          "en": "Cheers!"
+        },
+        {
+          "es": "Das schmeckt gut",
+          "en": "That tastes good"
+        },
+        {
+          "es": "Das war lecker",
+          "en": "That was delicious"
+        },
+        {
+          "es": "Zahlen, bitte",
+          "en": "The check, please"
+        }
+      ],
+      "speak": {
+        "es": "Das war lecker",
+        "en": "That was delicious"
+      },
+      "tip": "“War” sounds like “vahr”, with a soft r. The “-er” at the end of “lecker” sounds like “uh”: LECK-uh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wie war das Essen?",
+        "en": "How was the food?",
+        "accept": [
+          "das war lecker",
+          "das war sehr lecker",
+          "das war gut",
+          "das war sehr gut",
+          "das schmeckt gut",
+          "lecker",
+          "sehr lecker",
+          "gut",
+          "sehr gut"
+        ],
+        "hint": "Das war lecker, danke!",
+        "tip": "Say how the food was: “Das war lecker” or “Das schmeckt gut”.",
+        "reply": "Das freut mich!",
+        "replyEn": "I'm glad!"
+      }
+    },
+    {
+      "title": "Restaurant review",
+      "phrases": [
+        {
+          "es": "Einen Tisch für zwei, bitte",
+          "en": "A table for two, please"
+        },
+        {
+          "es": "Ich nehme den Salat",
+          "en": "I'll have the salad"
+        },
+        {
+          "es": "Ich hätte gern die Suppe",
+          "en": "I'd like the soup"
+        },
+        {
+          "es": "Was empfehlen Sie?",
+          "en": "What do you recommend?"
+        },
+        {
+          "es": "Das war lecker",
+          "en": "That was delicious"
+        },
+        {
+          "es": "Die Rechnung, bitte",
+          "en": "The check, please"
+        }
+      ],
+      "speak": {
+        "es": "Ich nehme den Salat und einen Kaffee, bitte",
+        "en": "I'll have the salad and a coffee, please"
+      },
+      "tip": "Say the n at the end of “den” and “einen” clearly: DAYN, EYE-nen. Keep it smooth: one breath for the whole order. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Abend! Was nehmen Sie?",
+        "en": "Good evening! What will you have?",
+        "accept": [
+          "ich nehme _ _",
+          "ich nehme _",
+          "ich hatte gern _ _",
+          "ich hatte gern _",
+          "ich mochte _ _",
+          "ich mochte _",
+          "ich trinke _ _",
+          "_ _ bitte",
+          "was empfehlen sie",
+          "salat",
+          "suppe",
+          "schnitzel",
+          "fisch",
+          "kaffee",
+          "tee",
+          "bier",
+          "wein",
+          "wasser",
+          "cola"
+        ],
+        "hint": "Ich nehme den Salat und einen Kaffee, bitte.",
+        "tip": "Order some food and a drink, or ask: “Was empfehlen Sie?”",
+        "reply": "Sehr gut! Kommt sofort.",
+        "replyEn": "Very good! Coming right up."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Zahlen, bitte",
+      "Die Rechnung, bitte"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Ich nehme den Salat",
+      "words": [
+        "möchte"
+      ]
+    },
+    {
+      "phrase": "Ich nehme das Schnitzel",
+      "words": [
+        "möchte"
+      ]
+    },
+    {
+      "phrase": "Ich trinke ein Bier",
+      "words": [
+        "nehme",
+        "möchte"
+      ]
+    },
+    {
+      "phrase": "Ich trinke einen Wein",
+      "words": [
+        "nehme",
+        "möchte"
+      ]
+    },
+    {
+      "phrase": "Das war lecker",
+      "words": [
+        "gut"
+      ]
+    },
+    {
+      "phrase": "Das schmeckt gut",
+      "words": [
+        "lecker"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the restaurant",
+    "who": "the waiter",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You are at a restaurant in Munich. Ask for a table, order something to eat and something to drink, and ask for the check.",
+    "headline": "You can get a table and order a full meal at a restaurant",
+    "tasks": [
+      {
+        "id": "table",
+        "label": "Get a table",
+        "doneWhen": "You asked for a table or said how many people"
+      },
+      {
+        "id": "food",
+        "label": "Order food",
+        "doneWhen": "You named something to eat"
+      },
+      {
+        "id": "drink",
+        "label": "Order a drink",
+        "doneWhen": "You named a drink"
+      },
+      {
+        "id": "pay",
+        "label": "Ask for the check",
+        "doneWhen": "You asked for the check in German"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Guten Abend! Für wie viele Personen?",
+        "en": "Good evening! For how many people?",
+        "you": "Guten Abend. Einen Tisch für zwei, bitte.",
+        "keys": [
+          "tisch",
+          "fur",
+          "zwei",
+          "2",
+          "drei",
+          "3",
+          "vier",
+          "4",
+          "funf",
+          "5",
+          "sechs",
+          "6",
+          "personen",
+          "reserviert"
+        ],
+        "hint": "Einen Tisch für …, bitte.",
+        "note": "Or, if you booked: “Ich habe reserviert.”",
+        "completes": "table"
+      },
+      {
+        "waiter": "Sehr gut. Hier ist Ihr Tisch und die Speisekarte. Was nehmen Sie?",
+        "en": "Very good. Here is your table and the menu. What will you have?",
+        "you": "Ich nehme das Schnitzel, bitte.",
+        "keys": [
+          "schnitzel",
+          "salat",
+          "suppe",
+          "fisch",
+          "kuchen",
+          "brotchen",
+          "brezel"
+        ],
+        "hint": "Ich nehme den Salat.",
+        "note": "Or say “Ich hätte gern die Suppe.”",
+        "completes": "food"
+      },
+      {
+        "waiter": "Das Schnitzel, sehr gut. Und zu trinken?",
+        "en": "The schnitzel, very good. And to drink?",
+        "you": "Ich trinke ein Bier.",
+        "keys": [
+          "bier",
+          "wein",
+          "kaffee",
+          "tee",
+          "wasser",
+          "cola",
+          "trinke",
+          "durst"
+        ],
+        "hint": "Ich trinke …",
+        "note": "Or “Ein Wasser, bitte.”",
+        "completes": "drink"
+      },
+      {
+        "waiter": "Hat es geschmeckt?",
+        "en": "Did you enjoy it?",
+        "you": "Das war lecker, danke. Die Rechnung, bitte.",
+        "keys": [
+          "rechnung",
+          "zahlen"
+        ],
+        "hint": "Die Rechnung, bitte.",
+        "note": "“Zahlen, bitte” works too.",
+        "completes": "pay"
+      }
+    ],
+    "closing": {
+      "waiter": "Das freut mich! Ich komme sofort.",
+      "en": "I'm glad! I'll be right there."
+    },
+    "words": [
+      "Tisch",
+      "Schnitzel",
+      "Rechnung"
+    ]
+  },
+  "guide": {
+    "intro": "Getting a table, ordering a full meal, enjoying it and paying.",
+    "notes": [
+      {
+        "title": "Der becomes den, ein becomes einen",
+        "text": "When you order or have something, the word for “the” or “a” can change. This is called the accusative. Only der words change: der becomes den, and ein becomes einen. Die, das and eine stay the same. You already know this from the café: “Ich möchte einen Tee”. It works the same after nehmen (to take), haben (to have) and trinken (to drink).",
+        "examples": [
+          {
+            "es": "Der Salat → Ich nehme den Salat",
+            "en": "The salad → I'll have the salad"
+          },
+          {
+            "es": "Der Tisch → Haben Sie einen Tisch frei?",
+            "en": "The table → Do you have a table free?"
+          },
+          {
+            "es": "Die Suppe → Ich hätte gern die Suppe",
+            "en": "The soup → I'd like the soup"
+          },
+          {
+            "es": "Das Schnitzel → Ich nehme das Schnitzel",
+            "en": "The schnitzel → I'll have the schnitzel"
+          }
+        ]
+      },
+      {
+        "title": "Learn the pairs as phrases",
+        "text": "Learn each word with its der, die or das, then learn the whole order as one phrase. For der words, the phrase has den or einen: der Kaffee, so “einen Kaffee”. For die and das words, nothing changes: das Bier, so “ein Bier”. If you learn “ich nehme den Salat” as one block, you will say it right without thinking.",
+        "examples": [
+          {
+            "es": "Der Kaffee → Und einen Kaffee, bitte",
+            "en": "The coffee → And a coffee, please"
+          },
+          {
+            "es": "Der Fisch → Ich empfehle den Fisch",
+            "en": "The fish → I recommend the fish"
+          },
+          {
+            "es": "Der Wein → Ich trinke einen Wein",
+            "en": "The wine → I'll drink a wine"
+          },
+          {
+            "es": "Das Bier → Ich trinke ein Bier",
+            "en": "The beer → I'll drink a beer"
+          }
+        ]
+      },
+      {
+        "title": "Ich hätte gern: polite and natural",
+        "text": "“Ich hätte gern” means “I would like”. It is a polite, natural way to order, just like “Ich möchte”. “Ich nehme” (I'll have) is also very common and friendly. The waiter will say Sie to you: “Was nehmen Sie?” Say Sie back: “Was empfehlen Sie?”",
+        "examples": [
+          {
+            "es": "Ich hätte gern die Suppe",
+            "en": "I'd like the soup"
+          },
+          {
+            "es": "Ich hätte gern einen Tee",
+            "en": "I'd like a tea"
+          },
+          {
+            "es": "Was nehmen Sie?",
+            "en": "What will you have?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Hätte",
+        "tip": "The ä sounds like the e in “bet”, and the final e is a soft “uh”: HET-uh."
+      },
+      {
+        "word": "Empfehlen",
+        "tip": "Say p and f together: close your lips, then open them with an f sound: em-PFAY-len."
+      },
+      {
+        "word": "Rechnung",
+        "tip": "The ch is a soft hiss, like the h in “huge” said with more air: REH-noong, with the hiss after REH."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Hello (when you walk in)",
+        "spain": "Guten Abend / Guten Tag",
+        "latam": "Austria: Grüß Gott · Switzerland: Grüezi",
+        "note": "Guten Tag and Guten Abend are understood everywhere."
+      },
+      {
+        "en": "Enjoy your meal!",
+        "spain": "Guten Appetit!",
+        "latam": "Austria: Mahlzeit! · Switzerland: En Guete!",
+        "note": "Guten Appetit works everywhere."
+      },
+      {
+        "en": "Cheers!",
+        "spain": "Prost!",
+        "latam": "Austria: Prost! · Switzerland: Proscht! or Zum Wohl!",
+        "note": "Zum Wohl is also common in Germany, often with wine."
+      },
+      {
+        "en": "The schnitzel",
+        "spain": "Das Schnitzel (often pork)",
+        "latam": "Austria: das Wiener Schnitzel (made with veal)",
+        "note": "In Germany, a pork version is often called “Schnitzel Wiener Art”."
+      }
+    ]
+  }
+}

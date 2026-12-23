@@ -1,0 +1,524 @@
+{
+  "id": 9,
+  "topic": "Work and studies (level A1)\nGrammar for this unit: no article with jobs; arbeiten, studieren.\nThe learner should be able to say: I can say what I do and where; I can give contact details.\nCheckpoint role-play (pass it on, played by maya): Passing a colleague's contact details on to someone who needs them (Maya).\nThe guide covers: No article with jobs: Ich bin Lehrerin, not ein Lehrerin; many jobs have a feminine form with -in; Arbeiten and studieren: ich arbeite, ich studiere; Phone numbers and emails are said digit by digit; @ is 'at', the dot is 'Punkt'.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Jobs: Was machst du beruflich? (What do you do for work?); Was sind Sie von Beruf? (What do you do for a living? (polite)); Ich bin Lehrerin (I'm a teacher); Ich bin Ingenieur (I'm an engineer)\n2. Where you work and study: Ich arbeite bei Siemens (I work at Siemens); Ich arbeite in einem Büro (I work in an office); Ich studiere Medizin (I study medicine); Ich studiere in Berlin (I study in Berlin)\n3. Contact details: Wie ist deine Telefonnummer? (What's your phone number?); Wie ist Ihre E-Mail-Adresse? (What's your email address?); Anna at web Punkt de (Anna at web dot de); Kannst du das buchstabieren? (Can you spell that?)\n4. Your working day: Ich arbeite von neun bis fünf (I work from nine to five); Ich arbeite von Montag bis Freitag (I work Monday to Friday); Um eins habe ich Mittagspause (I have my lunch break at one); Ich arbeite von zu Hause (I work from home)\n5. Review: Ich bin Lehrerin (I'm a teacher); Ich arbeite in einem Büro (I work in an office); Wie ist deine Telefonnummer? (What's your phone number?); Ich arbeite von neun bis fünf (I work from nine to five)",
+  "unit": {
+    "title": "Work and studies",
+    "goal": "Say what you do and where, and give your contact details",
+    "example": "Ich bin Lehrerin. Ich arbeite in einem Büro.",
+    "canDo": "I can say what I do and where, and give my contact details",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Jobs",
+      "phrases": [
+        {
+          "es": "Was machst du beruflich?",
+          "en": "What do you do for work?"
+        },
+        {
+          "es": "Was sind Sie von Beruf?",
+          "en": "What do you do for a living? (polite)"
+        },
+        {
+          "es": "Ich bin Lehrerin",
+          "en": "I'm a teacher"
+        },
+        {
+          "es": "Ich bin Ingenieur",
+          "en": "I'm an engineer"
+        },
+        {
+          "es": "Der Lehrer, die Lehrerin",
+          "en": "The teacher (man), the teacher (woman)"
+        },
+        {
+          "es": "Der Ingenieur, die Ingenieurin, der Beruf",
+          "en": "The engineer (man), the engineer (woman), the job"
+        }
+      ],
+      "speak": {
+        "es": "Ich bin Ingenieur",
+        "en": "I'm an engineer"
+      },
+      "tip": "“Ingenieur” comes from French. The g is soft, like the s in “measure”, and the end sounds a bit like “fur” with rounded lips: in-zheh-NYUR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Was machst du beruflich?",
+        "en": "What do you do for work?",
+        "accept": [
+          "ich bin _",
+          "ich bin _ von beruf",
+          "_ von beruf",
+          "lehrer",
+          "lehrerin",
+          "ingenieur",
+          "ingenieurin",
+          "student",
+          "studentin"
+        ],
+        "hint": "Ich bin …",
+        "tip": "Say your job with “Ich bin…”, with no “ein”: “Ich bin Lehrerin” or “Ich bin Ingenieur”.",
+        "reply": "Super! Freut mich.",
+        "replyEn": "Great! Nice to meet you."
+      }
+    },
+    {
+      "title": "Where you work and study",
+      "phrases": [
+        {
+          "es": "Ich arbeite bei Siemens",
+          "en": "I work at Siemens"
+        },
+        {
+          "es": "Ich arbeite in einem Büro",
+          "en": "I work in an office"
+        },
+        {
+          "es": "Ich studiere Medizin",
+          "en": "I study medicine"
+        },
+        {
+          "es": "Ich studiere in Berlin",
+          "en": "I study in Berlin"
+        },
+        {
+          "es": "Wo arbeitest du?",
+          "en": "Where do you work?"
+        },
+        {
+          "es": "Das Büro, der Student, die Studentin",
+          "en": "The office, the student (man), the student (woman)"
+        }
+      ],
+      "speak": {
+        "es": "Ich arbeite in einem Büro",
+        "en": "I work in an office"
+      },
+      "tip": "Say “arbeite” as AR-bye-tuh. For the ü in “Büro”, say “ee” and round your lips as if for “oo”, and stress the end: bew-ROH. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Und wo arbeitest du? Oder studierst du?",
+        "en": "And where do you work? Or do you study?",
+        "accept": [
+          "ich arbeite bei _",
+          "ich arbeite bei _ _",
+          "ich arbeite in _",
+          "ich arbeite in einem buro",
+          "ich studiere _",
+          "ich studiere in _",
+          "ich studiere _ in _",
+          "bei _",
+          "in _",
+          "in einem buro"
+        ],
+        "hint": "Ich arbeite bei …",
+        "tip": "Use “bei” with a company and “in” with a place or city: “Ich arbeite bei Siemens”, “Ich studiere in Berlin”.",
+        "reply": "Ah, sehr gut!",
+        "replyEn": "Ah, very good!"
+      }
+    },
+    {
+      "title": "Contact details",
+      "phrases": [
+        {
+          "es": "Wie ist deine Telefonnummer?",
+          "en": "What's your phone number?"
+        },
+        {
+          "es": "Wie ist Ihre E-Mail-Adresse?",
+          "en": "What's your email address?"
+        },
+        {
+          "es": "Anna at web Punkt de",
+          "en": "Anna at web dot de"
+        },
+        {
+          "es": "Kannst du das buchstabieren?",
+          "en": "Can you spell that?"
+        },
+        {
+          "es": "Meine Nummer ist null, eins, sieben, zwei",
+          "en": "My number is zero, one, seven, two"
+        },
+        {
+          "es": "Die Telefonnummer, die E-Mail-Adresse",
+          "en": "The phone number, the email address"
+        }
+      ],
+      "speak": {
+        "es": "Kannst du das buchstabieren?",
+        "en": "Can you spell that?"
+      },
+      "tip": "The ch in “buch” is a breathy sound from the back of the throat, and st sounds like “sht”: BOOKH-shtah-BEE-ren. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wie ist deine E-Mail-Adresse?",
+        "en": "What's your email address?",
+        "accept": [
+          "_ at _ punkt _",
+          "_ at _ punkt _ punkt _",
+          "_ _ at _ punkt _",
+          "_ punkt _ at _ punkt _",
+          "meine e mail adresse ist _ at _ punkt _",
+          "meine email adresse ist _ at _ punkt _"
+        ],
+        "hint": "… at … Punkt de",
+        "tip": "Say the name, then “at”, then the website, then “Punkt” for the dot.",
+        "reply": "Danke schön!",
+        "replyEn": "Thank you!"
+      }
+    },
+    {
+      "title": "Your working day",
+      "phrases": [
+        {
+          "es": "Ich arbeite von neun bis fünf",
+          "en": "I work from nine to five"
+        },
+        {
+          "es": "Ich arbeite von Montag bis Freitag",
+          "en": "I work Monday to Friday"
+        },
+        {
+          "es": "Um eins habe ich Mittagspause",
+          "en": "I have my lunch break at one"
+        },
+        {
+          "es": "Ich arbeite von zu Hause",
+          "en": "I work from home"
+        },
+        {
+          "es": "Wann arbeitest du?",
+          "en": "When do you work?"
+        },
+        {
+          "es": "Die Arbeit, die Mittagspause",
+          "en": "The work, the lunch break"
+        }
+      ],
+      "speak": {
+        "es": "Um eins habe ich Mittagspause",
+        "en": "I have my lunch break at one"
+      },
+      "tip": "ei sounds like the English word “eye”, so “eins” is EYENS. In “Mittagspause”, au sounds like “ow”: MIT-tahks-pow-zuh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wann arbeitest du?",
+        "en": "When do you work?",
+        "accept": [
+          "ich arbeite von _ bis _",
+          "von _ bis _",
+          "ich arbeite von _ uhr bis _ uhr",
+          "von _ uhr bis _ uhr",
+          "ich arbeite von _ bis _ uhr",
+          "von _ bis _ uhr",
+          "ich arbeite am _",
+          "am _",
+          "ich arbeite von _ bis _ von _ bis _"
+        ],
+        "hint": "Ich arbeite von … bis …",
+        "tip": "Use “von… bis…” with times or days: “Ich arbeite von neun bis fünf” or “von Montag bis Freitag”.",
+        "reply": "Gut! Und am Wochenende hast du Zeit!",
+        "replyEn": "Good! And on the weekend you have time!"
+      }
+    },
+    {
+      "title": "Work review",
+      "phrases": [
+        {
+          "es": "Was machst du beruflich?",
+          "en": "What do you do for work?"
+        },
+        {
+          "es": "Ich bin Lehrerin",
+          "en": "I'm a teacher"
+        },
+        {
+          "es": "Ich arbeite in einem Büro",
+          "en": "I work in an office"
+        },
+        {
+          "es": "Ich studiere Medizin",
+          "en": "I study medicine"
+        },
+        {
+          "es": "Wie ist deine Telefonnummer?",
+          "en": "What's your phone number?"
+        },
+        {
+          "es": "Ich arbeite von neun bis fünf",
+          "en": "I work from nine to five"
+        }
+      ],
+      "speak": {
+        "es": "Ich arbeite von neun bis fünf in einem Büro",
+        "en": "I work from nine to five in an office"
+      },
+      "tip": "eu in “neun” sounds like “oy” in “boy”: NOYN. The v in “von” sounds like an f: FON. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Guten Tag! Was sind Sie von Beruf?",
+        "en": "Hello! What do you do for a living?",
+        "accept": [
+          "ich bin _",
+          "ich bin _ von beruf",
+          "_ von beruf",
+          "lehrer",
+          "lehrerin",
+          "ingenieur",
+          "ingenieurin",
+          "student",
+          "studentin",
+          "ich arbeite bei _",
+          "ich arbeite in _",
+          "ich arbeite in einem buro",
+          "ich studiere _",
+          "ich studiere in _"
+        ],
+        "hint": "Ich bin …",
+        "tip": "Say your job with “Ich bin…”, and add where you work if you like: “Ich arbeite in einem Büro”.",
+        "reply": "Sehr interessant! Freut mich.",
+        "replyEn": "Very interesting! Nice to meet you."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Was machst du beruflich?",
+      "Was sind Sie von Beruf?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Ich bin Lehrerin",
+      "words": [
+        "Lehrer"
+      ]
+    },
+    {
+      "phrase": "Ich bin Ingenieur",
+      "words": [
+        "Ingenieurin"
+      ]
+    },
+    {
+      "phrase": "Wie ist deine Telefonnummer?",
+      "words": [
+        "Ihre"
+      ]
+    },
+    {
+      "phrase": "Wie ist Ihre E-Mail-Adresse?",
+      "words": [
+        "deine"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Pass it on",
+    "who": "Maya",
+    "kind": "maya",
+    "prop": "coffee",
+    "scene": "You are at a work event in Berlin. You meet Maya. She needs to reach your colleague Anna. Say what you do and where you work, then give Maya Anna's phone number and email address.",
+    "headline": "You can say what you do and pass on contact details",
+    "tasks": [
+      {
+        "id": "job",
+        "label": "Say your job",
+        "doneWhen": "You said what you do"
+      },
+      {
+        "id": "where",
+        "label": "Say where you work or study",
+        "doneWhen": "You named a company, a place or a city"
+      },
+      {
+        "id": "phone",
+        "label": "Give Anna's phone number",
+        "doneWhen": "You said a number digit by digit"
+      },
+      {
+        "id": "email",
+        "label": "Give Anna's email address",
+        "doneWhen": "You said an email with “at” and “Punkt”"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hallo! Ich bin Maya. Was machst du beruflich?",
+        "en": "Hi! I'm Maya. What do you do for work?",
+        "you": "Hallo, Maya. Ich bin Ingenieurin.",
+        "keys": [
+          "bin",
+          "beruf",
+          "lehrer",
+          "lehrerin",
+          "ingenieur",
+          "ingenieurin",
+          "student",
+          "studentin"
+        ],
+        "hint": "Ich bin …",
+        "note": "No “ein” before the job: “Ich bin Lehrer”, not “Ich bin ein Lehrer”.",
+        "completes": "job"
+      },
+      {
+        "waiter": "Super! Und wo arbeitest du?",
+        "en": "Great! And where do you work?",
+        "you": "Ich arbeite bei Siemens.",
+        "keys": [
+          "arbeite",
+          "bei",
+          "buro",
+          "studiere",
+          "hause",
+          "in"
+        ],
+        "hint": "Ich arbeite bei …",
+        "note": "Use “bei” with a company and “in” with a place: “Ich arbeite in einem Büro”.",
+        "completes": "where"
+      },
+      {
+        "waiter": "Ah, bei Siemens! Ich suche Anna. Sie arbeitet auch bei Siemens. Wie ist Annas Telefonnummer?",
+        "en": "Ah, at Siemens! I'm looking for Anna. She works at Siemens too. What's Anna's phone number?",
+        "you": "Null, eins, sieben, zwei, drei, vier, fünf.",
+        "keys": [
+          "null",
+          "eins",
+          "zwei",
+          "drei",
+          "vier",
+          "funf",
+          "sechs",
+          "sieben",
+          "acht",
+          "neun",
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        "hint": "Null, eins, sieben …",
+        "note": "Say the number one digit at a time.",
+        "completes": "phone"
+      },
+      {
+        "waiter": "Danke! Und wie ist Annas E-Mail-Adresse?",
+        "en": "Thanks! And what's Anna's email address?",
+        "you": "Anna at web Punkt de.",
+        "keys": [
+          "at",
+          "punkt"
+        ],
+        "hint": "Anna at … Punkt de",
+        "note": "@ is “at” and the dot is “Punkt”.",
+        "completes": "email"
+      }
+    ],
+    "closing": {
+      "waiter": "Anna at web Punkt de. Super, vielen Dank! Tschüss!",
+      "en": "Anna at web dot de. Great, thank you very much! Bye!"
+    },
+    "words": [
+      "Ingenieurin",
+      "Büro",
+      "Telefonnummer",
+      "Punkt"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you do, where you work or study, and giving your phone number and email.",
+    "notes": [
+      {
+        "title": "No “ein” with jobs",
+        "text": "When you say your job in German, leave out “ein” or “eine”. Say “Ich bin Lehrerin”, not “Ich bin eine Lehrerin”. Many jobs have a woman's form that ends in -in: der Lehrer, die Lehrerin; der Ingenieur, die Ingenieurin; der Student, die Studentin. A woman says “Ich bin Lehrerin”; a man says “Ich bin Lehrer”. To ask a friend, say “Was machst du beruflich?”. To ask a stranger or an older person, say “Was sind Sie von Beruf?”.",
+        "examples": [
+          {
+            "es": "Ich bin Lehrerin",
+            "en": "I'm a teacher (woman)"
+          },
+          {
+            "es": "Ich bin Ingenieur",
+            "en": "I'm an engineer (man)"
+          },
+          {
+            "es": "Ich bin Studentin",
+            "en": "I'm a student (woman)"
+          }
+        ]
+      },
+      {
+        "title": "Arbeiten and studieren",
+        "text": "“Arbeiten” means to work, and “studieren” means to study at a university. With “ich”, both end in -e: ich arbeite, ich studiere. With “du”, they end in -st: du studierst. “Arbeiten” adds an extra e, because the t at the end is hard to say: du arbeitest. Use “bei” with a company and “in” with a place or city: “Ich arbeite bei Siemens”, “Ich studiere in Berlin”.",
+        "examples": [
+          {
+            "es": "Wo arbeitest du?",
+            "en": "Where do you work?"
+          },
+          {
+            "es": "Ich arbeite bei Siemens",
+            "en": "I work at Siemens"
+          },
+          {
+            "es": "Ich studiere Medizin",
+            "en": "I study medicine"
+          }
+        ]
+      },
+      {
+        "title": "Numbers and emails",
+        "text": "Germans usually say a phone number one digit at a time: null, eins, sieben, zwei. For an email, the @ is said “at”, like in English, and the dot is “Punkt”. If a name is new to you, ask “Kannst du das buchstabieren?” (Can you spell that?), or “Können Sie das buchstabieren?” to a stranger.",
+        "examples": [
+          {
+            "es": "Meine Nummer ist null, eins, sieben, zwei",
+            "en": "My number is zero, one, seven, two"
+          },
+          {
+            "es": "Anna at web Punkt de",
+            "en": "Anna at web dot de"
+          },
+          {
+            "es": "Kannst du das buchstabieren?",
+            "en": "Can you spell that?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Ingenieur",
+        "tip": "The g is soft, like the s in “measure”, and the end sounds like “fur” with rounded lips: in-zheh-NYUR."
+      },
+      {
+        "word": "Büro",
+        "tip": "For ü, say “ee” and round your lips as if for “oo”. Stress the end: bew-ROH."
+      },
+      {
+        "word": "Studiere",
+        "tip": "At the start of a word, st sounds like “sht”: shtoo-DEE-ruh."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Two (on the phone)",
+        "spain": "Zwo",
+        "latam": "Zwei",
+        "note": "In Germany, people often say “zwo” for 2 in phone numbers, so it doesn't sound like “drei” (3). “Zwei” is always right."
+      },
+      {
+        "en": "The mobile phone (cell phone)",
+        "spain": "Das Handy",
+        "latam": "Das Handy (Austria), das Natel (Switzerland)",
+        "note": "In Switzerland, “das Handy” is common too."
+      },
+      {
+        "en": "The email",
+        "spain": "Die E-Mail",
+        "latam": "Das E-Mail",
+        "note": "In Austria and Switzerland, many people say “das E-Mail”. The word is the same."
+      }
+    ]
+  }
+}

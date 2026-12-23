@@ -1,0 +1,539 @@
+{
+  "id": 29,
+  "topic": "Keep talking (level A2)\nGrammar for this unit: asking to repeat; circumlocution (ein Ding zum…).\nThe learner should be able to say: I can ask for help when stuck; I can describe what I cannot name; I can keep a conversation going.\nCheckpoint role-play (meet someone, played by maya): You meet someone new (Maya) and keep a conversation going, using helpers when you don't know a word.\nThe guide covers: Asking to repeat: Können Sie das bitte wiederholen? / Noch mal, bitte; Describing a word you don't know: Das ist ein Ding zum Öffnen; Es ist wie ein Stuhl; Filler words buy time: Also ..., Mal sehen ..., Moment.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Ask again: Können Sie das bitte wiederholen? (Could you repeat that, please?); Was bedeutet das? (What does that mean?); Wie sagt man das auf Deutsch? (How do you say that in German?); Etwas langsamer, bitte (A bit slower, please)\n2. Around the word: Das ist ein Ding zum Flaschenöffnen (It's a thing for opening bottles); Es ist wie ein Stuhl (It's like a chair); Mir fällt das Wort nicht ein (I can't think of the word)\n3. Buying time: Also ... (So ...); Mal sehen ... (Let's see ...); Einen Moment, bitte (One moment, please)\n4. Describing what you see: Auf dem Foto ist eine Familie (In the photo there's a family); Die Kinder spielen im Garten (The children are playing in the garden); Sie sehen glücklich aus (They look happy)\n5. Review: Können Sie das bitte wiederholen? (Could you repeat that, please?); Das ist ein Ding zum Flaschenöffnen (It's a thing for opening bottles); Einen Moment, bitte (One moment, please)",
+  "unit": {
+    "title": "Keep talking (level A2)",
+    "goal": "Ask for help when you are stuck, describe words you don't know, and keep a conversation going",
+    "example": "Können Sie das bitte wiederholen? Das ist ein Ding zum Flaschenöffnen.",
+    "canDo": "I can ask for help when stuck, describe what I cannot name, and keep a conversation going",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Ask again",
+      "phrases": [
+        {
+          "es": "Können Sie das bitte wiederholen?",
+          "en": "Could you repeat that, please?"
+        },
+        {
+          "es": "Was bedeutet das?",
+          "en": "What does that mean?"
+        },
+        {
+          "es": "Wie sagt man das auf Deutsch?",
+          "en": "How do you say that in German?"
+        },
+        {
+          "es": "Etwas langsamer, bitte",
+          "en": "A bit slower, please"
+        },
+        {
+          "es": "Noch mal, bitte",
+          "en": "Once more, please"
+        },
+        {
+          "es": "Wie bitte?",
+          "en": "Sorry? / Pardon?"
+        }
+      ],
+      "speak": {
+        "es": "Können Sie das bitte wiederholen?",
+        "en": "Could you repeat that, please?"
+      },
+      "tip": "In “Können”, the ö is an “eh” sound said with rounded lips, like “KER-nen” without the r. In “wiederholen” the stress is on “hoh”: vee-der-HOH-len. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Gestern habe ich im Park ein Eichhörnchen gesehen. Alles klar?",
+        "en": "Yesterday I saw a squirrel (Eichhörnchen) in the park. All clear?",
+        "accept": [
+          "was bedeutet das",
+          "was bedeutet _",
+          "was heisst das",
+          "wie bitte",
+          "noch mal bitte",
+          "noch mal",
+          "konnen sie das bitte wiederholen",
+          "konnen sie das wiederholen",
+          "kannst du das bitte wiederholen",
+          "kannst du das wiederholen",
+          "etwas langsamer bitte",
+          "etwas langsamer",
+          "langsamer bitte",
+          "ich verstehe das nicht"
+        ],
+        "hint": "Was bedeutet das?",
+        "tip": "Ask what the word means, or ask Maya to say it again.",
+        "reply": "Ein Eichhörnchen ist ein kleines Tier. Es wohnt im Park.",
+        "replyEn": "A squirrel is a small animal. It lives in the park."
+      }
+    },
+    {
+      "title": "Around the word",
+      "phrases": [
+        {
+          "es": "Das ist ein Ding zum Flaschenöffnen",
+          "en": "It's a thing for opening bottles"
+        },
+        {
+          "es": "Es ist wie ein Stuhl",
+          "en": "It's like a chair"
+        },
+        {
+          "es": "Mir fällt das Wort nicht ein",
+          "en": "I can't think of the word"
+        },
+        {
+          "es": "Man braucht das zum Kochen",
+          "en": "You need it for cooking"
+        },
+        {
+          "es": "Es ist klein und rund",
+          "en": "It's small and round"
+        },
+        {
+          "es": "Das Ding, das Wort, die Flasche",
+          "en": "The thing, the word, the bottle"
+        }
+      ],
+      "speak": {
+        "es": "Mir fällt das Wort nicht ein",
+        "en": "I can't think of the word"
+      },
+      "tip": "The ä in “fällt” sounds like the e in “bet”. The ch in “nicht” is a soft hiss, like a whispered “h” in “huge”. Put the stress on the last word: meer felt dahs vort nisht AIN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Was ist in deiner Küche? Beschreib ein Ding, aber sag das Wort nicht!",
+        "en": "What's in your kitchen? Describe a thing, but don't say the word!",
+        "accept": [
+          "das ist ein ding zum _",
+          "es ist ein ding zum _",
+          "ein ding zum _",
+          "ding zum _",
+          "es ist wie ein _",
+          "es ist wie eine _",
+          "wie ein _",
+          "wie eine _",
+          "man braucht das zum _",
+          "es ist klein",
+          "es ist gross",
+          "es ist klein und rund",
+          "es ist _ und _",
+          "mir fallt das wort nicht ein"
+        ],
+        "hint": "Das ist ein Ding zum …",
+        "tip": "Say what it is for (“ein Ding zum …”) or what it is like (“Es ist wie ein …”).",
+        "reply": "Ah, ich glaube, ich weiß es! Super beschrieben!",
+        "replyEn": "Ah, I think I know it! Nicely described!"
+      }
+    },
+    {
+      "title": "Buying time",
+      "phrases": [
+        {
+          "es": "Also ...",
+          "en": "So ..."
+        },
+        {
+          "es": "Mal sehen ...",
+          "en": "Let's see ..."
+        },
+        {
+          "es": "Einen Moment, bitte",
+          "en": "One moment, please"
+        },
+        {
+          "es": "Gute Frage!",
+          "en": "Good question!"
+        },
+        {
+          "es": "Na ja ...",
+          "en": "Well ..."
+        },
+        {
+          "es": "Moment, ich überlege",
+          "en": "Wait, I'm thinking"
+        }
+      ],
+      "speak": {
+        "es": "Einen Moment, bitte",
+        "en": "One moment, please"
+      },
+      "tip": "“Moment” has the stress at the end: mo-MENT. “Einen” starts like the English word “eye”: EYE-nen. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Was ist dein Lieblingsessen?",
+        "en": "What's your favorite food?",
+        "accept": [
+          "also _",
+          "mal sehen",
+          "gute frage",
+          "na ja",
+          "moment",
+          "einen moment",
+          "einen moment bitte",
+          "ich uberlege",
+          "mein lieblingsessen ist _",
+          "ich esse gern _",
+          "ich mag _",
+          "_"
+        ],
+        "hint": "Gute Frage! Also, ich esse gern …",
+        "tip": "Start with “Also …”, “Mal sehen …” or “Gute Frage!”, then answer.",
+        "reply": "Lecker! Gute Antwort.",
+        "replyEn": "Yummy! Good answer."
+      }
+    },
+    {
+      "title": "Describing what you see",
+      "phrases": [
+        {
+          "es": "Auf dem Foto ist eine Familie",
+          "en": "In the photo there's a family"
+        },
+        {
+          "es": "Die Kinder spielen im Garten",
+          "en": "The children are playing in the garden"
+        },
+        {
+          "es": "Sie sehen glücklich aus",
+          "en": "They look happy"
+        },
+        {
+          "es": "Links steht ein Mann",
+          "en": "On the left there's a man standing"
+        },
+        {
+          "es": "Im Hintergrund ist ein Haus",
+          "en": "In the background there's a house"
+        },
+        {
+          "es": "Das Foto, die Familie, der Hintergrund",
+          "en": "The photo, the family, the background"
+        }
+      ],
+      "speak": {
+        "es": "Sie sehen glücklich aus",
+        "en": "They look happy"
+      },
+      "tip": "For the ü in “glücklich”, say “ee” but round your lips as for “oo”. The ending “-lich” has the soft hissing ch, like “lish”. “aus” rhymes with “house”: zee ZAY-en GLEWK-lish OWS. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hast du ein Foto auf dem Handy? Was ist auf dem Foto?",
+        "en": "Do you have a photo on your phone? What's in the photo?",
+        "accept": [
+          "auf dem foto ist _",
+          "auf dem foto ist ein _",
+          "auf dem foto ist eine _",
+          "auf dem foto ist mein _",
+          "auf dem foto ist meine _",
+          "auf dem foto sind _",
+          "das ist _",
+          "das ist mein _",
+          "das ist meine _",
+          "ein _",
+          "eine _",
+          "mein _",
+          "meine _"
+        ],
+        "hint": "Auf dem Foto ist meine …",
+        "tip": "Start with “Auf dem Foto ist …” and name what you see.",
+        "reply": "Schön! Das klingt toll.",
+        "replyEn": "Nice! That sounds great."
+      }
+    },
+    {
+      "title": "Keep talking review",
+      "phrases": [
+        {
+          "es": "Können Sie das bitte wiederholen?",
+          "en": "Could you repeat that, please?"
+        },
+        {
+          "es": "Kannst du das bitte wiederholen?",
+          "en": "Could you repeat that, please? (to a friend)"
+        },
+        {
+          "es": "Was bedeutet das?",
+          "en": "What does that mean?"
+        },
+        {
+          "es": "Das ist ein Ding zum Flaschenöffnen",
+          "en": "It's a thing for opening bottles"
+        },
+        {
+          "es": "Mir fällt das Wort nicht ein",
+          "en": "I can't think of the word"
+        },
+        {
+          "es": "Einen Moment, bitte",
+          "en": "One moment, please"
+        }
+      ],
+      "speak": {
+        "es": "Das ist ein Ding zum Flaschenöffnen",
+        "en": "It's a thing for opening bottles"
+      },
+      "tip": "“sch” sounds like English “sh”. For the ö, say “eh” with rounded lips. Stress the first part: FLAH-shen-uhf-nen. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Erzähl mal: Was machst du gern am Wochenende?",
+        "en": "Tell me: what do you like doing on the weekend?",
+        "accept": [
+          "kannst du das bitte wiederholen",
+          "kannst du das wiederholen",
+          "konnen sie das bitte wiederholen",
+          "noch mal bitte",
+          "wie bitte",
+          "etwas langsamer bitte",
+          "also _",
+          "mal sehen",
+          "gute frage",
+          "einen moment",
+          "am wochenende _",
+          "ich _ gern _",
+          "ich _ gern",
+          "ich _"
+        ],
+        "hint": "Mal sehen … Am Wochenende spiele ich …",
+        "tip": "Answer, and use a helper: “Mal sehen …” to buy time or “Kannst du das bitte wiederholen?”.",
+        "reply": "Super! Du sprichst schon richtig gut.",
+        "replyEn": "Great! You already speak really well."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Können Sie das bitte wiederholen?",
+      "Kannst du das bitte wiederholen?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Das ist ein Ding zum Flaschenöffnen",
+      "words": [
+        "Es"
+      ]
+    },
+    {
+      "phrase": "Was bedeutet das?",
+      "words": [
+        "heißt"
+      ]
+    },
+    {
+      "phrase": "Links steht ein Mann",
+      "words": [
+        "ist"
+      ]
+    },
+    {
+      "phrase": "Im Hintergrund ist ein Haus",
+      "words": [
+        "steht"
+      ]
+    },
+    {
+      "phrase": "Es ist wie ein Stuhl",
+      "words": [
+        "Das"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Keep talking",
+    "who": "Maya, someone new",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You are at a party in Berlin and meet Maya for the first time. She uses some words you don't know. Ask for help, buy time, describe a word you can't name, and talk about a photo.",
+    "headline": "You can keep a conversation going",
+    "tasks": [
+      {
+        "id": "repeat",
+        "label": "Ask for help with a word",
+        "doneWhen": "You asked what it means or asked Maya to say it again"
+      },
+      {
+        "id": "time",
+        "label": "Buy time, then answer",
+        "doneWhen": "You used a helper like “Also …”, “Mal sehen …” or “Gute Frage!”"
+      },
+      {
+        "id": "describe",
+        "label": "Describe a thing you can't name",
+        "doneWhen": "You said what it is for or what it is like"
+      },
+      {
+        "id": "photo",
+        "label": "Talk about a photo",
+        "doneWhen": "You said what is in the photo"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hallo! Ich bin Maya. Ich bin Imkerin von Beruf.",
+        "en": "Hi! I'm Maya. I'm a beekeeper (Imkerin) by profession.",
+        "you": "Wie bitte? Was bedeutet das?",
+        "keys": [
+          "bedeutet",
+          "heisst",
+          "wiederholen",
+          "bitte",
+          "langsamer",
+          "mal"
+        ],
+        "hint": "Was bedeutet das?",
+        "note": "Or “Kannst du das bitte wiederholen?” to hear it again.",
+        "completes": "repeat"
+      },
+      {
+        "waiter": "Eine Imkerin hat Bienen. Bienen machen Honig. Und du, was machst du gern am Wochenende?",
+        "en": "A beekeeper has bees. Bees make honey. And you, what do you like doing on the weekend?",
+        "you": "Gute Frage! Also, am Wochenende spiele ich Fußball.",
+        "keys": [
+          "also",
+          "mal",
+          "moment",
+          "gute",
+          "na",
+          "uberlege"
+        ],
+        "hint": "Mal sehen … Am Wochenende …",
+        "note": "A helper word gives you a few seconds to think.",
+        "completes": "time"
+      },
+      {
+        "waiter": "Toll! Morgen mache ich ein Picknick im Park. Ich habe Wein, aber was brauche ich noch?",
+        "en": "Great! Tomorrow I'm having a picnic in the park. I have wine, but what else do I need?",
+        "you": "Mir fällt das Wort nicht ein. Das ist ein Ding zum Flaschenöffnen.",
+        "keys": [
+          "ding",
+          "zum",
+          "wie",
+          "wort",
+          "braucht"
+        ],
+        "hint": "Das ist ein Ding zum …",
+        "note": "You don't need the word (der Korkenzieher). Say what it is for.",
+        "completes": "describe"
+      },
+      {
+        "waiter": "Ah, einen Korkenzieher! Danke! Schau mal, hier ist ein Foto vom letzten Picknick. Was siehst du?",
+        "en": "Ah, a corkscrew! Thanks! Look, here's a photo from the last picnic. What do you see?",
+        "you": "Auf dem Foto ist eine Familie. Sie sehen glücklich aus.",
+        "keys": [
+          "foto",
+          "familie",
+          "kinder",
+          "mann",
+          "haus",
+          "glucklich",
+          "spielen",
+          "links",
+          "hintergrund"
+        ],
+        "hint": "Auf dem Foto ist …",
+        "note": "",
+        "completes": "photo"
+      }
+    ],
+    "closing": {
+      "waiter": "Ja, das ist meine Familie! Du sprichst wirklich gut Deutsch.",
+      "en": "Yes, that's my family! You really speak German well."
+    },
+    "words": [
+      "bedeutet",
+      "Ding",
+      "Moment",
+      "Foto"
+    ]
+  },
+  "guide": {
+    "intro": "Asking someone to repeat, describing a word you don't know, and filler words that give you time to think.",
+    "notes": [
+      {
+        "title": "Asking to repeat",
+        "text": "When you don't understand, just ask. To a stranger, staff or an older person, say “Können Sie das bitte wiederholen?” (Sie). To a friend, say “Kannst du das bitte wiederholen?” (du). Short forms work with everyone: “Noch mal, bitte” (Once more, please), “Wie bitte?” (Sorry?) and “Etwas langsamer, bitte” (A bit slower, please). Avoid a plain “Was?” (What?), because it can sound rude.",
+        "examples": [
+          {
+            "es": "Können Sie das bitte wiederholen?",
+            "en": "Could you repeat that, please? (polite)"
+          },
+          {
+            "es": "Kannst du das bitte wiederholen?",
+            "en": "Could you repeat that, please? (to a friend)"
+          },
+          {
+            "es": "Noch mal, bitte",
+            "en": "Once more, please"
+          }
+        ]
+      },
+      {
+        "title": "Talking around a word",
+        "text": "Can't find a word? Describe it. Say what it is for with “ein Ding zum …” plus an action word. After “zum”, the action word starts with a capital letter, because it works like a noun: zum Öffnen (for opening), zum Kochen (for cooking). Or say what it is like: “Es ist wie ein Stuhl” (It's like a chair). Use “wie eine” for die words: “Es ist wie eine Lampe”. And remember: das Ding (the thing), das Wort (the word).",
+        "examples": [
+          {
+            "es": "Das ist ein Ding zum Öffnen",
+            "en": "It's a thing for opening"
+          },
+          {
+            "es": "Man braucht das zum Kochen",
+            "en": "You need it for cooking"
+          },
+          {
+            "es": "Es ist wie ein Stuhl",
+            "en": "It's like a chair"
+          }
+        ]
+      },
+      {
+        "title": "Filler words buy time",
+        "text": "Germans use small words to think out loud: “Also …” (So …), “Mal sehen …” (Let's see …), “Moment” (Wait). Careful: German “also” means “so” or “well”, not “too”. For “too”, German says “auch”. After “Also” and a short pause, the sentence goes on as normal: “Also, ich esse gern Pizza.”",
+        "examples": [
+          {
+            "es": "Also, ich esse gern Pizza",
+            "en": "So, I like eating pizza"
+          },
+          {
+            "es": "Mal sehen …",
+            "en": "Let's see …"
+          },
+          {
+            "es": "Einen Moment, bitte",
+            "en": "One moment, please"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Können",
+        "tip": "For ö, say “eh” with your lips rounded as for “oo”. No r sound: KER-nen, without the r."
+      },
+      {
+        "word": "Wiederholen",
+        "tip": "The w sounds like an English v, and the stress is on “hoh”: vee-der-HOH-len."
+      },
+      {
+        "word": "Zum",
+        "tip": "German z is always “ts”, like the end of “cats”: tsoom. So “zum Öffnen” is tsoom UHF-nen."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Sorry? / Pardon?",
+        "spain": "Wie bitte?",
+        "latam": "Wie bitte? (in Austria often just “Bitte?”)",
+        "note": "A plain “Was?” (What?) sounds rude everywhere."
+      },
+      {
+        "en": "Let's see …",
+        "spain": "Mal sehen …",
+        "latam": "Schauen wir mal … / Mal schauen …",
+        "note": "“Schauen” (to look) is the usual word in Austria and Switzerland, and in the south of Germany too."
+      },
+      {
+        "en": "A bottle opener",
+        "spain": "Der Flaschenöffner",
+        "latam": "Der Flaschenöffner",
+        "note": "Same word everywhere. If you forget it, “ein Ding zum Flaschenöffnen” works in every country."
+      }
+    ]
+  }
+}
