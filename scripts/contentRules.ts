@@ -15,6 +15,14 @@ export const PROFILE: Record<CourseId, { language: string; variety: string; regi
     // Latin American words a draft for Spain shouldn't use (the guide's `latam` column may).
     avoid: { papa: "patata (papa is the Pope in Spain)", papas: "patatas", carro: "coche", celular: "móvil", jugo: "zumo", boleto: "billete", computadora: "ordenador", departamento: "piso", manejar: "conducir", ahorita: "ahora", platicar: "hablar", lentes: "gafas", cuadra: "manzana", mesero: "camarero" },
   },
+  it: {
+    language: "Italian",
+    variety: "the Italian of Italy",
+    regional: "where Italy and Switzerland (Ticino) differ, with a regional word when it helps; put Italy in `spain` and the other in `latam`",
+    extra: "- Write the straight apostrophe (l'acqua, un'amica) and accents always (è, perché, città, più). A final stressed vowel always has its accent (caffè, papà).\n- Give a feminine form in the English when it matters (Sono stanco / stanca), and accept both forms in `accept` and `alsoRight`.\n- In `accept` patterns and checkpoint `keys`, an apostrophe becomes a space, never nothing: \"c e\", \"l acqua\", \"sono di _\" (not \"ce\", \"lacqua\").\n- Double consonants matter: a draft must spell them (sette, nonno, penne).\n- Waiters, shop and hotel staff and strangers say Lei, and the learner says Lei to them; friends say tu. Subject pronouns are usually dropped (Sono di Londra, not Io sono di Londra), so never write them unless they mean something.\n- Translate what the Italian says: “Vorrei…” is “I would like…”, “Voglio…” is “I want…”.\n",
+    // Words of other regions, or of the other Romance languages, a draft for Italy shouldn't use.
+    avoid: {},
+  },
   fr: {
     language: "French",
     variety: "the French of France",

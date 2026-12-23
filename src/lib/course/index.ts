@@ -1,5 +1,6 @@
 import { spanish } from "@/lib/courses/es";
 import { french } from "@/lib/courses/fr";
+import { italian } from "@/lib/courses/it";
 import { makeLessons } from "./practice";
 import { addDrafts, type DraftUnit } from "./withDrafts";
 import type { Course, CourseData, CourseId, Drill } from "./types";
@@ -26,8 +27,8 @@ function makeCourse(data: CourseData): Course {
   };
 }
 
-const data: Record<CourseId, CourseData> = { es: spanish, fr: french };
-const courses: Record<CourseId, Course> = { es: makeCourse(spanish), fr: makeCourse(french) };
+const data: Record<CourseId, CourseData> = { es: spanish, fr: french, it: italian };
+const courses: Record<CourseId, Course> = { es: makeCourse(spanish), fr: makeCourse(french), it: makeCourse(italian) };
 
 /**
  * The courses a learner can pick, in the order they are offered: those with

@@ -43,7 +43,7 @@ type Art = { src: string; w: number; h: number };
 const hello: Art = { src: "/illustrations/unit-1-3d-clean.png", w: 604, h: 300 };
 const cafe: Art = { src: "/illustrations/unit-2-3d-clean.png", w: 433, h: 300 };
 const signpost: Art = { src: "/illustrations/unit-3-3d-clean.png", w: 519, h: 300 };
-const unitArtByCourse: Record<CourseId, Record<number, Art>> = { es: { 1: hello, 2: cafe, 3: signpost }, fr: { 3: signpost } };
+const unitArtByCourse: Record<CourseId, Record<number, Art>> = { es: { 1: hello, 2: cafe, 3: signpost }, fr: { 3: signpost }, it: {} };
 const unitShadow = ["#4a24a6", "#0c5a4c", "#8f2f10", "#4f27b0", "#8f1f3c", "#124a8a"];
 const wiggle = [0, -38, -58, -38, 0, 38, 58, 38];
 
