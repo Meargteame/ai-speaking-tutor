@@ -41,7 +41,7 @@
         "es": "Attraversa la strada",
         "en": "Cross the street"
       },
-      "tip": "Hold the double t and the double s a little longer, and tap the r: aht-tra-VEHR-sa la STRAH-da. Hear it slowly, then try again.",
+      "tip": "Hold the double t a little longer, and tap the r: aht-tra-VEHR-sa la STRAH-da. Hear it slowly, then try again.",
       "ask": {
         "q": "Sabato vengo da te. Come arrivo a casa tua?",
         "en": "I'm coming to see you on Saturday. How do I get to your place?",
@@ -108,7 +108,7 @@
         "es": "Si accomodi",
         "en": "Have a seat"
       },
-      "tip": "Hold the double c and the double m, and stress the middle: see ahk-KOHM-mo-dee. Hear it slowly, then try again.",
+      "tip": "Hold the double c and stress the second syllable: see ahk-KOH-mo-dee. Hear it slowly, then try again.",
       "ask": {
         "q": "Buongiorno, ho un appuntamento alle dieci. Che cosa faccio?",
         "en": "Good morning, I have an appointment at ten. What do I do?",
@@ -165,7 +165,7 @@
         "es": "Dovresti riposare",
         "en": "You should rest"
       },
-      "tip": "Tap the r right after the v, and stress the middle: doh-VREHS-tee ree-po-ZAH-ray. Hear it slowly, then try again.",
+      "tip": "Tap the r right after the v, and stress the middle: doh-VREHS-tee ree-po-ZAH-reh. Hear it slowly, then try again.",
       "ask": {
         "q": "Sono molto stanca e ho mal di testa. Che cosa dovrei fare?",
         "en": "I'm very tired and I have a headache. What should I do?",
@@ -223,7 +223,7 @@
         "es": "Aggiungi il sale",
         "en": "Add the salt"
       },
-      "tip": "Both g's in “aggiungi” sound like the j in “jam”, and the first one is double: ahd-JOON-jee eel SAH-lay. Hear it slowly, then try again.",
+      "tip": "Both g's in “aggiungi” sound like the j in “jam”, and the first one is double: ahd-JOON-jee eel SAH-leh. Hear it slowly, then try again.",
       "ask": {
         "q": "Allora, cuciniamo! Che cosa faccio adesso?",
         "en": "So, let's cook! What do I do now?",
@@ -243,8 +243,8 @@
         ],
         "hint": "Taglia i pomodori e aggiungi il sale.",
         "tip": "Tell your friend what to do: “Taglia i pomodori”, “Aggiungi il sale”, “Mescola bene”.",
-        "reply": "Fatto! Che buon profumo!",
-        "replyEn": "Done! It smells so good!"
+        "reply": "Fatto! Che cosa faccio adesso?",
+        "replyEn": "Done! What do I do now?"
       }
     },
     {
@@ -425,7 +425,10 @@
           "bevi",
           "non lavorare",
           "non uscire",
-          "medico"
+          "medico",
+          "riposa",
+          "riposati",
+          "dormi"
         ],
         "hint": "Dovresti riposare.",
         "note": "You can also say “Bevi molta acqua” (Drink lots of water).",
@@ -449,8 +452,8 @@
       }
     ],
     "closing": {
-      "waiter": "Fatto! Che buon profumo!",
-      "en": "Done! It smells so good!"
+      "waiter": "Fatto! E adesso, la pasta!",
+      "en": "Done! And now, the pasta!"
     },
     "words": [
       "metro",
@@ -528,7 +531,7 @@
       },
       {
         "word": "Si accomodi",
-        "tip": "Hold the double c and the double m, and stress the middle: see ahk-KOHM-mo-dee."
+        "tip": "Hold the double c and stress the second syllable: see ahk-KOH-mo-dee."
       }
     ],
     "regional": [

@@ -4,7 +4,7 @@
   "unit": {
     "title": "Your last vacation",
     "goal": "Tell the story of a trip and say what went wrong",
-    "example": "Sono andato in vacanza. Il primo giorno ho perso il treno, ma era bellissimo!",
+    "example": "Sono andato in vacanza. Il primo giorno ho perso il treno, ma è stato bellissimo!",
     "canDo": "I can tell the story of a trip and say what went wrong",
     "icon": "plane"
   },
@@ -59,7 +59,15 @@
           "siamo andati al mare",
           "al mare",
           "in _",
-          "a _"
+          "a _",
+          "roma",
+          "milano",
+          "napoli",
+          "venezia",
+          "sicilia",
+          "spagna",
+          "italia",
+          "londra"
         ],
         "hint": "Sono andato in … (Sono andata in …)",
         "tip": "Say where you went: “Sono andato in…” plus a country, or “Sono andato a…” plus a city. A woman says “andata”.",
@@ -131,8 +139,8 @@
         ],
         "hint": "Ho visitato … e ho fatto tante foto.",
         "tip": "Say one or two things you did: “Ho visitato dei musei”, “Ho fatto tante foto”, “Abbiamo mangiato benissimo”.",
-        "reply": "Che bello! Mi piacerebbe andare.",
-        "replyEn": "How lovely! I would like to go."
+        "reply": "Che bello! Mi piacerebbe tanto.",
+        "replyEn": "How lovely! I would love that."
       }
     },
     {
@@ -187,8 +195,8 @@
         ],
         "hint": "Sì, ho perso il treno.",
         "tip": "Say what went wrong: “Ho perso il treno”, “Ho perso il passaporto” or “La mia valigia non è arrivata”. Or just “No”.",
-        "reply": "Che peccato!",
-        "replyEn": "What a shame!"
+        "reply": "Ah, capisco!",
+        "replyEn": "Ah, I see!"
       }
     },
     {
@@ -223,7 +231,7 @@
         "es": "Il primo giorno faceva caldo",
         "en": "On the first day it was hot"
       },
-      "tip": "In “giorno” the gi sounds like the j in “jam”: JOR-no. In “faceva” the c before e sounds like ch in “chair”: fa-CHAY-va. Hear it slowly, then try again.",
+      "tip": "In “giorno” the gi sounds like the j in “jam”: JOR-no. In “faceva” the c before e sounds like ch in “chair”: fa-CHEH-va. Hear it slowly, then try again.",
       "ask": {
         "q": "Com'è stato il primo giorno?",
         "en": "How was the first day?",
@@ -241,7 +249,11 @@
           "ha piovuto",
           "c era il sole",
           "c era tanta gente",
-          "il primo giorno _"
+          "il primo giorno _",
+          "bello",
+          "bellissima",
+          "e stato bello",
+          "molto bello"
         ],
         "hint": "Era bellissimo. Faceva caldo.",
         "tip": "Describe the day: “Era bellissimo”, “Faceva caldo”, “C'era tanta gente”.",
@@ -281,7 +293,7 @@
         "es": "Il primo giorno ho perso il treno",
         "en": "On the first day I missed the train"
       },
-      "tip": "Roll the r in “perso” and “treno” with a quick tap of the tongue: PAIR-so, TRAY-no. Hear it slowly, then try again.",
+      "tip": "Roll the r in “perso” and “treno” with a quick tap of the tongue: PEHR-so, TREH-no. Hear it slowly, then try again.",
       "ask": {
         "q": "Allora, dove sei andato in vacanza? Com'è stato?",
         "en": "So, where did you go on vacation? How was it?",
@@ -400,8 +412,10 @@
           "andati",
           "andate",
           "in",
-          "a",
-          "mare"
+          "mare",
+          "spagna",
+          "italia",
+          "roma"
         ],
         "hint": "Sono andato in … (Sono andata in …)",
         "note": "A woman says “Sono andata in…”.",
@@ -423,7 +437,11 @@
           "regali",
           "visto",
           "andato",
-          "andata"
+          "andata",
+          "riposato",
+          "riposata",
+          "divertito",
+          "divertita"
         ],
         "hint": "Ho visitato dei musei.",
         "note": "",
@@ -445,9 +463,9 @@
         "completes": "problem"
       },
       {
-        "waiter": "Che peccato! E com'è stato alla fine?",
-        "en": "What a shame! And how was it in the end?",
-        "you": "Alla fine era bellissimo. Faceva caldo.",
+        "waiter": "E com'è stato alla fine?",
+        "en": "And how was it in the end?",
+        "you": "Alla fine è stato bellissimo. Faceva caldo.",
         "keys": [
           "bellissimo",
           "bellissima",
@@ -456,7 +474,9 @@
           "bello",
           "sole",
           "gente",
-          "piovuto"
+          "piovuto",
+          "stato",
+          "stata"
         ],
         "hint": "Era bellissimo.",
         "note": "",
@@ -464,8 +484,8 @@
       }
     ],
     "closing": {
-      "waiter": "Che bello! Mi piacerebbe andare.",
-      "en": "How lovely! I would like to go."
+      "waiter": "Che bello! Mi piacerebbe tanto.",
+      "en": "How lovely! I would love that."
     },
     "words": [
       "vacanza",
@@ -508,7 +528,7 @@
             "en": "On the first day I missed the train"
           },
           {
-            "es": "Alla fine era bellissimo",
+            "es": "Alla fine è stato bellissimo",
             "en": "In the end it was beautiful"
           }
         ]
@@ -531,11 +551,11 @@
     "sounds": [
       {
         "word": "Faceva",
-        "tip": "c before e sounds like ch in “chair”: fa-CHAY-va."
+        "tip": "c before e sounds like ch in “chair”: fa-CHEH-va."
       },
       {
         "word": "C'era",
-        "tip": "Also a ch sound, said as one word: CHAIR-a."
+        "tip": "Also a ch sound, said as one word: CHEH-ra."
       },
       {
         "word": "Bellissimo",

@@ -50,7 +50,12 @@
           "_ notti",
           "per una notte",
           "una notte",
-          "per _ notte"
+          "per _ notte",
+          "una",
+          "due",
+          "tre",
+          "quattro",
+          "cinque"
         ],
         "hint": "Per … notti.",
         "tip": "Say how many nights: “Per una notte” or “Per due notti”.",
@@ -90,7 +95,7 @@
         "es": "Vorrei una camera doppia",
         "en": "I would like a double room"
       },
-      "tip": "“Doppia” has a double p: hold the p a moment before you let it go, DOHP-pya. The double r in “vorrei” is a quick roll: vor-RAY. Hear it slowly, then try again.",
+      "tip": "“Doppia” has a double p: hold the p a moment before you let it go, DOHP-pya. The double r in “vorrei” is a longer roll: vor-RRAY. Hear it slowly, then try again.",
       "ask": {
         "q": "Che camera desidera?",
         "en": "What kind of room would you like?",
@@ -149,6 +154,7 @@
         "accept": [
           "qual e la password _",
           "password",
+          "wifi",
           "dov e l ascensore",
           "ascensore",
           "a che ora e la colazione",
@@ -157,8 +163,8 @@
         ],
         "hint": "Qual è la password del wifi?",
         "tip": "Ask about the wifi, the elevator or breakfast.",
-        "reply": "Ecco, è tutto qui.",
-        "replyEn": "Here, it's all here."
+        "reply": "Certo! È tutto scritto qui.",
+        "replyEn": "Of course! It's all written here."
       }
     },
     {
@@ -257,8 +263,8 @@
         ],
         "hint": "Buonasera, ho una prenotazione a nome ….",
         "tip": "Say you have a booking, or ask for a room.",
-        "reply": "Benvenuto! Il passaporto, per favore.",
-        "replyEn": "Welcome! Your passport, please."
+        "reply": "Perfetto! Il passaporto, per favore.",
+        "replyEn": "Perfect! Your passport, please."
       }
     }
   ],
@@ -448,7 +454,11 @@
       },
       {
         "word": "Chiave",
-        "tip": "“ch” before i or e is a hard k sound: KYAH-vay. And “sc” before i or e is “sh”: ah-shoo-ga-MAH-nee (asciugamani)."
+        "tip": "“ch” before i or e is a hard k sound: KYAH-vay."
+      },
+      {
+        "word": "Asciugamani",
+        "tip": "“sc” before i or e sounds like “sh”: ah-shoo-ga-MAH-nee."
       }
     ],
     "regional": [

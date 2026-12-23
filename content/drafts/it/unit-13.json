@@ -59,8 +59,8 @@
         ],
         "hint": "Oggi fa caldo.",
         "tip": "Describe the weather: “Fa bello”, “Fa caldo”, “Fa freddo”, “Piove” or “C'è il sole”.",
-        "reply": "Ah, bene! Qui oggi piove.",
-        "replyEn": "Ah, good! Here it's raining today."
+        "reply": "Ah, capisco! Qui oggi piove.",
+        "replyEn": "Ah, I see! Here it's raining today."
       }
     },
     {
@@ -97,8 +97,8 @@
       },
       "tip": "Say every vowel clearly, and stress the middle of “estate”: es-TAH-tay. In “caldo”, the a is open, like in “father”: KAHL-do. Hear it slowly, then try again.",
       "ask": {
-        "q": "Dove abiti, quando fa caldo?",
-        "en": "Where you live, when is it hot?",
+        "q": "Da te, quando fa caldo?",
+        "en": "Where you are, when is it hot?",
         "accept": [
           "in estate",
           "in inverno",
@@ -109,12 +109,17 @@
           "a _ fa caldo",
           "sempre",
           "fa sempre caldo",
-          "tutti i giorni"
+          "tutti i giorni",
+          "ad _",
+          "ad _ fa caldo",
+          "in _",
+          "d estate",
+          "d inverno"
         ],
         "hint": "In estate fa caldo.",
         "tip": "Name a season or a month: “In estate”, “A marzo”… or say “Sempre!” if it's always hot.",
-        "reply": "Che bello! Qui in inverno fa freddo.",
-        "replyEn": "How nice! Here it's cold in winter."
+        "reply": "Ah, capisco! Qui in inverno fa freddo.",
+        "replyEn": "Ah, I see! Here it's cold in winter."
       }
     },
     {
@@ -159,7 +164,10 @@
           "il mio compleanno e il _ _",
           "il mio compleanno e a _",
           "e a _",
-          "a _"
+          "a _",
+          "ad _",
+          "e ad _",
+          "il mio compleanno e ad _"
         ],
         "hint": "È il … (dodici marzo).",
         "tip": "Say the day, then the month: “È il dodici marzo”. For the first day, say “il primo”.",
@@ -265,12 +273,13 @@
           "ieri ha fatto _",
           "ha piovuto",
           "ieri ha piovuto",
-          "e stato _"
+          "e stato _",
+          "piovuto"
         ],
         "hint": "Oggi fa caldo, ieri ha piovuto.",
         "tip": "Say today's weather with “Fa…” or “Piove”, and yesterday's with “Ha fatto…” or “Ha piovuto”.",
-        "reply": "Bravo! Parli già del tempo come un italiano!",
-        "replyEn": "Well done! You already talk about the weather like an Italian!"
+        "reply": "Perfetto! Parli già del tempo in italiano!",
+        "replyEn": "Perfect! You already talk about the weather in Italian!"
       }
     }
   ],
@@ -351,8 +360,8 @@
         "completes": "weather"
       },
       {
-        "waiter": "Che bello! Qui piove. Senti, quand'è il tuo compleanno?",
-        "en": "How nice! Here it's raining. Listen, when is your birthday?",
+        "waiter": "Ah, capisco! Qui piove. Senti, quand'è il tuo compleanno?",
+        "en": "Ah, I see! Here it's raining. Listen, when is your birthday?",
         "you": "È il dodici marzo. E tu?",
         "keys": [
           "gennaio",
@@ -378,7 +387,8 @@
         "you": "Buon compleanno!",
         "keys": [
           "buon",
-          "compleanno"
+          "compleanno",
+          "auguri"
         ],
         "hint": "Buon compleanno!",
         "note": "",
@@ -402,8 +412,8 @@
       }
     ],
     "closing": {
-      "waiter": "Che bello! Qui ha piovuto. A presto!",
-      "en": "How nice! Here it rained. See you soon!"
+      "waiter": "Ah, capisco! Qui ha piovuto. A presto!",
+      "en": "Ah, I see! Here it rained. See you soon!"
     },
     "words": [
       "tempo",
@@ -438,7 +448,7 @@
       },
       {
         "title": "Dates: il dodici marzo",
-        "text": "For a date, say il, then the number, then the month: il dodici marzo (March twelfth). Use normal numbers, not “twelfth”. The only exception is the first day of the month: il primo (the first). Months and seasons start with a small letter. Use a with months (a marzo) and in with seasons (in estate). Quand'è is short for quando è (when is).",
+        "text": "For a date, say il, then the number, then the month: il dodici marzo (March twelfth). Use normal numbers, not “twelfth”. The only exception is the first day of the month: il primo (the first). Months and seasons start with a small letter. Use a with months (a marzo); before a vowel, a becomes ad (ad aprile, ad agosto, ad ottobre) and in with seasons (in estate). Quand'è is short for quando è (when is). The months are: gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre.",
         "examples": [
           {
             "es": "È il dodici marzo",

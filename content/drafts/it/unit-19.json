@@ -1,6 +1,6 @@
 {
   "id": 19,
-  "topic": "Last weekend (level A2)\nGrammar for this unit: passato prossimo with essere; agreement.\nThe learner should be able to say: I can say what I did; I can say how it was.\nCheckpoint role-play (tell me about, played by sunny): Telling a friend where you went last weekend.\nThe guide covers: Sono andato or andata; Verbs with \"mi\" in the past.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Where you went: Sono andato al cinema (I went to the movies); Sono andata al mare (I went to the seaside); Dove sei andato? (Where did you go?)\n2. Coming and staying: Sono rimasto a casa (I stayed home); Sono arrivato ieri (I arrived yesterday); È partita (She left)\n3. Your morning: Mi sono alzato tardi (I got up late); Mi sono riposato (I rested); Mi sono divertito (I had a good time)\n4. When it happened: Sabato scorso (Last Saturday); Due giorni fa (Two days ago); L'altro ieri (The day before yesterday)\n5. Review: Sono andato al cinema (I went to the movies); Sono rimasto a casa (I stayed home); Mi sono divertito (I had a good time)",
+  "topic": "Last weekend (level A2)\nGrammar for this unit: passato prossimo with essere; agreement.\nThe learner should be able to say: I can say what I did; I can say how it was.\nCheckpoint role-play (tell me about, played by sunny): Telling a friend where you went last weekend.\nThe guide covers: Sono andato or andata; Verbs with \"mi\" in the past.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Where you went: Sono andato al cinema (I went to the movies); Sono andata al mare (I went to the beach); Dove sei andato? (Where did you go?)\n2. Coming and staying: Sono rimasto a casa (I stayed home); Sono arrivato ieri (I arrived yesterday); È partita (She left)\n3. Your morning: Mi sono alzato tardi (I got up late); Mi sono riposato (I rested); Mi sono divertito (I had a good time)\n4. When it happened: Sabato scorso (Last Saturday); Due giorni fa (Two days ago); L'altro ieri (The day before yesterday)\n5. Review: Sono andato al cinema (I went to the movies); Sono rimasto a casa (I stayed home); Mi sono divertito (I had a good time)",
   "unit": {
     "title": "Last weekend",
     "goal": "Say where you went, what you did and how it was",
@@ -18,7 +18,7 @@
         },
         {
           "es": "Sono andata al mare",
-          "en": "I went to the seaside (said by a woman)"
+          "en": "I went to the beach (said by a woman)"
         },
         {
           "es": "Dove sei andato?",
@@ -83,7 +83,7 @@
         },
         {
           "es": "Sono arrivato ieri",
-          "en": "I arrived yesterday"
+          "en": "I arrived yesterday (said by a man)"
         },
         {
           "es": "È partita",
@@ -144,7 +144,7 @@
         },
         {
           "es": "Mi sono riposato",
-          "en": "I rested"
+          "en": "I rested (said by a man)"
         },
         {
           "es": "Mi sono divertito",
@@ -163,7 +163,7 @@
         "es": "Mi sono divertito",
         "en": "I had a good time"
       },
-      "tip": "Stress the “ti” in “divertito” and tap the r once: dee-vair-TEE-toh. Hear it slowly, then try again.",
+      "tip": "Stress the “ti” in “divertito” and tap the r once: dee-vehr-TEE-toh. Hear it slowly, then try again.",
       "ask": {
         "q": "Ti sei divertito o divertita sabato?",
         "en": "Did you have a good time on Saturday?",
@@ -187,8 +187,8 @@
         ],
         "hint": "Sì, mi sono divertito molto!",
         "tip": "Say “Sì, mi sono divertito” or “Sì, mi sono divertita”.",
-        "reply": "Bene! Sono contenta.",
-        "replyEn": "Good! I'm happy."
+        "reply": "Capisco!",
+        "replyEn": "I see!"
       }
     },
     {
@@ -212,11 +212,11 @@
         },
         {
           "es": "Ieri sera",
-          "en": "Last night"
+          "en": "Yesterday evening"
         },
         {
           "es": "Sabato scorso sono andata al mare",
-          "en": "Last Saturday I went to the seaside (said by a woman)"
+          "en": "Last Saturday I went to the beach (said by a woman)"
         }
       ],
       "speak": {
@@ -249,7 +249,14 @@
           "sono andato ieri",
           "sono andata ieri",
           "sono andato ieri sera",
-          "sono andata ieri sera"
+          "sono andata ieri sera",
+          "lunedi",
+          "martedi",
+          "mercoledi",
+          "giovedi",
+          "venerdi",
+          "sabato",
+          "domenica"
         ],
         "hint": "… giorni fa.",
         "tip": "Say when: “Due giorni fa”, “L'altro ieri” or “Sabato scorso”.",
@@ -292,7 +299,7 @@
       "tip": "Say “scorso” with a clear s-k at the start and a tapped r: SKOR-soh. Then keep one smooth breath to the end. Hear it slowly, then try again.",
       "ask": {
         "q": "Ciao! Che cosa hai fatto il fine settimana?",
-        "en": "Hi! What did you do at the weekend?",
+        "en": "Hi! What did you do on the weekend?",
         "accept": [
           "sono andato _",
           "sono andata _",
@@ -314,7 +321,8 @@
           "mi sono alzata tardi",
           "al _",
           "a casa",
-          "e stato bellissimo"
+          "e stato bellissimo",
+          "ho _"
         ],
         "hint": "Sono andato al … e mi sono divertito.",
         "tip": "Say where you went or what you did, and how it was: “Sono rimasta a casa. Mi sono riposata.”",
@@ -469,7 +477,7 @@
     "turns": [
       {
         "waiter": "Ciao! Dove sei andato o andata il fine settimana?",
-        "en": "Hi! Where did you go at the weekend?",
+        "en": "Hi! Where did you go on the weekend?",
         "you": "Sono andato al mare.",
         "keys": [
           "andato",
@@ -481,15 +489,18 @@
           "cinema",
           "museo",
           "al",
-          "alla"
+          "alla",
+          "andati",
+          "andate",
+          "siamo"
         ],
         "hint": "Sono andato al …",
         "note": "A woman says “Sono andata al mare”.",
         "completes": "where"
       },
       {
-        "waiter": "Al mare? Che bello! Quando?",
-        "en": "To the seaside? How lovely! When?",
+        "waiter": "Ah, che bello! E quando?",
+        "en": "Oh, how lovely! And when?",
         "you": "Sabato scorso.",
         "keys": [
           "scorso",
@@ -531,7 +542,8 @@
           "bello",
           "divertito",
           "divertita",
-          "molto"
+          "molto",
+          "cosi"
         ],
         "hint": "È stato bellissimo!",
         "note": "A woman says “Mi sono divertita molto”.",
@@ -561,7 +573,7 @@
           },
           {
             "es": "Sono andata al mare",
-            "en": "I went to the seaside (said by a woman)"
+            "en": "I went to the beach (said by a woman)"
           },
           {
             "es": "Siamo andati a Milano",
@@ -626,13 +638,13 @@
     ],
     "regional": [
       {
-        "en": "I went to the seaside",
+        "en": "I went to the beach",
         "spain": "Sono andato al mare",
         "latam": "Sono andato al lago",
         "note": "Ticino has no sea, so a weekend trip there is often to the lake: Lake Lugano or Lake Maggiore. The grammar is the same."
       },
       {
-        "en": "Last night",
+        "en": "Yesterday evening",
         "spain": "Ieri sera",
         "latam": "Ieri sera",
         "note": "The same words. Talking about the past works the same way in Italy and in Ticino."

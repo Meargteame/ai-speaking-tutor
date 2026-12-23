@@ -53,7 +53,12 @@
           "ho _ camere da letto",
           "ho una camera da letto",
           "_ camere da letto",
-          "una camera da letto"
+          "una camera da letto",
+          "una",
+          "due",
+          "tre",
+          "quattro",
+          "cinque"
         ],
         "hint": "Ho … camere.",
         "tip": "Say how many bedrooms you have: “Ho due camere” or “Ho una camera”.",
@@ -93,7 +98,7 @@
         "es": "Abito in un appartamento",
         "en": "I live in an apartment"
       },
-      "tip": "Stress the start of “abito”: AH-bee-toh. In “appartamento”, hold the double p and the double t a little longer: ap-par-tah-MEN-toh. Hear it slowly, then try again.",
+      "tip": "Stress the start of “abito”: AH-bee-toh. In “appartamento”, hold the double p a little longer: ap-par-tah-MEN-toh. Hear it slowly, then try again.",
       "ask": {
         "q": "Dove abiti? In una casa o in un appartamento?",
         "en": "Where do you live? In a house or in an apartment?",
@@ -228,8 +233,8 @@
         ],
         "hint": "Quant'è l'affitto?",
         "tip": "Ask about the apartment: the rent, the elevator, or if you can see it.",
-        "reply": "Sono seicento euro al mese.",
-        "replyEn": "It's six hundred euros a month."
+        "reply": "Certo! Le spiego tutto.",
+        "replyEn": "Of course! I'll explain everything."
       }
     },
     {
@@ -264,7 +269,7 @@
         "es": "Abito in un appartamento con due camere",
         "en": "I live in an apartment with two bedrooms"
       },
-      "tip": "Say it in one smooth breath. Keep the long double p and t in ap-par-tah-MEN-toh, and stress KA-meh-reh at the start. Hear it slowly, then try again.",
+      "tip": "Say it in one smooth breath. Keep the long double p in ap-par-tah-MEN-toh, and stress KA-meh-reh at the start. Hear it slowly, then try again.",
       "ask": {
         "q": "Allora, com'è la tua casa?",
         "en": "So, what is your home like?",
@@ -295,9 +300,9 @@
           "piccolo",
           "piccola"
         ],
-        "hint": "Ho … camere. È molto tranquillo.",
+        "hint": "Abito in un appartamento. È molto tranquillo.",
         "tip": "Describe your home: “È molto tranquillo”, “È luminoso”, “Ho due camere”.",
-        "reply": "Che bello! Sembra perfetto.",
+        "reply": "Che bello! Sembra perfetta.",
         "replyEn": "How nice! It sounds perfect."
       }
     }
@@ -386,7 +391,7 @@
           "quant e",
           "al mese"
         ],
-        "hint": "",
+        "hint": "Quant'è l'affitto?",
         "note": "Or “Quanto costa al mese?” (How much is it per month?).",
         "completes": "rent"
       },
@@ -411,7 +416,7 @@
           "vederlo",
           "posso"
         ],
-        "hint": "",
+        "hint": "Posso vederlo?",
         "note": "",
         "completes": "see"
       }
@@ -520,7 +525,7 @@
         "note": "In Ticino the kitchen often counts as half a room, so you will see “3,5 locali” (three and a half rooms)."
       },
       {
-        "en": "How much is it per month?",
+        "en": "The monthly rent (example)",
         "spain": "Seicento euro al mese",
         "latam": "Mille franchi al mese",
         "note": "Italy pays in euros, Switzerland in Swiss francs. “Quanto costa al mese?” works in both."

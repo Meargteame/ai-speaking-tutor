@@ -61,7 +61,10 @@
           "pancia",
           "gola",
           "denti",
-          "schiena"
+          "schiena",
+          "mi fanno male i _",
+          "mi fanno male le _",
+          "mi fanno male _"
         ],
         "hint": "Ho mal di …",
         "tip": "Say what hurts: “Ho mal di testa” or “Mi fa male la pancia”.",
@@ -125,7 +128,11 @@
           "mi fa male il _",
           "sono stanco",
           "sono stanca",
-          "cosi cosi"
+          "cosi cosi",
+          "sto male",
+          "mi sento male",
+          "mi fa male _",
+          "mi fanno male _"
         ],
         "hint": "Non mi sento bene. Ho la febbre.",
         "tip": "Say how you feel: “Non mi sento bene”, “Ho la febbre” or “Sono malato / malata”.",
@@ -165,7 +172,7 @@
         "es": "Vorrei un appuntamento",
         "en": "I would like an appointment"
       },
-      "tip": "Hold the double letters a little longer: ap-pun-ta-MEN-to, with a short pause on the pp and a strong tt. Hear it slowly, then try again.",
+      "tip": "Hold the double p a little longer: ap-pun-ta-MEN-to, with a short pause on the pp. Hear it slowly, then try again.",
       "ask": {
         "q": "Hai la febbre? Da quando?",
         "en": "You have a fever? Since when?",
@@ -218,7 +225,7 @@
         "es": "Ha qualcosa per la tosse?",
         "en": "Do you have something for a cough?"
       },
-      "tip": "The h in “Ha” is silent: just “a”. In “qualcosa”, qu is “kw” and the s sounds like z: kwal-KO-za. Hold the double s in “tosse”: TOS-seh. Hear it slowly, then try again.",
+      "tip": "The h in “Ha” is silent: just “a”. In “qualcosa”, qu is “kw”: kwal-KO-sa. Hold the double s in “tosse”: TOS-seh. Hear it slowly, then try again.",
       "ask": {
         "q": "Sei in farmacia. Che cosa chiedi?",
         "en": "You're at the pharmacy. What do you ask?",
@@ -427,8 +434,8 @@
       }
     ],
     "closing": {
-      "waiter": "No, non serve la ricetta. Sono otto euro. Buona guarigione!",
-      "en": "No, you don't need a prescription. That's eight euros. Get well soon!"
+      "waiter": "Sono otto euro, e non serve la ricetta. Buona guarigione!",
+      "en": "That's eight euros, and you don't need a prescription. Get well soon!"
     },
     "words": [
       "mal di testa",
@@ -442,7 +449,7 @@
     "notes": [
       {
         "title": "Mi fa male or ho mal di?",
-        "text": "There are two ways to say something hurts. “Mi fa male” means “it hurts me”. Use it with the body part and its little word: “Mi fa male la pancia” (my stomach hurts). Point and say “Mi fa male qui” (it hurts here). “Ho mal di” means “I have an ache in”. Use it with no little word: “Ho mal di testa” (I have a headache). Both are fine, and often they mean the same thing: “Ho mal di testa” and “Mi fa male la testa”. Say male with two syllables, MA-leh, and drop the final e in mal di.",
+        "text": "There are two ways to say something hurts. “Mi fa male” means “it hurts me”. Use it with the body part and its little word: “Mi fa male la pancia” (my stomach hurts). Point and say “Mi fa male qui” (it hurts here). “Ho mal di” means “I have an ache in”. Use it with no little word: “Ho mal di testa” (I have a headache). Both are fine, and often they mean the same thing: “Ho mal di testa” and “Mi fa male la testa”. For more than one thing, say “Mi fanno male i denti” (my teeth hurt). Say male with two syllables, MA-leh, and drop the final e in mal di.",
         "examples": [
           {
             "es": "Mi fa male la schiena",

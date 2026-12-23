@@ -151,12 +151,13 @@
         "es": "Settantacinque centesimi",
         "en": "Seventy-five cents"
       },
-      "tip": "Hold the double t a little longer: set-TAN-ta-CHEEN-kweh. Then “centesimi”: chen-TEH-zee-mee. Hear it slowly, then try again.",
+      "tip": "Hold the double t a little longer: set-tan-ta-CHEEN-kweh. Then “centesimi”: chen-TEH-zee-mee. Hear it slowly, then try again.",
       "ask": {
-        "q": "Quanto costa un caffè nella tua città?",
-        "en": "How much does a coffee cost in your city?",
+        "q": "Quanto costa un chilo di mele qui?",
+        "en": "How much is a kilo of apples here?",
         "accept": [
           "costa _ euro",
+          "_ euro al chilo",
           "_ euro",
           "costa _ euro e _",
           "_ euro e _",
@@ -165,10 +166,10 @@
           "e _ euro",
           "e _ centesimi"
         ],
-        "hint": "Costa … euro.",
-        "tip": "Say a price: “Costa due euro” or “Un euro e cinquanta”.",
-        "reply": "Ah, interessante! In Italia costa più o meno un euro.",
-        "replyEn": "Oh, interesting! In Italy it costs about one euro."
+        "hint": "Tre euro al chilo.",
+        "tip": "Say a price: “Tre euro al chilo” or “Costa due euro e cinquanta”.",
+        "reply": "Ah, va bene, grazie!",
+        "replyEn": "Ah, OK, thanks!"
       }
     },
     {
@@ -203,7 +204,7 @@
         "es": "Basta così, grazie",
         "en": "That's all, thank you"
       },
-      "tip": "Stress the end of “così”: ko-ZEE. In “grazie” the z sounds like ts: GRAHT-tsee-eh. Hear it slowly, then try again.",
+      "tip": "Stress the end of “così”: ko-SEE. In “grazie” the z sounds like ts: GRAH-tsyeh. Hear it slowly, then try again.",
       "ask": {
         "q": "Ecco le mele. Altro?",
         "en": "Here are the apples. Anything else?",
@@ -214,7 +215,13 @@
           "quant e",
           "quant e in tutto",
           "in tutto",
-          "quanto costa"
+          "quanto costa",
+          "anche _",
+          "un etto di _",
+          "_ etti di _",
+          "un chilo di _",
+          "vorrei _",
+          "no"
         ],
         "hint": "Basta così, grazie. Quant'è in tutto?",
         "tip": "Finish your order: “Basta così, grazie.” You can also ask the total.",

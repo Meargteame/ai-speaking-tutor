@@ -41,10 +41,10 @@
         "es": "Vorrei prenotare un tavolo",
         "en": "I would like to book a table"
       },
-      "tip": "“Vorrei” has a double r: hold it a little longer and tap it, vor-RAY. Then put the stress in the middle of the long word: pre-no-TAH-reh. Hear it slowly, then try again.",
+      "tip": "“Vorrei” has a double r: roll it a little longer, vor-RAY. Then put the stress in the middle of the long word: pre-no-TAH-reh. Hear it slowly, then try again.",
       "ask": {
-        "q": "Buonasera, Ristorante Da Gino. Per quante persone?",
-        "en": "Good evening, Da Gino Restaurant. For how many people?",
+        "q": "Buonasera, Ristorante Da Gino. Vuole prenotare? Per quante persone?",
+        "en": "Good evening, Da Gino Restaurant. Would you like to book? For how many people?",
         "accept": [
           "per _ persone",
           "_ persone",
@@ -52,7 +52,11 @@
           "per una persona",
           "una persona",
           "vorrei prenotare un tavolo per _ persone",
-          "vorrei prenotare un tavolo per _"
+          "vorrei prenotare un tavolo per _",
+          "due",
+          "tre",
+          "quattro",
+          "cinque"
         ],
         "hint": "Per … persone.",
         "tip": "Say how many people: “Per due persone” or “Per quattro persone”.",
@@ -165,8 +169,8 @@
         ],
         "hint": "Per me, la …",
         "tip": "Say what you want: “Per me, la pasta” or “Vorrei il pesce”.",
-        "reply": "Ottima scelta!",
-        "replyEn": "Great choice!"
+        "reply": "Perfetto!",
+        "replyEn": "Perfect!"
       }
     },
     {
@@ -224,8 +228,8 @@
         ],
         "hint": "Mi porta del …?",
         "tip": "Ask for something: “Mi porta del pane?” or “Mi porta una bottiglia d'acqua?”",
-        "reply": "Certo, subito!",
-        "replyEn": "Of course, right away!"
+        "reply": "Va bene, grazie!",
+        "replyEn": "All right, thank you!"
       }
     },
     {
@@ -284,8 +288,8 @@
         ],
         "hint": "Per me, la … e una bottiglia d'acqua.",
         "tip": "Order a dish and a drink, or ask what the waiter recommends.",
-        "reply": "Perfetto! Arriva subito.",
-        "replyEn": "Perfect! It's coming right away."
+        "reply": "Va bene, un momento!",
+        "replyEn": "All right, one moment!"
       }
     }
   ],
@@ -342,7 +346,10 @@
           "tavolo",
           "persone",
           "persona",
-          "prenotare"
+          "prenotare",
+          "due",
+          "tre",
+          "quattro"
         ],
         "hint": "Avete un tavolo libero? Per due persone.",
         "note": "Or say just “Per due persone”.",
@@ -370,8 +377,8 @@
         "completes": "order"
       },
       {
-        "waiter": "Ecco la pasta. Desidera altro?",
-        "en": "Here is the pasta. Would you like anything else?",
+        "waiter": "Certo, ecco il piatto. Desidera altro?",
+        "en": "Of course, here is your dish. Would you like anything else?",
         "you": "Mi porta del pane?",
         "keys": [
           "porta",
@@ -386,15 +393,15 @@
         "completes": "ask"
       },
       {
-        "waiter": "Ecco il pane. Com'è la pasta?",
-        "en": "Here is the bread. How is the pasta?",
+        "waiter": "Certo, ecco subito. Com'è il piatto?",
+        "en": "Of course, here you go. How is the dish?",
         "you": "È buonissima!",
         "keys": [
           "buonissima",
           "buonissimo"
         ],
-        "hint": "",
-        "note": "La pasta is feminine, so say “buonissima”. For il pesce, say “buonissimo”.",
+        "hint": "È buonissima!",
+        "note": "Say “buonissima” for a feminine dish like la pasta and “buonissimo” for a masculine one like il pesce.",
         "completes": "enjoy"
       }
     ],
@@ -436,7 +443,7 @@
       },
       {
         "title": "Ne: some of it",
-        "text": "Ne means “of it” or “some of it”. It stands for a thing you just talked about, so you don’t say the word again. It goes before the verb. So if the bread is good and you want more, say “Ne vorrei ancora un po’” (I would like a bit more of it). To say “some”, use del before a masculine word: del pane (some bread).",
+        "text": "Ne means “of it” or “some of it”. It stands for a thing you just talked about, so you don't say the word again. It goes before the verb. So if the bread is good and you want more, say “Ne vorrei ancora un po'” (I would like a bit more of it). To say “some”, use del before a masculine word: del pane (some bread).",
         "examples": [
           {
             "es": "Mi porta del pane?",
@@ -450,7 +457,7 @@
       },
       {
         "title": "Buonissimo: very, very good",
-        "text": "Add -issimo to the end of a describing word and it means “very”. Buono (good) becomes buonissimo (very good, delicious). The ending matches the food: il pesce è buonissimo, but la pasta è buonissima.",
+        "text": "Take off the last letter of a describing word and add -issimo, and it means “very”. Buono (good) becomes buonissimo (very good, delicious). The ending matches the food: il pesce è buonissimo, but la pasta è buonissima.",
         "examples": [
           {
             "es": "È buonissimo!",
@@ -466,7 +473,7 @@
     "sounds": [
       {
         "word": "Vorrei",
-        "tip": "The double r is longer: tap it two or three times, vor-RAY."
+        "tip": "The double r is rolled and a little longer: vor-RAY."
       },
       {
         "word": "Consiglia",

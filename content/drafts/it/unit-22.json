@@ -41,7 +41,7 @@
         "es": "Vorrei parlare con Marco",
         "en": "I would like to speak to Marco"
       },
-      "tip": "“Vorrei” has a double r: roll it a little longer, vor-RAY. In “parlare” the r is one quick tap, like the tt in “butter” said fast: par-LA-ray. Hear it slowly, then try again.",
+      "tip": "“Vorrei” has a double r: roll it a little longer, vor-RAY. In “parlare” the r is one quick tap, like the tt in “butter” said fast: par-LAH-reh. Hear it slowly, then try again.",
       "ask": {
         "q": "Pronto? Chi parla?",
         "en": "Hello? Who's speaking?",
@@ -49,8 +49,7 @@
           "sono _",
           "pronto sono _",
           "mi chiamo _",
-          "sono _ _",
-          "_"
+          "sono _ _"
         ],
         "hint": "Pronto, sono …",
         "tip": "Say who you are: “Sono …” and your name.",
@@ -90,7 +89,7 @@
         "es": "Mi può richiamare?",
         "en": "Can you call me back?"
       },
-      "tip": "In “richiamare” the ch is a hard k sound: ree-kya-MA-ray. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "tip": "In “richiamare” the ch is a hard k sound: ree-kya-MAH-reh. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
       "ask": {
         "q": "Mi dispiace, Marco adesso non c'è.",
         "en": "Sorry, Marco isn't here right now.",
@@ -110,8 +109,8 @@
         ],
         "hint": "Posso lasciare un messaggio?",
         "tip": "Ask to leave a message, ask for a call back, or say you will call back later.",
-        "reply": "Certo, nessun problema.",
-        "replyEn": "Of course, no problem."
+        "reply": "Va bene, glielo dico.",
+        "replyEn": "OK, I will tell him."
       }
     },
     {
@@ -148,8 +147,8 @@
       },
       "tip": "“Appuntamento” has a double p and a double t: hold each one a moment, ap-poon-ta-MEN-to. Hear it slowly, then try again.",
       "ask": {
-        "q": "Studio medico, buongiorno. Quando è libero o libera?",
-        "en": "Doctor's office, good morning. When are you free?",
+        "q": "Studio medico, buongiorno. Che giorno preferisce?",
+        "en": "Doctor's office, good morning. Which day do you prefer?",
         "accept": [
           "lunedi",
           "martedi",
@@ -205,7 +204,7 @@
         "es": "La mia carta è bloccata",
         "en": "My card is blocked"
       },
-      "tip": "Hold the double c in “bloccata” for a moment, like the k sounds in “black cat”: blok-KA-ta. “È” is short and open, like the e in “bed”. Hear it slowly, then try again.",
+      "tip": "Hold the double c in “bloccata” for a moment, like the k sounds in “black cat”: blok-KAH-ta. “È” is short and open, like the e in “bed”. Hear it slowly, then try again.",
       "ask": {
         "q": "Buongiorno. Come La posso aiutare?",
         "en": "Good morning. How can I help you?",
@@ -222,12 +221,14 @@
           "carta e bloccata",
           "bloccata",
           "dov e il bancomat",
-          "bancomat"
+          "bancomat",
+          "spedire",
+          "vorrei spedire una lettera"
         ],
         "hint": "La mia carta è bloccata.",
         "tip": "Say what you need: send a package, take out money, or your card is blocked.",
-        "reply": "Certo, nessun problema.",
-        "replyEn": "Of course, no problem."
+        "reply": "Va bene, vediamo subito.",
+        "replyEn": "OK, let's see right away."
       }
     },
     {
@@ -262,7 +263,7 @@
         "es": "Pronto, posso lasciare un messaggio?",
         "en": "Hello, can I leave a message?"
       },
-      "tip": "“sci” before a sounds like “sh”: la-SHA-ray. In “messaggio” hold the double s and the double g: mes-SAJ-jo. Hear it slowly, then try again.",
+      "tip": "“sci” before a sounds like “sh”: la-SHAH-reh. In “messaggio” hold the double s and the double g: mes-SAJ-jo. Hear it slowly, then try again.",
       "ask": {
         "q": "Pronto? Studio medico Rossi.",
         "en": "Hello? Dr. Rossi's office.",
@@ -387,15 +388,17 @@
           "mercoledi",
           "giovedi",
           "venerdi",
-          "sabato"
+          "sabato",
+          "domani",
+          "sera"
         ],
         "hint": "Sì, alle dieci va bene.",
         "note": "Or suggest another day: “Giovedì pomeriggio”.",
         "completes": "time"
       },
       {
-        "waiter": "Perfetto, martedì alle dieci. Il dottor Rossi adesso non c'è.",
-        "en": "Perfect, Tuesday at ten. Dr. Rossi isn't here right now.",
+        "waiter": "Perfetto. Il dottor Rossi adesso non c'è.",
+        "en": "Perfect. Dr. Rossi isn't here right now.",
         "you": "Posso lasciare un messaggio?",
         "keys": [
           "messaggio",
@@ -435,7 +438,7 @@
           },
           {
             "es": "Adesso non c'è.",
-            "en": "He's not here right now."
+            "en": "He's / She's not here right now"
           }
         ]
       },
@@ -459,19 +462,19 @@
       },
       {
         "title": "Vorrei + a verb",
-        "text": "You already know “Vorrei un'acqua” (I would like a water). Put a verb after vorrei to say what you would like to do. The verb stays in its basic form, ending in -are or -ere: parlare (to speak), prendere (to take), spedire (to send), prelevare (to take out). It's the easy, polite way to ask for things at the bank, the post office or the doctor's office.",
+        "text": "You already know “Vorrei un'acqua” (I would like a water). Put a verb after vorrei to say what you would like to do. The verb stays in its basic form, ending in -are, -ere or -ire: parlare (to speak), prendere (to take), spedire (to send), prelevare (to take out). It's the easy, polite way to ask for things at the bank, the post office or the doctor's office.",
         "examples": [
           {
             "es": "Vorrei prendere un appuntamento",
-            "en": "I would like to make an appointment"
+            "en": "I'd like to make an appointment"
           },
           {
             "es": "Vorrei spedire un pacco",
-            "en": "I would like to send a package"
+            "en": "I'd like to send a package"
           },
           {
             "es": "Vorrei prelevare dei soldi",
-            "en": "I would like to take out money"
+            "en": "I'd like to take out money"
           }
         ]
       }
@@ -479,20 +482,20 @@
     "sounds": [
       {
         "word": "Richiamare",
-        "tip": "ch before i is a hard k sound, never the ch in “church”: ree-kya-MA-ray."
+        "tip": "ch before i is a hard k sound, never the ch in “church”: ree-kya-MAH-reh."
       },
       {
         "word": "Lasciare un messaggio",
-        "tip": "sci before a sounds like “sh”, and hold the double s and double g: la-SHA-ray oon mes-SAJ-jo."
+        "tip": "sci before a sounds like “sh”, and hold the double s and double g: la-SHAH-reh oon mes-SAJ-jo."
       },
       {
         "word": "Appuntamento",
-        "tip": "Double letters are held a moment longer. Hold the pp and the tt: ap-poon-ta-MEN-to. Same in bloccata: blok-KA-ta."
+        "tip": "Double letters are held a moment longer. Hold the pp and the tt: ap-poon-ta-MEN-to. Same in bloccata: blok-KAH-ta."
       }
     ],
     "regional": [
       {
-        "en": "A mobile phone (cell phone)",
+        "en": "A cell phone",
         "spain": "Il cellulare",
         "latam": "Il natel (also il cellulare)",
         "note": "Natel is a Swiss word you'll hear all over Ticino."

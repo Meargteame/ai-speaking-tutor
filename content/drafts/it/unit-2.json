@@ -1,6 +1,6 @@
 {
   "id": 2,
-  "topic": "At the café (level A1)\nGrammar for this unit: un/uno/una; il/lo/la; vorrei.\nThe learner should be able to say: I can order a drink and food; I can ask the price; I can pay.\nCheckpoint role-play (get it done, played by sunny): Ordering at a bar counter.\nThe guide covers: Un, uno, una; Il, lo, la.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Ordering a drink: Un caffè, per favore (A coffee, please); Un cappuccino (A cappuccino); Vorrei un'acqua (I'd like a water)\n2. Ordering food: Un cornetto (A croissant); Un panino (A sandwich); Vorrei una pizza (I'd like a pizza)\n3. Asking the price: Quanto costa? (How much is it?); Quant'è? (How much is the total?); Sono sei euro (That's six euros)\n4. Paying: Il conto, per favore (The bill, please); Posso pagare con la carta? (Can I pay by card?); Ecco a Lei (Here you are)\n5. Review: Un caffè, per favore (A coffee, please); Vorrei un panino (I'd like a sandwich); Il conto, per favore (The bill, please)",
+  "topic": "At the café (level A1)\nGrammar for this unit: un/uno/una; il/lo/la; vorrei.\nThe learner should be able to say: I can order a drink and food; I can ask the price; I can pay.\nCheckpoint role-play (get it done, played by sunny): Ordering at a bar counter.\nThe guide covers: Un, uno, una; Il, lo, la.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Ordering a drink: Un caffè, per favore (A coffee, please); Un cappuccino (A cappuccino); Vorrei un'acqua (I'd like a water)\n2. Ordering food: Un cornetto (A croissant); Un panino (A sandwich); Vorrei una pizza (I'd like a pizza)\n3. Asking the price: Quanto costa? (How much is it?); Quant'è? (How much is the total?); Sono sei euro (That's six euros)\n4. Paying: Il conto, per favore (The check, please); Posso pagare con la carta? (Can I pay by card?); Ecco a Lei (Here you are)\n5. Review: Un caffè, per favore (A coffee, please); Vorrei un panino (I'd like a sandwich); Il conto, per favore (The check, please)",
   "unit": {
     "title": "At the café",
     "goal": "Order food and drink, ask the price, pay",
@@ -43,8 +43,8 @@
       },
       "tip": "“Vorrei” has a double r: roll it and hold it a little longer, and say “ei” like the “ay” in “day”: vor-RAY. In “acqua”, hold the k sound for a moment: AHK-kwa. Hear it slowly, then try again.",
       "ask": {
-        "q": "Ciao! Cosa prendi?",
-        "en": "Hi! What are you having?",
+        "q": "Buongiorno! Cosa prende?",
+        "en": "Good morning! What are you having?",
         "accept": [
           "caffe",
           "te",
@@ -73,8 +73,8 @@
           "en": "I would like a pizza"
         },
         {
-          "es": "Uno spuntino",
-          "en": "A snack"
+          "es": "Uno yogurt",
+          "en": "A yogurt"
         },
         {
           "es": "Per me, un panino",
@@ -97,7 +97,7 @@
           "cornetto",
           "panino",
           "pizza",
-          "spuntino"
+          "yogurt"
         ],
         "hint": "Un cornetto, per favore.",
         "tip": "Choose some food: “Un cornetto”, “Un panino” or “Una pizza”.",
@@ -137,7 +137,7 @@
         "es": "Quant'è?",
         "en": "How much is the total?"
       },
-      "tip": "Say “quant'è” as one word, with the stress on the last sound: kwan-TEH. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "tip": "Say “quant'è” as one word, with the stress on the last sound: kwan-TEH. Hear it slowly, then try again.",
       "ask": {
         "q": "Ecco il cappuccino. Altro?",
         "en": "Here's the cappuccino. Anything else?",
@@ -146,7 +146,7 @@
           "quanto e",
           "quanto costa"
         ],
-        "hint": "No, grazie. Quant'è?",
+        "hint": "Quant'è?",
         "tip": "Ask the price: “Quant'è?” or “Quanto costa?”",
         "reply": "Sono due euro.",
         "replyEn": "That's two euros."
@@ -157,7 +157,7 @@
       "phrases": [
         {
           "es": "Il conto, per favore",
-          "en": "The bill, please"
+          "en": "The check, please"
         },
         {
           "es": "Posso pagare con la carta?",
@@ -215,7 +215,7 @@
         },
         {
           "es": "Il conto, per favore",
-          "en": "The bill, please"
+          "en": "The check, please"
         },
         {
           "es": "Posso pagare con la carta?",
@@ -242,7 +242,7 @@
           "cornetto",
           "panino",
           "pizza",
-          "spuntino"
+          "yogurt"
         ],
         "hint": "Un caffè e un cornetto, per favore.",
         "tip": "Order something: a drink, some food, or both.",
@@ -335,9 +335,9 @@
           "cornetto",
           "panino",
           "pizza",
-          "spuntino"
+          "yogurt"
         ],
-        "hint": "un cornetto",
+        "hint": "Un cornetto, per favore.",
         "note": "",
         "completes": "food"
       },
@@ -371,8 +371,8 @@
       }
     ],
     "closing": {
-      "waiter": "Certo! Ecco lo scontrino. Grazie!",
-      "en": "Of course! Here's the receipt. Thank you!"
+      "waiter": "Grazie! Ecco lo scontrino. Buona giornata!",
+      "en": "Thank you! Here's the receipt. Have a nice day!"
     },
     "words": [
       "cornetto",
@@ -385,7 +385,7 @@
     "notes": [
       {
         "title": "Un, uno, una",
-        "text": "Every noun is masculine or feminine, and the word for “a” matches it. Masculine words take un: un caffè, un panino. They take uno when the word starts with s plus another consonant, or with z: uno spuntino. Feminine words take una: una pizza. Before a vowel, una becomes un': un'acqua. Most words ending in -o are masculine and most ending in -a are feminine, but learn each word together with its un or una.",
+        "text": "Every noun is masculine or feminine, and the word for “a” matches it. Masculine words take un: un caffè, un panino. They take uno when the word starts with s plus another consonant, or with z or y: uno spuntino, uno yogurt. Feminine words take una: una pizza. Before a vowel, una becomes un': un'acqua. Most words ending in -o are masculine and most ending in -a are feminine, but learn each word together with its un or una.",
         "examples": [
           {
             "es": "Un cornetto",
@@ -411,7 +411,7 @@
         "examples": [
           {
             "es": "Il conto",
-            "en": "The bill"
+            "en": "The check"
           },
           {
             "es": "Lo scontrino",

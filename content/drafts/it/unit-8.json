@@ -4,7 +4,7 @@
   "unit": {
     "title": "Work and studies",
     "goal": "Say what you do and where, and give your contact details",
-    "example": "Faccio l'insegnante. Lavoro in un ufficio.",
+    "example": "Faccio il medico. Lavoro in un ospedale.",
     "canDo": "I can say what I do and where, and give my contact details",
     "icon": "smalltalk"
   },
@@ -275,7 +275,7 @@
           "studentessa"
         ],
         "hint": "Faccio il … e lavoro in un …",
-        "tip": "Say your job and where you work: “Faccio l'insegnante e lavoro in un ufficio”.",
+        "tip": "Say your job and where you work: “Faccio il medico e lavoro in un ospedale”.",
         "reply": "Molto interessante!",
         "replyEn": "Very interesting!"
       }
@@ -346,7 +346,7 @@
     "who": "a new contact",
     "kind": "maya",
     "prop": "",
-    "scene": "You are at a friend's party in Milan. You meet Paola for the first time. Tell her what you do and where, give her your phone number, and ask her to repeat her email.",
+    "scene": "You are at a work event in Milan. You meet Paola, a new contact, for the first time. Tell her what you do and where, give her your phone number, and ask her to repeat her email.",
     "headline": "You can say what you do and where, and give your contact details",
     "tasks": [
       {
@@ -374,7 +374,7 @@
       {
         "waiter": "Piacere! Che lavoro fa?",
         "en": "Nice to meet you! What do you do?",
-        "you": "Faccio l'insegnante.",
+        "you": "Faccio il medico.",
         "keys": [
           "faccio",
           "sono",
@@ -392,7 +392,7 @@
       {
         "waiter": "Che bello! E dove lavora?",
         "en": "How nice! And where do you work?",
-        "you": "Lavoro in un ufficio.",
+        "you": "Lavoro in un ospedale.",
         "keys": [
           "lavoro",
           "studio",
@@ -408,14 +408,13 @@
       {
         "waiter": "Ah, bene! Qual è il Suo numero?",
         "en": "Oh, good! What's your number?",
-        "you": "Ecco il mio numero: tre quattro sette, due due uno, nove nove otto.",
+        "you": "Ecco il mio numero: tre sei sette, due due uno, nove nove otto.",
         "keys": [
           "ecco",
           "numero",
           "uno",
           "due",
           "tre",
-          "quattro",
           "cinque",
           "sei",
           "sette",
@@ -435,7 +434,7 @@
           "piano",
           "puo"
         ],
-        "hint": "",
+        "hint": "Può ripetere?",
         "note": "“Può ripetere?” or “Più piano, per favore” both work.",
         "completes": "repeat"
       }

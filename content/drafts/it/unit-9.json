@@ -81,7 +81,7 @@
         },
         {
           "es": "È gentile",
-          "en": "She is kind"
+          "en": "He is kind / She is kind"
         },
         {
           "es": "È un po' timida",
@@ -177,8 +177,8 @@
         ],
         "hint": "Sono un po' stanco.",
         "tip": "Say how you feel: “Sono stanco”, “Sono contento” or “Non sto bene”. A woman says “stanca”, “contenta”.",
-        "reply": "Oh! Un caffè?",
-        "replyEn": "Oh! A coffee?"
+        "reply": "Ah, capisco. Un caffè?",
+        "replyEn": "Ah, I see. A coffee?"
       }
     },
     {
@@ -219,11 +219,9 @@
         "en": "I have a new friend: Marco!",
         "accept": [
           "com e",
+          "come e",
           "com e marco",
-          "chi e",
-          "chi e marco",
-          "come sta",
-          "come sta marco"
+          "come e marco"
         ],
         "hint": "Com'è?",
         "tip": "Ask what he is like: “Com'è?”",
@@ -248,7 +246,7 @@
         },
         {
           "es": "È gentile",
-          "en": "She is kind"
+          "en": "He is kind / She is kind"
         },
         {
           "es": "Sono stanco",
@@ -316,9 +314,8 @@
       ]
     },
     {
-      "phrase": "Com'è?",
+      "phrase": "Chi è lei?",
       "words": [
-        "lei",
         "lui"
       ]
     }
@@ -383,8 +380,8 @@
         "completes": "looks"
       },
       {
-        "waiter": "E com'è? È simpatico?",
-        "en": "And what is he like? Is he nice?",
+        "waiter": "E di carattere? È simpatico?",
+        "en": "And as a person? Is he nice?",
         "you": "Sì, è molto simpatico.",
         "keys": [
           "simpatico",
@@ -411,7 +408,8 @@
           "contenta",
           "bene",
           "malato",
-          "malata"
+          "malata",
+          "fame"
         ],
         "hint": "È un po' stanco.",
         "note": "Or “Sta bene” if he is well.",
@@ -419,8 +417,8 @@
       }
     ],
     "closing": {
-      "waiter": "Va bene! Un caffè per lui. A presto!",
-      "en": "OK! A coffee for him. See you soon!"
+      "waiter": "Perfetto, grazie! A presto!",
+      "en": "Perfect, thanks! See you soon!"
     },
     "words": [
       "capelli",
@@ -521,7 +519,7 @@
       },
       {
         "en": "He is ill (sick)",
-        "spain": "È malato",
+        "spain": "È malato (also: ammalato)",
         "latam": "È malato (also: ammalato)",
         "note": "You hear both words in both places."
       },

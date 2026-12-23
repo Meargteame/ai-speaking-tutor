@@ -41,10 +41,10 @@
         "es": "Dov'è il bagno?",
         "en": "Where is the restroom?"
       },
-      "tip": "The “gn” in “bagno” sounds like the “ny” in “canyon”: BAN-yoh. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "tip": "The “gn” in “bagno” sounds like the “ny” in “canyon”: BAH-nyoh. Hear it slowly, then try again.",
       "ask": {
-        "q": "Ciao! Cosa cerchi? La stazione, la farmacia o il bagno?",
-        "en": "Hi! What are you looking for? The station, the pharmacy or the restroom?",
+        "q": "Buongiorno! Cosa cerca? La stazione, la farmacia o il bagno?",
+        "en": "Good morning! What are you looking for? The station, the pharmacy or the restroom?",
         "accept": [
           "stazione",
           "farmacia",
@@ -166,8 +166,8 @@
         ],
         "hint": "Scusi, dov'è il museo?",
         "tip": "Ask where a place is: “Scusi, dov'è…?”",
-        "reply": "Il museo? È vicino. Sempre dritto.",
-        "replyEn": "The museum? It's near. Straight ahead."
+        "reply": "È vicino. Sempre dritto.",
+        "replyEn": "It's near. Straight ahead."
       }
     },
     {
@@ -204,8 +204,8 @@
       },
       "tip": "Hold the double l in “alla” a moment: AHL-lah. The z in “stazione” sounds like ts: stah-TSYOH-neh. Hear it slowly, then try again.",
       "ask": {
-        "q": "Come vai al museo? A piedi o in autobus?",
-        "en": "How do you get to the museum? On foot or by bus?",
+        "q": "Va al museo a piedi o in autobus?",
+        "en": "Are you going to the museum on foot or by bus?",
         "accept": [
           "a piedi",
           "autobus",
@@ -255,7 +255,7 @@
         "es": "Scusi, dov'è la stazione?",
         "en": "Excuse me, where is the station?"
       },
-      "tip": "“Dov'è” has its stress at the end: doh-VEH. Say “dov'è la” as one smooth word, and let your voice rise at the end. Hear it slowly, then try again.",
+      "tip": "“Dov'è” has its stress at the end: doh-VEH. Say “dov'è la” as one smooth word. Hear it slowly, then try again.",
       "ask": {
         "q": "Buonasera. Dove va?",
         "en": "Good evening. Where are you going?",
@@ -273,8 +273,8 @@
         ],
         "hint": "Vado alla stazione.",
         "tip": "Say where you are going: “Vado alla stazione” or “Vado al museo”.",
-        "reply": "La stazione? Sempre dritto, poi giri a sinistra.",
-        "replyEn": "The station? Straight ahead, then turn left."
+        "reply": "Sempre dritto, poi giri a sinistra.",
+        "replyEn": "Straight ahead, then turn left."
       }
     }
   ],
@@ -304,7 +304,7 @@
     "who": "a passer-by",
     "kind": "pip",
     "prop": "suitcase",
-    "scene": "You are in the centre of Florence with your suitcase. Stop a passer-by, ask where the station is, check the directions, ask if it's far, and say how you will get there.",
+    "scene": "You are in the center of Florence with your suitcase. Stop a passer-by, ask where the station is, check the directions, ask if it's far, and say how you will get there.",
     "headline": "You can ask the way to the station",
     "tasks": [
       {
@@ -348,8 +348,7 @@
         "keys": [
           "sinistra",
           "dritto",
-          "diritto",
-          "destra"
+          "diritto"
         ],
         "hint": "A sinistra e sempre dritto?",
         "note": "Repeating the directions is a good way to check you understood.",
@@ -370,7 +369,7 @@
       {
         "waiter": "No, non è lontano. Prende l'autobus?",
         "en": "No, it's not far. Are you taking the bus?",
-        "you": "No, a piedi. Grazie mille!",
+        "you": "A piedi. Grazie mille!",
         "keys": [
           "piedi",
           "autobus",
@@ -417,7 +416,7 @@
       },
       {
         "title": "Alla, al, allo",
-        "text": "To say “to the” after “Vado” (I'm going), Italian joins “a” (to) and the word for “the” into one word. For now, learn them as whole phrases. With a feminine place (la stazione) you say alla: “Vado alla stazione”. With most masculine places (il museo) you say al: “Vado al museo”. A few masculine words that start with z, or with s plus another consonant, take allo: “Vado allo zoo” (I'm going to the zoo).",
+        "text": "To say “to the” after “Vado” (I'm going), Italian joins “a” (to) and the word for “the” into one word. For now, learn them as whole phrases. With a feminine place (la stazione) you say alla: “Vado alla stazione”. With most masculine places (il museo) you say al: “Vado al museo”. Before a vowel, al and allo become all': “Vado all'aeroporto” (I'm going to the airport). A few masculine words that start with z, or with s plus another consonant, take allo: “Vado allo zoo” (I'm going to the zoo).",
         "examples": [
           {
             "es": "Vado alla stazione",
@@ -455,7 +454,7 @@
     "sounds": [
       {
         "word": "Bagno",
-        "tip": "gn sounds like the “ny” in “canyon”: BAN-yoh."
+        "tip": "gn sounds like the “ny” in “canyon”: BAH-nyoh."
       },
       {
         "word": "Stazione",

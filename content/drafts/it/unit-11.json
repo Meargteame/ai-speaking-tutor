@@ -5,7 +5,7 @@
     "title": "My day",
     "goal": "Talk about your daily routine, say how often, and say what you did yesterday",
     "example": "Mi alzo alle sette. Ieri ho lavorato.",
-    "canDo": "I can talk about my daily routine and say how often",
+    "canDo": "I can talk about my daily routine, say how often, and say what I did yesterday",
     "icon": "smalltalk"
   },
   "lessons": [
@@ -176,6 +176,7 @@
           "ceno alle _",
           "faccio la doccia",
           "vado a letto",
+          "vado a casa",
           "studio",
           "studio italiano",
           "vado al bar",
@@ -183,8 +184,8 @@
         ],
         "hint": "Dopo il lavoro torno a casa.",
         "tip": "Say what you do: “Torno a casa”, “Ceno” or “Guardo la TV”.",
-        "reply": "Ah, molto tranquillo!",
-        "replyEn": "Ah, very relaxing!"
+        "reply": "Ah, che bello!",
+        "replyEn": "Oh, how nice!"
       }
     },
     {
@@ -245,8 +246,8 @@
         ],
         "hint": "Ieri ho …",
         "tip": "Say one thing you did: “Ho…” plus a past word, like “Ho cucinato”.",
-        "reply": "Che bello! Io ho lavorato.",
-        "replyEn": "How nice! I worked."
+        "reply": "Ah, bene! Io ho cucinato.",
+        "replyEn": "Oh, good! I cooked."
       }
     },
     {
@@ -319,8 +320,7 @@
     {
       "phrase": "Guardo la TV",
       "words": [
-        "televisione",
-        "tv"
+        "televisione"
       ]
     },
     {
@@ -365,7 +365,7 @@
       {
         "id": "morning",
         "label": "Say what you do in the morning",
-        "doneWhen": "You named two things, with “prima” and “poi”"
+        "doneWhen": "You said what you do in the morning (try “prima” and “poi”)"
       },
       {
         "id": "often",
@@ -395,8 +395,8 @@
         "completes": "getup"
       },
       {
-        "waiter": "Presto! E poi, che cosa fai?",
-        "en": "Early! And then, what do you do?",
+        "waiter": "Ah, bene! E poi, che cosa fai?",
+        "en": "Oh, nice! And then, what do you do?",
         "you": "Prima faccio la doccia, poi faccio colazione.",
         "keys": [
           "prima",
@@ -470,7 +470,7 @@
       },
       {
         "title": "First past: ho + a past word",
-        "text": "To say what you did, use “ho” (I have) plus a past word. For many verbs, the past word ends in -ato: lavoro (I work) becomes “ho lavorato” (I worked), guardo (I watch) becomes “ho guardato” (I watched). Some past words are irregular: “fatto” (done, made). To a friend, “ho” changes to “hai”: “Che cosa hai fatto ieri?” (What did you do yesterday?).",
+        "text": "To say what you did, use “ho” (I have) plus a past word. For many verbs, the past word ends in -ato: lavoro (I work) becomes “ho lavorato” (I worked), guardo (I watch) becomes “ho guardato” (I watched). Some past words are irregular: “fatto” (done, made). Not every verb uses ho: verbs like andare (to go) and tornare (to come back) use sono, for example “sono andato” (a woman says “sono andata”). You will learn these later. To a friend, “ho” changes to “hai”: “Che cosa hai fatto ieri?” (What did you do yesterday?).",
         "examples": [
           {
             "es": "Ieri ho lavorato",

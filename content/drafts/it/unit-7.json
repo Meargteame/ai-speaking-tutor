@@ -63,8 +63,8 @@
         ],
         "hint": "Ho … sorelle.",
         "tip": "Say how many: “Ho un fratello” or “Ho due sorelle”.",
-        "reply": "Bello! Io ho un fratello.",
-        "replyEn": "Nice! I have a brother."
+        "reply": "Ah! Io ho un fratello.",
+        "replyEn": "Oh! I have a brother."
       }
     },
     {
@@ -112,8 +112,8 @@
         ],
         "hint": "Ho … anni.",
         "tip": "Say your age with “Ho … anni”: “Ho venticinque anni”.",
-        "reply": "Bene! Io ho trent'anni.",
-        "replyEn": "Nice! I'm thirty."
+        "reply": "Ah! Io ho trent'anni.",
+        "replyEn": "Oh! I'm thirty."
       }
     },
     {
@@ -168,8 +168,8 @@
         ],
         "hint": "Ho … figli.",
         "tip": "Say “Ho due figli”, or “Non ho figli” if you don't have children.",
-        "reply": "Grazie! Io ho una figlia.",
-        "replyEn": "Thanks! I have a daughter."
+        "reply": "Ah! Io ho una figlia.",
+        "replyEn": "Oh! I have a daughter."
       }
     },
     {
@@ -353,7 +353,8 @@
           "sorelle",
           "padre",
           "madre",
-          "famiglia"
+          "famiglia",
+          "no"
         ],
         "hint": "Ho … sorelle.",
         "note": "Or “Non ho fratelli” if you don't have any.",
@@ -420,7 +421,7 @@
     "notes": [
       {
         "title": "Mia madre, but la mia casa",
-        "text": "“My” is mio before a masculine word and mia before a feminine word. Most of the time, Italian also puts the word for “the” in front: la mia casa (my house), il mio amico (my friend), la mia amica (my friend, a woman). One family member is different: say mio padre, mia madre, mio fratello or mia sorella, with no “the”. This works for one person only. For a group or for more than one person, use “the” again: la mia famiglia (my family). The same goes for “your” to a friend: tuo padre, tua madre, but il tuo amico.",
+        "text": "“My” is mio before a masculine word and mia before a feminine word. Most of the time, Italian also puts the word for “the” in front: la mia casa (my house), il mio amico (my friend), la mia amica (my friend, a woman). One family member is different: say mio padre, mia madre, mio fratello or mia sorella, with no “the”. This works for one family member only (padre, madre, fratello, sorella, marito, moglie…). For more than one person, use “the” again: i miei fratelli (my brothers). Famiglia is not a person, so it keeps “the”: la mia famiglia (my family). The same goes for “your” to a friend: tuo padre, tua madre, but il tuo amico.",
         "examples": [
           {
             "es": "Mia madre",
@@ -442,7 +443,7 @@
       },
       {
         "title": "Avere for age",
-        "text": "In Italian you don’t “be” an age, you “have” it. “Ho venticinque anni” means “I have twenty-five years”. Use ho (I have), hai (you have, to a friend) and ha (he or she has, or polite “you have”). Always say anni (years) at the end. Before anni, a number ending in a vowel can lose that vowel: trent'anni (thirty), not “trenta anni”. To ask, say “Quanti anni hai?” to a friend and “Quanti anni ha?” to someone you call Lei.",
+        "text": "In Italian you don’t “be” an age, you “have” it. “Ho venticinque anni” means “I have twenty-five years”. Use ho (I have), hai (you have, to a friend) and ha (he or she has, or polite “you have”). Always say anni (years) at the end. Before anni, the tens usually lose their last vowel: vent'anni (twenty), trent'anni (thirty), not “trenta anni”. Other numbers stay the same: dieci anni, venticinque anni. To ask, say “Quanti anni hai?” to a friend and “Quanti anni ha?” to someone you call Lei.",
         "examples": [
           {
             "es": "Ho venticinque anni",

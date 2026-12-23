@@ -41,7 +41,7 @@
         "es": "Come si dice in italiano?",
         "en": "How do you say it in Italian?"
       },
-      "tip": "In “dice”, c before e sounds like the “ch” in “church”: DEE-chay. Then say “italiano” with the stress on “lia”: ee-tah-LYAH-no. Hear it slowly, then try again.",
+      "tip": "In “dice”, c before e sounds like the “ch” in “church”: DEE-cheh. Then say “italiano” with the stress on “lia”: ee-tah-LYAH-no. Hear it slowly, then try again.",
       "ask": {
         "q": "Quando non capisci una parola, che cosa dici?",
         "en": "When you don't understand a word, what do you say?",
@@ -96,7 +96,7 @@
         "es": "È una cosa per aprire le bottiglie",
         "en": "It's a thing for opening bottles"
       },
-      "tip": "In “bottiglie”, hold the double t for a moment, and say “gli” like the “lli” in “million”: bot-TEEL-yay. Hear it slowly, then try again.",
+      "tip": "In “bottiglie”, hold the double t for a moment, and say “gli” like the “lli” in “million”: bot-TEEL-yeh. Hear it slowly, then try again.",
       "ask": {
         "q": "Pensa a una cosa della cucina. Che cos'è? Descrivila senza dire il nome!",
         "en": "Think of something from the kitchen. What is it? Describe it without saying its name!",
@@ -118,8 +118,8 @@
         ],
         "hint": "È una cosa per …",
         "tip": "Start with “È una cosa per…” and add what it does, or say “È come…”.",
-        "reply": "Ah, ho capito! Bravissimo!",
-        "replyEn": "Ah, I understand! Very well done!"
+        "reply": "Ah, ho capito! Molto bene!",
+        "replyEn": "Ah, I understand! Very good!"
       }
     },
     {
@@ -177,8 +177,8 @@
         ],
         "hint": "Vediamo… ho mangiato …",
         "tip": "Buy time first with “Allora…” or “Vediamo…”, then say what you ate: “Ho mangiato…”.",
-        "reply": "Che buono! Io ho mangiato la pasta.",
-        "replyEn": "How tasty! I ate pasta."
+        "reply": "Ah, va bene! Io ho mangiato la pasta.",
+        "replyEn": "Ah, OK! I ate pasta."
       }
     },
     {
@@ -232,8 +232,8 @@
         ],
         "hint": "Sto studiando l'italiano.",
         "tip": "Use “Sto” and a word ending in -ando or -endo: “Sto studiando…”, “Sto parlando…”.",
-        "reply": "Che bello! Anch'io sto parlando italiano con te.",
-        "replyEn": "How nice! I'm speaking Italian with you too."
+        "reply": "Che bello! Io sto parlando italiano con te.",
+        "replyEn": "How nice! I'm speaking Italian with you."
       }
     },
     {
@@ -268,7 +268,7 @@
         "es": "Un attimo, cerco la parola",
         "en": "One moment, I'm looking for the word"
       },
-      "tip": "In “cerco”, c before e sounds like “ch”, and the second c is a hard k: CHAIR-ko. Hear it slowly, then try again.",
+      "tip": "In “cerco”, c before e sounds like “ch”, and the second c is a hard k: CHEHR-ko. Hear it slowly, then try again.",
       "ask": {
         "q": "Come si dice “corkscrew” in italiano?",
         "en": "How do you say “corkscrew” in Italian?",
@@ -286,12 +286,13 @@
           "il cavatappi",
           "e come _",
           "vediamo _",
-          "allora _"
+          "allora _",
+          "si usa per _"
         ],
         "hint": "Un attimo… è una cosa per aprire le bottiglie!",
         "tip": "Don't know the word? Buy time with “Un attimo…”, then describe it: “È una cosa per…”.",
-        "reply": "Sì! Si dice “il cavatappi”.",
-        "replyEn": "Yes! It's called “il cavatappi” (corkscrew)."
+        "reply": "Si dice “il cavatappi”!",
+        "replyEn": "It's called “il cavatappi” (corkscrew)!"
       }
     }
   ],
@@ -392,9 +393,7 @@
         "en": "Of course! Nice to meet you, I'm Maya. Did you bring the tablecloth?",
         "you": "Piacere mio. Che cosa significa “tovaglia”?",
         "keys": [
-          "significa",
-          "cosa",
-          "che"
+          "significa"
         ],
         "hint": "Che cosa significa…?",
         "note": "",
@@ -415,15 +414,18 @@
         "completes": "now"
       },
       {
-        "waiter": "Sì, sembrano contenti! Vuole un bicchiere di vino?",
-        "en": "Yes, they look happy! Would you like a glass of wine?",
+        "waiter": "Sì, sembrano contenti! Vuole un bicchiere di vino? Oh, la bottiglia è chiusa…",
+        "en": "Yes, they look happy! Would you like a glass of wine? Oh, the bottle is closed…",
         "you": "Sì, grazie! Un attimo, cerco la parola… È una cosa per aprire le bottiglie.",
         "keys": [
           "cosa",
           "parola",
           "come",
           "dice",
-          "attimo"
+          "attimo",
+          "usa",
+          "aprire",
+          "cavatappi"
         ],
         "hint": "È una cosa per aprire…",
         "note": "Don't know the word for “corkscrew”? Describe it with “È una cosa per…”.",
@@ -501,7 +503,7 @@
     "sounds": [
       {
         "word": "Bottiglie",
-        "tip": "Hold the double t for a moment, and say gli like the “lli” in “million”: bot-TEEL-yay."
+        "tip": "Hold the double t for a moment, and say gli like the “lli” in “million”: bot-TEEL-yeh."
       },
       {
         "word": "Significa",

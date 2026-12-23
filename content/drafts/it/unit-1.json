@@ -1,6 +1,6 @@
 {
   "id": 1,
-  "topic": "Hello and introductions (level A1)\nGrammar for this unit: mi chiamo, sono di; tu and Lei.\nThe learner should be able to say: I can greet someone; I can say my name and where I am from; I can ask how someone is.\nCheckpoint role-play (meet someone, played by pip): Meeting a traveller at your hostel.\nThe guide covers: Tu or Lei; Double consonants change the word.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Hello and goodbye: Ciao (Hi); Buongiorno (Good morning); Arrivederci (Goodbye)\n2. Your name: Come ti chiami? (What's your name?); Come si chiama? (What is your name? (polite)); Mi chiamo Paolo (My name is Paolo); Piacere (Nice to meet you)\n3. Where you are from: Di dove sei? (Where are you from?); Sono di Londra (I'm from London); Abito a Roma (I live in Rome)\n4. How are you?: Come stai? (How are you?); Bene, grazie (Fine, thanks); E Lei? (And you? (polite))\n5. Review: Ciao (Hi); Mi chiamo Paolo (My name is Paolo); Di dove sei? (Where are you from?)",
+  "topic": "Hello and introductions (level A1)\nGrammar for this unit: mi chiamo, sono di; tu and Lei.\nThe learner should be able to say: I can greet someone; I can say my name and where I am from; I can ask how someone is.\nCheckpoint role-play (meet someone, played by pip): Meeting a traveler at your hostel.\nThe guide covers: Tu or Lei; Double consonants change the word.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Hello and goodbye: Ciao (Hi); Buongiorno (Good morning); Arrivederci (Goodbye)\n2. Your name: Come ti chiami? (What's your name?); Come si chiama? (What is your name? (polite)); Mi chiamo Paolo (My name is Paolo); Piacere (Nice to meet you)\n3. Where you are from: Di dove sei? (Where are you from?); Sono di Londra (I'm from London); Abito a Roma (I live in Rome)\n4. How are you?: Come stai? (How are you?); Bene, grazie (Fine, thanks); E Lei? (And you? (polite))\n5. Review: Ciao (Hi); Mi chiamo Paolo (My name is Paolo); Di dove sei? (Where are you from?)",
   "unit": {
     "title": "Hello and introductions",
     "goal": "Greet people, say your name and where you are from, and ask how someone is",
@@ -41,7 +41,7 @@
         "es": "Arrivederci",
         "en": "Goodbye"
       },
-      "tip": "Tap the r with the tip of your tongue, and say “ci” like “chee”: ah-ree-veh-DEHR-chee. Hear it slowly, then try again.",
+      "tip": "Roll the double r a little longer, and say “ci” like “chee”: ahr-ree-veh-DEHR-chee. Hear it slowly, then try again.",
       "ask": {
         "q": "Ciao! Buongiorno!",
         "en": "Hi! Good morning!",
@@ -203,7 +203,7 @@
         "es": "Bene, grazie",
         "en": "Fine, thanks"
       },
-      "tip": "“Grazie” has three short beats, and the z sounds like “ts”: GRAHT-see-eh. Hear it slowly, then try again.",
+      "tip": "“Grazie” has two beats, and the z sounds like “ts”: GRAH-tsyeh. Hear it slowly, then try again.",
       "ask": {
         "q": "Ciao! Come stai?",
         "en": "Hi! How are you?",
@@ -321,16 +321,16 @@
   ],
   "checkpoint": {
     "title": "At the hostel",
-    "who": "a traveller",
+    "who": "a traveler",
     "kind": "pip",
     "prop": "suitcase",
-    "scene": "It is evening at a hostel in Florence. A traveller sits down next to you. Say hello, tell them your name and where you are from, and ask how they are.",
+    "scene": "It is evening at a hostel in Florence. A traveler sits down next to you. Say hello, tell them your name and where you are from, and ask how they are.",
     "headline": "You can greet someone, say who you are and ask how they are",
     "tasks": [
       {
         "id": "greet",
         "label": "Say hello",
-        "doneWhen": "You greeted the traveller"
+        "doneWhen": "You greeted the traveler"
       },
       {
         "id": "name",
@@ -360,7 +360,7 @@
           "salve"
         ],
         "hint": "",
-        "note": "A traveller your age says tu, so “Ciao” is perfect.",
+        "note": "A traveler your age says tu, so “Ciao” is perfect.",
         "completes": "greet"
       },
       {
@@ -389,8 +389,8 @@
         "completes": "from"
       },
       {
-        "waiter": "Sono di Roma, ma abito a Milano.",
-        "en": "I'm from Rome, but I live in Milan.",
+        "waiter": "Sono di Roma e abito a Milano.",
+        "en": "I'm from Rome and I live in Milan.",
         "you": "Come stai?",
         "keys": [
           "come stai",

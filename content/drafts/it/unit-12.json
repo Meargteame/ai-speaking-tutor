@@ -58,12 +58,16 @@
           "i _",
           "le _",
           "non mi piace il _",
-          "non mi piace la _"
+          "non mi piace la _",
+          "non mi piace l _",
+          "non mi piacciono i _",
+          "non mi piacciono le _",
+          "non mi piacciono gli _"
         ],
         "hint": "Mi piace il …",
         "tip": "Say one thing: “Mi piace il cinema” or “Mi piacciono i cani”.",
-        "reply": "Bello!",
-        "replyEn": "Nice!"
+        "reply": "Ah, ho capito!",
+        "replyEn": "Oh, I see!"
       }
     },
     {
@@ -234,8 +238,8 @@
         ],
         "hint": "Volentieri!",
         "tip": "Say yes with “Volentieri!”, or no with “Mi dispiace, un'altra volta”.",
-        "reply": "Perfetto! A sabato!",
-        "replyEn": "Perfect! See you Saturday!"
+        "reply": "Va bene, grazie!",
+        "replyEn": "OK, thanks!"
       }
     },
     {
@@ -286,13 +290,12 @@
           "no non mi piace",
           "non mi piace",
           "non mi piace il cinema",
-          "a me no",
-          "volentieri"
+          "a me no"
         ],
         "hint": "Sì, mi piace il cinema.",
         "tip": "Say if you like movies: “Sì, mi piace” or “No, non mi piace”.",
-        "reply": "Vuoi venire?",
-        "replyEn": "Do you want to come?"
+        "reply": "Ah, ho capito!",
+        "replyEn": "Oh, I see!"
       }
     }
   ],
@@ -349,11 +352,11 @@
         "keys": [
           "piace",
           "piacciono",
-          "il",
-          "la",
-          "i",
-          "le",
-          "l"
+          "cinema",
+          "musica",
+          "calcio",
+          "cani",
+          "gatti"
         ],
         "hint": "Mi piace il …",
         "note": "Or “Mi piacciono i cani”.",
@@ -394,7 +397,7 @@
         "you": "Alle sette.",
         "keys": [
           "alle",
-          "l una"
+          "all una"
         ],
         "hint": "Alle …",
         "note": "",

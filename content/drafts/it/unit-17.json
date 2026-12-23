@@ -41,7 +41,7 @@
         "es": "Ho preso la metro",
         "en": "I took the metro"
       },
-      "tip": "The h in “ho” is silent, so “ho” sounds like “o”. Then say “preso” with a soft z sound: o PRAY-zo la MEH-tro. Hear it slowly, then try again.",
+      "tip": "The h in “ho” is silent, so “ho” sounds like “o”. Then say “preso” with a short, clear e: o PREH-so la MEH-tro. Hear it slowly, then try again.",
       "ask": {
         "q": "Ciao! Che cosa hai fatto oggi?",
         "en": "Hi! What did you do today?",
@@ -167,7 +167,7 @@
           "si ho visto venezia",
           "non ho mai visto venezia",
           "no non ho mai visto venezia",
-          "non l ho mai visto",
+          "non l ho mai vista",
           "no mai",
           "mai",
           "non ancora",
@@ -230,8 +230,8 @@
         ],
         "hint": "Ho trovato una casa a …",
         "tip": "Share some news with “Ho” and a past word: “Ho trovato…”, “Ho finito…”.",
-        "reply": "Congratulazioni! Che bello!",
-        "replyEn": "Congratulations! How nice!"
+        "reply": "Che bello!",
+        "replyEn": "How nice!"
       }
     },
     {
@@ -286,8 +286,8 @@
         ],
         "hint": "Ho trovato lavoro e ho visto …",
         "tip": "Say one or two things you have done: “Ho trovato…”, “Ho visto…”.",
-        "reply": "Che bello! Congratulazioni!",
-        "replyEn": "How nice! Congratulations!"
+        "reply": "Che bello!",
+        "replyEn": "How nice!"
       }
     }
   ],
@@ -367,8 +367,8 @@
         "completes": "today"
       },
       {
-        "waiter": "Bravo! Hai già mangiato?",
-        "en": "Well done! Have you already eaten?",
+        "waiter": "Ah, bene! Hai già mangiato?",
+        "en": "Oh, good! Have you already eaten?",
         "you": "Non ancora.",
         "keys": [
           "gia",
@@ -377,7 +377,7 @@
           "si",
           "no"
         ],
-        "hint": "",
+        "hint": "Non ancora.",
         "note": "Or “Sì, ho già mangiato.”",
         "completes": "yet"
       },
@@ -394,7 +394,7 @@
           "si",
           "no"
         ],
-        "hint": "",
+        "hint": "No, non ho mai visto Venezia.",
         "note": "Or “Sì, una volta.”",
         "completes": "ever"
       },
@@ -417,8 +417,8 @@
       }
     ],
     "closing": {
-      "waiter": "Congratulazioni! Che bello!",
-      "en": "Congratulations! How nice!"
+      "waiter": "Che bello! A presto!",
+      "en": "How nice! See you soon!"
     },
     "words": [
       "già",
@@ -476,7 +476,7 @@
       },
       {
         "title": "Non l'ho mai fatto",
-        "text": "In “Non l'ho mai fatto” (I've never done it), the little “l'” means “it”. It goes right before “ho”, and the two words join with an apostrophe: l'ho. To a waiter or a stranger, use the polite “ha” instead of “hai”: “Ha già pagato?” (Have you already paid?).",
+        "text": "In “Non l'ho mai fatto” (I've never done it), the little “l'” means “it”. It goes right before “ho”, and the two words join with an apostrophe: l'ho. If “it” is a feminine thing, the past word ends in -a: “Venezia? Non l'ho mai vista.” To a waiter or a stranger, use the polite “ha” instead of “hai”: “Ha già pagato?” (Have you already paid?).",
         "examples": [
           {
             "es": "Non l'ho mai fatto",

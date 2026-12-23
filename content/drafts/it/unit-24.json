@@ -144,8 +144,8 @@
           "en": "The taxi is more expensive than the metro"
         },
         {
-          "es": "Milano è meno tranquilla di Napoli",
-          "en": "Milan is less quiet than Naples"
+          "es": "Il treno è meno caro del taxi",
+          "en": "The train is cheaper than the taxi"
         }
       ],
       "speak": {
@@ -154,8 +154,8 @@
       },
       "tip": "“Più” is one quick sound, like “pew”: PYOO. In “Firenze” the z sounds like ts: fee-REN-tse. Hear it slowly, then try again.",
       "ask": {
-        "q": "Che cosa è meglio per te, il treno o l'aereo?",
-        "en": "What's better for you, the train or the plane?",
+        "q": "Per te è meglio il treno o l'aereo?",
+        "en": "Which is better for you, the train or the plane?",
         "accept": [
           "il treno",
           "l aereo",
@@ -175,8 +175,8 @@
         ],
         "hint": "Il treno è meglio. È meno caro.",
         "tip": "Choose one and say why: “Il treno è meglio” or “L'aereo è più veloce”.",
-        "reply": "Interessante! Hai ragione.",
-        "replyEn": "Interesting! You're right."
+        "reply": "Capisco! Grazie.",
+        "replyEn": "I see! Thanks."
       }
     },
     {
@@ -211,7 +211,7 @@
         "es": "Ci sono molti ristoranti",
         "en": "There are lots of restaurants"
       },
-      "tip": "“Ci” sounds like “chee”, and tap the r in “ristoranti” with the tip of your tongue: chee SO-no ree-sto-RAN-tee. Hear it slowly, then try again.",
+      "tip": "“Ci” sounds like “chee”, and tap the r in “ristoranti” with the tip of your tongue: chee SOH-no ree-sto-RAN-tee. Hear it slowly, then try again.",
       "ask": {
         "q": "Com'è la tua città?",
         "en": "What's your town like?",
@@ -234,10 +234,10 @@
           "e meno _ di _",
           "non c e molto traffico"
         ],
-        "hint": "La mia città è … . Ci sono molti ristoranti.",
+        "hint": "La mia città è piccola. Ci sono molti ristoranti.",
         "tip": "Describe it: “La mia città è piccola”, “Ci sono molti ristoranti”, “È vicino al mare”.",
-        "reply": "Che bello! Mi piacerebbe vederla.",
-        "replyEn": "How lovely! I'd love to see it."
+        "reply": "Che bello! Grazie.",
+        "replyEn": "How lovely! Thanks."
       }
     },
     {
@@ -272,7 +272,7 @@
         "es": "Hai ragione, è meglio",
         "en": "You're right, it's better"
       },
-      "tip": "In “ragione” the gi is a soft j: ra-JO-ne. In “meglio” the gli sounds like the lli in “million”: MEL-yo. Hear it slowly, then try again.",
+      "tip": "In “ragione” the gi is a soft j: ra-JOH-neh. In “meglio” the gli sounds like the lli in “million”: MEL-yo. Hear it slowly, then try again.",
       "ask": {
         "q": "Secondo me, Roma è più bella di Milano. Che ne pensi?",
         "en": "I think Rome is more beautiful than Milan. What do you think?",
@@ -293,12 +293,13 @@
           "milano e meglio",
           "roma e piu _",
           "milano e piu _",
-          "milano e meno _"
+          "milano e meno _",
+          "si"
         ],
         "hint": "Hai ragione, Roma è più bella.",
         "tip": "Agree or disagree, then give your opinion: “Hai ragione” or “Non credo, secondo me…”.",
-        "reply": "Interessante! Grazie.",
-        "replyEn": "Interesting! Thanks."
+        "reply": "Ah, va bene! Grazie.",
+        "replyEn": "Ah, okay! Thanks."
       }
     }
   ],
@@ -345,7 +346,7 @@
       {
         "id": "compare",
         "label": "Compare the cities",
-        "doneWhen": "You compared them with più or meno … di"
+        "doneWhen": "You compared the two cities"
       },
       {
         "id": "agree",
@@ -367,11 +368,10 @@
           "secondo",
           "per",
           "bella",
-          "bello",
-          "buona",
-          "buono",
           "interessante",
-          "piace"
+          "piace",
+          "grande",
+          "tranquilla"
         ],
         "hint": "Secondo me Roma è …",
         "note": "City names are feminine, so say “bella”, not “bello”.",
@@ -380,15 +380,16 @@
       {
         "waiter": "Sì, ma Roma è troppo cara, no? E Milano?",
         "en": "Yes, but Rome is too expensive, isn't it? And Milan?",
-        "you": "Milano è più cara di Roma.",
+        "you": "Milano è più grande di Roma.",
         "keys": [
           "piu",
           "meno",
           "meglio",
-          "peggio"
+          "peggio",
+          "grande"
         ],
         "hint": "Milano è più … di Roma.",
-        "note": "Or “Roma è meno cara di Milano”.",
+        "note": "Or “Roma è più bella di Milano”.",
         "completes": "compare"
       },
       {
@@ -401,7 +402,7 @@
           "credo",
           "dipende"
         ],
-        "hint": "",
+        "hint": "Sono d'accordo con te.",
         "note": "Or “Hai ragione”. To disagree, say “Non credo” or “Non sono d'accordo”.",
         "completes": "agree"
       },
@@ -415,14 +416,14 @@
           "milano",
           "piu"
         ],
-        "hint": "",
+        "hint": "Roma è meglio.",
         "note": "Or “Milano è meglio”.",
         "completes": "decide"
       }
     ],
     "closing": {
-      "waiter": "Perfetto! Allora andiamo a Roma!",
-      "en": "Perfect! So let's go to Rome!"
+      "waiter": "Perfetto! Allora abbiamo deciso!",
+      "en": "Perfect! So we've decided!"
     },
     "words": [
       "secondo me",
@@ -454,7 +455,7 @@
       },
       {
         "title": "Più and meno … di",
-        "text": "To compare two things, put “più” (more) or “meno” (less) before the describing word, and “di” (than) before the second thing: “Roma è più grande di Firenze” (Rome is bigger than Florence). English often adds -er (bigger, faster), but Italian always uses più. When “di” meets il, l' or la, they join: di + il = del, di + l' = dell', di + la = della. With city names there is no il or la, so you just say “di”.",
+        "text": "To compare two things, put “più” (more) or “meno” (less) before the describing word, and “di” (than) before the second thing: “Roma è più grande di Firenze” (Rome is bigger than Florence). English often adds -er (bigger, faster), but Italian usually uses più. Two common exceptions are meglio and peggio (see below). When “di” meets il, l' or la, they join: di + il = del, di + l' = dell', di + la = della. With city names there is no il or la, so you just say “di”.",
         "examples": [
           {
             "es": "Roma è più grande di Firenze",
@@ -469,8 +470,8 @@
             "en": "The taxi is more expensive than the metro"
           },
           {
-            "es": "Milano è meno tranquilla di Napoli",
-            "en": "Milan is less quiet than Naples"
+            "es": "Il treno è meno caro del taxi",
+            "en": "The train is cheaper than the taxi"
           }
         ]
       },
