@@ -1,0 +1,518 @@
+{
+  "unit": 7,
+  "stories": [
+    {
+      "title": "The Same Age",
+      "intro": "Anna runs into her friend Luca, and he introduces her to his friend Sara.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Luca",
+          "es": "Ciao, Anna! Come stai?",
+          "en": "Hi, Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Molto bene, grazie. E tu?",
+          "en": "Very well, thanks. And you?"
+        },
+        {
+          "who": "Luca",
+          "es": "Bene, grazie. Questa è la mia amica Sara.",
+          "en": "Fine, thanks. This is my friend Sara."
+        },
+        {
+          "who": "Sara",
+          "es": "Ciao, Anna! Piacere.",
+          "en": "Hi, Anna! Nice to meet you."
+        },
+        {
+          "who": "Anna",
+          "es": "Piacere mio. Di dove sei?",
+          "en": "Nice to meet you too. Where are you from?"
+        },
+        {
+          "who": "Sara",
+          "es": "Sono di Napoli. Abito a Roma. E tu?",
+          "en": "I'm from Naples. I live in Rome. And you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sono di Londra. Mia sorella abita a Milano.",
+          "en": "I'm from London. My sister lives in Milan."
+        },
+        {
+          "who": "Sara",
+          "es": "A Milano? Anche mio fratello abita a Milano!",
+          "en": "In Milan? My brother lives in Milan too!"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì? Quanti anni ha?",
+          "en": "Really? How old is he?"
+        },
+        {
+          "who": "Sara",
+          "es": "Ha venticinque anni.",
+          "en": "He's twenty-five."
+        },
+        {
+          "who": "Anna",
+          "es": "Anche mia sorella ha venticinque anni!",
+          "en": "My sister is twenty-five too!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who introduces Sara to Anna?",
+          "options": [
+            "Luca",
+            "Paolo",
+            "Anna's sister"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Sara live?",
+          "options": [
+            "In Naples",
+            "In Rome",
+            "In London"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who lives in Milan?",
+          "options": [
+            "Anna and Luca",
+            "Only Sara",
+            "Anna's sister and Sara's brother"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How old is Sara's brother?",
+          "options": [
+            "Eighteen",
+            "Thirty",
+            "Twenty-five"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "Meet My Brother",
+      "intro": "Anna is with her brother Paolo when her friend Sara comes by.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sara",
+          "es": "Ciao, Anna! Come stai?",
+          "en": "Hi, Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Bene, grazie. Sara, ti presento mio fratello.",
+          "en": "Fine, thanks. Sara, this is my brother."
+        },
+        {
+          "who": "Paolo",
+          "es": "Piacere, mi chiamo Paolo.",
+          "en": "Nice to meet you, my name is Paolo."
+        },
+        {
+          "who": "Sara",
+          "es": "Piacere mio. Abiti a Roma?",
+          "en": "Nice to meet you too. Do you live in Rome?"
+        },
+        {
+          "who": "Paolo",
+          "es": "No, abito a Milano. Sabato prendo il treno.",
+          "en": "No, I live in Milan. On Saturday I'm taking the train."
+        },
+        {
+          "who": "Sara",
+          "es": "Quanti anni hai, Paolo?",
+          "en": "How old are you, Paolo?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Ho trent'anni. Sono sposato e ho due figli.",
+          "en": "I'm thirty. I'm married and I have two children."
+        },
+        {
+          "who": "Sara",
+          "es": "E tu, Anna? Hai figli?",
+          "en": "And you, Anna? Do you have children?"
+        },
+        {
+          "who": "Anna",
+          "es": "No, non ho figli. Paolo, sei libero domani sera?",
+          "en": "No, I don't have children. Paolo, are you free tomorrow evening?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Sì, sono libero.",
+          "en": "Yes, I'm free."
+        },
+        {
+          "who": "Anna",
+          "es": "Ci vediamo al bar? Anche tu, Sara?",
+          "en": "Shall we meet at the café? You too, Sara?"
+        },
+        {
+          "who": "Sara",
+          "es": "Sì, certo! A che ora?",
+          "en": "Yes, of course! What time?"
+        },
+        {
+          "who": "Anna",
+          "es": "Alle sette. Va bene?",
+          "en": "At seven. Is that OK?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Va bene. A domani!",
+          "en": "That's fine. See you tomorrow!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Paolo?",
+          "options": [
+            "Sara's husband",
+            "Anna's brother",
+            "A waiter"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Paolo?",
+          "options": [
+            "Thirty",
+            "Ten",
+            "Eighteen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How many children does Anna have?",
+          "options": [
+            "Two",
+            "One",
+            "None"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will they meet at the café?",
+          "options": [
+            "Saturday at eight",
+            "Tomorrow at seven",
+            "Today at one"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Sara",
+      "gender": "f"
+    },
+    {
+      "name": "Paolo",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "luca",
+      "meaning": "Luca (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "sara",
+      "meaning": "Sara (a name)"
+    },
+    {
+      "word": "paolo",
+      "meaning": "Paolo (a name)"
+    },
+    {
+      "word": "ciao",
+      "meaning": "hi, bye"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare, used in 'how are you')"
+    },
+    {
+      "word": "molto",
+      "meaning": "very"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (friendly)"
+    },
+    {
+      "word": "questa",
+      "meaning": "this (feminine)"
+    },
+    {
+      "word": "è",
+      "meaning": "is (from essere)"
+    },
+    {
+      "word": "la",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "mia",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "amica",
+      "meaning": "friend (female)"
+    },
+    {
+      "word": "piacere",
+      "meaning": "nice to meet you"
+    },
+    {
+      "word": "mio",
+      "meaning": "my, mine (masculine)"
+    },
+    {
+      "word": "di",
+      "meaning": "from, of"
+    },
+    {
+      "word": "dove",
+      "meaning": "where"
+    },
+    {
+      "word": "sei",
+      "meaning": "you are (from essere)"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am (from essere)"
+    },
+    {
+      "word": "napoli",
+      "meaning": "Naples"
+    },
+    {
+      "word": "abito",
+      "meaning": "I live (from abitare)"
+    },
+    {
+      "word": "a",
+      "meaning": "in, at, to"
+    },
+    {
+      "word": "roma",
+      "meaning": "Rome"
+    },
+    {
+      "word": "londra",
+      "meaning": "London"
+    },
+    {
+      "word": "sorella",
+      "meaning": "sister"
+    },
+    {
+      "word": "abita",
+      "meaning": "he/she lives (from abitare)"
+    },
+    {
+      "word": "milano",
+      "meaning": "Milan"
+    },
+    {
+      "word": "anche",
+      "meaning": "too, also"
+    },
+    {
+      "word": "fratello",
+      "meaning": "brother"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "si",
+      "meaning": "himself/herself (in 'si chiama', his/her name is)"
+    },
+    {
+      "word": "chiama",
+      "meaning": "calls (from chiamare, in 'si chiama')"
+    },
+    {
+      "word": "ha",
+      "meaning": "he/she has (from avere)"
+    },
+    {
+      "word": "venticinque",
+      "meaning": "twenty-five"
+    },
+    {
+      "word": "anni",
+      "meaning": "years"
+    },
+    {
+      "word": "ti",
+      "meaning": "to you (friendly)"
+    },
+    {
+      "word": "presento",
+      "meaning": "I introduce (from presentare)"
+    },
+    {
+      "word": "mi",
+      "meaning": "myself (in 'mi chiamo', my name is)"
+    },
+    {
+      "word": "chiamo",
+      "meaning": "I call (from chiamare, in 'mi chiamo')"
+    },
+    {
+      "word": "abiti",
+      "meaning": "you live (from abitare)"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "sabato",
+      "meaning": "Saturday, on Saturday"
+    },
+    {
+      "word": "prendo",
+      "meaning": "I take (from prendere)"
+    },
+    {
+      "word": "il",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "treno",
+      "meaning": "train"
+    },
+    {
+      "word": "quanti",
+      "meaning": "how many"
+    },
+    {
+      "word": "hai",
+      "meaning": "you have (from avere)"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere)"
+    },
+    {
+      "word": "trent'anni",
+      "meaning": "thirty years (old)"
+    },
+    {
+      "word": "sposato",
+      "meaning": "married (man)"
+    },
+    {
+      "word": "due",
+      "meaning": "two"
+    },
+    {
+      "word": "figli",
+      "meaning": "children"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "libero",
+      "meaning": "free (man)"
+    },
+    {
+      "word": "domani",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "sera",
+      "meaning": "evening"
+    },
+    {
+      "word": "ci",
+      "meaning": "each other, us (in 'ci vediamo')"
+    },
+    {
+      "word": "vediamo",
+      "meaning": "we see (from vedere, in 'ci vediamo', let's meet)"
+    },
+    {
+      "word": "al",
+      "meaning": "at the, to the"
+    },
+    {
+      "word": "bar",
+      "meaning": "café, coffee bar"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "che",
+      "meaning": "what"
+    },
+    {
+      "word": "ora",
+      "meaning": "hour, time"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "sette",
+      "meaning": "seven"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (from andare, in 'va bene', OK)"
+    }
+  ]
+}

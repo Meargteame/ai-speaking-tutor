@@ -1,0 +1,370 @@
+{
+  "unit": 1,
+  "stories": [
+    {
+      "title": "Hello at a Party",
+      "intro": "At a friend's party in Rome, Anna meets a young man named Paolo.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paolo",
+          "es": "Ciao! Mi chiamo Paolo. E tu?",
+          "en": "Hi! My name is Paolo. And you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ciao, Paolo! Sono Anna.",
+          "en": "Hi, Paolo! I'm Anna."
+        },
+        {
+          "who": "Paolo",
+          "es": "Piacere, Anna!",
+          "en": "Nice to meet you, Anna!"
+        },
+        {
+          "who": "Anna",
+          "es": "Piacere mio. Di dove sei?",
+          "en": "Nice to meet you too. Where are you from?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Sono di Roma. E tu?",
+          "en": "I'm from Rome. And you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sono di Londra.",
+          "en": "I'm from London."
+        },
+        {
+          "who": "Paolo",
+          "es": "Dove abiti?",
+          "en": "Where do you live?"
+        },
+        {
+          "who": "Anna",
+          "es": "Abito a Roma. E tu?",
+          "en": "I live in Rome. And you?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Abito a Roma.",
+          "en": "I live in Rome."
+        },
+        {
+          "who": "Anna",
+          "es": "Ciao, Paolo! A presto!",
+          "en": "Bye, Paolo! See you soon!"
+        },
+        {
+          "who": "Paolo",
+          "es": "Ciao, Anna! A presto!",
+          "en": "Bye, Anna! See you soon!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the man's name?",
+          "options": [
+            "Paolo",
+            "Anna",
+            "Giulia"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Paolo from?",
+          "options": [
+            "London",
+            "Rome",
+            "Paris"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is Anna from?",
+          "options": [
+            "Rome",
+            "Madrid",
+            "London"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where does Anna live?",
+          "options": [
+            "In Rome",
+            "In London",
+            "In Milan"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A New Face in the Evening",
+      "intro": "One evening Anna runs into her friend Paolo, and then an older woman comes over to say hello.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buonasera, Paolo! Come stai?",
+          "en": "Good evening, Paolo! How are you?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Così così. E tu?",
+          "en": "So-so. And you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Molto bene, grazie.",
+          "en": "Very well, thanks."
+        },
+        {
+          "who": "Giulia",
+          "es": "Buonasera! Ciao, Paolo!",
+          "en": "Good evening! Hi, Paolo!"
+        },
+        {
+          "who": "Anna",
+          "es": "Buonasera! Come si chiama?",
+          "en": "Good evening! What's your name?"
+        },
+        {
+          "who": "Giulia",
+          "es": "Mi chiamo Giulia. E Lei?",
+          "en": "My name is Giulia. And you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sono Anna. Piacere!",
+          "en": "I'm Anna. Nice to meet you!"
+        },
+        {
+          "who": "Giulia",
+          "es": "Piacere mio. Di dov'è?",
+          "en": "Nice to meet you too. Where are you from?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sono di Londra. E Lei?",
+          "en": "I'm from London. And you?"
+        },
+        {
+          "who": "Giulia",
+          "es": "Sono di Roma.",
+          "en": "I'm from Rome."
+        },
+        {
+          "who": "Paolo",
+          "es": "Giulia, come sta?",
+          "en": "Giulia, how are you?"
+        },
+        {
+          "who": "Giulia",
+          "es": "Bene, grazie. Buonanotte!",
+          "en": "Fine, thanks. Good night!"
+        },
+        {
+          "who": "Anna",
+          "es": "Buonanotte, Giulia! A presto!",
+          "en": "Good night, Giulia! See you soon!"
+        },
+        {
+          "who": "Paolo",
+          "es": "Arrivederci, Giulia!",
+          "en": "Goodbye, Giulia!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How is Paolo at the start?",
+          "options": [
+            "Very well",
+            "So-so",
+            "Very tired"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How is Anna?",
+          "options": [
+            "Very well",
+            "So-so",
+            "Not well"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the woman's name?",
+          "options": [
+            "Maria",
+            "Anna",
+            "Giulia"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is Giulia from?",
+          "options": [
+            "London",
+            "Rome",
+            "Naples"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Paolo",
+      "gender": "m"
+    },
+    {
+      "name": "Giulia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ciao",
+      "meaning": "hi, bye"
+    },
+    {
+      "word": "mi",
+      "meaning": "myself (mi chiamo = my name is)"
+    },
+    {
+      "word": "chiamo",
+      "meaning": "I call (from chiamarsi; mi chiamo = my name is)"
+    },
+    {
+      "word": "paolo",
+      "meaning": "Paolo (a name)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (friendly)"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am (from essere)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "piacere",
+      "meaning": "nice to meet you"
+    },
+    {
+      "word": "mio",
+      "meaning": "my, mine (piacere mio = nice to meet you too)"
+    },
+    {
+      "word": "di",
+      "meaning": "from, of"
+    },
+    {
+      "word": "dove",
+      "meaning": "where"
+    },
+    {
+      "word": "sei",
+      "meaning": "you are (from essere, friendly)"
+    },
+    {
+      "word": "roma",
+      "meaning": "Rome"
+    },
+    {
+      "word": "londra",
+      "meaning": "London"
+    },
+    {
+      "word": "abiti",
+      "meaning": "you live (from abitare, friendly)"
+    },
+    {
+      "word": "abito",
+      "meaning": "I live (from abitare)"
+    },
+    {
+      "word": "a",
+      "meaning": "in, to"
+    },
+    {
+      "word": "arrivederci",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "presto",
+      "meaning": "soon (a presto = see you soon)"
+    },
+    {
+      "word": "buonasera",
+      "meaning": "good evening"
+    },
+    {
+      "word": "come",
+      "meaning": "how, what"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare, friendly; come stai = how are you)"
+    },
+    {
+      "word": "così",
+      "meaning": "so (così così = so-so)"
+    },
+    {
+      "word": "molto",
+      "meaning": "very"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you, thanks"
+    },
+    {
+      "word": "giulia",
+      "meaning": "Giulia (a name)"
+    },
+    {
+      "word": "si",
+      "meaning": "yourself (polite; come si chiama = what is your name)"
+    },
+    {
+      "word": "chiama",
+      "meaning": "you call (from chiamarsi, polite; come si chiama = what is your name)"
+    },
+    {
+      "word": "lei",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "dov'è",
+      "meaning": "where is, where are you (polite; di dov'è = where are you from)"
+    },
+    {
+      "word": "sta",
+      "meaning": "you are (from stare, polite; come sta = how are you)"
+    },
+    {
+      "word": "buonanotte",
+      "meaning": "good night"
+    }
+  ]
+}

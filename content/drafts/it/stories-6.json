@@ -1,0 +1,531 @@
+{
+  "unit": 6,
+  "stories": [
+    {
+      "title": "A Room for Two Nights",
+      "intro": "Anna arrives at a small hotel in the evening and checks in with Giulia at the front desk.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buonasera, ho una prenotazione.",
+          "en": "Good evening, I have a reservation."
+        },
+        {
+          "who": "Giulia",
+          "es": "Buonasera! A nome?",
+          "en": "Good evening! Under what name?"
+        },
+        {
+          "who": "Anna",
+          "es": "A nome Smith, per due notti.",
+          "en": "Under the name Smith, for two nights."
+        },
+        {
+          "who": "Giulia",
+          "es": "Sì, una camera singola con bagno.",
+          "en": "Yes, a single room with a bathroom."
+        },
+        {
+          "who": "Anna",
+          "es": "C'è la colazione?",
+          "en": "Is breakfast included?"
+        },
+        {
+          "who": "Giulia",
+          "es": "Sì, la colazione è alle sette.",
+          "en": "Yes, breakfast is at seven."
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene. Ecco il passaporto.",
+          "en": "Okay. Here is my passport."
+        },
+        {
+          "who": "Giulia",
+          "es": "Grazie. Ecco la chiave. Al primo piano.",
+          "en": "Thank you. Here is the key. On the second floor."
+        },
+        {
+          "who": "Anna",
+          "es": "Dov'è l'ascensore?",
+          "en": "Where is the elevator?"
+        },
+        {
+          "who": "Giulia",
+          "es": "È a sinistra. Buonanotte!",
+          "en": "It's on the left. Good night!"
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie mille, buonanotte!",
+          "en": "Thank you so much, good night!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many nights is Anna staying?",
+          "options": [
+            "One night",
+            "Two nights",
+            "Three nights"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What kind of room does Anna have?",
+          "options": [
+            "A single room with a bathroom",
+            "A double room without a bathroom",
+            "A double room with breakfast for two"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time is breakfast?",
+          "options": [
+            "At eight",
+            "At one",
+            "At seven"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the elevator?",
+          "options": [
+            "On the right",
+            "On the left",
+            "Far away from the desk"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "No Hot Water",
+      "intro": "The next morning, Anna goes down to the front desk because something is wrong in her room.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buongiorno, scusi. C'è un problema.",
+          "en": "Good morning, excuse me. There's a problem."
+        },
+        {
+          "who": "Paolo",
+          "es": "Buongiorno! Che problema?",
+          "en": "Good morning! What's the problem?"
+        },
+        {
+          "who": "Anna",
+          "es": "La doccia non funziona. Non c'è acqua calda.",
+          "en": "The shower doesn't work. There's no hot water."
+        },
+        {
+          "who": "Paolo",
+          "es": "Mi dispiace. Che camera?",
+          "en": "I'm sorry. Which room?"
+        },
+        {
+          "who": "Anna",
+          "es": "Camera sette, al primo piano.",
+          "en": "Room seven, on the second floor."
+        },
+        {
+          "who": "Paolo",
+          "es": "Va bene. C'è una camera doppia. Ecco la chiave.",
+          "en": "All right. There's a double room. Here's the key."
+        },
+        {
+          "who": "Anna",
+          "es": "Quanto costa a notte?",
+          "en": "How much is it per night?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Per Lei costa come la singola.",
+          "en": "For you it costs the same as the single."
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie mille! E non ci sono asciugamani.",
+          "en": "Thank you so much! And there are no towels."
+        },
+        {
+          "who": "Paolo",
+          "es": "Mi dispiace! Ecco a Lei.",
+          "en": "I'm sorry! Here you are."
+        },
+        {
+          "who": "Anna",
+          "es": "Qual è la password del wifi?",
+          "en": "What's the wifi password?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Mi dispiace, oggi il wifi non funziona.",
+          "en": "I'm sorry, the wifi isn't working today."
+        },
+        {
+          "who": "Anna",
+          "es": "Non c'è problema. Vado al museo.",
+          "en": "No problem. I'm going to the museum."
+        },
+        {
+          "who": "Paolo",
+          "es": "Il museo è vicino, a piedi.",
+          "en": "The museum is close, you can walk."
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie! A presto!",
+          "en": "Thanks! See you soon!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with Anna's room?",
+          "options": [
+            "The shower has no hot water",
+            "The key doesn't work",
+            "The elevator doesn't work"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Paolo give Anna?",
+          "options": [
+            "A taxi to the museum",
+            "The key to a double room",
+            "A free coffee"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What else is missing in the room?",
+          "options": [
+            "The breakfast",
+            "The passport",
+            "The towels"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Paolo say about the wifi?",
+          "options": [
+            "It isn't working today",
+            "It costs six euros",
+            "It only works on the second floor"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Giulia",
+      "gender": "f"
+    },
+    {
+      "name": "Paolo",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "giulia",
+      "meaning": "Giulia (a name)"
+    },
+    {
+      "word": "paolo",
+      "meaning": "Paolo (a name)"
+    },
+    {
+      "word": "buonasera",
+      "meaning": "good evening"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere)"
+    },
+    {
+      "word": "una",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "prenotazione",
+      "meaning": "reservation"
+    },
+    {
+      "word": "a",
+      "meaning": "under, at, to, on"
+    },
+    {
+      "word": "nome",
+      "meaning": "name"
+    },
+    {
+      "word": "smith",
+      "meaning": "Smith (a name)"
+    },
+    {
+      "word": "per",
+      "meaning": "for"
+    },
+    {
+      "word": "due",
+      "meaning": "two"
+    },
+    {
+      "word": "notti",
+      "meaning": "nights"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "camera",
+      "meaning": "room, bedroom"
+    },
+    {
+      "word": "singola",
+      "meaning": "single"
+    },
+    {
+      "word": "con",
+      "meaning": "with"
+    },
+    {
+      "word": "bagno",
+      "meaning": "bathroom"
+    },
+    {
+      "word": "c'è",
+      "meaning": "there is; is there"
+    },
+    {
+      "word": "la",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "colazione",
+      "meaning": "breakfast"
+    },
+    {
+      "word": "è",
+      "meaning": "is (from essere)"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "sette",
+      "meaning": "seven"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (from andare); va bene = okay"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here is, here are"
+    },
+    {
+      "word": "il",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "passaporto",
+      "meaning": "passport"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "chiave",
+      "meaning": "key"
+    },
+    {
+      "word": "al",
+      "meaning": "on the, to the"
+    },
+    {
+      "word": "primo",
+      "meaning": "first"
+    },
+    {
+      "word": "piano",
+      "meaning": "floor (primo piano = second floor in American usage)"
+    },
+    {
+      "word": "dov'è",
+      "meaning": "where is"
+    },
+    {
+      "word": "l'ascensore",
+      "meaning": "the elevator"
+    },
+    {
+      "word": "sinistra",
+      "meaning": "left"
+    },
+    {
+      "word": "buonanotte",
+      "meaning": "good night"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand; grazie mille = thanks so much"
+    },
+    {
+      "word": "buongiorno",
+      "meaning": "good morning"
+    },
+    {
+      "word": "scusi",
+      "meaning": "excuse me (polite)"
+    },
+    {
+      "word": "un",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "problema",
+      "meaning": "problem"
+    },
+    {
+      "word": "che",
+      "meaning": "what, which"
+    },
+    {
+      "word": "doccia",
+      "meaning": "shower"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "funziona",
+      "meaning": "works (from funzionare)"
+    },
+    {
+      "word": "acqua",
+      "meaning": "water"
+    },
+    {
+      "word": "calda",
+      "meaning": "hot (feminine)"
+    },
+    {
+      "word": "mi",
+      "meaning": "to me; mi dispiace = I'm sorry"
+    },
+    {
+      "word": "dispiace",
+      "meaning": "is sorry (mi dispiace = I'm sorry)"
+    },
+    {
+      "word": "di",
+      "meaning": "of, to"
+    },
+    {
+      "word": "doppia",
+      "meaning": "double"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "costa",
+      "meaning": "costs (from costare)"
+    },
+    {
+      "word": "notte",
+      "meaning": "night"
+    },
+    {
+      "word": "lei",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "come",
+      "meaning": "like, the same as"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "ci",
+      "meaning": "there (ci sono = there are)"
+    },
+    {
+      "word": "sono",
+      "meaning": "are (from essere)"
+    },
+    {
+      "word": "asciugamani",
+      "meaning": "towels"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "password",
+      "meaning": "password"
+    },
+    {
+      "word": "del",
+      "meaning": "of the"
+    },
+    {
+      "word": "wifi",
+      "meaning": "wifi"
+    },
+    {
+      "word": "oggi",
+      "meaning": "today"
+    },
+    {
+      "word": "vado",
+      "meaning": "I go (from andare)"
+    },
+    {
+      "word": "museo",
+      "meaning": "museum"
+    },
+    {
+      "word": "vicino",
+      "meaning": "near, close"
+    },
+    {
+      "word": "piedi",
+      "meaning": "feet; a piedi = on foot"
+    },
+    {
+      "word": "presto",
+      "meaning": "soon; a presto = see you soon"
+    }
+  ]
+}

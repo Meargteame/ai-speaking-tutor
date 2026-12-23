@@ -1,0 +1,506 @@
+{
+  "unit": 11,
+  "stories": [
+    {
+      "title": "Luca Is Tired",
+      "intro": "Anna meets her friend Luca at the café in the morning.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Ciao, Luca! Come stai?",
+          "en": "Hi, Luca! How are you?"
+        },
+        {
+          "who": "Luca",
+          "es": "Così così. Sono stanco.",
+          "en": "So-so. I'm tired."
+        },
+        {
+          "who": "Anna",
+          "es": "A che ora cominci?",
+          "en": "What time do you start?"
+        },
+        {
+          "who": "Luca",
+          "es": "Comincio alle sette. Mi sveglio presto.",
+          "en": "I start at seven. I wake up early."
+        },
+        {
+          "who": "Anna",
+          "es": "E la sera lavori?",
+          "en": "Do you work in the evening?"
+        },
+        {
+          "who": "Luca",
+          "es": "No, finisco alle sei. La sera studio.",
+          "en": "No, I finish at six. In the evening I study."
+        },
+        {
+          "who": "Anna",
+          "es": "Lavori molto?",
+          "en": "Do you work a lot?"
+        },
+        {
+          "who": "Luca",
+          "es": "Sì, lavoro molto. Sono sempre stanco!",
+          "en": "Yes, I work a lot. I'm always tired!"
+        },
+        {
+          "who": "Anna",
+          "es": "Un caffè, Luca?",
+          "en": "A coffee, Luca?"
+        },
+        {
+          "who": "Luca",
+          "es": "Sì, grazie mille!",
+          "en": "Yes, thanks a lot!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How is Luca?",
+          "options": [
+            "Very happy",
+            "Tired",
+            "Sick"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time does Luca start?",
+          "options": [
+            "At seven",
+            "At nine",
+            "At eleven"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Luca do in the evening?",
+          "options": [
+            "He cooks",
+            "He goes to the movies",
+            "He studies"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Anna offer Luca?",
+          "options": [
+            "A coffee",
+            "A pizza",
+            "A tea"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Not Saturday",
+      "intro": "Anna and her friend Sara talk about their days and try to meet up.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sara",
+          "es": "Ciao, Anna! Che cosa hai fatto ieri?",
+          "en": "Hi, Anna! What did you do yesterday?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ieri ho lavorato. Poi ho cucinato.",
+          "en": "Yesterday I worked. Then I cooked."
+        },
+        {
+          "who": "Sara",
+          "es": "Che cosa hai cucinato?",
+          "en": "What did you cook?"
+        },
+        {
+          "who": "Anna",
+          "es": "Una pizza! Ho mangiato una pizza.",
+          "en": "A pizza! I ate a pizza."
+        },
+        {
+          "who": "Sara",
+          "es": "E la sera?",
+          "en": "And in the evening?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ho studiato italiano. Studio tutti i giorni.",
+          "en": "I studied Italian. I study every day."
+        },
+        {
+          "who": "Sara",
+          "es": "Tutti i giorni? Molto bene!",
+          "en": "Every day? Very good!"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì. Studio la sera, dopo il lavoro.",
+          "en": "Yes. I study in the evening, after work."
+        },
+        {
+          "who": "Sara",
+          "es": "La sera guardo spesso la TV.",
+          "en": "In the evening I often watch TV."
+        },
+        {
+          "who": "Anna",
+          "es": "A volte guardo un film.",
+          "en": "Sometimes I watch a movie."
+        },
+        {
+          "who": "Sara",
+          "es": "Ci vediamo al bar sabato?",
+          "en": "Shall we meet at the café on Saturday?"
+        },
+        {
+          "who": "Anna",
+          "es": "Mi dispiace, non posso. Sabato lavoro.",
+          "en": "I'm sorry, I can't. I work on Saturday."
+        },
+        {
+          "who": "Sara",
+          "es": "E domani sera?",
+          "en": "And tomorrow evening?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, certo! A che ora?",
+          "en": "Yes, of course! What time?"
+        },
+        {
+          "who": "Sara",
+          "es": "Alle sette, al bar. A domani!",
+          "en": "At seven, at the café. See you tomorrow!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did Anna cook yesterday?",
+          "options": [
+            "A sandwich",
+            "A cake",
+            "A pizza"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How often does Anna study Italian?",
+          "options": [
+            "Never",
+            "Every day",
+            "Only on Saturday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Anna meet on Saturday?",
+          "options": [
+            "She works",
+            "She is sick",
+            "She is on vacation"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When will Anna and Sara meet?",
+          "options": [
+            "Saturday morning",
+            "Today at one",
+            "Tomorrow at seven"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Sara",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ciao",
+      "meaning": "hi, bye"
+    },
+    {
+      "word": "luca",
+      "meaning": "Luca (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare, in come stai)"
+    },
+    {
+      "word": "così",
+      "meaning": "so (così così, so-so)"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am (from essere)"
+    },
+    {
+      "word": "stanco",
+      "meaning": "tired (masculine form; stanca for a woman)"
+    },
+    {
+      "word": "a",
+      "meaning": "at, to"
+    },
+    {
+      "word": "che",
+      "meaning": "what"
+    },
+    {
+      "word": "ora",
+      "meaning": "hour, time"
+    },
+    {
+      "word": "cominci",
+      "meaning": "you start (from cominciare)"
+    },
+    {
+      "word": "comincio",
+      "meaning": "I start (from cominciare)"
+    },
+    {
+      "word": "alle",
+      "meaning": "at the (with times)"
+    },
+    {
+      "word": "sette",
+      "meaning": "seven"
+    },
+    {
+      "word": "mi",
+      "meaning": "myself, me"
+    },
+    {
+      "word": "sveglio",
+      "meaning": "I wake up (from svegliarsi)"
+    },
+    {
+      "word": "presto",
+      "meaning": "early"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "la",
+      "meaning": "the"
+    },
+    {
+      "word": "sera",
+      "meaning": "evening"
+    },
+    {
+      "word": "finisco",
+      "meaning": "I finish (from finire)"
+    },
+    {
+      "word": "sei",
+      "meaning": "six"
+    },
+    {
+      "word": "poi",
+      "meaning": "then"
+    },
+    {
+      "word": "studio",
+      "meaning": "I study (from studiare)"
+    },
+    {
+      "word": "cosa",
+      "meaning": "thing (che cosa, what)"
+    },
+    {
+      "word": "hai",
+      "meaning": "you have (from avere)"
+    },
+    {
+      "word": "fatto",
+      "meaning": "done (from fare)"
+    },
+    {
+      "word": "ieri",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere)"
+    },
+    {
+      "word": "lavorato",
+      "meaning": "worked (from lavorare)"
+    },
+    {
+      "word": "studiato",
+      "meaning": "studied (from studiare)"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "caffè",
+      "meaning": "coffee"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand (grazie mille, thanks a lot)"
+    },
+    {
+      "word": "cucinato",
+      "meaning": "cooked (from cucinare)"
+    },
+    {
+      "word": "una",
+      "meaning": "a, an"
+    },
+    {
+      "word": "pizza",
+      "meaning": "pizza"
+    },
+    {
+      "word": "mangiato",
+      "meaning": "eaten (from mangiare)"
+    },
+    {
+      "word": "italiano",
+      "meaning": "Italian"
+    },
+    {
+      "word": "tutti",
+      "meaning": "all, every"
+    },
+    {
+      "word": "i",
+      "meaning": "the (plural)"
+    },
+    {
+      "word": "giorni",
+      "meaning": "days"
+    },
+    {
+      "word": "molto",
+      "meaning": "very"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, good"
+    },
+    {
+      "word": "dopo",
+      "meaning": "after"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "lavoro",
+      "meaning": "work; I work (from lavorare)"
+    },
+    {
+      "word": "spesso",
+      "meaning": "often"
+    },
+    {
+      "word": "guardo",
+      "meaning": "I watch (from guardare)"
+    },
+    {
+      "word": "tv",
+      "meaning": "TV"
+    },
+    {
+      "word": "volte",
+      "meaning": "times (a volte, sometimes)"
+    },
+    {
+      "word": "film",
+      "meaning": "movie"
+    },
+    {
+      "word": "ci",
+      "meaning": "each other, us"
+    },
+    {
+      "word": "vediamo",
+      "meaning": "we see (from vedere; ci vediamo, let's meet)"
+    },
+    {
+      "word": "al",
+      "meaning": "at the, to the"
+    },
+    {
+      "word": "bar",
+      "meaning": "café"
+    },
+    {
+      "word": "sabato",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "dispiace",
+      "meaning": "is sorry (mi dispiace, I'm sorry)"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from potere)"
+    },
+    {
+      "word": "domani",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "lavori",
+      "meaning": "you work (from lavorare, informal)"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "sempre",
+      "meaning": "always"
+    }
+  ]
+}

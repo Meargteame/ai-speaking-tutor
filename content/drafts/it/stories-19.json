@@ -1,0 +1,607 @@
+{
+  "unit": 19,
+  "stories": [
+    {
+      "title": "A Tiring Weekend",
+      "intro": "On Monday morning, Anna meets her friend Luca and asks about his weekend.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Luca",
+          "es": "Ciao, Anna! Come stai?",
+          "en": "Hi, Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Bene, grazie. E tu?",
+          "en": "Fine, thanks. And you?"
+        },
+        {
+          "who": "Luca",
+          "es": "Così così. Sono stanco.",
+          "en": "So-so. I'm tired."
+        },
+        {
+          "who": "Anna",
+          "es": "Perché? Che cosa hai fatto il fine settimana?",
+          "en": "Why? What did you do on the weekend?"
+        },
+        {
+          "who": "Luca",
+          "es": "Sabato sono andato al mare.",
+          "en": "On Saturday I went to the beach."
+        },
+        {
+          "who": "Anna",
+          "es": "Che bello! Com'è stato?",
+          "en": "How nice! How was it?"
+        },
+        {
+          "who": "Luca",
+          "es": "È stato bellissimo. Ha fatto caldo. Mi sono alzato presto!",
+          "en": "It was wonderful. It was hot. And I got up early!"
+        },
+        {
+          "who": "Luca",
+          "es": "E tu, dove sei andata?",
+          "en": "And you, where did you go?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sono andata al cinema con mia sorella.",
+          "en": "I went to the movies with my sister."
+        },
+        {
+          "who": "Luca",
+          "es": "Ti sei divertita?",
+          "en": "Did you have fun?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, mi sono divertita molto!",
+          "en": "Yes, I had a lot of fun!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Luca feel?",
+          "options": [
+            "Tired",
+            "Sick",
+            "Hungry"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where did Luca go on Saturday?",
+          "options": [
+            "To the movies",
+            "To the beach",
+            "To Milan"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was the weather like at the beach?",
+          "options": [
+            "Cold",
+            "Rainy",
+            "Hot"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who did Anna go to the movies with?",
+          "options": [
+            "Her sister",
+            "Her mother",
+            "Luca"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Back from Venice",
+      "intro": "Anna is back from a trip to Venice and talks with her friend Sara, who stayed at home.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sara",
+          "es": "Ciao, Anna! Che c'è di nuovo?",
+          "en": "Hi, Anna! What's new?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ciao, Sara! Sono tornata da Venezia sabato.",
+          "en": "Hi, Sara! I came back from Venice on Saturday."
+        },
+        {
+          "who": "Sara",
+          "es": "Che bello! Com'è stato?",
+          "en": "How nice! How was it?"
+        },
+        {
+          "who": "Anna",
+          "es": "È stato bellissimo. Ho mangiato il pesce tutti i giorni.",
+          "en": "It was wonderful. I ate fish every day."
+        },
+        {
+          "who": "Sara",
+          "es": "Che tempo ha fatto?",
+          "en": "What was the weather like?"
+        },
+        {
+          "who": "Anna",
+          "es": "Prima ha fatto bello, poi ha piovuto. E tu?",
+          "en": "First it was nice, then it rained. And you?"
+        },
+        {
+          "who": "Sara",
+          "es": "Sono rimasta a casa. Ho la febbre da tre giorni.",
+          "en": "I stayed at home. I've had a fever for three days."
+        },
+        {
+          "who": "Anna",
+          "es": "Mi dispiace! Come stai oggi?",
+          "en": "I'm sorry! How are you today?"
+        },
+        {
+          "who": "Sara",
+          "es": "Così così. Ho ancora la tosse.",
+          "en": "So-so. I still have a cough."
+        },
+        {
+          "who": "Anna",
+          "es": "Hai qualcosa per la tosse?",
+          "en": "Do you have something for the cough?"
+        },
+        {
+          "who": "Sara",
+          "es": "Sì, prendo un tè caldo tre volte al giorno.",
+          "en": "Yes, I have a hot tea three times a day."
+        },
+        {
+          "who": "Anna",
+          "es": "Vuoi venire al cinema sabato?",
+          "en": "Do you want to come to the movies on Saturday?"
+        },
+        {
+          "who": "Sara",
+          "es": "Volentieri! A che ora?",
+          "en": "I'd love to! What time?"
+        },
+        {
+          "who": "Anna",
+          "es": "Alle otto e mezza. Ci vediamo al bar?",
+          "en": "At eight thirty. Shall we meet at the café?"
+        },
+        {
+          "who": "Sara",
+          "es": "Va bene. A sabato!",
+          "en": "Okay. See you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When did Anna come back from Venice?",
+          "options": [
+            "On Monday",
+            "On Saturday",
+            "On Sunday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Anna eat every day in Venice?",
+          "options": [
+            "Pizza",
+            "Sandwiches",
+            "Fish"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why did Sara stay at home?",
+          "options": [
+            "She had a fever",
+            "She had to work",
+            "It was raining"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where will Anna and Sara meet on Saturday?",
+          "options": [
+            "At the station",
+            "At the café",
+            "At the museum"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Sara",
+      "gender": "f"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ciao",
+      "meaning": "hi"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "luca",
+      "meaning": "Luca (a name)"
+    },
+    {
+      "word": "sara",
+      "meaning": "Sara (a name)"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare, informal)"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "così",
+      "meaning": "so; così così = so-so"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am (from essere); also helper verb for the past"
+    },
+    {
+      "word": "stanco",
+      "meaning": "tired (masculine)"
+    },
+    {
+      "word": "perché",
+      "meaning": "why"
+    },
+    {
+      "word": "che",
+      "meaning": "what; che bello! = how nice!"
+    },
+    {
+      "word": "cosa",
+      "meaning": "thing; che cosa = what"
+    },
+    {
+      "word": "hai",
+      "meaning": "you have (from avere, informal)"
+    },
+    {
+      "word": "fatto",
+      "meaning": "done, made (from fare); ha fatto caldo = it was hot"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "fine",
+      "meaning": "end; fine settimana = weekend"
+    },
+    {
+      "word": "settimana",
+      "meaning": "week"
+    },
+    {
+      "word": "sabato",
+      "meaning": "Saturday, on Saturday"
+    },
+    {
+      "word": "andato",
+      "meaning": "gone (from andare, masculine)"
+    },
+    {
+      "word": "andata",
+      "meaning": "gone (from andare, feminine)"
+    },
+    {
+      "word": "al",
+      "meaning": "to the, at the; tre volte al giorno = three times a day"
+    },
+    {
+      "word": "mare",
+      "meaning": "sea, beach"
+    },
+    {
+      "word": "bello",
+      "meaning": "nice, beautiful"
+    },
+    {
+      "word": "com'è",
+      "meaning": "how is it"
+    },
+    {
+      "word": "stato",
+      "meaning": "been (from essere)"
+    },
+    {
+      "word": "è",
+      "meaning": "it is (from essere)"
+    },
+    {
+      "word": "bellissimo",
+      "meaning": "wonderful, very beautiful"
+    },
+    {
+      "word": "ha",
+      "meaning": "has (from avere); helper verb for the past"
+    },
+    {
+      "word": "caldo",
+      "meaning": "hot"
+    },
+    {
+      "word": "dove",
+      "meaning": "where"
+    },
+    {
+      "word": "sei",
+      "meaning": "you are (from essere, informal)"
+    },
+    {
+      "word": "cinema",
+      "meaning": "movies, movie theater"
+    },
+    {
+      "word": "con",
+      "meaning": "with"
+    },
+    {
+      "word": "mia",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "sorella",
+      "meaning": "sister"
+    },
+    {
+      "word": "ti",
+      "meaning": "yourself (informal)"
+    },
+    {
+      "word": "divertita",
+      "meaning": "had fun (from divertirsi, feminine)"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "mi",
+      "meaning": "myself, me"
+    },
+    {
+      "word": "molto",
+      "meaning": "a lot, very"
+    },
+    {
+      "word": "c'è",
+      "meaning": "there is"
+    },
+    {
+      "word": "di",
+      "meaning": "of; che c'è di nuovo = what's new"
+    },
+    {
+      "word": "nuovo",
+      "meaning": "new"
+    },
+    {
+      "word": "tornata",
+      "meaning": "come back (from tornare, feminine)"
+    },
+    {
+      "word": "da",
+      "meaning": "from; for (with time)"
+    },
+    {
+      "word": "venezia",
+      "meaning": "Venice"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere); helper verb for the past"
+    },
+    {
+      "word": "mangiato",
+      "meaning": "eaten (from mangiare)"
+    },
+    {
+      "word": "pesce",
+      "meaning": "fish"
+    },
+    {
+      "word": "tutti",
+      "meaning": "all; tutti i giorni = every day"
+    },
+    {
+      "word": "i",
+      "meaning": "the (plural)"
+    },
+    {
+      "word": "giorni",
+      "meaning": "days"
+    },
+    {
+      "word": "tempo",
+      "meaning": "weather"
+    },
+    {
+      "word": "prima",
+      "meaning": "first"
+    },
+    {
+      "word": "poi",
+      "meaning": "then"
+    },
+    {
+      "word": "piovuto",
+      "meaning": "rained (from piovere)"
+    },
+    {
+      "word": "rimasta",
+      "meaning": "stayed (from rimanere, feminine)"
+    },
+    {
+      "word": "a",
+      "meaning": "at, to"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "la",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "febbre",
+      "meaning": "fever"
+    },
+    {
+      "word": "tre",
+      "meaning": "three"
+    },
+    {
+      "word": "dispiace",
+      "meaning": "mi dispiace = I'm sorry"
+    },
+    {
+      "word": "oggi",
+      "meaning": "today"
+    },
+    {
+      "word": "ancora",
+      "meaning": "still"
+    },
+    {
+      "word": "tosse",
+      "meaning": "cough"
+    },
+    {
+      "word": "qualcosa",
+      "meaning": "something"
+    },
+    {
+      "word": "per",
+      "meaning": "for"
+    },
+    {
+      "word": "prendo",
+      "meaning": "I take (from prendere)"
+    },
+    {
+      "word": "questo",
+      "meaning": "this"
+    },
+    {
+      "word": "volte",
+      "meaning": "times"
+    },
+    {
+      "word": "giorno",
+      "meaning": "day"
+    },
+    {
+      "word": "vuoi",
+      "meaning": "you want (from volere, informal)"
+    },
+    {
+      "word": "venire",
+      "meaning": "to come"
+    },
+    {
+      "word": "volentieri",
+      "meaning": "gladly, I'd love to"
+    },
+    {
+      "word": "ora",
+      "meaning": "hour; a che ora = at what time"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "otto",
+      "meaning": "eight"
+    },
+    {
+      "word": "mezza",
+      "meaning": "half; otto e mezza = eight thirty"
+    },
+    {
+      "word": "ci",
+      "meaning": "each other; ci vediamo = we'll see each other"
+    },
+    {
+      "word": "vediamo",
+      "meaning": "we see (from vedere)"
+    },
+    {
+      "word": "bar",
+      "meaning": "café"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (from andare); va bene = okay"
+    },
+    {
+      "word": "alzato",
+      "meaning": "got up (from alzarsi)"
+    },
+    {
+      "word": "presto",
+      "meaning": "early"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "tè",
+      "meaning": "tea"
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "unit": 18,
+  "stories": [
+    {
+      "title": "At the Station",
+      "intro": "Anna is at the station on her way to Sicily, and her friend Luca comes to say goodbye.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Luca",
+          "es": "Ciao, Anna! Dove andrai?",
+          "en": "Hi, Anna! Where will you go?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ciao, Luca! Andrò in Sicilia. Prenderò il treno.",
+          "en": "Hi, Luca! I'll go to Sicily. I'll take the train."
+        },
+        {
+          "who": "Luca",
+          "es": "Che bello! Che cosa farai?",
+          "en": "How nice! What will you do?"
+        },
+        {
+          "who": "Anna",
+          "es": "Andrò al mare. Vorrei imparare a nuotare!",
+          "en": "I'll go to the sea. I would like to learn to swim!"
+        },
+        {
+          "who": "Luca",
+          "es": "Mi piacerebbe andare in Sicilia.",
+          "en": "I would like to go to Sicily."
+        },
+        {
+          "who": "Anna",
+          "es": "Ti piacerebbe venire?",
+          "en": "Would you like to come?"
+        },
+        {
+          "who": "Luca",
+          "es": "Mi dispiace, non posso. Lavoro dal lunedì al venerdì.",
+          "en": "I'm sorry, I can't. I work Monday to Friday."
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene. Un'altra volta.",
+          "en": "OK. Another time."
+        },
+        {
+          "who": "Luca",
+          "es": "Sì, certo! Buon viaggio!",
+          "en": "Yes, of course! Have a good trip!"
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie! Ciao!",
+          "en": "Thanks! Bye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How will Anna travel?",
+          "options": [
+            "By train",
+            "By plane",
+            "By car"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Anna going?",
+          "options": [
+            "To Venice",
+            "To the sea in Sicily",
+            "To Milan"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What would Anna like to learn?",
+          "options": [
+            "To play the guitar",
+            "To cook",
+            "To swim"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why can't Luca come?",
+          "options": [
+            "He has a cold",
+            "He works Monday to Friday",
+            "He doesn't like the sea"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "One Day, Venice",
+      "intro": "Anna and her friend Sara talk about their news and their plans.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sara",
+          "es": "Ciao, Anna! Come stai?",
+          "en": "Hi, Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Molto bene, grazie. E tu? Che c'è di nuovo?",
+          "en": "Very well, thanks. And you? What's new?"
+        },
+        {
+          "who": "Sara",
+          "es": "Ho finito l'università! Ho trovato lavoro a Milano.",
+          "en": "I finished college! I found a job in Milan."
+        },
+        {
+          "who": "Anna",
+          "es": "Congratulazioni! Che cosa farai quest'estate?",
+          "en": "Congratulations! What will you do this summer?"
+        },
+        {
+          "who": "Sara",
+          "es": "Farò un viaggio a Napoli. E tu?",
+          "en": "I'll take a trip to Naples. And you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Resterò a casa. Studierò l'italiano.",
+          "en": "I'll stay home. I'll study Italian."
+        },
+        {
+          "who": "Sara",
+          "es": "Hai mai visto Venezia?",
+          "en": "Have you ever seen Venice?"
+        },
+        {
+          "who": "Anna",
+          "es": "Non ho mai visto Venezia. E tu?",
+          "en": "I've never seen Venice. And you?"
+        },
+        {
+          "who": "Sara",
+          "es": "Sì, una volta. È stato bellissimo!",
+          "en": "Yes, once. It was wonderful!"
+        },
+        {
+          "who": "Anna",
+          "es": "Mi piacerebbe vedere Venezia. Un giorno, forse.",
+          "en": "I would like to see Venice. One day, maybe."
+        },
+        {
+          "who": "Sara",
+          "es": "E la settimana prossima vado a Venezia. Ti piacerebbe venire?",
+          "en": "And next week I'm going to Venice. Would you like to come?"
+        },
+        {
+          "who": "Anna",
+          "es": "Mi piacerebbe molto! Come andrai?",
+          "en": "I'd love to! How will you get there?"
+        },
+        {
+          "who": "Sara",
+          "es": "Prenderò il treno. Parto lunedì e tornerò sabato.",
+          "en": "I'll take the train. I'm leaving Monday and I'll be back Saturday."
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene! Ci vediamo alla stazione?",
+          "en": "OK! Shall we meet at the station?"
+        },
+        {
+          "who": "Sara",
+          "es": "Sì, alle otto e mezza. A lunedì!",
+          "en": "Yes, at eight thirty. See you Monday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Sara's news?",
+          "options": [
+            "She finished college and found a job",
+            "She bought a house",
+            "She got married"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Anna first say she will do this summer?",
+          "options": [
+            "Go to Naples",
+            "Stay home and study Italian",
+            "Visit her mother"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Has Anna ever seen Venice?",
+          "options": [
+            "Yes, once",
+            "Yes, many times",
+            "No, never"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How will Sara travel to Venice?",
+          "options": [
+            "By train",
+            "By plane",
+            "By car"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Sara",
+      "gender": "f"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ciao",
+      "meaning": "hi, bye"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "luca",
+      "meaning": "Luca (a name)"
+    },
+    {
+      "word": "sara",
+      "meaning": "Sara (a name)"
+    },
+    {
+      "word": "che",
+      "meaning": "what; che bello! = how nice!"
+    },
+    {
+      "word": "c'è",
+      "meaning": "there is"
+    },
+    {
+      "word": "di",
+      "meaning": "of; che c'è di nuovo? = what's new?"
+    },
+    {
+      "word": "nuovo",
+      "meaning": "new"
+    },
+    {
+      "word": "parto",
+      "meaning": "I leave (from partire)"
+    },
+    {
+      "word": "lunedì",
+      "meaning": "Monday"
+    },
+    {
+      "word": "dove",
+      "meaning": "where"
+    },
+    {
+      "word": "andrai",
+      "meaning": "you will go (from andare)"
+    },
+    {
+      "word": "andrò",
+      "meaning": "I will go (from andare)"
+    },
+    {
+      "word": "al",
+      "meaning": "to the, at the"
+    },
+    {
+      "word": "mare",
+      "meaning": "sea"
+    },
+    {
+      "word": "in",
+      "meaning": "in, to"
+    },
+    {
+      "word": "sicilia",
+      "meaning": "Sicily"
+    },
+    {
+      "word": "bello",
+      "meaning": "nice, beautiful"
+    },
+    {
+      "word": "cosa",
+      "meaning": "thing; che cosa = what"
+    },
+    {
+      "word": "farai",
+      "meaning": "you will do (from fare)"
+    },
+    {
+      "word": "vorrei",
+      "meaning": "I would like (from volere)"
+    },
+    {
+      "word": "imparare",
+      "meaning": "to learn"
+    },
+    {
+      "word": "a",
+      "meaning": "to, in, at"
+    },
+    {
+      "word": "nuotare",
+      "meaning": "to swim"
+    },
+    {
+      "word": "mi",
+      "meaning": "to me, me"
+    },
+    {
+      "word": "piacerebbe",
+      "meaning": "would please; mi piacerebbe = I would like (from piacere)"
+    },
+    {
+      "word": "andare",
+      "meaning": "to go"
+    },
+    {
+      "word": "ti",
+      "meaning": "to you, you"
+    },
+    {
+      "word": "venire",
+      "meaning": "to come"
+    },
+    {
+      "word": "dispiace",
+      "meaning": "mi dispiace = I'm sorry (from dispiacere)"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from potere)"
+    },
+    {
+      "word": "lavoro",
+      "meaning": "I work (from lavorare); also job"
+    },
+    {
+      "word": "dal",
+      "meaning": "from the"
+    },
+    {
+      "word": "venerdì",
+      "meaning": "Friday"
+    },
+    {
+      "word": "va",
+      "meaning": "goes; va bene = OK (from andare)"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "un'altra",
+      "meaning": "another"
+    },
+    {
+      "word": "volta",
+      "meaning": "time (occasion)"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "buon",
+      "meaning": "good"
+    },
+    {
+      "word": "viaggio",
+      "meaning": "trip"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare)"
+    },
+    {
+      "word": "molto",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thanks"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere)"
+    },
+    {
+      "word": "finito",
+      "meaning": "finished (from finire)"
+    },
+    {
+      "word": "l'università",
+      "meaning": "college, university"
+    },
+    {
+      "word": "trovato",
+      "meaning": "found (from trovare)"
+    },
+    {
+      "word": "milano",
+      "meaning": "Milan"
+    },
+    {
+      "word": "congratulazioni",
+      "meaning": "congratulations"
+    },
+    {
+      "word": "quest'estate",
+      "meaning": "this summer"
+    },
+    {
+      "word": "farò",
+      "meaning": "I will do, I will make (from fare)"
+    },
+    {
+      "word": "un",
+      "meaning": "a, one"
+    },
+    {
+      "word": "napoli",
+      "meaning": "Naples"
+    },
+    {
+      "word": "resterò",
+      "meaning": "I will stay (from restare)"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "studierò",
+      "meaning": "I will study (from studiare)"
+    },
+    {
+      "word": "l'italiano",
+      "meaning": "Italian (the language)"
+    },
+    {
+      "word": "hai",
+      "meaning": "you have (from avere)"
+    },
+    {
+      "word": "mai",
+      "meaning": "ever, never"
+    },
+    {
+      "word": "visto",
+      "meaning": "seen (from vedere)"
+    },
+    {
+      "word": "venezia",
+      "meaning": "Venice"
+    },
+    {
+      "word": "una",
+      "meaning": "a, one"
+    },
+    {
+      "word": "è",
+      "meaning": "is (from essere); è stato = it was"
+    },
+    {
+      "word": "stato",
+      "meaning": "been; è stato = it was (from essere)"
+    },
+    {
+      "word": "bellissimo",
+      "meaning": "very beautiful"
+    },
+    {
+      "word": "vedere",
+      "meaning": "to see"
+    },
+    {
+      "word": "giorno",
+      "meaning": "day"
+    },
+    {
+      "word": "forse",
+      "meaning": "maybe"
+    },
+    {
+      "word": "la",
+      "meaning": "the"
+    },
+    {
+      "word": "settimana",
+      "meaning": "week"
+    },
+    {
+      "word": "prossima",
+      "meaning": "next"
+    },
+    {
+      "word": "vado",
+      "meaning": "I go, I'm going (from andare)"
+    },
+    {
+      "word": "prenderò",
+      "meaning": "I will take (from prendere)"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "treno",
+      "meaning": "train"
+    },
+    {
+      "word": "tornerò",
+      "meaning": "I will come back (from tornare)"
+    },
+    {
+      "word": "sabato",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "ci",
+      "meaning": "each other; ci vediamo = see you, let's meet"
+    },
+    {
+      "word": "vediamo",
+      "meaning": "we see (from vedere)"
+    },
+    {
+      "word": "alla",
+      "meaning": "at the, to the"
+    },
+    {
+      "word": "stazione",
+      "meaning": "station"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "otto",
+      "meaning": "eight"
+    },
+    {
+      "word": "mezza",
+      "meaning": "half; otto e mezza = eight thirty"
+    },
+    {
+      "word": "vai",
+      "meaning": "you go (from andare)"
+    }
+  ]
+}

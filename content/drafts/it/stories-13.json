@@ -1,0 +1,502 @@
+{
+  "unit": 13,
+  "stories": [
+    {
+      "title": "A Bike Ride in the Rain?",
+      "intro": "Anna calls her friend Luca because she wants to go cycling.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Ciao, Luca! Sei libero oggi?",
+          "en": "Hi, Luca! Are you free today?"
+        },
+        {
+          "who": "Luca",
+          "es": "Sì, sono libero. Perché?",
+          "en": "Yes, I'm free. Why?"
+        },
+        {
+          "who": "Anna",
+          "es": "Andiamo in bicicletta?",
+          "en": "Shall we go for a bike ride?"
+        },
+        {
+          "who": "Luca",
+          "es": "Oggi? Piove!",
+          "en": "Today? It's raining!"
+        },
+        {
+          "who": "Anna",
+          "es": "Piove? Ieri ha fatto bello.",
+          "en": "It's raining? Yesterday the weather was nice."
+        },
+        {
+          "who": "Luca",
+          "es": "Sì, oggi piove e fa freddo.",
+          "en": "Yes, today it's raining and it's cold."
+        },
+        {
+          "who": "Anna",
+          "es": "Che tempo fa domani?",
+          "en": "What's the weather going to be like tomorrow?"
+        },
+        {
+          "who": "Luca",
+          "es": "Domani c'è il sole.",
+          "en": "Tomorrow it'll be sunny."
+        },
+        {
+          "who": "Anna",
+          "es": "Andiamo in bicicletta domani?",
+          "en": "Shall we go for a bike ride tomorrow?"
+        },
+        {
+          "who": "Luca",
+          "es": "Volentieri! E oggi andiamo al cinema?",
+          "en": "Gladly! And today shall we go to the movies?"
+        },
+        {
+          "who": "Anna",
+          "es": "Perché no? Ci vediamo alle sette.",
+          "en": "Why not? See you at seven."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna want to do at first?",
+          "options": [
+            "Go for a bike ride",
+            "Go to the museum",
+            "Play soccer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the weather like today?",
+          "options": [
+            "It's sunny",
+            "It's raining and cold",
+            "It's very hot"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was the weather like yesterday?",
+          "options": [
+            "It rained",
+            "It was very cold",
+            "It was nice"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do Anna and Luca do today?",
+          "options": [
+            "They go for a bike ride",
+            "They go to the movies",
+            "They work"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Sara's Birthday",
+      "intro": "Anna meets her friend Sara, who is very happy today.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Ciao, Sara! Come stai?",
+          "en": "Hi, Sara! How are you?"
+        },
+        {
+          "who": "Sara",
+          "es": "Molto bene, grazie! Sono contenta.",
+          "en": "Very well, thanks! I'm happy."
+        },
+        {
+          "who": "Anna",
+          "es": "Perché?",
+          "en": "Why?"
+        },
+        {
+          "who": "Sara",
+          "es": "Che data è oggi?",
+          "en": "What's the date today?"
+        },
+        {
+          "who": "Anna",
+          "es": "Oggi è il dodici marzo.",
+          "en": "Today is March twelfth."
+        },
+        {
+          "who": "Sara",
+          "es": "È il mio compleanno!",
+          "en": "It's my birthday!"
+        },
+        {
+          "who": "Anna",
+          "es": "Buon compleanno, Sara! Quanti anni hai?",
+          "en": "Happy birthday, Sara! How old are you?"
+        },
+        {
+          "who": "Sara",
+          "es": "Ho trent'anni. E tu, quand'è il tuo compleanno?",
+          "en": "I'm thirty. And you, when is your birthday?"
+        },
+        {
+          "who": "Anna",
+          "es": "Il mio compleanno è il tre luglio.",
+          "en": "My birthday is July third."
+        },
+        {
+          "who": "Sara",
+          "es": "In estate! Fa caldo e c'è il sole.",
+          "en": "In the summer! It's hot and sunny."
+        },
+        {
+          "who": "Anna",
+          "es": "Sì! Ci vediamo al bar alle sette?",
+          "en": "Yes! Shall we meet at the café at seven?"
+        },
+        {
+          "who": "Sara",
+          "es": "Volentieri! Il bar è vicino.",
+          "en": "Gladly! The café is close by."
+        },
+        {
+          "who": "Anna",
+          "es": "Oggi piove e fa freddo. Prendo un taxi.",
+          "en": "Today it's raining and cold. I'll take a taxi."
+        },
+        {
+          "who": "Sara",
+          "es": "Va bene. A dopo!",
+          "en": "Okay. See you later!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why is Sara happy?",
+          "options": [
+            "Because it's sunny",
+            "Because she has a new job",
+            "Because it's her birthday"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the date today?",
+          "options": [
+            "March twelfth",
+            "July third",
+            "May first"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How old is Sara?",
+          "options": [
+            "Twenty-five",
+            "Thirty",
+            "Eighteen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How will Anna get to the bar?",
+          "options": [
+            "On foot",
+            "By bike",
+            "By taxi"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Sara",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ciao",
+      "meaning": "hi"
+    },
+    {
+      "word": "luca",
+      "meaning": "Luca (a name)"
+    },
+    {
+      "word": "sara",
+      "meaning": "Sara (a name)"
+    },
+    {
+      "word": "sei",
+      "meaning": "you are (from essere)"
+    },
+    {
+      "word": "libero",
+      "meaning": "free"
+    },
+    {
+      "word": "oggi",
+      "meaning": "today"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am (from essere)"
+    },
+    {
+      "word": "perché",
+      "meaning": "why"
+    },
+    {
+      "word": "no",
+      "meaning": "no, not"
+    },
+    {
+      "word": "andiamo",
+      "meaning": "let's go, shall we go (from andare)"
+    },
+    {
+      "word": "in",
+      "meaning": "in, by"
+    },
+    {
+      "word": "bicicletta",
+      "meaning": "bicycle"
+    },
+    {
+      "word": "piove",
+      "meaning": "it's raining (from piovere)"
+    },
+    {
+      "word": "ieri",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "ha",
+      "meaning": "has (from avere); with fatto: it was"
+    },
+    {
+      "word": "fatto",
+      "meaning": "done, made (from fare); ha fatto bello: the weather was nice"
+    },
+    {
+      "word": "bello",
+      "meaning": "nice, beautiful"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "fa",
+      "meaning": "it is (weather, from fare)"
+    },
+    {
+      "word": "freddo",
+      "meaning": "cold"
+    },
+    {
+      "word": "caldo",
+      "meaning": "hot"
+    },
+    {
+      "word": "che",
+      "meaning": "what"
+    },
+    {
+      "word": "tempo",
+      "meaning": "weather"
+    },
+    {
+      "word": "domani",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "c'è",
+      "meaning": "there is"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "sole",
+      "meaning": "sun"
+    },
+    {
+      "word": "volentieri",
+      "meaning": "gladly"
+    },
+    {
+      "word": "al",
+      "meaning": "to the, at the"
+    },
+    {
+      "word": "cinema",
+      "meaning": "movies, movie theater"
+    },
+    {
+      "word": "ci",
+      "meaning": "each other (in ci vediamo)"
+    },
+    {
+      "word": "vediamo",
+      "meaning": "we see (from vedere); ci vediamo: see you"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "sette",
+      "meaning": "seven"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare)"
+    },
+    {
+      "word": "molto",
+      "meaning": "very"
+    },
+    {
+      "word": "bene",
+      "meaning": "well"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "contenta",
+      "meaning": "happy (feminine)"
+    },
+    {
+      "word": "data",
+      "meaning": "date"
+    },
+    {
+      "word": "è",
+      "meaning": "is (from essere)"
+    },
+    {
+      "word": "dodici",
+      "meaning": "twelve"
+    },
+    {
+      "word": "marzo",
+      "meaning": "March"
+    },
+    {
+      "word": "mio",
+      "meaning": "my"
+    },
+    {
+      "word": "compleanno",
+      "meaning": "birthday"
+    },
+    {
+      "word": "buon",
+      "meaning": "happy, good"
+    },
+    {
+      "word": "quanti",
+      "meaning": "how many"
+    },
+    {
+      "word": "anni",
+      "meaning": "years"
+    },
+    {
+      "word": "hai",
+      "meaning": "you have (from avere)"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere)"
+    },
+    {
+      "word": "trent'anni",
+      "meaning": "thirty years (old)"
+    },
+    {
+      "word": "tu",
+      "meaning": "you"
+    },
+    {
+      "word": "quand'è",
+      "meaning": "when is"
+    },
+    {
+      "word": "tuo",
+      "meaning": "your"
+    },
+    {
+      "word": "tre",
+      "meaning": "three"
+    },
+    {
+      "word": "luglio",
+      "meaning": "July"
+    },
+    {
+      "word": "estate",
+      "meaning": "summer"
+    },
+    {
+      "word": "bar",
+      "meaning": "bar, café"
+    },
+    {
+      "word": "vicino",
+      "meaning": "close by, near"
+    },
+    {
+      "word": "prendo",
+      "meaning": "I take (from prendere)"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "taxi",
+      "meaning": "taxi"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (from andare); va bene: okay"
+    },
+    {
+      "word": "a",
+      "meaning": "to, at; a presto: see you soon"
+    },
+    {
+      "word": "dopo",
+      "meaning": "after, later (a dopo = see you later)"
+    }
+  ]
+}

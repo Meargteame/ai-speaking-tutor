@@ -1,0 +1,407 @@
+{
+  "unit": 3,
+  "stories": [
+    {
+      "title": "Where Is the Pharmacy?",
+      "intro": "Anna is in the street and needs to find a pharmacy, so she asks a woman for help.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buongiorno! Scusi, dov'è la farmacia?",
+          "en": "Good morning! Excuse me, where is the pharmacy?"
+        },
+        {
+          "who": "Signora",
+          "es": "La farmacia? Sempre dritto.",
+          "en": "The pharmacy? Straight ahead."
+        },
+        {
+          "who": "Anna",
+          "es": "Sempre dritto? È lontano?",
+          "en": "Straight ahead? Is it far?"
+        },
+        {
+          "who": "Signora",
+          "es": "Non è lontano. È vicino.",
+          "en": "It's not far. It's close."
+        },
+        {
+          "who": "Anna",
+          "es": "Prendo l'autobus? Prendo un taxi?",
+          "en": "Should I take the bus? Should I take a taxi?"
+        },
+        {
+          "who": "Signora",
+          "es": "A piedi! Sempre dritto e giri a destra.",
+          "en": "On foot! Straight ahead, and turn right."
+        },
+        {
+          "who": "Anna",
+          "es": "E la farmacia è a destra?",
+          "en": "And the pharmacy is on the right?"
+        },
+        {
+          "who": "Signora",
+          "es": "Non è a destra. È a sinistra.",
+          "en": "It's not on the right. It's on the left."
+        },
+        {
+          "who": "Anna",
+          "es": "A sinistra. Grazie mille!",
+          "en": "On the left. Thanks a lot!"
+        },
+        {
+          "who": "Signora",
+          "es": "Arrivederci e buongiorno!",
+          "en": "Goodbye, and have a good day!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Anna looking for?",
+          "options": [
+            "The pharmacy",
+            "The station",
+            "The museum"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is the pharmacy far?",
+          "options": [
+            "Yes, very far",
+            "No, it's close",
+            "Anna doesn't ask"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How should Anna get there?",
+          "options": [
+            "By bus",
+            "By taxi",
+            "On foot"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the pharmacy after Anna turns right?",
+          "options": [
+            "On the right",
+            "On the left",
+            "Next to the station"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Taxi to the Museum",
+      "intro": "Anna meets her friend Paolo in the street while she is on her way to the museum.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paolo",
+          "es": "Ciao Anna! Come stai?",
+          "en": "Hi Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Bene, grazie. E tu?",
+          "en": "Fine, thanks. And you?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Molto bene. Vado alla stazione.",
+          "en": "Very well. I'm going to the station."
+        },
+        {
+          "who": "Anna",
+          "es": "Vado al museo. Dov'è il museo?",
+          "en": "I'm going to the museum. Where is the museum?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Il museo è vicino alla stazione.",
+          "en": "The museum is near the station."
+        },
+        {
+          "who": "Anna",
+          "es": "È lontano?",
+          "en": "Is it far?"
+        },
+        {
+          "who": "Paolo",
+          "es": "È lontano. Prendo un taxi.",
+          "en": "It's far. I'm taking a taxi."
+        },
+        {
+          "who": "Anna",
+          "es": "Un taxi? Quanto costa?",
+          "en": "A taxi? How much does it cost?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Costa sei euro.",
+          "en": "It costs six euros."
+        },
+        {
+          "who": "Anna",
+          "es": "Sei euro? Bene!",
+          "en": "Six euros? Great!"
+        },
+        {
+          "who": "Paolo",
+          "es": "Ecco il taxi! Pago in contanti.",
+          "en": "Here's the taxi! I'll pay in cash."
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie mille, Paolo!",
+          "en": "Thanks a lot, Paolo!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Anna going?",
+          "options": [
+            "To the supermarket",
+            "To the station",
+            "To the museum"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the museum?",
+          "options": [
+            "Near the station",
+            "Near the pharmacy",
+            "Next to Anna's home"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much does the taxi cost?",
+          "options": [
+            "Two euros",
+            "Six euros",
+            "One euro"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Paolo pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "He doesn't pay"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Signora",
+      "gender": "f"
+    },
+    {
+      "name": "Paolo",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "buongiorno",
+      "meaning": "good morning, good day"
+    },
+    {
+      "word": "scusi",
+      "meaning": "excuse me (polite)"
+    },
+    {
+      "word": "dov'è",
+      "meaning": "where is"
+    },
+    {
+      "word": "la",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "farmacia",
+      "meaning": "pharmacy"
+    },
+    {
+      "word": "sempre",
+      "meaning": "always (sempre dritto: straight ahead)"
+    },
+    {
+      "word": "dritto",
+      "meaning": "straight"
+    },
+    {
+      "word": "è",
+      "meaning": "is, it is (from essere)"
+    },
+    {
+      "word": "lontano",
+      "meaning": "far"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "vicino",
+      "meaning": "near, close (vicino a = near)"
+    },
+    {
+      "word": "prendo",
+      "meaning": "I take (from prendere)"
+    },
+    {
+      "word": "l'autobus",
+      "meaning": "the bus"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "taxi",
+      "meaning": "taxi"
+    },
+    {
+      "word": "a",
+      "meaning": "to, on (a piedi: on foot)"
+    },
+    {
+      "word": "piedi",
+      "meaning": "feet (a piedi: on foot)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "giri",
+      "meaning": "turn (polite command, from girare)"
+    },
+    {
+      "word": "destra",
+      "meaning": "right (direction)"
+    },
+    {
+      "word": "sinistra",
+      "meaning": "left (direction)"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand (grazie mille: thanks a lot)"
+    },
+    {
+      "word": "arrivederci",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "ciao",
+      "meaning": "hi, bye"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paolo",
+      "meaning": "Paolo (a name)"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare; come stai: how are you)"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "molto",
+      "meaning": "very"
+    },
+    {
+      "word": "vado",
+      "meaning": "I go, I'm going (from andare)"
+    },
+    {
+      "word": "alla",
+      "meaning": "to the, at the (feminine)"
+    },
+    {
+      "word": "stazione",
+      "meaning": "station"
+    },
+    {
+      "word": "al",
+      "meaning": "to the (masculine)"
+    },
+    {
+      "word": "museo",
+      "meaning": "museum"
+    },
+    {
+      "word": "il",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "costa",
+      "meaning": "it costs (from costare)"
+    },
+    {
+      "word": "sono",
+      "meaning": "they are, it is (with prices; from essere)"
+    },
+    {
+      "word": "sei",
+      "meaning": "six"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro, euros"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here is, here's"
+    },
+    {
+      "word": "pago",
+      "meaning": "I pay (from pagare)"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "contanti",
+      "meaning": "cash"
+    }
+  ]
+}

@@ -1,0 +1,557 @@
+{
+  "unit": 24,
+  "stories": [
+    {
+      "title": "Taxi or Metro?",
+      "intro": "Marco is going to the museum and invites his friend Anna to come along.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Marco",
+          "es": "Ciao Anna! Vado al museo. Vuoi venire?",
+          "en": "Hi Anna! I'm going to the museum. Do you want to come?"
+        },
+        {
+          "who": "Anna",
+          "es": "Volentieri! È lontano?",
+          "en": "I'd love to! Is it far?"
+        },
+        {
+          "who": "Marco",
+          "es": "Non è lontano. Prendo la metro.",
+          "en": "It isn't far. I'm taking the subway."
+        },
+        {
+          "who": "Anna",
+          "es": "Secondo me, il taxi è meglio.",
+          "en": "In my opinion, a taxi is better."
+        },
+        {
+          "who": "Marco",
+          "es": "Non sono d'accordo. Il taxi è più caro della metro.",
+          "en": "I don't agree. A taxi is more expensive than the subway."
+        },
+        {
+          "who": "Anna",
+          "es": "Hai ragione. La metro è più veloce del taxi?",
+          "en": "You're right. Is the subway faster than a taxi?"
+        },
+        {
+          "who": "Marco",
+          "es": "Credo di sì. E non c'è traffico.",
+          "en": "I think so. And there's no traffic."
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene, prendo la metro con te.",
+          "en": "Okay, I'll take the subway with you."
+        },
+        {
+          "who": "Marco",
+          "es": "Andiamo!",
+          "en": "Let's go!"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, andiamo al museo!",
+          "en": "Yes, let's go to the museum!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Marco going?",
+          "options": [
+            "To the museum",
+            "To the station",
+            "To the movies"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Anna think is better at first?",
+          "options": [
+            "The bus",
+            "A taxi",
+            "Walking"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Marco disagree with Anna?",
+          "options": [
+            "A taxi is slower",
+            "The museum is very far",
+            "A taxi is more expensive than the subway"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How do they go in the end?",
+          "options": [
+            "By taxi",
+            "By subway",
+            "On foot"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Rome or Florence?",
+      "intro": "Anna talks with her friends Giulia and Marco about where to go for the weekend.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Giulia",
+          "es": "Anna, dove andrai questo fine settimana?",
+          "en": "Anna, where will you go this weekend?"
+        },
+        {
+          "who": "Anna",
+          "es": "Vorrei andare a Firenze. Che ne pensi?",
+          "en": "I would like to go to Florence. What do you think?"
+        },
+        {
+          "who": "Giulia",
+          "es": "Secondo me Roma è meglio.",
+          "en": "In my opinion Rome is better."
+        },
+        {
+          "who": "Anna",
+          "es": "Perché?",
+          "en": "Why?"
+        },
+        {
+          "who": "Giulia",
+          "es": "Roma è più grande di Firenze. Ci sono molti ristoranti.",
+          "en": "Rome is bigger than Florence. There are lots of restaurants."
+        },
+        {
+          "who": "Anna",
+          "es": "Non mi piace molto. C'è tanta gente.",
+          "en": "I don't like it much. There are so many people."
+        },
+        {
+          "who": "Marco",
+          "es": "Hai ragione, Anna. Firenze è più tranquilla di Roma.",
+          "en": "You're right, Anna. Florence is quieter than Rome."
+        },
+        {
+          "who": "Giulia",
+          "es": "Firenze è piccola. Roma è più grande.",
+          "en": "Florence is small. Rome is bigger."
+        },
+        {
+          "who": "Marco",
+          "es": "Ci sono molti musei. È interessante.",
+          "en": "There are lots of museums. It's interesting."
+        },
+        {
+          "who": "Anna",
+          "es": "Mi piacerebbe vedere i musei.",
+          "en": "I would like to see the museums."
+        },
+        {
+          "who": "Giulia",
+          "es": "Va bene, Anna, hai ragione. Come ci vai?",
+          "en": "Okay, Anna, you're right. How are you getting there?"
+        },
+        {
+          "who": "Anna",
+          "es": "Prenderò il treno. È più veloce dell'autobus.",
+          "en": "I'll take the train. It's faster than the bus."
+        },
+        {
+          "who": "Marco",
+          "es": "Buon viaggio, Anna!",
+          "en": "Have a good trip, Anna!"
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie mille! A presto!",
+          "en": "Thanks a lot! See you soon!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where would Anna like to go?",
+          "options": [
+            "Rome",
+            "Florence",
+            "Naples"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Giulia think at first?",
+          "options": [
+            "Rome is better",
+            "Florence is better",
+            "It depends"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Marco say about Florence?",
+          "options": [
+            "It's more expensive than Rome",
+            "It's bigger than Rome",
+            "It's quieter than Rome"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How will Anna travel?",
+          "options": [
+            "By train",
+            "By plane",
+            "By bus"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Marco",
+      "gender": "m"
+    },
+    {
+      "name": "Giulia",
+      "gender": "f"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "marco",
+      "meaning": "Marco (a name)"
+    },
+    {
+      "word": "giulia",
+      "meaning": "Giulia (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "ciao",
+      "meaning": "hi"
+    },
+    {
+      "word": "vado",
+      "meaning": "I go, I'm going (from andare)"
+    },
+    {
+      "word": "al",
+      "meaning": "to the"
+    },
+    {
+      "word": "museo",
+      "meaning": "museum"
+    },
+    {
+      "word": "vuoi",
+      "meaning": "you want (from volere)"
+    },
+    {
+      "word": "venire",
+      "meaning": "to come"
+    },
+    {
+      "word": "volentieri",
+      "meaning": "gladly, I'd love to"
+    },
+    {
+      "word": "è",
+      "meaning": "is, it is (from essere)"
+    },
+    {
+      "word": "lontano",
+      "meaning": "far"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "prendo",
+      "meaning": "I take (from prendere)"
+    },
+    {
+      "word": "la",
+      "meaning": "the"
+    },
+    {
+      "word": "metro",
+      "meaning": "subway"
+    },
+    {
+      "word": "secondo",
+      "meaning": "according to (secondo me = in my opinion)"
+    },
+    {
+      "word": "me",
+      "meaning": "me"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "taxi",
+      "meaning": "taxi"
+    },
+    {
+      "word": "meglio",
+      "meaning": "better"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am (from essere)"
+    },
+    {
+      "word": "d'accordo",
+      "meaning": "in agreement (sono d'accordo = I agree)"
+    },
+    {
+      "word": "più",
+      "meaning": "more"
+    },
+    {
+      "word": "caro",
+      "meaning": "expensive"
+    },
+    {
+      "word": "della",
+      "meaning": "than the, of the"
+    },
+    {
+      "word": "hai",
+      "meaning": "you have (from avere)"
+    },
+    {
+      "word": "ragione",
+      "meaning": "reason (hai ragione = you're right)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "veloce",
+      "meaning": "fast"
+    },
+    {
+      "word": "dell'autobus",
+      "meaning": "than the bus"
+    },
+    {
+      "word": "credo",
+      "meaning": "I think, I believe (from credere)"
+    },
+    {
+      "word": "di",
+      "meaning": "of, than (credo di sì = I think so)"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "c'è",
+      "meaning": "there is"
+    },
+    {
+      "word": "traffico",
+      "meaning": "traffic"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (va bene = okay)"
+    },
+    {
+      "word": "bene",
+      "meaning": "well (va bene = okay)"
+    },
+    {
+      "word": "con",
+      "meaning": "with"
+    },
+    {
+      "word": "te",
+      "meaning": "you"
+    },
+    {
+      "word": "andiamo",
+      "meaning": "let's go (from andare)"
+    },
+    {
+      "word": "dove",
+      "meaning": "where"
+    },
+    {
+      "word": "andrai",
+      "meaning": "you will go (from andare)"
+    },
+    {
+      "word": "fine",
+      "meaning": "end (il fine settimana = the weekend)"
+    },
+    {
+      "word": "settimana",
+      "meaning": "week"
+    },
+    {
+      "word": "vorrei",
+      "meaning": "I would like (from volere)"
+    },
+    {
+      "word": "andare",
+      "meaning": "to go"
+    },
+    {
+      "word": "a",
+      "meaning": "to, in"
+    },
+    {
+      "word": "firenze",
+      "meaning": "Florence"
+    },
+    {
+      "word": "che",
+      "meaning": "what"
+    },
+    {
+      "word": "ne",
+      "meaning": "of it (che ne pensi = what do you think)"
+    },
+    {
+      "word": "pensi",
+      "meaning": "you think (from pensare)"
+    },
+    {
+      "word": "roma",
+      "meaning": "Rome"
+    },
+    {
+      "word": "perché",
+      "meaning": "why"
+    },
+    {
+      "word": "grande",
+      "meaning": "big"
+    },
+    {
+      "word": "ci",
+      "meaning": "there (ci sono = there are, ci vai = you go there)"
+    },
+    {
+      "word": "molti",
+      "meaning": "many, lots of"
+    },
+    {
+      "word": "ristoranti",
+      "meaning": "restaurants"
+    },
+    {
+      "word": "mi",
+      "meaning": "to me (mi piace = I like)"
+    },
+    {
+      "word": "piace",
+      "meaning": "is pleasing (mi piace = I like)"
+    },
+    {
+      "word": "molto",
+      "meaning": "much, a lot"
+    },
+    {
+      "word": "tanta",
+      "meaning": "so much, so many"
+    },
+    {
+      "word": "gente",
+      "meaning": "people"
+    },
+    {
+      "word": "tranquilla",
+      "meaning": "quiet, peaceful"
+    },
+    {
+      "word": "piccola",
+      "meaning": "small"
+    },
+    {
+      "word": "musei",
+      "meaning": "museums"
+    },
+    {
+      "word": "interessante",
+      "meaning": "interesting"
+    },
+    {
+      "word": "piacerebbe",
+      "meaning": "would please (mi piacerebbe = I would like)"
+    },
+    {
+      "word": "vedere",
+      "meaning": "to see"
+    },
+    {
+      "word": "i",
+      "meaning": "the"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "vai",
+      "meaning": "you go (from andare)"
+    },
+    {
+      "word": "prenderò",
+      "meaning": "I will take (from prendere)"
+    },
+    {
+      "word": "treno",
+      "meaning": "train"
+    },
+    {
+      "word": "buon",
+      "meaning": "good"
+    },
+    {
+      "word": "viaggio",
+      "meaning": "trip"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand (grazie mille = thanks a lot)"
+    },
+    {
+      "word": "presto",
+      "meaning": "soon (a presto = see you soon)"
+    },
+    {
+      "word": "del",
+      "meaning": "than the, of the"
+    },
+    {
+      "word": "questo",
+      "meaning": "this"
+    }
+  ]
+}

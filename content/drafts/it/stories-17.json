@@ -1,0 +1,533 @@
+{
+  "unit": 17,
+  "stories": [
+    {
+      "title": "Good News at Lunchtime",
+      "intro": "Anna runs into her friend Luca, and they both have news to share.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Luca",
+          "es": "Ciao Anna! Come stai?",
+          "en": "Hi Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Molto bene, grazie. E tu? Che c'è di nuovo?",
+          "en": "Very well, thanks. And you? What's new?"
+        },
+        {
+          "who": "Luca",
+          "es": "Ho trovato lavoro!",
+          "en": "I found a job!"
+        },
+        {
+          "who": "Anna",
+          "es": "Congratulazioni! Che lavoro fai?",
+          "en": "Congratulations! What do you do?"
+        },
+        {
+          "who": "Luca",
+          "es": "Faccio il medico. Lavoro in un ospedale.",
+          "en": "I'm a doctor. I work in a hospital."
+        },
+        {
+          "who": "Anna",
+          "es": "Che bello! Ho trovato una casa.",
+          "en": "How nice! I found a house."
+        },
+        {
+          "who": "Luca",
+          "es": "Congratulazioni! Com'è?",
+          "en": "Congratulations! What's it like?"
+        },
+        {
+          "who": "Anna",
+          "es": "È grande. C'è un balcone.",
+          "en": "It's big. There's a balcony."
+        },
+        {
+          "who": "Luca",
+          "es": "Che bello! Hai già mangiato? Andiamo al bar?",
+          "en": "How nice! Have you eaten yet? Shall we go to the café?"
+        },
+        {
+          "who": "Anna",
+          "es": "Non ancora. Sì, certo, andiamo! Ho fame.",
+          "en": "Not yet. Yes, of course, let's go! I'm hungry."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Luca's news?",
+          "options": [
+            "He found a job",
+            "He found a house",
+            "He finished university"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Luca's job?",
+          "options": [
+            "Teacher",
+            "Doctor",
+            "Waiter"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Anna's new house have?",
+          "options": [
+            "A small kitchen",
+            "No windows",
+            "A balcony"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Has Anna eaten yet?",
+          "options": [
+            "Yes, a pizza",
+            "Not yet",
+            "Yes, a sandwich"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Trip to Venice",
+      "intro": "In the evening, Anna tells her friend Sara about her day, and Sara has big news.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sara",
+          "es": "Ciao Anna! Che cosa hai fatto oggi?",
+          "en": "Hi Anna! What did you do today?"
+        },
+        {
+          "who": "Anna",
+          "es": "Prima ho fatto colazione. Poi ho preso la metro.",
+          "en": "First I had breakfast. Then I took the subway."
+        },
+        {
+          "who": "Sara",
+          "es": "E poi?",
+          "en": "And then?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ho lavorato molto. E tu?",
+          "en": "I worked a lot. And you?"
+        },
+        {
+          "who": "Sara",
+          "es": "Ho finito l'università!",
+          "en": "I finished college!"
+        },
+        {
+          "who": "Anna",
+          "es": "Congratulazioni! Che bello!",
+          "en": "Congratulations! How wonderful!"
+        },
+        {
+          "who": "Sara",
+          "es": "Grazie mille! Hai mai visto Venezia?",
+          "en": "Thanks so much! Have you ever seen Venice?"
+        },
+        {
+          "who": "Anna",
+          "es": "No, mai. E tu?",
+          "en": "No, never. And you?"
+        },
+        {
+          "who": "Sara",
+          "es": "Sì, una volta. Sabato vado a Venezia. Vuoi venire?",
+          "en": "Yes, once. On Saturday I'm going to Venice. Do you want to come?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sabato? Volentieri! A che ora?",
+          "en": "Saturday? I'd love to! What time?"
+        },
+        {
+          "who": "Sara",
+          "es": "Prendo il treno alle sette.",
+          "en": "I'm taking the train at seven."
+        },
+        {
+          "who": "Anna",
+          "es": "Alle sette? Va bene.",
+          "en": "At seven? Okay."
+        },
+        {
+          "who": "Sara",
+          "es": "Ci vediamo alla stazione!",
+          "en": "See you at the station!"
+        },
+        {
+          "who": "Anna",
+          "es": "A sabato!",
+          "en": "See you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did Anna do first today?",
+          "options": [
+            "She had breakfast",
+            "She watched a movie",
+            "She cooked dinner"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Sara's news?",
+          "options": [
+            "She found a house",
+            "She finished college",
+            "She found a job"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Has Anna ever seen Venice?",
+          "options": [
+            "Yes, many times",
+            "Yes, once",
+            "No, never"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will Anna and Sara meet on Saturday?",
+          "options": [
+            "At the café",
+            "At the station",
+            "At the hospital"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Sara",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ciao",
+      "meaning": "hi"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare, used for how you feel)"
+    },
+    {
+      "word": "molto",
+      "meaning": "very; a lot"
+    },
+    {
+      "word": "bene",
+      "meaning": "well"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "che",
+      "meaning": "what; how (in Che bello!)"
+    },
+    {
+      "word": "c'è",
+      "meaning": "there is"
+    },
+    {
+      "word": "di",
+      "meaning": "of"
+    },
+    {
+      "word": "nuovo",
+      "meaning": "new (Che c'è di nuovo? = What's new?)"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere)"
+    },
+    {
+      "word": "trovato",
+      "meaning": "found (from trovare)"
+    },
+    {
+      "word": "lavoro",
+      "meaning": "job; also I work (from lavorare)"
+    },
+    {
+      "word": "congratulazioni",
+      "meaning": "congratulations"
+    },
+    {
+      "word": "fai",
+      "meaning": "you do (from fare)"
+    },
+    {
+      "word": "faccio",
+      "meaning": "I do (from fare); Faccio il medico = I'm a doctor"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "medico",
+      "meaning": "doctor"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "ospedale",
+      "meaning": "hospital"
+    },
+    {
+      "word": "bello",
+      "meaning": "nice, beautiful"
+    },
+    {
+      "word": "una",
+      "meaning": "a, an; one (una volta = once)"
+    },
+    {
+      "word": "casa",
+      "meaning": "house, home"
+    },
+    {
+      "word": "com'è",
+      "meaning": "what is it like?"
+    },
+    {
+      "word": "è",
+      "meaning": "it is (from essere)"
+    },
+    {
+      "word": "grande",
+      "meaning": "big"
+    },
+    {
+      "word": "balcone",
+      "meaning": "balcony"
+    },
+    {
+      "word": "hai",
+      "meaning": "you have (from avere)"
+    },
+    {
+      "word": "già",
+      "meaning": "already, yet"
+    },
+    {
+      "word": "mangiato",
+      "meaning": "eaten (from mangiare)"
+    },
+    {
+      "word": "andiamo",
+      "meaning": "let's go, shall we go (from andare)"
+    },
+    {
+      "word": "al",
+      "meaning": "to the, at the"
+    },
+    {
+      "word": "bar",
+      "meaning": "café, coffee bar"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "ancora",
+      "meaning": "yet (non ancora = not yet)"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "fame",
+      "meaning": "hunger (Ho fame = I'm hungry)"
+    },
+    {
+      "word": "cosa",
+      "meaning": "thing (che cosa = what)"
+    },
+    {
+      "word": "fatto",
+      "meaning": "done, made (from fare)"
+    },
+    {
+      "word": "oggi",
+      "meaning": "today"
+    },
+    {
+      "word": "prima",
+      "meaning": "first"
+    },
+    {
+      "word": "colazione",
+      "meaning": "breakfast"
+    },
+    {
+      "word": "poi",
+      "meaning": "then"
+    },
+    {
+      "word": "preso",
+      "meaning": "taken (from prendere)"
+    },
+    {
+      "word": "la",
+      "meaning": "the"
+    },
+    {
+      "word": "metro",
+      "meaning": "subway"
+    },
+    {
+      "word": "lavorato",
+      "meaning": "worked (from lavorare)"
+    },
+    {
+      "word": "finito",
+      "meaning": "finished (from finire)"
+    },
+    {
+      "word": "l'università",
+      "meaning": "university, college"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand (grazie mille = thanks so much)"
+    },
+    {
+      "word": "mai",
+      "meaning": "ever; never"
+    },
+    {
+      "word": "visto",
+      "meaning": "seen (from vedere)"
+    },
+    {
+      "word": "venezia",
+      "meaning": "Venice"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "volta",
+      "meaning": "time, occasion (una volta = once)"
+    },
+    {
+      "word": "sabato",
+      "meaning": "Saturday; on Saturday"
+    },
+    {
+      "word": "vado",
+      "meaning": "I go (from andare)"
+    },
+    {
+      "word": "a",
+      "meaning": "to, at"
+    },
+    {
+      "word": "vuoi",
+      "meaning": "you want (from volere)"
+    },
+    {
+      "word": "venire",
+      "meaning": "to come"
+    },
+    {
+      "word": "volentieri",
+      "meaning": "gladly, I'd love to"
+    },
+    {
+      "word": "ora",
+      "meaning": "hour, time (a che ora = at what time)"
+    },
+    {
+      "word": "prendo",
+      "meaning": "I take (from prendere)"
+    },
+    {
+      "word": "treno",
+      "meaning": "train"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "sette",
+      "meaning": "seven"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (from andare); va bene = okay"
+    },
+    {
+      "word": "ci",
+      "meaning": "each other, us (ci vediamo = see you)"
+    },
+    {
+      "word": "vediamo",
+      "meaning": "we see (from vedere)"
+    },
+    {
+      "word": "alla",
+      "meaning": "at the, to the"
+    },
+    {
+      "word": "stazione",
+      "meaning": "station"
+    }
+  ]
+}

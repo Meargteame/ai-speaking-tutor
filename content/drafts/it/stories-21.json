@@ -1,0 +1,545 @@
+{
+  "unit": 21,
+  "stories": [
+    {
+      "title": "A Park in London",
+      "intro": "Anna and her friend Luca talk about where they lived when they were little.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Luca",
+          "es": "Anna, dove abitavi da piccola?",
+          "en": "Anna, where did you live when you were little?"
+        },
+        {
+          "who": "Anna",
+          "es": "Abitavo a Londra, con mia madre e mio padre.",
+          "en": "I lived in London, with my mother and my father."
+        },
+        {
+          "who": "Luca",
+          "es": "Com'era?",
+          "en": "What was it like?"
+        },
+        {
+          "who": "Anna",
+          "es": "La mia casa era piccola. Vicino c'era un parco.",
+          "en": "My house was small. There was a park nearby."
+        },
+        {
+          "who": "Luca",
+          "es": "Che cosa facevi?",
+          "en": "What did you do?"
+        },
+        {
+          "who": "Anna",
+          "es": "Giocavo a calcio nel parco.",
+          "en": "I played soccer in the park."
+        },
+        {
+          "who": "Luca",
+          "es": "A calcio? Adesso non ti piace il calcio!",
+          "en": "Soccer? Now you don't like soccer!"
+        },
+        {
+          "who": "Anna",
+          "es": "Adesso mi piace il caffè! E tu?",
+          "en": "Now I like coffee! And you?"
+        },
+        {
+          "who": "Luca",
+          "es": "Prima abitavo a Napoli. Avevo un cane.",
+          "en": "Before, I lived in Naples. I had a dog."
+        },
+        {
+          "who": "Anna",
+          "es": "Che bello! Mi piacciono i cani.",
+          "en": "How nice! I like dogs."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Anna live as a child?",
+          "options": [
+            "In London",
+            "In Naples",
+            "In Rome"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What was there near Anna's house?",
+          "options": [
+            "A museum",
+            "A park",
+            "A station"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Anna play in the park?",
+          "options": [
+            "The guitar",
+            "Basketball",
+            "Soccer"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Luca have in Naples?",
+          "options": [
+            "A dog",
+            "A cat",
+            "A bicycle"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Sara's Old School",
+      "intro": "Sara shows Anna the school she went to as a child and the place where she used to play.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sara",
+          "es": "Anna, questa era la mia scuola.",
+          "en": "Anna, this was my school."
+        },
+        {
+          "who": "Anna",
+          "es": "Che bello! È grande.",
+          "en": "How nice! It's big."
+        },
+        {
+          "who": "Sara",
+          "es": "Sì, c'erano tanti bambini.",
+          "en": "Yes, there were lots of children."
+        },
+        {
+          "who": "Anna",
+          "es": "Dove abitavi?",
+          "en": "Where did you live?"
+        },
+        {
+          "who": "Sara",
+          "es": "Qui vicino. Andavo a scuola a piedi.",
+          "en": "Near here. I walked to school."
+        },
+        {
+          "who": "Anna",
+          "es": "Che cosa facevi dopo la scuola?",
+          "en": "What did you do after school?"
+        },
+        {
+          "who": "Sara",
+          "es": "Giocavo nel parco con mia sorella.",
+          "en": "I played in the park with my sister."
+        },
+        {
+          "who": "Anna",
+          "es": "Dov'è il parco? È lontano?",
+          "en": "Where is the park? Is it far?"
+        },
+        {
+          "who": "Sara",
+          "es": "No, era qui a destra. Adesso c'è un supermercato!",
+          "en": "No, it was here on the right. Now there's a supermarket!"
+        },
+        {
+          "who": "Anna",
+          "es": "Che peccato!",
+          "en": "What a shame!"
+        },
+        {
+          "who": "Sara",
+          "es": "Sì, è cambiato molto. Prima era molto tranquillo.",
+          "en": "Yes, it has changed a lot. Before, it was very quiet."
+        },
+        {
+          "who": "Anna",
+          "es": "Adesso c'è tanta gente.",
+          "en": "Now there are lots of people."
+        },
+        {
+          "who": "Sara",
+          "es": "Andiamo al bar? Vorrei un caffè.",
+          "en": "Shall we go to the café? I would like a coffee."
+        },
+        {
+          "who": "Anna",
+          "es": "Volentieri! Da piccola non bevevo caffè.",
+          "en": "Gladly! When I was little, I didn't drink coffee."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Sara show Anna?",
+          "options": [
+            "Her old house",
+            "Her old school",
+            "A museum"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How did Sara go to school?",
+          "options": [
+            "By bus",
+            "By bicycle",
+            "On foot"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is there now where the park was?",
+          "options": [
+            "A supermarket",
+            "A pharmacy",
+            "A station"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Sara want to go at the end?",
+          "options": [
+            "To the movies",
+            "To a café",
+            "Home"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Sara",
+      "gender": "f"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "luca",
+      "meaning": "Luca (a name)"
+    },
+    {
+      "word": "sara",
+      "meaning": "Sara (a name)"
+    },
+    {
+      "word": "dove",
+      "meaning": "where"
+    },
+    {
+      "word": "abitavi",
+      "meaning": "you lived, used to live (from abitare)"
+    },
+    {
+      "word": "da",
+      "meaning": "as (da piccola = as a little girl)"
+    },
+    {
+      "word": "piccola",
+      "meaning": "little, small (feminine)"
+    },
+    {
+      "word": "abitavo",
+      "meaning": "I lived, used to live (from abitare)"
+    },
+    {
+      "word": "a",
+      "meaning": "in, to, at"
+    },
+    {
+      "word": "londra",
+      "meaning": "London"
+    },
+    {
+      "word": "con",
+      "meaning": "with"
+    },
+    {
+      "word": "mia",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "madre",
+      "meaning": "mother"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "mio",
+      "meaning": "my (masculine)"
+    },
+    {
+      "word": "padre",
+      "meaning": "father"
+    },
+    {
+      "word": "com'era",
+      "meaning": "what was it like"
+    },
+    {
+      "word": "la",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "casa",
+      "meaning": "house, home"
+    },
+    {
+      "word": "era",
+      "meaning": "it was (from essere)"
+    },
+    {
+      "word": "c'era",
+      "meaning": "there was"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "parco",
+      "meaning": "park"
+    },
+    {
+      "word": "che",
+      "meaning": "what; how (che bello = how nice)"
+    },
+    {
+      "word": "cosa",
+      "meaning": "thing (che cosa = what)"
+    },
+    {
+      "word": "facevi",
+      "meaning": "you did, used to do (from fare)"
+    },
+    {
+      "word": "giocavo",
+      "meaning": "I played, used to play (from giocare)"
+    },
+    {
+      "word": "calcio",
+      "meaning": "soccer"
+    },
+    {
+      "word": "nel",
+      "meaning": "in the"
+    },
+    {
+      "word": "adesso",
+      "meaning": "now"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "ti",
+      "meaning": "to you (ti piace = you like)"
+    },
+    {
+      "word": "piace",
+      "meaning": "is pleasing (from piacere)"
+    },
+    {
+      "word": "il",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "è",
+      "meaning": "is; has (from essere)"
+    },
+    {
+      "word": "cambiato",
+      "meaning": "changed (from cambiare)"
+    },
+    {
+      "word": "molto",
+      "meaning": "a lot, very"
+    },
+    {
+      "word": "tu",
+      "meaning": "you"
+    },
+    {
+      "word": "prima",
+      "meaning": "before"
+    },
+    {
+      "word": "napoli",
+      "meaning": "Naples"
+    },
+    {
+      "word": "avevo",
+      "meaning": "I had (from avere)"
+    },
+    {
+      "word": "cane",
+      "meaning": "dog"
+    },
+    {
+      "word": "bello",
+      "meaning": "nice, beautiful"
+    },
+    {
+      "word": "mi",
+      "meaning": "to me (mi piacciono = I like)"
+    },
+    {
+      "word": "piacciono",
+      "meaning": "are pleasing (from piacere)"
+    },
+    {
+      "word": "i",
+      "meaning": "the (masculine plural)"
+    },
+    {
+      "word": "cani",
+      "meaning": "dogs"
+    },
+    {
+      "word": "questa",
+      "meaning": "this (feminine)"
+    },
+    {
+      "word": "scuola",
+      "meaning": "school"
+    },
+    {
+      "word": "grande",
+      "meaning": "big"
+    },
+    {
+      "word": "c'erano",
+      "meaning": "there were"
+    },
+    {
+      "word": "tanti",
+      "meaning": "lots of, many"
+    },
+    {
+      "word": "bambini",
+      "meaning": "children"
+    },
+    {
+      "word": "qui",
+      "meaning": "here"
+    },
+    {
+      "word": "vicino",
+      "meaning": "near, nearby"
+    },
+    {
+      "word": "andavo",
+      "meaning": "I went, used to go (from andare)"
+    },
+    {
+      "word": "piedi",
+      "meaning": "feet (a piedi = on foot)"
+    },
+    {
+      "word": "dopo",
+      "meaning": "after"
+    },
+    {
+      "word": "sorella",
+      "meaning": "sister"
+    },
+    {
+      "word": "dov'è",
+      "meaning": "where is"
+    },
+    {
+      "word": "lontano",
+      "meaning": "far"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "destra",
+      "meaning": "right (a destra = on the right)"
+    },
+    {
+      "word": "c'è",
+      "meaning": "there is"
+    },
+    {
+      "word": "supermercato",
+      "meaning": "supermarket"
+    },
+    {
+      "word": "peccato",
+      "meaning": "shame, pity"
+    },
+    {
+      "word": "diverso",
+      "meaning": "different"
+    },
+    {
+      "word": "tranquillo",
+      "meaning": "quiet, peaceful"
+    },
+    {
+      "word": "tanta",
+      "meaning": "lots of, so much"
+    },
+    {
+      "word": "gente",
+      "meaning": "people"
+    },
+    {
+      "word": "andiamo",
+      "meaning": "let's go, shall we go (from andare)"
+    },
+    {
+      "word": "al",
+      "meaning": "to the"
+    },
+    {
+      "word": "bar",
+      "meaning": "café, bar"
+    },
+    {
+      "word": "vorrei",
+      "meaning": "I would like (from volere)"
+    },
+    {
+      "word": "caffè",
+      "meaning": "coffee"
+    },
+    {
+      "word": "volentieri",
+      "meaning": "gladly"
+    },
+    {
+      "word": "bevevo",
+      "meaning": "I drank, used to drink (from bere)"
+    }
+  ]
+}
