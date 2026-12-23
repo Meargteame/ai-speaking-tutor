@@ -40,7 +40,7 @@ export function OpenInBrowserScreen() {
             <p className="mt-4 max-w-[34rem] text-ink-muted sm:text-lg md:text-xl">{o.intro}</p>
           </div>
           <div aria-hidden="true" className="relative mt-4 h-[240px] lg:mt-auto lg:h-[300px]">
-            <SpeechBubble className="absolute top-2 left-1/2 ml-6 px-5 py-2 shadow-lg" tailClassName="-bottom-1.5 left-6">
+            <SpeechBubble className="absolute top-2 left-1/2 ml-6 px-5 py-2" tailClassName="-bottom-1.5 left-6">
               <span className="font-display text-4xl font-extrabold leading-none tracking-widest text-accent-ink">⋯</span>
             </SpeechBubble>
             <Buddy kind="maya" mood="smile" pose="wave" className="absolute bottom-[8%] left-1/2 w-[36%] max-w-[220px] -translate-x-1/2 animate-float" />

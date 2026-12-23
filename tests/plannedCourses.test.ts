@@ -9,7 +9,7 @@ test("planned languages have unique ids and a name in their own script", () => {
 });
 
 test("a language that is open drops out of the coming-soon list", () => {
-  const open = COURSES.map((c) => c.meta.id);
+  const open: string[] = COURSES.map((c) => c.meta.id);
   assert.ok(comingSoon(open).every((p) => !open.includes(p.course)));
   assert.equal(comingSoon([]).length, PLANNED_COURSES.length);
   assert.equal(comingSoon(["it"]).some((p) => p.id === "it"), false);

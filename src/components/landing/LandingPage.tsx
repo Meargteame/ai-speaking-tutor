@@ -100,7 +100,7 @@ function Today({ mood, onMood }: { mood: Mood | null; onMood: (m: Mood | null) =
  */
 function FeatureCard({ picture, name, title, body, shift = "-right-[8%]" }: { picture: string; name: string; title: string; body: string; shift?: string }) {
   return (
-    <li className="relative isolate flex min-h-[340px] flex-col overflow-hidden rounded-[28px] bg-accent-ink p-7 shadow-[5px_5px_0_#2a1585]">
+    <li className="relative isolate flex min-h-[340px] flex-col overflow-hidden rounded-[28px] bg-accent-ink p-7">
       <h3 className="font-display text-[28px] leading-tight font-bold text-[#ffffff]">{title}</h3>
       <p className="mt-2 text-[17px] leading-[26px] text-[var(--color-hero-from)]">{body}</p>
       {/* the character's name, in the open corner beside the picture */}
@@ -175,7 +175,7 @@ function FeedbackSplit() {
       <SectionHead center title="How it works" />
       <ul className="mt-10 grid gap-4 md:grid-cols-3">
         {steps.map(([title, body]) => (
-          <li key={title} className="rounded-[28px] border-2 border-line bg-surface p-7 shadow-[5px_5px_0_var(--color-line)]">
+          <li key={title} className="rounded-[28px] border-2 border-line bg-surface p-7">
             <h3 className="font-display text-[28px] leading-tight font-bold">{title}</h3>
             <p className="mt-2 text-[17px] leading-[26px] text-ink-muted">{body}</p>
           </li>
@@ -208,7 +208,7 @@ function Stats() {
     <section aria-label="Talkly in numbers" className={wrap}>
       <ul className="grid gap-4 rounded-[32px] bg-[var(--tint-lilac)] p-6 sm:grid-cols-2 md:p-10 lg:grid-cols-4">
         {placeholderStats.map(([n, label]) => (
-          <li key={label} className="rounded-[22px] bg-surface p-6 text-center shadow-[4px_4px_0_var(--color-line)]">
+          <li key={label} className="rounded-[22px] bg-surface p-6 text-center">
             <p className="font-display text-[clamp(2.25rem,3.5vw,3rem)] leading-none font-extrabold text-accent-ink">{n}</p>
             <p className="mt-2 text-[16px] font-bold text-ink-muted">{label}</p>
           </li>
@@ -237,7 +237,7 @@ function Ways() {
         <h2 className="text-[clamp(2.1rem,3.8vw,3.25rem)] leading-[1.05] font-display font-bold tracking-[-0.01em]">For whatever you need!</h2>
         <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {scenarios.map((x) => (
-            <li key={x.id} className="relative isolate min-h-[300px] overflow-hidden rounded-[28px] border-2 border-line bg-surface p-7 shadow-[5px_5px_0_var(--color-line)]">
+            <li key={x.id} className="relative isolate min-h-[300px] overflow-hidden rounded-[28px] border-2 border-line bg-surface p-7">
               <h3 className="max-w-[18rem] font-display text-[26px] leading-tight font-bold">{scenarioMoment[x.key]}</h3>
               {/* eslint-disable-next-line @next/next/no-img-element -- a small still cutout, already sized */}
               <img src={`/scenarios/${x.key}.webp`} alt="" aria-hidden="true" loading="lazy" draggable={false} className="pointer-events-none absolute -right-6 -bottom-8 -z-10 h-[190px] w-auto max-w-none select-none" />
@@ -275,7 +275,7 @@ function ProductBand() {
           <p className="mt-3 text-[15px] font-bold text-ink-muted">Free talk with Lucía comes with Premium.</p>
         </div>
 
-        <div data-ui className="rounded-[28px] border-2 border-line bg-surface p-5 shadow-[6px_6px_0_var(--color-line)] md:p-7">
+        <div data-ui className="rounded-[28px] border-2 border-line bg-surface p-5 md:p-7">
           <p className="text-[15px] font-bold text-ink-muted">Example · {scenario.title}</p>
           <p className="mt-1 font-display text-2xl leading-tight font-bold">Nice talking, {turns} turns in Spanish</p>
           <p className="mt-3 text-[17px]">You reached {reached.length} of {scenario.goals.length} goals.</p>

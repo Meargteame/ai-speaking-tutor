@@ -14,7 +14,7 @@ export function PremiumCard({ className }: { className?: string }) {
     <section
       aria-labelledby="premium-title"
       className={cx(
-        "relative isolate flex min-h-[300px] flex-col overflow-clip rounded-card bg-[linear-gradient(150deg,var(--color-primary),var(--color-accent-ink))] p-6 text-on-primary shadow-glow md:p-8",
+        "relative isolate flex min-h-[300px] flex-col overflow-clip rounded-card bg-[linear-gradient(150deg,var(--color-primary),var(--color-accent-ink))] p-6 text-on-primary md:p-8",
         className,
       )}
     >

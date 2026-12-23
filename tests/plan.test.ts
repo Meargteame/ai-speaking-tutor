@@ -23,7 +23,7 @@ test("checkpoint replaces the lesson once a unit's lessons are done", () => {
 });
 
 test("the learner model's focus is added", () => {
-  const p = planDay({ ...base, lesson: { unit: 1, title: "x" }, focus: "pronunciation", weakSound: { id: "r", title: "R and RR" } });
+  const p = planDay({ ...base, dailyGoal: 15, lesson: { unit: 1, title: "x" }, focus: "pronunciation", weakSound: { id: "r", title: "R and RR" } });
   assert.deepEqual(p.map((i) => i.kind), ["lesson", "sound"]);
   assert.equal(p[1].why, "Your weakest skill right now");
   assert.match(p[1].title, /R and RR/);
@@ -31,14 +31,14 @@ test("the learner model's focus is added", () => {
 
 test("conversation focus without premium falls back to a story", () => {
   const story = { id: "s1", title: "At the café", weak: false };
-  assert.deepEqual(kinds({ ...base, lesson: { unit: 1, title: "x" }, focus: "conversation", story }), ["lesson", "story"]);
-  assert.deepEqual(kinds({ ...base, lesson: { unit: 1, title: "x" }, focus: "conversation", story, premium: true }), ["lesson", "talk"]);
+  assert.deepEqual(kinds({ ...base, dailyGoal: 15, lesson: { unit: 1, title: "x" }, focus: "conversation", story }), ["lesson", "story"]);
+  assert.deepEqual(kinds({ ...base, dailyGoal: 15, lesson: { unit: 1, title: "x" }, focus: "conversation", story, premium: true }), ["lesson", "talk"]);
 });
 
-test("fills up to a bigger daily goal, never past 4 items", () => {
+test("fills up to a bigger daily goal, never past 3 items", () => {
   const p = planDay({ ...base, dailyGoal: 30, dueReview: 3, lesson: { unit: 1, title: "x" }, story: { id: "s", title: "t", weak: false }, premium: true });
   assert.equal(p.length, MAX_ITEMS);
-  assert.ok(p.reduce((n, i) => n + i.minutes, 0) >= 20);
+  assert.ok(p.reduce((n, i) => n + i.minutes, 0) >= 15);
 });
 
 test("stops filling once the goal is covered", () => {
@@ -46,7 +46,11 @@ test("stops filling once the goal is covered", () => {
 });
 
 test("done items are ticked and review stays after it is done", () => {
-  const p = planDay({ ...base, reviewedToday: true, lesson: { unit: 1, title: "x" }, focus: "listening", story: { id: "s", title: "t", weak: true }, done: { sound: false, story: true, talk: false } });
+  const p = planDay({ ...base, dailyGoal: 15, reviewedToday: true, lesson: { unit: 1, title: "x" }, focus: "listening", story: { id: "s", title: "t", weak: true }, done: { sound: false, story: true, talk: false } });
   assert.deepEqual(p.map((i) => [i.kind, i.done]), [["review", true], ["lesson", false], ["story", true]]);
   assert.match(p[2].title, /again/);
+});
+
+test("no extra for the weakest skill once the daily minutes are covered", () => {
+  assert.deepEqual(kinds({ ...base, dailyGoal: 5, dueReview: 6, lesson: { unit: 1, title: "x" }, focus: "pronunciation" }), ["review", "lesson"]);
 });

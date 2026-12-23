@@ -71,7 +71,7 @@ export const asks: Record<number, Ask[]> = {
     {
   q: "Et pour manger?",
   en: "And to eat?",
-  accept: ["croissant", "croque _", "croque", "salade"],
+  accept: ["croissant", "croque _", "croque", "salade", "sandwich"],
   hint: "Un croissant, s'il vous plaît.",
   tip: "Choose some food: “Un croissant”, “Un croque-monsieur” or “Une salade”.",
   reply: "Parfait!",
@@ -172,6 +172,15 @@ export const asks: Record<number, Ask[]> = {
   replyEn: "Yes, of course! Have a look.",
 },
     {
+  q: "Soixante-dix et dix, ça fait combien?",
+  en: "Seventy and ten, how much is that?",
+  accept: ["quatre vingts", "quatre vingt", "80"],
+  hint: "Ça fait quatre-vingts.",
+  tip: "Add them up out loud: seventy and ten is “quatre-vingts” (four twenties).",
+  reply: "Oui, quatre-vingts! Bravo!",
+  replyEn: "Yes, eighty! Well done!",
+},
+    {
   q: "Et avec ça?",
   en: "Anything else?",
   accept: ["c est tout", "c est tout merci", "non merci", "non c est tout", "et aussi _", "et aussi du _", "et aussi des _", "et aussi un _", "et aussi une _", "je voudrais _", "je voudrais du _", "je voudrais des _", "je voudrais un _", "je voudrais une _", "ca fait combien", "ca fait combien en tout", "c est combien"],
@@ -219,13 +228,13 @@ export const asks: Record<number, Ask[]> = {
   replyEn: "OK, thanks!",
 },
     {
-  q: "Samedi, on se retrouve où?",
-  en: "On Saturday, where shall we meet?",
-  accept: ["devant _", "devant _ _", "au _", "a la _", "a l _", "a _"],
-  hint: "Devant le …",
-  tip: "Say a place: “Devant le musée” or “Au café”.",
-  reply: "D'accord! À samedi!",
-  replyEn: "OK! See you Saturday!",
+  q: "Qu'est-ce que tu vas faire demain?",
+  en: "What are you going to do tomorrow?",
+  accept: ["je vais _", "vais _", "demain je vais _"],
+  hint: "Demain, je vais travailler.",
+  tip: "Start with “Je vais” and add an action: “Je vais travailler”.",
+  reply: "D'accord! Et samedi, on se retrouve au café?",
+  replyEn: "OK! And shall we meet at the café on Saturday?",
 },
     {
   q: "On se retrouve à quelle heure samedi?",
@@ -486,19 +495,10 @@ export const asks: Record<number, Ask[]> = {
   q: "Qu'est-ce que tu fais le soir?",
   en: "What do you do in the evening?",
   accept: ["je regarde la tele", "je fais la cuisine", "je rentre a la maison", "je me couche a _ heures", "je me couche a _ heure", "le soir je regarde la tele", "le soir je fais la cuisine", "le soir je rentre a la maison", "regarde la tele", "fais la cuisine", "la tele", "la cuisine", "je regarde _ _", "je fais _ _"],
-  hint: "Le soir, je fais la cuisine.",
+  hint: "Le soir, je regarde la télé.",
   tip: "Say one thing you do: “Je regarde la télé” or “Je fais la cuisine”.",
   reply: "Super! Moi, je regarde la télé.",
   replyEn: "Great! I watch TV.",
-},
-    {
-  q: "Tu fais du sport?",
-  en: "Do you exercise?",
-  accept: ["je fais du sport tous les jours", "je fais du sport souvent", "je fais du sport parfois", "je fais souvent du sport", "je fais parfois du sport", "je fais du sport _ fois par semaine", "je fais du sport le _", "je ne fais jamais de sport", "je ne fais pas de sport", "tous les jours", "souvent", "parfois", "jamais", "_ fois par semaine", "le _", "oui _", "non _", "oui tous les jours", "non jamais"],
-  hint: "Oui, je fais du sport … fois par semaine.",
-  tip: "Say how often: “souvent”, “parfois”, “tous les jours” or “deux fois par semaine”.",
-  reply: "D'accord! Moi, je fais du sport le samedi.",
-  replyEn: "OK! I exercise on Saturdays.",
 },
     {
   q: "Qu'est-ce que tu fais le matin?",
@@ -508,6 +508,15 @@ export const asks: Record<number, Ask[]> = {
   tip: "Put two things in order: “D'abord, …, ensuite …”.",
   reply: "C'est parfait! Moi, d'abord, je bois un café.",
   replyEn: "That's perfect! First, I drink a coffee.",
+},
+    {
+  q: "Qu'est-ce que tu as fait hier?",
+  en: "What did you do yesterday?",
+  accept: ["j ai _", "j ai _ _", "j ai _ _ _", "hier j ai _", "hier soir j ai _", "je suis alle _", "je suis allee _", "je suis reste a la maison", "je suis restee a la maison", "travaille", "regarde", "mange", "fait", "pris", "bu"],
+  hint: "Hier soir, j'ai regardé un film.",
+  tip: "Say one thing you did: “J'ai travaillé”, “J'ai regardé un film” or “J'ai fait la cuisine”.",
+  reply: "Ah, d'accord! Moi, j'ai fait la cuisine.",
+  replyEn: "Oh, OK! I cooked.",
 },
     {
   q: "Tu te couches à quelle heure?",
@@ -595,13 +604,13 @@ export const asks: Record<number, Ask[]> = {
   replyEn: "Oh, great! Got it.",
 },
     {
-  q: "Il fait chaud chez toi, en ce moment?",
-  en: "Is it hot where you are right now?",
-  accept: ["oui il fait _", "oui il fait tres _", "non il fait _", "non il fait un peu _", "il fait _", "il fait tres _", "il fait un peu _", "il fait _ degres", "il fait _ _ degres", "il pleut", "il neige", "il y a du _", "oui", "non", "chaud", "froid"],
-  hint: "Oui, il fait très chaud.",
-  tip: "Say “Oui” or “Non”, then the weather: “il fait très chaud”, “il fait un peu froid”.",
-  reply: "Ah, ici il fait un peu froid!",
-  replyEn: "Oh, here it's a bit cold!",
+  q: "Il a fait beau le week-end dernier?",
+  en: "Was the weather nice last weekend?",
+  accept: ["il a fait _", "il a fait tres _", "il a plu", "il a neige", "oui", "non"],
+  hint: "Oui, il a fait beau.",
+  tip: "Say how the weather was: “Il a fait beau”, “Il a fait froid” or “Il a plu”.",
+  reply: "Ah, d'accord! Ici, il a plu.",
+  replyEn: "Oh, OK! Here it rained.",
 },
     {
   q: "Quel temps fait-il en été chez toi?",
@@ -691,9 +700,9 @@ export const asks: Record<number, Ask[]> = {
     {
   q: "Tout va bien?",
   en: "Is everything OK?",
-  accept: ["oui", "tres bien", "c est delicieux", "delicieux", "c est tres bon", "tres bon", "ca va", "encore du pain", "une carafe d eau", "un verre de _", "je n ai pas de _", "il n y a pas de _"],
-  hint: "Oui, c'est délicieux! Encore du pain, s'il vous plaît.",
-  tip: "Say how the food is, and ask for something: “Encore du pain” or “Une carafe d'eau”.",
+  accept: ["oui", "tres bien", "c est delicieux", "delicieux", "c est tres bon", "tres bon", "ca va", "encore du pain", "une carafe d eau", "un verre de _", "je n ai pas de _", "il n y a pas de _", "vous pourriez _ _ _"],
+  hint: "Oui, c'est délicieux! Vous pourriez apporter du pain?",
+  tip: "Say how the food is, and ask for something: “Vous pourriez apporter du pain?” or “Une carafe d'eau”.",
   reply: "Merci! Je reviens tout de suite.",
   replyEn: "Thank you! I'll be right back.",
 },
@@ -760,7 +769,7 @@ export const asks: Record<number, Ask[]> = {
   en: "Hi! What did you do today?",
   accept: ["j ai _", "je suis alle _", "je suis allee _", "j ai travaille", "j ai mange", "j ai pris", "j ai bu", "au musee", "au restaurant", "le metro", "au cafe"],
   hint: "J'ai travaillé et j'ai …",
-  tip: "Start with “J'ai” and a word like travaillé, mangé or pris. Or say “Je suis allé” (a woman says “allée”).",
+  tip: "Start with “J'ai” and a word like travaillé, mangé, pris or bu.",
   reply: "Très bien! Moi, j'ai travaillé.",
   replyEn: "Very good! I worked.",
 },
@@ -850,15 +859,6 @@ export const asks: Record<number, Ask[]> = {
   ],
   19: [
     {
-  q: "Qu'est-ce que tu as fait hier?",
-  en: "What did you do yesterday?",
-  accept: ["j ai _", "j ai _ _", "j ai _ _ _", "hier j ai _", "hier soir j ai _", "je suis alle _", "je suis allee _", "je suis reste a la maison", "je suis restee a la maison", "travaille", "regarde", "mange", "fait", "pris", "bu"],
-  hint: "Hier soir, j'ai regardé un film.",
-  tip: "Say one thing you did: “J'ai travaillé”, “J'ai regardé un film” or “J'ai fait la cuisine”.",
-  reply: "Ah, d'accord! Moi, j'ai fait la cuisine.",
-  replyEn: "Oh, OK! I cooked.",
-},
-    {
   q: "Tu es allé où, samedi?",
   en: "Where did you go on Saturday?",
   accept: ["je suis alle _", "je suis allee _", "je suis alle _ _", "je suis allee _ _", "je suis alle _ _ _", "je suis allee _ _ _", "je suis reste a la maison", "je suis restee a la maison", "au _", "a la _", "a _", "chez _", "chez mes parents", "a la maison"],
@@ -868,13 +868,22 @@ export const asks: Record<number, Ask[]> = {
   replyEn: "Oh, OK! I went to my parents' place.",
 },
     {
-  q: "Et ton week-end, c'était comment?",
-  en: "And how was your weekend?",
-  accept: ["c etait _", "c etait _ _", "c etait un peu _", "c etait tres _", "super", "bien", "tres bien", "pas mal", "genial", "nul", "ennuyeux", "il a fait beau", "je me suis bien amuse", "je me suis bien amusee"],
-  hint: "C'était super!",
-  tip: "Say how it was: “C'était super!”, “C'était bien” or “C'était un peu ennuyeux”.",
-  reply: "Ah, d'accord! Moi, je suis restée à la maison.",
-  replyEn: "Oh, OK! I stayed at home.",
+  q: "Tu es arrivé à Paris quand?",
+  en: "When did you arrive in Paris?",
+  accept: ["je suis arrive _", "je suis arrivee _", "hier", "hier soir", "avant hier", "il y a _ jours", "lundi", "mardi", "samedi", "dimanche"],
+  hint: "Je suis arrivé hier.",
+  tip: "Say when you got there: “Je suis arrivé hier” (a woman writes “arrivée”).",
+  reply: "Ah, d'accord! Bienvenue à Paris!",
+  replyEn: "Oh, OK! Welcome to Paris!",
+},
+    {
+  q: "Tu t'es levé à quelle heure ce matin?",
+  en: "What time did you get up this morning?",
+  accept: ["je me suis leve _", "je me suis levee _", "a _ heures", "a _ heure", "tard", "tot"],
+  hint: "Je me suis levé à … heures.",
+  tip: "Start with “Je me suis levé” and add a time, or say “tard” (late).",
+  reply: "D'accord! Moi, je me suis levée tard.",
+  replyEn: "OK! I got up late.",
 },
     {
   q: "Tu as mangé au restaurant quand?",
@@ -1132,13 +1141,31 @@ export const asks: Record<number, Ask[]> = {
   ],
   25: [
     {
-  q: "Qu'est-ce que tu es en train de faire?",
-  en: "What are you doing right now?",
-  accept: ["je suis en train de _", "je suis en train d _", "en train de _", "en train d _", "j apprends _", "j etudie _", "j etudie", "je travaille", "je mange", "je lis", "je bois _", "je regarde _", "je fais _", "je parle _", "je joue _", "j ecoute _"],
-  hint: "Je suis en train de travailler.",
-  tip: "Say what you are doing now: “Je suis en train de…” and an action, like “travailler” or “manger”.",
-  reply: "Super! Moi, je suis en train de boire un café.",
-  replyEn: "Great! I'm drinking a coffee.",
+  q: "Tu as un passe-temps insolite?",
+  en: "Do you have an unusual hobby?",
+  accept: ["je ne comprends pas", "comprends pas", "ca veut dire quoi", "ca veut dire quoi _", "vous pouvez repeter", "tu peux repeter", "plus lentement", "je ne sais pas", "un instant", "je cherche le mot", "comment on dit ca en francais", "ca veut dire", "pardon"],
+  hint: "Je ne comprends pas. Ça veut dire quoi?",
+  tip: "Don't know a word? Say “Je ne comprends pas” or “Ça veut dire quoi?”",
+  reply: "Pas de problème! « Insolite », ça veut dire « bizarre ».",
+  replyEn: "No problem! “Insolite” means “strange”.",
+},
+    {
+  q: "Qu'est-ce que tu cherches?",
+  en: "What are you looking for?",
+  accept: ["c est un truc pour _", "c est comme _", "je cherche le mot", "c est pour _", "c est une personne _", "c est un _ pour _"],
+  hint: "Je cherche le mot. C'est un truc pour ouvrir les bouteilles.",
+  tip: "Can't say the word? Describe it: “C'est un truc pour…” or “C'est comme…”.",
+  reply: "Ah, un ouvre-bouteille! Voilà!",
+  replyEn: "Oh, a bottle opener! Here you go!",
+},
+    {
+  q: "C'est quoi, ton film préféré?",
+  en: "What's your favorite movie?",
+  accept: ["alors", "voyons", "un instant", "attendez", "je reflechis", "bonne question"],
+  hint: "Alors... voyons... un instant.",
+  tip: "Buy yourself time first: “Alors…”, “Voyons…” or “Un instant”.",
+  reply: "Prends ton temps!",
+  replyEn: "Take your time!",
 },
     {
   q: "Regarde la photo. Qu'est-ce qu'il y a?",
@@ -1148,24 +1175,6 @@ export const asks: Record<number, Ask[]> = {
   tip: "Say what you see: “Sur la photo, il y a…” and a person or a thing.",
   reply: "Oui, c'est vrai! Et la famille a l'air contente.",
   replyEn: "Yes, that's right! And the family looks happy.",
-},
-    {
-  q: "Tu apprends le français depuis quand?",
-  en: "How long have you been learning French?",
-  accept: ["depuis _", "depuis _ _", "j apprends le francais depuis _", "j apprends le francais depuis _ _", "j apprends depuis _", "j apprends depuis _ _", "_ an", "_ ans", "_ mois", "_ semaine", "_ semaines"],
-  hint: "J'apprends le français depuis …",
-  tip: "Say how long: “depuis” plus a time, like “depuis un an” or “depuis deux mois”.",
-  reply: "Bravo! Tu parles déjà bien!",
-  replyEn: "Well done! You already speak well!",
-},
-    {
-  q: "Tu as un passe-temps insolite?",
-  en: "Do you have an unusual hobby?",
-  accept: ["je ne comprends pas", "comprends pas", "ca veut dire quoi", "ca veut dire quoi _", "vous pouvez repeter", "tu peux repeter", "plus lentement", "je ne sais pas", "un instant", "je cherche le mot", "comment on dit ca en francais", "ca veut dire", "pardon"],
-  hint: "Je ne comprends pas. Ça veut dire quoi?",
-  tip: "Don't know a word? Say “Je ne comprends pas” or “Ça veut dire quoi?”",
-  reply: "Pas de problème! « Insolite », ça veut dire « bizarre ».",
-  replyEn: "No problem! “Insolite” means “strange”.",
 },
     {
   q: "Bonjour! Présentez-vous, s'il vous plaît.",
@@ -1211,12 +1220,12 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Un café, s'il vous plaît", "A coffee, please"),
   tip: "Say “s'il vous plaît” as three quick beats: seel-voo-PLEH. The final t is silent. Hear it slowly, then try again.",
-  phrases: [p("Un café", "A coffee"), p("Un thé", "A tea"), p("Un jus d'orange", "An orange juice"), p("S'il vous plaît", "Please"), p("Un café, s'il vous plaît", "A coffee, please"), p("Pour moi, un thé", "For me, a tea")],
+  phrases: [p("Un café", "A coffee"), p("Un thé", "A tea"), p("Un jus d'orange", "An orange juice"), p("S'il vous plaît", "Please"), p("Un café, s'il vous plaît", "A coffee, please"), p("Pour moi, un jus d'orange", "For me, an orange juice")],
 },
     {
   speak: p("Je voudrais un croissant", "I would like a croissant"),
   tip: "In “voudrais”, the “ais” sounds like “eh” and the s is silent: voo-DREH. In “croissant”, don't say the final t: krwa-SAHN. Hear it slowly, then try again.",
-  phrases: [p("Un croissant", "A croissant"), p("Un croque-monsieur", "A toasted ham and cheese sandwich"), p("Une salade", "A salad"), p("Je voudrais un croissant", "I would like a croissant"), p("Je vais prendre une salade", "I'll have a salad"), p("Et pour moi, un croque-monsieur", "And for me, a toasted ham and cheese sandwich")],
+  phrases: [p("Un croissant", "A croissant"), p("Un croque-monsieur", "A toasted ham and cheese sandwich"), p("Une salade", "A salad"), p("Je voudrais un croissant", "I would like a croissant"), p("Je vais prendre une salade", "I'll have a salad"), p("Et pour moi, un sandwich", "And for me, a sandwich")],
 },
     {
   speak: p("Ça fait combien, s'il vous plaît?", "How much is the total, please?"),
@@ -1258,19 +1267,24 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Excusez-moi, où est la pharmacie?", "Excuse me, where is the pharmacy?"),
   tip: "“ph” is an f sound, and the stress is light on the last part: far-ma-SEE. Hear it slowly, then try again.",
-  phrases: [p("Excusez-moi", "Excuse me"), p("Où est la gare?", "Where is the station?"), p("C'est loin?", "Is it far?"), p("Tournez à gauche", "Turn left"), p("Allez tout droit", "Go straight ahead"), p("Je prends le métro", "I take the metro")],
+  phrases: [p("Excusez-moi, où est la gare?", "Excuse me, where is the station?"), p("C'est loin?", "Is it far?"), p("Tournez à gauche", "Turn left"), p("Tournez à droite", "Turn right"), p("Allez tout droit", "Go straight ahead"), p("Je prends le métro", "I take the metro")],
 },
   ],
   4: [
     {
   speak: p("Un kilo de pommes, s'il vous plaît", "A kilo of apples, please"),
   tip: "“Pommes” is one short syllable, POM. The -es at the end is silent. Hear it slowly, then try again.",
-  phrases: [p("Des pommes", "Some apples"), p("Des fraises", "Some strawberries"), p("Un kilo de pommes", "A kilo of apples"), p("Une barquette de fraises", "A small box of strawberries"), p("Je voudrais des fraises", "I would like some strawberries"), p("C'est combien, le kilo?", "How much is it per kilo?")],
+  phrases: [p("Des pommes", "Some apples"), p("Des fraises", "Some strawberries"), p("Un kilo de pommes", "A kilo of apples"), p("Une barquette de fraises", "A small box of strawberries"), p("Je voudrais du pain", "I would like some bread"), p("C'est combien, le kilo?", "How much is it per kilo?")],
 },
     {
   speak: p("Vous avez du fromage?", "Do you have any cheese?"),
   tip: "Join “vous” and “avez”: the s becomes a z sound, voo-za-VAY. Let your voice rise at the end. Hear it slowly, then try again.",
   phrases: [p("Du pain", "Some bread"), p("Une baguette", "A baguette"), p("Du fromage", "Some cheese"), p("Un morceau de comté", "A piece of Comté cheese"), p("Vous avez du fromage?", "Do you have any cheese?"), p("Qu'est-ce que vous avez?", "What do you have?")],
+},
+    {
+  speak: p("Ça fait soixante-quinze euros", "That's seventy-five euros"),
+  tip: "Seventy-five is “sixty-fifteen”: swah-sahnt-KANZ. Link it to “euros” with a z sound: kahn-zuh-ROH. Hear it slowly, then try again.",
+  phrases: [p("Soixante-dix", "Seventy"), p("Quatre-vingts", "Eighty"), p("Quatre-vingt-dix", "Ninety"), p("Ça fait soixante-quinze euros", "That's seventy-five euros"), p("C'est quatre-vingt-cinq euros", "It's eighty-five euros"), p("C'est très cher", "It's very expensive")],
 },
     {
   speak: p("C'est tout, merci", "That's all, thank you"),
@@ -1280,14 +1294,14 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Une baguette et du fromage, s'il vous plaît", "A baguette and some cheese, please"),
   tip: "For “du”, round your lips as if to say “oo”, then say “ee”. Keep it all in one smooth breath. Hear it slowly, then try again.",
-  phrases: [p("Un kilo de pommes, s'il vous plaît", "A kilo of apples, please"), p("Vous avez du fromage?", "Do you have any cheese?"), p("Une baguette, s'il vous plaît", "A baguette, please"), p("C'est combien, le kilo?", "How much is it per kilo?"), p("C'est tout, merci", "That's all, thank you"), p("Ça fait combien en tout?", "How much is that altogether?")],
+  phrases: [p("Un kilo de pommes, s'il vous plaît", "A kilo of apples, please"), p("Vous avez du fromage?", "Do you have any cheese?"), p("Une baguette, s'il vous plaît", "A baguette, please"), p("Ça fait soixante-quinze euros", "That's seventy-five euros"), p("C'est tout, merci", "That's all, thank you"), p("Ça fait combien en tout?", "How much is that altogether?")],
 },
   ],
   5: [
     {
   speak: p("Aujourd'hui, on est lundi", "Today is Monday"),
   tip: "Say “aujourd'hui” as oh-zhoor-DWEE. The j is soft, like the s in “measure”, and the last part is quick: dwee. Hear it slowly, then try again.",
-  phrases: [p("Aujourd'hui", "Today"), p("Demain", "Tomorrow"), p("Lundi", "Monday"), p("Samedi", "Saturday"), p("On est quel jour?", "What day is it?"), p("Aujourd'hui, on est lundi", "Today is Monday")],
+  phrases: [p("Aujourd'hui", "Today"), p("Demain", "Tomorrow"), p("On est lundi", "It's Monday"), p("Samedi", "Saturday"), p("On est quel jour?", "What day is it?"), p("Aujourd'hui, on est lundi", "Today is Monday")],
 },
     {
   speak: p("Il est trois heures", "It is three o'clock"),
@@ -1302,12 +1316,12 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("On se retrouve à quelle heure?", "What time shall we meet?"),
   tip: "“On” is a nasal sound: say it through your nose and don't touch the n. In “heure”, the h is silent: just ER with rounded lips. Hear it slowly, then try again.",
-  phrases: [p("On se retrouve où?", "Where shall we meet?"), p("On se retrouve à quelle heure?", "What time shall we meet?"), p("Devant le musée", "In front of the museum"), p("Au café", "At the café"), p("D'accord", "OK"), p("À samedi!", "See you Saturday!")],
+  phrases: [p("Qu'est-ce que tu vas faire?", "What are you going to do?"), p("Je vais travailler", "I'm going to work"), p("On se retrouve au café?", "Shall we meet at the café?"), p("On se retrouve à quelle heure?", "What time shall we meet?"), p("Devant le musée", "In front of the museum"), p("D'accord, à samedi!", "OK, see you Saturday!")],
 },
     {
   speak: p("À sept heures, devant le musée", "At seven o'clock, in front of the museum"),
   tip: "The p in “sept” is silent, and the t joins onto “heures”: seh-TER. Hear it slowly, then try again.",
-  phrases: [p("Tu es libre samedi?", "Are you free on Saturday?"), p("Oui, je suis libre", "Yes, I'm free"), p("Désolé, je ne peux pas", "Sorry, I can't (a woman writes Désolée)"), p("On se retrouve à quelle heure?", "What time shall we meet?"), p("À sept heures", "At seven o'clock"), p("D'accord, à samedi!", "OK, see you Saturday!")],
+  phrases: [p("Tu es libre samedi?", "Are you free on Saturday?"), p("Je vais travailler", "I'm going to work"), p("Désolé, je ne peux pas", "Sorry, I can't (a woman writes Désolée)"), p("On se retrouve à quelle heure?", "What time shall we meet?"), p("À sept heures", "At seven o'clock"), p("D'accord, à samedi!", "OK, see you Saturday!")],
 },
   ],
   6: [
@@ -1322,14 +1336,14 @@ export const defs: Record<number, LessonDef[]> = {
   phrases: [p("Une chambre simple", "A single room"), p("Une chambre double", "A double room"), p("Avec salle de bains", "With a bathroom"), p("Avec vue sur la mer", "With a sea view"), p("Je voudrais une chambre double", "I would like a double room"), p("C'est combien, la nuit?", "How much is it per night?")],
 },
     {
-  speak: p("Où est l'ascenseur?", "Where is the lift (elevator)?"),
+  speak: p("Où est l'ascenseur?", "Where is the elevator?"),
   tip: "Say “ascenseur” as a-sahn-SEUR: the c before e is an s, and “eu” is like the “ur” in “fur” with rounded lips. Let your voice rise at the end. Hear it slowly, then try again.",
-  phrases: [p("La clé", "The key"), p("Le code wifi", "The wifi code"), p("L'ascenseur", "The lift (elevator)"), p("Où est l'ascenseur?", "Where is the lift (elevator)?"), p("Quel est le code wifi?", "What is the wifi code?"), p("Le petit-déjeuner est à quelle heure?", "What time is breakfast?")],
+  phrases: [p("La clé", "The key"), p("Le code wifi", "The wifi code"), p("L'ascenseur", "The elevator"), p("Où est l'ascenseur?", "Where is the elevator?"), p("Quel est le code wifi?", "What is the wifi code?"), p("Le petit-déjeuner est à quelle heure?", "What time is breakfast?")],
 },
     {
   speak: p("Le chauffage ne marche pas", "The heating doesn't work"),
   tip: "In “chauffage”, ch is sh, “au” is oh, and the g is soft like the s in “measure”: show-FAHZH. Keep “ne” short and light. Hear it slowly, then try again.",
-  phrases: [p("Il y a un problème", "There is a problem"), p("Le chauffage ne marche pas", "The heating doesn't work"), p("La douche ne marche pas", "The shower doesn't work"), p("Il n'y a pas de serviettes", "There are no towels"), p("C'est très bruyant", "It's very noisy"), p("Je peux changer de chambre?", "Can I change rooms?")],
+  phrases: [p("Il y a un problème", "There is a problem"), p("Le chauffage ne marche pas", "The heating doesn't work"), p("La douche ne marche pas", "The shower doesn't work"), p("Il n'y a pas de serviettes", "There are no towels"), p("Vous pouvez m'aider?", "Can you help me?"), p("Je peux changer de chambre?", "Can I change rooms?")],
 },
     {
   speak: p("J'ai une réservation pour deux nuits", "I have a booking for two nights"),
@@ -1346,7 +1360,7 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("J'ai vingt-cinq ans", "I am twenty-five"),
   tip: "In “vingt-cinq” you say the t, but in “ans” you don't say the s. Keep “ans” short and nasal, through your nose: zhay vant-SANK ahn. Hear it slowly, then try again.",
-  phrases: [p("Tu as quel âge?", "How old are you? (to a friend)"), p("Vous avez quel âge?", "How old are you? (polite)"), p("J'ai vingt-cinq ans", "I am twenty-five"), p("Elle a quel âge?", "How old is she?"), p("Il a dix ans", "He is ten"), p("Ma mère a soixante ans", "My mother is sixty")],
+  phrases: [p("Tu as quel âge?", "How old are you? (to a friend)"), p("Vous avez quel âge?", "How old are you? (polite)"), p("J'ai vingt-cinq ans", "I am twenty-five"), p("Elle a quel âge?", "How old is she?"), p("Il a dix ans", "He is ten"), p("Ma mère a soixante-douze ans", "My mother is seventy-two")],
 },
     {
   speak: p("J'ai deux enfants", "I have two children"),
@@ -1378,7 +1392,7 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Vous pouvez répéter?", "Can you say that again?"),
   tip: "Both “é” in “répéter” sound like “ay”, and the final r is silent: voo poo-VAY ray-pay-TAY. Hear it slowly, then try again.",
-  phrases: [p("Quel est ton numéro?", "What's your number?"), p("Quel est votre numéro de téléphone?", "What's your phone number? (polite)"), p("Quelle est votre adresse e-mail?", "What's your email address? (polite)"), p("C'est paul arobase gmail point com", "It's paul at gmail dot com"), p("Vous pouvez répéter?", "Can you say that again?"), p("Plus lentement, s'il vous plaît", "More slowly, please")],
+  phrases: [p("Quel est ton numéro?", "What's your number?"), p("Quel est votre numéro?", "What's your number? (polite)"), p("Quelle est votre adresse e-mail?", "What's your email address? (polite)"), p("C'est paul arobase gmail point com", "It's paul at gmail dot com"), p("Vous pouvez répéter?", "Can you say that again?"), p("Plus lentement, s'il vous plaît", "More slowly, please")],
 },
     {
   speak: p("Je commence à neuf heures", "I start at nine"),
@@ -1400,12 +1414,12 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Elle est gentille", "She is kind"),
   tip: "The g in “gentille” is soft, like the s in “measure”, and “ille” sounds like “eey”: zhahn-TEEY. Hear it slowly, then try again.",
-  phrases: [p("Il est sympa", "He is nice"), p("Elle est gentille", "She is kind"), p("Il est drôle", "He is funny"), p("Elle est timide", "She is shy"), p("Il est très intelligent", "He is very smart"), p("Elle est un peu bavarde", "She is a bit chatty")],
+  phrases: [p("Il est sympa", "He is nice"), p("Elle est gentille", "She is kind"), p("Il est drôle", "He is funny"), p("Elle est un peu timide", "She is a bit shy"), p("Il est très intelligent", "He is very smart"), p("Elle est un peu bavarde", "She is a bit chatty")],
 },
     {
   speak: p("Je suis fatigué / fatiguée", "I'm tired"),
   tip: "“Fatigué” and “fatiguée” sound exactly the same: fa-tee-GAY. The u after the g is silent. Hear it slowly, then try again.",
-  phrases: [p("Je suis fatigué / fatiguée", "I'm tired"), p("Je suis content / contente", "I'm happy"), p("Il est malade", "He is sick"), p("Elle est un peu triste", "She is a bit sad"), p("Il est stressé aujourd'hui", "He is stressed today"), p("Ça ne va pas", "I'm not OK")],
+  phrases: [p("Je suis fatigué / fatiguée", "I'm tired"), p("Je suis content / contente", "I'm happy"), p("Il est malade", "He is sick"), p("Elle est un peu triste", "She is a bit sad"), p("Elle est contente", "She is happy"), p("Ça ne va pas", "I'm not OK")],
 },
     {
   speak: p("Il est comment?", "What is he like?"),
@@ -1437,12 +1451,12 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Je cherche un appartement", "I'm looking for an apartment"),
   tip: "The “ch” in “cherche” is an English “sh”, twice: zhuh SHAIRSH. The “j” in “Je” is like the “s” in “measure”. Hear it slowly, then try again.",
-  phrases: [p("Je cherche un appartement", "I'm looking for an apartment"), p("Un appartement à louer", "An apartment for rent"), p("C'est combien, le loyer?", "How much is the rent?"), p("Huit cents euros par mois", "Eight hundred euros a month"), p("C'est meublé?", "Is it furnished?"), p("Je peux visiter l'appartement?", "Can I see the apartment?")],
+  phrases: [p("Je cherche un appartement", "I'm looking for an apartment"), p("Un appartement à louer", "An apartment for rent"), p("C'est combien, le loyer?", "How much is the rent?"), p("Huit cents euros par mois", "Eight hundred euros a month"), p("C'est meublé?", "Is it furnished?"), p("Je peux visiter?", "Can I see it?")],
 },
     {
   speak: p("J'ai deux chambres et un balcon", "I have two bedrooms and a balcony"),
   tip: "Don't say the “s” in “deux” or in “chambres”: duh SHAHM-bruh. “Et” is just “ay”, with no t sound. Hear it slowly, then try again.",
-  phrases: [p("Il y a une cuisine et un salon", "There is a kitchen and a living room"), p("J'habite dans un appartement", "I live in an apartment"), p("C'est très calme", "It's very quiet"), p("Les clés sont sur la table", "The keys are on the table"), p("C'est combien, le loyer?", "How much is the rent?"), p("Je peux visiter l'appartement?", "Can I see the apartment?")],
+  phrases: [p("Il y a une cuisine et un salon", "There is a kitchen and a living room"), p("J'habite dans un appartement", "I live in an apartment"), p("C'est très calme", "It's very quiet"), p("Les clés sont sur la table", "The keys are on the table"), p("C'est combien, le loyer?", "How much is the rent?"), p("Je peux visiter?", "Can I see it?")],
 },
   ],
   11: [
@@ -1452,24 +1466,24 @@ export const defs: Record<number, LessonDef[]> = {
   phrases: [p("Le matin", "In the morning"), p("Je me lève à sept heures", "I get up at seven"), p("Je prends une douche", "I take a shower"), p("Je prends le petit-déjeuner", "I have breakfast"), p("Je bois un café", "I drink a coffee"), p("Je pars à huit heures", "I leave at eight")],
 },
     {
-  speak: p("Le soir, je regarde la télé", "In the evening, I watch TV"),
-  tip: "In “regarde” the e is soft and the r comes from the back of the throat: ruh-GARD. “Télé” is tay-LAY. Hear it slowly, then try again.",
-  phrases: [p("L'après-midi", "In the afternoon"), p("Le soir", "In the evening"), p("Je rentre à la maison", "I go home"), p("Je fais la cuisine", "I cook"), p("Je regarde la télé", "I watch TV"), p("Je me couche à onze heures", "I go to bed at eleven")],
-},
-    {
   speak: p("Je fais du sport deux fois par semaine", "I exercise twice a week"),
   tip: "“Fois” sounds like “fwah”, and the s is silent. “Semaine” is suh-MEN. Hear it slowly, then try again.",
-  phrases: [p("Tous les jours", "Every day"), p("Souvent", "Often"), p("Parfois", "Sometimes"), p("Deux fois par semaine", "Twice a week"), p("Je fais du sport le samedi", "I exercise on Saturdays"), p("Je ne bois jamais de café", "I never drink coffee")],
+  phrases: [p("Je regarde la télé", "I watch TV"), p("Je me couche à onze heures", "I go to bed at eleven"), p("Tous les jours", "Every day"), p("Souvent", "Often"), p("Parfois", "Sometimes"), p("Je fais du sport deux fois par semaine", "I exercise twice a week")],
 },
     {
   speak: p("D'abord, je prends une douche", "First, I take a shower"),
   tip: "“D'abord” is da-BOR: the final d is silent. In “prends” the d and s are silent too, and the “en” is said through the nose: PRAHN. Hear it slowly, then try again.",
-  phrases: [p("D'abord", "First"), p("Ensuite", "Then / Next"), p("Puis", "Then"), p("Enfin", "Finally"), p("D'abord, je prends une douche", "First, I take a shower"), p("Après le travail, je rentre à la maison", "After work, I go home")],
+  phrases: [p("D'abord", "First"), p("Ensuite", "Then / Next"), p("Puis", "Then"), p("Enfin", "Finally"), p("D'abord, je prends une douche", "First, I take a shower"), p("Après le travail, je rentre", "After work, I go home")],
+},
+    {
+  speak: p("Hier soir, j'ai regardé un film", "Last night, I watched a movie"),
+  tip: "“Hier” is one quick syllable, and the h is silent: yair. In “regardé”, the end sounds like “day”: ruh-gar-DAY. Hear it slowly, then try again.",
+  phrases: [p("Hier", "Yesterday"), p("Hier soir", "Last night"), p("Hier, j'ai travaillé", "Yesterday, I worked"), p("J'ai regardé un film", "I watched a movie"), p("J'ai fait la cuisine", "I cooked"), p("Qu'est-ce que tu as fait hier?", "What did you do yesterday?")],
 },
     {
   speak: p("Je me lève tous les jours à sept heures", "I get up at seven every day"),
   tip: "In “tous les jours” the s of “tous” is silent: too lay ZHOOR. The “j” is soft, like the s in “pleasure”. Hear it slowly, then try again.",
-  phrases: [p("Je me lève à sept heures", "I get up at seven"), p("Je prends le petit-déjeuner", "I have breakfast"), p("D'abord, je prends une douche", "First, I take a shower"), p("Le soir, je regarde la télé", "In the evening, I watch TV"), p("Je me couche à onze heures", "I go to bed at eleven"), p("Je me lève tous les jours à sept heures", "I get up at seven every day")],
+  phrases: [p("Je me lève à sept heures", "I get up at seven"), p("Hier, j'ai travaillé", "Yesterday, I worked"), p("D'abord, je prends une douche", "First, I take a shower"), p("Le soir, je regarde la télé", "In the evening, I watch TV"), p("Je me couche à onze heures", "I go to bed at eleven"), p("Je me lève tous les jours à sept heures", "I get up at seven every day")],
 },
   ],
   12: [
@@ -1486,17 +1500,17 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Je joue de la guitare", "I play the guitar"),
   tip: "“Joue” sounds like zhoo, and the g in “guitare” is hard, like in “go”: ghee-TAR (the u is silent). Hear it slowly, then try again.",
-  phrases: [p("Je joue au football", "I play soccer (football)"), p("Je joue de la guitare", "I play the guitar"), p("Je fais du vélo", "I go cycling"), p("Je fais de la natation", "I go swimming"), p("Je vais au cinéma", "I go to the movies"), p("Qu'est-ce que tu fais le week-end?", "What do you do on the weekend?")],
+  phrases: [p("Je joue au football", "I play soccer (football)"), p("Je joue de la guitare", "I play the guitar"), p("Je fais du vélo", "I go cycling"), p("Je fais de la natation", "I go swimming"), p("J'ai joué au tennis hier", "I played tennis yesterday"), p("Qu'est-ce que tu fais le week-end?", "What do you do on the weekend?")],
 },
     {
   speak: p("Avec plaisir!", "I'd love to!"),
   tip: "An s between two vowels sounds like z: a-vek pleh-ZEER. Keep the r soft, at the back of your throat. Hear it slowly, then try again.",
-  phrases: [p("Tu veux aller au cinéma?", "Do you want to go to the movies?"), p("Tu veux venir?", "Do you want to come?"), p("On va au restaurant?", "Should we go to a restaurant?"), p("Avec plaisir!", "I'd love to!"), p("Bonne idée!", "Good idea!"), p("Une autre fois, peut-être", "Maybe another time")],
+  phrases: [p("Tu veux aller au cinéma?", "Do you want to go to the movies?"), p("Tu veux venir?", "Do you want to come?"), p("On va au restaurant?", "Should we go to a restaurant?"), p("Avec plaisir!", "I'd love to!"), p("Bonne idée!", "Good idea!"), p("Une autre fois", "Another time")],
 },
     {
-  speak: p("Tu veux aller au cinéma samedi?", "Do you want to go to the movies on Saturday?"),
-  tip: "In “veux” the x is silent: round your lips and say vuh. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
-  phrases: [p("J'aime la musique", "I like music"), p("Moi aussi", "Me too"), p("Moi non plus", "Me neither"), p("Je fais du vélo", "I go cycling"), p("Tu veux aller au cinéma?", "Do you want to go to the movies?"), p("Avec plaisir!", "I'd love to!")],
+  speak: p("Tu veux venir samedi?", "Do you want to come on Saturday?"),
+  tip: "In “veux” the x is silent: round your lips and say vuh. “Venir” is vuh-NEER. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+  phrases: [p("J'aime le cinéma", "I like movies"), p("Moi aussi", "Me too"), p("Moi non plus", "Me neither"), p("Je fais du vélo", "I go cycling"), p("Tu veux venir?", "Do you want to come?"), p("Avec plaisir!", "I'd love to!")],
 },
   ],
   13: [
@@ -1508,22 +1522,22 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("En été, il fait chaud", "In summer, it's hot"),
   tip: "Join “en” and “été” into one smooth word: keep the nose sound in “en”, then add an n: ahn-nay-TAY. Hear it slowly, then try again.",
-  phrases: [p("Le printemps", "Spring"), p("L'été", "Summer"), p("L'hiver", "Winter"), p("En été, il fait chaud", "In summer, it's hot"), p("L'automne", "Fall"), p("Ma saison préférée, c'est l'été", "My favorite season is summer")],
+  phrases: [p("Le printemps", "Spring"), p("En mars", "In March"), p("En hiver", "In winter"), p("En été, il fait chaud", "In summer, it's hot"), p("L'automne", "Fall"), p("Ma saison préférée, c'est l'été", "My favorite season is summer")],
 },
     {
   speak: p("Joyeux anniversaire!", "Happy birthday!"),
   tip: "“Joyeux” starts with a soft zh sound, like the s in “pleasure”: zhwa-YUH. Then “anniversaire” is ah-nee-vair-SAIR. Hear it slowly, then try again.",
-  phrases: [p("On est le combien?", "What's the date?"), p("On est le trois mai", "It's May third"), p("Le premier janvier", "January first"), p("C'est quand, ton anniversaire?", "When is your birthday?"), p("Mon anniversaire, c'est le douze mars", "My birthday is March twelfth"), p("Joyeux anniversaire!", "Happy birthday!")],
+  phrases: [p("On est le combien?", "What's the date?"), p("On est le trois mai", "It's May third"), p("Le premier janvier", "January first"), p("C'est quand, ton anniversaire?", "When is your birthday?"), p("C'est le douze mars", "It's March twelfth"), p("Joyeux anniversaire!", "Happy birthday!")],
 },
     {
-  speak: p("Il y a du vent", "It's windy"),
-  tip: "Say “il y a” fast, like one word: eel-YA. In “vent” the t is silent and the n goes into your nose: vahn. Hear it slowly, then try again.",
-  phrases: [p("Il fait très chaud aujourd'hui", "It's very hot today"), p("Il fait un peu froid", "It's a bit cold"), p("Il neige", "It's snowing"), p("Il y a du vent", "It's windy"), p("Il fait vingt degrés", "It's twenty degrees"), p("Quel beau temps!", "What lovely weather!")],
+  speak: p("Le week-end dernier, il a fait beau", "Last weekend, the weather was nice"),
+  tip: "Say “il a fait” as three quick sounds: eel ah FEH. “Beau” is just “boh”. Hear it slowly, then try again.",
+  phrases: [p("Il a fait beau", "The weather was nice"), p("Il a fait froid", "It was cold"), p("Il a plu", "It rained"), p("C'était super!", "It was great!"), p("C'était comment?", "How was it?"), p("Le week-end dernier", "Last weekend")],
 },
     {
   speak: p("Aujourd'hui, il fait beau et chaud", "Today, the weather is nice and hot"),
   tip: "Keep it smooth in one breath, and don't say the t in “fait” or “et”: oh-zhoor-DWEE, eel feh BOH ay SHOH. Hear it slowly, then try again.",
-  phrases: [p("Quel temps fait-il?", "What's the weather like?"), p("Il fait beau", "The weather is nice"), p("Il pleut", "It's raining"), p("En été, il fait chaud", "In summer, it's hot"), p("C'est quand, ton anniversaire?", "When is your birthday?"), p("Mon anniversaire, c'est le douze mars", "My birthday is March twelfth")],
+  phrases: [p("Quel temps fait-il?", "What's the weather like?"), p("Il fait beau", "The weather is nice"), p("Il pleut", "It's raining"), p("Il a fait beau", "The weather was nice"), p("C'est quand, ton anniversaire?", "When is your birthday?"), p("C'est le douze mars", "It's March twelfth")],
 },
   ],
   14: [
@@ -1535,7 +1549,7 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Vous l'avez en bleu?", "Do you have it in blue?"),
   tip: "For “bleu”, say “uh” with your lips pushed out round: BLUH. Let your voice rise at the end: voo la-vay ahn BLUH? Hear it slowly, then try again.",
-  phrases: [p("En noir", "In black"), p("En bleu", "In blue"), p("En rouge", "In red"), p("Vous l'avez en blanc?", "Do you have it in white?"), p("Quelle taille?", "What size?"), p("Je fais du quarante", "I'm a size 40")],
+  phrases: [p("En noir", "In black"), p("En blanc", "In white"), p("En rouge", "In red"), p("Vous l'avez en bleu?", "Do you have it in blue?"), p("Quelle taille?", "What size?"), p("Je fais du quarante", "I'm a size 40")],
 },
     {
   speak: p("Je peux l'essayer?", "Can I try it on?"),
@@ -1557,12 +1571,12 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Je voudrais réserver une table", "I'd like to book a table"),
   tip: "In “réserver” the s sounds like a z, and the end rhymes with “day”: ray-zair-VAY. Hear it slowly, then try again.",
-  phrases: [p("Je voudrais réserver une table", "I'd like to book a table"), p("Une table pour deux personnes", "A table for two people"), p("Pour ce soir, à huit heures", "For tonight, at eight o'clock"), p("Vous avez une table pour quatre?", "Do you have a table for four?"), p("En terrasse, s'il vous plaît", "Outside on the terrace, please"), p("C'est à quel nom?", "What name is it under?")],
+  phrases: [p("Je voudrais réserver une table", "I'd like to book a table"), p("Pour deux personnes", "For two people"), p("Pour ce soir", "For tonight"), p("Vous avez une table pour quatre?", "Do you have a table for four?"), p("En terrasse, s'il vous plaît", "Outside on the terrace, please"), p("C'est à quel nom?", "What name is it under?")],
 },
     {
   speak: p("Quel est le plat du jour?", "What is today's special?"),
   tip: "The t at the end of “plat” is silent: PLA. “Jour” starts like the s in “measure”: ZHOOR. Hear it slowly, then try again.",
-  phrases: [p("La carte, s'il vous plaît", "The menu, please"), p("L'entrée", "The starter (appetizer)"), p("Le plat", "The main course"), p("Le dessert", "The dessert"), p("Quel est le plat du jour?", "What is today's special?"), p("Qu'est-ce que vous recommandez?", "What do you recommend?")],
+  phrases: [p("La carte, s'il vous plaît", "The menu, please"), p("L'entrée", "The starter (appetizer)"), p("Le plat", "The main course"), p("Le dessert", "The dessert"), p("Le plat du jour", "Today's special"), p("Qu'est-ce que vous recommandez?", "What do you recommend?")],
 },
     {
   speak: p("Je ne mange pas de viande", "I don't eat meat"),
@@ -1572,12 +1586,12 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Une carafe d'eau, s'il vous plaît", "A pitcher of tap water, please"),
   tip: "“D'eau” is one short sound: DOH. “Carafe” is ka-RAF, with the stress at the end. Hear it slowly, then try again.",
-  phrases: [p("Une carafe d'eau, s'il vous plaît", "A pitcher of tap water, please"), p("Encore du pain, s'il vous plaît", "More bread, please"), p("Un verre de vin rouge", "A glass of red wine"), p("Je n'ai pas de fourchette", "I don't have a fork"), p("C'est délicieux!", "It's delicious!"), p("C'est très bon", "It's very good")],
+  phrases: [p("Une carafe d'eau", "A pitcher of tap water"), p("Vous pourriez apporter du pain?", "Could you bring some bread?"), p("Un verre de vin rouge", "A glass of red wine"), p("Je n'ai pas de fourchette", "I don't have a fork"), p("C'est délicieux!", "It's delicious!"), p("C'est très bon", "It's very good")],
 },
     {
   speak: p("Une table pour deux personnes, s'il vous plaît", "A table for two people, please"),
   tip: "In “personnes” the last s is silent: pair-SONN, with an o like in “not”. For “deux”, round your lips and say “duh”. Hear it slowly, then try again.",
-  phrases: [p("Je voudrais réserver une table", "I'd like to book a table"), p("Une table pour deux personnes", "A table for two people"), p("Quel est le plat du jour?", "What is today's special?"), p("Je vais prendre le poulet", "I'll have the chicken"), p("Je ne mange pas de viande", "I don't eat meat"), p("C'est délicieux!", "It's delicious!")],
+  phrases: [p("Je voudrais réserver une table", "I'd like to book a table"), p("Pour deux personnes", "For two people"), p("Quel est le plat du jour?", "What is today's special?"), p("Je vais prendre le poulet", "I'll have the chicken"), p("Je ne mange pas de viande", "I don't eat meat"), p("C'est délicieux!", "It's delicious!")],
 },
   ],
   16: [
@@ -1604,24 +1618,24 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("J'ai mal à la gorge depuis deux jours", "I've had a sore throat for two days"),
   tip: "The French r in “gorge” comes from the back of the throat, like a soft gargle: GORZH. For “deux”, say “duh” with your lips pushed forward. Hear it slowly, then try again.",
-  phrases: [p("J'ai mal à la tête", "I have a headache"), p("Je ne me sens pas bien", "I don't feel well"), p("J'ai de la fièvre", "I have a fever"), p("Je voudrais un rendez-vous", "I'd like an appointment"), p("Depuis deux jours", "For two days"), p("Vous avez quelque chose pour la toux?", "Do you have something for a cough?")],
+  phrases: [p("J'ai mal à la tête", "I have a headache"), p("Je ne me sens pas bien", "I don't feel well"), p("J'ai de la fièvre", "I have a fever"), p("Je voudrais un rendez-vous", "I'd like an appointment"), p("Depuis hier", "Since yesterday"), p("Vous avez quelque chose pour la toux?", "Do you have something for a cough?")],
 },
   ],
   17: [
     {
   speak: p("J'ai pris le métro", "I took the metro"),
   tip: "In “pris” the s is silent: zhay PREE luh may-TROH. Hear it slowly, then try again.",
-  phrases: [p("J'ai travaillé", "I worked"), p("J'ai mangé au restaurant", "I ate at a restaurant"), p("J'ai pris le métro", "I took the metro"), p("Je suis allé / allée au musée", "I went to the museum"), p("Ce matin, j'ai bu un café", "This morning, I drank a coffee"), p("Qu'est-ce que tu as fait aujourd'hui?", "What did you do today?")],
+  phrases: [p("J'ai travaillé", "I worked"), p("J'ai mangé au restaurant", "I ate at a restaurant"), p("J'ai pris le métro", "I took the metro"), p("J'ai visité le musée", "I visited the museum"), p("J'ai bu un café", "I drank a coffee"), p("Qu'est-ce que tu as fait aujourd'hui?", "What did you do today?")],
 },
     {
   speak: p("Je n'ai pas encore mangé", "I haven't eaten yet"),
   tip: "The s of “pas” joins the next word: pah-zahn-KOR. “Mangé” ends in a clear ay: mahn-ZHAY. Hear it slowly, then try again.",
-  phrases: [p("J'ai déjà mangé", "I've already eaten"), p("Je n'ai pas encore mangé", "I haven't eaten yet"), p("Tu as déjà mangé?", "Have you eaten yet?"), p("Pas encore", "Not yet"), p("J'ai déjà fini", "I've already finished"), p("Tu as fini?", "Have you finished?")],
+  phrases: [p("J'ai déjà mangé", "I've already eaten"), p("Je n'ai pas encore mangé", "I haven't eaten yet"), p("Tu as déjà mangé?", "Have you eaten yet?"), p("Pas encore", "Not yet"), p("Je n'ai pas encore fini", "I haven't finished yet"), p("Tu as fini?", "Have you finished?")],
 },
     {
-  speak: p("Je suis allé à Paris une fois", "I went to Paris once"),
-  tip: "Join “suis” and “allé”: swee-za-LAY. “Fois” sounds like FWAH. Hear it slowly, then try again.",
-  phrases: [p("Une fois", "Once"), p("Jamais", "Never"), p("Tu es déjà allé / allée à Paris?", "Have you ever been to Paris?"), p("Je suis allé / allée à Paris une fois", "I went to Paris once"), p("Je ne suis jamais allé / allée en France", "I've never been to France"), p("J'ai déjà mangé des escargots", "I've eaten snails before")],
+  speak: p("J'ai visité Paris une fois", "I've visited Paris once"),
+  tip: "“Visité” has a z sound: vee-zee-TAY. In French, “Paris” ends with “ree”: the s is silent. Hear it slowly, then try again.",
+  phrases: [p("Jamais", "Never"), p("Une fois", "Once"), p("Tu as déjà visité Paris?", "Have you ever visited Paris?"), p("Je n'ai jamais mangé ça", "I've never eaten that"), p("J'ai vu la mer", "I've seen the sea"), p("J'ai déjà mangé des escargots", "I've eaten snails before")],
 },
     {
   speak: p("Ma sœur a eu un bébé", "My sister had a baby"),
@@ -1631,14 +1645,14 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Aujourd'hui, j'ai travaillé et j'ai pris le métro", "Today, I worked and I took the metro"),
   tip: "The t of “et” is silent: tra-va-YAY ay zhay PREE. Keep it smooth, in one breath. Hear it slowly, then try again.",
-  phrases: [p("Qu'est-ce que tu as fait aujourd'hui?", "What did you do today?"), p("J'ai travaillé", "I worked"), p("Je n'ai pas encore mangé", "I haven't eaten yet"), p("Je ne suis jamais allé / allée en France", "I've never been to France"), p("Quoi de neuf?", "What's new?"), p("Félicitations!", "Congratulations!")],
+  phrases: [p("Qu'est-ce que tu as fait aujourd'hui?", "What did you do today?"), p("J'ai déjà mangé", "I've already eaten"), p("Je n'ai pas encore fini", "I haven't finished yet"), p("J'ai vu la mer", "I've seen the sea"), p("Quoi de neuf?", "What's new?"), p("Félicitations!", "Congratulations!")],
 },
   ],
   18: [
     {
-  speak: p("Je vais visiter le musée", "I'm going to visit the museum"),
-  tip: "“Vais” sounds like “vay”. In “visiter” and “musée”, the s between two vowels sounds like z: vee-zee-TAY, mew-ZAY. Hear it slowly, then try again.",
-  phrases: [p("Je vais travailler", "I'm going to work"), p("Je vais manger au restaurant", "I'm going to eat at a restaurant"), p("Je vais visiter le musée", "I'm going to visit the museum"), p("Je vais rester à la maison", "I'm going to stay at home"), p("On va faire du vélo", "We're going to go cycling"), p("Qu'est-ce que tu vas faire?", "What are you going to do?")],
+  speak: p("On va visiter le musée", "We're going to visit the museum"),
+  tip: "“On va” is ohn-VAH: the “on” goes through your nose. “Visiter” and “musée” both have a z sound: vee-zee-TAY, mew-ZAY. Hear it slowly, then try again.",
+  phrases: [p("Je vais partir en vacances", "I'm going on vacation"), p("On va visiter le musée", "We're going to visit the museum"), p("Ils vont venir", "They're going to come"), p("Je vais manger au restaurant", "I'm going to eat at a restaurant"), p("Je vais rester à la maison", "I'm going to stay at home"), p("Qu'est-ce que tu vas faire?", "What are you going to do?")],
 },
     {
   speak: p("Ce week-end, je vais faire du vélo", "This weekend, I'm going to go cycling"),
@@ -1646,36 +1660,36 @@ export const defs: Record<number, LessonDef[]> = {
   phrases: [p("Quand?", "When?"), p("Ce week-end", "This weekend"), p("La semaine prochaine", "Next week"), p("L'année prochaine", "Next year"), p("Dans deux jours", "In two days"), p("Ce week-end, je vais faire du vélo", "This weekend, I'm going to go cycling")],
 },
     {
-  speak: p("J'aimerais aller en France", "I'd like to go to France"),
-  tip: "“J'aimerais” is zhem-RAY: the j is soft, like the s in “measure”. In “en France”, don't say the n: it just makes the vowel nasal, ahn FRAHNSS. Hear it slowly, then try again.",
-  phrases: [p("Je voudrais voyager", "I would like to travel"), p("J'aimerais voyager", "I'd like to travel"), p("J'aimerais aller en France", "I'd like to go to France"), p("Je voudrais apprendre le français", "I would like to learn French"), p("Qu'est-ce que tu voudrais faire?", "What would you like to do?"), p("Un jour, peut-être", "One day, maybe")],
+  speak: p("J'aimerais aller au Canada", "I'd like to go to Canada"),
+  tip: "“J'aimerais” is zhem-RAY. Run “aller au” together: a-LAY oh. “Canada” is ka-na-DA, with every syllable even. Hear it slowly, then try again.",
+  phrases: [p("Je voudrais voyager", "I would like to travel"), p("J'aimerais voyager", "I'd like to travel"), p("J'aimerais aller au Canada", "I'd like to go to Canada"), p("Je voudrais apprendre à nager", "I'd like to learn to swim"), p("Qu'est-ce que tu voudrais faire?", "What would you like to do?"), p("Un jour, peut-être", "One day, maybe")],
 },
     {
-  speak: p("Je vais partir en vacances", "I'm going to go on vacation"),
+  speak: p("Je vais partir en vacances", "I'm going on vacation"),
   tip: "In “vacances”, the “an” is nasal: don't say the n. The end is just a soft ss, and the final s is silent: va-KAHNSS. Hear it slowly, then try again.",
-  phrases: [p("Je vais partir en vacances", "I'm going to go on vacation (holiday)"), p("Je pars lundi", "I'm leaving on Monday"), p("Je vais prendre le train", "I'm going to take the train"), p("Je vais rester une semaine", "I'm going to stay for a week"), p("Je vais voir ma famille", "I'm going to see my family"), p("Bon voyage!", "Have a good trip!")],
+  phrases: [p("Je vais partir en vacances", "I'm going on vacation"), p("Je pars lundi", "I'm leaving on Monday"), p("Je vais prendre le train", "I'm going to take the train"), p("Je vais rester une semaine", "I'm going to stay for a week"), p("Je vais voir ma famille", "I'm going to see my family"), p("Bon voyage!", "Have a good trip!")],
 },
     {
   speak: p("La semaine prochaine, je vais partir en vacances", "Next week, I'm going to go on vacation"),
   tip: "“Prochaine” is pro-SHEN: the ch sounds like sh. Keep it smooth, one breath for the whole sentence. Hear it slowly, then try again.",
-  phrases: [p("Je vais visiter le musée", "I'm going to visit the museum"), p("Qu'est-ce que tu vas faire?", "What are you going to do?"), p("Ce week-end", "This weekend"), p("La semaine prochaine", "Next week"), p("J'aimerais aller en France", "I'd like to go to France"), p("Bon voyage!", "Have a good trip!")],
+  phrases: [p("Je vais partir en vacances", "I'm going on vacation"), p("Qu'est-ce que tu vas faire?", "What are you going to do?"), p("Ce week-end", "This weekend"), p("La semaine prochaine", "Next week"), p("J'aimerais aller au Canada", "I'd like to go to Canada"), p("Bon voyage!", "Have a good trip!")],
 },
   ],
   19: [
     {
-  speak: p("Hier soir, j'ai regardé un film", "Last night, I watched a movie"),
-  tip: "“Hier” is one quick syllable, and the h is silent: yair. In “regardé”, the end sounds like “day”: ruh-gar-DAY. Hear it slowly, then try again.",
-  phrases: [p("Hier", "Yesterday"), p("Hier soir", "Last night"), p("Hier, j'ai travaillé", "Yesterday, I worked"), p("J'ai regardé un film", "I watched a movie"), p("J'ai fait la cuisine", "I cooked"), p("Qu'est-ce que tu as fait hier?", "What did you do yesterday?")],
-},
-    {
   speak: p("Je suis allé au cinéma", "I went to the movies"),
   tip: "“Allé” and “allée” sound the same: a-LAY. Say “suis” like “swee” and link it with a z: zhuh swee-za-LAY. Hear it slowly, then try again.",
-  phrases: [p("Je suis allé / allée au cinéma", "I went to the movies"), p("Je suis allé / allée à la plage", "I went to the beach"), p("Je suis allé / allée chez mes parents", "I went to my parents' place"), p("Je suis resté / restée à la maison", "I stayed at home"), p("Tu es allé / allée où?", "Where did you go?"), p("Avec des amis", "With some friends")],
+  phrases: [p("Je suis allé / allée au cinéma", "I went to the movies"), p("Je suis allé / allée à la plage", "I went to the beach"), p("Je suis allé / allée chez mes parents", "I went to my parents' place"), p("Je suis allé / allée au musée", "I went to the museum"), p("Tu es allé / allée où?", "Where did you go?"), p("Avec des amis", "With some friends")],
 },
     {
-  speak: p("C'était super!", "It was great!"),
-  tip: "“C'était” is say-TAY: the t at the end is silent. “Super” is sue-PAIR: say “ee” with your lips rounded for the u. Hear it slowly, then try again.",
-  phrases: [p("C'était comment?", "How was it?"), p("C'était super!", "It was great!"), p("C'était bien", "It was good"), p("C'était un peu ennuyeux", "It was a bit boring"), p("Il a fait beau", "The weather was nice"), p("Je me suis bien amusé / amusée", "I had a good time")],
+  speak: p("Je suis arrivé hier", "I arrived yesterday"),
+  tip: "“Arrivé” and “arrivée” sound the same: a-ree-VAY. “Hier” is one quick sound: yair. Hear it slowly, then try again.",
+  phrases: [p("Je suis resté / restée à la maison", "I stayed at home"), p("Je suis arrivé / arrivée hier", "I arrived yesterday"), p("Elle est partie", "She left"), p("Il est parti", "He left"), p("Je suis rentré / rentrée tard", "I got home late"), p("Tu es arrivé / arrivée quand?", "When did you arrive?")],
+},
+    {
+  speak: p("Je me suis levé tard", "I got up late"),
+  tip: "Say “je me suis” quickly: zhuh muh SWEE. “Levé” is luh-VAY, and the d of “tard” is silent: TAR. Hear it slowly, then try again.",
+  phrases: [p("Je me suis levé / levée tard", "I got up late"), p("Je me suis promené / promenée", "I went for a walk"), p("Je me suis bien amusé / amusée", "I had a good time"), p("Je me suis couché / couchée tard", "I went to bed late"), p("Je me suis reposé / reposée", "I rested"), p("Ce matin, j'ai bu un café", "This morning, I drank a coffee")],
 },
     {
   speak: p("La semaine dernière, j'ai travaillé", "Last week, I worked"),
@@ -1685,7 +1699,7 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Le week-end dernier, je suis allé à la plage", "Last weekend, I went to the beach"),
   tip: "Link “suis” and “allé” with a z sound: swee-za-LAY. Say “plage” like plazh, soft like the s in “measure”. Hear it slowly, then try again.",
-  phrases: [p("Qu'est-ce que tu as fait le week-end dernier?", "What did you do last weekend?"), p("Samedi dernier, je suis allé / allée à la plage", "Last Saturday, I went to the beach"), p("Je suis resté / restée à la maison", "I stayed at home"), p("Hier soir, j'ai regardé un film", "Last night, I watched a movie"), p("C'était comment?", "How was it?"), p("Il a fait beau", "The weather was nice")],
+  phrases: [p("Qu'est-ce que tu as fait le week-end dernier?", "What did you do last weekend?"), p("Je suis allé / allée au cinéma", "I went to the movies"), p("Je suis resté / restée à la maison", "I stayed at home"), p("Je me suis bien amusé / amusée", "I had a good time"), p("Hier soir, j'ai regardé un film", "Last night, I watched a movie"), p("C'était comment?", "How was it?")],
 },
   ],
   20: [
@@ -1697,7 +1711,7 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("J'ai pris beaucoup de photos", "I took lots of photos"),
   tip: "Say “beaucoup” as boh-KOO, with the stress at the end. The s in “photos” is silent: foh-TOH. Hear it slowly, then try again.",
-  phrases: [p("J'ai visité des musées", "I visited museums"), p("On a visité la ville", "We visited the city"), p("J'ai goûté la cuisine locale", "I tried the local food"), p("J'ai fait une randonnée", "I went on a hike"), p("Je me suis baigné / baignée", "I went swimming"), p("J'ai pris beaucoup de photos", "I took lots of photos")],
+  phrases: [p("J'ai visité des musées", "I visited museums"), p("On a visité la ville", "We visited the city"), p("On a goûté la cuisine locale", "We tried the local food"), p("J'ai fait une randonnée", "I went on a hike"), p("Je me suis baigné / baignée", "I went swimming"), p("J'ai pris beaucoup de photos", "I took lots of photos")],
 },
     {
   speak: p("Il a plu tous les jours", "It rained every day"),
@@ -1707,12 +1721,12 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Ensuite, on a mangé au restaurant", "Then we ate at a restaurant"),
   tip: "Join “on a” into one: ohn-NA, with the first part through your nose. “Ensuite” is ahn-SWEET, and “mangé” is mahn-ZHAY. Hear it slowly, then try again.",
-  phrases: [p("Le premier jour", "On the first day"), p("Le dernier jour", "On the last day"), p("D'abord, j'ai pris l'avion", "First, I took the plane"), p("Ensuite, on a mangé au restaurant", "Then we ate at a restaurant"), p("C'était magnifique!", "It was beautiful!"), p("J'ai adoré!", "I loved it!")],
+  phrases: [p("Le premier jour", "On the first day"), p("Il faisait chaud", "It was hot"), p("D'abord, j'ai pris l'avion", "First, I took the plane"), p("Ensuite, on a mangé au restaurant", "Then we ate at a restaurant"), p("C'était magnifique!", "It was beautiful!"), p("J'ai adoré!", "I loved it!")],
 },
     {
   speak: p("Je suis allé / allée en Espagne avec ma famille", "I went to Spain with my family"),
   tip: "“Allé” and “allée” sound the same: a-LAY. Link “en Espagne” into one: ahn-ness-PANY. Hear it slowly, then try again.",
-  phrases: [p("Je suis allé / allée en Espagne", "I went to Spain"), p("J'ai pris l'avion", "I took the plane"), p("J'ai pris beaucoup de photos", "I took lots of photos"), p("Mon vol a eu du retard", "My flight was delayed"), p("C'était magnifique!", "It was beautiful!"), p("J'ai adoré!", "I loved it!")],
+  phrases: [p("Je suis parti / partie en vacances", "I went on vacation"), p("J'ai pris l'avion", "I took the plane"), p("J'ai pris beaucoup de photos", "I took lots of photos"), p("J'ai raté le train", "I missed the train"), p("C'était magnifique!", "It was beautiful!"), p("J'ai adoré!", "I loved it!")],
 },
   ],
   21: [
@@ -1734,12 +1748,12 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Je jouais au football avec mon frère", "I used to play soccer with my brother"),
   tip: "“Jouais” is two quick sounds, zhoo-AY, with a silent s. Keep the j soft, like the s in “measure”. Hear it slowly, then try again.",
-  phrases: [p("Je jouais au football", "I used to play soccer"), p("Je jouais avec mon frère", "I used to play with my brother"), p("J'allais à l'école à pied", "I used to walk to school"), p("Le week-end, on allait à la plage", "On weekends, we used to go to the beach"), p("Tous les étés, on allait chez mes grands-parents", "Every summer, we went to my grandparents' house"), p("Je regardais beaucoup la télé", "I used to watch a lot of TV")],
+  phrases: [p("Je jouais au football", "I used to play soccer"), p("Je jouais avec mon frère", "I used to play with my brother"), p("J'allais à l'école à pied", "I used to walk to school"), p("On allait à la plage", "We used to go to the beach"), p("Tous les étés, on allait chez mes grands-parents", "Every summer, we went to my grandparents' house"), p("Je regardais beaucoup la télé", "I used to watch a lot of TV")],
 },
     {
   speak: p("Quand j'étais petit, j'habitais dans une maison", "When I was little, I lived in a house"),
   tip: "The d in “quand” is silent, and “j'étais” follows right on: kahn zhay-TAY. Keep one breath for the whole sentence. Hear it slowly, then try again.",
-  phrases: [p("Quand j'étais petit / petite", "When I was little"), p("J'habitais dans une maison", "I lived in a house"), p("Avant, j'habitais à Lyon", "Before, I lived in Lyon"), p("C'était très calme", "It was very quiet"), p("Je jouais au football", "I used to play soccer"), p("Il y avait un parc", "There was a park")],
+  phrases: [p("Quand j'étais petit / petite", "When I was little"), p("J'avais un chien", "I had a dog"), p("Avant, j'habitais à Lyon", "Before, I lived in Lyon"), p("C'était très calme", "It was very quiet"), p("Je jouais au football", "I used to play soccer"), p("Il y avait un parc", "There was a park")],
 },
   ],
   22: [
@@ -1756,7 +1770,7 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Je voudrais prendre rendez-vous", "I'd like to make an appointment"),
   tip: "In “rendez-vous” the z and the s are silent: rahn-day-VOO, with the “rahn” said through the nose. Hear it slowly, then try again.",
-  phrases: [p("Je voudrais prendre rendez-vous", "I'd like to make an appointment"), p("Vous avez quelque chose mardi?", "Do you have anything on Tuesday?"), p("Mardi matin, c'est possible?", "Is Tuesday morning possible?"), p("Jeudi, ça vous va?", "Does Thursday work for you?"), p("Oui, ça me va", "Yes, that works for me"), p("Je dois annuler mon rendez-vous", "I need to cancel my appointment")],
+  phrases: [p("Je voudrais prendre rendez-vous", "I'd like to make an appointment"), p("Vous avez quelque chose mardi?", "Do you have anything on Tuesday?"), p("Mardi matin, c'est possible?", "Is Tuesday morning possible?"), p("Jeudi, ça vous va?", "Does Thursday work for you?"), p("Oui, ça me va", "Yes, that works for me"), p("Je dois annuler", "I need to cancel")],
 },
     {
   speak: p("Je voudrais envoyer un colis", "I'd like to send a package"),
@@ -1766,7 +1780,7 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Allô, je voudrais prendre rendez-vous, s'il vous plaît", "Hello, I'd like to make an appointment, please"),
   tip: "Keep it smooth, in one breath: a-LO, zhuh voo-DRAY prahn-druh rahn-day-VOO. Hear it slowly, then try again.",
-  phrases: [p("C'est Paul à l'appareil", "It's Paul speaking"), p("Je peux laisser un message?", "Can I leave a message?"), p("Je rappelle plus tard", "I'll call back later"), p("Je voudrais prendre rendez-vous", "I'd like to make an appointment"), p("Je dois annuler mon rendez-vous", "I need to cancel my appointment"), p("Je voudrais envoyer un colis", "I'd like to send a package")],
+  phrases: [p("C'est Paul à l'appareil", "It's Paul speaking"), p("Je peux laisser un message?", "Can I leave a message?"), p("Je rappelle plus tard", "I'll call back later"), p("Je voudrais prendre rendez-vous", "I'd like to make an appointment"), p("Je dois annuler", "I need to cancel"), p("Je voudrais envoyer un colis", "I'd like to send a package")],
 },
   ],
   23: [
@@ -1783,7 +1797,7 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Tu devrais aller chez le médecin", "You should go to the doctor"),
   tip: "“Devrais” is duh-VRAY, with the r made at the back of the throat. In “médecin” the end is a nasal sound, like “san” without the n: mayd-SAN. Hear it slowly, then try again.",
-  phrases: [p("Tu devrais aller chez le médecin", "You should go to the doctor"), p("Tu devrais te reposer", "You should rest"), p("Il faut boire beaucoup d'eau", "You need to drink lots of water"), p("N'oublie pas ton passeport", "Don't forget your passport"), p("Ne travaille pas trop", "Don't work too hard"), p("Fais attention!", "Be careful!")],
+  phrases: [p("Tu devrais aller chez le médecin", "You should go to the doctor"), p("Tu devrais te reposer", "You should rest"), p("Il faut boire de l'eau", "You need to drink water"), p("N'oublie pas ton passeport", "Don't forget your passport"), p("Ne travaille pas trop", "Don't work too hard"), p("Fais attention!", "Be careful!")],
 },
     {
   speak: p("Fais cuire dix minutes", "Cook it for ten minutes"),
@@ -1793,7 +1807,7 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("Va tout droit, puis tourne à gauche", "Go straight ahead, then turn left"),
   tip: "The t at the end of “tout” and “droit” is silent: too DRWAH. Hear it slowly, then try again.",
-  phrases: [p("Tourne à gauche", "Turn left (to a friend)"), p("Va tout droit", "Go straight ahead (to a friend)"), p("Asseyez-vous", "Have a seat"), p("Suivez-moi", "Follow me"), p("Tu devrais aller chez le médecin", "You should go to the doctor"), p("Mélange bien", "Mix well")],
+  phrases: [p("Prends le métro", "Take the metro (subway)"), p("Va tout droit", "Go straight ahead (to a friend)"), p("Asseyez-vous", "Have a seat"), p("Suivez-moi", "Follow me"), p("Tu devrais te reposer", "You should rest"), p("Mélange bien", "Mix well")],
 },
   ],
   24: [
@@ -1820,14 +1834,24 @@ export const defs: Record<number, LessonDef[]> = {
     {
   speak: p("À mon avis, Lyon est moins cher que Paris", "In my opinion, Lyon is less expensive than Paris"),
   tip: "Link “mon” and “avis”: mo-na-VEE. “Moins” is a nasal “mwan”, and “cher” sounds like “share”. Hear it slowly, then try again.",
-  phrases: [p("Qu'est-ce que tu en penses?", "What do you think (of it)?"), p("À mon avis, c'est trop cher", "In my opinion, it's too expensive"), p("Tu as raison", "You're right"), p("Lyon est moins cher que Paris", "Lyon is less expensive than Paris"), p("C'est une ville très animée", "It's a very lively city"), p("Il y a beaucoup de restaurants", "There are lots of restaurants")],
+  phrases: [p("Qu'est-ce que tu en penses?", "What do you think (of it)?"), p("À mon avis, c'est trop cher", "In my opinion, it's too expensive"), p("Tu as raison", "You're right"), p("Lyon est moins cher que Paris", "Lyon is less expensive than Paris"), p("C'est une ville très animée", "It's a very lively city"), p("C'est mieux", "It's better")],
 },
   ],
   25: [
     {
-  speak: p("Je suis en train de travailler", "I'm working (right now)"),
-  tip: "Say “en train de” as one quick chunk: ahn-TRAN-duh. Don't close your mouth on the n sounds; let the air go through your nose. Hear it slowly, then try again.",
-  phrases: [p("Qu'est-ce qui se passe?", "What's happening?"), p("Je suis en train de travailler", "I'm working (right now)"), p("Il est en train de manger", "He's eating"), p("Elle est en train de lire", "She's reading"), p("Ils sont en train de jouer", "They're playing"), p("Qu'est-ce que tu es en train de faire?", "What are you doing (right now)?")],
+  speak: p("Je ne comprends pas. Vous pouvez répéter?", "I don't understand. Can you say that again?"),
+  tip: "In “comprends”, the d and s are silent: kohm-PRAHN. Let your voice rise at the end of the question: ray-pay-TAY? Hear it slowly, then try again.",
+  phrases: [p("Vous pouvez répéter?", "Can you say that again?"), p("Ça veut dire quoi?", "What does that mean?"), p("Comment on dit ça en français?", "How do you say that in French?"), p("Plus lentement, s'il vous plaît", "More slowly, please"), p("Je ne comprends pas", "I don't understand"), p("Je ne sais pas", "I don't know")],
+},
+    {
+  speak: p("C'est un truc pour ouvrir les bouteilles", "It's a thing for opening bottles"),
+  tip: "“Truc” is a friendly word for “thing”: say “trook” with rounded lips. “Bouteilles” ends with a soft y sound: boo-TAY. Hear it slowly, then try again.",
+  phrases: [p("C'est un truc pour ouvrir les bouteilles", "It's a thing for opening bottles"), p("C'est comme une chaise", "It's like a chair"), p("Je cherche le mot", "I'm looking for the word"), p("C'est pour la cuisine", "It's for the kitchen"), p("C'est une personne qui travaille dans un hôpital", "It's a person who works in a hospital"), p("C'est comme un bus, mais plus petit", "It's like a bus, but smaller")],
+},
+    {
+  speak: p("Alors, voyons... un instant", "So, let's see... one moment"),
+  tip: "“Alors” is ah-LOR and “voyons” is vwah-YOHN, with the end through your nose. Take your time: a pause is fine. Hear it slowly, then try again.",
+  phrases: [p("Alors...", "So..."), p("Voyons...", "Let's see..."), p("Un instant, s'il vous plaît", "One moment, please"), p("Attendez", "Wait (polite)"), p("C'est une bonne question", "That's a good question"), p("Je réfléchis", "I'm thinking")],
 },
     {
   speak: p("Sur la photo, il y a une famille", "In the photo, there's a family"),
@@ -1835,19 +1859,9 @@ export const defs: Record<number, LessonDef[]> = {
   phrases: [p("Sur la photo, il y a une famille", "In the photo, there's a family"), p("À gauche, il y a un homme", "On the left, there's a man"), p("Au milieu, il y a une table", "In the middle, there's a table"), p("Au fond, on voit la mer", "In the background, you can see the sea"), p("Les enfants sont en train de jouer", "The children are playing"), p("Ils ont l'air contents", "They look happy")],
 },
     {
-  speak: p("J'apprends le français depuis un an", "I've been learning French for a year"),
-  tip: "Say “depuis” as duh-PWEE, and link “un an” into one word: uh-NAHN. The final n is not said, only the nose sound. Hear it slowly, then try again.",
-  phrases: [p("Je me présente", "Let me introduce myself"), p("Je viens du Brésil", "I'm from Brazil"), p("Je parle anglais et un peu français", "I speak English and a little French"), p("J'apprends le français depuis un an", "I've been learning French for a year"), p("J'apprends le français pour le travail", "I'm learning French for work"), p("Pendant mon temps libre, j'aime lire", "In my free time, I like to read")],
-},
-    {
-  speak: p("Je ne comprends pas", "I don't understand"),
-  tip: "In “comprends”, the d and s are silent: kohm-PRAHN. Run “je ne” together fast: zhuhn. Hear it slowly, then try again.",
-  phrases: [p("Je ne comprends pas", "I don't understand"), p("Je ne sais pas", "I don't know"), p("Ça veut dire quoi?", "What does that mean?"), p("Comment on dit ça en français?", "How do you say that in French?"), p("Je cherche le mot", "I'm looking for the word"), p("Un instant, s'il vous plaît", "One moment, please")],
-},
-    {
   speak: p("Sur la photo, les enfants sont en train de jouer", "In the photo, the children are playing"),
   tip: "Link “les enfants” with a z sound: lay-zahn-FAHN. Then keep going smoothly into “sont en train de jouer”: sohn-tahn-TRAN-duh-zhoo-AY. Hear it slowly, then try again.",
-  phrases: [p("Qu'est-ce que tu es en train de faire?", "What are you doing (right now)?"), p("Sur la photo, il y a une famille", "In the photo, there's a family"), p("Ils ont l'air contents", "They look happy"), p("J'apprends le français depuis un an", "I've been learning French for a year"), p("Je ne comprends pas", "I don't understand"), p("Comment on dit ça en français?", "How do you say that in French?")],
+  phrases: [p("Vous pouvez répéter?", "Can you say that again?"), p("Comment on dit ça en français?", "How do you say that in French?"), p("C'est un truc pour ouvrir les bouteilles", "It's a thing for opening bottles"), p("Un instant, s'il vous plaît", "One moment, please"), p("Sur la photo, il y a une famille", "In the photo, there's a family"), p("Ils ont l'air contents", "They look happy")],
 },
   ],
 };
@@ -1860,7 +1874,7 @@ const pictures: Record<string, string> = {
 };
 
 /** Phrases an English speaker could translate the same way. Never a wrong answer for each other. */
-const twins: [string, string][] = [["Comment tu t'appelles?", "Comment vous appelez-vous?"], ["Tu viens d'où?", "Vous venez d'où?"], ["Ça va?", "Comment allez-vous?"], ["Et toi?", "Et vous?"], ["C'est combien?", "Ça fait combien?"], ["Ça fait combien en tout?", "Ça fait combien?"], ["Tu as quel âge?", "Vous avez quel âge?"], ["Mon ami", "Mon amie"], ["Qu'est-ce que tu fais dans la vie?", "Qu'est-ce que vous faites dans la vie?"], ["Tu travailles où?", "Vous travaillez où?"], ["Quel est ton numéro?", "Quel est votre numéro de téléphone?"], ["Qui est-ce?", "C'est qui?"], ["Ensuite", "Puis"], ["Moi, non", "Moi non plus"], ["Il fait beau", "Il y a du soleil"], ["Je préfère celui-ci", "Je préfère celle-ci"], ["Je le prends", "Je la prends"], ["C'est délicieux!", "C'est très bon"], ["Je suis malade", "Je ne me sens pas bien"], ["Je voudrais voyager", "J'aimerais voyager"], ["Qui est à l'appareil?", "C'est de la part de qui?"], ["Tourne à gauche", "Tournez à gauche"], ["Va tout droit", "Allez tout droit"]];
+const twins: [string, string][] = [["Comment tu t'appelles?", "Comment vous appelez-vous?"], ["Tu viens d'où?", "Vous venez d'où?"], ["Ça va?", "Comment allez-vous?"], ["Et toi?", "Et vous?"], ["C'est combien?", "Ça fait combien?"], ["Ça fait combien en tout?", "Ça fait combien?"], ["Tu as quel âge?", "Vous avez quel âge?"], ["Mon ami", "Mon amie"], ["Qu'est-ce que tu fais dans la vie?", "Qu'est-ce que vous faites dans la vie?"], ["Tu travailles où?", "Vous travaillez où?"], ["Quel est ton numéro?", "Quel est votre numéro?"], ["Qui est-ce?", "C'est qui?"], ["Ensuite", "Puis"], ["Moi, non", "Moi non plus"], ["Il fait beau", "Il y a du soleil"], ["Je préfère celui-ci", "Je préfère celle-ci"], ["Je le prends", "Je la prends"], ["C'est délicieux!", "C'est très bon"], ["Je suis malade", "Je ne me sens pas bien"], ["Je voudrais voyager", "J'aimerais voyager"], ["Qui est à l'appareil?", "C'est de la part de qui?"], ["Tourne à gauche", "Tournez à gauche"], ["Va tout droit", "Allez tout droit"], ["On est lundi", "Aujourd'hui, on est lundi"], ["Je travaille demain", "Je vais travailler"], ["Alors...", "Voyons..."]];
 
 /** Words that would also make a phrase right, so they are never offered as wrong ones. */
 const alsoRight: Record<string, string[]> = {
@@ -1882,11 +1896,9 @@ const alsoRight: Record<string, string[]> = {
   "Je prends le métro": ["bus"],
   "Je vais à la gare": ["pharmacie"],
   "Ça fait combien en tout?": ["c'est"],
-  "Je voudrais des fraises": ["une barquette de"],
   "Désolé, je ne peux pas": ["Désolée"],
   "Aujourd'hui, on est lundi": ["c'est"],
   "La clé": ["clef"],
-  "C'est très bruyant": ["trop"],
   "Le chauffage ne marche pas": ["fonctionne"],
   "La douche ne marche pas": ["fonctionne"],
   "Je suis marié / mariée": ["marié", "mariée"],
@@ -1914,7 +1926,6 @@ const alsoRight: Record<string, string[]> = {
   "Parfois": ["Quelquefois"],
   "Je regarde la télé": ["télévision"],
   "Le soir, je regarde la télé": ["télévision"],
-  "Je rentre à la maison": ["chez"],
   "J'aime la musique": ["adore"],
   "J'aime le cinéma": ["adore"],
   "J'adore lire": ["aime"],
@@ -1934,9 +1945,6 @@ const alsoRight: Record<string, string[]> = {
   "Vous avez quelque chose pour la toux?": ["contre"],
   "J'ai mal ici": ["là"],
   "Je suis allé / allée au musée": ["allé", "allée"],
-  "Tu es déjà allé / allée à Paris?": ["allé", "allée"],
-  "Je suis allé / allée à Paris une fois": ["allé", "allée"],
-  "Je ne suis jamais allé / allée en France": ["allé", "allée"],
   "Qu'est-ce que tu voudrais faire?": ["aimerais"],
   "Je suis allé / allée au cinéma": ["allé", "allée"],
   "Je suis allé / allée à la plage": ["allé", "allée"],
@@ -1945,7 +1953,6 @@ const alsoRight: Record<string, string[]> = {
   "Tu es allé / allée où?": ["allé", "allée"],
   "Je me suis bien amusé / amusée": ["amusé", "amusée"],
   "Le week-end dernier, je suis allé / allée à la plage": ["allé", "allée"],
-  "Samedi dernier, je suis allé / allée à la plage": ["allé", "allée"],
   "Je suis allé / allée en Espagne": ["allée", "allé", "parti", "partie"],
   "Je suis parti / partie en vacances": ["partie", "parti"],
   "Tu es parti / partie où en vacances?": ["partie", "parti", "allé", "allée"],
@@ -1963,7 +1970,6 @@ const alsoRight: Record<string, string[]> = {
   "Mardi matin, c'est possible?": ["soir", "Lundi", "Jeudi", "Samedi", "Demain"],
   "Jeudi, ça vous va?": ["Lundi", "Mardi", "Samedi", "Demain"],
   "Vous avez quelque chose mardi?": ["lundi", "jeudi", "samedi", "demain"],
-  "Je dois annuler mon rendez-vous": ["changer"],
   "Un timbre pour le Brésil, s'il vous plaît": ["Mexique", "Vietnam"],
   "C'est Paul à l'appareil": ["Léa"],
   "Tourne à gauche": ["Tournez"],
@@ -1979,8 +1985,16 @@ const alsoRight: Record<string, string[]> = {
   "Le train est plus rapide que le bus": ["métro"],
   "Je préfère la campagne": ["ville", "mer"],
   "Ils ont l'air contents": ["Elles", "contentes"],
-  "Pendant mon temps libre, j'aime lire": ["adore"],
   "Un instant, s'il vous plaît": ["moment"],
+  "On est lundi": ["c'est"],
+  "Je suis arrivé / arrivée hier": ["arrivé", "arrivée"],
+  "Je suis rentré / rentrée tard": ["rentré", "rentrée"],
+  "Tu es arrivé / arrivée quand?": ["arrivé", "arrivée"],
+  "Je me suis levé / levée tard": ["levé", "levée"],
+  "Je me suis promené / promenée": ["promené", "promenée"],
+  "Je me suis couché / couchée tard": ["couché", "couchée"],
+  "Je me suis reposé / reposée": ["reposé", "reposée"],
+  "Je dois annuler": ["changer"],
 };
 
 /** Words learners really do mix up, the likeliest first: the best wrong answers, once they have been taught. */

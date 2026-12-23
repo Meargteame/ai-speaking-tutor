@@ -29,7 +29,7 @@ function Initial({ name, size = 44 }: { name: string; size?: number }) {
 
 function Stat({ icon, n, l }: { icon: "flame" | "target" | "mic" | "chart"; n: string; l: string }) {
   return (
-    <div className="flex items-center gap-3 rounded-[20px] border-2 border-line bg-surface px-4 py-3 shadow-[3px_3px_0_var(--color-line)]">
+    <div className="flex items-center gap-3 rounded-[20px] border-2 border-line bg-surface px-4 py-3">
       <ClayIcon name={icon} size={44} />
       <div><p className="font-display text-3xl leading-none">{n}</p><p className="mt-1 text-sm text-ink-muted">{l}</p></div>
     </div>
@@ -200,7 +200,7 @@ export function FriendsScreen() {
               {howItWorks}
             </div>
 
-            <div className="grid gap-6 lg:sticky lg:top-8">
+            <div className="grid gap-6">
               <section className={panel} aria-labelledby="mycode">
                 <h2 id="mycode" className="font-display text-2xl">Invite a friend</h2>
                 <p className="mt-1 text-ink-muted">Your code</p>

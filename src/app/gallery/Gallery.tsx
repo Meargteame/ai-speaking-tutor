@@ -143,7 +143,7 @@ function GallerySections() {
 
       <Section title="Speech bubble & ring">
         <div className="flex flex-wrap items-center gap-6">
-          <SpeechBubble className="relative px-4 py-3 shadow-md">
+          <SpeechBubble className="relative px-4 py-3">
             <p className="font-display text-lg font-bold">I’m Maya! Let’s practise.</p>
           </SpeechBubble>
           <Ring value={7 / 15} size={88} stroke={10}>

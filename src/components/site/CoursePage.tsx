@@ -27,7 +27,7 @@ const units: [level: "A1" | "A2", title: string][] = [
   ["A2", "Shopping for clothes"], ["A2", "At the restaurant"], ["A2", "Health"], ["A2", "What have you done?"],
   ["A2", "Plans and the future"], ["A2", "Last weekend"], ["A2", "Your last holiday"], ["A2", "When I was little"],
   ["A2", "Phone calls and errands"], ["A2", "Instructions and advice"], ["A2", "Opinions and comparisons"],
-  ["A2", "Putting it all together"],
+  ["A2", "Keep talking"],
 ];
 
 const examTasks: [string, string][] = [
@@ -77,7 +77,7 @@ export function CoursePage() {
                     if (l !== level) return null;
                     const live = i < LIVE_UNITS;
                     return (
-                      <li key={title} className="flex items-center gap-4 rounded-[22px] border-2 border-line bg-surface px-5 py-4 shadow-[4px_4px_0_var(--color-line)]">
+                      <li key={title} className="flex items-center gap-4 rounded-[22px] border-2 border-line bg-surface px-5 py-4">
                         <span className={cx("grid size-11 shrink-0 place-items-center rounded-full font-display text-[18px] font-bold tabular-nums", live ? "bg-primary text-on-primary" : "bg-surface-2 text-ink-muted")}>{i + 1}</span>
                         <span className="min-w-0">
                           <span className="block text-[17px] leading-snug font-bold">{title}</span>

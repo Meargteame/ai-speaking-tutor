@@ -23,7 +23,7 @@ export default function CharactersPage() {
       <h1 className="font-display text-5xl font-extrabold">The Buddy family</h1>
       <div className="mt-8 grid grid-cols-2 gap-6 md:grid-cols-4">
         {kinds.map((kind) => (
-          <figure key={kind} className="rounded-card bg-surface p-6 shadow-md">
+          <figure key={kind} className="rounded-card bg-surface p-6">
             <Buddy kind={kind} pose={kind === "maya" ? "wave" : "rest"} className="w-full animate-float" />
             <figcaption className="mt-2 text-center font-display text-2xl font-bold capitalize">{kind}</figcaption>
           </figure>

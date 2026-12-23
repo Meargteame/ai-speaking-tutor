@@ -5,7 +5,8 @@
  *   npm run content:draft -- 4 "Shopping for clothes"
  *       writes content/drafts/es/unit-4.json, a draft for a person to review
  *   npm run content:draft -- --course fr 1
- *       a French unit; with no topic it mirrors the Spanish unit of that number
+ *       a French unit; with no topic it follows that course's outline
+ *       (content/outlines/fr.json)
  *   npm run content:draft -- --review content/drafts/es/unit-4.json
  *       checks and reviews a draft already written (add --no-review for the free checks only)
  *   npm run content:draft -- --apply content/drafts/es/unit-4.json
@@ -26,6 +27,7 @@ import { getCourse, getDraftCourse, isCourseId, type Course, type CourseId } fro
 import { fitsPattern, heardAny } from "@/lib/speechMatch";
 import { norm } from "@/lib/textNorm";
 import { BRITISH, PROFILE } from "./contentRules";
+import { outlineTopic } from "./outline";
 
 /* ---------- Which course ---------- */
 
@@ -370,17 +372,6 @@ function apply(path: string) {
 
 /* ---------- Command line ---------- */
 
-/** The Spanish unit of the same number, or its draft: what a unit in another course mirrors. */
-function spanishUnit(id: number): string | null {
-  const es = getCourse("es");
-  const u = es.units.find((x) => x.id === id);
-  if (u) return `${u.title}: ${u.goal}. Lessons: ${u.lessons.join(", ")}.`;
-  const file = `content/drafts/es/unit-${id}.json`;
-  if (!existsSync(file)) return null;
-  const d = JSON.parse(readFileSync(file, "utf8")) as Draft;
-  return `${d.unit.title}: ${d.unit.goal}. Lessons: ${d.lessons.map((l) => l.title).join(", ")}.`;
-}
-
 /** Checks and reviews a draft already written (for example one drafted before the review step existed). */
 async function reviewFile(path: string) {
   if (!existsSync(path)) throw new Error(`No draft at ${path}`);
@@ -395,12 +386,12 @@ try {
   else if (args[0] === "--review") await reviewFile(args[1] ?? "");
   else {
     const id = Number(args[0]);
-    const mirror = courseId === "es" ? null : spanishUnit(id);
-    const topic = args.slice(1).join(" ").trim() || (mirror ? `${mirror}\nThe same situation as the Spanish course's Unit ${id}, made natural for ${profile.variety}.` : "");
-    if (!Number.isInteger(id) || !topic) throw new Error('Usage: npm run content:draft -- [--course <id>] <unit number> "<topic>"');
+    const given = args.slice(1).join(" ").trim();
+    if (!Number.isInteger(id)) throw new Error('Usage: npm run content:draft -- [--course <id>] <unit number> "<topic>"');
     const next = units.length + 1 + pendingDrafts(Infinity).length;
     if (id !== next) throw new Error(`The next unit to draft is ${next}.`);
-    await draft(id, topic);
+    // A topic typed on the command line wins; otherwise the course's outline says what the unit is.
+    await draft(id, given || outlineTopic(courseId, id));
   }
   await flushAiLog(); // the cost of each call reaches the AI log before the script ends
   process.exit(0);

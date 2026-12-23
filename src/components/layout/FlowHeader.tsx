@@ -29,7 +29,7 @@ export function FlowHeader({ back, step, total }: { back?: string; step?: number
         </span>
       </span>
       {step && total && (
-        <p className="flex shrink-0 items-center gap-2 rounded-full bg-surface py-2 pr-4 pl-3 text-sm font-bold shadow-sm">
+        <p className="flex shrink-0 items-center gap-2 rounded-full bg-surface py-2 pr-4 pl-3 text-sm font-bold">
           <span aria-hidden="true" className="flex gap-1">
             {Array.from({ length: total }, (_, i) => (
               <span key={i} className={cx("h-2 rounded-full", i < step ? "w-5 bg-primary" : "w-2 bg-surface-2")} />

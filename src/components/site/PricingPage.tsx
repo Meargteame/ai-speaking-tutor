@@ -54,7 +54,7 @@ export function PricingPage() {
         <section id="compare" aria-labelledby="compare-title" className={cx(wrap, "scroll-mt-24")}>
           <div className="rounded-[32px] bg-surface-2 px-6 py-12 md:px-12 md:py-16">
             <SectionHead id="compare-title" center title="Free and Premium, side by side" />
-            <div className="mx-auto mt-10 max-w-[760px] overflow-hidden rounded-[28px] border-2 border-line bg-surface shadow-[5px_5px_0_var(--color-line)]">
+            <div className="mx-auto mt-10 max-w-[760px] overflow-hidden rounded-[28px] border-2 border-line bg-surface">
               <table className="w-full text-left text-[16px]">
                 <thead>
                   <tr className="border-b-2 border-line">

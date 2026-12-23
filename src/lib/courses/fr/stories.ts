@@ -794,7 +794,7 @@ export const stories: Story[] = [
       { who: "Léa", es: "Salut Ana! Ça va?", en: "Hi Ana! How are you?" },
       { who: "Ana", es: "Ça va bien, merci. Et toi?", en: "I'm fine, thanks. And you?" },
       { who: "Léa", es: "Pas mal. Qu'est-ce que tu as fait aujourd'hui?", en: "Not bad. What did you do today?" },
-      { who: "Ana", es: "Ce matin, j'ai bu un café. Ensuite, je suis allée au musée.", en: "This morning, I had a coffee. Then I went to the museum." },
+      { who: "Ana", es: "Ce matin, j'ai bu un café. Ensuite, j'ai visité le musée.", en: "This morning, I had a coffee. Then I visited the museum." },
       { who: "Léa", es: "C'est bien! Moi, j'ai travaillé. Je suis fatiguée.", en: "That's nice! I worked. I'm tired." },
       { who: "Ana", es: "Tu as déjà mangé?", en: "Have you eaten yet?" },
       { who: "Léa", es: "Pas encore. Et toi?", en: "Not yet. And you?" },
@@ -1292,7 +1292,6 @@ export const pictureWords: Record<number, PictureWord[]> = {
     { es: "le bureau", en: "office", picture: "🏢" },
     { es: "l'hôpital", en: "hospital", picture: "🏥" },
     { es: "l'université", en: "university", picture: "🎓" },
-    { es: "le téléphone", en: "phone", picture: "📞" },
     { es: "le travail", en: "work", picture: "💼" },
   ],
   10: [
@@ -1320,9 +1319,7 @@ export const pictureWords: Record<number, PictureWord[]> = {
     { es: "il fait chaud", en: "it's hot", picture: "🥵" },
     { es: "il fait froid", en: "it's cold", picture: "🥶" },
     { es: "il pleut", en: "it's raining", picture: "🌧️" },
-    { es: "il neige", en: "it's snowing", picture: "❄️" },
     { es: "il y a du soleil", en: "it's sunny", picture: "☀️" },
-    { es: "il y a du vent", en: "it's windy", picture: "💨" },
   ],
   14: [
     { es: "la chemise", en: "shirt", picture: "👔" },

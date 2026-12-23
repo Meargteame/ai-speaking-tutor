@@ -45,7 +45,7 @@ export function WelcomeScreen() {
             </ul>
           </div>
           <div className="relative mt-10 h-[250px] sm:h-[300px] lg:mt-auto lg:min-h-[340px]">
-            <SpeechBubble className="absolute top-0 left-[8%] z-10 px-4 py-2.5 shadow-lg sm:left-[12%]" tailClassName="-bottom-1.5 right-8">
+            <SpeechBubble className="absolute top-0 left-[8%] z-10 px-4 py-2.5 sm:left-[12%]" tailClassName="-bottom-1.5 right-8">
               <p className="font-display text-lg font-bold sm:text-xl">{format(w.hello, { tutor: learner.tutorName })}</p>
             </SpeechBubble>
             <Buddy kind="momo" mood="calm" className="absolute bottom-[30%] left-[63%] w-[13%] max-w-[90px]" />

@@ -135,7 +135,7 @@ export function SpeedChip({ speed, onChange }: { speed: Speed; onChange: (s: Spe
 
 export function InfoChip({ icon, label, value }: { icon: "level" | "chat"; label?: string; value: string }) {
   return (
-    <span className="inline-flex min-h-tap shrink-0 items-center gap-2 rounded-full bg-surface py-2 pr-4 pl-3 text-md shadow-sm">
+    <span className="inline-flex min-h-tap shrink-0 items-center gap-2 rounded-full bg-surface py-2 pr-4 pl-3 text-md">
       <Icon name={icon} size={20} className="text-accent-ink" />
       {label && <span className="text-ink-muted">{label}</span>}
       <span className="font-extrabold">{value}</span>
@@ -146,7 +146,7 @@ export function InfoChip({ icon, label, value }: { icon: "level" | "chat"; label
 export function MinutesPill({ left, limit }: { left: number; limit: number }) {
   const c = useLocale().t.conversation;
   return (
-    <p className="inline-flex min-h-tap shrink-0 items-center gap-2 rounded-full bg-surface pr-4 pl-2.5 text-sm font-bold shadow-sm">
+    <p className="inline-flex min-h-tap shrink-0 items-center gap-2 rounded-full bg-surface pr-4 pl-2.5 text-sm font-bold">
       <Ring value={left / limit} size={26} stroke={5} track="var(--color-accent-soft)" />
       {format(c.minutesLeft, { n: left })}
     </p>
