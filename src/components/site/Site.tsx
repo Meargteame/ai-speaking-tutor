@@ -45,7 +45,7 @@ export function Block({ children }: { children: ReactNode }) {
 /** `id` marks a landing page section: the link is current while that section is in view. */
 const navLinks: { href: string; label: string; id?: string }[] = [
   { href: "/#features", label: "Features", id: "features" },
-  { href: "/spanish", label: "Course" },
+  { href: "/languages", label: "Courses" },
   { href: "/pricing", label: "Pricing" },
   { href: "/about", label: "About" },
   { href: "/help", label: "Help" },
@@ -280,7 +280,7 @@ export function Cta({ title = "Start speaking today", text = "Try 2 lessons free
 
 /* ---------- footer: one panel ---------- */
 const footerCols: [string, [string, string][]][] = [
-  ["Product", [["/#features", "Features"], ["/#practise", "Scenarios"], ["/spanish", "Course"], ["/pricing", "Pricing"]]],
+  ["Product", [["/#features", "Features"], ["/#practise", "Scenarios"], ["/languages", "Courses"], ["/pricing", "Pricing"]]],
   ["Practice", [["/onboarding", "Get started"], ["/report", "Sample report"], ["/translate", "Translator"], ["/install", "Install the app"]]],
   ["Company", [["/about", "About"], ["/help", "Help"], ["/privacy", "Privacy"], ["/terms", "Terms"]]],
 ];
