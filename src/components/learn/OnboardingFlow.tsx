@@ -8,7 +8,8 @@ import { Button, buttonClasses } from "@/components/ui/Button";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { COURSES } from "@/lib/course";
+import { COURSES, comingSoon } from "@/lib/course";
+import { FlagTile } from "@/components/learn/FlagTile";
 import { setCourse, useActiveCourse } from "@/lib/courseStore";
 import { useAccount } from "@/lib/account";
 import { setPrefs, useCourse } from "@/lib/progressStore";
@@ -142,8 +143,8 @@ export function OnboardingFlow() {
                 {COURSES.map(({ meta: m }) => (
                   <Choice key={m.id} on={m.id === meta.id} onClick={() => setCourse(m.id)} title={m.language} sub={`${m.ownName} · ${m.level} beginner`} />
                 ))}
-                {["German"].filter((l) => !COURSES.some((c) => c.meta.language === l)).map((l) => (
-                  <div key={l} className="flex min-h-14 items-center justify-between rounded-[20px] border-2 border-dashed border-line bg-surface-2 p-4 text-ink-muted"><span className="font-display text-xl">{l}</span><span className="text-sm">Coming soon</span></div>
+                {comingSoon(COURSES.map((c) => c.meta.id)).map((p) => (
+                  <div key={p.id} className="flex min-h-14 items-center gap-3 rounded-[20px] border-2 border-dashed border-line bg-surface-2 p-4 text-ink-muted"><FlagTile course={p.id} w={40} /><span className="font-display text-xl">{p.language}</span><span lang={p.htmlLang} className="ml-auto text-sm">{p.ownName} · Coming soon</span></div>
                 ))}
               </div>
               <h2 className="mt-6 font-display text-xl">Your language, for translations and hints</h2>

@@ -61,6 +61,8 @@ export function getCourseWithDrafts(id: CourseId, drafts: DraftUnit[]): Course {
   return drafts.length ? makeCourse(addDrafts(data[id], drafts)) : courses[id];
 }
 export type { DraftUnit };
+export { PLANNED_COURSES, comingSoon } from "./planned";
+export type { PlannedCourse } from "./planned";
 
 /** Every word or pair a sound drill practises. */
 export const wordsOf = (d: Drill) => d.items.flat();
