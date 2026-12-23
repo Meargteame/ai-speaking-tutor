@@ -2,34 +2,3213 @@
   "course": "de",
   "language": "German",
   "units": [
-    {"n":1,"slot":1,"level":"A1","title":"Hello and introductions","grammar":"ich heiße, ich komme aus; du and Sie; verb endings"},
-    {"n":2,"slot":2,"level":"A1","title":"At the café","grammar":"ich möchte; einen/eine/ein as whole phrases"},
-    {"n":3,"slot":3,"level":"A1","title":"Getting around","grammar":"wo ist?; zum/zur as whole phrases; Sie commands"},
-    {"n":4,"slot":4,"level":"A1","title":"At the market","grammar":"plurals; numbers; wie viel kostet?"},
-    {"n":5,"slot":null,"level":"A1","title":"Ordering and having","grammar":"the accusative (der → den, ein → einen)"},
-    {"n":6,"slot":5,"level":"A1","title":"Days, times and making plans","grammar":"the time; time-first sentences as whole phrases"},
-    {"n":7,"slot":6,"level":"A1","title":"Checking into a hotel","grammar":"ich habe, gibt es…?; nicht and kein"},
-    {"n":8,"slot":7,"level":"A1","title":"My family","grammar":"mein/meine; haben; age with sein"},
-    {"n":9,"slot":8,"level":"A1","title":"Work and studies","grammar":"no article with jobs; arbeiten, studieren"},
-    {"n":10,"slot":9,"level":"A1","title":"Describing people","grammar":"sein and haben; adjectives after sein"},
-    {"n":11,"slot":10,"level":"A1","title":"My home","grammar":"es gibt; location as whole phrases"},
-    {"n":12,"slot":null,"level":"A1","title":"Where is it?","grammar":"the dative after in, an, auf, neben"},
-    {"n":13,"slot":11,"level":"A1","title":"My day","grammar":"separable verbs; verb in second place"},
-    {"n":14,"slot":12,"level":"A1","title":"Free time and likes","grammar":"gern; mögen; gefallen as whole phrases"},
-    {"n":15,"slot":13,"level":"A1","title":"Weather, months and dates","grammar":"es ist/es regnet; ordinal dates; war"},
-    {"n":16,"slot":14,"level":"A2","title":"Shopping for clothes","grammar":"passt mir, gefällt mir; comparison"},
-    {"n":17,"slot":15,"level":"A2","title":"At the restaurant","grammar":"ich hätte gern; könnten Sie…?"},
-    {"n":18,"slot":16,"level":"A2","title":"Health","grammar":"tut weh; Schmerzen; sollen"},
-    {"n":19,"slot":17,"level":"A2","title":"What have you done?","grammar":"Perfekt with haben"},
-    {"n":20,"slot":18,"level":"A2","title":"Plans and wishes","grammar":"present for the future; möchte, will"},
-    {"n":21,"slot":19,"level":"A2","title":"Last weekend","grammar":"Perfekt in all persons; war and hatte"},
-    {"n":22,"slot":null,"level":"A2","title":"Where did you go?","grammar":"Perfekt with sein"},
-    {"n":23,"slot":20,"level":"A2","title":"Your last vacation","grammar":"storytelling in the Perfekt"},
-    {"n":24,"slot":21,"level":"A2","title":"When I was little","grammar":"früher; war, hatte; konnte, musste"},
-    {"n":25,"slot":22,"level":"A2","title":"Phone calls and errands","grammar":"polite requests with Sie"},
-    {"n":26,"slot":23,"level":"A2","title":"Instructions and advice","grammar":"du and Sie commands; du solltest"},
-    {"n":27,"slot":24,"level":"A2","title":"Opinions and comparisons","grammar":"ich finde; lieber; als and so … wie"},
-    {"n":28,"slot":null,"level":"A2","title":"Because and that","grammar":"weil and dass with the verb at the end"},
-    {"n":29,"slot":25,"level":"A2","title":"Keep talking","grammar":"asking to repeat; circumlocution (ein Ding zum…)"}
+    {
+      "n": 1,
+      "slot": 1,
+      "level": "A1",
+      "title": "Hello and introductions",
+      "grammar": "ich heiße, ich komme aus; du and Sie; verb endings",
+      "guidePoints": [
+        "Du or Sie: du for friends and young people, Sie for strangers and staff",
+        "Verb endings change: ich heiße, du heißt, Sie heißen",
+        "Nouns always start with a capital letter"
+      ],
+      "checkpoint": "Meeting a traveler at your hostel (Pip), greeting, names and where you are from",
+      "lessons": [
+        {
+          "title": "Hello and goodbye",
+          "anchors": [
+            [
+              "Hallo",
+              "Hi"
+            ],
+            [
+              "Guten Morgen",
+              "Good morning"
+            ],
+            [
+              "Guten Tag",
+              "Hello (daytime)"
+            ],
+            [
+              "Tschüss",
+              "Bye"
+            ]
+          ]
+        },
+        {
+          "title": "Your name",
+          "anchors": [
+            [
+              "Wie heißt du?",
+              "What's your name?"
+            ],
+            [
+              "Wie heißen Sie?",
+              "What's your name? (polite)"
+            ],
+            [
+              "Ich heiße Anna",
+              "My name is Anna"
+            ],
+            [
+              "Freut mich",
+              "Nice to meet you"
+            ]
+          ]
+        },
+        {
+          "title": "Where you are from",
+          "anchors": [
+            [
+              "Woher kommst du?",
+              "Where are you from?"
+            ],
+            [
+              "Woher kommen Sie?",
+              "Where are you from? (polite)"
+            ],
+            [
+              "Ich komme aus England",
+              "I'm from England"
+            ],
+            [
+              "Ich wohne in Berlin",
+              "I live in Berlin"
+            ]
+          ]
+        },
+        {
+          "title": "How are you?",
+          "anchors": [
+            [
+              "Wie geht's?",
+              "How are you?"
+            ],
+            [
+              "Gut, danke",
+              "Fine, thanks"
+            ],
+            [
+              "Und dir?",
+              "And you?"
+            ],
+            [
+              "Wie geht es Ihnen?",
+              "How are you? (polite)"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Hallo",
+              "Hi"
+            ],
+            [
+              "Ich heiße Anna",
+              "My name is Anna"
+            ],
+            [
+              "Woher kommst du?",
+              "Where are you from?"
+            ],
+            [
+              "Gut, danke. Und Ihnen?",
+              "Fine, thanks. And you? (polite)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "slot": 2,
+      "level": "A1",
+      "title": "At the café",
+      "grammar": "ich möchte; einen/eine/ein as whole phrases",
+      "guidePoints": [
+        "Every noun has a gender: der, die or das; ein/eine/ein is the same idea",
+        "After ich möchte, ein Kaffee becomes einen Tee for masculine words: learn them as whole phrases",
+        "Always add bitte; it keeps you polite with staff"
+      ],
+      "checkpoint": "Ordering a drink and a snack at a café counter and paying (Sunny, the server)",
+      "lessons": [
+        {
+          "title": "Ordering a drink",
+          "anchors": [
+            [
+              "Ein Kaffee, bitte",
+              "A coffee, please"
+            ],
+            [
+              "Ich möchte einen Tee",
+              "I'd like a tea"
+            ],
+            [
+              "Eine Cola, bitte",
+              "A cola, please"
+            ],
+            [
+              "Ein Wasser, bitte",
+              "A water, please"
+            ]
+          ]
+        },
+        {
+          "title": "Ordering food",
+          "anchors": [
+            [
+              "Ich möchte ein Brötchen",
+              "I'd like a bread roll"
+            ],
+            [
+              "Einen Kuchen, bitte",
+              "A cake, please"
+            ],
+            [
+              "Eine Brezel, bitte",
+              "A pretzel, please"
+            ],
+            [
+              "Ein Stück Apfelkuchen, bitte",
+              "A piece of apple cake, please"
+            ]
+          ]
+        },
+        {
+          "title": "Asking the price",
+          "anchors": [
+            [
+              "Was kostet das?",
+              "How much is that?"
+            ],
+            [
+              "Wie viel macht das?",
+              "How much is that altogether?"
+            ],
+            [
+              "Das macht vier Euro",
+              "That's four euros"
+            ],
+            [
+              "Das macht sieben Euro",
+              "That's seven euros"
+            ]
+          ]
+        },
+        {
+          "title": "Paying",
+          "anchors": [
+            [
+              "Die Rechnung, bitte",
+              "The check, please"
+            ],
+            [
+              "Zusammen oder getrennt?",
+              "Together or separate?"
+            ],
+            [
+              "Kann ich mit Karte zahlen?",
+              "Can I pay by card?"
+            ],
+            [
+              "Stimmt so",
+              "Keep the change"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ein Kaffee, bitte",
+              "A coffee, please"
+            ],
+            [
+              "Ich möchte ein Brötchen",
+              "I'd like a bread roll"
+            ],
+            [
+              "Was kostet das?",
+              "How much is that?"
+            ],
+            [
+              "Die Rechnung, bitte",
+              "The check, please"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "slot": 3,
+      "level": "A1",
+      "title": "Getting around",
+      "grammar": "wo ist?; zum/zur as whole phrases; Sie commands",
+      "guidePoints": [
+        "Wo ist der Bahnhof? The word before the noun (der, die, das) shows its gender",
+        "Zum and zur mean 'to the': learn zum Bahnhof, zur Post as whole phrases",
+        "Directions use the Sie command: Gehen Sie geradeaus"
+      ],
+      "checkpoint": "Asking a passer-by the way to the station (Pip), then understanding the directions",
+      "lessons": [
+        {
+          "title": "Places in town",
+          "anchors": [
+            [
+              "Wo ist der Bahnhof?",
+              "Where is the train station?"
+            ],
+            [
+              "Wo ist die Bank?",
+              "Where is the bank?"
+            ],
+            [
+              "Wo ist das Hotel?",
+              "Where is the hotel?"
+            ],
+            [
+              "Wo ist die Toilette?",
+              "Where is the restroom?"
+            ]
+          ]
+        },
+        {
+          "title": "Left and right",
+          "anchors": [
+            [
+              "Links",
+              "Left"
+            ],
+            [
+              "Rechts",
+              "Right"
+            ],
+            [
+              "Gehen Sie geradeaus",
+              "Go straight ahead"
+            ],
+            [
+              "Biegen Sie links ab",
+              "Turn left"
+            ]
+          ]
+        },
+        {
+          "title": "Asking the way",
+          "anchors": [
+            [
+              "Entschuldigung",
+              "Excuse me"
+            ],
+            [
+              "Wie komme ich zum Bahnhof?",
+              "How do I get to the station?"
+            ],
+            [
+              "Wie komme ich zur Post?",
+              "How do I get to the post office?"
+            ],
+            [
+              "Ist es weit von hier?",
+              "Is it far from here?"
+            ]
+          ]
+        },
+        {
+          "title": "Transport",
+          "anchors": [
+            [
+              "Ein Ticket nach Hamburg, bitte",
+              "A ticket to Hamburg, please"
+            ],
+            [
+              "Wo ist die U-Bahn?",
+              "Where is the subway?"
+            ],
+            [
+              "Welcher Bus fährt zum Flughafen?",
+              "Which bus goes to the airport?"
+            ],
+            [
+              "Von welchem Gleis fährt der Zug?",
+              "Which platform does the train leave from?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Entschuldigung, wo ist der Bahnhof?",
+              "Excuse me, where is the train station?"
+            ],
+            [
+              "Gehen Sie geradeaus",
+              "Go straight ahead"
+            ],
+            [
+              "Biegen Sie links ab",
+              "Turn left"
+            ],
+            [
+              "Wie komme ich zur Post?",
+              "How do I get to the post office?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "slot": 4,
+      "level": "A1",
+      "title": "At the market",
+      "grammar": "plurals; numbers; wie viel kostet?",
+      "guidePoints": [
+        "Most plurals change the ending: der Apfel, die Äpfel; learn the plural with the noun",
+        "Numbers 1 to 20, then tens: zwanzig, dreißig",
+        "Prices: Euro and Cent, with a comma: 2,50 is zwei Euro fünfzig"
+      ],
+      "checkpoint": "Buying fruit and cheese at a market stall and understanding the total (Momo, the stall owner)",
+      "lessons": [
+        {
+          "title": "Buying food",
+          "anchors": [
+            [
+              "Ein Kilo Äpfel, bitte",
+              "A kilo of apples, please"
+            ],
+            [
+              "Zwei Kilo Kartoffeln, bitte",
+              "Two kilos of potatoes, please"
+            ],
+            [
+              "Fünf Bananen, bitte",
+              "Five bananas, please"
+            ],
+            [
+              "Ein Pfund Tomaten, bitte",
+              "A pound of tomatoes, please"
+            ]
+          ]
+        },
+        {
+          "title": "Asking what they have",
+          "anchors": [
+            [
+              "Haben Sie Erdbeeren?",
+              "Do you have strawberries?"
+            ],
+            [
+              "Haben Sie auch Käse?",
+              "Do you also have cheese?"
+            ],
+            [
+              "Was ist das?",
+              "What is that?"
+            ],
+            [
+              "Ist das aus der Region?",
+              "Is that local?"
+            ]
+          ]
+        },
+        {
+          "title": "Prices and numbers",
+          "anchors": [
+            [
+              "Was kosten die Äpfel?",
+              "How much are the apples?"
+            ],
+            [
+              "Zwei Euro das Kilo",
+              "Two euros a kilo"
+            ],
+            [
+              "Zehn, zwanzig, dreißig",
+              "Ten, twenty, thirty"
+            ],
+            [
+              "Das ist günstig",
+              "That's cheap"
+            ]
+          ]
+        },
+        {
+          "title": "Finishing the order",
+          "anchors": [
+            [
+              "Sonst noch etwas?",
+              "Anything else?"
+            ],
+            [
+              "Das ist alles, danke",
+              "That's all, thanks"
+            ],
+            [
+              "Das macht zwölf Euro",
+              "That's twelve euros"
+            ],
+            [
+              "Stimmt so",
+              "Keep the change"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ein Kilo Äpfel, bitte",
+              "A kilo of apples, please"
+            ],
+            [
+              "Haben Sie Erdbeeren?",
+              "Do you have strawberries?"
+            ],
+            [
+              "Was kosten die Äpfel?",
+              "How much are the apples?"
+            ],
+            [
+              "Das ist alles, danke",
+              "That's all, thanks"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "slot": null,
+      "level": "A1",
+      "title": "Ordering and having",
+      "grammar": "the accusative (der → den, ein → einen)",
+      "guidePoints": [
+        "The accusative: for the thing you order or have, der becomes den and ein becomes einen; die, das and eine stay the same",
+        "Learn the pairs as phrases: ich nehme den Salat, ich nehme einen Kaffee",
+        "Ich hätte gern is a polite, natural way to order"
+      ],
+      "checkpoint": "Getting a table and ordering a full meal at a restaurant (Sunny, the waiter)",
+      "lessons": [
+        {
+          "title": "Getting a table",
+          "anchors": [
+            [
+              "Einen Tisch für zwei, bitte",
+              "A table for two, please"
+            ],
+            [
+              "Haben Sie einen Tisch frei?",
+              "Do you have a table free?"
+            ],
+            [
+              "Ich habe reserviert",
+              "I have a reservation"
+            ],
+            [
+              "Die Speisekarte, bitte",
+              "The menu, please"
+            ]
+          ]
+        },
+        {
+          "title": "Ordering",
+          "anchors": [
+            [
+              "Ich nehme den Salat",
+              "I'll have the salad"
+            ],
+            [
+              "Ich hätte gern die Suppe",
+              "I'd like the soup"
+            ],
+            [
+              "Ich nehme das Schnitzel",
+              "I'll have the schnitzel"
+            ],
+            [
+              "Und einen Kaffee, bitte",
+              "And a coffee, please"
+            ]
+          ]
+        },
+        {
+          "title": "Choosing and asking",
+          "anchors": [
+            [
+              "Was empfehlen Sie?",
+              "What do you recommend?"
+            ],
+            [
+              "Ich habe Hunger",
+              "I'm hungry"
+            ],
+            [
+              "Ich habe Durst",
+              "I'm thirsty"
+            ],
+            [
+              "Ich trinke ein Bier",
+              "I'll drink a beer"
+            ]
+          ]
+        },
+        {
+          "title": "Enjoying the meal",
+          "anchors": [
+            [
+              "Guten Appetit!",
+              "Enjoy your meal!"
+            ],
+            [
+              "Prost!",
+              "Cheers!"
+            ],
+            [
+              "Das war lecker",
+              "That was delicious"
+            ],
+            [
+              "Zahlen, bitte",
+              "The check, please"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Einen Tisch für zwei, bitte",
+              "A table for two, please"
+            ],
+            [
+              "Ich nehme den Salat",
+              "I'll have the salad"
+            ],
+            [
+              "Ich hätte gern die Suppe",
+              "I'd like the soup"
+            ],
+            [
+              "Die Rechnung, bitte",
+              "The check, please"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "slot": 5,
+      "level": "A1",
+      "title": "Days, times and making plans",
+      "grammar": "the time; time-first sentences as whole phrases",
+      "guidePoints": [
+        "Time first, then the verb: Am Freitag habe ich Zeit; learn these as whole phrases",
+        "Telling time: halb vier means half past three",
+        "Germans say Uhr for o'clock and often use the 24-hour clock"
+      ],
+      "checkpoint": "Arranging to meet a friend this week: day, time and place (Pip)",
+      "lessons": [
+        {
+          "title": "Days",
+          "anchors": [
+            [
+              "Heute ist Montag",
+              "Today is Monday"
+            ],
+            [
+              "Morgen ist Dienstag",
+              "Tomorrow is Tuesday"
+            ],
+            [
+              "Am Freitag",
+              "On Friday"
+            ],
+            [
+              "Am Wochenende",
+              "At the weekend"
+            ]
+          ]
+        },
+        {
+          "title": "Telling the time",
+          "anchors": [
+            [
+              "Wie spät ist es?",
+              "What time is it?"
+            ],
+            [
+              "Es ist drei Uhr",
+              "It's three o'clock"
+            ],
+            [
+              "Es ist halb vier",
+              "It's half past three"
+            ],
+            [
+              "Um acht Uhr",
+              "At eight o'clock"
+            ]
+          ]
+        },
+        {
+          "title": "Are you free?",
+          "anchors": [
+            [
+              "Hast du Zeit?",
+              "Do you have time?"
+            ],
+            [
+              "Hast du morgen Zeit?",
+              "Are you free tomorrow?"
+            ],
+            [
+              "Am Samstag habe ich Zeit",
+              "I'm free on Saturday"
+            ],
+            [
+              "Heute Abend kann ich nicht",
+              "I can't tonight"
+            ]
+          ]
+        },
+        {
+          "title": "Making a plan",
+          "anchors": [
+            [
+              "Wollen wir ins Kino gehen?",
+              "Shall we go to the movies?"
+            ],
+            [
+              "Um sieben Uhr?",
+              "At seven o'clock?"
+            ],
+            [
+              "Wo treffen wir uns?",
+              "Where shall we meet?"
+            ],
+            [
+              "Bis dann!",
+              "See you then!"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Hast du morgen Zeit?",
+              "Are you free tomorrow?"
+            ],
+            [
+              "Am Samstag habe ich Zeit",
+              "I'm free on Saturday"
+            ],
+            [
+              "Um sieben Uhr?",
+              "At seven o'clock?"
+            ],
+            [
+              "Bis dann!",
+              "See you then!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "slot": 6,
+      "level": "A1",
+      "title": "Checking into a hotel",
+      "grammar": "ich habe, gibt es…?; nicht and kein",
+      "guidePoints": [
+        "Ich habe for what you have, es gibt for what exists: Gibt es einen Aufzug?",
+        "Nicht negates a verb (es funktioniert nicht), kein negates a noun (kein Wasser)",
+        "Hotel staff use Sie; you answer with Sie too"
+      ],
+      "checkpoint": "Checking in and reporting a problem with the room at hotel reception (Pip, the receptionist)",
+      "lessons": [
+        {
+          "title": "At reception",
+          "anchors": [
+            [
+              "Ich habe ein Zimmer reserviert",
+              "I have a room reserved"
+            ],
+            [
+              "Mein Name ist Müller",
+              "My name is Müller"
+            ],
+            [
+              "Für zwei Nächte",
+              "For two nights"
+            ],
+            [
+              "Hier ist mein Pass",
+              "Here is my passport"
+            ]
+          ]
+        },
+        {
+          "title": "Choosing a room",
+          "anchors": [
+            [
+              "Haben Sie ein Einzelzimmer?",
+              "Do you have a single room?"
+            ],
+            [
+              "Ich möchte ein Doppelzimmer",
+              "I'd like a double room"
+            ],
+            [
+              "Gibt es einen Balkon?",
+              "Is there a balcony?"
+            ],
+            [
+              "Ist das Frühstück inklusive?",
+              "Is breakfast included?"
+            ]
+          ]
+        },
+        {
+          "title": "Keys, wifi and elevator",
+          "anchors": [
+            [
+              "Hier ist Ihr Schlüssel",
+              "Here is your key"
+            ],
+            [
+              "Wo ist der Aufzug?",
+              "Where is the elevator?"
+            ],
+            [
+              "Wie ist das WLAN-Passwort?",
+              "What's the wifi password?"
+            ],
+            [
+              "Frühstück gibt es ab sieben Uhr",
+              "Breakfast is from seven o'clock"
+            ]
+          ]
+        },
+        {
+          "title": "A problem in the room",
+          "anchors": [
+            [
+              "Es gibt kein warmes Wasser",
+              "There's no hot water"
+            ],
+            [
+              "Die Heizung funktioniert nicht",
+              "The heating doesn't work"
+            ],
+            [
+              "Das WLAN geht nicht",
+              "The wifi isn't working"
+            ],
+            [
+              "Können Sie mir helfen?",
+              "Can you help me?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ich habe ein Zimmer reserviert",
+              "I have a room reserved"
+            ],
+            [
+              "Gibt es einen Balkon?",
+              "Is there a balcony?"
+            ],
+            [
+              "Wo ist der Aufzug?",
+              "Where is the elevator?"
+            ],
+            [
+              "Es gibt kein warmes Wasser",
+              "There's no hot water"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "slot": 7,
+      "level": "A1",
+      "title": "My family",
+      "grammar": "mein/meine; haben; age with sein",
+      "guidePoints": [
+        "Mein for der/das words, meine for die words and plurals: mein Bruder, meine Schwester",
+        "Age uses sein, not haben: Ich bin dreißig (Jahre alt)",
+        "Ich habe einen Bruder: after haben, ein becomes einen for masculine words"
+      ],
+      "checkpoint": "Chatting about your family and introducing a friend to someone new (Momo)",
+      "lessons": [
+        {
+          "title": "Your family",
+          "anchors": [
+            [
+              "Das ist meine Mutter",
+              "This is my mother"
+            ],
+            [
+              "Das ist mein Vater",
+              "This is my father"
+            ],
+            [
+              "Ich habe einen Bruder",
+              "I have a brother"
+            ],
+            [
+              "Ich habe eine Schwester",
+              "I have a sister"
+            ]
+          ]
+        },
+        {
+          "title": "How old?",
+          "anchors": [
+            [
+              "Wie alt bist du?",
+              "How old are you?"
+            ],
+            [
+              "Ich bin dreißig Jahre alt",
+              "I'm thirty years old"
+            ],
+            [
+              "Meine Schwester ist zwölf",
+              "My sister is twelve"
+            ],
+            [
+              "Er ist fünf",
+              "He is five"
+            ]
+          ]
+        },
+        {
+          "title": "Partners and children",
+          "anchors": [
+            [
+              "Das ist mein Mann",
+              "This is my husband"
+            ],
+            [
+              "Das ist meine Frau",
+              "This is my wife"
+            ],
+            [
+              "Ich habe zwei Kinder",
+              "I have two children"
+            ],
+            [
+              "Ich bin verheiratet",
+              "I'm married"
+            ]
+          ]
+        },
+        {
+          "title": "Friends",
+          "anchors": [
+            [
+              "Das ist mein Freund Jan",
+              "This is my friend Jan"
+            ],
+            [
+              "Das ist meine Freundin Lena",
+              "This is my friend Lena"
+            ],
+            [
+              "Darf ich vorstellen?",
+              "May I introduce you?"
+            ],
+            [
+              "Wir sind Freunde",
+              "We are friends"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ich habe einen Bruder",
+              "I have a brother"
+            ],
+            [
+              "Wie alt bist du?",
+              "How old are you?"
+            ],
+            [
+              "Ich habe zwei Kinder",
+              "I have two children"
+            ],
+            [
+              "Das ist mein Freund Jan",
+              "This is my friend Jan"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "slot": 8,
+      "level": "A1",
+      "title": "Work and studies",
+      "grammar": "no article with jobs; arbeiten, studieren",
+      "guidePoints": [
+        "No article with jobs: Ich bin Lehrerin, not ein Lehrerin; many jobs have a feminine form with -in",
+        "Arbeiten and studieren: ich arbeite, ich studiere",
+        "Phone numbers and emails are said digit by digit; @ is 'at', the dot is 'Punkt'"
+      ],
+      "checkpoint": "Passing a colleague's contact details on to someone who needs them (Maya)",
+      "lessons": [
+        {
+          "title": "Jobs",
+          "anchors": [
+            [
+              "Was machst du beruflich?",
+              "What do you do for work?"
+            ],
+            [
+              "Was sind Sie von Beruf?",
+              "What do you do for a living? (polite)"
+            ],
+            [
+              "Ich bin Lehrerin",
+              "I'm a teacher"
+            ],
+            [
+              "Ich bin Ingenieur",
+              "I'm an engineer"
+            ]
+          ]
+        },
+        {
+          "title": "Where you work and study",
+          "anchors": [
+            [
+              "Ich arbeite bei Siemens",
+              "I work at Siemens"
+            ],
+            [
+              "Ich arbeite in einem Büro",
+              "I work in an office"
+            ],
+            [
+              "Ich studiere Medizin",
+              "I study medicine"
+            ],
+            [
+              "Ich studiere in Berlin",
+              "I study in Berlin"
+            ]
+          ]
+        },
+        {
+          "title": "Contact details",
+          "anchors": [
+            [
+              "Wie ist deine Telefonnummer?",
+              "What's your phone number?"
+            ],
+            [
+              "Wie ist Ihre E-Mail-Adresse?",
+              "What's your email address?"
+            ],
+            [
+              "Anna at web Punkt de",
+              "Anna at web dot de"
+            ],
+            [
+              "Kannst du das buchstabieren?",
+              "Can you spell that?"
+            ]
+          ]
+        },
+        {
+          "title": "Your working day",
+          "anchors": [
+            [
+              "Ich arbeite von neun bis fünf",
+              "I work from nine to five"
+            ],
+            [
+              "Ich arbeite von Montag bis Freitag",
+              "I work Monday to Friday"
+            ],
+            [
+              "Um eins habe ich Mittagspause",
+              "I have my lunch break at one"
+            ],
+            [
+              "Ich arbeite von zu Hause",
+              "I work from home"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ich bin Lehrerin",
+              "I'm a teacher"
+            ],
+            [
+              "Ich arbeite in einem Büro",
+              "I work in an office"
+            ],
+            [
+              "Wie ist deine Telefonnummer?",
+              "What's your phone number?"
+            ],
+            [
+              "Ich arbeite von neun bis fünf",
+              "I work from nine to five"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "slot": 9,
+      "level": "A1",
+      "title": "Describing people",
+      "grammar": "sein and haben; adjectives after sein",
+      "guidePoints": [
+        "Sein and haben do the work: Er ist groß, Sie hat blaue Augen",
+        "After sein the adjective does not change: sie ist nett, er ist nett",
+        "Wie ist er? asks about character; Wie sieht er aus? asks about looks"
+      ],
+      "checkpoint": "Telling a friend about someone they are about to meet, looks, character and mood (Sunny)",
+      "lessons": [
+        {
+          "title": "Looks",
+          "anchors": [
+            [
+              "Er ist groß",
+              "He is tall"
+            ],
+            [
+              "Sie ist klein",
+              "She is short"
+            ],
+            [
+              "Sie hat lange Haare",
+              "She has long hair"
+            ],
+            [
+              "Er hat blaue Augen",
+              "He has blue eyes"
+            ]
+          ]
+        },
+        {
+          "title": "Character",
+          "anchors": [
+            [
+              "Sie ist nett",
+              "She is nice"
+            ],
+            [
+              "Er ist lustig",
+              "He is funny"
+            ],
+            [
+              "Sie ist sehr freundlich",
+              "She is very friendly"
+            ],
+            [
+              "Er ist ein bisschen schüchtern",
+              "He is a little shy"
+            ]
+          ]
+        },
+        {
+          "title": "How someone feels",
+          "anchors": [
+            [
+              "Ich bin müde",
+              "I'm tired"
+            ],
+            [
+              "Mir ist kalt",
+              "I'm cold"
+            ],
+            [
+              "Er ist traurig",
+              "He is sad"
+            ],
+            [
+              "Sie ist gestresst",
+              "She is stressed"
+            ]
+          ]
+        },
+        {
+          "title": "Asking about someone",
+          "anchors": [
+            [
+              "Wie sieht er aus?",
+              "What does he look like?"
+            ],
+            [
+              "Wie ist sie?",
+              "What is she like?"
+            ],
+            [
+              "Wie ist dein Chef?",
+              "What's your boss like?"
+            ],
+            [
+              "Er ist ziemlich nett",
+              "He is pretty nice"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Er ist groß",
+              "He is tall"
+            ],
+            [
+              "Sie hat lange Haare",
+              "She has long hair"
+            ],
+            [
+              "Sie ist sehr freundlich",
+              "She is very friendly"
+            ],
+            [
+              "Wie ist sie?",
+              "What is she like?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "slot": 10,
+      "level": "A1",
+      "title": "My home",
+      "grammar": "es gibt; location as whole phrases",
+      "guidePoints": [
+        "Es gibt means there is or there are, and it takes the accusative: Es gibt einen Balkon",
+        "Learn each noun with its article: der Flur, die Küche, das Bad",
+        "Wo ist...? and Das ist... name where things are as whole phrases for now"
+      ],
+      "checkpoint": "Asking a landlord (Sie) about a flat to rent, with Pip, and finding out the rooms, rent and what is included",
+      "lessons": [
+        {
+          "title": "Rooms",
+          "anchors": [
+            [
+              "Das ist die Küche",
+              "This is the kitchen"
+            ],
+            [
+              "Das Bad ist klein",
+              "The bathroom is small"
+            ],
+            [
+              "Es gibt zwei Zimmer",
+              "There are two rooms"
+            ],
+            [
+              "Wir haben einen Balkon",
+              "We have a balcony"
+            ]
+          ]
+        },
+        {
+          "title": "What it is like",
+          "anchors": [
+            [
+              "Die Wohnung ist hell",
+              "The apartment is bright"
+            ],
+            [
+              "Das Wohnzimmer ist groß",
+              "The living room is big"
+            ],
+            [
+              "Es ist ruhig hier",
+              "It is quiet here"
+            ]
+          ]
+        },
+        {
+          "title": "Where things are",
+          "anchors": [
+            [
+              "Wo ist der Schlüssel?",
+              "Where is the key?"
+            ],
+            [
+              "Er ist im Flur",
+              "It is in the hallway"
+            ],
+            [
+              "Die Lampe ist neben dem Sofa",
+              "The lamp is next to the sofa"
+            ]
+          ]
+        },
+        {
+          "title": "Renting",
+          "anchors": [
+            [
+              "Gibt es einen Aufzug?",
+              "Is there an elevator?"
+            ],
+            [
+              "Wie hoch ist die Miete?",
+              "How much is the rent?"
+            ],
+            [
+              "Ist das mit Nebenkosten?",
+              "Does that include utilities?"
+            ],
+            [
+              "Wann kann ich einziehen?",
+              "When can I move in?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Es gibt zwei Zimmer",
+              "There are two rooms"
+            ],
+            [
+              "Wo ist der Schlüssel?",
+              "Where is the key?"
+            ],
+            [
+              "Wie hoch ist die Miete?",
+              "How much is the rent?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "slot": null,
+      "level": "A1",
+      "title": "Where is it?",
+      "grammar": "the dative after in, an, auf, neben",
+      "guidePoints": [
+        "After in, an, auf and neben, use the dative when you say where something is: im Zimmer, auf dem Tisch",
+        "Dative articles: dem for der and das, der for die; in dem becomes im, an dem becomes am",
+        "Wo? asks for a place and takes the dative"
+      ],
+      "checkpoint": "Helping a friend find things in a room and describing where everything is",
+      "lessons": [
+        {
+          "title": "In and on",
+          "anchors": [
+            [
+              "Das Buch ist auf dem Tisch",
+              "The book is on the table"
+            ],
+            [
+              "Die Tasche ist im Auto",
+              "The bag is in the car"
+            ],
+            [
+              "Der Schlüssel ist in der Tasche",
+              "The key is in the bag"
+            ]
+          ]
+        },
+        {
+          "title": "Next to and at",
+          "anchors": [
+            [
+              "Die Lampe steht neben dem Bett",
+              "The lamp is next to the bed"
+            ],
+            [
+              "Das Bild hängt an der Wand",
+              "The picture hangs on the wall"
+            ],
+            [
+              "Ich stehe am Fenster",
+              "I am standing at the window"
+            ]
+          ]
+        },
+        {
+          "title": "Asking where",
+          "anchors": [
+            [
+              "Wo ist mein Handy?",
+              "Where is my phone?"
+            ],
+            [
+              "Ist es auf dem Sofa?",
+              "Is it on the sofa?"
+            ],
+            [
+              "Nein, es ist neben dem Computer",
+              "No, it is next to the computer"
+            ],
+            [
+              "Ach, da ist es!",
+              "Oh, there it is!"
+            ]
+          ]
+        },
+        {
+          "title": "Places in town",
+          "anchors": [
+            [
+              "Ich bin in der Stadt",
+              "I am downtown"
+            ],
+            [
+              "Wir sind am Bahnhof",
+              "We are at the train station"
+            ],
+            [
+              "Sie ist im Büro",
+              "She is at the office"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Das Buch ist auf dem Tisch",
+              "The book is on the table"
+            ],
+            [
+              "Wo ist mein Handy?",
+              "Where is my phone?"
+            ],
+            [
+              "Wir sind am Bahnhof",
+              "We are at the train station"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "slot": 11,
+      "level": "A1",
+      "title": "My day",
+      "grammar": "separable verbs; verb in second place",
+      "guidePoints": [
+        "The verb is always in second place: Ich stehe um sieben auf, Um sieben stehe ich auf",
+        "Separable verbs split: aufstehen becomes ich stehe auf, with the prefix at the end",
+        "Time words such as morgens, oft and manchmal can start the sentence, and the verb then comes next"
+      ],
+      "checkpoint": "Telling a new colleague about a typical day, from the morning to the evening",
+      "lessons": [
+        {
+          "title": "Mornings",
+          "anchors": [
+            [
+              "Ich stehe um sieben auf",
+              "I get up at seven"
+            ],
+            [
+              "Ich frühstücke um acht",
+              "I have breakfast at eight"
+            ],
+            [
+              "Dann fahre ich zur Arbeit",
+              "Then I go to work"
+            ]
+          ]
+        },
+        {
+          "title": "Afternoons and evenings",
+          "anchors": [
+            [
+              "Ich komme um sechs nach Hause",
+              "I get home at six"
+            ],
+            [
+              "Abends kaufe ich ein",
+              "In the evening I go shopping"
+            ],
+            [
+              "Ich sehe gern fern",
+              "I like watching TV"
+            ],
+            [
+              "Um elf gehe ich ins Bett",
+              "I go to bed at eleven"
+            ]
+          ]
+        },
+        {
+          "title": "How often",
+          "anchors": [
+            [
+              "Ich koche jeden Tag",
+              "I cook every day"
+            ],
+            [
+              "Manchmal gehe ich ins Fitnessstudio",
+              "Sometimes I go to the gym"
+            ],
+            [
+              "Ich stehe nie früh auf",
+              "I never get up early"
+            ]
+          ]
+        },
+        {
+          "title": "First, then",
+          "anchors": [
+            [
+              "Zuerst dusche ich",
+              "First I take a shower"
+            ],
+            [
+              "Danach trinke ich einen Kaffee",
+              "After that I drink a coffee"
+            ],
+            [
+              "Später rufe ich meine Mutter an",
+              "Later I call my mother"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ich stehe um sieben auf",
+              "I get up at seven"
+            ],
+            [
+              "Manchmal gehe ich ins Fitnessstudio",
+              "Sometimes I go to the gym"
+            ],
+            [
+              "Danach trinke ich einen Kaffee",
+              "After that I drink a coffee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "slot": 12,
+      "level": "A1",
+      "title": "Free time and likes",
+      "grammar": "gern; mögen; gefallen as whole phrases",
+      "guidePoints": [
+        "Gern after the verb says you like doing it: Ich spiele gern Fußball",
+        "Mögen is irregular (ich mag, du magst) and goes with nouns: Ich mag Hunde",
+        "Gefallen works the other way round: Der Film gefällt mir"
+      ],
+      "checkpoint": "Making weekend plans with a friend (du): sharing likes and agreeing on an activity",
+      "lessons": [
+        {
+          "title": "What you like",
+          "anchors": [
+            [
+              "Ich höre gern Musik",
+              "I like listening to music"
+            ],
+            [
+              "Ich mag Hunde",
+              "I like dogs"
+            ],
+            [
+              "Ich esse nicht gern Fisch",
+              "I don't like eating fish"
+            ],
+            [
+              "Der Film gefällt mir",
+              "I like the movie"
+            ]
+          ]
+        },
+        {
+          "title": "Me too, me neither",
+          "anchors": [
+            [
+              "Ich auch",
+              "Me too"
+            ],
+            [
+              "Ich nicht",
+              "Not me"
+            ],
+            [
+              "Ich auch nicht",
+              "Me neither"
+            ]
+          ]
+        },
+        {
+          "title": "Hobbies",
+          "anchors": [
+            [
+              "Ich spiele Fußball",
+              "I play soccer"
+            ],
+            [
+              "Ich spiele Gitarre",
+              "I play the guitar"
+            ],
+            [
+              "Ich fahre gern Fahrrad",
+              "I like riding my bike"
+            ]
+          ]
+        },
+        {
+          "title": "Invitations",
+          "anchors": [
+            [
+              "Hast du Lust ins Kino zu gehen?",
+              "Do you feel like going to the movies?"
+            ],
+            [
+              "Gern, ich komme mit!",
+              "Gladly, I'll come along!"
+            ],
+            [
+              "Leider habe ich keine Zeit",
+              "Unfortunately I don't have time"
+            ],
+            [
+              "Vielleicht ein anderes Mal",
+              "Maybe another time"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ich höre gern Musik",
+              "I like listening to music"
+            ],
+            [
+              "Ich auch",
+              "Me too"
+            ],
+            [
+              "Hast du Lust ins Kino zu gehen?",
+              "Do you feel like going to the movies?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "slot": 13,
+      "level": "A1",
+      "title": "Weather, months and dates",
+      "grammar": "es ist/es regnet; ordinal dates; war",
+      "guidePoints": [
+        "Weather uses es: Es regnet, Es ist kalt, Es schneit",
+        "Dates use ordinals: am ersten Mai, am dritten Juni, am zwanzigsten Juli",
+        "War is the past of ist: Gestern war es sehr heiß"
+      ],
+      "checkpoint": "Chatting with a traveler (du) about the weather and birthdays, and finding out the date of an event",
+      "lessons": [
+        {
+          "title": "The weather",
+          "anchors": [
+            [
+              "Es regnet",
+              "It is raining"
+            ],
+            [
+              "Die Sonne scheint",
+              "The sun is shining"
+            ],
+            [
+              "Es ist heute kalt",
+              "It is cold today"
+            ],
+            [
+              "Es schneit",
+              "It is snowing"
+            ]
+          ]
+        },
+        {
+          "title": "Seasons and months",
+          "anchors": [
+            [
+              "Im Sommer ist es heiß",
+              "In summer it is hot"
+            ],
+            [
+              "Mein Lieblingsmonat ist Oktober",
+              "My favorite month is October"
+            ],
+            [
+              "Der Winter ist kalt",
+              "Winter is cold"
+            ]
+          ]
+        },
+        {
+          "title": "Dates and birthdays",
+          "anchors": [
+            [
+              "Welcher Tag ist heute?",
+              "What is the date today?"
+            ],
+            [
+              "Heute ist der fünfte Mai",
+              "Today is May fifth"
+            ],
+            [
+              "Wann hast du Geburtstag?",
+              "When is your birthday?"
+            ],
+            [
+              "Ich habe am dritten Juni Geburtstag",
+              "My birthday is on June third"
+            ]
+          ]
+        },
+        {
+          "title": "Talking about the weather",
+          "anchors": [
+            [
+              "Wie ist das Wetter?",
+              "What is the weather like?"
+            ],
+            [
+              "Gestern war es sehr heiß",
+              "Yesterday it was very hot"
+            ],
+            [
+              "Morgen soll es regnen",
+              "Tomorrow it is supposed to rain"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Es regnet",
+              "It is raining"
+            ],
+            [
+              "Wann hast du Geburtstag?",
+              "When is your birthday?"
+            ],
+            [
+              "Gestern war es sehr heiß",
+              "Yesterday it was very hot"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "slot": 14,
+      "level": "A2",
+      "title": "Shopping for clothes",
+      "grammar": "passt mir, gefällt mir; comparison",
+      "guidePoints": [
+        "Passen and gefallen take the dative: Die Jacke passt mir, Das Kleid gefällt mir",
+        "Comparison adds -er: größer, kleiner, billiger; gut becomes besser and gern becomes lieber",
+        "Use Sie with shop staff: Kann ich Ihnen helfen?"
+      ],
+      "checkpoint": "Buying a piece of clothing in a shop: asking for a size and color, trying it on and choosing between two items",
+      "lessons": [
+        {
+          "title": "Clothes",
+          "anchors": [
+            [
+              "Ich suche eine Jacke",
+              "I am looking for a jacket"
+            ],
+            [
+              "Das ist ein schönes Hemd",
+              "That is a nice shirt"
+            ],
+            [
+              "Haben Sie auch Schuhe?",
+              "Do you also have shoes?"
+            ]
+          ]
+        },
+        {
+          "title": "Colors and sizes",
+          "anchors": [
+            [
+              "Haben Sie das in Blau?",
+              "Do you have this in blue?"
+            ],
+            [
+              "Ich trage Größe M",
+              "I wear a size medium"
+            ],
+            [
+              "Haben Sie das eine Nummer größer?",
+              "Do you have this one size bigger?"
+            ]
+          ]
+        },
+        {
+          "title": "Trying it on",
+          "anchors": [
+            [
+              "Kann ich das anprobieren?",
+              "Can I try this on?"
+            ],
+            [
+              "Wo ist die Umkleidekabine?",
+              "Where is the fitting room?"
+            ],
+            [
+              "Die Hose passt mir gut",
+              "The pants fit me well"
+            ],
+            [
+              "Das ist zu eng",
+              "This is too tight"
+            ]
+          ]
+        },
+        {
+          "title": "Choosing",
+          "anchors": [
+            [
+              "Das gefällt mir besser",
+              "I like this one better"
+            ],
+            [
+              "Das ist billiger",
+              "This is cheaper"
+            ],
+            [
+              "Ich nehme die Jacke",
+              "I'll take the jacket"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Haben Sie das in Blau?",
+              "Do you have this in blue?"
+            ],
+            [
+              "Kann ich das anprobieren?",
+              "Can I try this on?"
+            ],
+            [
+              "Ich nehme die Jacke",
+              "I'll take the jacket"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "slot": 15,
+      "level": "A2",
+      "title": "At the restaurant",
+      "grammar": "ich hätte gern; könnten Sie…?",
+      "guidePoints": [
+        "Ich hätte gern... is the polite way to order: Ich hätte gern eine Suppe",
+        "Könnten Sie...? is a polite request: Könnten Sie mir die Karte bringen?",
+        "In Germany you ask for the bill with Zahlen, bitte, and you usually say the total when you pay"
+      ],
+      "checkpoint": "Booking a table by phone and then ordering a meal at the restaurant, with Sie to the waiter",
+      "lessons": [
+        {
+          "title": "Booking a table",
+          "anchors": [
+            [
+              "Ich möchte einen Tisch reservieren",
+              "I would like to reserve a table"
+            ],
+            [
+              "Für vier Personen, um acht Uhr",
+              "For four people, at eight o'clock"
+            ],
+            [
+              "Haben Sie einen Tisch am Fenster?",
+              "Do you have a table by the window?"
+            ]
+          ]
+        },
+        {
+          "title": "The menu",
+          "anchors": [
+            [
+              "Könnte ich die Speisekarte haben?",
+              "Could I have the menu?"
+            ],
+            [
+              "Was empfehlen Sie?",
+              "What do you recommend?"
+            ],
+            [
+              "Ich bin Vegetarier",
+              "I am a vegetarian"
+            ],
+            [
+              "Was ist die Tagessuppe?",
+              "What is the soup of the day?"
+            ]
+          ]
+        },
+        {
+          "title": "Ordering",
+          "anchors": [
+            [
+              "Ich hätte gern das Schnitzel",
+              "I would like the schnitzel"
+            ],
+            [
+              "Dazu ein Wasser, bitte",
+              "With that a water, please"
+            ],
+            [
+              "Als Nachtisch nehme ich ein Eis",
+              "For dessert I'll have an ice cream"
+            ]
+          ]
+        },
+        {
+          "title": "During the meal",
+          "anchors": [
+            [
+              "Könnten Sie mir bitte Brot bringen?",
+              "Could you bring me some bread, please?"
+            ],
+            [
+              "Es schmeckt sehr gut",
+              "It tastes very good"
+            ],
+            [
+              "Zahlen, bitte",
+              "The check, please"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ich möchte einen Tisch reservieren",
+              "I would like to reserve a table"
+            ],
+            [
+              "Ich hätte gern das Schnitzel",
+              "I would like the schnitzel"
+            ],
+            [
+              "Zahlen, bitte",
+              "The check, please"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "slot": 16,
+      "level": "A2",
+      "title": "Health",
+      "grammar": "tut weh; Schmerzen; sollen",
+      "guidePoints": [
+        "Say what hurts with ... tut weh: Der Kopf tut weh, Meine Füße tun weh; or use Ich habe Kopfschmerzen",
+        "Sollen gives advice: Sie sollen viel trinken (you should drink a lot)",
+        "In Germany you get medicine at the Apotheke and many drugs need a Rezept from the doctor"
+      ],
+      "checkpoint": "Describing symptoms to a doctor (Sie), then passing the doctor's advice on to a friend",
+      "lessons": [
+        {
+          "title": "Where it hurts",
+          "anchors": [
+            [
+              "Mein Kopf tut weh",
+              "My head hurts"
+            ],
+            [
+              "Mir tut der Rücken weh",
+              "My back hurts"
+            ],
+            [
+              "Ich habe Bauchschmerzen",
+              "I have a stomachache"
+            ],
+            [
+              "Meine Füße tun weh",
+              "My feet hurt"
+            ]
+          ]
+        },
+        {
+          "title": "How you feel",
+          "anchors": [
+            [
+              "Ich fühle mich nicht gut",
+              "I don't feel well"
+            ],
+            [
+              "Mir ist schlecht",
+              "I feel sick"
+            ],
+            [
+              "Ich habe Fieber",
+              "I have a fever"
+            ]
+          ]
+        },
+        {
+          "title": "At the doctor's",
+          "anchors": [
+            [
+              "Ich habe einen Termin um zehn",
+              "I have an appointment at ten"
+            ],
+            [
+              "Seit gestern habe ich Husten",
+              "I have had a cough since yesterday"
+            ],
+            [
+              "Was soll ich tun?",
+              "What should I do?"
+            ],
+            [
+              "Sie sollen im Bett bleiben",
+              "You should stay in bed"
+            ]
+          ]
+        },
+        {
+          "title": "At the pharmacy",
+          "anchors": [
+            [
+              "Haben Sie etwas gegen Kopfschmerzen?",
+              "Do you have something for headaches?"
+            ],
+            [
+              "Ich habe ein Rezept",
+              "I have a prescription"
+            ],
+            [
+              "Wie oft muss ich das nehmen?",
+              "How often do I have to take this?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Mein Kopf tut weh",
+              "My head hurts"
+            ],
+            [
+              "Ich habe Fieber",
+              "I have a fever"
+            ],
+            [
+              "Haben Sie etwas gegen Kopfschmerzen?",
+              "Do you have something for headaches?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "slot": 17,
+      "level": "A2",
+      "title": "What have you done?",
+      "grammar": "Perfekt with haben",
+      "guidePoints": [
+        "The Perfekt uses haben plus a participle at the end: Ich habe Kaffee getrunken",
+        "Regular participles start with ge- and end in -t: gemacht, gekauft; many common ones end in -en: gegessen, gesehen",
+        "Say what you have already done with schon and not yet with noch nicht"
+      ],
+      "checkpoint": "Catching up with a friend (du) over coffee: telling what you did today and sharing some news",
+      "lessons": [
+        {
+          "title": "Today",
+          "anchors": [
+            [
+              "Ich habe heute Morgen Sport gemacht",
+              "I worked out this morning"
+            ],
+            [
+              "Ich habe Brötchen gekauft",
+              "I bought rolls"
+            ],
+            [
+              "Was hast du heute gemacht?",
+              "What did you do today?"
+            ]
+          ]
+        },
+        {
+          "title": "Already, not yet",
+          "anchors": [
+            [
+              "Ich habe schon gegessen",
+              "I have already eaten"
+            ],
+            [
+              "Ich habe noch nicht gefrühstückt",
+              "I haven't had breakfast yet"
+            ],
+            [
+              "Hast du den Film schon gesehen?",
+              "Have you seen the movie yet?"
+            ]
+          ]
+        },
+        {
+          "title": "Experiences",
+          "anchors": [
+            [
+              "Ich habe schon Sushi probiert",
+              "I have already tried sushi"
+            ],
+            [
+              "Ich habe noch nie Ski gefahren",
+              "I have never skied"
+            ],
+            [
+              "Wir haben letztes Jahr ein Haus gekauft",
+              "We bought a house last year"
+            ]
+          ]
+        },
+        {
+          "title": "News",
+          "anchors": [
+            [
+              "Hast du schon das Neueste gehört?",
+              "Have you heard the latest yet?"
+            ],
+            [
+              "Ich habe eine neue Arbeit gefunden",
+              "I found a new job"
+            ],
+            [
+              "Das habe ich nicht gewusst",
+              "I didn't know that"
+            ],
+            [
+              "Wie schön, ich freue mich für dich!",
+              "How nice, I'm happy for you!"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Was hast du heute gemacht?",
+              "What did you do today?"
+            ],
+            [
+              "Ich habe schon gegessen",
+              "I have already eaten"
+            ],
+            [
+              "Ich habe eine neue Arbeit gefunden",
+              "I found a new job"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "slot": 18,
+      "level": "A2",
+      "title": "Plans and wishes",
+      "grammar": "present for the future; möchte, will",
+      "guidePoints": [
+        "German uses the present for the future with a time word: Morgen fahre ich nach Berlin",
+        "Möchte is a polite wish and will is a stronger want: Ich möchte reisen, Ich will gewinnen",
+        "The second verb goes to the end: Ich möchte im Sommer nach Italien fahren"
+      ],
+      "checkpoint": "Making plans with a friend for an upcoming trip: agreeing where to go, when, and what each person would like to do",
+      "lessons": [
+        {
+          "title": "Going to",
+          "anchors": [
+            [
+              "Morgen fahre ich nach Hamburg",
+              "Tomorrow I'm going to Hamburg"
+            ],
+            [
+              "Am Wochenende besuche ich meine Eltern",
+              "This weekend I'm visiting my parents"
+            ],
+            [
+              "Was machst du nächste Woche?",
+              "What are you doing next week?"
+            ]
+          ]
+        },
+        {
+          "title": "When",
+          "anchors": [
+            [
+              "Im Sommer",
+              "In the summer"
+            ],
+            [
+              "Nächsten Monat",
+              "Next month"
+            ],
+            [
+              "In zwei Wochen",
+              "In two weeks"
+            ],
+            [
+              "Wann fährst du?",
+              "When are you leaving?"
+            ]
+          ]
+        },
+        {
+          "title": "Wishes",
+          "anchors": [
+            [
+              "Ich möchte ein Haus am Meer",
+              "I would like a house by the sea"
+            ],
+            [
+              "Ich möchte mehr reisen",
+              "I would like to travel more"
+            ],
+            [
+              "Ich will Deutsch sprechen lernen",
+              "I want to learn to speak German"
+            ]
+          ]
+        },
+        {
+          "title": "A trip ahead",
+          "anchors": [
+            [
+              "Wir möchten nach Wien fahren",
+              "We would like to go to Vienna"
+            ],
+            [
+              "Ich buche ein Hotel",
+              "I'm booking a hotel"
+            ],
+            [
+              "Kommst du mit?",
+              "Are you coming along?"
+            ],
+            [
+              "Ich freue mich schon darauf!",
+              "I'm already looking forward to it!"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Morgen fahre ich nach Hamburg",
+              "Tomorrow I'm going to Hamburg"
+            ],
+            [
+              "Ich möchte mehr reisen",
+              "I would like to travel more"
+            ],
+            [
+              "Kommst du mit?",
+              "Are you coming along?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "slot": 19,
+      "level": "A2",
+      "title": "Last weekend",
+      "grammar": "Perfekt in all persons; war and hatte",
+      "guidePoints": [
+        "Perfekt: haben/sein + Partizip at the end: Ich habe Kaffee getrunken",
+        "war and hatte are used instead of the Perfekt for sein and haben: Es war schön",
+        "Time words: gestern, am Samstag, am Sonntagmorgen, dann, danach"
+      ],
+      "checkpoint": "A friend (Sunny) over coffee asks you to tell her about your weekend: what you did and how it was",
+      "lessons": [
+        {
+          "title": "Yesterday",
+          "anchors": [
+            [
+              "Was hast du gestern gemacht?",
+              "What did you do yesterday?"
+            ],
+            [
+              "Ich habe lange geschlafen",
+              "I slept in"
+            ],
+            [
+              "Wir haben Pizza gegessen",
+              "We ate pizza"
+            ],
+            [
+              "Er hat den ganzen Tag gearbeitet",
+              "He worked all day"
+            ]
+          ]
+        },
+        {
+          "title": "Where you went",
+          "anchors": [
+            [
+              "Am Samstag war ich im Kino",
+              "On Saturday I was at the movies"
+            ],
+            [
+              "Wir waren im Park",
+              "We were in the park"
+            ],
+            [
+              "Ich war bei meiner Oma",
+              "I was at my grandma's"
+            ]
+          ]
+        },
+        {
+          "title": "How was it?",
+          "anchors": [
+            [
+              "Wie war dein Wochenende?",
+              "How was your weekend?"
+            ],
+            [
+              "Es war richtig schön",
+              "It was really nice"
+            ],
+            [
+              "Das Wetter war schlecht",
+              "The weather was bad"
+            ],
+            [
+              "Ich hatte keine Zeit",
+              "I had no time"
+            ]
+          ]
+        },
+        {
+          "title": "When it happened",
+          "anchors": [
+            [
+              "Zuerst habe ich gefrühstückt",
+              "First I had breakfast"
+            ],
+            [
+              "Danach haben wir einen Spaziergang gemacht",
+              "Then we went for a walk"
+            ],
+            [
+              "Am Abend habe ich Freunde getroffen",
+              "In the evening I met friends"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Was hast du am Wochenende gemacht?",
+              "What did you do on the weekend?"
+            ],
+            [
+              "Wir waren im Park",
+              "We were in the park"
+            ],
+            [
+              "Es war richtig schön",
+              "It was really nice"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "slot": null,
+      "level": "A2",
+      "title": "Where did you go?",
+      "grammar": "Perfekt with sein",
+      "guidePoints": [
+        "Perfekt with sein for movement and change: ich bin gefahren, ich bin gegangen",
+        "Verbs with sein: gehen, fahren, kommen, fliegen, bleiben; ich bin geblieben",
+        "ins Kino, in die Stadt, nach Berlin: where to"
+      ],
+      "checkpoint": "A friend (Sunny) asks where you went last week and how you got there",
+      "lessons": [
+        {
+          "title": "Went somewhere",
+          "anchors": [
+            [
+              "Ich bin ins Kino gegangen",
+              "I went to the movies"
+            ],
+            [
+              "Wir sind in die Stadt gefahren",
+              "We drove into town"
+            ],
+            [
+              "Sie ist nach Hause gekommen",
+              "She came home"
+            ]
+          ]
+        },
+        {
+          "title": "How you got there",
+          "anchors": [
+            [
+              "Ich bin mit dem Zug gefahren",
+              "I went by train"
+            ],
+            [
+              "Wir sind zu Fuß gegangen",
+              "We walked"
+            ],
+            [
+              "Er ist mit dem Fahrrad gekommen",
+              "He came by bike"
+            ],
+            [
+              "Ich bin mit dem Bus gefahren",
+              "I took the bus"
+            ]
+          ]
+        },
+        {
+          "title": "Staying and coming back",
+          "anchors": [
+            [
+              "Ich bin zu Hause geblieben",
+              "I stayed home"
+            ],
+            [
+              "Wann bist du zurückgekommen?",
+              "When did you come back?"
+            ],
+            [
+              "Wir sind spät angekommen",
+              "We arrived late"
+            ]
+          ]
+        },
+        {
+          "title": "Where did you go?",
+          "anchors": [
+            [
+              "Wohin bist du gefahren?",
+              "Where did you go?"
+            ],
+            [
+              "Bist du allein gegangen?",
+              "Did you go alone?"
+            ],
+            [
+              "Nein, ich bin mit Freunden gefahren",
+              "No, I went with friends"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ich bin nach Berlin gefahren",
+              "I went to Berlin"
+            ],
+            [
+              "Wir sind zu Fuß gegangen",
+              "We walked"
+            ],
+            [
+              "Ich bin zu Hause geblieben",
+              "I stayed home"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "slot": 20,
+      "level": "A2",
+      "title": "Your last vacation",
+      "grammar": "storytelling in the Perfekt",
+      "guidePoints": [
+        "Telling a story in the Perfekt: zuerst, dann, danach, am Ende",
+        "Mixing haben and sein verbs: Wir sind geflogen und haben ein Hotel gebucht",
+        "Things that went wrong: leider, aber, plötzlich; Der Zug hatte Verspätung"
+      ],
+      "checkpoint": "A traveling friend (Pip) asks you to tell the story of your last vacation, including what went wrong",
+      "lessons": [
+        {
+          "title": "Where and how",
+          "anchors": [
+            [
+              "Wir sind nach Spanien geflogen",
+              "We flew to Spain"
+            ],
+            [
+              "Wir haben ein Zimmer am Meer gebucht",
+              "We booked a room by the sea"
+            ],
+            [
+              "Wir sind eine Woche geblieben",
+              "We stayed a week"
+            ]
+          ]
+        },
+        {
+          "title": "What you did",
+          "anchors": [
+            [
+              "Wir haben viele Fotos gemacht",
+              "We took lots of photos"
+            ],
+            [
+              "Ich habe die Stadt besichtigt",
+              "I toured the city"
+            ],
+            [
+              "Wir sind jeden Tag geschwommen",
+              "We swam every day"
+            ],
+            [
+              "Das Essen hat super geschmeckt",
+              "The food tasted great"
+            ]
+          ]
+        },
+        {
+          "title": "Things that went wrong",
+          "anchors": [
+            [
+              "Leider hat es geregnet",
+              "Unfortunately it rained"
+            ],
+            [
+              "Der Koffer ist nicht angekommen",
+              "The suitcase didn't arrive"
+            ],
+            [
+              "Ich habe meinen Pass verloren",
+              "I lost my passport"
+            ]
+          ]
+        },
+        {
+          "title": "Telling the story",
+          "anchors": [
+            [
+              "Zuerst sind wir spät angekommen",
+              "First we arrived late"
+            ],
+            [
+              "Dann haben wir den Koffer gesucht",
+              "Then we looked for the suitcase"
+            ],
+            [
+              "Am Ende war alles gut",
+              "In the end everything was fine"
+            ],
+            [
+              "Es war trotzdem eine tolle Reise",
+              "It was still a great trip"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Wie war deine Reise?",
+              "How was your trip?"
+            ],
+            [
+              "Leider hat es geregnet",
+              "Unfortunately it rained"
+            ],
+            [
+              "Zuerst sind wir spät angekommen",
+              "First we arrived late"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "slot": 21,
+      "level": "A2",
+      "title": "When I was little",
+      "grammar": "früher; war, hatte; konnte, musste",
+      "guidePoints": [
+        "Past of sein and haben, plus modals: ich war, ich hatte, ich konnte, ich musste",
+        "früher means 'in the past' and contrasts with jetzt: Früher habe ich in einem Dorf gewohnt, jetzt wohne ich in der Stadt",
+        "als Kind: when I was a child"
+      ],
+      "checkpoint": "You meet someone new (Momo) at a family party and talk about your childhood and how things changed",
+      "lessons": [
+        {
+          "title": "Childhood",
+          "anchors": [
+            [
+              "Ich bin in einem Dorf aufgewachsen",
+              "I grew up in a village"
+            ],
+            [
+              "Als Kind war ich sehr schüchtern",
+              "As a child I was very shy"
+            ],
+            [
+              "Wir hatten einen Hund",
+              "We had a dog"
+            ]
+          ]
+        },
+        {
+          "title": "Then and now",
+          "anchors": [
+            [
+              "Früher habe ich in einem Dorf gewohnt",
+              "I used to live in a village"
+            ],
+            [
+              "Jetzt wohne ich in der Stadt",
+              "Now I live in the city"
+            ],
+            [
+              "Früher war alles ruhiger",
+              "Everything used to be quieter"
+            ]
+          ]
+        },
+        {
+          "title": "Describing the past",
+          "anchors": [
+            [
+              "Die Schule war weit weg",
+              "School was far away"
+            ],
+            [
+              "Mein Lehrer war sehr nett",
+              "My teacher was very nice"
+            ],
+            [
+              "Unser Haus hatte einen großen Garten",
+              "Our house had a big garden"
+            ]
+          ]
+        },
+        {
+          "title": "What you used to do",
+          "anchors": [
+            [
+              "Ich konnte schon früh schwimmen",
+              "I could swim at an early age"
+            ],
+            [
+              "Ich musste jeden Tag früh aufstehen",
+              "I had to get up early every day"
+            ],
+            [
+              "Wir haben oft draußen gespielt",
+              "We often played outside"
+            ],
+            [
+              "Ich durfte nicht lange fernsehen",
+              "I wasn't allowed to watch TV for long"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Wo bist du aufgewachsen?",
+              "Where did you grow up?"
+            ],
+            [
+              "Früher war alles ruhiger",
+              "Everything used to be quieter"
+            ],
+            [
+              "Ich konnte schon früh schwimmen",
+              "I could swim at an early age"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "slot": 22,
+      "level": "A2",
+      "title": "Phone calls and errands",
+      "grammar": "polite requests with Sie",
+      "guidePoints": [
+        "Polite requests with Sie: Könnten Sie bitte ...? / Ich hätte gern ...",
+        "Phone openings: Hier ist ...; Kann ich mit Frau Becker sprechen?",
+        "Appointments: einen Termin am Montag um zehn Uhr"
+      ],
+      "checkpoint": "Maya asks you to call the doctor's office, leave a message and book an appointment, then pass it on to her",
+      "lessons": [
+        {
+          "title": "On the phone",
+          "anchors": [
+            [
+              "Guten Tag, hier spricht Anna Meyer",
+              "Hello, this is Anna Meyer"
+            ],
+            [
+              "Kann ich bitte mit Frau Becker sprechen?",
+              "Could I speak to Ms. Becker, please?"
+            ],
+            [
+              "Einen Moment, ich verbinde Sie",
+              "One moment, I'll put you through"
+            ]
+          ]
+        },
+        {
+          "title": "Messages",
+          "anchors": [
+            [
+              "Könnten Sie ihr etwas ausrichten?",
+              "Could you give her a message?"
+            ],
+            [
+              "Bitte rufen Sie mich zurück",
+              "Please call me back"
+            ],
+            [
+              "Meine Nummer ist null eins sieben sechs ...",
+              "My number is 0176 ..."
+            ],
+            [
+              "Ich rufe später noch mal an",
+              "I'll call again later"
+            ]
+          ]
+        },
+        {
+          "title": "Appointments",
+          "anchors": [
+            [
+              "Ich hätte gern einen Termin",
+              "I'd like an appointment"
+            ],
+            [
+              "Hätten Sie am Montag Zeit?",
+              "Do you have time on Monday?"
+            ],
+            [
+              "Um zehn Uhr passt gut",
+              "Ten o'clock works well"
+            ]
+          ]
+        },
+        {
+          "title": "Post office and bank",
+          "anchors": [
+            [
+              "Ich möchte dieses Paket nach Spanien schicken",
+              "I'd like to send this package to Spain"
+            ],
+            [
+              "Eine Briefmarke für einen Brief, bitte",
+              "One stamp for a letter, please"
+            ],
+            [
+              "Ich möchte ein Konto eröffnen",
+              "I'd like to open an account"
+            ],
+            [
+              "Könnten Sie mir das bitte erklären?",
+              "Could you explain that to me, please?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Kann ich bitte mit Frau Becker sprechen?",
+              "Could I speak to Ms. Becker, please?"
+            ],
+            [
+              "Ich hätte gern einen Termin",
+              "I'd like an appointment"
+            ],
+            [
+              "Bitte rufen Sie mich zurück",
+              "Please call me back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "slot": 23,
+      "level": "A2",
+      "title": "Instructions and advice",
+      "grammar": "du and Sie commands; du solltest",
+      "guidePoints": [
+        "Commands: du drops the -st (Geh geradeaus!), Sie keeps the verb first (Gehen Sie geradeaus!)",
+        "Advice with du solltest: Du solltest mehr schlafen",
+        "Cooking: separable verbs in commands: Schneide die Zwiebel; Mach den Herd an"
+      ],
+      "checkpoint": "A friend (Sunny) asks you for directions to the station, then for advice, and you find out what she needs",
+      "lessons": [
+        {
+          "title": "Directions for a friend",
+          "anchors": [
+            [
+              "Geh geradeaus und dann links",
+              "Go straight and then left"
+            ],
+            [
+              "Nimm die zweite Straße rechts",
+              "Take the second street on the right"
+            ],
+            [
+              "Der Bahnhof ist neben der Post",
+              "The station is next to the post office"
+            ]
+          ]
+        },
+        {
+          "title": "Polite instructions",
+          "anchors": [
+            [
+              "Gehen Sie bitte geradeaus",
+              "Please go straight ahead"
+            ],
+            [
+              "Nehmen Sie die U-Bahn",
+              "Take the subway"
+            ],
+            [
+              "Warten Sie bitte hier",
+              "Please wait here"
+            ],
+            [
+              "Bitte füllen Sie das Formular aus",
+              "Please fill out the form"
+            ]
+          ]
+        },
+        {
+          "title": "Advice",
+          "anchors": [
+            [
+              "Du solltest mehr schlafen",
+              "You should sleep more"
+            ],
+            [
+              "Du solltest zum Arzt gehen",
+              "You should go to the doctor"
+            ],
+            [
+              "Trink viel Wasser",
+              "Drink lots of water"
+            ]
+          ]
+        },
+        {
+          "title": "Cooking",
+          "anchors": [
+            [
+              "Schneide die Zwiebel",
+              "Cut the onion"
+            ],
+            [
+              "Gib das Salz in die Suppe",
+              "Put the salt in the soup"
+            ],
+            [
+              "Rühr alles gut um",
+              "Stir everything well"
+            ],
+            [
+              "Koch die Nudeln zehn Minuten",
+              "Cook the pasta for ten minutes"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Geh geradeaus und dann links",
+              "Go straight and then left"
+            ],
+            [
+              "Nehmen Sie die U-Bahn",
+              "Take the subway"
+            ],
+            [
+              "Du solltest mehr schlafen",
+              "You should sleep more"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "slot": 24,
+      "level": "A2",
+      "title": "Opinions and comparisons",
+      "grammar": "ich finde; lieber; als and so … wie",
+      "guidePoints": [
+        "Opinions: Ich finde den Film gut; Ich glaube, ... ; Meiner Meinung nach ...",
+        "Comparing: größer als, lieber, am liebsten, genauso ... wie / so ... wie",
+        "Agreeing and disagreeing: Das stimmt; Da bin ich anderer Meinung"
+      ],
+      "checkpoint": "A friend (Pip) wants to make plans for Saturday, so you give opinions, compare options and agree on one",
+      "lessons": [
+        {
+          "title": "What you think",
+          "anchors": [
+            [
+              "Was denkst du?",
+              "What do you think?"
+            ],
+            [
+              "Ich finde den Film super",
+              "I think the movie is great"
+            ],
+            [
+              "Ich glaube, das ist zu teuer",
+              "I think that's too expensive"
+            ]
+          ]
+        },
+        {
+          "title": "Agreeing",
+          "anchors": [
+            [
+              "Ja, das stimmt",
+              "Yes, that's right"
+            ],
+            [
+              "Da hast du recht",
+              "You're right about that"
+            ],
+            [
+              "Da bin ich anderer Meinung",
+              "I disagree"
+            ],
+            [
+              "Ich bin nicht sicher",
+              "I'm not sure"
+            ]
+          ]
+        },
+        {
+          "title": "Comparing",
+          "anchors": [
+            [
+              "Das Kino ist größer als das Café",
+              "The cinema is bigger than the cafe"
+            ],
+            [
+              "Ich gehe lieber ins Café",
+              "I'd rather go to the cafe"
+            ],
+            [
+              "Der Park ist so schön wie der See",
+              "The park is as nice as the lake"
+            ]
+          ]
+        },
+        {
+          "title": "Your town",
+          "anchors": [
+            [
+              "Ich finde meine Stadt ziemlich schön",
+              "I think my town is pretty nice"
+            ],
+            [
+              "Hier ist es ruhiger als in Berlin",
+              "It's quieter here than in Berlin"
+            ],
+            [
+              "Am liebsten gehe ich am Fluss spazieren",
+              "Most of all I like to walk by the river"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ich finde den Film super",
+              "I think the movie is great"
+            ],
+            [
+              "Da hast du recht",
+              "You're right about that"
+            ],
+            [
+              "Ich gehe lieber ins Café",
+              "I'd rather go to the cafe"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "slot": null,
+      "level": "A2",
+      "title": "Because and that",
+      "grammar": "weil and dass with the verb at the end",
+      "guidePoints": [
+        "weil and dass send the verb to the end: Ich bleibe zu Hause, weil ich müde bin",
+        "Put a comma before weil and dass",
+        "dass after verbs of thinking and saying: Ich glaube, dass ..."
+      ],
+      "checkpoint": "A friend (Pip) asks why you made a choice, and you explain your reasons with weil and dass",
+      "lessons": [
+        {
+          "title": "Because",
+          "anchors": [
+            [
+              "Ich bleibe zu Hause, weil ich müde bin",
+              "I'm staying home because I'm tired"
+            ],
+            [
+              "Ich lerne Deutsch, weil ich in Berlin arbeite",
+              "I'm learning German because I work in Berlin"
+            ],
+            [
+              "Warum kommst du nicht? Weil ich arbeiten muss",
+              "Why aren't you coming? Because I have to work"
+            ]
+          ]
+        },
+        {
+          "title": "Because, in the past",
+          "anchors": [
+            [
+              "Ich war müde, weil ich schlecht geschlafen habe",
+              "I was tired because I slept badly"
+            ],
+            [
+              "Wir sind geblieben, weil es geregnet hat",
+              "We stayed because it rained"
+            ],
+            [
+              "Er ist nicht gekommen, weil er krank war",
+              "He didn't come because he was sick"
+            ]
+          ]
+        },
+        {
+          "title": "I think that",
+          "anchors": [
+            [
+              "Ich glaube, dass es morgen regnet",
+              "I think it will rain tomorrow"
+            ],
+            [
+              "Ich finde, dass das eine gute Idee ist",
+              "I think that's a good idea"
+            ],
+            [
+              "Ich hoffe, dass du kommst",
+              "I hope you're coming"
+            ]
+          ]
+        },
+        {
+          "title": "Saying what you know",
+          "anchors": [
+            [
+              "Ich weiß, dass du viel arbeitest",
+              "I know you work a lot"
+            ],
+            [
+              "Es ist schön, dass du hier bist",
+              "It's nice that you're here"
+            ],
+            [
+              "Ich habe gehört, dass das Café neu ist",
+              "I heard that the cafe is new"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ich bleibe zu Hause, weil ich müde bin",
+              "I'm staying home because I'm tired"
+            ],
+            [
+              "Ich glaube, dass es morgen regnet",
+              "I think it will rain tomorrow"
+            ],
+            [
+              "Ich hoffe, dass du kommst",
+              "I hope you're coming"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "slot": 25,
+      "level": "A2",
+      "title": "Keep talking",
+      "grammar": "asking to repeat; circumlocution (ein Ding zum…)",
+      "guidePoints": [
+        "Asking to repeat: Können Sie das bitte wiederholen? / Noch mal, bitte",
+        "Describing a word you don't know: Das ist ein Ding zum Öffnen; Es ist wie ein Stuhl",
+        "Filler words buy time: Also ..., Mal sehen ..., Moment"
+      ],
+      "checkpoint": "You meet someone new (Maya) and keep a conversation going, using helpers when you don't know a word",
+      "lessons": [
+        {
+          "title": "Ask again",
+          "anchors": [
+            [
+              "Können Sie das bitte wiederholen?",
+              "Could you repeat that, please?"
+            ],
+            [
+              "Was bedeutet das?",
+              "What does that mean?"
+            ],
+            [
+              "Wie sagt man das auf Deutsch?",
+              "How do you say that in German?"
+            ],
+            [
+              "Etwas langsamer, bitte",
+              "A bit slower, please"
+            ]
+          ]
+        },
+        {
+          "title": "Around the word",
+          "anchors": [
+            [
+              "Das ist ein Ding zum Flaschenöffnen",
+              "It's a thing for opening bottles"
+            ],
+            [
+              "Es ist wie ein Stuhl",
+              "It's like a chair"
+            ],
+            [
+              "Mir fällt das Wort nicht ein",
+              "I can't think of the word"
+            ]
+          ]
+        },
+        {
+          "title": "Buying time",
+          "anchors": [
+            [
+              "Also ...",
+              "So ..."
+            ],
+            [
+              "Mal sehen ...",
+              "Let's see ..."
+            ],
+            [
+              "Einen Moment, bitte",
+              "One moment, please"
+            ]
+          ]
+        },
+        {
+          "title": "Describing what you see",
+          "anchors": [
+            [
+              "Auf dem Foto ist eine Familie",
+              "In the photo there's a family"
+            ],
+            [
+              "Die Kinder spielen im Garten",
+              "The children are playing in the garden"
+            ],
+            [
+              "Sie sehen glücklich aus",
+              "They look happy"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Können Sie das bitte wiederholen?",
+              "Could you repeat that, please?"
+            ],
+            [
+              "Das ist ein Ding zum Flaschenöffnen",
+              "It's a thing for opening bottles"
+            ],
+            [
+              "Einen Moment, bitte",
+              "One moment, please"
+            ]
+          ]
+        }
+      ]
+    }
   ]
 }
