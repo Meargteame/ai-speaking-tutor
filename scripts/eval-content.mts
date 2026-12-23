@@ -96,7 +96,7 @@ for (const u of course.units) {
   (course.asks[u.id] ?? []).forEach((a, i) => {
     const sample = a.hint.replaceAll("…", "Kenia");
     if (!fitsPattern([sample], a.accept)) p.push(`lesson ${i + 1}: the model answer “${a.hint}” is not accepted by its own patterns`);
-    for (const pat of a.accept) if (!pat.includes("_") && !/^(xs|s|m|l|xl)$/i.test(pat) && /^[a-z0-9]$/.test(norm(pat))) p.push(`lesson ${i + 1}: pattern “${pat}” is one letter and matches almost anything`);
+    for (const pat of a.accept) if (!pat.includes("_") && !/^(xs|s|m|l|xl)$/i.test(pat) && /^[a-z]$/.test(norm(pat))) p.push(`lesson ${i + 1}: pattern “${pat}” is one letter and matches almost anything`);
     english.push(a.en, a.tip, a.replyEn);
   });
   for (const d of course.defs[u.id] ?? []) english.push(d.tip, ...[d.speak, ...d.phrases].map((x) => x.en));

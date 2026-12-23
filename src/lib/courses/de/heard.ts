@@ -6,7 +6,6 @@
  */
 export const heardAs: Record<string, string[]> = {
   zwei: ["2", "zwo"],
-  fünf: ["5", "funf"],
   wein: ["weine"],
   wasser: ["wassers"],
 };

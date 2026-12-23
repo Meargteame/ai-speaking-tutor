@@ -105,8 +105,8 @@
         ],
         "hint": "Weil ich … war.",
         "tip": "Give a reason with “Weil…”, for example “Weil ich krank war” or “Weil ich keine Zeit hatte”.",
-        "reply": "Oh, schade! Geht es dir jetzt besser?",
-        "replyEn": "Oh, what a pity! Are you feeling better now?"
+        "reply": "Oh, schade! Vielleicht nächstes Mal.",
+        "replyEn": "Oh, what a pity! Maybe next time."
       }
     },
     {
@@ -160,8 +160,8 @@
         ],
         "hint": "Ich glaube, dass es morgen … ist.",
         "tip": "Start with “Ich glaube, dass es morgen…” and put the verb last: “regnet” or “warm ist”.",
-        "reply": "Hoffentlich nicht zu kalt!",
-        "replyEn": "Hopefully not too cold!"
+        "reply": "Mal sehen! Ich hoffe, du hast recht.",
+        "replyEn": "We'll see! I hope you're right."
       }
     },
     {
@@ -177,7 +177,7 @@
         },
         {
           "es": "Ich habe gehört, dass das Café neu ist",
-          "en": "I heard that the cafe is new"
+          "en": "I heard that the café is new"
         },
         {
           "es": "Weißt du, dass Anna in Berlin wohnt?",
@@ -204,7 +204,11 @@
           "dass",
           "ich habe gehort dass",
           "gehort",
-          "ich weiss dass"
+          "ich weiss dass",
+          "ich habe _ _ gefunden",
+          "ich habe _ gekauft",
+          "wohnt jetzt",
+          "ist neu"
         ],
         "hint": "Ich habe gehört, dass … neu ist.",
         "tip": "Start with “Ich habe gehört, dass…” and put the verb at the end.",
@@ -262,8 +266,8 @@
         ],
         "hint": "Leider nicht, weil ich … bin.",
         "tip": "Say yes or no, and give a reason with “weil”: “Ja, gern!” or “Leider nicht, weil ich müde bin”.",
-        "reply": "Alles klar! Danke, dass du es mir sagst.",
-        "replyEn": "All right! Thanks for telling me."
+        "reply": "Alles klar!",
+        "replyEn": "All right!"
       }
     }
   ],
@@ -278,8 +282,7 @@
     {
       "phrase": "Ich glaube, dass es morgen regnet",
       "words": [
-        "denke",
-        "finde"
+        "denke"
       ]
     },
     {
@@ -345,12 +348,7 @@
         "en": "Hi! Why aren't you coming to the movies with us tonight?",
         "you": "Ich bleibe zu Hause, weil ich müde bin.",
         "keys": [
-          "weil",
-          "mude",
-          "krank",
-          "zeit",
-          "arbeiten",
-          "erkaltet"
+          "mude"
         ],
         "hint": "Ich bleibe zu Hause, weil ich … bin.",
         "note": "After “weil”, the verb goes to the very end: “weil ich müde bin”.",
@@ -380,7 +378,10 @@
           "dass",
           "finde",
           "glaube",
-          "denke"
+          "denke",
+          "super",
+          "toll",
+          "ja"
         ],
         "hint": "Ich finde, dass das eine gute Idee ist.",
         "note": "",
@@ -473,7 +474,7 @@
           },
           {
             "es": "Ich habe gehört, dass das Café neu ist",
-            "en": "I heard that the cafe is new"
+            "en": "I heard that the café is new"
           }
         ]
       }

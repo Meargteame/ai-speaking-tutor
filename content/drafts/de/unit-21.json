@@ -2,7 +2,7 @@
   "id": 21,
   "topic": "Last weekend (level A2)\nGrammar for this unit: Perfekt in all persons; war and hatte.\nThe learner should be able to say: I can say what I did; I can say how it was.\nCheckpoint role-play (tell me about, played by sunny): A friend (Sunny) over coffee asks you to tell her about your weekend: what you did and how it was.\nThe guide covers: Perfekt: haben/sein + Partizip at the end: Ich habe Kaffee getrunken; war and hatte are used instead of the Perfekt for sein and haben: Es war schön; Time words: gestern, am Samstag, am Sonntagmorgen, dann, danach.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Yesterday: Was hast du gestern gemacht? (What did you do yesterday?); Ich habe lange geschlafen (I slept in); Wir haben Pizza gegessen (We ate pizza); Er hat den ganzen Tag gearbeitet (He worked all day)\n2. Where you went: Am Samstag war ich im Kino (On Saturday I was at the movies); Wir waren im Park (We were in the park); Ich war bei meiner Oma (I was at my grandma's)\n3. How was it?: Wie war dein Wochenende? (How was your weekend?); Es war richtig schön (It was really nice); Das Wetter war schlecht (The weather was bad); Ich hatte keine Zeit (I had no time)\n4. When it happened: Zuerst habe ich gefrühstückt (First I had breakfast); Danach haben wir einen Spaziergang gemacht (Then we went for a walk); Am Abend habe ich Freunde getroffen (In the evening I met friends)\n5. Review: Was hast du am Wochenende gemacht? (What did you do on the weekend?); Wir waren im Park (We were in the park); Es war richtig schön (It was really nice)",
   "unit": {
-    "title": "Last weekend (level A2)",
+    "title": "Last weekend",
     "goal": "Say what you did last weekend and how it was",
     "example": "Ich habe lange geschlafen. Es war richtig schön.",
     "canDo": "I can say what I did and how it was",
@@ -58,7 +58,9 @@
           "gesehen",
           "gemacht",
           "ich war _",
-          "ich bin _ gefahren"
+          "ich bin _ gefahren",
+          "gegangen",
+          "ich bin _ _"
         ],
         "hint": "Ich habe lange geschlafen. Dann habe ich … gegessen.",
         "tip": "Say what you did: “Ich habe lange geschlafen” or “Ich habe … gegessen”.",
@@ -113,7 +115,8 @@
           "zu hause",
           "ich bin _ gefahren",
           "nach _ gefahren",
-          "gefahren"
+          "gefahren",
+          "am _"
         ],
         "hint": "Am Samstag war ich im ….",
         "tip": "Say where you were: “Ich war im Kino”, “Ich war bei meiner Oma” or “Ich war in …”.",
@@ -153,7 +156,7 @@
         "es": "Es war richtig schön",
         "en": "It was really nice"
       },
-      "tip": "For the “ö” in “schön”, say “shane” but round your lips as if to say “o”: SHURN, with no r. Hear it slowly, then try again.",
+      "tip": "For the “ö” in “schön”, say “ay” but round your lips as if to say “oh”: SHÖN, with no r sound. Hear it slowly, then try again.",
       "ask": {
         "q": "Wie war dein Wochenende?",
         "en": "How was your weekend?",
@@ -174,8 +177,8 @@
         ],
         "hint": "Es war richtig schön. Ich war im ….",
         "tip": "Say how it was: “Es war richtig schön”, “Es war gut” or “Das Wetter war schlecht”.",
-        "reply": "Wie schön! Mein Wochenende war auch gut.",
-        "replyEn": "How nice! My weekend was good too."
+        "reply": "Aha! Mein Wochenende war gut.",
+        "replyEn": "I see! My weekend was good."
       }
     },
     {
@@ -232,8 +235,8 @@
         ],
         "hint": "Zuerst habe ich gefrühstückt, dann habe ich … gemacht.",
         "tip": "Use “zuerst” and “dann” or “danach”: “Zuerst habe ich gefrühstückt, danach …”.",
-        "reply": "Das klingt gut! Ich habe auch einen Spaziergang gemacht.",
-        "replyEn": "That sounds good! I went for a walk too."
+        "reply": "Das klingt gut! Ich habe einen Spaziergang gemacht.",
+        "replyEn": "That sounds good! I went for a walk."
       }
     },
     {
@@ -293,8 +296,8 @@
         ],
         "hint": "Ich war im …. Es war richtig schön.",
         "tip": "Say what you did and how it was: “Ich war im Park. Es war richtig schön.”",
-        "reply": "Wie schön! Am Samstag war ich auch im Park.",
-        "replyEn": "How nice! On Saturday I was in the park too."
+        "reply": "Aha! Am Samstag war ich im Park.",
+        "replyEn": "I see! On Saturday I was in the park."
       }
     }
   ],
@@ -365,7 +368,12 @@
           "getrunken",
           "gefruhstuckt",
           "getroffen",
-          "gekauft"
+          "gekauft",
+          "bin",
+          "sind",
+          "gefahren",
+          "gegangen",
+          "gesehen"
         ],
         "hint": "Ich habe lange geschlafen.",
         "note": "Or say something else you did: “Wir haben Pizza gegessen.”",
@@ -384,7 +392,8 @@
           "hause",
           "kino",
           "park",
-          "gefahren"
+          "gefahren",
+          "am"
         ],
         "hint": "Ich war im …",
         "note": "A short answer works too: “Im Park” or “Bei meiner Oma”.",
@@ -427,14 +436,14 @@
           "hatten",
           "spass"
         ],
-        "hint": "",
+        "hint": "Es war richtig schön.",
         "note": "Or “Das Wetter war schlecht” if it wasn't so nice.",
         "completes": "how"
       }
     ],
     "closing": {
-      "waiter": "Wie schön! Ich freue mich für dich.",
-      "en": "How nice! I'm happy for you."
+      "waiter": "Aha! Mein Wochenende war gut.",
+      "en": "I see! My weekend was good."
     },
     "words": [
       "Wochenende",
@@ -447,7 +456,7 @@
     "notes": [
       {
         "title": "Perfekt: haben or sein + a past form at the end",
-        "text": "To talk about the past, German uses a helper verb plus a past form of the main verb (the Partizip). The helper (habe, hast, hat, haben) comes second. The past form goes to the very end. Most past forms start with ge-: machen becomes gemacht, essen becomes gegessen, schlafen becomes geschlafen. Most verbs use haben. Verbs of moving from place to place, like fahren and gehen, use sein: Ich bin nach Hamburg gefahren. Verbs that start with ver- or end in -ieren have no ge- (reserviert, probiert).",
+        "text": "To talk about the past, German uses a helper verb plus a past form of the main verb (the Partizip). The helper (habe, hast, hat, haben or bin, bist, ist, sind) comes second. The past form goes to the very end. Most past forms start with ge-: machen becomes gemacht, essen becomes gegessen, schlafen becomes geschlafen. Most verbs use haben. Verbs of moving from place to place, like fahren and gehen, use sein: Ich bin nach Hamburg gefahren. Verbs that start with ver- or end in -ieren have no ge- (reserviert, probiert).",
         "examples": [
           {
             "es": "Ich habe Kaffee getrunken",
@@ -503,7 +512,7 @@
     "sounds": [
       {
         "word": "Gefrühstückt",
-        "tip": "For ü, say “ee” but round your lips as if to say “oo”. The “st” sounds like “sht”: ge-FRUE-shtikt, with rounded lips on both vowels."
+        "tip": "For ü, say “ee” but round your lips as if to say “oo”. The “st” sounds like “sht”: ge-FRÜ-shtükt. Both ü sounds need rounded lips."
       },
       {
         "word": "Spaziergang",

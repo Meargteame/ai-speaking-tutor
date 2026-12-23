@@ -2,7 +2,7 @@
   "id": 27,
   "topic": "Opinions and comparisons (level A2)\nGrammar for this unit: ich finde; lieber; als and so … wie.\nThe learner should be able to say: I can give my opinion; I can agree and disagree; I can compare.\nCheckpoint role-play (make plans, played by pip): A friend (Pip) wants to make plans for Saturday, so you give opinions, compare options and agree on one.\nThe guide covers: Opinions: Ich finde den Film gut; Ich glaube, ... ; Meiner Meinung nach ...; Comparing: größer als, lieber, am liebsten, genauso ... wie / so ... wie; Agreeing and disagreeing: Das stimmt; Da bin ich anderer Meinung.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. What you think: Was denkst du? (What do you think?); Ich finde den Film super (I think the movie is great); Ich glaube, das ist zu teuer (I think that's too expensive)\n2. Agreeing: Ja, das stimmt (Yes, that's right); Da hast du recht (You're right about that); Da bin ich anderer Meinung (I disagree); Ich bin nicht sicher (I'm not sure)\n3. Comparing: Das Kino ist größer als das Café (The cinema is bigger than the cafe); Ich gehe lieber ins Café (I'd rather go to the cafe); Der Park ist so schön wie der See (The park is as nice as the lake)\n4. Your town: Ich finde meine Stadt ziemlich schön (I think my town is pretty nice); Hier ist es ruhiger als in Berlin (It's quieter here than in Berlin); Am liebsten gehe ich am Fluss spazieren (Most of all I like to walk by the river)\n5. Review: Ich finde den Film super (I think the movie is great); Da hast du recht (You're right about that); Ich gehe lieber ins Café (I'd rather go to the cafe)",
   "unit": {
-    "title": "Opinions and comparisons (level A2)",
+    "title": "Opinions and comparisons",
     "goal": "Give your opinion, agree and disagree, and compare things",
     "example": "Ich finde den Film super. Ich gehe lieber ins Café.",
     "canDo": "I can give my opinion, agree and disagree, and compare",
@@ -58,7 +58,9 @@
           "nicht gut",
           "langweilig",
           "interessant",
-          "schon"
+          "schon",
+          "mag",
+          "gern"
         ],
         "hint": "Ich finde Fußball …",
         "tip": "Give your opinion: “Ich finde Fußball super” or “Ich finde das langweilig”.",
@@ -116,7 +118,11 @@
           "ich finde pizza _",
           "ich finde das _",
           "ich finde sie _",
-          "ich glaube _"
+          "ich glaube _",
+          "mag",
+          "gern",
+          "super",
+          "lecker"
         ],
         "hint": "Da hast du recht.",
         "tip": "Agree or disagree: “Ja, das stimmt”, “Da hast du recht” or “Da bin ich anderer Meinung”.",
@@ -231,7 +237,11 @@
           "ruhig",
           "ruhiger als _",
           "grosser als _",
-          "nicht so _ wie _"
+          "nicht so _ wie _",
+          "meine stadt ist _",
+          "meine stadt ist nicht _",
+          "meine stadt ist sehr _",
+          "meine stadt ist ziemlich _"
         ],
         "hint": "Ich finde meine Stadt ziemlich …",
         "tip": "Give your opinion: “Ich finde meine Stadt ziemlich schön”, or compare: “Hier ist es ruhiger als in Berlin”.",
@@ -291,7 +301,8 @@
           "da hast du recht",
           "das stimmt",
           "ich finde das kino _",
-          "ich finde das cafe _"
+          "ich finde das cafe _",
+          "gern"
         ],
         "hint": "Ich gehe lieber ins …",
         "tip": "Choose and give a reason: “Ich gehe lieber ins Café” or “Ich finde das Kino super”.",
@@ -383,7 +394,7 @@
       {
         "waiter": "Hallo! Hast du am Samstag Zeit? Ich möchte den neuen Film sehen. Was denkst du?",
         "en": "Hi! Do you have time on Saturday? I'd like to see the new movie. What do you think?",
-        "you": "Ich finde den Film super.",
+        "you": "Ja, ich habe Zeit. Ich finde die Idee super.",
         "keys": [
           "finde",
           "glaube",
@@ -393,8 +404,8 @@
           "langweilig",
           "interessant"
         ],
-        "hint": "Ich finde den Film …",
-        "note": "Or “Ich finde den Film langweilig” if you don't like it.",
+        "hint": "Ich finde die Idee …",
+        "note": "Or “Ich finde die Idee langweilig” if you don't like it.",
         "completes": "opinion"
       },
       {
@@ -406,7 +417,9 @@
           "als",
           "wie",
           "liebsten",
-          "besser"
+          "besser",
+          "cafe",
+          "kino"
         ],
         "hint": "Ich gehe lieber ins …",
         "note": "Or “Ich gehe lieber ins Kino”.",
@@ -423,7 +436,7 @@
           "sicher",
           "auch"
         ],
-        "hint": "Ja, das …",
+        "hint": "Da hast du …",
         "note": "To disagree, say “Da bin ich anderer Meinung”.",
         "completes": "agree"
       },
@@ -520,7 +533,7 @@
     "sounds": [
       {
         "word": "Größer",
-        "tip": "For ö, say the “ay” in “say” and round your lips as if for “oo”. The ß is a clear s, and the end is a soft “a”: GRUR-sa, with no hard r."
+        "tip": "For ö, say the “ay” in “say” with your lips rounded as if for “oo”. The ß is a sharp s, and the end is a soft “uh”: GRAY-suh, with the first vowel rounded and no hard r."
       },
       {
         "word": "Am liebsten",

@@ -14,7 +14,7 @@
       "phrases": [
         {
           "es": "Ich habe ein Zimmer reserviert",
-          "en": "I have a room reserved"
+          "en": "I reserved a room"
         },
         {
           "es": "Mein Name ist Müller",
@@ -39,7 +39,7 @@
       ],
       "speak": {
         "es": "Ich habe ein Zimmer reserviert",
-        "en": "I have a room reserved"
+        "en": "I reserved a room"
       },
       "tip": "In “reserviert” the first s buzzes like a z, the v sounds like an English v, and the stress is at the end: ray-zair-VEERT. Hear it slowly, then try again.",
       "ask": {
@@ -54,7 +54,17 @@
           "eine nacht",
           "1 nacht",
           "ich habe ein zimmer reserviert fur _ nachte",
-          "ich habe ein zimmer reserviert fur eine nacht"
+          "ich habe ein zimmer reserviert fur eine nacht",
+          "zwei",
+          "drei",
+          "vier",
+          "funf",
+          "eine",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
         ],
         "hint": "Für … Nächte.",
         "tip": "Say how many nights: “Für zwei Nächte” or “Für eine Nacht”.",
@@ -159,12 +169,14 @@
           "aufzug",
           "wlan",
           "passwort",
-          "fruhstuck"
+          "fruhstuck",
+          "lift",
+          "fahrstuhl"
         ],
         "hint": "Wie ist das WLAN-Passwort?",
         "tip": "Ask about the elevator or the wifi: “Wo ist der Aufzug?” or “Wie ist das WLAN-Passwort?”",
-        "reply": "Gern! Der Aufzug ist links, und das Passwort ist hier.",
-        "replyEn": "Sure! The elevator is on the left, and the password is here."
+        "reply": "Gern! Der Aufzug ist links, das Passwort ist hier, und Frühstück gibt es ab sieben Uhr.",
+        "replyEn": "Sure! The elevator is on the left, the password is here, and breakfast is from seven o'clock."
       }
     },
     {
@@ -232,7 +244,7 @@
       "phrases": [
         {
           "es": "Ich habe ein Zimmer reserviert",
-          "en": "I have a room reserved"
+          "en": "I reserved a room"
         },
         {
           "es": "Hier ist mein Pass",
@@ -271,7 +283,9 @@
           "mein name ist _",
           "ja mein name ist _",
           "reserviert",
-          "ja"
+          "ja",
+          "ich heisse _",
+          "heisse _"
         ],
         "hint": "Ja, ich habe ein Zimmer reserviert. Mein Name ist …",
         "tip": "Say you have a room reserved, and give your name: “Mein Name ist …”.",
@@ -330,7 +344,7 @@
     "who": "the receptionist",
     "kind": "pip",
     "prop": "key",
-    "scene": "You arrive at a hotel in Munich in the evening. Check in at reception, say how many nights you are staying, and ask a question. Later, something in your room doesn't work: call reception and report the problem.",
+    "scene": "You arrive at a hotel in Munich in the evening. Check in at reception, say how many nights you are staying, and ask a question. Later that night, something in your room doesn't work: call reception and report the problem.",
     "headline": "You can check in at a hotel and report a problem",
     "tasks": [
       {
@@ -375,7 +389,17 @@
         "you": "Für zwei Nächte.",
         "keys": [
           "nachte",
-          "nacht"
+          "nacht",
+          "zwei",
+          "drei",
+          "vier",
+          "funf",
+          "eine",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
         ],
         "hint": "Für … Nächte.",
         "note": "For one night, say “Für eine Nacht”.",
@@ -398,14 +422,15 @@
         "completes": "ask"
       },
       {
-        "waiter": "Der Aufzug ist links. … (Später, am Telefon) Rezeption, guten Abend. Was ist das Problem?",
-        "en": "The elevator is on the left. … (Later, on the phone) Reception, good evening. What's the problem?",
+        "waiter": "Der Aufzug ist links. … Rezeption, guten Abend. Was ist das Problem?",
+        "en": "The elevator is on the left. … Reception, good evening. What's the problem?",
         "you": "Die Heizung funktioniert nicht. Können Sie mir helfen?",
         "keys": [
           "nicht",
           "kein",
           "kalt",
-          "helfen"
+          "helfen",
+          "funktioniert"
         ],
         "hint": "Es gibt kein warmes Wasser.",
         "note": "Or “Das WLAN geht nicht” if the wifi isn't working.",
@@ -427,11 +452,11 @@
     "notes": [
       {
         "title": "Ich habe and es gibt",
-        "text": "Use “ich habe” (I have) for what you have: “Ich habe ein Zimmer reserviert” (I have a room reserved). Use “es gibt” (there is) for what exists in a place. To ask, put “gibt” first: “Gibt es einen Aufzug?” (Is there an elevator?). After “es gibt”, a der word changes ein to einen, just like in “Ich möchte einen Tee”: der Balkon → einen Balkon, der Aufzug → einen Aufzug. Das and die words stay the same: ein Zimmer, eine Nacht.",
+        "text": "Use “ich habe” (I have) for what you have: “Ich habe ein Zimmer reserviert” (I reserved a room). Use “es gibt” (there is) for what exists in a place. To ask, put “gibt” first: “Gibt es einen Aufzug?” (Is there an elevator?). After “es gibt”, a der word changes ein to einen, just like in “Ich möchte einen Tee”: der Balkon → einen Balkon, der Aufzug → einen Aufzug. Das and die words stay the same: ein Zimmer, eine Nacht.",
         "examples": [
           {
             "es": "Ich habe ein Zimmer reserviert",
-            "en": "I have a room reserved"
+            "en": "I reserved a room"
           },
           {
             "es": "Gibt es einen Aufzug?",
@@ -445,7 +470,7 @@
       },
       {
         "title": "Nicht or kein?",
-        "text": "Both mean “not” or “no”, but they do different jobs. “Nicht” says that something doesn't happen. It comes after the verb, often at the end: “Die Heizung funktioniert nicht” (The heating doesn't work). “Kein” goes in front of a noun. It means “no” or “not a”: “Es gibt kein warmes Wasser” (There's no hot water). Kein changes like ein: ein Wasser → kein Wasser, eine Zeit → keine Zeit. You already know it from “Morgen habe ich keine Zeit”.",
+        "text": "Both mean “not” or “no”, but they do different jobs. “Nicht” says that something doesn't happen. It comes after the verb, often at the end: “Die Heizung funktioniert nicht” (The heating doesn't work). “Kein” goes in front of a noun. It means “no” or “not a”: “Es gibt kein warmes Wasser” (There's no hot water). Kein changes like ein: ein Wasser → kein Wasser, eine Brezel → keine Brezel. You already know it from “Morgen habe ich keine Zeit”.",
         "examples": [
           {
             "es": "Die Heizung funktioniert nicht",
@@ -491,15 +516,15 @@
     "sounds": [
       {
         "word": "Schlüssel",
-        "tip": "sch is “sh”. For ü, say “ee”, then round your lips as if for “oo”: SHLEW-sel."
+        "tip": "sch is “sh”, and ss is a sharp s. For ü, say “ee” and hold it, then round your lips as if for “oo” without moving your tongue. It is not “oo” and not “yoo”."
       },
       {
         "word": "Nächte",
-        "tip": "ä is like the e in “bed”. After it, ch is a soft breath at the top of the mouth, like a cat's hiss: NEKH-tuh."
+        "tip": "ä is like the e in “bed”. After it, ch is the soft hiss of the h in “huge” said with more air, not the harsh sound of “Bach”: NEKH-tuh."
       },
       {
         "word": "Frühstück",
-        "tip": "Both ü sounds are “ee” with round lips. st at the start of a word part sounds like “sht”: FREW-shtewk."
+        "tip": "Both ü sounds are “ee” said with rounded lips (not “oo”, not “yoo”). st inside the word is “sht”: FRÜ-shtük, with the two ü sounds as just described."
       }
     ],
     "regional": [

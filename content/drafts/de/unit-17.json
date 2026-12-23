@@ -2,7 +2,7 @@
   "id": 17,
   "topic": "At the restaurant (level A2)\nGrammar for this unit: ich hätte gern; könnten Sie…?.\nThe learner should be able to say: I can book a table; I can order a meal; I can ask for things.\nCheckpoint role-play (get it done, played by sunny): Booking a table by phone and then ordering a meal at the restaurant, with Sie to the waiter.\nThe guide covers: Ich hätte gern... is the polite way to order: Ich hätte gern eine Suppe; Könnten Sie...? is a polite request: Könnten Sie mir die Karte bringen?; In Germany you ask for the bill with Zahlen, bitte, and you usually say the total when you pay.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Booking a table: Ich möchte einen Tisch reservieren (I would like to reserve a table); Für vier Personen, um acht Uhr (For four people, at eight o'clock); Haben Sie einen Tisch am Fenster? (Do you have a table by the window?)\n2. The menu: Könnte ich die Speisekarte haben? (Could I have the menu?); Was empfehlen Sie? (What do you recommend?); Ich bin Vegetarier (I am a vegetarian); Was ist die Tagessuppe? (What is the soup of the day?)\n3. Ordering: Ich hätte gern das Schnitzel (I would like the schnitzel); Dazu ein Wasser, bitte (With that a water, please); Als Nachtisch nehme ich ein Eis (For dessert I'll have an ice cream)\n4. During the meal: Könnten Sie mir bitte Brot bringen? (Could you bring me some bread, please?); Es schmeckt sehr gut (It tastes very good); Zahlen, bitte (The check, please)\n5. Review: Ich möchte einen Tisch reservieren (I would like to reserve a table); Ich hätte gern das Schnitzel (I would like the schnitzel); Zahlen, bitte (The check, please)",
   "unit": {
-    "title": "At the restaurant (level A2)",
+    "title": "At the restaurant",
     "goal": "Book a table, order a meal and ask for things politely",
     "example": "Ich hätte gern das Schnitzel. Könnten Sie mir bitte Brot bringen?",
     "canDo": "I can book a table, order a meal and ask for things",
@@ -41,7 +41,7 @@
         "es": "Ich möchte einen Tisch reservieren",
         "en": "I would like to reserve a table"
       },
-      "tip": "In “reservieren” the v sounds like an English v, the s sounds like z, and “ie” is a long ee: ray-zer-VEE-ren. Hear it slowly, then try again.",
+      "tip": "In “reservieren” the v sounds like an English v, the s sounds like z, and “ie” is a long ee: reh-zer-VEE-ren. Hear it slowly, then try again.",
       "ask": {
         "q": "Restaurant Linde, guten Tag. Für wie viele Personen?",
         "en": "Restaurant Linde, hello. For how many people?",
@@ -49,6 +49,17 @@
           "fur _ personen",
           "fur _ person",
           "fur _",
+          "zwei",
+          "drei",
+          "vier",
+          "funf",
+          "sechs",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "eine person",
           "_ personen",
           "wir sind _",
           "zu zweit",
@@ -108,8 +119,7 @@
           "vegetarier",
           "vegetarierin",
           "ist das ohne fleisch",
-          "ohne fleisch",
-          "nein danke"
+          "ohne fleisch"
         ],
         "hint": "Ja. Was ist die Tagessuppe?",
         "tip": "Ask a question, like “Was empfehlen Sie?”, or say “Ich bin Vegetarier” (a woman says “Vegetarierin”).",
@@ -130,7 +140,7 @@
         },
         {
           "es": "Dazu ein Wasser, bitte",
-          "en": "With that a water, please"
+          "en": "And a water with that, please"
         },
         {
           "es": "Als Nachtisch nehme ich ein Eis",
@@ -156,7 +166,10 @@
         "accept": [
           "ich hatte gern _",
           "ich hatte gern _ _",
+          "ich hatte gerne _",
           "ich hatte gerne _ _",
+          "ich mochte _",
+          "ich mochte _ _",
           "ich nehme _ _",
           "ich nehme _",
           "fur mich _ _",
@@ -212,6 +225,9 @@
         "accept": [
           "es schmeckt sehr gut",
           "es schmeckt gut",
+          "ja danke",
+          "ja sehr",
+          "danke",
           "schmeckt",
           "sehr gut",
           "gut",
@@ -263,7 +279,7 @@
         "q": "Guten Abend! Haben Sie reserviert?",
         "en": "Good evening! Do you have a reservation?",
         "accept": [
-          "ja _",
+          "ja",
           "ich habe reserviert",
           "auf den namen _",
           "nein",
@@ -276,8 +292,8 @@
         ],
         "hint": "Ja, auf den Namen …",
         "tip": "Say you booked: “Ja, auf den Namen …”, or ask for a table: “Für zwei Personen, bitte.”",
-        "reply": "Sehr gut. Ihr Tisch ist am Fenster.",
-        "replyEn": "Very good. Your table is by the window."
+        "reply": "Gut. Hier ist ein Tisch am Fenster.",
+        "replyEn": "Good. Here is a table by the window."
       }
     }
   ],
@@ -381,15 +397,17 @@
           "suppe",
           "tagessuppe",
           "salat",
-          "fisch"
+          "fisch",
+          "mochte",
+          "eis"
         ],
         "hint": "Ich hätte gern …",
         "note": "Or “Ich hätte gern eine Suppe.”",
         "completes": "order"
       },
       {
-        "waiter": "Hier ist Ihr Schnitzel. Guten Appetit!",
-        "en": "Here is your schnitzel. Enjoy your meal!",
+        "waiter": "Hier ist Ihr Essen. Guten Appetit!",
+        "en": "Here is your meal. Enjoy your meal!",
         "you": "Danke. Könnten Sie mir bitte Brot bringen?",
         "keys": [
           "konnten",
@@ -397,15 +415,17 @@
           "bringen",
           "brot",
           "salz",
-          "wasser"
+          "wasser",
+          "konnte",
+          "gabel"
         ],
         "hint": "Könnten Sie mir bitte … bringen?",
         "note": "Or ask for the salt: “Könnten Sie mir das Salz bringen?”",
         "completes": "ask"
       },
       {
-        "waiter": "Natürlich, hier ist das Brot. Schmeckt es Ihnen?",
-        "en": "Of course, here is the bread. Do you like the food?",
+        "waiter": "Natürlich, bitte sehr. Schmeckt es Ihnen?",
+        "en": "Of course, here you are. Do you like the food?",
         "you": "Ja, es schmeckt sehr gut. Zahlen, bitte.",
         "keys": [
           "zahlen",
@@ -468,7 +488,7 @@
       },
       {
         "title": "Paying: Zahlen, bitte",
-        "text": "In Germany the waiter does not bring the bill on their own. You ask for it: “Zahlen, bitte” (literally “Pay, please”) or “Die Rechnung, bitte”. The waiter often asks “Zusammen oder getrennt?” (Together or separately?) and pays you at the table. When you pay, say the total you want to give, with the tip added. A tip of about 5 to 10 percent is usual. If the bill is 18 euros, you can give 20 and say “Zwanzig, bitte” or “Stimmt so” (Keep the change).",
+        "text": "In Germany the waiter does not bring the bill on their own. You ask for it: “Zahlen, bitte” (literally “Pay, please”) or “Die Rechnung, bitte”. The waiter often asks “Zusammen oder getrennt?” (Together or separately?) and you pay at the table. When you pay, say the total you want to give, with the tip added. A tip of about 5 to 10 percent is usual. If the bill is 18 euros, you can give 20 and say “Zwanzig, bitte” or “Stimmt so” (Keep the change).",
         "examples": [
           {
             "es": "Zahlen, bitte",
@@ -488,7 +508,7 @@
     "sounds": [
       {
         "word": "Könnten",
-        "tip": "For ö, say the e in “her”, but round your lips as if you were saying “oh”. Don't let it slide into “kon”: KERN-ten, with no r sound."
+        "tip": "For ö, say “eh” but round your lips as if for “oh”. Don't let it slide into plain “o”: KÖN-ten."
       },
       {
         "word": "Zahlen",
@@ -496,7 +516,7 @@
       },
       {
         "word": "Nachtisch",
-        "tip": "ch after a is a rough sound in the back of the throat, like the end of Scottish “loch”. The sch is sh: NAKH-tish."
+        "tip": "ch after a is a rough sound in the back of the throat, like the ch in “Bach”. The sch is sh: NAKH-tish."
       }
     ],
     "regional": [
@@ -515,7 +535,7 @@
       {
         "en": "Schnitzel",
         "spain": "Das Schnitzel (often pork)",
-        "latam": "Austria: das Wiener Schnitzel (always veal)",
+        "latam": "Austria: das Schnitzel too; a Wiener Schnitzel is always veal",
         "note": "In Germany a pork version is called “Schnitzel Wiener Art”."
       },
       {

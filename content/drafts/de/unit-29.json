@@ -2,7 +2,7 @@
   "id": 29,
   "topic": "Keep talking (level A2)\nGrammar for this unit: asking to repeat; circumlocution (ein Ding zum…).\nThe learner should be able to say: I can ask for help when stuck; I can describe what I cannot name; I can keep a conversation going.\nCheckpoint role-play (meet someone, played by maya): You meet someone new (Maya) and keep a conversation going, using helpers when you don't know a word.\nThe guide covers: Asking to repeat: Können Sie das bitte wiederholen? / Noch mal, bitte; Describing a word you don't know: Das ist ein Ding zum Öffnen; Es ist wie ein Stuhl; Filler words buy time: Also ..., Mal sehen ..., Moment.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Ask again: Können Sie das bitte wiederholen? (Could you repeat that, please?); Was bedeutet das? (What does that mean?); Wie sagt man das auf Deutsch? (How do you say that in German?); Etwas langsamer, bitte (A bit slower, please)\n2. Around the word: Das ist ein Ding zum Flaschenöffnen (It's a thing for opening bottles); Es ist wie ein Stuhl (It's like a chair); Mir fällt das Wort nicht ein (I can't think of the word)\n3. Buying time: Also ... (So ...); Mal sehen ... (Let's see ...); Einen Moment, bitte (One moment, please)\n4. Describing what you see: Auf dem Foto ist eine Familie (In the photo there's a family); Die Kinder spielen im Garten (The children are playing in the garden); Sie sehen glücklich aus (They look happy)\n5. Review: Können Sie das bitte wiederholen? (Could you repeat that, please?); Das ist ein Ding zum Flaschenöffnen (It's a thing for opening bottles); Einen Moment, bitte (One moment, please)",
   "unit": {
-    "title": "Keep talking (level A2)",
+    "title": "Keep talking",
     "goal": "Ask for help when you are stuck, describe words you don't know, and keep a conversation going",
     "example": "Können Sie das bitte wiederholen? Das ist ein Ding zum Flaschenöffnen.",
     "canDo": "I can ask for help when stuck, describe what I cannot name, and keep a conversation going",
@@ -41,7 +41,7 @@
         "es": "Können Sie das bitte wiederholen?",
         "en": "Could you repeat that, please?"
       },
-      "tip": "In “Können”, the ö is an “eh” sound said with rounded lips, like “KER-nen” without the r. In “wiederholen” the stress is on “hoh”: vee-der-HOH-len. Hear it slowly, then try again.",
+      "tip": "In “Können”, the ö is an “eh” sound said with rounded lips: KEH-nen (keep the lips rounded). In “wiederholen” the stress is on “hoh”: vee-duh-HOH-len. Hear it slowly, then try again.",
       "ask": {
         "q": "Gestern habe ich im Park ein Eichhörnchen gesehen. Alles klar?",
         "en": "Yesterday I saw a squirrel (Eichhörnchen) in the park. All clear?",
@@ -59,12 +59,16 @@
           "etwas langsamer bitte",
           "etwas langsamer",
           "langsamer bitte",
-          "ich verstehe das nicht"
+          "ich verstehe das nicht",
+          "was ist das",
+          "was ist ein _",
+          "was ist eine _",
+          "ich verstehe nicht"
         ],
         "hint": "Was bedeutet das?",
         "tip": "Ask what the word means, or ask Maya to say it again.",
-        "reply": "Ein Eichhörnchen ist ein kleines Tier. Es wohnt im Park.",
-        "replyEn": "A squirrel is a small animal. It lives in the park."
+        "reply": "Ich sage es noch mal: ein Eichhörnchen. Das ist ein kleines Tier im Park.",
+        "replyEn": "I'll say it again: a squirrel. That is a small animal in the park."
       }
     },
     {
@@ -117,7 +121,11 @@
           "es ist gross",
           "es ist klein und rund",
           "es ist _ und _",
-          "mir fallt das wort nicht ein"
+          "mir fallt das wort nicht ein",
+          "es ist _",
+          "das ist _ und _",
+          "man braucht es zum _",
+          "man braucht _ zum _"
         ],
         "hint": "Das ist ein Ding zum …",
         "tip": "Say what it is for (“ein Ding zum …”) or what it is like (“Es ist wie ein …”).",
@@ -172,8 +180,7 @@
           "ich uberlege",
           "mein lieblingsessen ist _",
           "ich esse gern _",
-          "ich mag _",
-          "_"
+          "ich mag _"
         ],
         "hint": "Gute Frage! Also, ich esse gern …",
         "tip": "Start with “Also …”, “Mal sehen …” or “Gute Frage!”, then answer.",
@@ -230,7 +237,9 @@
           "ein _",
           "eine _",
           "mein _",
-          "meine _"
+          "meine _",
+          "auf dem foto _",
+          "einen _"
         ],
         "hint": "Auf dem Foto ist meine …",
         "tip": "Start with “Auf dem Foto ist …” and name what you see.",
@@ -270,7 +279,7 @@
         "es": "Das ist ein Ding zum Flaschenöffnen",
         "en": "It's a thing for opening bottles"
       },
-      "tip": "“sch” sounds like English “sh”. For the ö, say “eh” with rounded lips. Stress the first part: FLAH-shen-uhf-nen. Hear it slowly, then try again.",
+      "tip": "“sch” sounds like English “sh”. For the ö, say “eh” with rounded lips. Stress the first part: FLAH-shen-EFF-nen (lips rounded on the EFF). Hear it slowly, then try again.",
       "ask": {
         "q": "Erzähl mal: Was machst du gern am Wochenende?",
         "en": "Tell me: what do you like doing on the weekend?",
@@ -375,7 +384,8 @@
           "wiederholen",
           "bitte",
           "langsamer",
-          "mal"
+          "mal",
+          "was"
         ],
         "hint": "Was bedeutet das?",
         "note": "Or “Kannst du das bitte wiederholen?” to hear it again.",
@@ -400,7 +410,7 @@
       {
         "waiter": "Toll! Morgen mache ich ein Picknick im Park. Ich habe Wein, aber was brauche ich noch?",
         "en": "Great! Tomorrow I'm having a picnic in the park. I have wine, but what else do I need?",
-        "you": "Mir fällt das Wort nicht ein. Das ist ein Ding zum Flaschenöffnen.",
+        "you": "Mir fällt das Wort nicht ein. Man braucht das zum Flaschenöffnen.",
         "keys": [
           "ding",
           "zum",
@@ -408,8 +418,8 @@
           "wort",
           "braucht"
         ],
-        "hint": "Das ist ein Ding zum …",
-        "note": "You don't need the word (der Korkenzieher). Say what it is for.",
+        "hint": "Man braucht das zum …",
+        "note": "You don't need the word (der Korkenzieher). Say what it is for: “Das ist ein Ding zum …”.",
         "completes": "describe"
       },
       {
@@ -491,8 +501,8 @@
             "en": "So, I like eating pizza"
           },
           {
-            "es": "Mal sehen …",
-            "en": "Let's see …"
+            "es": "Mal sehen ...",
+            "en": "Let's see ..."
           },
           {
             "es": "Einen Moment, bitte",
@@ -504,7 +514,7 @@
     "sounds": [
       {
         "word": "Können",
-        "tip": "For ö, say “eh” with your lips rounded as for “oo”. No r sound: KER-nen, without the r."
+        "tip": "For ö, say “eh” with your lips rounded as for “oo”, and keep it short: KEH-nen. No r sound."
       },
       {
         "word": "Wiederholen",
@@ -512,7 +522,7 @@
       },
       {
         "word": "Zum",
-        "tip": "German z is always “ts”, like the end of “cats”: tsoom. So “zum Öffnen” is tsoom UHF-nen."
+        "tip": "German z is always “ts”, like the end of “cats”: tsoom. So “zum Öffnen” is tsoom EFF-nen, with rounded lips on the first vowel."
       }
     ],
     "regional": [

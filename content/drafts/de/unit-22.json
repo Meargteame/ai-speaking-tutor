@@ -2,7 +2,7 @@
   "id": 22,
   "topic": "Where did you go? (level A2)\nGrammar for this unit: Perfekt with sein.\nCheckpoint role-play: A friend (Sunny) asks where you went last week and how you got there.\nThe guide covers: Perfekt with sein for movement and change: ich bin gefahren, ich bin gegangen; Verbs with sein: gehen, fahren, kommen, fliegen, bleiben; ich bin geblieben; ins Kino, in die Stadt, nach Berlin: where to.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Went somewhere: Ich bin ins Kino gegangen (I went to the movies); Wir sind in die Stadt gefahren (We drove into town); Sie ist nach Hause gekommen (She came home)\n2. How you got there: Ich bin mit dem Zug gefahren (I went by train); Wir sind zu Fuß gegangen (We walked); Er ist mit dem Fahrrad gekommen (He came by bike); Ich bin mit dem Bus gefahren (I took the bus)\n3. Staying and coming back: Ich bin zu Hause geblieben (I stayed home); Wann bist du zurückgekommen? (When did you come back?); Wir sind spät angekommen (We arrived late)\n4. Where did you go?: Wohin bist du gefahren? (Where did you go?); Bist du allein gegangen? (Did you go alone?); Nein, ich bin mit Freunden gefahren (No, I went with friends)\n5. Review: Ich bin nach Berlin gefahren (I went to Berlin); Wir sind zu Fuß gegangen (We walked); Ich bin zu Hause geblieben (I stayed home)",
   "unit": {
-    "title": "Where did you go? (level A2)",
+    "title": "Where did you go?",
     "goal": "Say where you went, how you got there and when you came back",
     "example": "Ich bin nach Berlin gefahren. Ich bin mit dem Zug gefahren.",
     "canDo": "I can say where I went and how I got there",
@@ -18,7 +18,7 @@
         },
         {
           "es": "Wir sind in die Stadt gefahren",
-          "en": "We drove into town"
+          "en": "We went into town"
         },
         {
           "es": "Sie ist nach Hause gekommen",
@@ -43,8 +43,8 @@
       },
       "tip": "In “gegangen” the “ng” is soft, like in “singer”, with no hard g after it: ge-GAHNG-en. Hear it slowly, then try again.",
       "ask": {
-        "q": "Wo warst du am Samstag?",
-        "en": "Where were you on Saturday?",
+        "q": "Wohin bist du am Samstag gegangen?",
+        "en": "Where did you go on Saturday?",
         "accept": [
           "ich bin ins kino gegangen",
           "ins kino",
@@ -63,6 +63,8 @@
           "ich bin in den _ gegangen",
           "ich war im _",
           "ich war in der _",
+          "ich war in _",
+          "bei _",
           "im _"
         ],
         "hint": "Ich bin nach … gefahren.",
@@ -119,7 +121,8 @@
           "zu fuss",
           "ich bin mit dem _ zur arbeit gefahren",
           "ich bin zu hause geblieben",
-          "ich arbeite von zu hause"
+          "ich arbeite von zu hause",
+          "zu hause"
         ],
         "hint": "Ich bin mit dem Bus gefahren.",
         "tip": "Say how you got there: “Ich bin mit dem Bus gefahren” or “Ich bin zu Fuß gegangen”.",
@@ -159,7 +162,7 @@
         "es": "Ich bin zu Hause geblieben",
         "en": "I stayed home"
       },
-      "tip": "“ie” is always a long ee sound: ge-BLEE-ben. “Hause” sounds like HOW-zeh. Hear it slowly, then try again.",
+      "tip": "“ie” is usually a long ee sound: ge-BLEE-ben. “Hause” sounds like HOW-zeh. Hear it slowly, then try again.",
       "ask": {
         "q": "Du warst in Hamburg, oder? Wann bist du zurückgekommen?",
         "en": "You were in Hamburg, right? When did you come back?",
@@ -174,8 +177,9 @@
           "gestern",
           "heute",
           "um _ uhr",
-          "am _ um _ uhr",
-          "ich bin zu hause geblieben"
+          "um _",
+          "letzten _",
+          "am _ um _ uhr"
         ],
         "hint": "Ich bin am … zurückgekommen.",
         "tip": "Say when you came back: “Ich bin am Sonntag zurückgekommen” or “Ich bin gestern zurückgekommen”.",
@@ -230,8 +234,7 @@
           "ich bin in die _ gefahren",
           "ich bin ans meer gefahren",
           "ans meer",
-          "ich bin zu hause geblieben",
-          "zu hause",
+          "ich war in _",
           "ich bin nach _ gefahren mit freunden"
         ],
         "hint": "Ich bin nach … gefahren.",
@@ -272,7 +275,7 @@
         "es": "Ich bin nach Berlin gefahren",
         "en": "I went to Berlin"
       },
-      "tip": "The “ch” in “nach” is a soft scrape at the back of the throat, like Scottish “loch”. Stress the end of “Berlin”: bair-LEEN. Hear it slowly, then try again.",
+      "tip": "The “ch” in “nach” is a soft scrape at the back of the throat, like the ch in “Bach”. Stress the end of “Berlin”: bair-LEEN. Hear it slowly, then try again.",
       "ask": {
         "q": "Wohin bist du letzte Woche gefahren?",
         "en": "Where did you go last week?",
@@ -288,8 +291,7 @@
           "in die stadt",
           "ich bin ins kino gegangen",
           "ins kino",
-          "ich bin zu hause geblieben",
-          "zu hause",
+          "ich war in _",
           "ich bin nach hause gefahren"
         ],
         "hint": "Ich bin nach … gefahren.",
@@ -399,7 +401,7 @@
       {
         "id": "where",
         "label": "Say where you went",
-        "doneWhen": "You named a place or said you stayed home"
+        "doneWhen": "You named a place"
       },
       {
         "id": "how",
@@ -432,14 +434,14 @@
           "gefahren",
           "geflogen",
           "gegangen",
-          "geblieben"
+          "war"
         ],
         "hint": "nach Berlin",
         "note": "Or “Ich bin nach Wien geflogen” if you flew.",
         "completes": "where"
       },
       {
-        "waiter": "Toll! Und wie bist du gefahren?",
+        "waiter": "Toll! Und wie bist du gekommen?",
         "en": "Great! And how did you get there?",
         "you": "Ich bin mit dem Zug gefahren.",
         "keys": [
@@ -465,7 +467,14 @@
           "freund",
           "freundin",
           "ja",
-          "nein"
+          "nein",
+          "mit",
+          "frau",
+          "mann",
+          "familie",
+          "eltern",
+          "schwester",
+          "bruder"
         ],
         "hint": "mit Freunden",
         "note": "Or “Ja, ich bin allein gefahren.”",
@@ -485,6 +494,10 @@
           "samstag",
           "freitag",
           "montag",
+          "dienstag",
+          "mittwoch",
+          "donnerstag",
+          "wochenende",
           "uhr"
         ],
         "hint": "am Sonntag",
@@ -515,7 +528,7 @@
           },
           {
             "es": "Wir sind in die Stadt gefahren",
-            "en": "We drove into town"
+            "en": "We went into town"
           },
           {
             "es": "Wohin bist du gefahren?",
@@ -525,7 +538,7 @@
       },
       {
         "title": "Five verbs that take sein",
-        "text": "Learn these five: gehen → gegangen, fahren → gefahren, kommen → gekommen, fliegen → geflogen, bleiben → geblieben. Bleiben (to stay) does not move, but it still takes sein: “Ich bin zu Hause geblieben”. Use gehen for walking and fahren for any car, bus, train or bike. With ankommen (to arrive) and zurückkommen (to come back), the “ge” goes in the middle: angekommen, zurückgekommen.",
+        "text": "Learn these five: gehen → gegangen, fahren → gefahren, kommen → gekommen, fliegen → geflogen, bleiben → geblieben. Bleiben (to stay) does not move, but it still takes sein: “Ich bin zu Hause geblieben”. Use gehen for walking and for going out (ins Kino gehen), and fahren for any car, bus, train or bike. With ankommen (to arrive) and zurückkommen (to come back), the “ge” goes in the middle: angekommen, zurückgekommen.",
         "examples": [
           {
             "es": "Ich bin nach Wien geflogen",
@@ -543,7 +556,7 @@
       },
       {
         "title": "Where to: nach, ins, in die, in den",
-        "text": "For cities and countries, use nach: nach Berlin, nach Mexiko. Going home is “nach Hause”, but being at home is “zu Hause”. For other places, use in, and the little word changes: der Park → in den Park, die Stadt → in die Stadt, das Kino → ins Kino. Compare where you are: im Park, in der Stadt, im Kino. For how you travel, use mit dem: mit dem Zug, mit dem Fahrrad. On foot is “zu Fuß”.",
+        "text": "For cities and countries, use nach: nach Berlin, nach Mexiko. Going home is “nach Hause”, but being at home is “zu Hause”. For other places, use in, and the little word changes: der Park → in den Park, die Stadt → in die Stadt, das Kino → ins Kino. Compare where you are: im Park, in der Stadt, im Kino. For how you travel, use mit dem: mit dem Zug, mit dem Fahrrad. With die words it is mit der: mit der U-Bahn. On foot is “zu Fuß”.",
         "examples": [
           {
             "es": "Ich bin in den Park gegangen",
@@ -563,11 +576,11 @@
     "sounds": [
       {
         "word": "Zurückgekommen",
-        "tip": "z sounds like ts. For ü, say “ee” but round your lips as for “oo”. Stress the middle: tsoo-RIK-geh-kom-men, with that rounded i."
+        "tip": "z sounds like ts. For ü, say “ee” but round your lips as for “oo”. Stress the middle: tsoo-RÜK-geh-kom-men."
       },
       {
         "word": "Angekommen",
-        "tip": "Stress the first part, an: AHN-geh-kom-men. Keep the ng soft, as in “singer”."
+        "tip": "Stress the first part, an: AHN-geh-kom-men. Say the n and then a hard g, as in “an” + “get”."
       },
       {
         "word": "Fahrrad",

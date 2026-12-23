@@ -102,10 +102,10 @@
         "es": "Haben Sie auch Käse?",
         "en": "Do you also have cheese?"
       },
-      "tip": "“Auch” ends with a soft scrape at the back of the throat, like a quiet cat hiss: OWKH. “Käse” is KAY-zuh, with the s like a z. Let your voice go up at the end. Hear it slowly, then try again.",
+      "tip": "“Auch” ends with a soft breath from the back of the throat, like clearing it gently: OWKH. “Käse” is KAY-zuh, with the s like a z. Let your voice go up at the end. Hear it slowly, then try again.",
       "ask": {
-        "q": "Hallo! Was suchen Sie?",
-        "en": "Hi! What are you looking for?",
+        "q": "Guten Tag! Was möchten Sie?",
+        "en": "Hello! What would you like?",
         "accept": [
           "haben sie _",
           "haben sie auch _",
@@ -114,9 +114,7 @@
           "_ kase",
           "stuck kase",
           "ein stuck kase",
-          "was ist das",
-          "ist das aus der region",
-          "region"
+          "kase"
         ],
         "hint": "Haben Sie Erdbeeren?",
         "tip": "Ask what they have: “Haben Sie Erdbeeren?” or “Haben Sie auch Käse?”",
@@ -228,7 +226,7 @@
           "und ein stuck kase",
           "ein stuck kase",
           "_ kilo _",
-          "fund _"
+          "pfund _"
         ],
         "hint": "Das ist alles, danke.",
         "tip": "Finish your order: “Das ist alles, danke”, or add one more thing with “Und …”.",
@@ -268,7 +266,7 @@
         "es": "Ein Kilo Äpfel und ein Stück Käse, bitte",
         "en": "A kilo of apples and a piece of cheese, please"
       },
-      "tip": "“Äpfel” is EP-fel, “Käse” is KAY-zuh. For “Stück”, round your lips as for “oo” but say “ee”: SHTUEK. Say the whole order in one smooth breath. Hear it slowly, then try again.",
+      "tip": "“Äpfel” is EP-fel, “Käse” is KAY-zuh. In “Stück”, st is “sht”, and ü is “ee” said with rounded lips (not “oo”). Say the whole order in one smooth breath. Hear it slowly, then try again.",
       "ask": {
         "q": "Guten Tag! Was möchten Sie?",
         "en": "Hello! What would you like?",
@@ -295,8 +293,8 @@
         ],
         "hint": "Ein Kilo Äpfel und ein Stück Käse, bitte.",
         "tip": "Ask for some food by amount, or ask what they have.",
-        "reply": "Sehr gut! Sonst noch etwas?",
-        "replyEn": "Very good! Anything else?"
+        "reply": "Gern! Sonst noch etwas?",
+        "replyEn": "Sure! Anything else?"
       }
     }
   ],
@@ -361,7 +359,8 @@
           "erdbeeren",
           "tomaten",
           "kilo",
-          "pfund"
+          "pfund",
+          "kartoffeln"
         ],
         "hint": "Ein Kilo Äpfel, bitte.",
         "note": "",
@@ -423,7 +422,7 @@
     "notes": [
       {
         "title": "One apple, two apples: plurals",
-        "text": "German plurals don't just add an s. Most change the ending, and some also add an umlaut: der Apfel, die Äpfel. Many words add -n or -en: die Banane, die Bananen; die Tomate, die Tomaten; die Kartoffel, die Kartoffeln; die Erdbeere, die Erdbeeren. The good news: the plural word for “the” is always die. Learn each noun with its plural, like a pair. After an amount you use the plural: “Ein Kilo Äpfel” (a kilo of apples). German has no “of” here. One more thing: a German Pfund is 500 grams, half a kilo.",
+        "text": "German plurals don't just add an s. Most change the ending, and some also add an umlaut: der Apfel, die Äpfel. Many words add -n or -en: die Banane, die Bananen; die Tomate, die Tomaten; die Kartoffel, die Kartoffeln; die Erdbeere, die Erdbeeren. The good news: the plural word for “the” is always die. Learn each noun with its plural, like a pair. After an amount you use the plural: “Ein Kilo Äpfel” (a kilo of apples). German has no “of” here. Things you don't count, like cheese, stay singular: “ein Stück Käse”. One more thing: a German Pfund is 500 grams, half a kilo.",
         "examples": [
           {
             "es": "Der Apfel, die Äpfel",
@@ -441,7 +440,7 @@
       },
       {
         "title": "Numbers 1 to 20, then tens",
-        "text": "Learn 1 to 12 by heart: eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf. From 13 to 19, add zehn: dreizehn (13), vierzehn (14), fünfzehn (15). The tens end in -zig: zwanzig (20), vierzig (40), fünfzig (50). Only 30 ends in -ßig: dreißig. When you count, say “eins”. Before a noun, say “ein”: “ein Kilo”.",
+        "text": "Learn 1 to 12 by heart: eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf. From 13 to 19, add zehn: dreizehn (13), vierzehn (14), fünfzehn (15). Careful: 16 is sechzehn and 17 is siebzehn (not sechs- or sieben-). The tens end in -zig: zwanzig (20), vierzig (40), fünfzig (50). In the same way, 60 is sechzig and 70 is siebzig. Only 30 ends in -ßig: dreißig. When you count, say “eins”. Before a noun, say “ein”: “ein Kilo”.",
         "examples": [
           {
             "es": "Zehn, zwanzig, dreißig",
@@ -487,7 +486,7 @@
       },
       {
         "word": "Fünf",
-        "tip": "For ü, round your lips as if you say “oo”, then say “ee” without moving them: FUENF."
+        "tip": "For ü, say “ee” and hold it, then round your lips into a tight “oo” shape without moving your tongue. It is not “oo” and not “fyoo”."
       }
     ],
     "regional": [
@@ -507,7 +506,7 @@
         "en": "Hello (at a shop or stall)",
         "spain": "Guten Tag",
         "latam": "Grüß Gott (Austria), Grüezi (Switzerland)",
-        "note": "Guten Tag works everywhere."
+        "note": "Guten Tag works everywhere. In southern Germany, for example Munich, you will also hear Grüß Gott."
       },
       {
         "en": "Money",

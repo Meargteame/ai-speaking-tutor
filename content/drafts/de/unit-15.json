@@ -69,8 +69,8 @@
         ],
         "hint": "Nein, es ist heute …",
         "tip": "Say what the weather is like: “Es regnet”, “Es schneit”, “Die Sonne scheint” or “Es ist heute …”.",
-        "reply": "Schön! Hier in Berlin regnet es.",
-        "replyEn": "Nice! Here in Berlin it is raining."
+        "reply": "Aha! Hier regnet es.",
+        "replyEn": "I see! Here it is raining."
       }
     },
     {
@@ -137,7 +137,7 @@
       "title": "Dates and birthdays",
       "phrases": [
         {
-          "es": "Welcher Tag ist heute?",
+          "es": "Welches Datum ist heute?",
           "en": "What is the date today?"
         },
         {
@@ -176,7 +176,19 @@
           "im _",
           "mein geburtstag ist am _ _",
           "am _ _ habe ich geburtstag",
-          "der _ _"
+          "der _ _",
+          "januar",
+          "februar",
+          "marz",
+          "april",
+          "mai",
+          "juni",
+          "juli",
+          "august",
+          "september",
+          "oktober",
+          "november",
+          "dezember"
         ],
         "hint": "Ich habe am … Geburtstag.",
         "tip": "Say the day and the month: “Ich habe am dritten Juni Geburtstag” or just “Am dritten Juni”.",
@@ -216,7 +228,7 @@
         "es": "Gestern war es sehr heiß",
         "en": "Yesterday it was very hot"
       },
-      "tip": "A German w sounds like an English v, and ß is a sharp s: GES-tern var es zair HICE. Hear it slowly, then try again.",
+      "tip": "A German w sounds like an English v, and ß is a sharp s: GHES-tern var es zair HICE. Hear it slowly, then try again.",
       "ask": {
         "q": "Wie war das Wetter gestern?",
         "en": "What was the weather like yesterday?",
@@ -235,12 +247,15 @@
           "warm",
           "heiss",
           "sonnig",
-          "windig"
+          "windig",
+          "hat es geregnet",
+          "es hat geschneit",
+          "hat es geschneit"
         ],
         "hint": "Gestern war es sehr …",
         "tip": "Use war: “Gestern war es sehr …” or “Es war …”.",
-        "reply": "Hier war es auch sehr heiß!",
-        "replyEn": "Here it was very hot too!"
+        "reply": "Aha! Hier war es sehr heiß.",
+        "replyEn": "I see! Here it was very hot."
       }
     },
     {
@@ -297,12 +312,15 @@
           "warm",
           "heiss",
           "sonnig",
-          "windig"
+          "windig",
+          "scheint die sonne",
+          "regnet es",
+          "schneit es"
         ],
         "hint": "Heute ist es …",
         "tip": "Say what the weather is like today: “Es regnet”, “Die Sonne scheint” or “Heute ist es …”.",
-        "reply": "Danke! Hier scheint die Sonne.",
-        "replyEn": "Thanks! Here the sun is shining."
+        "reply": "Aha! Hier scheint die Sonne.",
+        "replyEn": "I see! Here the sun is shining."
       }
     }
   ],
@@ -373,8 +391,8 @@
         "completes": "weather"
       },
       {
-        "waiter": "Oh nein! Gestern war es sehr heiß. Ich mag den Sommer. Wann hast du Geburtstag?",
-        "en": "Oh no! Yesterday it was very hot. I like summer. When is your birthday?",
+        "waiter": "Ach so! Gestern war es sehr heiß. Ich mag den Sommer. Wann hast du Geburtstag?",
+        "en": "I see! Yesterday it was very hot. I like summer. When is your birthday?",
         "you": "Ich habe am dritten Juni Geburtstag.",
         "keys": [
           "geburtstag",
@@ -398,12 +416,13 @@
         "completes": "birthday"
       },
       {
-        "waiter": "Schön! Ich habe auch bald Geburtstag. Heute Abend mache ich eine Party!",
-        "en": "Nice! My birthday is soon too. Tonight I'm having a party!",
+        "waiter": "Schön! Heute Abend gibt es eine Party!",
+        "en": "Nice! Tonight there is a party!",
         "you": "Wirklich? Wann hast du Geburtstag?",
         "keys": [
           "wann",
-          "welcher"
+          "welcher",
+          "geburtstag"
         ],
         "hint": "Wann hast du Geburtstag?",
         "note": "",
@@ -419,7 +438,7 @@
           "herzlichen",
           "gluckwunsch"
         ],
-        "hint": "",
+        "hint": "Alles Gute zum Geburtstag!",
         "note": "“Herzlichen Glückwunsch!” works too.",
         "completes": "wish"
       }
@@ -461,7 +480,7 @@
       },
       {
         "title": "Dates use ordinals: am ersten Mai",
-        "text": "For dates, German uses “first, second, third” words. To say “on” a date, use am and add -ten to the number: am zehnten Mai. From twenty on, add -sten: am zwanzigsten Juli. A few are special: am ersten (1st), am dritten (3rd), am siebten (7th). To say what today is, use der and -te: “Heute ist der fünfte Mai”. In writing, a dot after the number shows it is an ordinal: 5. Mai.",
+        "text": "For dates, German uses “first, second, third” words. To say “on” a date, use am and add -ten to the number: am zehnten Mai. From twenty on, add -sten: am zwanzigsten Juli. A few are special: am ersten (1st), am dritten (3rd), am siebten (7th), am achten (8th). To say what today is, use der and -te: “Heute ist der fünfte Mai”. In writing, a dot after the number shows it is an ordinal: 5. Mai.",
         "examples": [
           {
             "es": "Am ersten Mai",
@@ -478,6 +497,24 @@
           {
             "es": "Heute ist der fünfte Mai",
             "en": "Today is May fifth"
+          }
+        ]
+      },
+      {
+        "title": "The months",
+        "text": "The months are Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November and Dezember. They are all der words: der Mai, der Juni. To say “in” a month, use im: im Mai (in May), im Oktober (in October).",
+        "examples": [
+          {
+            "es": "Im Mai",
+            "en": "In May"
+          },
+          {
+            "es": "Mein Lieblingsmonat ist Juni",
+            "en": "My favorite month is June"
+          },
+          {
+            "es": "Ich habe im Oktober Geburtstag",
+            "en": "My birthday is in October"
           }
         ]
       },

@@ -18,7 +18,7 @@
         },
         {
           "es": "Haben Sie einen Tisch frei?",
-          "en": "Do you have a table free?"
+          "en": "Do you have a free table?"
         },
         {
           "es": "Ich habe reserviert",
@@ -39,7 +39,7 @@
       ],
       "speak": {
         "es": "Haben Sie einen Tisch frei?",
-        "en": "Do you have a table free?"
+        "en": "Do you have a free table?"
       },
       "tip": "“Tisch” sounds like the English “dish”, but with a t: TISH. “Frei” rhymes with “fry”. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
       "ask": {
@@ -62,7 +62,11 @@
           "funf",
           "5",
           "sechs",
-          "6"
+          "6",
+          "sieben",
+          "7",
+          "acht",
+          "8"
         ],
         "hint": "Einen Tisch für …, bitte.",
         "tip": "Say how many people: “Für zwei” or “Einen Tisch für zwei, bitte”.",
@@ -120,7 +124,12 @@
           "kaffee",
           "tee",
           "wasser",
-          "cola"
+          "cola",
+          "ich hatte gerne _ _",
+          "ich hatte gerne _",
+          "fisch",
+          "bier",
+          "wein"
         ],
         "hint": "Ich nehme das Schnitzel, bitte.",
         "tip": "Order something: “Ich nehme den Salat”, “Ich hätte gern die Suppe” or “Ich nehme das Schnitzel”.",
@@ -160,7 +169,7 @@
         "es": "Was empfehlen Sie?",
         "en": "What do you recommend?"
       },
-      "tip": "“Was” sounds like “vass”. In “empfehlen”, say p and f together, lips closed then open: em-PFAY-len. “Sie” sounds like “zee”. Hear it slowly, then try again.",
+      "tip": "“Was” sounds like “vahs”. In “empfehlen”, say p and f together, lips closed then open: em-PFAY-len. “Sie” sounds like “zee”. Hear it slowly, then try again.",
       "ask": {
         "q": "Und du? Hast du Hunger oder Durst?",
         "en": "And you? Are you hungry or thirsty?",
@@ -173,7 +182,9 @@
           "durst",
           "hunger und durst",
           "ich trinke _ _",
-          "ich trinke _"
+          "ich trinke _",
+          "ich mochte _ _",
+          "ich mochte _"
         ],
         "hint": "Ich habe Hunger.",
         "tip": "Say how you feel: “Ich habe Hunger” or “Ich habe Durst”.",
@@ -279,7 +290,6 @@
           "ich mochte _",
           "ich trinke _ _",
           "_ _ bitte",
-          "was empfehlen sie",
           "salat",
           "suppe",
           "schnitzel",
@@ -289,10 +299,12 @@
           "bier",
           "wein",
           "wasser",
-          "cola"
+          "cola",
+          "ich hatte gerne _ _",
+          "ich hatte gerne _"
         ],
         "hint": "Ich nehme den Salat und einen Kaffee, bitte.",
-        "tip": "Order some food and a drink, or ask: “Was empfehlen Sie?”",
+        "tip": "Order some food and a drink: “Ich nehme den Salat und einen Kaffee, bitte.”",
         "reply": "Sehr gut! Kommt sofort.",
         "replyEn": "Very good! Coming right up."
       }
@@ -392,15 +404,19 @@
           "sechs",
           "6",
           "personen",
-          "reserviert"
+          "reserviert",
+          "sieben",
+          "7",
+          "acht",
+          "8"
         ],
         "hint": "Einen Tisch für …, bitte.",
         "note": "Or, if you booked: “Ich habe reserviert.”",
         "completes": "table"
       },
       {
-        "waiter": "Sehr gut. Hier ist Ihr Tisch und die Speisekarte. Was nehmen Sie?",
-        "en": "Very good. Here is your table and the menu. What will you have?",
+        "waiter": "Sehr gut. Hier ist Ihr Tisch, und hier ist die Speisekarte. Was nehmen Sie?",
+        "en": "Very good. Here is your table, and here is the menu. What will you have?",
         "you": "Ich nehme das Schnitzel, bitte.",
         "keys": [
           "schnitzel",
@@ -409,7 +425,9 @@
           "fisch",
           "kuchen",
           "brotchen",
-          "brezel"
+          "brezel",
+          "apfelkuchen",
+          "kase"
         ],
         "hint": "Ich nehme den Salat.",
         "note": "Or say “Ich hätte gern die Suppe.”",
@@ -425,9 +443,7 @@
           "kaffee",
           "tee",
           "wasser",
-          "cola",
-          "trinke",
-          "durst"
+          "cola"
         ],
         "hint": "Ich trinke …",
         "note": "Or “Ein Wasser, bitte.”",
@@ -439,7 +455,8 @@
         "you": "Das war lecker, danke. Die Rechnung, bitte.",
         "keys": [
           "rechnung",
-          "zahlen"
+          "zahlen",
+          "bezahlen"
         ],
         "hint": "Die Rechnung, bitte.",
         "note": "“Zahlen, bitte” works too.",
@@ -469,7 +486,7 @@
           },
           {
             "es": "Der Tisch → Haben Sie einen Tisch frei?",
-            "en": "The table → Do you have a table free?"
+            "en": "The table → Do you have a free table?"
           },
           {
             "es": "Die Suppe → Ich hätte gern die Suppe",
@@ -546,8 +563,8 @@
       {
         "en": "Enjoy your meal!",
         "spain": "Guten Appetit!",
-        "latam": "Austria: Mahlzeit! · Switzerland: En Guete!",
-        "note": "Guten Appetit works everywhere."
+        "latam": "Austria: Guten Appetit! · Switzerland: En Guete!",
+        "note": "Guten Appetit works everywhere. “Mahlzeit!” is a lunchtime greeting in Germany and Austria."
       },
       {
         "en": "Cheers!",

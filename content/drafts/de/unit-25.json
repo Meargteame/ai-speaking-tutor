@@ -61,10 +61,10 @@
           "ich bin _",
           "ich bin _ _"
         ],
-        "hint": "Guten Tag, hier spricht ….",
+        "hint": "Guten Tag, hier spricht …",
         "tip": "Say who you are: “Hier spricht …” and your name.",
-        "reply": "Guten Tag! Einen Moment, ich verbinde Sie.",
-        "replyEn": "Hello! One moment, I'll put you through."
+        "reply": "Guten Tag! Was kann ich für Sie tun?",
+        "replyEn": "Hello! What can I do for you?"
       }
     },
     {
@@ -117,10 +117,12 @@
           "null _ _ _",
           "null _ _ _ _",
           "null _ _ _ _ _",
-          "_",
-          "_ _"
+          "nummer ist _",
+          "nummer _",
+          "0176",
+          "eins sieben sechs"
         ],
-        "hint": "Meine Nummer ist null eins sieben sechs ….",
+        "hint": "Meine Nummer ist null eins sieben sechs …",
         "tip": "Give your number: “Meine Nummer ist …”, one digit at a time.",
         "reply": "Danke schön. Frau Becker ruft Sie später zurück.",
         "replyEn": "Thank you. Ms. Becker will call you back later."
@@ -180,7 +182,14 @@
           "heute um _ uhr",
           "geht es am _",
           "geht es am _ um _ uhr",
-          "geht es um _ uhr"
+          "geht es um _ uhr",
+          "_ _ uhr",
+          "nachsten _",
+          "montag",
+          "dienstag",
+          "mittwoch",
+          "donnerstag",
+          "freitag"
         ],
         "hint": "Am … um zehn Uhr.",
         "tip": "Name a day and a time: “Am … um … Uhr.”",
@@ -220,7 +229,7 @@
         "es": "Ich möchte ein Konto eröffnen",
         "en": "I'd like to open an account"
       },
-      "tip": "For “ö”, say “ay” but round your lips like “oh”. Keep the stress on the second part: air-UFF-nen. Hear it slowly, then try again.",
+      "tip": "For this short “ö”, say the “e” in “bed” but round your lips. Keep the stress on the second part: air-UFF-nen. Hear it slowly, then try again.",
       "ask": {
         "q": "Guten Tag. Was kann ich für Sie tun?",
         "en": "Hello. What can I do for you?",
@@ -240,7 +249,10 @@
           "ich hatte gern eine briefmarke",
           "ich mochte eine briefmarke",
           "ich mochte geld abheben",
-          "geld abheben"
+          "geld abheben",
+          "paket schicken",
+          "brief schicken",
+          "briefmarken"
         ],
         "hint": "Ich möchte dieses Paket nach … schicken.",
         "tip": "Say what you need: send a package, buy a stamp, open an account or get money.",
@@ -291,16 +303,11 @@
           "einen termin bitte",
           "einen termin",
           "termin",
-          "kann ich bitte mit _ _ sprechen",
-          "kann ich mit _ _ sprechen",
-          "kann ich bitte mit _ sprechen",
-          "kann ich mit _ sprechen",
-          "mit _ _ bitte",
           "hier spricht _ _ ich hatte gern einen termin",
           "hier spricht _ ich hatte gern einen termin"
         ],
         "hint": "Ich hätte gern einen Termin.",
-        "tip": "Ask for an appointment, or ask to speak to someone.",
+        "tip": "Ask for an appointment: “Ich hätte gern einen Termin.”",
         "reply": "Gern. Hätten Sie am Montag Zeit?",
         "replyEn": "Sure. Do you have time on Monday?"
       }
@@ -422,17 +429,13 @@
         "completes": "book"
       },
       {
-        "waiter": "Danke! Und? Wann ist mein Termin?",
-        "en": "(Maya, after the call) Thanks! So? When is my appointment?",
+        "waiter": "Gut, Montag um zehn Uhr. Auf Wiedersehen! … Danke! Und? Wann ist mein Termin?",
+        "en": "Good, Monday at ten. Goodbye! … (Maya, after the call) Thanks! So? When is my appointment?",
         "you": "Am Montag um zehn Uhr.",
         "keys": [
           "montag",
-          "dienstag",
           "zehn",
-          "10",
-          "uhr",
-          "am",
-          "um"
+          "10"
         ],
         "hint": "Am Montag um zehn Uhr.",
         "note": "",
@@ -466,7 +469,7 @@
           },
           {
             "es": "Ich hätte gern einen Termin",
-            "en": "I would like an appointment"
+            "en": "I'd like an appointment"
           },
           {
             "es": "Bitte rufen Sie mich zurück",
@@ -476,7 +479,7 @@
       },
       {
         "title": "On the phone: Hier spricht …",
-        "text": "In Germany, people often answer the phone with their last name or the name of the office: “Praxis Dr. Weber, guten Tag.” When you call, say who you are with “Hier spricht …” or “Hier ist …” (This is …). Don’t say “Ich bin …” on the phone. To ask for someone, say “Kann ich bitte mit Frau Becker sprechen?” Mit means “with”, and sprechen goes to the end. Use Frau (Ms.) for a woman and Herr (Mr.) for a man, with the last name.",
+        "text": "In Germany, people often answer the phone with their last name or the name of the office: “Praxis Dr. Weber, guten Tag.” When you call, say who you are with “Hier spricht …” or “Hier ist …” (This is …). “Hier spricht …” or “Hier ist …” sounds more natural on the phone than “Ich bin …”. To ask for someone, say “Kann ich bitte mit Frau Becker sprechen?” Mit means “with”, and sprechen goes to the end. Use Frau (Ms.) for a woman and Herr (Mr.) for a man, with the last name.",
         "examples": [
           {
             "es": "Guten Tag, hier spricht Anna Meyer",
@@ -498,11 +501,11 @@
       },
       {
         "title": "Appointments: am Montag um zehn Uhr",
-        "text": "Der Termin (the appointment) becomes einen Termin after “Ich hätte gern”, just like “Ich hätte gern einen Tee”. For the day, use am: am Montag, am Freitag. For the time, use um: um zehn Uhr. Put the day first, then the time: “am Montag um zehn Uhr”. Remember, the verb is always second: “Am Montag habe ich Zeit.”",
+        "text": "Der Termin (the appointment) becomes einen Termin after “Ich hätte gern”, just like “Ich hätte gern einen Tee”. For the day, use am: am Montag, am Freitag. For the time, use um: um zehn Uhr. Put the day first, then the time: “am Montag um zehn Uhr”. Remember, in a statement the verb is always second: “Am Montag habe ich Zeit.”",
         "examples": [
           {
             "es": "Ich hätte gern einen Termin",
-            "en": "I would like an appointment"
+            "en": "I'd like an appointment"
           },
           {
             "es": "Am Montag um zehn Uhr",

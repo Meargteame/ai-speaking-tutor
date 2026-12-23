@@ -56,12 +56,27 @@
           "um _ uhr",
           "um halb _",
           "_ uhr",
-          "_"
+          "fünf",
+          "sechs",
+          "sieben",
+          "acht",
+          "neun",
+          "zehn",
+          "elf",
+          "zwölf",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
         ],
         "hint": "Ich stehe um … auf.",
         "tip": "Say the time: “Ich stehe um sieben auf.” Put “auf” at the very end.",
-        "reply": "Sehr gut! Ich stehe um acht auf.",
-        "replyEn": "Very good! I get up at eight."
+        "reply": "Aha! Ich stehe um acht auf.",
+        "replyEn": "I see! I get up at eight."
       }
     },
     {
@@ -116,12 +131,15 @@
           "ich gehe um _ ins bett",
           "um _ gehe ich ins bett",
           "ich komme nach hause",
-          "ich komme um _ nach hause"
+          "ich komme um _ nach hause",
+          "ins bett",
+          "nach hause",
+          "fern"
         ],
         "hint": "Abends sehe ich gern fern.",
         "tip": "Say one thing you do: “Abends kaufe ich ein” or “Ich sehe gern fern.”",
-        "reply": "Ich auch! Ich sehe gern fern.",
-        "replyEn": "Me too! I like watching TV."
+        "reply": "Schön! Ich sehe abends gern fern.",
+        "replyEn": "Nice! I like watching TV in the evening."
       }
     },
     {
@@ -156,7 +174,7 @@
         "es": "Manchmal gehe ich ins Fitnessstudio",
         "en": "Sometimes I go to the gym"
       },
-      "tip": "The “ch” in “manchmal” is a soft hiss, like a cat: MANCH-mahl. In “Fitnessstudio”, “st” is “sht”: FIT-ness-shtoo-dee-oh. Hear it slowly, then try again.",
+      "tip": "The “ch” in “manchmal” is not the “ch” in “church”. It is a soft hiss, like the “h” in “huge” said strongly: MAHN-h-mahl. In “Fitnessstudio”, “st” is “sht”: FIT-ness-shtoo-dee-oh. Hear it slowly, then try again.",
       "ask": {
         "q": "Wie oft gehst du ins Fitnessstudio?",
         "en": "How often do you go to the gym?",
@@ -177,8 +195,8 @@
         ],
         "hint": "Ich gehe … ins Fitnessstudio.",
         "tip": "Say how often: “jeden Tag”, “oft”, “manchmal” or “nie”.",
-        "reply": "Gut! Ich gehe manchmal ins Fitnessstudio.",
-        "replyEn": "Good! I sometimes go to the gym."
+        "reply": "Aha! Ich gehe manchmal ins Fitnessstudio.",
+        "replyEn": "I see! I sometimes go to the gym."
       }
     },
     {
@@ -213,7 +231,7 @@
         "es": "Später rufe ich meine Mutter an",
         "en": "Later I call my mother"
       },
-      "tip": "“Sp” at the start sounds like “shp”, and “ä” is like the “e” in “bed”: SHPEH-ter. Roll the “r” lightly in the throat in “rufe”: ROO-fuh. Hear it slowly, then try again.",
+      "tip": "“Sp” at the start sounds like “shp”, and “ä” is like the “e” in “bed”: SHPEH-tuh. The “r” in “rufe” is soft, made in the back of the throat, not with the tongue: ROO-fuh. Hear it slowly, then try again.",
       "ask": {
         "q": "Was machst du morgens zuerst?",
         "en": "What do you do first in the morning?",
@@ -237,8 +255,8 @@
         ],
         "hint": "Zuerst dusche ich.",
         "tip": "Start with “Zuerst”, then the verb: “Zuerst dusche ich.”",
-        "reply": "Ich auch! Danach trinke ich einen Kaffee.",
-        "replyEn": "Me too! After that I drink a coffee."
+        "reply": "Schön! Ich dusche zuerst. Danach trinke ich einen Kaffee.",
+        "replyEn": "Nice! I take a shower first. After that I drink a coffee."
       }
     },
     {
@@ -275,8 +293,8 @@
       },
       "tip": "The “h” in “fahre” is silent and makes the “a” long: FAH-ruh. “Zur” starts with a “ts” sound: TSOOR. Hear it slowly, then try again.",
       "ask": {
-        "q": "Wie ist dein Tag?",
-        "en": "What is your day like?",
+        "q": "Wie sieht dein Tag aus?",
+        "en": "What does your day look like?",
         "accept": [
           "ich stehe um _ auf",
           "ich stehe um _ uhr auf",
@@ -291,12 +309,21 @@
           "ich sehe gern fern",
           "ich koche jeden tag",
           "manchmal gehe ich ins fitnessstudio",
-          "danach trinke ich einen kaffee"
+          "danach trinke ich einen kaffee",
+          "stehe ich auf",
+          "um halb _",
+          "ins bett",
+          "nach hause",
+          "zur arbeit",
+          "fern",
+          "kaufe ich ein",
+          "ich kaufe ein",
+          "trinke ich kaffee"
         ],
         "hint": "Ich stehe um … auf. Dann fahre ich zur Arbeit.",
         "tip": "Tell Maya two or three things: when you get up, go to work and go to bed.",
-        "reply": "Sehr gut! Um elf gehe ich ins Bett.",
-        "replyEn": "Very good! I go to bed at eleven."
+        "reply": "Schön! Um elf gehe ich ins Bett.",
+        "replyEn": "Nice! I go to bed at eleven."
       }
     }
   ],
@@ -359,7 +386,24 @@
           "stehe",
           "auf",
           "um",
-          "uhr"
+          "uhr",
+          "fünf",
+          "sechs",
+          "sieben",
+          "acht",
+          "neun",
+          "zehn",
+          "elf",
+          "zwölf",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "halb"
         ],
         "hint": "Ich stehe um … auf.",
         "note": "Put “auf” at the very end: Ich stehe um sieben auf.",
@@ -417,8 +461,8 @@
       }
     ],
     "closing": {
-      "waiter": "Sehr gut! Ich gehe manchmal ins Fitnessstudio. Bis dann!",
-      "en": "Very good! I sometimes go to the gym. See you then!"
+      "waiter": "Ah, schön! Ich gehe manchmal ins Fitnessstudio. Bis dann!",
+      "en": "Oh, nice! I sometimes go to the gym. See you then!"
     },
     "words": [
       "auf",
@@ -491,11 +535,11 @@
       },
       {
         "word": "Frühstücke",
-        "tip": "For “ü”, say “ee” but round your lips as if you say “oo”. “St” is “sht” again: FRUE-shtue-kuh, with both “ue” sounds made with round lips."
+        "tip": "For “ü”, say “ee” but round your lips as if you say “oo”. “St” is “sht” again: FREW-shtew-kuh, with both “ew” sounds made with round lips."
       },
       {
         "word": "Manchmal",
-        "tip": "The “ch” after “n” or “i” is a soft hiss, like a cat: MANCH-mahl, ISH (ich), with the air passing over the middle of your tongue."
+        "tip": "The “ch” after “n” or “i” is not the “ch” in “church”. It is a soft hiss, like the “h” in “huge” said strongly: MAHN-h-mahl. The word “ich” has the same sound."
       }
     ],
     "regional": [

@@ -41,7 +41,7 @@
         "es": "Ich suche eine Jacke",
         "en": "I am looking for a jacket"
       },
-      "tip": "The “ch” in “suche” comes from the back of the throat, like the end of “loch”: ZOO-kheh. The J in “Jacke” sounds like an English y: YAH-keh. Hear it slowly, then try again.",
+      "tip": "The “ch” in “suche” comes from the back of the throat, like the ch in “Bach” or a soft cough: ZOO-kheh. The J in “Jacke” sounds like an English y: YAH-keh. Hear it slowly, then try again.",
       "ask": {
         "q": "Guten Tag! Kann ich Ihnen helfen?",
         "en": "Hello! Can I help you?",
@@ -60,8 +60,8 @@
         ],
         "hint": "Ja, ich suche eine …",
         "tip": "Say what you are looking for: “Ich suche eine Jacke”, or “Ich schaue nur, danke”.",
-        "reply": "Gern. Die Jacken sind hier links.",
-        "replyEn": "Gladly. The jackets are here on the left."
+        "reply": "Alles klar. Ich bin hier.",
+        "replyEn": "All right. I am here."
       }
     },
     {
@@ -96,7 +96,7 @@
         "es": "Haben Sie das eine Nummer größer?",
         "en": "Do you have this one size bigger?"
       },
-      "tip": "For the ö in “größer”, say “ay” but round your lips as if you say “oo”. The ß is a sharp s: GRUR-ser. Hear it slowly, then try again.",
+      "tip": "For the ö in “größer”, say “ay” but round your lips as if you say “oo”. The ß is a sharp s: GRAY-suh, with no r sound. Hear it slowly, then try again.",
       "ask": {
         "q": "Welche Größe tragen Sie?",
         "en": "What size do you wear?",
@@ -105,9 +105,6 @@
           "ich trage _",
           "grosse _",
           "ich habe grosse _",
-          "s",
-          "m",
-          "l",
           "xl",
           "36",
           "38",
@@ -178,8 +175,8 @@
         ],
         "hint": "Die Hose passt mir gut.",
         "tip": "Say how they fit: “Die Hose passt mir gut” or “Das ist zu eng”.",
-        "reply": "Danke! Ich habe auch andere Größen.",
-        "replyEn": "Thanks! I also have other sizes."
+        "reply": "Ich habe auch andere Größen.",
+        "replyEn": "I also have other sizes."
       }
     },
     {
@@ -269,7 +266,7 @@
         "es": "Ich nehme die Jacke in Blau",
         "en": "I'll take the jacket in blue"
       },
-      "tip": "The h in “nehme” is silent and the e is long: NAY-meh. “Blau” rhymes with “now”: BLOW. Hear it slowly, then try again.",
+      "tip": "The h in “nehme” is silent and the e is long: NAY-meh. “Blau” rhymes with “now”: BLOUW. Hear it slowly, then try again.",
       "ask": {
         "q": "Guten Tag! Was suchen Sie?",
         "en": "Hello! What are you looking for?",
@@ -337,7 +334,7 @@
     "who": "the shop assistant",
     "kind": "maya",
     "prop": "",
-    "scene": "You are in a clothes shop in Munich. Ask for a jacket in a color you like, give your size, try it on, and choose between two jackets.",
+    "scene": "You are in a clothes shop in Munich. Ask for a jacket in blue or black, give your size, try it on, and choose between two jackets.",
     "headline": "You can ask for a color and size, try things on and choose",
     "tasks": [
       {
@@ -383,9 +380,7 @@
         "keys": [
           "grosse",
           "nummer",
-          "s",
-          "m",
-          "l",
+          "trage",
           "xl",
           "36",
           "38",
@@ -415,8 +410,8 @@
         "completes": "try"
       },
       {
-        "waiter": "Natürlich. Die Umkleidekabine ist hier rechts. Und? Welche Jacke gefällt Ihnen besser?",
-        "en": "Of course. The fitting room is here on the right. So? Which jacket do you like better?",
+        "waiter": "Natürlich. Die Umkleidekabine ist hier rechts. … Und? Welche Jacke gefällt Ihnen besser?",
+        "en": "Of course. The fitting room is here on the right. … So? Which jacket do you like better?",
         "you": "Die blaue Jacke gefällt mir besser. Ich nehme die blaue Jacke.",
         "keys": [
           "nehme",
@@ -448,7 +443,7 @@
     "notes": [
       {
         "title": "Passt mir, gefällt mir",
-        "text": "With passen (to fit) and gefallen (to please), the clothes come first. You add mir, which means “me” or “to me”. “Die Jacke passt mir” means “The jacket fits me”. “Das Kleid gefällt mir” means “The dress pleases me”, so “I like the dress”. For more than one thing, add -n: “Die Schuhe passen mir”. To ask a customer, use Ihnen instead of mir. To ask a friend, use dir.",
+        "text": "With passen (to fit) and gefallen (to please), the clothes are the subject, and the verb agrees with them. You add mir, which means “me” or “to me”. “Die Jacke passt mir” means “The jacket fits me”. “Das Kleid gefällt mir” means “The dress pleases me”, so “I like the dress”. For more than one thing, use passen and gefallen: “Die Schuhe passen mir”, “Die Schuhe gefallen mir”. To ask a customer, use Ihnen instead of mir. To ask a friend, use dir.",
         "examples": [
           {
             "es": "Die Hose passt mir gut",
@@ -512,7 +507,7 @@
     "sounds": [
       {
         "word": "Größe",
-        "tip": "For ö, say “ay” but round your lips as if for “oo”. The ß is a sharp s: GRUR-seh."
+        "tip": "For ö, say “ay” but round your lips as if for “oo”. The ß is a sharp s: GRAY-seh, with no r sound."
       },
       {
         "word": "Umkleidekabine",
@@ -540,7 +535,7 @@
         "en": "A bag (for your shopping)",
         "spain": "Die Tüte",
         "latam": "Das Sackerl (Austria), das Säckli (Switzerland)",
-        "note": "At the till, staff may ask if you need one."
+        "note": "At the checkout, staff may ask if you need one."
       },
       {
         "en": "A warm winter hat",

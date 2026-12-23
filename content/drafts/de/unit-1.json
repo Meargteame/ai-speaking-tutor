@@ -41,7 +41,7 @@
         "es": "Guten Morgen",
         "en": "Good morning"
       },
-      "tip": "Say “Guten” like GOO-ten, with a long oo. The r in “Morgen” is soft, made at the back of the throat: GOO-ten MOR-gen. Hear it slowly, then try again.",
+      "tip": "Say “Guten” like GOO-ten, with a long oo. The r in “Morgen” is soft, made at the back of the throat: GOO-ten MOR-gun. Hear it slowly, then try again.",
       "ask": {
         "q": "Hallo! Guten Morgen!",
         "en": "Hi! Good morning!",
@@ -92,7 +92,7 @@
         "es": "Ich heiße Anna",
         "en": "My name is Anna"
       },
-      "tip": "“ei” sounds like the English word “eye”, and ß is a sharp s. The ch in “ich” is a soft hiss, like a cat: ikh HYE-suh AH-nah. Hear it slowly, then try again.",
+      "tip": "“ei” sounds like the English word “eye”, and ß is a sharp s. The ch in “ich” is a soft hiss, like the h in “huge”: ikh HYE-suh AH-nah. Hear it slowly, then try again.",
       "ask": {
         "q": "Hallo! Ich heiße Maya. Wie heißt du?",
         "en": "Hi! My name is Maya. What's your name?",
@@ -102,13 +102,11 @@
           "ich bin _",
           "ich bin _ _",
           "heisse _",
-          "_",
-          "_ _",
           "hallo ich heisse _",
           "hallo ich bin _"
         ],
         "hint": "Ich heiße … .",
-        "tip": "Say your name: “Ich heiße …” or “Ich bin …”.",
+        "tip": "Say a full sentence: “Ich heiße …” or “Ich bin …”.",
         "reply": "Freut mich!",
         "replyEn": "Nice to meet you!"
       }
@@ -156,8 +154,17 @@
           "aus _",
           "aus _ _",
           "ich bin aus _",
-          "_",
-          "_ _"
+          "england",
+          "mexiko",
+          "usa",
+          "kanada",
+          "brasilien",
+          "indien",
+          "china",
+          "vietnam",
+          "indonesien",
+          "australien",
+          "deutschland"
         ],
         "hint": "Ich komme aus … .",
         "tip": "Say where you are from: “Ich komme aus …”.",
@@ -263,9 +270,7 @@
           "ich heisse _",
           "ich bin _",
           "ich komme aus _",
-          "aus _",
-          "_ aus _",
-          "_"
+          "aus _"
         ],
         "hint": "Ich heiße … . Ich komme aus … .",
         "tip": "Say your name and where you are from: “Ich heiße …” and “Ich komme aus …”.",
@@ -382,8 +387,9 @@
         "keys": [
           "dir",
           "du",
-          "gehts",
-          "geht"
+          "geht",
+          "gut",
+          "danke"
         ],
         "hint": "Gut, danke. Und dir?",
         "note": "Pip is a traveler your age, so say du: “Und dir?”, not “Und Ihnen?”.",
@@ -400,7 +406,7 @@
           "freut"
         ],
         "hint": "Ich heiße … .",
-        "note": "Or “Ich bin …”.",
+        "note": "Say a full sentence: “Ich heiße …” or “Ich bin …”.",
         "completes": "name"
       },
       {
@@ -411,7 +417,16 @@
           "aus",
           "komme",
           "mexiko",
-          "england"
+          "england",
+          "brasilien",
+          "indonesien",
+          "vietnam",
+          "deutschland",
+          "usa",
+          "kanada",
+          "indien",
+          "china",
+          "australien"
         ],
         "hint": "Ich komme aus … .",
         "note": "",
@@ -497,7 +512,7 @@
     "sounds": [
       {
         "word": "Ich",
-        "tip": "The ch is a soft hiss, like a cat, or like the h in “huge” said strongly: ikh. Don't say “ick” or “itch”."
+        "tip": "The ch is a soft hiss, like the h in “huge” said strongly: ikh. Don't say “ick” or “itch”."
       },
       {
         "word": "Heiße",

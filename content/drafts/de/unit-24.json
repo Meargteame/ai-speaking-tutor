@@ -96,7 +96,7 @@
         "es": "Früher war alles ruhiger",
         "en": "Everything used to be quieter"
       },
-      "tip": "For ü in “früher”, say “ee” while rounding your lips as for “oo”. The h is silent and the -er at the end is a soft “uh”: FREE-uh (with round lips), ROO-ig-uh. Hear it slowly, then try again.",
+      "tip": "For ü in “früher”, say “ee” while rounding your lips as for “oo”. The h is silent and the -er at the end is a soft “uh”: FREE-uh (with round lips), ROO-ih-guh. Hear it slowly, then try again.",
       "ask": {
         "q": "Wo wohnst du jetzt?",
         "en": "Where do you live now?",
@@ -115,7 +115,7 @@
           "in der stadt",
           "in einem dorf"
         ],
-        "hint": "Jetzt wohne ich in ….",
+        "hint": "Jetzt wohne ich in …",
         "tip": "Say where you live now: “Jetzt wohne ich in …”",
         "reply": "Schön! Früher habe ich in Köln gewohnt.",
         "replyEn": "Nice! I used to live in Cologne."
@@ -130,11 +130,11 @@
         },
         {
           "es": "Mein Lehrer war sehr nett",
-          "en": "My teacher was very nice"
+          "en": "My (male) teacher was very nice"
         },
         {
           "es": "Meine Lehrerin war streng",
-          "en": "My teacher was strict"
+          "en": "My (female) teacher was strict"
         },
         {
           "es": "Unser Haus hatte einen großen Garten",
@@ -180,7 +180,7 @@
           "toll",
           "streng"
         ],
-        "hint": "Die Schule war ….",
+        "hint": "Die Schule war …",
         "tip": "Describe your school: “Die Schule war …” or talk about your teacher.",
         "reply": "Interessant! Meine Schule war sehr klein.",
         "replyEn": "Interesting! My school was very small."
@@ -218,7 +218,7 @@
         "es": "Ich musste jeden Tag früh aufstehen",
         "en": "I had to get up early every day"
       },
-      "tip": "In “musste”, the u is short like “oo” in “book” and the ss is a sharp s: MOOS-te. In “aufstehen”, st sounds like “sht”: OWF-shtay-en. Hear it slowly, then try again.",
+      "tip": "In “musste”, the u is short like the “u” in “put” and the ss is a sharp s: MUSS-te. In “aufstehen”, st sounds like “sht”: OWF-shtay-en. Hear it slowly, then try again.",
       "ask": {
         "q": "Was hast du als Kind gern gemacht?",
         "en": "What did you like doing as a child?",
@@ -242,7 +242,11 @@
           "fussball",
           "gitarre",
           "schwimmen",
-          "fahrrad"
+          "fahrrad",
+          "ich habe oft _",
+          "ich habe viel _",
+          "gelesen",
+          "ferngesehen"
         ],
         "hint": "Ich habe gern … gespielt.",
         "tip": "Say what you liked to do: “Ich habe gern … gespielt” or “Wir haben oft draußen gespielt.”",
@@ -301,12 +305,16 @@
           "lustig",
           "ruhig",
           "nett",
-          "freundlich"
+          "freundlich",
+          "glucklich",
+          "klein",
+          "intelligent",
+          "traurig"
         ],
-        "hint": "Als Kind war ich sehr ….",
+        "hint": "Als Kind war ich sehr …",
         "tip": "Describe yourself as a child: “Als Kind war ich …”",
-        "reply": "Wirklich? Ich war als Kind sehr lustig.",
-        "replyEn": "Really? As a child I was very funny."
+        "reply": "Ach so! Ich war als Kind sehr ruhig.",
+        "replyEn": "I see! As a child I was very quiet."
       }
     }
   ],
@@ -370,8 +378,8 @@
         "completes": "grewup"
       },
       {
-        "waiter": "Ich auch! Wie warst du als Kind?",
-        "en": "Me too! What were you like as a child?",
+        "waiter": "Ah, schön! Wie warst du als Kind?",
+        "en": "Oh, nice! What were you like as a child?",
         "you": "Als Kind war ich sehr schüchtern.",
         "keys": [
           "war",
@@ -439,7 +447,7 @@
     "notes": [
       {
         "title": "War and hatte: was and had",
-        "text": "For most verbs, spoken German uses the perfect tense you already know: “Ich bin in einem Dorf aufgewachsen”, “Wir haben oft draußen gespielt”. But sein (to be) and haben (to have) usually use a short past form instead: war (was) and hatte (had). The ich form and the er/sie/es form are the same, with no -t at the end: ich war, er war, ich hatte, sie hatte. For wir, add -en: wir waren, wir hatten. To a friend: du warst, du hattest.",
+        "text": "For most verbs, spoken German uses the perfect tense you already know: “Ich bin in einem Dorf aufgewachsen”, “Wir haben oft draußen gespielt”. But sein (to be) and haben (to have) usually use a short past form instead: war (was) and hatte (had). The ich form and the er/sie/es form are the same: ich war, er war, ich hatte, sie hatte (not “er wart” or “sie hattet”). For wir, add -en: wir waren, wir hatten. To a friend: du warst, du hattest.",
         "examples": [
           {
             "es": "Als Kind war ich sehr schüchtern",
@@ -499,7 +507,7 @@
       },
       {
         "word": "Schüchtern",
-        "tip": "sch is “sh”, ü is “ee” with round lips, and ch is a soft hiss, like a cat: SHEEKH-tern."
+        "tip": "sch is “sh”, ü is “ee” with round lips, and ch is a soft hiss, like a cat: SHEE(h)-tern, with a light hiss after the vowel."
       },
       {
         "word": "Aufgewachsen",
@@ -521,8 +529,8 @@
       },
       {
         "en": "To watch TV",
-        "spain": "Fernsehen",
-        "latam": "Fernsehen or fernschauen (Austria); fernsehen (Switzerland)",
+        "spain": "fernsehen",
+        "latam": "fernsehen or fernschauen (Austria); fernsehen (Switzerland)",
         "note": ""
       },
       {

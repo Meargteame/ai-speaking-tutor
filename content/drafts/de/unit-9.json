@@ -4,7 +4,7 @@
   "unit": {
     "title": "Work and studies",
     "goal": "Say what you do and where, and give your contact details",
-    "example": "Ich bin Lehrerin. Ich arbeite in einem Büro.",
+    "example": "Ich bin Ingenieurin. Ich arbeite in einem Büro.",
     "canDo": "I can say what I do and where, and give my contact details",
     "icon": "smalltalk"
   },
@@ -41,7 +41,7 @@
         "es": "Ich bin Ingenieur",
         "en": "I'm an engineer"
       },
-      "tip": "“Ingenieur” comes from French. The g is soft, like the s in “measure”, and the end sounds a bit like “fur” with rounded lips: in-zheh-NYUR. Hear it slowly, then try again.",
+      "tip": "“Ingenieur” comes from French. The g is soft, like the s in “measure”, and the end sounds a bit like “fur” with rounded lips: in-zhen-YUHR. Hear it slowly, then try again.",
       "ask": {
         "q": "Was machst du beruflich?",
         "en": "What do you do for work?",
@@ -58,8 +58,8 @@
         ],
         "hint": "Ich bin …",
         "tip": "Say your job with “Ich bin…”, with no “ein”: “Ich bin Lehrerin” or “Ich bin Ingenieur”.",
-        "reply": "Super! Freut mich.",
-        "replyEn": "Great! Nice to meet you."
+        "reply": "Super! Sehr interessant!",
+        "replyEn": "Great! Very interesting!"
       }
     },
     {
@@ -108,7 +108,13 @@
           "ich studiere _ in _",
           "bei _",
           "in _",
-          "in einem buro"
+          "in einem buro",
+          "ich studiere",
+          "ich bin student",
+          "ich bin studentin",
+          "student",
+          "studentin",
+          "ich arbeite in einem _"
         ],
         "hint": "Ich arbeite bei …",
         "tip": "Use “bei” with a company and “in” with a place or city: “Ich arbeite bei Siemens”, “Ich studiere in Berlin”.",
@@ -211,12 +217,16 @@
           "von _ bis _ uhr",
           "ich arbeite am _",
           "am _",
-          "ich arbeite von _ bis _ von _ bis _"
+          "ich arbeite von _ bis _ von _ bis _",
+          "von _ _ bis _",
+          "von _ bis _ _",
+          "ich arbeite von zu hause",
+          "von zu hause"
         ],
         "hint": "Ich arbeite von … bis …",
         "tip": "Use “von… bis…” with times or days: “Ich arbeite von neun bis fünf” or “von Montag bis Freitag”.",
-        "reply": "Gut! Und am Wochenende hast du Zeit!",
-        "replyEn": "Good! And on the weekend you have time!"
+        "reply": "Ah, gut! Danke.",
+        "replyEn": "Ah, good! Thanks."
       }
     },
     {
@@ -315,7 +325,7 @@
     "who": "Maya",
     "kind": "maya",
     "prop": "coffee",
-    "scene": "You are at a work event in Berlin. You meet Maya. She needs to reach your colleague Anna. Say what you do and where you work, then give Maya Anna's phone number and email address.",
+    "scene": "You are at a work event in Berlin. You meet Maya. She needs to reach your colleague Anna. Say what you do and where you work, then give Maya Anna's phone number (0172 345) and email address (anna@web.de).",
     "headline": "You can say what you do and pass on contact details",
     "tasks": [
       {
@@ -341,9 +351,9 @@
     ],
     "turns": [
       {
-        "waiter": "Hallo! Ich bin Maya. Was machst du beruflich?",
-        "en": "Hi! I'm Maya. What do you do for work?",
-        "you": "Hallo, Maya. Ich bin Ingenieurin.",
+        "waiter": "Guten Tag! Ich bin Maya. Was sind Sie von Beruf?",
+        "en": "Hello! I'm Maya. What do you do for a living?",
+        "you": "Hallo! Ich bin Ingenieurin.",
         "keys": [
           "bin",
           "beruf",
@@ -359,7 +369,7 @@
         "completes": "job"
       },
       {
-        "waiter": "Super! Und wo arbeitest du?",
+        "waiter": "Super! Und wo arbeiten Sie?",
         "en": "Great! And where do you work?",
         "you": "Ich arbeite bei Siemens.",
         "keys": [
@@ -375,8 +385,8 @@
         "completes": "where"
       },
       {
-        "waiter": "Ah, bei Siemens! Ich suche Anna. Sie arbeitet auch bei Siemens. Wie ist Annas Telefonnummer?",
-        "en": "Ah, at Siemens! I'm looking for Anna. She works at Siemens too. What's Anna's phone number?",
+        "waiter": "Ah, interessant! Wie ist Annas Telefonnummer?",
+        "en": "Ah, interesting! What is Anna's phone number?",
         "you": "Null, eins, sieben, zwei, drei, vier, fünf.",
         "keys": [
           "null",
@@ -418,8 +428,8 @@
       }
     ],
     "closing": {
-      "waiter": "Anna at web Punkt de. Super, vielen Dank! Tschüss!",
-      "en": "Anna at web dot de. Great, thank you very much! Bye!"
+      "waiter": "Super, vielen Dank! Tschüss!",
+      "en": "Great, thank you very much! Bye!"
     },
     "words": [
       "Ingenieurin",
@@ -451,7 +461,7 @@
       },
       {
         "title": "Arbeiten and studieren",
-        "text": "“Arbeiten” means to work, and “studieren” means to study at a university. With “ich”, both end in -e: ich arbeite, ich studiere. With “du”, they end in -st: du studierst. “Arbeiten” adds an extra e, because the t at the end is hard to say: du arbeitest. Use “bei” with a company and “in” with a place or city: “Ich arbeite bei Siemens”, “Ich studiere in Berlin”.",
+        "text": "“Arbeiten” means to work, and “studieren” means to study at a university. With “ich”, both end in -e: ich arbeite, ich studiere. With “du”, they end in -st: du studierst. “Arbeiten” adds an extra e, because the t at the end is hard to say: du arbeitest. Use “bei” with a company and “in” with a place or city: “Ich arbeite bei Siemens”, “Ich studiere in Berlin”. To a stranger, say “Wo arbeiten Sie?”.",
         "examples": [
           {
             "es": "Wo arbeitest du?",
@@ -469,7 +479,7 @@
       },
       {
         "title": "Numbers and emails",
-        "text": "Germans usually say a phone number one digit at a time: null, eins, sieben, zwei. For an email, the @ is said “at”, like in English, and the dot is “Punkt”. If a name is new to you, ask “Kannst du das buchstabieren?” (Can you spell that?), or “Können Sie das buchstabieren?” to a stranger.",
+        "text": "Germans often say a phone number one digit at a time: null, eins, sieben, zwei. Some people say pairs, like dreiundzwanzig for 23. Digit by digit is always fine. For an email, the @ is said “at”, like in English, and the dot is “Punkt”. If a name is new to you, ask “Kannst du das buchstabieren?” (Can you spell that?), or “Können Sie das buchstabieren?” to a stranger.",
         "examples": [
           {
             "es": "Meine Nummer ist null, eins, sieben, zwei",

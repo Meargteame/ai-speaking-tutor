@@ -58,8 +58,8 @@
         ],
         "hint": "Heute ist …",
         "tip": "Say the day: “Heute ist Montag” or just the day, like “Freitag”.",
-        "reply": "Danke! Sehr gut.",
-        "replyEn": "Thanks! Very good."
+        "reply": "Danke!",
+        "replyEn": "Thanks!"
       }
     },
     {
@@ -117,7 +117,7 @@
       "phrases": [
         {
           "es": "Hast du Zeit?",
-          "en": "Do you have time?"
+          "en": "Are you free?"
         },
         {
           "es": "Hast du morgen Zeit?",
@@ -202,7 +202,7 @@
         "es": "Wo treffen wir uns?",
         "en": "Where shall we meet?"
       },
-      "tip": "German w sounds like English v: VOH. The u in “uns” is short, like “oo” in “book”: OONS. Hear it slowly, then try again.",
+      "tip": "German w sounds like English v: VOH. The u in “uns” is short, like the oo in “book”, not the long oo of “moon”. Hear it slowly, then try again.",
       "ask": {
         "q": "Hallo! Wollen wir ins Kino gehen?",
         "en": "Hi! Shall we go to the movies?",
@@ -221,12 +221,13 @@
           "ja gern um halb _",
           "wo treffen wir uns",
           "ja gern wo treffen wir uns",
-          "am _ habe ich zeit"
+          "am _ habe ich zeit",
+          "um _"
         ],
         "hint": "Ja, gern! Um … Uhr?",
         "tip": "Say yes and suggest a time: “Ja, gern! Um sieben Uhr?”",
-        "reply": "Super! Bis dann!",
-        "replyEn": "Great! See you then!"
+        "reply": "Toll!",
+        "replyEn": "Great!"
       }
     },
     {
@@ -283,8 +284,8 @@
         ],
         "hint": "Ja, am Samstag habe ich Zeit.",
         "tip": "Say which day you're free: “Am Samstag habe ich Zeit” or “Am Sonntag habe ich Zeit”.",
-        "reply": "Toll! Dann gehen wir ins Kino.",
-        "replyEn": "Great! Then let's go to the movies."
+        "reply": "Alles klar!",
+        "replyEn": "All right!"
       }
     }
   ],
@@ -368,7 +369,51 @@
         "keys": [
           "uhr",
           "halb",
-          "um"
+          "um",
+          "eins",
+          "zwei",
+          "drei",
+          "vier",
+          "funf",
+          "sechs",
+          "sieben",
+          "acht",
+          "neun",
+          "zehn",
+          "elf",
+          "zwolf",
+          "dreizehn",
+          "vierzehn",
+          "funfzehn",
+          "sechzehn",
+          "siebzehn",
+          "achtzehn",
+          "neunzehn",
+          "zwanzig",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "20",
+          "21",
+          "22",
+          "23",
+          "24"
         ],
         "hint": "Um … Uhr?",
         "note": "Germans often use the 24-hour clock: “Um neunzehn Uhr” is 7 p.m.",
@@ -387,7 +432,9 @@
           "bank",
           "bushaltestelle",
           "am",
-          "im"
+          "im",
+          "restaurant",
+          "park"
         ],
         "hint": "Am Bahnhof.",
         "note": "",
@@ -396,13 +443,15 @@
       {
         "waiter": "Perfekt! Am Bahnhof, um sieben Uhr.",
         "en": "Perfect! At the station, at seven o'clock.",
-        "you": "Super! Bis dann!",
+        "you": "Bis dann!",
         "keys": [
           "bis",
           "tschuss",
-          "dann"
+          "dann",
+          "wiedersehen",
+          "ciao"
         ],
-        "hint": "",
+        "hint": "Bis dann!",
         "note": "“Tschüss!” works too.",
         "completes": "bye"
       }
@@ -422,7 +471,7 @@
     "notes": [
       {
         "title": "Time first, then the verb",
-        "text": "In a German sentence, the verb is always the second piece. You can start with a time word, like “am Samstag”, “morgen” or “heute Abend”. Then the verb comes right after it, and “ich” moves behind the verb: “Am Freitag habe ich Zeit” (I'm free on Friday). It sounds backwards in English, so learn these as whole phrases. Just swap in a new day or time.",
+        "text": "In a German statement, the verb is always the second piece. You can start with a time word, like “am Samstag”, “morgen” or “heute Abend”. Then the verb comes right after it, and “ich” moves behind the verb: “Am Freitag habe ich Zeit” (I'm free on Friday). It sounds backwards in English, so learn these as whole phrases. Just swap in a new day or time.",
         "examples": [
           {
             "es": "Am Samstag habe ich Zeit",

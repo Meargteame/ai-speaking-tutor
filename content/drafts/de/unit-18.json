@@ -76,7 +76,7 @@
         },
         {
           "es": "Mir ist schlecht",
-          "en": "I feel sick"
+          "en": "I feel sick to my stomach"
         },
         {
           "es": "Ich habe Fieber",
@@ -99,7 +99,7 @@
         "es": "Ich fühle mich nicht gut",
         "en": "I don't feel well"
       },
-      "tip": "For the ü in “fühle”, round your lips as if to say “oo”, then say “ee”. “Ich”, “mich” and “nicht” end in a soft hiss, like a cat, never a k: ish, mish, nisht. Hear it slowly, then try again.",
+      "tip": "For the ü in “fühle”, say “ee” but keep your lips rounded as for “oo”. “Ich”, “mich” and “nicht” end in a soft hiss, like a cat, never a k: ish, mish, nisht. Hear it slowly, then try again.",
       "ask": {
         "q": "Hallo! Du siehst müde aus. Wie geht's dir heute?",
         "en": "Hi! You look tired. How are you today?",
@@ -116,10 +116,7 @@
           "krank",
           "fieber",
           "schlecht",
-          "erkaltet",
-          "gut danke",
-          "sehr gut danke",
-          "gut"
+          "erkaltet"
         ],
         "hint": "Ich fühle mich nicht gut. Ich habe Fieber.",
         "tip": "Say how you feel: “Ich fühle mich nicht gut”, “Mir ist schlecht” or “Ich habe Fieber”.",
@@ -162,7 +159,7 @@
       "tip": "An s before a vowel sounds like an English z, and ei sounds like “eye”: “seit” is ZITE. The g in “gestern” is always hard, as in “get”: ZITE GES-tern. Hear it slowly, then try again.",
       "ask": {
         "q": "Guten Tag! Seit wann haben Sie Husten?",
-        "en": "Hello! Since when have you had a cough?",
+        "en": "Hello! How long have you had a cough?",
         "accept": [
           "seit gestern habe ich husten",
           "seit _",
@@ -252,7 +249,7 @@
         },
         {
           "es": "Du sollst viel trinken",
-          "en": "You should drink a lot"
+          "en": "You should drink a lot (the doctor says)"
         },
         {
           "es": "Gute Besserung!",
@@ -286,8 +283,8 @@
         ],
         "hint": "Mein Kopf tut weh und ich habe Fieber.",
         "tip": "Say what hurts or how you feel: “Mein Kopf tut weh”, “Ich habe Fieber”.",
-        "reply": "Oh nein! Du sollst im Bett bleiben. Gute Besserung!",
-        "replyEn": "Oh no! You should stay in bed. Get well soon!"
+        "reply": "Oh nein! Das tut mir leid. Gute Besserung!",
+        "replyEn": "Oh no! I'm sorry. Get well soon!"
       }
     }
   ],
@@ -383,7 +380,7 @@
       },
       {
         "waiter": "Oh, das tut mir leid. Seit wann haben Sie das?",
-        "en": "Oh, I'm sorry. Since when have you had that?",
+        "en": "Oh, I'm sorry. How long have you had that?",
         "you": "Seit gestern. Ich habe auch Fieber.",
         "keys": [
           "seit",
@@ -420,7 +417,6 @@
         "you": "Du sollst im Bett bleiben und viel trinken.",
         "keys": [
           "sollst",
-          "sollen",
           "bett",
           "trinken"
         ],
@@ -465,8 +461,8 @@
         ]
       },
       {
-        "title": "Sollen: giving advice",
-        "text": "Sollen means “should”. It gives advice, often the doctor's. Sollen is the second element, and the other verb goes to the very end of the sentence. To a doctor or stranger it is “Sie sollen”. To a friend it is “du sollst”. To ask for advice, say “Was soll ich tun?” (What should I do?).",
+        "title": "Sollen: what you are told to do",
+        "text": "Sollen means you are told to, or supposed to, do something. A doctor uses it to give instructions: “Sie sollen viel trinken” (You are to drink a lot). You can also pass on what the doctor said: “Du sollst viel trinken” (You should drink a lot, the doctor says). Sollen is the second element, and the other verb goes to the very end of the sentence. To a doctor or stranger it is “Sie sollen”. To a friend it is “du sollst”. To ask for instructions, say “Was soll ich tun?” (What should I do?).",
         "examples": [
           {
             "es": "Sie sollen viel trinken",
@@ -512,7 +508,7 @@
       },
       {
         "word": "Füße",
-        "tip": "For ü, round your lips for “oo”, then say “ee”. ß is a sharp s, like in “kiss”. Then a soft “uh” at the end: say “FEE-suh” with rounded lips."
+        "tip": "For ü, say “ee” but keep your lips rounded as for “oo”. ß is a sharp s, like in “kiss”. Then a soft “uh” at the end: say “FEE-suh” with rounded lips."
       },
       {
         "word": "Kopfschmerzen",

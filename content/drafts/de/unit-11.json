@@ -3,7 +3,7 @@
   "topic": "My home (level A1)\nGrammar for this unit: es gibt; location as whole phrases.\nThe learner should be able to say: I can describe my home; I can say where things are; I can ask about a rental.\nCheckpoint role-play (find out, played by pip): Asking a landlord (Sie) about a flat to rent, with Pip, and finding out the rooms, rent and what is included.\nThe guide covers: Es gibt means there is or there are, and it takes the accusative: Es gibt einen Balkon; Learn each noun with its article: der Flur, die Küche, das Bad; Wo ist...? and Das ist... name where things are as whole phrases for now.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Rooms: Das ist die Küche (This is the kitchen); Das Bad ist klein (The bathroom is small); Es gibt zwei Zimmer (There are two rooms); Wir haben einen Balkon (We have a balcony)\n2. What it is like: Die Wohnung ist hell (The apartment is bright); Das Wohnzimmer ist groß (The living room is big); Es ist ruhig hier (It is quiet here)\n3. Where things are: Wo ist der Schlüssel? (Where is the key?); Er ist im Flur (It is in the hallway); Die Lampe ist neben dem Sofa (The lamp is next to the sofa)\n4. Renting: Gibt es einen Aufzug? (Is there an elevator?); Wie hoch ist die Miete? (How much is the rent?); Ist das mit Nebenkosten? (Does that include utilities?); Wann kann ich einziehen? (When can I move in?)\n5. Review: Es gibt zwei Zimmer (There are two rooms); Wo ist der Schlüssel? (Where is the key?); Wie hoch ist die Miete? (How much is the rent?)",
   "unit": {
     "title": "My home",
-    "goal": "Describe your home, say where things are, and ask about a flat to rent",
+    "goal": "Describe your home, say where things are, and ask about an apartment to rent",
     "example": "Es gibt zwei Zimmer. Wie hoch ist die Miete?",
     "canDo": "I can describe my home, say where things are and ask about a rental",
     "icon": "key"
@@ -69,8 +69,8 @@
         ],
         "hint": "Es gibt … Zimmer.",
         "tip": "Say how many rooms: “Es gibt zwei Zimmer” or just “Drei Zimmer”.",
-        "reply": "Schön, danke!",
-        "replyEn": "Nice, thanks!"
+        "reply": "Schön!",
+        "replyEn": "Nice!"
       }
     },
     {
@@ -144,15 +144,15 @@
         },
         {
           "es": "Er ist im Flur",
-          "en": "It is in the hallway"
+          "en": "It (the key) is in the hallway"
         },
         {
           "es": "Der Schlüssel ist auf dem Tisch",
           "en": "The key is on the table"
         },
         {
-          "es": "Sie ist in der Küche",
-          "en": "It is in the kitchen"
+          "es": "Die Lampe? Sie ist in der Küche",
+          "en": "The lamp? It is in the kitchen"
         },
         {
           "es": "Die Lampe ist neben dem Sofa",
@@ -249,12 +249,16 @@
           "miete",
           "aufzug",
           "nebenkosten",
-          "einziehen"
+          "einziehen",
+          "kostet",
+          "inklusive",
+          "gibt es",
+          "frei"
         ],
         "hint": "Ja. Wie hoch ist die Miete?",
         "tip": "Ask the landlord one question: about the rent, the elevator or when you can move in.",
-        "reply": "Gute Frage! Kommen Sie, ich zeige Ihnen alles.",
-        "replyEn": "Good question! Come, I'll show you everything."
+        "reply": "Gute Frage! Kommen Sie, ich erkläre alles.",
+        "replyEn": "Good question! Come, I'll explain everything."
       }
     },
     {
@@ -274,7 +278,7 @@
         },
         {
           "es": "Er ist im Flur",
-          "en": "It is in the hallway"
+          "en": "It (the key) is in the hallway"
         },
         {
           "es": "Wie hoch ist die Miete?",
@@ -314,7 +318,11 @@
           "ruhig",
           "gross",
           "klein",
-          "schon"
+          "schon",
+          "es gibt",
+          "dunkel",
+          "das schlafzimmer ist _",
+          "die kuche ist _"
         ],
         "hint": "Es gibt … Zimmer. Das Wohnzimmer ist groß.",
         "tip": "Say how many rooms there are and what one room is like.",
@@ -333,7 +341,7 @@
     }
   ],
   "checkpoint": {
-    "title": "Asking about a flat",
+    "title": "Asking about an apartment",
     "who": "the landlord",
     "kind": "pip",
     "prop": "key",
@@ -386,8 +394,8 @@
         "completes": "rooms"
       },
       {
-        "waiter": "Ja, wir haben einen Balkon. Und es ist ruhig hier.",
-        "en": "Yes, we have a balcony. And it is quiet here.",
+        "waiter": "Ja, es gibt einen Balkon. Und es ist ruhig hier.",
+        "en": "Yes, there is a balcony. And it is quiet here.",
         "you": "Schön! Wie hoch ist die Miete?",
         "keys": [
           "miete",
@@ -421,11 +429,11 @@
     ]
   },
   "guide": {
-    "intro": "Describing your home, saying where things are and asking about a flat (apartment) to rent.",
+    "intro": "Describing your home, saying where things are and asking about an apartment to rent.",
     "notes": [
       {
         "title": "Es gibt: there is, there are",
-        "text": "“Es gibt” means “there is” or “there are”. It works for one thing or many: “Es gibt zwei Zimmer” (There are two rooms). After es gibt, a der word changes: der Balkon becomes einen Balkon. Die and das words stay the same: eine Küche, ein Bad. The same change happens after “Wir haben” and “Ich habe”. To ask a question, swap the first two words: “Gibt es einen Aufzug?” (Is there an elevator?).",
+        "text": "“Es gibt” means “there is” or “there are”. It works for one thing or many: “Es gibt zwei Zimmer” (There are two rooms). After es gibt, a der word changes: ein Balkon becomes einen Balkon. Die and das words stay the same: eine Küche, ein Bad. The same change happens after “Wir haben” and “Ich habe”. To ask a question, swap the first two words: “Gibt es einen Aufzug?” (Is there an elevator?).",
         "examples": [
           {
             "es": "Es gibt einen Balkon",
@@ -454,7 +462,7 @@
             "en": "Where is the key? It is in the hallway."
           },
           {
-            "es": "Wo ist die Lampe? Sie ist in der Küche.",
+            "es": "Wo ist die Lampe? Sie ist in der Küche",
             "en": "Where is the lamp? It is in the kitchen."
           }
         ]
@@ -481,11 +489,11 @@
     "sounds": [
       {
         "word": "Küche",
-        "tip": "For ü, say “ee” but round your lips as if to say “oo”. The ch after it is a soft hiss, like the h in “huge”: KUE-hhe."
+        "tip": "For ü, say “ee” but round your lips as if to say “oo”. The ch after it is a soft hiss, like the h in “huge”: KEW-hyuh."
       },
       {
         "word": "Schlüssel",
-        "tip": "sch is “sh”, and ü is “ee” with round lips. The ss is a sharp s: SHLUE-sel."
+        "tip": "sch is “sh”, and ü is “ee” with round lips. The ss is a sharp s: SHLEW-sel."
       },
       {
         "word": "Zimmer",

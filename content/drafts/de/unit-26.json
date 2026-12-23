@@ -2,7 +2,7 @@
   "id": 26,
   "topic": "Instructions and advice (level A2)\nGrammar for this unit: du and Sie commands; du solltest.\nThe learner should be able to say: I can give and follow directions; I can give advice.\nCheckpoint role-play (find out, played by sunny): A friend (Sunny) asks you for directions to the station, then for advice, and you find out what she needs.\nThe guide covers: Commands: du drops the -st (Geh geradeaus!), Sie keeps the verb first (Gehen Sie geradeaus!); Advice with du solltest: Du solltest mehr schlafen; Cooking: separable verbs in commands: Schneide die Zwiebel; Mach den Herd an.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Directions for a friend: Geh geradeaus und dann links (Go straight and then left); Nimm die zweite Straße rechts (Take the second street on the right); Der Bahnhof ist neben der Post (The station is next to the post office)\n2. Polite instructions: Gehen Sie bitte geradeaus (Please go straight ahead); Nehmen Sie die U-Bahn (Take the subway); Warten Sie bitte hier (Please wait here); Bitte füllen Sie das Formular aus (Please fill out the form)\n3. Advice: Du solltest mehr schlafen (You should sleep more); Du solltest zum Arzt gehen (You should go to the doctor); Trink viel Wasser (Drink lots of water)\n4. Cooking: Schneide die Zwiebel (Cut the onion); Gib das Salz in die Suppe (Put the salt in the soup); Rühr alles gut um (Stir everything well); Koch die Nudeln zehn Minuten (Cook the pasta for ten minutes)\n5. Review: Geh geradeaus und dann links (Go straight and then left); Nehmen Sie die U-Bahn (Take the subway); Du solltest mehr schlafen (You should sleep more)",
   "unit": {
-    "title": "Instructions and advice (level A2)",
+    "title": "Instructions and advice",
     "goal": "Give and follow directions, give advice, and follow a recipe",
     "example": "Geh geradeaus und dann links. Du solltest mehr schlafen.",
     "canDo": "I can give and follow directions, and I can give advice",
@@ -56,7 +56,16 @@
           "nimm die _ strasse _",
           "bieg _ ab",
           "bieg an der ampel _ ab",
-          "geh bis zur kreuzung"
+          "geh bis zur kreuzung",
+          "nimm die _ strasse",
+          "nimm die _",
+          "nimm den _",
+          "u bahn",
+          "ubahn",
+          "gehe _",
+          "biege _ ab",
+          "kreuzung",
+          "ampel"
         ],
         "hint": "Geh geradeaus und dann …",
         "tip": "Give a direction to a friend with du: “Geh geradeaus” or “Nimm die zweite Straße rechts”.",
@@ -113,7 +122,9 @@
           "links",
           "rechts",
           "u bahn",
-          "ubahn"
+          "ubahn",
+          "nehmen sie den _",
+          "biegen sie"
         ],
         "hint": "Nehmen Sie die U-Bahn.",
         "tip": "This is a stranger, so use Sie: “Gehen Sie bitte geradeaus” or “Nehmen Sie die U-Bahn”.",
@@ -142,7 +153,7 @@
         },
         {
           "es": "Sie sollten mehr Sport machen",
-          "en": "You should do more sports (polite)"
+          "en": "You should exercise more (polite)"
         },
         {
           "es": "Die Pause, der Rat",
@@ -168,12 +179,21 @@
           "trink viel wasser",
           "trink _",
           "mach eine pause",
-          "sie sollten _ _"
+          "sie sollten _ _",
+          "geh _",
+          "gehe _",
+          "schlaf mehr",
+          "schlaf _",
+          "trinke _",
+          "mach _",
+          "mache _",
+          "arzt",
+          "bett"
         ],
         "hint": "Du solltest mehr …",
         "tip": "Give advice with “Du solltest…” and put the verb at the end: “Du solltest mehr schlafen.”",
-        "reply": "Gute Idee! Heute gehe ich früh ins Bett.",
-        "replyEn": "Good idea! Today I'm going to bed early."
+        "reply": "Gute Idee, danke! Das mache ich.",
+        "replyEn": "Good idea, thanks! I'll do that."
       }
     },
     {
@@ -224,12 +244,21 @@
           "schneide die zwiebel",
           "gib _ salz _",
           "gib das salz in die suppe",
-          "ruhr alles gut um"
+          "ruhr alles gut um",
+          "mache _ herd an",
+          "herd an",
+          "koche _ nudeln",
+          "koche die nudeln",
+          "koch wasser",
+          "koche wasser",
+          "wasser",
+          "ruhre alles gut um",
+          "schneid die zwiebel"
         ],
         "hint": "Mach zuerst den Herd an.",
         "tip": "Give a cooking step with a du command: “Mach den Herd an” or “Koch die Nudeln zehn Minuten”.",
-        "reply": "Okay! Und dann koche ich die Nudeln zehn Minuten.",
-        "replyEn": "Okay! And then I'll cook the pasta for ten minutes."
+        "reply": "Okay, danke! Das mache ich.",
+        "replyEn": "Okay, thanks! I'll do that."
       }
     },
     {
@@ -264,7 +293,7 @@
         "es": "Geh geradeaus und dann links",
         "en": "Go straight and then left"
       },
-      "tip": "“Geradeaus” has four parts, and “au” sounds like “ow” in “now”: geh-RAH-deh-OWSS. Hear it slowly, then try again.",
+      "tip": "“Geradeaus” has four parts, and “au” sounds like “ow” in “now”. The stress is at the end: guh-rah-deh-OWSS. Hear it slowly, then try again.",
       "ask": {
         "q": "Ich bin so gestresst. Was soll ich tun?",
         "en": "I'm so stressed. What should I do?",
@@ -277,7 +306,14 @@
           "mach eine pause",
           "trink viel wasser",
           "trink _",
-          "sie sollten _ _"
+          "sie sollten _ _",
+          "geh _",
+          "gehe _",
+          "mach _",
+          "mache _",
+          "trinke _",
+          "schlaf _",
+          "pause"
         ],
         "hint": "Mach eine Pause und trink viel Wasser.",
         "tip": "Give advice: “Du solltest…”, or a du command like “Mach eine Pause”.",
@@ -364,7 +400,7 @@
       },
       {
         "id": "ask",
-        "label": "Find out what she needs",
+        "label": "Ask how she feels",
         "doneWhen": "You asked her a question in German"
       },
       {
@@ -375,8 +411,8 @@
     ],
     "turns": [
       {
-        "waiter": "Hallo! Entschuldigung, wie komme ich zum Bahnhof?",
-        "en": "Hi! Excuse me, how do I get to the station?",
+        "waiter": "Hallo! Wie komme ich zum Bahnhof?",
+        "en": "Hi! How do I get to the station?",
         "you": "Geh geradeaus und dann links.",
         "keys": [
           "geh",
@@ -414,7 +450,7 @@
       {
         "waiter": "Super, danke! Aber ich fühle mich nicht gut.",
         "en": "Great, thanks! But I don't feel well.",
-        "you": "Oh! Hast du Fieber?",
+        "you": "Hast du Fieber?",
         "keys": [
           "hast",
           "bist",
@@ -431,8 +467,8 @@
         "completes": "ask"
       },
       {
-        "waiter": "Nein, kein Fieber. Aber ich bin immer so müde. Was soll ich tun?",
-        "en": "No, no fever. But I'm always so tired. What should I do?",
+        "waiter": "Nein, nein. Aber ich bin immer so müde. Was soll ich tun?",
+        "en": "No, no. But I'm always so tired. What should I do?",
         "you": "Du solltest mehr schlafen.",
         "keys": [
           "solltest",
@@ -444,7 +480,12 @@
           "mache",
           "pause",
           "wasser",
-          "arzt"
+          "arzt",
+          "geh",
+          "gehe",
+          "bett",
+          "schlaf",
+          "sport"
         ],
         "hint": "Du solltest mehr …",
         "note": "Or “Trink viel Wasser” or “Mach eine Pause”.",
@@ -452,8 +493,8 @@
       }
     ],
     "closing": {
-      "waiter": "Gute Idee! Heute gehe ich früh ins Bett. Danke, tschüss!",
-      "en": "Good idea! Today I'm going to bed early. Thanks, bye!"
+      "waiter": "Gute Idee, das mache ich! Danke, tschüss!",
+      "en": "Good idea, I'll do that! Thanks, bye!"
     },
     "words": [
       "geradeaus",
@@ -496,13 +537,13 @@
           },
           {
             "es": "Sie sollten mehr Sport machen",
-            "en": "You should do more sports (polite)"
+            "en": "You should exercise more (polite)"
           }
         ]
       },
       {
         "title": "Two-part verbs in commands",
-        "text": "Some verbs have a small front part, like an (anmachen, to turn on) or um (umrühren, to stir). In a command, the verb goes first and the small part goes to the end of the sentence. This works with du and with Sie.",
+        "text": "Some verbs have a small front part, like an (anmachen, to turn on) or um (umrühren, to stir). In a command, the verb goes first and the small part goes to the end of the sentence. This works with du and with Sie. (A word like bitte can come before the verb.)",
         "examples": [
           {
             "es": "Mach den Herd an",
@@ -526,7 +567,7 @@
       },
       {
         "word": "Geradeaus",
-        "tip": "Four parts, stress on the second, and au sounds like “ow” in “now”: geh-RAH-deh-OWSS."
+        "tip": "Four parts, stress on the last one, and au sounds like “ow” in “now”: guh-rah-deh-OWSS."
       },
       {
         "word": "Zwiebel",

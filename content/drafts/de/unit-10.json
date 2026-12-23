@@ -117,8 +117,8 @@
         ],
         "hint": "Ich bin sehr lustig.",
         "tip": "Say what you are like: “Ich bin lustig” or “Ich bin ein bisschen schüchtern”.",
-        "reply": "Super! Ich bin auch lustig.",
-        "replyEn": "Great! I'm funny too."
+        "reply": "Aha! Ich bin ein bisschen schüchtern.",
+        "replyEn": "I see! I'm a little shy."
       }
     },
     {
@@ -174,12 +174,16 @@
           "mir ist kalt",
           "mir ist warm",
           "gut danke",
-          "sehr gut danke"
+          "sehr gut danke",
+          "nein",
+          "ich bin _",
+          "ich bin sehr _",
+          "ich bin nicht _"
         ],
         "hint": "Ja, ich bin ein bisschen müde.",
         "tip": "Say how you feel: “Ich bin müde”, “Ich bin glücklich” or “Mir ist kalt”.",
-        "reply": "Ich auch. Ich möchte einen Kaffee!",
-        "replyEn": "Me too. I'd like a coffee!"
+        "reply": "Ich bin ein bisschen müde. Ich möchte einen Kaffee!",
+        "replyEn": "I'm a little tired. I'd like a coffee!"
       }
     },
     {
@@ -214,7 +218,7 @@
         "es": "Wie sieht er aus?",
         "en": "What does he look like?"
       },
-      "tip": "W sounds like v, and the s in “sieht” sounds like z; the h is silent. “aus” rhymes with “house”: vee ZEET air OWSS. Hear it slowly, then try again.",
+      "tip": "W sounds like v, and the s in “sieht” sounds like z; the h is silent. “aus” rhymes with “house”: vee zeet air OWSS. Stress the last word, aus. Hear it slowly, then try again.",
       "ask": {
         "q": "Wie ist dein Chef?",
         "en": "What's your boss like?",
@@ -240,8 +244,8 @@
         ],
         "hint": "Er ist ziemlich nett.",
         "tip": "Say what your boss is like: “Er ist …”, or “Sie ist …” for a woman.",
-        "reply": "Super! Meine Chefin ist auch sehr nett.",
-        "replyEn": "Great! My boss is very nice too."
+        "reply": "Aha! Meine Chefin ist sehr nett.",
+        "replyEn": "I see! My boss is very nice."
       }
     },
     {
@@ -388,7 +392,7 @@
       {
         "waiter": "Toll! Und heute? Ist er müde?",
         "en": "Great! And today? Is he tired?",
-        "you": "Ja, er ist ein bisschen gestresst.",
+        "you": "Ja, er ist ein bisschen müde.",
         "keys": [
           "mude",
           "gestresst",
@@ -404,8 +408,8 @@
       }
     ],
     "closing": {
-      "waiter": "Oh, dann möchte er einen Kaffee! Ah, da ist er! Hallo, Jan!",
-      "en": "Oh, then he'd like a coffee! Ah, there he is! Hello, Jan!"
+      "waiter": "Ah, da ist er! Hallo, Jan!",
+      "en": "Ah, there he is! Hello, Jan!"
     },
     "words": [
       "groß",

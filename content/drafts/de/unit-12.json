@@ -56,7 +56,9 @@
           "neben dem _",
           "neben der _",
           "er ist _ _ _",
-          "er ist _ _"
+          "er ist _ _",
+          "hier",
+          "da"
         ],
         "hint": "Er ist in der Tasche.",
         "tip": "Say where your key is: “Er ist in der Tasche”, “Er ist auf dem Tisch” or just “Im Flur”.",
@@ -73,7 +75,7 @@
         },
         {
           "es": "Das Bild hängt an der Wand",
-          "en": "The picture hangs on the wall"
+          "en": "The picture is hanging on the wall"
         },
         {
           "es": "Ich stehe am Fenster",
@@ -94,9 +96,9 @@
       ],
       "speak": {
         "es": "Das Bild hängt an der Wand",
-        "en": "The picture hangs on the wall"
+        "en": "The picture is hanging on the wall"
       },
-      "tip": "“ä” in “hängt” sounds like the e in “bed”, and the w in “Wand” is a v sound: dass BILT hengt an dair VANT. Hear it slowly, then try again.",
+      "tip": "“ä” in “hängt” sounds like the e in “bed”, and the w in “Wand” is a v sound: dass BILT hengt an dair VAHNT. Hear it slowly, then try again.",
       "ask": {
         "q": "Wo steht dein Bett?",
         "en": "Where is your bed?",
@@ -111,7 +113,9 @@
           "es steht _ _ _",
           "es steht _ _",
           "es ist _ _ _",
-          "es ist _ _"
+          "es ist _ _",
+          "hier",
+          "da"
         ],
         "hint": "Es steht am Fenster.",
         "tip": "Say where your bed is: “Es steht am Fenster” or “Neben der Tür”.",
@@ -169,7 +173,9 @@
           "neben der _",
           "am _",
           "an der _",
-          "da ist er"
+          "da ist er",
+          "hier",
+          "da"
         ],
         "hint": "Nein, er ist neben dem Computer.",
         "tip": "Answer “Ja” or “Nein”, and say where the key is: “Nein, er ist in der Tasche”.",
@@ -209,7 +215,7 @@
         "es": "Wir sind am Bahnhof",
         "en": "We are at the train station"
       },
-      "tip": "In “Bahnhof” the first h is silent and only makes the a long: veer zint am BAAN-hohf. Hear it slowly, then try again.",
+      "tip": "In “Bahnhof” the first h is silent and only makes the a long: veer zint am BAHN-hohf. Hear it slowly, then try again.",
       "ask": {
         "q": "Hallo! Wo bist du?",
         "en": "Hi! Where are you?",
@@ -228,7 +234,7 @@
         "hint": "Ich bin in der Stadt.",
         "tip": "Say where you are: “Ich bin in der Stadt”, “Ich bin im Büro” or just “Am Bahnhof”.",
         "reply": "Ah, super! Bis dann!",
-        "replyEn": "Oh, great! See you then!"
+        "replyEn": "Oh, great! See you!"
       }
     },
     {
@@ -248,7 +254,7 @@
         },
         {
           "es": "Das Bild hängt an der Wand",
-          "en": "The picture hangs on the wall"
+          "en": "The picture is hanging on the wall"
         },
         {
           "es": "Die Lampe steht neben dem Bett",
@@ -308,6 +314,12 @@
       "words": [
         "ist"
       ]
+    },
+    {
+      "phrase": "Das Bild hängt an der Wand",
+      "words": [
+        "ist"
+      ]
     }
   ],
   "checkpoint": {
@@ -351,7 +363,8 @@
           "neben",
           "am",
           "an",
-          "da"
+          "da",
+          "hier"
         ],
         "hint": "Es ist auf dem Tisch.",
         "note": "Or just “Auf dem Tisch.”",
@@ -368,7 +381,8 @@
           "im",
           "am",
           "an",
-          "da"
+          "da",
+          "hier"
         ],
         "hint": "Sie ist neben dem Bett.",
         "note": "Die Tasche is feminine, so you say “sie”: “Sie ist neben dem Bett.”",
@@ -403,7 +417,8 @@
           "im",
           "am",
           "an",
-          "da"
+          "da",
+          "hier"
         ],
         "hint": "Es ist neben dem Computer.",
         "note": "",

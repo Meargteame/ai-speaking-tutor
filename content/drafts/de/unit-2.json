@@ -41,7 +41,7 @@
         "es": "Ich möchte einen Tee",
         "en": "I'd like a tea"
       },
-      "tip": "The ö in “möchte” is an “eh” said with your lips rounded, as if for “oo”. The ch is a soft hiss, like the h in “huge”. “Tee” is a long TAY. Hear it slowly, then try again.",
+      "tip": "The ö in “möchte” is an “eh” said with your lips rounded, as if for “oh”. The ch is a soft hiss, like the h in “huge”. “Tee” is a long TAY. Hear it slowly, then try again.",
       "ask": {
         "q": "Hallo! Was möchten Sie trinken?",
         "en": "Hello! What would you like to drink?",
@@ -75,8 +75,8 @@
           "en": "I'd like a bread roll"
         },
         {
-          "es": "Einen Kuchen, bitte",
-          "en": "A cake, please"
+          "es": "Ein Stück Kuchen, bitte",
+          "en": "A piece of cake, please"
         },
         {
           "es": "Eine Brezel, bitte",
@@ -99,7 +99,7 @@
         "es": "Ich möchte ein Brötchen",
         "en": "I'd like a bread roll"
       },
-      "tip": "In “Brötchen”, round your lips for the ö, then end with a soft hiss, like the h in “huge”, not a hard k: BRUHT-hyen. Hear it slowly, then try again.",
+      "tip": "In “Brötchen”, round your lips for the ö (“eh” with lips as for “oh”), then end with a soft hiss, like the h in “huge”, not a hard k: BRUHT-hyen. Hear it slowly, then try again.",
       "ask": {
         "q": "Und zu essen?",
         "en": "And to eat?",
@@ -119,7 +119,7 @@
           "ich mochte _ brezel"
         ],
         "hint": "Eine Brezel, bitte.",
-        "tip": "Choose some food: das Brötchen, der Kuchen, die Brezel or das Stück (piece) of der Apfelkuchen (apple cake).",
+        "tip": "Choose some food: das Brötchen, der Kuchen, die Brezel, or ein Stück Apfelkuchen (a piece of apple cake).",
         "reply": "Perfekt!",
         "replyEn": "Perfect!"
       }
@@ -171,7 +171,7 @@
           "was kostet _ _"
         ],
         "hint": "Danke. Was kostet das?",
-        "tip": "Ask the price: “Was kostet das?” or “Wie viel macht das?” Prices are in der Euro.",
+        "tip": "Ask the price: “Was kostet das?” or “Wie viel macht das?” Prices are in euros (der Euro).",
         "reply": "Das macht vier Euro.",
         "replyEn": "That's four euros."
       }
@@ -200,8 +200,8 @@
           "en": "Together, please"
         },
         {
-          "es": "Getrennt, bitte",
-          "en": "Separately, please"
+          "es": "Danke schön",
+          "en": "Thank you very much"
         }
       ],
       "speak": {
@@ -210,18 +210,20 @@
       },
       "tip": "The z in “zahlen” is a “ts” sound, like the end of “cats”: TSAH-len. A yes-or-no question goes up at the end. Hear it slowly, then try again.",
       "ask": {
-        "q": "Das macht sieben Euro. Zusammen oder getrennt?",
-        "en": "That's seven euros. Together or separate?",
+        "q": "Zusammen oder getrennt?",
+        "en": "Together or separate?",
         "accept": [
           "zusammen",
           "getrennt",
           "zusammen bitte",
-          "getrennt bitte"
+          "getrennt bitte",
+          "mit karte",
+          "kann ich mit karte zahlen"
         ],
         "hint": "Zusammen, bitte.",
         "tip": "Say “Zusammen, bitte” to pay for everyone, or “Getrennt, bitte” to pay just for yourself. To pay by die Karte (card), ask “Kann ich mit Karte zahlen?”",
-        "reply": "Gut. Sieben Euro, bitte.",
-        "replyEn": "Good. Seven euros, please."
+        "reply": "Gut. Das macht sieben Euro.",
+        "replyEn": "Good. That's seven euros."
       }
     },
     {
@@ -259,7 +261,7 @@
       "tip": "“Und” sounds like “oont”: a d at the end of a German word sounds like t. Say the whole order in one smooth breath. Hear it slowly, then try again.",
       "ask": {
         "q": "Guten Tag! Was möchten Sie?",
-        "en": "Good afternoon! What would you like?",
+        "en": "Hello! What would you like?",
         "accept": [
           "kaffee",
           "tee",
@@ -365,7 +367,7 @@
           "wasser"
         ],
         "hint": "Ein Kaffee, bitte.",
-        "note": "Or “Ich möchte einen Tee”: say “bitte” to stay polite.",
+        "note": "Or “Ich möchte einen Tee, bitte.” Add “bitte” to stay polite.",
         "completes": "drink"
       },
       {
@@ -379,7 +381,7 @@
           "apfelkuchen"
         ],
         "hint": "Eine Brezel, bitte.",
-        "note": "Remember the whole phrases: ein Brötchen, einen Kuchen, eine Brezel.",
+        "note": "Remember the whole phrases: ein Brötchen, ein Stück Kuchen, eine Brezel.",
         "completes": "food"
       },
       {
@@ -389,6 +391,7 @@
         "keys": [
           "kostet",
           "viel",
+          "wieviel",
           "macht"
         ],
         "hint": "Was kostet das?",
@@ -451,8 +454,8 @@
             "en": "I'd like a tea"
           },
           {
-            "es": "Einen Kuchen, bitte",
-            "en": "A cake, please"
+            "es": "Einen Tee, bitte",
+            "en": "A tea, please"
           },
           {
             "es": "Ich möchte ein Brötchen",
@@ -482,7 +485,7 @@
     "sounds": [
       {
         "word": "Möchte",
-        "tip": "For the ö, say “eh” with your lips rounded as if for “oo”. The ch is a soft hiss, like the h in “huge”: MUHSH-teh."
+        "tip": "For the ö, say “eh” with your lips rounded as if for “oh”. The ch is a soft hiss, like the h in “huge”, never “sh”: MUHH-teh (hh = that soft hiss)."
       },
       {
         "word": "Kuchen",
@@ -503,7 +506,7 @@
       {
         "en": "The check, please",
         "spain": "Die Rechnung, bitte",
-        "latam": "Zahlen, bitte (Austria), Zahlen, bitte (Switzerland)",
+        "latam": "Zahlen, bitte (Austria and Switzerland)",
         "note": "“Zahlen, bitte” (Pay, please) is also common in Germany. Both work everywhere."
       },
       {

@@ -125,8 +125,8 @@
           "en": "How do I get to the post office?"
         },
         {
-          "es": "Wie komme ich zum Hotel?",
-          "en": "How do I get to the hotel?"
+          "es": "Vielen Dank",
+          "en": "Thanks a lot"
         },
         {
           "es": "Ist es weit von hier?",
@@ -141,10 +141,10 @@
         "es": "Wie komme ich zur Post?",
         "en": "How do I get to the post office?"
       },
-      "tip": "“zur” starts with a ts sound, like the end of “cats”: tsoor. “ich” is not “ick”: make a soft hiss, like the h in “huge”: vee KOM-meh ish tsoor POST. Hear it slowly, then try again.",
+      "tip": "“zur” starts with a ts sound, like the end of “cats”: tsoor. “ich” is not “ick”: make a soft hiss, like the h in “huge”: vee KOM-muh ikh tsoor POST. Hear it slowly, then try again.",
       "ask": {
-        "q": "Du bist in Berlin. Wohin möchtest du?",
-        "en": "You are in Berlin. Where would you like to go?",
+        "q": "Hallo! Wohin möchten Sie?",
+        "en": "Hello! Where would you like to go?",
         "accept": [
           "wie komme ich zum _",
           "wie komme ich zur _",
@@ -196,10 +196,10 @@
         "es": "Ein Ticket nach Hamburg, bitte",
         "en": "A ticket to Hamburg, please"
       },
-      "tip": "In “nach” the ch is a soft scrape at the back of the throat, a little like a cat's hiss: nahkh. “Ticket” is close to English: TIK-et. Hear it slowly, then try again.",
+      "tip": "In “nach” the ch is a soft breath from the back of the throat, like clearing it gently: nahkh. “Ticket” is close to English: TIK-et. Hear it slowly, then try again.",
       "ask": {
         "q": "Guten Tag! Wohin möchten Sie fahren?",
-        "en": "Good afternoon! Where would you like to go?",
+        "en": "Hello! Where would you like to go?",
         "accept": [
           "ein ticket nach _",
           "ein ticket nach _ bitte",
@@ -367,7 +367,8 @@
         "you": "Die erste Straße rechts. Vielen Dank!",
         "keys": [
           "danke",
-          "dank"
+          "dank",
+          "dankeschon"
         ],
         "hint": "Vielen Dank!",
         "note": "Or just “Danke schön!”",

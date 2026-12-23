@@ -61,8 +61,8 @@
         ],
         "hint": "Wir sind nach … geflogen.",
         "tip": "Say where you went: “Wir sind nach … geflogen” or “Ich war in …”.",
-        "reply": "Wie schön! Da war ich noch nie.",
-        "replyEn": "How nice! I have never been there."
+        "reply": "Wie schön!",
+        "replyEn": "How nice!"
       }
     },
     {
@@ -120,7 +120,17 @@
           "ich bin geschwommen",
           "das essen hat super geschmeckt",
           "viele fotos",
-          "fotos"
+          "fotos",
+          "wir sind _ geschwommen",
+          "ich bin _ geschwommen",
+          "wir sind _ _ geschwommen",
+          "ich bin _ _ geschwommen",
+          "geschwommen",
+          "gegessen",
+          "getrunken",
+          "geschlafen",
+          "gelesen",
+          "gebucht"
         ],
         "hint": "Wir haben viele Fotos gemacht.",
         "tip": "Say one thing you did: “Ich habe … besichtigt” or “Wir sind jeden Tag geschwommen”.",
@@ -181,7 +191,12 @@
           "leider hatte der zug verspatung",
           "plotzlich war ich krank",
           "ich war krank",
-          "nichts"
+          "hat es geregnet",
+          "hat es _ geregnet",
+          "hat es _ _ geregnet",
+          "es hat _ geregnet",
+          "es hat _ _ geregnet",
+          "ist nicht angekommen"
         ],
         "hint": "Leider hat es geregnet.",
         "tip": "Say one thing that went wrong: “Leider hat es geregnet” or “Ich habe meinen … verloren”.",
@@ -244,8 +259,8 @@
         ],
         "hint": "Am Ende war alles gut.",
         "tip": "Say how it was: “Am Ende war alles gut” or “Es war trotzdem eine tolle Reise”.",
-        "reply": "Das freut mich!",
-        "replyEn": "I'm glad to hear that!"
+        "reply": "Danke fürs Erzählen!",
+        "replyEn": "Thanks for telling me!"
       }
     },
     {
@@ -303,7 +318,13 @@
           "super",
           "gut",
           "schon",
-          "sehr gut"
+          "sehr gut",
+          "hat es _ geregnet",
+          "es hat _ _ geregnet",
+          "hat es geregnet",
+          "nicht angekommen",
+          "wir sind nach _ gefahren",
+          "ich bin nach _ gefahren"
         ],
         "hint": "Es war toll, aber leider hat es geregnet.",
         "tip": "Say how it was, and maybe one thing that went wrong: “Es war …, aber leider hat es geregnet”.",
@@ -390,7 +411,13 @@
           "besichtigt",
           "geschwommen",
           "geschmeckt",
-          "fotos"
+          "fotos",
+          "gegessen",
+          "getrunken",
+          "geschlafen",
+          "gelesen",
+          "gebucht",
+          "gegangen"
         ],
         "hint": "Ich habe die Stadt besichtigt.",
         "note": "Fly, go, swim and stay use sein: “Wir sind jeden Tag geschwommen”.",
@@ -407,8 +434,7 @@
           "verloren",
           "verspatung",
           "krank",
-          "leider",
-          "nichts"
+          "leider"
         ],
         "hint": "Leider hat es geregnet.",
         "note": "Or “Der Koffer ist nicht angekommen” or “Ich habe meinen Pass verloren”.",
@@ -512,7 +538,7 @@
       },
       {
         "word": "Plötzlich",
-        "tip": "For ö, say “eh” with your lips rounded as if to whistle. The ch at the end is a soft hiss, like a cat: PLERTS-likh."
+        "tip": "For ö, say “eh” with your lips rounded as if to whistle. The ch at the end is a soft hiss, like a cat: PLEHTS-likh (no English r)."
       },
       {
         "word": "Angekommen",

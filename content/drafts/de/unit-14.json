@@ -4,7 +4,7 @@
   "unit": {
     "title": "Free time and likes",
     "goal": "Say what you like, agree with a friend, and invite someone out",
-    "example": "Ich höre gern Musik. Hast du Lust ins Kino zu gehen?",
+    "example": "Ich höre gern Musik. Hast du Lust, ins Kino zu gehen?",
     "canDo": "I can say what I like, agree with someone, and invite a friend",
     "icon": "smalltalk"
   },
@@ -55,7 +55,11 @@
           "_ gern _",
           "musik",
           "ich hore gern musik",
-          "ich sehe gern fern"
+          "ich sehe gern fern",
+          "ich _ gerne _",
+          "ich _ gerne",
+          "ich spiele _",
+          "ich gehe ins _"
         ],
         "hint": "Ich höre gern Musik.",
         "tip": "Say something you like doing: “Ich höre gern Musik” or “Ich sehe gern fern”.",
@@ -107,7 +111,6 @@
           "ich esse nicht gern fisch",
           "ich mag fisch",
           "ich mag keinen fisch",
-          "ich mag keine fische",
           "ich esse gern _",
           "ich _ gern fisch"
         ],
@@ -142,14 +145,14 @@
         },
         {
           "es": "Der Fußball, die Gitarre, das Fahrrad",
-          "en": "The soccer ball, the guitar, the bike"
+          "en": "Soccer / the soccer ball, the guitar, the bike"
         }
       ],
       "speak": {
         "es": "Ich fahre gern Fahrrad",
         "en": "I like riding my bike"
       },
-      "tip": "Make the a in “fahre” long, like “father”: FAH-ruh. A d at the end of a word sounds like t, so “Fahrrad” is FAR-raht. Hear it slowly, then try again.",
+      "tip": "Make the a in “fahre” long, like “father”: FAH-ruh. A d at the end of a word sounds like t, so “Fahrrad” is FAH-raht. Hear it slowly, then try again.",
       "ask": {
         "q": "Was machst du am Wochenende?",
         "en": "What do you do on the weekend?",
@@ -166,7 +169,14 @@
           "am wochenende _ ich gern",
           "fussball",
           "gitarre",
-          "fahrrad"
+          "fahrrad",
+          "spiele ich _",
+          "fahre ich _",
+          "gehe ich ins _",
+          "ich gehe ins _",
+          "ich schwimme",
+          "ich sehe fern",
+          "ich koche"
         ],
         "hint": "Am Wochenende spiele ich …",
         "tip": "Name a hobby: “Ich spiele Fußball”, “Ich spiele Gitarre” or “Ich schwimme gern”.",
@@ -178,7 +188,7 @@
       "title": "Invitations",
       "phrases": [
         {
-          "es": "Hast du Lust ins Kino zu gehen?",
+          "es": "Hast du Lust, ins Kino zu gehen?",
           "en": "Do you feel like going to the movies?"
         },
         {
@@ -203,12 +213,12 @@
         }
       ],
       "speak": {
-        "es": "Hast du Lust ins Kino zu gehen?",
+        "es": "Hast du Lust, ins Kino zu gehen?",
         "en": "Do you feel like going to the movies?"
       },
       "tip": "German z sounds like “ts”, as in “cats”: “zu” is TSOO. The u in “Lust” is short, like “oo” in “book”. Hear it slowly, then try again.",
       "ask": {
-        "q": "Hast du Lust ins Kino zu gehen?",
+        "q": "Hast du Lust, ins Kino zu gehen?",
         "en": "Do you feel like going to the movies?",
         "accept": [
           "gern ich komme mit",
@@ -224,7 +234,12 @@
           "keine zeit",
           "leider nicht",
           "vielleicht ein anderes mal",
-          "nein danke"
+          "nein danke",
+          "gerne",
+          "sehr gerne",
+          "ich komme gerne mit",
+          "kann ich nicht",
+          "ich kann nicht"
         ],
         "hint": "Gern, ich komme mit!",
         "tip": "Say yes with “Gern, ich komme mit!” or no with “Leider habe ich keine Zeit”.",
@@ -244,7 +259,7 @@
           "en": "Me too"
         },
         {
-          "es": "Hast du Lust ins Kino zu gehen?",
+          "es": "Hast du Lust, ins Kino zu gehen?",
           "en": "Do you feel like going to the movies?"
         },
         {
@@ -303,7 +318,7 @@
       ]
     },
     {
-      "phrase": "Hast du Lust ins Kino zu gehen?",
+      "phrase": "Hast du Lust, ins Kino zu gehen?",
       "words": [
         "heute",
         "morgen"
@@ -354,7 +369,8 @@
           "musik",
           "fussball",
           "gitarre",
-          "fahrrad"
+          "fahrrad",
+          "gerne"
         ],
         "hint": "Ich … gern …",
         "note": "Or “Ich spiele Fußball” or “Ich höre gern Musik”.",
@@ -377,7 +393,7 @@
       {
         "waiter": "Super! Am Samstag habe ich Zeit.",
         "en": "Great! I have time on Saturday.",
-        "you": "Hast du Lust ins Kino zu gehen?",
+        "you": "Hast du Lust, ins Kino zu gehen?",
         "keys": [
           "lust",
           "kino",
@@ -398,9 +414,10 @@
           "idee",
           "sieben",
           "7",
-          "mit"
+          "mit",
+          "gerne"
         ],
-        "hint": "",
+        "hint": "Ja, gern!",
         "note": "Or “Gern, ich komme mit!”",
         "completes": "time"
       }
@@ -420,7 +437,7 @@
     "notes": [
       {
         "title": "Gern: I like doing it",
-        "text": "To say you like doing something, use the normal verb and put gern right after it. “Ich spiele Fußball” means “I play soccer”. “Ich spiele gern Fußball” means “I like playing soccer”. For something you don't like doing, put nicht before gern: “Ich esse nicht gern Fisch”. You can also use gern alone to say yes to an invitation: “Gern!” (Gladly!).",
+        "text": "To say you like doing something, use the normal verb and put gern after the verb (and after ich or du if they come after the verb). “Ich spiele Fußball” means “I play soccer”. “Ich spiele gern Fußball” means “I like playing soccer”. For something you don't like doing, put nicht before gern: “Ich esse nicht gern Fisch”. You can also use gern alone to say yes to an invitation: “Gern!” (Gladly!).",
         "examples": [
           {
             "es": "Ich höre gern Musik",
@@ -433,6 +450,10 @@
           {
             "es": "Ich esse nicht gern Fisch",
             "en": "I don't like eating fish"
+          },
+          {
+            "es": "Am Wochenende spiele ich gern Fußball",
+            "en": "On the weekend I like playing soccer"
           }
         ]
       },
