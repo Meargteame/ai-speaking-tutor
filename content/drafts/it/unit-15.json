@@ -1,0 +1,501 @@
+{
+  "id": 15,
+  "topic": "At the restaurant (level A2)\nGrammar for this unit: vorrei, mi porta…?; ne.\nThe learner should be able to say: I can book a table; I can order a meal; I can ask for things.\nCheckpoint role-play (get it done, played by sunny): Booking and ordering a meal with a waiter.\nThe guide covers: Vorrei and mi porta; Ne: some of it.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Booking a table: Vorrei prenotare un tavolo (I'd like to book a table); Per due persone (For two people); Per stasera (For tonight)\n2. The menu: Il menù, per favore (The menu, please); Il primo (The first course); Che cosa consiglia? (What do you recommend?)\n3. Ordering: Per me, la pasta (For me, the pasta); Sono vegetariano (I'm vegetarian); Non mangio carne (I don't eat meat)\n4. During the meal: Mi porta del pane? (Could you bring me some bread?); Una bottiglia d'acqua (A bottle of water); È buonissimo! (It's delicious!)\n5. Review: Vorrei prenotare un tavolo (I'd like to book a table); Per me, la pasta (For me, the pasta); È buonissimo! (It's delicious!)",
+  "unit": {
+    "title": "At the restaurant",
+    "goal": "Book a table, order a meal and ask for things",
+    "example": "Vorrei prenotare un tavolo. Per me, la pasta.",
+    "canDo": "I can book a table, order a meal and ask for things",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Booking a table",
+      "phrases": [
+        {
+          "es": "Vorrei prenotare un tavolo",
+          "en": "I would like to book a table"
+        },
+        {
+          "es": "Per due persone",
+          "en": "For two people"
+        },
+        {
+          "es": "Per stasera",
+          "en": "For tonight"
+        },
+        {
+          "es": "Alle otto e mezza",
+          "en": "At half past eight"
+        },
+        {
+          "es": "Per quante persone?",
+          "en": "For how many people?"
+        },
+        {
+          "es": "Avete un tavolo libero?",
+          "en": "Do you have a free table?"
+        }
+      ],
+      "speak": {
+        "es": "Vorrei prenotare un tavolo",
+        "en": "I would like to book a table"
+      },
+      "tip": "“Vorrei” has a double r: hold it a little longer and tap it, vor-RAY. Then put the stress in the middle of the long word: pre-no-TAH-reh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buonasera, Ristorante Da Gino. Per quante persone?",
+        "en": "Good evening, Da Gino Restaurant. For how many people?",
+        "accept": [
+          "per _ persone",
+          "_ persone",
+          "per _",
+          "per una persona",
+          "una persona",
+          "vorrei prenotare un tavolo per _ persone",
+          "vorrei prenotare un tavolo per _"
+        ],
+        "hint": "Per … persone.",
+        "tip": "Say how many people: “Per due persone” or “Per quattro persone”.",
+        "reply": "Va bene. A che ora?",
+        "replyEn": "All right. At what time?"
+      }
+    },
+    {
+      "title": "The menu",
+      "phrases": [
+        {
+          "es": "Il menù, per favore",
+          "en": "The menu, please"
+        },
+        {
+          "es": "Il primo",
+          "en": "The first course"
+        },
+        {
+          "es": "Il secondo",
+          "en": "The main course"
+        },
+        {
+          "es": "Il dolce",
+          "en": "The dessert"
+        },
+        {
+          "es": "Il piatto del giorno",
+          "en": "The dish of the day"
+        },
+        {
+          "es": "Che cosa consiglia?",
+          "en": "What do you recommend?"
+        }
+      ],
+      "speak": {
+        "es": "Che cosa consiglia?",
+        "en": "What do you recommend?"
+      },
+      "tip": "“Ch” is a hard k: keh. In “consiglia”, “gli” sounds like the “lli” in “million”: kon-SEE-lya. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ecco il tavolo. Che cosa desidera?",
+        "en": "Here is your table. What would you like?",
+        "accept": [
+          "il menu per favore",
+          "il menu",
+          "menu",
+          "menu per favore",
+          "che cosa consiglia",
+          "cosa consiglia",
+          "il piatto del giorno",
+          "piatto del giorno"
+        ],
+        "hint": "Il menù, per favore.",
+        "tip": "Ask for the menu, or ask what the waiter recommends: “Che cosa consiglia?”",
+        "reply": "Certo, ecco il menù. Il piatto del giorno è molto buono.",
+        "replyEn": "Of course, here is the menu. The dish of the day is very good."
+      }
+    },
+    {
+      "title": "Ordering",
+      "phrases": [
+        {
+          "es": "Per me, la pasta",
+          "en": "For me, the pasta"
+        },
+        {
+          "es": "Vorrei il pesce",
+          "en": "I would like the fish"
+        },
+        {
+          "es": "Sono vegetariano",
+          "en": "I'm vegetarian (vegetariana for a woman)"
+        },
+        {
+          "es": "Non mangio carne",
+          "en": "I don't eat meat"
+        },
+        {
+          "es": "Senza formaggio",
+          "en": "Without cheese"
+        },
+        {
+          "es": "Da bere, un bicchiere di vino",
+          "en": "To drink, a glass of wine"
+        }
+      ],
+      "speak": {
+        "es": "Non mangio carne",
+        "en": "I don't eat meat"
+      },
+      "tip": "In “mangio” the i is silent: “gio” sounds like “jo”, MAHN-jo. Say the final e of “carne” clearly: KAR-neh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "E per Lei, che cosa prende?",
+        "en": "And for you, what will you have?",
+        "accept": [
+          "per me la _",
+          "per me il _",
+          "per me _",
+          "vorrei la _",
+          "vorrei il _",
+          "vorrei _",
+          "la _",
+          "il _",
+          "pasta",
+          "pesce",
+          "sono vegetariano",
+          "sono vegetariana",
+          "non mangio carne"
+        ],
+        "hint": "Per me, la …",
+        "tip": "Say what you want: “Per me, la pasta” or “Vorrei il pesce”.",
+        "reply": "Ottima scelta!",
+        "replyEn": "Great choice!"
+      }
+    },
+    {
+      "title": "During the meal",
+      "phrases": [
+        {
+          "es": "Mi porta del pane?",
+          "en": "Could you bring me some bread?"
+        },
+        {
+          "es": "Una bottiglia d'acqua",
+          "en": "A bottle of water"
+        },
+        {
+          "es": "È buonissimo!",
+          "en": "It's delicious! (buonissima for a feminine word, like la pasta)"
+        },
+        {
+          "es": "Mi porta un altro bicchiere?",
+          "en": "Could you bring me another glass?"
+        },
+        {
+          "es": "Ne vorrei ancora un po'",
+          "en": "I would like a bit more of it"
+        },
+        {
+          "es": "Mi porta il conto?",
+          "en": "Could you bring me the bill?"
+        }
+      ],
+      "speak": {
+        "es": "Mi porta del pane?",
+        "en": "Could you bring me some bread?"
+      },
+      "tip": "Tap the r in “porta” once, POR-ta, and say the final e of “pane”: PAH-neh. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tutto bene? Desidera altro?",
+        "en": "Is everything all right? Would you like anything else?",
+        "accept": [
+          "mi porta del _",
+          "mi porta _",
+          "mi porta un _",
+          "mi porta una _",
+          "mi porta un altro _",
+          "una bottiglia d acqua",
+          "del pane",
+          "e buonissimo",
+          "e buonissima",
+          "buonissimo",
+          "buonissima",
+          "ne vorrei ancora un po",
+          "mi porta il conto",
+          "il conto per favore",
+          "no grazie"
+        ],
+        "hint": "Mi porta del …?",
+        "tip": "Ask for something: “Mi porta del pane?” or “Mi porta una bottiglia d'acqua?”",
+        "reply": "Certo, subito!",
+        "replyEn": "Of course, right away!"
+      }
+    },
+    {
+      "title": "Restaurant review",
+      "phrases": [
+        {
+          "es": "Vorrei prenotare un tavolo",
+          "en": "I would like to book a table"
+        },
+        {
+          "es": "Per due persone",
+          "en": "For two people"
+        },
+        {
+          "es": "Che cosa consiglia?",
+          "en": "What do you recommend?"
+        },
+        {
+          "es": "Per me, la pasta",
+          "en": "For me, the pasta"
+        },
+        {
+          "es": "Mi porta del pane?",
+          "en": "Could you bring me some bread?"
+        },
+        {
+          "es": "È buonissimo!",
+          "en": "It's delicious! (buonissima for a feminine word)"
+        }
+      ],
+      "speak": {
+        "es": "Per me, la pasta e una bottiglia d'acqua",
+        "en": "For me, the pasta and a bottle of water"
+      },
+      "tip": "“Bottiglia” and “d'acqua” both have double sounds: hold the t in bot-TEE-lya and the k in DAHK-kwa a little longer. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buonasera! Che cosa prende?",
+        "en": "Good evening! What will you have?",
+        "accept": [
+          "per me la _",
+          "per me il _",
+          "per me _",
+          "vorrei la _",
+          "vorrei il _",
+          "vorrei _",
+          "la _",
+          "il _",
+          "pasta",
+          "pesce",
+          "una bottiglia d acqua",
+          "sono vegetariano",
+          "sono vegetariana",
+          "non mangio carne",
+          "che cosa consiglia",
+          "cosa consiglia"
+        ],
+        "hint": "Per me, la … e una bottiglia d'acqua.",
+        "tip": "Order a dish and a drink, or ask what the waiter recommends.",
+        "reply": "Perfetto! Arriva subito.",
+        "replyEn": "Perfect! It's coming right away."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Sono vegetariano",
+      "words": [
+        "vegetariana"
+      ]
+    },
+    {
+      "phrase": "È buonissimo!",
+      "words": [
+        "buonissima"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the restaurant",
+    "who": "the waiter",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You walk into a trattoria in Rome with a friend. Ask for a table for two, order a dish, ask the waiter to bring you something, and say how the food is.",
+    "headline": "You can book a table, order a meal and ask for things",
+    "tasks": [
+      {
+        "id": "table",
+        "label": "Ask for a table",
+        "doneWhen": "You asked for a table or said how many people"
+      },
+      {
+        "id": "order",
+        "label": "Order a dish",
+        "doneWhen": "You named a dish or asked what the waiter recommends"
+      },
+      {
+        "id": "ask",
+        "label": "Ask for something",
+        "doneWhen": "You asked the waiter to bring you something"
+      },
+      {
+        "id": "enjoy",
+        "label": "Say how the food is",
+        "doneWhen": "You said the food is delicious"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Buonasera! Ha una prenotazione?",
+        "en": "Good evening! Do you have a reservation?",
+        "you": "No. Avete un tavolo libero? Per due persone.",
+        "keys": [
+          "tavolo",
+          "persone",
+          "persona",
+          "prenotare"
+        ],
+        "hint": "Avete un tavolo libero? Per due persone.",
+        "note": "Or say just “Per due persone”.",
+        "completes": "table"
+      },
+      {
+        "waiter": "Sì, certo. Ecco il tavolo e il menù. Che cosa prende?",
+        "en": "Yes, of course. Here is the table and the menu. What will you have?",
+        "you": "Per me, la pasta.",
+        "keys": [
+          "pasta",
+          "pesce",
+          "vorrei",
+          "me",
+          "piatto",
+          "primo",
+          "secondo",
+          "vegetariano",
+          "vegetariana",
+          "carne",
+          "consiglia"
+        ],
+        "hint": "Per me, la pasta.",
+        "note": "Or ask “Che cosa consiglia?” if you can't choose.",
+        "completes": "order"
+      },
+      {
+        "waiter": "Ecco la pasta. Desidera altro?",
+        "en": "Here is the pasta. Would you like anything else?",
+        "you": "Mi porta del pane?",
+        "keys": [
+          "porta",
+          "pane",
+          "acqua",
+          "bottiglia",
+          "bicchiere",
+          "vino"
+        ],
+        "hint": "Mi porta del pane?",
+        "note": "Or “Una bottiglia d'acqua, per favore”.",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Ecco il pane. Com'è la pasta?",
+        "en": "Here is the bread. How is the pasta?",
+        "you": "È buonissima!",
+        "keys": [
+          "buonissima",
+          "buonissimo"
+        ],
+        "hint": "",
+        "note": "La pasta is feminine, so say “buonissima”. For il pesce, say “buonissimo”.",
+        "completes": "enjoy"
+      }
+    ],
+    "closing": {
+      "waiter": "Grazie mille! Buon appetito!",
+      "en": "Thank you very much! Enjoy your meal!"
+    },
+    "words": [
+      "tavolo",
+      "persone",
+      "pane",
+      "buonissimo"
+    ]
+  },
+  "guide": {
+    "intro": "Booking a table, ordering a meal and asking for what you need.",
+    "notes": [
+      {
+        "title": "Vorrei and mi porta…?",
+        "text": "Vorrei means “I would like”. It is the polite way to ask for things. You can put a thing after it (Vorrei il pesce) or an action (Vorrei prenotare un tavolo). Voglio means “I want”, and it can sound rude to a waiter. To ask a waiter to bring you something, say “Mi porta…?”. Word for word it means “Do you bring me…?”. It is the Lei form, so it is polite. Let your voice rise at the end, like a question.",
+        "examples": [
+          {
+            "es": "Vorrei prenotare un tavolo",
+            "en": "I would like to book a table"
+          },
+          {
+            "es": "Vorrei il pesce",
+            "en": "I would like the fish"
+          },
+          {
+            "es": "Mi porta del pane?",
+            "en": "Could you bring me some bread?"
+          },
+          {
+            "es": "Mi porta il conto?",
+            "en": "Could you bring me the bill?"
+          }
+        ]
+      },
+      {
+        "title": "Ne: some of it",
+        "text": "Ne means “of it” or “some of it”. It stands for a thing you just talked about, so you don’t say the word again. It goes before the verb. So if the bread is good and you want more, say “Ne vorrei ancora un po’” (I would like a bit more of it). To say “some”, use del before a masculine word: del pane (some bread).",
+        "examples": [
+          {
+            "es": "Mi porta del pane?",
+            "en": "Could you bring me some bread?"
+          },
+          {
+            "es": "Ne vorrei ancora un po'",
+            "en": "I would like a bit more of it"
+          }
+        ]
+      },
+      {
+        "title": "Buonissimo: very, very good",
+        "text": "Add -issimo to the end of a describing word and it means “very”. Buono (good) becomes buonissimo (very good, delicious). The ending matches the food: il pesce è buonissimo, but la pasta è buonissima.",
+        "examples": [
+          {
+            "es": "È buonissimo!",
+            "en": "It's delicious! (for il pesce)"
+          },
+          {
+            "es": "È buonissima!",
+            "en": "It's delicious! (for la pasta)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Vorrei",
+        "tip": "The double r is longer: tap it two or three times, vor-RAY."
+      },
+      {
+        "word": "Consiglia",
+        "tip": "gli sounds like the “lli” in “million”: kon-SEE-lya."
+      },
+      {
+        "word": "Bottiglia d'acqua",
+        "tip": "Hold the double sounds a little longer: bot-TEE-lya DAHK-kwa."
+      }
+    ],
+    "regional": [
+      {
+        "en": "To book a table",
+        "spain": "Prenotare un tavolo",
+        "latam": "Prenotare un tavolo (also riservare un tavolo)",
+        "note": "In Ticino you also hear riservare, close to the French word. Prenotare works everywhere."
+      },
+      {
+        "en": "A small country restaurant",
+        "spain": "Una trattoria",
+        "latam": "Un grotto",
+        "note": "A grotto is a simple Ticino restaurant, often in the woods, with local food and wine."
+      },
+      {
+        "en": "Paying the bill",
+        "spain": "In euro, often with “il coperto” (a small cover charge)",
+        "latam": "In franchi (Swiss francs), usually with no cover charge",
+        "note": "“Il conto, per favore” works in both places."
+      }
+    ]
+  }
+}

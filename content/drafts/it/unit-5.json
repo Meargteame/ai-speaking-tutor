@@ -1,0 +1,495 @@
+{
+  "id": 5,
+  "topic": "Days, times and making plans (level A1)\nGrammar for this unit: the time; present tense for plans.\nThe learner should be able to say: I can say the day and time; I can arrange to meet.\nCheckpoint role-play (make plans, played by pip): Arranging to meet a friend.\nThe guide covers: The present tense for plans; Che ore sono.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Days: Oggi (Today); Domani (Tomorrow); Che giorno è? (What day is it?)\n2. Telling the time: Che ore sono? (What time is it?); Sono le tre (It's three o'clock); Alle sette (At seven)\n3. Are you free?: Sei libero sabato? (Are you free Saturday?); Sì, sono libero (Yes, I'm free); Mi dispiace, non posso (Sorry, I can't)\n4. Making a plan: Domani lavoro (I'm working tomorrow); Ci vediamo al bar? (Shall we meet at the café?); A sabato! (See you Saturday!)\n5. Review: Sei libero sabato? (Are you free Saturday?); Alle sette (At seven); A sabato! (See you Saturday!)",
+  "unit": {
+    "title": "Days, times and making plans",
+    "goal": "Say the day and the time, and arrange to meet a friend",
+    "example": "Sei libero sabato? Ci vediamo alle sette.",
+    "canDo": "I can say the day and time, and I can arrange to meet",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Days",
+      "phrases": [
+        {
+          "es": "Oggi",
+          "en": "Today"
+        },
+        {
+          "es": "Domani",
+          "en": "Tomorrow"
+        },
+        {
+          "es": "Che giorno è?",
+          "en": "What day is it?"
+        },
+        {
+          "es": "Oggi è lunedì",
+          "en": "Today is Monday"
+        },
+        {
+          "es": "Domani è sabato",
+          "en": "Tomorrow is Saturday"
+        },
+        {
+          "es": "Il fine settimana",
+          "en": "The weekend"
+        }
+      ],
+      "speak": {
+        "es": "Oggi è lunedì",
+        "en": "Today is Monday"
+      },
+      "tip": "Say the double g in “oggi” long and soft, like the j in “judge”: OJ-jee. “Lunedì” has the stress on the last sound: loo-neh-DEE. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Che giorno è oggi?",
+        "en": "What day is it today?",
+        "accept": [
+          "oggi e _",
+          "e _",
+          "lunedi",
+          "martedi",
+          "mercoledi",
+          "giovedi",
+          "venerdi",
+          "sabato",
+          "domenica"
+        ],
+        "hint": "Oggi è …",
+        "tip": "Say the day: lunedì, martedì, mercoledì, giovedì, venerdì, sabato or domenica.",
+        "reply": "Ah, sì! Grazie.",
+        "replyEn": "Ah, yes! Thanks."
+      }
+    },
+    {
+      "title": "Telling the time",
+      "phrases": [
+        {
+          "es": "Che ore sono?",
+          "en": "What time is it?"
+        },
+        {
+          "es": "Sono le tre",
+          "en": "It's three o'clock"
+        },
+        {
+          "es": "È l'una",
+          "en": "It's one o'clock"
+        },
+        {
+          "es": "Sono le otto e mezza",
+          "en": "It's half past eight"
+        },
+        {
+          "es": "A che ora?",
+          "en": "At what time?"
+        },
+        {
+          "es": "Alle sette",
+          "en": "At seven"
+        }
+      ],
+      "speak": {
+        "es": "Sono le tre",
+        "en": "It's three o'clock"
+      },
+      "tip": "In “tre” the r is a quick tap of the tongue behind your top teeth, like the tt in American “butter”: treh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Che ore sono?",
+        "en": "What time is it?",
+        "accept": [
+          "sono le _",
+          "le _",
+          "sono le _ e mezza",
+          "e l una",
+          "l una",
+          "una",
+          "tre",
+          "sette",
+          "otto"
+        ],
+        "hint": "Sono le …",
+        "tip": "Say the time: “Sono le …” with a number, or “È l'una”.",
+        "reply": "Grazie mille!",
+        "replyEn": "Thanks a lot!"
+      }
+    },
+    {
+      "title": "Are you free?",
+      "phrases": [
+        {
+          "es": "Sei libero sabato?",
+          "en": "Are you free Saturday? (to a woman: libera)"
+        },
+        {
+          "es": "Sì, sono libero",
+          "en": "Yes, I'm free (a woman says: libera)"
+        },
+        {
+          "es": "Mi dispiace, non posso",
+          "en": "Sorry, I can't"
+        },
+        {
+          "es": "Domani non posso",
+          "en": "I can't tomorrow"
+        },
+        {
+          "es": "Sabato sera?",
+          "en": "Saturday evening?"
+        },
+        {
+          "es": "Sì, certo!",
+          "en": "Yes, of course!"
+        }
+      ],
+      "speak": {
+        "es": "Mi dispiace, non posso",
+        "en": "Sorry, I can't"
+      },
+      "tip": "In “dispiace”, ce sounds like “cheh”: dee-SPYAH-cheh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ciao! Sei libero sabato?",
+        "en": "Hi! Are you free Saturday?",
+        "accept": [
+          "sono libero",
+          "sono libera",
+          "libero",
+          "libera",
+          "si certo",
+          "certo",
+          "si",
+          "non posso",
+          "mi dispiace"
+        ],
+        "hint": "Sì, sono libero.",
+        "tip": "Say yes: “Sì, sono libero” (or libera), or no: “Mi dispiace, non posso”.",
+        "reply": "Va bene, grazie!",
+        "replyEn": "OK, thanks!"
+      }
+    },
+    {
+      "title": "Making a plan",
+      "phrases": [
+        {
+          "es": "Domani lavoro",
+          "en": "I'm working tomorrow"
+        },
+        {
+          "es": "Ci vediamo al bar?",
+          "en": "Shall we meet at the café?"
+        },
+        {
+          "es": "Ci vediamo alle sette",
+          "en": "Let's meet at seven"
+        },
+        {
+          "es": "Va bene",
+          "en": "OK"
+        },
+        {
+          "es": "A sabato!",
+          "en": "See you Saturday!"
+        },
+        {
+          "es": "A domani!",
+          "en": "See you tomorrow!"
+        }
+      ],
+      "speak": {
+        "es": "Ci vediamo al bar?",
+        "en": "Shall we meet at the café?"
+      },
+      "tip": "“Ci” sounds like “chee”: chee veh-DYAH-mo. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ci vediamo sabato. A che ora?",
+        "en": "Let's meet Saturday. At what time?",
+        "accept": [
+          "alle _",
+          "alle _ e mezza",
+          "all una",
+          "a l una",
+          "sono le _",
+          "le _",
+          "sette",
+          "otto",
+          "tre"
+        ],
+        "hint": "Alle …",
+        "tip": "Say a time: “Alle sette”, “Alle otto”…",
+        "reply": "Perfetto, a sabato!",
+        "replyEn": "Perfect, see you Saturday!"
+      }
+    },
+    {
+      "title": "Plans review",
+      "phrases": [
+        {
+          "es": "Sei libero sabato?",
+          "en": "Are you free Saturday? (to a woman: libera)"
+        },
+        {
+          "es": "Alle sette",
+          "en": "At seven"
+        },
+        {
+          "es": "A sabato!",
+          "en": "See you Saturday!"
+        },
+        {
+          "es": "Ci vediamo al bar?",
+          "en": "Shall we meet at the café?"
+        },
+        {
+          "es": "Che ore sono?",
+          "en": "What time is it?"
+        },
+        {
+          "es": "Domani lavoro",
+          "en": "I'm working tomorrow"
+        }
+      ],
+      "speak": {
+        "es": "Ci vediamo sabato alle sette",
+        "en": "Let's meet Saturday at seven"
+      },
+      "tip": "Hold the double l in “alle” and the double t in “sette” a little longer: AL-leh SET-teh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sei libero domani?",
+        "en": "Are you free tomorrow?",
+        "accept": [
+          "sono libero",
+          "sono libera",
+          "libero",
+          "libera",
+          "si certo",
+          "certo",
+          "si",
+          "non posso",
+          "mi dispiace",
+          "domani lavoro",
+          "lavoro",
+          "alle _"
+        ],
+        "hint": "Mi dispiace, domani lavoro.",
+        "tip": "Say yes: “Sì, sono libero” (or libera), or no: “Mi dispiace, domani lavoro”.",
+        "reply": "Va bene, a presto!",
+        "replyEn": "OK, see you soon!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Che ore sono?",
+      "A che ora?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Sei libero sabato?",
+      "words": [
+        "libera"
+      ]
+    },
+    {
+      "phrase": "Sì, sono libero",
+      "words": [
+        "libera"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Arranging to meet a friend",
+    "who": "your friend",
+    "kind": "pip",
+    "prop": "coffee",
+    "scene": "Your friend calls you in Rome. Say you are free on Saturday, suggest meeting at the café, choose a time, and say goodbye.",
+    "headline": "You can arrange to meet a friend",
+    "tasks": [
+      {
+        "id": "free",
+        "label": "Say you are free",
+        "doneWhen": "You said yes, you are free"
+      },
+      {
+        "id": "place",
+        "label": "Suggest a place",
+        "doneWhen": "You suggested meeting at the café"
+      },
+      {
+        "id": "time",
+        "label": "Choose a time",
+        "doneWhen": "You said a time"
+      },
+      {
+        "id": "bye",
+        "label": "Say goodbye",
+        "doneWhen": "You said goodbye until Saturday"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Ciao! Sei libero sabato?",
+        "en": "Hi! Are you free Saturday? (to a woman: libera)",
+        "you": "Sì, sono libero.",
+        "keys": [
+          "libero",
+          "libera",
+          "si",
+          "certo"
+        ],
+        "hint": "Sì, sono libero.",
+        "note": "A woman says: “Sì, sono libera”.",
+        "completes": "free"
+      },
+      {
+        "waiter": "Perfetto! Dove?",
+        "en": "Perfect! Where?",
+        "you": "Ci vediamo al bar?",
+        "keys": [
+          "bar",
+          "ci vediamo"
+        ],
+        "hint": "Ci vediamo al bar?",
+        "note": "In Italy, a “bar” is a café: coffee, cornetti and panini.",
+        "completes": "place"
+      },
+      {
+        "waiter": "Sì, va bene, al bar. A che ora?",
+        "en": "Yes, OK, at the café. At what time?",
+        "you": "Alle sette.",
+        "keys": [
+          "alle",
+          "all una",
+          "sette",
+          "otto",
+          "tre",
+          "mezza"
+        ],
+        "hint": "Alle …",
+        "note": "",
+        "completes": "time"
+      },
+      {
+        "waiter": "Va bene, alle sette al bar.",
+        "en": "OK, at seven at the café.",
+        "you": "A sabato!",
+        "keys": [
+          "sabato",
+          "ciao",
+          "a presto",
+          "arrivederci"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "bye"
+      }
+    ],
+    "closing": {
+      "waiter": "Ciao, a sabato!",
+      "en": "Bye, see you Saturday!"
+    },
+    "words": [
+      "libero",
+      "sabato",
+      "vediamo"
+    ]
+  },
+  "guide": {
+    "intro": "Saying the day and the time, and making plans with a friend.",
+    "notes": [
+      {
+        "title": "The present tense for plans",
+        "text": "Italian often uses the present tense to talk about plans. “Domani lavoro” means “I work tomorrow”, but it is how you say “I'm working tomorrow”. The verb ending shows who does it, so you don't need “io” (I): lavoro is “I work”, posso is “I can”, sei is “you are” (to a friend). “Ci vediamo” means “we see each other”, and it is the friendly way to say “Let's meet” or, as a question, “Shall we meet?”.",
+        "examples": [
+          {
+            "es": "Domani lavoro",
+            "en": "I'm working tomorrow"
+          },
+          {
+            "es": "Ci vediamo alle sette",
+            "en": "Let's meet at seven"
+          },
+          {
+            "es": "Domani non posso",
+            "en": "I can't tomorrow"
+          }
+        ]
+      },
+      {
+        "title": "Che ore sono?",
+        "text": "To ask the time, Italians say “Che ore sono?”, word for word “What hours are they?”. The answer uses “sono le” and a number, because the hours are plural: “Sono le tre”. One o'clock is only one hour, so it is “È l'una”. Add “e mezza” for half past. To say “at” a time, use “alle”: “alle sette”, and “all'una” for one o'clock. “A che ora?” asks “At what time?”.",
+        "examples": [
+          {
+            "es": "Sono le tre",
+            "en": "It's three o'clock"
+          },
+          {
+            "es": "È l'una",
+            "en": "It's one o'clock"
+          },
+          {
+            "es": "Sono le otto e mezza",
+            "en": "It's half past eight"
+          },
+          {
+            "es": "Alle sette",
+            "en": "At seven"
+          }
+        ]
+      },
+      {
+        "title": "Days: no capital letter, no “on”",
+        "text": "Days are written with a small letter: lunedì, sabato, domenica. You don't need a word for “on”: “Sei libero sabato?” is “Are you free on Saturday?”. To say “see you” on a day, just put “a” in front: “A sabato!”, “A domani!”. “Libero” changes for a woman: “Sono libera”.",
+        "examples": [
+          {
+            "es": "Sei libero sabato?",
+            "en": "Are you free on Saturday? (to a woman: libera)"
+          },
+          {
+            "es": "A sabato!",
+            "en": "See you Saturday!"
+          },
+          {
+            "es": "A domani!",
+            "en": "See you tomorrow!"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Oggi",
+        "tip": "gg before i sounds like the j in “judge”, held a little longer: OJ-jee."
+      },
+      {
+        "word": "Lunedì",
+        "tip": "The accent on the last letter means the stress goes there: loo-neh-DEE. The same for martedì, mercoledì, giovedì and venerdì."
+      },
+      {
+        "word": "Alle sette",
+        "tip": "Double letters are held a bit longer. Pause slightly on the l and the t: AL-leh SET-teh."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A café",
+        "spain": "Il bar",
+        "latam": "Il bar",
+        "note": "In Italy and in Ticino a bar is mostly a café: people go for a coffee and a cornetto in the morning, not only for drinks at night."
+      },
+      {
+        "en": "A mobile phone (cell phone)",
+        "spain": "Il cellulare",
+        "latam": "Il natel",
+        "note": "Handy when you make plans. In Ticino many people say natel, a Swiss word; everyone also understands cellulare."
+      },
+      {
+        "en": "At seven in the evening",
+        "spain": "Alle sette",
+        "latam": "Alle sette",
+        "note": "With friends both say “alle sette”. On train timetables and in shops, both Italy and Ticino use the 24-hour clock: “alle diciannove” (at 19:00)."
+      }
+    ]
+  }
+}

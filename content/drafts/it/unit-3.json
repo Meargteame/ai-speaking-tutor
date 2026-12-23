@@ -1,0 +1,490 @@
+{
+  "id": 3,
+  "topic": "Getting around (level A1)\nGrammar for this unit: c'è; alla, al as whole phrases.\nThe learner should be able to say: I can ask where a place is; I can follow simple directions.\nCheckpoint role-play (find out, played by pip): Asking a passer-by the way to the station.\nThe guide covers: Alla, al, allo as whole phrases; Lei directions: giri, vada.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Places in town: La stazione (The station); La farmacia (The pharmacy); Dov'è il bagno? (Where is the restroom?)\n2. Left and right: A sinistra (On the left); A destra (On the right); Sempre dritto (Straight ahead)\n3. Asking the way: Scusi (Excuse me); Dov'è il museo? (Where is the museum?); È lontano? (Is it far?)\n4. Transport: Prendo l'autobus (I take the bus); A piedi (On foot); Vado alla stazione (I'm going to the station)\n5. Review: Scusi, dov'è la stazione? (Excuse me, where is the station?); È lontano? (Is it far?); Sempre dritto (Straight ahead)",
+  "unit": {
+    "title": "Getting around",
+    "goal": "Ask where places are, follow simple directions, say how you travel",
+    "example": "Scusi, dov'è la stazione? Sempre dritto.",
+    "canDo": "I can ask where a place is and follow simple directions",
+    "icon": "plane"
+  },
+  "lessons": [
+    {
+      "title": "Places in town",
+      "phrases": [
+        {
+          "es": "La stazione",
+          "en": "The station"
+        },
+        {
+          "es": "La farmacia",
+          "en": "The pharmacy"
+        },
+        {
+          "es": "Il supermercato",
+          "en": "The supermarket"
+        },
+        {
+          "es": "Dov'è il bagno?",
+          "en": "Where is the restroom?"
+        },
+        {
+          "es": "Dov'è la stazione?",
+          "en": "Where is the station?"
+        },
+        {
+          "es": "C'è una farmacia?",
+          "en": "Is there a pharmacy?"
+        }
+      ],
+      "speak": {
+        "es": "Dov'è il bagno?",
+        "en": "Where is the restroom?"
+      },
+      "tip": "The “gn” in “bagno” sounds like the “ny” in “canyon”: BAN-yoh. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ciao! Cosa cerchi? La stazione, la farmacia o il bagno?",
+        "en": "Hi! What are you looking for? The station, the pharmacy or the restroom?",
+        "accept": [
+          "stazione",
+          "farmacia",
+          "bagno",
+          "supermercato",
+          "dov e _",
+          "dov e il _",
+          "dov e la _",
+          "c e una farmacia",
+          "c e un _"
+        ],
+        "hint": "Dov'è la farmacia?",
+        "tip": "Ask for a place: “Dov'è la stazione?”, “Dov'è la farmacia?” or “Dov'è il bagno?”",
+        "reply": "Ecco, è qui!",
+        "replyEn": "Look, it's here!"
+      }
+    },
+    {
+      "title": "Left and right",
+      "phrases": [
+        {
+          "es": "A sinistra",
+          "en": "On the left"
+        },
+        {
+          "es": "A destra",
+          "en": "On the right"
+        },
+        {
+          "es": "Sempre dritto",
+          "en": "Straight ahead"
+        },
+        {
+          "es": "Giri a destra",
+          "en": "Turn right"
+        },
+        {
+          "es": "Giri a sinistra",
+          "en": "Turn left"
+        },
+        {
+          "es": "È a destra",
+          "en": "It's on the right"
+        }
+      ],
+      "speak": {
+        "es": "Sempre dritto",
+        "en": "Straight ahead"
+      },
+      "tip": "Tap the r in “dritto” once with your tongue, and hold the double t a moment longer: SEM-preh DREET-toh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Il bagno è a destra o a sinistra?",
+        "en": "Is the restroom on the right or on the left?",
+        "accept": [
+          "destra",
+          "sinistra",
+          "dritto",
+          "e a destra",
+          "e a sinistra",
+          "a destra",
+          "a sinistra",
+          "sempre dritto"
+        ],
+        "hint": "È a sinistra.",
+        "tip": "Choose: “È a destra” or “È a sinistra”.",
+        "reply": "Perfetto, grazie!",
+        "replyEn": "Perfect, thank you!"
+      }
+    },
+    {
+      "title": "Asking the way",
+      "phrases": [
+        {
+          "es": "Scusi",
+          "en": "Excuse me"
+        },
+        {
+          "es": "Dov'è il museo?",
+          "en": "Where is the museum?"
+        },
+        {
+          "es": "È lontano?",
+          "en": "Is it far?"
+        },
+        {
+          "es": "È vicino",
+          "en": "It's near"
+        },
+        {
+          "es": "Non è lontano",
+          "en": "It's not far"
+        },
+        {
+          "es": "Scusi, dov'è la farmacia?",
+          "en": "Excuse me, where is the pharmacy?"
+        }
+      ],
+      "speak": {
+        "es": "Scusi, dov'è il museo?",
+        "en": "Excuse me, where is the museum?"
+      },
+      "tip": "Stress the first part of “Scusi”: SKOO-zee. In “museo” the s sounds like a z: moo-ZEH-oh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buongiorno! Cosa cerca?",
+        "en": "Good morning! What are you looking for?",
+        "accept": [
+          "dov e _",
+          "dov e il _",
+          "dov e la _",
+          "scusi dov e _",
+          "museo",
+          "stazione",
+          "farmacia",
+          "bagno",
+          "supermercato",
+          "il museo",
+          "la stazione",
+          "la farmacia"
+        ],
+        "hint": "Scusi, dov'è il museo?",
+        "tip": "Ask where a place is: “Scusi, dov'è…?”",
+        "reply": "Il museo? È vicino. Sempre dritto.",
+        "replyEn": "The museum? It's near. Straight ahead."
+      }
+    },
+    {
+      "title": "Transport",
+      "phrases": [
+        {
+          "es": "Prendo l'autobus",
+          "en": "I take the bus"
+        },
+        {
+          "es": "Prendo il treno",
+          "en": "I take the train"
+        },
+        {
+          "es": "Prendo un taxi",
+          "en": "I take a taxi"
+        },
+        {
+          "es": "A piedi",
+          "en": "On foot"
+        },
+        {
+          "es": "Vado alla stazione",
+          "en": "I'm going to the station"
+        },
+        {
+          "es": "Vado al museo",
+          "en": "I'm going to the museum"
+        }
+      ],
+      "speak": {
+        "es": "Vado alla stazione",
+        "en": "I'm going to the station"
+      },
+      "tip": "Hold the double l in “alla” a moment: AHL-lah. The z in “stazione” sounds like ts: stah-TSYOH-neh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Come vai al museo? A piedi o in autobus?",
+        "en": "How do you get to the museum? On foot or by bus?",
+        "accept": [
+          "a piedi",
+          "autobus",
+          "treno",
+          "taxi",
+          "prendo _",
+          "prendo l autobus",
+          "prendo il treno",
+          "prendo un taxi",
+          "vado a piedi"
+        ],
+        "hint": "Prendo l'autobus.",
+        "tip": "Say how you travel: “A piedi”, “Prendo l'autobus” or “Prendo un taxi”.",
+        "reply": "Va bene! Il museo non è lontano.",
+        "replyEn": "OK! The museum is not far."
+      }
+    },
+    {
+      "title": "Getting around review",
+      "phrases": [
+        {
+          "es": "Scusi, dov'è la stazione?",
+          "en": "Excuse me, where is the station?"
+        },
+        {
+          "es": "È lontano?",
+          "en": "Is it far?"
+        },
+        {
+          "es": "Sempre dritto",
+          "en": "Straight ahead"
+        },
+        {
+          "es": "Giri a destra",
+          "en": "Turn right"
+        },
+        {
+          "es": "A piedi",
+          "en": "On foot"
+        },
+        {
+          "es": "Grazie mille",
+          "en": "Thank you very much"
+        }
+      ],
+      "speak": {
+        "es": "Scusi, dov'è la stazione?",
+        "en": "Excuse me, where is the station?"
+      },
+      "tip": "“Dov'è” has its stress at the end: doh-VEH. Say “dov'è la” as one smooth word, and let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buonasera. Dove va?",
+        "en": "Good evening. Where are you going?",
+        "accept": [
+          "vado alla _",
+          "vado al _",
+          "alla _",
+          "al _",
+          "stazione",
+          "museo",
+          "farmacia",
+          "supermercato",
+          "dov e _",
+          "scusi dov e _"
+        ],
+        "hint": "Vado alla stazione.",
+        "tip": "Say where you are going: “Vado alla stazione” or “Vado al museo”.",
+        "reply": "La stazione? Sempre dritto, poi giri a sinistra.",
+        "replyEn": "The station? Straight ahead, then turn left."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Sempre dritto",
+      "words": [
+        "diritto"
+      ]
+    },
+    {
+      "phrase": "Prendo l'autobus",
+      "words": [
+        "bus"
+      ]
+    },
+    {
+      "phrase": "Dov'è il bagno?",
+      "words": [
+        "toilette"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Asking the way",
+    "who": "a passer-by",
+    "kind": "pip",
+    "prop": "suitcase",
+    "scene": "You are in the centre of Florence with your suitcase. Stop a passer-by, ask where the station is, check the directions, ask if it's far, and say how you will get there.",
+    "headline": "You can ask the way to the station",
+    "tasks": [
+      {
+        "id": "ask",
+        "label": "Ask where the station is",
+        "doneWhen": "You asked for the station in Italian"
+      },
+      {
+        "id": "directions",
+        "label": "Check the directions",
+        "doneWhen": "You repeated left, right or straight ahead"
+      },
+      {
+        "id": "far",
+        "label": "Ask if it's far",
+        "doneWhen": "You asked if it's far or near"
+      },
+      {
+        "id": "travel",
+        "label": "Say how you will go",
+        "doneWhen": "You said on foot, by bus or by taxi"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Buongiorno. Sì?",
+        "en": "Good morning. Yes?",
+        "you": "Buongiorno. Scusi, dov'è la stazione?",
+        "keys": [
+          "stazione",
+          "dov e"
+        ],
+        "hint": "Scusi, dov'è la stazione?",
+        "note": "“Scusi” is the polite way to stop a stranger.",
+        "completes": "ask"
+      },
+      {
+        "waiter": "La stazione? Giri a sinistra, poi sempre dritto.",
+        "en": "The station? Turn left, then straight ahead.",
+        "you": "A sinistra e sempre dritto?",
+        "keys": [
+          "sinistra",
+          "dritto",
+          "diritto",
+          "destra"
+        ],
+        "hint": "A sinistra e sempre dritto?",
+        "note": "Repeating the directions is a good way to check you understood.",
+        "completes": "directions"
+      },
+      {
+        "waiter": "Sì, esatto.",
+        "en": "Yes, exactly.",
+        "you": "È lontano?",
+        "keys": [
+          "lontano",
+          "vicino"
+        ],
+        "hint": "È lontano?",
+        "note": "Let your voice rise at the end, like a question.",
+        "completes": "far"
+      },
+      {
+        "waiter": "No, non è lontano. Prende l'autobus?",
+        "en": "No, it's not far. Are you taking the bus?",
+        "you": "No, a piedi. Grazie mille!",
+        "keys": [
+          "piedi",
+          "autobus",
+          "bus",
+          "taxi",
+          "treno",
+          "prendo"
+        ],
+        "hint": "A piedi. Grazie mille!",
+        "note": "Or “Prendo l'autobus” if you'd rather take the bus.",
+        "completes": "travel"
+      }
+    ],
+    "closing": {
+      "waiter": "Prego! Buona giornata!",
+      "en": "You're welcome! Have a nice day!"
+    },
+    "words": [
+      "stazione",
+      "sinistra",
+      "lontano"
+    ]
+  },
+  "guide": {
+    "intro": "Asking where places are, following simple directions and saying how you travel.",
+    "notes": [
+      {
+        "title": "C'è and dov'è",
+        "text": "“C'è” means “there is” or “is there?”. Use it to ask if a place exists nearby: “C'è una farmacia?” (Is there a pharmacy?). “Dov'è” means “where is”. Use it when you know the place exists and want to find it: “Dov'è la stazione?” Both are short forms: c'è is “ci è”, and dov'è is “dove è”. The apostrophe shows where a letter dropped out.",
+        "examples": [
+          {
+            "es": "C'è una farmacia?",
+            "en": "Is there a pharmacy?"
+          },
+          {
+            "es": "Dov'è il bagno?",
+            "en": "Where is the restroom?"
+          },
+          {
+            "es": "Dov'è la stazione?",
+            "en": "Where is the station?"
+          }
+        ]
+      },
+      {
+        "title": "Alla, al, allo",
+        "text": "To say “to the” after “Vado” (I'm going), Italian joins “a” (to) and the word for “the” into one word. For now, learn them as whole phrases. With a feminine place (la stazione) you say alla: “Vado alla stazione”. With most masculine places (il museo) you say al: “Vado al museo”. A few masculine words that start with z, or with s plus another consonant, take allo: “Vado allo zoo” (I'm going to the zoo).",
+        "examples": [
+          {
+            "es": "Vado alla stazione",
+            "en": "I'm going to the station"
+          },
+          {
+            "es": "Vado al museo",
+            "en": "I'm going to the museum"
+          },
+          {
+            "es": "Vado allo zoo",
+            "en": "I'm going to the zoo"
+          }
+        ]
+      },
+      {
+        "title": "Lei directions: giri, vada",
+        "text": "A stranger giving you directions speaks to you with Lei, the polite “you”. So you will hear “Giri a destra” (Turn right) and “Vada sempre dritto” (Go straight ahead). These are the polite forms. A friend would say “Gira a destra” and “Vai sempre dritto”. You don't need to say these yet. Just listen for giri (turn) and vada (go), then for destra, sinistra or dritto.",
+        "examples": [
+          {
+            "es": "Giri a sinistra",
+            "en": "Turn left (polite)"
+          },
+          {
+            "es": "Vada sempre dritto",
+            "en": "Go straight ahead (polite)"
+          },
+          {
+            "es": "Gira a sinistra",
+            "en": "Turn left (to a friend)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Bagno",
+        "tip": "gn sounds like the “ny” in “canyon”: BAN-yoh."
+      },
+      {
+        "word": "Stazione",
+        "tip": "z here sounds like ts, as in “cats”: stah-TSYOH-neh."
+      },
+      {
+        "word": "Dritto",
+        "tip": "Tap the r once, and hold the double t a little longer than a single t: DREET-toh."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The bus",
+        "spain": "L'autobus",
+        "latam": "Il bus (l'autopostale for the yellow post bus)",
+        "note": "In Ticino, yellow post buses go to many towns and villages. In Italy people also say “il bus”."
+      },
+      {
+        "en": "The restroom",
+        "spain": "Il bagno",
+        "latam": "Il bagno or la toilette",
+        "note": "Both are understood everywhere. Signs often just say WC."
+      },
+      {
+        "en": "The train station",
+        "spain": "La stazione (trains run by Trenitalia)",
+        "latam": "La stazione (trains run by FFS)",
+        "note": "Same word. In Ticino, look for the FFS sign, the Swiss railways."
+      }
+    ]
+  }
+}

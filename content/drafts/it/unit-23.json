@@ -1,0 +1,555 @@
+{
+  "id": 23,
+  "topic": "Instructions and advice (level A2)\nGrammar for this unit: tu and Lei commands; dovresti.\nThe learner should be able to say: I can give and follow directions; I can give advice.\nCheckpoint role-play (find out, played by sunny): Guiding a friend to your place and cooking together.\nThe guide covers: Tu and Lei commands; Dovresti.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Directions for a friend: Prendi la metro (Take the metro); Scendi alla stazione (Get off at the station); Attraversa la strada (Cross the street)\n2. Polite instructions: Si accomodi (Have a seat); Firmi qui (Sign here); Compili questo modulo (Fill out this form)\n3. Advice: Dovresti riposare (You should rest); Bevi molta acqua (Drink lots of water); Non lavorare troppo (Don't work too hard)\n4. Cooking: Taglia i pomodori (Cut the tomatoes); Aggiungi il sale (Add the salt); Mescola bene (Mix well)\n5. Review: Prendi la metro (Take the metro); Si accomodi (Have a seat); Dovresti riposare (You should rest)",
+  "unit": {
+    "title": "Instructions and advice",
+    "goal": "Give directions to a friend, give polite instructions, give advice and follow a recipe",
+    "example": "Prendi la metro. Si accomodi. Dovresti riposare.",
+    "canDo": "I can give and follow directions, and I can give advice",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Directions for a friend",
+      "phrases": [
+        {
+          "es": "Prendi la metro",
+          "en": "Take the metro"
+        },
+        {
+          "es": "Scendi alla stazione",
+          "en": "Get off at the station"
+        },
+        {
+          "es": "Attraversa la strada",
+          "en": "Cross the street"
+        },
+        {
+          "es": "Gira a destra",
+          "en": "Turn right"
+        },
+        {
+          "es": "Vai sempre dritto",
+          "en": "Go straight ahead"
+        },
+        {
+          "es": "Vieni a casa mia",
+          "en": "Come to my place"
+        }
+      ],
+      "speak": {
+        "es": "Attraversa la strada",
+        "en": "Cross the street"
+      },
+      "tip": "Hold the double t and the double s a little longer, and tap the r: aht-tra-VEHR-sa la STRAH-da. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sabato vengo da te. Come arrivo a casa tua?",
+        "en": "I'm coming to see you on Saturday. How do I get to your place?",
+        "accept": [
+          "prendi _",
+          "prendi la metro",
+          "prendi l autobus",
+          "prendi il treno",
+          "prendi un taxi",
+          "scendi alla stazione",
+          "scendi _",
+          "attraversa la strada",
+          "gira a destra",
+          "gira a sinistra",
+          "vai sempre dritto",
+          "sempre dritto",
+          "a destra",
+          "a sinistra",
+          "a piedi",
+          "la metro",
+          "metro",
+          "l autobus",
+          "autobus",
+          "il treno",
+          "treno",
+          "un taxi",
+          "taxi"
+        ],
+        "hint": "Prendi la metro e scendi alla stazione.",
+        "tip": "Give a friend directions with tu: “Prendi la metro”, “Gira a destra”, “Vai sempre dritto”.",
+        "reply": "Perfetto, grazie! Facile.",
+        "replyEn": "Perfect, thanks! Easy."
+      }
+    },
+    {
+      "title": "Polite instructions",
+      "phrases": [
+        {
+          "es": "Si accomodi",
+          "en": "Have a seat"
+        },
+        {
+          "es": "Prego, entri",
+          "en": "Please come in"
+        },
+        {
+          "es": "Aspetti un momento",
+          "en": "Wait a moment"
+        },
+        {
+          "es": "Firmi qui",
+          "en": "Sign here"
+        },
+        {
+          "es": "Compili questo modulo",
+          "en": "Fill out this form"
+        },
+        {
+          "es": "Scriva qui il Suo nome",
+          "en": "Write your name here"
+        }
+      ],
+      "speak": {
+        "es": "Si accomodi",
+        "en": "Have a seat"
+      },
+      "tip": "Hold the double c and the double m, and stress the middle: see ahk-KOHM-mo-dee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buongiorno, ho un appuntamento alle dieci. Che cosa faccio?",
+        "en": "Good morning, I have an appointment at ten. What do I do?",
+        "accept": [
+          "si accomodi",
+          "accomodi",
+          "prego entri",
+          "entri",
+          "aspetti un momento",
+          "aspetti _",
+          "firmi qui",
+          "firmi _",
+          "compili questo modulo",
+          "compili _ modulo",
+          "compili _",
+          "scriva qui il suo nome",
+          "scriva _"
+        ],
+        "hint": "Si accomodi. Compili questo modulo, per favore.",
+        "tip": "You are at the desk: use Lei. “Si accomodi”, “Firmi qui”, “Compili questo modulo”.",
+        "reply": "Va bene, grazie. Ecco il modulo.",
+        "replyEn": "All right, thank you. Here is the form."
+      }
+    },
+    {
+      "title": "Advice",
+      "phrases": [
+        {
+          "es": "Dovresti riposare",
+          "en": "You should rest"
+        },
+        {
+          "es": "Dovresti dormire di più",
+          "en": "You should sleep more"
+        },
+        {
+          "es": "Dovresti andare dal medico",
+          "en": "You should go to the doctor"
+        },
+        {
+          "es": "Bevi molta acqua",
+          "en": "Drink lots of water"
+        },
+        {
+          "es": "Non lavorare troppo",
+          "en": "Don't work too hard"
+        },
+        {
+          "es": "Non uscire stasera",
+          "en": "Don't go out tonight"
+        }
+      ],
+      "speak": {
+        "es": "Dovresti riposare",
+        "en": "You should rest"
+      },
+      "tip": "Tap the r right after the v, and stress the middle: doh-VREHS-tee ree-po-ZAH-ray. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sono molto stanca e ho mal di testa. Che cosa dovrei fare?",
+        "en": "I'm very tired and I have a headache. What should I do?",
+        "accept": [
+          "dovresti _",
+          "dovresti riposare",
+          "dovresti dormire di piu",
+          "dovresti andare dal medico",
+          "dovresti _ _",
+          "riposare",
+          "dormire di piu",
+          "bevi molta acqua",
+          "bevi _ acqua",
+          "bevi _",
+          "non lavorare troppo",
+          "non lavorare _",
+          "non uscire stasera",
+          "non uscire _"
+        ],
+        "hint": "Dovresti riposare. Non lavorare troppo!",
+        "tip": "Give advice: “Dovresti…” plus an action, or a tu command like “Bevi molta acqua”.",
+        "reply": "Hai ragione. Grazie del consiglio!",
+        "replyEn": "You're right. Thanks for the advice!"
+      }
+    },
+    {
+      "title": "Cooking",
+      "phrases": [
+        {
+          "es": "Taglia i pomodori",
+          "en": "Cut the tomatoes"
+        },
+        {
+          "es": "Aggiungi il sale",
+          "en": "Add the salt"
+        },
+        {
+          "es": "Mescola bene",
+          "en": "Mix well"
+        },
+        {
+          "es": "Metti l'acqua sul fuoco",
+          "en": "Put the water on the stove"
+        },
+        {
+          "es": "Cuoci la pasta per dieci minuti",
+          "en": "Cook the pasta for ten minutes"
+        },
+        {
+          "es": "Assaggia!",
+          "en": "Have a taste!"
+        }
+      ],
+      "speak": {
+        "es": "Aggiungi il sale",
+        "en": "Add the salt"
+      },
+      "tip": "Both g's in “aggiungi” sound like the j in “jam”, and the first one is double: ahd-JOON-jee eel SAH-lay. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Allora, cuciniamo! Che cosa faccio adesso?",
+        "en": "So, let's cook! What do I do now?",
+        "accept": [
+          "taglia _",
+          "taglia i pomodori",
+          "aggiungi _",
+          "aggiungi il sale",
+          "mescola _",
+          "mescola bene",
+          "metti _",
+          "metti l acqua sul fuoco",
+          "cuoci _",
+          "cuoci la pasta",
+          "cuoci la pasta per _ minuti",
+          "assaggia"
+        ],
+        "hint": "Taglia i pomodori e aggiungi il sale.",
+        "tip": "Tell your friend what to do: “Taglia i pomodori”, “Aggiungi il sale”, “Mescola bene”.",
+        "reply": "Fatto! Che buon profumo!",
+        "replyEn": "Done! It smells so good!"
+      }
+    },
+    {
+      "title": "Instructions review",
+      "phrases": [
+        {
+          "es": "Prendi la metro",
+          "en": "Take the metro"
+        },
+        {
+          "es": "Gira a destra",
+          "en": "Turn right"
+        },
+        {
+          "es": "Vieni da me",
+          "en": "Come to my place"
+        },
+        {
+          "es": "Si accomodi",
+          "en": "Have a seat"
+        },
+        {
+          "es": "Dovresti riposare",
+          "en": "You should rest"
+        },
+        {
+          "es": "Mescola bene",
+          "en": "Mix well"
+        }
+      ],
+      "speak": {
+        "es": "Prendi la metro e vieni da me",
+        "en": "Take the metro and come to my place"
+      },
+      "tip": "Stress “metro” on the first syllable: MEH-tro, not me-TRO. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sabato vengo da te. Prendo la metro o l'autobus?",
+        "en": "I'm coming to your place on Saturday. Do I take the metro or the bus?",
+        "accept": [
+          "prendi _",
+          "prendi la metro",
+          "prendi l autobus",
+          "prendi un taxi",
+          "prendi il treno",
+          "la metro",
+          "metro",
+          "l autobus",
+          "autobus",
+          "taxi",
+          "a piedi",
+          "vieni a piedi",
+          "vieni da me _"
+        ],
+        "hint": "Prendi la metro e scendi alla stazione.",
+        "tip": "Tell your friend what to take: “Prendi la metro” or “Prendi l'autobus”.",
+        "reply": "Perfetto! A sabato!",
+        "replyEn": "Perfect! See you Saturday!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Vieni a casa mia",
+      "Vieni da me"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Bevi molta acqua",
+      "words": [
+        "tanta"
+      ]
+    },
+    {
+      "phrase": "Vai sempre dritto",
+      "words": [
+        "diritto"
+      ]
+    },
+    {
+      "phrase": "Prendi la metro",
+      "words": [
+        "metropolitana"
+      ]
+    },
+    {
+      "phrase": "Aspetti un momento",
+      "words": [
+        "attimo"
+      ]
+    },
+    {
+      "phrase": "Vieni a casa mia",
+      "words": [
+        "da"
+      ]
+    },
+    {
+      "phrase": "Taglia i pomodori",
+      "words": [
+        "pomodorini"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Coming to my place",
+    "who": "your friend",
+    "kind": "sunny",
+    "prop": "key",
+    "scene": "Your friend is coming to your place in Rome on Saturday. Tell them how to get there, give them some advice when they arrive, and then cook pasta together.",
+    "headline": "You can give directions and advice to a friend",
+    "tasks": [
+      {
+        "id": "transport",
+        "label": "Say what to take",
+        "doneWhen": "You told your friend to take the metro, a bus, the train or a taxi"
+      },
+      {
+        "id": "directions",
+        "label": "Give directions from the station",
+        "doneWhen": "You told your friend where to cross, turn or go"
+      },
+      {
+        "id": "advice",
+        "label": "Give advice",
+        "doneWhen": "You said “Dovresti…” or gave a tu command like “Non lavorare troppo”"
+      },
+      {
+        "id": "cook",
+        "label": "Tell your friend what to cook",
+        "doneWhen": "You gave a cooking instruction"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Ciao! Sabato vengo da te. Come arrivo a casa tua?",
+        "en": "Hi! I'm coming to your place on Saturday. How do I get to your place?",
+        "you": "Prendi la metro e scendi alla stazione.",
+        "keys": [
+          "prendi",
+          "metro",
+          "metropolitana",
+          "autobus",
+          "treno",
+          "taxi",
+          "scendi",
+          "piedi"
+        ],
+        "hint": "Prendi la metro.",
+        "note": "Or “Prendi l'autobus” for the bus.",
+        "completes": "transport"
+      },
+      {
+        "waiter": "Va bene. E dalla stazione?",
+        "en": "OK. And from the station?",
+        "you": "Attraversa la strada e gira a destra.",
+        "keys": [
+          "attraversa",
+          "gira",
+          "destra",
+          "sinistra",
+          "dritto",
+          "diritto",
+          "vai"
+        ],
+        "hint": "Attraversa la strada.",
+        "note": "Or “Vai sempre dritto” for straight ahead.",
+        "completes": "directions"
+      },
+      {
+        "waiter": "Ciao, eccomi! Sono molto stanca, lavoro troppo.",
+        "en": "Hi, here I am! I'm very tired, I work too much.",
+        "you": "Dovresti riposare. Non lavorare troppo!",
+        "keys": [
+          "dovresti",
+          "riposare",
+          "dormire",
+          "bevi",
+          "non lavorare",
+          "non uscire",
+          "medico"
+        ],
+        "hint": "Dovresti riposare.",
+        "note": "You can also say “Bevi molta acqua” (Drink lots of water).",
+        "completes": "advice"
+      },
+      {
+        "waiter": "Hai ragione, grazie! Allora, cuciniamo. Che cosa faccio?",
+        "en": "You're right, thanks! So, let's cook. What do I do?",
+        "you": "Taglia i pomodori.",
+        "keys": [
+          "taglia",
+          "aggiungi",
+          "mescola",
+          "metti",
+          "cuoci",
+          "assaggia"
+        ],
+        "hint": "Taglia i pomodori.",
+        "note": "Or “Aggiungi il sale” (Add the salt).",
+        "completes": "cook"
+      }
+    ],
+    "closing": {
+      "waiter": "Fatto! Che buon profumo!",
+      "en": "Done! It smells so good!"
+    },
+    "words": [
+      "metro",
+      "strada",
+      "dovresti",
+      "pomodori"
+    ]
+  },
+  "guide": {
+    "intro": "Giving directions to a friend, polite instructions to strangers, advice, and steps in a recipe.",
+    "notes": [
+      {
+        "title": "Tu commands: telling a friend what to do",
+        "text": "To tell a friend what to do, use the tu command. For verbs ending in -are, it ends in -a: attraversa, gira, mescola, taglia. For verbs ending in -ere or -ire, it ends in -i: prendi, scendi, bevi, aggiungi. A few common verbs are irregular: “Vai” (Go) and “Vieni” (Come). To say “don't” to a friend, put non before the full verb: “Non lavorare troppo”, “Non uscire stasera”.",
+        "examples": [
+          {
+            "es": "Attraversa la strada",
+            "en": "Cross the street"
+          },
+          {
+            "es": "Prendi la metro",
+            "en": "Take the metro"
+          },
+          {
+            "es": "Non lavorare troppo",
+            "en": "Don't work too hard"
+          }
+        ]
+      },
+      {
+        "title": "Lei commands: polite instructions",
+        "text": "With staff and strangers, use the Lei command. The endings swap. Verbs ending in -are take -i: firmi, compili, aspetti, entri. Verbs ending in -ere or -ire take -a: scriva, and “Prenda questo” (Take this), which you heard at the pharmacy. So a friend hears “Prendi”, but a stranger hears “Prenda”. “Si accomodi” (Have a seat) is a fixed polite phrase: learn it as one piece.",
+        "examples": [
+          {
+            "es": "Firmi qui",
+            "en": "Sign here"
+          },
+          {
+            "es": "Compili questo modulo",
+            "en": "Fill out this form"
+          },
+          {
+            "es": "Si accomodi",
+            "en": "Have a seat"
+          }
+        ]
+      },
+      {
+        "title": "Dovresti: you should",
+        "text": "“Dovresti” means “you should”, to a friend. It is a soft, kind way to give advice. Put the full verb right after it, with no extra word: “Dovresti riposare”, “Dovresti andare dal medico”. To ask for advice, say “Che cosa dovrei fare?” (What should I do?).",
+        "examples": [
+          {
+            "es": "Dovresti riposare",
+            "en": "You should rest"
+          },
+          {
+            "es": "Dovresti dormire di più",
+            "en": "You should sleep more"
+          },
+          {
+            "es": "Dovresti andare dal medico",
+            "en": "You should go to the doctor"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Scendi",
+        "tip": "sc before e or i sounds like the sh in “shop”: SHEN-dee."
+      },
+      {
+        "word": "Aggiungi",
+        "tip": "Both g's before i sound like the j in “jam”, and the first one is double, so hold it: ahd-JOON-jee."
+      },
+      {
+        "word": "Si accomodi",
+        "tip": "Hold the double c and the double m, and stress the middle: see ahk-KOHM-mo-dee."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Take the metro",
+        "spain": "Prendi la metro",
+        "latam": "Prendi il bus / Prendi il treno",
+        "note": "Rome, Milan and Naples have a metro. Ticino has none, so people take the bus, the train or the yellow post bus (l'autopostale)."
+      },
+      {
+        "en": "A form",
+        "spain": "Un modulo",
+        "latam": "Un formulario",
+        "note": "In Ticino offices often say formulario; modulo is understood too."
+      },
+      {
+        "en": "Have a seat",
+        "spain": "Si accomodi",
+        "latam": "Si accomodi",
+        "note": "Same everywhere. In Ticino, as in Italy, staff and strangers use Lei."
+      }
+    ]
+  }
+}

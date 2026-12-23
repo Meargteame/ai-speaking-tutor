@@ -1,0 +1,536 @@
+{
+  "id": 10,
+  "topic": "My home (level A1)\nGrammar for this unit: prepositions with places (sul, nel, vicino a).\nThe learner should be able to say: I can describe my home; I can say where things are; I can ask about a rental.\nCheckpoint role-play (find out, played by pip): Asking a landlord about an apartment.\nThe guide covers: Sul, nel, vicino a; C'è or è.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Rooms: La cucina (The kitchen); Il soggiorno (The living room); Ho due camere (I have two bedrooms)\n2. What it is like: Abito in un appartamento (I live in an apartment); È molto tranquillo (It's very quiet); È luminoso (It's bright)\n3. Where things are: Accanto al soggiorno (Next to the living room); Le chiavi sono sul tavolo (The keys are on the table); La cucina è a destra (The kitchen is on the right)\n4. Renting: Cerco un appartamento (I'm looking for an apartment); Quant'è l'affitto? (How much is the rent?); Posso vederlo? (Can I see it?)\n5. Review: Abito in un appartamento (I live in an apartment); È molto tranquillo (It's very quiet); Quant'è l'affitto? (How much is the rent?)",
+  "unit": {
+    "title": "My home",
+    "goal": "Describe your home, say where things are, ask about a rental",
+    "example": "Abito in un appartamento. Ho due camere. Quant'è l'affitto?",
+    "canDo": "I can describe my home, say where things are and ask about a rental",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "Rooms",
+      "phrases": [
+        {
+          "es": "La cucina",
+          "en": "The kitchen"
+        },
+        {
+          "es": "Il soggiorno",
+          "en": "The living room"
+        },
+        {
+          "es": "La camera da letto",
+          "en": "The bedroom"
+        },
+        {
+          "es": "Il bagno",
+          "en": "The bathroom"
+        },
+        {
+          "es": "Ho due camere",
+          "en": "I have two bedrooms"
+        },
+        {
+          "es": "C'è un balcone",
+          "en": "There is a balcony"
+        }
+      ],
+      "speak": {
+        "es": "Ho due camere",
+        "en": "I have two bedrooms"
+      },
+      "tip": "The h in “ho” is silent, so just say “oh”. Put the stress on the first syllable of “camere”: KA-meh-reh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Com'è la tua casa? Quante camere hai?",
+        "en": "What is your home like? How many bedrooms do you have?",
+        "accept": [
+          "ho _ camere",
+          "ho una camera",
+          "_ camere",
+          "una camera",
+          "ho _ camere da letto",
+          "ho una camera da letto",
+          "_ camere da letto",
+          "una camera da letto"
+        ],
+        "hint": "Ho … camere.",
+        "tip": "Say how many bedrooms you have: “Ho due camere” or “Ho una camera”.",
+        "reply": "Che bello!",
+        "replyEn": "How nice!"
+      }
+    },
+    {
+      "title": "What it is like",
+      "phrases": [
+        {
+          "es": "Abito in un appartamento",
+          "en": "I live in an apartment"
+        },
+        {
+          "es": "Abito in una casa",
+          "en": "I live in a house"
+        },
+        {
+          "es": "È molto tranquillo",
+          "en": "It's very quiet"
+        },
+        {
+          "es": "È luminoso",
+          "en": "It's bright"
+        },
+        {
+          "es": "È piccolo",
+          "en": "It's small"
+        },
+        {
+          "es": "È grande",
+          "en": "It's big"
+        }
+      ],
+      "speak": {
+        "es": "Abito in un appartamento",
+        "en": "I live in an apartment"
+      },
+      "tip": "Stress the start of “abito”: AH-bee-toh. In “appartamento”, hold the double p and the double t a little longer: ap-par-tah-MEN-toh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Dove abiti? In una casa o in un appartamento?",
+        "en": "Where do you live? In a house or in an apartment?",
+        "accept": [
+          "abito in un appartamento",
+          "abito in una casa",
+          "in un appartamento",
+          "in una casa",
+          "un appartamento",
+          "una casa",
+          "appartamento",
+          "casa"
+        ],
+        "hint": "Abito in un appartamento.",
+        "tip": "Say where you live: “Abito in un appartamento” or “Abito in una casa”.",
+        "reply": "Ah, bene!",
+        "replyEn": "Oh, good!"
+      }
+    },
+    {
+      "title": "Where things are",
+      "phrases": [
+        {
+          "es": "Accanto al soggiorno",
+          "en": "Next to the living room"
+        },
+        {
+          "es": "Vicino alla cucina",
+          "en": "Near the kitchen"
+        },
+        {
+          "es": "Le chiavi sono sul tavolo",
+          "en": "The keys are on the table"
+        },
+        {
+          "es": "Il telefono è nel soggiorno",
+          "en": "The phone is in the living room"
+        },
+        {
+          "es": "La cucina è a destra",
+          "en": "The kitchen is on the right"
+        },
+        {
+          "es": "Il bagno è a sinistra",
+          "en": "The bathroom is on the left"
+        }
+      ],
+      "speak": {
+        "es": "Le chiavi sono sul tavolo",
+        "en": "The keys are on the table"
+      },
+      "tip": "In “chiavi”, ch is a hard k sound: KYAH-vee. Stress the first syllable of “tavolo”: TAH-voh-loh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "E a casa tua, dov'è la cucina?",
+        "en": "And in your home, where is the kitchen?",
+        "accept": [
+          "a destra",
+          "a sinistra",
+          "e a destra",
+          "e a sinistra",
+          "la cucina e a destra",
+          "la cucina e a sinistra",
+          "accanto al _",
+          "accanto alla _",
+          "e accanto al _",
+          "e accanto alla _",
+          "la cucina e accanto al _",
+          "la cucina e accanto alla _",
+          "vicino al _",
+          "vicino alla _",
+          "e vicino al _",
+          "e vicino alla _",
+          "la cucina e vicino al _",
+          "la cucina e vicino alla _",
+          "nel soggiorno",
+          "e nel soggiorno",
+          "la cucina e nel soggiorno"
+        ],
+        "hint": "La cucina è accanto al …",
+        "tip": "Say where your kitchen is: “a destra”, “a sinistra” or “accanto al soggiorno”.",
+        "reply": "Ah, ho capito!",
+        "replyEn": "Oh, I see!"
+      }
+    },
+    {
+      "title": "Renting",
+      "phrases": [
+        {
+          "es": "Cerco un appartamento",
+          "en": "I'm looking for an apartment"
+        },
+        {
+          "es": "Quant'è l'affitto?",
+          "en": "How much is the rent?"
+        },
+        {
+          "es": "Quanto costa al mese?",
+          "en": "How much is it per month?"
+        },
+        {
+          "es": "C'è l'ascensore?",
+          "en": "Is there an elevator?"
+        },
+        {
+          "es": "È arredato?",
+          "en": "Is it furnished?"
+        },
+        {
+          "es": "Posso vederlo?",
+          "en": "Can I see it?"
+        }
+      ],
+      "speak": {
+        "es": "Posso vederlo?",
+        "en": "Can I see it?"
+      },
+      "tip": "Hold the double s in “posso”: POS-soh. Stress the middle of “vederlo”: veh-DAIR-loh, and let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buongiorno! L'appartamento è libero. Che cosa vuole sapere?",
+        "en": "Good morning! The apartment is available. What would you like to know?",
+        "accept": [
+          "quant e l affitto",
+          "quanto e l affitto",
+          "quanto costa al mese",
+          "quanto costa",
+          "quant e",
+          "c e l ascensore",
+          "c e un ascensore",
+          "e arredato",
+          "posso vederlo",
+          "l affitto"
+        ],
+        "hint": "Quant'è l'affitto?",
+        "tip": "Ask about the apartment: the rent, the elevator, or if you can see it.",
+        "reply": "Sono seicento euro al mese.",
+        "replyEn": "It's six hundred euros a month."
+      }
+    },
+    {
+      "title": "Home review",
+      "phrases": [
+        {
+          "es": "Abito in un appartamento",
+          "en": "I live in an apartment"
+        },
+        {
+          "es": "Ho due camere",
+          "en": "I have two bedrooms"
+        },
+        {
+          "es": "È molto tranquillo",
+          "en": "It's very quiet"
+        },
+        {
+          "es": "Le chiavi sono sul tavolo",
+          "en": "The keys are on the table"
+        },
+        {
+          "es": "Quant'è l'affitto?",
+          "en": "How much is the rent?"
+        },
+        {
+          "es": "Posso vederlo?",
+          "en": "Can I see it?"
+        }
+      ],
+      "speak": {
+        "es": "Abito in un appartamento con due camere",
+        "en": "I live in an apartment with two bedrooms"
+      },
+      "tip": "Say it in one smooth breath. Keep the long double p and t in ap-par-tah-MEN-toh, and stress KA-meh-reh at the start. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Allora, com'è la tua casa?",
+        "en": "So, what is your home like?",
+        "accept": [
+          "e molto tranquillo",
+          "e molto tranquilla",
+          "e tranquillo",
+          "e tranquilla",
+          "e luminoso",
+          "e luminosa",
+          "e molto luminoso",
+          "e molto luminosa",
+          "e grande",
+          "e molto grande",
+          "e piccolo",
+          "e piccola",
+          "e molto piccolo",
+          "e molto piccola",
+          "ho _ camere",
+          "ho una camera",
+          "abito in un appartamento",
+          "abito in una casa",
+          "tranquillo",
+          "tranquilla",
+          "luminoso",
+          "luminosa",
+          "grande",
+          "piccolo",
+          "piccola"
+        ],
+        "hint": "Ho … camere. È molto tranquillo.",
+        "tip": "Describe your home: “È molto tranquillo”, “È luminoso”, “Ho due camere”.",
+        "reply": "Che bello! Sembra perfetto.",
+        "replyEn": "How nice! It sounds perfect."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Quant'è l'affitto?",
+      "Quanto costa al mese?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "È molto tranquillo",
+      "words": [
+        "tranquilla"
+      ]
+    },
+    {
+      "phrase": "È luminoso",
+      "words": [
+        "luminosa"
+      ]
+    },
+    {
+      "phrase": "È piccolo",
+      "words": [
+        "piccola"
+      ]
+    },
+    {
+      "phrase": "È arredato?",
+      "words": [
+        "arredata"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Looking for an apartment",
+    "who": "the landlord",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You are in Rome and you need a place to live. Talk to the landlord: say what you are looking for, ask about the rent, ask one more question about the apartment, and ask to see it.",
+    "headline": "You can ask about a rental",
+    "tasks": [
+      {
+        "id": "look",
+        "label": "Say what you are looking for",
+        "doneWhen": "You said you are looking for an apartment"
+      },
+      {
+        "id": "rent",
+        "label": "Ask the rent",
+        "doneWhen": "You asked how much it costs"
+      },
+      {
+        "id": "ask",
+        "label": "Ask one more question",
+        "doneWhen": "You asked about the elevator or the furniture"
+      },
+      {
+        "id": "see",
+        "label": "Ask to see it",
+        "doneWhen": "You asked if you can see it"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Buongiorno! Mi dica.",
+        "en": "Good morning! How can I help you?",
+        "you": "Buongiorno. Cerco un appartamento.",
+        "keys": [
+          "cerco",
+          "appartamento"
+        ],
+        "hint": "Cerco un appartamento.",
+        "note": "",
+        "completes": "look"
+      },
+      {
+        "waiter": "Bene! Ho un appartamento con due camere. È molto luminoso.",
+        "en": "Good! I have an apartment with two bedrooms. It's very bright.",
+        "you": "Quant'è l'affitto?",
+        "keys": [
+          "affitto",
+          "quanto",
+          "quant e",
+          "al mese"
+        ],
+        "hint": "",
+        "note": "Or “Quanto costa al mese?” (How much is it per month?).",
+        "completes": "rent"
+      },
+      {
+        "waiter": "Sono seicento euro al mese.",
+        "en": "It's six hundred euros a month.",
+        "you": "C'è l'ascensore?",
+        "keys": [
+          "ascensore",
+          "arredato",
+          "arredata"
+        ],
+        "hint": "C'è l'ascensore?",
+        "note": "Or ask “È arredato?” (Is it furnished?).",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Sì, c'è l'ascensore. E l'appartamento è arredato.",
+        "en": "Yes, there is an elevator. And the apartment is furnished.",
+        "you": "Posso vederlo?",
+        "keys": [
+          "vederlo",
+          "posso"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "see"
+      }
+    ],
+    "closing": {
+      "waiter": "Certo! Andiamo.",
+      "en": "Of course! Let's go."
+    },
+    "words": [
+      "affitto",
+      "ascensore",
+      "arredato"
+    ]
+  },
+  "guide": {
+    "intro": "Describing your home, saying where things are, and asking about a place to rent.",
+    "notes": [
+      {
+        "title": "Sul, nel, al: little words that join",
+        "text": "Italian joins some small words with “il” (the). Su (on) + il = sul. In (in) + il = nel. A (to, at) + il = al, and a + la = alla. So you say “sul tavolo” (on the table) and “nel soggiorno” (in the living room). “Vicino” means “near”. Alone it is “È vicino” (It's near), but before a place it needs a: “vicino alla cucina” (near the kitchen). “Accanto” (next to) works the same way: “accanto al soggiorno”. With un or una, nothing joins: “Abito in un appartamento”. For cities, use a: “Abito a Roma”.",
+        "examples": [
+          {
+            "es": "Le chiavi sono sul tavolo",
+            "en": "The keys are on the table"
+          },
+          {
+            "es": "Il telefono è nel soggiorno",
+            "en": "The phone is in the living room"
+          },
+          {
+            "es": "Vicino alla cucina",
+            "en": "Near the kitchen"
+          },
+          {
+            "es": "Accanto al soggiorno",
+            "en": "Next to the living room"
+          }
+        ]
+      },
+      {
+        "title": "C'è or è?",
+        "text": "“C'è” means “there is”. Use it to say that something exists, or to ask if it is there: “C'è un balcone” (There is a balcony), “C'è l'ascensore?” (Is there an elevator?). “È” means “it is” or “is”. Use it to describe something or to say where it is: “È luminoso” (It's bright), “La cucina è a destra” (The kitchen is on the right). For more than one thing, “c'è” becomes “ci sono” and “è” becomes “sono”: “Le chiavi sono sul tavolo”.",
+        "examples": [
+          {
+            "es": "C'è un balcone",
+            "en": "There is a balcony"
+          },
+          {
+            "es": "C'è l'ascensore?",
+            "en": "Is there an elevator?"
+          },
+          {
+            "es": "È molto tranquillo",
+            "en": "It's very quiet"
+          },
+          {
+            "es": "La cucina è a destra",
+            "en": "The kitchen is on the right"
+          }
+        ]
+      },
+      {
+        "title": "Tranquillo or tranquilla?",
+        "text": "A describing word matches the thing it describes. Appartamento is masculine, so you say “È tranquillo”, “È luminoso”, “È piccolo”. Casa is feminine, so you say “È tranquilla”, “È luminosa”, “È piccola”. “Grande” ends in -e, so it stays the same for both.",
+        "examples": [
+          {
+            "es": "Abito in un appartamento. È piccolo.",
+            "en": "I live in an apartment. It's small."
+          },
+          {
+            "es": "Abito in una casa. È luminosa.",
+            "en": "I live in a house. It's bright."
+          },
+          {
+            "es": "È grande",
+            "en": "It's big"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Chiavi",
+        "tip": "ch before i is a hard k sound, never like “cheese”: KYAH-vee."
+      },
+      {
+        "word": "Soggiorno",
+        "tip": "gi sounds like the j in “jam”, and the i is silent. Hold the double g a little: sohj-JOR-noh."
+      },
+      {
+        "word": "Affitto",
+        "tip": "Double letters take a little longer. Hold the f and the t: ahf-FEET-toh. Without the long t, it sounds wrong to Italian ears."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The rent",
+        "spain": "L'affitto",
+        "latam": "La pigione",
+        "note": "In Ticino people also understand “l'affitto”, but ads often say “pigione”."
+      },
+      {
+        "en": "A three-room apartment",
+        "spain": "Un trilocale",
+        "latam": "Un appartamento di 3 locali",
+        "note": "In Ticino the kitchen often counts as half a room, so you will see “3,5 locali” (three and a half rooms)."
+      },
+      {
+        "en": "How much is it per month?",
+        "spain": "Seicento euro al mese",
+        "latam": "Mille franchi al mese",
+        "note": "Italy pays in euros, Switzerland in Swiss francs. “Quanto costa al mese?” works in both."
+      },
+      {
+        "en": "A parking space",
+        "spain": "Un posto auto",
+        "latam": "Un posteggio",
+        "note": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,573 @@
+{
+  "id": 14,
+  "topic": "Shopping for clothes (level A2)\nGrammar for this unit: lo/la/li/le; questo and quello.\nThe learner should be able to say: I can ask for a color and size; I can try things on; I can choose.\nCheckpoint role-play (get it done, played by maya): Buying clothes from a shop assistant.\nThe guide covers: Lo, la, li, le for \"it\" and \"them\"; Questo and quello.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Clothes: Cerco una camicia (I'm looking for a shirt); I pantaloni (Pants); Avete delle scarpe? (Do you have shoes?)\n2. Colors and sizes: Ce l'ha in blu? (Do you have it in blue?); Che taglia porta? (What size are you?); Porto la quarantadue (I'm a size 42)\n3. Trying it on: Posso provarlo? (Can I try it on?); È troppo piccolo (It's too small); Ha una taglia più grande? (Do you have a bigger size?)\n4. Choosing: Preferisco questo (I prefer this one); Lo prendo (I'll take it); Ci penso (I'll think about it)\n5. Review: Ce l'ha in blu? (Do you have it in blue?); Posso provarlo? (Can I try it on?); Lo prendo (I'll take it)",
+  "unit": {
+    "title": "Shopping for clothes",
+    "goal": "Ask for clothes, colors and sizes, try things on and choose",
+    "example": "Ce l'ha in blu? Posso provarlo? Lo prendo.",
+    "canDo": "I can ask for a color and size, try things on and choose",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Clothes",
+      "phrases": [
+        {
+          "es": "Cerco una camicia",
+          "en": "I'm looking for a shirt"
+        },
+        {
+          "es": "I pantaloni",
+          "en": "Pants"
+        },
+        {
+          "es": "Avete delle scarpe?",
+          "en": "Do you have shoes?"
+        },
+        {
+          "es": "Una gonna",
+          "en": "A skirt"
+        },
+        {
+          "es": "Un vestito",
+          "en": "A dress"
+        },
+        {
+          "es": "Una maglietta",
+          "en": "A T-shirt"
+        }
+      ],
+      "speak": {
+        "es": "Cerco una camicia",
+        "en": "I'm looking for a shirt"
+      },
+      "tip": "A “c” before e or i sounds like the ch in “chair”, and before o it is a hard k: CHAIR-ko OO-na ka-MEE-cha. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buongiorno! Che cosa cerca?",
+        "en": "Good morning! What are you looking for?",
+        "accept": [
+          "cerco una _",
+          "cerco un _",
+          "cerco dei _",
+          "cerco delle _",
+          "cerco i _",
+          "cerco le _",
+          "vorrei una _",
+          "vorrei un _",
+          "vorrei dei _",
+          "vorrei delle _",
+          "avete delle _",
+          "avete dei _",
+          "camicia",
+          "pantaloni",
+          "scarpe",
+          "gonna",
+          "vestito",
+          "maglietta"
+        ],
+        "hint": "Buongiorno. Cerco una …",
+        "tip": "Say what you are looking for: “Cerco una camicia”, “Cerco una gonna” or “Avete delle scarpe?”",
+        "reply": "Certo! Sono a destra.",
+        "replyEn": "Of course! They are on the right."
+      }
+    },
+    {
+      "title": "Colors and sizes",
+      "phrases": [
+        {
+          "es": "Ce l'ha in blu?",
+          "en": "Do you have it in blue?"
+        },
+        {
+          "es": "Ce li ha in nero?",
+          "en": "Do you have them in black?"
+        },
+        {
+          "es": "Di che colore?",
+          "en": "What color?"
+        },
+        {
+          "es": "Che taglia porta?",
+          "en": "What size are you?"
+        },
+        {
+          "es": "Porto la quarantadue",
+          "en": "I'm a size 42"
+        },
+        {
+          "es": "Che numero porta?",
+          "en": "What shoe size are you?"
+        }
+      ],
+      "speak": {
+        "es": "Ce l'ha in blu?",
+        "en": "Do you have it in blue?"
+      },
+      "tip": "Say “ce l'ha” as one word, with the stress on the end: cheh-LA een BLOO. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Che taglia porta?",
+        "en": "What size are you?",
+        "accept": [
+          "porto la _",
+          "porto _",
+          "la _",
+          "quaranta",
+          "quarantadue",
+          "quarantaquattro",
+          "quarantasei",
+          "quarantotto",
+          "trentotto",
+          "trentasei",
+          "cinquanta"
+        ],
+        "hint": "Porto la …",
+        "tip": "Say your size: “Porto la quarantadue” or just “La quarantadue”.",
+        "reply": "Va bene. Di che colore?",
+        "replyEn": "All right. What color?"
+      }
+    },
+    {
+      "title": "Trying it on",
+      "phrases": [
+        {
+          "es": "Posso provarlo?",
+          "en": "Can I try it on?"
+        },
+        {
+          "es": "Posso provarla?",
+          "en": "Can I try it on? (for una camicia, una gonna)"
+        },
+        {
+          "es": "Dov'è il camerino?",
+          "en": "Where is the fitting room?"
+        },
+        {
+          "es": "È troppo piccolo",
+          "en": "It's too small"
+        },
+        {
+          "es": "È troppo grande",
+          "en": "It's too big"
+        },
+        {
+          "es": "Ha una taglia più grande?",
+          "en": "Do you have a bigger size?"
+        }
+      ],
+      "speak": {
+        "es": "Posso provarlo?",
+        "en": "Can I try it on?"
+      },
+      "tip": "Hold the double s in “posso” a little longer, and tap the r with your tongue: POHS-so pro-VAHR-lo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Allora, come va? È la Sua taglia?",
+        "en": "So, how is it? Is it your size?",
+        "accept": [
+          "e troppo piccolo",
+          "e troppo piccola",
+          "e troppo grande",
+          "troppo piccolo",
+          "troppo piccola",
+          "troppo grande",
+          "ha una taglia piu grande",
+          "ha una taglia piu piccola",
+          "una taglia piu grande",
+          "va bene",
+          "si va bene",
+          "si"
+        ],
+        "hint": "È troppo piccolo. Ha una taglia più grande?",
+        "tip": "Say how it fits: “È troppo piccolo”, “È troppo grande” or “Va bene”.",
+        "reply": "Certo, un momento.",
+        "replyEn": "Of course, one moment."
+      }
+    },
+    {
+      "title": "Choosing",
+      "phrases": [
+        {
+          "es": "Preferisco questo",
+          "en": "I prefer this one"
+        },
+        {
+          "es": "Preferisco quello",
+          "en": "I prefer that one"
+        },
+        {
+          "es": "Quale preferisce?",
+          "en": "Which one do you prefer?"
+        },
+        {
+          "es": "Lo prendo",
+          "en": "I'll take it"
+        },
+        {
+          "es": "Li prendo",
+          "en": "I'll take them"
+        },
+        {
+          "es": "Ci penso",
+          "en": "I'll think about it"
+        }
+      ],
+      "speak": {
+        "es": "Preferisco questo",
+        "en": "I prefer this one"
+      },
+      "tip": "“sc” before o is “sk”, and “qu” is “kw”: preh-feh-REE-sko KWEH-sto. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quale preferisce, questo o quello?",
+        "en": "Which one do you prefer, this one or that one?",
+        "accept": [
+          "preferisco questo",
+          "preferisco quello",
+          "preferisco questa",
+          "preferisco quella",
+          "questo",
+          "quello",
+          "questa",
+          "quella",
+          "lo prendo",
+          "la prendo",
+          "li prendo",
+          "le prendo",
+          "ci penso"
+        ],
+        "hint": "Preferisco questo. Lo prendo.",
+        "tip": "Choose: “Preferisco questo” or “Preferisco quello”. Or say “Ci penso”.",
+        "reply": "Va bene, grazie!",
+        "replyEn": "All right, thank you!"
+      }
+    },
+    {
+      "title": "Clothes review",
+      "phrases": [
+        {
+          "es": "Cerco una camicia",
+          "en": "I'm looking for a shirt"
+        },
+        {
+          "es": "Ce l'ha in blu?",
+          "en": "Do you have it in blue?"
+        },
+        {
+          "es": "Porto la quarantadue",
+          "en": "I'm a size 42"
+        },
+        {
+          "es": "Posso provarlo?",
+          "en": "Can I try it on?"
+        },
+        {
+          "es": "Lo prendo",
+          "en": "I'll take it"
+        },
+        {
+          "es": "Ci penso",
+          "en": "I'll think about it"
+        }
+      ],
+      "speak": {
+        "es": "Lo prendo",
+        "en": "I'll take it"
+      },
+      "tip": "Tap the r in “prendo” once with the tip of your tongue, and stress the first part: loh PREN-doh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Allora, lo prende?",
+        "en": "So, will you take it?",
+        "accept": [
+          "lo prendo",
+          "la prendo",
+          "li prendo",
+          "le prendo",
+          "si lo prendo",
+          "si la prendo",
+          "si",
+          "ci penso",
+          "no grazie",
+          "preferisco _",
+          "posso provarlo",
+          "posso provarla"
+        ],
+        "hint": "Sì, lo prendo.",
+        "tip": "Say “Lo prendo” to buy it, or “Ci penso” if you are not sure.",
+        "reply": "Perfetto! Grazie mille.",
+        "replyEn": "Perfect! Thank you very much."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Posso provarlo?",
+      "Posso provarla?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "È troppo piccolo",
+      "words": [
+        "piccola"
+      ]
+    },
+    {
+      "phrase": "Posso provarlo?",
+      "words": [
+        "provarla",
+        "provarli",
+        "provarle"
+      ]
+    },
+    {
+      "phrase": "Posso provarla?",
+      "words": [
+        "provarlo",
+        "provarli",
+        "provarle"
+      ]
+    },
+    {
+      "phrase": "Ce li ha in nero?",
+      "words": [
+        "le"
+      ]
+    },
+    {
+      "phrase": "Lo prendo",
+      "words": [
+        "la"
+      ]
+    },
+    {
+      "phrase": "Li prendo",
+      "words": [
+        "le"
+      ]
+    },
+    {
+      "phrase": "Preferisco questo",
+      "words": [
+        "questa"
+      ]
+    },
+    {
+      "phrase": "Preferisco quello",
+      "words": [
+        "quella"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Shopping for clothes",
+    "who": "the shop assistant",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You are in a clothes shop in Florence. Say what you are looking for, give your size and a color, try it on, and choose.",
+    "headline": "You can buy clothes in a shop",
+    "tasks": [
+      {
+        "id": "item",
+        "label": "Say what you are looking for",
+        "doneWhen": "You named a piece of clothing"
+      },
+      {
+        "id": "size",
+        "label": "Ask for a color and size",
+        "doneWhen": "You said your size or asked for a color"
+      },
+      {
+        "id": "try",
+        "label": "Try it on",
+        "doneWhen": "You asked to try it on"
+      },
+      {
+        "id": "choose",
+        "label": "Choose",
+        "doneWhen": "You chose one, took it, or said you'll think about it"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Buongiorno! Che cosa cerca?",
+        "en": "Good morning! What are you looking for?",
+        "you": "Buongiorno. Cerco una camicia.",
+        "keys": [
+          "camicia",
+          "pantaloni",
+          "scarpe",
+          "gonna",
+          "vestito",
+          "maglietta",
+          "cerco",
+          "avete"
+        ],
+        "hint": "Cerco una …",
+        "note": "",
+        "completes": "item"
+      },
+      {
+        "waiter": "Certo, le camicie sono a destra. Che taglia porta?",
+        "en": "Of course, the shirts are on the right. What size are you?",
+        "you": "Porto la quarantadue. Ce l'ha in blu?",
+        "keys": [
+          "porto",
+          "quaranta",
+          "quarantadue",
+          "quarantaquattro",
+          "quarantasei",
+          "quarantotto",
+          "trentotto",
+          "trentasei",
+          "cinquanta",
+          "blu",
+          "nero",
+          "nera",
+          "ce l ha",
+          "ce li ha",
+          "ce le ha"
+        ],
+        "hint": "Porto la …",
+        "note": "Or just your size: “La quarantadue”.",
+        "completes": "size"
+      },
+      {
+        "waiter": "Sì, ecco una camicia blu, taglia quarantadue.",
+        "en": "Yes, here is a blue shirt, size 42.",
+        "you": "Grazie. Posso provarla?",
+        "keys": [
+          "provarla",
+          "provarlo",
+          "provarli",
+          "provarle",
+          "posso",
+          "camerino"
+        ],
+        "hint": "Posso provarla?",
+        "note": "Use “provarla” for una camicia, “provarlo” for un vestito.",
+        "completes": "try"
+      },
+      {
+        "waiter": "Allora, come va? Ho anche quella in nero. Quale preferisce?",
+        "en": "So, how is it? I also have that one in black. Which one do you prefer?",
+        "you": "Va bene. Preferisco questa. La prendo.",
+        "keys": [
+          "preferisco",
+          "questa",
+          "questo",
+          "quella",
+          "quello",
+          "prendo",
+          "penso"
+        ],
+        "hint": "Preferisco questa. La prendo.",
+        "note": "Or “Ci penso” if you are not sure.",
+        "completes": "choose"
+      }
+    ],
+    "closing": {
+      "waiter": "Perfetto! Grazie mille.",
+      "en": "Perfect! Thank you very much."
+    },
+    "words": [
+      "camicia",
+      "taglia",
+      "camerino"
+    ]
+  },
+  "guide": {
+    "intro": "Asking for clothes, colors and sizes, trying things on and choosing.",
+    "notes": [
+      {
+        "title": "Lo, la, li, le: “it” and “them”",
+        "text": "To say “it” or “them” about a thing, Italian uses a small word that matches the thing. Use lo for a masculine thing (il vestito), la for a feminine thing (la gonna), li for masculine things (i pantaloni), and le for feminine things (le scarpe). It goes before the verb: “Lo prendo” (I'll take it). With a verb ending in -are, like provare, it joins the end and the last e drops: “Posso provarlo?” You saw this before in “Posso vederlo?”",
+        "examples": [
+          {
+            "es": "Lo prendo",
+            "en": "I'll take it (il vestito)"
+          },
+          {
+            "es": "La prendo",
+            "en": "I'll take it (la gonna)"
+          },
+          {
+            "es": "Li prendo",
+            "en": "I'll take them (i pantaloni)"
+          },
+          {
+            "es": "Posso provarla?",
+            "en": "Can I try it on? (la camicia)"
+          }
+        ]
+      },
+      {
+        "title": "Ce l'ha? Do you have it?",
+        "text": "“Ce l'ha?” means “Do you have it?” and uses Lei, so it's right for shop staff. Before ha, lo and la become l': “Ce l'ha in blu?” For more than one thing, say li or le in full: “Ce li ha in nero?” (the pants), “Ce le ha in nero?” (the shoes).",
+        "examples": [
+          {
+            "es": "Ce l'ha in blu?",
+            "en": "Do you have it in blue?"
+          },
+          {
+            "es": "Ce li ha in nero?",
+            "en": "Do you have them in black?"
+          },
+          {
+            "es": "Ce le ha in nero?",
+            "en": "Do you have them in black? (le scarpe)"
+          }
+        ]
+      },
+      {
+        "title": "Questo and quello",
+        "text": "Questo means “this one”, for something near you. Quello means “that one”, for something over there. They end in -a for a feminine thing: questa camicia, quella gonna. You don't need the noun if it's clear: “Preferisco questa” (I prefer this one).",
+        "examples": [
+          {
+            "es": "Preferisco questo",
+            "en": "I prefer this one"
+          },
+          {
+            "es": "Preferisco quella",
+            "en": "I prefer that one (la gonna)"
+          },
+          {
+            "es": "Questa camicia",
+            "en": "This shirt"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Camicia",
+        "tip": "ci sounds like the ch in “chair”, and the i is almost silent: ka-MEE-cha."
+      },
+      {
+        "word": "Maglietta",
+        "tip": "gli sounds like the lli in “million”, and hold the double t a little longer: mahl-YET-ta."
+      },
+      {
+        "word": "Quello",
+        "tip": "qu is “kw”, and hold the double l a moment: KWEL-lo. “Questo” is KWEH-sto."
+      }
+    ],
+    "regional": [
+      {
+        "en": "That's forty (euros / francs)",
+        "spain": "Sono quaranta euro",
+        "latam": "Sono quaranta franchi",
+        "note": "Ticino is in Switzerland, so prices are in Swiss francs."
+      },
+      {
+        "en": "On special offer",
+        "spain": "In offerta",
+        "latam": "In azione",
+        "note": "In Ticino you see “azione” on shop signs for a special price."
+      },
+      {
+        "en": "The fitting room",
+        "spain": "Il camerino",
+        "latam": "Il camerino",
+        "note": "Same word in both, and sizes like “la quarantadue” work the same."
+      }
+    ]
+  }
+}

@@ -1,0 +1,484 @@
+{
+  "id": 2,
+  "topic": "At the café (level A1)\nGrammar for this unit: un/uno/una; il/lo/la; vorrei.\nThe learner should be able to say: I can order a drink and food; I can ask the price; I can pay.\nCheckpoint role-play (get it done, played by sunny): Ordering at a bar counter.\nThe guide covers: Un, uno, una; Il, lo, la.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Ordering a drink: Un caffè, per favore (A coffee, please); Un cappuccino (A cappuccino); Vorrei un'acqua (I'd like a water)\n2. Ordering food: Un cornetto (A croissant); Un panino (A sandwich); Vorrei una pizza (I'd like a pizza)\n3. Asking the price: Quanto costa? (How much is it?); Quant'è? (How much is the total?); Sono sei euro (That's six euros)\n4. Paying: Il conto, per favore (The bill, please); Posso pagare con la carta? (Can I pay by card?); Ecco a Lei (Here you are)\n5. Review: Un caffè, per favore (A coffee, please); Vorrei un panino (I'd like a sandwich); Il conto, per favore (The bill, please)",
+  "unit": {
+    "title": "At the café",
+    "goal": "Order food and drink, ask the price, pay",
+    "example": "Un caffè, per favore. Il conto, per favore.",
+    "canDo": "I can order a drink and food, ask the price and pay",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Ordering a drink",
+      "phrases": [
+        {
+          "es": "Un caffè, per favore",
+          "en": "A coffee, please"
+        },
+        {
+          "es": "Un cappuccino",
+          "en": "A cappuccino"
+        },
+        {
+          "es": "Vorrei un'acqua",
+          "en": "I would like a water"
+        },
+        {
+          "es": "Un tè",
+          "en": "A tea"
+        },
+        {
+          "es": "Per favore",
+          "en": "Please"
+        },
+        {
+          "es": "Per me, un tè",
+          "en": "For me, a tea"
+        }
+      ],
+      "speak": {
+        "es": "Vorrei un'acqua",
+        "en": "I would like a water"
+      },
+      "tip": "“Vorrei” has a double r: roll it and hold it a little longer, and say “ei” like the “ay” in “day”: vor-RAY. In “acqua”, hold the k sound for a moment: AHK-kwa. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ciao! Cosa prendi?",
+        "en": "Hi! What are you having?",
+        "accept": [
+          "caffe",
+          "te",
+          "cappuccino",
+          "acqua"
+        ],
+        "hint": "Un cappuccino, per favore.",
+        "tip": "Choose a drink: “Un caffè”, “Un tè”, “Un cappuccino” or “Un'acqua”.",
+        "reply": "Perfetto! Arriva subito.",
+        "replyEn": "Perfect! It's coming right away."
+      }
+    },
+    {
+      "title": "Ordering food",
+      "phrases": [
+        {
+          "es": "Un cornetto",
+          "en": "A croissant"
+        },
+        {
+          "es": "Un panino",
+          "en": "A sandwich"
+        },
+        {
+          "es": "Vorrei una pizza",
+          "en": "I would like a pizza"
+        },
+        {
+          "es": "Uno spuntino",
+          "en": "A snack"
+        },
+        {
+          "es": "Per me, un panino",
+          "en": "For me, a sandwich"
+        },
+        {
+          "es": "Un cornetto e un cappuccino",
+          "en": "A croissant and a cappuccino"
+        }
+      ],
+      "speak": {
+        "es": "Vorrei una pizza",
+        "en": "I would like a pizza"
+      },
+      "tip": "In “pizza”, the double z is a “ts” sound held for a moment: PEET-tsa. It is not the “zz” of English “buzz”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "E da mangiare?",
+        "en": "And to eat?",
+        "accept": [
+          "cornetto",
+          "panino",
+          "pizza",
+          "spuntino"
+        ],
+        "hint": "Un cornetto, per favore.",
+        "tip": "Choose some food: “Un cornetto”, “Un panino” or “Una pizza”.",
+        "reply": "Ottimo!",
+        "replyEn": "Great!"
+      }
+    },
+    {
+      "title": "Asking the price",
+      "phrases": [
+        {
+          "es": "Quanto costa?",
+          "en": "How much is it?"
+        },
+        {
+          "es": "Quant'è?",
+          "en": "How much is the total?"
+        },
+        {
+          "es": "Sono sei euro",
+          "en": "That's six euros"
+        },
+        {
+          "es": "Costa due euro",
+          "en": "It costs two euros"
+        },
+        {
+          "es": "Quanto costa un cornetto?",
+          "en": "How much is a croissant?"
+        },
+        {
+          "es": "È un euro",
+          "en": "It's one euro"
+        }
+      ],
+      "speak": {
+        "es": "Quant'è?",
+        "en": "How much is the total?"
+      },
+      "tip": "Say “quant'è” as one word, with the stress on the last sound: kwan-TEH. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ecco il cappuccino. Altro?",
+        "en": "Here's the cappuccino. Anything else?",
+        "accept": [
+          "quant e",
+          "quanto e",
+          "quanto costa"
+        ],
+        "hint": "No, grazie. Quant'è?",
+        "tip": "Ask the price: “Quant'è?” or “Quanto costa?”",
+        "reply": "Sono due euro.",
+        "replyEn": "That's two euros."
+      }
+    },
+    {
+      "title": "Paying",
+      "phrases": [
+        {
+          "es": "Il conto, per favore",
+          "en": "The bill, please"
+        },
+        {
+          "es": "Posso pagare con la carta?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "es": "Ecco a Lei",
+          "en": "Here you are"
+        },
+        {
+          "es": "Pago in contanti",
+          "en": "I'll pay in cash"
+        },
+        {
+          "es": "Lo scontrino",
+          "en": "The receipt"
+        },
+        {
+          "es": "Grazie mille",
+          "en": "Thanks a lot"
+        }
+      ],
+      "speak": {
+        "es": "Posso pagare con la carta?",
+        "en": "Can I pay by card?"
+      },
+      "tip": "“Posso” has a double s: hold the s a moment longer, POS-so. Every vowel is clear and short: pa-GAH-reh, KAR-ta. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sono sei euro. Carta o contanti?",
+        "en": "That's six euros. Card or cash?",
+        "accept": [
+          "carta",
+          "contanti"
+        ],
+        "hint": "Posso pagare con la carta?",
+        "tip": "Say how you will pay: “Posso pagare con la carta?” or “Pago in contanti”.",
+        "reply": "Certo! Ecco lo scontrino.",
+        "replyEn": "Of course! Here's the receipt."
+      }
+    },
+    {
+      "title": "Café review",
+      "phrases": [
+        {
+          "es": "Un caffè, per favore",
+          "en": "A coffee, please"
+        },
+        {
+          "es": "Vorrei un panino",
+          "en": "I would like a sandwich"
+        },
+        {
+          "es": "Quant'è?",
+          "en": "How much is the total?"
+        },
+        {
+          "es": "Il conto, per favore",
+          "en": "The bill, please"
+        },
+        {
+          "es": "Posso pagare con la carta?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "es": "Un cappuccino e un cornetto, per favore",
+          "en": "A cappuccino and a croissant, please"
+        }
+      ],
+      "speak": {
+        "es": "Un cappuccino e un cornetto, per favore",
+        "en": "A cappuccino and a croissant, please"
+      },
+      "tip": "Keep it smooth, in one breath, and hold the double sounds: kap-poo-CHEE-no, kor-NET-to. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buongiorno! Cosa desidera?",
+        "en": "Good morning! What would you like?",
+        "accept": [
+          "caffe",
+          "te",
+          "cappuccino",
+          "acqua",
+          "cornetto",
+          "panino",
+          "pizza",
+          "spuntino"
+        ],
+        "hint": "Un caffè e un cornetto, per favore.",
+        "tip": "Order something: a drink, some food, or both.",
+        "reply": "Benissimo! Arriva subito.",
+        "replyEn": "Great! It's coming right away."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Quanto costa?",
+      "Quant'è?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Per favore",
+      "words": [
+        "piacere"
+      ]
+    },
+    {
+      "phrase": "Il conto, per favore",
+      "words": [
+        "piacere"
+      ]
+    },
+    {
+      "phrase": "Un caffè, per favore",
+      "words": [
+        "piacere"
+      ]
+    },
+    {
+      "phrase": "Grazie mille",
+      "words": [
+        "tante"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the bar",
+    "who": "the barista",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You are at the counter of a bar (a café) in Rome. Order a drink and something to eat, ask how much it is, and pay.",
+    "headline": "You can order at a bar counter",
+    "tasks": [
+      {
+        "id": "drink",
+        "label": "Order a drink",
+        "doneWhen": "You named a drink"
+      },
+      {
+        "id": "food",
+        "label": "Order food",
+        "doneWhen": "You named something to eat"
+      },
+      {
+        "id": "price",
+        "label": "Ask the price",
+        "doneWhen": "You asked in Italian"
+      },
+      {
+        "id": "pay",
+        "label": "Pay",
+        "doneWhen": "You asked to pay by card or said how you will pay"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Buongiorno! Cosa desidera?",
+        "en": "Good morning! What would you like?",
+        "you": "Buongiorno. Un caffè, per favore.",
+        "keys": [
+          "caffe",
+          "te",
+          "cappuccino",
+          "acqua"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "drink"
+      },
+      {
+        "waiter": "Certo. E da mangiare?",
+        "en": "Of course. And to eat?",
+        "you": "Un cornetto, per favore.",
+        "keys": [
+          "cornetto",
+          "panino",
+          "pizza",
+          "spuntino"
+        ],
+        "hint": "un cornetto",
+        "note": "",
+        "completes": "food"
+      },
+      {
+        "waiter": "Ecco il caffè e il cornetto.",
+        "en": "Here's the coffee and the croissant.",
+        "you": "Grazie. Quant'è?",
+        "keys": [
+          "quant",
+          "quanto",
+          "costa"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "price"
+      },
+      {
+        "waiter": "Sono due euro.",
+        "en": "That's two euros.",
+        "you": "Posso pagare con la carta?",
+        "keys": [
+          "carta",
+          "contanti",
+          "pago",
+          "ecco",
+          "conto"
+        ],
+        "hint": "",
+        "note": "Or “Pago in contanti” for cash.",
+        "completes": "pay"
+      }
+    ],
+    "closing": {
+      "waiter": "Certo! Ecco lo scontrino. Grazie!",
+      "en": "Of course! Here's the receipt. Thank you!"
+    },
+    "words": [
+      "cornetto",
+      "carta",
+      "scontrino"
+    ]
+  },
+  "guide": {
+    "intro": "Ordering, asking the price and paying at an Italian bar.",
+    "notes": [
+      {
+        "title": "Un, uno, una",
+        "text": "Every noun is masculine or feminine, and the word for “a” matches it. Masculine words take un: un caffè, un panino. They take uno when the word starts with s plus another consonant, or with z: uno spuntino. Feminine words take una: una pizza. Before a vowel, una becomes un': un'acqua. Most words ending in -o are masculine and most ending in -a are feminine, but learn each word together with its un or una.",
+        "examples": [
+          {
+            "es": "Un cornetto",
+            "en": "A croissant"
+          },
+          {
+            "es": "Uno spuntino",
+            "en": "A snack"
+          },
+          {
+            "es": "Una pizza",
+            "en": "A pizza"
+          },
+          {
+            "es": "Un'acqua",
+            "en": "A water"
+          }
+        ]
+      },
+      {
+        "title": "Il, lo, la",
+        "text": "The word for “the” follows the same pattern. Masculine words take il: il conto. Where you say uno, you say lo: lo scontrino. Feminine words take la: la carta. Before a vowel, both lo and la become l': l'acqua.",
+        "examples": [
+          {
+            "es": "Il conto",
+            "en": "The bill"
+          },
+          {
+            "es": "Lo scontrino",
+            "en": "The receipt"
+          },
+          {
+            "es": "La carta",
+            "en": "The card"
+          },
+          {
+            "es": "L'acqua",
+            "en": "The water"
+          }
+        ]
+      },
+      {
+        "title": "Vorrei and Lei",
+        "text": "“Vorrei” means “I would like”. It is the polite way to order, and it works everywhere. “Voglio” means “I want” and can sound too direct to a waiter. Staff at the bar speak to you with Lei, the polite “you”, and you use it back: “Ecco a Lei” means “Here you are”. To a friend, you'd say “Ecco a te”.",
+        "examples": [
+          {
+            "es": "Vorrei un'acqua",
+            "en": "I would like a water"
+          },
+          {
+            "es": "Ecco a Lei",
+            "en": "Here you are (polite)"
+          },
+          {
+            "es": "Ecco a te",
+            "en": "Here you are (to a friend)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Caffè",
+        "tip": "Hold the double f a moment longer, and stress the last sound, marked by the accent: kaf-FEH."
+      },
+      {
+        "word": "Cappuccino",
+        "tip": "Hold the double p, and say cc before i like the “ch” in “cheese”: kap-poo-CHEE-no."
+      },
+      {
+        "word": "Quant'è",
+        "tip": "Say it as one word, with qu like the “qu” in “quick”: kwan-TEH."
+      }
+    ],
+    "regional": [
+      {
+        "en": "That's six euros / francs",
+        "spain": "Sono sei euro",
+        "latam": "Sono sei franchi",
+        "note": "Ticino is in Switzerland, so prices are in Swiss francs (franchi), not euros."
+      },
+      {
+        "en": "A croissant",
+        "spain": "Un cornetto",
+        "latam": "Una brioche",
+        "note": "In Ticino, and in Milan and the north of Italy too, many people say brioche (bree-OSH)."
+      },
+      {
+        "en": "A small strong coffee",
+        "spain": "Un caffè",
+        "latam": "Un espresso",
+        "note": "In Italy, un caffè is a small espresso. In Ticino, un caffè is often a longer coffee, so ask for un espresso if you want the small strong one."
+      }
+    ]
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "id": 6,
+  "topic": "Checking into a hotel (level A1)\nGrammar for this unit: c'è/ci sono; articulated prepositions explained.\nThe learner should be able to say: I can check in; I can choose a room; I can report a problem.\nCheckpoint role-play (get it done, played by pip): Checking in at a hotel and reporting a problem.\nThe guide covers: C'è and ci sono; Nel, sul, alla: preposition plus \"the\".\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. At reception: Ho una prenotazione (I have a booking); Per due notti (For two nights); Ecco il passaporto (Here is my passport)\n2. Choosing a room: Vorrei una camera doppia (I'd like a double room); Con bagno (With a bathroom); Quanto costa a notte? (How much per night?)\n3. Keys, wifi and elevator: La chiave (The key); Qual è la password del wifi? (What is the wifi password?); Dov'è l'ascensore? (Where is the elevator?)\n4. A problem in the room: La doccia non funziona (The shower doesn't work); Non ci sono asciugamani (There are no towels); Mi può aiutare? (Can you help me?)\n5. Review: Ho una prenotazione (I have a booking); La doccia non funziona (The shower doesn't work); Mi può aiutare? (Can you help me?)",
+  "unit": {
+    "title": "Checking into a hotel",
+    "goal": "Check in, choose a room, ask about the key and the wifi, and report a problem",
+    "example": "Ho una prenotazione. La doccia non funziona.",
+    "canDo": "I can check in, choose a room and report a problem at a hotel",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "At reception",
+      "phrases": [
+        {
+          "es": "Ho una prenotazione",
+          "en": "I have a booking (reservation)"
+        },
+        {
+          "es": "A nome Smith",
+          "en": "Under the name Smith"
+        },
+        {
+          "es": "Per due notti",
+          "en": "For two nights"
+        },
+        {
+          "es": "Per una notte",
+          "en": "For one night"
+        },
+        {
+          "es": "Ecco il passaporto",
+          "en": "Here is my passport"
+        },
+        {
+          "es": "Buonasera, ho una prenotazione",
+          "en": "Good evening, I have a booking"
+        }
+      ],
+      "speak": {
+        "es": "Buonasera, ho una prenotazione",
+        "en": "Good evening, I have a booking"
+      },
+      "tip": "The “h” in “ho” is silent: just say “oh”. In “prenotazione”, “zi” sounds like “ts”: pray-no-ta-TSYOH-nay. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buonasera! Per quante notti?",
+        "en": "Good evening! For how many nights?",
+        "accept": [
+          "per _ notti",
+          "_ notti",
+          "per una notte",
+          "una notte",
+          "per _ notte"
+        ],
+        "hint": "Per … notti.",
+        "tip": "Say how many nights: “Per una notte” or “Per due notti”.",
+        "reply": "Perfetto. Il passaporto, per favore.",
+        "replyEn": "Perfect. Your passport, please."
+      }
+    },
+    {
+      "title": "Choosing a room",
+      "phrases": [
+        {
+          "es": "Vorrei una camera doppia",
+          "en": "I would like a double room"
+        },
+        {
+          "es": "Una camera singola",
+          "en": "A single room"
+        },
+        {
+          "es": "Con bagno",
+          "en": "With a bathroom"
+        },
+        {
+          "es": "Con colazione",
+          "en": "With breakfast"
+        },
+        {
+          "es": "Quanto costa a notte?",
+          "en": "How much is it per night?"
+        },
+        {
+          "es": "C'è la colazione?",
+          "en": "Is there breakfast?"
+        }
+      ],
+      "speak": {
+        "es": "Vorrei una camera doppia",
+        "en": "I would like a double room"
+      },
+      "tip": "“Doppia” has a double p: hold the p a moment before you let it go, DOHP-pya. The double r in “vorrei” is a quick roll: vor-RAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Che camera desidera?",
+        "en": "What kind of room would you like?",
+        "accept": [
+          "vorrei una camera _",
+          "una camera _",
+          "camera _",
+          "doppia",
+          "singola",
+          "una doppia",
+          "una singola",
+          "vorrei una _"
+        ],
+        "hint": "Vorrei una camera …, con bagno.",
+        "tip": "Choose a room: “Una camera singola” or “Una camera doppia”.",
+        "reply": "Certo, abbiamo una camera per Lei.",
+        "replyEn": "Of course, we have a room for you."
+      }
+    },
+    {
+      "title": "Keys, wifi and elevator",
+      "phrases": [
+        {
+          "es": "La chiave",
+          "en": "The key"
+        },
+        {
+          "es": "La chiave, per favore",
+          "en": "The key, please"
+        },
+        {
+          "es": "Qual è la password del wifi?",
+          "en": "What is the wifi password?"
+        },
+        {
+          "es": "Dov'è l'ascensore?",
+          "en": "Where is the elevator?"
+        },
+        {
+          "es": "Al primo piano",
+          "en": "On the first floor (one floor up)"
+        },
+        {
+          "es": "A che ora è la colazione?",
+          "en": "What time is breakfast?"
+        }
+      ],
+      "speak": {
+        "es": "Dov'è l'ascensore?",
+        "en": "Where is the elevator?"
+      },
+      "tip": "“Sc” before e sounds like “sh”, and dov'è and l'ascensore flow together: doh-VEH la-shen-SOH-ray. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ecco la chiave. Ha domande?",
+        "en": "Here is the key. Do you have any questions?",
+        "accept": [
+          "qual e la password _",
+          "password",
+          "dov e l ascensore",
+          "ascensore",
+          "a che ora e la colazione",
+          "colazione",
+          "a che ora _"
+        ],
+        "hint": "Qual è la password del wifi?",
+        "tip": "Ask about the wifi, the elevator or breakfast.",
+        "reply": "Ecco, è tutto qui.",
+        "replyEn": "Here, it's all here."
+      }
+    },
+    {
+      "title": "A problem in the room",
+      "phrases": [
+        {
+          "es": "C'è un problema",
+          "en": "There is a problem"
+        },
+        {
+          "es": "La doccia non funziona",
+          "en": "The shower doesn't work"
+        },
+        {
+          "es": "Il wifi non funziona",
+          "en": "The wifi doesn't work"
+        },
+        {
+          "es": "Non c'è acqua calda",
+          "en": "There is no hot water"
+        },
+        {
+          "es": "Non ci sono asciugamani",
+          "en": "There are no towels"
+        },
+        {
+          "es": "Mi può aiutare?",
+          "en": "Can you help me?"
+        }
+      ],
+      "speak": {
+        "es": "Non ci sono asciugamani",
+        "en": "There are no towels"
+      },
+      "tip": "“Ci” sounds like “chee”, and “sciu” sounds like “shoo”: non chee SOH-no ah-shoo-ga-MAH-nee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buonasera, reception. Come posso aiutarLa?",
+        "en": "Good evening, reception. How can I help you?",
+        "accept": [
+          "_ non funziona",
+          "non funziona",
+          "non c e _",
+          "non ci sono _",
+          "c e un problema",
+          "mi puo aiutare"
+        ],
+        "hint": "C'è un problema: … non funziona.",
+        "tip": "Say what is wrong: “La doccia non funziona” or “Non ci sono asciugamani”.",
+        "reply": "Mi dispiace! Arrivo subito.",
+        "replyEn": "I'm sorry! I'm coming right away."
+      }
+    },
+    {
+      "title": "Hotel review",
+      "phrases": [
+        {
+          "es": "Ho una prenotazione",
+          "en": "I have a booking (reservation)"
+        },
+        {
+          "es": "Per due notti",
+          "en": "For two nights"
+        },
+        {
+          "es": "Vorrei una camera doppia",
+          "en": "I would like a double room"
+        },
+        {
+          "es": "Dov'è l'ascensore?",
+          "en": "Where is the elevator?"
+        },
+        {
+          "es": "La doccia non funziona",
+          "en": "The shower doesn't work"
+        },
+        {
+          "es": "Mi può aiutare?",
+          "en": "Can you help me?"
+        }
+      ],
+      "speak": {
+        "es": "Scusi, la doccia non funziona",
+        "en": "Excuse me, the shower doesn't work"
+      },
+      "tip": "“Doccia” has a double c: hold it, DOHT-cha. In “funziona”, “zi” sounds like “ts”: foon-TSYOH-na. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buonasera! Desidera?",
+        "en": "Good evening! How can I help you?",
+        "accept": [
+          "ho una prenotazione",
+          "prenotazione",
+          "vorrei una camera _",
+          "camera",
+          "per _ notti",
+          "per una notte"
+        ],
+        "hint": "Buonasera, ho una prenotazione a nome ….",
+        "tip": "Say you have a booking, or ask for a room.",
+        "reply": "Benvenuto! Il passaporto, per favore.",
+        "replyEn": "Welcome! Your passport, please."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Ecco il passaporto",
+      "words": [
+        "mio"
+      ]
+    },
+    {
+      "phrase": "Con bagno",
+      "words": [
+        "il"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the hotel",
+    "who": "the receptionist",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You arrive at a small hotel in Florence in the evening. You have a booking. Check in, say how long you are staying, and ask about the elevator or the wifi. Later, something in your room doesn't work: call reception.",
+    "headline": "You can check in and report a problem at a hotel",
+    "tasks": [
+      {
+        "id": "checkin",
+        "label": "Say you have a booking",
+        "doneWhen": "You said you have a booking"
+      },
+      {
+        "id": "nights",
+        "label": "Say how many nights",
+        "doneWhen": "You said the number of nights"
+      },
+      {
+        "id": "ask",
+        "label": "Ask a question",
+        "doneWhen": "You asked about the elevator, the wifi or breakfast"
+      },
+      {
+        "id": "problem",
+        "label": "Report a problem",
+        "doneWhen": "You said what doesn't work or what is missing"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Buonasera! Desidera?",
+        "en": "Good evening! How can I help you?",
+        "you": "Buonasera, ho una prenotazione.",
+        "keys": [
+          "prenotazione",
+          "nome",
+          "camera"
+        ],
+        "hint": "Ho una prenotazione a nome …",
+        "note": "",
+        "completes": "checkin"
+      },
+      {
+        "waiter": "Perfetto. Per quante notti?",
+        "en": "Perfect. For how many nights?",
+        "you": "Per due notti.",
+        "keys": [
+          "notti",
+          "notte",
+          "una",
+          "due",
+          "tre",
+          "quattro",
+          "cinque"
+        ],
+        "hint": "Per … notti.",
+        "note": "Then give your passport: “Ecco il passaporto.”",
+        "completes": "nights"
+      },
+      {
+        "waiter": "Grazie. Ecco la chiave. La camera è al primo piano.",
+        "en": "Thank you. Here is the key. The room is on the first floor (one floor up).",
+        "you": "Grazie. Dov'è l'ascensore?",
+        "keys": [
+          "ascensore",
+          "password",
+          "wifi",
+          "colazione"
+        ],
+        "hint": "Dov'è l'ascensore?",
+        "note": "Or ask “Qual è la password del wifi?”",
+        "completes": "ask"
+      },
+      {
+        "waiter": "(Più tardi, al telefono) Reception, buonasera. Come posso aiutarLa?",
+        "en": "(Later, on the phone) Reception, good evening. How can I help you?",
+        "you": "C'è un problema: la doccia non funziona.",
+        "keys": [
+          "funziona",
+          "problema",
+          "non c e",
+          "non ci sono",
+          "aiutare"
+        ],
+        "hint": "C'è un problema: … non funziona.",
+        "note": "Or “Non ci sono asciugamani” if there are no towels.",
+        "completes": "problem"
+      }
+    ],
+    "closing": {
+      "waiter": "Mi dispiace! Arrivo subito.",
+      "en": "I'm sorry! I'm coming right away."
+    },
+    "words": [
+      "prenotazione",
+      "notti",
+      "ascensore",
+      "doccia",
+      "funziona"
+    ]
+  },
+  "guide": {
+    "intro": "Checking in, choosing a room and reporting a problem.",
+    "notes": [
+      {
+        "title": "C'è and ci sono",
+        "text": "C'è means “there is”, for one thing. Ci sono means “there are”, for more than one. Put non in front to say there isn't or there aren't any: “Non c'è acqua calda”, “Non ci sono asciugamani”. With a question voice, the same words ask: “C'è la colazione?” (Is there breakfast?). C'è is short for ci è, so it always has the apostrophe.",
+        "examples": [
+          {
+            "es": "C'è un problema",
+            "en": "There is a problem"
+          },
+          {
+            "es": "Non c'è acqua calda",
+            "en": "There is no hot water"
+          },
+          {
+            "es": "Non ci sono asciugamani",
+            "en": "There are no towels"
+          }
+        ]
+      },
+      {
+        "title": "Nel, sul, alla: preposition plus “the”",
+        "text": "Small words like a (to, at), di (of), in (in) and su (on) join with the word for “the” and become one word. a + il = al, a + la = alla, a + le = alle. di + il = del. in + il = nel. su + il = sul. You already know some: “Vado alla stazione”, “Ci vediamo al bar?”, “Alle sette”. Now: “Al primo piano” (on the first floor) and “la password del wifi” (the password of the wifi).",
+        "examples": [
+          {
+            "es": "Al primo piano",
+            "en": "On the first floor (one floor up)"
+          },
+          {
+            "es": "La password del wifi",
+            "en": "The wifi password"
+          },
+          {
+            "es": "Vado alla stazione",
+            "en": "I'm going to the station"
+          },
+          {
+            "es": "Nel bagno",
+            "en": "In the bathroom"
+          }
+        ]
+      },
+      {
+        "title": "Lei at the hotel",
+        "text": "Hotel staff say Lei to you, and you say Lei to them. “Mi può aiutare?” (Can you help me?) is the Lei form. The staff may say “Come posso aiutarLa?” (How can I help you?). In Italy the first floor (primo piano) is one floor above the street. The street level is the piano terra.",
+        "examples": [
+          {
+            "es": "Mi può aiutare?",
+            "en": "Can you help me?"
+          },
+          {
+            "es": "Scusi, la doccia non funziona",
+            "en": "Excuse me, the shower doesn't work"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Prenotazione",
+        "tip": "“zi” sounds like “ts”, and the stress is near the end: pray-no-ta-TSYOH-nay."
+      },
+      {
+        "word": "Doccia",
+        "tip": "Double c: hold it a moment before the “ch” sound: DOHT-cha."
+      },
+      {
+        "word": "Chiave",
+        "tip": "“ch” before i or e is a hard k sound: KYAH-vay. And “sc” before i or e is “sh”: ah-shoo-ga-MAH-nee (asciugamani)."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A booking (reservation)",
+        "spain": "Una prenotazione",
+        "latam": "Una riservazione (also una prenotazione)",
+        "note": "In Ticino you often hear riservazione; prenotazione is understood everywhere."
+      },
+      {
+        "en": "The money you pay with",
+        "spain": "Euro",
+        "latam": "Franchi (Swiss francs)",
+        "note": "In Ticino prices are in francs: “Sono cento franchi a notte”."
+      },
+      {
+        "en": "A mobile (cell) phone",
+        "spain": "Il cellulare",
+        "latam": "Il natel",
+        "note": "Useful if the hotel asks for your phone number."
+      }
+    ]
+  }
+}
