@@ -25,6 +25,15 @@ export const PROFILE: Record<CourseId, { language: string; /** The two heroes of
     // Words of other regions, or of the other Romance languages, a draft for Italy shouldn't use.
     avoid: {},
   },
+  de: {
+    language: "German",
+    hero: { f: "Anna", m: "Paul" },
+    variety: "the German of Germany",
+    regional: "where Germany, Austria and Switzerland differ; put Germany in `spain` and the other in `latam`",
+    extra: "- Nouns always start with a capital letter. Write ß and the umlauts (ä, ö, ü) always: never ae, oe, ue, and ss only where German writes it (dass, muss, essen). Sie and its forms (Ihnen, Ihr) are capitalized.\n- Give the article with every noun the learner meets (der Tisch, die Tür, das Haus), so gender is learned with the word.\n- Strangers, staff, shops, hotels and older people get Sie, and the learner says Sie to them; friends, family, children and peers get du. Teach each where the outline says so.\n- Verb second: the verb is the second element of a main clause (Heute gehe ich nach Hause). At the end of a subordinate clause (weil, dass) the verb goes last, but keep A1 sentences simple and avoid subordinate clauses before the unit teaches them.\n- In `accept` patterns and checkpoint `keys`, ä, ö, ü and ß are matched without their marks (ä is a, ö is o, ü is u, ß is ss): write \"ich mochte\", \"fur mich\", \"heisse\", never the marked letter, and keep the words whole.\n- A speech recognizer writes numbers as digits, so accept both for numbers when it matters.\n- Translate what the German says: “Ich möchte…” is “I would like…”, “Ich will…” is “I want…”.\n",
+    // Words of Austrian or Swiss German a draft for Germany shouldn't use.
+    avoid: { servus: "Hallo or Tschüss", grüezi: "Guten Tag", jänner: "Januar", paradeiser: "Tomate", erdäpfel: "Kartoffeln", sackerl: "Tüte" },
+  },
   fr: {
     language: "French",
     hero: { f: "Ana", m: "Hugo" },

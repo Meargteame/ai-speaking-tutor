@@ -8,7 +8,7 @@ import type { BuddyKind } from "@/components/buddy/Buddy";
  * only course. It means "the phrase in the course's language", whatever that is.
  */
 
-export type CourseId = "es" | "fr" | "it";
+export type CourseId = "es" | "fr" | "it" | "de";
 
 /** About a course: what it is called, and how its language is spoken and heard. */
 export type CourseMeta = {
