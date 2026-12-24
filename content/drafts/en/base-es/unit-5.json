@@ -1,0 +1,674 @@
+{
+  "id": 5,
+  "topic": "Días, horas y hacer planes (nivel A1)\nGramática de esta unidad: on/at; Are you free?; going to.\nEl alumno debe poder decir: Puedo decir el día y la hora; puedo quedar con alguien.\nJuego de rol final (hacer planes, con Pip): Hacer un plan con un amigo nuevo (Pip) para el fin de semana: día, hora y lugar.\nLa guía trata: \"Thirteen\" frente a \"thirty\", el acento en \"-teen\" y \"-ty\"; la \"th\" de \"Thursday\"; \"at\" y \"on\" débiles al hablar rápido.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Días: What day is it? (preguntar el día); It's Monday (el día de hoy); I'm free on Saturday (un día libre); See you on Friday (quedar para verse)\n2. Decir la hora: What time is it? (preguntar la hora); It's half past three (3:30); It's a quarter to five (4:45); At seven o'clock (una hora del reloj)\n3. ¿Estás libre?: Are you free tomorrow? (preguntar a un amigo); Sorry, I'm busy (decir que no con amabilidad); I'm free after six (una hora libre); How about Sunday? (una propuesta)\n4. Hacer un plan: Let's meet at the park (un plan con lugar); What time should we meet? (preguntar la hora); I'm going to see a movie (un plan); Sounds good! (decir que sí)\n5. Repaso: Are you free on Saturday? (invitar); I'm going to be at home (un plan); See you at six (la hora); Sounds good (aceptar)",
+  "unit": {
+    "title": "Días, horas y hacer planes",
+    "goal": "Decir el día y la hora, preguntar si alguien está libre y quedar para verse",
+    "example": "Are you free on Saturday? Let's meet at the park. See you at six!",
+    "canDo": "Puedo decir el día y la hora, y puedo quedar con alguien",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Los días",
+      "phrases": [
+        {
+          "es": "What day is it?",
+          "en": "Preguntar el día"
+        },
+        {
+          "es": "It's Monday",
+          "en": "El día de hoy"
+        },
+        {
+          "es": "It's Thursday",
+          "en": "Hoy es el cuarto día de la semana"
+        },
+        {
+          "es": "Today is Wednesday",
+          "en": "Decir qué día es hoy"
+        },
+        {
+          "es": "I'm free on Saturday",
+          "en": "Un día libre"
+        },
+        {
+          "es": "See you on Friday",
+          "en": "Quedar para verse"
+        }
+      ],
+      "speak": {
+        "es": "It's Thursday",
+        "en": "Hoy es el cuarto día de la semana"
+      },
+      "tip": "Para la “th”, pon la punta de la lengua entre los dientes y sopla suave: THURZ-day. No digas “t”, “s” ni “f”. La “ur” suena como la “ir” de “bird”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! What day is it today?",
+        "en": "Maya te pregunta qué día es hoy.",
+        "accept": [
+          "it s _",
+          "it is _",
+          "today is _",
+          "today s _",
+          "monday",
+          "tuesday",
+          "wednesday",
+          "thursday",
+          "friday",
+          "saturday",
+          "sunday"
+        ],
+        "hint": "It's …",
+        "tip": "Di el día: “It's Monday”, o solo el día.",
+        "reply": "Thanks! I never know what day it is.",
+        "replyEn": "Maya te da las gracias y dice que siempre se olvida del día."
+      }
+    },
+    {
+      "title": "Decir la hora",
+      "phrases": [
+        {
+          "es": "What time is it?",
+          "en": "Preguntar la hora"
+        },
+        {
+          "es": "It's ten o'clock",
+          "en": "10:00"
+        },
+        {
+          "es": "It's three thirty",
+          "en": "3:30"
+        },
+        {
+          "es": "It's two fifteen",
+          "en": "2:15"
+        },
+        {
+          "es": "It's four forty-five",
+          "en": "4:45"
+        },
+        {
+          "es": "At seven o'clock",
+          "en": "Una hora del reloj"
+        }
+      ],
+      "speak": {
+        "es": "It's four forty-five",
+        "en": "4:45"
+      },
+      "tip": "En “forty”, los estadounidenses dicen la t rápida y suave, como la r de “pero”: FOR-dee. Termina “five” con una v de verdad, no una b: toca el labio de abajo con los dientes de arriba. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "What time is it now?",
+        "en": "Maya te pregunta la hora.",
+        "accept": [
+          "it s _ o clock",
+          "it is _ o clock",
+          "it s half past _",
+          "it is half past _",
+          "it s a quarter past _",
+          "it is a quarter past _",
+          "it s a quarter to _",
+          "it is a quarter to _",
+          "it s _ _",
+          "it is _ _",
+          "it s _",
+          "it is _",
+          "_ o clock",
+          "half past _",
+          "a quarter past _",
+          "a quarter to _",
+          "quarter past _",
+          "quarter to _",
+          "_",
+          "one",
+          "two",
+          "three",
+          "four",
+          "five",
+          "six",
+          "seven",
+          "eight",
+          "nine",
+          "ten",
+          "eleven",
+          "twelve",
+          "_ thirty",
+          "_ fifteen",
+          "_ forty five"
+        ],
+        "hint": "It's … o'clock.",
+        "tip": "Di la hora: “It's ten o'clock” o “It's half past three”.",
+        "reply": "Thanks! Oh, I'm late!",
+        "replyEn": "Maya te da las gracias y dice que llega tarde."
+      }
+    },
+    {
+      "title": "¿Estás libre?",
+      "phrases": [
+        {
+          "es": "Are you free tomorrow?",
+          "en": "Preguntar a un amigo"
+        },
+        {
+          "es": "Yes, I'm free",
+          "en": "Decir que sí"
+        },
+        {
+          "es": "Sorry, I'm busy",
+          "en": "Decir que no con amabilidad"
+        },
+        {
+          "es": "I'm busy on Monday",
+          "en": "Un día sin tiempo libre"
+        },
+        {
+          "es": "I'm free after six",
+          "en": "Una hora libre"
+        },
+        {
+          "es": "How about Sunday?",
+          "en": "Una propuesta"
+        }
+      ],
+      "speak": {
+        "es": "Are you free tomorrow?",
+        "en": "Preguntar a un amigo"
+      },
+      "tip": "“Free” tiene una i larga, como en “see”. Marca el centro de “tomorrow”: tuh-MAR-oh. Sube la voz al final, como en una pregunta. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Are you free tomorrow?",
+        "en": "Maya te pregunta si estás libre mañana.",
+        "accept": [
+          "yes",
+          "no",
+          "sorry",
+          "no sorry",
+          "yes i m free",
+          "yes i am free",
+          "i m free",
+          "i am free",
+          "yes i m free after _",
+          "yes i am free after _",
+          "i m free after _",
+          "i am free after _",
+          "after _",
+          "sorry i m busy",
+          "sorry i am busy",
+          "no sorry i m busy",
+          "no sorry i am busy",
+          "no i m busy",
+          "no i am busy",
+          "i m busy",
+          "i am busy",
+          "sorry i m busy how about _",
+          "sorry i am busy how about _",
+          "how about _"
+        ],
+        "hint": "Yes, I'm free after …",
+        "tip": "Di que sí o que no: “Yes, I'm free after six” o “Sorry, I'm busy”.",
+        "reply": "Okay, thanks for telling me!",
+        "replyEn": "Maya dice que vale y te da las gracias."
+      }
+    },
+    {
+      "title": "Hacer un plan",
+      "phrases": [
+        {
+          "es": "Let's meet at the park",
+          "en": "Un plan con lugar"
+        },
+        {
+          "es": "Let's meet at the station",
+          "en": "Otro lugar para quedar"
+        },
+        {
+          "es": "What time should we meet?",
+          "en": "Preguntar la hora"
+        },
+        {
+          "es": "I'm going to see a movie",
+          "en": "Un plan"
+        },
+        {
+          "es": "I'm going to visit the museum",
+          "en": "Otro plan"
+        },
+        {
+          "es": "Sounds good!",
+          "en": "Decir que sí"
+        }
+      ],
+      "speak": {
+        "es": "I'm going to see a movie",
+        "en": "Un plan"
+      },
+      "tip": "Al hablar normal, los estadounidenses dicen “going to” rápido, como “gonna”: I'm GON-na see a MOO-vee. “Movie” tiene una u larga, como en “food”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "What are you going to do on Saturday?",
+        "en": "Maya te pregunta qué plan tienes para el sábado.",
+        "accept": [
+          "i m going to _",
+          "i am going to _",
+          "i m going to _ _",
+          "i am going to _ _",
+          "i m going to _ _ _",
+          "i am going to _ _ _",
+          "i m going to _ _ _ _",
+          "i am going to _ _ _ _",
+          "i m gonna _",
+          "i m gonna _ _",
+          "i m gonna _ _ _",
+          "i m gonna _ _ _ _",
+          "going to _ _",
+          "going to _ _ _"
+        ],
+        "hint": "I'm going to …",
+        "tip": "Di tu plan: “I'm going to see a movie”.",
+        "reply": "Sounds good! Have fun.",
+        "replyEn": "A Maya le gusta tu plan y te dice que lo pases bien."
+      }
+    },
+    {
+      "title": "Repaso de planes",
+      "phrases": [
+        {
+          "es": "Are you free on Saturday?",
+          "en": "Invitar"
+        },
+        {
+          "es": "I'm going to be at home",
+          "en": "Un plan"
+        },
+        {
+          "es": "Let's meet at the park",
+          "en": "Un plan con lugar"
+        },
+        {
+          "es": "What time should we meet?",
+          "en": "Preguntar la hora"
+        },
+        {
+          "es": "See you at six",
+          "en": "La hora"
+        },
+        {
+          "es": "Sounds good!",
+          "en": "Decir que sí"
+        }
+      ],
+      "speak": {
+        "es": "Are you free on Saturday?",
+        "en": "Invitar"
+      },
+      "tip": "Al hablar rápido, “on” es corto y débil, con una vocal floja: are you FREE un SAT-er-day? Marca el principio de “Saturday” y di su t rápida y suave, como la r de “pero”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! Are you free on Saturday?",
+        "en": "Maya te pregunta si estás libre el sábado.",
+        "accept": [
+          "yes",
+          "no",
+          "sorry",
+          "no sorry",
+          "sounds good",
+          "yes sounds good",
+          "yes i m free",
+          "yes i am free",
+          "i m free",
+          "i am free",
+          "yes i m free after _",
+          "yes i am free after _",
+          "i m free after _",
+          "i am free after _",
+          "after _",
+          "sorry i m busy",
+          "sorry i am busy",
+          "no sorry i m busy",
+          "i m busy",
+          "i am busy",
+          "i m going to be at home",
+          "i am going to be at home",
+          "sorry i m going to be at home",
+          "sorry i am going to be at home",
+          "how about _",
+          "sorry i m busy how about _"
+        ],
+        "hint": "Yes, I'm free after …",
+        "tip": "Di que sí o que no: “Yes, I'm free after six” o “Sorry, I'm busy”.",
+        "reply": "Okay! See you soon.",
+        "replyEn": "Maya dice que vale, hasta pronto."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "I'm free on Saturday",
+      "words": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Sunday"
+      ]
+    },
+    {
+      "phrase": "See you on Friday",
+      "words": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    {
+      "phrase": "It's Monday",
+      "words": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ]
+    },
+    {
+      "phrase": "At seven o'clock",
+      "words": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "six",
+        "eight",
+        "nine",
+        "ten",
+        "eleven",
+        "twelve"
+      ]
+    },
+    {
+      "phrase": "How about Sunday?",
+      "words": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "tomorrow"
+      ]
+    },
+    {
+      "phrase": "Let's meet at the park",
+      "words": [
+        "station",
+        "café",
+        "hotel",
+        "museum"
+      ]
+    },
+    {
+      "phrase": "Let's meet at the station",
+      "words": [
+        "park",
+        "café",
+        "hotel",
+        "museum"
+      ]
+    },
+    {
+      "phrase": "See you at six",
+      "words": [
+        "one",
+        "two",
+        "three",
+        "four",
+        "five",
+        "seven",
+        "eight",
+        "nine",
+        "ten",
+        "eleven",
+        "twelve"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Hacer planes",
+    "who": "Pip, tu nuevo amigo",
+    "kind": "pip",
+    "prop": "",
+    "scene": "Te encuentras con Pip, un amigo nuevo, en un café de Chicago. Hagan un plan para el fin de semana: elijan un día, un lugar y una hora para verse.",
+    "headline": "Puedes quedar con alguien",
+    "tasks": [
+      {
+        "id": "day",
+        "label": "Di cuándo estás libre",
+        "doneWhen": "Dijiste que sí o nombraste un día"
+      },
+      {
+        "id": "place",
+        "label": "Elige un lugar",
+        "doneWhen": "Dijiste dónde quedar"
+      },
+      {
+        "id": "time",
+        "label": "Elige una hora",
+        "doneWhen": "Dijiste una hora del reloj"
+      },
+      {
+        "id": "agree",
+        "label": "Acepta el plan",
+        "doneWhen": "Dijiste que sí al plan o te despediste hasta ese día"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! Are you free on Saturday?",
+        "en": "Pip te pregunta si estás libre el sábado.",
+        "you": "Yes, I'm free on Saturday.",
+        "keys": [
+          "yes",
+          "free",
+          "busy",
+          "how about",
+          "monday",
+          "tuesday",
+          "wednesday",
+          "thursday",
+          "friday",
+          "saturday",
+          "sunday",
+          "tomorrow"
+        ],
+        "hint": "Yes, I'm free on …",
+        "note": "O “Sorry, I'm busy. How about Sunday?”",
+        "completes": "day"
+      },
+      {
+        "waiter": "Great! Where should we meet?",
+        "en": "Pip se alegra y pregunta dónde quedar.",
+        "you": "Let's meet at the park.",
+        "keys": [
+          "meet",
+          "park",
+          "station",
+          "cafe",
+          "hotel",
+          "museum"
+        ],
+        "hint": "Let's meet at the …",
+        "note": "",
+        "completes": "place"
+      },
+      {
+        "waiter": "The park? I like that. What time should we meet?",
+        "en": "A Pip le gusta el lugar y pregunta a qué hora quedar.",
+        "you": "At ten o'clock.",
+        "keys": [
+          "o clock",
+          "half past",
+          "quarter",
+          "after",
+          "one",
+          "two",
+          "three",
+          "four",
+          "five",
+          "six",
+          "seven",
+          "eight",
+          "nine",
+          "ten",
+          "eleven",
+          "twelve"
+        ],
+        "hint": "At … o'clock.",
+        "note": "O “At half past ten.”",
+        "completes": "time"
+      },
+      {
+        "waiter": "Ten o'clock on Saturday, at the park. I'm going to bring some cookies!",
+        "en": "Pip repite el plan y dice que va a llevar galletas.",
+        "you": "Sounds good! See you on Saturday.",
+        "keys": [
+          "sounds good",
+          "good",
+          "see you",
+          "great",
+          "okay",
+          "yes",
+          "thanks"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "agree"
+      }
+    ],
+    "closing": {
+      "waiter": "See you on Saturday! Bye!",
+      "en": "Pip dice que se ven el sábado y se despide."
+    },
+    "words": [
+      "free",
+      "busy",
+      "meet",
+      "park"
+    ]
+  },
+  "guide": {
+    "intro": "Decir el día y la hora, preguntar si alguien está libre y quedar para verse.",
+    "notes": [
+      {
+        "title": "¿On o at?",
+        "text": "Usa on con los días: on Monday, on Saturday. Usa at con las horas: at six, at seven o'clock. Usa at también con lugares para quedar: at the park, at the station. Con today y tomorrow no pongas nada delante: di “Are you free tomorrow?”, no “on tomorrow”.",
+        "examples": [
+          {
+            "es": "I'm free on Saturday",
+            "en": "on + un día"
+          },
+          {
+            "es": "See you at six",
+            "en": "at + una hora"
+          },
+          {
+            "es": "Let's meet at the park",
+            "en": "at + un lugar"
+          }
+        ]
+      },
+      {
+        "title": "Are you free? Preguntar y decir que no con amabilidad",
+        "text": "Para preguntar algo de sí o no, pon are antes de you: “You are free” pasa a “Are you free?”. Responde “Yes, I'm free” o “Sorry, I'm busy”. Decir “sorry” primero hace el no más amable, y “How about Sunday?” ofrece otro día. En inglés hay un solo “you” para todos (tú y usted). Para ser educado, añade please, sorry o thanks, y usa could para pedir: “Could you meet at six?”. Con desconocidos puedes decir sir o ma'am.",
+        "examples": [
+          {
+            "es": "Are you free tomorrow?",
+            "en": "Preguntar a un amigo"
+          },
+          {
+            "es": "Sorry, I'm busy",
+            "en": "Decir que no con amabilidad"
+          },
+          {
+            "es": "How about Sunday?",
+            "en": "Ofrecer otro día"
+          }
+        ]
+      },
+      {
+        "title": "Planes con going to",
+        "text": "Para un plan, di I'm going to + un verbo: I'm going to see a movie, I'm going to be at home. El verbo va en su forma simple: “to see”, nunca “to seeing”. Al hablar normal, los estadounidenses dicen “gonna”: I'm gonna see a movie. Puedes decirlo así, pero escribe going to.",
+        "examples": [
+          {
+            "es": "I'm going to see a movie",
+            "en": "Un plan"
+          },
+          {
+            "es": "I'm going to be at home",
+            "en": "Un plan para quedarse en casa"
+          },
+          {
+            "es": "I'm going to visit the museum",
+            "en": "Otro plan"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Thirteen or thirty?",
+        "tip": "El acento las diferencia. Thirteen tiene una i larga y el acento al final: thur-TEEN. Thirty lleva el acento al principio, y los estadounidenses dicen la t rápida y suave, como la r de “pero”: THUR-dee. Pasa lo mismo con fourteen y forty, fifteen y fifty. Si alguien duda, pregunta: “Thirteen or thirty?”"
+      },
+      {
+        "word": "Thursday",
+        "tip": "Para la th, pon la punta de la lengua entre los dientes y sopla suave. No digas t, s ni f. La ur suena como la ir de bird, y la s zumba como una abeja (zzz): THURZ-day."
+      },
+      {
+        "word": "See you at six",
+        "tip": "Al hablar rápido, at y on son cortos y débiles, con una vocal floja: at suena casi “ut” y on casi “un”. Marca mejor la palabra importante: see-ya-ut-SIX, see-ya-un-FRY-day."
+      }
+    ],
+    "regional": [
+      {
+        "en": "¿A qué hora quedamos?",
+        "spain": "What time should we meet?",
+        "latam": "What time should we meet?",
+        "note": "Shall es correcto en todas partes, pero al hablar normal los estadounidenses suelen decir should."
+      },
+      {
+        "en": "El sábado y el domingo",
+        "spain": "On the weekend",
+        "latam": "At the weekend",
+        "note": "Los estadounidenses dicen “on the weekend”: I'm free on the weekend."
+      },
+      {
+        "en": "Nos vemos el viernes",
+        "spain": "See you Friday",
+        "latam": "See you on Friday",
+        "note": "Los estadounidenses a menudo quitan on delante del día: See you Friday!"
+      },
+      {
+        "en": "3:30",
+        "spain": "Three thirty",
+        "latam": "Half past three",
+        "note": "En EE. UU. las dos formas están bien, pero suelen leer los números: It's three thirty."
+      },
+      {
+        "en": "4:45",
+        "spain": "Four forty-five",
+        "latam": "A quarter to five",
+        "note": "Los estadounidenses entienden “a quarter to five” y a menudo dicen “four forty-five”."
+      },
+      {
+        "en": "Voy a ver una película",
+        "spain": "A movie",
+        "latam": "A film",
+        "note": "Los estadounidenses dicen movie y “go to the movies”."
+      }
+    ]
+  }
+}

@@ -30,6 +30,10 @@ safe version. Nothing about the existing courses changes.
 - **Prompts**: the drafter and reviewer say "speakers of Spanish, French, Italian,
   German and Portuguese" for the English course instead of "English speakers".
 
+## Spanish drafts
+
+All 25 units have a Spanish draft in `content/drafts/en/base-es/` (made with `--base es`, not yet read by a Spanish speaker, not yet applied to the course).
+
 ## What is pending
 
 1. Applying a base-language draft to the course: a `tr` on phrases, and per-base

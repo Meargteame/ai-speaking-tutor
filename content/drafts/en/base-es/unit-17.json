@@ -1,0 +1,582 @@
+{
+  "id": 17,
+  "topic": "¿Qué has hecho? (nivel A2)\nGramática de esta unidad: el presente perfecto.\nEl alumno podrá decir: Puedo decir lo que he hecho; puedo contar novedades.\nJuego de rol final (cuéntame, con Momo): Le cuentas a Momo lo que has hecho hoy y qué hay de nuevo.\nLa guía trata: las terminaciones \"-ed\" /t/ /d/ /id/ en \"worked\", \"played\", \"wanted\"; \"have\" débil en \"I've\"; participios irregulares.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Hoy: I've had breakfast (hecho hoy); I've just arrived (hace un momento); I haven't eaten yet (todavía no); Have you finished? (preguntar)\n2. Ya, todavía no: I've already seen it (ya); I haven't called her yet (todavía no); Has he arrived yet? (preguntar); Not yet (respuesta corta)\n3. Experiencias: I've been to Mexico (un lugar); I've never tried sushi (nunca); Have you ever ridden a horse? (preguntar); Yes, I have (respuesta corta)\n4. Noticias: I've found a new job (noticia); She's moved to Boston (noticia); We've bought a car (noticia); Guess what! I've passed my exam (contar una noticia)\n5. Repaso: I've had breakfast (hecho); I haven't eaten yet (todavía no); Have you ever been to Spain? (preguntar); I've got news (noticia)",
+  "unit": {
+    "title": "¿Qué has hecho?",
+    "goal": "Decir lo que has hecho hoy, hablar de tus experiencias y contar novedades",
+    "example": "I've had breakfast. Guess what! I've found a new job.",
+    "canDo": "Puedo decir lo que he hecho y contar mis novedades",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Hoy",
+      "phrases": [
+        {
+          "es": "I've had breakfast",
+          "en": "Ya he desayunado"
+        },
+        {
+          "es": "I've just arrived",
+          "en": "Acabo de llegar"
+        },
+        {
+          "es": "I haven't eaten yet",
+          "en": "Todavía no he comido"
+        },
+        {
+          "es": "Have you finished?",
+          "en": "Para preguntar si alguien ya terminó"
+        },
+        {
+          "es": "I've worked a lot today",
+          "en": "Hoy he trabajado mucho"
+        },
+        {
+          "es": "I've finished my work",
+          "en": "Ya he terminado mi trabajo"
+        }
+      ],
+      "speak": {
+        "es": "I've had breakfast",
+        "en": "Ya he desayunado"
+      },
+      "tip": "Di “I've” como un solo sonido, como “aiv” (ai como en “hay”), y deja vibrar la v hasta “had”. La h de “had” es un soplo suave: no es muda ni suena fuerte como la j. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Good morning! What have you done today?",
+        "en": "¡Buenos días! ¿Qué has hecho hoy?",
+        "accept": [
+          "i ve had _",
+          "i have had _",
+          "i ve had breakfast",
+          "i have had breakfast",
+          "had breakfast",
+          "i ve worked _",
+          "i have worked _",
+          "i ve just arrived",
+          "i have just arrived",
+          "just arrived",
+          "i ve finished _",
+          "i have finished _",
+          "i haven t eaten yet",
+          "i have not eaten yet",
+          "not much",
+          "i ve finished",
+          "i have finished",
+          "finished my work",
+          "i ve eaten",
+          "i have eaten",
+          "worked a lot"
+        ],
+        "hint": "I've had breakfast and I've worked a lot today.",
+        "tip": "Di una cosa que has hecho: “I've had breakfast” o “I've finished my work”.",
+        "reply": "Great! You've had a busy morning.",
+        "replyEn": "¡Genial! Has tenido una mañana muy ocupada."
+      }
+    },
+    {
+      "title": "Ya, todavía no",
+      "phrases": [
+        {
+          "es": "I've already seen it",
+          "en": "Ya lo he visto"
+        },
+        {
+          "es": "I haven't called her yet",
+          "en": "Todavía no la he llamado"
+        },
+        {
+          "es": "Has he arrived yet?",
+          "en": "Para preguntar si él ya llegó"
+        },
+        {
+          "es": "Not yet",
+          "en": "Todavía no"
+        },
+        {
+          "es": "Yes, he's already here",
+          "en": "Sí, ya ha llegado"
+        },
+        {
+          "es": "I've already done it",
+          "en": "Ya está hecho"
+        }
+      ],
+      "speak": {
+        "es": "I haven't called her yet",
+        "en": "Todavía no la he llamado"
+      },
+      "tip": "“Called” tiene una sola sílaba: “cawld”. No añadas un sonido “ed”; termina con una d suave. En “haven't”, la t es muy ligera: “HAV-unt”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Have you called your mother today?",
+        "en": "¿Has llamado a tu madre hoy?",
+        "accept": [
+          "not yet",
+          "yes i have",
+          "no i haven t",
+          "no i have not",
+          "i haven t called her yet",
+          "i have not called her yet",
+          "i haven t called her",
+          "i ve already called her",
+          "i have already called her",
+          "i ve called her",
+          "i have called her",
+          "yes",
+          "no",
+          "already",
+          "called her",
+          "i called"
+        ],
+        "hint": "Not yet. I haven't called her yet.",
+        "tip": "Responde con “Not yet” o “Yes, I've already called her”.",
+        "reply": "Okay! Moms love a phone call.",
+        "replyEn": "¡Muy bien! A las madres les encanta una llamada."
+      }
+    },
+    {
+      "title": "Experiencias",
+      "phrases": [
+        {
+          "es": "I've been to Mexico",
+          "en": "He estado en México"
+        },
+        {
+          "es": "I've never tried sushi",
+          "en": "Nunca he probado el sushi"
+        },
+        {
+          "es": "Have you ever ridden a horse?",
+          "en": "Para preguntar por algo que has vivido"
+        },
+        {
+          "es": "Yes, I have",
+          "en": "Respuesta corta: sí"
+        },
+        {
+          "es": "No, I haven't",
+          "en": "Respuesta corta: no"
+        },
+        {
+          "es": "I've never been to Japan",
+          "en": "Nunca he estado en Japón"
+        }
+      ],
+      "speak": {
+        "es": "I've been to Mexico",
+        "en": "He estado en México"
+      },
+      "tip": "En inglés americano, “been” suena como “bin”, con una i corta como la de ship, no una “iin” larga. “To” es débil y rápido: “I've bin tuh MEX-i-co”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Have you ever been to the United States?",
+        "en": "¿Has estado alguna vez en Estados Unidos?",
+        "accept": [
+          "yes i have",
+          "no i haven t",
+          "no i have not",
+          "i ve been to _",
+          "i have been to _",
+          "i ve been there",
+          "i have been there",
+          "i ve never been _",
+          "i have never been _",
+          "i ve never been",
+          "i have never been",
+          "yes",
+          "no",
+          "never",
+          "not yet"
+        ],
+        "hint": "Yes, I have. I've been to …",
+        "tip": "Di “Yes, I have” o “No, I haven't”, y si puedes, añade un lugar.",
+        "reply": "Cool! There's a lot to see there.",
+        "replyEn": "¡Qué bien! Allí hay mucho que ver."
+      }
+    },
+    {
+      "title": "Noticias",
+      "phrases": [
+        {
+          "es": "I've found a new job",
+          "en": "Tengo un trabajo nuevo (noticia)"
+        },
+        {
+          "es": "She's moved to Boston",
+          "en": "Ella se ha mudado a Boston"
+        },
+        {
+          "es": "We've bought a car",
+          "en": "Hemos comprado un coche"
+        },
+        {
+          "es": "Guess what! I've passed my exam",
+          "en": "Para contar que aprobaste un examen"
+        },
+        {
+          "es": "Congratulations!",
+          "en": "Para felicitar por una buena noticia"
+        },
+        {
+          "es": "That's great news!",
+          "en": "Para reaccionar a una buena noticia"
+        }
+      ],
+      "speak": {
+        "es": "Guess what! I've passed my exam",
+        "en": "Para contar que aprobaste un examen"
+      },
+      "tip": "“Passed” termina en sonido t, así que suena igual que “past”: una sílaba, sin “ed”. Une “Guess what” en un solo “GHESS-wut” rápido. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! What's new?",
+        "en": "¡Hola! ¿Qué hay de nuevo?",
+        "accept": [
+          "i ve got a new _",
+          "i have got a new _",
+          "i ve got _",
+          "i have got _",
+          "i ve bought a _",
+          "i have bought a _",
+          "i ve passed my _",
+          "i have passed my _",
+          "i ve moved to _",
+          "i have moved to _",
+          "we ve bought a _",
+          "we have bought a _",
+          "she s moved to _",
+          "she has moved to _",
+          "guess what",
+          "a new _",
+          "i ve found a _",
+          "i have found a _",
+          "passed my _",
+          "bought a _",
+          "moved to _"
+        ],
+        "hint": "Guess what! I've found a new …",
+        "tip": "Cuenta una noticia: “I've found a new job” o “I've bought a car”.",
+        "reply": "Wow, that's great news! Congratulations!",
+        "replyEn": "¡Vaya, qué buena noticia! ¡Felicidades!"
+      }
+    },
+    {
+      "title": "Repaso: ¿qué has hecho?",
+      "phrases": [
+        {
+          "es": "I've had breakfast",
+          "en": "Ya he desayunado"
+        },
+        {
+          "es": "I haven't eaten yet",
+          "en": "Todavía no he comido"
+        },
+        {
+          "es": "Have you ever been to Spain?",
+          "en": "Para preguntar si alguien ha estado en España"
+        },
+        {
+          "es": "I've got news",
+          "en": "Tengo una noticia"
+        },
+        {
+          "es": "I've just arrived",
+          "en": "Acabo de llegar"
+        },
+        {
+          "es": "That's great news!",
+          "en": "Para reaccionar a una buena noticia"
+        }
+      ],
+      "speak": {
+        "es": "Have you ever been to Spain?",
+        "en": "Para preguntar si alguien ha estado en España"
+      },
+      "tip": "Empieza “Spain” directamente con s, sin una e delante: di “Spain”, no “eh-Spain”. Sube la voz al final, porque es una pregunta de sí o no. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! You look happy. What's new?",
+        "en": "¡Hola! Te veo feliz. ¿Qué hay de nuevo?",
+        "accept": [
+          "i ve got news",
+          "i have got news",
+          "i ve got a new _",
+          "i have got a new _",
+          "i ve got _",
+          "i ve bought a _",
+          "i have bought a _",
+          "i ve passed my _",
+          "i have passed my _",
+          "i ve moved to _",
+          "i have moved to _",
+          "i ve been to _",
+          "i have been to _",
+          "we ve bought a _",
+          "we have bought a _",
+          "guess what",
+          "a new _",
+          "i ve found a _",
+          "i have found a _",
+          "passed my _",
+          "bought a _",
+          "moved to _",
+          "i have got _",
+          "she s moved to _",
+          "she has moved to _"
+        ],
+        "hint": "I've got news! I've found a new …",
+        "tip": "Empieza con “I've got news!” y luego cuenta la novedad.",
+        "reply": "That's great news! Congratulations!",
+        "replyEn": "¡Qué buena noticia! ¡Felicidades!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "I've found a new job",
+      "words": [
+        "have"
+      ]
+    },
+    {
+      "phrase": "I've got news",
+      "words": [
+        "have"
+      ]
+    },
+    {
+      "phrase": "That's great news!",
+      "words": [
+        "good"
+      ]
+    },
+    {
+      "phrase": "Have you finished?",
+      "words": [
+        "done"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "¿Qué hay de nuevo?",
+    "who": "tu amiga Momo",
+    "kind": "momo",
+    "prop": "",
+    "scene": "Te encuentras con tu amiga Momo por la tarde. Cuéntale lo que has hecho hoy y lo que todavía no has hecho, responde una pregunta sobre tu vida y cuéntale tu noticia.",
+    "headline": "Puedes decir lo que has hecho y contar tus novedades",
+    "tasks": [
+      {
+        "id": "done",
+        "label": "Di lo que has hecho hoy",
+        "doneWhen": "Dijiste una cosa que has hecho hoy"
+      },
+      {
+        "id": "notyet",
+        "label": "Di lo que todavía no has hecho",
+        "doneWhen": "Dijiste algo que todavía no has hecho"
+      },
+      {
+        "id": "ever",
+        "label": "Habla de una experiencia",
+        "doneWhen": "Dijiste si has estado allí o no"
+      },
+      {
+        "id": "news",
+        "label": "Cuenta tu noticia",
+        "doneWhen": "Le contaste a Momo algo nuevo"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! How are you? What have you done today?",
+        "en": "¡Hola! ¿Qué tal? ¿Qué has hecho hoy?",
+        "you": "I'm good, thanks. I've had breakfast and I've worked a lot today.",
+        "keys": [
+          "had",
+          "worked",
+          "finished",
+          "arrived",
+          "done"
+        ],
+        "hint": "I've had breakfast.",
+        "note": "O “I've just arrived” o “I've finished my work”.",
+        "completes": "done"
+      },
+      {
+        "waiter": "Nice! Have you had lunch yet?",
+        "en": "¡Qué bien! ¿Ya has almorzado?",
+        "you": "Not yet. I haven't had lunch yet.",
+        "keys": [
+          "not yet",
+          "haven t",
+          "have not",
+          "yet",
+          "already",
+          "no"
+        ],
+        "hint": "Not yet. I haven't had lunch yet.",
+        "note": "O “No, I haven't had lunch yet.”",
+        "completes": "notyet"
+      },
+      {
+        "waiter": "Me neither! Have you ever been to Japan?",
+        "en": "¡Yo tampoco! ¿Has estado alguna vez en Japón?",
+        "you": "No, I haven't. I've never been to Japan.",
+        "keys": [
+          "yes",
+          "no",
+          "been",
+          "never",
+          "have",
+          "haven t",
+          "have not"
+        ],
+        "hint": "No, I haven't.",
+        "note": "O “Yes, I have.”",
+        "completes": "ever"
+      },
+      {
+        "waiter": "Okay. So, what's new with you?",
+        "en": "Vale. Bueno, ¿y qué hay de nuevo?",
+        "you": "Guess what! I've found a new job.",
+        "keys": [
+          "got",
+          "bought",
+          "passed",
+          "moved",
+          "new",
+          "news",
+          "guess"
+        ],
+        "hint": "I've found a new job.",
+        "note": "O “I've passed my exam” o “I've bought a car”.",
+        "completes": "news"
+      }
+    ],
+    "closing": {
+      "waiter": "Wow, that's great news! Congratulations!",
+      "en": "¡Vaya, qué buena noticia! ¡Felicidades!"
+    },
+    "words": [
+      "yet",
+      "already",
+      "never",
+      "news"
+    ]
+  },
+  "guide": {
+    "intro": "Decir lo que has hecho hoy, hablar de tus experiencias y contar tus novedades.",
+    "notes": [
+      {
+        "title": "I've, she's, haven't: el presente perfecto",
+        "text": "Usa have o has más una forma pasada del verbo (worked, had, seen) para hablar de cosas hasta ahora, como hoy o toda tu vida. Es como “he trabajado” en español. Usa has con he, she e it. Al hablar, los americanos casi siempre lo acortan: I have = I've, we have = we've, she has = she's, have not = haven't. Para preguntar, pon have primero: “Have you finished?” Las respuestas cortas son “Yes, I have” y “No, I haven't”. Para ser educado, añade sir o ma'am: “Have you finished, ma'am?”",
+        "examples": [
+          {
+            "es": "I've worked a lot today",
+            "en": "Hoy he trabajado mucho"
+          },
+          {
+            "es": "She's moved to Boston",
+            "en": "Ella se ha mudado a Boston"
+          },
+          {
+            "es": "Have you finished?",
+            "en": "Para preguntar si alguien ya terminó"
+          },
+          {
+            "es": "No, I haven't",
+            "en": "Respuesta corta: no"
+          }
+        ]
+      },
+      {
+        "title": "Just, already, yet, ever, never",
+        "text": "Estas palabritas suelen ir con el presente perfecto. Just significa hace un momento. Already significa ya, antes de lo esperado. Yet significa hasta ahora, y va al final de las preguntas y de las frases con “not”. Ever pregunta por toda tu vida (alguna vez), y never significa nunca. Just, already, ever y never van entre have y el verbo: “I've just arrived”, “I've never tried sushi”.",
+        "examples": [
+          {
+            "es": "I've just arrived",
+            "en": "Acabo de llegar"
+          },
+          {
+            "es": "I've already seen it",
+            "en": "Ya lo he visto"
+          },
+          {
+            "es": "Has he arrived yet?",
+            "en": "Para preguntar si él ya llegó"
+          },
+          {
+            "es": "Have you ever ridden a horse?",
+            "en": "Para preguntar por algo que has vivido"
+          }
+        ]
+      },
+      {
+        "title": "Formas irregulares: had, been, seen, eaten",
+        "text": "La mayoría de los verbos añaden -ed: work → worked, play → played, pass → passed. Pero muchos verbos comunes tienen su propia forma, y simplemente se aprenden. Algunas son iguales al pasado simple: have → had, buy → bought. Otras son distintas: be → been, see → seen, eat → eaten, do → done, ride → ridden. Fíjate en “been to” para lugares que has visitado: “I've been to Mexico”.",
+        "examples": [
+          {
+            "es": "I've had breakfast",
+            "en": "Ya he desayunado"
+          },
+          {
+            "es": "We've bought a car",
+            "en": "Hemos comprado un coche"
+          },
+          {
+            "es": "I haven't eaten yet",
+            "en": "Todavía no he comido"
+          },
+          {
+            "es": "I've already done it",
+            "en": "Ya está hecho"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Worked, played, wanted",
+        "tip": "La terminación -ed tiene tres sonidos. Después de k, p, s, sh, ch suena t: “workt”, “past” (passed). Después de casi todos los demás sonidos suena d: “playd”, “cawld” (called). Solo después de t o d se añade una sílaba: “WAN-tid”. Así que worked y played tienen una sola sílaba, nunca “work-ed”."
+      },
+      {
+        "word": "I've",
+        "tip": "Aquí have es débil: di “I've” como un solo sonido, como “aiv” (ai como en “hay”), con una v que vibra (dientes de arriba sobre el labio de abajo, no como la b española). No te comas la v, porque “I've had breakfast” y “I had breakfast” deben sonar distintos."
+      },
+      {
+        "word": "Been",
+        "tip": "Los americanos lo dicen corto, como “bin”, con la i de ship. No lo alargues a un “been” largo como “bean”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Acabo de llegar",
+        "spain": "I just arrived",
+        "latam": "I've just arrived",
+        "note": "Los americanos suelen usar el pasado simple con just, already y yet. En EE. UU. las dos formas son correctas, y “I've just arrived” se entiende en todas partes."
+      },
+      {
+        "en": "¿Ya has comido?",
+        "spain": "Did you eat yet?",
+        "latam": "Have you eaten yet?",
+        "note": "En el habla diaria americana oirás mucho “Did you eat yet?”, a menudo dicho rápido, como “Jeet yet?”."
+      },
+      {
+        "en": "Tengo un trabajo nuevo (noticia)",
+        "spain": "I got a new job",
+        "latam": "I've got a new job",
+        "note": "En EE. UU., “I've got” normalmente solo significa “I have” (tengo), así que los americanos cuentan esta noticia con “I got a new job” o “I've found a new job”. “I've got news” (tengo una noticia) suena muy natural."
+      },
+      {
+        "en": "He estado de viaje",
+        "spain": "I've been on vacation",
+        "latam": "I've been on holiday",
+        "note": ""
+      },
+      {
+        "en": "Aprobé mi examen",
+        "spain": "I passed my test",
+        "latam": "I passed my exam",
+        "note": "Los americanos también dicen exam, pero test es más común en el día a día, para la escuela y para el examen de conducir."
+      }
+    ]
+  }
+}

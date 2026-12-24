@@ -1,0 +1,604 @@
+{
+  "id": 11,
+  "topic": "Mi día (nivel A1)\nGramática de esta unidad: presente simple y frecuencia; primer pasado simple.\nEl alumno debe poder decir: Puedo hablar de mi rutina diaria; puedo decir con qué frecuencia.\nRole-play del punto de control (cuéntame, con Maya): Contarle a Maya un día normal, de la mañana a la noche.\nLa guía trata: La -s del presente simple; \"gets up\", \"has\"; \"at\" e \"in the morning\" al hablar rápido.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Mañanas: I get up at seven (levantarse); I take a shower (asearse); I have breakfast at eight (una comida); I leave home at eight thirty (salir)\n2. Tardes y noches: I work until five (horario de trabajo); I go home by bus (transporte); I cook dinner at seven (una noche); I go to bed at eleven (dormir)\n3. Con qué frecuencia: I always have coffee (siempre); I usually walk to work (normalmente); I sometimes go to the gym (a veces); I never eat meat (nunca)\n4. Primero, luego: First I have breakfast (el primer paso); Then I go to work (el siguiente paso); After that I have lunch (un paso posterior); Finally I go home (el último paso)\n5. Repaso: I get up at seven (hora); I usually take the bus (costumbre); First, then, after that (orden); I go to bed at eleven (noche)",
+  "unit": {
+    "title": "Mi día",
+    "goal": "Habla de tu rutina diaria y di con qué frecuencia haces las cosas",
+    "example": "I get up at seven. I usually walk to work. First I have breakfast, then I go to work.",
+    "canDo": "Puedo hablar de mi rutina diaria y decir con qué frecuencia hago las cosas",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Mañanas",
+      "phrases": [
+        {
+          "es": "I get up at seven",
+          "en": "Me levanto a las 7:00"
+        },
+        {
+          "es": "I take a shower",
+          "en": "Me ducho"
+        },
+        {
+          "es": "I have breakfast at eight",
+          "en": "Desayuno a las 8:00"
+        },
+        {
+          "es": "I leave home at eight thirty",
+          "en": "Salgo de casa a las 8:30"
+        },
+        {
+          "es": "I get dressed",
+          "en": "Me visto"
+        },
+        {
+          "es": "What time do you get up?",
+          "en": "Preguntar a qué hora empieza alguien el día"
+        }
+      ],
+      "speak": {
+        "es": "I get up at seven",
+        "en": "Me levanto a las 7:00"
+      },
+      "tip": "Une las palabras: “get up at” suena como una sola, “geh-duh-pat”. La t entre vocales se vuelve rápida y suave, como la r de “pero”. En “seven”, la v vibra con los dientes de arriba sobre el labio de abajo; no es una b. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Good morning! What time do you get up?",
+        "en": "Maya te pregunta a qué hora te levantas",
+        "accept": [
+          "i get up at _",
+          "i get up at _ _",
+          "i get up at half past _",
+          "i get up at _ o clock",
+          "i wake up at _",
+          "i wake up at _ _",
+          "i usually get up at _",
+          "i usually get up at _ _",
+          "at _",
+          "at _ _",
+          "at half past _",
+          "at _ o clock",
+          "around _",
+          "around _ _",
+          "_ o clock",
+          "_"
+        ],
+        "hint": "I get up at …",
+        "tip": "Di una hora: “I get up at seven” o “At six thirty”.",
+        "reply": "Oh, nice!",
+        "replyEn": "Maya dice «¡qué bien!»"
+      }
+    },
+    {
+      "title": "Tardes y noches",
+      "phrases": [
+        {
+          "es": "I work until five",
+          "en": "Trabajo hasta las 5:00"
+        },
+        {
+          "es": "I go home by bus",
+          "en": "Vuelvo a casa en autobús"
+        },
+        {
+          "es": "I cook dinner at seven",
+          "en": "Preparo la cena a las 7:00"
+        },
+        {
+          "es": "I go to bed at eleven",
+          "en": "Me acuesto a las 11:00"
+        },
+        {
+          "es": "I watch TV in the evening",
+          "en": "Veo la tele después del trabajo"
+        },
+        {
+          "es": "What time do you go to bed?",
+          "en": "Preguntar a qué hora se acuesta alguien"
+        }
+      ],
+      "speak": {
+        "es": "I go to bed at eleven",
+        "en": "Me acuesto a las 11:00"
+      },
+      "tip": "Di “to” rápido y suave, como “tu” muy corto. “Bed” tiene una e corta, como en “red”, y se oye la d del final. Carga la fuerza en el medio de “eleven”: ih-LEV-un. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "And at night? What time do you go to bed?",
+        "en": "Maya te pregunta a qué hora te acuestas",
+        "accept": [
+          "i go to bed at _",
+          "i go to bed at _ _",
+          "i go to bed at half past _",
+          "i go to bed at _ o clock",
+          "i usually go to bed at _",
+          "i usually go to bed at _ _",
+          "at _",
+          "at _ _",
+          "at half past _",
+          "at _ o clock",
+          "around _",
+          "around _ _",
+          "_ o clock",
+          "_"
+        ],
+        "hint": "I go to bed at …",
+        "tip": "Di una hora: “I go to bed at eleven” o “At midnight”.",
+        "reply": "Good! Sleep is important.",
+        "replyEn": "Maya dice que dormir es importante"
+      }
+    },
+    {
+      "title": "Con qué frecuencia",
+      "phrases": [
+        {
+          "es": "I always have coffee",
+          "en": "Siempre tomo café"
+        },
+        {
+          "es": "I usually walk to work",
+          "en": "Normalmente voy andando al trabajo"
+        },
+        {
+          "es": "I sometimes go to the gym",
+          "en": "A veces voy al gimnasio"
+        },
+        {
+          "es": "I never eat meat",
+          "en": "Nunca como carne"
+        },
+        {
+          "es": "How often do you go to the gym?",
+          "en": "Preguntar cada cuánto va alguien"
+        },
+        {
+          "es": "I go to the gym twice a week",
+          "en": "Voy al gimnasio dos veces por semana"
+        }
+      ],
+      "speak": {
+        "es": "I usually walk to work",
+        "en": "Normalmente voy andando al trabajo"
+      },
+      "tip": "“Usually” se dice YOO-zhoo-uh-lee, con una “zh” suave como la s de “pleasure” (parecida a la ll argentina de “calle”). En “walk” la l no suena: “wawk”. “Work” tiene el sonido “ur”, como en “her”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "How often do you go to the gym?",
+        "en": "Maya te pregunta cada cuánto vas al gimnasio",
+        "accept": [
+          "always",
+          "usually",
+          "sometimes",
+          "never",
+          "not often",
+          "every day",
+          "once a week",
+          "twice a week",
+          "_ times a week",
+          "_ a week",
+          "i _ go to the gym",
+          "i go to the gym every day",
+          "i go to the gym once a week",
+          "i go to the gym twice a week",
+          "i go to the gym _ times a week",
+          "i go to the gym _ a week",
+          "i don t go to the gym",
+          "i do not go to the gym",
+          "i never go"
+        ],
+        "hint": "I sometimes go to the gym.",
+        "tip": "Usa always, usually, sometimes o never: “I never go to the gym.”",
+        "reply": "Great! Me too, sometimes.",
+        "replyEn": "Maya dice que ella también va a veces"
+      }
+    },
+    {
+      "title": "Primero, luego",
+      "phrases": [
+        {
+          "es": "First I have breakfast",
+          "en": "Primero desayuno"
+        },
+        {
+          "es": "Then I go to work",
+          "en": "Luego voy al trabajo"
+        },
+        {
+          "es": "After that I have lunch",
+          "en": "Después, como"
+        },
+        {
+          "es": "Finally I go home",
+          "en": "Por último, vuelvo a casa"
+        },
+        {
+          "es": "What do you do in the evening?",
+          "en": "Preguntar a alguien qué hace por la tarde"
+        },
+        {
+          "es": "In the evening, I relax",
+          "en": "Después del trabajo, descanso y me relajo"
+        }
+      ],
+      "speak": {
+        "es": "First I have breakfast",
+        "en": "Primero desayuno"
+      },
+      "tip": "“First” tiene el sonido “ur”, como en “her”, y termina con una s-t clara. Di “breakfast” como BREK-fust, no “break-fast”. La h de “have” es un soplo suave, como una j muy flojita; no es muda como en español. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "What do you do in the evening?",
+        "en": "Maya te pregunta qué haces por la tarde",
+        "accept": [
+          "first i _ _ then i _ _",
+          "first i _ _ then i _ _ _",
+          "first i _ dinner then i _ _",
+          "i cook dinner",
+          "i _ dinner",
+          "i watch tv",
+          "i _ tv",
+          "i relax",
+          "i go to the gym",
+          "i go to bed at _",
+          "i _ _",
+          "i _ _ _",
+          "i _",
+          "first i _ _",
+          "then i _ _",
+          "cook dinner",
+          "watch tv",
+          "relax"
+        ],
+        "hint": "First I cook dinner, then I watch TV.",
+        "tip": "Usa “first” y “then”: “First I cook dinner, then I relax.”",
+        "reply": "That sounds like a nice evening!",
+        "replyEn": "Maya dice que tu tarde suena muy bien"
+      }
+    },
+    {
+      "title": "Mi día: repaso",
+      "phrases": [
+        {
+          "es": "I get up at seven",
+          "en": "Me levanto a las 7:00"
+        },
+        {
+          "es": "I usually take the bus",
+          "en": "Normalmente voy en autobús"
+        },
+        {
+          "es": "First I have breakfast, then I go to work",
+          "en": "Primero desayuno, luego al trabajo"
+        },
+        {
+          "es": "I go to bed at eleven",
+          "en": "Me acuesto a las 11:00"
+        },
+        {
+          "es": "I always have coffee",
+          "en": "Siempre tomo café"
+        },
+        {
+          "es": "Yesterday I got up at nine",
+          "en": "Ayer me levanté a las 9:00"
+        }
+      ],
+      "speak": {
+        "es": "First I have breakfast, then I go to work",
+        "en": "Primero desayuno, luego al trabajo"
+      },
+      "tip": "Para “then”, pon la lengua entre los dientes y haz vibrar el sonido: no es una d fuerte ni una s. Haz una pausa corta después de “breakfast” y sigue de un tirón. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "And yesterday? What time did you get up?",
+        "en": "Maya te pregunta a qué hora te levantaste ayer",
+        "accept": [
+          "i got up at _",
+          "i got up at _ _",
+          "i got up at half past _",
+          "i got up at _ o clock",
+          "yesterday i got up at _",
+          "yesterday i got up at _ _",
+          "yesterday i got up at half past _",
+          "i woke up at _",
+          "i woke up at _ _",
+          "at _",
+          "at _ _",
+          "at half past _",
+          "at _ o clock",
+          "around _",
+          "around _ _",
+          "_"
+        ],
+        "hint": "Yesterday I got up at …",
+        "tip": "Para hablar de ayer, usa “got up”, no “get up”: “I got up at nine.”",
+        "reply": "Nice! A slow morning.",
+        "replyEn": "Maya dice que fue una mañana tranquila"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "I take a shower",
+      "words": [
+        "take"
+      ]
+    },
+    {
+      "phrase": "I have breakfast at eight",
+      "words": [
+        "eat"
+      ]
+    },
+    {
+      "phrase": "I cook dinner at seven",
+      "words": [
+        "make"
+      ]
+    },
+    {
+      "phrase": "I usually take the bus",
+      "words": [
+        "catch"
+      ]
+    },
+    {
+      "phrase": "Then I go to work",
+      "words": [
+        "Next"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Mi día",
+    "who": "Maya, tu tutora",
+    "kind": "maya",
+    "prop": "",
+    "scene": "Estás charlando con Maya. Cuéntale cómo es un día normal, de la mañana a la noche.",
+    "headline": "Puedes hablar de tu rutina diaria y decir con qué frecuencia haces las cosas",
+    "tasks": [
+      {
+        "id": "morning",
+        "label": "Di a qué hora te levantas",
+        "doneWhen": "Dijiste una hora de la mañana"
+      },
+      {
+        "id": "often",
+        "label": "Di cómo vas al trabajo",
+        "doneWhen": "Dijiste un medio de transporte, o usaste always, usually, sometimes o never"
+      },
+      {
+        "id": "order",
+        "label": "Di qué haces después",
+        "doneWhen": "Usaste first, then, after that o finally, o dijiste una actividad"
+      },
+      {
+        "id": "evening",
+        "label": "Habla de tu tarde",
+        "doneWhen": "Hablaste de la cena, la tele, relajarte o irte a dormir"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! Tell me about a normal day. What time do you get up?",
+        "en": "Maya te pregunta a qué hora te levantas un día normal",
+        "you": "I get up at seven.",
+        "keys": [
+          "up",
+          "at",
+          "around",
+          "half",
+          "one",
+          "two",
+          "three",
+          "four",
+          "five",
+          "six",
+          "seven",
+          "eight",
+          "nine",
+          "ten",
+          "eleven",
+          "twelve",
+          "thirty",
+          "fifteen"
+        ],
+        "hint": "I get up at …",
+        "note": "",
+        "completes": "morning"
+      },
+      {
+        "waiter": "Oh, nice! And how do you go to work?",
+        "en": "Maya te pregunta cómo vas al trabajo",
+        "you": "I usually take the bus.",
+        "keys": [
+          "always",
+          "usually",
+          "sometimes",
+          "never",
+          "bus",
+          "walk",
+          "train",
+          "foot",
+          "car",
+          "home",
+          "take",
+          "go",
+          "drive",
+          "by",
+          "subway",
+          "bike",
+          "work"
+        ],
+        "hint": "I usually take the bus.",
+        "note": "O “I always walk to work.”",
+        "completes": "often"
+      },
+      {
+        "waiter": "Nice. And what do you do after that?",
+        "en": "Maya te pregunta qué haces después",
+        "you": "Then I work until five, and after that I go home.",
+        "keys": [
+          "first",
+          "then",
+          "after",
+          "finally",
+          "work",
+          "lunch",
+          "home",
+          "study",
+          "gym"
+        ],
+        "hint": "Then I work until five, and after that I go home.",
+        "note": "",
+        "completes": "order"
+      },
+      {
+        "waiter": "Great. And in the evening?",
+        "en": "Maya te pregunta qué haces por la tarde",
+        "you": "I cook dinner, then I go to bed at eleven.",
+        "keys": [
+          "dinner",
+          "cook",
+          "tv",
+          "relax",
+          "bed",
+          "sleep",
+          "gym",
+          "watch"
+        ],
+        "hint": "I cook dinner, then I go to bed at …",
+        "note": "O “In the evening, I relax.”",
+        "completes": "evening"
+      }
+    ],
+    "closing": {
+      "waiter": "That sounds like a really nice day. Thanks for telling me!",
+      "en": "Maya dice que tu día suena muy bien y te da las gracias"
+    },
+    "words": [
+      "get up",
+      "usually",
+      "then",
+      "go to bed"
+    ]
+  },
+  "guide": {
+    "intro": "Hablar de tu día: qué haces, cuándo lo haces y con qué frecuencia.",
+    "notes": [
+      {
+        "title": "I get up, she gets up",
+        "text": "Para tu día normal, usa la forma simple del verbo: I get up, I work, I go. Esto es el presente simple. Con he, she o it, añade -s: she gets up, he works, she goes. Algunos verbos cambian más: “have” pasa a “has”, y “go” pasa a “goes”. Ya lo viste en la Unidad 8: “She starts at eight”, “He works at a bank”. Para hablar de ayer, el verbo cambia: “get up” pasa a “got up”.",
+        "examples": [
+          {
+            "es": "I get up at seven",
+            "en": "Yo: sin -s"
+          },
+          {
+            "es": "She gets up at seven",
+            "en": "Ella: añade -s"
+          },
+          {
+            "es": "He has breakfast at eight",
+            "en": "Él: have pasa a has"
+          },
+          {
+            "es": "Yesterday I got up at nine",
+            "en": "Ayer: get up pasa a got up"
+          }
+        ]
+      },
+      {
+        "title": "Always, usually, sometimes, never",
+        "text": "Estas palabras dicen con qué frecuencia. Ponlas después de I y antes de la acción: “I always have coffee”, no “I have always coffee”. Never ya significa “nunca”, así que no añadas “don't”: di “I never eat meat”. Para preguntar, di “How often do you…?” y responde con once a week, twice a week o three times a week.",
+        "examples": [
+          {
+            "es": "I always have coffee",
+            "en": "Siempre"
+          },
+          {
+            "es": "I usually walk to work",
+            "en": "Normalmente"
+          },
+          {
+            "es": "I sometimes go to the gym",
+            "en": "A veces"
+          },
+          {
+            "es": "I never eat meat",
+            "en": "Nunca"
+          },
+          {
+            "es": "I go to the gym twice a week",
+            "en": "Dos veces por semana"
+          }
+        ]
+      },
+      {
+        "title": "At seven, in the evening",
+        "text": "Usa “at” con la hora del reloj: at seven, at eight thirty. Usa “in the” con partes del día: in the morning, in the afternoon, in the evening. Pero se dice “at night”. Para ordenar tu día, usa first, then, after that y finally. Preguntar a otros por su día es amable. Si no entiendes la respuesta, pide con educación: “Could you say that again?”",
+        "examples": [
+          {
+            "es": "I cook dinner at seven",
+            "en": "At + una hora"
+          },
+          {
+            "es": "In the evening, I relax",
+            "en": "In the + parte del día"
+          },
+          {
+            "es": "First I have breakfast, then I go to work",
+            "en": "Dos pasos en orden"
+          },
+          {
+            "es": "Could you say that again?",
+            "en": "Una forma educada de pedir que repitan"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Gets up",
+        "tip": "Di la t y la s juntas, como el final de “cats”, y únelas a “up”: “geh-tsup”. No te comas la s: “she gets up”, no “she get up”."
+      },
+      {
+        "word": "Has",
+        "tip": "Empieza con un soplo suave para la h, como cuando echas el aliento en un cristal frío. La s final zumba como una abeja (zzz): “hazz”. En “goes” y “does” también zumba, y en “watches” se añade un “iz”: WAH-chiz."
+      },
+      {
+        "word": "At seven, in the morning",
+        "tip": "Al hablar rápido, “at” y “the” son muy cortitos y débiles. “At seven” suena como “uh-SEV-un”, e “in the morning” suena como “in-thuh-MOR-nin”. Pon la fuerza en la palabra de la hora, no en “at” ni en “in”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Asearse por la mañana",
+        "spain": "I take a shower",
+        "latam": "I take a shower",
+        "note": "Las dos formas valen. La mayoría de los estadounidenses dice “I take a shower” y “I take the bus”."
+      },
+      {
+        "en": "8:30",
+        "spain": "Eight thirty",
+        "latam": "Eight thirty",
+        "note": "Los estadounidenses entienden “eight thirty”, pero en el día a día suelen decir simplemente “eight thirty”."
+      },
+      {
+        "en": "8:45",
+        "spain": "A quarter to nine (or quarter of nine)",
+        "latam": "A quarter to nine",
+        "note": "Muchos estadounidenses dicen simplemente “eight forty-five”."
+      },
+      {
+        "en": "Sábado y domingo",
+        "spain": "On the weekend",
+        "latam": "At the weekend",
+        "note": "Un estadounidense dice “What do you do on the weekend?”"
+      },
+      {
+        "en": "La comida de la noche",
+        "spain": "Dinner",
+        "latam": "Dinner (or tea in some parts of Britain)",
+        "note": "En EE. UU., dinner es siempre la cena."
+      }
+    ]
+  }
+}

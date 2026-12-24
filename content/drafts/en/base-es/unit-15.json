@@ -1,0 +1,602 @@
+{
+  "id": 15,
+  "topic": "En el restaurante (nivel A2)\nGramática de esta unidad: Could I have…?; some/any.\nEl alumno debe poder decir: Puedo reservar una mesa; puedo pedir la comida; puedo pedir cosas.\nJuego de rol final (conseguirlo, con Sunny): Reservar una mesa y pedir la comida (Sunny, el camarero).\nLa guía trata: Unir \"Could I\" y \"Can I\"; el acento en \"menu\", \"dessert\"; \"some\" o \"any\"; la \"-ed\" de \"ordered\".\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Reservar una mesa: I'd like to book a table for two (una reserva); At seven thirty, please (una hora); Do you have a table by the window? (una preferencia); Under the name Lopez (un nombre)\n2. La carta: What do you recommend? (pedir consejo); Is there any meat in it? (preguntar); I'm allergic to nuts (una necesidad de salud); Could I see the menu? (pedir)\n3. Pedir: Could I have the soup? (pedir); I'll have the chicken (elegir); Some water, please (pedir); No onions, please (una petición)\n4. Durante la comida: This is delicious (un cumplido); Could we have some more bread? (pedir más); Could we have the check, please? (pedir para pagar); Is service included? (la propina)\n5. Repaso: Could I have a table for two? (reservar); What do you recommend? (preguntar); I'll have the fish (pedir); The check, please (pagar)",
+  "unit": {
+    "title": "En el restaurante",
+    "goal": "Reservar mesa, pedir la comida, pedir cosas y pagar",
+    "example": "I'd like to book a table for two. Could I have the soup?",
+    "canDo": "Puedo reservar mesa, pedir la comida y pedir cosas en un restaurante",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Reservar una mesa",
+      "phrases": [
+        {
+          "es": "I'd like to book a table for two",
+          "en": "Pedir reservar una mesa para dos personas"
+        },
+        {
+          "es": "At seven thirty, please",
+          "en": "Decir a qué hora quieres"
+        },
+        {
+          "es": "Do you have a table by the window?",
+          "en": "Pedir una mesa junto a la ventana"
+        },
+        {
+          "es": "Under the name Lopez",
+          "en": "Dar el nombre de la reserva"
+        },
+        {
+          "es": "For tonight, please",
+          "en": "Decir que la reserva es para esta noche"
+        },
+        {
+          "es": "Is there a table for four?",
+          "en": "Preguntar si hay una mesa libre para cuatro"
+        }
+      ],
+      "speak": {
+        "es": "I'd like to book a table for two",
+        "en": "Pedir reservar una mesa para dos personas"
+      },
+      "tip": "Di “table” como TÉI-bul: la segunda parte es corta y débil, no “ta-BLE”. Une “book a” en un solo sonido: BU-ka. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Good evening! A table for how many people?",
+        "en": "¡Buenas noches! ¿Para cuántas personas es la mesa?",
+        "accept": [
+          "for _",
+          "for _ please",
+          "_ people",
+          "_ please",
+          "a table for _",
+          "a table for _ please",
+          "table for _",
+          "i d like a table for _",
+          "i would like a table for _",
+          "i d like to book a table for _",
+          "i would like to book a table for _",
+          "one",
+          "two",
+          "three",
+          "four",
+          "five",
+          "six",
+          "just me"
+        ],
+        "hint": "A table for …, please.",
+        "tip": "Di cuántas personas: “A table for two, please.”",
+        "reply": "Perfect. What time would you like?",
+        "replyEn": "Perfecto. ¿A qué hora quiere la mesa?"
+      }
+    },
+    {
+      "title": "La carta",
+      "phrases": [
+        {
+          "es": "Could I see the menu?",
+          "en": "Pedir la carta con educación"
+        },
+        {
+          "es": "What do you recommend?",
+          "en": "Pedir consejo al camarero"
+        },
+        {
+          "es": "Is there any meat in it?",
+          "en": "Preguntar si un plato lleva carne"
+        },
+        {
+          "es": "I'm allergic to nuts",
+          "en": "Decir que los frutos secos te sientan mal"
+        },
+        {
+          "es": "Is it spicy?",
+          "en": "Preguntar si un plato pica"
+        },
+        {
+          "es": "Do you have any vegetarian dishes?",
+          "en": "Pedir comida sin carne"
+        }
+      ],
+      "speak": {
+        "es": "What do you recommend?",
+        "en": "Pedir consejo al camarero"
+      },
+      "tip": "El acento de “recommend” va al final: rek-a-MÉND. Di “rek” y “a” cortos y suaves, y luego MÉND fuerte. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Here's the menu. Do you have any allergies?",
+        "en": "Aquí tiene la carta. ¿Hay alguna comida que le siente mal?",
+        "accept": [
+          "no",
+          "no i don t",
+          "no i do not",
+          "no thanks",
+          "no thank you",
+          "i m allergic to _",
+          "i am allergic to _",
+          "allergic to _",
+          "yes i m allergic to _",
+          "yes i am allergic to _",
+          "yes nuts",
+          "nuts",
+          "yes _",
+          "i don t",
+          "i do not",
+          "none"
+        ],
+        "hint": "Yes, I'm allergic to ….",
+        "tip": "Di “No, I don't” o “I'm allergic to …”.",
+        "reply": "OK, thanks for letting me know.",
+        "replyEn": "Vale, gracias por decírmelo."
+      }
+    },
+    {
+      "title": "Pedir la comida",
+      "phrases": [
+        {
+          "es": "Could I have the soup?",
+          "en": "Pedir la sopa con educación"
+        },
+        {
+          "es": "I'll have the chicken",
+          "en": "Elegir el pollo"
+        },
+        {
+          "es": "Some water, please",
+          "en": "Pedir agua"
+        },
+        {
+          "es": "No onions, please",
+          "en": "Pedir tu plato sin cebolla"
+        },
+        {
+          "es": "For me, the salad",
+          "en": "Decir que la ensalada es lo tuyo"
+        },
+        {
+          "es": "Could I have some fries?",
+          "en": "Pedir patatas fritas con educación"
+        }
+      ],
+      "speak": {
+        "es": "Could I have the soup?",
+        "en": "Pedir la sopa con educación"
+      },
+      "tip": "La l de “could” no suena: di “kud”. Une la d con “I”: ku-DÁI have the soup. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Are you ready to order?",
+        "en": "¿Ya sabe qué quiere comer?",
+        "accept": [
+          "could i have the _",
+          "could i have the _ please",
+          "could i have _",
+          "can i have the _",
+          "can i have the _ please",
+          "i ll have the _",
+          "i ll have the _ please",
+          "i will have the _",
+          "i will have the _ please",
+          "i d like the _",
+          "i would like the _",
+          "yes could i have the _",
+          "yes i ll have the _",
+          "yes i will have the _",
+          "for me the _",
+          "the _",
+          "the _ please",
+          "_ please",
+          "i ll have _",
+          "i will have _",
+          "i d like _",
+          "i would like _",
+          "can i have _",
+          "can i get the _",
+          "can i get _",
+          "could i get the _"
+        ],
+        "hint": "I'll have the …, please.",
+        "tip": "Pide un plato: “Could I have the soup?” o “I'll have the chicken.”",
+        "reply": "Great choice. And to drink?",
+        "replyEn": "Buena elección. ¿Qué le apetece beber?"
+      }
+    },
+    {
+      "title": "Durante la comida",
+      "phrases": [
+        {
+          "es": "This is delicious",
+          "en": "Decir que la comida está muy buena"
+        },
+        {
+          "es": "Could we have some more bread?",
+          "en": "Pedir más pan"
+        },
+        {
+          "es": "Could we have the check, please?",
+          "en": "Pedir la cuenta para pagar"
+        },
+        {
+          "es": "Is service included?",
+          "en": "Preguntar si la propina ya está en la cuenta"
+        },
+        {
+          "es": "It was delicious",
+          "en": "Decir que la comida estuvo muy buena"
+        },
+        {
+          "es": "Excuse me, could we have some water?",
+          "en": "Llamar al camarero para pedir agua"
+        }
+      ],
+      "speak": {
+        "es": "Could we have the check, please?",
+        "en": "Pedir la cuenta para pagar"
+      },
+      "tip": "“Check” empieza con ch como en “chair” (como la ch de “chico”), no sh. La e es corta, como en “bed”, y termina con una k clara. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "How is everything?",
+        "en": "¿Le gusta la comida?",
+        "accept": [
+          "this is delicious",
+          "this is delicious thanks",
+          "it s delicious",
+          "it is delicious",
+          "delicious",
+          "it s great",
+          "it is great",
+          "great",
+          "great thanks",
+          "good",
+          "very good",
+          "it s very good",
+          "it is very good",
+          "everything is great",
+          "fine",
+          "okay",
+          "ok",
+          "nice",
+          "perfect",
+          "excellent"
+        ],
+        "hint": "This is delicious, thanks.",
+        "tip": "Di lo que piensas: “This is delicious.”",
+        "reply": "I'm so happy you like it!",
+        "replyEn": "¡Me alegra mucho que le guste!"
+      }
+    },
+    {
+      "title": "Repaso: en el restaurante",
+      "phrases": [
+        {
+          "es": "Could I have a table for two?",
+          "en": "Pedir una mesa para dos personas"
+        },
+        {
+          "es": "What do you recommend?",
+          "en": "Pedir consejo al camarero"
+        },
+        {
+          "es": "I'll have the fish",
+          "en": "Elegir el pescado"
+        },
+        {
+          "es": "The check, please",
+          "en": "Pedir la cuenta"
+        },
+        {
+          "es": "Could I have the soup?",
+          "en": "Pedir la sopa con educación"
+        },
+        {
+          "es": "This is delicious",
+          "en": "Decir que la comida está muy buena"
+        }
+      ],
+      "speak": {
+        "es": "I'll have the fish",
+        "en": "Elegir el pescado"
+      },
+      "tip": "Di “I'll” como un solo sonido, igual que “aisle” (suena “ail”). En “the”, pon la lengua entre los dientes. La i de “fish” es corta, como la i de “ship”, más abierta que la i española. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Good evening! What would you like?",
+        "en": "¡Buenas noches! ¿Qué desea pedir?",
+        "accept": [
+          "i ll have the _",
+          "i ll have the _ please",
+          "i will have the _",
+          "i will have the _ please",
+          "could i have the _",
+          "could i have the _ please",
+          "can i have the _",
+          "can i have the _ please",
+          "i d like the _",
+          "i would like the _",
+          "the _",
+          "the _ please",
+          "_ please",
+          "i ll have _",
+          "i d like _",
+          "can i get the _"
+        ],
+        "hint": "I'll have the …, please.",
+        "tip": "Pide un plato: “I'll have the fish, please.”",
+        "reply": "Very good. It's coming right up!",
+        "replyEn": "Muy bien. ¡Su comida llegará enseguida!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Could we have the check, please?",
+      "The check, please"
+    ],
+    [
+      "I'd like to book a table for two",
+      "Could I have a table for two?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Could I see the menu?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could I have the soup?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could I have some fries?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could we have some more bread?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could we have the check, please?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Excuse me, could we have some water?",
+      "words": [
+        "can"
+      ]
+    },
+    {
+      "phrase": "Could I have a table for two?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Do you have any vegetarian dishes?",
+      "words": [
+        "some"
+      ]
+    },
+    {
+      "phrase": "This is delicious",
+      "words": [
+        "It",
+        "That"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "En el restaurante",
+    "who": "el camarero",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "Estás en un restaurante de Nueva York con un amigo. Pide una mesa, pide consejo al camarero, pide un plato y pide la cuenta.",
+    "headline": "Ya puedes reservar mesa y pedir la comida",
+    "tasks": [
+      {
+        "id": "book",
+        "label": "Pide una mesa",
+        "doneWhen": "Pediste una mesa y dijiste para cuántas personas"
+      },
+      {
+        "id": "ask",
+        "label": "Pregunta por la comida",
+        "doneWhen": "Pediste consejo o preguntaste por un plato"
+      },
+      {
+        "id": "order",
+        "label": "Pide un plato",
+        "doneWhen": "Dijiste algo para comer"
+      },
+      {
+        "id": "pay",
+        "label": "Pide para pagar",
+        "doneWhen": "Pediste la cuenta"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Good evening! Can I help you?",
+        "en": "¡Buenas noches! ¿En qué puedo ayudarle?",
+        "you": "Hi. I'd like to book a table for two, please.",
+        "keys": [
+          "one",
+          "two",
+          "three",
+          "four",
+          "five",
+          "six",
+          "just me"
+        ],
+        "hint": "a table for two",
+        "note": "O “Could I have a table for two?”",
+        "completes": "book"
+      },
+      {
+        "waiter": "Of course. Here's the menu. Any questions?",
+        "en": "Sí. Aquí tiene la carta. ¿Quiere preguntar algo?",
+        "you": "Yes. What do you recommend?",
+        "keys": [
+          "recommend",
+          "meat",
+          "spicy",
+          "allergic",
+          "vegetarian",
+          "any"
+        ],
+        "hint": "What do you recommend?",
+        "note": "También puedes preguntar “Is there any meat in it?” o “Is it spicy?”",
+        "completes": "ask"
+      },
+      {
+        "waiter": "The fish is very good tonight. What would you like?",
+        "en": "El pescado está muy bueno esta noche. ¿Qué quiere comer?",
+        "you": "I'll have the fish, please.",
+        "keys": [
+          "have",
+          "like",
+          "the",
+          "fish",
+          "soup",
+          "chicken",
+          "salad",
+          "please"
+        ],
+        "hint": "I'll have the …, please.",
+        "note": "O “Could I have the soup?”",
+        "completes": "order"
+      },
+      {
+        "waiter": "How was everything?",
+        "en": "¿Le gustó la comida?",
+        "you": "It was delicious. Could we have the check, please?",
+        "keys": [
+          "check",
+          "pay",
+          "card",
+          "cash"
+        ],
+        "hint": "The check, please.",
+        "note": "O simplemente “The check, please.”",
+        "completes": "pay"
+      }
+    ],
+    "closing": {
+      "waiter": "I'm so happy you liked it! Here's your check. Have a nice evening!",
+      "en": "¡Me alegra mucho que le gustara la comida! Aquí tiene la cuenta. ¡Que pase buena noche!"
+    },
+    "words": [
+      "recommend",
+      "check",
+      "delicious",
+      "menu"
+    ]
+  },
+  "guide": {
+    "intro": "Reservar mesa, pedir la comida, pedir cosas y pagar en un restaurante.",
+    "notes": [
+      {
+        "title": "Could I have…? y I'll have…",
+        "text": "Ya conoces “Can I have…?” de la cafetería. En un restaurante, “Could I have…?” es un poco más educado, pero los dos están bien. Usa “Could we…?” cuando pides para toda la mesa. Al elegir de la carta, en Estados Unidos se dice mucho “I'll have…”: significa “elijo esto ahora”. “For me, the salad” también es una forma corta y fácil de pedir.",
+        "examples": [
+          {
+            "es": "Could I have the soup?",
+            "en": "Pedir la sopa con educación"
+          },
+          {
+            "es": "Could we have some more bread?",
+            "en": "Pedir más pan para la mesa"
+          },
+          {
+            "es": "I'll have the chicken",
+            "en": "Elegir el pollo"
+          }
+        ]
+      },
+      {
+        "title": "¿Some o any?",
+        "text": "Usa “some” cuando pides u ofreces cosas: “Some water, please”, “Could I have some fries?”. Usa “any” en casi todas las demás preguntas y en frases con “not”: “Is there any meat in it?”, “Do you have any vegetarian dishes?”. En una pregunta, “some” también vale si crees que la respuesta es sí: “Do you have some vegetarian dishes?”. Con estas palabras no hace falta “a”: di “some bread”, no “a bread”.",
+        "examples": [
+          {
+            "es": "Some water, please",
+            "en": "Pedir agua"
+          },
+          {
+            "es": "Is there any meat in it?",
+            "en": "Preguntar si un plato lleva carne"
+          },
+          {
+            "es": "Do you have any vegetarian dishes?",
+            "en": "Pedir comida sin carne"
+          }
+        ]
+      },
+      {
+        "title": "Ser educado: could, would, please, sir, ma'am",
+        "text": "En inglés solo hay un “you” (no hay tú y usted), así que la educación viene de otras palabras. “Could” y “would” suavizan una petición: el camarero te preguntará a menudo “What would you like?”. Añade “please” al final, y “Excuse me” para llamar al camarero. Puede que el camarero te llame “sir” (a un hombre) o “ma'am” (a una mujer). No tienes que decírselo tú: una sonrisa y “thanks” bastan.",
+        "examples": [
+          {
+            "es": "Excuse me, could we have some water?",
+            "en": "Llamar al camarero con educación"
+          },
+          {
+            "es": "Could we have the check, please?",
+            "en": "Pedir la cuenta con educación"
+          },
+          {
+            "es": "What would you like?",
+            "en": "El camarero te pregunta qué vas a pedir"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Could I / Can I",
+        "tip": "Une las palabras en un solo sonido. La l de “could” no suena: “could I” suena como “ku-DÁI”, y “can I” como “ka-NÁI”. No pares entre las palabras."
+      },
+      {
+        "word": "Menu / dessert",
+        "tip": "Menu lleva el acento al principio: MÉN-iu. Dessert lleva el acento al final: di-SÉRT, con una z que zumba como una abeja (no como la z española). Cuidado: DÉS-ert (acento al principio) es “desert”, el desierto."
+      },
+      {
+        "word": "Ordered",
+        "tip": "Aquí la -ed no es una sílaba más: di ÓR-derd (dos partes), no “or-de-red”. Después de d o t, la -ed sí añade una sílaba (“wanted”: UÁN-tid), pero después de casi todos los demás sonidos es solo una d o t suave."
+      }
+    ],
+    "regional": [
+      {
+        "en": "El papel con el precio de la comida",
+        "spain": "The check",
+        "latam": "The bill",
+        "note": "En Estados Unidos se dice “Could we get the check?” en el día a día. El camarero puede preguntar “Can I get you the check?”."
+      },
+      {
+        "en": "Patatas fritas finas",
+        "spain": "Fries (French fries)",
+        "latam": "Chips",
+        "note": "En Estados Unidos, “chips” son las patatas fritas finas y crujientes de bolsa."
+      },
+      {
+        "en": "El plato principal de la comida",
+        "spain": "Entree (main course)",
+        "latam": "Main course",
+        "note": "En Estados Unidos, “entree” es el plato principal, no un primer plato pequeño. Un primer plato pequeño es un “appetizer” (en británico: “starter”)."
+      },
+      {
+        "en": "Pedir en el día a día",
+        "spain": "Can I get the chicken?",
+        "latam": "Could I have the chicken, please?",
+        "note": "Los dos se usan en Estados Unidos y en el Reino Unido; “Can I get…?” es más típico de Estados Unidos."
+      }
+    ]
+  }
+}

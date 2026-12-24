@@ -1,0 +1,605 @@
+{
+  "id": 9,
+  "topic": "Describir a personas (nivel A1)\nGramática de esta unidad: be y have got; el adjetivo va antes del sustantivo.\nEl alumno debe poder decir: Puedo decir cómo es alguien por fuera y por dentro; puedo decir cómo se siente alguien.\nRole-play de control (háblame de, con Sunny): Le hablas a Sunny de un amigo: cómo es físicamente, su carácter y cómo se siente.\nLa guía trata: el acento en los adjetivos; “tall”, “short” (a corta); la “-ed” de “tired”, “worried”; la schwa de “friendly”.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Físico: She's tall (la estatura de alguien); He has short dark hair (el pelo); He has blue eyes (los ojos); She's about thirty (calcular la edad)\n2. Carácter: He's very friendly (su carácter); She's shy (su carácter); He's funny (una cualidad buena); She's really kind (una cualidad buena)\n3. Cómo se siente alguien: I'm tired (cómo te sientes); She's happy today (el ánimo de alguien); He's worried about work (una preocupación); Are you OK? (preguntar cómo está alguien)\n4. Preguntar por alguien: What's he like? (preguntar por el carácter); What does she look like? (preguntar por el físico); Is he married? (una pregunta sobre una persona); Who's that? (preguntar quién es)\n5. Repaso: She's tall and kind (describir); He has short hair (físico); I'm tired today (sentimiento); What's she like? (preguntar)",
+  "unit": {
+    "title": "Describir a personas",
+    "goal": "Decir cómo es alguien por fuera, cómo es por dentro y cómo se siente",
+    "example": "She's tall and kind. He has blue eyes. I'm tired today.",
+    "canDo": "Puedo decir cómo es alguien por fuera y por dentro, y cómo se siente",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "El físico",
+      "phrases": [
+        {
+          "es": "She's tall",
+          "en": "Su estatura: ella es alta"
+        },
+        {
+          "es": "He's short",
+          "en": "Su estatura: él es bajo"
+        },
+        {
+          "es": "He has short dark hair",
+          "en": "Tiene el pelo corto y oscuro"
+        },
+        {
+          "es": "She has long hair",
+          "en": "Ella tiene el pelo largo"
+        },
+        {
+          "es": "He has blue eyes",
+          "en": "El color de sus ojos"
+        },
+        {
+          "es": "She's about thirty",
+          "en": "Un cálculo: tiene unos 30 años"
+        }
+      ],
+      "speak": {
+        "es": "He has short dark hair",
+        "en": "Tiene el pelo corto y oscuro"
+      },
+      "tip": "Di la h de “he”, “has” y “hair” con un soplo suave, como cuando empañas un cristal. No la quites como en español, ni la hagas fuerte como una j. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Think of a friend. What does your friend look like?",
+        "en": "Piensa en un amigo. Describe cómo es físicamente.",
+        "accept": [
+          "he s tall",
+          "she s tall",
+          "he is tall",
+          "she is tall",
+          "he s short",
+          "she s short",
+          "he is short",
+          "she is short",
+          "tall",
+          "short",
+          "he has _ hair",
+          "she has _ hair",
+          "he has _ _ hair",
+          "she has _ _ hair",
+          "he has _ eyes",
+          "she has _ eyes",
+          "he s about _",
+          "she s about _",
+          "he is about _",
+          "she is about _",
+          "_ hair",
+          "_ _ hair",
+          "_ eyes",
+          "about _"
+        ],
+        "hint": "She has … hair.",
+        "tip": "Di una cosa: “She's tall”, “He has short hair” o “She has blue eyes”.",
+        "reply": "Nice! I can see your friend now.",
+        "replyEn": "¡Qué bien! Ya me imagino a tu amigo."
+      }
+    },
+    {
+      "title": "El carácter",
+      "phrases": [
+        {
+          "es": "He's very friendly",
+          "en": "Su carácter: es cariñoso y abierto con la gente"
+        },
+        {
+          "es": "She's shy",
+          "en": "Su carácter: es callada con gente nueva"
+        },
+        {
+          "es": "He's funny",
+          "en": "Una cualidad buena: hace reír a la gente"
+        },
+        {
+          "es": "She's really kind",
+          "en": "Una cualidad buena: es buena con la gente"
+        },
+        {
+          "es": "He's quiet",
+          "en": "Su carácter: no habla mucho"
+        },
+        {
+          "es": "She's very nice",
+          "en": "Es una persona buena y agradable"
+        }
+      ],
+      "speak": {
+        "es": "He's very friendly",
+        "en": "Su carácter: es cariñoso y abierto con la gente"
+      },
+      "tip": "En “very”, pon los dientes de arriba sobre el labio de abajo para la v. No es una b. La r es suave, no la hagas vibrar: VÉ-ri FRÉND-li, con el acento al principio de las dos palabras. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "And your friend? What's he or she like?",
+        "en": "¿Y tu amigo? ¿Qué tipo de persona es?",
+        "accept": [
+          "he s _",
+          "she s _",
+          "he is _",
+          "she is _",
+          "he s very _",
+          "she s very _",
+          "he is very _",
+          "she is very _",
+          "he s really _",
+          "she s really _",
+          "he is really _",
+          "she is really _",
+          "he s _ and _",
+          "she s _ and _",
+          "he is _ and _",
+          "she is _ and _",
+          "_",
+          "very _",
+          "really _",
+          "_ and _"
+        ],
+        "hint": "She's really ….",
+        "tip": "Usa una palabra: “friendly”, “shy”, “funny”, “kind” o “quiet”.",
+        "reply": "That's great! I like people like that.",
+        "replyEn": "¡Qué bien! Me gusta la gente así."
+      }
+    },
+    {
+      "title": "Cómo se siente alguien",
+      "phrases": [
+        {
+          "es": "I'm tired",
+          "en": "Cómo te sientes: necesitas descansar"
+        },
+        {
+          "es": "She's happy today",
+          "en": "Hoy está de buen humor"
+        },
+        {
+          "es": "He's worried about work",
+          "en": "El trabajo le preocupa"
+        },
+        {
+          "es": "Are you OK?",
+          "en": "Preguntar si alguien está bien"
+        },
+        {
+          "es": "I'm a little sad",
+          "en": "Estás un poco triste"
+        },
+        {
+          "es": "Yes, I'm OK, thanks",
+          "en": "Decir que estás bien"
+        }
+      ],
+      "speak": {
+        "es": "He's worried about work",
+        "en": "El trabajo le preocupa"
+      },
+      "tip": "La -ed de “worried” es solo un sonido d, no una sílaba más: WÚ-rid, no wo-ri-ED. Redondea los labios para la w de “worried” y “work”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "How are you today?",
+        "en": "¿Cómo te sientes hoy?",
+        "accept": [
+          "i m _",
+          "i am _",
+          "i m very _",
+          "i am very _",
+          "i m really _",
+          "i am really _",
+          "i m a little _",
+          "i am a little _",
+          "i m _ today",
+          "i am _ today",
+          "i m _ thanks",
+          "i am _ thanks",
+          "i m ok",
+          "i am ok",
+          "i m okay",
+          "i am okay",
+          "i m ok thanks",
+          "yes i m ok thanks",
+          "not bad",
+          "i m fine thanks",
+          "i m good thanks",
+          "_",
+          "_ thanks",
+          "_ today",
+          "a little _",
+          "very _"
+        ],
+        "hint": "I'm … today.",
+        "tip": "Di cómo te sientes: “I'm tired”, “I'm happy” o “I'm OK, thanks”.",
+        "reply": "Thanks for telling me. Let's start!",
+        "replyEn": "Gracias por contármelo. ¡Empezamos!"
+      }
+    },
+    {
+      "title": "Preguntar por alguien",
+      "phrases": [
+        {
+          "es": "Who's that?",
+          "en": "Preguntar quién es una persona"
+        },
+        {
+          "es": "That's my brother",
+          "en": "Decir quién es la persona"
+        },
+        {
+          "es": "What's he like?",
+          "en": "Preguntar por su carácter"
+        },
+        {
+          "es": "What does she look like?",
+          "en": "Preguntar por su físico"
+        },
+        {
+          "es": "Is he married?",
+          "en": "Preguntar si está casado"
+        },
+        {
+          "es": "No, he's single",
+          "en": "No está casado"
+        }
+      ],
+      "speak": {
+        "es": "What does she look like?",
+        "en": "Preguntar por su físico"
+      },
+      "tip": "La oo de “look” es corta y relajada, como la u de “put”, no larga como en “moon”. Une “does she” en un solo sonido, dass-shi, y acentúa LOOK. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Look, this is a photo of my brother Leo. Ask me a question about him.",
+        "en": "Esta es una foto de mi hermano Leo. Hazme una pregunta sobre él.",
+        "accept": [
+          "what s he like",
+          "what is he like",
+          "what does he look like",
+          "is he married",
+          "is he single",
+          "how old is he",
+          "what does he do",
+          "where does he work",
+          "where does he live",
+          "is he _",
+          "is he very _",
+          "who s that",
+          "who is that"
+        ],
+        "hint": "What's he like?",
+        "tip": "Pregunta por él: “What's he like?”, “Is he married?” o “How old is he?”",
+        "reply": "He's very funny and really kind!",
+        "replyEn": "¡Es muy divertido y muy amable!"
+      }
+    },
+    {
+      "title": "Repaso: describir a personas",
+      "phrases": [
+        {
+          "es": "She's tall and kind",
+          "en": "Su físico y su carácter"
+        },
+        {
+          "es": "He has short hair",
+          "en": "Tiene el pelo corto"
+        },
+        {
+          "es": "He has blue eyes",
+          "en": "El color de sus ojos"
+        },
+        {
+          "es": "I'm tired today",
+          "en": "Cómo te sientes hoy"
+        },
+        {
+          "es": "What's she like?",
+          "en": "Preguntar por su carácter"
+        },
+        {
+          "es": "Are you OK?",
+          "en": "Preguntar si alguien está bien"
+        }
+      ],
+      "speak": {
+        "es": "She's tall and kind",
+        "en": "Su físico y su carácter"
+      },
+      "tip": "“Tall” tiene una o larga y abierta, como en “ball”. En “kind”, la i suena como ai, y di bien la d final: shiz TÓOL y KÁIND. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Tell me about a friend. What's he or she like?",
+        "en": "Describe a un amigo: su físico o su carácter.",
+        "accept": [
+          "he s _",
+          "she s _",
+          "he is _",
+          "she is _",
+          "he s _ and _",
+          "she s _ and _",
+          "he is _ and _",
+          "she is _ and _",
+          "he s very _",
+          "she s very _",
+          "he s really _",
+          "she s really _",
+          "he has _ hair",
+          "she has _ hair",
+          "he has _ _ hair",
+          "she has _ _ hair",
+          "he has _ eyes",
+          "she has _ eyes",
+          "_",
+          "_ and _",
+          "very _",
+          "really _"
+        ],
+        "hint": "She's tall and ….",
+        "tip": "Di cómo es tu amigo por fuera y por dentro: “She's tall and kind.”",
+        "reply": "Your friend sounds great!",
+        "replyEn": "¡Tu amigo parece genial!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "She's really kind",
+      "She's very nice"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "He's very friendly",
+      "words": [
+        "really"
+      ]
+    },
+    {
+      "phrase": "She's really kind",
+      "words": [
+        "very"
+      ]
+    },
+    {
+      "phrase": "She's very nice",
+      "words": [
+        "really"
+      ]
+    },
+    {
+      "phrase": "I'm a little sad",
+      "words": [
+        "bit"
+      ]
+    },
+    {
+      "phrase": "Are you OK?",
+      "words": [
+        "okay",
+        "alright"
+      ]
+    },
+    {
+      "phrase": "Yes, I'm OK, thanks",
+      "words": [
+        "okay",
+        "fine",
+        "good"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Háblame de tu amigo",
+    "who": "Sunny",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "Estás tomando un café con Sunny. Le enseñas una foto de un amigo. Di quién es, cómo es físicamente, cómo es de carácter y cómo se siente hoy.",
+    "headline": "Ya puedes describir a una persona",
+    "tasks": [
+      {
+        "id": "who",
+        "label": "Di quién es",
+        "doneWhen": "Has dicho quién es la persona de la foto"
+      },
+      {
+        "id": "looks",
+        "label": "Describe su físico",
+        "doneWhen": "Has dicho algo de su estatura, pelo, ojos o edad"
+      },
+      {
+        "id": "character",
+        "label": "Describe su carácter",
+        "doneWhen": "Has dicho qué tipo de persona es tu amigo"
+      },
+      {
+        "id": "feels",
+        "label": "Di cómo se siente",
+        "doneWhen": "Has dicho cómo se siente tu amigo hoy"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Oh, a photo! Who's that?",
+        "en": "¡Ay, una foto! ¿Quién es?",
+        "you": "That's my friend Tom.",
+        "keys": [
+          "friend",
+          "brother",
+          "sister",
+          "mother",
+          "father",
+          "husband",
+          "boyfriend",
+          "name",
+          "that",
+          "this"
+        ],
+        "hint": "That's my friend …",
+        "note": "",
+        "completes": "who"
+      },
+      {
+        "waiter": "Nice! What does he look like?",
+        "en": "¡Qué bien! Dime cómo es físicamente.",
+        "you": "He's tall. He has short dark hair.",
+        "keys": [
+          "tall",
+          "short",
+          "hair",
+          "eyes",
+          "about",
+          "long",
+          "dark",
+          "blue"
+        ],
+        "hint": "He's tall.",
+        "note": "Si es una mujer, di “She's tall” o “She has long hair”.",
+        "completes": "looks"
+      },
+      {
+        "waiter": "And what's he like?",
+        "en": "¿Y qué tipo de persona es?",
+        "you": "He's very friendly and funny.",
+        "keys": [
+          "friendly",
+          "shy",
+          "funny",
+          "kind",
+          "quiet",
+          "nice"
+        ],
+        "hint": "He's very …",
+        "note": "",
+        "completes": "character"
+      },
+      {
+        "waiter": "Great! And how is he today? Is he OK?",
+        "en": "¡Genial! ¿Y cómo está hoy? ¿Está bien?",
+        "you": "He's worried about work.",
+        "keys": [
+          "happy",
+          "tired",
+          "worried",
+          "sad",
+          "ok",
+          "okay",
+          "fine",
+          "good"
+        ],
+        "hint": "He's … today.",
+        "note": "O “He's happy today” si todo va bien.",
+        "completes": "feels"
+      }
+    ],
+    "closing": {
+      "waiter": "Oh, I'm sorry. I hope he's OK soon!",
+      "en": "Vaya, lo siento. ¡Espero que se mejore pronto!"
+    },
+    "words": [
+      "friendly",
+      "worried",
+      "hair"
+    ]
+  },
+  "guide": {
+    "intro": "Decir cómo es alguien por fuera, cómo es por dentro y cómo se siente.",
+    "notes": [
+      {
+        "title": "¿Be o have?",
+        "text": "Usa be (I'm, he's, she's) para la estatura, la edad, el carácter y los sentimientos: “She's tall”, “He's funny”, “I'm tired”. Usa have para cosas que la persona tiene, como el pelo y los ojos: “He has blue eyes”. No digas “She has thirty”. La edad va con be: “She's about thirty”. Al hablar, muchos estadounidenses también dicen “He's got blue eyes”. Significa lo mismo que “He has blue eyes”.",
+        "examples": [
+          {
+            "es": "She's tall",
+            "en": "Be: su estatura"
+          },
+          {
+            "es": "He's worried about work",
+            "en": "Be: cómo se siente"
+          },
+          {
+            "es": "He has short dark hair",
+            "en": "Have: su pelo"
+          },
+          {
+            "es": "He's got blue eyes",
+            "en": "Igual que “He has blue eyes”, muy común al hablar"
+          }
+        ]
+      },
+      {
+        "title": "El adjetivo va primero",
+        "text": "En inglés, la palabra que describe va antes del sustantivo: “blue eyes”, no “eyes blue”. Con dos palabras, el tamaño va antes del color: “short dark hair”, “long black hair”. El adjetivo nunca cambia. Es igual para un hombre o una mujer, y para una cosa o varias: “a tall man”, “a tall woman”, “blue eyes”.",
+        "examples": [
+          {
+            "es": "He has blue eyes",
+            "en": "Blue va antes de eyes"
+          },
+          {
+            "es": "She has long dark hair",
+            "en": "Tamaño, luego color, luego hair"
+          },
+          {
+            "es": "He's tall and she's tall",
+            "en": "Tall no cambia"
+          }
+        ]
+      },
+      {
+        "title": "Preguntar con amabilidad",
+        "text": "“What's he like?” pregunta por el carácter. “What does he look like?” pregunta por el físico. Para saber si alguien está bien, di “Are you OK?”. Es cálido y amable. Con gente que no conoces, añade please, o usa “Could you…?”, sir o ma'am. Para ser suaves, los estadounidenses dicen a menudo “a little” o “not very”: “He's not very tall” suena más amable que “He's short”.",
+        "examples": [
+          {
+            "es": "What's she like?",
+            "en": "Preguntar por su carácter"
+          },
+          {
+            "es": "What does she look like?",
+            "en": "Preguntar por su físico"
+          },
+          {
+            "es": "Are you OK, ma'am?",
+            "en": "Preguntar a una señora que no conoces si está bien"
+          },
+          {
+            "es": "I'm a little sad",
+            "en": "Una forma suave de decir que estás triste"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Tall, short",
+        "tip": "Las dos tienen una vocal larga y abierta. “Tall” suena como “ball”: una o larga, no como tell ni tale. Di bien la l final. “Short” suena como “sport”: la sh es como pedir silencio, shhh. La r es suave, y di la t final. No la quites."
+      },
+      {
+        "word": "Tired, worried",
+        "tip": "La -ed es solo un sonido d, no una sílaba más. “Tired” es TÁI-erd, dos golpes cortos, no tai-RED. “Worried” es WÚ-rid, no wo-ri-ED. Redondea los labios para la w."
+      },
+      {
+        "word": "Friendly, funny, about",
+        "tip": "Casi todas las palabras que describen llevan el acento en la primera parte: FRÉND-li, FÁ-ni, HÁ-pi, WÚ-rid. Di la segunda parte corta y suave. En “about”, la primera a es la schwa, una vocal débil y rápida, como una a muy corta: a-BÁUT."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Tiene los ojos azules",
+        "spain": "He has blue eyes",
+        "latam": "He's got blue eyes",
+        "note": "Los estadounidenses dicen las dos formas al hablar. “He has” es más común en EE. UU."
+      },
+      {
+        "en": "¿Estás bien?",
+        "spain": "Are you OK?",
+        "latam": "Are you alright?",
+        "note": "En Gran Bretaña, “You alright?” muchas veces es solo “Hola, ¿qué tal?”. En EE. UU., “Are you OK?” de verdad pregunta si pasa algo."
+      },
+      {
+        "en": "Que piensa y aprende con facilidad",
+        "spain": "Smart",
+        "latam": "Clever",
+        "note": "Los estadounidenses dicen “She's really smart”. En Gran Bretaña, “smart” muchas veces significa bien vestido."
+      },
+      {
+        "en": "Pelo corto sobre la frente (flequillo)",
+        "spain": "Bangs",
+        "latam": "A fringe",
+        "note": "Un estadounidense dice “She has long hair and bangs”."
+      }
+    ]
+  }
+}

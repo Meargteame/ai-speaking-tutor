@@ -1,0 +1,570 @@
+{
+  "id": 3,
+  "topic": "Moverse por la ciudad (nivel A1)\nGramática de esta unidad: Where's…?; there is; indicaciones.\nEl alumno debe poder decir: Puedo preguntar dónde está un lugar; puedo seguir indicaciones sencillas.\nJuego de rol final (averiguar, con Pip): Preguntar a un transeúnte (Pip) cómo llegar a la estación y entender las indicaciones.\nLa guía trata: El acento en \"station\", \"hotel\", \"museum\"; los sonidos \"r\" y \"l\"; el acento de la frase al dar indicaciones.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Lugares de la ciudad: Where's the station? (preguntar por un lugar); It's near here (está cerca); The bank is on Main Street (dónde está un lugar); Is there a pharmacy near here? (buscar una farmacia)\n2. Izquierda y derecha: Turn left (una dirección); Turn right (una dirección); Go straight ahead (sigue recto); It's on the left (dónde está)\n3. Preguntar el camino: Excuse me (llamar la atención); How do I get to the station? (pedir indicaciones); Is it far? (preguntar la distancia); It's five minutes on foot (un paseo corto)\n4. Transporte: Which bus goes to the airport? (preguntar por un autobús); One ticket to the center, please (comprar un billete); What time is the next train? (preguntar la hora); Does this bus stop at the museum? (comprobar una ruta)\n5. Repaso: Excuse me, where's the bank? (preguntar el camino); Turn left (dirección); Is it far? (distancia); Thank you very much (dar las gracias)",
+  "unit": {
+    "title": "Moverse por la ciudad",
+    "goal": "Preguntar dónde está un lugar, seguir indicaciones sencillas, tomar el autobús o el tren",
+    "example": "Excuse me, where's the station? Turn left. It's five minutes on foot.",
+    "canDo": "Puedo preguntar dónde está un lugar y seguir indicaciones sencillas",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "Lugares de la ciudad",
+      "phrases": [
+        {
+          "es": "Where's the station?",
+          "en": "¿Dónde está la estación?"
+        },
+        {
+          "es": "Where's the hotel?",
+          "en": "¿Dónde está el hotel?"
+        },
+        {
+          "es": "It's near here",
+          "en": "Está cerca"
+        },
+        {
+          "es": "The bank is on Main Street",
+          "en": "Decir en qué calle está el banco"
+        },
+        {
+          "es": "Is there a pharmacy near here?",
+          "en": "¿Hay una farmacia por aquí?"
+        },
+        {
+          "es": "There's a bank near here",
+          "en": "Hay un banco cerca"
+        }
+      ],
+      "speak": {
+        "es": "Where's the station?",
+        "en": "¿Dónde está la estación?"
+      },
+      "tip": "Acentúa la primera parte de “station”: STÉI-shan. El final “-tion” suena “shan”, con sh como cuando pides silencio, no “ción”. Y “where's” termina en una s que zumba, como una abeja: uérzz. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "You're in a new city. What place are you looking for?",
+        "en": "Maya te pregunta qué lugar buscas.",
+        "accept": [
+          "wheres the _",
+          "where is the _",
+          "is there a _ near here",
+          "is there an _ near here",
+          "is there a _",
+          "is there an _",
+          "the _",
+          "a _",
+          "an _",
+          "the _ please",
+          "where s the _",
+          "station",
+          "hotel",
+          "bank",
+          "pharmacy",
+          "museum",
+          "airport",
+          "cafe",
+          "bus stop",
+          "the station",
+          "the bank"
+        ],
+        "hint": "Where's the …?",
+        "tip": "Pregunta por un lugar: “Where's the station?” o “Is there a pharmacy near here?”",
+        "reply": "Good question! It's near here.",
+        "replyEn": "Maya te dice que el lugar está cerca."
+      }
+    },
+    {
+      "title": "Izquierda y derecha",
+      "phrases": [
+        {
+          "es": "Turn left",
+          "en": "Gira a la izquierda"
+        },
+        {
+          "es": "Turn right",
+          "en": "Gira a la derecha"
+        },
+        {
+          "es": "Go straight ahead",
+          "en": "Sigue recto"
+        },
+        {
+          "es": "It's on the left",
+          "en": "Lo verás a la izquierda"
+        },
+        {
+          "es": "It's on the right",
+          "en": "Lo verás a la derecha"
+        },
+        {
+          "es": "Turn left at the bank",
+          "en": "Gira a la izquierda al llegar al banco"
+        }
+      ],
+      "speak": {
+        "es": "It's on the left",
+        "en": "Lo verás a la izquierda"
+      },
+      "tip": "Haz la l de “left” clara, como la l española: la punta de la lengua detrás de los dientes de arriba. No te comas la t final: LEFT, no LEF. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Look at the map. Where's the café, on the left or on the right?",
+        "en": "Maya te pregunta a qué lado está la cafetería.",
+        "accept": [
+          "its on the left",
+          "it is on the left",
+          "its on the right",
+          "it is on the right",
+          "on the left",
+          "on the right",
+          "the left",
+          "the right",
+          "left",
+          "right",
+          "the cafe is on the left",
+          "the cafe is on the right",
+          "it s on the left",
+          "it s on the right"
+        ],
+        "hint": "It's on the left",
+        "tip": "Di el lado: “It's on the left” o “It's on the right”.",
+        "reply": "Yes, that's right! Great job.",
+        "replyEn": "Maya te dice que tienes razón."
+      }
+    },
+    {
+      "title": "Preguntar el camino",
+      "phrases": [
+        {
+          "es": "Excuse me",
+          "en": "Disculpe (para llamar la atención con educación)"
+        },
+        {
+          "es": "How do I get to the station?",
+          "en": "¿Cómo llego a la estación?"
+        },
+        {
+          "es": "Is it far?",
+          "en": "¿Está lejos?"
+        },
+        {
+          "es": "It's five minutes on foot",
+          "en": "Está a un paseo corto"
+        },
+        {
+          "es": "It's not far",
+          "en": "Está cerca"
+        },
+        {
+          "es": "Excuse me, how do I get to the bank?",
+          "en": "Disculpe, ¿cómo llego al banco? (educado)"
+        }
+      ],
+      "speak": {
+        "es": "How do I get to the station?",
+        "en": "¿Cómo llego a la estación?"
+      },
+      "tip": "Di “how do I” rápido, como una sola palabra: jau-da-ái (la h es un soplo suave, no una j fuerte). Luego acentúa las palabras importantes: GET y STÉI-shan. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Is the station far from your home?",
+        "en": "Maya te pregunta a qué distancia está la estación de tu casa.",
+        "accept": [
+          "its not far",
+          "it is not far",
+          "its far",
+          "it is far",
+          "not far",
+          "far",
+          "its near here",
+          "it is near here",
+          "its _ minutes on foot",
+          "it is _ minutes on foot",
+          "_ minutes on foot",
+          "its _ minutes",
+          "it is _ minutes",
+          "_ minutes",
+          "no its not far",
+          "no it is not far",
+          "yes its far",
+          "yes it is far",
+          "no",
+          "yes",
+          "it s not far",
+          "it s far",
+          "it s near here",
+          "it s _ minutes on foot",
+          "it s _ minutes",
+          "no it s not far",
+          "yes it s far",
+          "near",
+          "its near",
+          "it s near",
+          "it is near"
+        ],
+        "hint": "It's … minutes on foot.",
+        "tip": "Di la distancia: “It's not far” o “It's five minutes on foot”.",
+        "reply": "Good to know! Thanks.",
+        "replyEn": "Maya se alegra de saberlo."
+      }
+    },
+    {
+      "title": "Transporte",
+      "phrases": [
+        {
+          "es": "Which bus goes to the airport?",
+          "en": "¿Qué autobús va al aeropuerto?"
+        },
+        {
+          "es": "One ticket to the center, please",
+          "en": "Un billete al centro, por favor"
+        },
+        {
+          "es": "What time is the next train?",
+          "en": "¿A qué hora sale el próximo tren?"
+        },
+        {
+          "es": "Does this bus stop at the museum?",
+          "en": "¿Este autobús para en el museo?"
+        },
+        {
+          "es": "Where's the bus stop?",
+          "en": "¿Dónde espero el autobús?"
+        },
+        {
+          "es": "Two tickets to the airport, please",
+          "en": "Dos billetes al aeropuerto"
+        }
+      ],
+      "speak": {
+        "es": "One ticket to the center, please",
+        "en": "Un billete al centro, por favor"
+      },
+      "tip": "En “ticket”, la i es corta y relajada, casi entre i y e: TÍ-kit. En “center”, acentúa la primera parte: SÉN-ter. Para la r americana del final, dobla la lengua un poco hacia atrás; no la hagas vibrar. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! Where to?",
+        "en": "La vendedora de billetes (Maya) te pregunta adónde vas.",
+        "accept": [
+          "one ticket to the _ please",
+          "one ticket to the _",
+          "two tickets to the _ please",
+          "two tickets to the _",
+          "a ticket to the _ please",
+          "a ticket to the _",
+          "to the _ please",
+          "to the _",
+          "the _ please",
+          "the _",
+          "one ticket to _",
+          "two tickets to _",
+          "a ticket to _",
+          "to _",
+          "downtown",
+          "downtown please",
+          "one ticket please"
+        ],
+        "hint": "One ticket to the …, please.",
+        "tip": "Compra un billete: “One ticket to the center, please.”",
+        "reply": "Here you are. That's three dollars.",
+        "replyEn": "Maya te da el billete y te dice el precio."
+      }
+    },
+    {
+      "title": "Repaso: moverse por la ciudad",
+      "phrases": [
+        {
+          "es": "Excuse me, where's the bank?",
+          "en": "Disculpe, ¿dónde está el banco? (educado)"
+        },
+        {
+          "es": "Turn left",
+          "en": "Gira a la izquierda"
+        },
+        {
+          "es": "Go straight ahead",
+          "en": "Sigue recto"
+        },
+        {
+          "es": "Is it far?",
+          "en": "¿Está lejos?"
+        },
+        {
+          "es": "It's five minutes on foot",
+          "en": "Está a un paseo corto"
+        },
+        {
+          "es": "Thank you very much",
+          "en": "Muchas gracias"
+        }
+      ],
+      "speak": {
+        "es": "Excuse me, where's the bank?",
+        "en": "Disculpe, ¿dónde está el banco? (educado)"
+      },
+      "tip": "Acentúa el medio de “excuse”: ik-SKIÚZ-mi. La s suena como una z que zumba, como una abeja, igual que el final de “where's”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! Can I help you?",
+        "en": "Una transeúnte (Maya) se ofrece a ayudarte.",
+        "accept": [
+          "excuse me wheres the _",
+          "excuse me where is the _",
+          "wheres the _",
+          "where is the _",
+          "yes wheres the _",
+          "yes where is the _",
+          "how do i get to the _",
+          "excuse me how do i get to the _",
+          "yes how do i get to the _",
+          "is there a _ near here",
+          "is there an _ near here",
+          "yes is there a _ near here",
+          "excuse me where s the _",
+          "where s the _",
+          "yes where s the _"
+        ],
+        "hint": "Yes, where's the …?",
+        "tip": "Pregunta el camino: “Where's the …?” o “How do I get to the …?”",
+        "reply": "Go straight ahead and turn left. It's five minutes on foot.",
+        "replyEn": "Maya te da indicaciones: está a un paseo corto."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "It's near here",
+      "It's not far"
+    ],
+    [
+      "Where's the station?",
+      "How do I get to the station?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Where's the station?",
+      "words": [
+        "Where is"
+      ]
+    },
+    {
+      "phrase": "It's near here",
+      "words": [
+        "It is"
+      ]
+    },
+    {
+      "phrase": "Thank you very much",
+      "words": [
+        "Thanks"
+      ]
+    },
+    {
+      "phrase": "Go straight ahead",
+      "words": [
+        "Keep"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Buscando la estación",
+    "who": "un transeúnte",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "Estás en una ciudad nueva de EE. UU. y necesitas ir a la estación de tren. Para a un transeúnte (Pip), pregunta el camino, comprueba las indicaciones, pregunta si está lejos y da las gracias.",
+    "headline": "Puedes preguntar el camino y seguir indicaciones sencillas",
+    "tasks": [
+      {
+        "id": "ask",
+        "label": "Pregunta cómo llegar a la estación",
+        "doneWhen": "Preguntaste dónde está la estación o cómo llegar"
+      },
+      {
+        "id": "follow",
+        "label": "Comprueba las indicaciones",
+        "doneWhen": "Repetiste la dirección: izquierda"
+      },
+      {
+        "id": "far",
+        "label": "Pregunta la distancia",
+        "doneWhen": "Preguntaste si está lejos"
+      },
+      {
+        "id": "thanks",
+        "label": "Da las gracias",
+        "doneWhen": "Le diste las gracias a Pip"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! Can I help you?",
+        "en": "Pip se ofrece a ayudarte.",
+        "you": "Yes, excuse me. Where's the station?",
+        "keys": [
+          "station",
+          "wheres",
+          "where is",
+          "where",
+          "how do i get",
+          "where s"
+        ],
+        "hint": "Excuse me, where's the …?",
+        "note": "O “How do I get to the station?”",
+        "completes": "ask"
+      },
+      {
+        "waiter": "The station? Go straight ahead, then turn left at the bank.",
+        "en": "Pip dice: sigue recto y gira a la izquierda al llegar al banco.",
+        "you": "Turn left at the bank?",
+        "keys": [
+          "left",
+          "turn left",
+          "at the bank"
+        ],
+        "hint": "Turn … at the bank?",
+        "note": "Repite la dirección para comprobarla.",
+        "completes": "follow"
+      },
+      {
+        "waiter": "Yes, that's right. The station is on the right.",
+        "en": "Pip dice que tienes razón y que la estación está a tu derecha.",
+        "you": "Thank you. Is it far?",
+        "keys": [
+          "far",
+          "is it far",
+          "minutes"
+        ],
+        "hint": "Is it …?",
+        "note": "",
+        "completes": "far"
+      },
+      {
+        "waiter": "No, it's not far. It's five minutes on foot.",
+        "en": "Pip dice que está a un paseo corto, solo cinco minutos.",
+        "you": "Great. Thank you very much!",
+        "keys": [
+          "thank",
+          "thanks",
+          "thank you",
+          "thank you very much"
+        ],
+        "hint": "Thank you very …!",
+        "note": "“Thanks!” también vale.",
+        "completes": "thanks"
+      }
+    ],
+    "closing": {
+      "waiter": "You're welcome. Have a nice day!",
+      "en": "Pip dice que no hay de qué y te desea un buen día."
+    },
+    "words": [
+      "station",
+      "straight ahead",
+      "turn left",
+      "on foot"
+    ]
+  },
+  "guide": {
+    "intro": "Preguntar dónde están los lugares, seguir indicaciones sencillas y tomar el autobús o el tren.",
+    "notes": [
+      {
+        "title": "¿Where's…? o ¿Is there…?",
+        "text": "“Where's” es la forma corta de “where is”. Usa “Where's the…?” cuando sabes que el lugar existe: la estación, el hotel. Usa “Is there a…?” cuando no sabes si hay uno: “Is there a pharmacy near here?” La respuesta suele ser “There's a…” (hay) o “It's…” (está).",
+        "examples": [
+          {
+            "es": "Where's the station?",
+            "en": "¿Dónde está la estación?"
+          },
+          {
+            "es": "Is there a pharmacy near here?",
+            "en": "¿Hay una farmacia por aquí?"
+          },
+          {
+            "es": "There's a bank near here",
+            "en": "Hay un banco cerca"
+          }
+        ]
+      },
+      {
+        "title": "Dar indicaciones",
+        "text": "Las indicaciones empiezan con la acción, sin “you”: “Turn left”, “Go straight ahead”. Son cortas y claras, no maleducadas. Para decir dónde está un lugar, usa “on” para un lado o una calle (on the left, on Main Street) y “at” para el punto donde giras (at the bank).",
+        "examples": [
+          {
+            "es": "Turn left at the bank",
+            "en": "Gira a la izquierda al llegar al banco"
+          },
+          {
+            "es": "It's on the right",
+            "en": "Lo verás a la derecha"
+          },
+          {
+            "es": "The bank is on Main Street",
+            "en": "Decir en qué calle está el banco"
+          }
+        ]
+      },
+      {
+        "title": "Ser educado en la calle",
+        "text": "En inglés hay un solo “you” para todos, sin tú ni usted. Para ser educado, usa palabras amables: empieza con “Excuse me”, añade “please” y termina con “Thank you very much”. Puede que el personal te diga “sir” o “ma'am”: “Here you are, ma'am.” Una petición educada empieza con “Could you…?”.",
+        "examples": [
+          {
+            "es": "Excuse me, where's the bank?",
+            "en": "Disculpe, ¿dónde está el banco? (educado)"
+          },
+          {
+            "es": "One ticket to the center, please",
+            "en": "Un billete al centro, por favor"
+          },
+          {
+            "es": "Thank you very much",
+            "en": "Muchas gracias"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Station, hotel, museum",
+        "tip": "El acento cae en un lugar distinto en cada palabra: STÉI-shan, jo-TÉL, miu-ZÍ-am. No acentúes la primera parte de “museum”. La h de “hotel” no es muda como en español ni una j fuerte: es un soplo suave, como cuando empañas un cristal."
+      },
+      {
+        "word": "Right, left",
+        "tip": "Para la r americana, dobla la punta de la lengua un poco hacia atrás sin tocar nada: no la hagas vibrar como la rr ni la saques de la garganta. Para la l, toca con la punta de la lengua detrás de los dientes de arriba. Di “right” y “left” despacio para notar la diferencia."
+      },
+      {
+        "word": "Turn LEFT at the BANK",
+        "tip": "En las indicaciones, acentúa las palabras importantes: la dirección y el lugar. Di las palabras pequeñas rápido y suave: turn-LEFT-at-the-BANK, go-STRAIGHT-a-HEAD."
+      }
+    ],
+    "regional": [
+      {
+        "en": "El centro de la ciudad",
+        "spain": "Downtown (the center)",
+        "latam": "The city centre",
+        "note": "En EE. UU. se escribe “center”, no “centre”. Al hablar, dicen “downtown”: “Is it far from downtown?”"
+      },
+      {
+        "en": "El metro",
+        "spain": "The subway",
+        "latam": "The underground (the Tube in London)",
+        "note": "En Nueva York dicen “take the subway”."
+      },
+      {
+        "en": "Un billete de ida",
+        "spain": "A one-way ticket",
+        "latam": "A single ticket",
+        "note": "Ida y vuelta es “round-trip” en EE. UU. y “return” en el Reino Unido. “One ticket to the center, please” sirve en todas partes."
+      },
+      {
+        "en": "Una farmacia",
+        "spain": "A pharmacy (a drugstore)",
+        "latam": "A chemist's (a pharmacy)",
+        "note": "En EE. UU. dicen a menudo “drugstore”, o el nombre de la tienda."
+      },
+      {
+        "en": "Una distancia en la ciudad",
+        "spain": "Two blocks",
+        "latam": "Two streets",
+        "note": "En EE. UU. se mide en cuadras: “Go straight ahead two blocks and turn left.”"
+      }
+    ]
+  }
+}

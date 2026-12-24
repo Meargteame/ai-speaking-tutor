@@ -1,0 +1,584 @@
+{
+  "id": 20,
+  "topic": "Tus últimas vacaciones (nivel A2)\nGramática de esta unidad: contar una historia en pasado simple con then, after that.\nEl alumno debería poder decir: Sé contar la historia de un viaje; sé decir qué salió mal.\nJuego de rol final (cuéntame, con Pip): Contarle a Pip la historia de tu último viaje: adónde y cómo, qué hiciste y qué salió mal.\nLa guía trata: El ritmo de la frase al contar historias; \"then\" y \"after that\"; formas irregulares del pasado (took, bought, lost).\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Adónde y cómo: We went to Lisbon by plane (adónde y cómo); I traveled with my sister (con quién); We stayed in a small hotel (dónde); It took five hours (cuánto tiempo)\n2. Qué hiciste: We visited the old town (actividad); I took a lot of photos (actividad); We ate at a little restaurant (actividad); I bought some presents (actividad)\n3. Cosas que salieron mal: I lost my bag (un problema); The train was late (un problema); It rained all day (un problema); We missed the bus (un problema)\n4. Contar la historia: First we arrived at the hotel (un paso de la historia); Then we went out (un paso de la historia); After that it started to rain (un paso de la historia); In the end we had a great time (el paso final)\n5. Repaso: Where did you go? (preguntar); We stayed in a hotel (responder); I lost my bag (problema); In the end it was great (historia)",
+  "unit": {
+    "title": "Tus últimas vacaciones",
+    "goal": "Contar la historia de un viaje y decir qué salió mal",
+    "example": "We went to Lisbon by plane. Then I lost my bag! In the end we had a great time.",
+    "canDo": "Sé contar la historia de un viaje y decir qué salió mal",
+    "icon": "plane"
+  },
+  "lessons": [
+    {
+      "title": "Adónde y cómo",
+      "phrases": [
+        {
+          "es": "We went to Lisbon by plane",
+          "en": "Fuimos a Lisboa en avión"
+        },
+        {
+          "es": "I traveled with my sister",
+          "en": "Viajé con mi hermana"
+        },
+        {
+          "es": "We stayed in a small hotel",
+          "en": "Nos quedamos en un hotel pequeño"
+        },
+        {
+          "es": "It took five hours",
+          "en": "Tardamos cinco horas"
+        },
+        {
+          "es": "We went by car",
+          "en": "Fuimos en coche"
+        },
+        {
+          "es": "How long did it take?",
+          "en": "Preguntar cuánto duró el viaje"
+        }
+      ],
+      "speak": {
+        "es": "We went to Lisbon by plane",
+        "en": "Fuimos a Lisboa en avión"
+      },
+      "tip": "Di clara la t final de “went”, sin añadir una vocal: went, no “wente”. En “plane”, la a suena como «ei» en «rey»: PLEIN. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Where did you go on your last vacation?",
+        "en": "Maya te pregunta adónde fuiste en tu último viaje.",
+        "accept": [
+          "i went to _",
+          "we went to _",
+          "i went to _ by _",
+          "we went to _ by _",
+          "i went to _ with my _",
+          "we went to _ with my _",
+          "i traveled to _",
+          "we traveled to _",
+          "i traveled with my _",
+          "to _",
+          "_"
+        ],
+        "hint": "I went to … by plane.",
+        "tip": "Di el lugar: “I went to …”, o solo la ciudad o el país.",
+        "reply": "Oh, nice! I'd love to go there.",
+        "replyEn": "¡Qué bien! A Maya también le encantaría ir."
+      }
+    },
+    {
+      "title": "Qué hiciste",
+      "phrases": [
+        {
+          "es": "We visited the old town",
+          "en": "Visitamos el casco antiguo"
+        },
+        {
+          "es": "I took a lot of photos",
+          "en": "Hice muchas fotos"
+        },
+        {
+          "es": "We ate at a little restaurant",
+          "en": "Comimos en un restaurante pequeño"
+        },
+        {
+          "es": "I bought some presents",
+          "en": "Compré algunos regalos"
+        },
+        {
+          "es": "We walked a lot",
+          "en": "Caminamos mucho"
+        },
+        {
+          "es": "What did you do there?",
+          "en": "Preguntar qué hizo alguien en un viaje"
+        }
+      ],
+      "speak": {
+        "es": "I took a lot of photos",
+        "en": "Hice muchas fotos"
+      },
+      "tip": "En “took”, la oo es corta y relajada, como en book, no larga como en boot. En “a lot of”, une las palabras y di la t suave, casi como una d rápida: a-LA-dov. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "What did you do there?",
+        "en": "Maya te pregunta qué hiciste en tu viaje.",
+        "accept": [
+          "i visited _",
+          "we visited _",
+          "i visited the _",
+          "we visited the _",
+          "i visited the _ _",
+          "we visited the _ _",
+          "i took a lot of photos",
+          "we took a lot of photos",
+          "i took _ _ _ _",
+          "i ate _",
+          "we ate _",
+          "i ate at a _ _",
+          "we ate at a _ _",
+          "i bought _",
+          "we bought _",
+          "i bought some _",
+          "we bought some _",
+          "i went to the _",
+          "we went to the _",
+          "i walked a lot",
+          "we walked a lot",
+          "the _",
+          "the _ _",
+          "we took _ _ _ _",
+          "i took _",
+          "we took _"
+        ],
+        "hint": "We visited the ….",
+        "tip": "Di una cosa que hiciste: “We visited…”, “I took…”, “We ate…” o “I bought…”.",
+        "reply": "That sounds fun!",
+        "replyEn": "¡Parece un viaje muy divertido!"
+      }
+    },
+    {
+      "title": "Cosas que salieron mal",
+      "phrases": [
+        {
+          "es": "I lost my bag",
+          "en": "Perdí mi bolsa"
+        },
+        {
+          "es": "The train was late",
+          "en": "El tren llegó tarde"
+        },
+        {
+          "es": "It rained all day",
+          "en": "Llovió todo el día"
+        },
+        {
+          "es": "We missed the bus",
+          "en": "Perdimos el autobús"
+        },
+        {
+          "es": "What went wrong?",
+          "en": "Preguntar por problemas en un viaje"
+        },
+        {
+          "es": "Oh no, that's too bad!",
+          "en": "Decir que lo sientes por un problema"
+        }
+      ],
+      "speak": {
+        "es": "I lost my bag",
+        "en": "Perdí mi bolsa"
+      },
+      "tip": "Di los dos sonidos finales de “lost”, s y t, sin vocal después de la t. En “bag”, abre bien la boca, entre la a y la e, para que no suene a “beg”. Termina con una g suave, como en «gato». Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Did anything go wrong on your trip?",
+        "en": "Maya te pregunta si tuviste algún problema en tu viaje.",
+        "accept": [
+          "i lost my _",
+          "yes i lost my _",
+          "we lost our _",
+          "the _ was late",
+          "yes the _ was late",
+          "it rained",
+          "it rained all day",
+          "yes it rained all day",
+          "we missed the _",
+          "i missed the _",
+          "yes we missed the _",
+          "yes i missed the _"
+        ],
+        "hint": "Yes, I lost my ….",
+        "tip": "Di un problema: “I lost my…”, “The train was late”, “It rained all day” o “We missed the bus”.",
+        "reply": "Oh no, that's too bad!",
+        "replyEn": "¡Oh, no! Maya lo siente mucho."
+      }
+    },
+    {
+      "title": "Contar la historia",
+      "phrases": [
+        {
+          "es": "First we arrived at the hotel",
+          "en": "Primero llegamos al hotel"
+        },
+        {
+          "es": "Then we went out",
+          "en": "Luego salimos"
+        },
+        {
+          "es": "After that it started to rain",
+          "en": "Después empezó a llover"
+        },
+        {
+          "es": "In the end we had a great time",
+          "en": "Al final lo pasamos genial"
+        },
+        {
+          "es": "Finally we went home",
+          "en": "Por último volvimos a casa"
+        },
+        {
+          "es": "What happened then?",
+          "en": "Preguntar qué pasó después"
+        }
+      ],
+      "speak": {
+        "es": "After that it started to rain",
+        "en": "Después empezó a llover"
+      },
+      "tip": "La -ed de “started” es una sílaba más, porque la palabra acaba en t: STAR-tid. En “that”, pon la lengua entre los dientes para la th, parecida a la d suave de «nada», no una d fuerte ni una s. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "So you arrived at the hotel. What did you do then?",
+        "en": "Maya te pregunta qué hiciste después.",
+        "accept": [
+          "then we went out",
+          "then i went out",
+          "we went out",
+          "i went out",
+          "then we went to the _",
+          "then i went to the _",
+          "then we went to _",
+          "we went to the _",
+          "after that we went out",
+          "after that we went to the _",
+          "then we _",
+          "then i _",
+          "then we _ _",
+          "then i _ _",
+          "then we _ _ _",
+          "then i _ _ _",
+          "after that we _ _",
+          "after that i _ _",
+          "after that we _ _ _",
+          "after that i _ _ _",
+          "it started to rain",
+          "after that it _ _ _",
+          "we went to _",
+          "i went to the _",
+          "i went to _",
+          "we ate _",
+          "i ate _"
+        ],
+        "hint": "Then we went to the ….",
+        "tip": "Empieza con “Then…” o “After that…”: “Then we went out.”",
+        "reply": "Nice! What a great day.",
+        "replyEn": "¡Qué bien! Parece un día estupendo."
+      }
+    },
+    {
+      "title": "Repaso de las vacaciones",
+      "phrases": [
+        {
+          "es": "Where did you go?",
+          "en": "Preguntar a alguien por su viaje"
+        },
+        {
+          "es": "We stayed in a hotel",
+          "en": "Nos quedamos en un hotel"
+        },
+        {
+          "es": "I lost my bag",
+          "en": "Perdí mi bolsa"
+        },
+        {
+          "es": "In the end it was great",
+          "en": "Al final fue genial"
+        },
+        {
+          "es": "It took five hours",
+          "en": "Tardamos cinco horas"
+        },
+        {
+          "es": "Then we went out",
+          "en": "Luego salimos"
+        }
+      ],
+      "speak": {
+        "es": "In the end it was great",
+        "en": "Al final fue genial"
+      },
+      "tip": "En “the”, pon la lengua entre los dientes para una th suave, como la d de «nada», no una d fuerte ni una s. En “great”, la a suena «ei», como en «rey», con una t clara al final: GREIT. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Tell me about your last trip! Where did you go?",
+        "en": "Maya te pregunta por tu último viaje.",
+        "accept": [
+          "i went to _",
+          "we went to _",
+          "i went to _ by _",
+          "we went to _ by _",
+          "i went to _ with my _",
+          "we went to _ with my _",
+          "we stayed in a _",
+          "we stayed in a _ _",
+          "to _",
+          "_",
+          "it was great",
+          "in the end it was great",
+          "in the end we had a great time"
+        ],
+        "hint": "We went to … by train.",
+        "tip": "Di adónde fuiste y cómo: “We went to … by train.”",
+        "reply": "Wow! And how was it?",
+        "replyEn": "¡Vaya! Maya quiere saber qué tal fue."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "In the end we had a great time",
+      "In the end it was great"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "We stayed in a small hotel",
+      "words": [
+        "little"
+      ]
+    },
+    {
+      "phrase": "We ate at a little restaurant",
+      "words": [
+        "small"
+      ]
+    },
+    {
+      "phrase": "I took a lot of photos",
+      "words": [
+        "pictures"
+      ]
+    },
+    {
+      "phrase": "I bought some presents",
+      "words": [
+        "gifts"
+      ]
+    },
+    {
+      "phrase": "In the end we had a great time",
+      "words": [
+        "Finally"
+      ]
+    },
+    {
+      "phrase": "Then we went out",
+      "words": [
+        "Next"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Tus últimas vacaciones",
+    "who": "Pip, tu amigo",
+    "kind": "pip",
+    "prop": "suitcase",
+    "scene": "Quedas con tu amigo Pip en una cafetería. Pip quiere saber de tus últimas vacaciones. Di adónde fuiste y cómo, qué hiciste, qué salió mal y cómo terminó.",
+    "headline": "Sabes contar la historia de un viaje y decir qué salió mal",
+    "tasks": [
+      {
+        "id": "where",
+        "label": "Di adónde fuiste y cómo",
+        "doneWhen": "Dijiste el lugar, cómo viajaste o dónde te quedaste"
+      },
+      {
+        "id": "did",
+        "label": "Di qué hiciste",
+        "doneWhen": "Dijiste algo que hiciste en el viaje"
+      },
+      {
+        "id": "wrong",
+        "label": "Di qué salió mal",
+        "doneWhen": "Dijiste un problema del viaje"
+      },
+      {
+        "id": "end",
+        "label": "Termina la historia",
+        "doneWhen": "Dijiste cómo terminó el viaje"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! Tell me about your last vacation. Where did you go?",
+        "en": "Pip te pregunta adónde fuiste en tu último viaje.",
+        "you": "We went to Lisbon by plane.",
+        "keys": [
+          "went",
+          "traveled",
+          "stayed",
+          "by",
+          "plane",
+          "car",
+          "train",
+          "to"
+        ],
+        "hint": "We went to … by plane.",
+        "note": "O solo el lugar: “To Lisbon.”",
+        "completes": "where"
+      },
+      {
+        "waiter": "Oh, nice! What did you do there?",
+        "en": "Pip te pregunta qué hiciste en el viaje.",
+        "you": "We visited the old town, and I took a lot of photos.",
+        "keys": [
+          "visited",
+          "took",
+          "ate",
+          "bought",
+          "walked",
+          "photos",
+          "pictures",
+          "presents",
+          "gifts"
+        ],
+        "hint": "We visited the ….",
+        "note": "",
+        "completes": "did"
+      },
+      {
+        "waiter": "That sounds fun! Did anything go wrong?",
+        "en": "Pip te pregunta si tuviste algún problema en el viaje.",
+        "you": "Yes, I lost my bag!",
+        "keys": [
+          "lost",
+          "late",
+          "rained",
+          "rain",
+          "missed"
+        ],
+        "hint": "Yes, I lost my ….",
+        "note": "O “The train was late”, “It rained all day” o “We missed the bus”.",
+        "completes": "wrong"
+      },
+      {
+        "waiter": "Oh no, that's too bad! What happened then?",
+        "en": "Pip lo siente y te pregunta qué pasó después.",
+        "you": "In the end we had a great time.",
+        "keys": [
+          "end",
+          "finally",
+          "great",
+          "then",
+          "after",
+          "had"
+        ],
+        "hint": "In the end it was great.",
+        "note": "",
+        "completes": "end"
+      }
+    ],
+    "closing": {
+      "waiter": "That's great! I'd love to go there.",
+      "en": "Pip se alegra por ti y también quiere ir allí."
+    },
+    "words": [
+      "vacation",
+      "traveled",
+      "stayed",
+      "lost",
+      "missed"
+    ]
+  },
+  "guide": {
+    "intro": "Contar la historia de un viaje: adónde fuiste, qué hiciste, qué salió mal y cómo terminó.",
+    "notes": [
+      {
+        "title": "El pasado simple: -ed y formas irregulares",
+        "text": "Para hablar de un viaje terminado, usa el pasado simple. Muchos verbos solo añaden -ed: visit pasa a visited, stay a stayed, travel a traveled, rain a rained. Pero muchos verbos comunes son irregulares y se aprenden uno a uno: go pasa a went, take a took, buy a bought, lose a lost, eat a ate, have a had. La forma del pasado es igual para I, we, she y they: “I went”, “we went”, “she went”.",
+        "examples": [
+          {
+            "es": "We visited the old town",
+            "en": "visitar, visité"
+          },
+          {
+            "es": "I took a lot of photos",
+            "en": "tomar, tomé"
+          },
+          {
+            "es": "I bought some presents",
+            "en": "comprar, compré"
+          },
+          {
+            "es": "I lost my bag",
+            "en": "perder, perdí"
+          }
+        ]
+      },
+      {
+        "title": "First, then, after that, in the end",
+        "text": "Estas palabritas ordenan tu historia. Empieza con “First”. Usa “Then” o “After that” para los siguientes pasos. Significan lo mismo, así que combínalas y tu historia no sonará a lista. Termina con “In the end” o “Finally”. “In the end” suele significar «después de todos los problemas»: la lluvia, el tren con retraso… pero fue genial. Pon estas palabras al principio de la frase.",
+        "examples": [
+          {
+            "es": "First we arrived at the hotel",
+            "en": "El primer paso"
+          },
+          {
+            "es": "Then we went out",
+            "en": "El siguiente paso"
+          },
+          {
+            "es": "After that it started to rain",
+            "en": "Otro paso"
+          },
+          {
+            "es": "In the end we had a great time",
+            "en": "Cómo terminó"
+          }
+        ]
+      },
+      {
+        "title": "Preguntas sobre el pasado: did",
+        "text": "Para preguntar sobre el pasado, usa “did” y el verbo normal, no el pasado: “Where did you go?”, no “Where did you went?”. En la respuesta, usa el pasado: “I went to Lisbon.” “How long did it take?” pregunta cuánto duró el viaje, y se responde “It took five hours”. Para ser amable cuando un amigo te cuenta un problema, di “Oh no, that's too bad!”.",
+        "examples": [
+          {
+            "es": "Where did you go?",
+            "en": "Preguntar por el lugar"
+          },
+          {
+            "es": "What did you do there?",
+            "en": "Preguntar por las actividades"
+          },
+          {
+            "es": "How long did it take?",
+            "en": "Preguntar por el tiempo"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "We went to Lisbon by plane",
+        "tip": "Al contar historias, el inglés tiene un ritmo marcado. Di las palabras importantes fuertes y largas, y las pequeñas cortas y rápidas: we WENT to LIS-bon by PLANE. “To” es rápido y suave, casi «te», y “by” es corto. No le des a cada palabra el mismo peso."
+      },
+      {
+        "word": "Stayed, visited",
+        "tip": "La terminación -ed normalmente no es una sílaba más: stayed es una sola sílaba, STEID; rained es REIND; walked es WOKT, con sonido t. Solo después de t o d se añade una sílaba: VI-si-tid, STAR-tid."
+      },
+      {
+        "word": "Bought",
+        "tip": "Las letras gh no suenan. Di BOT, con una o muy abierta, como la aw de saw, y una t clara al final. “Took” tiene la oo corta de book, y “lost” termina en s y t juntas, sin vocal después."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Vacaciones",
+        "spain": "Vacation (my last vacation)",
+        "latam": "Holiday (my last holiday)",
+        "note": "En EE. UU. se dice “vacation”. Allí “holiday” es un día festivo, como Thanksgiving."
+      },
+      {
+        "en": "Viajé",
+        "spain": "Traveled (one l)",
+        "latam": "Travelled (two l's)",
+        "note": "Misma palabra y mismo sonido; solo cambia cómo se escribe. También: traveling, traveler."
+      },
+      {
+        "en": "Nos quedamos en un hotel",
+        "spain": "We stayed at a hotel",
+        "latam": "We stayed in a hotel",
+        "note": "Las dos formas son correctas. Al hablar, en EE. UU. se dice mucho “at a hotel”."
+      },
+      {
+        "en": "Un billete de ida y vuelta",
+        "spain": "A round-trip ticket",
+        "latam": "A return ticket",
+        "note": "En EE. UU. se dice “round-trip ticket”; “return ticket” es británico. Un billete solo de ida es igual en los dos."
+      }
+    ]
+  }
+}

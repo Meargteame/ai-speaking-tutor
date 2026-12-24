@@ -1,0 +1,591 @@
+{
+  "id": 24,
+  "topic": "Opiniones y comparaciones (nivel A2)\nGramática de esta unidad: I think; superlativos.\nEl alumno debe poder decir: puedo dar mi opinión; puedo decir si estoy de acuerdo o no; puedo comparar.\nJuego de rol final (hacer planes, con pip): Dar opiniones y comparar lugares con Pip para hacer un plan.\nLa guía trata: el acento de la frase para mostrar una opinión; \"-est\" en \"the best\"; el acento en \"interesting\", \"beautiful\".\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Lo que piensas: I think it's great (una opinión); In my opinion, it's too busy (una opinión); I don't think it's good (una opinión negativa); What do you think? (preguntar)\n2. Estar de acuerdo: I agree (sí); I don't agree (no); Really? I think it's the same (una duda educada); You're right (estar de acuerdo)\n3. Comparar: It's bigger than my town (una comparación); This is more interesting than that (una comparación); It's the best place in the city (un superlativo); It's the cheapest (un superlativo)\n4. Tu ciudad: My town is quiet and small (describir); The best thing is the food (lo favorito); The worst thing is the traffic (algo malo); Would you like to visit? (una invitación)\n5. Repaso: I think it's beautiful (opinión); I agree with you (estar de acuerdo); It's the best restaurant (superlativo); What do you think? (preguntar)",
+  "unit": {
+    "title": "Opiniones y comparaciones",
+    "goal": "Dar tu opinión, decir si estás de acuerdo o no, y comparar lugares",
+    "example": "I think it's great. It's the best place in the city.",
+    "canDo": "Puedo dar mi opinión, decir si estoy de acuerdo o no, y comparar lugares",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Lo que piensas",
+      "phrases": [
+        {
+          "es": "I think it's great",
+          "en": "Da una opinión positiva"
+        },
+        {
+          "es": "In my opinion, it's too busy",
+          "en": "Da una opinión: hay demasiada gente"
+        },
+        {
+          "es": "I don't think it's good",
+          "en": "Da una opinión negativa"
+        },
+        {
+          "es": "What do you think?",
+          "en": "Pide la opinión de alguien"
+        },
+        {
+          "es": "I think it's interesting",
+          "en": "Dice que algo no es aburrido"
+        },
+        {
+          "es": "I think so",
+          "en": "Dice que sí, probablemente"
+        }
+      ],
+      "speak": {
+        "es": "I think it's great",
+        "en": "Da una opinión positiva"
+      },
+      "tip": "En “think”, pon la punta de la lengua entre los dientes y sopla suave, como la z de España: “th-ink”. No digas “sink” ni “tink”. Acentúa “great”: I think it's GREAT. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "What do you think of your city?",
+        "en": "Maya te pregunta qué opinas de tu ciudad",
+        "accept": [
+          "i think it s _",
+          "i think it is _",
+          "i think it s very _",
+          "i think it s really _",
+          "i think it s too _",
+          "i don t think it s _",
+          "i do not think it s _",
+          "in my opinion it s _",
+          "in my opinion it is _",
+          "it s _",
+          "it is _",
+          "it s very _",
+          "it s too _",
+          "great",
+          "beautiful",
+          "interesting",
+          "nice",
+          "good",
+          "busy",
+          "quiet",
+          "big",
+          "small",
+          "okay",
+          "ok",
+          "i love it",
+          "i like it",
+          "i don t like it"
+        ],
+        "hint": "I think it's …",
+        "tip": "Empieza con “I think it's…” y añade una palabra como great, busy o interesting.",
+        "reply": "Oh, nice! I'd like to see it one day.",
+        "replyEn": "Maya dice que le gustaría verla."
+      }
+    },
+    {
+      "title": "Estar de acuerdo",
+      "phrases": [
+        {
+          "es": "I agree",
+          "en": "Dice que sí, piensa lo mismo"
+        },
+        {
+          "es": "I don't agree",
+          "en": "Dice que no, piensa algo distinto"
+        },
+        {
+          "es": "Really? I think it's the same",
+          "en": "Una duda educada: no hay diferencia"
+        },
+        {
+          "es": "You're right",
+          "en": "Dice que la otra persona tiene razón"
+        },
+        {
+          "es": "That's true",
+          "en": "Está de acuerdo en que algo es cierto"
+        },
+        {
+          "es": "I'm not sure",
+          "en": "Dice que aún no lo sabe"
+        }
+      ],
+      "speak": {
+        "es": "I don't agree",
+        "en": "Dice que no, piensa algo distinto"
+      },
+      "tip": "“Agree” tiene dos sílabas y el acento va en la segunda: uh-GREE. La primera “a” es una “uh” corta y débil, no una a clara como en español. No digas “AH-gree”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "I think summer is great. Do you agree?",
+        "en": "Maya te pregunta si estás de acuerdo en que el verano es genial",
+        "accept": [
+          "i agree",
+          "yes i agree",
+          "i agree with you",
+          "i don t agree",
+          "i do not agree",
+          "no i don t agree",
+          "you re right",
+          "you are right",
+          "that s true",
+          "that is true",
+          "i m not sure",
+          "i am not sure",
+          "yes",
+          "no",
+          "really i think _ is _",
+          "really i think _ is _ _",
+          "i think so",
+          "me too"
+        ],
+        "hint": "Yes, I agree.",
+        "tip": "Di “I agree”, “I don't agree” o “You're right”.",
+        "reply": "Ha! Good. Everybody has an opinion!",
+        "replyEn": "Maya se ríe: todo el mundo tiene su opinión."
+      }
+    },
+    {
+      "title": "Comparar",
+      "phrases": [
+        {
+          "es": "It's bigger than my town",
+          "en": "Compara el tamaño"
+        },
+        {
+          "es": "This is more interesting than that",
+          "en": "Compara dos cosas"
+        },
+        {
+          "es": "It's the best place in the city",
+          "en": "Dice que es el número uno"
+        },
+        {
+          "es": "It's the cheapest",
+          "en": "Dice que es lo más barato"
+        },
+        {
+          "es": "It's the biggest city in my country",
+          "en": "Dice que ninguna ciudad es más grande"
+        },
+        {
+          "es": "It's cheaper than the hotel",
+          "en": "Compara precios"
+        }
+      ],
+      "speak": {
+        "es": "It's the best place in the city",
+        "en": "Dice que es el número uno"
+      },
+      "tip": "Di el final completo de “best”: s y luego una t clara. No quites la t (“bes”) ni añadas una vocal (“beste”). Acentúa BEST y CI-ty. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "What's the best place in your city?",
+        "en": "Maya te pregunta cuál es el mejor lugar de tu ciudad",
+        "accept": [
+          "_",
+          "the _",
+          "the _ _",
+          "it s the _",
+          "it s the _ _",
+          "it is the _",
+          "it is the _ _",
+          "it s _",
+          "it is _",
+          "i think it s the _",
+          "i think it s the _ _",
+          "i think it s _",
+          "the best place is the _",
+          "the best place is the _ _",
+          "the best place is _",
+          "i think the _ is the best",
+          "the _ is the best",
+          "the _ _ is the best"
+        ],
+        "hint": "It's the …",
+        "tip": "Di un lugar: “It's the park” o “The best place is the old town”.",
+        "reply": "Sounds great! I'd love to see it.",
+        "replyEn": "Maya dice que le encantaría verlo."
+      }
+    },
+    {
+      "title": "Tu ciudad",
+      "phrases": [
+        {
+          "es": "My town is quiet and small",
+          "en": "Describe tu ciudad"
+        },
+        {
+          "es": "The best thing is the food",
+          "en": "Dice lo que más te gusta"
+        },
+        {
+          "es": "The worst thing is the traffic",
+          "en": "Dice lo malo"
+        },
+        {
+          "es": "Would you like to visit?",
+          "en": "Invita a alguien a venir"
+        },
+        {
+          "es": "The people are very friendly",
+          "en": "Dice que la gente es amable"
+        },
+        {
+          "es": "It's more beautiful than the city",
+          "en": "Compara lo bonitos que son dos lugares"
+        }
+      ],
+      "speak": {
+        "es": "The best thing is the food",
+        "en": "Dice lo que más te gusta"
+      },
+      "tip": "Aquí hay dos sonidos “th”. En “the”, la lengua toca los dientes y usas la voz, como la d suave de “nada”. En “thing”, la lengua va entre los dientes, solo aire, sin voz, como la z de España. No digas “de” ni “ting”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "What's the best thing about your town?",
+        "en": "Maya te pregunta qué es lo mejor de tu ciudad",
+        "accept": [
+          "the best thing is the _",
+          "the best thing is the _ _",
+          "the best thing is _",
+          "the _",
+          "the _ _",
+          "_",
+          "it s the _",
+          "it is the _",
+          "i think it s the _",
+          "i think the best thing is the _",
+          "the _ are very _",
+          "the _ is very _"
+        ],
+        "hint": "The best thing is the …",
+        "tip": "Empieza con “The best thing is…” y añade the food, the people, the park…",
+        "reply": "Oh, I'd love to visit!",
+        "replyEn": "Maya dice que le encantaría visitarla."
+      }
+    },
+    {
+      "title": "Repaso de opiniones",
+      "phrases": [
+        {
+          "es": "I think it's beautiful",
+          "en": "Da una opinión positiva"
+        },
+        {
+          "es": "I agree with you",
+          "en": "Dice que piensas lo mismo que la otra persona"
+        },
+        {
+          "es": "It's the best restaurant",
+          "en": "Dice que ningún restaurante es mejor"
+        },
+        {
+          "es": "What do you think?",
+          "en": "Pide la opinión de alguien"
+        },
+        {
+          "es": "You're right",
+          "en": "Dice que la otra persona tiene razón"
+        },
+        {
+          "es": "It's cheaper than the hotel",
+          "en": "Compara precios"
+        }
+      ],
+      "speak": {
+        "es": "I think it's beautiful",
+        "en": "Da una opinión positiva"
+      },
+      "tip": "“Beautiful” tiene tres sílabas y el acento va en la primera: BYOO-tuh-full. La del medio es una “tuh” corta y débil. No acentúes el final. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Let's eat at Luigi's. I think it's the best restaurant in the city. What do you think?",
+        "en": "Maya propone un restaurante y te pide tu opinión",
+        "accept": [
+          "i agree",
+          "i agree with you",
+          "yes i agree",
+          "i don t agree",
+          "i do not agree",
+          "you re right",
+          "you are right",
+          "that s true",
+          "that is true",
+          "i think so",
+          "i m not sure",
+          "i am not sure",
+          "yes",
+          "no",
+          "sounds good",
+          "good idea",
+          "i think it s _",
+          "i think it is _",
+          "i don t think it s _",
+          "i do not think it s _",
+          "really i think it s _",
+          "in my opinion it s _",
+          "in my opinion it is _",
+          "it s too _",
+          "i think _ is better",
+          "_ is better",
+          "i think the _ is better",
+          "it s _",
+          "it is _",
+          "great",
+          "ok",
+          "okay",
+          "sure",
+          "why not"
+        ],
+        "hint": "I agree with you. I think it's …",
+        "tip": "Di si estás de acuerdo o no, y luego da tu opinión con “I think…”.",
+        "reply": "Great! Let's go on Saturday.",
+        "replyEn": "Maya dice: vamos el sábado."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "I agree",
+      "I agree with you"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "This is more interesting than that",
+      "words": [
+        "It's"
+      ]
+    },
+    {
+      "phrase": "It's the best place in the city",
+      "words": [
+        "town"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Hacer planes con Pip",
+    "who": "Pip, tu amigo",
+    "kind": "pip",
+    "prop": "",
+    "scene": "Tú y tu amigo Pip están haciendo planes para el sábado en tu ciudad. Da tu opinión sobre un lugar, di si estás de acuerdo o no con Pip, compara dos lugares para comer y pregunta qué piensa Pip.",
+    "headline": "Ya puedes dar tu opinión, decir si estás de acuerdo o no, y comparar lugares",
+    "tasks": [
+      {
+        "id": "opinion",
+        "label": "Da tu opinión",
+        "doneWhen": "Dijiste qué piensas del mercado"
+      },
+      {
+        "id": "agree",
+        "label": "Di si estás de acuerdo o no",
+        "doneWhen": "Dijiste si estás de acuerdo con Pip"
+      },
+      {
+        "id": "compare",
+        "label": "Compara dos lugares",
+        "doneWhen": "Elegiste un lugar para comer y lo comparaste"
+      },
+      {
+        "id": "ask",
+        "label": "Pide la opinión de Pip",
+        "doneWhen": "Preguntaste qué piensa Pip"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! Are you free on Saturday? Let's do something! What do you think of the new market?",
+        "en": "Pip propone el mercado nuevo y te pide tu opinión",
+        "you": "I think it's interesting, but it's too busy.",
+        "keys": [
+          "think",
+          "opinion",
+          "great",
+          "interesting",
+          "busy",
+          "good",
+          "beautiful",
+          "nice",
+          "boring"
+        ],
+        "hint": "I think it's …",
+        "note": "",
+        "completes": "opinion"
+      },
+      {
+        "waiter": "That's true. I think the park is more beautiful. And it's quiet.",
+        "en": "Pip está de acuerdo y dice que el parque es más bonito y tranquilo",
+        "you": "You're right. I agree.",
+        "keys": [
+          "agree",
+          "right",
+          "true",
+          "sure",
+          "think",
+          "yes",
+          "no",
+          "really"
+        ],
+        "hint": "",
+        "note": "O “I don't agree” si te gusta más el mercado.",
+        "completes": "agree"
+      },
+      {
+        "waiter": "And for lunch? Rosa's Café or the hotel restaurant?",
+        "en": "Pip pregunta dónde comer",
+        "you": "Rosa's Café. It's cheaper than the hotel.",
+        "keys": [
+          "cheaper",
+          "cheapest",
+          "better",
+          "best",
+          "than",
+          "more",
+          "rosa",
+          "hotel"
+        ],
+        "hint": "It's cheaper than …",
+        "note": "O “It's the best place in the city.”",
+        "completes": "compare"
+      },
+      {
+        "waiter": "OK, Rosa's Café! And after lunch? The museum or a movie? I'm not sure.",
+        "en": "Pip está de acuerdo y pregunta qué hacer por la tarde",
+        "you": "I like the museum. What do you think?",
+        "keys": [
+          "what do you think",
+          "and you",
+          "what about you",
+          "opinion"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "ask"
+      }
+    ],
+    "closing": {
+      "waiter": "I think the museum is great! Let's meet at the park at eleven. See you on Saturday!",
+      "en": "A Pip le gusta el museo y hace el plan para el sábado"
+    },
+    "words": [
+      "opinion",
+      "busy",
+      "cheaper",
+      "the best",
+      "agree"
+    ]
+  },
+  "guide": {
+    "intro": "Dar tu opinión, decir si estás de acuerdo o no, y comparar lugares.",
+    "notes": [
+      {
+        "title": "I think… y I don't think…",
+        "text": "Para dar una opinión, empieza con “I think” y luego di el resto: “I think it's great.” Para una opinión negativa, en Estados Unidos se suele poner “think” en negativo: “I don't think it's good.” Suena más natural que “I think it's not good.” Para pedir la opinión de alguien, di “What do you think?” Una respuesta corta es “I think so” (sí, probablemente). “In my opinion” significa lo mismo que “I think”, pero es un poco más fuerte.",
+        "examples": [
+          {
+            "es": "I think it's great",
+            "en": "Da una opinión positiva"
+          },
+          {
+            "es": "I don't think it's good",
+            "en": "Da una opinión negativa"
+          },
+          {
+            "es": "What do you think?",
+            "en": "Pide la opinión de alguien"
+          },
+          {
+            "es": "I think so",
+            "en": "Dice que sí, probablemente"
+          }
+        ]
+      },
+      {
+        "title": "Bigger, more interesting, the best",
+        "text": "Para comparar dos cosas, añade -er a las palabras cortas y usa “than”: cheap, cheaper than. Algunas palabras doblan la última letra: big, bigger. Con palabras largas, di “more”: more interesting than, more beautiful than. Para decir que algo es el número uno, usa “the” y añade -est: the cheapest, the biggest. Con palabras largas, di “the most”: the most interesting. Hay dos palabras distintas: good, better, the best, y bad, worse, the worst.",
+        "examples": [
+          {
+            "es": "It's bigger than my town",
+            "en": "Compara el tamaño"
+          },
+          {
+            "es": "This is more interesting than that",
+            "en": "Compara dos cosas"
+          },
+          {
+            "es": "It's the cheapest",
+            "en": "Dice que es lo más barato"
+          },
+          {
+            "es": "The worst thing is the traffic",
+            "en": "Dice lo malo"
+          }
+        ]
+      },
+      {
+        "title": "No estar de acuerdo con educación",
+        "text": "“I don't agree” está bien, pero puede sonar fuerte. Para ser más suave, empieza con una pregunta o muestra duda: “Really? I think it's the same” o “I'm not sure.” Cuando estás de acuerdo, “You're right” y “That's true” suenan cálidos y amables. Para invitar con educación, usa “would”: “Would you like to visit?” Con personas que no conoces, puedes añadir “please”, “sir” o “ma'am”.",
+        "examples": [
+          {
+            "es": "Really? I think it's the same",
+            "en": "Una duda educada: no hay diferencia"
+          },
+          {
+            "es": "I'm not sure",
+            "en": "Dice que aún no lo sabe"
+          },
+          {
+            "es": "You're right",
+            "en": "Dice que la otra persona tiene razón"
+          },
+          {
+            "es": "Would you like to visit?",
+            "en": "Invita a alguien a venir"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "I think it's great",
+        "tip": "Para mostrar tu opinión, di las palabras importantes más fuerte y un poco más largas: i THINK it's GREAT. Para no estar de acuerdo, acentúa la palabra que cambia: i DON'T agree. Las palabras pequeñas como “it's” y “the” van cortas y rápidas."
+      },
+      {
+        "word": "The best, the cheapest",
+        "tip": "Di el final completo: s y luego una t clara, como en “BEST”, “CHEE-pist”, “BIG-ist”. No quites la t ni añadas una vocal después (no “beste”). En “cheapest” y “biggest”, el -est es débil, como la i de ship: “-ist”."
+      },
+      {
+        "word": "Interesting, beautiful",
+        "tip": "Acentúa la primera sílaba y di el resto débil y rápido. Muchos estadounidenses dicen “interesting” con tres sílabas: IN-truh-sting. “Beautiful” es BYOO-tuh-full. No acentúes el final ni pronuncies cada vocal clara como en español."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Un “I think” informal",
+        "spain": "I guess",
+        "latam": "I reckon",
+        "note": "En el día a día, en Estados Unidos se dice mucho “I guess it's OK” para una opinión suave. “I think” sirve en todas partes."
+      },
+      {
+        "en": "Una opinión muy buena",
+        "spain": "It's awesome",
+        "latam": "It's brilliant",
+        "note": "En Estados Unidos se dice “awesome” todo el tiempo: “That place is awesome!” Allí, “brilliant” suele significar muy inteligente."
+      },
+      {
+        "en": "El centro de una ciudad",
+        "spain": "Downtown",
+        "latam": "The city centre",
+        "note": "En Estados Unidos se dice “I live downtown” y se escribe “center”: “the city center”."
+      },
+      {
+        "en": "Una espera larga en una fila de gente",
+        "spain": "The lines",
+        "latam": "The queues",
+        "note": "“The worst thing is the lines” es muy estadounidense. En Estados Unidos, “queue” no es una palabra de todos los días."
+      },
+      {
+        "en": "Estar muy de acuerdo",
+        "spain": "Totally!",
+        "latam": "Absolutely!",
+        "note": "En el día a día, en Estados Unidos se dice mucho “Yeah, totally!” o “For sure!” para estar de acuerdo. “I agree” sirve en todas partes."
+      }
+    ]
+  }
+}

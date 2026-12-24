@@ -1,0 +1,571 @@
+{
+  "id": 22,
+  "topic": "Llamadas y recados (nivel A2)\nGramática de esta unidad: Could you…?; I'd like to.\nEl alumno debe poder decir: puedo hacer una llamada y dejar un mensaje; puedo pedir una cita; puedo usar correos y el banco.\nRole-play de control (hay que superarlo, lo hace Maya): Hacer una llamada para pedir cita y hacer un recado en correos (Maya).\nLa guía trata: entonación educada: “Could you…?” subiendo; números dichos uno a uno; “at” en las horas de las citas.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Al teléfono: Hello, this is Sam (empezar); Could I speak to Dr. Smith? (preguntar por alguien); Could you hold on, please? (esperar); Sorry, wrong number (un error)\n2. Mensajes: Could you take a message? (pedir); Please tell her I called (un mensaje); Could you call me back? (pedir); My number is five five five, one two three (números)\n3. Citas: I'd like to make an appointment (reservar); Are you free on Tuesday? (preguntar); Ten o'clock is fine (aceptar); I need to cancel (cambiar)\n4. Correos y banco: I'd like to send this to Spain (enviar); How long will it take? (preguntar); I'd like to open an account (un banco); Could you help me, please? (pedir)\n5. Repaso: Could I speak to Anna? (pedir); Could you call me back? (pedir); I'd like to make an appointment (reservar); Thank you for your help (agradecer)",
+  "unit": {
+    "title": "Llamadas y recados",
+    "goal": "Hacer una llamada, dejar un mensaje, pedir una cita y usar correos y el banco",
+    "example": "Could I speak to Dr. Smith? I'd like to make an appointment.",
+    "canDo": "Puedo hacer una llamada y dejar un mensaje, pedir una cita y usar correos y el banco",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Al teléfono",
+      "phrases": [
+        {
+          "es": "Hello, this is Sam",
+          "en": "Decir tu nombre al empezar una llamada"
+        },
+        {
+          "es": "Could I speak to Dr. Smith?",
+          "en": "Preguntar por alguien al teléfono, con educación"
+        },
+        {
+          "es": "Could you hold on, please?",
+          "en": "Un momento, no cuelgue, por favor"
+        },
+        {
+          "es": "Sorry, wrong number",
+          "en": "Has llamado a otra persona sin querer"
+        },
+        {
+          "es": "Who's calling, please?",
+          "en": "Preguntar el nombre de quien llama"
+        },
+        {
+          "es": "She isn't here right now",
+          "en": "La persona no está disponible ahora"
+        }
+      ],
+      "speak": {
+        "es": "Could I speak to Dr. Smith?",
+        "en": "Preguntar por alguien al teléfono, con educación"
+      },
+      "tip": "En “could” la l no suena: di “kud”, como “good” pero con k. Sube la voz al final para sonar educado. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hello, Dr. Smith's office. Who's calling, please?",
+        "en": "En la consulta contestan y te preguntan el nombre.",
+        "accept": [
+          "this is _",
+          "hello this is _",
+          "hi this is _",
+          "it s _",
+          "it is _",
+          "my name is _",
+          "i m _",
+          "i am _",
+          "could i speak to _",
+          "could i speak to dr _",
+          "can i speak to _",
+          "can i speak to dr _",
+          "_"
+        ],
+        "hint": "Hello, this is …. Could I speak to Dr. Smith?",
+        "tip": "Di tu nombre con “This is…” y luego pregunta por el Dr. Smith.",
+        "reply": "Thank you. Could you hold on, please?",
+        "replyEn": "Gracias. Espere un momento, por favor."
+      }
+    },
+    {
+      "title": "Mensajes",
+      "phrases": [
+        {
+          "es": "Could you take a message?",
+          "en": "Pedir que alguien apunte tu mensaje"
+        },
+        {
+          "es": "Can I leave a message?",
+          "en": "Preguntar si puedes dejar un mensaje para alguien"
+        },
+        {
+          "es": "Please tell her I called",
+          "en": "Dile que he llamado"
+        },
+        {
+          "es": "Could you call me back?",
+          "en": "Llámame más tarde, por favor"
+        },
+        {
+          "es": "My number is five five five, one two three",
+          "en": "Dar tu número de teléfono cifra a cifra"
+        },
+        {
+          "es": "I'll call again later",
+          "en": "Llamaré en otro momento"
+        }
+      ],
+      "speak": {
+        "es": "Could you call me back?",
+        "en": "Llámame más tarde, por favor"
+      },
+      "tip": "Los estadounidenses juntan “could you” en un solo sonido rápido: “KU-yu”. Di “back” corto, con una a muy abierta, como en “cat”, y sube la voz al final. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Sorry, Dr. Smith isn't here right now. Can I take a message?",
+        "en": "La doctora no está. ¿Quiere dejar un mensaje?",
+        "accept": [
+          "please tell _ i called",
+          "tell _ i called",
+          "could you call me back",
+          "could _ call me back",
+          "can _ call me back",
+          "could you take a message",
+          "can i leave a message",
+          "my number is _",
+          "i ll call again later",
+          "i will call again later",
+          "yes please",
+          "yes",
+          "number is _",
+          "call back later"
+        ],
+        "hint": "Yes, please. Could you call me back? My number is ….",
+        "tip": "Deja un mensaje: “Please tell her I called” o “Could you call me back?” y da tu número.",
+        "reply": "Of course. I'll tell her you called. Goodbye!",
+        "replyEn": "Claro, le daré su mensaje. ¡Adiós!"
+      }
+    },
+    {
+      "title": "Citas",
+      "phrases": [
+        {
+          "es": "I'd like to make an appointment",
+          "en": "Pedir una cita con alguien"
+        },
+        {
+          "es": "Are you free on Tuesday?",
+          "en": "Preguntar si el martes es posible"
+        },
+        {
+          "es": "Ten o'clock is fine",
+          "en": "Decir que sí a la hora"
+        },
+        {
+          "es": "Is three o'clock OK?",
+          "en": "Preguntar si a las tres va bien"
+        },
+        {
+          "es": "I need to cancel",
+          "en": "No puedo ir a mi cita"
+        },
+        {
+          "es": "I need to change my appointment",
+          "en": "Quiero otro día u otra hora"
+        }
+      ],
+      "speak": {
+        "es": "Ten o'clock is fine",
+        "en": "Decir que sí a la hora"
+      },
+      "tip": "En “o'clock” la o es un sonido muy corto y débil, casi una “a” suave: “uh-KLOCK”. En “fine” la i suena “ai”, como la palabra “eye”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "We have Tuesday at ten or Thursday at three. What's good for you?",
+        "en": "Hay dos horas. ¿Cuál quiere?",
+        "accept": [
+          "_ o clock is fine",
+          "_ is fine",
+          "_ at _ is fine",
+          "is _ o clock ok",
+          "tuesday",
+          "thursday",
+          "tuesday at ten",
+          "thursday at three",
+          "at ten",
+          "at three",
+          "ten",
+          "three",
+          "ten o clock",
+          "three o clock",
+          "tuesday please",
+          "thursday please"
+        ],
+        "hint": "Ten o'clock is fine.",
+        "tip": "Elige una hora: “Ten o'clock is fine” o “Thursday at three is fine”.",
+        "reply": "Great. See you then!",
+        "replyEn": "Perfecto, su cita está reservada."
+      }
+    },
+    {
+      "title": "Correos y banco",
+      "phrases": [
+        {
+          "es": "I'd like to send this to Spain",
+          "en": "Pedir enviar algo a otro país"
+        },
+        {
+          "es": "How long will it take?",
+          "en": "Preguntar cuántos días tarda en llegar"
+        },
+        {
+          "es": "Can I have some stamps, please?",
+          "en": "Pedir sellos para cartas"
+        },
+        {
+          "es": "I'd like to open an account",
+          "en": "Pedir abrir una cuenta en el banco"
+        },
+        {
+          "es": "I'd like to change some money",
+          "en": "Pedir cambiar a otra moneda"
+        },
+        {
+          "es": "Could you help me, please?",
+          "en": "Pedir ayuda con educación"
+        }
+      ],
+      "speak": {
+        "es": "I'd like to send this to Spain",
+        "en": "Pedir enviar algo a otro país"
+      },
+      "tip": "En “this”, pon la lengua entre los dientes: no “dis” ni “zis”. Empieza “Spain” directamente con la s, sin “e” delante: no “es-pain”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! What can I do for you today?",
+        "en": "El empleado te pregunta en qué puede ayudarte.",
+        "accept": [
+          "i d like to send this to _",
+          "i would like to send this to _",
+          "i d like to send _",
+          "i would like to send _",
+          "send this to _",
+          "i d like to open an account",
+          "i would like to open an account",
+          "open an account",
+          "can i have some stamps",
+          "can i have _ stamps",
+          "some stamps please",
+          "stamps please",
+          "i d like to change some money",
+          "i would like to change some money",
+          "could you help me",
+          "can you help me"
+        ],
+        "hint": "I'd like to send this to ….",
+        "tip": "Di lo que necesitas: enviar algo, comprar sellos o abrir una cuenta.",
+        "reply": "Sure! I can help you with that.",
+        "replyEn": "Claro, sin problema."
+      }
+    },
+    {
+      "title": "Repaso: teléfono y recados",
+      "phrases": [
+        {
+          "es": "Hello, this is Sam",
+          "en": "Decir tu nombre al empezar una llamada"
+        },
+        {
+          "es": "Could I speak to Anna?",
+          "en": "Preguntar por alguien al teléfono, con educación"
+        },
+        {
+          "es": "Could you call me back?",
+          "en": "Llámame más tarde, por favor"
+        },
+        {
+          "es": "I'd like to make an appointment",
+          "en": "Pedir una cita con alguien"
+        },
+        {
+          "es": "I'd like to send this to Spain",
+          "en": "Pedir enviar algo a otro país"
+        },
+        {
+          "es": "Thank you for your help",
+          "en": "Dar las gracias cuando alguien te ha ayudado"
+        }
+      ],
+      "speak": {
+        "es": "Thank you for your help",
+        "en": "Dar las gracias cuando alguien te ha ayudado"
+      },
+      "tip": "En “thank”, pon la lengua entre los dientes y sopla suave, como la z de España: no “tank” ni “sank”. En “help”, la h es un soplo suave: no es muda, pero tampoco fuerte como la j española. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hello, Dr. Smith's office. How can I help you?",
+        "en": "En la consulta contestan. ¿Qué quiere?",
+        "accept": [
+          "i d like to make an appointment",
+          "i would like to make an appointment",
+          "make an appointment",
+          "an appointment please",
+          "could i speak to _",
+          "could i speak to dr _",
+          "can i speak to _",
+          "can i speak to dr _",
+          "i need to cancel",
+          "i need to change my appointment",
+          "could you call me back",
+          "this is _"
+        ],
+        "hint": "Hello, this is …. I'd like to make an appointment.",
+        "tip": "Di quién eres y luego pide una cita o pregunta por alguien.",
+        "reply": "Sure! Are you free on Tuesday?",
+        "replyEn": "Vale. ¿Le va bien el martes?"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Could you take a message?",
+      "Can I leave a message?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Please tell her I called",
+      "words": [
+        "him"
+      ]
+    },
+    {
+      "phrase": "Could I speak to Dr. Smith?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could I speak to Anna?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could you call me back?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could you help me, please?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Ten o'clock is fine",
+      "words": [
+        "OK",
+        "good"
+      ]
+    },
+    {
+      "phrase": "She isn't here right now",
+      "words": [
+        "He"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Una llamada y un recado",
+    "who": "la recepcionista y el empleado de correos",
+    "kind": "maya",
+    "prop": "",
+    "scene": "Llamas a la consulta del Dr. Smith para pedir una cita. Después vas a correos a enviar un paquete a España.",
+    "headline": "Puedes hacer una llamada, pedir una cita y enviar un paquete",
+    "tasks": [
+      {
+        "id": "call",
+        "label": "Empieza la llamada",
+        "doneWhen": "Has dicho quién eres"
+      },
+      {
+        "id": "book",
+        "label": "Pide una cita",
+        "doneWhen": "Has pedido una cita"
+      },
+      {
+        "id": "time",
+        "label": "Elige una hora",
+        "doneWhen": "Has aceptado una hora o has preguntado por otra"
+      },
+      {
+        "id": "send",
+        "label": "Envía un paquete",
+        "doneWhen": "Has dicho adónde quieres enviarlo"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hello, Dr. Smith's office. Who's calling, please?",
+        "en": "En la consulta contestan y te preguntan el nombre.",
+        "you": "Hello, this is Sam.",
+        "keys": [
+          "this",
+          "name",
+          "i",
+          "it",
+          "hello",
+          "hi",
+          "speak"
+        ],
+        "hint": "Hello, this is …",
+        "note": "También puedes decir “My name is…” o “It's…”.",
+        "completes": "call"
+      },
+      {
+        "waiter": "Hi! How can I help you?",
+        "en": "La recepcionista te pregunta qué necesitas.",
+        "you": "I'd like to make an appointment.",
+        "keys": [
+          "appointment",
+          "book"
+        ],
+        "hint": "I'd like to make an appointment.",
+        "note": "",
+        "completes": "book"
+      },
+      {
+        "waiter": "Sure. Are you free on Tuesday? We have ten o'clock.",
+        "en": "¿Le va bien el martes a las diez?",
+        "you": "Yes, ten o'clock is fine.",
+        "keys": [
+          "fine",
+          "ok",
+          "okay",
+          "good",
+          "great",
+          "yes",
+          "ten",
+          "tuesday",
+          "three"
+        ],
+        "hint": "Ten o'clock is fine.",
+        "note": "O “Is three o'clock OK?” para pedir otra hora.",
+        "completes": "time"
+      },
+      {
+        "waiter": "Great, see you on Tuesday! … Later, at the post office: Hi! What can I do for you today?",
+        "en": "Tu cita está reservada. Luego, el empleado de correos te pregunta en qué puede ayudarte.",
+        "you": "I'd like to send this to Spain.",
+        "keys": [
+          "send",
+          "to",
+          "spain",
+          "mexico",
+          "brazil",
+          "france",
+          "italy",
+          "germany",
+          "stamps",
+          "mail"
+        ],
+        "hint": "I'd like to send this to …",
+        "note": "También puedes preguntar “How long will it take?”",
+        "completes": "send"
+      }
+    ],
+    "closing": {
+      "waiter": "Sure! It'll take about five days. Have a nice day!",
+      "en": "El paquete llega en unos cinco días. ¡Adiós!"
+    },
+    "words": [
+      "appointment",
+      "hold on",
+      "post office"
+    ]
+  },
+  "guide": {
+    "intro": "Hacer llamadas, dejar mensajes, pedir citas y pedir ayuda en correos y en el banco.",
+    "notes": [
+      {
+        "title": "Peticiones educadas: Could you…? y I'd like to…",
+        "text": "El inglés no tiene “usted”. La educación se nota en otras palabras. “Could you…?” y “Could I…?” son más suaves que “Can you…?”, así que van muy bien con gente que no conoces. Sube la voz al final: en “Could you call me back?” la voz sube en “back”. Una voz plana o que baja puede sonar a orden. “I’d like to…” (I would like to) es la forma educada de decir lo que quieres, seguida de una acción: “I’d like to send…”, “I’d like to open…”. Añade “please” para sonar aún más amable. El personal puede llamarte “sir” (a un hombre) o “ma’am” (a una mujer). Es educado, no formal.",
+        "examples": [
+          {
+            "es": "Could I speak to Dr. Smith?",
+            "en": "Preguntar por alguien al teléfono, con educación"
+          },
+          {
+            "es": "Could you help me, please?",
+            "en": "Pedir ayuda con educación"
+          },
+          {
+            "es": "I'd like to make an appointment",
+            "en": "Pedir una cita con alguien"
+          }
+        ]
+      },
+      {
+        "title": "Números de teléfono: uno a uno",
+        "text": "Di los números de teléfono cifra a cifra, no como números grandes: 555-123 es “five five five, one two three”, no “five hundred fifty-five”. Haz una pausa corta entre los grupos. Para el 0, casi todos los estadounidenses dicen “oh”, como la letra O: 555-0123 es “five five five, oh one two three”. Di el número despacio: la otra persona lo está apuntando.",
+        "examples": [
+          {
+            "es": "My number is five five five, one two three",
+            "en": "Dar tu número de teléfono cifra a cifra"
+          },
+          {
+            "es": "It's five five five, oh four two",
+            "en": "Un número con 0, dicho “oh”"
+          }
+        ]
+      },
+      {
+        "title": "A las diez, el martes",
+        "text": "Usa “at” para la hora y “on” para el día: “at ten o’clock”, “on Tuesday”. Si van juntos, el día suele ir primero: “on Tuesday at ten”. También puedes decir solo la hora, con “o’clock” o sin él: “Ten is fine” y “Ten o’clock is fine” suenan naturales.",
+        "examples": [
+          {
+            "es": "Are you free on Tuesday?",
+            "en": "Preguntar si el martes es posible"
+          },
+          {
+            "es": "Ten o'clock is fine",
+            "en": "Decir que sí a la hora"
+          },
+          {
+            "es": "My appointment is at ten",
+            "en": "Decir la hora de tu cita"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Could",
+        "tip": "La l no suena. Di “kud”, como “good” con k, con la u corta de “book”. Al hablar rápido, “could you” se vuelve una sola palabra: “KU-yu”. Sube la voz al final de la pregunta."
+      },
+      {
+        "word": "This / Thank you",
+        "tip": "Para la th, pon la lengua suavemente entre los dientes. En “this” vibra, como la d suave de “nada” (no “dis” ni “zis”). En “thank” es solo aire, como la z de España (no “tank” ni “sank”)."
+      },
+      {
+        "word": "Spain / Stamps",
+        "tip": "Empieza directamente con la s, sin “e” delante: “SPAYN”, no “es-PAYN”, y “STAMPS”, no “es-TAMPS”. Pronuncia bien la ps final de “stamps”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "El teléfono que llevas contigo (el móvil)",
+        "spain": "Cell phone",
+        "latam": "Mobile (phone)",
+        "note": "Los estadounidenses suelen decir solo “my cell” o “my phone”."
+      },
+      {
+        "en": "No cuelgue, por favor",
+        "spain": "Could you hold on, please?",
+        "latam": "Could you hold the line, please?",
+        "note": "En el día a día, los estadounidenses también dicen “Hold on a sec” o “One moment, please”."
+      },
+      {
+        "en": "Llámame más tarde",
+        "spain": "Could you call me back?",
+        "latam": "Could you ring me back?",
+        "note": "En EE. UU. se dice “call”, no “ring”."
+      },
+      {
+        "en": "Enviar una carta",
+        "spain": "Mail a letter",
+        "latam": "Post a letter",
+        "note": "Los dos dicen “post office”, pero los estadounidenses hablan de “the mail”. “I'd like to send this” sirve en todas partes."
+      },
+      {
+        "en": "El número de tu dirección",
+        "spain": "Zip code",
+        "latam": "Postcode",
+        "note": ""
+      },
+      {
+        "en": "Una cuenta normal para el dinero del día a día",
+        "spain": "Checking account",
+        "latam": "Current account",
+        "note": "“I'd like to open an account” sirve en los dos."
+      }
+    ]
+  }
+}

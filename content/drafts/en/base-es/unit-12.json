@@ -1,0 +1,588 @@
+{
+  "id": 12,
+  "topic": "Tiempo libre y gustos (nivel A1)\nGramática de esta unidad: like + -ing; can; me too, me neither.\nEl alumno podrá decir: Sé decir lo que me gusta; sé mostrar que estoy de acuerdo; sé invitar a alguien.\nRole-play final (hacer planes, con Momo): Hacer planes con Momo para una tarde libre: lo que te gusta, tus hobbies y una invitación.\nLa guía trata: las terminaciones \"-ing\" (no \"-eeng\"); \"like\" y \"lick\" (i larga y corta); \"me too\" con acento.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Lo que te gusta: I like music (gusto); I love pizza (gusto fuerte); I don't like cold weather (algo que no gusta); Do you like football? (una pregunta)\n2. Me too, me neither: Me too (igual que tú); Me neither (igual, con un no); I like it, but she doesn't (diferente); So do I (estar de acuerdo)\n3. Hobbies: I like cooking (un hobby con -ing); I can play the guitar (una habilidad); I can't swim (no saber hacer algo); What do you do in your free time? (preguntar por un hobby)\n4. Invitaciones: Would you like to come? (una invitación); Do you want to see a movie? (un plan); I'd love to (aceptar); Sorry, I can't (rechazar)\n5. Repaso: I like cooking (like); Me too (estar de acuerdo); Do you want to come? (invitar); I'd love to (aceptar)",
+  "unit": {
+    "title": "Tiempo libre y gustos",
+    "goal": "Di lo que te gusta y lo que sabes hacer, muestra que estás de acuerdo e invita a un amigo",
+    "example": "I like music. Me too! Would you like to come?",
+    "canDo": "Sé decir lo que me gusta, mostrar que estoy de acuerdo e invitar a alguien a salir",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Lo que te gusta",
+      "phrases": [
+        {
+          "es": "I like music",
+          "en": "Decir que algo te gusta"
+        },
+        {
+          "es": "I love pizza",
+          "en": "Decir que algo te encanta"
+        },
+        {
+          "es": "I don't like cold weather",
+          "en": "Decir que algo no te gusta"
+        },
+        {
+          "es": "Do you like football?",
+          "en": "Preguntar si a alguien le gusta el fútbol americano"
+        },
+        {
+          "es": "Yes, I do",
+          "en": "Un sí corto a una pregunta con do"
+        },
+        {
+          "es": "No, I don't",
+          "en": "Un no corto a una pregunta con do"
+        }
+      ],
+      "speak": {
+        "es": "I like music",
+        "en": "Decir que algo te gusta"
+      },
+      "tip": "“Like” se dice con «ai», como en «baile»: l-AI-k. No digas “lick”. Y “music” empieza como «miu»: MIU-zik. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "Hi! So, what do you like?",
+        "en": "Maya te pregunta qué cosas te gustan.",
+        "accept": [
+          "i like _",
+          "i like _ _",
+          "i love _",
+          "i love _ _",
+          "i like _ and _",
+          "i love _ and _",
+          "i really like _",
+          "_",
+          "_ and _"
+        ],
+        "hint": "I like …",
+        "tip": "Di algo que te guste: “I like music” o “I love pizza”.",
+        "reply": "Oh, nice! I like that too.",
+        "replyEn": "¡Qué bien! A mí también me gusta."
+      }
+    },
+    {
+      "title": "Me too, me neither",
+      "phrases": [
+        {
+          "es": "Me too",
+          "en": "Igual que tú (después de un sí)"
+        },
+        {
+          "es": "Me neither",
+          "en": "Igual que tú (después de un no)"
+        },
+        {
+          "es": "So do I",
+          "en": "Estar de acuerdo: a mí también me gusta"
+        },
+        {
+          "es": "Neither do I",
+          "en": "Estar de acuerdo: a mí tampoco me gusta"
+        },
+        {
+          "es": "I like it, but she doesn't",
+          "en": "Decir que dos personas son diferentes"
+        },
+        {
+          "es": "Really? I don't",
+          "en": "Decir que tú opinas distinto"
+        }
+      ],
+      "speak": {
+        "es": "Me too",
+        "en": "Igual que tú (después de un sí)"
+      },
+      "tip": "Pon la fuerza en “too”: me TOO. Alarga la «u», como en “food”, y di “me” corto y suave. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "I love pizza! And you?",
+        "en": "Maya dice que le encanta la pizza y te pregunta a ti.",
+        "accept": [
+          "me too",
+          "so do i",
+          "i do",
+          "i do too",
+          "i love it too",
+          "i love pizza too",
+          "i like it too",
+          "i like pizza too",
+          "i love pizza",
+          "i like pizza",
+          "yes",
+          "yes i do",
+          "yes me too",
+          "really i don t",
+          "i don t",
+          "i do not",
+          "no i don t",
+          "no i do not",
+          "not me"
+        ],
+        "hint": "Me too!",
+        "tip": "Di que sí con “Me too” o “So do I”, o di “Really? I don't.”",
+        "reply": "Ha! Well, I really love it.",
+        "replyEn": "Maya dice que le encanta."
+      }
+    },
+    {
+      "title": "Hobbies",
+      "phrases": [
+        {
+          "es": "I like cooking",
+          "en": "Decir un hobby con -ing"
+        },
+        {
+          "es": "I like reading",
+          "en": "Decir que te gustan los libros"
+        },
+        {
+          "es": "I can play the guitar",
+          "en": "Decir lo que sabes hacer"
+        },
+        {
+          "es": "I can't swim",
+          "en": "Decir lo que no sabes hacer"
+        },
+        {
+          "es": "Can you swim?",
+          "en": "Preguntar si alguien sabe hacer algo"
+        },
+        {
+          "es": "What do you do in your free time?",
+          "en": "Preguntar por los hobbies de alguien"
+        }
+      ],
+      "speak": {
+        "es": "I like cooking",
+        "en": "Decir un hobby con -ing"
+      },
+      "tip": "Termina “cooking” con una «i» corta y relajada, como en “ship”, y una ng suave por la nariz, como la n de «tengo» pero sin la g: COOK-ing, no “cook-eeng”. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "What do you do in your free time?",
+        "en": "Maya te pregunta por tus hobbies.",
+        "accept": [
+          "i like _",
+          "i like _ _",
+          "i love _",
+          "i love _ _",
+          "i like _ and _",
+          "i _",
+          "i play _",
+          "i play the _",
+          "i watch _",
+          "i watch tv",
+          "i can _",
+          "i can play the _",
+          "i go to the _",
+          "_",
+          "_ and _"
+        ],
+        "hint": "I like …",
+        "tip": "Di un hobby con -ing: “I like cooking” o “I like reading”.",
+        "reply": "That sounds fun!",
+        "replyEn": "¡Qué divertido!"
+      }
+    },
+    {
+      "title": "Invitaciones",
+      "phrases": [
+        {
+          "es": "Would you like to come?",
+          "en": "Invitar a alguien con educación"
+        },
+        {
+          "es": "Do you want to see a movie?",
+          "en": "Proponer un plan"
+        },
+        {
+          "es": "I'd love to",
+          "en": "Aceptar una invitación"
+        },
+        {
+          "es": "Sure, why not?",
+          "en": "Un sí fácil y amable"
+        },
+        {
+          "es": "Sorry, I can't",
+          "en": "Decir que no con educación"
+        },
+        {
+          "es": "Maybe another day",
+          "en": "Decir que no, pero otro día sí"
+        }
+      ],
+      "speak": {
+        "es": "I'd love to",
+        "en": "Aceptar una invitación"
+      },
+      "tip": "“Love” tiene un sonido corto, entre «a» y «o», como en “cup”: LAV. Di la d de “I'd” muy suave, y “to” corto, casi «te». Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "Do you want to see a movie on Saturday?",
+        "en": "Maya te invita al cine el sábado.",
+        "accept": [
+          "i d love to",
+          "i would love to",
+          "yes i d love to",
+          "yes i would love to",
+          "sure",
+          "sure why not",
+          "yes",
+          "yes please",
+          "yes sure",
+          "okay",
+          "ok",
+          "sounds good",
+          "sorry i can t",
+          "sorry i cannot",
+          "sorry i can not",
+          "i can t",
+          "no sorry",
+          "sorry i m busy",
+          "sorry i am busy",
+          "maybe another day",
+          "sorry maybe another day"
+        ],
+        "hint": "I'd love to!",
+        "tip": "Di que sí con “I'd love to”, o que no con “Sorry, I can't”.",
+        "reply": "OK! Let me know.",
+        "replyEn": "Maya dice que le avises."
+      }
+    },
+    {
+      "title": "Repaso: tiempo libre",
+      "phrases": [
+        {
+          "es": "I like cooking",
+          "en": "Decir un hobby con -ing"
+        },
+        {
+          "es": "Me too",
+          "en": "Igual que tú (después de un sí)"
+        },
+        {
+          "es": "Me neither",
+          "en": "Igual que tú (después de un no)"
+        },
+        {
+          "es": "Do you want to come?",
+          "en": "Invitar a un amigo"
+        },
+        {
+          "es": "I'd love to",
+          "en": "Aceptar una invitación"
+        },
+        {
+          "es": "Sorry, I can't",
+          "en": "Decir que no con educación"
+        }
+      ],
+      "speak": {
+        "es": "Do you want to come?",
+        "en": "Invitar a un amigo"
+      },
+      "tip": "Di “want to” claro: do you WANT to COME? “Come” tiene un sonido corto, como en “cup”: KAM. Sube la voz al final. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "I like cooking. I'm going to cook dinner on Friday. Do you want to come?",
+        "en": "Maya te invita a cenar el viernes.",
+        "accept": [
+          "i d love to",
+          "i would love to",
+          "yes i d love to",
+          "yes i would love to",
+          "me too i d love to",
+          "sure",
+          "sure why not",
+          "yes",
+          "yes please",
+          "okay",
+          "ok",
+          "sounds good",
+          "sorry i can t",
+          "sorry i cannot",
+          "sorry i can not",
+          "i can t",
+          "no sorry",
+          "sorry i m busy",
+          "sorry i am busy",
+          "maybe another day"
+        ],
+        "hint": "I'd love to!",
+        "tip": "Responde a la invitación: “I'd love to” o “Sorry, I can't”.",
+        "reply": "OK! Dinner is at seven, if you can come.",
+        "replyEn": "Maya dice que la cena es a las siete, si puedes ir."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Me too",
+      "So do I"
+    ],
+    [
+      "Me neither",
+      "Neither do I"
+    ],
+    [
+      "Would you like to come?",
+      "Do you want to come?"
+    ],
+    [
+      "I'd love to",
+      "Sure, why not?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "I like music",
+      "words": [
+        "love"
+      ]
+    },
+    {
+      "phrase": "I love pizza",
+      "words": [
+        "like"
+      ]
+    },
+    {
+      "phrase": "I'd love to",
+      "words": [
+        "like"
+      ]
+    },
+    {
+      "phrase": "Do you want to come?",
+      "words": [
+        "Would"
+      ]
+    },
+    {
+      "phrase": "Sorry, I can't",
+      "words": [
+        "No"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Hacer planes",
+    "who": "tu amigo Momo",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "Estás en un café de Chicago con tu amigo Momo. Tienes la tarde libre. Habla de lo que te gusta y de tus hobbies, muestra que estás de acuerdo con Momo e invítale a salir.",
+    "headline": "Sabes decir lo que te gusta, mostrar que estás de acuerdo e invitar a un amigo",
+    "tasks": [
+      {
+        "id": "like",
+        "label": "Di lo que te gusta",
+        "doneWhen": "Dijiste algo que te gusta o te encanta"
+      },
+      {
+        "id": "agree",
+        "label": "Muestra que estás de acuerdo con Momo",
+        "doneWhen": "Dijiste “Me neither” o “Neither do I”"
+      },
+      {
+        "id": "hobby",
+        "label": "Habla de un hobby",
+        "doneWhen": "Dijiste qué haces en tu tiempo libre o qué sabes hacer"
+      },
+      {
+        "id": "invite",
+        "label": "Invita a Momo",
+        "doneWhen": "Le pediste a Momo que viniera contigo"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! So, what do you like?",
+        "en": "Momo te pregunta qué cosas te gustan.",
+        "you": "I like music.",
+        "keys": [
+          "like",
+          "love",
+          "music",
+          "pizza",
+          "movies",
+          "soccer",
+          "football",
+          "coffee",
+          "books"
+        ],
+        "hint": "I like …",
+        "note": "O “I love …” para algo que te encanta.",
+        "completes": "like"
+      },
+      {
+        "waiter": "Me too! I love music. But I don't like cold weather.",
+        "en": "A Momo también le gusta la música, pero no le gusta el frío.",
+        "you": "Me neither.",
+        "keys": [
+          "neither",
+          "me neither",
+          "neither do i",
+          "me either",
+          "i don t",
+          "i do not"
+        ],
+        "hint": "Me neither.",
+        "note": "Después de un no, di “Me neither”, no “Me too”.",
+        "completes": "agree"
+      },
+      {
+        "waiter": "What do you do in your free time?",
+        "en": "Momo te pregunta por tus hobbies.",
+        "you": "I like cooking.",
+        "keys": [
+          "like",
+          "love",
+          "can",
+          "play",
+          "cooking",
+          "reading",
+          "swim",
+          "watch",
+          "guitar",
+          "gym"
+        ],
+        "hint": "I like …",
+        "note": "O di lo que sabes hacer: “I can play the guitar.”",
+        "completes": "hobby"
+      },
+      {
+        "waiter": "Oh, nice! I'm free on Saturday.",
+        "en": "Momo dice que no tiene planes el sábado.",
+        "you": "Do you want to see a movie?",
+        "keys": [
+          "want",
+          "would",
+          "wanna",
+          "come",
+          "movie",
+          "let s",
+          "how about",
+          "can you"
+        ],
+        "hint": "Do you want to see a movie?",
+        "note": "O más educado: “Would you like to come?”",
+        "completes": "invite"
+      }
+    ],
+    "closing": {
+      "waiter": "I'd love to! See you on Saturday.",
+      "en": "Momo dice que sí y que os veis el sábado."
+    },
+    "words": [
+      "free time",
+      "neither",
+      "movie"
+    ]
+  },
+  "guide": {
+    "intro": "Decir lo que te gusta y lo que sabes hacer, estar de acuerdo con un amigo e invitar a alguien a salir.",
+    "notes": [
+      {
+        "title": "Like + -ing",
+        "text": "Para hablar de una actividad que te gusta, añade -ing a la acción: cook → cooking, read → reading, swim → swimming. Lo mismo con love y don't like. Para cosas, solo di la palabra: “I like music”, “I love pizza”. Para preguntar, empieza con Do: “Do you like football?” Las respuestas cortas son “Yes, I do” y “No, I don't”. Al hablar, los estadounidenses dicen “don't”, no “do not”.",
+        "examples": [
+          {
+            "es": "I like cooking",
+            "en": "Cocinar es un hobby que me gusta"
+          },
+          {
+            "es": "I love reading",
+            "en": "Me gustan mucho los libros"
+          },
+          {
+            "es": "I don't like swimming",
+            "en": "No me gusta nadar"
+          },
+          {
+            "es": "Do you like music? Yes, I do",
+            "en": "Una pregunta y un sí corto"
+          }
+        ]
+      },
+      {
+        "title": "Can, can't e invitaciones educadas",
+        "text": "Can dice lo que sabes o puedes hacer. Nunca cambia: I can, you can, she can. La palabra siguiente va sin -ing y sin to: “I can swim”, no “I can swimming”. En negativo es can't: “I can't swim”. “Sorry, I can't” también sirve para decir que no a un plan con amabilidad. Para invitar, “Would you like to come?” es lo más educado. “Do you want to come?” es amable y fácil. Al hablar rápido, muchos dicen “Wanna come?” Lo oirás mucho, pero tú usa la forma completa.",
+        "examples": [
+          {
+            "es": "I can play the guitar",
+            "en": "Sé tocar la guitarra"
+          },
+          {
+            "es": "Can you swim?",
+            "en": "Preguntar si alguien sabe hacer algo"
+          },
+          {
+            "es": "Would you like to come?",
+            "en": "Una invitación muy educada"
+          },
+          {
+            "es": "Do you want to come?",
+            "en": "Una invitación amable"
+          }
+        ]
+      },
+      {
+        "title": "¿Me too o me neither?",
+        "text": "Para estar de acuerdo, fíjate en lo que dijo la otra persona. Después de una frase con sí (“I like pizza”), di “Me too” o “So do I”. Después de una frase con no (“I don't like cold weather”), di “Me neither” o “Neither do I”. No digas “me too” después de un no. Si opinas distinto, di “Really? I don't” o “Really? I do”.",
+        "examples": [
+          {
+            "es": "I love pizza. Me too!",
+            "en": "A los dos les encanta la pizza"
+          },
+          {
+            "es": "I don't like cold weather. Me neither",
+            "en": "A ninguno de los dos le gusta"
+          },
+          {
+            "es": "I like it, but she doesn't",
+            "en": "Dos personas opinan distinto"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Cooking",
+        "tip": "El -ing tiene una «i» corta y relajada, como en ship, y luego una ng suave por la nariz, como la n de «tengo» pero sin la g: COOK-ing. No “cook-eeng”, y sin g fuerte al final. Igual en reading, swimming y playing."
+      },
+      {
+        "word": "Like",
+        "tip": "Like se dice con «ai», como la palabra “eye” o el «ai» de «baile»: l-AI-k. Con una «i» corta, como en ship, se convierte en lick, otra palabra. Di “I like it” con el mismo «ai» dos veces: AI l-AI-k it."
+      },
+      {
+        "word": "Me too",
+        "tip": "Pon la fuerza en la segunda palabra: me TOO. Di “me” corto y suave, y alarga la «u», como en “food”. Igual con “me NEI-ther”: dilo «NI-der», con la th como la d suave de «nada», la lengua entre los dientes."
+      }
+    ],
+    "regional": [
+      {
+        "en": "El deporte con balón redondo y porterías",
+        "spain": "Soccer",
+        "latam": "Football",
+        "note": "En EE. UU., “football” es el fútbol americano, con balón ovalado. Para nuestro fútbol, di “soccer”."
+      },
+      {
+        "en": "Ir a ver una película",
+        "spain": "See a movie / go to the movies",
+        "latam": "See a film / go to the cinema",
+        "note": "Los estadounidenses dicen “movie” y “movie theater”. “Film” se entiende, pero suena más formal."
+      },
+      {
+        "en": "Invitar a un amigo en el día a día",
+        "spain": "Wanna come? / Do you want to come?",
+        "latam": "Do you fancy coming?",
+        "note": "“Wanna” es como muchos estadounidenses dicen “want to” al hablar rápido. Tú escribe y di “want to”."
+      },
+      {
+        "en": "Días libres del trabajo o de la escuela",
+        "spain": "Vacation",
+        "latam": "Holiday",
+        "note": "En EE. UU., un “holiday” es un día festivo, como Thanksgiving."
+      }
+    ]
+  }
+}

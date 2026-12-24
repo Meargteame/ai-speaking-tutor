@@ -1,0 +1,576 @@
+{
+  "id": 13,
+  "topic": "El tiempo, los meses y las fechas (nivel A1)\nGramática de esta unidad: it's raining; it como sujeto; fechas; was.\nEl alumno debe poder decir: Puedo hablar del tiempo; puedo decir fechas y cumpleaños.\nRole-play de control (averiguar, lo interpreta sunny): Preguntar a Sunny por el tiempo y las fechas, y cuándo es tu cumpleaños.\nLa guía trata: la \"th\" de \"month\", \"Thursday\", \"weather\" frente a \"whether\"; ordinales en -th (fourth, fifth); \"it's\" para el tiempo.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. El tiempo: It's sunny (tiempo); It's raining (tiempo); It's cold today (temperatura); What's the weather like? (preguntar)\n2. Estaciones y meses: My favorite season is summer (una estación); It's hot in July (un mes); It snows in January (un mes); When is the rainy season? (preguntar cuándo)\n3. Fechas y cumpleaños: What's the date today? (preguntar la fecha); It's June fifth (la fecha de hoy); My birthday is on March tenth (una fecha); When's your birthday? (preguntar)\n4. Hablar del tiempo: It was cold yesterday (tiempo pasado); It's going to rain (tiempo futuro); Take an umbrella (consejo); Beautiful day, isn't it? (charla)\n5. Repaso: It's sunny today (tiempo); When's your birthday? (preguntar); It's on May third (fecha); It was cold yesterday (pasado)",
+  "unit": {
+    "title": "El tiempo, los meses y las fechas",
+    "goal": "Hablar del tiempo, los meses y las estaciones, y decir fechas y cumpleaños",
+    "example": "It's sunny today. My birthday is on March tenth.",
+    "canDo": "Puedo hablar del tiempo y decir fechas y cumpleaños",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "El tiempo",
+      "phrases": [
+        {
+          "es": "It's sunny",
+          "en": "Hace sol"
+        },
+        {
+          "es": "It's raining",
+          "en": "Está lloviendo"
+        },
+        {
+          "es": "It's cold today",
+          "en": "Hoy hace frío"
+        },
+        {
+          "es": "It's hot today",
+          "en": "Hoy hace calor"
+        },
+        {
+          "es": "It's cloudy",
+          "en": "Está nublado"
+        },
+        {
+          "es": "What's the weather like?",
+          "en": "Preguntar qué tiempo hace"
+        }
+      ],
+      "speak": {
+        "es": "What's the weather like?",
+        "en": "Preguntar qué tiempo hace"
+      },
+      "tip": "En “weather”, pon la lengua entre los dientes y haz vibrar, como la d suave de “nada”: WEH-thur. No digas “wezzer” ni “wedder”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! What's the weather like today?",
+        "en": "¡Hola! ¿Qué tiempo hace hoy?",
+        "accept": [
+          "it s _",
+          "it is _",
+          "it s _ today",
+          "it is _ today",
+          "it s _ and _",
+          "it is _ and _",
+          "it s very _",
+          "it is very _",
+          "_ and _",
+          "sunny",
+          "raining",
+          "cold",
+          "hot",
+          "cloudy",
+          "warm",
+          "rainy",
+          "it s raining",
+          "it is raining",
+          "it s raining today",
+          "it is raining today",
+          "beautiful day",
+          "lovely day"
+        ],
+        "hint": "It's … today.",
+        "tip": "Di qué tiempo hace: “It's sunny”, “It's raining” o “It's cold”.",
+        "reply": "Thanks! Here it's sunny and hot.",
+        "replyEn": "¡Gracias! Donde estoy yo, hace sol y calor."
+      }
+    },
+    {
+      "title": "Estaciones y meses",
+      "phrases": [
+        {
+          "es": "My favorite season is summer",
+          "en": "Mi estación favorita es el verano"
+        },
+        {
+          "es": "I love the fall",
+          "en": "Me encanta el otoño"
+        },
+        {
+          "es": "It's hot in July",
+          "en": "En julio hace calor"
+        },
+        {
+          "es": "It snows in January",
+          "en": "En enero nieva"
+        },
+        {
+          "es": "It rains a lot in April",
+          "en": "En abril llueve mucho"
+        },
+        {
+          "es": "When is the rainy season?",
+          "en": "Preguntar en qué meses llueve mucho"
+        }
+      ],
+      "speak": {
+        "es": "My favorite season is summer",
+        "en": "Mi estación favorita es el verano"
+      },
+      "tip": "Marca la primera parte de cada palabra: FAYV-rit SEE-zn SUM-er. Los estadounidenses dicen “favorite” en dos partes, y el final de “season” es un “zn” rápido y suave. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "What's your favorite season?",
+        "en": "¿Qué estación te gusta más?",
+        "accept": [
+          "my favorite season is _",
+          "my favourite season is _",
+          "my favorite season is the _",
+          "my favorite is _",
+          "my favorite is the _",
+          "i love _",
+          "i like _",
+          "i love the _",
+          "i like the _",
+          "summer",
+          "winter",
+          "spring",
+          "fall",
+          "autumn",
+          "the fall",
+          "it s _",
+          "it is _",
+          "beautiful day",
+          "lovely day"
+        ],
+        "hint": "My favorite season is …",
+        "tip": "Di una estación: summer, fall, winter o spring.",
+        "reply": "Nice! I love the fall.",
+        "replyEn": "¡Qué bien! A mí me encanta el otoño."
+      }
+    },
+    {
+      "title": "Fechas y cumpleaños",
+      "phrases": [
+        {
+          "es": "What's the date today?",
+          "en": "Preguntar la fecha de hoy"
+        },
+        {
+          "es": "It's June fifth",
+          "en": "Hoy es 5 de junio"
+        },
+        {
+          "es": "Today is May first",
+          "en": "Hoy es 1 de mayo"
+        },
+        {
+          "es": "My birthday is on March tenth",
+          "en": "Mi cumpleaños es el 10 de marzo"
+        },
+        {
+          "es": "When's your birthday?",
+          "en": "Preguntar cuándo es el cumpleaños de alguien"
+        },
+        {
+          "es": "Happy birthday!",
+          "en": "Felicitar a alguien por su cumpleaños"
+        }
+      ],
+      "speak": {
+        "es": "My birthday is on March tenth",
+        "en": "Mi cumpleaños es el 10 de marzo"
+      },
+      "tip": "En “tenth”, termina con la lengua entre los dientes y sopla, sin voz, como la z de España. No te quedes en “ten” ni digas “tent”. “Birthday” empieza con “bur”, no “beer”: BURTH-day. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "When's your birthday?",
+        "en": "¿Qué día es tu cumpleaños?",
+        "accept": [
+          "my birthday is on _ _",
+          "my birthday is _ _",
+          "my birthday is on the _ of _",
+          "my birthday is in _",
+          "it s on _ _",
+          "it is on _ _",
+          "it s _ _",
+          "it is _ _",
+          "it s on the _ of _",
+          "it is on the _ of _",
+          "it s in _",
+          "it is in _",
+          "on _ _",
+          "in _",
+          "the _ of _",
+          "beautiful day",
+          "lovely day"
+        ],
+        "hint": "My birthday is on …",
+        "tip": "Di el mes y luego el número: “My birthday is on March tenth”.",
+        "reply": "Nice! My birthday is in October.",
+        "replyEn": "¡Qué bien! Mi cumpleaños es en octubre."
+      }
+    },
+    {
+      "title": "Hablar del tiempo",
+      "phrases": [
+        {
+          "es": "It was cold yesterday",
+          "en": "Ayer hizo frío"
+        },
+        {
+          "es": "It was sunny on Saturday",
+          "en": "El sábado hizo mucho sol"
+        },
+        {
+          "es": "It's going to rain",
+          "en": "Va a llover pronto"
+        },
+        {
+          "es": "Take an umbrella",
+          "en": "Consejo: llévate un paraguas"
+        },
+        {
+          "es": "Beautiful day, isn't it?",
+          "en": "Charla: qué buen día hace hoy"
+        },
+        {
+          "es": "Yes, it's beautiful",
+          "en": "Decir que sí, que hace buen día"
+        }
+      ],
+      "speak": {
+        "es": "Beautiful day, isn't it?",
+        "en": "Charla: qué buen día hace hoy"
+      },
+      "tip": "Baja la voz al final de “isn't it”, porque esperas un sí. Dilo rápido, como una sola palabra: IZ-nit. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "It was cold here yesterday. What was the weather like where you are?",
+        "en": "Ayer aquí hizo frío. ¿Qué tiempo hizo donde vives?",
+        "accept": [
+          "it was _",
+          "it was _ yesterday",
+          "it was _ and _",
+          "it was very _",
+          "it was really _",
+          "it was a little _",
+          "it was _ too",
+          "it rained",
+          "it rained yesterday",
+          "it snowed",
+          "was _",
+          "sunny",
+          "cold",
+          "hot",
+          "cloudy",
+          "warm",
+          "rainy",
+          "it s _",
+          "it is _",
+          "beautiful day",
+          "lovely day"
+        ],
+        "hint": "It was … yesterday.",
+        "tip": "Usa “was” para ayer: “It was sunny” o “It was cold”.",
+        "reply": "Oh! Today it's going to rain here. Take an umbrella!",
+        "replyEn": "¡Vaya! Aquí hoy va a llover. ¡Llévate un paraguas!"
+      }
+    },
+    {
+      "title": "Repaso: el tiempo y las fechas",
+      "phrases": [
+        {
+          "es": "It's sunny today",
+          "en": "Hoy hace sol"
+        },
+        {
+          "es": "What's the weather like?",
+          "en": "Preguntar qué tiempo hace"
+        },
+        {
+          "es": "It was cold yesterday",
+          "en": "Ayer hizo frío"
+        },
+        {
+          "es": "It's going to rain",
+          "en": "Va a llover pronto"
+        },
+        {
+          "es": "When's your birthday?",
+          "en": "Preguntar cuándo es el cumpleaños de alguien"
+        },
+        {
+          "es": "It's on May third",
+          "en": "Es el 3 de mayo"
+        }
+      ],
+      "speak": {
+        "es": "It's on May third",
+        "en": "Es el 3 de mayo"
+      },
+      "tip": "“Third” empieza con aire entre los dientes, sin voz (como la z de España), y luego una r americana: thurd. No “tird”, “sird” ni “fird”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "What's the date today?",
+        "en": "¿Qué fecha es hoy?",
+        "accept": [
+          "it s _ _",
+          "it is _ _",
+          "today is _ _",
+          "today s _ _",
+          "it s the _ of _",
+          "it is the _ of _",
+          "today is the _ of _",
+          "the _ of _",
+          "beautiful day",
+          "lovely day",
+          "it s _",
+          "it is _",
+          "today is _"
+        ],
+        "hint": "It's May third",
+        "tip": "Di el mes y luego el número: “It's June fifth”.",
+        "reply": "Thanks! And it's sunny today. Beautiful day, isn't it?",
+        "replyEn": "¡Gracias! Y hoy hace sol. Qué buen día, ¿verdad?"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Beautiful day, isn't it?",
+      "words": [
+        "Nice",
+        "Beautiful",
+        "Great"
+      ]
+    },
+    {
+      "phrase": "Take an umbrella",
+      "words": [
+        "Bring"
+      ]
+    },
+    {
+      "phrase": "When's your birthday?",
+      "words": [
+        "When",
+        "is"
+      ]
+    },
+    {
+      "phrase": "Yes, it's beautiful",
+      "words": [
+        "lovely",
+        "nice",
+        "great"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "El tiempo y los cumpleaños",
+    "who": "tu amiga Sunny",
+    "kind": "sunny",
+    "prop": "",
+    "scene": "Estás en una videollamada con tu amiga Sunny, que está en Chicago. Pregúntale qué tiempo hace allí, di qué tiempo hizo ayer, di la fecha de hoy y cuéntale cuándo es tu cumpleaños.",
+    "headline": "Ya puedes hablar del tiempo y decir fechas y cumpleaños",
+    "tasks": [
+      {
+        "id": "weather",
+        "label": "Pregunta qué tiempo hace",
+        "doneWhen": "Preguntaste qué tiempo hace"
+      },
+      {
+        "id": "past",
+        "label": "Di qué tiempo hizo ayer",
+        "doneWhen": "Usaste “was” para hablar de ayer"
+      },
+      {
+        "id": "date",
+        "label": "Di la fecha de hoy",
+        "doneWhen": "Dijiste un mes y un número"
+      },
+      {
+        "id": "birthday",
+        "label": "Di cuándo es tu cumpleaños",
+        "doneWhen": "Dijiste la fecha o el mes de tu cumpleaños"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! How are you?",
+        "en": "¡Hola! ¿Qué tal?",
+        "you": "I'm good, thanks. What's the weather like?",
+        "keys": [
+          "weather",
+          "like"
+        ],
+        "hint": "What's the weather like?",
+        "note": "",
+        "completes": "weather"
+      },
+      {
+        "waiter": "It's sunny and hot today! Beautiful day, isn't it?",
+        "en": "¡Hoy hace sol y calor! Qué buen día, ¿verdad?",
+        "you": "Yes, it's beautiful. Here it was cold yesterday.",
+        "keys": [
+          "was",
+          "rained",
+          "snowed",
+          "yesterday"
+        ],
+        "hint": "It was … yesterday.",
+        "note": "Usa “was” para ayer: “It was sunny” o “It was cold”.",
+        "completes": "past"
+      },
+      {
+        "waiter": "Oh, it was cold here too! Hey, what's the date today?",
+        "en": "¡Vaya, aquí también hizo frío! Oye, ¿qué fecha es hoy?",
+        "you": "It's June fifth.",
+        "keys": [
+          "january",
+          "february",
+          "march",
+          "april",
+          "may",
+          "june",
+          "july",
+          "august",
+          "september",
+          "october",
+          "november",
+          "december"
+        ],
+        "hint": "It's …",
+        "note": "Di el mes y luego el número: “It's June fifth”.",
+        "completes": "date"
+      },
+      {
+        "waiter": "June fifth! My birthday is on June tenth. When's your birthday?",
+        "en": "¡5 de junio! Mi cumpleaños es el 10 de junio. ¿Qué día es tu cumpleaños?",
+        "you": "It's on March tenth.",
+        "keys": [
+          "january",
+          "february",
+          "march",
+          "april",
+          "may",
+          "june",
+          "july",
+          "august",
+          "september",
+          "october",
+          "november",
+          "december",
+          "birthday"
+        ],
+        "hint": "My birthday is on …",
+        "note": "O solo el mes: “It's in March”.",
+        "completes": "birthday"
+      }
+    ],
+    "closing": {
+      "waiter": "March tenth? Great! See you later!",
+      "en": "¿El 10 de marzo? ¡Genial! ¡Hablamos pronto!"
+    },
+    "words": [
+      "weather",
+      "yesterday",
+      "birthday"
+    ]
+  },
+  "guide": {
+    "intro": "Hablar del tiempo, los meses y las estaciones, y decir fechas y cumpleaños.",
+    "notes": [
+      {
+        "title": "“It” para el tiempo",
+        "text": "En español decimos “llueve” sin sujeto, pero en inglés toda frase necesita uno, también para el tiempo. Nadie llueve, así que usamos “it”: “It's raining”, “It's cold”, “It snows in January”. No lo quites: “Is raining” solo está mal. “It's” es la forma corta de “it is”. Úsalo con una palabra que describe (sunny, cold, hot, cloudy) o con una palabra en -ing para el tiempo que hace ahora mismo (raining, snowing). Para el pasado, usa “was”: “It was cold yesterday”. Para más tarde, usa “going to”: “It's going to rain”.",
+        "examples": [
+          {
+            "es": "It's sunny",
+            "en": "Hace sol"
+          },
+          {
+            "es": "It's raining",
+            "en": "Está lloviendo"
+          },
+          {
+            "es": "It was cold yesterday",
+            "en": "Ayer hizo frío"
+          },
+          {
+            "es": "It's going to rain",
+            "en": "Va a llover pronto"
+          }
+        ]
+      },
+      {
+        "title": "Decir fechas: March tenth",
+        "text": "Los estadounidenses dicen primero el mes y luego el número: “March tenth”, “June fifth”. Para las fechas se usan “first, second, third” y a casi todos los demás números se les añade -th: fourth, sixth, seventh, tenth. Ojo con estos: five pasa a fifth, twelve a twelfth y twenty a twentieth. Usa “on” con una fecha e “in” con un mes o una estación: “My birthday is on March tenth”, “My birthday is in March”, “It's hot in July”. Los meses siempre empiezan con mayúscula (en español no). Las estaciones no: summer, fall, winter, spring.",
+        "examples": [
+          {
+            "es": "It's June fifth",
+            "en": "Hoy es 5 de junio"
+          },
+          {
+            "es": "My birthday is on March tenth",
+            "en": "Mi cumpleaños es el 10 de marzo"
+          },
+          {
+            "es": "It snows in January",
+            "en": "En enero nieva"
+          },
+          {
+            "es": "It's on May third",
+            "en": "Es el 3 de mayo"
+          }
+        ]
+      },
+      {
+        "title": "Charlar sobre el tiempo",
+        "text": "Hablar del tiempo es una forma amable y educada de empezar a charlar con un vecino, un compañero de trabajo o alguien en una fila. “Beautiful day, isn't it?” es una pregunta corta que espera un sí. Lo fácil es responder “Yes, it's beautiful” o solo “Yes!”. Con gente que no conoces, habla de temas ligeros y añade “please” y “thanks”. En una tienda, el personal puede llamarte “sir” o “ma'am”: es educado, no formal.",
+        "examples": [
+          {
+            "es": "Beautiful day, isn't it?",
+            "en": "Charla: qué buen día hace hoy"
+          },
+          {
+            "es": "Yes, it's beautiful",
+            "en": "Decir que sí, que hace buen día"
+          },
+          {
+            "es": "What's the weather like?",
+            "en": "Preguntar qué tiempo hace"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Month, Thursday",
+        "tip": "Esta “th” no tiene voz. Pon la punta de la lengua entre los dientes y sopla, como la z de España: munth, THURZ-day. No digas “mont”, “mons” ni “Tursday”. La “o” de month suena como la u de “sun”."
+      },
+      {
+        "word": "Weather, whether",
+        "tip": "Aquí la “th” tiene voz. Pon la lengua entre los dientes y haz vibrar, como la d suave de “nada”: WEH-thur. No “wedder”, “wezzer” ni “vezzer”. En inglés americano, “weather” y “whether” (si) suenan exactamente igual. Empieza con una w con los labios redondos, no con v."
+      },
+      {
+        "word": "Fifth, sixth, twelfth",
+        "tip": "Pronuncia todos los sonidos del final. No te comas el último. Fifth: fifth, no “fif”. Sixth: siksth, despacio al principio. Twelfth: twelfth. Termina con la lengua fuera y aire, sin voz. Tenth: tenth, no “tent”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "La fecha al hablar",
+        "spain": "March tenth",
+        "latam": "The tenth of March",
+        "note": "Los estadounidenses dicen primero el mes. “The tenth of March” se entiende en todas partes, pero suena británico."
+      },
+      {
+        "en": "La fecha por escrito",
+        "spain": "3/10 (March 10)",
+        "latam": "10/3 (10 March)",
+        "note": "En EE. UU., 3/10 significa 10 de marzo, no 3 de octubre. ¡Mira primero el mes!"
+      },
+      {
+        "en": "La estación después del verano",
+        "spain": "Fall",
+        "latam": "Autumn",
+        "note": "Los estadounidenses dicen “fall” en el día a día, muchas veces “the fall”. “Autumn” también es correcto, pero se usa menos."
+      },
+      {
+        "en": "Un día bonito",
+        "spain": "Nice day, isn't it?",
+        "latam": "Lovely day, isn't it?",
+        "note": "Los estadounidenses suelen decir “nice”, “beautiful” o “great”. “Lovely” suena un poco británico, pero todos lo entienden."
+      }
+    ]
+  }
+}

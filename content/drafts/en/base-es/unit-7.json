@@ -1,0 +1,611 @@
+{
+  "id": 7,
+  "topic": "Mi familia (nivel A1)\nGramática de esta unidad: my/his/her; 's; How old…?.\nEl alumno debe poder decir: Puedo hablar de mi familia; puedo decir edades; puedo presentar a mis amigos.\nRole-play de control (conocer a alguien, con Momo): Hablar de tu familia con una nueva amiga (Momo).\nLa guía trata: \"Mother, father, brother\" con el sonido th; la \"i\" corta de \"sister\"; la 's de \"my sister's name\".\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Tu familia: This is my mother (presentar a alguien); I have two brothers (cuántos); My sister's name is Ana (la 's de pertenencia); I have a big family (un tamaño)\n2. ¿Cuántos años?: How old are you? (preguntar la edad); I'm twenty-eight (tu edad); She is ten years old (la edad de alguien); He's older than me (una comparación)\n3. Parejas e hijos: Are you married? (preguntar si está casado); I have a boyfriend (una pareja); We have a daughter (hijos); My husband is a doctor (el trabajo de tu pareja)\n4. Amigos: He is my best friend (un amigo cercano); We met at school (cómo os conocisteis); She lives in Chicago (dónde vive alguien); Do you have any children? (preguntar por hijos)\n5. Repaso: This is my sister (presentar); She's twenty-five (edad); I have two children (familia); He's my best friend (amigo)",
+  "unit": {
+    "title": "Mi familia",
+    "goal": "Habla de tu familia, di edades y presenta a tus amigos",
+    "example": "This is my sister. She's twenty-five.",
+    "canDo": "Puedo hablar de mi familia, decir edades y presentar a mis amigos",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Tu familia",
+      "phrases": [
+        {
+          "es": "This is my mother",
+          "en": "Presentar a tu madre a alguien"
+        },
+        {
+          "es": "This is my father",
+          "en": "Presentar a tu padre a alguien"
+        },
+        {
+          "es": "I have two brothers",
+          "en": "Decir cuántos hermanos tienes"
+        },
+        {
+          "es": "My sister's name is Ana",
+          "en": "Mi hermana se llama Ana"
+        },
+        {
+          "es": "Her name is Maria",
+          "en": "Ella se llama María"
+        },
+        {
+          "es": "I have a big family",
+          "en": "Mi familia es muy grande"
+        }
+      ],
+      "speak": {
+        "es": "My sister's name is Ana",
+        "en": "Mi hermana se llama Ana"
+      },
+      "tip": "La 's de “sister's” suena como una s con zumbido, como de abeja: SIS-terz. La i es corta, como la i de ship, no como “see”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Tell me about your family. Do you have a big family?",
+        "en": "Maya pregunta cómo de grande es tu familia",
+        "accept": [
+          "i have a big family",
+          "i have a small family",
+          "i have a _ family",
+          "yes i have a big family",
+          "no i have a small family",
+          "yes",
+          "no",
+          "big",
+          "small",
+          "a big family",
+          "a small family",
+          "yes big",
+          "no small",
+          "i have _ brothers",
+          "i have _ sisters",
+          "i have a brother",
+          "i have a sister",
+          "i have _ brothers and _ sisters",
+          "yes i do",
+          "no i don t",
+          "no i do not",
+          "i have one _",
+          "i have _ children",
+          "i have _ kids",
+          "i have a son",
+          "i have a daughter",
+          "i have one brother",
+          "i have one sister"
+        ],
+        "hint": "Yes, I have a big family.",
+        "tip": "Di el tamaño: “I have a big family” o “I have a small family”.",
+        "reply": "That's nice! I have a small family.",
+        "replyEn": "Maya dice que su familia es pequeña."
+      }
+    },
+    {
+      "title": "¿Cuántos años?",
+      "phrases": [
+        {
+          "es": "How old are you?",
+          "en": "Preguntar la edad a alguien"
+        },
+        {
+          "es": "I'm twenty-eight",
+          "en": "Decir tu edad: 28"
+        },
+        {
+          "es": "She is ten years old",
+          "en": "Decir la edad de una niña: 10"
+        },
+        {
+          "es": "How old is your brother?",
+          "en": "Preguntar la edad de tu hermano"
+        },
+        {
+          "es": "He's thirty",
+          "en": "Decir la edad de un hombre: 30"
+        },
+        {
+          "es": "He's older than me",
+          "en": "Él es mayor que yo"
+        }
+      ],
+      "speak": {
+        "es": "He's older than me",
+        "en": "Él es mayor que yo"
+      },
+      "tip": "En “than”, pon la lengua suave entre los dientes y haz zumbido, parecido a la d suave de “cada”: ni “dan” ni “zan”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Can I ask? How old are you?",
+        "en": "Maya te pregunta la edad",
+        "accept": [
+          "i m _",
+          "i am _",
+          "i m _ _",
+          "i am _ _",
+          "i m _ years old",
+          "i am _ years old",
+          "i m _ _ years old",
+          "i am _ _ years old",
+          "_",
+          "_ years old",
+          "_ _ years old"
+        ],
+        "hint": "I'm … years old.",
+        "tip": "Di tu edad: “I'm twenty-eight” o “I'm … years old”.",
+        "reply": "Thanks! I'm thirty-two.",
+        "replyEn": "Maya dice que tiene 32 años."
+      }
+    },
+    {
+      "title": "Parejas e hijos",
+      "phrases": [
+        {
+          "es": "Are you married?",
+          "en": "Preguntar si alguien está casado"
+        },
+        {
+          "es": "I'm married",
+          "en": "Estoy casado/a"
+        },
+        {
+          "es": "I'm single",
+          "en": "No tengo pareja"
+        },
+        {
+          "es": "I have a boyfriend",
+          "en": "Decir que tienes novio"
+        },
+        {
+          "es": "We have a daughter",
+          "en": "Decir que tienes una hija"
+        },
+        {
+          "es": "My husband is a doctor",
+          "en": "Decir el trabajo de tu marido"
+        }
+      ],
+      "speak": {
+        "es": "We have a daughter",
+        "en": "Decir que tienes una hija"
+      },
+      "tip": "En “daughter” la gh no suena, y los americanos dicen la t rápida y suave, como la r de “pero”: DAW-der. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "So tell me, are you married?",
+        "en": "Maya pregunta si estás casado/a",
+        "accept": [
+          "yes",
+          "no",
+          "married",
+          "single",
+          "i m married",
+          "i am married",
+          "i m single",
+          "i am single",
+          "yes i m married",
+          "yes i am married",
+          "no i m single",
+          "no i am single",
+          "i have a boyfriend",
+          "i have a girlfriend",
+          "i have a _",
+          "no i have a boyfriend",
+          "no i have a girlfriend",
+          "i m not married",
+          "i am not married",
+          "no i m not",
+          "no i am not",
+          "yes i am"
+        ],
+        "hint": "No, I'm single.",
+        "tip": "Responde sí o no: “I'm married”, “I'm single” o “I have a boyfriend”.",
+        "reply": "Okay! I'm married. We have a son.",
+        "replyEn": "Maya dice que está casada y tiene un hijo."
+      }
+    },
+    {
+      "title": "Amigos",
+      "phrases": [
+        {
+          "es": "He is my best friend",
+          "en": "Es mi mejor amigo"
+        },
+        {
+          "es": "This is my friend Tom",
+          "en": "Presentar a tu amigo Tom"
+        },
+        {
+          "es": "We met at school",
+          "en": "Decir de qué conoces a alguien: del colegio"
+        },
+        {
+          "es": "We met at work",
+          "en": "Decir de qué conoces a alguien: del trabajo"
+        },
+        {
+          "es": "She lives in Chicago",
+          "en": "Decir dónde vive una mujer"
+        },
+        {
+          "es": "Do you have any children?",
+          "en": "Preguntar si alguien tiene hijos"
+        }
+      ],
+      "speak": {
+        "es": "She lives in Chicago",
+        "en": "Decir dónde vive una mujer"
+      },
+      "tip": "La i de “lives” y de “in” es corta, como la i de ship. Chicago empieza con “sh”, como cuando pides silencio: shi-KAH-go. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Tell me about your best friend. Where does your friend live?",
+        "en": "Maya pregunta dónde vive tu mejor amigo",
+        "accept": [
+          "he lives in _",
+          "she lives in _",
+          "he lives in _ _",
+          "she lives in _ _",
+          "in _",
+          "in _ _",
+          "_",
+          "my best friend lives in _",
+          "my best friend lives in _ _",
+          "he lives here",
+          "she lives here",
+          "he lives in _ too",
+          "she lives in _ too"
+        ],
+        "hint": "She lives in ….",
+        "tip": "Di el lugar: “He lives in …” o “She lives in …”.",
+        "reply": "Oh, nice! My best friend lives in Chicago.",
+        "replyEn": "Maya dice que su mejor amiga vive en Chicago."
+      }
+    },
+    {
+      "title": "Repaso de la familia",
+      "phrases": [
+        {
+          "es": "This is my sister",
+          "en": "Presentar a tu hermana"
+        },
+        {
+          "es": "She's twenty-five",
+          "en": "Decir su edad: 25"
+        },
+        {
+          "es": "I have two children",
+          "en": "Decir que tienes dos hijos"
+        },
+        {
+          "es": "He's my best friend",
+          "en": "Presentar a tu mejor amigo"
+        },
+        {
+          "es": "How old is she?",
+          "en": "Preguntar la edad de una mujer"
+        },
+        {
+          "es": "His name is Leo",
+          "en": "Él se llama Leo"
+        }
+      ],
+      "speak": {
+        "es": "This is my sister",
+        "en": "Presentar a tu hermana"
+      },
+      "tip": "Tres i cortas, como la i de ship: thiss iz my SIS-ter. Empieza “this” con la lengua entre los dientes. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Look at this photo! Who's this?",
+        "en": "Maya pregunta quién sale en tu foto",
+        "accept": [
+          "this is my _",
+          "this is my _ _",
+          "that s my _",
+          "that is my _",
+          "it s my _",
+          "it is my _",
+          "my _",
+          "my _ _",
+          "he s my _",
+          "he is my _",
+          "she s my _",
+          "she is my _",
+          "he s my best friend",
+          "she s my best friend",
+          "my best friend",
+          "this is my best friend",
+          "his name is _",
+          "her name is _"
+        ],
+        "hint": "This is my ….",
+        "tip": "Presenta a la persona: “This is my sister” o “He's my best friend”.",
+        "reply": "Oh, what a nice photo!",
+        "replyEn": "A Maya le gusta tu foto."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "He is my best friend",
+      "He's my best friend"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "This is my mother",
+      "words": [
+        "mom"
+      ]
+    },
+    {
+      "phrase": "This is my father",
+      "words": [
+        "dad"
+      ]
+    },
+    {
+      "phrase": "I have a big family",
+      "words": [
+        "large"
+      ]
+    },
+    {
+      "phrase": "I have a boyfriend",
+      "words": [
+        "girlfriend"
+      ]
+    },
+    {
+      "phrase": "We have a daughter",
+      "words": [
+        "son"
+      ]
+    },
+    {
+      "phrase": "My husband is a doctor",
+      "words": [
+        "wife"
+      ]
+    },
+    {
+      "phrase": "We met at school",
+      "words": [
+        "work",
+        "college"
+      ]
+    },
+    {
+      "phrase": "We met at work",
+      "words": [
+        "school",
+        "college"
+      ]
+    },
+    {
+      "phrase": "I have two children",
+      "words": [
+        "kids"
+      ]
+    },
+    {
+      "phrase": "I have two brothers",
+      "words": [
+        "sisters"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Conocer a una nueva amiga",
+    "who": "Momo, una nueva amiga",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "Estás en una fiesta en Chicago. Conoces a Momo. Habla de tu familia, di cuántos años tienes, responde si estás casado/a y presenta a tu amigo.",
+    "headline": "Puedes hablar de tu familia, decir tu edad y presentar a un amigo",
+    "tasks": [
+      {
+        "id": "family",
+        "label": "Habla de tu familia",
+        "doneWhen": "Dijiste el tamaño de tu familia o quién la forma"
+      },
+      {
+        "id": "age",
+        "label": "Di tu edad",
+        "doneWhen": "Dijiste cuántos años tienes"
+      },
+      {
+        "id": "partner",
+        "label": "Di si estás casado/a",
+        "doneWhen": "Dijiste casado/a, soltero/a o que tienes pareja"
+      },
+      {
+        "id": "friend",
+        "label": "Presenta a tu amigo",
+        "doneWhen": "Presentaste a tu amigo a Momo"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi, I'm Momo! Nice to meet you. Do you have a big family?",
+        "en": "Momo te saluda y pregunta cómo de grande es tu familia",
+        "you": "Nice to meet you too. Yes, I have a big family.",
+        "keys": [
+          "family",
+          "big",
+          "small",
+          "large",
+          "brother",
+          "brothers",
+          "sister",
+          "sisters",
+          "children",
+          "kids",
+          "yes",
+          "no"
+        ],
+        "hint": "Yes, I have a big family.",
+        "note": "O di quién la forma: “I have two brothers.”",
+        "completes": "family"
+      },
+      {
+        "waiter": "Oh, nice! I have a small family. How old are you?",
+        "en": "Momo dice que su familia es pequeña y te pregunta la edad",
+        "you": "I'm twenty-eight.",
+        "keys": [
+          "i m",
+          "i am",
+          "old",
+          "years",
+          "eighteen",
+          "nineteen",
+          "twenty",
+          "thirty",
+          "forty",
+          "fifty",
+          "sixty",
+          "seventy",
+          "eighty"
+        ],
+        "hint": "I'm … years old.",
+        "note": "",
+        "completes": "age"
+      },
+      {
+        "waiter": "Cool! I'm thirty. Are you married?",
+        "en": "Momo dice que tiene 30 años y pregunta si estás casado/a",
+        "you": "No, I'm single.",
+        "keys": [
+          "married",
+          "single",
+          "boyfriend",
+          "girlfriend",
+          "husband",
+          "wife",
+          "yes",
+          "no"
+        ],
+        "hint": "No, I'm single.",
+        "note": "O “I'm married” o “I have a boyfriend”.",
+        "completes": "partner"
+      },
+      {
+        "waiter": "Oh, okay! And who is this?",
+        "en": "Momo pregunta quién está contigo",
+        "you": "This is my friend Tom. We met at school.",
+        "keys": [
+          "friend",
+          "this",
+          "he",
+          "she",
+          "his",
+          "her",
+          "name",
+          "met"
+        ],
+        "hint": "This is my friend ….",
+        "note": "O “He's my best friend.”",
+        "completes": "friend"
+      }
+    ],
+    "closing": {
+      "waiter": "Hi! Nice to meet you.",
+      "en": "Momo saluda a tu amigo"
+    },
+    "words": [
+      "family",
+      "married",
+      "single",
+      "best friend"
+    ]
+  },
+  "guide": {
+    "intro": "Hablar de tu familia, decir edades y presentar a tus amigos.",
+    "notes": [
+      {
+        "title": "My, his, her",
+        "text": "Usa my para ti, his para un hombre o niño, y her para una mujer o niña. La palabra va con la persona que tiene la cosa, no con la cosa. Para la madre de Leo, dices “his mother”, porque Leo es un chico. A diferencia de “su/sus”, his y her no cambian según la palabra que sigue: “her brother”, “her sister”, “her brothers”.",
+        "examples": [
+          {
+            "es": "This is my mother",
+            "en": "Presentar a tu madre"
+          },
+          {
+            "es": "His name is Leo",
+            "en": "Él se llama Leo"
+          },
+          {
+            "es": "Her name is Maria",
+            "en": "Ella se llama María"
+          }
+        ]
+      },
+      {
+        "title": "La 's de pertenencia",
+        "text": "Añade 's a una persona para decir que algo es suyo: “my sister's name” es el nombre de mi hermana. En inglés no se dice “the name of my sister”. No la confundas con He's y She's: ahí, 's es la forma corta de is. “He's my best friend” significa “He is my best friend”.",
+        "examples": [
+          {
+            "es": "My sister's name is Ana",
+            "en": "Mi hermana se llama Ana"
+          },
+          {
+            "es": "My brother's name is Tom",
+            "en": "Mi hermano se llama Tom"
+          },
+          {
+            "es": "He's my best friend",
+            "en": "Es mi mejor amigo"
+          }
+        ]
+      },
+      {
+        "title": "How old…? Usa “be”, no “have”",
+        "text": "En inglés no “tienes” años, los “eres”. Di “I'm twenty-eight”, nunca “I have twenty-eight”. “Years old” es opcional: “She's ten” y “She is ten years old” están bien. Preguntar la edad a un adulto puede parecer personal, así que hazlo con amabilidad. Para ser muy educado con personas mayores, los americanos suelen añadir sir o ma'am: “Nice to meet you, ma'am.”",
+        "examples": [
+          {
+            "es": "How old are you?",
+            "en": "Preguntar la edad a alguien"
+          },
+          {
+            "es": "I'm twenty-eight",
+            "en": "Decir tu edad: 28"
+          },
+          {
+            "es": "She is ten years old",
+            "en": "Decir la edad de una niña: 10"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Mother, father, brother",
+        "tip": "La th no es una d, una z ni una v. Pon la punta de la lengua suave entre los dientes y haz zumbido, como la d suave de “cada”: MUH-ther, FAH-ther, BRUH-ther. Con el mismo sonido empiezan this, than y the."
+      },
+      {
+        "word": "Sister",
+        "tip": "La primera i es corta, como la i de ship, no larga como “see”: SIS-ter. Empieza con una s normal, sin zumbido. El final es un “er” suave y relajado."
+      },
+      {
+        "word": "Sister's",
+        "tip": "Después de una vocal o de un sonido con zumbido, la 's suena como una s con zumbido, de abeja: SIS-terz, BRUH-therz. Después de sonidos como t o k, es una s normal: “Pat's” suena como pats."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Tu madre, al hablar a diario",
+        "spain": "Mom",
+        "latam": "Mum",
+        "note": "Los americanos dicen “my mom” y “my dad” mucho más que “my mother” y “my father”: “This is my mom.”"
+      },
+      {
+        "en": "Tu abuela",
+        "spain": "Grandma",
+        "latam": "Gran or Nan",
+        "note": "Los americanos dicen Grandma y Grandpa: “My grandma lives in Chicago.”"
+      },
+      {
+        "en": "Donde estudiaste después de la secundaria",
+        "spain": "College",
+        "latam": "University (or uni)",
+        "note": "Los americanos dicen “We met in college” para cualquier universidad. Además, “kids” se usa más que “children” al hablar a diario: “I have two kids.”"
+      }
+    ]
+  }
+}

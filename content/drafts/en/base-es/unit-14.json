@@ -1,0 +1,593 @@
+{
+  "id": 14,
+  "topic": "Comprar ropa (nivel A2)\nGramática de esta unidad: too; comparativos; Can I try it on?.\nEl alumno debe poder decir: Puedo pedir un color y una talla; puedo probarme cosas; puedo elegir.\nRole-play de control (conseguirlo, con maya): Comprar una chaqueta y probársela (Maya, la dependienta).\nLa guía trata: \"Too\" y \"two\"; la -er de \"bigger\" (schwa); el acento en \"comfortable\" y \"expensive\"..\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Ropa: I need a jacket (necesidad); I'm looking for jeans (buscar); Do you have this in black? (un color); These shoes are nice (una opinión)\n2. Colores y tallas: What size are you? (preguntar la talla); I'm a medium (mi talla); Do you have a bigger size? (más grande); It's too small (un problema)\n3. Probarse la ropa: Can I try it on? (probarse); Where are the fitting rooms? (dónde); It fits well (talla correcta); It's too expensive (un problema de precio)\n4. Elegir: It's cheaper than that one (una comparación); This one is better (una comparación); I'll take it (comprar); Can I pay by card? (pagar)\n5. Repaso: Can I try this on? (probarse); It's too big (problema); It's cheaper than that (comparar); I'll take it (comprar)",
+  "unit": {
+    "title": "Comprar ropa",
+    "goal": "Pedir un color y una talla, probarte ropa, comparar y comprar",
+    "example": "Do you have this in black? Can I try it on? It's too small. I'll take it.",
+    "canDo": "Puedo pedir un color y una talla, probarme cosas y elegir",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "La ropa",
+      "phrases": [
+        {
+          "es": "I need a jacket",
+          "en": "Dices qué ropa tienes que comprar"
+        },
+        {
+          "es": "I'm looking for jeans",
+          "en": "Le dices a la dependienta qué buscas"
+        },
+        {
+          "es": "Do you have this in black?",
+          "en": "Pides lo mismo en otro color"
+        },
+        {
+          "es": "These shoes are nice",
+          "en": "Das tu opinión sobre unos zapatos"
+        },
+        {
+          "es": "Can I help you?",
+          "en": "La dependienta te ofrece ayuda"
+        },
+        {
+          "es": "I'm just looking",
+          "en": "Dices que ahora no necesitas ayuda"
+        }
+      ],
+      "speak": {
+        "es": "I'm looking for jeans",
+        "en": "Le dices a la dependienta qué buscas"
+      },
+      "tip": "En “looking”, la oo es corta, como la u de “put”, no una u larga. “Jeans” empieza con un sonido suave, como “dy”, y termina con una z que vibra, como una abeja: DJEENZ. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "Hi! Can I help you?",
+        "en": "La dependienta te pregunta si necesitas ayuda",
+        "accept": [
+          "i m looking for _",
+          "i am looking for _",
+          "i m looking for a _",
+          "i am looking for a _",
+          "i m looking for some _",
+          "i am looking for some _",
+          "i need a _",
+          "i need _",
+          "i need some _",
+          "a _",
+          "some _",
+          "_",
+          "i m just looking",
+          "i am just looking",
+          "just looking",
+          "no thanks i m just looking",
+          "no thank you i m just looking",
+          "yes i m looking for _",
+          "yes i need a _"
+        ],
+        "hint": "I'm looking for …",
+        "tip": "Di lo que quieres: “I need a jacket” o “I'm looking for jeans”. O di “I'm just looking”.",
+        "reply": "Sure! They're over here.",
+        "replyEn": "¡Claro! Están en esta parte de la tienda."
+      }
+    },
+    {
+      "title": "Colores y tallas",
+      "phrases": [
+        {
+          "es": "What size are you?",
+          "en": "Pregunta qué talla usas"
+        },
+        {
+          "es": "I'm a medium",
+          "en": "Dices tu talla"
+        },
+        {
+          "es": "Do you have a bigger size?",
+          "en": "Pides lo mismo, pero más grande"
+        },
+        {
+          "es": "Do you have a smaller size?",
+          "en": "Pides lo mismo, pero más pequeño"
+        },
+        {
+          "es": "It's too small",
+          "en": "Dices que te queda pequeño"
+        },
+        {
+          "es": "It's too big",
+          "en": "Dices que te queda grande"
+        }
+      ],
+      "speak": {
+        "es": "Do you have a bigger size?",
+        "en": "Pides lo mismo, pero más grande"
+      },
+      "tip": "En “bigger”, la i es corta y relajada, como en “ship”, no como la i española. La -er final es suave y débil: BIG-er, no big-AIR. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "What size are you?",
+        "en": "La dependienta te pregunta tu talla",
+        "accept": [
+          "i m a _",
+          "i am a _",
+          "i m an _",
+          "i am an _",
+          "i m a _ _",
+          "i am a _ _",
+          "i m an _ _",
+          "i am an _ _",
+          "i m _",
+          "i am _",
+          "a _",
+          "an _",
+          "_",
+          "size _",
+          "i m a size _",
+          "i am a size _",
+          "i m size _",
+          "i am size _"
+        ],
+        "hint": "I'm a …",
+        "tip": "Di tu talla: small, medium o large. “I'm a medium.”",
+        "reply": "OK, here's one in your size.",
+        "replyEn": "Muy bien, aquí tienes uno de tu talla."
+      }
+    },
+    {
+      "title": "Probarse la ropa",
+      "phrases": [
+        {
+          "es": "Can I try it on?",
+          "en": "Pides probártelo en la tienda"
+        },
+        {
+          "es": "Where are the fitting rooms?",
+          "en": "Preguntas dónde puedes probarte la ropa"
+        },
+        {
+          "es": "The fitting rooms are over there",
+          "en": "Te dicen dónde puedes probarte la ropa"
+        },
+        {
+          "es": "It fits well",
+          "en": "Dices que es tu talla"
+        },
+        {
+          "es": "It doesn't fit",
+          "en": "Dices que no es tu talla"
+        },
+        {
+          "es": "It's too expensive",
+          "en": "Dices que es demasiado caro"
+        }
+      ],
+      "speak": {
+        "es": "Can I try it on?",
+        "en": "Pides probártelo en la tienda"
+      },
+      "tip": "Dilo todo seguido: “try-it-on”. Los americanos dicen la t de “it on” suave, casi como la r de “pero”: TRY-ih-DAHN. Sube la voz al final. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "How does it fit?",
+        "en": "La dependienta te pregunta si es tu talla",
+        "accept": [
+          "it fits well",
+          "it fits",
+          "fits well",
+          "it fits well thanks",
+          "it fits well thank you",
+          "it doesn t fit",
+          "it does not fit",
+          "it s too _",
+          "it is too _",
+          "too _",
+          "it s _",
+          "it is _",
+          "well",
+          "great",
+          "good",
+          "fine",
+          "okay",
+          "ok",
+          "very well",
+          "really well"
+        ],
+        "hint": "It fits well.",
+        "tip": "Di si es tu talla: “It fits well” o “It's too small”.",
+        "reply": "OK! Tell me if you need another size.",
+        "replyEn": "¡Bien! Dime si quieres otra talla."
+      }
+    },
+    {
+      "title": "Elegir",
+      "phrases": [
+        {
+          "es": "It's cheaper than that one",
+          "en": "Comparas dos precios"
+        },
+        {
+          "es": "This one is better",
+          "en": "Dices cuál prefieres"
+        },
+        {
+          "es": "It's more comfortable",
+          "en": "Dices que es más cómodo"
+        },
+        {
+          "es": "I like the blue one",
+          "en": "Eliges por el color"
+        },
+        {
+          "es": "I'll take it",
+          "en": "Dices que lo quieres comprar"
+        },
+        {
+          "es": "Can I pay by card?",
+          "en": "Pides pagar con tarjeta"
+        }
+      ],
+      "speak": {
+        "es": "It's cheaper than that one",
+        "en": "Comparas dos precios"
+      },
+      "tip": "Para “than” y “that”, pon la lengua entre los dientes y deja que la voz vibre. No es una d ni una z. “Cheaper” se dice CHEE-per, con una -er suave. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "Do you like the blue one or the black one?",
+        "en": "La dependienta te pide que elijas un color",
+        "accept": [
+          "the _ one",
+          "_ one",
+          "_",
+          "i like the _ one",
+          "i like the _ one better",
+          "the _ one please",
+          "the _ one is better",
+          "this one",
+          "that one",
+          "this one is better",
+          "that one is better",
+          "this one please",
+          "that one please",
+          "i ll take the _ one",
+          "i will take the _ one",
+          "i like the _ one i ll take it",
+          "i like the _ one i will take it"
+        ],
+        "hint": "I like the … one.",
+        "tip": "Elige uno: “I like the blue one” o “This one is better”.",
+        "reply": "Good choice! It's cheaper too.",
+        "replyEn": "¡Buena elección! Y además cuesta menos."
+      }
+    },
+    {
+      "title": "Repaso de la ropa",
+      "phrases": [
+        {
+          "es": "Do you have this in black?",
+          "en": "Pides lo mismo en otro color"
+        },
+        {
+          "es": "I'm a medium",
+          "en": "Dices tu talla"
+        },
+        {
+          "es": "Can I try this on?",
+          "en": "Pides probarte esto en la tienda"
+        },
+        {
+          "es": "It's too big",
+          "en": "Dices que te queda grande"
+        },
+        {
+          "es": "It's cheaper than that",
+          "en": "Comparas dos precios"
+        },
+        {
+          "es": "I'll take it",
+          "en": "Dices que lo quieres comprar"
+        }
+      ],
+      "speak": {
+        "es": "It's too big",
+        "en": "Dices que te queda grande"
+      },
+      "tip": "“Too” suena igual que “two”: una u larga, con los labios redondos. “Big” tiene una i corta, como en “ship”, y la g del final se tiene que oír. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "This jacket is eighty dollars. Do you want it?",
+        "en": "La dependienta te dice el precio y pregunta si lo compras",
+        "accept": [
+          "i ll take it",
+          "i will take it",
+          "yes i ll take it",
+          "yes i will take it",
+          "yes please",
+          "yes",
+          "yes thanks",
+          "it s too expensive",
+          "it is too expensive",
+          "too expensive",
+          "no it s too expensive",
+          "no it is too expensive",
+          "no thanks",
+          "no thank you",
+          "can i try it on",
+          "can i try this on",
+          "yes can i pay by card",
+          "i ll take it can i pay by card",
+          "i will take it can i pay by card"
+        ],
+        "hint": "Yes, I'll take it.",
+        "tip": "Di si lo compras: “I'll take it” o “It's too expensive”.",
+        "reply": "OK, thank you!",
+        "replyEn": "¡Muy bien, gracias!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Can I try it on?",
+      "Can I try this on?"
+    ],
+    [
+      "It's cheaper than that one",
+      "It's cheaper than that"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Can I try it on?",
+      "words": [
+        "this"
+      ]
+    },
+    {
+      "phrase": "Can I try this on?",
+      "words": [
+        "it"
+      ]
+    },
+    {
+      "phrase": "Do you have a bigger size?",
+      "words": [
+        "larger"
+      ]
+    },
+    {
+      "phrase": "These shoes are nice",
+      "words": [
+        "great"
+      ]
+    },
+    {
+      "phrase": "It's cheaper than that one",
+      "words": [
+        "this"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Comprar una chaqueta",
+    "who": "Maya, la dependienta",
+    "kind": "maya",
+    "prop": "",
+    "scene": "Estás en una tienda de ropa en Chicago y necesitas una chaqueta nueva. Maya trabaja allí. Pide una chaqueta en tu color, di tu talla, pruébatela y cómprala.",
+    "headline": "Puedes pedir un color y una talla, probarte cosas y elegir",
+    "tasks": [
+      {
+        "id": "ask",
+        "label": "Pide una chaqueta",
+        "doneWhen": "Dijiste qué necesitas o pediste un color"
+      },
+      {
+        "id": "size",
+        "label": "Di tu talla",
+        "doneWhen": "Dijiste small, medium o large"
+      },
+      {
+        "id": "try",
+        "label": "Pruébatela",
+        "doneWhen": "Pediste probártela"
+      },
+      {
+        "id": "buy",
+        "label": "Elige y compra",
+        "doneWhen": "Dijiste que te la llevas o cómo te queda"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! Can I help you?",
+        "en": "La dependienta te pregunta si necesitas ayuda",
+        "you": "Yes, I'm looking for a jacket. Do you have this in black?",
+        "keys": [
+          "jacket",
+          "looking",
+          "need",
+          "black",
+          "blue",
+          "white",
+          "red",
+          "green",
+          "gray",
+          "brown",
+          "have"
+        ],
+        "hint": "I'm looking for a jacket.",
+        "note": "O di “I need a jacket”.",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Sure, we have that. What size are you?",
+        "en": "Maya te pregunta tu talla",
+        "you": "I'm a medium.",
+        "keys": [
+          "small",
+          "medium",
+          "large",
+          "size"
+        ],
+        "hint": "I'm a …",
+        "note": "O “I'm a small” o “I'm a large”.",
+        "completes": "size"
+      },
+      {
+        "waiter": "OK, here's one in your size. Try it on!",
+        "en": "Maya te trae tu talla",
+        "you": "Thanks. Can I try it on?",
+        "keys": [
+          "try",
+          "fitting"
+        ],
+        "hint": "Can I try it on?",
+        "note": "O “Where are the fitting rooms?”",
+        "completes": "try"
+      },
+      {
+        "waiter": "Sure! The fitting rooms are over there. So, how does it fit? It's sixty dollars.",
+        "en": "La dependienta te pregunta si es tu talla y te dice el precio",
+        "you": "It fits well. I'll take it.",
+        "keys": [
+          "take",
+          "fits",
+          "yes",
+          "card",
+          "cash",
+          "better",
+          "cheaper",
+          "fit",
+          "great",
+          "good",
+          "perfect",
+          "well"
+        ],
+        "hint": "It fits well. I'll take it.",
+        "note": "Si quieres, añade “Can I pay by card?”.",
+        "completes": "buy"
+      }
+    ],
+    "closing": {
+      "waiter": "Great choice! It looks really nice on you.",
+      "en": "La dependienta dice que elegiste bien y que te queda muy bien"
+    },
+    "words": [
+      "jacket",
+      "medium",
+      "fitting rooms"
+    ]
+  },
+  "guide": {
+    "intro": "Pedir un color y una talla, probarte ropa y elegir qué comprar.",
+    "notes": [
+      {
+        "title": "Too: más de lo que quieres",
+        "text": "Pon “too” delante de una palabra que describe cuando algo es un problema: “It's too small” significa que es demasiado pequeño. No te lo puedes poner. “Very” es diferente. Solo hace la palabra más fuerte: “It's very nice” es una buena noticia. Ojo: “too” al final de la frase significa “también”, como en “Nice to meet you too”.",
+        "examples": [
+          {
+            "es": "It's too small",
+            "en": "Te queda pequeño (un problema)"
+          },
+          {
+            "es": "It's too expensive",
+            "en": "Es demasiado caro para ti"
+          },
+          {
+            "es": "It's very nice",
+            "en": "Es muy bonito (no hay problema)"
+          }
+        ]
+      },
+      {
+        "title": "Bigger, cheaper, more comfortable",
+        "text": "Para comparar dos cosas, añade -er a las palabras cortas: small → smaller, cheap → cheaper. Si una palabra corta termina en una vocal y una consonante, escribe la consonante dos veces: big → bigger. Las palabras largas no cambian. Pon “more” delante: more comfortable, more expensive. “Good” es especial: good → better. Usa “than” antes de la segunda cosa: “It's cheaper than that one.”",
+        "examples": [
+          {
+            "es": "Do you have a bigger size?",
+            "en": "Pides lo mismo, pero más grande"
+          },
+          {
+            "es": "It's cheaper than that one",
+            "en": "Comparas dos precios"
+          },
+          {
+            "es": "It's more comfortable",
+            "en": "Dices que es más cómodo"
+          },
+          {
+            "es": "This one is better",
+            "en": "Dices cuál prefieres"
+          }
+        ]
+      },
+      {
+        "title": "Can I try it on? y palabras amables",
+        "text": "“Try on” es una idea en dos partes: te pones ropa para ver si te queda bien. Una palabra pequeña como “it” o “this” va en medio: “try it on”, nunca “try on it”. “Can I…?” es amable y normal en una tienda. “Could I…?” es un poco más educado. Los dependientes suelen decir “sir” o “ma'am” a los clientes. Añade “please” y “thanks”, y siempre serás educado.",
+        "examples": [
+          {
+            "es": "Can I try it on?",
+            "en": "Pides probártelo en la tienda"
+          },
+          {
+            "es": "Could I try this on, please?",
+            "en": "La misma pregunta, un poco más educada"
+          },
+          {
+            "es": "Can I help you, ma'am?",
+            "en": "La dependienta ofrece ayuda a una mujer, con educación"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Too / two",
+        "tip": "Estas palabras suenan exactamente igual: una u larga con los labios redondos, “TOO”. Solo cambia el significado. “It's too big” y “It's two dollars” empiezan igual."
+      },
+      {
+        "word": "Bigger, cheaper, smaller",
+        "tip": "La -er del final es un sonido corto y débil, como la a de “about”. Los americanos dicen una r suave y no la hacen vibrar como la rr española. Di BIG-er y CHEE-per, nunca big-AIR. La i de “bigger” es corta, como en “ship”."
+      },
+      {
+        "word": "Comfortable / expensive",
+        "tip": "“Comfortable” lleva el acento al principio, y los americanos solo dicen tres partes: KUMF-ter-bul. No digas com-for-TA-ble. “Expensive” lleva el acento en medio: ik-SPEN-siv, con una i corta al final, como en “ship”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Ropa para las piernas",
+        "spain": "Pants",
+        "latam": "Trousers",
+        "note": "En inglés británico “pants” es ropa interior, ¡así que cuidado en Londres!"
+      },
+      {
+        "en": "Una prenda abrigada de manga larga",
+        "spain": "A sweater",
+        "latam": "A jumper",
+        "note": "Los americanos nunca dicen “jumper” para esto."
+      },
+      {
+        "en": "Zapatillas de deporte",
+        "spain": "Sneakers",
+        "latam": "Trainers",
+        "note": ""
+      },
+      {
+        "en": "El lugar donde te pruebas la ropa",
+        "spain": "The fitting room",
+        "latam": "The changing room",
+        "note": "Los americanos también dicen “dressing room”."
+      },
+      {
+        "en": "Un lugar donde venden ropa",
+        "spain": "A store (a clothing store)",
+        "latam": "A shop (a clothes shop)",
+        "note": "Los americanos también entienden “shop”, pero “store” es la palabra de todos los días."
+      },
+      {
+        "en": "Me lo llevo",
+        "spain": "I'll take it",
+        "latam": "I'll take it",
+        "note": "Igual en los dos. Al hablar, los americanos unen las palabras: “all-TAY-kit”."
+      }
+    ]
+  }
+}

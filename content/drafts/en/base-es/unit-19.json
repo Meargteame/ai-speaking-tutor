@@ -1,0 +1,633 @@
+{
+  "id": 19,
+  "topic": "El fin de semana pasado (nivel A2)\nGramática de esta unidad: preguntas y respuestas en pasado simple.\nEl alumno debe poder decir: puedo decir lo que hice; puedo decir qué tal estuvo.\nRole-play de control (cuéntame, con Sunny): Contarle a Sunny tu fin de semana pasado: adónde fuiste y qué tal estuvo.\nLa guía trata: otra vez la -ed del pasado simple; «was» y «were» en forma débil; acento en los pasados irregulares (went, saw, had).\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Ayer: What did you do yesterday? (preguntar); I stayed at home (respuesta); I watched a movie (actividad); I didn't go out (un no)\n2. Adónde fuiste: We went to the beach (un lugar); I met my friends (personas); Did you go anywhere? (preguntar); No, I didn't (un no corto)\n3. ¿Qué tal estuvo?: It was great (opinión); It wasn't very good (opinión negativa); How was your weekend? (preguntar); The food was delicious (un detalle)\n4. Cuándo pasó: On Saturday morning (un momento); Two days ago (hace cuánto); Last night (un momento); At about nine (una hora)\n5. Repaso: What did you do last weekend? (preguntar); I went to the park (lugar); It was great (opinión); Two days ago (tiempo)",
+  "unit": {
+    "title": "El fin de semana pasado",
+    "goal": "Decir qué hiciste, adónde fuiste y qué tal estuvo",
+    "example": "What did you do last weekend? I went to the beach. It was great.",
+    "canDo": "Puedo decir qué hice y qué tal estuvo",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Ayer",
+      "phrases": [
+        {
+          "es": "What did you do yesterday?",
+          "en": "Preguntar qué hizo alguien ayer"
+        },
+        {
+          "es": "I stayed at home",
+          "en": "Estuve en casa todo el día"
+        },
+        {
+          "es": "I watched a movie",
+          "en": "Decir que viste una película"
+        },
+        {
+          "es": "I didn't go out",
+          "en": "Me quedé en casa, no salí"
+        },
+        {
+          "es": "I cleaned the apartment",
+          "en": "Decir que hiciste las tareas de casa"
+        },
+        {
+          "es": "I cooked dinner",
+          "en": "Decir que preparaste la cena"
+        }
+      ],
+      "speak": {
+        "es": "I watched a movie",
+        "en": "Decir que viste una película"
+      },
+      "tip": "La -ed de “watched” es solo un sonido t, sin vocal extra: una sílaba, “watch” + una t rápida, no watch-ed. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! What did you do yesterday?",
+        "en": "¡Hola! ¿Qué hiciste ayer?",
+        "accept": [
+          "i stayed at home",
+          "i stayed home",
+          "stayed at home",
+          "i watched _",
+          "i watched a _",
+          "watched a _",
+          "i cooked _",
+          "i cleaned _",
+          "i cleaned the _",
+          "i didn t go out",
+          "i did not go out",
+          "i went to _",
+          "i went to the _",
+          "i worked",
+          "i went out",
+          "i read _",
+          "i played _",
+          "i visited _",
+          "i visited my _",
+          "i met my _",
+          "nothing",
+          "not much",
+          "i saw _",
+          "i had _",
+          "i went _",
+          "i stayed in",
+          "we visited _",
+          "we met _"
+        ],
+        "hint": "I stayed at home and I watched a movie.",
+        "tip": "Di una cosa que hiciste: “I stayed at home”, “I watched a movie” o “I cooked dinner”.",
+        "reply": "That sounds nice and relaxing!",
+        "replyEn": "¡Qué bien, suena muy relajante!"
+      }
+    },
+    {
+      "title": "Adónde fuiste",
+      "phrases": [
+        {
+          "es": "We went to the beach",
+          "en": "Decir adónde fuisteis tú y otros"
+        },
+        {
+          "es": "I met my friends",
+          "en": "Decir a quién viste"
+        },
+        {
+          "es": "Did you go anywhere?",
+          "en": "Preguntar si alguien salió a algún sitio"
+        },
+        {
+          "es": "No, I didn't",
+          "en": "Un no corto a una pregunta con did"
+        },
+        {
+          "es": "Yes, I did",
+          "en": "Un sí corto a una pregunta con did"
+        },
+        {
+          "es": "I visited my parents",
+          "en": "Decir que fuiste a ver a tu familia"
+        }
+      ],
+      "speak": {
+        "es": "We went to the beach",
+        "en": "Decir adónde fuisteis tú y otros"
+      },
+      "tip": "Para “the”, pon la lengua entre los dientes y di un “thuh” suave, parecido a la d de “nada”. Alarga la i de “beach”, como en “see”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Did you go anywhere last weekend?",
+        "en": "¿Fuiste a algún sitio el fin de semana pasado?",
+        "accept": [
+          "yes i did",
+          "no i didn t",
+          "no i did not",
+          "yes",
+          "no",
+          "i went to _",
+          "i went to the _",
+          "i went to my _",
+          "we went to _",
+          "we went to the _",
+          "to the _",
+          "to _",
+          "i visited _",
+          "i visited my _",
+          "i met my _",
+          "i stayed at home",
+          "i stayed home",
+          "i didn t go out",
+          "i did not go out",
+          "i saw _",
+          "i had _",
+          "i went _",
+          "i stayed in",
+          "we visited _",
+          "we met _"
+        ],
+        "hint": "Yes, I did. I went to the …",
+        "tip": "Di sí o no, y luego adónde fuiste: “Yes, I did. We went to the beach.”",
+        "reply": "Oh, nice! That sounds fun.",
+        "replyEn": "¡Ah, qué bien! Suena divertido."
+      }
+    },
+    {
+      "title": "¿Qué tal estuvo?",
+      "phrases": [
+        {
+          "es": "How was your weekend?",
+          "en": "Preguntar a alguien por su fin de semana"
+        },
+        {
+          "es": "It was great",
+          "en": "Decir que estuvo muy bien"
+        },
+        {
+          "es": "It wasn't very good",
+          "en": "Decir que no estuvo muy bien"
+        },
+        {
+          "es": "The food was delicious",
+          "en": "Decir que la comida estaba muy rica"
+        },
+        {
+          "es": "It was boring",
+          "en": "Decir que fue aburrido"
+        },
+        {
+          "es": "We had a great time",
+          "en": "Decir que todos lo pasasteis muy bien"
+        }
+      ],
+      "speak": {
+        "es": "It wasn't very good",
+        "en": "Decir que no estuvo muy bien"
+      },
+      "tip": "Di “wasn't” como WUZ-nt, con la t muy suave. Para la v de “very”, toca el labio de abajo con los dientes de arriba; no es una b como en español. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "How was your weekend?",
+        "en": "¿Qué tal tu fin de semana?",
+        "accept": [
+          "it was _",
+          "it was very _",
+          "it was really _",
+          "it was _ thanks",
+          "it wasn t very _",
+          "it wasn t _",
+          "it was not _",
+          "it was not very _",
+          "great",
+          "good",
+          "fine",
+          "okay",
+          "ok",
+          "nice",
+          "fun",
+          "boring",
+          "not bad",
+          "very good",
+          "really good",
+          "we had a great time",
+          "i had a great time",
+          "the _ was _",
+          "not very _",
+          "not great",
+          "bad",
+          "terrible",
+          "amazing"
+        ],
+        "hint": "It was …, thanks.",
+        "tip": "Di qué tal estuvo: “It was great” o “It wasn't very good”.",
+        "reply": "Oh, really? And what did you do?",
+        "replyEn": "¿Ah, sí? ¿Y qué hiciste?"
+      }
+    },
+    {
+      "title": "Cuándo pasó",
+      "phrases": [
+        {
+          "es": "On Saturday morning",
+          "en": "Decir el día y la parte del día"
+        },
+        {
+          "es": "Two days ago",
+          "en": "Decir hace cuánto tiempo"
+        },
+        {
+          "es": "Last night",
+          "en": "Anoche"
+        },
+        {
+          "es": "At about nine",
+          "en": "Hacia las nueve"
+        },
+        {
+          "es": "Last weekend",
+          "en": "El fin de semana anterior"
+        },
+        {
+          "es": "When did you go?",
+          "en": "Preguntar cuándo fue alguien"
+        }
+      ],
+      "speak": {
+        "es": "Two days ago",
+        "en": "Decir hace cuánto tiempo"
+      },
+      "tip": "En “ago” el primer sonido es débil, como “uh”, y el acento va al final: uh-GO. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "When did you last go out with your friends?",
+        "en": "¿Cuándo saliste con tus amigos por última vez?",
+        "accept": [
+          "last night",
+          "last _",
+          "on _",
+          "on _ _",
+          "_ days ago",
+          "_ weeks ago",
+          "a week ago",
+          "yesterday",
+          "at about _",
+          "two days ago",
+          "i went out last _",
+          "i went out on _",
+          "i went out _ days ago",
+          "i didn t go out",
+          "saturday",
+          "sunday",
+          "friday",
+          "a _ ago",
+          "this morning"
+        ],
+        "hint": "… days ago.",
+        "tip": "Di cuándo: “Last night”, “On Saturday morning” o “Two days ago”.",
+        "reply": "Ah, OK! Where did you go?",
+        "replyEn": "¡Ah, vale! ¿Y adónde fuisteis?"
+      }
+    },
+    {
+      "title": "Repaso: el fin de semana pasado",
+      "phrases": [
+        {
+          "es": "What did you do last weekend?",
+          "en": "Preguntar a alguien por su fin de semana"
+        },
+        {
+          "es": "I went to the park",
+          "en": "Decir adónde fuiste"
+        },
+        {
+          "es": "It was great",
+          "en": "Decir que estuvo muy bien"
+        },
+        {
+          "es": "Two days ago",
+          "en": "Decir hace cuánto tiempo"
+        },
+        {
+          "es": "I stayed at home",
+          "en": "Estuve en casa todo el día"
+        },
+        {
+          "es": "We went to the beach",
+          "en": "Decir adónde fuisteis tú y otros"
+        }
+      ],
+      "speak": {
+        "es": "I went to the park and it was great",
+        "en": "Decir adónde fuiste y qué tal estuvo"
+      },
+      "tip": "Pronuncia bien la t final de “went”. En “park”, los americanos dicen la r, suave, sin vibrar: PAHRK. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "So, what did you do last weekend?",
+        "en": "Bueno, ¿qué hiciste el fin de semana pasado?",
+        "accept": [
+          "i went to _",
+          "i went to the _",
+          "we went to _",
+          "we went to the _",
+          "to the _",
+          "i stayed at home",
+          "i stayed home",
+          "i watched _",
+          "i watched a _",
+          "i met my _",
+          "i visited _",
+          "i visited my _",
+          "i cooked _",
+          "i cleaned _",
+          "i didn t go out",
+          "i did not go out",
+          "it was _",
+          "we had a great time",
+          "nothing",
+          "not much",
+          "i saw _",
+          "i had _",
+          "i went _",
+          "i stayed in",
+          "we visited _",
+          "we met _"
+        ],
+        "hint": "I went to the … It was great.",
+        "tip": "Di adónde fuiste o qué hiciste, y qué tal estuvo: “I went to the park. It was great.”",
+        "reply": "Sounds good! Thanks for telling me.",
+        "replyEn": "¡Qué bien! Gracias por contármelo."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "I watched a movie",
+      "words": [
+        "film"
+      ]
+    },
+    {
+      "phrase": "At about nine",
+      "words": [
+        "around"
+      ]
+    },
+    {
+      "phrase": "I met my friends",
+      "words": [
+        "saw"
+      ]
+    },
+    {
+      "phrase": "I stayed at home",
+      "words": [
+        "was"
+      ]
+    },
+    {
+      "phrase": "No, I didn't",
+      "words": [
+        "not"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "El fin de semana pasado",
+    "who": "Sunny, tu amigo",
+    "kind": "sunny",
+    "prop": "",
+    "scene": "Es lunes. Quedas con tu amigo Sunny en una cafetería. Cuéntale tu fin de semana: adónde fuiste, cuándo y qué tal estuvo. Luego pregúntale por el suyo.",
+    "headline": "Puedes decir qué hiciste y qué tal estuvo",
+    "tasks": [
+      {
+        "id": "place",
+        "label": "Di adónde fuiste",
+        "doneWhen": "Dijiste adónde fuiste o qué hiciste"
+      },
+      {
+        "id": "when",
+        "label": "Di cuándo",
+        "doneWhen": "Dijiste un día o una hora"
+      },
+      {
+        "id": "opinion",
+        "label": "Di qué tal estuvo",
+        "doneWhen": "Dijiste qué tal estuvo"
+      },
+      {
+        "id": "ask",
+        "label": "Pregunta a Sunny por su fin de semana",
+        "doneWhen": "Le hiciste una pregunta a Sunny"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! What did you do last weekend?",
+        "en": "¡Hola! ¿Qué hiciste el fin de semana pasado?",
+        "you": "I went to the park.",
+        "keys": [
+          "went",
+          "stayed",
+          "watched",
+          "visited",
+          "met",
+          "cooked",
+          "cleaned",
+          "park",
+          "beach",
+          "home",
+          "didn"
+        ],
+        "hint": "I went to the …",
+        "note": "O “I stayed at home” si no saliste.",
+        "completes": "place"
+      },
+      {
+        "waiter": "Oh, nice! When did you go?",
+        "en": "¡Ah, qué bien! ¿Cuándo fuiste?",
+        "you": "On Saturday morning.",
+        "keys": [
+          "saturday",
+          "sunday",
+          "friday",
+          "morning",
+          "afternoon",
+          "evening",
+          "night",
+          "last",
+          "ago",
+          "yesterday",
+          "about"
+        ],
+        "hint": "On Saturday …",
+        "note": "O “Two days ago” o “Last night”.",
+        "completes": "when"
+      },
+      {
+        "waiter": "Cool! And how was it?",
+        "en": "¡Genial! ¿Y qué tal estuvo?",
+        "you": "It was great. We had a great time.",
+        "keys": [
+          "was",
+          "wasn",
+          "great",
+          "good",
+          "fun",
+          "nice",
+          "boring",
+          "delicious",
+          "fine",
+          "okay",
+          "ok",
+          "bad",
+          "time"
+        ],
+        "hint": "It was …",
+        "note": "O “It wasn't very good” si no fue divertido.",
+        "completes": "opinion"
+      },
+      {
+        "waiter": "That sounds really fun!",
+        "en": "¡Suena muy divertido!",
+        "you": "Yes! And you? How was your weekend?",
+        "keys": [
+          "how",
+          "you",
+          "weekend",
+          "what",
+          "did"
+        ],
+        "hint": "And you?",
+        "note": "O “What did you do last weekend?”",
+        "completes": "ask"
+      }
+    ],
+    "closing": {
+      "waiter": "It was good, thanks! I stayed at home and watched a movie.",
+      "en": "¡Bien, gracias! Me quedé en casa y vi una película."
+    },
+    "words": [
+      "went",
+      "was",
+      "ago"
+    ]
+  },
+  "guide": {
+    "intro": "Decir qué hiciste, adónde fuiste y qué tal estuvo, con el pasado simple.",
+    "notes": [
+      {
+        "title": "Did you…? I didn't…",
+        "text": "Para preguntar por el pasado, pon did antes de you: “What did you do?”, “Did you go anywhere?” Después de did, el verbo vuelve a su forma básica: “Did you go?”, no “Did you went?” Lo mismo pasa después de didn't: “I didn't go out.” Para una respuesta corta, di “Yes, I did” o “No, I didn't.” “How was your weekend?” es una pregunta amable y educada. Los americanos la hacen en el trabajo el lunes por la mañana, y una respuesta corta como “It was great, thanks. And you?” es perfecta.",
+        "examples": [
+          {
+            "es": "What did you do yesterday?",
+            "en": "Preguntar qué hizo alguien ayer"
+          },
+          {
+            "es": "Did you go anywhere?",
+            "en": "Preguntar si alguien salió a algún sitio"
+          },
+          {
+            "es": "No, I didn't",
+            "en": "Un no corto a una pregunta con did"
+          },
+          {
+            "es": "I didn't go out",
+            "en": "Me quedé en casa, no salí"
+          }
+        ]
+      },
+      {
+        "title": "Pasado regular e irregular",
+        "text": "La mayoría de los verbos añaden -ed en pasado: stay → stayed, watch → watched, visit → visited. Algunos verbos comunes son irregulares, así que apréndelos uno a uno: go → went, meet → met, have → had, see → saw. Con be, usa was con I, he, she e it, y were con you, we y they. Añade not para negar: “It wasn't very good.”",
+        "examples": [
+          {
+            "es": "I stayed at home",
+            "en": "Estuve en casa todo el día"
+          },
+          {
+            "es": "We went to the beach",
+            "en": "Decir adónde fuisteis tú y otros"
+          },
+          {
+            "es": "I met my friends",
+            "en": "Decir a quién viste"
+          },
+          {
+            "es": "We had a great time",
+            "en": "Decir que todos lo pasasteis muy bien"
+          },
+          {
+            "es": "It was great",
+            "en": "Decir que estuvo muy bien"
+          }
+        ]
+      },
+      {
+        "title": "Decir cuándo",
+        "text": "Pon el tiempo al final o al principio de la frase. Usa last con night, weekend y week: “last night”, “last weekend”. No digas “the last weekend.” Usa on con los días: “on Saturday morning.” Usa ago detrás del tiempo: “two days ago.” Usa at con las horas: “at about nine.”",
+        "examples": [
+          {
+            "es": "Last night",
+            "en": "Anoche"
+          },
+          {
+            "es": "On Saturday morning",
+            "en": "Decir el día y la parte del día"
+          },
+          {
+            "es": "Two days ago",
+            "en": "Decir hace cuánto tiempo"
+          },
+          {
+            "es": "At about nine",
+            "en": "Hacia las nueve"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Watched, stayed, visited",
+        "tip": "La -ed tiene tres sonidos. Después de sonidos como ch, k o sh, es una t: watched tiene una sílaba: watch + t. Después de casi todos los demás sonidos, es una d: stayed es STAYD, cleaned es KLEEND. Solo después de t o d se añade una sílaba: visited es VIZ-ih-tid. No digas “watch-ed” ni “stay-ed.”"
+      },
+      {
+        "word": "Was",
+        "tip": "En una frase, was es débil y rápido, como “wuz”: “it-wuz-GREAT.” El acento va en la palabra de opinión, no en was. Were también es débil, como “wer.” Solo “wasn't” mantiene el acento: WUZ-nt."
+      },
+      {
+        "word": "Went",
+        "tip": "Los verbos en pasado llevan el acento: “we WENT to the BEACH”, “I STAYED at HOME”, “I MET my FRIENDS.” Pronuncia bien la t final de went y met. Empieza “had” con una h de aire, como cuando echas el aliento en una ventana fría: más suave que la j española. No es “ad.”"
+      }
+    ],
+    "regional": [
+      {
+        "en": "Una película",
+        "spain": "I watched a movie",
+        "latam": "I watched a film",
+        "note": "Los americanos dicen movie en el día a día. Film suena algo formal o artístico en EE. UU."
+      },
+      {
+        "en": "El fin de semana",
+        "spain": "On the weekend",
+        "latam": "At the weekend",
+        "note": "Un americano dice “What did you do on the weekend?” o simplemente “last weekend.”"
+      },
+      {
+        "en": "Quedarse en casa",
+        "spain": "I stayed home",
+        "latam": "I stayed in / I stayed at home",
+        "note": "Los americanos a menudo quitan el at: “I stayed home.” “I stayed at home” está bien en todas partes."
+      },
+      {
+        "en": "Un piso",
+        "spain": "I cleaned the apartment",
+        "latam": "I cleaned the flat",
+        "note": ""
+      },
+      {
+        "en": "¿Qué hiciste?",
+        "spain": "Whadja do?",
+        "latam": "What did you do?",
+        "note": "Cuando los americanos hablan rápido, “What did you do?” suele sonar como “whaddya do?” o “whadja do?” No tienes que decirlo así, pero te ayuda a reconocerlo."
+      }
+    ]
+  }
+}

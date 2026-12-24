@@ -1,0 +1,625 @@
+{
+  "id": 25,
+  "topic": "Sigue hablando (nivel A2)\nGramática de esta unidad: Could you repeat that?; It's a thing for…; muletillas.\nEl alumno debe poder decir: Puedo pedir ayuda cuando me atasco; puedo describir lo que no sé nombrar; puedo mantener una conversación.\nJuego de rol final (conocer a alguien, con Maya): Conocer a una desconocida que habla rápido y salir adelante cuando te atascas (Maya).\nLa guía trata: Muletillas con la voz que sube (\"um\", \"well\"); acento en la palabra que quieres que repitan; hablar despacio y claro.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Pedir otra vez: Could you repeat that, please? (repetir); Could you speak more slowly? (más despacio); Sorry, I didn't catch that (no lo entendiste); What does that mean? (significado)\n2. Alrededor de la palabra: It's a thing for cutting paper (describir un objeto); It's like a big spoon (comparar); What's the word for this? (preguntar); How do you say it in English? (preguntar)\n3. Ganar tiempo: Let me think (pensar); Well, let me see (pensar); Just a moment, please (esperar); That's a good question (pensar)\n4. Describir lo que ves: It's a kind of fruit (un tipo); It's something you wear (un uso); It's big and red (color y tamaño); I don't know the word (sinceridad)\n5. Repaso: Could you repeat that? (pedir); Let me think (tiempo); It's a thing for… (alrededor); How do you say this? (pedir)",
+  "unit": {
+    "title": "Sigue hablando",
+    "goal": "Pide ayuda, describe lo que no sabes nombrar y mantén la conversación",
+    "example": "Sorry, I didn't catch that. Could you repeat that, please? It's a thing for cutting paper.",
+    "canDo": "Puedo pedir ayuda cuando me atasco, describir lo que no sé nombrar y mantener una conversación",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Pedir otra vez",
+      "phrases": [
+        {
+          "es": "Could you repeat that, please?",
+          "en": "Pedir que lo repitan"
+        },
+        {
+          "es": "Could you speak more slowly?",
+          "en": "Pedir que hablen más despacio"
+        },
+        {
+          "es": "Sorry, I didn't catch that",
+          "en": "Decir que no lo oíste o no lo entendiste"
+        },
+        {
+          "es": "What does that mean?",
+          "en": "Preguntar qué significa una palabra"
+        },
+        {
+          "es": "Sorry, what was that?",
+          "en": "Una forma rápida de pedir que lo repitan"
+        },
+        {
+          "es": "Could you write it down?",
+          "en": "Pedir ver la palabra escrita"
+        }
+      ],
+      "speak": {
+        "es": "Could you repeat that, please?",
+        "en": "Pedir que lo repitan"
+      },
+      "tip": "La l de “could” no se pronuncia, y “could you” se une en un solo sonido: COOD-joo (más o menos «kud-yu»). En “repeat”, el acento va en la segunda parte: ri-PIIT, con una i larga, como en “see”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Heywannagrabacoffeeafterclass?",
+        "en": "Oye, ¿quieres tomar un café después de clase? (dicho muy rápido)",
+        "accept": [
+          "could you repeat that",
+          "could you repeat that please",
+          "could you say that again",
+          "could you speak more slowly",
+          "could you speak slowly",
+          "sorry i didn t catch that",
+          "sorry i did not catch that",
+          "i didn t catch that",
+          "i did not catch that",
+          "sorry what was that",
+          "what was that",
+          "what does that mean",
+          "what does _ mean",
+          "sorry",
+          "repeat please",
+          "more slowly please",
+          "slowly please",
+          "pardon",
+          "excuse me",
+          "didn t get that",
+          "did not get that",
+          "repeat that",
+          "say that again"
+        ],
+        "hint": "Sorry, I didn't catch that. Could you repeat that, please?",
+        "tip": "¡Maya habló demasiado rápido! Pídele que lo repita o que hable más despacio.",
+        "reply": "Sure! Do you want to get a coffee after class?",
+        "replyEn": "¡Claro! Lo repite, despacio."
+      }
+    },
+    {
+      "title": "Alrededor de la palabra",
+      "phrases": [
+        {
+          "es": "It's a thing for cutting paper",
+          "en": "Describir un objeto por lo que hace"
+        },
+        {
+          "es": "It's like a big spoon",
+          "en": "Compararlo con algo que conoces"
+        },
+        {
+          "es": "What's the word for this?",
+          "en": "Preguntar el nombre de algo"
+        },
+        {
+          "es": "How do you say it in English?",
+          "en": "Preguntar la palabra en inglés"
+        },
+        {
+          "es": "What do you call this?",
+          "en": "Preguntar el nombre de algo"
+        },
+        {
+          "es": "You use it in the kitchen",
+          "en": "Decir dónde se usa"
+        }
+      ],
+      "speak": {
+        "es": "It's a thing for cutting paper",
+        "en": "Describir un objeto por lo que hace"
+      },
+      "tip": "Para “thing”, pon la lengua entre los dientes y sopla, como la z de España en «zapato»: no “ting”, “sing” ni “fing”. Termina con una ng suave al fondo de la boca, como la n de «tengo», sin k ni g después. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Let's play a game! Think of something in your kitchen. Describe it, but don't say its name!",
+        "en": "Describe un objeto de cocina sin decir su nombre.",
+        "accept": [
+          "it s a thing for _",
+          "it is a thing for _",
+          "it s a thing for _ _",
+          "it is a thing for _ _",
+          "a thing for _",
+          "a thing for _ _",
+          "it s like a _",
+          "it is like a _",
+          "it s like a _ _",
+          "it is like a _ _",
+          "it s like _",
+          "you use it in the kitchen",
+          "you use it for _",
+          "you use it for _ _",
+          "for _",
+          "for _ _",
+          "a thing to _",
+          "something you _",
+          "you use it to _"
+        ],
+        "hint": "It's a thing for cutting …",
+        "tip": "Di para qué sirve: “It's a thing for…”, o compáralo: “It's like a…”.",
+        "reply": "Oh, I think I know what it is! Good job.",
+        "replyEn": "Maya adivina tu objeto y te felicita."
+      }
+    },
+    {
+      "title": "Ganar tiempo",
+      "phrases": [
+        {
+          "es": "Let me think",
+          "en": "Pedir tiempo para pensar"
+        },
+        {
+          "es": "Well, let me see",
+          "en": "Empezar despacio mientras piensas"
+        },
+        {
+          "es": "Just a moment, please",
+          "en": "Pedir a alguien que espere"
+        },
+        {
+          "es": "That's a good question",
+          "en": "Mostrar que una pregunta es difícil y ganar tiempo"
+        },
+        {
+          "es": "Um, how can I say it?",
+          "en": "Buscar las palabras adecuadas"
+        },
+        {
+          "es": "Give me a second",
+          "en": "Pedir a alguien que espere un poco"
+        }
+      ],
+      "speak": {
+        "es": "Well, let me see",
+        "en": "Empezar despacio mientras piensas"
+      },
+      "tip": "Empieza “well” con los labios redondos, como una «u» rápida: no como una v ni como «güel». Sube un poco la voz en “well” y haz una pausa antes de “let me see”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Okay, a hard question! What's your favorite word in English?",
+        "en": "Di tu palabra favorita en inglés; tómate tiempo para pensar si lo necesitas.",
+        "accept": [
+          "let me think",
+          "let me see",
+          "well let me see",
+          "just a moment",
+          "give me a second",
+          "that s a good question",
+          "that is a good question",
+          "um how can i say it",
+          "my favorite word is _",
+          "i think _",
+          "i like _",
+          "_"
+        ],
+        "hint": "That's a good question. Let me think. My favorite word is …",
+        "tip": "Primero gana un poco de tiempo: “Let me think” o “That's a good question”. Luego di una palabra.",
+        "reply": "Ha! Great choice. I like that word too.",
+        "replyEn": "A Maya también le gusta tu palabra."
+      }
+    },
+    {
+      "title": "Describir lo que ves",
+      "phrases": [
+        {
+          "es": "It's a kind of fruit",
+          "en": "Decir qué tipo de cosa es"
+        },
+        {
+          "es": "It's something you wear",
+          "en": "Decir cómo se usa"
+        },
+        {
+          "es": "It's something you eat",
+          "en": "Decir que es comida"
+        },
+        {
+          "es": "It's big and red",
+          "en": "Decir el tamaño y el color"
+        },
+        {
+          "es": "It's small and round",
+          "en": "Decir el tamaño y la forma"
+        },
+        {
+          "es": "I don't know the word",
+          "en": "Decir con sinceridad que no sabes el nombre"
+        }
+      ],
+      "speak": {
+        "es": "I don't know the word",
+        "en": "Decir con sinceridad que no sabes el nombre"
+      },
+      "tip": "En “word”, la vocal suena como la er de “her”, no como una o. Curva la lengua hacia atrás para la r y no la hagas vibrar. La t de “don't” casi no se oye: DOHN-know. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Now you! Think of a food you like and describe it. Don't say the name!",
+        "en": "Describe una comida sin decir su nombre.",
+        "accept": [
+          "it s a kind of _",
+          "it is a kind of _",
+          "a kind of _",
+          "it s something you eat",
+          "it is something you eat",
+          "something you eat",
+          "it s something you _",
+          "it is something you _",
+          "it s _ and _",
+          "it is _ and _",
+          "_ and _",
+          "it s _",
+          "it is _",
+          "i don t know the word",
+          "i do not know the word"
+        ],
+        "hint": "It's a kind of fruit. It's small and …",
+        "tip": "Di el tipo (“It's a kind of…”) y luego el tamaño o el color (“It's big and red”).",
+        "reply": "Hmm… is it a strawberry? This is fun!",
+        "replyEn": "Maya intenta adivinar tu comida."
+      }
+    },
+    {
+      "title": "Repaso: Sigue hablando",
+      "phrases": [
+        {
+          "es": "Could you repeat that?",
+          "en": "Pedir que lo repitan"
+        },
+        {
+          "es": "Sorry, I didn't catch that",
+          "en": "Decir que no lo oíste o no lo entendiste"
+        },
+        {
+          "es": "Let me think",
+          "en": "Pedir tiempo para pensar"
+        },
+        {
+          "es": "It's a thing for opening doors",
+          "en": "Describir un objeto por lo que hace"
+        },
+        {
+          "es": "How do you say this?",
+          "en": "Preguntar la palabra en inglés"
+        },
+        {
+          "es": "I don't know the word",
+          "en": "Decir con sinceridad que no sabes el nombre"
+        }
+      ],
+      "speak": {
+        "es": "How do you say this?",
+        "en": "Preguntar la palabra en inglés"
+      },
+      "tip": "Empieza “how” con una h de verdad: solo un soplo suave, ni muda ni fuerte como la j de «jamón». Para “this”, pon la lengua entre los dientes y usa la voz, como la d suave de «nada»: no “dis” ni “zis”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Last one! What's in your bag right now? Tell me, even if you don't know the word.",
+        "en": "Di qué hay en tu bolso y describe las cosas que no sabes nombrar.",
+        "accept": [
+          "let me think",
+          "let me see",
+          "it s a thing for _",
+          "it is a thing for _",
+          "it s a thing for _ _",
+          "it is a thing for _ _",
+          "it s a kind of _",
+          "it is a kind of _",
+          "it s like a _",
+          "it is like a _",
+          "it s something you _",
+          "it is something you _",
+          "i don t know the word",
+          "i do not know the word",
+          "how do you say this",
+          "how do you say it in english",
+          "my _",
+          "my _ and my _",
+          "a _",
+          "keys",
+          "my keys",
+          "_"
+        ],
+        "hint": "Let me think. My keys, and a thing for …",
+        "tip": "Tómate tu tiempo: “Let me think”. Nombra lo que puedas y describe el resto: “It's a thing for…”.",
+        "reply": "Great job! You can always find a way to say it.",
+        "replyEn": "Maya dice que lo hiciste bien."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "What's the word for this?",
+      "What do you call this?"
+    ],
+    [
+      "Just a moment, please",
+      "Give me a second"
+    ],
+    [
+      "Let me think",
+      "Well, let me see"
+    ],
+    [
+      "How do you say it in English?",
+      "How do you say this?"
+    ],
+    [
+      "Could you repeat that, please?",
+      "Could you repeat that?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Could you speak more slowly?",
+      "words": [
+        "talk"
+      ]
+    },
+    {
+      "phrase": "Sorry, I didn't catch that",
+      "words": [
+        "get",
+        "hear"
+      ]
+    },
+    {
+      "phrase": "Just a moment, please",
+      "words": [
+        "second",
+        "minute"
+      ]
+    },
+    {
+      "phrase": "Give me a second",
+      "words": [
+        "moment",
+        "minute"
+      ]
+    },
+    {
+      "phrase": "Well, let me see",
+      "words": [
+        "think"
+      ]
+    },
+    {
+      "phrase": "What's the word for this?",
+      "words": [
+        "that"
+      ]
+    },
+    {
+      "phrase": "How do you say it in English?",
+      "words": [
+        "this",
+        "that"
+      ]
+    },
+    {
+      "phrase": "What do you call this?",
+      "words": [
+        "that"
+      ]
+    },
+    {
+      "phrase": "It's like a big spoon",
+      "words": [
+        "large"
+      ]
+    },
+    {
+      "phrase": "How do you say this?",
+      "words": [
+        "that",
+        "it"
+      ]
+    },
+    {
+      "phrase": "Sorry, what was that?",
+      "words": [
+        "pardon"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Sigue hablando",
+    "who": "una nueva amiga (Maya)",
+    "kind": "maya",
+    "prop": "coffee",
+    "scene": "Estás en un café de Chicago. Maya se sienta a tu lado y empieza a charlar, pero habla muy rápido. Pídele que repita, tómate tiempo para pensar, describe algo que no sabes nombrar y pregunta la palabra en inglés.",
+    "headline": "Puedes mantener una conversación, aunque te atasques",
+    "tasks": [
+      {
+        "id": "repeat",
+        "label": "Pídele que repita",
+        "doneWhen": "Le pediste a Maya que repitiera o que hablara más despacio"
+      },
+      {
+        "id": "time",
+        "label": "Tómate tiempo para pensar",
+        "doneWhen": "Ganaste tiempo antes de responder"
+      },
+      {
+        "id": "describe",
+        "label": "Describe algo",
+        "doneWhen": "Describiste una cosa sin decir su nombre"
+      },
+      {
+        "id": "word",
+        "label": "Pregunta la palabra",
+        "doneWhen": "Preguntaste cómo se dice en inglés"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi!I'mMayanicetomeetyousowhatdoyouthinkofthecity?",
+        "en": "¡Hola! Soy Maya, encantada. Y bueno, ¿qué te parece la ciudad? (dicho muy rápido)",
+        "you": "Sorry, I didn't catch that. Could you repeat that, please?",
+        "keys": [
+          "repeat",
+          "slowly",
+          "catch",
+          "again",
+          "sorry",
+          "pardon",
+          "what"
+        ],
+        "hint": "Sorry, I didn't catch that.",
+        "note": "O “Could you speak more slowly?”",
+        "completes": "repeat"
+      },
+      {
+        "waiter": "Oh, sorry! I'm Maya. Nice to meet you. So… what do you think of the city?",
+        "en": "Lo repite, despacio: ¿qué te parece la ciudad?",
+        "you": "Nice to meet you too. That's a good question. Let me think… I think it's beautiful.",
+        "keys": [
+          "think",
+          "see",
+          "moment",
+          "second",
+          "question",
+          "um",
+          "well",
+          "uh",
+          "hmm"
+        ],
+        "hint": "That's a good question. Let me think…",
+        "note": "Tómate tu tiempo y luego da tu opinión.",
+        "completes": "time"
+      },
+      {
+        "waiter": "Me too! Oh, what's that in your bag?",
+        "en": "Está de acuerdo y te pregunta por algo de tu bolso.",
+        "you": "Well, let me see… I don't know the word. It's a thing for opening bottles.",
+        "keys": [
+          "thing",
+          "kind",
+          "like",
+          "something",
+          "word",
+          "use",
+          "for"
+        ],
+        "hint": "It's a thing for …",
+        "note": "Di para qué sirve: “It's a thing for…”, o compáralo: “It's like a…”.",
+        "completes": "describe"
+      },
+      {
+        "waiter": "Oh, I know what that is! Do you want to know the word?",
+        "en": "Sabe qué es y se ofrece a decirte la palabra.",
+        "you": "Yes, please! How do you say it in English?",
+        "keys": [
+          "how",
+          "say",
+          "word",
+          "call",
+          "english",
+          "called"
+        ],
+        "hint": "How do you say it in English?",
+        "note": "O “What's the word for this?”",
+        "completes": "word"
+      }
+    ],
+    "closing": {
+      "waiter": "It's a bottle opener! See? Your English is great. Do you want to get a coffee sometime?",
+      "en": "Te dice la palabra, te dice que tu inglés es genial y te invita a un café."
+    },
+    "words": [
+      "catch",
+      "repeat",
+      "slowly",
+      "thing",
+      "word",
+      "bottle opener"
+    ]
+  },
+  "guide": {
+    "intro": "Cómo pedir ayuda cuando te atascas, cómo hablar de una cosa cuando no sabes su nombre y cómo seguir hablando mientras piensas.",
+    "notes": [
+      {
+        "title": "Pedir con educación: “Could you…?”",
+        "text": "“Could you…?” es la forma educada de pedirle algo a alguien. Pon la acción justo después: “Could you repeat that?”, “Could you speak more slowly?”, “Could you write it down?”. Añade “please” para ser aún más amable. Con un desconocido, puedes añadir “sir” (a un hombre) o “ma'am” (a una mujer): “Could you repeat that, sir?”. “Sorry, what was that?” es más corto y muy cercano, bueno con gente que conoces.",
+        "examples": [
+          {
+            "es": "Could you repeat that, please?",
+            "en": "Educado: repítelo"
+          },
+          {
+            "es": "Could you speak more slowly, ma'am?",
+            "en": "Educado: más despacio (a una mujer)"
+          },
+          {
+            "es": "Sorry, what was that?",
+            "en": "Rápido y cercano: repítelo"
+          }
+        ]
+      },
+      {
+        "title": "Hablar alrededor de una palabra",
+        "text": "¿No sabes la palabra? Descríbela. Di para qué sirve: “It's a thing for” + un verbo con -ing (cutting, opening). Di qué tipo de cosa es: “It's a kind of fruit”. Di cómo se usa: “It's something you” + un verbo (wear, eat). Compárala: “It's like a big spoon”. Luego di el tamaño, el color o la forma: “It's small and round”. La gente te ayudará a encontrar la palabra.",
+        "examples": [
+          {
+            "es": "It's a thing for cutting paper",
+            "en": "Decir para qué sirve"
+          },
+          {
+            "es": "It's something you wear",
+            "en": "Decir cómo se usa"
+          },
+          {
+            "es": "It's like a big spoon",
+            "en": "Compararlo con algo"
+          }
+        ]
+      },
+      {
+        "title": "Muletillas: “um”, “well”, “let me see”",
+        "text": "Los estadounidenses no se quedan callados cuando piensan. Dicen “um”, “well” o “let me see”, y la otra persona espera. Di la muletilla subiendo un poco la voz y haz una pausa: “Well… let me see.” Así la gente sabe que no has terminado. “That's a good question” y “Give me a second” también te dan tiempo de forma amable.",
+        "examples": [
+          {
+            "es": "Um, how can I say it?",
+            "en": "Buscar las palabras adecuadas"
+          },
+          {
+            "es": "Well, let me see",
+            "en": "Empezar despacio mientras piensas"
+          },
+          {
+            "es": "That's a good question. Let me think.",
+            "en": "Ganar tiempo antes de responder"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Um… Well…",
+        "tip": "Sube un poco la voz al final y haz una pausa: “well?”, no un “well.” plano. Si la voz baja, parece que has terminado. Empieza “well” con los labios redondos, como una «u» rápida, no como una v: WEL."
+      },
+      {
+        "word": "Could you speak more SLOWLY?",
+        "tip": "Pon el acento más fuerte en la palabra más importante. Dila más fuerte y más larga: “more SLOW-lee”, “What does THAT mean?”, “Sorry, what was THAT?”. Las palabras pequeñas (you, does, was) quedan cortas y suaves, como “yuh”, “duz”, “wuz”."
+      },
+      {
+        "word": "Could you repeat that?",
+        "tip": "Habla despacio y claro, palabra por palabra si hace falta. La l de “could” no se pronuncia y “could you” se une: COOD-joo (más o menos «kud-yu»). Luego ri-PIIT, con una i larga, como en “see”. Termina la t de “that” con una pequeña parada: no añadas una vocal después, no digas «ate»."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Pedir que lo repitan (corto)",
+        "spain": "Sorry? / Excuse me?",
+        "latam": "Sorry? / Pardon?",
+        "note": "En el día a día, los estadounidenses suelen decir solo “Sorry?” o, con amigos, “What?” o “Huh?”. “Pardon?” suena un poco formal en EE. UU."
+      },
+      {
+        "en": "Una muletilla mientras piensas",
+        "spain": "Um…",
+        "latam": "Erm…",
+        "note": "Los estadounidenses dicen “um” o “uh”. En textos británicos se ve a menudo “erm”, pero suena casi igual."
+      },
+      {
+        "en": "Pedir a alguien que espere un poco",
+        "spain": "Just a second / Give me a second",
+        "latam": "Hang on a sec / Half a mo",
+        "note": "Con amigos, los estadounidenses también dicen “One sec” o “Hold on”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "id": 6,
+  "topic": "Registrarse en un hotel (nivel A1)\nGramática de esta unidad: I have; Is there…?; doesn't.\nAl final podrás decir: Sé registrarme; sé elegir una habitación; sé avisar de un problema.\nRole-play final (resolverlo, con Pip): Registrarse en la recepción de un hotel (Pip, el recepcionista).\nLa guía trata: los sonidos de “room” y “key”; la “-ed” de “booked” y “stayed”; la “ch” de “check”.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada una entre sus 6:\n1. En recepción: I have a reservation (decir que reservaste); It's under Garcia (el nombre de la reserva); Can I check in, please? (pedir registrarte); Here is my passport (mostrar tu documento)\n2. Elegir habitación: A room for two nights, please (pedir una habitación); Is there a view? (preguntar por las vistas); Is breakfast included? (qué incluye el precio); How much is it per night? (precio por noche)\n3. Llaves, wifi y ascensor: Here's your key (la llave de la habitación); What's the wifi password? (pedir el wifi); Where's the elevator? (preguntar dónde está); What time is breakfast? (hora de la comida)\n4. Un problema en la habitación: There's no hot water (un problema); The air conditioning doesn't work (algo roto); Could you send someone? (pedir ayuda); Can I have another towel? (pedir más)\n5. Repaso: I have a reservation (registrarte); Is breakfast included? (preguntar); There's no hot water (problema); Thanks for your help (dar las gracias)",
+  "unit": {
+    "title": "Registrarse en un hotel",
+    "goal": "Registrarte, elegir habitación, preguntar por el hotel y avisar de un problema",
+    "example": "I have a reservation. Is breakfast included?",
+    "canDo": "Sé registrarme, elegir habitación y avisar de un problema en un hotel",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "En recepción",
+      "phrases": [
+        {
+          "es": "Good evening",
+          "en": "Buenas tardes"
+        },
+        {
+          "es": "Do you have a reservation?",
+          "en": "El recepcionista pregunta si tienes reserva"
+        },
+        {
+          "es": "I have a reservation",
+          "en": "Tengo una reserva"
+        },
+        {
+          "es": "It's under Garcia",
+          "en": "Está a nombre de García"
+        },
+        {
+          "es": "Can I check in, please?",
+          "en": "¿Puedo registrarme, por favor?"
+        },
+        {
+          "es": "Here is my passport",
+          "en": "Aquí tiene mi pasaporte"
+        }
+      ],
+      "speak": {
+        "es": "I have a reservation",
+        "en": "Tengo una reserva"
+      },
+      "tip": "La h de “have” es un soplo suave: no es muda como en español, ni fuerte como la j. Termina “have” con v: dientes de arriba sobre el labio de abajo. El acento va en “VAY”: rez-er-VAY-shun. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "Hi, welcome! What's the name on the reservation?",
+        "en": "El recepcionista pregunta a nombre de quién está la reserva.",
+        "accept": [
+          "it s under _",
+          "it is under _",
+          "it s under _ _",
+          "it is under _ _",
+          "under _",
+          "under _ _",
+          "_",
+          "my name is _",
+          "my name is _ _",
+          "i m _",
+          "i am _",
+          "i have a reservation it s under _",
+          "i have a reservation it is under _"
+        ],
+        "hint": "It's under …",
+        "tip": "Di tu nombre: “It's under …” o solo tu apellido.",
+        "reply": "Great, I have it here. Can I see your passport, please?",
+        "replyEn": "Perfecto, ya la encontré. ¿Me deja ver su pasaporte, por favor?"
+      }
+    },
+    {
+      "title": "Elegir habitación",
+      "phrases": [
+        {
+          "es": "A room for two nights, please",
+          "en": "Una habitación para dos noches, por favor"
+        },
+        {
+          "es": "A double room, please",
+          "en": "Una habitación doble con cama grande"
+        },
+        {
+          "es": "Is there a view?",
+          "en": "¿Tiene vistas?"
+        },
+        {
+          "es": "Is breakfast included?",
+          "en": "¿El desayuno está incluido?"
+        },
+        {
+          "es": "How much is it per night?",
+          "en": "¿Cuánto cuesta la noche?"
+        },
+        {
+          "es": "It's ninety dollars per night",
+          "en": "Son noventa dólares la noche"
+        }
+      ],
+      "speak": {
+        "es": "Is breakfast included?",
+        "en": "¿El desayuno está incluido?"
+      },
+      "tip": "“Breakfast” es corta: BREK-fust, con la e de “bed”. En “included”, la -ed es una sílaba más, “id”: in-KLOO-did. Sube la voz al final. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "How many nights would you like to stay?",
+        "en": "El recepcionista pregunta cuántas noches te quedas.",
+        "accept": [
+          "a room for _ nights",
+          "a room for _ nights please",
+          "a room for one night",
+          "a room for one night please",
+          "for _ nights",
+          "for _ nights please",
+          "for one night",
+          "_ nights",
+          "_ nights please",
+          "one night",
+          "one night please",
+          "_"
+        ],
+        "hint": "A room for … nights, please.",
+        "tip": "Di cuántas noches: “A room for … nights, please.”",
+        "reply": "No problem. I have a nice room for you.",
+        "replyEn": "Muy bien. Tenemos una buena habitación para usted."
+      }
+    },
+    {
+      "title": "Llaves, wifi y ascensor",
+      "phrases": [
+        {
+          "es": "Here's your key",
+          "en": "Aquí tiene su llave"
+        },
+        {
+          "es": "Your room is on the fifth floor",
+          "en": "Su habitación está en el quinto piso"
+        },
+        {
+          "es": "What's the wifi password?",
+          "en": "¿Cuál es la clave del wifi?"
+        },
+        {
+          "es": "Where's the elevator?",
+          "en": "¿Dónde está el ascensor?"
+        },
+        {
+          "es": "What time is breakfast?",
+          "en": "¿A qué hora es el desayuno?"
+        },
+        {
+          "es": "Breakfast is from seven to ten",
+          "en": "El desayuno es de siete a diez"
+        }
+      ],
+      "speak": {
+        "es": "Where's the elevator?",
+        "en": "¿Dónde está el ascensor?"
+      },
+      "tip": "El acento va en la primera parte: EL-uh-vay-ter. Los sonidos del medio son cortos y suaves. En “where's”, la s zumba como una abeja (z inglesa): wairz. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "Here's your key. Do you have any questions?",
+        "en": "El recepcionista te da la llave y pregunta si necesitas algo.",
+        "accept": [
+          "what s the wifi password",
+          "what is the wifi password",
+          "where s the elevator",
+          "where is the elevator",
+          "what time is breakfast",
+          "the wifi password",
+          "wifi password",
+          "the elevator",
+          "breakfast",
+          "yes what s the wifi password",
+          "yes where s the elevator",
+          "yes what time is breakfast",
+          "no",
+          "no thanks",
+          "no thank you"
+        ],
+        "hint": "What's the wifi password?",
+        "tip": "Haz una pregunta: sobre el wifi, el ascensor o el desayuno.",
+        "reply": "Sure! It's all on this card. Have a nice stay!",
+        "replyEn": "¡Claro! Todo está en esta tarjeta. ¡Que disfrute su estancia!"
+      }
+    },
+    {
+      "title": "Un problema en la habitación",
+      "phrases": [
+        {
+          "es": "Excuse me, there's a problem",
+          "en": "Avisar en recepción de que algo va mal"
+        },
+        {
+          "es": "There's no hot water",
+          "en": "No hay agua caliente"
+        },
+        {
+          "es": "The air conditioning doesn't work",
+          "en": "El aire acondicionado no funciona"
+        },
+        {
+          "es": "The TV doesn't work",
+          "en": "La tele no funciona"
+        },
+        {
+          "es": "Could you send someone?",
+          "en": "¿Podría mandar a alguien? (amable)"
+        },
+        {
+          "es": "Can I have another towel?",
+          "en": "¿Me da otra toalla?"
+        }
+      ],
+      "speak": {
+        "es": "The air conditioning doesn't work",
+        "en": "El aire acondicionado no funciona"
+      },
+      "tip": "“Work” lleva la vocal de “her”, no la o de “port”: werk. “Doesn't” es una sola palabra rápida: DUZ-nt, con una z que zumba. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "Hi, this is reception. How can I help you?",
+        "en": "Recepción contesta el teléfono y pregunta qué necesitas.",
+        "accept": [
+          "there s no hot water",
+          "there is no hot water",
+          "no hot water",
+          "the _ doesn t work",
+          "the _ _ doesn t work",
+          "the _ does not work",
+          "the _ _ does not work",
+          "_ doesn t work",
+          "there s a problem",
+          "there is a problem",
+          "can i have another towel",
+          "another towel",
+          "could you send someone",
+          "excuse me there s a problem"
+        ],
+        "hint": "The … doesn't work.",
+        "tip": "Di qué pasa: “There's no hot water” o “The … doesn't work.”",
+        "reply": "I'm sorry! I can send someone now.",
+        "replyEn": "¡Lo sentimos! Ahora mismo va alguien."
+      }
+    },
+    {
+      "title": "Repaso del hotel",
+      "phrases": [
+        {
+          "es": "I have a reservation",
+          "en": "Tengo una reserva"
+        },
+        {
+          "es": "Can I check in, please?",
+          "en": "¿Puedo registrarme, por favor?"
+        },
+        {
+          "es": "Is breakfast included?",
+          "en": "¿El desayuno está incluido?"
+        },
+        {
+          "es": "What's the wifi password?",
+          "en": "¿Cuál es la clave del wifi?"
+        },
+        {
+          "es": "There's no hot water",
+          "en": "No hay agua caliente"
+        },
+        {
+          "es": "Thanks for your help",
+          "en": "Gracias por su ayuda"
+        }
+      ],
+      "speak": {
+        "es": "Thanks for your help",
+        "en": "Gracias por su ayuda"
+      },
+      "tip": "Para la th de “thanks”, pon la lengua suave entre los dientes y sopla, como la z de España: no t, s ni f. Luego una h clara en “help”, un soplo suave. Escúchalo despacio y vuelve a probar.",
+      "ask": {
+        "q": "Good evening! How can I help you?",
+        "en": "El recepcionista te saluda y pregunta qué necesitas.",
+        "accept": [
+          "i have a reservation",
+          "i have a reservation it s under _",
+          "i have a reservation it is under _",
+          "i have a reservation it s under _ _",
+          "can i check in",
+          "can i check in please",
+          "it s under _",
+          "it is under _",
+          "a room for _ nights",
+          "a room for _ nights please",
+          "a double room please",
+          "a double room"
+        ],
+        "hint": "I have a reservation. It's under …",
+        "tip": "Di que tienes reserva o pide una habitación.",
+        "reply": "Welcome! Can I see your passport, please?",
+        "replyEn": "¡Hola y bienvenido! Muéstreme su pasaporte, por favor."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "A room for two nights, please",
+      "A double room, please"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "How much is it per night?",
+      "words": [
+        "a"
+      ]
+    },
+    {
+      "phrase": "It's ninety dollars per night",
+      "words": [
+        "a"
+      ]
+    },
+    {
+      "phrase": "Could you send someone?",
+      "words": [
+        "somebody"
+      ]
+    },
+    {
+      "phrase": "Here is my passport",
+      "words": [
+        "Here's"
+      ]
+    },
+    {
+      "phrase": "Can I have another towel?",
+      "words": [
+        "a"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Registrarse en un hotel",
+    "who": "Pip, el recepcionista",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "Llegas a un hotel en Chicago por la tarde. Regístrate, muestra tu pasaporte y haz una pregunta sobre el hotel. Más tarde, llama a recepción por un problema en tu habitación.",
+    "headline": "Sabes registrarte, preguntar por tu habitación y avisar de un problema en un hotel",
+    "tasks": [
+      {
+        "id": "checkin",
+        "label": "Regístrate",
+        "doneWhen": "Dijiste que tienes reserva o pediste registrarte"
+      },
+      {
+        "id": "id",
+        "label": "Muestra tu documento",
+        "doneWhen": "Diste tu pasaporte"
+      },
+      {
+        "id": "ask",
+        "label": "Pregunta por el hotel",
+        "doneWhen": "Preguntaste por el desayuno, el wifi, el ascensor, las vistas o el precio"
+      },
+      {
+        "id": "problem",
+        "label": "Avisa de un problema",
+        "doneWhen": "Dijiste qué falla en tu habitación o pediste ayuda"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Good evening! Welcome. How can I help you?",
+        "en": "El recepcionista te saluda y pregunta qué necesitas.",
+        "you": "Good evening. I have a reservation. It's under Garcia.",
+        "keys": [
+          "reservation",
+          "check",
+          "room",
+          "under"
+        ],
+        "hint": "I have a reservation. It's under …",
+        "note": "O: “Can I check in, please?”",
+        "completes": "checkin"
+      },
+      {
+        "waiter": "Great, I have it here. Can I see your passport, please?",
+        "en": "El recepcionista encontró tu reserva y pide tu documento.",
+        "you": "Sure. Here is my passport.",
+        "keys": [
+          "passport",
+          "here",
+          "here s"
+        ],
+        "hint": "Here is my passport.",
+        "note": "“Here's my passport” y “Here you are” también valen.",
+        "completes": "id"
+      },
+      {
+        "waiter": "Thank you. Here's your key. Your room is on the fifth floor. Any questions?",
+        "en": "El recepcionista te da la llave y pregunta si necesitas algo.",
+        "you": "Yes. Is breakfast included?",
+        "keys": [
+          "breakfast",
+          "wifi",
+          "password",
+          "elevator",
+          "view",
+          "included",
+          "how much"
+        ],
+        "hint": "Is breakfast included?",
+        "note": "O pregunta: “What's the wifi password?” o “Where's the elevator?”",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Hi, this is reception. Is everything okay in your room?",
+        "en": "Más tarde, recepción llama para ver si tu habitación está bien.",
+        "you": "Not really. There's no hot water. Could you send someone?",
+        "keys": [
+          "water",
+          "work",
+          "towel",
+          "send",
+          "problem"
+        ],
+        "hint": "There's no hot water.",
+        "note": "O: “The air conditioning doesn't work.”",
+        "completes": "problem"
+      }
+    ],
+    "closing": {
+      "waiter": "I'm sorry! I can send someone now.",
+      "en": "¡Lo sentimos! Ahora mismo va alguien."
+    },
+    "words": [
+      "reservation",
+      "passport",
+      "included",
+      "elevator",
+      "hot water"
+    ]
+  },
+  "guide": {
+    "intro": "Registrarte, elegir habitación, preguntar por el hotel y avisar de un problema.",
+    "notes": [
+      {
+        "title": "“I have” y “Is there…?”",
+        "text": "Usa “I have” para decir que algo es tuyo o que lo reservaste: “I have a reservation.” Ya conoces “There's a bank near here.” Para preguntar, pon “is” delante: “Is there a view?” Se responde “Yes, there is” o “No, there isn't.” “There's no…” dice que falta algo: “There's no hot water.”",
+        "examples": [
+          {
+            "es": "I have a reservation",
+            "en": "Tengo una reserva"
+          },
+          {
+            "es": "Is there a view?",
+            "en": "¿Tiene vistas?"
+          },
+          {
+            "es": "There's no hot water",
+            "en": "No hay agua caliente"
+          }
+        ]
+      },
+      {
+        "title": "“Doesn't work” para cosas rotas",
+        "text": "Cuando una cosa no funciona, di “The … doesn't work.” “Doesn't” es “does not” abreviado. Úsalo con una sola cosa: la tele, el aire acondicionado, la ducha. El verbo de después no cambia: “work”, nunca “works”.",
+        "examples": [
+          {
+            "es": "The air conditioning doesn't work",
+            "en": "El aire acondicionado no funciona"
+          },
+          {
+            "es": "The TV doesn't work",
+            "en": "La tele no funciona"
+          },
+          {
+            "es": "The TV does not work",
+            "en": "Lo mismo, más despacio y más formal"
+          }
+        ]
+      },
+      {
+        "title": "Palabras amables en el hotel",
+        "text": "El inglés solo tiene un “you” (no hay tú y usted), así que la cortesía va en otras palabras. “Could you…?” es más suave que “Can you…?” y sirve para pedir un favor. Añade “please” al final. En los hoteles dicen “sir” a un hombre y “ma'am” a una mujer: “Here's your key, ma'am.” No hace falta que tú lo digas, pero “please” y “thanks” siempre quedan bien.",
+        "examples": [
+          {
+            "es": "Could you send someone?",
+            "en": "Pedir ayuda con amabilidad"
+          },
+          {
+            "es": "Can I check in, please?",
+            "en": "¿Puedo registrarme, por favor?"
+          },
+          {
+            "es": "Here's your key, sir",
+            "en": "El recepcionista habla con cortesía a un hombre"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Room, key",
+        "tip": "Las dos son vocales largas. “Room” tiene la u larga de “food”: ruuum, no una o corta. “Key” tiene una i larga: kiii, como la i de “machine”. Empieza la k con un soplito de aire."
+      },
+      {
+        "word": "Booked, stayed",
+        "tip": "La -ed no es una sílaba nueva. Después de un sonido k suena como t: “booked” es bukt. Después de vocal suena como d: “stayed” es steid. Solo después de t o d se añade “id”: in-KLOO-did."
+      },
+      {
+        "word": "Check",
+        "tip": "“ch” es t más sh, como la tch de “match” (casi como la ch de “chico”): chek. No es sh, ni el sonido de garganta de la j. La e es corta, como la e de “bed”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "El ascensor",
+        "spain": "Elevator",
+        "latam": "Lift",
+        "note": "En EE. UU. siempre dicen “elevator”: “Where's the elevator?”"
+      },
+      {
+        "en": "La planta baja",
+        "spain": "First floor",
+        "latam": "Ground floor",
+        "note": "En EE. UU. el primer piso está a nivel de la calle. En el Reino Unido, el primer piso está un nivel más arriba."
+      },
+      {
+        "en": "La recepción del hotel",
+        "spain": "Front desk (or reception)",
+        "latam": "Reception",
+        "note": "En EE. UU. se dice mucho “Call the front desk.”"
+      },
+      {
+        "en": "El aire acondicionado",
+        "spain": "The A/C",
+        "latam": "Air con",
+        "note": "En el día a día, en EE. UU. dicen “the A/C” (ei-si): “The A/C doesn't work.”"
+      },
+      {
+        "en": "Una habitación reservada",
+        "spain": "A reservation",
+        "latam": "A booking (or a reservation)",
+        "note": "Las dos se entienden. En EE. UU. dicen “I have a reservation.”"
+      }
+    ]
+  }
+}

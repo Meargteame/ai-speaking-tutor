@@ -1,0 +1,537 @@
+{
+  "id": 23,
+  "topic": "Instrucciones y consejos (nivel A2)\nGramática de esta unidad: el imperativo; if + presente.\nEl alumno debe poder decir: Sé dar y seguir indicaciones; sé dar consejos.\nRole-play de control (descubrir, con Sunny): Darle a una amiga indicaciones y una receta sencilla (Sunny).\nLa guía trata: Imperativos: el verbo con fuerza; unir \"if you\"; la vocal débil de \"to\" y \"the\" al dar pasos.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Indicaciones para un amigo: Go straight and turn left (una instrucción); Take the second street on the right (una instrucción); Don't turn here (un «no»); If you see the bank, you're close (if + presente)\n2. Instrucciones amables: Please sit down (amable); Don't touch that (un «no»); Wait here, please (amable); Please call me if you're late (una petición)\n3. Consejos: If you're tired, go to bed (consejo); If it rains, take an umbrella (consejo); You should drink more water (consejo); Why don't you try it? (una sugerencia)\n4. Cocina: Cut the onions (un paso); Add some salt (un paso); Don't forget the pepper (un recordatorio); If it's too hot, wait (una instrucción)\n5. Repaso: Turn left at the corner (indicación); Don't forget your keys (recordatorio); If you're tired, rest (consejo); Add some salt (cocina)",
+  "unit": {
+    "title": "Instrucciones y consejos",
+    "goal": "Dar y seguir indicaciones y pasos sencillos, y aconsejar a un amigo",
+    "example": "Go straight and turn left. If you're tired, go to bed.",
+    "canDo": "Sé dar y seguir indicaciones, y sé dar consejos",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Indicaciones para un amigo",
+      "phrases": [
+        {
+          "es": "Go straight and turn left",
+          "en": "Sigue recto y gira a la izquierda"
+        },
+        {
+          "es": "Take the second street on the right",
+          "en": "Toma la segunda calle a la derecha"
+        },
+        {
+          "es": "Don't turn here",
+          "en": "No gires aquí"
+        },
+        {
+          "es": "If you see the bank, you're close",
+          "en": "Si ves el banco, ya casi estás"
+        },
+        {
+          "es": "Cross the street",
+          "en": "Cruza la calle"
+        },
+        {
+          "es": "It's on your left",
+          "en": "Lo verás a tu izquierda"
+        }
+      ],
+      "speak": {
+        "es": "Take the second street on the right",
+        "en": "Toma la segunda calle a la derecha"
+      },
+      "tip": "En “the”, pon la lengua suavemente entre los dientes: suena parecido a la d suave de “nada”, no como una z. En “second”, carga la fuerza al principio: SEK-und. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "I'm at the station. How do I get to your home?",
+        "en": "Maya te pregunta cómo llegar de la estación a tu casa.",
+        "accept": [
+          "go straight",
+          "turn left",
+          "turn right",
+          "take the _ street",
+          "take the _ street _",
+          "cross the street",
+          "it s on _",
+          "it is on _",
+          "if you see _",
+          "go straight ahead"
+        ],
+        "hint": "Go straight and turn left at the … If you see the bank, you're close.",
+        "tip": "Dale dos o tres pasos: “Go straight”, “Turn left”, “Take the second street on the right”.",
+        "reply": "Great, thanks! See you there.",
+        "replyEn": "¡Genial, gracias! Nos vemos en tu casa."
+      }
+    },
+    {
+      "title": "Instrucciones amables",
+      "phrases": [
+        {
+          "es": "Please sit down",
+          "en": "Siéntate, por favor (amable)"
+        },
+        {
+          "es": "Don't touch that",
+          "en": "No toques eso"
+        },
+        {
+          "es": "Wait here, please",
+          "en": "Espera aquí, por favor"
+        },
+        {
+          "es": "Please call me if you're late",
+          "en": "Llámame, por favor, si llegas tarde"
+        },
+        {
+          "es": "Come in, please",
+          "en": "Pasa, por favor (amable)"
+        },
+        {
+          "es": "Close the door, please",
+          "en": "Cierra la puerta, por favor (amable)"
+        }
+      ],
+      "speak": {
+        "es": "Please call me if you're late",
+        "en": "Llámame, por favor, si llegas tarde"
+      },
+      "tip": "Une “if” y “you're” en un solo sonido: i-fyer. La “a” de “call” es larga y con los labios redondos, casi como una “o” abierta. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "I'm at your door! What do you say?",
+        "en": "Maya llega a tu casa. Dale la bienvenida.",
+        "accept": [
+          "come in",
+          "come in please",
+          "please come in",
+          "sit down",
+          "please sit down",
+          "sit down please",
+          "hi come in",
+          "hello come in"
+        ],
+        "hint": "Hi! Come in, please. Please sit down.",
+        "tip": "Invítala a pasar y a sentarse: “Come in, please”, “Please sit down”.",
+        "reply": "Thank you! Your home is very nice.",
+        "replyEn": "¡Gracias! Qué casa tan bonita."
+      }
+    },
+    {
+      "title": "Consejos",
+      "phrases": [
+        {
+          "es": "If you're tired, go to bed",
+          "en": "Si estás cansado, vete a la cama (consejo)"
+        },
+        {
+          "es": "If it rains, take an umbrella",
+          "en": "Si llueve, lleva paraguas (consejo)"
+        },
+        {
+          "es": "You should drink more water",
+          "en": "Deberías beber más agua"
+        },
+        {
+          "es": "Why don't you try it?",
+          "en": "¿Por qué no lo pruebas?"
+        },
+        {
+          "es": "Don't worry",
+          "en": "No te preocupes"
+        },
+        {
+          "es": "That's a good idea",
+          "en": "Es buena idea"
+        }
+      ],
+      "speak": {
+        "es": "If you're tired, go to bed",
+        "en": "Si estás cansado, vete a la cama (consejo)"
+      },
+      "tip": "Di “to” muy corto y suave, con una vocal casi muda: go-tuh-BED. Pronuncia clara la d final de “bed”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "I'm always tired. What should I do?",
+        "en": "Maya siempre está cansada y te pide consejo.",
+        "accept": [
+          "you should _",
+          "you should _ _",
+          "you should _ _ _",
+          "go to bed",
+          "if you re tired _",
+          "if you are tired _",
+          "why don t you _",
+          "why don t you _ _",
+          "rest",
+          "drink more water",
+          "sleep more",
+          "go to bed at _"
+        ],
+        "hint": "You should rest. Go to bed at …",
+        "tip": "Dale un consejo: “You should…”, “Go to bed”, “Why don't you…?”",
+        "reply": "That's a good idea. Thanks!",
+        "replyEn": "¡Buen consejo, gracias!"
+      }
+    },
+    {
+      "title": "Cocina",
+      "phrases": [
+        {
+          "es": "Cut the onions",
+          "en": "Corta las cebollas"
+        },
+        {
+          "es": "Add some salt",
+          "en": "Añade un poco de sal"
+        },
+        {
+          "es": "Don't forget the pepper",
+          "en": "No te olvides de la pimienta"
+        },
+        {
+          "es": "If it's too hot, wait",
+          "en": "Si está muy caliente, espera"
+        },
+        {
+          "es": "Wash the tomatoes",
+          "en": "Lava los tomates"
+        },
+        {
+          "es": "Cook it for ten minutes",
+          "en": "Cocínalo en el fuego diez minutos"
+        }
+      ],
+      "speak": {
+        "es": "Cut the onions",
+        "en": "Corta las cebollas"
+      },
+      "tip": "“Cut” tiene una vocal corta, entre la a y la o españolas, como en “bus” en inglés. Delante de vocal, “the” suena “thi”: cut-thi-UN-yunz. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "How do you make a salad?",
+        "en": "Maya te pregunta cómo hacer una ensalada.",
+        "accept": [
+          "cut the _",
+          "wash the _",
+          "add some _",
+          "add _",
+          "cut _",
+          "wash _",
+          "don t forget _",
+          "do not forget _",
+          "cook it _"
+        ],
+        "hint": "Wash the tomatoes, cut the onions and add some salt.",
+        "tip": "Dale dos o tres pasos: “Wash the…”, “Cut the…”, “Add some…”.",
+        "reply": "Yum! That sounds delicious.",
+        "replyEn": "¡Mmm! Suena muy rico."
+      }
+    },
+    {
+      "title": "Repaso de instrucciones",
+      "phrases": [
+        {
+          "es": "Turn left at the corner",
+          "en": "Gira a la izquierda en la esquina"
+        },
+        {
+          "es": "Don't forget your keys",
+          "en": "No olvides las llaves"
+        },
+        {
+          "es": "If you're tired, rest",
+          "en": "Si estás cansado, descansa (consejo)"
+        },
+        {
+          "es": "Add some salt",
+          "en": "Añade un poco de sal"
+        },
+        {
+          "es": "Why don't you try it?",
+          "en": "¿Por qué no lo pruebas?"
+        },
+        {
+          "es": "Please call me if you're late",
+          "en": "Llámame, por favor, si llegas tarde"
+        }
+      ],
+      "speak": {
+        "es": "Don't forget your keys",
+        "en": "No olvides las llaves"
+      },
+      "tip": "La t final de “don't” casi no se oye antes de la f. En “forget”, carga la fuerza en la segunda parte: fer-GET. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "I'm going to the station now. Any advice?",
+        "en": "Maya se va a la estación y te pide un consejo.",
+        "accept": [
+          "don t forget _",
+          "don t forget your _",
+          "do not forget _",
+          "take _",
+          "take an umbrella",
+          "if it rains _",
+          "turn left _",
+          "turn right _",
+          "go straight _",
+          "call me _",
+          "please call me _",
+          "you should _",
+          "if you re tired _",
+          "if you are tired _"
+        ],
+        "hint": "Don't forget your … and please call me if you're late.",
+        "tip": "Dale un recordatorio o un consejo: “Don't forget your…”, “Take an umbrella”, “Call me if you're late”.",
+        "reply": "Thanks! See you later.",
+        "replyEn": "¡Gracias! Hasta pronto."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Cut the onions",
+      "words": [
+        "chop"
+      ]
+    },
+    {
+      "phrase": "Take the second street on the right",
+      "words": [
+        "road"
+      ]
+    },
+    {
+      "phrase": "Please call me if you're late",
+      "words": [
+        "phone"
+      ]
+    },
+    {
+      "phrase": "Go straight and turn left",
+      "words": [
+        "ahead"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Indicaciones y una receta",
+    "who": "Sunny, tu amiga",
+    "kind": "sunny",
+    "prop": "key",
+    "scene": "Tu amiga Sunny viene a cenar a tu piso. Ahora está en la estación. Dile cómo llegar a tu casa, luego explícale tu receta de ensalada y hazle un recordatorio.",
+    "headline": "Sabes dar indicaciones, pasos sencillos y consejos",
+    "tasks": [
+      {
+        "id": "directions",
+        "label": "Da indicaciones",
+        "doneWhen": "Le dijiste por dónde ir o dónde girar"
+      },
+      {
+        "id": "close",
+        "label": "Dile cómo sabrá que está cerca",
+        "doneWhen": "Nombraste un lugar que verá, o dijiste que está cerca"
+      },
+      {
+        "id": "recipe",
+        "label": "Explica un paso de la receta",
+        "doneWhen": "Diste uno o dos pasos de cocina"
+      },
+      {
+        "id": "remind",
+        "label": "Haz un recordatorio o da un consejo",
+        "doneWhen": "Dijiste “Don't forget…”, “You should…” o “If…”"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! I'm at the station. How do I get to your apartment?",
+        "en": "Sunny está en la estación y te pregunta cómo llegar a tu casa.",
+        "you": "Go straight and turn left at the corner.",
+        "keys": [
+          "go",
+          "turn",
+          "left",
+          "right",
+          "straight",
+          "take",
+          "cross"
+        ],
+        "hint": "Go straight and turn left at the …",
+        "note": "O “Take the second street on the right.”",
+        "completes": "directions"
+      },
+      {
+        "waiter": "OK, thanks! Is it far?",
+        "en": "Sunny pregunta si está lejos",
+        "you": "No, it's not far. If you see the bank, you're close.",
+        "keys": [
+          "see",
+          "close",
+          "near",
+          "not far",
+          "it s on",
+          "it is on",
+          "minutes",
+          "next to",
+          "isn t far"
+        ],
+        "hint": "If you see the …, you're close.",
+        "note": "",
+        "completes": "close"
+      },
+      {
+        "waiter": "Great! And your salad is so good. How do you make it?",
+        "en": "Sunny te pide tu receta de ensalada.",
+        "you": "Wash the tomatoes and cut the onions.",
+        "keys": [
+          "wash",
+          "cut",
+          "add",
+          "cook",
+          "chop"
+        ],
+        "hint": "Wash the …, cut the …",
+        "note": "",
+        "completes": "recipe"
+      },
+      {
+        "waiter": "Easy! Add some salt too, right? Anything else?",
+        "en": "Sunny pregunta si hay algo más que recordar.",
+        "you": "Yes, add some salt. And don't forget the pepper!",
+        "keys": [
+          "forget",
+          "should",
+          "if",
+          "take",
+          "don t",
+          "do not",
+          "why don t you"
+        ],
+        "hint": "Don't forget the …",
+        "note": "O un consejo para el camino: “If it rains, take an umbrella.”",
+        "completes": "remind"
+      }
+    ],
+    "closing": {
+      "waiter": "OK, I'll remember! Thanks. See you soon!",
+      "en": "Sunny te da las gracias y se despide"
+    },
+    "words": [
+      "corner",
+      "close",
+      "onions",
+      "pepper",
+      "forget"
+    ]
+  },
+  "guide": {
+    "intro": "Dar indicaciones, instrucciones amables, pasos de cocina y consejos. Casi todas estas frases empiezan con un verbo, y muchas usan “if”.",
+    "notes": [
+      {
+        "title": "Empieza con el verbo",
+        "text": "Para dar una instrucción, empieza con el verbo. No digas “you”: solo “Turn left”, “Cut the onions”, “Wait here”. Para decir «no», pon “Don't” antes del verbo: “Don't turn here”. El verbo es igual para una persona o para varias. Para que suene amable, añade “please” al principio o al final: “Please sit down”, “Wait here, please”. Para pedir algo con mucha cortesía, usa “Could you…?”: “Could you close the door, please?” Con un desconocido, puedes añadir “sir” o “ma'am”: “Wait here, please, ma'am.”",
+        "examples": [
+          {
+            "es": "Turn left at the corner",
+            "en": "Una instrucción: empieza con el verbo"
+          },
+          {
+            "es": "Don't touch that",
+            "en": "Don't + verbo: decir que no lo haga"
+          },
+          {
+            "es": "Please sit down",
+            "en": "Please lo hace amable"
+          },
+          {
+            "es": "Could you close the door, please?",
+            "en": "Una petición muy amable"
+          }
+        ]
+      },
+      {
+        "title": "If + presente",
+        "text": "Usa “if” para decir cuándo pasa algo. Después de “if”, usa el presente, no “will”: “If it rains”, no “If it will rain”. Luego da la instrucción o el resultado: “If it rains, take an umbrella.” Si “if” va primero, escribe una coma. También puedes poner la parte con “if” al final, sin coma: “Please call me if you're late.”",
+        "examples": [
+          {
+            "es": "If it rains, take an umbrella",
+            "en": "If + presente, y luego una instrucción"
+          },
+          {
+            "es": "If you see the bank, you're close",
+            "en": "If + presente, y luego un hecho"
+          },
+          {
+            "es": "Please call me if you're late",
+            "en": "La parte con if puede ir al final"
+          }
+        ]
+      },
+      {
+        "title": "Tres formas de dar consejos",
+        "text": "Una instrucción es un consejo fuerte: “Go to bed.” “You should…” es más suave y muy común: “You should drink more water.” “Why don't you…?” es lo más amistoso: suena a idea, no a orden. Después de “should” y “Why don't you”, usa el verbo sin terminación: “You should rest”, “Why don't you try it?” Para responder a un consejo, di “That's a good idea” o “Thanks!”.",
+        "examples": [
+          {
+            "es": "If you're tired, go to bed",
+            "en": "Consejo fuerte"
+          },
+          {
+            "es": "You should drink more water",
+            "en": "Consejo más suave"
+          },
+          {
+            "es": "Why don't you try it?",
+            "en": "Una sugerencia amistosa"
+          },
+          {
+            "es": "That's a good idea",
+            "en": "Responder a un consejo"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Turn left / Cut the onions",
+        "tip": "En una instrucción, el verbo suena fuerte y claro: TURN left, CUT the onions, ADD some salt. Pronuncia también la consonante final: la n de “turn”, la t de “cut”, la d de “add”. No añadas una vocal después: “cut”, no “cut-e”."
+      },
+      {
+        "word": "If you're",
+        "tip": "Los estadounidenses unen estas palabras en un solo sonido: i-fyer. No hagas pausa entre “if” y “you”. Igual con “if it”: i-fit. Y “Why don't you” suele sonar como “uai-DOUN-cha”."
+      },
+      {
+        "word": "To / The",
+        "tip": "En una frase, “to” y “the” son cortos y débiles, con una vocal casi muda: go-tuh-BED, take-thuh-SEK-und-street. Delante de vocal, “the” suena “thi”: thi-UN-yunz. Para la “th”, pon la lengua suavemente entre los dientes: se parece a la d suave de “nada”; no es una d fuerte, ni una z, ni una f."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Sigue recto",
+        "spain": "Go straight / Go straight ahead",
+        "latam": "Go straight on",
+        "note": "En el habla de EE. UU.: “Go straight two blocks and turn left.” Allí se cuentan las cuadras."
+      },
+      {
+        "en": "Llámame si llegas tarde",
+        "spain": "Call me if you're late",
+        "latam": "Ring me if you're late",
+        "note": "En EE. UU. siempre dicen “call”. Una forma informal muy común es “Give me a call”."
+      },
+      {
+        "en": "Donde se cocina con fuego",
+        "spain": "Stove",
+        "latam": "Hob / Cooker",
+        "note": "Un estadounidense dice: “Cook it on the stove for ten minutes.”"
+      },
+      {
+        "en": "Una hierba verde para ensaladas",
+        "spain": "Cilantro",
+        "latam": "Coriander",
+        "note": ""
+      },
+      {
+        "en": "Palabras amables para un desconocido",
+        "spain": "Sir / Ma'am",
+        "latam": "Sir / Madam",
+        "note": "“Ma'am” es muy común en EE. UU., sobre todo en el sur. Siempre puedes decir solo “please”."
+      }
+    ]
+  }
+}

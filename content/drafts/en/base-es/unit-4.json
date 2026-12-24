@@ -1,0 +1,595 @@
+{
+  "id": 4,
+  "topic": "En el mercado (nivel A1)\nGramática de esta unidad: this/that; How much is/are…?; plural -s.\nEl alumno debería poder decir: Puedo pedir comida por cantidad; Puedo entender un precio; Puedo terminar un pedido.\nRole-play de control (conseguir el objetivo, con Momo): Comprar fruta y verdura en un puesto del mercado (Momo), preguntando precios y cantidades.\nLa guía trata: Los sonidos del plural -s (cats, dogs, oranges); la \"th\" de \"this\" y \"that\"; los números 13 y 30 (acento).\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Comprar comida: I'd like some apples (comprar fruta); Two kilos of tomatoes, please (una cantidad); A bottle of olive oil (un producto); Half a kilo, please (una cantidad más pequeña)\n2. Preguntar qué tienen: Do you have any oranges? (preguntar si hay); Are these fresh? (preguntar por la calidad); What's this? (preguntar por una cosa); That one, please (señalar y elegir)\n3. Precios y números: How much is this? (precio de una cosa); How much are these? (precio de varias); It's three fifty a kilo (un precio); That's expensive (una opinión)\n4. Terminar el pedido: Anything else? (pregunta del vendedor); No, that's all (terminar el pedido); Can I have a bag? (pedir una bolsa); Keep the change (dejar que se quede el cambio)\n5. Repaso: Do you have any apples? (preguntar); How much are they? (precio); Two kilos, please (cantidad); Thanks, goodbye (despedirse)",
+  "unit": {
+    "title": "En el mercado",
+    "goal": "Comprar fruta y verdura, preguntar precios y cantidades, y terminar tu pedido",
+    "example": "Two kilos of tomatoes, please. How much are these?",
+    "canDo": "Puedo pedir comida por cantidad, entender un precio y terminar un pedido",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Comprar comida",
+      "phrases": [
+        {
+          "es": "I'd like some apples",
+          "en": "Pedir unas manzanas"
+        },
+        {
+          "es": "Two kilos of tomatoes, please",
+          "en": "Pedir una cantidad de tomates"
+        },
+        {
+          "es": "A bottle of olive oil",
+          "en": "Pedir una botella de aceite"
+        },
+        {
+          "es": "Half a kilo, please",
+          "en": "Pedir una cantidad más pequeña"
+        },
+        {
+          "es": "A kilo of potatoes, please",
+          "en": "Pedir un kilo de patatas"
+        },
+        {
+          "es": "Can I have some bananas?",
+          "en": "Pedir plátanos (educado)"
+        }
+      ],
+      "speak": {
+        "es": "Two kilos of tomatoes, please",
+        "en": "Pedir una cantidad de tomates"
+      },
+      "tip": "La -s final de “kilos” y “tomatoes” suena como un zumbido de abeja (zzz), no como una s suave: KEE-lohz, tuh-MAY-tohz. Pon el acento en MAY. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! What would you like today?",
+        "en": "El vendedor te pregunta qué quieres comprar.",
+        "accept": [
+          "i d like some _",
+          "i would like some _",
+          "i d like _",
+          "i would like _",
+          "can i have some _",
+          "can i have _",
+          "a kilo of _",
+          "two kilos of _",
+          "half a kilo _",
+          "half a kilo",
+          "_ please",
+          "apples",
+          "tomatoes",
+          "bananas",
+          "potatoes",
+          "olive oil"
+        ],
+        "hint": "I'd like some …, please.",
+        "tip": "Pide algo de comida: “I'd like some apples” o “A kilo of potatoes, please”.",
+        "reply": "Sure! Here you are.",
+        "replyEn": "El vendedor dice que sí y te lo da."
+      }
+    },
+    {
+      "title": "Preguntar qué tienen",
+      "phrases": [
+        {
+          "es": "Do you have any oranges?",
+          "en": "Preguntar si tienen naranjas"
+        },
+        {
+          "es": "Are these fresh?",
+          "en": "Preguntar por la calidad"
+        },
+        {
+          "es": "What's this?",
+          "en": "Preguntar por algo que no conoces"
+        },
+        {
+          "es": "That one, please",
+          "en": "Señalar y elegir"
+        },
+        {
+          "es": "This one or that one?",
+          "en": "El vendedor pregunta cuál quieres"
+        },
+        {
+          "es": "Yes, they're fresh",
+          "en": "El vendedor dice que son buenos"
+        }
+      ],
+      "speak": {
+        "es": "Do you have any oranges?",
+        "en": "Preguntar si tienen naranjas"
+      },
+      "tip": "Después del sonido final de “orange” (como una ch con voz), el plural -es añade una sílaba entera: OR-in-jiz, tres golpes. Sube la voz al final de la pregunta. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi there! What are you looking for?",
+        "en": "El vendedor te pregunta qué quieres.",
+        "accept": [
+          "do you have any _",
+          "do you have _",
+          "are these fresh",
+          "what s this",
+          "what is this",
+          "that one please",
+          "that one",
+          "i d like some _",
+          "i would like some _",
+          "can i have some _",
+          "_ please",
+          "oranges",
+          "apples",
+          "bananas",
+          "tomatoes",
+          "potatoes"
+        ],
+        "hint": "Do you have any …?",
+        "tip": "Pregunta si tienen algo: “Do you have any oranges?”",
+        "reply": "Yes, we do! They're fresh today.",
+        "replyEn": "El vendedor las tiene, y están frescas."
+      }
+    },
+    {
+      "title": "Precios y números",
+      "phrases": [
+        {
+          "es": "How much is this?",
+          "en": "Preguntar el precio de una cosa"
+        },
+        {
+          "es": "How much are these?",
+          "en": "Preguntar el precio de varias cosas"
+        },
+        {
+          "es": "It's three fifty a kilo",
+          "en": "Un precio: 3,50 dólares el kilo"
+        },
+        {
+          "es": "That's expensive",
+          "en": "Decir que el precio es alto"
+        },
+        {
+          "es": "That's cheap",
+          "en": "Decir que el precio es bajo"
+        },
+        {
+          "es": "Thirteen or thirty?",
+          "en": "Comprobar un número que has oído"
+        }
+      ],
+      "speak": {
+        "es": "How much are these?",
+        "en": "Preguntar el precio de varias cosas"
+      },
+      "tip": "Para “these”, pon la punta de la lengua entre los dientes y haz vibrar la voz, como la d suave de “cada”: no es una d fuerte ni una s. La ee es una i larga: theez. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Good morning! The tomatoes are very fresh today.",
+        "en": "El vendedor te habla de los tomates.",
+        "accept": [
+          "how much is this",
+          "how much are these",
+          "how much are they",
+          "how much is it",
+          "how much is _",
+          "how much are _",
+          "how much are the _",
+          "how much"
+        ],
+        "hint": "How much are these?",
+        "tip": "Pregunta el precio: “How much is this?” o “How much are these?”",
+        "reply": "They're three fifty a kilo.",
+        "replyEn": "Cuestan 3,50 dólares el kilo."
+      }
+    },
+    {
+      "title": "Terminar el pedido",
+      "phrases": [
+        {
+          "es": "Anything else?",
+          "en": "El vendedor pregunta si quieres algo más"
+        },
+        {
+          "es": "No, that's all",
+          "en": "Terminar el pedido"
+        },
+        {
+          "es": "Can I have a bag?",
+          "en": "Pedir una bolsa"
+        },
+        {
+          "es": "Keep the change",
+          "en": "Dejar que se quede el cambio"
+        },
+        {
+          "es": "Here's your change",
+          "en": "El vendedor te da el cambio"
+        },
+        {
+          "es": "Yes, some onions, please",
+          "en": "Pedir una cosa más"
+        }
+      ],
+      "speak": {
+        "es": "Keep the change",
+        "en": "Dejar que se quede el cambio"
+      },
+      "tip": "En “Keep the change”, “keep” tiene una i larga y una p clara al final. “Change” es un solo golpe y termina como una ch con voz, como en “jam”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Here you are. Anything else?",
+        "en": "El vendedor pregunta si quieres algo más.",
+        "accept": [
+          "no that s all",
+          "no that is all",
+          "that s all",
+          "that is all",
+          "no that s all thanks",
+          "no thanks",
+          "no thank you",
+          "no",
+          "can i have a bag",
+          "yes some _ please",
+          "yes _",
+          "_ please"
+        ],
+        "hint": "No, that's all, thanks.",
+        "tip": "Termina tu pedido: “No, that's all” o pide una bolsa: “Can I have a bag?”",
+        "reply": "Great. That's eight dollars.",
+        "replyEn": "Son 8 dólares en total."
+      }
+    },
+    {
+      "title": "Repaso del mercado",
+      "phrases": [
+        {
+          "es": "Do you have any apples?",
+          "en": "Preguntar si tienen manzanas"
+        },
+        {
+          "es": "How much are they?",
+          "en": "Preguntar el precio de varias cosas"
+        },
+        {
+          "es": "Two kilos, please",
+          "en": "Pedir una cantidad"
+        },
+        {
+          "es": "No, that's all",
+          "en": "Terminar el pedido"
+        },
+        {
+          "es": "Can I have a bag?",
+          "en": "Pedir una bolsa"
+        },
+        {
+          "es": "Thanks, goodbye",
+          "en": "Dar las gracias y despedirse"
+        }
+      ],
+      "speak": {
+        "es": "Two kilos, please",
+        "en": "Pedir una cantidad"
+      },
+      "tip": "Acentúa la primera parte de “kilos”: KEE-lohz, con una i larga y un zumbido (zzz) al final. Dilo de un tirón, suave. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Good morning! What would you like?",
+        "en": "El vendedor te pregunta qué quieres.",
+        "accept": [
+          "do you have any _",
+          "do you have _",
+          "i d like some _",
+          "i would like some _",
+          "i d like _",
+          "i would like _",
+          "can i have some _",
+          "can i have _",
+          "two kilos of _",
+          "a kilo of _",
+          "half a kilo _",
+          "two kilos _",
+          "two kilos please",
+          "half a kilo please",
+          "_ please",
+          "apples",
+          "oranges",
+          "tomatoes",
+          "bananas",
+          "potatoes"
+        ],
+        "hint": "Two kilos of …, please.",
+        "tip": "Pide comida y una cantidad: “Two kilos of apples, please”.",
+        "reply": "Sure! Two kilos. Anything else?",
+        "replyEn": "El vendedor te da dos kilos y pregunta si quieres algo más."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "How much are these?",
+      "How much are they?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Do you have any oranges?",
+      "words": [
+        "some"
+      ]
+    },
+    {
+      "phrase": "Do you have any apples?",
+      "words": [
+        "some"
+      ]
+    },
+    {
+      "phrase": "How much is this?",
+      "words": [
+        "that",
+        "it"
+      ]
+    },
+    {
+      "phrase": "How much are these?",
+      "words": [
+        "those",
+        "they"
+      ]
+    },
+    {
+      "phrase": "How much are they?",
+      "words": [
+        "these",
+        "those"
+      ]
+    },
+    {
+      "phrase": "That one, please",
+      "words": [
+        "This"
+      ]
+    },
+    {
+      "phrase": "That's expensive",
+      "words": [
+        "It's"
+      ]
+    },
+    {
+      "phrase": "That's cheap",
+      "words": [
+        "It's"
+      ]
+    },
+    {
+      "phrase": "Can I have a bag?",
+      "words": [
+        "Could"
+      ]
+    },
+    {
+      "phrase": "Can I have some bananas?",
+      "words": [
+        "Could"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "En el mercado",
+    "who": "el vendedor",
+    "kind": "momo",
+    "prop": "",
+    "scene": "Estás en un puesto de fruta y verdura en un mercado de productores. Pregunta si tienen lo que quieres, pregunta el precio, di cuánto quieres y termina tu pedido.",
+    "headline": "Puedes comprar comida en un mercado",
+    "tasks": [
+      {
+        "id": "have",
+        "label": "Pregunta qué tienen",
+        "doneWhen": "Has pedido fruta o verdura"
+      },
+      {
+        "id": "price",
+        "label": "Pregunta el precio",
+        "doneWhen": "Has preguntado cuánto cuesta"
+      },
+      {
+        "id": "amount",
+        "label": "Pide una cantidad",
+        "doneWhen": "Has dicho cuánto quieres"
+      },
+      {
+        "id": "finish",
+        "label": "Termina tu pedido",
+        "doneWhen": "Has dicho que es todo o has pedido una bolsa"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! What would you like today?",
+        "en": "El vendedor te pregunta qué quieres comprar.",
+        "you": "Hi. Do you have any apples?",
+        "keys": [
+          "do you have",
+          "have",
+          "any",
+          "some",
+          "i d like",
+          "i would like",
+          "can i have",
+          "apples",
+          "oranges",
+          "tomatoes",
+          "bananas",
+          "potatoes",
+          "onions"
+        ],
+        "hint": "Do you have any …?",
+        "note": "",
+        "completes": "have"
+      },
+      {
+        "waiter": "Yes, we do! They're fresh today.",
+        "en": "El vendedor las tiene, y están frescas.",
+        "you": "Great. How much are they?",
+        "keys": [
+          "how much",
+          "much"
+        ],
+        "hint": "How much are they?",
+        "note": "O “How much are these?”",
+        "completes": "price"
+      },
+      {
+        "waiter": "They're three fifty a kilo.",
+        "en": "Cuestan 3,50 dólares el kilo.",
+        "you": "Two kilos, please.",
+        "keys": [
+          "kilo",
+          "kilos",
+          "half",
+          "two",
+          "one",
+          "three"
+        ],
+        "hint": "Two kilos, please.",
+        "note": "O “Half a kilo, please” para una cantidad más pequeña.",
+        "completes": "amount"
+      },
+      {
+        "waiter": "Here you are. Two kilos. Anything else?",
+        "en": "El vendedor te da dos kilos y pregunta si quieres algo más.",
+        "you": "No, that's all, thanks.",
+        "keys": [
+          "that s all",
+          "that is all",
+          "no",
+          "bag",
+          "thanks",
+          "thank you"
+        ],
+        "hint": "No, that's all, thanks.",
+        "note": "También puedes preguntar “Can I have a bag?”",
+        "completes": "finish"
+      }
+    ],
+    "closing": {
+      "waiter": "Great. That's seven dollars. Have a nice day!",
+      "en": "Son 7 dólares en total. El vendedor se despide."
+    },
+    "words": [
+      "kilo",
+      "fresh",
+      "apples"
+    ]
+  },
+  "guide": {
+    "intro": "Comprar fruta y verdura: pedir cantidades, preguntar precios y terminar tu pedido.",
+    "notes": [
+      {
+        "title": "This, that, these, those",
+        "text": "Usa this para una cosa cerca de ti y that para una cosa más lejos. Para más de una cosa, this pasa a ser these y that pasa a ser those. En el mercado, señala y di “this one” o “that one”. “What's this?” sirve para preguntar por algo que no conoces.",
+        "examples": [
+          {
+            "es": "What's this?",
+            "en": "Preguntar por una cosa cerca de ti"
+          },
+          {
+            "es": "That one, please",
+            "en": "Elegir una cosa un poco lejos"
+          },
+          {
+            "es": "Are these fresh?",
+            "en": "Preguntar por varias cosas cerca de ti"
+          }
+        ]
+      },
+      {
+        "title": "Uno o varios: -s y How much is/are…?",
+        "text": "Casi todas las palabras añaden -s para más de uno: apple, apples; kilo, kilos. Algunas añaden -es: tomato, tomatoes; potato, potatoes. Para preguntar un precio, usa is para una cosa y are para varias: “How much is this?”, “How much are these?” La respuesta sigue la misma regla: “It's three fifty” para una, “They're two dollars” para varias. “Do you have any…?” va con plural: “Do you have any oranges?”",
+        "examples": [
+          {
+            "es": "How much is this?",
+            "en": "El precio de una cosa"
+          },
+          {
+            "es": "How much are these?",
+            "en": "El precio de varias cosas"
+          },
+          {
+            "es": "Two kilos of tomatoes, please",
+            "en": "Pedir una cantidad de tomates"
+          }
+        ]
+      },
+      {
+        "title": "Pedir con educación",
+        "text": "El inglés solo tiene un “you” (no hay tú ni usted), así que la educación se muestra con otras palabras. Añade please al final. Usa “I'd like…” o “Can I have…?”; “Could I have…?” es un poco más educado. Los vendedores pueden llamarte sir (a un hombre) o ma'am (a una mujer): “Anything else, ma'am?” Puedes responder simplemente “No, that's all, thanks.”",
+        "examples": [
+          {
+            "es": "I'd like some apples, please",
+            "en": "Una forma educada de pedir"
+          },
+          {
+            "es": "Could I have a bag?",
+            "en": "Una petición muy educada"
+          },
+          {
+            "es": "Anything else, sir?",
+            "en": "El vendedor habla con educación a un hombre"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Cats, dogs, oranges",
+        "tip": "El plural -s tiene tres sonidos. Después de p, t, k es una s suave: cats. Después de casi todos los demás sonidos zumba como una abeja (zzz): dogz, appelz, KEE-lohz. Después de sonidos como s, sh, ch o la j de “jam”, añade un golpe entero: OR-in-jiz, tres golpes. No te comas el final: indica que hablas de más de uno."
+      },
+      {
+        "word": "This, that",
+        "tip": "Pon la punta de la lengua suavemente entre los dientes de arriba y de abajo y haz vibrar la voz, como la d suave de “cada”. No es una d fuerte (dis) ni una s (zis). Deja la lengua fuera un momento y luego di el resto: this, that, these, those."
+      },
+      {
+        "word": "Thirteen, thirty",
+        "tip": "El acento los distingue. Thirteen: thur-TEEN, fuerte al final, con una i larga y una n clara. Thirty: THUR-tee, fuerte al principio; los americanos suelen suavizar la t, como la r de “pero”: THUR-dee. Si no estás seguro, pregunta: “Thirteen or thirty?”"
+      }
+    ],
+    "regional": [
+      {
+        "en": "Pedir comida en una tienda",
+        "spain": "Can I get some apples?",
+        "latam": "Could I have some apples?",
+        "note": "Los americanos dicen mucho “Can I get…?” en tiendas y cafeterías. Es amable, no maleducado. “I'd like…” sirve en todas partes."
+      },
+      {
+        "en": "El peso en el mercado",
+        "spain": "A pound of tomatoes",
+        "latam": "A kilo of tomatoes",
+        "note": "En EE. UU. los precios suelen ser por libra (casi medio kilo). Puedes decir “a kilo” sin problema: te entenderán."
+      },
+      {
+        "en": "Una verdura verde y alargada",
+        "spain": "Zucchini",
+        "latam": "Courgette",
+        "note": ""
+      },
+      {
+        "en": "Una verdura morada",
+        "spain": "Eggplant",
+        "latam": "Aubergine",
+        "note": ""
+      },
+      {
+        "en": "Una hierba aromática verde",
+        "spain": "Cilantro",
+        "latam": "Coriander",
+        "note": ""
+      },
+      {
+        "en": "Decir un precio",
+        "spain": "Three fifty ($3.50)",
+        "latam": "Three pounds fifty (£3.50)",
+        "note": "Al hablar, los americanos no suelen decir la palabra dollars: “It's three fifty a kilo.” También juntan palabras: “How much're these?”"
+      }
+    ]
+  }
+}

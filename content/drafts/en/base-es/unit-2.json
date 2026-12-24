@@ -1,0 +1,512 @@
+{
+  "id": 2,
+  "topic": "En la cafetería (nivel A1)\nGramática de esta unidad: I'd like, Can I have…?; a/an.\nEl alumno debe poder decir: Sé pedir algo de beber y de comer; sé preguntar el precio; sé pagar.\nJuego de rol de control (lograr el objetivo, con Sunny): Pedir un café y un sándwich en la barra de una cafetería y pagar (Sunny, quien atiende).\nLa guía trata: La contracción “I'd” y la vocal débil en “a coffee”; el acento en “coffee” y “water”; la “-s” final en drinks.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Pedir una bebida: I'd like a coffee (un pedido amable); Can I have a tea? (otra forma de pedir); A glass of water, please (pedir agua); Large or small? (una pregunta sobre el tamaño)\n2. Pedir comida: I'd like a sandwich (pedir comida); What do you have? (preguntar qué hay); With cheese, please (elegir qué lleva dentro); That's all, thanks (terminar el pedido)\n3. Preguntar el precio: How much is it? (preguntar un precio); How much are the cookies? (preguntar el precio de varias cosas); It's four dollars (una respuesta con un precio); That's fine (aceptar el precio)\n4. Pagar: Can I pay by card? (preguntar cómo pagar); Here you are (al dar el dinero); Can I have the receipt? (pedir el comprobante); Have a nice day (una despedida al personal)\n5. Repaso: I'd like a coffee, please (pedir); How much is it? (precio); Can I pay by card? (pagar); Thank you (agradecer)",
+  "unit": {
+    "title": "En la cafetería",
+    "goal": "Pedir algo de beber y de comer, preguntar el precio y pagar",
+    "example": "I'd like a coffee, please. How much is it? Can I pay by card?",
+    "canDo": "Sé pedir algo de beber y de comer, preguntar el precio y pagar en una cafetería",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Pedir una bebida",
+      "phrases": [
+        {
+          "es": "I'd like a coffee",
+          "en": "Una forma amable de pedir un café"
+        },
+        {
+          "es": "Can I have a tea?",
+          "en": "Otra forma de pedir un té"
+        },
+        {
+          "es": "A glass of water, please",
+          "en": "Pedir agua"
+        },
+        {
+          "es": "I'd like an orange juice",
+          "en": "Pedir un jugo (“an” antes de un sonido de vocal)"
+        },
+        {
+          "es": "Large or small?",
+          "en": "El mesero pregunta el tamaño"
+        },
+        {
+          "es": "Small, please",
+          "en": "Elegir el tamaño pequeño"
+        }
+      ],
+      "speak": {
+        "es": "I'd like a coffee",
+        "en": "Una forma amable de pedir un café"
+      },
+      "tip": "“I'd” se dice de un solo golpe, como “aid”, con una d suave al final. La “a” es muy corta y débil, casi un murmullo: aid-laik-a-CÓ-fi. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! What can I get you?",
+        "en": "¡Hola! ¿Qué desea tomar?",
+        "accept": [
+          "coffee",
+          "tea",
+          "water",
+          "juice",
+          "orange juice",
+          "a coffee",
+          "a tea",
+          "an orange juice",
+          "a glass of water"
+        ],
+        "hint": "I'd like a coffee, please.",
+        "tip": "Elige una bebida: “I'd like a coffee”, “Can I have a tea?” o “A glass of water, please”.",
+        "reply": "Sure! Large or small?",
+        "replyEn": "¡Claro! ¿De qué tamaño lo quiere?"
+      }
+    },
+    {
+      "title": "Pedir comida",
+      "phrases": [
+        {
+          "es": "I'd like a sandwich",
+          "en": "Pedir un sándwich"
+        },
+        {
+          "es": "What do you have?",
+          "en": "Preguntar qué comida hay"
+        },
+        {
+          "es": "An egg sandwich, please",
+          "en": "Pedir un sándwich de huevo"
+        },
+        {
+          "es": "With cheese, please",
+          "en": "Elegir qué lleva dentro"
+        },
+        {
+          "es": "Can I have a cookie?",
+          "en": "Pedir algo dulce"
+        },
+        {
+          "es": "That's all, thanks",
+          "en": "Decir que ya terminaste tu pedido"
+        }
+      ],
+      "speak": {
+        "es": "I'd like a sandwich",
+        "en": "Pedir un sándwich"
+      },
+      "tip": "En “sandwich”, la a es abierta, entre la a y la e del español, y casi nadie en EE. UU. dice la d: SÁN-uich. Pon la fuerza en la primera parte. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "And to eat? We have sandwiches and cookies.",
+        "en": "¿Y qué desea comer?",
+        "accept": [
+          "sandwich",
+          "cookie",
+          "cheese",
+          "egg",
+          "a sandwich",
+          "a cookie",
+          "an egg sandwich",
+          "with cheese",
+          "thats all",
+          "that is all",
+          "that s all"
+        ],
+        "hint": "I'd like a sandwich, please.",
+        "tip": "Elige algo de comer: “I'd like a sandwich” o “Can I have a cookie?”",
+        "reply": "Great! Anything else?",
+        "replyEn": "¡Muy bien! ¿Desea algo más?"
+      }
+    },
+    {
+      "title": "Preguntar el precio",
+      "phrases": [
+        {
+          "es": "How much is it?",
+          "en": "Preguntar el precio de una cosa"
+        },
+        {
+          "es": "How much is a coffee?",
+          "en": "Preguntar el precio de un café"
+        },
+        {
+          "es": "How much are the cookies?",
+          "en": "Preguntar el precio de varias cosas"
+        },
+        {
+          "es": "It's four dollars",
+          "en": "Una respuesta con un precio"
+        },
+        {
+          "es": "They're two dollars",
+          "en": "Un precio para varias cosas"
+        },
+        {
+          "es": "That's fine",
+          "en": "Aceptar el precio"
+        }
+      ],
+      "speak": {
+        "es": "How much is it?",
+        "en": "Preguntar el precio de una cosa"
+      },
+      "tip": "Pon la fuerza en “much” y deja que la voz baje al final. En preguntas con “how”, “what” y “where”, la voz baja, no sube. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Here's your coffee. Anything else?",
+        "en": "Aquí tiene su café. ¿Desea algo más?",
+        "accept": [
+          "how much",
+          "how much is it",
+          "how much is _",
+          "how much is a _",
+          "how much are the _",
+          "how much are _",
+          "no thanks how much is it",
+          "no thank you how much is it"
+        ],
+        "hint": "No, thanks. How much is it?",
+        "tip": "Pregunta el precio: “How much is it?”",
+        "reply": "It's four dollars.",
+        "replyEn": "Son cuatro dólares."
+      }
+    },
+    {
+      "title": "Pagar",
+      "phrases": [
+        {
+          "es": "Can I pay by card?",
+          "en": "Preguntar si puedes pagar con tarjeta"
+        },
+        {
+          "es": "Can I pay in cash?",
+          "en": "Preguntar si puedes pagar en efectivo"
+        },
+        {
+          "es": "Here you are",
+          "en": "Lo que dices al dar el dinero"
+        },
+        {
+          "es": "Can I have the receipt?",
+          "en": "Pedir el comprobante de pago"
+        },
+        {
+          "es": "Have a nice day",
+          "en": "Una despedida amable al personal"
+        },
+        {
+          "es": "Thanks, you too",
+          "en": "Responder a “Have a nice day”"
+        }
+      ],
+      "speak": {
+        "es": "Can I pay by card?",
+        "en": "Preguntar si puedes pagar con tarjeta"
+      },
+      "tip": "En “card”, la r no se vibra como en español: dobla un poco la lengua hacia atrás sin tocar nada. Termina con una d clara: CARD. “Can” es corto y rápido: k'n. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "That's six dollars. Card or cash?",
+        "en": "Son seis dólares. ¿Cómo desea pagar?",
+        "accept": [
+          "card",
+          "cash",
+          "by card",
+          "in cash",
+          "pay by card",
+          "pay in cash",
+          "can i pay by card",
+          "can i pay in cash",
+          "here you are"
+        ],
+        "hint": "Can I pay by card?",
+        "tip": "Di cómo vas a pagar: “Can I pay by card?” o “Can I pay in cash?”",
+        "reply": "Sure. Here's your receipt. Have a nice day!",
+        "replyEn": "Claro. Aquí tiene su recibo. ¡Adiós y que tenga buen día!"
+      }
+    },
+    {
+      "title": "Repaso de la cafetería",
+      "phrases": [
+        {
+          "es": "I'd like a coffee, please",
+          "en": "Pedir un café con cortesía"
+        },
+        {
+          "es": "Can I have a tea?",
+          "en": "Otra forma de pedir un té"
+        },
+        {
+          "es": "That's all, thanks",
+          "en": "Decir que ya terminaste tu pedido"
+        },
+        {
+          "es": "How much is it?",
+          "en": "Preguntar el precio de una cosa"
+        },
+        {
+          "es": "Can I pay by card?",
+          "en": "Preguntar si puedes pagar con tarjeta"
+        },
+        {
+          "es": "Thank you",
+          "en": "Dar las gracias"
+        }
+      ],
+      "speak": {
+        "es": "I'd like a coffee and a sandwich, please",
+        "en": "Pedir bebida y comida a la vez"
+      },
+      "tip": "Une “coffee and a” sin cortes: CÓ-fi-an-da. “And” y “a” son cortos y suaves; pon la fuerza en COF y SAND. Dilo todo de un tirón. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Good afternoon! What would you like?",
+        "en": "¡Buenas tardes! ¿Qué le sirvo?",
+        "accept": [
+          "coffee",
+          "tea",
+          "water",
+          "juice",
+          "orange juice",
+          "sandwich",
+          "cookie",
+          "cheese",
+          "egg"
+        ],
+        "hint": "I'd like a coffee and a sandwich, please.",
+        "tip": "Pide algo: una bebida, comida o las dos cosas.",
+        "reply": "Sure! Coming right up.",
+        "replyEn": "¡Claro! Enseguida se lo traigo."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "I'd like a coffee",
+      "I'd like a coffee, please"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Here you are",
+      "words": [
+        "go"
+      ]
+    },
+    {
+      "phrase": "Thank you",
+      "words": [
+        "Thanks"
+      ]
+    },
+    {
+      "phrase": "Can I have the receipt?",
+      "words": [
+        "a"
+      ]
+    },
+    {
+      "phrase": "That's all, thanks",
+      "words": [
+        "thank",
+        "you"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "En la cafetería",
+    "who": "Sunny, quien atiende",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "Estás en la barra de una cafetería en Nueva York. Pide un café y un sándwich, pregunta cuánto cuesta y paga.",
+    "headline": "Ya sabes pedir algo de beber y de comer, preguntar el precio y pagar en una cafetería",
+    "tasks": [
+      {
+        "id": "drink",
+        "label": "Pide una bebida",
+        "doneWhen": "Dijiste el nombre de una bebida"
+      },
+      {
+        "id": "food",
+        "label": "Pide comida",
+        "doneWhen": "Dijiste algo de comer"
+      },
+      {
+        "id": "price",
+        "label": "Pregunta el precio",
+        "doneWhen": "Preguntaste “How much…?” en inglés"
+      },
+      {
+        "id": "pay",
+        "label": "Paga",
+        "doneWhen": "Dijiste cómo vas a pagar o diste el dinero"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! What can I get you?",
+        "en": "¡Hola! ¿Qué desea?",
+        "you": "Hi. I'd like a coffee, please.",
+        "keys": [
+          "coffee",
+          "tea",
+          "water",
+          "juice"
+        ],
+        "hint": "I'd like a coffee, please.",
+        "note": "O “Can I have a tea?”",
+        "completes": "drink"
+      },
+      {
+        "waiter": "Sure. And to eat? We have sandwiches and cookies.",
+        "en": "Claro. ¿Qué desea comer?",
+        "you": "I'd like a sandwich, please.",
+        "keys": [
+          "sandwich",
+          "cookie",
+          "cheese",
+          "egg"
+        ],
+        "hint": "I'd like a sandwich, please.",
+        "note": "Puedes añadir “With cheese, please.”",
+        "completes": "food"
+      },
+      {
+        "waiter": "Great! Anything else?",
+        "en": "¡Muy bien! ¿Desea algo más?",
+        "you": "No, thanks. How much is it?",
+        "keys": [
+          "much"
+        ],
+        "hint": "That's all, thanks. How much is it?",
+        "note": "",
+        "completes": "price"
+      },
+      {
+        "waiter": "It's six dollars.",
+        "en": "Son seis dólares.",
+        "you": "Can I pay by card?",
+        "keys": [
+          "card",
+          "cash",
+          "pay",
+          "here"
+        ],
+        "hint": "Can I pay by card?",
+        "note": "O “Can I pay in cash?”, o da el dinero y di “Here you are.”",
+        "completes": "pay"
+      }
+    ],
+    "closing": {
+      "waiter": "Sure. Here's your receipt. Have a nice day!",
+      "en": "Claro. Aquí tiene su recibo. ¡Adiós y que tenga buen día!"
+    },
+    "words": [
+      "sandwich",
+      "dollars",
+      "card",
+      "receipt"
+    ]
+  },
+  "guide": {
+    "intro": "Cómo pedir algo de beber y de comer, preguntar el precio y pagar. Verás cómo funcionan “I'd like” y “Can I have…?”, cuándo decir “a” o “an” y cómo pronunciar bien los sonidos clave.",
+    "notes": [
+      {
+        "title": "I'd like y Can I have…?: pedir con amabilidad",
+        "text": "“I'd like” es la forma corta de “I would like”. Es más suave y amable que “I want”. “Can I have…?” es otra forma amable de pedir. Si añades “please” al final, siempre sonarás educado. Quizás oigas al personal decir “sir” o “ma'am”. Es solo cortesía y no hace falta que tú lo digas. Para otras peticiones, “Could you…?” es aún más amable, pero para pedir en la cafetería, “I'd like” y “Can I have…?” son perfectos.",
+        "examples": [
+          {
+            "es": "I'd like a coffee, please",
+            "en": "Un pedido amable"
+          },
+          {
+            "es": "Can I have a tea?",
+            "en": "Otra forma amable de pedir"
+          },
+          {
+            "es": "Can I pay by card?",
+            "en": "Una pregunta amable sobre cómo pagar"
+          }
+        ]
+      },
+      {
+        "title": "¿A o an?",
+        "text": "Usa “a” antes de un sonido de consonante: a coffee, a tea, a sandwich. Usa “an” antes de un sonido de vocal (a, e, i, o, u): an orange juice, an egg sandwich. Lo que importa es el sonido, no la letra. “A” y “an” son solo para una cosa. Para el agua, di “a glass of water”.",
+        "examples": [
+          {
+            "es": "A sandwich",
+            "en": "Un sándwich"
+          },
+          {
+            "es": "An orange juice",
+            "en": "“An” antes de un sonido de vocal"
+          },
+          {
+            "es": "A glass of water, please",
+            "en": "Pedir agua"
+          }
+        ]
+      },
+      {
+        "title": "¿Is o are con los precios?",
+        "text": "Para una cosa, usa “is” e “it's”: “How much is it?” “It's four dollars.” Para varias cosas, añade -s a la palabra y usa “are” y “they're”: “How much are the cookies?” “They're two dollars.” Los precios también llevan -s: one dollar, four dollars.",
+        "examples": [
+          {
+            "es": "How much is a coffee?",
+            "en": "El precio de una cosa"
+          },
+          {
+            "es": "How much are the cookies?",
+            "en": "El precio de varias cosas"
+          },
+          {
+            "es": "They're two dollars",
+            "en": "Un precio para varias cosas"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "I'd like a coffee",
+        "tip": "“I'd” suena como “aid”: un solo golpe con una d suave. No digas “ai-de”. La “a” es muy corta y débil, casi un murmullo, no una “a” clara ni “ei”: aid-laik-a-CÓ-fi."
+      },
+      {
+        "word": "Coffee, water",
+        "tip": "Pon la fuerza en la primera parte y di la segunda corta: CÓ-fi, UÁ-ter. En el inglés de EE. UU., la t de “water” suena como la r suave de “pero”: UÁ-rer."
+      },
+      {
+        "word": "Cookies, dollars, drinks",
+        "tip": "Di siempre la s final. En español a veces se suaviza o se pierde, pero en inglés indica que hay más de uno. Después de k es un silbido claro: drinks. Después de casi todos los demás sonidos zumba como una abeja: CÚ-kiz, DÁ-lerz."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Para pedir (lenguaje diario)",
+        "spain": "Can I get a coffee?",
+        "latam": "Can I have a coffee?",
+        "note": "En EE. UU. se dice mucho “Can I get…?” en la barra de una cafetería. “Can I have…?” y “I'd like…” sirven en todas partes."
+      },
+      {
+        "en": "La cuenta en un restaurante",
+        "spain": "The check",
+        "latam": "The bill",
+        "note": "En EE. UU., en la mesa se dice “Check, please”. En la barra de una cafetería solo pagas y pides el recibo."
+      },
+      {
+        "en": "Algo dulce para picar",
+        "spain": "A cookie",
+        "latam": "A biscuit",
+        "note": "En EE. UU., un “biscuit” es un panecillo suave, no una galleta dulce."
+      },
+      {
+        "en": "Comida para llevar",
+        "spain": "To go",
+        "latam": "Takeaway",
+        "note": "En EE. UU., suelen preguntarte “For here or to go?”"
+      },
+      {
+        "en": "Al dar algo a alguien",
+        "spain": "Here you go",
+        "latam": "Here you are",
+        "note": "Las dos están bien. En EE. UU. se dice mucho “Here you go” en el día a día."
+      }
+    ]
+  }
+}

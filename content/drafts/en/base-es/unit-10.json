@@ -1,0 +1,606 @@
+{
+  "id": 10,
+  "topic": "Mi casa (nivel A1)\nGramática de esta unidad: there is/are; preposiciones de lugar.\nEl alumno debe poder decir: puedo describir mi casa; puedo decir dónde están las cosas; puedo preguntar por un alquiler.\nJuego de rol final (averiguar, con Pip): preguntar por un piso en alquiler y describir tu casa (Pip, el casero).\nLa guía trata: las vocales de \"bed\", \"bad\", \"bird\"; la \"-s\" de \"bedrooms\"; \"there is\" pronunciado suave.\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Habitaciones: This is the kitchen (una habitación); There are two bedrooms (cuántos); There's a big living room (lo que hay); Where's the bathroom? (preguntar por una habitación)\n2. Cómo es: It's small but nice (una opinión); It's very bright (con luz); It's on the second floor (qué piso); It has a balcony (algo que tiene)\n3. Dónde están las cosas: The sofa is next to the window (un lugar); The lamp is on the table (un lugar); The keys are in the drawer (un lugar); It's behind the door (un lugar)\n4. Alquilar: How much is the rent? (preguntar el precio); Are bills included? (qué incluye el alquiler); When can I move in? (preguntar la fecha); Can I see it tomorrow? (quedar para una visita)\n5. Repaso: There's a big kitchen (describir); It's next to the park (lugar); How much is the rent? (preguntar); Can I see it? (visita)",
+  "unit": {
+    "title": "Mi casa",
+    "goal": "Describe tu casa, di dónde están las cosas y pregunta por un piso en alquiler",
+    "example": "There are two bedrooms. How much is the rent?",
+    "canDo": "Puedo describir mi casa, decir dónde están las cosas y preguntar por un alquiler",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "Habitaciones",
+      "phrases": [
+        {
+          "es": "This is the kitchen",
+          "en": "Enseñar una habitación"
+        },
+        {
+          "es": "There are two bedrooms",
+          "en": "Decir cuántos dormitorios hay"
+        },
+        {
+          "es": "There's a big living room",
+          "en": "Decir qué tiene tu casa"
+        },
+        {
+          "es": "Where's the bathroom?",
+          "en": "Preguntar dónde está una habitación"
+        },
+        {
+          "es": "The bathroom is on the left",
+          "en": "Decir dónde está una habitación"
+        },
+        {
+          "es": "I live in an apartment",
+          "en": "Decir qué tipo de casa tienes"
+        }
+      ],
+      "speak": {
+        "es": "There are two bedrooms",
+        "en": "Decir cuántos dormitorios hay"
+      },
+      "tip": "Di “there are” rápido y suave, como una sola palabra: “thair-ruh”. Pon la lengua entre los dientes para la “th”. La “s” de “bedrooms” zumba como una z: BED-roomz. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! Tell me about your home. How many bedrooms are there?",
+        "en": "Maya pregunta cuántos dormitorios tiene tu casa.",
+        "accept": [
+          "there are _ bedrooms",
+          "there are _",
+          "there s one bedroom",
+          "there is one bedroom",
+          "there s a bedroom",
+          "there is a bedroom",
+          "it has _ bedrooms",
+          "it has one bedroom",
+          "i have _ bedrooms",
+          "_ bedrooms",
+          "one bedroom",
+          "_"
+        ],
+        "hint": "There are … bedrooms.",
+        "tip": "Di un número: “There are two bedrooms” o “There's one bedroom”.",
+        "reply": "Nice! That's a good size.",
+        "replyEn": "Maya dice que es un buen tamaño."
+      }
+    },
+    {
+      "title": "Cómo es",
+      "phrases": [
+        {
+          "es": "It's small but nice",
+          "en": "Dar tu opinión sobre un lugar"
+        },
+        {
+          "es": "It's very bright",
+          "en": "Decir que tiene mucha luz"
+        },
+        {
+          "es": "It's on the second floor",
+          "en": "Decir en qué piso está"
+        },
+        {
+          "es": "It has a balcony",
+          "en": "Decir qué tiene tu casa"
+        },
+        {
+          "es": "It's very quiet",
+          "en": "Decir que no hay ruido"
+        },
+        {
+          "es": "My apartment is big",
+          "en": "Decir el tamaño de tu casa"
+        }
+      ],
+      "speak": {
+        "es": "It's on the second floor",
+        "en": "Decir en qué piso está"
+      },
+      "tip": "Une “it's on” en un solo sonido: “it-SON”. En “second”, el centro es una “uh” suave: SEK-und. Pronuncia la r de “floor”, pero sin hacerla vibrar como nuestra r. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "So, what's your home like?",
+        "en": "Maya pregunta cómo es tu casa.",
+        "accept": [
+          "it s _",
+          "it is _",
+          "it s very _",
+          "it is very _",
+          "it s _ but _",
+          "it is _ but _",
+          "it s _ and _",
+          "it is _ and _",
+          "it has a _",
+          "it s on the _ floor",
+          "it is on the _ floor",
+          "my apartment is _",
+          "my house is _",
+          "very _",
+          "_"
+        ],
+        "hint": "It's … but nice.",
+        "tip": "Di cómo es: “It's small but nice” o “It's very bright”.",
+        "reply": "That sounds really nice!",
+        "replyEn": "Maya dice que suena muy bonita."
+      }
+    },
+    {
+      "title": "Dónde están las cosas",
+      "phrases": [
+        {
+          "es": "The sofa is next to the window",
+          "en": "Decir dónde está algo"
+        },
+        {
+          "es": "The lamp is on the table",
+          "en": "Decir dónde está algo"
+        },
+        {
+          "es": "The keys are in the drawer",
+          "en": "Decir dónde está algo"
+        },
+        {
+          "es": "It's behind the door",
+          "en": "Decir dónde está algo"
+        },
+        {
+          "es": "The bag is under the bed",
+          "en": "Decir dónde está algo"
+        },
+        {
+          "es": "Where are my keys?",
+          "en": "Preguntar dónde está algo"
+        }
+      ],
+      "speak": {
+        "es": "The keys are in the drawer",
+        "en": "Decir dónde está algo"
+      },
+      "tip": "Lengua entre los dientes para “the”. La “s” de “keys” zumba como una z: keez. Los americanos dicen “drawer” casi en una sílaba: “dror”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Oh no, where are my keys? Can you see them?",
+        "en": "Maya no encuentra sus llaves y te pregunta dónde están.",
+        "accept": [
+          "they re in the _",
+          "they are in the _",
+          "they re on the _",
+          "they are on the _",
+          "they re next to the _",
+          "they are next to the _",
+          "they re behind the _",
+          "they are behind the _",
+          "they re under the _",
+          "they are under the _",
+          "the keys are in the _",
+          "the keys are on the _",
+          "the keys are next to the _",
+          "the keys are behind the _",
+          "the keys are under the _",
+          "in the _",
+          "on the _",
+          "next to the _",
+          "behind the _",
+          "under the _",
+          "they re in your _",
+          "they are in your _",
+          "they re on your _",
+          "they are on your _",
+          "in your _",
+          "on your _",
+          "here they are",
+          "they re here",
+          "they re there"
+        ],
+        "hint": "They're on the …",
+        "tip": "Di un lugar: “They're in the drawer” u “On the table”.",
+        "reply": "Thanks! There they are.",
+        "replyEn": "Maya te da las gracias: ha encontrado sus llaves."
+      }
+    },
+    {
+      "title": "Alquilar",
+      "phrases": [
+        {
+          "es": "How much is the rent?",
+          "en": "Preguntar el precio de un piso"
+        },
+        {
+          "es": "Are bills included?",
+          "en": "Preguntar qué incluye el alquiler"
+        },
+        {
+          "es": "When can I move in?",
+          "en": "Preguntar cuándo puedes entrar"
+        },
+        {
+          "es": "Can I see it tomorrow?",
+          "en": "Quedar para una visita"
+        },
+        {
+          "es": "Is it near the station?",
+          "en": "Preguntar dónde está"
+        },
+        {
+          "es": "It's nine hundred dollars a month",
+          "en": "Decir cuánto es el alquiler"
+        }
+      ],
+      "speak": {
+        "es": "How much is the rent?",
+        "en": "Preguntar el precio de un piso"
+      },
+      "tip": "Echa aire para la h de “how”, como una j muy suave. “Rent” tiene la e corta de “bed”, y pronuncia la t final: rent, no ren. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Here's an apartment for rent. What's your question for the landlord?",
+        "en": "Maya te pregunta qué quieres preguntarle al casero.",
+        "accept": [
+          "how much is the rent",
+          "how much is it",
+          "how much",
+          "are bills included",
+          "are the bills included",
+          "when can i move in",
+          "can i see it",
+          "can i see it _",
+          "is it near the _",
+          "is it near _",
+          "is it far",
+          "is there a _ near here",
+          "is there a _",
+          "could i see it",
+          "could i see it _",
+          "are utilities included",
+          "are the utilities included",
+          "what s the rent",
+          "what is the rent"
+        ],
+        "hint": "How much is the rent?",
+        "tip": "Pregunta el precio, los gastos, la fecha o una visita: “Are bills included?”",
+        "reply": "Good question! Let's ask him.",
+        "replyEn": "Maya dice que es una buena pregunta y que puedes hacérsela al casero."
+      }
+    },
+    {
+      "title": "Repaso de la casa",
+      "phrases": [
+        {
+          "es": "There's a big kitchen",
+          "en": "Describir tu casa"
+        },
+        {
+          "es": "It's next to the park",
+          "en": "Decir dónde está"
+        },
+        {
+          "es": "How much is the rent?",
+          "en": "Preguntar el precio de un piso"
+        },
+        {
+          "es": "Can I see it?",
+          "en": "Pedir verlo"
+        },
+        {
+          "es": "There are two bedrooms",
+          "en": "Decir cuántos dormitorios hay"
+        },
+        {
+          "es": "It has a balcony",
+          "en": "Decir qué tiene tu casa"
+        }
+      ],
+      "speak": {
+        "es": "There's a big kitchen",
+        "en": "Describir tu casa"
+      },
+      "tip": "“There's” es una sílaba corta: “thairz”, con la lengua entre los dientes. “Big” y “kitchen” tienen la i corta de “ship”: KIT-chun. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "So, tell me about your home!",
+        "en": "Maya te pide que describas tu casa.",
+        "accept": [
+          "there s a _ _",
+          "there is a _ _",
+          "there s a _",
+          "there is a _",
+          "there are _ _",
+          "there are _ bedrooms",
+          "it s _",
+          "it is _",
+          "it s _ but _",
+          "it is _ but _",
+          "it has a _",
+          "it s next to the _",
+          "it is next to the _",
+          "it s on the _ floor",
+          "it is on the _ floor",
+          "i live in an apartment",
+          "i live in a house",
+          "my apartment is _",
+          "my house is _",
+          "i live in a _",
+          "i live in a _ _",
+          "my home is _",
+          "i have _ bedrooms",
+          "it has _ bedrooms",
+          "it s very _"
+        ],
+        "hint": "There's a big …",
+        "tip": "Di qué hay, cómo es o dónde está: “There's a big kitchen”.",
+        "reply": "It sounds great. I'd like to see it!",
+        "replyEn": "Maya dice que suena genial y que le gustaría verla."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "There's a big living room",
+      "words": [
+        "large"
+      ]
+    },
+    {
+      "phrase": "There's a big kitchen",
+      "words": [
+        "large"
+      ]
+    },
+    {
+      "phrase": "It's very bright",
+      "words": [
+        "really"
+      ]
+    },
+    {
+      "phrase": "It's very quiet",
+      "words": [
+        "really"
+      ]
+    },
+    {
+      "phrase": "The sofa is next to the window",
+      "words": [
+        "couch"
+      ]
+    },
+    {
+      "phrase": "Are bills included?",
+      "words": [
+        "utilities"
+      ]
+    },
+    {
+      "phrase": "Can I see it tomorrow?",
+      "words": [
+        "Could"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Alquilar un piso",
+    "who": "Pip, el casero",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "Quieres alquilar un piso en Chicago. Llamas a Pip, el casero. Háblale de tu casa actual, pregunta por el alquiler y los gastos, y queda para verlo.",
+    "headline": "Puedes preguntar por un piso en alquiler y describir tu casa",
+    "tasks": [
+      {
+        "id": "home",
+        "label": "Describe tu casa",
+        "doneWhen": "Has dicho cómo es tu casa o qué tiene"
+      },
+      {
+        "id": "rent",
+        "label": "Pregunta el alquiler",
+        "doneWhen": "Has preguntado cuánto es el alquiler"
+      },
+      {
+        "id": "bills",
+        "label": "Pregunta por los gastos",
+        "doneWhen": "Has preguntado si los gastos están incluidos"
+      },
+      {
+        "id": "visit",
+        "label": "Queda para una visita",
+        "doneWhen": "Has pedido ver el piso"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi, I'm Pip. Nice to meet you! So, where do you live now? What's your home like?",
+        "en": "Pip te saluda y pregunta cómo es tu casa ahora.",
+        "you": "I live in an apartment. It's small but nice.",
+        "keys": [
+          "small",
+          "big",
+          "nice",
+          "bright",
+          "quiet",
+          "bedroom",
+          "bedrooms",
+          "balcony",
+          "kitchen",
+          "living",
+          "floor",
+          "apartment",
+          "house",
+          "there",
+          "has",
+          "next",
+          "near"
+        ],
+        "hint": "It's small but nice.",
+        "note": "O di qué tiene: “There are two bedrooms.”",
+        "completes": "home"
+      },
+      {
+        "waiter": "OK! Well, this apartment is very bright. There are two bedrooms and a balcony. Any questions?",
+        "en": "Pip describe el piso y pregunta si tienes preguntas.",
+        "you": "How much is the rent?",
+        "keys": [
+          "how much",
+          "rent"
+        ],
+        "hint": "How much is the rent?",
+        "note": "",
+        "completes": "rent"
+      },
+      {
+        "waiter": "It's nine hundred dollars a month.",
+        "en": "Pip dice que el alquiler es de novecientos dólares al mes.",
+        "you": "Are bills included?",
+        "keys": [
+          "bills",
+          "utilities",
+          "included"
+        ],
+        "hint": "Are bills included?",
+        "note": "Los americanos a menudo dicen “utilities” para los gastos.",
+        "completes": "bills"
+      },
+      {
+        "waiter": "Yes, bills are included. Do you want to see the apartment?",
+        "en": "Pip dice que los gastos están incluidos y pregunta si quieres verlo.",
+        "you": "Yes! Can I see it tomorrow?",
+        "keys": [
+          "see",
+          "tomorrow",
+          "visit",
+          "come",
+          "monday",
+          "tuesday",
+          "wednesday",
+          "thursday",
+          "friday",
+          "saturday",
+          "sunday",
+          "free",
+          "today"
+        ],
+        "hint": "Can I see it tomorrow?",
+        "note": "O di un día: “Can I see it on Saturday?”",
+        "completes": "visit"
+      }
+    ],
+    "closing": {
+      "waiter": "Sure! See you then, at ten. Have a nice day!",
+      "en": "Pip acepta, dice que te ve entonces a las diez y se despide."
+    },
+    "words": [
+      "rent",
+      "bills",
+      "balcony",
+      "bright"
+    ]
+  },
+  "guide": {
+    "intro": "Describir tu casa, decir dónde están las cosas y preguntar por un piso en alquiler.",
+    "notes": [
+      {
+        "title": "There's y there are",
+        "text": "Usa “there's” (there is) para una cosa y “there are” para dos o más. Los dos significan “hay”. Al hablar, los americanos casi siempre dicen “there's”, no “there is”. Para preguntar, cambia el orden: “Is there a balcony?” Ya lo conoces de “Is there a pharmacy near here?” También puedes decir “It has”: “It has a balcony” significa lo mismo que “There's a balcony”.",
+        "examples": [
+          {
+            "es": "There's a big living room",
+            "en": "Una habitación: there's"
+          },
+          {
+            "es": "There are two bedrooms",
+            "en": "Dos o más: there are"
+          },
+          {
+            "es": "It has a balcony",
+            "en": "Otra forma de decir qué tiene tu casa"
+          }
+        ]
+      },
+      {
+        "title": "In, on, under, next to, behind",
+        "text": "Estas palabritas dicen dónde están las cosas. “In” es dentro de algo (in the drawer). “On” es encima de algo (on the table). “Under” es debajo, “behind” es detrás y “next to” es al lado. Para los pisos se usa “on”: “It's on the second floor”. Pon “the” antes del lugar: “next to the window”, no “next to window”.",
+        "examples": [
+          {
+            "es": "The keys are in the drawer",
+            "en": "Dentro del cajón"
+          },
+          {
+            "es": "The lamp is on the table",
+            "en": "Encima de la mesa"
+          },
+          {
+            "es": "The sofa is next to the window",
+            "en": "Al lado de la ventana"
+          }
+        ]
+      },
+      {
+        "title": "Preguntas educadas al casero",
+        "text": "En inglés no hay tú y usted: “you” vale para todos. Para sonar educado, usa “Could I…?” o “Can I…?” y añade “please”. “Could” es un poco más suave y educado que “can”. También puedes decir “sir” o “ma'am” a alguien mayor, pero con “Excuse me” y “please” basta.",
+        "examples": [
+          {
+            "es": "Can I see it tomorrow?",
+            "en": "Una forma amable de pedir una visita"
+          },
+          {
+            "es": "Could I see it tomorrow, please?",
+            "en": "Una forma más suave y educada"
+          },
+          {
+            "es": "Excuse me, how much is the rent?",
+            "en": "Empezar una pregunta con educación"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "bed, bad, bird",
+        "tip": "Tres vocales distintas. “Bed” tiene una e corta, como la e de “rent”. En “bad” abres más la boca, casi como una sonrisa: la a de “cat”. “Bird” no tiene una vocal clara: di “brrd” y deja que la r haga el trabajo. No digas “bad” como “bed”, ni “bird” como “beard”."
+      },
+      {
+        "word": "bedrooms",
+        "tip": "La s final zumba como una z: BED-roomz. Igual en “keys” (keez) y “bills” (bilz). No te la comas: indica que hay más de uno."
+      },
+      {
+        "word": "there is / there are",
+        "tip": "Dilos rápido y suave. “There's” es una sílaba: “thairz”. “There are” suena como “thair-ruh”. Pon la lengua entre los dientes para la “th”, no digas d ni s."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Una vivienda en un edificio grande",
+        "spain": "Apartment",
+        "latam": "Flat",
+        "note": "Los americanos dicen “apartment”; “flat” suena británico."
+      },
+      {
+        "en": "La planta a la altura de la calle",
+        "spain": "First floor",
+        "latam": "Ground floor",
+        "note": "¡Ojo! El “second floor” americano es el “first floor” británico. En EE. UU. se cuenta desde la calle."
+      },
+      {
+        "en": "El agua, el gas y la luz que pagas",
+        "spain": "Utilities",
+        "latam": "Bills",
+        "note": "Los americanos dicen las dos cosas: “Are utilities included?” o “Are bills included?”"
+      },
+      {
+        "en": "Un asiento largo y blando",
+        "spain": "Couch",
+        "latam": "Sofa",
+        "note": "Los dos valen en EE. UU.; al hablar, “couch” es más común."
+      },
+      {
+        "en": "Una máquina que sube y baja",
+        "spain": "Elevator",
+        "latam": "Lift",
+        "note": ""
+      },
+      {
+        "en": "Un cuartito para la ropa",
+        "spain": "Closet",
+        "latam": "Wardrobe",
+        "note": "En EE. UU. el “closet” suele estar empotrado en la pared."
+      }
+    ]
+  }
+}

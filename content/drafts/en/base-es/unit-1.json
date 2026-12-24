@@ -1,0 +1,595 @@
+{
+  "id": 1,
+  "topic": "Saludos y presentaciones (nivel A1)\nGramática de esta unidad: I'm, I'm from; el verbo to be y las preguntas.\nAl final, el alumno debe poder decir: Puedo saludar a alguien; puedo decir mi nombre y de dónde soy; puedo preguntar a alguien cómo está.\nJuego de rol final (conocer a alguien, con Pip): Oír \"I'm Sam\" y responder en la recepción de un hostal (Pip): saludo, nombres, de dónde eres.\nLa guía trata: hablantes de español, francés, italiano, alemán y portugués: pronunciar la h de \"hello\" y la th de \"thanks\"; más adelante, vocales cortas y largas en \"ship / sheep\".\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Hola y adiós: Hello (un saludo); Good morning (saludo de la mañana); Hi, how are you? (un comienzo amable); Goodbye (para despedirse)\n2. Tu nombre: What's your name? (preguntar el nombre); My name is Anna (decir tu nombre); Nice to meet you (al conocer a alguien); I'm Sam (forma corta de decir tu nombre)\n3. De dónde eres: Where are you from? (preguntar el país); I'm from Brazil (decir de dónde eres); I live in Madrid (dónde vives); And you? (devolver la pregunta)\n4. ¿Cómo estás?: How are you? (preguntar por alguien); I'm fine, thanks (una buena respuesta); Not bad (más o menos); I'm tired (cómo te sientes)\n5. Repaso: Hello, I'm Sam (saludar y decir tu nombre); Where are you from? (preguntar el país); I'm from Italy (respuesta); Nice to meet you (un final educado)",
+  "unit": {
+    "title": "Saludos y presentaciones",
+    "goal": "Saludar, decir tu nombre y de dónde eres, y preguntar a alguien cómo está",
+    "example": "Hi, I'm Sam. I'm from Brazil. Nice to meet you!",
+    "canDo": "Puedo saludar, decir mi nombre y de dónde soy, y preguntar a alguien cómo está",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Hola y adiós",
+      "phrases": [
+        {
+          "es": "Hello",
+          "en": "Un saludo"
+        },
+        {
+          "es": "Hi",
+          "en": "Un saludo corto y amable"
+        },
+        {
+          "es": "Good morning",
+          "en": "Un saludo antes del mediodía"
+        },
+        {
+          "es": "Hi, how are you?",
+          "en": "Un comienzo amable"
+        },
+        {
+          "es": "Goodbye",
+          "en": "Palabras para despedirse"
+        },
+        {
+          "es": "See you later",
+          "en": "Una despedida amable"
+        }
+      ],
+      "speak": {
+        "es": "Hello",
+        "en": "Un saludo"
+      },
+      "tip": "Pronuncia la h: un soplo suave de aire, como cuando empañas un cristal. No es muda, y no es fuerte como la j española. Acentúa la segunda parte: heh-LOH. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! Good morning!",
+        "en": "Maya te saluda",
+        "accept": [
+          "hello",
+          "hi",
+          "hey",
+          "good morning",
+          "hello _",
+          "hi _",
+          "good morning _",
+          "hello good morning",
+          "hi good morning",
+          "hi how are you",
+          "hello how are you",
+          "good morning how are you",
+          "morning",
+          "good morning maya"
+        ],
+        "hint": "Good morning!",
+        "tip": "Saluda a Maya: “Hello”, “Hi” o “Good morning”.",
+        "reply": "Hi! Welcome to Talkly.",
+        "replyEn": "Maya te saluda y te da la bienvenida"
+      }
+    },
+    {
+      "title": "Tu nombre",
+      "phrases": [
+        {
+          "es": "What's your name?",
+          "en": "Preguntar el nombre de alguien"
+        },
+        {
+          "es": "My name is Anna",
+          "en": "Decir tu nombre"
+        },
+        {
+          "es": "I'm Sam",
+          "en": "Una forma corta de decir tu nombre"
+        },
+        {
+          "es": "I'm Anna",
+          "en": "Otra forma corta de decir tu nombre"
+        },
+        {
+          "es": "Nice to meet you",
+          "en": "Se dice al conocer a alguien"
+        },
+        {
+          "es": "Nice to meet you too",
+          "en": "La respuesta a “Nice to meet you”"
+        }
+      ],
+      "speak": {
+        "es": "Nice to meet you",
+        "en": "Se dice al conocer a alguien"
+      },
+      "tip": "Alarga “meet”, como la ee de sheep. “To” es corto y suave: tuh. Une “meet you” para que suene como MEE-chew: nice-tuh-MEE-chew. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi, I'm Maya. What's your name?",
+        "en": "Maya te dice su nombre y te pregunta el tuyo",
+        "accept": [
+          "im _",
+          "i am _",
+          "my name is _",
+          "my names _",
+          "_",
+          "_ _",
+          "hi im _",
+          "hello im _",
+          "hi i am _",
+          "hello i am _",
+          "hi my name is _",
+          "hello my name is _",
+          "im _ nice to meet you",
+          "i am _ nice to meet you",
+          "my name is _ nice to meet you",
+          "_ nice to meet you"
+        ],
+        "hint": "I'm …",
+        "tip": "Di tu nombre: “I'm …” o “My name is …”.",
+        "reply": "Nice to meet you!",
+        "replyEn": "Maya está encantada de conocerte"
+      }
+    },
+    {
+      "title": "De dónde eres",
+      "phrases": [
+        {
+          "es": "Where are you from?",
+          "en": "Preguntar el país de alguien"
+        },
+        {
+          "es": "I'm from Brazil",
+          "en": "Decir de dónde eres"
+        },
+        {
+          "es": "I'm from Mexico",
+          "en": "Otra respuesta con un país"
+        },
+        {
+          "es": "I live in Madrid",
+          "en": "Decir la ciudad donde vives"
+        },
+        {
+          "es": "And you?",
+          "en": "Devolver la misma pregunta"
+        },
+        {
+          "es": "I'm from France, and you?",
+          "en": "Responder y devolver la pregunta"
+        }
+      ],
+      "speak": {
+        "es": "I'm from Brazil",
+        "en": "Decir de dónde eres"
+      },
+      "tip": "La r de “from” y “Brazil” no vibra como en español: dobla la lengua hacia atrás sin tocar el paladar. Acentúa el final: bruh-ZIL. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Where are you from?",
+        "en": "Maya te pregunta de qué país eres",
+        "accept": [
+          "im from _",
+          "i am from _",
+          "im from _ _",
+          "i am from _ _",
+          "from _",
+          "from _ _",
+          "_",
+          "_ _",
+          "im from _ and you",
+          "i am from _ and you",
+          "im from _ _ and you",
+          "i am from _ _ and you",
+          "i live in _",
+          "i live in _ _",
+          "im from _ i live in _",
+          "i am from _ i live in _"
+        ],
+        "hint": "I'm from …",
+        "tip": "Di tu país: “I'm from …”.",
+        "reply": "Oh, nice! I'm from Chicago.",
+        "replyEn": "A Maya le gusta tu respuesta y te dice que es de Chicago"
+      }
+    },
+    {
+      "title": "¿Cómo estás?",
+      "phrases": [
+        {
+          "es": "How are you?",
+          "en": "Preguntar cómo está alguien"
+        },
+        {
+          "es": "I'm fine, thanks",
+          "en": "Una buena respuesta"
+        },
+        {
+          "es": "I'm good, thanks",
+          "en": "Otra buena respuesta"
+        },
+        {
+          "es": "Not bad",
+          "en": "Más o menos, regular"
+        },
+        {
+          "es": "I'm tired",
+          "en": "Decir cómo te sientes"
+        },
+        {
+          "es": "Fine, and you?",
+          "en": "Responder y devolver la pregunta"
+        }
+      ],
+      "speak": {
+        "es": "I'm fine, thanks",
+        "en": "Una buena respuesta"
+      },
+      "tip": "Para la th de “thanks”, pon la punta de la lengua entre los dientes y sopla. No es t, s ni f. Cierra los labios para la m de “I'm”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "How are you today?",
+        "en": "Maya te pregunta cómo estás",
+        "accept": [
+          "im fine",
+          "i am fine",
+          "im fine thanks",
+          "i am fine thanks",
+          "im fine thank you",
+          "i am fine thank you",
+          "fine",
+          "fine thanks",
+          "fine thank you",
+          "im good",
+          "i am good",
+          "im good thanks",
+          "i am good thanks",
+          "good",
+          "good thanks",
+          "not bad",
+          "im tired",
+          "i am tired",
+          "tired",
+          "im ok",
+          "i am ok",
+          "ok",
+          "fine and you",
+          "good and you",
+          "not bad and you",
+          "im fine and you",
+          "im fine thanks and you",
+          "i am fine thanks and you",
+          "im good thanks and you",
+          "im tired and you",
+          "i am tired and you",
+          "well",
+          "im well",
+          "great",
+          "im great",
+          "okay",
+          "im okay",
+          "all right",
+          "alright",
+          "im all right"
+        ],
+        "hint": "I'm fine, thanks. And you?",
+        "tip": "Di cómo estás: “I'm fine, thanks”, “Not bad” o “I'm tired”.",
+        "reply": "I'm good, thanks!",
+        "replyEn": "Maya dice que ella también está bien"
+      }
+    },
+    {
+      "title": "Repaso de presentaciones",
+      "phrases": [
+        {
+          "es": "Hello, I'm Sam",
+          "en": "Saludar y decir tu nombre"
+        },
+        {
+          "es": "Where are you from?",
+          "en": "Preguntar el país de alguien"
+        },
+        {
+          "es": "I'm from Italy",
+          "en": "Decir de dónde eres"
+        },
+        {
+          "es": "Nice to meet you",
+          "en": "Algo educado para decir al conocer a alguien"
+        },
+        {
+          "es": "I'm fine, thanks",
+          "en": "Una buena respuesta a “How are you?”"
+        },
+        {
+          "es": "Goodbye",
+          "en": "Palabras para despedirse"
+        }
+      ],
+      "speak": {
+        "es": "Hi, I'm Sam. I'm from Italy.",
+        "en": "Decir tu nombre y tu país"
+      },
+      "tip": "Pronuncia la h de “Hi”, cierra los labios en la m de “I'm” y acentúa el principio de Italy: IT-uh-lee. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi! I'm Maya. What's your name, and where are you from?",
+        "en": "Maya te pregunta tu nombre y tu país",
+        "accept": [
+          "im _ im from _",
+          "i am _ i am from _",
+          "im _ and im from _",
+          "i am _ and i am from _",
+          "im _ from _",
+          "i am _ from _",
+          "im _ im from _ _",
+          "i am _ i am from _ _",
+          "my name is _ im from _",
+          "my name is _ i am from _",
+          "my name is _ and im from _",
+          "hi im _ im from _",
+          "hello im _ im from _",
+          "hi i am _ i am from _",
+          "hello i am _ i am from _",
+          "hi my name is _ im from _",
+          "hello my name is _ im from _",
+          "_ from _",
+          "_ _",
+          "im _ im from _ nice to meet you",
+          "hi im _ im from _ nice to meet you"
+        ],
+        "hint": "Hi, I'm … I'm from …",
+        "tip": "Di tu nombre y tu país: “I'm … I'm from …”.",
+        "reply": "Nice to meet you!",
+        "replyEn": "Maya está encantada de conocerte"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Hello",
+      "Hi"
+    ],
+    [
+      "My name is Anna",
+      "I'm Anna"
+    ],
+    [
+      "I'm fine, thanks",
+      "I'm good, thanks"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Hi, how are you?",
+      "words": [
+        "Hello",
+        "Hey"
+      ]
+    },
+    {
+      "phrase": "Hello, I'm Sam",
+      "words": [
+        "Hi",
+        "Hey"
+      ]
+    },
+    {
+      "phrase": "I'm fine, thanks",
+      "words": [
+        "good",
+        "OK"
+      ]
+    },
+    {
+      "phrase": "I'm good, thanks",
+      "words": [
+        "fine",
+        "OK"
+      ]
+    },
+    {
+      "phrase": "Goodbye",
+      "words": [
+        "Bye"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "En el hostal",
+    "who": "Sam en la recepción del hostal",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "Estás en la recepción de un hostal en Nueva York. Saluda a Sam, dile tu nombre y de dónde eres, y cuéntale cómo estás.",
+    "headline": "Ya puedes saludar y presentarte",
+    "tasks": [
+      {
+        "id": "greet",
+        "label": "Saluda",
+        "doneWhen": "Saludaste a Sam"
+      },
+      {
+        "id": "name",
+        "label": "Di tu nombre",
+        "doneWhen": "Le dijiste tu nombre a Sam"
+      },
+      {
+        "id": "from",
+        "label": "Di de dónde eres",
+        "doneWhen": "Dijiste tu país o tu ciudad"
+      },
+      {
+        "id": "feel",
+        "label": "Di cómo estás",
+        "doneWhen": "Dijiste cómo te sientes"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! Good morning!",
+        "en": "Sam te saluda",
+        "you": "Good morning!",
+        "keys": [
+          "hello",
+          "hi",
+          "hey",
+          "morning"
+        ],
+        "hint": "Good morning!",
+        "note": "O simplemente “Hello” o “Hi”.",
+        "completes": "greet"
+      },
+      {
+        "waiter": "I'm Sam. What's your name?",
+        "en": "Sam te dice su nombre y te pregunta el tuyo",
+        "you": "I'm Anna. Nice to meet you.",
+        "keys": [
+          "im",
+          "i am",
+          "my name",
+          "name",
+          "nice"
+        ],
+        "hint": "I'm …",
+        "note": "O “My name is …”.",
+        "completes": "name"
+      },
+      {
+        "waiter": "Nice to meet you too. Where are you from?",
+        "en": "Sam está encantado de conocerte y te pregunta de qué país eres",
+        "you": "I'm from Brazil. And you?",
+        "keys": [
+          "from",
+          "live",
+          "brazil",
+          "mexico",
+          "france",
+          "italy",
+          "spain",
+          "germany",
+          "portugal",
+          "argentina",
+          "colombia",
+          "chile",
+          "peru"
+        ],
+        "hint": "I'm from …",
+        "note": "Añade “And you?” para preguntarle a Sam.",
+        "completes": "from"
+      },
+      {
+        "waiter": "I'm from Chicago. How are you today?",
+        "en": "Sam dice que es de Chicago y te pregunta cómo estás",
+        "you": "I'm good, thanks. And you?",
+        "keys": [
+          "fine",
+          "good",
+          "bad",
+          "tired",
+          "ok",
+          "well",
+          "great",
+          "okay",
+          "right"
+        ],
+        "hint": "I'm fine, thanks. And you?",
+        "note": "O “Not bad” o “I'm tired”.",
+        "completes": "feel"
+      }
+    ],
+    "closing": {
+      "waiter": "I'm fine, thanks! Welcome to the hostel.",
+      "en": "Sam dice que está bien y te da la bienvenida"
+    },
+    "words": [
+      "hostel",
+      "welcome",
+      "today"
+    ]
+  },
+  "guide": {
+    "intro": "Saludar, decir tu nombre y de dónde eres, y preguntar a alguien cómo está.",
+    "notes": [
+      {
+        "title": "I'm = I am",
+        "text": "“I'm” es la forma corta de “I am”. Al hablar, los estadounidenses casi siempre dicen “I'm”. Úsalo para tu nombre, tu país y cómo te sientes. Di siempre el “I”: en inglés la frase necesita sujeto, así que “From Brazil” solo sirve como respuesta corta.",
+        "examples": [
+          {
+            "es": "I'm Sam",
+            "en": "Me llamo Sam"
+          },
+          {
+            "es": "I'm from Brazil",
+            "en": "Soy de Brasil"
+          },
+          {
+            "es": "I'm tired",
+            "en": "Estoy cansado/a"
+          }
+        ]
+      },
+      {
+        "title": "Preguntas con “are you”",
+        "text": "Para preguntar, pon primero la palabra de pregunta y luego “are you”: “Where are you from?”, “How are you?”. Para el nombre, di “What's your name?” (“What's” = “What is”). “And you?” es una forma corta de devolver la pregunta. Baja la voz al final de estas preguntas y súbela en “And you?”.",
+        "examples": [
+          {
+            "es": "Where are you from?",
+            "en": "Preguntar el país de alguien"
+          },
+          {
+            "es": "How are you?",
+            "en": "Preguntar cómo está alguien"
+          },
+          {
+            "es": "What's your name?",
+            "en": "Preguntar el nombre de alguien"
+          }
+        ]
+      },
+      {
+        "title": "Educado y amable",
+        "text": "En inglés solo hay un “you”, para tú y para usted. Para ser educado, añade “please” y “thanks”, y usa “Could you…?” para pedir algo. En tiendas y hoteles, el personal puede decir “sir” a un hombre y “ma'am” a una mujer. “Hi” y “See you later” son amables y cercanos; “Hello”, “Good morning” y “Goodbye” son un poco más formales y sirven en todas partes.",
+        "examples": [
+          {
+            "es": "Good morning, ma'am",
+            "en": "Un saludo educado a una mujer"
+          },
+          {
+            "es": "Thanks",
+            "en": "Un gracias corto"
+          },
+          {
+            "es": "Nice to meet you",
+            "en": "Algo educado para decir al conocer a alguien"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Hello",
+        "tip": "Pronuncia la h: un soplo suave de aire, como cuando empañas un cristal. No es muda ni fuerte como la j española: heh-LOH."
+      },
+      {
+        "word": "Thanks",
+        "tip": "Pon la punta de la lengua entre los dientes y sopla: th. No digas “tanks”, “sanks” ni “fanks”."
+      },
+      {
+        "word": "Meet",
+        "tip": "Una ee larga, como en “sheep”. El inglés también tiene una i corta, como en “ship”. Practicarás “ship / sheep” más adelante; por ahora, alarga “meet”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Estoy bien (respuesta a “How are you?”)",
+        "spain": "I'm good, thanks",
+        "latam": "I'm fine, thanks / I'm well",
+        "note": "Los dos sirven en todas partes. Los estadounidenses dicen muy a menudo “I'm good” o solo “Good, you?”."
+      },
+      {
+        "en": "Un hola amable",
+        "spain": "Hi / Hey",
+        "latam": "Hiya / All right?",
+        "note": "En EE. UU., “Hey, how's it going?” es un saludo informal muy común."
+      },
+      {
+        "en": "Una despedida amable",
+        "spain": "See you later / Bye",
+        "latam": "See you later / Cheers",
+        "note": "Los estadounidenses suelen decir “See ya!” o “Bye!”, y “Have a good one!” en las tiendas."
+      }
+    ]
+  }
+}

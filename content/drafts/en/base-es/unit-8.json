@@ -1,0 +1,594 @@
+{
+  "id": 8,
+  "topic": "Trabajo y estudios (nivel A1)\nGramática de esta unidad: a/an con profesiones; la -s de la tercera persona.\nEl alumno debería poder decir: Puedo decir a qué me dedico y dónde; puedo dar mis datos de contacto.\nRole-play de control (pásalo, lo interpreta maya): Contarle a una colega (Maya) a qué te dedicas y darle tus datos de contacto.\nLa guía trata: la -s de tercera persona (\"works\", \"studies\"): tres sonidos; profesiones y su acento (engineer, teacher); \"a\" frente a \"an\".\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Profesiones: I'm a teacher (tu profesión); She's an engineer (a/an con una profesión); What do you do? (preguntar por el trabajo); I'm a student (estudiar)\n2. Dónde trabajas y estudias: I work in a hospital (dónde trabajas); He works at a bank (dónde trabaja alguien); I study English at university (estudiar); Where do you work? (preguntar por el trabajo)\n3. Datos de contacto: What's your phone number? (pedir un número); My email is sam at gmail dot com (dar un email); Can you spell that? (pedir que deletreen); Here's my card (dar tus datos)\n4. Tu día de trabajo: I start at nine (hora de empezar); I finish at five (hora de terminar); I work from Monday to Friday (días de trabajo); I have lunch at noon (un descanso)\n5. Repaso: What do you do? (preguntar); I'm an engineer (responder); I work from nine to five (horario); Here's my number (contacto)",
+  "unit": {
+    "title": "Trabajo y estudios",
+    "goal": "Decir a qué te dedicas y dónde, hablar de tu día de trabajo y dar tus datos de contacto",
+    "example": "I'm a teacher. I work in a school. Here's my card.",
+    "canDo": "Puedo decir a qué me dedico y dónde, y dar mis datos de contacto",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Profesiones",
+      "phrases": [
+        {
+          "es": "I'm a teacher",
+          "en": "Decir tu profesión"
+        },
+        {
+          "es": "She's an engineer",
+          "en": "Su profesión (an delante de sonido de vocal)"
+        },
+        {
+          "es": "What do you do?",
+          "en": "Preguntar a qué se dedica alguien"
+        },
+        {
+          "es": "I'm a student",
+          "en": "Decir que estudias"
+        },
+        {
+          "es": "I'm a nurse",
+          "en": "Decir que cuidas a personas enfermas"
+        },
+        {
+          "es": "What does he do?",
+          "en": "Preguntar a qué se dedica un hombre"
+        }
+      ],
+      "speak": {
+        "es": "She's an engineer",
+        "en": "Su profesión (an delante de sonido de vocal)"
+      },
+      "tip": "Une “an” con “engineer” para que suenen como una sola palabra, y pon la fuerza al final: shi-za-nen-yi-NIR. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "So, what do you do?",
+        "en": "Te pregunta a qué te dedicas",
+        "accept": [
+          "i m a _",
+          "i am a _",
+          "i m an _",
+          "i am an _",
+          "i m _",
+          "i am _",
+          "a _",
+          "an _",
+          "teacher",
+          "student",
+          "nurse",
+          "engineer",
+          "doctor"
+        ],
+        "hint": "I'm a …",
+        "tip": "Di tu profesión: “I'm a …”. Usa “an” delante de un sonido de vocal: “I'm an engineer”.",
+        "reply": "Oh, nice! I'm a teacher.",
+        "replyEn": "Maya dice su profesión: es profesora."
+      }
+    },
+    {
+      "title": "Dónde trabajas y estudias",
+      "phrases": [
+        {
+          "es": "I work in a hospital",
+          "en": "Decir dónde trabajas"
+        },
+        {
+          "es": "He works at a bank",
+          "en": "Decir dónde trabaja él"
+        },
+        {
+          "es": "I study English at the university",
+          "en": "Decir qué y dónde estudias"
+        },
+        {
+          "es": "Where do you work?",
+          "en": "Preguntar dónde trabaja alguien"
+        },
+        {
+          "es": "She works in a school",
+          "en": "Decir dónde trabaja ella"
+        },
+        {
+          "es": "I work from home",
+          "en": "Decir que trabajas en casa"
+        }
+      ],
+      "speak": {
+        "es": "He works at a bank",
+        "en": "Decir dónde trabaja él"
+      },
+      "tip": "Echa el aire en la h de “he”, como una jota muy suave, y no te comas la -s de “works”: es una s suave después de la k, “uorks”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "And where do you work?",
+        "en": "Te pregunta dónde trabajas",
+        "accept": [
+          "i work in a _",
+          "i work at a _",
+          "i work in an _",
+          "i work at an _",
+          "i work in _",
+          "i work at _",
+          "i work from home",
+          "from home",
+          "at home",
+          "in a _",
+          "at a _",
+          "in _",
+          "at _",
+          "i study at _",
+          "i study _ at _",
+          "i study _",
+          "i m a student",
+          "i am a student"
+        ],
+        "hint": "I work in a …",
+        "tip": "Di dónde trabajas: “I work in a …” o “I work at a …”. O di qué estudias: “I study …”.",
+        "reply": "Great! I work at a school.",
+        "replyEn": "Maya dice dónde trabaja: en un colegio."
+      }
+    },
+    {
+      "title": "Datos de contacto",
+      "phrases": [
+        {
+          "es": "What's your phone number?",
+          "en": "Pedir el número a alguien"
+        },
+        {
+          "es": "My number is five five five, one two three four",
+          "en": "Dar tu número de teléfono"
+        },
+        {
+          "es": "My email is sam at gmail dot com",
+          "en": "Dar tu email"
+        },
+        {
+          "es": "Can you spell that?",
+          "en": "Pedir que te lo deletreen"
+        },
+        {
+          "es": "Could you say that again?",
+          "en": "Pedir que lo repitan"
+        },
+        {
+          "es": "Here's my card",
+          "en": "Dar tu tarjeta de visita"
+        }
+      ],
+      "speak": {
+        "es": "Can you spell that?",
+        "en": "Pedir que te lo deletreen"
+      },
+      "tip": "Para la th de “that”, pon la lengua entre los dientes y usa la voz. No es la d de “dedo” ni una z: se parece a la d suave de “nada”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "What's your phone number?",
+        "en": "Te pide tu número de teléfono",
+        "accept": [
+          "my number is",
+          "my phone number is",
+          "my number s",
+          "it s",
+          "it is",
+          "here s my card",
+          "here is my card",
+          "here s my number",
+          "here is my number",
+          "zero",
+          "one",
+          "two",
+          "three",
+          "four",
+          "five",
+          "six",
+          "seven",
+          "eight",
+          "nine"
+        ],
+        "hint": "My number is …",
+        "tip": "Da tu número: “My number is …”. Di los números uno a uno.",
+        "reply": "Great, thanks! Here's my card.",
+        "replyEn": "Maya te da las gracias y te da su tarjeta."
+      }
+    },
+    {
+      "title": "Tu día de trabajo",
+      "phrases": [
+        {
+          "es": "I start at nine",
+          "en": "Tu hora de empezar"
+        },
+        {
+          "es": "I finish at five",
+          "en": "Tu hora de terminar"
+        },
+        {
+          "es": "I work from Monday to Friday",
+          "en": "Los días que trabajas"
+        },
+        {
+          "es": "I have lunch at noon",
+          "en": "Tu pausa para comer"
+        },
+        {
+          "es": "What time do you start?",
+          "en": "Preguntar a qué hora empieza alguien"
+        },
+        {
+          "es": "She starts at eight",
+          "en": "Su hora de empezar (de ella)"
+        }
+      ],
+      "speak": {
+        "es": "I work from Monday to Friday",
+        "en": "Los días que trabajas"
+      },
+      "tip": "Pon la fuerza en la primera parte de los días: MAN-dei, FRAI-dei. Di “to” corto y suave, casi como “ta”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "What time do you start work?",
+        "en": "Te pregunta a qué hora empiezas",
+        "accept": [
+          "i start at _",
+          "i start at _ _",
+          "i start at _ o clock",
+          "i start work at _",
+          "at _",
+          "at _ _",
+          "_ o clock",
+          "seven",
+          "eight",
+          "nine",
+          "ten",
+          "six",
+          "eleven",
+          "noon"
+        ],
+        "hint": "I start at …",
+        "tip": "Di a qué hora empiezas: “I start at …”.",
+        "reply": "Oh, good! I start at ten.",
+        "replyEn": "Maya dice a qué hora empieza: a las diez."
+      }
+    },
+    {
+      "title": "Repaso del trabajo",
+      "phrases": [
+        {
+          "es": "What do you do?",
+          "en": "Preguntar a qué se dedica alguien"
+        },
+        {
+          "es": "I'm an engineer",
+          "en": "Decir tu profesión (an delante de sonido de vocal)"
+        },
+        {
+          "es": "Where do you work?",
+          "en": "Preguntar dónde trabaja alguien"
+        },
+        {
+          "es": "I work from nine to five",
+          "en": "Tu horario de trabajo"
+        },
+        {
+          "es": "Here's my number",
+          "en": "Dar tu número de teléfono"
+        },
+        {
+          "es": "Can you spell that?",
+          "en": "Pedir que te lo deletreen"
+        }
+      ],
+      "speak": {
+        "es": "I work from nine to five",
+        "en": "Tu horario de trabajo"
+      },
+      "tip": "En “five”, apoya los dientes de arriba en el labio de abajo para la v. No hagas una b. “Nine” y “five” tienen la misma i larga, que suena “ai”. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "So, what do you do, and where do you work?",
+        "en": "Te pregunta a qué te dedicas y dónde",
+        "accept": [
+          "i m a _",
+          "i am a _",
+          "i m an _",
+          "i am an _",
+          "i work in a _",
+          "i work at a _",
+          "i work in _",
+          "i work at _",
+          "i work from home",
+          "i study _",
+          "i m _",
+          "i am _",
+          "a _",
+          "an _",
+          "in a _",
+          "at a _",
+          "student",
+          "teacher",
+          "nurse",
+          "engineer",
+          "doctor"
+        ],
+        "hint": "I'm a … and I work in a …",
+        "tip": "Di tu profesión y dónde trabajas: “I'm a … and I work in a …”.",
+        "reply": "Nice! Here's my number.",
+        "replyEn": "A Maya le gusta tu respuesta y te da su número."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "I work in a hospital",
+      "words": [
+        "at"
+      ]
+    },
+    {
+      "phrase": "He works at a bank",
+      "words": [
+        "in"
+      ]
+    },
+    {
+      "phrase": "She works in a school",
+      "words": [
+        "at"
+      ]
+    },
+    {
+      "phrase": "I have lunch at noon",
+      "words": [
+        "twelve"
+      ]
+    },
+    {
+      "phrase": "Can you spell that?",
+      "words": [
+        "Could"
+      ]
+    },
+    {
+      "phrase": "Could you say that again?",
+      "words": [
+        "Can"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Una nueva amiga",
+    "who": "Maya",
+    "kind": "maya",
+    "prop": "",
+    "scene": "Estás en una fiesta en Chicago. Conoces a Maya en la cocina. Dile a qué te dedicas, dónde trabajas y a qué hora empiezas. Luego dale tus datos de contacto.",
+    "headline": "Ya puedes decir a qué te dedicas y dónde, y dar tus datos de contacto",
+    "tasks": [
+      {
+        "id": "job",
+        "label": "Di tu profesión",
+        "doneWhen": "Has dicho a qué te dedicas"
+      },
+      {
+        "id": "place",
+        "label": "Di dónde trabajas",
+        "doneWhen": "Has dicho dónde trabajas o estudias"
+      },
+      {
+        "id": "hours",
+        "label": "Di cuándo trabajas",
+        "doneWhen": "Has dicho una hora o tus días de trabajo"
+      },
+      {
+        "id": "contact",
+        "label": "Da tus datos de contacto",
+        "doneWhen": "Has dado tu número, tu email o tu tarjeta"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! I'm Maya. Nice to meet you. What do you do?",
+        "en": "Maya te saluda y te pregunta a qué te dedicas.",
+        "you": "Nice to meet you too. I'm an engineer.",
+        "keys": [
+          "i m a",
+          "i am a",
+          "i m an",
+          "i am an",
+          "teacher",
+          "student",
+          "nurse",
+          "engineer",
+          "doctor"
+        ],
+        "hint": "I'm a …",
+        "note": "Usa “an” delante de un sonido de vocal: “I'm an engineer”.",
+        "completes": "job"
+      },
+      {
+        "waiter": "Oh, nice! And where do you work?",
+        "en": "Maya te pregunta dónde trabajas.",
+        "you": "I work in a hospital.",
+        "keys": [
+          "work",
+          "study",
+          "in a",
+          "at a",
+          "in an",
+          "at an",
+          "from home",
+          "at home",
+          "hospital",
+          "school",
+          "bank",
+          "university",
+          "at",
+          "in",
+          "office",
+          "restaurant",
+          "hotel",
+          "shop"
+        ],
+        "hint": "I work in a …",
+        "note": "",
+        "completes": "place"
+      },
+      {
+        "waiter": "Great. What time do you start?",
+        "en": "Maya te pregunta a qué hora empiezas.",
+        "you": "I start at nine.",
+        "keys": [
+          "start",
+          "at",
+          "from",
+          "o clock",
+          "noon",
+          "six",
+          "seven",
+          "eight",
+          "nine",
+          "ten",
+          "eleven",
+          "monday"
+        ],
+        "hint": "I start at …",
+        "note": "O di tu horario: “I work from nine to five”.",
+        "completes": "hours"
+      },
+      {
+        "waiter": "Great! What's your phone number?",
+        "en": "Maya te pide tu número de teléfono",
+        "you": "Here's my card. My number is five five five, one two three four.",
+        "keys": [
+          "number",
+          "card",
+          "email",
+          "here s",
+          "here is",
+          "it s",
+          "it is",
+          "zero",
+          "one",
+          "two",
+          "three",
+          "four",
+          "five",
+          "six",
+          "seven",
+          "eight",
+          "nine"
+        ],
+        "hint": "My number is …",
+        "note": "O da tu email: “My email is … at gmail dot com”.",
+        "completes": "contact"
+      }
+    ],
+    "closing": {
+      "waiter": "Thanks! Here's my card too. See you later!",
+      "en": "Maya te da las gracias, te da su tarjeta y se despide."
+    },
+    "words": [
+      "engineer",
+      "card",
+      "number",
+      "start"
+    ]
+  },
+  "guide": {
+    "intro": "Decir a qué te dedicas y dónde, hablar de tu día de trabajo y dar tu teléfono y tu email.",
+    "notes": [
+      {
+        "title": "A o an con las profesiones",
+        "text": "En inglés se pone a o an delante de la profesión: “I'm a teacher”, no “I'm teacher”. Usa a delante de un sonido de consonante y an delante de un sonido de vocal (a, e, i, o, u). Lo que cuenta es el sonido, no la letra. “University” empieza con el sonido “iu”, así que es “a university”. Cuando la profesión va después de “I'm”, “he's” o “she's”, siempre necesitas a o an.",
+        "examples": [
+          {
+            "es": "I'm a teacher",
+            "en": "Tu profesión (a delante de sonido de consonante)"
+          },
+          {
+            "es": "She's an engineer",
+            "en": "Su profesión (an delante de sonido de vocal)"
+          },
+          {
+            "es": "I'm a student",
+            "en": "Decir que estudias"
+          }
+        ]
+      },
+      {
+        "title": "He works, she studies: la -s",
+        "text": "Con he, she o it, el verbo lleva -s: “I work”, pero “he works”. “I start”, pero “she starts”. Con I, you, we y they, no hay -s. Algunos verbos cambian un poco: study pasa a studies, y finish pasa a finishes. En preguntas sobre he o she, la -s pasa a does, y do se queda igual: “What does he do?”, no “What does he does?”.",
+        "examples": [
+          {
+            "es": "He works at a bank",
+            "en": "Dónde trabaja él (-s con he)"
+          },
+          {
+            "es": "She starts at eight",
+            "en": "Su hora de empezar (-s con she)"
+          },
+          {
+            "es": "What does he do?",
+            "en": "Preguntar a qué se dedica un hombre"
+          }
+        ]
+      },
+      {
+        "title": "Palabras educadas en el trabajo",
+        "text": "En inglés solo hay un “you”: sirve para tú y para usted, con amigos y con tu jefe. Para ser educados, los estadounidenses usan otras palabras. “Could you…?” es más suave que “Can you…?”, y please hace amable cualquier petición. En una tienda u oficina, a veces dicen sir a un hombre y ma'am a una mujer. Con un compañero, “Can you spell that?” está bien. Con un cliente, prueba “Could you spell that, please?”.",
+        "examples": [
+          {
+            "es": "Could you say that again?",
+            "en": "Pedir que lo repitan (educado)"
+          },
+          {
+            "es": "Can you spell that, please?",
+            "en": "Pedir que te lo deletreen (cercano)"
+          },
+          {
+            "es": "Thank you, ma'am",
+            "en": "Dar las gracias a una mujer con educación"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "works, lives, finishes",
+        "tip": "La -s tiene tres sonidos. Después de k, p o t, es una s suave: “uorks”, “starts”. Después de casi todos los demás sonidos, es una z que zumba, como una abeja: “livz”, “STA-diz”. Después de sh, ch o s, es una sílaba nueva, “iz”: “FI-ni-shiz”. No te la comas, ni siquiera al final de la frase."
+      },
+      {
+        "word": "engineer",
+        "tip": "La fuerza va al final: en-yi-NIR. La parte del medio es un “yi” corto y suave. Casi todas las profesiones llevan la fuerza al principio: TI-cher, STIU-dent, DOC-ter. El final de teacher y doctor es corto, como “er”, con una r americana suave, sin vibrar."
+      },
+      {
+        "word": "an engineer",
+        "tip": "Une an con la palabra siguiente para que suenen como una sola: “a-nen-yi-NIR”. La a de “a” y “an” es corta y relajada, como la a de “about”: “a TI-cher”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Un teléfono que llevas contigo",
+        "spain": "Cell phone",
+        "latam": "Mobile (phone)",
+        "note": "Los estadounidenses suelen decir solo “What's your cell?” o “my cell number”."
+      },
+      {
+        "en": "Estudiar en la universidad",
+        "spain": "I'm in college / I go to college",
+        "latam": "I'm at university",
+        "note": "Los estadounidenses dicen “college” para casi cualquier universidad. “I study English at the university” también está bien."
+      },
+      {
+        "en": "Los días que trabajas",
+        "spain": "Monday through Friday",
+        "latam": "Monday to Friday",
+        "note": "Los estadounidenses dicen mucho “through”, pero “from Monday to Friday” se entiende en todas partes."
+      },
+      {
+        "en": "Decir un número de teléfono",
+        "spain": "Five five five, oh one two",
+        "latam": "Double five five, oh one two",
+        "note": "Los estadounidenses dicen los números uno a uno. Para el 0, dicen “zero” u “oh”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,613 @@
+{
+  "id": 16,
+  "topic": "Salud (nivel A2)\nGramática de esta unidad: should; have to.\nEl alumno debería poder decir: Puedo decir qué me duele; puedo pedir ayuda en el médico o en la farmacia.\nRole-play de control (hay que superarlo, lo hace Pip): Decirle al médico (Pip) qué te pasa y qué deberías hacer.\nLa guía trata: palabras con \"-ache\" (headache); \"should\" con vocal débil; acento en \"doctor\", \"medicine\".\nUsa estas lecciones, en este orden, e incluye las frases clave de cada lección entre sus 6:\n1. Dónde duele: I have a headache (un dolor); My back hurts (un dolor); My throat is sore (un dolor); It hurts here (señalando)\n2. Cómo te sientes: I feel sick (cómo te sientes); I have a fever (un síntoma); I've had a cough for three days (cuánto tiempo); I can't sleep (un problema)\n3. En el médico: I have an appointment (una cita); You should rest (consejo); You have to take this twice a day (una norma); Do you have any allergies? (una pregunta)\n4. En la farmacia: Do you have something for a cold? (pedir un medicamento); Take one pill after meals (cómo tomarlo); How much is it? (precio); Is it safe for children? (preguntar)\n5. Repaso: I have a headache (dolor); I should rest (consejo); I have to take it twice a day (instrucción); Thank you, doctor (agradecer)",
+  "unit": {
+    "title": "La salud",
+    "goal": "Decir qué te duele, explicar cómo te sientes y pedir ayuda en el médico o en la farmacia",
+    "example": "I have a headache. Do you have something for a cold?",
+    "canDo": "Puedo decir qué me duele y pedir ayuda en el médico o en la farmacia",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Dónde duele",
+      "phrases": [
+        {
+          "es": "I have a headache",
+          "en": "Me duele la cabeza (un dolor)"
+        },
+        {
+          "es": "My back hurts",
+          "en": "Me duele la espalda"
+        },
+        {
+          "es": "My throat is sore",
+          "en": "Me duele la garganta al tragar"
+        },
+        {
+          "es": "It hurts here",
+          "en": "Señalando dónde duele"
+        },
+        {
+          "es": "I have a stomachache",
+          "en": "Me duele el estómago"
+        },
+        {
+          "es": "My head hurts",
+          "en": "Tengo dolor de cabeza"
+        }
+      ],
+      "speak": {
+        "es": "I have a headache",
+        "en": "Me duele la cabeza (un dolor)"
+      },
+      "tip": "La h de “have” y “headache” es un soplo suave, como cuando empañas un cristal. No la quites, pero tampoco la hagas fuerte como la j española. “Ache” suena como la letra A en inglés (ei) más k: HED-eik. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Oh no, are you OK? What hurts?",
+        "en": "¡Ay, no! ¿Estás bien? ¿Qué te duele?",
+        "accept": [
+          "i have a headache",
+          "i have a stomachache",
+          "i have a _",
+          "my _ hurts",
+          "my _ hurts a lot",
+          "my _ is sore",
+          "it hurts here",
+          "_ hurts",
+          "my _",
+          "headache",
+          "stomachache",
+          "head",
+          "back",
+          "throat",
+          "stomach",
+          "leg",
+          "here"
+        ],
+        "hint": "My … hurts.",
+        "tip": "Di qué te duele: “I have a headache” o “My back hurts”.",
+        "reply": "I'm sorry. Let's find a doctor.",
+        "replyEn": "Lo siento. Vamos a buscar un médico."
+      }
+    },
+    {
+      "title": "Cómo te sientes",
+      "phrases": [
+        {
+          "es": "I feel sick",
+          "en": "No me encuentro bien"
+        },
+        {
+          "es": "I have a fever",
+          "en": "Tengo fiebre (un síntoma)"
+        },
+        {
+          "es": "I've had a cough for three days",
+          "en": "Tengo tos desde hace tres días"
+        },
+        {
+          "es": "I can't sleep",
+          "en": "No puedo dormir"
+        },
+        {
+          "es": "I have a cold",
+          "en": "Estoy un poco resfriado: mocos y tos"
+        },
+        {
+          "es": "I feel better today",
+          "en": "Estoy mejor que antes"
+        }
+      ],
+      "speak": {
+        "es": "I've had a cough for three days",
+        "en": "Tengo tos desde hace tres días"
+      },
+      "tip": "En “cough” la gh suena como f: KOF. No te comas la v de “I've”, y empieza “three” con la lengua entre los dientes, como la z de España, no con t ni s. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "How do you feel today?",
+        "en": "¿Cómo te sientes hoy?",
+        "accept": [
+          "i feel sick",
+          "i feel better",
+          "i feel better today",
+          "i feel _",
+          "i have a fever",
+          "i have a cold",
+          "i have a cough",
+          "i have a _",
+          "i can t sleep",
+          "i cannot sleep",
+          "i ve had a cough for _ days",
+          "i have had a cough for _ days",
+          "i m tired",
+          "i am tired",
+          "i m sick",
+          "i am sick",
+          "i m fine",
+          "i am fine",
+          "i m _",
+          "i am _",
+          "not bad",
+          "not good",
+          "fine",
+          "okay",
+          "ok",
+          "sick",
+          "better",
+          "tired",
+          "good",
+          "don t feel well",
+          "do not feel well",
+          "feel well",
+          "not great",
+          "not well",
+          "i don t feel well"
+        ],
+        "hint": "I have a …",
+        "tip": "Di cómo te sientes: “I feel sick”, “I have a fever” o “I feel better today”.",
+        "reply": "I'm sorry. I hope you feel better soon.",
+        "replyEn": "Lo siento. Espero que te mejores pronto."
+      }
+    },
+    {
+      "title": "En el médico",
+      "phrases": [
+        {
+          "es": "I have an appointment",
+          "en": "Tengo cita con el médico"
+        },
+        {
+          "es": "My appointment is at ten",
+          "en": "La hora de mi cita"
+        },
+        {
+          "es": "What's wrong?",
+          "en": "El médico pregunta qué te pasa"
+        },
+        {
+          "es": "You should rest",
+          "en": "Consejo: quédate en cama, no trabajes"
+        },
+        {
+          "es": "You have to take this twice a day",
+          "en": "Una norma: dos veces al día"
+        },
+        {
+          "es": "Do you have any allergies?",
+          "en": "¿Tienes alergia a algo?"
+        }
+      ],
+      "speak": {
+        "es": "You should rest",
+        "en": "Consejo: quédate en cama, no trabajes"
+      },
+      "tip": "En “should” la l no suena y la vocal es una u corta y relajada, como la oo de book: SHUD. Dilo rápido y suave: you-shud-REST. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Do you have any allergies?",
+        "en": "¿Tienes alguna alergia?",
+        "accept": [
+          "no",
+          "no i don t",
+          "no i do not",
+          "no allergies",
+          "no i don t have any allergies",
+          "no i do not have any allergies",
+          "yes",
+          "yes i do",
+          "i m allergic to _",
+          "i am allergic to _",
+          "yes i m allergic to _",
+          "yes i am allergic to _",
+          "allergic to _",
+          "nuts",
+          "no thanks"
+        ],
+        "hint": "Yes, I'm allergic to …",
+        "tip": "Di “No, I don't” o “Yes, I'm allergic to …”.",
+        "reply": "OK, thank you. You should rest, and you have to take this twice a day.",
+        "replyEn": "Vale, gracias. Quédate en cama y tómate esto dos veces al día."
+      }
+    },
+    {
+      "title": "En la farmacia",
+      "phrases": [
+        {
+          "es": "Do you have something for a cold?",
+          "en": "Pedir algo para el resfriado"
+        },
+        {
+          "es": "Do you have something for a headache?",
+          "en": "Pedir algo para el dolor de cabeza"
+        },
+        {
+          "es": "Take one pill after meals",
+          "en": "Cómo tomarlo: una pastilla después de comer"
+        },
+        {
+          "es": "How much is it?",
+          "en": "Preguntar el precio"
+        },
+        {
+          "es": "Is it safe for children?",
+          "en": "¿Lo pueden tomar los niños?"
+        },
+        {
+          "es": "Should I take it with water?",
+          "en": "Preguntar cómo se toma"
+        }
+      ],
+      "speak": {
+        "es": "Is it safe for children?",
+        "en": "¿Lo pueden tomar los niños?"
+      },
+      "tip": "Empieza “children” con ch, como en “chico” (o en cheese), no con sh: CHIL-dren, con la fuerza en CHIL. Sube la voz al final, porque es una pregunta. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "Hi there. Can I help you?",
+        "en": "Hola. ¿En qué puedo ayudarte?",
+        "accept": [
+          "do you have something for a _",
+          "do you have something for _",
+          "yes do you have something for a _",
+          "yes please do you have something for a _",
+          "something for a _",
+          "something for my _",
+          "i d like something for a _",
+          "i would like something for a _",
+          "i have a _",
+          "my _ hurts",
+          "a _",
+          "cold",
+          "headache",
+          "fever",
+          "cough"
+        ],
+        "hint": "Do you have something for a …?",
+        "tip": "Pide un medicamento: “Do you have something for a cold?”",
+        "reply": "Sure. Here you are. Take one pill after meals.",
+        "replyEn": "Claro. Aquí tienes. Tómate una pastilla después de comer."
+      }
+    },
+    {
+      "title": "Repaso: la salud",
+      "phrases": [
+        {
+          "es": "I have a headache",
+          "en": "Me duele la cabeza (un dolor)"
+        },
+        {
+          "es": "My throat is sore",
+          "en": "Me duele la garganta al tragar"
+        },
+        {
+          "es": "I feel sick",
+          "en": "No me encuentro bien"
+        },
+        {
+          "es": "I should rest",
+          "en": "Un consejo para mí: quedarme en cama"
+        },
+        {
+          "es": "I have to take it twice a day",
+          "en": "Mis instrucciones: dos veces al día"
+        },
+        {
+          "es": "Thank you, doctor",
+          "en": "Dar las gracias al médico"
+        }
+      ],
+      "speak": {
+        "es": "I have to take it twice a day",
+        "en": "Mis instrucciones: dos veces al día"
+      },
+      "tip": "Al hablar, “have to” suena como HAF-ta: la v se vuelve f. Empieza “twice” con una t rápida y una w redonda, como “tu”: TWAIS. Escúchalo despacio y vuelve a intentarlo.",
+      "ask": {
+        "q": "So, what should you do now?",
+        "en": "Entonces, ¿qué deberías hacer ahora?",
+        "accept": [
+          "i should rest",
+          "i should _",
+          "i should _ _",
+          "i have to take it twice a day",
+          "i have to take this twice a day",
+          "i have to take it _ a day",
+          "i have to take _",
+          "i have to _",
+          "i should rest and i have to take it twice a day",
+          "take it twice a day",
+          "twice a day",
+          "rest"
+        ],
+        "hint": "I should rest.",
+        "tip": "Di qué deberías hacer: “I should rest” o “I have to take it twice a day”.",
+        "reply": "Good idea. Feel better soon!",
+        "replyEn": "Buen plan. ¡Espero que te mejores pronto!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "I have a headache",
+      "My head hurts"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "My back hurts",
+      "words": [
+        "head",
+        "leg",
+        "throat",
+        "stomach"
+      ]
+    },
+    {
+      "phrase": "Do you have something for a cold?",
+      "words": [
+        "headache",
+        "fever",
+        "cough"
+      ]
+    },
+    {
+      "phrase": "Do you have something for a headache?",
+      "words": [
+        "cold",
+        "fever",
+        "cough"
+      ]
+    },
+    {
+      "phrase": "My appointment is at ten",
+      "words": [
+        "nine",
+        "eleven",
+        "two",
+        "three"
+      ]
+    },
+    {
+      "phrase": "Take one pill after meals",
+      "words": [
+        "two"
+      ]
+    },
+    {
+      "phrase": "I've had a cough for three days",
+      "words": [
+        "two",
+        "four",
+        "five"
+      ]
+    },
+    {
+      "phrase": "You have to take this twice a day",
+      "words": [
+        "it"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "En el médico",
+    "who": "el médico",
+    "kind": "pip",
+    "prop": "heart",
+    "scene": "No te encuentras bien y estás en la consulta del médico en Chicago. Dile al Dr. Pip qué te duele y cómo te sientes, responde a una pregunta sobre alergias y di qué deberías hacer.",
+    "headline": "Puedes decirle al médico qué te pasa y entender sus consejos",
+    "tasks": [
+      {
+        "id": "pain",
+        "label": "Di qué te duele",
+        "doneWhen": "Has dicho dónde te duele"
+      },
+      {
+        "id": "feel",
+        "label": "Di cómo te sientes",
+        "doneWhen": "Has descrito un síntoma o has dicho cómo te sientes"
+      },
+      {
+        "id": "allergies",
+        "label": "Responde sobre las alergias",
+        "doneWhen": "Has dicho sí o no, o has nombrado una alergia"
+      },
+      {
+        "id": "advice",
+        "label": "Di qué deberías hacer",
+        "doneWhen": "Has dicho qué deberías hacer o qué tienes que hacer"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi, I'm Dr. Pip. Come in. What's wrong?",
+        "en": "Hola, soy el médico. Pasa. ¿Qué te pasa?",
+        "you": "I have a headache.",
+        "keys": [
+          "headache",
+          "stomachache",
+          "hurts",
+          "hurt",
+          "sore",
+          "here",
+          "head",
+          "back",
+          "throat",
+          "stomach",
+          "pain"
+        ],
+        "hint": "I have a …",
+        "note": "O señala y di “It hurts here.”",
+        "completes": "pain"
+      },
+      {
+        "waiter": "I'm sorry. Do you have a fever?",
+        "en": "Lo siento. ¿Tienes fiebre?",
+        "you": "Yes, I have a fever, and I can't sleep.",
+        "keys": [
+          "yes",
+          "no",
+          "fever",
+          "sick",
+          "cold",
+          "cough",
+          "sleep",
+          "tired",
+          "feel",
+          "days"
+        ],
+        "hint": "Yes, I have a fever.",
+        "note": "O “I've had a cough for three days.”",
+        "completes": "feel"
+      },
+      {
+        "waiter": "OK. Do you have any allergies?",
+        "en": "Vale. ¿Tienes alguna alergia?",
+        "you": "No, I don't.",
+        "keys": [
+          "no",
+          "yes",
+          "allergic",
+          "allergies",
+          "don",
+          "nuts"
+        ],
+        "hint": "",
+        "note": "O “Yes, I'm allergic to nuts.”",
+        "completes": "allergies"
+      },
+      {
+        "waiter": "Good. You should rest, and you have to take this twice a day. So, what should you do?",
+        "en": "Bien. Quédate en cama y tómate esto dos veces al día. Entonces, ¿qué vas a hacer?",
+        "you": "I should rest, and I have to take it twice a day.",
+        "keys": [
+          "should",
+          "rest",
+          "have",
+          "twice",
+          "take"
+        ],
+        "hint": "I should rest.",
+        "note": "",
+        "completes": "advice"
+      }
+    ],
+    "closing": {
+      "waiter": "That's right. Feel better soon!",
+      "en": "Muy bien. ¡Espero que te mejores pronto!"
+    },
+    "words": [
+      "headache",
+      "fever",
+      "allergies",
+      "rest",
+      "twice a day"
+    ]
+  },
+  "guide": {
+    "intro": "Decir qué te duele, explicar cómo te sientes y pedir ayuda en el médico o en la farmacia.",
+    "notes": [
+      {
+        "title": "Headache, stomachache: las palabras con -ache",
+        "text": "“Ache” es un dolor que dura. Se pone detrás de una parte del cuerpo y forma una sola palabra: headache, stomachache. Con estas palabras usa “I have a …”: “I have a headache.” Para otras partes del cuerpo, usa “hurts”: “My back hurts.” “Sore” es para un dolor que notas al usar o tocar algo, como la garganta: “My throat is sore.” Si no sabes la palabra, señala y di “It hurts here”: sirve para cualquier parte del cuerpo.",
+        "examples": [
+          {
+            "es": "I have a headache",
+            "en": "Me duele la cabeza"
+          },
+          {
+            "es": "I have a stomachache",
+            "en": "Me duele el estómago"
+          },
+          {
+            "es": "My back hurts",
+            "en": "Me duele la espalda"
+          },
+          {
+            "es": "My throat is sore",
+            "en": "Me duele la garganta al tragar"
+          }
+        ]
+      },
+      {
+        "title": "¿Should o have to?",
+        "text": "Los dos van antes de un verbo, y después de “should” no va “to”: “You should rest” (no “should to rest”). “Should” es un consejo: es buena idea. “Have to” es una norma: lo tienes que hacer. El médico dice “You should rest” y “You have to take this twice a day.” Luego se lo puedes contar a un amigo: “I should rest” y “I have to take it twice a day.” Para pedir consejo, pon “should” delante: “Should I take it with water?”",
+        "examples": [
+          {
+            "es": "You should rest",
+            "en": "Consejo: es buena idea descansar"
+          },
+          {
+            "es": "You have to take this twice a day",
+            "en": "Una norma: dos veces al día"
+          },
+          {
+            "es": "Should I take it with water?",
+            "en": "Pedir consejo"
+          }
+        ]
+      },
+      {
+        "title": "Ser educado en el médico",
+        "text": "En inglés, “you” sirve para tú y para usted. La educación se muestra con palabras pequeñas: please, thank you y “Could you …?” para pedir algo. Puedes llamar “doctor” al médico: “Thank you, doctor.” En la farmacia puedes decir “sir” a un hombre o “ma'am” a una mujer, pero con “Excuse me” y “please” basta. “I've had a cough for three days” usa “for” para decir cuánto tiempo: for two days, for a week.",
+        "examples": [
+          {
+            "es": "Thank you, doctor",
+            "en": "Dar las gracias al médico"
+          },
+          {
+            "es": "Could you say that again?",
+            "en": "Pedir algo con educación"
+          },
+          {
+            "es": "I've had a cough for three days",
+            "en": "Tengo tos desde hace tres días"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Should",
+        "tip": "La l no suena y la vocal es una u corta y relajada, como la oo de book: SHUD. En una frase se debilita aún más, como la a de about: you-shuhd-REST. Pon la fuerza en el verbo que va después, no en “should”."
+      },
+      {
+        "word": "Doctor / medicine",
+        "tip": "Marca la primera parte y deja el resto suave: DOK-ter, MED-ih-sin. No cargues el final como en español (docTOR, mediCINE). Los estadounidenses pronuncian la r final de “doctor” con la lengua doblada hacia atrás, sin tocar nada: no es la r española."
+      },
+      {
+        "word": "Headache",
+        "tip": "“Ache” suena como la letra A en inglés (ei) más k: HED-eik. Aquí la ch suena k, no como la ch de “chico” o de cheese. Empieza “head” con un soplo suave, como al empañar un cristal: que se oiga, pero sin la fuerza de la j."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Una tienda que vende medicamentos",
+        "spain": "Pharmacy / drugstore",
+        "latam": "Chemist's",
+        "note": "En EE. UU. se suele decir “the drugstore” o “the pharmacy”, como CVS o Walgreens. En un drugstore también venden snacks, tarjetas y champú."
+      },
+      {
+        "en": "Estar resfriado",
+        "spain": "I have a cold",
+        "latam": "I've got a cold",
+        "note": "En EE. UU. se dicen las dos, pero lo más común es “I have a cold”. Al hablar rápido: “I've gotta cold.”"
+      },
+      {
+        "en": "El sitio donde ves a tu médico",
+        "spain": "The doctor's office",
+        "latam": "The surgery",
+        "note": "En EE. UU., “surgery” es una operación, no un lugar. Se dice “I'm at the doctor's” o “I have a doctor's appointment.”"
+      },
+      {
+        "en": "Una pastilla común para el dolor y la fiebre",
+        "spain": "Acetaminophen (Tylenol)",
+        "latam": "Paracetamol",
+        "note": "En una farmacia de EE. UU., pide “Tylenol” o “something for a headache”."
+      },
+      {
+        "en": "Urgencias del hospital",
+        "spain": "The ER",
+        "latam": "A&E",
+        "note": "En EE. UU. se dice “the E-R”. En una emergencia en EE. UU., llama al 911."
+      }
+    ]
+  }
+}
