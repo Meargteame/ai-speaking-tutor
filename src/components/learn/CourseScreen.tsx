@@ -183,14 +183,15 @@ function Today({ u }: { u: Unit }) {
     ...(!storyDone && lead !== "story" ? [{ href: "/story", t: "Read a story" }] : []),
     { href: "/free-talk", t: "Practice speaking" },
   ];
+  const setUp = !onboarded && !welcomeHidden && u.status !== "done";
   return (
     <>
-      {!onboarded && !welcomeHidden && u.status !== "done" && (
+      {setUp && (
         <section className="flex items-center gap-4 rounded-2xl bg-primary-soft p-4 lg:py-1.5">
           <div className="min-w-0 flex-1 lg:flex lg:items-center lg:justify-between lg:gap-4">
             <div>
             <h2 className="font-display text-xl leading-tight">Let’s set up your course</h2>
-            <p>Tell Maya your goal and time. About 2 minutes.</p>
+            <p className="short:lg:hidden">Tell Maya your goal and time. About 2 minutes.</p>
             </div>
             <Link href="/onboarding" className={cx(buttonClasses("secondary", "md"), "mt-2 lg:mt-0 lg:shrink-0")}>Set it up</Link>
           </div>
@@ -201,7 +202,7 @@ function Today({ u }: { u: Unit }) {
       {lead === "account" && <Lead art="maya-happy" title="Keep your progress" note={`You’ve used your ${GUEST_LESSON_LIMIT} free lessons. Create a free account to carry on.`} href="/sign-up?next=/course" go="Create account" />}
       {lead === "review" && <Lead art="momo-cards" title="Nice work!" note="Today’s lesson is done. Next, a short review with Momo." href="/review" go={`Review ${phrases}`} />}
       {lead === "story" && <Lead art="sunny-read" title="Nice work!" note="Today’s lesson is done. Next, a short story with Sunny." href="/story" go="Read a story" />}
-      <Stops u={u} quiet={lead !== null} />
+      <Stops u={u} quiet={lead !== null} tight={setUp || lead !== null} />
       <nav aria-label="Also today" className="flex flex-wrap items-center gap-x-5 border-t-2 border-line pt-3 lg:pt-1.5">
         <span className="font-bold">Also today</span>
         {also.map((a) => <Link key={a.href} href={a.href} className="inline-flex min-h-11 items-center font-bold text-accent-ink underline underline-offset-4">{a.t}</Link>)}
@@ -255,12 +256,12 @@ const COIN = 78;
 const part = (px: number) => `calc(var(--coin) * ${px / COIN})`;
 
 /** A unit's lessons and its checkpoint, as named stops down a line. `quiet`: something else has the page's big button. */
-function Stops({ u, quiet }: { u: Unit; quiet?: boolean }) {
+function Stops({ u, quiet, tight }: { u: Unit; quiet?: boolean; /** Something sits above the stops: smaller coins on a computer, so it all still fits the window. */ tight?: boolean }) {
   const { meta, lessonContent } = useActiveCourse();
   const names = [...u.lessons, "Checkpoint with Maya"];
   const [face, base] = coins[(u.id - 1) % coins.length];
   return (
-    <ol aria-label={`Unit ${u.id} lessons`} className="my-auto [--coin:78px] lg:[--coin:min(78px,6.6dvh)]">
+    <ol aria-label={`Unit ${u.id} lessons`} className={cx("my-auto [--coin:78px] [--line:22px] lg:[--coin:min(78px,5.8dvh)] lg:[--line:clamp(10px,9dvh-50px,20px)]", !tight && "xl:[--coin:min(78px,6.6dvh)]")}>
       {names.map((name, k) => {
         const check = k === names.length - 1;
         const x = bend[k % bend.length];
@@ -291,8 +292,8 @@ function Stops({ u, quiet }: { u: Unit; quiet?: boolean }) {
           </span>
         );
         return (
-          <li key={name} aria-current={now ? "step" : undefined} className="relative pb-3 lg:pb-[min(0.75rem,0.9dvh)]">
-            {/* The line to the next stop, from the middle of one coin to the middle of the other. */}
+          <li key={name} aria-current={now ? "step" : undefined} className="relative pb-3 lg:pb-[min(0.75rem,0.9dvh)]" style={check ? undefined : { minHeight: `calc(${part(72)} + var(--line))` }}>
+            {/* The line to the next stop, from the middle of one coin to the middle of the other. At least --line of it shows between them. */}
             {!check && (
               <svg aria-hidden="true" focusable="false" className="pointer-events-none absolute left-0 h-full overflow-visible" style={{ top: part(36), width: part(COIN + 40) }} viewBox={`0 0 ${COIN + 40} 100`} preserveAspectRatio="none">
                 <path d={`M${x + COIN / 2} 0C${x + COIN / 2} 50 ${next + COIN / 2} 50 ${next + COIN / 2} 100`} fill="none" stroke="var(--color-line)" strokeWidth="12" vectorEffect="non-scaling-stroke" />
@@ -312,7 +313,7 @@ function Stops({ u, quiet }: { u: Unit; quiet?: boolean }) {
                 <Link href={href} aria-hidden="true" tabIndex={-1} className="group shrink-0">{coin}</Link>
                 <div className="min-w-0 flex-1 pb-4 lg:pb-[min(1rem,0.5dvh)]">
                   <p className="font-bold text-ink-muted">{check ? "Last stop in this unit" : `Lesson ${k + 1} of ${u.lessons.length}`}</p>
-                  <h2 className="font-display text-3xl leading-tight text-balance lg:text-4xl">{name}</h2>
+                  <h2 className={cx("font-display text-3xl leading-tight text-balance", !tight && "lg:text-4xl")}>{name}</h2>
                   {check ? <p>A short role-play. Pass it to open the next unit.</p> : <p lang={meta.htmlLang} className="text-xl font-bold text-accent-ink">{lessonContent(u.id, k).phrases[0]?.es}</p>}
                   <Link href={href} aria-label={`${check ? "Start checkpoint" : "Start lesson"}: ${name}`} className={cx(buttonClasses("primary", "xl"), "mt-3 lg:mt-[min(0.75rem,1dvh)]")}>{check ? "Start checkpoint" : "Start lesson"}</Link>
                 </div>
