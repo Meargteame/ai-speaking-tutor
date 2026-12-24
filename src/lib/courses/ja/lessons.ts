@@ -1486,8 +1486,8 @@ export const asks: Record<number, Ask[]> = {
   accept: ["eigo de nan desu ka", "nan desu ka", "tabemono desu ka", "tabemono no namae desu ka", "ookii mono desu ka", "chiisai mono desu ka", "mou ichido onegaishimasu"],
   hint: "Hasami wa eigo de nan desu ka?",
   tip: "You don't know hasami. Ask: “Eigo de nan desu ka?” or guess: “Chiisai mono desu ka?”",
-  reply: "Eigo de “scissors” desu. Chiisai mono desu. Kami o kirimasu yo.",
-  replyEn: "In English it's “scissors”. It's a small thing. You cut paper with it.",
+  reply: "Chiisai mono desu. Kami o kirimasu yo.",
+  replyEn: "It's a small thing. You cut paper with it.",
 },
     {
   q: "Shumi wa nan desu ka?",
