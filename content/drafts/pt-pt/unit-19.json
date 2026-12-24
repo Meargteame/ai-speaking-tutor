@@ -1,0 +1,564 @@
+{
+  "id": 19,
+  "topic": "Last weekend (level A2)\nGrammar for this unit: pretérito perfeito (fui, fiz).\nThe learner should be able to say: I can say what I did; I can say how it was.\nCheckpoint role-play (tell me about, played by sunny): Telling a friend about your weekend (Sunny).\nThe guide covers: Pretérito perfeito of ir and fazer: fui, fiz; Ontem, no sábado, no domingo: when it happened; Foi + adjective: how it was.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Yesterday: Ontem fiquei em casa (Yesterday I stayed home); Vi um filme (I watched a movie); Cozinhei (I cooked)\n2. Where you went: Fui à praia (I went to the beach); Fui ao cinema com amigos (I went to the movies with friends); Fomos a um restaurante (We went to a restaurant)\n3. How was it?: Foi ótimo (It was great); Foi divertido (It was fun); Não foi muito bom (It wasn't very good)\n4. When it happened: No sábado (On Saturday); Na sexta-feira à noite (On Friday night); No domingo de manhã (On Sunday morning)\n5. Review: No sábado fui à praia (On Saturday I went to the beach); Foi ótimo (It was great); Vi um filme (I watched a movie)",
+  "unit": {
+    "title": "Last weekend",
+    "goal": "Say what you did, where you went and how it was",
+    "example": "No sábado fui à praia. Foi ótimo!",
+    "canDo": "I can say what I did and how it was",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Yesterday",
+      "phrases": [
+        {
+          "es": "Ontem fiquei em casa",
+          "en": "Yesterday I stayed home"
+        },
+        {
+          "es": "Vi um filme",
+          "en": "I watched a movie"
+        },
+        {
+          "es": "Cozinhei",
+          "en": "I cooked"
+        },
+        {
+          "es": "Descansei",
+          "en": "I rested"
+        },
+        {
+          "es": "Ouvi música",
+          "en": "I listened to music"
+        },
+        {
+          "es": "O que fizeste ontem?",
+          "en": "What did you do yesterday?"
+        }
+      ],
+      "speak": {
+        "es": "Ontem fiquei em casa",
+        "en": "Yesterday I stayed home"
+      },
+      "tip": "“Ontem” starts with a nasal sound and ends softly, through the nose: OHN-taym. “Fiquei” is fee-KAY, with the stress at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Olá! O que fizeste ontem?",
+        "en": "Hi! What did you do yesterday?",
+        "accept": [
+          "fiquei em casa",
+          "fiquei _ casa",
+          "vi um filme",
+          "vi _ filme",
+          "vi _",
+          "cozinhei",
+          "descansei",
+          "ouvi musica",
+          "ouvi _",
+          "fui _",
+          "fui a _",
+          "fui ao _",
+          "trabalhei",
+          "li _",
+          "nada"
+        ],
+        "hint": "Ontem fiquei em casa e vi um filme.",
+        "tip": "Say one or two things you did: “Fiquei em casa”, “Vi um filme”, “Cozinhei”.",
+        "reply": "Ah, sim? Eu descansei.",
+        "replyEn": "Oh, really? I rested."
+      }
+    },
+    {
+      "title": "Where you went",
+      "phrases": [
+        {
+          "es": "Fui à praia",
+          "en": "I went to the beach"
+        },
+        {
+          "es": "Fui ao cinema com amigos",
+          "en": "I went to the movies with friends"
+        },
+        {
+          "es": "Fomos a um restaurante",
+          "en": "We went to a restaurant"
+        },
+        {
+          "es": "Fomos ao Porto",
+          "en": "We went to Porto"
+        },
+        {
+          "es": "Fui visitar a minha avó",
+          "en": "I went to visit my grandmother"
+        },
+        {
+          "es": "Onde foste?",
+          "en": "Where did you go?"
+        }
+      ],
+      "speak": {
+        "es": "Fui ao cinema com amigos",
+        "en": "I went to the movies with friends"
+      },
+      "tip": "“Fui” is one quick syllable: FWEE. “Ao” sounds like “ow” in “cow”, and it joins the next word: fwee-ow-see-NAY-ma. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Onde foste no fim de semana?",
+        "en": "Where did you go on the weekend?",
+        "accept": [
+          "fui a _",
+          "fui ao _",
+          "fui a _ _",
+          "fui ao _ _",
+          "fomos a _",
+          "fomos ao _",
+          "fomos a _ _",
+          "fui visitar _",
+          "fui _",
+          "fiquei em casa",
+          "fiquei _ casa",
+          "praia",
+          "cinema",
+          "restaurante",
+          "a praia",
+          "ao cinema",
+          "a um restaurante",
+          "ao porto",
+          "porto",
+          "ao restaurante"
+        ],
+        "hint": "Fui à praia com amigos.",
+        "tip": "Say where you went: “Fui à praia”, “Fui ao cinema”, “Fomos a um restaurante”.",
+        "reply": "Que bom! Eu fui ao cinema.",
+        "replyEn": "How nice! I went to the movies."
+      }
+    },
+    {
+      "title": "How was it?",
+      "phrases": [
+        {
+          "es": "Como foi?",
+          "en": "How was it?"
+        },
+        {
+          "es": "Foi ótimo",
+          "en": "It was great"
+        },
+        {
+          "es": "Foi divertido",
+          "en": "It was fun"
+        },
+        {
+          "es": "Foi muito bom",
+          "en": "It was very good"
+        },
+        {
+          "es": "Não foi muito bom",
+          "en": "It wasn't very good"
+        },
+        {
+          "es": "Foi aborrecido",
+          "en": "It was boring"
+        }
+      ],
+      "speak": {
+        "es": "Foi divertido",
+        "en": "It was fun"
+      },
+      "tip": "In “divertido” the stress is on TEE, and the final o sounds like a short “oo”: dee-ver-TEE-doo. The d between vowels is soft, close to “th” in “this”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Fui ao cinema ontem. E o teu fim de semana, como foi?",
+        "en": "I went to the movies yesterday. And your weekend, how was it?",
+        "accept": [
+          "foi otimo",
+          "foi bom",
+          "foi _ bom",
+          "foi divertido",
+          "foi _ divertido",
+          "foi aborrecido",
+          "foi _ aborrecido",
+          "nao foi _ bom",
+          "nao foi bom",
+          "foi _",
+          "otimo",
+          "bom",
+          "muito bom",
+          "divertido",
+          "aborrecido"
+        ],
+        "hint": "Foi ótimo!",
+        "tip": "Say how it was: “Foi ótimo”, “Foi divertido” or “Não foi muito bom”.",
+        "reply": "Ah, sim? O meu foi divertido.",
+        "replyEn": "Oh, really? Mine was fun."
+      }
+    },
+    {
+      "title": "When it happened",
+      "phrases": [
+        {
+          "es": "No sábado",
+          "en": "On Saturday"
+        },
+        {
+          "es": "Na sexta-feira à noite",
+          "en": "On Friday night"
+        },
+        {
+          "es": "No domingo de manhã",
+          "en": "On Sunday morning"
+        },
+        {
+          "es": "No sábado à tarde",
+          "en": "On Saturday afternoon"
+        },
+        {
+          "es": "Ontem à noite",
+          "en": "Last night"
+        },
+        {
+          "es": "Quando foste?",
+          "en": "When did you go?"
+        }
+      ],
+      "speak": {
+        "es": "Na sexta-feira à noite",
+        "en": "On Friday night"
+      },
+      "tip": "In Portugal an s before a t sounds like “sh”: SAYSH-ta. The final e in “noite” is almost silent: NOYT. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quando foste ao cinema?",
+        "en": "When did you go to the movies?",
+        "accept": [
+          "no sabado",
+          "no domingo",
+          "na sexta feira",
+          "na _ feira",
+          "na _",
+          "no _",
+          "ontem",
+          "ontem a noite",
+          "a noite",
+          "no sabado a tarde",
+          "no domingo de manha",
+          "de manha",
+          "a tarde",
+          "fui _",
+          "nunca",
+          "nao fui",
+          "sabado",
+          "domingo",
+          "sexta",
+          "sexta feira"
+        ],
+        "hint": "No sábado à tarde.",
+        "tip": "Say when: “No sábado”, “Na sexta-feira à noite”, “Ontem à noite”.",
+        "reply": "Ah, e foi bom?",
+        "replyEn": "Oh, and was it good?"
+      }
+    },
+    {
+      "title": "Weekend review",
+      "phrases": [
+        {
+          "es": "No sábado fui à praia",
+          "en": "On Saturday I went to the beach"
+        },
+        {
+          "es": "Foi ótimo",
+          "en": "It was great"
+        },
+        {
+          "es": "Vi um filme",
+          "en": "I watched a movie"
+        },
+        {
+          "es": "Ontem fiquei em casa",
+          "en": "Yesterday I stayed home"
+        },
+        {
+          "es": "Fomos a um restaurante",
+          "en": "We went to a restaurant"
+        },
+        {
+          "es": "Como foi o fim de semana?",
+          "en": "How was the weekend?"
+        }
+      ],
+      "speak": {
+        "es": "No sábado fui à praia",
+        "en": "On Saturday I went to the beach"
+      },
+      "tip": "“Praia” sounds like PRY-a, with a tapped r, like the tt in American “better”. “À” is an open “ah”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Olá! Como foi o teu fim de semana?",
+        "en": "Hi! How was your weekend?",
+        "accept": [
+          "foi otimo",
+          "foi bom",
+          "foi _ bom",
+          "foi divertido",
+          "foi aborrecido",
+          "nao foi _ bom",
+          "nao foi bom",
+          "fui a _",
+          "fui ao _",
+          "fui a _ _",
+          "fomos a _",
+          "fomos ao _",
+          "fiquei em casa",
+          "fiquei _ casa",
+          "vi um filme",
+          "vi _",
+          "cozinhei",
+          "descansei",
+          "otimo",
+          "divertido",
+          "bom",
+          "fui _",
+          "ouvi _",
+          "foi _",
+          "fomos _"
+        ],
+        "hint": "Foi ótimo! No sábado fui à praia.",
+        "tip": "Say how it was and one thing you did: “Foi ótimo! No sábado fui à praia.”",
+        "reply": "Ah, sim? Eu fiquei em casa.",
+        "replyEn": "Oh, really? I stayed home."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Fui ao cinema com amigos",
+      "words": [
+        "uns"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Last weekend",
+    "who": "Sunny, your friend",
+    "kind": "sunny",
+    "prop": "",
+    "scene": "It is Monday. You meet your friend Sunny at a café in Lisbon. Tell Sunny what you did, where you went, when, and how it was.",
+    "headline": "You can say what you did and how it was",
+    "tasks": [
+      {
+        "id": "did",
+        "label": "Say what you did",
+        "doneWhen": "You said one thing you did"
+      },
+      {
+        "id": "went",
+        "label": "Say where you went",
+        "doneWhen": "You named a place you went to"
+      },
+      {
+        "id": "when",
+        "label": "Say when",
+        "doneWhen": "You said a day or a time of day"
+      },
+      {
+        "id": "how",
+        "label": "Say how it was",
+        "doneWhen": "You said how it was with “Foi…”"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Olá! Tudo bem? O que fizeste na sexta-feira à noite?",
+        "en": "Hi! All good? What did you do on Friday night?",
+        "you": "Fiquei em casa e vi um filme.",
+        "keys": [
+          "fiquei",
+          "vi",
+          "cozinhei",
+          "descansei",
+          "ouvi",
+          "casa",
+          "filme",
+          "musica",
+          "trabalhei",
+          "fui",
+          "fomos"
+        ],
+        "hint": "Fiquei em casa e cozinhei.",
+        "note": "",
+        "completes": "did"
+      },
+      {
+        "waiter": "Que bom! E no fim de semana, onde foste?",
+        "en": "How nice! And on the weekend, where did you go?",
+        "you": "Fui à praia com amigos.",
+        "keys": [
+          "fui",
+          "fomos",
+          "praia",
+          "cinema",
+          "restaurante",
+          "porto",
+          "avo",
+          "visitar"
+        ],
+        "hint": "Fui ao cinema com amigos.",
+        "note": "Or “Fomos a um restaurante” if you went with others.",
+        "completes": "went"
+      },
+      {
+        "waiter": "Que fixe! Quando foste?",
+        "en": "How cool! When did you go?",
+        "you": "No sábado à tarde.",
+        "keys": [
+          "sabado",
+          "domingo",
+          "sexta",
+          "ontem",
+          "manha",
+          "tarde",
+          "noite"
+        ],
+        "hint": "No domingo de manhã.",
+        "note": "A short answer is fine: just the day.",
+        "completes": "when"
+      },
+      {
+        "waiter": "E como foi?",
+        "en": "And how was it?",
+        "you": "Foi ótimo!",
+        "keys": [
+          "foi",
+          "otimo",
+          "otima",
+          "bom",
+          "boa",
+          "divertido",
+          "divertida",
+          "aborrecido",
+          "aborrecida"
+        ],
+        "hint": "Foi divertido!",
+        "note": "Or “Não foi muito bom” if it wasn't good.",
+        "completes": "how"
+      }
+    ],
+    "closing": {
+      "waiter": "Que bom! Fico contente.",
+      "en": "How nice! I'm glad."
+    },
+    "words": [
+      "fiquei",
+      "praia",
+      "divertido"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you did last weekend, where you went, when, and how it was.",
+    "notes": [
+      {
+        "title": "Fui, fiz: the past of ir and fazer",
+        "text": "To talk about a finished action, Portuguese uses the pretérito perfeito. Ir (to go) is irregular: fui (I went), foste (you went), foi (he or she went), fomos (we went). Fazer (to do, to make) is irregular too: fiz (I did), fizeste (you did). Many other verbs are regular. For -ar verbs, drop -ar and add -ei for “I”: descansar → descansei, cozinhar → cozinhei. Ficar becomes fiquei: the c changes to qu to keep the hard k sound. For “we”, add -ámos: ficámos, descansámos. Ver (to see) gives vi, and ouvir (to hear) gives ouvi.",
+        "examples": [
+          {
+            "es": "Fui à praia",
+            "en": "I went to the beach"
+          },
+          {
+            "es": "Fomos a um restaurante",
+            "en": "We went to a restaurant"
+          },
+          {
+            "es": "O que fizeste ontem?",
+            "en": "What did you do yesterday?"
+          },
+          {
+            "es": "Ontem fiquei em casa",
+            "en": "Yesterday I stayed home"
+          }
+        ]
+      },
+      {
+        "title": "Ontem, no sábado, no domingo: when it happened",
+        "text": "Ontem means yesterday. For a day of the week, use no or na. These are short forms: em + o = no, em + a = na. Sábado and domingo are masculine, so you say no sábado and no domingo. The weekdays ending in -feira are feminine, so you say na sexta-feira. To add the part of the day, say de manhã (in the morning), à tarde (in the afternoon) or à noite (at night). You can put the time words at the start or at the end of the sentence.",
+        "examples": [
+          {
+            "es": "No sábado fui à praia",
+            "en": "On Saturday I went to the beach"
+          },
+          {
+            "es": "Na sexta-feira à noite",
+            "en": "On Friday night"
+          },
+          {
+            "es": "No domingo de manhã",
+            "en": "On Sunday morning"
+          },
+          {
+            "es": "Ontem à noite",
+            "en": "Last night"
+          }
+        ]
+      },
+      {
+        "title": "Foi + adjective: how it was",
+        "text": "Foi is also the past of ser (to be), so it means “it was” as well as “he went” or “she went”. The rest of the sentence shows which one you mean. To say how something was, use foi + a describing word: foi ótimo, foi divertido. To ask, say “Como foi?” For “it wasn’t”, put não before foi.",
+        "examples": [
+          {
+            "es": "Como foi?",
+            "en": "How was it?"
+          },
+          {
+            "es": "Foi ótimo",
+            "en": "It was great"
+          },
+          {
+            "es": "Foi divertido",
+            "en": "It was fun"
+          },
+          {
+            "es": "Não foi muito bom",
+            "en": "It wasn't very good"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Fui",
+        "tip": "One quick syllable, like “fwee”: FWEE. Fomos is FOH-moosh, with a soft “sh” at the end."
+      },
+      {
+        "word": "Ontem",
+        "tip": "Start with a nasal “oh” and end softly through the nose. Don’t say a clear m: OHN-taym."
+      },
+      {
+        "word": "Sexta-feira",
+        "tip": "In Portugal, s before a t sounds like “sh”: SAYSH-ta FAY-ra. The r is a quick tap, like the tt in American “better”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "What did you do yesterday?",
+        "spain": "O que fizeste ontem?",
+        "latam": "O que você fez ontem?",
+        "note": "In Portugal, friends use tu with the -ste ending (fizeste, foste). Brazil uses você."
+      },
+      {
+        "en": "I watched a movie",
+        "spain": "Vi um filme",
+        "latam": "Assisti (a) um filme",
+        "note": "Vi um filme is understood in Brazil too."
+      },
+      {
+        "en": "It was boring",
+        "spain": "Foi aborrecido",
+        "latam": "Foi chato",
+        "note": "In Portugal, chato is also used, but it often means annoying."
+      },
+      {
+        "en": "It was cool",
+        "spain": "Foi fixe",
+        "latam": "Foi legal",
+        "note": ""
+      }
+    ]
+  }
+}

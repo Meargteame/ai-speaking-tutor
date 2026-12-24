@@ -1,0 +1,491 @@
+{
+  "id": 2,
+  "topic": "At the café (level A1)\nGrammar for this unit: um/uma; queria.\nThe learner should be able to say: I can order a drink and food; I can ask the price; I can pay.\nCheckpoint role-play (get it done, played by sunny): Ordering at a coffee shop counter (Sunny).\nThe guide covers: Um / uma: the article matches the noun (um café, uma água); Queria + noun is the polite way to order; Euros and cêntimos: Portugal's money.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Ordering a drink: Um café, por favor (A coffee, please); Queria um sumo de laranja (I'd like an orange juice); Uma água, por favor (A water, please)\n2. Ordering food: Um pastel de nata (A custard tart); Queria uma sandes (I'd like a sandwich); Uma fatia de bolo (A slice of cake)\n3. Asking the price: Quanto custa? (How much is it?); Quanto é? (How much is it (total)?); São três euros e vinte (That's three euros twenty)\n4. Paying: A conta, por favor (The check, please); Posso pagar com cartão? (Can I pay by card?); Aqui tem (Here you are)\n5. Review: Um café, por favor (A coffee, please); Queria um pastel de nata (I'd like a custard tart); A conta, por favor (The check, please)",
+  "unit": {
+    "title": "At the café",
+    "goal": "Order a drink and food, ask the price, pay",
+    "example": "Um café, por favor. A conta, por favor.",
+    "canDo": "I can order a drink and food, ask the price and pay",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Ordering a drink",
+      "phrases": [
+        {
+          "es": "Um café",
+          "en": "A coffee"
+        },
+        {
+          "es": "Um chá",
+          "en": "A tea"
+        },
+        {
+          "es": "Uma água",
+          "en": "A water"
+        },
+        {
+          "es": "Um café, por favor",
+          "en": "A coffee, please"
+        },
+        {
+          "es": "Uma água, por favor",
+          "en": "A water, please"
+        },
+        {
+          "es": "Queria um sumo de laranja",
+          "en": "I'd like an orange juice"
+        }
+      ],
+      "speak": {
+        "es": "Queria um sumo de laranja",
+        "en": "I'd like an orange juice"
+      },
+      "tip": "Say “queria” as kuh-REE-uh, with a light first sound. A final -o sounds like a short “oo”: SOO-moo. Then luh-RAN-zhuh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Olá! O que vai beber?",
+        "en": "Hi! What would you like to drink?",
+        "accept": [
+          "cafe",
+          "cha",
+          "agua",
+          "sumo",
+          "laranja",
+          "sumo de laranja"
+        ],
+        "hint": "Um café, por favor.",
+        "tip": "Choose a drink: “Um café”, “Um chá”, “Uma água” or “Um sumo de laranja”.",
+        "reply": "Muito bem! Já vem.",
+        "replyEn": "Very good! Coming right up."
+      }
+    },
+    {
+      "title": "Ordering food",
+      "phrases": [
+        {
+          "es": "Um pastel de nata",
+          "en": "A custard tart"
+        },
+        {
+          "es": "Uma sandes",
+          "en": "A sandwich"
+        },
+        {
+          "es": "Uma torrada",
+          "en": "A piece of toast"
+        },
+        {
+          "es": "Uma fatia de bolo",
+          "en": "A slice of cake"
+        },
+        {
+          "es": "Queria uma sandes",
+          "en": "I'd like a sandwich"
+        },
+        {
+          "es": "Um café e um pastel de nata",
+          "en": "A coffee and a custard tart"
+        }
+      ],
+      "speak": {
+        "es": "Um pastel de nata",
+        "en": "A custard tart"
+      },
+      "tip": "In “pastel” the s comes before a consonant, so it sounds like “sh”, and the stress is at the end: pash-TEL. Then NAH-tuh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "E para comer?",
+        "en": "And to eat?",
+        "accept": [
+          "pastel",
+          "pastel de nata",
+          "nata",
+          "sandes",
+          "torrada",
+          "bolo",
+          "fatia de bolo"
+        ],
+        "hint": "Queria um pastel de nata, por favor.",
+        "tip": "Choose some food: “Um pastel de nata”, “Uma sandes”, “Uma torrada” or “Uma fatia de bolo”.",
+        "reply": "Ótima escolha!",
+        "replyEn": "Great choice!"
+      }
+    },
+    {
+      "title": "Asking the price",
+      "phrases": [
+        {
+          "es": "Quanto custa?",
+          "en": "How much is it?"
+        },
+        {
+          "es": "Quanto é?",
+          "en": "How much is it (total)?"
+        },
+        {
+          "es": "Quanto custa um café?",
+          "en": "How much is a coffee?"
+        },
+        {
+          "es": "Custa um euro",
+          "en": "It costs one euro"
+        },
+        {
+          "es": "São três euros e vinte",
+          "en": "That's three euros twenty"
+        },
+        {
+          "es": "São cinquenta cêntimos",
+          "en": "That's fifty cents"
+        }
+      ],
+      "speak": {
+        "es": "Quanto é?",
+        "en": "How much is it (total)?"
+      },
+      "tip": "Hum the “an” in “quanto” through your nose: KWAN-too. The “é” is open, like “eh”. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Aqui tem o seu café. Mais alguma coisa?",
+        "en": "Here is your coffee. Anything else?",
+        "accept": [
+          "quanto e",
+          "quanto custa",
+          "quanto",
+          "obrigado quanto e",
+          "obrigada quanto e"
+        ],
+        "hint": "Obrigado. Quanto é?",
+        "tip": "Ask the price: “Quanto é?” or “Quanto custa?”",
+        "reply": "São dois euros e vinte.",
+        "replyEn": "That's two euros twenty."
+      }
+    },
+    {
+      "title": "Paying",
+      "phrases": [
+        {
+          "es": "A conta, por favor",
+          "en": "The check, please"
+        },
+        {
+          "es": "Posso pagar com cartão?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "es": "Pago com cartão",
+          "en": "I'll pay by card"
+        },
+        {
+          "es": "Pago em dinheiro",
+          "en": "I'll pay in cash"
+        },
+        {
+          "es": "Aqui tem",
+          "en": "Here you are"
+        },
+        {
+          "es": "Fique com o troco",
+          "en": "Keep the change"
+        }
+      ],
+      "speak": {
+        "es": "Posso pagar com cartão?",
+        "en": "Can I pay by card?"
+      },
+      "tip": "The “-ão” in “cartão” is a nasal sound: say “ow” and let it go through your nose, with no clear n at the end: kar-TOW. Hear it slowly, then try again.",
+      "ask": {
+        "q": "São seis euros. Com cartão ou em dinheiro?",
+        "en": "That's six euros. By card or in cash?",
+        "accept": [
+          "cartao",
+          "dinheiro",
+          "pago com cartao",
+          "pago em dinheiro",
+          "posso pagar com cartao"
+        ],
+        "hint": "Pago com cartão.",
+        "tip": "Say how you will pay: “Pago com cartão” or “Pago em dinheiro”.",
+        "reply": "Obrigada! Aqui tem.",
+        "replyEn": "Thank you! Here you are."
+      }
+    },
+    {
+      "title": "Café review",
+      "phrases": [
+        {
+          "es": "Um café, por favor",
+          "en": "A coffee, please"
+        },
+        {
+          "es": "Queria um pastel de nata",
+          "en": "I'd like a custard tart"
+        },
+        {
+          "es": "Quanto é?",
+          "en": "How much is it (total)?"
+        },
+        {
+          "es": "A conta, por favor",
+          "en": "The check, please"
+        },
+        {
+          "es": "Pago com cartão",
+          "en": "I'll pay by card"
+        },
+        {
+          "es": "Muito obrigado",
+          "en": "Thank you very much"
+        }
+      ],
+      "speak": {
+        "es": "Um café e um pastel de nata, por favor",
+        "en": "A coffee and a custard tart, please"
+      },
+      "tip": "Join “café e um” in one smooth flow: ka-FEH ee oo. Say the “um” as a short “oo” through your nose, with no n or g at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bom dia! O que vai ser?",
+        "en": "Good morning! What will it be?",
+        "accept": [
+          "cafe",
+          "cha",
+          "agua",
+          "sumo",
+          "laranja",
+          "pastel",
+          "nata",
+          "sandes",
+          "torrada",
+          "bolo"
+        ],
+        "hint": "Um café e um pastel de nata, por favor.",
+        "tip": "Order something: a drink, some food, or both.",
+        "reply": "Muito bem! Já vem.",
+        "replyEn": "Very good! Coming right up."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Quanto custa?",
+      "Quanto é?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Muito obrigado",
+      "words": [
+        "obrigada"
+      ]
+    },
+    {
+      "phrase": "São três euros e vinte",
+      "words": [
+        "3",
+        "20"
+      ]
+    },
+    {
+      "phrase": "São cinquenta cêntimos",
+      "words": [
+        "50"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the café",
+    "who": "the server",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You are at the counter of a café in Lisbon. Order a drink and something to eat, ask how much it is, and pay.",
+    "headline": "You can order a drink and food, ask the price and pay",
+    "tasks": [
+      {
+        "id": "drink",
+        "label": "Order a drink",
+        "doneWhen": "You named a drink"
+      },
+      {
+        "id": "food",
+        "label": "Order food",
+        "doneWhen": "You named something to eat"
+      },
+      {
+        "id": "price",
+        "label": "Ask the price",
+        "doneWhen": "You asked in Portuguese"
+      },
+      {
+        "id": "pay",
+        "label": "Pay",
+        "doneWhen": "You asked to pay by card, said how you will pay, or asked for the check"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bom dia! O que vai ser?",
+        "en": "Good morning! What will it be?",
+        "you": "Bom dia. Um café, por favor.",
+        "keys": [
+          "cafe",
+          "cha",
+          "agua",
+          "sumo",
+          "laranja"
+        ],
+        "hint": "",
+        "note": "Or “Queria um sumo de laranja” for an orange juice.",
+        "completes": "drink"
+      },
+      {
+        "waiter": "Muito bem. E para comer?",
+        "en": "Very good. And to eat?",
+        "you": "Queria um pastel de nata, por favor.",
+        "keys": [
+          "pastel",
+          "nata",
+          "sandes",
+          "torrada",
+          "bolo",
+          "fatia"
+        ],
+        "hint": "um pastel de nata",
+        "note": "",
+        "completes": "food"
+      },
+      {
+        "waiter": "Ótimo. Mais alguma coisa?",
+        "en": "Great. Anything else?",
+        "you": "Obrigado. Quanto é?",
+        "keys": [
+          "quanto"
+        ],
+        "hint": "",
+        "note": "“Quanto custa?” works too.",
+        "completes": "price"
+      },
+      {
+        "waiter": "São três euros e vinte.",
+        "en": "That's three euros twenty.",
+        "you": "Posso pagar com cartão?",
+        "keys": [
+          "cartao",
+          "dinheiro",
+          "pago",
+          "pagar",
+          "conta",
+          "aqui"
+        ],
+        "hint": "",
+        "note": "Or “Pago em dinheiro” for cash.",
+        "completes": "pay"
+      }
+    ],
+    "closing": {
+      "waiter": "Muito bem. Obrigada e bom dia!",
+      "en": "Very good. Thank you, and have a good day!"
+    },
+    "words": [
+      "pastel de nata",
+      "conta",
+      "cartão"
+    ]
+  },
+  "guide": {
+    "intro": "Ordering a drink and food, asking the price and paying.",
+    "notes": [
+      {
+        "title": "Um, uma, o, a",
+        "text": "Every noun is masculine or feminine, and the little word before it matches. Masculine: um café (a coffee), um chá (a tea), um pastel de nata (a custard tart). Feminine: uma água (a water), uma torrada (a piece of toast), uma fatia de bolo (a piece of cake). For “the”, say o or a: a conta (the check). Many words ending in -o are masculine and many ending in -a are feminine. But not all: uma sandes is feminine. So learn each word together with its um or uma.",
+        "examples": [
+          {
+            "es": "Um sumo de laranja",
+            "en": "An orange juice"
+          },
+          {
+            "es": "Uma sandes",
+            "en": "A sandwich"
+          },
+          {
+            "es": "A conta, por favor",
+            "en": "The check, please"
+          }
+        ]
+      },
+      {
+        "title": "Queria: the polite way to order",
+        "text": "“Queria” means “I would like”. Put it in front of what you want: queria + um or uma + the food or drink. It sounds friendly and polite, and you will hear it all the time in Portuguese cafés. You can also just name the thing and add “por favor”: “Um café, por favor.” Both are perfect.",
+        "examples": [
+          {
+            "es": "Queria um sumo de laranja",
+            "en": "I'd like an orange juice"
+          },
+          {
+            "es": "Queria uma sandes",
+            "en": "I'd like a sandwich"
+          },
+          {
+            "es": "Um café, por favor",
+            "en": "A coffee, please"
+          }
+        ]
+      },
+      {
+        "title": "Euros and cêntimos",
+        "text": "Portugal uses the euro. One euro has 100 cêntimos (cents). For a price, say the euros, then “e” (and), then the cêntimos: “três euros e vinte” is €3.20. People often leave out the word cêntimos at the end. When the amount is plural, use “são”: “São três euros e vinte”, “São cinquenta cêntimos.” For one euro, say “é” or “custa”: “É um euro”, “Custa um euro.”",
+        "examples": [
+          {
+            "es": "Quanto é?",
+            "en": "How much is it (total)?"
+          },
+          {
+            "es": "São três euros e vinte",
+            "en": "That's three euros twenty"
+          },
+          {
+            "es": "São cinquenta cêntimos",
+            "en": "That's fifty cents"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Pastel",
+        "tip": "An s before a consonant sounds like “sh”, and the stress is at the end: pash-TEL."
+      },
+      {
+        "word": "Cartão",
+        "tip": "-ão is a nasal sound: say “ow” through your nose, with no clear n at the end: kar-TOW."
+      },
+      {
+        "word": "Sumo",
+        "tip": "A final -o that is not stressed sounds like a short “oo”: SOO-moo. In the same way, “obrigado” ends in “oo”: oh-bree-GAH-doo."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A juice",
+        "spain": "Um sumo",
+        "latam": "Um suco",
+        "note": "In Portugal, “suco” is rarely used; say “sumo”."
+      },
+      {
+        "en": "A sandwich",
+        "spain": "Uma sandes (or uma sanduíche)",
+        "latam": "Um sanduíche",
+        "note": "In Portugal the word is feminine; in Brazil it is masculine."
+      },
+      {
+        "en": "Cents",
+        "spain": "Cêntimos (euros)",
+        "latam": "Centavos (reais)",
+        "note": "Different money: Portugal uses euros, Brazil uses reais."
+      },
+      {
+        "en": "A coffee",
+        "spain": "Um café (uma bica in Lisbon)",
+        "latam": "Um cafezinho",
+        "note": "In Portugal “um café” is a small, strong espresso."
+      }
+    ]
+  }
+}

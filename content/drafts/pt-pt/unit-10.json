@@ -1,0 +1,524 @@
+{
+  "id": 10,
+  "topic": "My home (level A1)\nGrammar for this unit: há and fica; place expressions.\nThe learner should be able to say: I can describe my home; I can say where things are; I can ask about a rental.\nCheckpoint role-play (find out, played by pip): Asking about an apartment to rent (Pip).\nThe guide covers: Há for what exists or what a place has, fica for where it is; Em cima de, ao lado de, debaixo de: place expressions; Renda, condomínio: renting words in Portugal.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Rooms: A sala (The living room); O quarto (The bedroom); A cozinha (The kitchen); A casa de banho (The bathroom)\n2. What it is like: A casa é grande (The house is big); Há dois quartos (There are two bedrooms); O apartamento é muito claro (The apartment is nice and bright)\n3. Where things are: O sofá fica na sala (The sofa is in the living room); O livro está em cima da mesa (The book is on the table); Ao lado da janela (Next to the window)\n4. Renting: Quanto é a renda? (How much is the rent?); Tem varanda? (Does it have a balcony?); O condomínio está incluído? (Are the building fees included?)\n5. Review: Há dois quartos (There are two bedrooms); A cozinha fica ao lado da sala (The kitchen is next to the living room); Quanto é a renda? (How much is the rent?)",
+  "unit": {
+    "title": "My home",
+    "goal": "Describe your home, say where things are, and ask about a place to rent",
+    "example": "Há dois quartos. Quanto é a renda?",
+    "canDo": "I can describe my home, say where things are and ask about a rental",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "Rooms",
+      "phrases": [
+        {
+          "es": "A sala",
+          "en": "The living room"
+        },
+        {
+          "es": "O quarto",
+          "en": "The bedroom"
+        },
+        {
+          "es": "A cozinha",
+          "en": "The kitchen"
+        },
+        {
+          "es": "A casa de banho",
+          "en": "The bathroom"
+        },
+        {
+          "es": "Vivo num apartamento",
+          "en": "I live in an apartment"
+        },
+        {
+          "es": "Vivo numa casa",
+          "en": "I live in a house"
+        }
+      ],
+      "speak": {
+        "es": "Vivo num apartamento",
+        "en": "I live in an apartment"
+      },
+      "tip": "In “num”, close your lips at the end, like a soft hum: noom. Then say a-par-ta-MEN-too, with a light “oo” at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Vives numa casa ou num apartamento?",
+        "en": "Do you live in a house or an apartment?",
+        "accept": [
+          "casa",
+          "apartamento",
+          "vivo numa casa",
+          "vivo num apartamento",
+          "numa casa",
+          "num apartamento"
+        ],
+        "hint": "Vivo num apartamento.",
+        "tip": "Say where you live: “Vivo numa casa” or “Vivo num apartamento”.",
+        "reply": "Fixe! Eu também.",
+        "replyEn": "Cool! Me too."
+      }
+    },
+    {
+      "title": "What it is like",
+      "phrases": [
+        {
+          "es": "A casa é grande",
+          "en": "The house is big"
+        },
+        {
+          "es": "O apartamento é pequeno",
+          "en": "The apartment is small"
+        },
+        {
+          "es": "Há dois quartos",
+          "en": "There are two bedrooms"
+        },
+        {
+          "es": "Há uma casa de banho",
+          "en": "There is one bathroom"
+        },
+        {
+          "es": "O apartamento é muito claro",
+          "en": "The apartment is nice and bright"
+        },
+        {
+          "es": "A sala é muito clara",
+          "en": "The living room is nice and bright"
+        }
+      ],
+      "speak": {
+        "es": "Há dois quartos",
+        "en": "There are two bedrooms"
+      },
+      "tip": "The h in “há” is silent: just AH. An s before a hard sound or at the end sounds like “sh”: AH DOYSH KWAR-toosh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quantos quartos há na tua casa?",
+        "en": "How many bedrooms are there in your home?",
+        "accept": [
+          "ha _ quartos",
+          "ha um quarto",
+          "ha 1 quarto",
+          "_ quartos",
+          "um quarto",
+          "1 quarto",
+          "tem _ quartos",
+          "tem um quarto",
+          "so um quarto"
+        ],
+        "hint": "Há … quartos.",
+        "tip": "Start with “Há” and add a number: “Há dois quartos”. For one, say “Há um quarto”.",
+        "reply": "Que bom! Obrigada.",
+        "replyEn": "How nice! Thank you."
+      }
+    },
+    {
+      "title": "Where things are",
+      "phrases": [
+        {
+          "es": "O sofá fica na sala",
+          "en": "The sofa is in the living room"
+        },
+        {
+          "es": "O livro está em cima da mesa",
+          "en": "The book is on the table"
+        },
+        {
+          "es": "Ao lado da janela",
+          "en": "Next to the window"
+        },
+        {
+          "es": "O gato está debaixo da cama",
+          "en": "The cat is under the bed"
+        },
+        {
+          "es": "A cama fica no quarto",
+          "en": "The bed is in the bedroom"
+        },
+        {
+          "es": "A mesa fica na cozinha",
+          "en": "The table is in the kitchen"
+        }
+      ],
+      "speak": {
+        "es": "O livro está em cima da mesa",
+        "en": "The book is on the table"
+      },
+      "tip": "“Em” is a nasal sound with no clear n: ayn. Then SEE-ma. In “mesa”, the s between vowels sounds like z: MAY-za. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Onde fica o sofá na tua casa?",
+        "en": "Where is the sofa in your home?",
+        "accept": [
+          "na sala",
+          "fica na sala",
+          "no quarto",
+          "fica no quarto",
+          "na cozinha",
+          "fica na cozinha",
+          "ao lado da janela",
+          "ao lado da _",
+          "ao lado do _",
+          "fica ao lado da _",
+          "fica ao lado do _",
+          "na _",
+          "no _",
+          "fica na _",
+          "fica no _",
+          "esta na _",
+          "esta no _",
+          "nao tenho sofa"
+        ],
+        "hint": "Fica na sala.",
+        "tip": "Say the room: “Fica na sala”. Or say what it is next to: “Ao lado da janela”.",
+        "reply": "Na minha casa também!",
+        "replyEn": "In my home too!"
+      }
+    },
+    {
+      "title": "Renting",
+      "phrases": [
+        {
+          "es": "Quanto é a renda?",
+          "en": "How much is the rent?"
+        },
+        {
+          "es": "São setecentos euros por mês",
+          "en": "It's seven hundred euros a month"
+        },
+        {
+          "es": "Tem varanda?",
+          "en": "Does it have a balcony?"
+        },
+        {
+          "es": "Tem garagem?",
+          "en": "Does it have a garage?"
+        },
+        {
+          "es": "O condomínio está incluído?",
+          "en": "Are the building fees included?"
+        },
+        {
+          "es": "Posso ver o apartamento?",
+          "en": "Can I see the apartment?"
+        }
+      ],
+      "speak": {
+        "es": "O condomínio está incluído?",
+        "en": "Are the building fees included?"
+      },
+      "tip": "Stress the “mee” in kon-doo-MEE-nyoo. In “incluído” the u and the i are two separate sounds: een-kloo-EE-doo. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Este apartamento tem dois quartos e uma sala. O que quer saber sobre o preço?",
+        "en": "This apartment has two bedrooms and a living room. What would you like to know about the price?",
+        "accept": [
+          "quanto e a renda",
+          "quanto custa a renda",
+          "o condominio esta incluido",
+          "condominio esta incluido",
+          "renda",
+          "condominio"
+        ],
+        "hint": "Quanto é a renda?",
+        "tip": "Ask about the price: “Quanto é a renda?” or “O condomínio está incluído?”",
+        "reply": "São setecentos euros por mês, com o condomínio incluído.",
+        "replyEn": "It's seven hundred euros a month, with the building fees included."
+      }
+    },
+    {
+      "title": "My home review",
+      "phrases": [
+        {
+          "es": "Há dois quartos",
+          "en": "There are two bedrooms"
+        },
+        {
+          "es": "A cozinha fica ao lado da sala",
+          "en": "The kitchen is next to the living room"
+        },
+        {
+          "es": "Quanto é a renda?",
+          "en": "How much is the rent?"
+        },
+        {
+          "es": "O apartamento é muito claro",
+          "en": "The apartment is nice and bright"
+        },
+        {
+          "es": "O sofá fica na sala",
+          "en": "The sofa is in the living room"
+        },
+        {
+          "es": "Tem varanda?",
+          "en": "Does it have a balcony?"
+        }
+      ],
+      "speak": {
+        "es": "A cozinha fica ao lado da sala",
+        "en": "The kitchen is next to the living room"
+      },
+      "tip": "“Ao” is one sound, like “ow” in “now”: ow LA-doo. Keep it smooth: koo-ZEE-nya FEE-ka ow LA-doo da SA-la. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Como é a tua casa?",
+        "en": "What is your home like?",
+        "accept": [
+          "e grande",
+          "e pequena",
+          "e pequeno",
+          "e muito clara",
+          "e muito claro",
+          "a casa e _",
+          "o apartamento e _",
+          "a minha casa e _",
+          "o meu apartamento e _",
+          "ha _ quartos",
+          "ha um quarto",
+          "ha 1 quarto",
+          "grande",
+          "pequena",
+          "pequeno",
+          "clara",
+          "claro",
+          "_ quartos",
+          "um quarto",
+          "1 quarto"
+        ],
+        "hint": "É grande. Há … quartos.",
+        "tip": "Say if it is big or small, and how many bedrooms there are: “É pequena. Há dois quartos.”",
+        "reply": "Parece ótima!",
+        "replyEn": "It sounds great!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "O sofá fica na sala",
+      "words": [
+        "está"
+      ]
+    },
+    {
+      "phrase": "A cama fica no quarto",
+      "words": [
+        "está"
+      ]
+    },
+    {
+      "phrase": "A mesa fica na cozinha",
+      "words": [
+        "está"
+      ]
+    },
+    {
+      "phrase": "Quanto é a renda?",
+      "words": [
+        "custa"
+      ]
+    },
+    {
+      "phrase": "Há dois quartos",
+      "words": [
+        "Tem"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Asking about an apartment to rent",
+    "who": "Pip",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You are in Lisbon, looking for an apartment to rent. Pip is showing you one. Ask about the rent, the building fees and a balcony, then ask to see it.",
+    "headline": "You can ask about a rental",
+    "tasks": [
+      {
+        "id": "rent",
+        "label": "Ask about the rent",
+        "doneWhen": "You asked how much the rent is"
+      },
+      {
+        "id": "fees",
+        "label": "Ask about the building fees",
+        "doneWhen": "You asked if the building fees are included"
+      },
+      {
+        "id": "balcony",
+        "label": "Ask about a balcony",
+        "doneWhen": "You asked if it has a balcony"
+      },
+      {
+        "id": "see",
+        "label": "Ask to see it",
+        "doneWhen": "You asked to see the apartment"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bom dia! Este é o apartamento. Há dois quartos e uma sala muito clara. O que quer saber?",
+        "en": "Good morning! This is the apartment. There are two bedrooms and a nice, bright living room. What would you like to know?",
+        "you": "Quanto é a renda?",
+        "keys": [
+          "renda",
+          "quanto"
+        ],
+        "hint": "Quanto é a renda?",
+        "note": "",
+        "completes": "rent"
+      },
+      {
+        "waiter": "São setecentos euros por mês.",
+        "en": "It's seven hundred euros a month.",
+        "you": "O condomínio está incluído?",
+        "keys": [
+          "condominio",
+          "incluido"
+        ],
+        "hint": "O condomínio está incluído?",
+        "note": "",
+        "completes": "fees"
+      },
+      {
+        "waiter": "Está incluído, sim.",
+        "en": "Yes, it's included.",
+        "you": "Tem varanda?",
+        "keys": [
+          "varanda"
+        ],
+        "hint": "Tem varanda?",
+        "note": "",
+        "completes": "balcony"
+      },
+      {
+        "waiter": "Tem, sim. Fica ao lado da sala.",
+        "en": "Yes, it does. It is next to the living room.",
+        "you": "Posso ver o apartamento?",
+        "keys": [
+          "ver",
+          "posso"
+        ],
+        "hint": "Posso ver o apartamento?",
+        "note": "",
+        "completes": "see"
+      }
+    ],
+    "closing": {
+      "waiter": "Claro! A sala fica aqui, à direita.",
+      "en": "Of course! The living room is here, on the right."
+    },
+    "words": [
+      "renda",
+      "condomínio",
+      "varanda"
+    ]
+  },
+  "guide": {
+    "intro": "Describing your home, saying where things are, and asking about a place to rent.",
+    "notes": [
+      {
+        "title": "Há and fica",
+        "text": "Há means “there is” and “there are”. It never changes, for one thing or many: “Há uma casa de banho”, “Há dois quartos”. Use it to say what a place has. Fica tells you where something is, like in “Onde fica a estação?” from Unit 3. Use it for things that stay in one place, like rooms and furniture: “O sofá fica na sala”. For small things that move, like a book or a cat, say está: “O livro está em cima da mesa”.",
+        "examples": [
+          {
+            "es": "Há dois quartos",
+            "en": "There are two bedrooms"
+          },
+          {
+            "es": "Há uma casa de banho",
+            "en": "There is one bathroom"
+          },
+          {
+            "es": "O sofá fica na sala",
+            "en": "The sofa is in the living room"
+          },
+          {
+            "es": "O gato está debaixo da cama",
+            "en": "The cat is under the bed"
+          }
+        ]
+      },
+      {
+        "title": "Em cima de, ao lado de, debaixo de",
+        "text": "These place words all end in de, and de joins the next little word: de + a = da, de + o = do. So “em cima de a mesa” becomes “em cima da mesa”. In the same way, em joins too: em + a = na, em + o = no. Learn each phrase as a whole: “na sala”, “no quarto”, “ao lado da janela”.",
+        "examples": [
+          {
+            "es": "Em cima da mesa",
+            "en": "On the table"
+          },
+          {
+            "es": "Ao lado da janela",
+            "en": "Next to the window"
+          },
+          {
+            "es": "Debaixo da cama",
+            "en": "Under the bed"
+          },
+          {
+            "es": "A cama fica no quarto",
+            "en": "The bed is in the bedroom"
+          }
+        ]
+      },
+      {
+        "title": "Renda, condomínio: renting in Portugal",
+        "text": "A renda is the rent you pay every month. O condomínio is a monthly fee for the shared parts of the building, like cleaning the stairs or the elevator. Sometimes it is in the rent, sometimes not, so it is good to ask. To ask what a place has, use tem, like “Tem tomate?” at the market: “Tem varanda?”",
+        "examples": [
+          {
+            "es": "Quanto é a renda?",
+            "en": "How much is the rent?"
+          },
+          {
+            "es": "São setecentos euros por mês",
+            "en": "It's seven hundred euros a month"
+          },
+          {
+            "es": "O condomínio está incluído?",
+            "en": "Are the building fees included?"
+          },
+          {
+            "es": "Tem varanda?",
+            "en": "Does it have a balcony?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Há",
+        "tip": "The h is always silent in Portuguese. Just say AH, short and open."
+      },
+      {
+        "word": "Cozinha",
+        "tip": "nh sounds like the “ny” in “canyon”. The o is a light “oo”: koo-ZEE-nya."
+      },
+      {
+        "word": "Debaixo",
+        "tip": "x here sounds like “sh”, and the first e is very short: d'BYE-shoo."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The bathroom",
+        "spain": "A casa de banho",
+        "latam": "O banheiro",
+        "note": ""
+      },
+      {
+        "en": "The rent",
+        "spain": "A renda",
+        "latam": "O aluguel",
+        "note": "In Brazil, “renda” means income, not rent."
+      },
+      {
+        "en": "There are two bedrooms",
+        "spain": "Há dois quartos",
+        "latam": "Tem dois quartos",
+        "note": "In everyday speech Brazilians use tem for “there is”. In Portugal, say há."
+      },
+      {
+        "en": "A two-bedroom apartment",
+        "spain": "Um T2",
+        "latam": "Um apartamento de dois quartos",
+        "note": "In Portugal, ads use T and the number of bedrooms: T1, T2, T3."
+      }
+    ]
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "id": 1,
+  "topic": "Hello and introductions (level A1)\nGrammar for this unit: chamo-me, sou de; tu, o senhor, or the name.\nThe learner should be able to say: I can greet someone; I can say my name and where I am from; I can ask how someone is.\nCheckpoint role-play (meet someone, played by pip): Meeting a traveler at your hostel (Pip): greeting, names and where you are from.\nThe guide covers: Tu (informal, everyday) or o senhor / a senhora (polite, to elders and staff), or just the name; Chamo-me and Sou de: both give your name and origin; the pronoun follows the verb (chamo-me); Sou da + country (da Inglaterra): de + a join into da.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Hello and goodbye: Olá (Hi); Bom dia (Good morning); Boa tarde (Good afternoon); Adeus (Bye)\n2. Your name: Como te chamas? (What's your name?); Como se chama o senhor? (What's your name? (polite)); Chamo-me Marta (My name is Marta); Prazer (Nice to meet you)\n3. Where you are from: De onde és? (Where are you from?); Sou da Inglaterra (I'm from England); Vivo em Lisboa (I live in Lisbon)\n4. How are you?: Tudo bem? (How are you?); Tudo bem, e tu? (Fine, and you?); Como está o senhor? (How are you? (polite))\n5. Review: Olá, chamo-me Marta (Hi, my name is Marta); De onde és? (Where are you from?); Tudo bem, e tu? (Fine, and you?)",
+  "unit": {
+    "title": "Hello and introductions",
+    "goal": "Greet people, say your name and where you are from, and ask how someone is",
+    "example": "Olá, chamo-me Marta. Sou da Inglaterra.",
+    "canDo": "I can greet someone, say my name and where I am from, and ask how someone is",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Hello and goodbye",
+      "phrases": [
+        {
+          "es": "Olá",
+          "en": "Hi"
+        },
+        {
+          "es": "Bom dia",
+          "en": "Good morning"
+        },
+        {
+          "es": "Boa tarde",
+          "en": "Good afternoon"
+        },
+        {
+          "es": "Boa noite",
+          "en": "Good evening / Good night"
+        },
+        {
+          "es": "Adeus",
+          "en": "Bye"
+        },
+        {
+          "es": "Até logo",
+          "en": "See you later"
+        }
+      ],
+      "speak": {
+        "es": "Bom dia",
+        "en": "Good morning"
+      },
+      "tip": "The o in “bom” is said through your nose, with no clear m at the end: bom DEE-uh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Olá! Bom dia!",
+        "en": "Hi! Good morning!",
+        "accept": [
+          "ola",
+          "bom dia",
+          "boa tarde",
+          "boa noite",
+          "ola bom dia",
+          "ola boa tarde",
+          "ola boa noite",
+          "bom dia ola"
+        ],
+        "hint": "Olá, bom dia!",
+        "tip": "Greet Maya back: “Olá”, “Bom dia” or “Boa tarde”.",
+        "reply": "Bom dia!",
+        "replyEn": "Good morning!"
+      }
+    },
+    {
+      "title": "Your name",
+      "phrases": [
+        {
+          "es": "Como te chamas?",
+          "en": "What's your name?"
+        },
+        {
+          "es": "Como se chama o senhor?",
+          "en": "What's your name? (polite, to a man)"
+        },
+        {
+          "es": "Como se chama a senhora?",
+          "en": "What's your name? (polite, to a woman)"
+        },
+        {
+          "es": "Chamo-me Marta",
+          "en": "My name is Marta"
+        },
+        {
+          "es": "Prazer",
+          "en": "Nice to meet you"
+        },
+        {
+          "es": "Muito prazer",
+          "en": "Very nice to meet you"
+        }
+      ],
+      "speak": {
+        "es": "Chamo-me Marta",
+        "en": "My name is Marta"
+      },
+      "tip": "The “ch” sounds like English “sh”, and the o at the end is a soft “oo”: SHUH-moo-muh MAR-tuh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Olá! Chamo-me Maya. Como te chamas?",
+        "en": "Hi! My name is Maya. What's your name?",
+        "accept": [
+          "chamo me _",
+          "chamo me _ _",
+          "eu chamo me _",
+          "ola chamo me _",
+          "sou _",
+          "sou o _",
+          "sou a _",
+          "eu sou _",
+          "eu sou o _",
+          "eu sou a _",
+          "_",
+          "_ _",
+          "chamo me _ prazer",
+          "chamo me _ muito prazer"
+        ],
+        "hint": "Chamo-me …",
+        "tip": "Say your name: “Chamo-me …”.",
+        "reply": "Muito prazer!",
+        "replyEn": "Very nice to meet you!"
+      }
+    },
+    {
+      "title": "Where you are from",
+      "phrases": [
+        {
+          "es": "De onde és?",
+          "en": "Where are you from?"
+        },
+        {
+          "es": "De onde é o senhor?",
+          "en": "Where are you from? (polite, to a man)"
+        },
+        {
+          "es": "Sou da Inglaterra",
+          "en": "I'm from England"
+        },
+        {
+          "es": "Sou do Brasil",
+          "en": "I'm from Brazil"
+        },
+        {
+          "es": "Vivo em Lisboa",
+          "en": "I live in Lisbon"
+        },
+        {
+          "es": "Vivo no Porto",
+          "en": "I live in Porto"
+        }
+      ],
+      "speak": {
+        "es": "Sou da Inglaterra",
+        "en": "I'm from England"
+      },
+      "tip": "The rr is a strong sound from the back of the throat, a bit like gently clearing it: een-gluh-TEH-ruh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "E tu, de onde és?",
+        "en": "And you, where are you from?",
+        "accept": [
+          "sou de _",
+          "sou da _",
+          "sou do _",
+          "sou dos _",
+          "sou das _",
+          "eu sou de _",
+          "eu sou da _",
+          "eu sou do _",
+          "sou de _ _",
+          "sou da _ _",
+          "sou do _ _",
+          "de _",
+          "da _",
+          "do _",
+          "dos _",
+          "das _",
+          "_",
+          "vivo em _",
+          "vivo no _",
+          "vivo na _"
+        ],
+        "hint": "Sou de …",
+        "tip": "Say where you are from: “Sou de …”, “Sou da …” or “Sou do …”.",
+        "reply": "Que fixe!",
+        "replyEn": "Cool!"
+      }
+    },
+    {
+      "title": "How are you?",
+      "phrases": [
+        {
+          "es": "Tudo bem?",
+          "en": "How are you?"
+        },
+        {
+          "es": "Tudo bem, e tu?",
+          "en": "Fine, and you?"
+        },
+        {
+          "es": "Como estás?",
+          "en": "How are you? (to a friend)"
+        },
+        {
+          "es": "Como está o senhor?",
+          "en": "How are you? (polite, to a man)"
+        },
+        {
+          "es": "Bem, obrigado",
+          "en": "Fine, thank you (said by a man)"
+        },
+        {
+          "es": "Bem, obrigada",
+          "en": "Fine, thank you (said by a woman)"
+        }
+      ],
+      "speak": {
+        "es": "Tudo bem, e tu?",
+        "en": "Fine, and you?"
+      },
+      "tip": "The o at the end of “tudo” is a short “oo”, and “bem” ends through your nose with no clear n: TOO-doo BAYNG, ee TOO? Hear it slowly, then try again.",
+      "ask": {
+        "q": "Olá! Tudo bem?",
+        "en": "Hi! How are you?",
+        "accept": [
+          "tudo bem",
+          "tudo bem e tu",
+          "bem",
+          "bem e tu",
+          "bem obrigado",
+          "bem obrigada",
+          "bem obrigado e tu",
+          "bem obrigada e tu",
+          "tudo bem obrigado",
+          "tudo bem obrigada",
+          "muito bem",
+          "obrigado",
+          "obrigada"
+        ],
+        "hint": "Tudo bem, e tu?",
+        "tip": "Say how you are: “Tudo bem” or “Bem, obrigado / obrigada”.",
+        "reply": "Tudo bem, obrigada!",
+        "replyEn": "Fine, thank you!"
+      }
+    },
+    {
+      "title": "Introductions review",
+      "phrases": [
+        {
+          "es": "Olá, chamo-me Marta",
+          "en": "Hi, my name is Marta"
+        },
+        {
+          "es": "Como te chamas?",
+          "en": "What's your name?"
+        },
+        {
+          "es": "De onde és?",
+          "en": "Where are you from?"
+        },
+        {
+          "es": "Sou da Inglaterra",
+          "en": "I'm from England"
+        },
+        {
+          "es": "Tudo bem, e tu?",
+          "en": "Fine, and you?"
+        },
+        {
+          "es": "Muito prazer",
+          "en": "Very nice to meet you"
+        }
+      ],
+      "speak": {
+        "es": "Olá, chamo-me Marta e sou da Inglaterra",
+        "en": "Hi, my name is Marta and I'm from England"
+      },
+      "tip": "Stress the end of “olá” (oh-LAH), then say the rest in one smooth breath; the little “e” (and) sounds like “ee”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Olá! Como te chamas e de onde és?",
+        "en": "Hi! What's your name and where are you from?",
+        "accept": [
+          "chamo me _ e sou de _",
+          "chamo me _ e sou da _",
+          "chamo me _ e sou do _",
+          "chamo me _ sou de _",
+          "chamo me _ sou da _",
+          "chamo me _ sou do _",
+          "ola chamo me _ e sou de _",
+          "ola chamo me _ e sou da _",
+          "ola chamo me _ e sou do _",
+          "sou _ e sou de _",
+          "sou o _ e sou de _",
+          "sou a _ e sou de _",
+          "_ de _",
+          "_ da _",
+          "_ do _",
+          "chamo me _",
+          "sou de _",
+          "sou da _",
+          "sou do _"
+        ],
+        "hint": "Chamo-me … e sou de …",
+        "tip": "Say your name and where you are from: “Chamo-me … e sou de …”.",
+        "reply": "Muito prazer!",
+        "replyEn": "Very nice to meet you!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Como te chamas?",
+      "Como se chama o senhor?"
+    ],
+    [
+      "Como se chama o senhor?",
+      "Como se chama a senhora?"
+    ],
+    [
+      "De onde és?",
+      "De onde é o senhor?"
+    ],
+    [
+      "Tudo bem?",
+      "Como estás?"
+    ],
+    [
+      "Como estás?",
+      "Como está o senhor?"
+    ],
+    [
+      "Bem, obrigado",
+      "Bem, obrigada"
+    ],
+    [
+      "Prazer",
+      "Muito prazer"
+    ],
+    [
+      "Adeus",
+      "Até logo"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Bem, obrigado",
+      "words": [
+        "obrigada"
+      ]
+    },
+    {
+      "phrase": "Bem, obrigada",
+      "words": [
+        "obrigado"
+      ]
+    },
+    {
+      "phrase": "Como se chama o senhor?",
+      "words": [
+        "a",
+        "senhora"
+      ]
+    },
+    {
+      "phrase": "De onde é o senhor?",
+      "words": [
+        "a",
+        "senhora"
+      ]
+    },
+    {
+      "phrase": "Como está o senhor?",
+      "words": [
+        "a",
+        "senhora"
+      ]
+    },
+    {
+      "phrase": "Prazer",
+      "words": [
+        "muito"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the hostel",
+    "who": "Pip, a traveler",
+    "kind": "pip",
+    "prop": "suitcase",
+    "scene": "You are at a hostel in Lisbon. A traveler called Pip sits down next to you. Greet Pip, say how you are, tell Pip your name and say where you are from.",
+    "headline": "You can greet someone, say your name and where you are from",
+    "tasks": [
+      {
+        "id": "greet",
+        "label": "Greet Pip",
+        "doneWhen": "You said hello in Portuguese"
+      },
+      {
+        "id": "how",
+        "label": "Say how you are",
+        "doneWhen": "You said how you are or asked how Pip is"
+      },
+      {
+        "id": "name",
+        "label": "Say your name",
+        "doneWhen": "You told Pip your name"
+      },
+      {
+        "id": "from",
+        "label": "Say where you are from",
+        "doneWhen": "You said where you are from or where you live"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Olá! Boa tarde!",
+        "en": "Hi! Good afternoon!",
+        "you": "Olá, boa tarde!",
+        "keys": [
+          "ola",
+          "dia",
+          "tarde",
+          "noite"
+        ],
+        "hint": "Olá, boa tarde!",
+        "note": "",
+        "completes": "greet"
+      },
+      {
+        "waiter": "Tudo bem?",
+        "en": "How are you?",
+        "you": "Tudo bem, e tu?",
+        "keys": [
+          "bem",
+          "tu",
+          "estas",
+          "obrigado",
+          "obrigada"
+        ],
+        "hint": "Tudo bem, e tu?",
+        "note": "Or “Bem, obrigado” (said by a man) / “Bem, obrigada” (said by a woman).",
+        "completes": "how"
+      },
+      {
+        "waiter": "Tudo bem, obrigado! Chamo-me Pip. Como te chamas?",
+        "en": "Fine, thank you! My name is Pip. What's your name?",
+        "you": "Chamo-me Marta. Muito prazer.",
+        "keys": [
+          "chamo",
+          "sou",
+          "prazer"
+        ],
+        "hint": "Chamo-me …",
+        "note": "",
+        "completes": "name"
+      },
+      {
+        "waiter": "Muito prazer, Marta! De onde és?",
+        "en": "Very nice to meet you, Marta! Where are you from?",
+        "you": "Sou da Inglaterra.",
+        "keys": [
+          "sou",
+          "de",
+          "da",
+          "do",
+          "dos",
+          "das",
+          "vivo"
+        ],
+        "hint": "Sou de …",
+        "note": "Or “Sou do Brasil”, or say where you live: “Vivo em …”.",
+        "completes": "from"
+      }
+    ],
+    "closing": {
+      "waiter": "Que fixe! Até logo, Marta!",
+      "en": "Cool! See you later, Marta!"
+    },
+    "words": [
+      "chamo-me",
+      "prazer",
+      "sou da"
+    ]
+  },
+  "guide": {
+    "intro": "Greeting people, saying your name and where you are from, and asking how someone is.",
+    "notes": [
+      {
+        "title": "Tu, o senhor / a senhora, or the name",
+        "text": "Portuguese has more than one way to say “you”. Use tu with friends, family, children and people your age, like other travelers at a hostel. The verb then ends in -s: “Como te chamas?”, “De onde és?”. With older people, staff and strangers, use o senhor (to a man) or a senhora (to a woman), and the verb goes in the he/she form: “Como está o senhor?”. In Portugal people also often just use the person’s name in the same he/she form: “Como está a Marta?” (How are you, Marta?). You may hear você in Brazil, but in Portugal it can sound cold or even rude, so leave it out.",
+        "examples": [
+          {
+            "es": "Como estás?",
+            "en": "How are you? (to a friend)"
+          },
+          {
+            "es": "Como está o senhor?",
+            "en": "How are you? (polite, to a man)"
+          },
+          {
+            "es": "Como está a Marta?",
+            "en": "How are you, Marta? (polite, using her name)"
+          }
+        ]
+      },
+      {
+        "title": "Chamo-me and Sou de",
+        "text": "“Chamo-me Marta” means “My name is Marta”. Word for word it is “I call myself Marta”. The little word me (myself) comes after the verb, joined by a hyphen: chamo-me. After question words like como, it moves in front: “Como te chamas?” (What do you call yourself?). To say where you are from, use sou (I am) + de (from): “Sou de Lisboa”. For the city where you live now, say “Vivo em …”: “Vivo em Lisboa”.",
+        "examples": [
+          {
+            "es": "Chamo-me Marta",
+            "en": "My name is Marta"
+          },
+          {
+            "es": "Como te chamas?",
+            "en": "What's your name?"
+          },
+          {
+            "es": "Sou de Lisboa",
+            "en": "I'm from Lisbon"
+          }
+        ]
+      },
+      {
+        "title": "Sou da Inglaterra, sou do Brasil",
+        "text": "Most countries have a “the” before them in Portuguese: a Inglaterra, o Brasil. When de (from) meets a (the), they join into da. When de meets o, they join into do. So you say “Sou da Inglaterra” and “Sou do Brasil”. Most cities have no “the”, so you just say de: “Sou de Lisboa”. Em (in) works the same way: em + o = no, so “Vivo no Porto”, but “Vivo em Lisboa”.",
+        "examples": [
+          {
+            "es": "Sou da Inglaterra",
+            "en": "I'm from England"
+          },
+          {
+            "es": "Sou do Brasil",
+            "en": "I'm from Brazil"
+          },
+          {
+            "es": "Vivo no Porto",
+            "en": "I live in Porto"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Chamo-me",
+        "tip": "ch sounds like English “sh”, the o at the end is a short “oo”, and the e in “me” almost disappears: SHUH-moo-muh."
+      },
+      {
+        "word": "Bom dia / Bem",
+        "tip": "These end through your nose, with no clear n or m: bom DEE-uh, BAYNG. Let the air go out through your nose as you finish."
+      },
+      {
+        "word": "Obrigado",
+        "tip": "Stress the GAH, and the final o is a short “oo”: oh-bree-GAH-doo. A woman says obrigada: oh-bree-GAH-duh."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Hi",
+        "spain": "Olá",
+        "latam": "Oi (or Olá)",
+        "note": "Oi is the everyday Brazilian hello; in Portugal olá is the usual word."
+      },
+      {
+        "en": "My name is Marta",
+        "spain": "Chamo-me Marta",
+        "latam": "Me chamo Marta / Meu nome é Marta",
+        "note": "In Portugal the me comes after the verb; in Brazil it usually comes first."
+      },
+      {
+        "en": "How are you? (polite, to a man)",
+        "spain": "Como está o senhor? / Como está a Marta?",
+        "latam": "Como você está?",
+        "note": "Brazilians use você all the time; in Portugal use o senhor / a senhora or the person’s name instead."
+      },
+      {
+        "en": "Bye",
+        "spain": "Adeus / Até logo",
+        "latam": "Tchau / Até logo",
+        "note": "In Portugal adeus is an everyday goodbye; in Brazil it can sound like goodbye forever. Tchau is common in both."
+      }
+    ]
+  }
+}

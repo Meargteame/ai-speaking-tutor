@@ -1,0 +1,536 @@
+{
+  "id": 7,
+  "topic": "My family (level A1)\nGrammar for this unit: o meu/a minha; ter for age.\nThe learner should be able to say: I can talk about my family; I can say ages; I can introduce friends.\nCheckpoint role-play (meet someone, played by momo): Talking about your family with a new friend (Momo).\nThe guide covers: O meu / a minha: the word matches the noun, and Portuguese keeps the article (o meu irmão, a minha irmã); Ter for age: tenho trinta anos; Este é... / Esta é...: introducing people.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Your family: Esta é a minha mãe (This is my mother); Este é o meu irmão (This is my brother); Tenho uma irmã (I have a sister)\n2. How old?: Quantos anos tens? (How old are you?); Tenho trinta anos (I'm thirty years old); O meu pai tem sessenta anos (My father is sixty)\n3. Partners and children: Este é o meu marido (This is my husband); Tenho dois filhos (I have two children); Tens filhos? (Do you have children?)\n4. Friends: Esta é a minha amiga Júlia (This is my friend Júlia); Ele é um amigo meu (He's a friend of mine); Muito prazer (Very nice to meet you)\n5. Review: Tenho um irmão (I have a brother); Ele tem vinte e cinco anos (He's twenty-five); Esta é a minha amiga (This is my friend)",
+  "unit": {
+    "title": "My family",
+    "goal": "Talk about your family, say ages and introduce friends",
+    "example": "Esta é a minha mãe. Tenho trinta anos.",
+    "canDo": "I can talk about my family, say ages and introduce friends",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Your family",
+      "phrases": [
+        {
+          "es": "Esta é a minha mãe",
+          "en": "This is my mother"
+        },
+        {
+          "es": "Este é o meu pai",
+          "en": "This is my father"
+        },
+        {
+          "es": "Este é o meu irmão",
+          "en": "This is my brother"
+        },
+        {
+          "es": "Esta é a minha irmã",
+          "en": "This is my sister"
+        },
+        {
+          "es": "Tenho uma irmã",
+          "en": "I have a sister"
+        },
+        {
+          "es": "A minha família",
+          "en": "My family"
+        }
+      ],
+      "speak": {
+        "es": "Esta é a minha mãe",
+        "en": "This is my mother"
+      },
+      "tip": "In “minha”, the “nh” is like the “ny” in “canyon”: MEE-nya. “Mãe” sounds like “my”, said through your nose. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tens irmãos?",
+        "en": "Do you have brothers or sisters?",
+        "accept": [
+          "tenho um irmao",
+          "tenho uma irma",
+          "tenho _ irmaos",
+          "tenho _ irmas",
+          "um irmao",
+          "uma irma",
+          "_ irmaos",
+          "_ irmas",
+          "sim tenho um irmao",
+          "sim tenho uma irma",
+          "nao tenho irmaos",
+          "nao tenho",
+          "sim",
+          "nao"
+        ],
+        "hint": "Tenho uma irmã.",
+        "tip": "Say what you have: “Tenho um irmão” or “Tenho uma irmã”.",
+        "reply": "Fixe! Eu tenho um irmão.",
+        "replyEn": "Cool! I have a brother."
+      }
+    },
+    {
+      "title": "How old?",
+      "phrases": [
+        {
+          "es": "Quantos anos tens?",
+          "en": "How old are you?"
+        },
+        {
+          "es": "Tenho trinta anos",
+          "en": "I'm thirty years old"
+        },
+        {
+          "es": "Tenho vinte anos",
+          "en": "I'm twenty years old"
+        },
+        {
+          "es": "O meu pai tem sessenta anos",
+          "en": "My father is sixty"
+        },
+        {
+          "es": "A minha irmã tem dez anos",
+          "en": "My sister is ten"
+        },
+        {
+          "es": "E tu, quantos anos tens?",
+          "en": "And you, how old are you?"
+        }
+      ],
+      "speak": {
+        "es": "O meu pai tem sessenta anos",
+        "en": "My father is sixty"
+      },
+      "tip": "At the end of a word, s sounds like “sh”: AH-noosh. Say “sessenta” as suh-SEN-tuh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quantos anos tens?",
+        "en": "How old are you?",
+        "accept": [
+          "tenho _ anos",
+          "tenho _ _ _ anos",
+          "tenho _ _ anos",
+          "_ anos",
+          "_ _ _ anos",
+          "_ _ anos",
+          "tenho _",
+          "tenho _ _ _"
+        ],
+        "hint": "Tenho … anos.",
+        "tip": "Say your age: “Tenho … anos”.",
+        "reply": "Ah, sim? Eu tenho trinta e dois anos.",
+        "replyEn": "Oh, really? I'm thirty-two."
+      }
+    },
+    {
+      "title": "Partners and children",
+      "phrases": [
+        {
+          "es": "Este é o meu marido",
+          "en": "This is my husband"
+        },
+        {
+          "es": "Esta é a minha mulher",
+          "en": "This is my wife"
+        },
+        {
+          "es": "Tenho dois filhos",
+          "en": "I have two children"
+        },
+        {
+          "es": "Tens filhos?",
+          "en": "Do you have children?"
+        },
+        {
+          "es": "Tenho uma filha",
+          "en": "I have a daughter"
+        },
+        {
+          "es": "Não tenho filhos",
+          "en": "I don't have children"
+        }
+      ],
+      "speak": {
+        "es": "Tenho dois filhos",
+        "en": "I have two children"
+      },
+      "tip": "The “lh” in “filhos” is like the “lli” in “million”: FEE-lyoosh. “Dois” sounds like “doysh”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tens filhos?",
+        "en": "Do you have children?",
+        "accept": [
+          "tenho _ filhos",
+          "tenho _ filho",
+          "tenho _ filha",
+          "tenho _ filhas",
+          "sim tenho _ filhos",
+          "sim tenho _ filho",
+          "sim tenho _ filha",
+          "sim tenho _ filhas",
+          "_ filhos",
+          "_ filho",
+          "_ filha",
+          "_ filhas",
+          "nao tenho filhos",
+          "nao nao tenho filhos",
+          "nao tenho",
+          "sim",
+          "nao"
+        ],
+        "hint": "Tenho … filhos.",
+        "tip": "Say “Tenho dois filhos”, “Tenho uma filha” or “Não tenho filhos”.",
+        "reply": "Muito bem! Eu tenho uma filha.",
+        "replyEn": "Very good! I have a daughter."
+      }
+    },
+    {
+      "title": "Friends",
+      "phrases": [
+        {
+          "es": "Esta é a minha amiga Júlia",
+          "en": "This is my friend Júlia"
+        },
+        {
+          "es": "Este é o meu amigo",
+          "en": "This is my friend"
+        },
+        {
+          "es": "Ele é um amigo meu",
+          "en": "He's a friend of mine"
+        },
+        {
+          "es": "Ela é uma amiga minha",
+          "en": "She's a friend of mine"
+        },
+        {
+          "es": "Muito prazer",
+          "en": "Very nice to meet you"
+        },
+        {
+          "es": "O prazer é meu",
+          "en": "The pleasure is mine"
+        }
+      ],
+      "speak": {
+        "es": "Esta é a minha amiga Júlia",
+        "en": "This is my friend Júlia"
+      },
+      "tip": "In “esta”, an s before a consonant sounds like “sh”: ESH-ta. The j in “Júlia” is like the s in “measure”: ZHOO-lya. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Olá! Quem é?",
+        "en": "Hi! Who is this?",
+        "accept": [
+          "este e o meu amigo _",
+          "esta e a minha amiga _",
+          "este e o meu amigo",
+          "esta e a minha amiga",
+          "e o meu amigo _",
+          "e a minha amiga _",
+          "o meu amigo _",
+          "a minha amiga _",
+          "ele e um amigo meu",
+          "ela e uma amiga minha",
+          "e um amigo meu",
+          "e uma amiga minha",
+          "esta e a _",
+          "este e o _",
+          "esta e a minha _",
+          "este e o meu _"
+        ],
+        "hint": "Esta é a minha amiga ….",
+        "tip": "Introduce a friend: “Este é o meu amigo …” or “Esta é a minha amiga …”.",
+        "reply": "Muito prazer!",
+        "replyEn": "Very nice to meet you!"
+      }
+    },
+    {
+      "title": "Family review",
+      "phrases": [
+        {
+          "es": "Tenho um irmão",
+          "en": "I have a brother"
+        },
+        {
+          "es": "Ele tem vinte e cinco anos",
+          "en": "He's twenty-five"
+        },
+        {
+          "es": "Esta é a minha amiga",
+          "en": "This is my friend"
+        },
+        {
+          "es": "Quantos anos tens?",
+          "en": "How old are you?"
+        },
+        {
+          "es": "Tens filhos?",
+          "en": "Do you have children?"
+        },
+        {
+          "es": "Muito prazer",
+          "en": "Very nice to meet you"
+        }
+      ],
+      "speak": {
+        "es": "Ele tem vinte e cinco anos",
+        "en": "He's twenty-five"
+      },
+      "tip": "“Tem” is said through the nose, close to “tayn” with a soft, unfinished n. “Vinte e cinco” runs together: VEEN-tee SEEN-koo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Fala-me da tua família!",
+        "en": "Tell me about your family!",
+        "accept": [
+          "tenho um irmao",
+          "tenho uma irma",
+          "tenho _ irmaos",
+          "tenho _ irmas",
+          "tenho _ filhos",
+          "tenho _ filho",
+          "tenho _ filha",
+          "tenho _ filhas",
+          "nao tenho filhos",
+          "o meu _ tem _ anos",
+          "a minha _ tem _ anos",
+          "o meu _ tem _ _ _ anos",
+          "a minha _ tem _ _ _ anos",
+          "ele tem _ anos",
+          "ela tem _ anos",
+          "ele tem _ _ _ anos",
+          "ela tem _ _ _ anos",
+          "este e o meu _",
+          "esta e a minha _",
+          "nao tenho irmaos",
+          "nao tenho"
+        ],
+        "hint": "Tenho um irmão. Ele tem … anos.",
+        "tip": "Say who is in your family and how old they are.",
+        "reply": "Que família bonita!",
+        "replyEn": "What a lovely family!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Esta é a minha amiga",
+      "Este é o meu amigo"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Esta é a minha mulher",
+      "words": [
+        "esposa"
+      ]
+    },
+    {
+      "phrase": "Ele é um amigo meu",
+      "words": [
+        "Este"
+      ]
+    },
+    {
+      "phrase": "Ela é uma amiga minha",
+      "words": [
+        "Esta"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Meeting a new friend",
+    "who": "Momo, a new friend",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "You are at a café in Lisbon with your friend Júlia. You meet Momo, a new friend. Talk about your family, say how old you are, and introduce Júlia.",
+    "headline": "You can talk about your family, say ages and introduce friends",
+    "tasks": [
+      {
+        "id": "siblings",
+        "label": "Talk about your brothers and sisters",
+        "doneWhen": "You said if you have a brother or sister"
+      },
+      {
+        "id": "age",
+        "label": "Say your age",
+        "doneWhen": "You said how old you are"
+      },
+      {
+        "id": "children",
+        "label": "Talk about children",
+        "doneWhen": "You said if you have children"
+      },
+      {
+        "id": "friend",
+        "label": "Introduce your friend",
+        "doneWhen": "You introduced Júlia in Portuguese"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Olá! Fala-me da tua família. Tens irmãos?",
+        "en": "Hi! Tell me about your family. Do you have brothers or sisters?",
+        "you": "Tenho uma irmã.",
+        "keys": [
+          "irmao",
+          "irma",
+          "irmaos",
+          "irmas",
+          "tenho",
+          "nao",
+          "sim"
+        ],
+        "hint": "Tenho uma irmã.",
+        "note": "Or “Tenho um irmão” for a brother.",
+        "completes": "siblings"
+      },
+      {
+        "waiter": "Fixe! E tu, quantos anos tens?",
+        "en": "Cool! And you, how old are you?",
+        "you": "Tenho trinta anos.",
+        "keys": [
+          "anos",
+          "tenho"
+        ],
+        "hint": "Tenho … anos.",
+        "note": "",
+        "completes": "age"
+      },
+      {
+        "waiter": "Ah, sim? Eu tenho trinta e dois anos. Tens filhos?",
+        "en": "Oh, really? I'm thirty-two. Do you have children?",
+        "you": "Tenho dois filhos.",
+        "keys": [
+          "filhos",
+          "filho",
+          "filha",
+          "filhas",
+          "tenho",
+          "nao",
+          "sim"
+        ],
+        "hint": "Tenho … filhos.",
+        "note": "Or “Não tenho filhos” if you don't have children.",
+        "completes": "children"
+      },
+      {
+        "waiter": "Muito bem! E quem é?",
+        "en": "Very good! And who is this?",
+        "you": "Esta é a minha amiga Júlia.",
+        "keys": [
+          "amiga",
+          "amigo",
+          "esta",
+          "este",
+          "julia"
+        ],
+        "hint": "Esta é a minha amiga Júlia.",
+        "note": "For a male friend, say “Este é o meu amigo …”.",
+        "completes": "friend"
+      }
+    ],
+    "closing": {
+      "waiter": "Muito prazer, Júlia!",
+      "en": "Very nice to meet you, Júlia!"
+    },
+    "words": [
+      "a irmã",
+      "os filhos",
+      "a amiga"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your family, saying ages and introducing friends.",
+    "notes": [
+      {
+        "title": "O meu, a minha: they match the noun",
+        "text": "The word for “my” matches the person or thing you talk about, not you. A masculine noun takes o meu: o meu pai (my father), o meu irmão (my brother). A feminine noun takes a minha: a minha mãe (my mother), a minha irmã (my sister). A man and a woman both say “a minha mãe”. In Portugal you keep the little word o or a in front: “a minha família”, not just “minha família”. To say “a friend of mine”, put meu or minha after the noun: “um amigo meu”, “uma amiga minha”.",
+        "examples": [
+          {
+            "es": "O meu irmão",
+            "en": "My brother"
+          },
+          {
+            "es": "A minha irmã",
+            "en": "My sister"
+          },
+          {
+            "es": "Ela é uma amiga minha",
+            "en": "She's a friend of mine"
+          }
+        ]
+      },
+      {
+        "title": "Ter for age: tenho trinta anos",
+        "text": "In Portuguese you “have” years. You use ter (to have), never ser (to be): “Tenho trinta anos” is literally “I have thirty years”. Always say anos (years) at the end. To a friend: “Quantos anos tens?” (How old are you?). About someone else, use tem: “O meu pai tem sessenta anos”, “Ele tem vinte e cinco anos”. The same verb also says what family you have: “Tenho uma irmã”, “Tenho dois filhos”.",
+        "examples": [
+          {
+            "es": "Tenho trinta anos",
+            "en": "I'm thirty years old"
+          },
+          {
+            "es": "Quantos anos tens?",
+            "en": "How old are you?"
+          },
+          {
+            "es": "A minha irmã tem dez anos",
+            "en": "My sister is ten"
+          }
+        ]
+      },
+      {
+        "title": "Este é, esta é: introducing people",
+        "text": "To introduce someone, say “Este é…” for a man or boy and “Esta é…” for a woman or girl. Then add the person: “Este é o meu marido”, “Esta é a minha amiga Júlia”. The other person usually answers “Muito prazer” (Very nice to meet you), and you can reply “O prazer é meu” (The pleasure is mine).",
+        "examples": [
+          {
+            "es": "Este é o meu marido",
+            "en": "This is my husband"
+          },
+          {
+            "es": "Esta é a minha amiga Júlia",
+            "en": "This is my friend Júlia"
+          },
+          {
+            "es": "O prazer é meu",
+            "en": "The pleasure is mine"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Minha",
+        "tip": "nh is like the “ny” in “canyon”: MEE-nya."
+      },
+      {
+        "word": "Filhos",
+        "tip": "lh is like the “lli” in “million”, and the final s sounds like “sh”: FEE-lyoosh."
+      },
+      {
+        "word": "Mãe, irmão",
+        "tip": "The ã is said through your nose. “Mãe” is close to “my” through the nose; “irmão” is eer-MOW, with a nasal “ow”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "My mother",
+        "spain": "A minha mãe",
+        "latam": "Minha mãe",
+        "note": "In Portugal the article stays before “my”; in Brazil it is often dropped."
+      },
+      {
+        "en": "How old are you?",
+        "spain": "Quantos anos tens?",
+        "latam": "Quantos anos você tem?",
+        "note": "In Portugal, use tu with friends. Você is everyday in Brazil but avoided in Portugal."
+      },
+      {
+        "en": "This is my friend",
+        "spain": "Esta é a minha amiga",
+        "latam": "Essa é minha amiga",
+        "note": "Brazilians often say esse / essa in everyday speech."
+      },
+      {
+        "en": "My wife",
+        "spain": "A minha mulher",
+        "latam": "Minha esposa (or minha mulher)",
+        "note": "Esposa is also understood in Portugal, but mulher is more common."
+      }
+    ]
+  }
+}

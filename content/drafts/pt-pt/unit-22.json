@@ -1,0 +1,508 @@
+{
+  "id": 22,
+  "topic": "Phone calls and errands (level A2)\nGrammar for this unit: o senhor/a senhora requests.\nThe learner should be able to say: I can make a call and leave a message; I can book an appointment; I can use the post office and bank.\nCheckpoint role-play (pass it on, played by maya): Making a phone call, leaving a message and booking an appointment (Maya).\nThe guide covers: O senhor / a senhora: the polite way to speak to older people and staff; Posso falar com...? and Pode...? for calls and requests; the phone answer is Estou? or Está lá?; Marcar uma consulta: booking an appointment.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. On the phone: Estou? Fala a Marta Silva (Hello, this is Marta Silva); Posso falar com a dona Marta? (Can I speak to Ms. Marta?); Um momento, vou passar a chamada (One moment, I'll transfer you)\n2. Messages: A senhora pode dar um recado? (Can you give a message?); Diga-lhe para me ligar (Ask her to call me); O meu número é... (My number is...); Volto a ligar mais tarde (I'll call back later)\n3. Appointments: Queria marcar uma consulta (I'd like to book an appointment); O senhor tem vaga na segunda-feira? (Do you have a slot on Monday?); Às dez horas está bem (Ten o'clock is fine)\n4. Post office and bank: Queria enviar este pacote para Espanha (I'd like to send this package to Spain); Um selo, por favor (A stamp, please); Queria abrir uma conta (I'd like to open an account)\n5. Review: Posso falar com a dona Marta? (Can I speak to Ms. Marta?); Queria marcar uma consulta (I'd like to book an appointment); Diga-lhe para me ligar (Ask her to call me)",
+  "unit": {
+    "title": "Phone calls and errands",
+    "goal": "Make a phone call, leave a message, book an appointment, and use the post office and bank",
+    "example": "Estou? Posso falar com a dona Marta? Queria marcar uma consulta.",
+    "canDo": "I can make a call and leave a message, book an appointment, and use the post office and bank",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "On the phone",
+      "phrases": [
+        {
+          "es": "Estou? Fala a Marta Silva",
+          "en": "Hello, this is Marta Silva"
+        },
+        {
+          "es": "Está lá?",
+          "en": "Hello? Is anyone there?"
+        },
+        {
+          "es": "Quem fala?",
+          "en": "Who's speaking?"
+        },
+        {
+          "es": "Posso falar com a dona Marta?",
+          "en": "Can I speak to Ms. Marta?"
+        },
+        {
+          "es": "Um momento, vou passar a chamada",
+          "en": "One moment, I'll transfer you"
+        },
+        {
+          "es": "Ela não está de momento",
+          "en": "She isn't here at the moment"
+        }
+      ],
+      "speak": {
+        "es": "Posso falar com a dona Marta?",
+        "en": "Can I speak to Ms. Marta?"
+      },
+      "tip": "Say “Posso” as POSS-oo: the final o is a short, soft “oo”. Let “com a” run together: “kom-a”. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Estou? Bom dia. Quem fala?",
+        "en": "Hello? Good morning. Who's speaking?",
+        "accept": [
+          "fala _",
+          "fala a _",
+          "fala o _",
+          "fala a _ _",
+          "fala o _ _",
+          "chamo me _",
+          "o meu nome e _",
+          "e a _",
+          "e o _",
+          "sou a _",
+          "sou o _",
+          "sou _"
+        ],
+        "hint": "Bom dia. Fala a …",
+        "tip": "Say who you are: “Fala a …” for a woman, “Fala o …” for a man.",
+        "reply": "Muito prazer. Um momento, vou passar a chamada.",
+        "replyEn": "Nice to meet you. One moment, I'll transfer you."
+      }
+    },
+    {
+      "title": "Messages",
+      "phrases": [
+        {
+          "es": "Quer deixar recado?",
+          "en": "Do you want to leave a message?"
+        },
+        {
+          "es": "A senhora pode dar um recado?",
+          "en": "Can you give a message?"
+        },
+        {
+          "es": "Diga-lhe para me ligar",
+          "en": "Ask her to call me"
+        },
+        {
+          "es": "O meu número é...",
+          "en": "My number is..."
+        },
+        {
+          "es": "Pode repetir, por favor?",
+          "en": "Can you repeat that, please?"
+        },
+        {
+          "es": "Volto a ligar mais tarde",
+          "en": "I'll call back later"
+        }
+      ],
+      "speak": {
+        "es": "Diga-lhe para me ligar",
+        "en": "Ask her to call me"
+      },
+      "tip": "“lh” sounds like the “lli” in “million”: DEE-ga-lyuh. Keep “me” tiny, just “muh”, and stress the end of “ligar”: lee-GAR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "A dona Marta não está de momento. Quer deixar recado?",
+        "en": "Ms. Marta isn't here at the moment. Do you want to leave a message?",
+        "accept": [
+          "diga lhe para me ligar",
+          "para me ligar",
+          "pode dar um recado",
+          "o meu numero e",
+          "o meu numero e _",
+          "volto a ligar",
+          "ligar mais tarde",
+          "nao obrigado",
+          "nao obrigada",
+          "sim obrigado",
+          "sim obrigada"
+        ],
+        "hint": "Sim. Diga-lhe para me ligar, por favor. O meu número é …",
+        "tip": "Leave a message: “Diga-lhe para me ligar” and give your number, or say “Volto a ligar mais tarde”.",
+        "reply": "Muito bem. Obrigada pela chamada.",
+        "replyEn": "Very good. Thank you for calling."
+      }
+    },
+    {
+      "title": "Appointments",
+      "phrases": [
+        {
+          "es": "Queria marcar uma consulta",
+          "en": "I'd like to book an appointment"
+        },
+        {
+          "es": "O senhor tem vaga na segunda-feira?",
+          "en": "Do you have a slot on Monday?"
+        },
+        {
+          "es": "Pode ser amanhã?",
+          "en": "Can it be tomorrow?"
+        },
+        {
+          "es": "Prefiro de manhã",
+          "en": "I prefer the morning"
+        },
+        {
+          "es": "Às dez horas está bem",
+          "en": "Ten o'clock is fine"
+        },
+        {
+          "es": "Então, até segunda-feira",
+          "en": "See you on Monday, then"
+        }
+      ],
+      "speak": {
+        "es": "Queria marcar uma consulta",
+        "en": "I'd like to book an appointment"
+      },
+      "tip": "The first e in “Queria” is almost silent: kuh-REE-a. Then mar-KAR OO-ma kon-SOOL-ta, with the stress on SOOL. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Muito bem. Para quando quer a consulta?",
+        "en": "Very well. When would you like the appointment?",
+        "accept": [
+          "segunda",
+          "segunda feira",
+          "terca",
+          "terca feira",
+          "quarta",
+          "quarta feira",
+          "quinta",
+          "quinta feira",
+          "sexta",
+          "sexta feira",
+          "sabado",
+          "domingo",
+          "amanha",
+          "hoje",
+          "de manha",
+          "a tarde",
+          "as _",
+          "as _ horas",
+          "tem vaga _",
+          "pode ser _",
+          "proxima semana",
+          "fim de semana"
+        ],
+        "hint": "Tem vaga na …? Às dez horas está bem.",
+        "tip": "Say a day or a time: “Na segunda-feira”, “Amanhã” or “Às dez horas”.",
+        "reply": "Muito bem, está marcado. Até lá!",
+        "replyEn": "Very good, it's booked. See you then!"
+      }
+    },
+    {
+      "title": "Post office and bank",
+      "phrases": [
+        {
+          "es": "Queria enviar este pacote para Espanha",
+          "en": "I'd like to send this package to Spain"
+        },
+        {
+          "es": "Um selo, por favor",
+          "en": "A stamp, please"
+        },
+        {
+          "es": "Quanto custa enviar uma carta?",
+          "en": "How much does it cost to send a letter?"
+        },
+        {
+          "es": "Queria abrir uma conta",
+          "en": "I'd like to open an account"
+        },
+        {
+          "es": "Queria levantar dinheiro",
+          "en": "I'd like to withdraw money"
+        },
+        {
+          "es": "Onde fica o multibanco?",
+          "en": "Where is the ATM?"
+        }
+      ],
+      "speak": {
+        "es": "Queria enviar este pacote para Espanha",
+        "en": "I'd like to send this package to Spain"
+      },
+      "tip": "“Espanha” starts with an “ish” sound, and “nh” is like the “ny” in “canyon”: ish-PA-nya. “Pacote” is pa-KOT. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bom dia. O que deseja?",
+        "en": "Good morning. What would you like?",
+        "accept": [
+          "enviar _",
+          "enviar este pacote",
+          "enviar uma carta",
+          "pacote",
+          "carta",
+          "selo",
+          "selos",
+          "um selo"
+        ],
+        "hint": "Bom dia. Queria enviar este pacote para …",
+        "tip": "Say what you need: send a package, send a letter or buy a stamp.",
+        "reply": "Muito bem. São quatro euros e cinquenta.",
+        "replyEn": "Very good. That's four euros fifty."
+      }
+    },
+    {
+      "title": "Phone and errands review",
+      "phrases": [
+        {
+          "es": "Posso falar com a dona Marta?",
+          "en": "Can I speak to Ms. Marta?"
+        },
+        {
+          "es": "Diga-lhe para me ligar",
+          "en": "Ask her to call me"
+        },
+        {
+          "es": "Volto a ligar mais tarde",
+          "en": "I'll call back later"
+        },
+        {
+          "es": "Queria marcar uma consulta",
+          "en": "I'd like to book an appointment"
+        },
+        {
+          "es": "Às dez horas está bem",
+          "en": "Ten o'clock is fine"
+        },
+        {
+          "es": "Um selo, por favor",
+          "en": "A stamp, please"
+        }
+      ],
+      "speak": {
+        "es": "Estou? Posso falar com a dona Marta?",
+        "en": "Hello? Can I speak to Ms. Marta?"
+      },
+      "tip": "“Estou” starts with “ish” and the stress is at the end: ish-TOH. Then POSS-oo fa-LAR kom-a DOH-na MAR-ta, rising at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Estou? Clínica Sorriso, bom dia. Em que posso ajudar?",
+        "en": "Hello? Sorriso Clinic, good morning. How can I help?",
+        "accept": [
+          "marcar uma consulta",
+          "queria marcar",
+          "quero marcar",
+          "consulta"
+        ],
+        "hint": "Bom dia. Queria marcar uma consulta para …",
+        "tip": "Ask for an appointment: “Queria marcar uma consulta”.",
+        "reply": "Claro. Temos vaga na segunda-feira às dez.",
+        "replyEn": "Of course. We have a slot on Monday at ten."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Quer deixar recado?",
+      "words": [
+        "um"
+      ]
+    },
+    {
+      "phrase": "Volto a ligar mais tarde",
+      "words": [
+        "logo"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "A phone call to the clinic",
+    "who": "Maya, the receptionist",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You call a clinic in Lisbon. Ask to speak to Ms. Marta, leave her a message, then book an appointment for yourself.",
+    "headline": "You can make a call, leave a message and book an appointment",
+    "tasks": [
+      {
+        "id": "call",
+        "label": "Ask for Ms. Marta",
+        "doneWhen": "You asked to speak to her in Portuguese"
+      },
+      {
+        "id": "message",
+        "label": "Leave a message",
+        "doneWhen": "You asked her to call you, gave your number or said you'll call back"
+      },
+      {
+        "id": "book",
+        "label": "Book an appointment",
+        "doneWhen": "You asked for an appointment"
+      },
+      {
+        "id": "time",
+        "label": "Choose a time",
+        "doneWhen": "You said a day or a time that works"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Estou? Clínica Sorriso, bom dia.",
+        "en": "Hello? Sorriso Clinic, good morning.",
+        "you": "Bom dia. Posso falar com a dona Marta?",
+        "keys": [
+          "falar",
+          "posso",
+          "marta"
+        ],
+        "hint": "Posso falar com a dona Marta?",
+        "note": "",
+        "completes": "call"
+      },
+      {
+        "waiter": "A dona Marta não está de momento. Quer deixar recado?",
+        "en": "Ms. Marta isn't here at the moment. Do you want to leave a message?",
+        "you": "Sim. Diga-lhe para me ligar, por favor.",
+        "keys": [
+          "ligar",
+          "recado",
+          "numero",
+          "volto"
+        ],
+        "hint": "Diga-lhe para me ligar.",
+        "note": "Or “Volto a ligar mais tarde” to call back later.",
+        "completes": "message"
+      },
+      {
+        "waiter": "Muito bem, eu dou-lhe o recado. Mais alguma coisa?",
+        "en": "Very good, I'll give her the message. Anything else?",
+        "you": "Sim, queria marcar uma consulta.",
+        "keys": [
+          "consulta",
+          "marcar"
+        ],
+        "hint": "Queria marcar uma consulta.",
+        "note": "",
+        "completes": "book"
+      },
+      {
+        "waiter": "Claro. Temos vaga na segunda-feira, às dez ou às três. Pode ser?",
+        "en": "Of course. We have a slot on Monday, at ten or at three. Does that work?",
+        "you": "Às dez horas está bem.",
+        "keys": [
+          "dez",
+          "10",
+          "tres",
+          "3",
+          "segunda",
+          "bem",
+          "manha",
+          "tarde"
+        ],
+        "hint": "Às dez horas está bem.",
+        "note": "Or “Prefiro às três” if the afternoon is better.",
+        "completes": "time"
+      }
+    ],
+    "closing": {
+      "waiter": "Muito bem, está marcado. Até segunda-feira!",
+      "en": "Very good, it's booked. See you on Monday!"
+    },
+    "words": [
+      "recado",
+      "consulta",
+      "vaga"
+    ]
+  },
+  "guide": {
+    "intro": "Making phone calls, leaving messages, booking appointments, and using the post office and bank.",
+    "notes": [
+      {
+        "title": "O senhor / a senhora: the polite “you”",
+        "text": "To older people, office staff and strangers, Portuguese speakers say o senhor (to a man) or a senhora (to a woman) instead of tu. The verb takes the he/she form, with no -s at the end: “O senhor tem…?”, not “tens”. You can often leave out o senhor or a senhora and just use the verb: “Quer deixar recado?” (Do you want to leave a message?). Before a woman’s first name, “dona” is a polite title: a dona Marta (Ms. Marta). Don’t say você to people’s faces. In Portugal it can sound cold or rude.",
+        "examples": [
+          {
+            "es": "O senhor tem vaga na segunda-feira?",
+            "en": "Do you have a slot on Monday? (to a man)"
+          },
+          {
+            "es": "A senhora pode dar um recado?",
+            "en": "Can you give a message? (to a woman)"
+          },
+          {
+            "es": "Posso falar com a dona Marta?",
+            "en": "Can I speak to Ms. Marta?"
+          }
+        ]
+      },
+      {
+        "title": "On the phone: Estou?, Posso…? and Pode…?",
+        "text": "In Portugal you answer the phone with “Estou?” (literally “I'm here?”) or “Está lá?” (Is anyone there?). Then you say who is speaking with fala: “Fala a Marta Silva”. To ask for something, use “Posso…?” (Can I…?) for yourself and “Pode…?” (Can you…?) for the other person. Both are followed by a verb in its basic form: falar, repetir, dar. In “Diga-lhe para me ligar”, lhe means “to her” or “to him”. It comes after the verb with a hyphen. After para, me goes before the verb: “para me ligar” (to call me).",
+        "examples": [
+          {
+            "es": "Estou? Fala a Marta Silva",
+            "en": "Hello, this is Marta Silva"
+          },
+          {
+            "es": "Pode repetir, por favor?",
+            "en": "Can you repeat that, please?"
+          },
+          {
+            "es": "Diga-lhe para me ligar",
+            "en": "Ask her to call me"
+          }
+        ]
+      },
+      {
+        "title": "Marcar uma consulta: booking an appointment",
+        "text": "Marcar means “to book” or “to set” a time. “Uma consulta” is an appointment with a doctor, dentist or other professional. With “Queria…” (I would like…) your request sounds polite: “Queria marcar uma consulta”. For days, say “na segunda-feira” (na = em + a). For times, say “às dez horas” (às = a + as). A free slot is “uma vaga”.",
+        "examples": [
+          {
+            "es": "Queria marcar uma consulta",
+            "en": "I'd like to book an appointment"
+          },
+          {
+            "es": "Às dez horas está bem",
+            "en": "Ten o'clock is fine"
+          },
+          {
+            "es": "Então, até segunda-feira",
+            "en": "See you on Monday, then"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Estou",
+        "tip": "The first e is almost silent and the s sounds like “sh”. Stress the end: ish-TOH."
+      },
+      {
+        "word": "Diga-lhe",
+        "tip": "lh sounds like the “lli” in “million”, and the final e is a tiny “uh”: DEE-ga-lyuh."
+      },
+      {
+        "word": "Espanha",
+        "tip": "Start with “ish”. The nh sounds like the “ny” in “canyon”: ish-PA-nya."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Hello? (answering the phone)",
+        "spain": "Estou? / Está lá?",
+        "latam": "Alô?",
+        "note": "In Portugal, “Alô?” sounds Brazilian."
+      },
+      {
+        "en": "Polite “you”",
+        "spain": "O senhor / a senhora",
+        "latam": "Você (o senhor / a senhora for elders)",
+        "note": "In Brazil você is normal and friendly. In Portugal, use o senhor or a senhora, or just the verb."
+      },
+      {
+        "en": "Ask her to call me",
+        "spain": "Diga-lhe para me ligar",
+        "latam": "Peça para ela me ligar",
+        "note": ""
+      },
+      {
+        "en": "An ATM",
+        "spain": "O multibanco",
+        "latam": "O caixa eletrônico",
+        "note": "Multibanco is the name of the Portuguese ATM network, and everyone uses it."
+      },
+      {
+        "en": "To withdraw money",
+        "spain": "Levantar dinheiro",
+        "latam": "Sacar dinheiro",
+        "note": ""
+      }
+    ]
+  }
+}

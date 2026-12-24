@@ -1,0 +1,531 @@
+{
+  "id": 23,
+  "topic": "Instructions and advice (level A2)\nGrammar for this unit: tu commands and polite commands; devias.\nThe learner should be able to say: I can give and follow directions; I can give advice.\nCheckpoint role-play (find out, played by sunny): Giving a friend directions and advice (Sunny).\nThe guide covers: Tu commands (vai, vira, bebe) and polite commands (vire, espere, sente-se); Devias + infinitive: you should; Cooking words: corta, mistura, põe.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Directions for a friend: Vai em frente e vira à esquerda (Go straight and turn left); Atravessa a rua (Cross the street); Apanha a segunda rua (Take the second street)\n2. Polite instructions: Espere um momento (Wait a moment); Sente-se, por favor (Please sit down); Fale mais devagar, por favor (Speak more slowly, please)\n3. Advice: Devias dormir mais (You should sleep more); Bebe mais água (Drink more water); Bebe um chá (Have some tea)\n4. Cooking: Corta a cebola (Cut the onion); Mistura os ovos (Mix the eggs); Põe no forno vinte minutos (Put it in the oven for twenty minutes)\n5. Review: Vira à esquerda (Turn left); Devias dormir mais (You should sleep more); Mistura os ovos (Mix the eggs)",
+  "unit": {
+    "title": "Instructions and advice",
+    "goal": "Give directions, polite instructions and advice, and follow a simple recipe",
+    "example": "Vai em frente e vira à esquerda. Devias dormir mais.",
+    "canDo": "I can give and follow directions, and I can give advice",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Directions for a friend",
+      "phrases": [
+        {
+          "es": "Vai em frente e vira à esquerda",
+          "en": "Go straight and turn left"
+        },
+        {
+          "es": "Vira à direita",
+          "en": "Turn right"
+        },
+        {
+          "es": "Atravessa a rua",
+          "en": "Cross the street"
+        },
+        {
+          "es": "Apanha a segunda rua",
+          "en": "Take the second street"
+        },
+        {
+          "es": "Apanha o metro",
+          "en": "Take the metro"
+        },
+        {
+          "es": "Fica ao lado da farmácia",
+          "en": "It's next to the pharmacy"
+        }
+      ],
+      "speak": {
+        "es": "Vai em frente e vira à esquerda",
+        "en": "Go straight and turn left"
+      },
+      "tip": "In “esquerda”, the s before a consonant sounds like “sh”, and the first e almost disappears: shKAIR-da. “Vira” has a light tapped r, like the tt in American “butter”: VEE-ra. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Estou no café. Como vou para a tua casa?",
+        "en": "I'm at the café. How do I get to your house?",
+        "accept": [
+          "vai em frente",
+          "vira a esquerda",
+          "vira a direita",
+          "vira",
+          "atravessa",
+          "apanha",
+          "segue em frente",
+          "fica ao lado",
+          "fica perto"
+        ],
+        "hint": "Vai em frente e vira à direita.",
+        "tip": "Give a direction: “Vai em frente”, “Vira à direita” or “Atravessa a rua”.",
+        "reply": "Ótimo, obrigada! Até logo.",
+        "replyEn": "Great, thanks! See you later."
+      }
+    },
+    {
+      "title": "Polite instructions",
+      "phrases": [
+        {
+          "es": "Espere um momento",
+          "en": "Wait a moment"
+        },
+        {
+          "es": "Sente-se, por favor",
+          "en": "Please sit down"
+        },
+        {
+          "es": "Fale mais devagar, por favor",
+          "en": "Speak more slowly, please"
+        },
+        {
+          "es": "Entre, por favor",
+          "en": "Please come in"
+        },
+        {
+          "es": "Repita, por favor",
+          "en": "Please say that again"
+        },
+        {
+          "es": "Atravesse a rua",
+          "en": "Cross the street (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Fale mais devagar, por favor",
+        "en": "Speak more slowly, please"
+      },
+      "tip": "In “devagar”, the first e is almost silent: d'va-GAR. The final e in “Fale” is very short, nearly gone: FAHL. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Estás num hotel e o rececionista fala muito depressa. O que lhe dizes?",
+        "en": "You're in a hotel and the receptionist talks very fast. What do you say to him?",
+        "accept": [
+          "mais devagar",
+          "devagar",
+          "repita",
+          "pode repetir",
+          "espere"
+        ],
+        "hint": "Fale mais devagar, por favor.",
+        "tip": "Ask politely: “Fale mais devagar, por favor” or “Repita, por favor”.",
+        "reply": "Claro, desculpe! O seu quarto é o vinte.",
+        "replyEn": "Of course, sorry! Your room is number twenty."
+      }
+    },
+    {
+      "title": "Advice",
+      "phrases": [
+        {
+          "es": "Devias dormir mais",
+          "en": "You should sleep more"
+        },
+        {
+          "es": "Bebe mais água",
+          "en": "Drink more water"
+        },
+        {
+          "es": "Bebe um chá",
+          "en": "Have some tea"
+        },
+        {
+          "es": "Devias ir ao médico",
+          "en": "You should go to the doctor"
+        },
+        {
+          "es": "Descansa um pouco",
+          "en": "Rest a little"
+        },
+        {
+          "es": "Toma um comprimido",
+          "en": "Take a pill"
+        }
+      ],
+      "speak": {
+        "es": "Devias dormir mais",
+        "en": "You should sleep more"
+      },
+      "tip": "“Devias” ends in an “sh” sound, and the first e is almost silent: d'VEE-ash. Stress the end of “dormir”: door-MEER. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Estou muito cansada e dói-me a cabeça. O que faço?",
+        "en": "I'm very tired and my head hurts. What should I do?",
+        "accept": [
+          "devias",
+          "bebe",
+          "descansa",
+          "toma",
+          "dorme",
+          "vai ao medico"
+        ],
+        "hint": "Devias dormir mais.",
+        "tip": "Give advice: “Devias…”, “Bebe…” or “Descansa”.",
+        "reply": "Tens razão. Vou descansar.",
+        "replyEn": "You're right. I'm going to rest."
+      }
+    },
+    {
+      "title": "Cooking",
+      "phrases": [
+        {
+          "es": "Corta a cebola",
+          "en": "Cut the onion"
+        },
+        {
+          "es": "Mistura os ovos",
+          "en": "Mix the eggs"
+        },
+        {
+          "es": "Põe no forno vinte minutos",
+          "en": "Put it in the oven for twenty minutes"
+        },
+        {
+          "es": "Põe sal",
+          "en": "Add salt"
+        },
+        {
+          "es": "Primeiro, corta o tomate",
+          "en": "First, cut the tomato"
+        },
+        {
+          "es": "Depois, mistura tudo",
+          "en": "Then mix everything"
+        }
+      ],
+      "speak": {
+        "es": "Põe no forno vinte minutos",
+        "en": "Put it in the oven for twenty minutes"
+      },
+      "tip": "“Põe” is a nasal sound, said through your nose, like “poyn” without a full n. “Vinte” is one quick sound: VEENT. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Vamos fazer uma omelete! O que faço primeiro?",
+        "en": "Let's make an omelette! What do I do first?",
+        "accept": [
+          "mistura",
+          "corta",
+          "poe",
+          "primeiro"
+        ],
+        "hint": "Primeiro, mistura os ovos.",
+        "tip": "Give a cooking step: “Corta…”, “Mistura…” or “Põe…”.",
+        "reply": "Boa! E depois ponho sal.",
+        "replyEn": "Great! And then I add salt."
+      }
+    },
+    {
+      "title": "Instructions review",
+      "phrases": [
+        {
+          "es": "Vira à esquerda",
+          "en": "Turn left"
+        },
+        {
+          "es": "Atravessa a rua",
+          "en": "Cross the street"
+        },
+        {
+          "es": "Sente-se, por favor",
+          "en": "Please sit down"
+        },
+        {
+          "es": "Devias dormir mais",
+          "en": "You should sleep more"
+        },
+        {
+          "es": "Bebe mais água",
+          "en": "Drink more water"
+        },
+        {
+          "es": "Mistura os ovos",
+          "en": "Mix the eggs"
+        }
+      ],
+      "speak": {
+        "es": "Vira à esquerda e atravessa a rua",
+        "en": "Turn left and cross the street"
+      },
+      "tip": "“Vira à” joins into one smooth sound: VEE-ra. In “atravessa”, the double s is a clear s: a-tra-VEH-sa. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Estou perdida e muito cansada! O que faço?",
+        "en": "I'm lost and very tired! What should I do?",
+        "accept": [
+          "devias",
+          "bebe",
+          "descansa",
+          "toma",
+          "dorme",
+          "vai em frente",
+          "vira",
+          "atravessa",
+          "apanha",
+          "sente se"
+        ],
+        "hint": "Bebe um chá e descansa um pouco.",
+        "tip": "Give a direction or some advice: “Vira à…”, “Devias…” or “Bebe…”.",
+        "reply": "Boa ideia! Muito obrigada.",
+        "replyEn": "Good idea! Thank you very much."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Atravessa a rua",
+      "Atravesse a rua"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Bebe um chá",
+      "words": [
+        "toma"
+      ]
+    },
+    {
+      "phrase": "Põe no forno vinte minutos",
+      "words": [
+        "20"
+      ]
+    },
+    {
+      "phrase": "Atravessa a rua",
+      "words": [
+        "atravesse"
+      ]
+    },
+    {
+      "phrase": "Atravesse a rua",
+      "words": [
+        "atravessa"
+      ]
+    },
+    {
+      "phrase": "Vira à esquerda",
+      "words": [
+        "vire"
+      ]
+    },
+    {
+      "phrase": "Vira à direita",
+      "words": [
+        "vire"
+      ]
+    },
+    {
+      "phrase": "Espere um momento",
+      "words": [
+        "espera"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Directions and advice for a friend",
+    "who": "Sunny, your friend",
+    "kind": "sunny",
+    "prop": "heart",
+    "scene": "Your friend Sunny is coming to your home in Lisbon. She calls you from the station. Tell her the way, then give her some advice.",
+    "headline": "You can give a friend directions and advice",
+    "tasks": [
+      {
+        "id": "way",
+        "label": "Start the directions",
+        "doneWhen": "You told her to go straight or turn"
+      },
+      {
+        "id": "street",
+        "label": "Give the next step",
+        "doneWhen": "You told her to cross the street or take a street"
+      },
+      {
+        "id": "advice",
+        "label": "Give advice",
+        "doneWhen": "You told her what she should do"
+      },
+      {
+        "id": "drink",
+        "label": "Suggest a drink",
+        "doneWhen": "You told her what to drink"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Olá! Estou na estação. Como vou para a tua casa?",
+        "en": "Hi! I'm at the station. How do I get to your house?",
+        "you": "Vai em frente e vira à esquerda.",
+        "keys": [
+          "vai",
+          "vira",
+          "vire",
+          "frente",
+          "esquerda",
+          "direita",
+          "segue",
+          "siga"
+        ],
+        "hint": "Vai em frente e vira à…",
+        "note": "Or “Vira à direita” to turn right.",
+        "completes": "way"
+      },
+      {
+        "waiter": "Vou em frente e viro à esquerda. E depois?",
+        "en": "I go straight and turn left. And then?",
+        "you": "Depois, atravessa a rua e apanha a segunda rua.",
+        "keys": [
+          "atravessa",
+          "atravesse",
+          "apanha",
+          "segunda",
+          "rua",
+          "depois"
+        ],
+        "hint": "Atravessa a rua.",
+        "note": "",
+        "completes": "street"
+      },
+      {
+        "waiter": "Ok, obrigada! Ah, estou muito cansada e dói-me a cabeça.",
+        "en": "OK, thanks! Oh, I'm very tired and my head hurts.",
+        "you": "Devias dormir mais.",
+        "keys": [
+          "devias",
+          "dormir",
+          "dorme",
+          "descansa",
+          "medico",
+          "comprimido"
+        ],
+        "hint": "Devias dormir mais.",
+        "note": "Or “Descansa um pouco” (Rest a little).",
+        "completes": "advice"
+      },
+      {
+        "waiter": "Tens razão. E estou com sede.",
+        "en": "You're right. And I'm thirsty.",
+        "you": "Bebe mais água.",
+        "keys": [
+          "bebe",
+          "agua",
+          "cha",
+          "sumo",
+          "toma"
+        ],
+        "hint": "Bebe um chá.",
+        "note": "",
+        "completes": "drink"
+      }
+    ],
+    "closing": {
+      "waiter": "Boa ideia! Muito obrigada. Até logo!",
+      "en": "Good idea! Thank you very much. See you later!"
+    },
+    "words": [
+      "vira",
+      "atravessa",
+      "devias",
+      "bebe"
+    ]
+  },
+  "guide": {
+    "intro": "Telling a friend the way, asking someone politely to wait or slow down, giving advice, and following a simple recipe.",
+    "notes": [
+      {
+        "title": "Commands for tu and for o senhor / a senhora",
+        "text": "To tell a friend what to do, take the tu form you already know and drop the final -s: vais (you go) becomes vai, viras becomes vira, bebes becomes bebe, atravessas becomes atravessa. To a stranger, a member of staff or an older person, use the polite command. For most -ar verbs, change the ending to -e: virar gives vire, esperar gives espere, falar gives fale, atravessar gives atravesse. You already know “Siga em frente” and “Vire à direita” from Unit 3: those are polite commands too. With a verb like sentar-se (to sit down), the little word se goes after the verb with a hyphen: “Sente-se, por favor”.",
+        "examples": [
+          {
+            "es": "Vai em frente e vira à esquerda",
+            "en": "Go straight and turn left (to a friend)"
+          },
+          {
+            "es": "Vire à esquerda",
+            "en": "Turn left (polite)"
+          },
+          {
+            "es": "Espere um momento",
+            "en": "Wait a moment (polite)"
+          },
+          {
+            "es": "Sente-se, por favor",
+            "en": "Please sit down (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Devias + a verb: you should",
+        "text": "To give a friend advice, say devias and then the verb in its basic form, the one that ends in -r: dormir, ir, descansar. Devias comes from dever (to have to), and it sounds softer than a command. You don't need to say tu: the -s at the end already means “you”. If you want to be more direct, just use the tu command: “Bebe mais água”, “Descansa um pouco”.",
+        "examples": [
+          {
+            "es": "Devias dormir mais",
+            "en": "You should sleep more"
+          },
+          {
+            "es": "Devias ir ao médico",
+            "en": "You should go to the doctor"
+          },
+          {
+            "es": "Bebe mais água",
+            "en": "Drink more water"
+          }
+        ]
+      },
+      {
+        "title": "Cooking words: corta, mistura, põe",
+        "text": "Recipes and cooking with friends use the same tu commands: corta (cut), mistura (mix), põe (put, add). Põe comes from pôr (to put), and it is irregular, so just learn it as it is. To say how long, put the time right after it: “Põe no forno vinte minutos”. Remember that no means em + o: no forno (in the oven). Primeiro (first) and depois (then) put the steps in order.",
+        "examples": [
+          {
+            "es": "Corta a cebola",
+            "en": "Cut the onion"
+          },
+          {
+            "es": "Mistura os ovos",
+            "en": "Mix the eggs"
+          },
+          {
+            "es": "Põe no forno vinte minutos",
+            "en": "Put it in the oven for twenty minutes"
+          },
+          {
+            "es": "Primeiro, corta o tomate. Depois, mistura tudo.",
+            "en": "First, cut the tomato. Then mix everything."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Esquerda",
+        "tip": "The s before a consonant sounds like “sh”, and the first e almost disappears: shKAIR-da."
+      },
+      {
+        "word": "Devagar",
+        "tip": "The first e is almost silent, so the word starts with a quick d: d'va-GAR. The same happens in devias: d'VEE-ash."
+      },
+      {
+        "word": "Põe",
+        "tip": "A nasal sound, said partly through your nose, like “poyn” without closing the n. Don't say “po-ee” in two parts."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Turn left (to a friend)",
+        "spain": "Vira à esquerda",
+        "latam": "Vira à esquerda / Vire à esquerda",
+        "note": "In Brazil people use você, so you often hear the polite form vire, even between friends."
+      },
+      {
+        "en": "Take the bus",
+        "spain": "Apanha o autocarro",
+        "latam": "Pega o ônibus",
+        "note": "In Brazil, apanhar can mean “to get hit”, so Brazilians say pegar."
+      },
+      {
+        "en": "You should sleep more",
+        "spain": "Devias dormir mais",
+        "latam": "Você devia dormir mais",
+        "note": "In Portugal you talk to a friend with tu and don't need to say the pronoun. In Brazil you'll hear você."
+      },
+      {
+        "en": "Have some tea",
+        "spain": "Bebe um chá / Toma um chá",
+        "latam": "Toma um chá",
+        "note": "Both countries say toma for drinks; bebe is also very common in Portugal."
+      }
+    ]
+  }
+}

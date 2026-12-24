@@ -1,0 +1,566 @@
+{
+  "id": 13,
+  "topic": "Weather, months and dates (level A1)\nGrammar for this unit: weather with estar and fazer; dates.\nThe learner should be able to say: I can talk about the weather; I can say dates and birthdays.\nCheckpoint role-play (find out, played by sunny): Asking about the weather and a birthday before a trip (Sunny).\nThe guide covers: Está calor, está frio, faz sol: estar and fazer for the weather; Months are not capitalized in Portuguese: janeiro, junho; Dates: dia três de junho; the first is o dia um.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. The weather: Está calor (It's hot); Está frio (It's cold); Está a chover (It's raining); Está sol (It's sunny)\n2. Seasons and months: Janeiro (January); O verão (Summer); Em agosto está calor (In August it's hot)\n3. Dates and birthdays: Que dia é hoje? (What's the date today?); Hoje é dia três de junho (Today is June third); O meu aniversário é em março (My birthday is in March); Parabéns! (Happy birthday! / Congratulations!)\n4. Talking about the weather: Como está o tempo? (What's the weather like?); Hoje está bastante calor (Today is quite hot); Amanhã vai chover (It's going to rain tomorrow)\n5. Review: Está frio em julho (It's cold in July); O meu aniversário é em março (My birthday is in March); Como está o tempo? (What's the weather like?)",
+  "unit": {
+    "title": "Weather, months and dates",
+    "goal": "Talk about the weather, name the months and seasons, say dates and birthdays",
+    "example": "Está calor. O meu aniversário é em março.",
+    "canDo": "I can talk about the weather and say dates and birthdays",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "The weather",
+      "phrases": [
+        {
+          "es": "Está calor",
+          "en": "It's hot"
+        },
+        {
+          "es": "Está frio",
+          "en": "It's cold"
+        },
+        {
+          "es": "Está a chover",
+          "en": "It's raining"
+        },
+        {
+          "es": "Está sol",
+          "en": "It's sunny"
+        },
+        {
+          "es": "Está vento",
+          "en": "It's windy"
+        },
+        {
+          "es": "Está nublado",
+          "en": "It's cloudy"
+        }
+      ],
+      "speak": {
+        "es": "Está a chover",
+        "en": "It's raining"
+      },
+      "tip": "In Portugal “está” sounds like “shtah”: the first e almost disappears, and the s before t sounds like sh. “Chover” starts with sh too: shoo-VAIR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Olá! Hoje está calor ou está frio?",
+        "en": "Hi! Is it hot or cold today?",
+        "accept": [
+          "esta calor",
+          "esta frio",
+          "esta a chover",
+          "esta sol",
+          "esta vento",
+          "esta nublado",
+          "calor",
+          "frio",
+          "chover",
+          "sol",
+          "vento",
+          "nublado"
+        ],
+        "hint": "Hoje está calor.",
+        "tip": "Say the weather: “Está calor”, “Está frio”, “Está sol” or “Está a chover”.",
+        "reply": "Obrigada! Aqui está a chover.",
+        "replyEn": "Thanks! Here it's raining."
+      }
+    },
+    {
+      "title": "Seasons and months",
+      "phrases": [
+        {
+          "es": "Janeiro",
+          "en": "January"
+        },
+        {
+          "es": "O verão",
+          "en": "Summer"
+        },
+        {
+          "es": "O inverno",
+          "en": "Winter"
+        },
+        {
+          "es": "A primavera",
+          "en": "Spring"
+        },
+        {
+          "es": "Em agosto está calor",
+          "en": "In August it's hot"
+        },
+        {
+          "es": "No inverno está frio",
+          "en": "In winter it's cold"
+        }
+      ],
+      "speak": {
+        "es": "Em agosto está calor",
+        "en": "In August it's hot"
+      },
+      "tip": "“Em” is a short nasal sound, like “aim” said through the nose. In “agosto” the s before t sounds like sh: ah-GOSH-too. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Em que mês está calor no teu país?",
+        "en": "In which month is it hot in your country?",
+        "accept": [
+          "em _ esta calor",
+          "em _",
+          "_ esta calor",
+          "no verao",
+          "no inverno",
+          "janeiro",
+          "fevereiro",
+          "marco",
+          "abril",
+          "maio",
+          "junho",
+          "julho",
+          "agosto",
+          "setembro",
+          "outubro",
+          "novembro",
+          "dezembro"
+        ],
+        "hint": "Em … está calor.",
+        "tip": "Name a month: “Em janeiro está calor” or “Em agosto está calor”.",
+        "reply": "Ah, que bom! Em Portugal está calor em agosto.",
+        "replyEn": "Oh, nice! In Portugal it's hot in August."
+      }
+    },
+    {
+      "title": "Dates and birthdays",
+      "phrases": [
+        {
+          "es": "Que dia é hoje?",
+          "en": "What's the date today?"
+        },
+        {
+          "es": "Hoje é dia três de junho",
+          "en": "Today is June third"
+        },
+        {
+          "es": "Hoje é dia um de maio",
+          "en": "Today is May first"
+        },
+        {
+          "es": "Quando é o teu aniversário?",
+          "en": "When is your birthday?"
+        },
+        {
+          "es": "O meu aniversário é em março",
+          "en": "My birthday is in March"
+        },
+        {
+          "es": "Parabéns!",
+          "en": "Happy birthday! / Congratulations!"
+        }
+      ],
+      "speak": {
+        "es": "O meu aniversário é em março",
+        "en": "My birthday is in March"
+      },
+      "tip": "Stress the “sa” in “aniversário”: ah-nee-ver-SAH-ryoo. The final o sounds like “oo”, and ç sounds like s: MAR-soo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quando é o teu aniversário?",
+        "en": "When is your birthday?",
+        "accept": [
+          "o meu aniversario e em _",
+          "e em _",
+          "em _",
+          "o meu aniversario e no dia _ de _",
+          "e no dia _ de _",
+          "e dia _ de _",
+          "dia _ de _",
+          "janeiro",
+          "fevereiro",
+          "marco",
+          "abril",
+          "maio",
+          "junho",
+          "julho",
+          "agosto",
+          "setembro",
+          "outubro",
+          "novembro",
+          "dezembro"
+        ],
+        "hint": "O meu aniversário é em ….",
+        "tip": "Say your month: “O meu aniversário é em março”, or a date: “dia três de junho”.",
+        "reply": "Ah, que bom! O meu aniversário é em outubro.",
+        "replyEn": "Oh, nice! My birthday is in October."
+      }
+    },
+    {
+      "title": "Talking about the weather",
+      "phrases": [
+        {
+          "es": "Como está o tempo?",
+          "en": "What's the weather like?"
+        },
+        {
+          "es": "Hoje está bastante calor",
+          "en": "Today is quite hot"
+        },
+        {
+          "es": "Está muito frio",
+          "en": "It's very cold"
+        },
+        {
+          "es": "Faz sol",
+          "en": "It's sunny"
+        },
+        {
+          "es": "Amanhã vai chover",
+          "en": "It's going to rain tomorrow"
+        },
+        {
+          "es": "Amanhã vai estar sol",
+          "en": "It's going to be sunny tomorrow"
+        }
+      ],
+      "speak": {
+        "es": "Amanhã vai chover",
+        "en": "It's going to rain tomorrow"
+      },
+      "tip": "“Amanhã” ends in a nasal “ah”, said through the nose, and “nh” sounds like the ny in “canyon”: ah-mah-NYAH. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Como está o tempo hoje?",
+        "en": "What's the weather like today?",
+        "accept": [
+          "esta calor",
+          "esta frio",
+          "esta bastante calor",
+          "esta bastante frio",
+          "esta muito calor",
+          "esta muito frio",
+          "faz sol",
+          "esta sol",
+          "esta a chover",
+          "esta vento",
+          "esta nublado",
+          "calor",
+          "frio",
+          "sol",
+          "chover",
+          "vento",
+          "nublado",
+          "esta bastante",
+          "esta bastante _"
+        ],
+        "hint": "Hoje está bastante ….",
+        "tip": "Describe today: “Hoje está bastante calor”, “Está muito frio” or “Faz sol”.",
+        "reply": "Obrigada! Aqui amanhã vai estar sol.",
+        "replyEn": "Thanks! Here it's going to be sunny tomorrow."
+      }
+    },
+    {
+      "title": "Weather and dates review",
+      "phrases": [
+        {
+          "es": "Está frio em julho",
+          "en": "It's cold in July"
+        },
+        {
+          "es": "O meu aniversário é em março",
+          "en": "My birthday is in March"
+        },
+        {
+          "es": "Como está o tempo?",
+          "en": "What's the weather like?"
+        },
+        {
+          "es": "Está a chover",
+          "en": "It's raining"
+        },
+        {
+          "es": "Que dia é hoje?",
+          "en": "What's the date today?"
+        },
+        {
+          "es": "Parabéns!",
+          "en": "Happy birthday! / Congratulations!"
+        }
+      ],
+      "speak": {
+        "es": "Está frio em julho",
+        "en": "It's cold in July"
+      },
+      "tip": "The j in “julho” sounds like the s in “measure”, and “lh” sounds like the lli in “million”: ZHOO-lyoo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quando é o teu aniversário? Está calor ou frio?",
+        "en": "When is your birthday? Is it hot or cold?",
+        "accept": [
+          "o meu aniversario e em _",
+          "e em _",
+          "em _",
+          "dia _ de _",
+          "esta calor",
+          "esta frio",
+          "calor",
+          "frio",
+          "janeiro",
+          "fevereiro",
+          "marco",
+          "abril",
+          "maio",
+          "junho",
+          "julho",
+          "agosto",
+          "setembro",
+          "outubro",
+          "novembro",
+          "dezembro"
+        ],
+        "hint": "O meu aniversário é em …. Está frio.",
+        "tip": "Say your birthday month, then the weather: “O meu aniversário é em julho. Está frio.”",
+        "reply": "Obrigada! O meu aniversário é no inverno.",
+        "replyEn": "Thank you! My birthday is in winter."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Está sol",
+      "Faz sol"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Está sol",
+      "words": [
+        "faz"
+      ]
+    },
+    {
+      "phrase": "Faz sol",
+      "words": [
+        "está"
+      ]
+    },
+    {
+      "phrase": "Hoje está bastante calor",
+      "words": [
+        "muito"
+      ]
+    },
+    {
+      "phrase": "Está muito frio",
+      "words": [
+        "bastante"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Before the trip",
+    "who": "Sunny, your friend in Lisbon",
+    "kind": "sunny",
+    "prop": "suitcase",
+    "scene": "You fly to Lisbon tomorrow to visit your friend Sunny. You call Sunny first. Ask about the weather in Lisbon, say what the weather is like where you are, say when your birthday is, and answer Sunny's news.",
+    "headline": "You can talk about the weather and birthdays",
+    "tasks": [
+      {
+        "id": "ask",
+        "label": "Ask about the weather",
+        "doneWhen": "You asked what the weather is like in Lisbon"
+      },
+      {
+        "id": "weather",
+        "label": "Describe your weather",
+        "doneWhen": "You said what the weather is like today"
+      },
+      {
+        "id": "birthday",
+        "label": "Say your birthday",
+        "doneWhen": "You said a month or a date"
+      },
+      {
+        "id": "wish",
+        "label": "Wish Sunny a happy birthday",
+        "doneWhen": "You said “Parabéns!”"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Olá! Tudo bem? Amanhã em Lisboa!",
+        "en": "Hi! How are you? Lisbon tomorrow!",
+        "you": "Tudo bem, e tu? Como está o tempo em Lisboa?",
+        "keys": [
+          "tempo",
+          "calor",
+          "frio",
+          "chover",
+          "sol"
+        ],
+        "hint": "Como está o tempo?",
+        "note": "",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Tudo bem! Hoje está sol, mas amanhã vai chover. E no teu país, como está o tempo?",
+        "en": "I'm fine! Today it's sunny, but it's going to rain tomorrow. And in your country, what's the weather like?",
+        "you": "Hoje está muito frio.",
+        "keys": [
+          "calor",
+          "frio",
+          "sol",
+          "chover",
+          "vento",
+          "nublado"
+        ],
+        "hint": "Hoje está …",
+        "note": "Or “Está calor”, “Está a chover” or “Faz sol”.",
+        "completes": "weather"
+      },
+      {
+        "waiter": "Obrigada! E quando é o teu aniversário?",
+        "en": "Thanks! And when is your birthday?",
+        "you": "O meu aniversário é em março.",
+        "keys": [
+          "aniversario",
+          "dia",
+          "janeiro",
+          "fevereiro",
+          "marco",
+          "abril",
+          "maio",
+          "junho",
+          "julho",
+          "agosto",
+          "setembro",
+          "outubro",
+          "novembro",
+          "dezembro"
+        ],
+        "hint": "O meu aniversário é em …",
+        "note": "Or a date: “dia três de junho”.",
+        "completes": "birthday"
+      },
+      {
+        "waiter": "Que bom! E o meu aniversário é amanhã, dia três de junho!",
+        "en": "Nice! And my birthday is tomorrow, June third!",
+        "you": "Parabéns!",
+        "keys": [
+          "parabens"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "wish"
+      }
+    ],
+    "closing": {
+      "waiter": "Obrigada! Até amanhã em Lisboa!",
+      "en": "Thank you! See you tomorrow in Lisbon!"
+    },
+    "words": [
+      "tempo",
+      "aniversário",
+      "parabéns"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about the weather, naming the months and seasons, and saying dates and birthdays.",
+    "notes": [
+      {
+        "title": "Está calor, faz sol: estar and fazer for the weather",
+        "text": "For the weather, Portuguese usually uses está (it is), from estar: “Está calor” (It's hot), “Está frio” (It's cold), “Está vento” (It's windy). You can also use faz (it makes), from fazer: “Faz sol” means the same as “Está sol”. For weather happening right now, say está a + the verb: “Está a chover” (It's raining). For tomorrow, use vai + the verb: “Amanhã vai chover” (It's going to rain tomorrow). To ask, say “Como está o tempo?” (What's the weather like?).",
+        "examples": [
+          {
+            "es": "Está calor",
+            "en": "It's hot"
+          },
+          {
+            "es": "Faz sol",
+            "en": "It's sunny"
+          },
+          {
+            "es": "Está a chover",
+            "en": "It's raining"
+          },
+          {
+            "es": "Amanhã vai chover",
+            "en": "It's going to rain tomorrow"
+          }
+        ]
+      },
+      {
+        "title": "Months and seasons have no capital letter",
+        "text": "In Portuguese, the months and seasons start with a small letter: janeiro, março, junho, agosto, o verão, o inverno. To say “in” a month, use em: “em agosto”. Seasons take their article, so em + o becomes no: “no inverno” (in winter), “no verão” (in summer).",
+        "examples": [
+          {
+            "es": "Em agosto está calor",
+            "en": "In August it's hot"
+          },
+          {
+            "es": "No inverno está frio",
+            "en": "In winter it's cold"
+          },
+          {
+            "es": "A primavera",
+            "en": "Spring"
+          }
+        ]
+      },
+      {
+        "title": "Dates: dia três de junho",
+        "text": "Say the date as dia + number + de + month: “dia três de junho” (June third). The number comes first, and you use the normal number: dia dois, dia dez. The first of the month is also just a number: “dia um de maio”. For a birthday, give the month with em (“O meu aniversário é em março”) or the full date with dia (“O meu aniversário é dia três de junho”). Say “Parabéns!” on someone's birthday, and for any good news.",
+        "examples": [
+          {
+            "es": "Que dia é hoje?",
+            "en": "What's the date today?"
+          },
+          {
+            "es": "Hoje é dia três de junho",
+            "en": "Today is June third"
+          },
+          {
+            "es": "Hoje é dia um de maio",
+            "en": "Today is May first"
+          },
+          {
+            "es": "O meu aniversário é em março",
+            "en": "My birthday is in March"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Está",
+        "tip": "The first e almost disappears, and s before t sounds like sh: SHTAH. Stress the end."
+      },
+      {
+        "word": "Julho",
+        "tip": "j sounds like the s in “measure”, and lh sounds like the lli in “million”. The final o is a soft “oo”: ZHOO-lyoo."
+      },
+      {
+        "word": "Amanhã",
+        "tip": "nh sounds like the ny in “canyon”, and ã is an “ah” said through the nose: ah-mah-NYAH."
+      }
+    ],
+    "regional": [
+      {
+        "en": "It's raining",
+        "spain": "Está a chover",
+        "latam": "Está chovendo",
+        "note": "Portugal says está a + the verb; Brazil uses the -ndo form."
+      },
+      {
+        "en": "May first",
+        "spain": "Dia um de maio",
+        "latam": "Dia primeiro de maio",
+        "note": "In Brazil the first of the month is “primeiro” (first); in Portugal it is just “um”."
+      },
+      {
+        "en": "It's hot",
+        "spain": "Está calor",
+        "latam": "Está quente / Está calor",
+        "note": "In everyday speech Brazilians often shorten está to “tá”."
+      },
+      {
+        "en": "It's sunny",
+        "spain": "Está sol / Faz sol",
+        "latam": "Está sol / Está fazendo sol",
+        "note": ""
+      }
+    ]
+  }
+}

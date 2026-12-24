@@ -1,0 +1,523 @@
+{
+  "id": 11,
+  "topic": "My day (level A1)\nGrammar for this unit: reflexives with the pronoun after the verb.\nThe learner should be able to say: I can talk about my daily routine; I can say how often.\nCheckpoint role-play (tell me about, played by maya): Telling a friend about your daily routine (Maya).\nThe guide covers: Reflexive verbs: the pronoun comes after the verb with a hyphen (levanto-me), but before it after não, nunca, sempre (nunca me levanto cedo); Frequency words: sempre, às vezes, nunca, todos os dias; Primeiro, depois, mais tarde: putting a day in order.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Mornings: Acordo às sete (I wake up at seven); Levanto-me (I get up); Tomo duche (I take a shower); Tomo o pequeno-almoço (I have breakfast)\n2. Afternoons and evenings: Volto para casa às seis (I get home at six); À noite janto (In the evening I have dinner); Deito-me às onze (I go to bed at eleven)\n3. How often: Sempre (Always); Às vezes (Sometimes); Nunca (Never); Todos os dias (Every day)\n4. First, then: Primeiro tomo café (First I have coffee); Depois vou trabalhar (Then I go to work); Mais tarde vou ao ginásio (Later I go to the gym)\n5. Review: Levanto-me às sete (I get up at seven); Às vezes vou ao ginásio (Sometimes I go to the gym); Deito-me às onze (I go to bed at eleven)",
+  "unit": {
+    "title": "My day",
+    "goal": "Talk about your daily routine and say how often you do things",
+    "example": "Levanto-me às sete. Às vezes vou ao ginásio.",
+    "canDo": "I can talk about my daily routine and say how often",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Mornings",
+      "phrases": [
+        {
+          "es": "Acordo às sete",
+          "en": "I wake up at seven"
+        },
+        {
+          "es": "Levanto-me",
+          "en": "I get up"
+        },
+        {
+          "es": "Tomo duche",
+          "en": "I take a shower"
+        },
+        {
+          "es": "Visto-me",
+          "en": "I get dressed"
+        },
+        {
+          "es": "Tomo o pequeno-almoço",
+          "en": "I have breakfast"
+        },
+        {
+          "es": "A que horas acordas?",
+          "en": "What time do you wake up?"
+        }
+      ],
+      "speak": {
+        "es": "Acordo às sete",
+        "en": "I wake up at seven"
+      },
+      "tip": "The last “o” in “acordo” sounds like “oo”, and “às” sounds like “ash”. The final “e” of “sete” almost disappears: a-KOR-doo ash SET. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bom dia! A que horas acordas?",
+        "en": "Good morning! What time do you wake up?",
+        "accept": [
+          "acordo as _",
+          "acordo as _ e meia",
+          "as _",
+          "as _ e meia",
+          "levanto me as _",
+          "levanto me as _ e meia",
+          "acordo as _ horas",
+          "as _ horas"
+        ],
+        "hint": "Acordo às …",
+        "tip": "Say the time: “Acordo às sete” or “Acordo às seis e meia”.",
+        "reply": "Muito bem! Eu acordo às oito.",
+        "replyEn": "Very good! I wake up at eight."
+      }
+    },
+    {
+      "title": "Afternoons and evenings",
+      "phrases": [
+        {
+          "es": "Volto para casa às seis",
+          "en": "I go back home at six"
+        },
+        {
+          "es": "Chego a casa às seis",
+          "en": "I arrive home at six"
+        },
+        {
+          "es": "À noite janto",
+          "en": "In the evening I have dinner"
+        },
+        {
+          "es": "Vejo televisão",
+          "en": "I watch TV"
+        },
+        {
+          "es": "Deito-me às onze",
+          "en": "I go to bed at eleven"
+        },
+        {
+          "es": "A que horas te deitas?",
+          "en": "What time do you go to bed?"
+        }
+      ],
+      "speak": {
+        "es": "Deito-me às onze",
+        "en": "I go to bed at eleven"
+      },
+      "tip": "Say “deito” like “DAY-too”, and “me” is a tiny “muh” joined to it. The final “e” of “onze” is almost silent: DAY-too-muh ash OHNZ. Hear it slowly, then try again.",
+      "ask": {
+        "q": "E à noite? A que horas te deitas?",
+        "en": "And at night? What time do you go to bed?",
+        "accept": [
+          "deito me as _",
+          "deito me as _ e meia",
+          "as _",
+          "as _ e meia",
+          "deito me a meia noite",
+          "a meia noite",
+          "deito me as _ horas",
+          "as _ horas"
+        ],
+        "hint": "Deito-me às …",
+        "tip": "Say the time: “Deito-me às onze” or “Deito-me às dez e meia”.",
+        "reply": "Muito bem. Eu deito-me às onze.",
+        "replyEn": "Very good. I go to bed at eleven."
+      }
+    },
+    {
+      "title": "How often",
+      "phrases": [
+        {
+          "es": "Sempre",
+          "en": "Always"
+        },
+        {
+          "es": "Às vezes",
+          "en": "Sometimes"
+        },
+        {
+          "es": "Nunca",
+          "en": "Never"
+        },
+        {
+          "es": "Todos os dias",
+          "en": "Every day"
+        },
+        {
+          "es": "Tomo duche todos os dias",
+          "en": "I take a shower every day"
+        },
+        {
+          "es": "Nunca me levanto cedo",
+          "en": "I never get up early"
+        }
+      ],
+      "speak": {
+        "es": "Nunca me levanto cedo",
+        "en": "I never get up early"
+      },
+      "tip": "After “nunca”, the “me” moves before the verb. Say it as a quick “muh”, and both final “o” sounds are “oo”: NOON-ka muh le-VAN-too SAY-doo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tomas o pequeno-almoço todos os dias?",
+        "en": "Do you have breakfast every day?",
+        "accept": [
+          "sempre",
+          "as vezes",
+          "nunca",
+          "todos os dias",
+          "sim",
+          "nao",
+          "sim todos os dias",
+          "sim sempre",
+          "tomo",
+          "nao tomo",
+          "nunca tomo",
+          "as vezes tomo",
+          "tomo todos os dias",
+          "tomo sempre"
+        ],
+        "hint": "Sim, todos os dias.",
+        "tip": "Say how often: “Sempre”, “Às vezes”, “Nunca” or “Todos os dias”.",
+        "reply": "Muito bem! O pequeno-almoço é importante.",
+        "replyEn": "Very good! Breakfast is important."
+      }
+    },
+    {
+      "title": "First, then",
+      "phrases": [
+        {
+          "es": "Primeiro tomo café",
+          "en": "First I have coffee"
+        },
+        {
+          "es": "Depois vou trabalhar",
+          "en": "Then I go to work"
+        },
+        {
+          "es": "Depois almoço",
+          "en": "Then I have lunch"
+        },
+        {
+          "es": "Mais tarde vou ao ginásio",
+          "en": "Later I go to the gym"
+        },
+        {
+          "es": "E depois?",
+          "en": "And then?"
+        },
+        {
+          "es": "O que fazes depois do trabalho?",
+          "en": "What do you do after work?"
+        }
+      ],
+      "speak": {
+        "es": "Mais tarde vou ao ginásio",
+        "en": "Later I go to the gym"
+      },
+      "tip": "The “g” in “ginásio” sounds like the “s” in “measure”, and the stress is on “NAH”: mysh TARD voh ow zhee-NAH-zee-oo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "O que fazes depois do trabalho?",
+        "en": "What do you do after work?",
+        "accept": [
+          "vou ao ginasio",
+          "ginasio",
+          "volto para casa",
+          "vou para casa",
+          "chego a casa",
+          "janto",
+          "vejo televisao",
+          "depois _",
+          "mais tarde _",
+          "depois vou ao ginasio",
+          "mais tarde vou ao ginasio",
+          "depois volto para casa"
+        ],
+        "hint": "Vou ao ginásio.",
+        "tip": "Say what you do: “Vou ao ginásio”, “Volto para casa” or “Vejo televisão”.",
+        "reply": "Que bom! E depois?",
+        "replyEn": "How nice! And then?"
+      }
+    },
+    {
+      "title": "My day review",
+      "phrases": [
+        {
+          "es": "Levanto-me às sete",
+          "en": "I get up at seven"
+        },
+        {
+          "es": "Tomo o pequeno-almoço",
+          "en": "I have breakfast"
+        },
+        {
+          "es": "Depois vou trabalhar",
+          "en": "Then I go to work"
+        },
+        {
+          "es": "Às vezes vou ao ginásio",
+          "en": "Sometimes I go to the gym"
+        },
+        {
+          "es": "Nunca me levanto cedo",
+          "en": "I never get up early"
+        },
+        {
+          "es": "Deito-me às onze",
+          "en": "I go to bed at eleven"
+        }
+      ],
+      "speak": {
+        "es": "Às vezes vou ao ginásio",
+        "en": "Sometimes I go to the gym"
+      },
+      "tip": "The final “s” in “às” and “vezes” sounds like “sh”: ash VAY-zush voh ow zhee-NAH-zee-oo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Fala-me do teu dia. A que horas te levantas?",
+        "en": "Tell me about your day. What time do you get up?",
+        "accept": [
+          "levanto me as _",
+          "levanto me as _ e meia",
+          "acordo as _",
+          "acordo as _ e meia",
+          "as _",
+          "as _ e meia",
+          "levanto me as _ horas",
+          "as _ horas"
+        ],
+        "hint": "Levanto-me às …",
+        "tip": "Say the time: “Levanto-me às sete” or “Levanto-me às sete e meia”.",
+        "reply": "Muito bem! Eu levanto-me às oito.",
+        "replyEn": "Very good! I get up at eight."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Volto para casa às seis",
+      "Chego a casa às seis"
+    ],
+    [
+      "Depois vou trabalhar",
+      "Mais tarde vou ao ginásio"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Tomo duche",
+      "words": [
+        "banho"
+      ]
+    },
+    {
+      "phrase": "Mais tarde vou ao ginásio",
+      "words": [
+        "Depois"
+      ]
+    },
+    {
+      "phrase": "Volto para casa às seis",
+      "words": [
+        "Chego"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "My day",
+    "who": "Maya, your friend",
+    "kind": "maya",
+    "prop": "coffee",
+    "scene": "You are having a coffee with your friend Maya in Lisbon. She asks about your day. Tell her when you get up, what you do in the morning, how often you go to the gym, and when you go to bed.",
+    "headline": "You can talk about your daily routine and say how often",
+    "tasks": [
+      {
+        "id": "getup",
+        "label": "Say when you get up",
+        "doneWhen": "You said a time"
+      },
+      {
+        "id": "morning",
+        "label": "Say what you do in the morning",
+        "doneWhen": "You named something you do in the morning"
+      },
+      {
+        "id": "often",
+        "label": "Say how often",
+        "doneWhen": "You used sempre, às vezes, nunca or todos os dias"
+      },
+      {
+        "id": "bed",
+        "label": "Say when you go to bed",
+        "doneWhen": "You said a time"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Olá! Fala-me do teu dia. A que horas te levantas?",
+        "en": "Hi! Tell me about your day. What time do you get up?",
+        "you": "Levanto-me às sete.",
+        "keys": [
+          "levanto",
+          "acordo",
+          "as",
+          "meia"
+        ],
+        "hint": "Levanto-me às …",
+        "note": "Or “Acordo às sete” for “I wake up at seven”.",
+        "completes": "getup"
+      },
+      {
+        "waiter": "E depois? Tomas o pequeno-almoço?",
+        "en": "And then? Do you have breakfast?",
+        "you": "Sim, primeiro tomo café.",
+        "keys": [
+          "tomo",
+          "cafe",
+          "almoco",
+          "duche",
+          "primeiro",
+          "depois",
+          "sim",
+          "nao",
+          "sempre",
+          "nunca",
+          "vezes"
+        ],
+        "hint": "Sim, primeiro tomo café.",
+        "note": "Or “Primeiro tomo duche, depois tomo o pequeno-almoço”.",
+        "completes": "morning"
+      },
+      {
+        "waiter": "Que bom! E depois do trabalho? Vais ao ginásio?",
+        "en": "How nice! And after work? Do you go to the gym?",
+        "you": "Às vezes vou ao ginásio.",
+        "keys": [
+          "sempre",
+          "vezes",
+          "nunca",
+          "todos",
+          "dias"
+        ],
+        "hint": "Às vezes vou ao ginásio.",
+        "note": "Or “Nunca” or “Todos os dias”.",
+        "completes": "often"
+      },
+      {
+        "waiter": "Muito bem! E à noite? A que horas te deitas?",
+        "en": "Very good! And at night? What time do you go to bed?",
+        "you": "Deito-me às onze.",
+        "keys": [
+          "deito",
+          "as",
+          "meia",
+          "noite"
+        ],
+        "hint": "Deito-me às …",
+        "note": "",
+        "completes": "bed"
+      }
+    ],
+    "closing": {
+      "waiter": "Muito bem! Eu deito-me às onze. Até amanhã!",
+      "en": "Very good! I go to bed at eleven. See you tomorrow!"
+    },
+    "words": [
+      "levanto-me",
+      "às vezes",
+      "deito-me"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your day: what you do, when, in what order, and how often.",
+    "notes": [
+      {
+        "title": "Levanto-me: the little word after the verb",
+        "text": "Some verbs about your routine come with a small extra word that means “myself”: me. “Levanto-me” is “I get (myself) up”, “Deito-me” is “I put myself to bed”, “Visto-me” is “I dress myself”. In a plain sentence, me goes after the verb, joined with a hyphen. After nunca, não or sempre, and in a question like “A que horas…?”, it moves in front of the verb, with no hyphen. To a friend, me becomes te: “A que horas te deitas?” “Acordo” (I wake up) has no extra word.",
+        "examples": [
+          {
+            "es": "Levanto-me às sete",
+            "en": "I get up at seven"
+          },
+          {
+            "es": "Nunca me levanto cedo",
+            "en": "I never get up early"
+          },
+          {
+            "es": "A que horas te deitas?",
+            "en": "What time do you go to bed?"
+          }
+        ]
+      },
+      {
+        "title": "Sempre, às vezes, nunca, todos os dias",
+        "text": "These words say how often. Sempre (always), às vezes (sometimes) and nunca (never) usually go before the verb. Todos os dias (every day) often goes at the end. Nunca is enough on its own to say “not”: “Nunca me levanto cedo” needs no não. With levanto-me, people often put sempre after the verb: “Levanto-me sempre às sete”.",
+        "examples": [
+          {
+            "es": "Às vezes vou ao ginásio",
+            "en": "Sometimes I go to the gym"
+          },
+          {
+            "es": "Tomo duche todos os dias",
+            "en": "I take a shower every day"
+          },
+          {
+            "es": "Levanto-me sempre às sete",
+            "en": "I always get up at seven"
+          }
+        ]
+      },
+      {
+        "title": "Primeiro, depois, mais tarde",
+        "text": "To tell your day in order, start with primeiro (first), then use depois (then, after that) and mais tarde (later). Put them at the start of the sentence. “Depois do trabalho” means “after work”: de + o join to make do. In “vou ao ginásio”, a + o join to make ao.",
+        "examples": [
+          {
+            "es": "Primeiro tomo café",
+            "en": "First I have coffee"
+          },
+          {
+            "es": "Depois vou trabalhar",
+            "en": "Then I go to work"
+          },
+          {
+            "es": "Mais tarde vou ao ginásio",
+            "en": "Later I go to the gym"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Levanto-me",
+        "tip": "The first “e” is very weak, the final “o” sounds like “oo”, and “me” is a quick “muh” joined on: le-VAN-too-muh."
+      },
+      {
+        "word": "Às vezes",
+        "tip": "An “s” at the end of a word sounds like “sh”, and the last “e” almost disappears: ash VAY-zush."
+      },
+      {
+        "word": "Ginásio",
+        "tip": "“g” before “i” sounds like the “s” in “measure”: zhee-NAH-zee-oo."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I get up",
+        "spain": "Levanto-me",
+        "latam": "Me levanto",
+        "note": "In Brazil the little word usually goes before the verb. In Portugal it goes after, with a hyphen."
+      },
+      {
+        "en": "I take a shower",
+        "spain": "Tomo duche",
+        "latam": "Tomo banho",
+        "note": "In Portugal “tomo banho” is also common, for a shower or a bath."
+      },
+      {
+        "en": "I have breakfast",
+        "spain": "Tomo o pequeno-almoço",
+        "latam": "Tomo café da manhã",
+        "note": ""
+      },
+      {
+        "en": "The gym",
+        "spain": "O ginásio",
+        "latam": "A academia",
+        "note": ""
+      },
+      {
+        "en": "I watch TV",
+        "spain": "Vejo televisão",
+        "latam": "Assisto televisão (or Vejo TV)",
+        "note": ""
+      }
+    ]
+  }
+}
