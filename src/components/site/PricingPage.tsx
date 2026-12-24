@@ -18,7 +18,7 @@ const compare: [string, string | boolean, string | boolean][] = [
   ["AI practice each day", "Standard", "Much more"],
   ["The whole course and its checkpoints", true, true],
   ["What we heard + a better way", true, true],
-  ["Free talk with Lucía", false, true],
+  ["Free talk with Maya", false, true],
   ["6 role-plays with goals to reach", false, true],
   ["A recap after every free talk", false, true],
   ["Full history and progress", false, true],
@@ -26,7 +26,7 @@ const compare: [string, string | boolean, string | boolean][] = [
 
 const pricingFaqs: QA[] = [
   ["Do I need a card to start?", "No. Try 2 lessons without an account, then create a free account for the whole course. No card needed."],
-  ["Is there a daily limit?", "Yes, on the AI parts, like Lucía’s replies and speaking checks. It resets each day, and Premium’s limit is much higher."],
+  ["Is there a daily limit?", "Yes, on the AI parts, like Maya’s replies and speaking checks. It resets each day, and Premium’s limit is much higher."],
   ["What’s the difference between monthly and yearly?", `The same Premium. Monthly is ${monthly.billedAs}. Yearly is ${yearly.billedAs}, which works out at $${yearly.pricePerMonth?.toFixed(2)} a month, ${yearly.savingsPercent}% less.`],
   ["How do I cancel?", <>Anytime in Settings. On the monthly plan you keep access until the end of the month. On the yearly plan we remind you 7 days before it renews. The <Link href="/terms">terms</Link> have the details.</>],
   ["What currency are the prices in?", `${prices.currency}.`],
@@ -43,7 +43,7 @@ export function PricingPage() {
   return (
     <SiteShell>
       <PageHero title="Start free." accent="Upgrade when you want more." kind="sunny" mood="cheer"
-        text="Try 2 lessons without an account, then the whole course is free with one. Premium adds free talk with Lucía and much more AI practice each day.">
+        text="Try 2 lessons without an account, then the whole course is free with one. Premium adds free talk with Maya and much more AI practice each day.">
         <Link href="/onboarding" className={cx(HERO_BUTTON, "bg-[#ffffff] text-accent-ink")}>Start free</Link>
         <a href="#compare" className={cx(HERO_BUTTON, "bg-[rgb(255_255_255/0.14)] text-[#ffffff]")}>Compare plans</a>
       </PageHero>

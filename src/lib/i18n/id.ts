@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 // Indonesian
 export const id: Dictionary = {
   app: {
-    name: "Talkly",
+    name: "Voquilo",
     tagline: "Playground antarmuka: hanya data contoh",
   },
   index: {
@@ -180,8 +180,8 @@ export const id: Dictionary = {
     backHome: "Kembali ke beranda",
   },
   paywall: {
-    title: "Ngobrol bebas dengan Lucía",
-    intro: "Dengan akun gratis, kursusnya tetap gratis, selamanya. Premium menambah ngobrol bebas dengan Lucía dan jauh lebih banyak latihan AI setiap hari.",
+    title: "Ngobrol bebas dengan Maya",
+    intro: "Dengan akun gratis, kursusnya tetap gratis, selamanya. Premium menambah ngobrol bebas dengan Maya dan jauh lebih banyak latihan AI setiap hari.",
     plansLabel: "Pilih paket",
     monthly: "Bulanan",
     yearly: "Tahunan",
@@ -195,7 +195,7 @@ export const id: Dictionary = {
     rowPractice: "Latihan AI per hari",
     practiceFree: "Standar",
     practicePremium: "Jauh lebih banyak",
-    rowScenarios: "Bermain peran dengan Lucía",
+    rowScenarios: "Bermain peran dengan Maya",
     rowReports: "Ringkasan ngobrol bebas",
     scenariosFree: "—",
     scenariosAll: "Semua 6",

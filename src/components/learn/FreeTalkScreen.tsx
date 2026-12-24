@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { Buddy } from "@/components/buddy/Buddy";
+import { Cast, usePreloadCast } from "@/components/buddy/Cast";
 import { Button } from "@/components/ui/Button";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
@@ -62,7 +62,7 @@ function FixNote({ fix }: { fix: Fix }) {
   );
 }
 
-/** Open conversation with Lucía. Premium: the server decides who is allowed in. */
+/** Open conversation with Maya. Premium: the server decides who is allowed in. */
 export function FreeTalkScreen() {
   const { scenarios, meta, taste } = useActiveCourse();
   const { signedIn, pending } = useAccount();
@@ -103,7 +103,7 @@ export function FreeTalkScreen() {
       if (res.status === 402) { setGate("premium"); setTopic(null); return; }
       if (res.status === 503) { setGate("down"); setTopic(null); return; }
       if (res.status === 429) { const j = (await res.json()) as { message?: string }; setNote(j.message ?? `${meta.partner} needs a short break. Try again in a minute.`); return; }
-      // The reply streams in as NDJSON: show Lucía's words as they are written.
+      // The reply streams in as NDJSON: show Maya's words as they are written.
       let r: Done | null = null;
       if (res.ok && res.body) {
         const reader = res.body.getReader();
@@ -177,11 +177,13 @@ export function FreeTalkScreen() {
   const fixes = msgs.flatMap((m) => (m.fix ? [m.fix] : []));
   const locked = !pending && (!signedIn || gate === "sign-in" || gate === "premium");
 
+  usePreloadCast(); // her reaction changes as you talk
+
   const rail = (
     <div className="grid gap-5">
       <section className={panel}>
         <div className="flex items-center gap-3">
-          <Buddy kind="maya" mood={listening ? "listen" : busy ? "think" : "smile"} pose="rest" className="w-16 shrink-0" />
+          <Cast kind="maya" mood={listening ? "listen" : busy ? "think" : "happy"} className="w-20 shrink-0" />
           <div><p className="font-display text-xl">{meta.partner}</p><p className="text-sm text-ink-muted">{topic ? `Talking about: ${topic.toLowerCase()}` : "Your conversation partner"}</p></div>
         </div>
         {scenario && (
@@ -215,7 +217,7 @@ export function FreeTalkScreen() {
   return (
     <AppPage current="talk" wide>
       {premium && <p className="mb-3"><span className="inline-flex items-center gap-1 rounded-full bg-warning-soft px-3 py-1 text-sm font-bold text-warning">★ Premium</span></p>}
-      <Banner title={`Free talk with ${meta.partner}`} kind="maya" mood="talk" pose="wave" note={`No script. Say anything in simple ${meta.language} and ${meta.partner} answers, then points out one thing to fix at a time.`} />
+      <Banner title={`Free talk with ${meta.partner}`} kind="maya" mood="talk" note={`No script. Say anything in simple ${meta.language} and ${meta.partner} answers, then points out one thing to fix at a time.`} />
 
       {locked ? (
         <div className="mt-6 grid items-start gap-6 lg:grid-cols-2">
@@ -237,7 +239,7 @@ export function FreeTalkScreen() {
         </div>
       ) : gate === "down" ? (
         <div className={cx(panel, "mt-6 text-center")}>
-          <Buddy kind="maya" mood="worried" pose="rest" className="mx-auto w-24" />
+          <Cast kind="maya" mood="sad" className="mx-auto w-32" />
           <h2 className="mt-2 font-display text-2xl">{meta.partner} isn’t available yet</h2>
           <p className="mt-1 text-ink-muted">The talk service isn’t switched on. Please try again later.</p>
         </div>

@@ -1,12 +1,12 @@
 import { pool } from "@/lib/db";
 
 /*
- * Everything Talkly stores about one account: the data export (for the learner
+ * Everything Voquilo stores about one account: the data export (for the learner
  * themself, or an admin handling a request) and full deletion. Login secrets
  * (password hashes, tokens) are never exported.
  *
  * Deleting the "user" row removes, by foreign key: logins, sessions, progress,
- * synced practice data (incl. what Lucía remembers), Premium, friends, friend
+ * synced practice data (incl. what Maya remembers), Premium, friends, friend
  * code, nudges and reminders. Usage counts and pending sign-in codes have no
  * foreign key, so they are deleted here explicitly.
  */
@@ -43,4 +43,4 @@ export async function deleteAccountData(q: Q, who: { id: string; email: string }
   await q(`delete from "user" where "id" = $1`, [who.id]);
 }
 
-export const exportFilename = (id: string) => `talkly-account-${id.replace(/[^a-zA-Z0-9_-]/g, "")}.json`;
+export const exportFilename = (id: string) => `voquilo-account-${id.replace(/[^a-zA-Z0-9_-]/g, "")}.json`;

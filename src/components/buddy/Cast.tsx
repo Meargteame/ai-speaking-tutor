@@ -29,3 +29,11 @@ export function usePreloadCast() {
     for (const kind of ["maya", "sunny", "pip", "momo"] as const) for (const mood of castMoods) new window.Image().src = src(kind, mood);
   }, []);
 }
+
+/** Each character's job across the app. */
+export const castRoles: Record<BuddyKind, string> = {
+  sunny: "Sunny · your lesson instructor",
+  maya: "Maya · your speaking partner",
+  pip: "Pip · your pronunciation coach",
+  momo: "Momo · your review coach",
+};

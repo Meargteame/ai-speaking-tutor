@@ -205,7 +205,7 @@ const placeholderStats: [string, string][] = [
 ];
 function Stats() {
   return (
-    <section aria-label="Talkly in numbers" className={wrap}>
+    <section aria-label="Voquilo in numbers" className={wrap}>
       <ul className="grid gap-4 rounded-[32px] bg-[var(--tint-lilac)] p-6 sm:grid-cols-2 md:p-10 lg:grid-cols-4">
         {placeholderStats.map(([n, label]) => (
           <li key={label} className="rounded-[22px] bg-surface p-6 text-center">
@@ -250,7 +250,7 @@ function Ways() {
   );
 }
 
-/* ---------- 8. product band: what a free talk with Lucía ends with ---------- */
+/* ---------- 8. product band: what a free talk with Maya ends with ---------- */
 // An example of the real end-of-talk summary in FreeTalkScreen: turns, the
 // scenario's goals (from the Spanish course's talk scenarios), and fixes in the same shape.
 const sampleTalk = {
@@ -272,7 +272,7 @@ function ProductBand() {
           <Cast kind="maya" mood="cheer" className="w-32" />
           <h2 className="mt-4 text-[clamp(2.2rem,4vw,3.4rem)] leading-[1.02] font-display font-extrabold tracking-[-0.01em]">Every free talk ends with a recap</h2>
           <Link href="/free-talk" className={cx(buttonClasses("primary", "lg"), "mt-7")}>Try free talk</Link>
-          <p className="mt-3 text-[15px] font-bold text-ink-muted">Free talk with Lucía comes with Premium.</p>
+          <p className="mt-3 text-[15px] font-bold text-ink-muted">Free talk with Maya comes with Premium.</p>
         </div>
 
         <div data-ui className="rounded-[28px] border-2 border-line bg-surface p-5 md:p-7">
@@ -312,7 +312,7 @@ function ProductBand() {
 
 /* ---------- 11. FAQ ---------- */
 const faqs: QA[] = [
-  ["Is it really free?", "Yes. Try 2 lessons without an account, then create a free account for the whole course and its checkpoints. No card needed. Premium adds free talk with Lucía."],
+  ["Is it really free?", "Yes. Try 2 lessons without an account, then create a free account for the whole course and its checkpoints. No card needed. Premium adds free talk with Maya."],
   ["I’m nervous about speaking. Is that okay?", "That’s who we built it for. Choose “Nervous” and Maya slows down and waits longer for you. Mistakes are expected."],
   ["What level do I need?", "Any. A short level check places you between A1 and C1, and you can change it anytime."],
   ["Can I cancel Premium?", "Anytime in Settings. You keep access until the end of the period you paid for, and yearly plans get a reminder 7 days before renewal."],

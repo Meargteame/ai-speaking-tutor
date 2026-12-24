@@ -12,14 +12,14 @@ import { useSpeechEngine } from "@/lib/listen";
 /**
  * Which way speaking answers are heard on this device. "Browser" forces the
  * browser's own recogniser, e.g. to test it in the installed iPhone app;
- * "Gemini" records and sends answers to /api/transcribe.
+ * "Server" records and sends answers to /api/transcribe.
  */
 function SpeechSwitch() {
   const { engine, choice, setEngine } = useSpeechEngine();
-  const options = [[null, "Auto"], ["browser", "Browser"], ["server", "Gemini"]] as const;
+  const options = [[null, "Auto"], ["browser", "Browser"], ["server", "Server"]] as const;
   return (
     <fieldset className="mt-3">
-      <legend className="mb-1 font-semibold text-ink-muted">Speech · now: {engine === "server" ? "Gemini" : engine === "browser" ? "browser" : "none"}</legend>
+      <legend className="mb-1 font-semibold text-ink-muted">Speech · now: {engine ?? "none"}</legend>
       <div className="flex gap-1 rounded-full bg-surface-2 p-1">
         {options.map(([value, label]) => (
           <button key={label} type="button" aria-pressed={choice === value} onClick={() => setEngine(value)} className={cx("min-h-tap flex-1 rounded-full font-medium transition-colors duration-fast", choice === value ? "bg-surface text-ink shadow-sm" : "text-ink-muted")}>

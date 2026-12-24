@@ -1,7 +1,5 @@
 "use client";
 
-import { useState } from "react";
-import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { Ring } from "@/components/ui/Ring";
 import { cx } from "@/lib/cx";
@@ -10,7 +8,11 @@ import { setPrefs, useCourse, useSaved, wholeMinutes } from "@/lib/progressStore
 import { speak } from "@/lib/speak";
 import { levelOf } from "@/lib/level";
 import { ShareCard } from "./ShareCard";
-import { AppPage, Banner, Chip, panel } from "./ui";
+import { AppPage, Banner, Chip } from "./ui";
+
+/** This page’s cards are flat: an outline and no ledge. */
+const flat = "rounded-[24px] border-2 border-line bg-surface";
+const panel = cx(flat, "p-6");
 
 export function ProgressScreen() {
   const { progress, today, units, lessonsFinished } = useCourse();
@@ -32,21 +34,20 @@ export function ProgressScreen() {
   return (
     <AppPage current="progress" wide>
       <Banner
-        kind="maya" mood="grin" pose="cheer"
+        kind="sunny" art="/cast/sunny-progress.webp"
         title={p.streak > 1 ? `${p.streak} days in a row!` : p.streak === 1 ? "You practised today!" : "Your progress"}
         note={done.length ? `You can now do ${done.length} thing${done.length > 1 ? "s" : ""} in ${meta.language}. Keep going, every minute counts.` : `${p.phrasesLearned} phrases learned so far. Every minute counts.`}
       />
 
       <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
         {[
-          { icon: "mic" as const, n: `${p.minutesSpoken} min`, l: "practised so far" },
-          { icon: "book" as const, n: `${p.phrasesLearned}`, l: `phrases learned · ${p.phrasesMastered} well known` },
-          { icon: "target" as const, n: `${p.checkpointsPassed} of ${p.checkpointsTotal}`, l: "checkpoints passed" },
-          ...(streakOn ? [{ icon: "flame" as const, n: `${p.streak} days`, l: `streak · best ${p.longest}` }] : [{ icon: "check" as const, n: `${today.minutes}/${today.goal} min`, l: "today’s goal" }]),
-        ].map((s, n) => (
-          <section key={s.l} className={cx(panel, "flex items-center gap-4 p-5")}>
-            <ClayIcon name={s.icon} size={52} />
-            <div><p className="font-display text-3xl leading-none">{s.n}</p><p className="mt-1 text-ink-muted">{s.l}</p></div>
+          { n: `${p.minutesSpoken} min`, l: "practised so far" },
+          { n: `${p.phrasesLearned}`, l: `phrases learned · ${p.phrasesMastered} well known` },
+          { n: `${p.checkpointsPassed} of ${p.checkpointsTotal}`, l: "checkpoints passed" },
+          ...(streakOn ? [{ n: `${p.streak} days`, l: `streak · best ${p.longest}` }] : [{ n: `${today.minutes}/${today.goal} min`, l: "today’s goal" }]),
+        ].map((s) => (
+          <section key={s.l} className={cx(flat, "p-5")}>
+            <p className="font-display text-3xl leading-none">{s.n}</p><p className="mt-1 text-ink-muted">{s.l}</p>
           </section>
         ))}
       </div>

@@ -9,7 +9,7 @@ import { pool } from "@/lib/db";
 import { getCourse } from "@/lib/course";
 
 /*
- * Premium free talk with the course's partner (Lucía in Spanish): open conversation at A1 level.
+ * Premium free talk with the course's partner (Maya in Spanish): open conversation at A1 level.
  * Gate: signed in, and either "free talk for everyone" (console Settings or FREE_TALK_OPEN=on) or a row in
  * "entitlement" (db/premium.sql, written by billing later).
  * With { stream: true } the answer comes back as NDJSON while it is written:

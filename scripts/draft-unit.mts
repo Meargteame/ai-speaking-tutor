@@ -176,7 +176,7 @@ const Review = z.object({
 });
 
 async function review(d: Draft, id: number, known: string[]) {
-  const system = `You review new units of Talkly, a ${profile.language} course for English speakers at level A1. It teaches ${profile.variety}. The learners are nervous adults in Brazil, Mexico, Indonesia and Vietnam, so the English must be simple and not British-only.
+  const system = `You review new units of Voquilo, a ${profile.language} course for English speakers at level A1. It teaches ${profile.variety}. The learners are nervous adults in Brazil, Mexico, Indonesia and Vietnam, so the English must be simple and not British-only.
 You are a careful native speaker and language teacher. Check every line of the unit for:
 1. Errors: spelling, accents, grammar, agreement, wrong translations, wrong grammar explanations in the guide.
 2. Region: words or forms that aren't ${profile.variety} (outside the guide's \`latam\` column, which is for the other variety on purpose).
@@ -235,7 +235,7 @@ function pendingDrafts(before: number): (Draft & { id: number })[] {
   return out;
 }
 
-const SYSTEM = `You write lessons for Talkly, a ${profile.language} course for English speakers at level A1. It teaches ${profile.variety}.
+const SYSTEM = `You write lessons for Voquilo, a ${profile.language} course for English speakers at level A1. It teaches ${profile.variety}.
 Write a new unit in exactly the course's format. Rules:
 - Each lesson teaches 6 short, useful phrases, a learner can say them in a real situation. Build on phrases already taught; never assume grammar the course has not shown.
 - The last lesson is a review: it reuses this unit's phrases (it may add one or two).

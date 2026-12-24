@@ -2,6 +2,7 @@
 
 import type { CSSProperties } from "react";
 import Image from "next/image";
+import type { BuddyKind } from "@/components/buddy/Buddy";
 import Link from "next/link";
 import { useEffect, useId, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Cast, castMoods, type CastMood } from "@/components/buddy/Cast";
@@ -15,9 +16,9 @@ import { COURSES, type CourseId, type Unit } from "@/lib/course";
 import { setCourse, useActiveCourse } from "@/lib/courseStore";
 import { GUEST_LESSON_LIMIT, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
-import { useDailyPlan } from "@/lib/dailyPlan";
+import { readToday, useStories } from "@/lib/storyStore";
 import { InstallCard } from "./gates";
-import { AppPage, panel } from "./ui";
+import { AppPage, panel, railToTop } from "./ui";
 
 const WELCOME_KEY = "talkly:welcome-dismissed";
 
@@ -239,7 +240,10 @@ function PathNode({ state, check, label, index, href, colour, shade }: { state: 
   useLayoutEffect(() => {
     if (!current) return;
     // A frame later, so it isn't undone by the scroll to the top that comes with a new page.
-    const frame = requestAnimationFrame(() => here.current?.scrollIntoView({ block: "center", behavior: "instant" }));
+    const frame = requestAnimationFrame(() => {
+      here.current?.scrollIntoView({ block: "center", behavior: "instant" });
+      railToTop(); // this is the starting position, so the sidebar still starts from its top
+    });
     return () => cancelAnimationFrame(frame);
   }, [current]);
   const preview = check && !current && !!href;
@@ -247,7 +251,7 @@ function PathNode({ state, check, label, index, href, colour, shade }: { state: 
 
   const disc = check ? (
     <span className="grid place-items-center transition-transform duration-150 group-hover:translate-y-[2px] group-active:translate-y-1" style={{ width: 92, height: 92, filter: current || preview ? "none" : state === "done" ? "grayscale(0.4) opacity(0.9)" : "grayscale(1) opacity(0.55)" }}>
-      <ClayIcon name="target" size={84} />
+      <ClayIcon name="target" size={84} tone="purple" />
     </span>
   ) : (
     // A tilted coin: an oval face (wider than tall) on a darker base 8px lower. The base stays put;
@@ -276,14 +280,19 @@ function PathNode({ state, check, label, index, href, colour, shade }: { state: 
 }
 
 function Rail() {
-  const { today, lessonsFinished } = useCourse();
+  const { today, lessonsFinished, current } = useCourse();
   const lessonDone = today.lessonsToday > 0;
+  const storyDone = readToday(useStories());
+  // The checkpoint isn't a daily goal: its card counts down the unit's lessons, then offers the role-play.
+  const lessons = current?.lessons.length ?? 0;
+  const left = Math.max(0, lessons - (current?.lessonsDone ?? 0));
   const quests = [
     // The minutes goal gets its own button only once the lesson goal's button is gone, so there is never a pair.
-    { bg: "#f5b301", fg: "#23193f", href: lessonDone ? "/lesson" : null, go: "Keep practicing", t: `Practice for ${today.goal} minutes`, v: Math.min(today.minutes, today.goal), max: today.goal },
-    { bg: "#c2481b", fg: "#ffffff", href: "/lesson", go: "Start lesson", t: "Finish 1 lesson", v: lessonDone ? 1 : 0, max: 1 },
+    { cast: "maya" as const, top: "maya-cheer", bg: "#f5b301", fg: "#23193f", href: lessonDone ? "/lesson" : null, go: "Keep practicing", t: `Practice ${today.goal} minutes with Maya.`, v: Math.min(today.minutes, today.goal), max: today.goal },
+    { cast: "sunny" as const, top: "sunny-jump", bg: "#c2481b", fg: "#ffffff", href: "/lesson", go: "Start lesson", t: "Finish 1 lesson with Sunny.", v: lessonDone ? 1 : 0, max: 1 },
+    { cast: "sunny" as const, top: "sunny-read", bg: "#6a3fd8", fg: "#ffffff", href: "/story", go: "Read a story", t: "Read 1 story with Sunny.", v: storyDone ? 1 : 0, max: 1 },
     // Only when there is something to review (or it was done today).
-    ...(today.dueReview > 0 || today.reviewed > 0 ? [{ bg: "#12805a", fg: "#ffffff", href: "/review", go: "Start review", t: "Do your daily review", v: today.reviewed > 0 ? 1 : 0, max: 1 }] : []),
+    ...(today.dueReview > 0 || today.reviewed > 0 ? [{ cast: "momo" as const, top: "momo-hang", bg: "#12805a", fg: "#ffffff", href: "/review", go: "Start review", t: "Review your due phrases with Momo.", v: today.reviewed > 0 ? 1 : 0, max: 1 }] : []),
   ];
   return (
     // The blocks here are flat (no ledge); the buttons inside them keep theirs.
@@ -295,26 +304,11 @@ function Rail() {
       <section aria-labelledby="quests">
         <h2 id="quests" className="px-1 font-display text-xl">Daily goals</h2>
         <ul className="mt-3 grid gap-3">
-          {quests.map((q) => {
-            // The edge and progress line are lighter shades of the box's own color.
-            const light = `color-mix(in srgb, ${q.bg} 60%, white)`;
-            return (
-              <li key={q.t} className="rounded-2xl border-2 p-4" style={{ background: q.bg, borderColor: light, color: q.fg }}>
-                <p className="font-bold">{q.t}</p>
-                <div className="mt-2 flex items-center gap-3">
-                  <div role="progressbar" aria-label={q.t} aria-valuemin={0} aria-valuemax={q.max} aria-valuenow={q.v} className="h-3.5 flex-1 overflow-hidden rounded-full" style={{ background: light }}>
-                    <div className="h-full rounded-full" style={{ background: q.fg, width: `${Math.max(q.v ? 6 : 0, (q.v / q.max) * 100)}%` }} />
-                  </div>
-                  <span className="text-sm">{q.v}/{q.max}</span>
-                </div>
-                {q.href && q.v < q.max && <Link href={q.href} className={cx(buttonClasses("primary", "md", true), "mt-3")} style={{ background: `color-mix(in srgb, ${q.bg} 65%, black)`, color: "#ffffff", "--ledge": `color-mix(in srgb, ${q.bg} 40%, black)` } as CSSProperties}>{q.go}</Link>}
-              </li>
-            );
-          })}
+          {quests.map((q) => <GoalCard key={q.t} {...q} button={q.v < q.max ? q.href : null} />)}
         </ul>
       </section>
 
-      <TodayPlan />
+      {current && <CheckpointCard unit={current.id} done={lessons - left} lessons={lessons} />}
 
       <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-4 gap-y-1 px-2 text-[13px] uppercase tracking-[0.06em] text-faint">
         {["About", "Help", "Privacy", "Terms"].map((l) => <Link key={l} href={`/${l.toLowerCase()}`} className="hover:text-ink hover:underline">{l}</Link>)}
@@ -323,42 +317,50 @@ function Rail() {
   );
 }
 
-/** Today's plan: a few steps picked for this learner that fill their daily minutes. */
-function TodayPlan() {
-  const plan = useDailyPlan();
-  if (!plan) return null;
-  const { items, goal, minutesToday } = plan;
-  const planned = items.reduce((n, i) => n + i.minutes, 0);
-  const doneCount = items.filter((i) => i.done).length;
-  const next = items.find((i) => !i.done);
+/** A sidebar card: one sentence, a progress bar, and the character who helps. `button` is where its button goes, if it has one. */
+function GoalCard({ cast, top, t, bg, fg, go, v, max, button }: { cast: BuddyKind; top: string; t: string; bg: string; fg: string; go: string; v: number; max: number; button: string | null }) {
+  // All shades of the card's one color: a light box with a lighter edge, the button in the full color. The bar fills with that color on a very pale shade of it, so an empty one looks empty.
+  const light = `color-mix(in srgb, ${bg} 60%, white)`;
+  const dark = `color-mix(in srgb, ${bg} 65%, black)`;
   return (
-    <section className="rounded-[24px] border-4 border-[#a68be8] bg-[#6a3fd8] p-4 text-[#ffffff]" aria-labelledby="plan">
-      <div className="flex items-baseline justify-between gap-3 px-1">
-        <h2 id="plan" className="font-display text-xl">Today’s plan</h2>
-        <span className="text-sm opacity-90">{doneCount}/{items.length} · about {planned} min</span>
+    <li className="relative isolate overflow-hidden rounded-2xl border-2 p-4" style={{ background: light, borderColor: `color-mix(in srgb, ${bg} 35%, white)`, color: fg }}>
+      {button
+        ? <Image src={`/cast/${top}.webp`} alt="" aria-hidden="true" width={384} height={384} unoptimized className="pointer-events-none absolute top-0 right-2 h-24 w-auto select-none" />
+        : <div aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-3 -z-10 w-24"><Cast kind={cast} mood="happy" className="w-full" /></div>}
+      {/* Two lines of room, so the picture fits whole beside the sentence and the bar. */}
+      <p className={cx("min-h-12", button ? "pr-24" : "pr-20")}>{t}</p>
+      <div className={cx("mt-2 flex items-center gap-3", button ? "pr-24" : "pr-20")}>
+        <div role="progressbar" aria-label={t} aria-valuemin={0} aria-valuemax={max} aria-valuenow={v} className="h-3.5 flex-1 overflow-hidden rounded-full" style={{ background: `color-mix(in srgb, ${bg} 30%, white)` }}>
+          <div className="h-full rounded-full" style={{ background: bg, width: `${Math.max(v ? 6 : 0, (v / max) * 100)}%` }} />
+        </div>
+        <span className="text-sm">{v}/{max}</span>
       </div>
-      {items.length === 0 ? (
-        <p className="mt-3 px-1">Nothing planned. Start a lesson to begin.</p>
-      ) : (
-        <ol className="mt-4 grid gap-2">
-          {items.map((it) => (
-            <li key={it.kind}>
-              <Link href={it.href} className={cx("flex items-center gap-3 rounded-2xl border-2 border-r-[6px] border-b-[6px] border-[#c4b0f5] p-3 text-ink transition-[translate,border-width] duration-100 active:mr-1 active:mb-1 active:translate-x-1 active:translate-y-1 active:border-r-2 active:border-b-2", it === next ? "bg-primary-soft" : "bg-surface")}>
-                <div className="min-w-0 flex-1">
-                  <p className={cx("font-bold", it.done && "text-ink-muted line-through")}>{it.title}</p>
-                  <p className="text-sm text-ink-muted">{it.why} · {it.minutes} min</p>
-                </div>
-                {it.done && <Icon name="check" size={20} className="text-success" />}
-              </Link>
-            </li>
-          ))}
-        </ol>
-      )}
-      {next ? (
-        <Link href={next.href} className={cx(buttonClasses("secondary", "lg", true), "mt-4")}>{doneCount ? "Keep going" : "Start"}</Link>
-      ) : items.length > 0 ? (
-        <p className="mt-4 px-1 font-bold">All done for today. {minutesToday >= goal ? "Daily goal met!" : ""}</p>
-      ) : null}
+      {button && <Link href={button} className={cx(buttonClasses("primary", "md", true), "mt-3")} style={{ background: bg, color: fg, "--ledge": dark } as CSSProperties}>{go}</Link>}
+    </li>
+  );
+}
+
+/** The unit's checkpoint, under the daily goals but not one of them: a big card with Maya filling the bottom. */
+function CheckpointCard({ unit, done, lessons }: { unit: number; done: number; lessons: number }) {
+  const left = lessons - done;
+  const t = left === 0 ? "You’re ready to take it with Maya." : `Finish ${left} more ${left === 1 ? "lesson" : "lessons"} to make it count with Maya.`;
+  return (
+    <section aria-labelledby="checkpoint" className="mt-4">
+      <h2 id="checkpoint" className="px-1 font-display text-xl">Unit {unit} checkpoint</h2>
+      {/* The light patch behind Maya keeps the purple cat clear of the purple card. */}
+      {/* The card's bottom edge cuts her off under the collar. */}
+      <div className="mt-3 overflow-hidden rounded-2xl border-2 border-[#a68be8] p-4 pb-0 text-center text-[#ffffff]" style={{ background: "radial-gradient(circle at 50% 80%, #c4b0f5 0%, #6a3fd8 58%)" }}>
+        <p>{t}</p>
+        <div className="mt-2 flex items-center gap-3">
+          <div role="progressbar" aria-label={t} aria-valuemin={0} aria-valuemax={lessons} aria-valuenow={done} className="h-3.5 flex-1 overflow-hidden rounded-full bg-[#ffffff]">
+            <div className="h-full rounded-full bg-[#452994]" style={{ width: `${Math.max(done ? 6 : 0, (done / lessons) * 100)}%` }} />
+          </div>
+          <span className="text-sm">{done}/{lessons}</span>
+        </div>
+        {/* Before the lessons are done it opens as a preview, which doesn’t unlock anything. */}
+        <Link href="/checkpoint" className={cx(buttonClasses("primary", "md", true), "mt-3")} style={{ background: "#452994", color: "#ffffff", "--ledge": "#2a1960" } as CSSProperties}>{left === 0 ? "Start checkpoint" : "Preview checkpoint"}</Link>
+        <Image src="/cast/maya-cheer.webp" alt="" aria-hidden="true" width={512} height={512} unoptimized className="mt-3 -mb-[37%] h-auto w-full select-none" />
+      </div>
     </section>
   );
 }

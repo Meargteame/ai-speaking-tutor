@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Buddy } from "@/components/buddy/Buddy";
+import { Cast } from "@/components/buddy/Cast";
 import { SceneDecor, sceneGround } from "@/components/buddy/SceneDecor";
 import { pageClass } from "@/components/layout/AppNav";
 import { FlowHeader } from "@/components/layout/FlowHeader";
@@ -17,7 +17,7 @@ function AppIcon({ className }: { className?: string }) {
   return (
     <figure className={cx("flex flex-col items-center gap-3", className)}>
       <span className="grid aspect-square w-40 place-items-center rounded-[28%] bg-[linear-gradient(160deg,#FFFFFF,#E4D6FF)] lg:w-48">
-        <Buddy kind="maya" mood="grin" className="w-[78%]" />
+        <Cast kind="maya" mood="happy" className="w-[88%]" />
       </span>
       <figcaption className="rounded-full bg-surface px-4 py-1.5 font-display text-lg font-bold">{t.app.name}</figcaption>
     </figure>
@@ -48,7 +48,7 @@ export function InstallScreen() {
             <p className="mt-4 max-w-[34rem] text-ink-muted sm:text-lg md:text-xl">{i.intro}</p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               {install.state === "ready" ? (
-                <button type="button" onClick={() => { void install.install(); }} className={buttonClasses("primary", "xl")}>Install Talkly</button>
+                <button type="button" onClick={() => { void install.install(); }} className={buttonClasses("primary", "xl")}>Install Voquilo</button>
               ) : (
                 <Link href="/course" className={buttonClasses("primary", "xl")}>
                   {install.state === "installed" ? "Back to my course" : i.done}

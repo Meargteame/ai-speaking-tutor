@@ -66,7 +66,7 @@ async function Learning({ searchParams }: Props) {
       <header className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="font-display text-3xl">Learning quality</h1>
-          <p className="mt-1 text-ink-muted">Is Talkly working? Built from {stats.learners.toLocaleString("en-US")} signed-in learners’ synced progress{COURSES.length > 1 ? ` in ${language}` : ""}. Retention and cohorts count practice in any course. Cohorts cover sign-ups from the last {range} days, and retention the last {range + 60} (so a return after 30–59 days can be measured). Everything else is all-time.</p>
+          <p className="mt-1 text-ink-muted">Is Voquilo working? Built from {stats.learners.toLocaleString("en-US")} signed-in learners’ synced progress{COURSES.length > 1 ? ` in ${language}` : ""}. Retention and cohorts count practice in any course. Cohorts cover sign-ups from the last {range} days, and retention the last {range + 60} (so a return after 30–59 days can be measured). Everything else is all-time.</p>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <Downloads items={[{ kind: "checkpoints", label: "Checkpoints CSV", days: range, extra: { course } }, { kind: "cohorts", label: "Cohorts CSV", days: range }]} />

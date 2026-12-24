@@ -3,7 +3,7 @@ import { currentAdmin } from "@/lib/admin/access";
 import { exportAccount, exportFilename } from "@/lib/accountData";
 
 /*
- * Everything Talkly stores about one learner, as a JSON download (for a data
+ * Everything Voquilo stores about one learner, as a JSON download (for a data
  * request, or support). Same export the learner gets from their own Settings.
  */
 export async function GET(_: Request, { params }: { params: Promise<{ id: string }> }) {

@@ -72,7 +72,7 @@ export function AuthScreen({ mode, google = false }: { mode: "sign-up" | "sign-i
       <section className={cx(panel, "w-full max-w-[440px]")}>
         <Link href="/" className="mx-auto mb-2 flex w-fit items-center gap-1.5">
           <Cast kind="maya" mood="talk" className="w-12" />
-          <span className="font-display text-2xl text-accent-ink">Talkly</span>
+          <span className="font-display text-2xl text-accent-ink">Voquilo</span>
         </Link>
         <h1 className="text-center font-display text-3xl">{up ? "Create your free account" : "Welcome back"}</h1>
         <p className="mt-1 text-center text-ink-muted">{up ? "Your streak, phrases and place in the course are saved to it." : "Sign in to carry on where you left off."}</p>

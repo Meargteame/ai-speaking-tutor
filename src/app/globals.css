@@ -1,6 +1,9 @@
 @import "tailwindcss";
 @import "../styles/tokens.css";
 
+/* A short window (a small laptop), for pages that should fit it without scrolling. */
+@custom-variant short (@media (max-height: 760px));
+
 /*
  * Tailwind ↔ token mapping.
  *
@@ -47,6 +50,7 @@
   --color-nav-on: var(--color-nav-on);
   --color-nav-on-soft: var(--color-nav-on-soft);
   --color-nav-on-ink: var(--color-nav-on-ink);
+  --color-on-nav-on: var(--color-on-nav-on);
   --color-bubble-learner: var(--color-bubble-learner);
   --color-meter: var(--color-meter);
   --color-glow: var(--color-glow);

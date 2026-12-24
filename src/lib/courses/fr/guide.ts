@@ -164,12 +164,12 @@ export const guides: Record<number, Guide> = {
     intro: "Buying fruit, bread and cheese, asking what they have, understanding bigger prices and finishing your order.",
     notes: [
       {
-        title: "Du, des: “some”",
+        title: "Du, des: “some”", show: [0, 2],
         text: "French usually puts a little word before food where English says “some” or nothing at all. Use du before a masculine word: du pain (some bread), du fromage (some cheese). Use des before a plural word: des pommes (some apples), des fraises (some strawberries). Before a feminine word it is de la: de la confiture (some jam). Before a vowel, du and de la become de l': de l'eau (some water). You can't leave this word out in French.",
         examples: [p("Du pain", "Some bread"), p("Du fromage", "Some cheese"), p("Des fraises", "Some strawberries")],
       },
       {
-        title: "Un kilo de, un morceau de",
+        title: "Un kilo de, un morceau de", show: [0, 2],
         text: "After an amount, use just de, never du or des. So it is “des pommes” (some apples) but “un kilo de pommes” (a kilo of apples). The same goes for “une barquette de fraises” (a small box of strawberries) and “un morceau de comté” (a piece of Comté).",
         examples: [p("Un kilo de pommes", "A kilo of apples"), p("Une barquette de fraises", "A small box of strawberries"), p("Un morceau de comté", "A piece of Comté cheese")],
       },
@@ -279,7 +279,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Il y a un problème", "There is a problem"), p("Il n'y a pas de serviettes", "There are no towels"), p("Il n'y a pas de wifi", "There is no wifi")],
       },
       {
-        title: "Je peux …? Vous pouvez …?",
+        title: "Je peux …? Vous pouvez …?", show: [0, 2],
         text: "“Je peux” means “I can”. Add a verb and make it a question to ask if you may do something: “Je peux changer de chambre?” “Vous pouvez” means “you can” (polite). Use it to ask someone to do something for you: “Vous pouvez m'aider?” Here m' means “me”. At reception you will often hear “Je peux vous aider?” (Can I help you?).",
         examples: [p("Je peux changer de chambre?", "Can I change rooms?"), p("Je peux payer par carte?", "Can I pay by card?"), p("Vous pouvez m'aider?", "Can you help me?")],
       },
@@ -371,7 +371,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Je suis professeur", "I'm a teacher"), p("Je suis étudiante", "I'm a student (woman)"), p("Je suis infirmier", "I'm a nurse (man)")],
       },
       {
-        title: "Je travaille, tu travailles, vous travaillez",
+        title: "Je travaille, tu travailles, vous travaillez", show: [0, 2],
         text: "Most action words end in -er: travailler (to work), commencer (to start), déjeuner (to have lunch). With je and tu, the endings are different on paper but sound the same: je travaille, tu travailles. The end is silent. With vous, the ending is -ez and sounds like “ay”: vous travaillez. A few words follow another pattern: finir (to finish) gives “je finis”, with a silent s.",
         examples: [p("Je travaille dans un bureau", "I work in an office"), p("Tu commences à quelle heure?", "What time do you start?"), p("Vous travaillez où?", "Where do you work? (polite)")],
       },
@@ -642,7 +642,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Je préfère celui-ci", "I prefer this one (un pull)"), p("Je préfère celle-ci", "I prefer this one (une robe)"), p("Je préfère le bleu", "I prefer the blue one")],
       },
       {
-        title: "Colors and sizes",
+        title: "Colors and sizes", show: [0, 2],
         text: "A color comes after the clothes: un pull noir (a black sweater). “En” means “in”, and the color never changes after it: en noir, en bleu, en blanc. For sizes, say “Je fais du” and the number: France uses European sizes like 38, 40 or 42. Letters work too: “Je fais du M”.",
         examples: [p("Un pull noir", "A black sweater"), p("Vous l'avez en blanc?", "Do you have it in white?"), p("Je fais du quarante", "I'm a size 40")],
       },
@@ -876,7 +876,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("C'était comment?", "How was it?"), p("C'était un peu ennuyeux", "It was a bit boring"), p("Il a fait beau", "The weather was nice")],
       },
       {
-        title: "Dernier, dernière and il y a",
+        title: "Dernier, dernière and il y a", show: [0, 2],
         text: "Dernier means “last”. It comes after the word, and it changes with it: samedi dernier and le week-end dernier, but la semaine dernière, because semaine is feminine. For “ago”, put il y a in front of the time: il y a deux jours (two days ago). These are the same words as “there is”.",
         examples: [p("Samedi dernier", "Last Saturday"), p("La semaine dernière", "Last week"), p("Il y a deux jours", "Two days ago")],
       },

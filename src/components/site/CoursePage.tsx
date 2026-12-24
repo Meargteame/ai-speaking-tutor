@@ -110,7 +110,7 @@ export function CoursePage() {
               ))}
             </ul>
             <p className="mt-6 text-[15px] text-ink-muted">
-              The exam also has reading, listening and writing parts. The course focuses on speaking. Talkly isn’t part of the Instituto Cervantes.
+              The exam also has reading, listening and writing parts. The course focuses on speaking. Voquilo isn’t part of the Instituto Cervantes.
             </p>
           </div>
         </section>

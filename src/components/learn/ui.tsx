@@ -1,26 +1,38 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode, type CSSProperties } from "react";
 import { useRouter } from "next/navigation";
 import { useAccount } from "@/lib/account";
 import { authClient } from "@/lib/auth-client";
 import { TabBar, pageClass, type NavKey } from "@/components/layout/AppNav";
-import { Buddy, type BuddyKind, type BuddyMood } from "@/components/buddy/Buddy";
-import { Cast, type CastMood } from "@/components/buddy/Cast";
+import type { BuddyKind } from "@/components/buddy/Buddy";
+import { Cast, castRoles, type CastMood } from "@/components/buddy/Cast";
 import { useCourse } from "@/lib/progressStore";
-import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
+import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { speakAs } from "@/lib/speak";
+import { sidebar } from "@/styles/fonts";
+import { speakAs, speakIn } from "@/lib/speak";
 import { pauseSpeaking, useSpeakingPause } from "@/lib/speakingPause";
 import { useOnline } from "@/lib/online";
 import { Button } from "@/components/ui/Button";
 
+/*
+ * Solid box colors (review and translate pages). Put data-theme="light" on the box too: the colors are the
+ * same in both themes, with the tokens inside changed to suit the fill.
+ */
+/** Dark text and green buttons. */
+export const yellowFill = { background: "#f5b301", color: "#23193f", "--color-ink-muted": "#4a3a12", "--color-accent-ink": "#23193f", "--color-primary": "#12805a", "--ledge-primary": "#0a4f37", "--color-primary-soft": "#ffffff", "--color-success": "#064d24", "--color-warning": "#6b2d00", "--color-line": "#c28e00" } as CSSProperties;
+/** White text; white cards and buttons inside. */
+export const greenFill = { background: "#12805a", color: "#ffffff", "--color-accent-ink": "#23193f", "--color-primary": "#23193f", "--ledge-primary": "#000000", "--color-primary-soft": "#ffffff", "--color-line": "#0a4f37" } as CSSProperties;
+
 export const panel = "rounded-[24px] border-2 border-line bg-surface p-6 shadow-[4px_4px_0_var(--color-line)]";
 
-const sideItems: { key?: NavKey; href: string; clay?: ClayIconName; label: string }[] = [
+const sideItems: { key?: NavKey; href: string; clay: keyof typeof tones; label: string }[] = [
   { key: "learn", href: "/course", clay: "target", label: "Learn" },
+  { key: "stories", href: "/story", clay: "stories", label: "Stories" },
   { key: "review", href: "/review", clay: "book", label: "Review" },
   { key: "translate", href: "/translate", clay: "chat", label: "Translate" },
   { key: "progress", href: "/progress", clay: "chart", label: "Progress" },
@@ -37,7 +49,13 @@ export function Avatar({ size = 36 }: { size?: number }) {
   );
 }
 
-const itemClass = (on: boolean) => cx("flex h-14 w-full items-center gap-3 rounded-2xl border-2 px-3 text-left text-[16px] font-extrabold uppercase tracking-[0.06em] transition-colors", on ? "border-nav-on bg-nav-on-soft text-nav-on-ink" : "border-transparent text-ink-muted hover:bg-surface-2");
+/** Each sidebar icon takes one of three colours: yellow, orange or green. On the selected item it sits on a white disc so it stands out from the fill. */
+const tones = { target: "green", book: "orange", stories: "yellow", chat: "yellow", chart: "green", profile: "orange", more: "yellow", headphones: "green", settings: "yellow", install: "green", logout: "orange" } as const;
+function SideIcon({ name, on }: { name: keyof typeof tones; on: boolean }) {
+  return <span className={cx("grid size-10 shrink-0 place-items-center rounded-full", on && "bg-white")}><ClayIcon name={name} size={30} tone={tones[name]} /></span>;
+}
+
+const itemClass = (on: boolean) => cx("flex h-14 w-full items-center gap-3 rounded-md border-2 px-3 text-left text-[16px] font-bold uppercase tracking-[0.06em] transition-colors", on ? "border-nav-on bg-nav-on text-on-nav-on" : "border-transparent text-ink-muted hover:bg-surface-2");
 
 /** "More": a small menu with Settings and the other rarely used places. */
 function MoreMenu({ current }: { current: NavKey }) {
@@ -53,24 +71,23 @@ function MoreMenu({ current }: { current: NavKey }) {
     document.addEventListener("keydown", key);
     return () => { document.removeEventListener("mousedown", down); document.removeEventListener("keydown", key); };
   }, [open]);
-  const row = "flex h-12 items-center gap-3 rounded-xl px-3 text-[14px] uppercase tracking-[0.06em] text-ink-muted hover:bg-surface-2 hover:text-ink";
+  const row = "flex h-12 items-center gap-3 rounded-sm px-3 text-[14px] uppercase tracking-[0.06em] text-ink-muted hover:bg-surface-2 hover:text-ink";
   return (
     <div ref={ref} className="relative">
       <button type="button" aria-expanded={open} aria-haspopup="menu" onClick={() => setOpen(!open)} className={itemClass(open || current === "settings")}>
-        <ClayIcon name="more" size={36} /> More
+        <SideIcon name="more" on={open || current === "settings"} /> More
       </button>
       {open && (
-        <div role="menu" className="absolute bottom-full left-0 z-30 mb-2 w-full rounded-2xl border border-line bg-surface p-2 shadow-float">
-          <Link role="menuitem" href="/story" className={row}><ClayIcon name="book" size={32} /> Stories</Link>
-          <Link role="menuitem" href="/free-talk" className={row}><ClayIcon name="chat" size={32} /> Free talk</Link>
-          <Link role="menuitem" href="/friends" className={row}><ClayIcon name="profile" size={32} /> Friends</Link>
-          <Link role="menuitem" href="/sound-clinic" className={row}><ClayIcon name="headphones" size={32} /> Sound clinic</Link>
-          <Link role="menuitem" href="/settings" className={row}><ClayIcon name="settings" size={32} /> Settings</Link>
-          <Link role="menuitem" href="/install" className={row}><ClayIcon name="install" size={32} /> Install the app</Link>
+        <div role="menu" className="absolute bottom-full left-0 z-30 mb-2 w-max min-w-full whitespace-nowrap rounded-md border border-line bg-surface p-2 shadow-float">
+          <Link role="menuitem" href="/free-talk" className={row}><ClayIcon name="chat" size={32} tone={tones.chat} /> Free talk</Link>
+          <Link role="menuitem" href="/friends" className={row}><ClayIcon name="profile" size={32} tone={tones.profile} /> Friends</Link>
+          <Link role="menuitem" href="/sound-clinic" className={row}><ClayIcon name="headphones" size={32} tone={tones.headphones} /> Sound clinic</Link>
+          <Link role="menuitem" href="/settings" className={row}><ClayIcon name="settings" size={32} tone={tones.settings} /> Settings</Link>
+          <Link role="menuitem" href="/install" className={row}><ClayIcon name="install" size={32} tone={tones.install} /> Install the app</Link>
           {signedIn ? (
-            <button type="button" role="menuitem" className={cx(row, "w-full")} onClick={async () => { await authClient.signOut(); setOpen(false); router.push("/"); }}><ClayIcon name="logout" size={32} /> Log out</button>
+            <button type="button" role="menuitem" className={cx(row, "w-full")} onClick={async () => { await authClient.signOut(); setOpen(false); router.push("/"); }}><ClayIcon name="logout" size={32} tone={tones.logout} /> Log out</button>
           ) : (
-            <Link role="menuitem" href="/sign-up" className={row}><ClayIcon name="profile" size={32} /> Create an account</Link>
+            <Link role="menuitem" href="/sign-up" className={row}><ClayIcon name="profile" size={32} tone={tones.profile} /> Create an account</Link>
           )}
         </div>
       )}
@@ -83,12 +100,12 @@ function Sidebar({ current }: { current: NavKey }) {
   return (
     <aside aria-label="Main" className="sticky top-0 hidden h-dvh shrink-0 flex-col border-r border-line px-4 py-6 lg:flex" style={{ width: 240 }}>
       <Link href="/course" className="mb-6 flex items-center whitespace-nowrap px-2">
-        <span className="font-display text-2xl text-accent-ink">Talkly</span>
+        <span className="font-display text-2xl text-accent-ink">Voquilo</span>
       </Link>
-      <nav className="grid gap-1.5">
+      <nav className={cx("grid gap-1.5", sidebar.className)}>
         {sideItems.map((it) => (
           <Link key={it.label} href={it.href} aria-current={it.key === current ? "page" : undefined} className={itemClass(it.key === current)}>
-            {it.clay ? <ClayIcon name={it.clay} size={36} /> : <Avatar />} {it.label}
+            <SideIcon name={it.clay} on={it.key === current} /> {it.label}
           </Link>
         ))}
         <MoreMenu current={current} />
@@ -103,7 +120,7 @@ function AccountCard() {
   const { signedIn, pending } = useAccount();
   if (pending || signedIn) return null;
   return (
-    <Link href="/sign-up" className="mt-auto flex items-center gap-3 rounded-2xl border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
+    <Link href="/sign-up" className="mt-auto flex items-center gap-3 rounded-md border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
       <Cast kind="sunny" mood="talk" className="w-12 shrink-0" />
       <span className="text-[14px]"><span className="block">Learning as a guest</span><span className="text-accent-ink">Create a free account</span></span>
     </Link>
@@ -118,7 +135,7 @@ function PhoneTop() {
     <header className={cx(pageClass, "flex items-center justify-between gap-2 pt-[calc(var(--safe-top)+0.75rem)]")}>
       <Link href="/course" className="flex items-center gap-1 whitespace-nowrap">
         <Cast kind="maya" mood="talk" className="w-10" />
-        <span className="hidden font-display text-2xl text-accent-ink min-[430px]:inline">Talkly</span>
+        <span className="hidden font-display text-2xl text-accent-ink min-[430px]:inline">Voquilo</span>
       </Link>
       <div className="flex min-w-0 items-center gap-2">
         {today.showStreak && <p className={pill} aria-label={`${today.streak} day streak`}><ClayIcon name="flame" size={30} className={today.practisedToday ? "animate-flicker" : undefined} /><span style={{ color: "#c2410c" }}>{today.streak}</span></p>}
@@ -142,6 +159,10 @@ export function Coach({ say, kind = "maya", mood = "talk", tone = "var(--color-s
   );
 }
 
+const RAIL_TO_TOP = "rail:to-top";
+/** Shows the right rail from its top again. Call it after a scroll the page made itself, not the learner. */
+export const railToTop = () => window.dispatchEvent(new Event(RAIL_TO_TOP));
+
 /**
  * The right rail. It moves with the page until its far edge is in view, then holds there: its bottom on the
  * way down, its top on the way up. CSS sticky can only hold one edge, so the sticky offset follows the scroll.
@@ -160,23 +181,29 @@ function RightRail({ children }: { children: ReactNode }) {
       last = window.scrollY;
       el.style.top = `${top}px`;
     };
+    const toTop = () => {
+      top = gap;
+      last = window.scrollY;
+      el.style.top = `${top}px`;
+    };
     const size = new ResizeObserver(place);
     size.observe(el);
     window.addEventListener("scroll", place, { passive: true });
     window.addEventListener("resize", place);
-    return () => { size.disconnect(); window.removeEventListener("scroll", place); window.removeEventListener("resize", place); };
+    window.addEventListener(RAIL_TO_TOP, toTop);
+    return () => { size.disconnect(); window.removeEventListener("scroll", place); window.removeEventListener("resize", place); window.removeEventListener(RAIL_TO_TOP, toTop); };
   }, []);
   return <aside ref={ref} aria-label="Your day" className="sticky top-8 hidden w-[300px] shrink-0 self-start min-[1120px]:block xl:w-[320px]">{children}</aside>;
 }
 
 /** An app page: left sidebar (desktop), content column, optional right rail, phone header and tab bar. */
-export function AppPage({ current, children, rail, wide }: { current: NavKey; children: ReactNode; rail?: ReactNode; wide?: boolean }) {
+export function AppPage({ current, children, rail, wide, fit }: { current: NavKey; children: ReactNode; rail?: ReactNode; wide?: boolean; /** Tighter space above and below on a computer, for a page that fits the window. */ fit?: boolean }) {
   return (
     <div className="min-h-dvh lg:flex">
       <Sidebar current={current} />
       <div className="flex min-w-0 flex-1 flex-col">
         <div className="lg:hidden"><PhoneTop /></div>
-        <div className="flex flex-1 justify-center gap-6 px-5 pt-6 pb-10 md:px-8 lg:pt-8 xl:gap-8 xl:px-10">
+        <div className={cx("flex flex-1 justify-center gap-6 px-5 pt-6 pb-10 md:px-8 xl:gap-8 xl:px-10", fit ? "lg:py-4 lg:short:py-2" : "lg:pt-8")}>
           <main className="min-w-0 w-full" style={{ maxWidth: wide ? 1000 : 600 }}>{children}</main>
           {rail && <RightRail>{rail}</RightRail>}
         </div>
@@ -200,12 +227,12 @@ export function PageTitle({ eyebrow, title, note, action }: { eyebrow?: string; 
 }
 
 /** A page header with a mascot: a coloured card, a big title and a friendly line. */
-export function Banner({ title, note, kind = "maya", mood = "smile", pose = "wave", action }: { title: string; note?: string; kind?: BuddyKind; mood?: BuddyMood; pose?: "wave" | "cheer" | "rest"; action?: ReactNode }) {
+export function Banner({ title, note, kind = "maya", mood = "happy", action, art, square, backdrop }: { title: string; note?: string; kind?: BuddyKind; mood?: CastMood; action?: ReactNode; /** A picture of its own, in place of the character's reaction */ art?: string; /** Corners as tight as the boxes under it. */ square?: boolean; /** Decoration behind the words. */ backdrop?: ReactNode }) {
   return (
-    <section className="relative min-h-32 overflow-hidden rounded-[28px] border-2 bg-primary text-on-primary border-transparent px-7 py-6 pr-36 sm:pr-48">
-      <div aria-hidden="true" className="pointer-events-none absolute -right-2 -bottom-7 w-32 sm:w-40">
-        <Buddy kind={kind} mood={mood} pose={pose} look="flat" className="w-full" />
-      </div>
+    <section className={cx("relative isolate overflow-hidden bg-primary px-7 pr-36 text-on-primary sm:pr-48", "min-h-32 py-6", square ? "rounded-md" : "rounded-[28px]", "border-2 border-transparent")}>
+      {backdrop}
+      <Image src={art ?? `/cast/${kind}-${mood}.webp`} alt="" aria-hidden="true" width={512} height={512} unoptimized className="pointer-events-none absolute right-3 bottom-2 h-auto max-h-[calc(100%-1rem)] w-28 object-contain object-bottom select-none sm:right-6 sm:w-36" />
+      <p className="text-sm font-bold opacity-90">{castRoles[kind]}</p>
       <h1 className="font-display text-4xl leading-tight text-balance">{title}</h1>
       {note && <p className="mt-1 max-w-[34rem] text-lg opacity-90">{note}</p>}
       {action && <div className="mt-3">{action}</div>}
@@ -215,15 +242,17 @@ export function Banner({ title, note, kind = "maya", mood = "smile", pose = "wav
 
 /** Normal and slow audio for a phrase (browser voice). */
 /** `icons`: just the icons, where space is short. */
-export function AudioButtons({ text, who = "maya", className, icons }: { text: string; who?: BuddyKind; className?: string; icons?: boolean }) {
+/** `locale`: a language other than the course's, read by the browser's voice. */
+export function AudioButtons({ text, who = "maya", className, icons, locale }: { text: string; who?: BuddyKind; className?: string; icons?: boolean; locale?: string }) {
+  const say = (slow: boolean) => (locale ? speakIn(locale, text, slow) : speakAs(who, text, slow));
   const label = icons ? "sr-only" : undefined;
   const b = "inline-flex h-10 items-center gap-1.5 rounded-xl border-2 border-line bg-surface px-3.5 text-[15px] font-bold text-accent-ink shadow-[3px_3px_0_var(--color-line)] transition-[translate,box-shadow] duration-fast hover:translate-x-[1.5px] hover:translate-y-[1.5px] hover:shadow-[1.5px_1.5px_0_var(--color-line)] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none";
   return (
     <span className={cx("inline-flex gap-2", className)}>
-      <button type="button" onClick={() => speakAs(who, text)} className={b}>
+      <button type="button" onClick={() => say(false)} className={b}>
         <Icon name="play" size={16} /> <span className={label}>Listen</span>
       </button>
-      <button type="button" onClick={() => speakAs(who, text, true)} className={b}>
+      <button type="button" onClick={() => say(true)} className={b}>
         <Icon name="speed" size={16} /> <span className={label}>Slow</span>
       </button>
     </span>

@@ -20,7 +20,7 @@ export function AdminNav({ email, alerts = 0 }: { email: string; alerts?: number
   const q = range ? `?range=${range}` : "";
   return (
     <aside className="sticky top-0 flex h-dvh w-60 shrink-0 flex-col border-r-2 border-line bg-surface px-4 py-6">
-      <Link href="/admin" className="px-3 font-display text-2xl text-accent-ink">Talkly <span className="text-ink-muted">admin</span></Link>
+      <Link href="/admin" className="px-3 font-display text-2xl text-accent-ink">Voquilo <span className="text-ink-muted">admin</span></Link>
       <nav aria-label="Admin" className="mt-8 grid gap-1">
         {ITEMS.map((it) => {
           const on = it.href === "/admin" ? path === "/admin" : path.startsWith(it.href);

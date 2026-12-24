@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Buddy } from "@/components/buddy/Buddy";
+import { Cast } from "@/components/buddy/Cast";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
@@ -183,7 +183,7 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
         </div>
         {finished && (
           <div className="mt-5 rounded-2xl bg-primary-soft px-5 py-4" role="status">
-            <div className="flex items-center gap-4"><Buddy kind="sunny" mood={pct >= 67 ? "grin" : "calm"} pose={pct >= 67 ? "cheer" : "rest"} className="w-20 shrink-0" />
+            <div className="flex items-center gap-4"><Cast kind="sunny" mood={pct >= 67 ? "cheer" : "think"} className="w-24 shrink-0" />
               <div><p className="font-display text-3xl">{right} of {total}{pct >= 67 ? " · Understood" : ""}</p>
                 <p>{right === total ? "You followed the whole story." : pct >= 67 ? "You got the main points. Listen again for the rest." : "Listen without the text and try again."}</p>
                 {st && st.best >= 0 && <p className="text-sm text-ink-muted">Best: {st.best}% · {st.tries} {st.tries === 1 ? "try" : "tries"}{st.readAloud > 0 ? ` · Read aloud ${st.readAloud}%` : ""}</p>}</div></div>
@@ -318,8 +318,8 @@ function StoryScreenFor() {
     const story = stories[idx(view.id)];
     const nextOne = readable.find((s) => s.id !== story.id && !understood(all[s.id]) && idx(s.id) > idx(story.id)) ?? readable.find((s) => s.id !== story.id && !understood(all[s.id]));
     return (
-      <AppPage current="learn" wide>
-        <Banner title="Stories" kind="sunny" mood="smile" pose="wave" note="Read, listen, tap words you don’t know, read aloud, then check you understood." />
+      <AppPage current="stories" wide>
+        <Banner title="Stories" kind="sunny" art="/cast/sunny-read.webp" note="Read, listen, tap words you don’t know, read aloud, then check you understood." />
         <div className="mt-6"><StoryView key={story.id} story={story} next={nextOne} onBack={() => setView({ k: "library" })} onNext={() => { if (nextOne) { setView({ k: "story", id: nextOne.id }); window.scrollTo({ top: 0 }); } }} /></div>
       </AppPage>
     );
@@ -327,20 +327,20 @@ function StoryScreenFor() {
   if (view.k === "pictures") {
     const words = pictureWords[view.unit];
     return (
-      <AppPage current="learn" wide>
-        <Banner title="Picture recall" kind="sunny" mood="smile" pose="wave" note="See a picture, say the word. Missed words come back." />
+      <AppPage current="stories" wide>
+        <Banner title="Picture recall" kind="sunny" mood="talk" note="See a picture, say the word. Missed words come back." />
         <div className="mt-6 grid gap-4"><button type="button" onClick={() => setView({ k: "library" })} className="inline-flex w-fit items-center gap-1.5 font-bold text-accent-ink"><Icon name="back" size={18} /> All stories</button>{words && <PictureRecall key={view.unit} words={words} />}</div>
       </AppPage>
     );
   }
 
   return (
-    <AppPage current="learn" wide>
-      <Banner title="Stories" kind="sunny" mood="smile" pose="wave" note="Short stories built from the phrases you’ve learned. Read, listen, tap words you don’t know, read aloud, then check you understood." />
+    <AppPage current="stories" wide>
+      <Banner title="Stories" kind="sunny" art="/cast/sunny-read.webp" note="Short stories built from the phrases you’ve learned. Read, listen, tap words you don’t know, read aloud, then check you understood." />
 
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         <section className={cx(panel, "flex items-center gap-5")}>
-          <Buddy kind="sunny" mood="smile" pose="cheer" className="w-24 shrink-0" />
+          <Cast kind="sunny" mood="happy" className="w-20 shrink-0 sm:w-28" />
           <div className="min-w-0 flex-1">
             <h2 className="font-display text-2xl">{nextUp ? "Up next" : "All caught up"}</h2>
             {nextUp ? <><p className="text-ink-muted">{nextUp.title} · {levelName(nextUp.level)}</p><Button size="lg" className="mt-3" onClick={() => setView({ k: "story", id: nextUp.id })}><Icon name="play" size={18} /> Read it</Button></> : <p className="text-ink-muted">You’ve understood every story in your unlocked units. Finish a checkpoint to unlock more.</p>}

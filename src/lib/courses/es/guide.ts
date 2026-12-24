@@ -23,7 +23,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Encantado", "Pleased to meet you (said by a man)"), p("Encantada", "Pleased to meet you (said by a woman)"), p("Estoy cansado", "I am tired (a man)"), p("Estoy cansada", "I am tired (a woman)")],
       },
       {
-        title: "Soy or estoy?",
+        title: "Soy or estoy?", show: [0, 2],
         text: "Spanish has two verbs for “to be”. Use “soy” (from ser) for who you are and where you’re from. Use “estoy” (from estar) for how you are right now.",
         examples: [p("Soy Carlos", "I am Carlos"), p("Soy de Kenia", "I am from Kenya"), p("Estoy bien", "I am well"), p("Estoy cansada", "I am tired")],
       },
@@ -33,7 +33,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("¿Y tú?", "And you? (to a friend)"), p("¿Y usted?", "And you? (polite)"), p("¿Cómo se llama?", "What is your name? (polite)")],
       },
       {
-        title: "Questions start upside down",
+        title: "Questions start upside down", show: [0, 2],
         text: "Written Spanish opens a question with ¿ and an exclamation with ¡. When you speak, just let your voice rise at the end of a question, as in English.",
         examples: [p("¿Qué tal?", "How are you?"), p("¿De dónde eres?", "Where are you from?"), p("¡Hola!", "Hello!")],
       },
@@ -131,7 +131,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Los tomates", "The tomatoes"), p("Las manzanas", "The apples"), p("Las naranjas", "The oranges")],
       },
       {
-        title: "A kilo of, a little of: de",
+        title: "A kilo of, a little of: de", show: [0, 2],
         text: "De means “of”. Use it to say how much you want: “un kilo de tomates” (a kilo of tomatoes), “una barra de pan” (a loaf of bread), “un poco de queso” (a little cheese). For half, say “medio kilo”. There is no word for “a” before medio.",
         examples: [p("Un kilo de tomates", "A kilo of tomatoes"), p("Medio kilo de naranjas", "Half a kilo of oranges"), p("Un poco de queso", "A little cheese")],
       },
@@ -171,7 +171,7 @@ export const guides: Record<number, Guide> = {
     intro: "Saying the day and the time, and making a plan with a friend.",
     notes: [
       {
-        title: "Days, today and tomorrow",
+        title: "Days, today and tomorrow", show: [1, 2],
         text: "To say “on Monday”, just put el before the day: el lunes, el sábado. There is no extra word for “on”. Days are written with a small letter. To say what day it is, drop the el: “Hoy es lunes”. Watch out for mañana: on its own it means “tomorrow”, but la mañana is “the morning”. So “por la mañana” is “in the morning”.",
         examples: [p("El sábado", "On Saturday"), p("Hoy es lunes", "Today is Monday"), p("Mañana por la mañana", "Tomorrow morning")],
       },
@@ -216,7 +216,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("¿Hay wifi?", "Is there wifi?"), p("No hay agua caliente", "There is no hot water")],
       },
       {
-        title: "Tengo or tiene?",
+        title: "Tengo or tiene?", show: [0, 2],
         text: "A verb ending in -o often means “I”: tengo (I have), necesito (I need). You already know quiero, pago, vivo and hablo. When you talk to the receptionist, use the polite usted form, which often ends in -e: “¿Tiene una habitación?” (Do you have a room?), “¿Puede ayudarme?” (Can you help me?).",
         examples: [p("Tengo una reserva", "I have a booking"), p("Necesito una toalla", "I need a towel"), p("¿Tiene una habitación?", "Do you have a room? (polite)")],
       },
@@ -253,7 +253,7 @@ export const guides: Record<number, Guide> = {
     intro: "Your family, ages, partners and children, and introducing your friends.",
     notes: [
       {
-        title: "Mi, tu, su: my, your, his and her",
+        title: "Mi, tu, su: my, your, his and her", show: [0, 2],
         text: "Mi means “my”: mi madre, mi hermano. To a friend, “your” is tu, with no accent (tú with an accent means “you”). Su means “his”, “her”, or the polite “your”, so su madre can be his mother or her mother. For more than one thing, add -s: mis hijos, tus hermanos. Careful with hermanos: it means brothers, or brothers and sisters together. “Tengo dos hermanos” can be two brothers, or a brother and a sister. Hijos (children) and padres (parents) work the same way.",
         examples: [p("Mi hermano", "My brother"), p("¿Y tu hermano?", "And your brother?"), p("Su madre", "His mother, or her mother"), p("Mis hijos", "My children")],
       },
@@ -303,7 +303,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Trabajo en una oficina", "I work in an office"), p("¿Dónde trabajas?", "Where do you work?"), p("Empiezo a las nueve", "I start at nine")],
       },
       {
-        title: "Phone numbers and emails",
+        title: "Phone numbers and emails", show: [0, 2],
         text: "The numbers 0 to 9 are cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve. Spaniards often say a phone number in small groups, but you can always say it one digit at a time: seis, uno, dos… Start with “es el”: “Mi número es el seis, uno, dos…”. In an email address, @ is “arroba” and a dot is “punto”. If you don’t catch a name or a street, ask “¿Cómo se escribe?”.",
         examples: [p("¿Cuál es tu número de teléfono?", "What is your phone number?"), p("Te doy mi número", "Let me give you my number"), p("¿Cómo se escribe?", "How do you spell it?"), p("Cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve", "Zero, one, two, three, four, five, six, seven, eight, nine")],
       },
@@ -333,7 +333,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Es alto", "He is tall"), p("Es baja", "She is short"), p("Es trabajador", "He is hard-working")],
       },
       {
-        title: "Tiene el pelo largo; muy and un poco",
+        title: "Tiene el pelo largo; muy and un poco", show: [0, 2],
         text: "For hair and eyes, Spanish uses tener with el or los: “Tiene el pelo largo”, “Tiene los ojos azules”. For glasses, use llevar (to wear): “Lleva gafas”. Make a word stronger with muy (very), or softer with un poco (a bit). Un poco sounds kinder before something negative: “Es un poco serio”.",
         examples: [p("Tiene el pelo largo", "She has long hair"), p("Lleva gafas", "She wears glasses"), p("Es un poco serio", "He is a bit serious")],
       },
@@ -398,7 +398,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Vuelvo a casa", "I go back home"), p("Me acuesto tarde", "I go to bed late"), p("Salgo de casa a las ocho", "I leave the house at eight")],
       },
       {
-        title: "Siempre, nunca, a veces; and Spanish meal times",
+        title: "Siempre, nunca, a veces; and Spanish meal times", show: [0, 2],
         text: "Words for how often usually go before the verb: “Siempre desayuno en casa”, “Nunca veo la tele”. Nunca can also go after the verb, but then you need no in front: “No veo nunca la tele”. Spain eats late: lunch is around two and dinner around nine or ten. Comer means “to eat”, and also “to have lunch”: “Como a las dos”.",
         examples: [p("Siempre desayuno en casa", "I always have breakfast at home"), p("Nunca veo la tele", "I never watch TV"), p("Como a las dos", "I have lunch at two")],
       },
@@ -458,7 +458,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Hace frío", "It is cold"), p("Llueve", "It is raining"), p("Está nublado", "It is cloudy")],
       },
       {
-        title: "Mucho calor, not muy calor",
+        title: "Mucho calor, not muy calor", show: [0, 2],
         text: "In Spanish, calor and frío are nouns (heat, cold), so “very” is mucho: “Hace mucho calor”, “Hace mucho frío”. Muy goes with describing words: “Está muy nublado”.",
         examples: [p("Hace mucho calor", "It is very hot"), p("Hace mucho frío", "It is very cold"), p("Está muy nublado", "It is very cloudy")],
       },
@@ -498,7 +498,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("La camiseta roja", "The red T-shirt"), p("Los zapatos negros", "The black shoes"), p("Los zapatos azules", "The blue shoes")],
       },
       {
-        title: "Este, ese: this and that",
+        title: "Este, ese: this and that", show: [0, 2],
         text: "“Este” means this and “ese” means that. They match the noun: este vestido, esta camiseta, ese vestido, esa camiseta. On their own they mean “this one” and “that one”: “Prefiero esta”. To compare, add más (more) and que (than): “Este es más bonito que ese”. “Demasiado” means too: “Es demasiado caro”.",
         examples: [p("Esta camiseta", "This T-shirt"), p("Prefiero esta", "I prefer this one"), p("Este es más bonito que ese", "This one is nicer than that one")],
       },
@@ -568,7 +568,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Tengo fiebre", "I have a fever"), p("Estoy resfriada", "I have a cold"), p("Estoy resfriado", "I have a cold (a man)")],
       },
       {
-        title: "Tener que, desde",
+        title: "Tener que, desde", show: [0, 2],
         text: "“Tener que” + a verb means “have to”: “Tengo que descansar” (I have to rest). The doctor uses the polite form: “Tiene que descansar”. To say how long you’ve been ill, use desde: “desde ayer” (since yesterday), “desde hace dos días” (for two days now). To a friend: “¡Que te mejores!”. The doctor, being polite, says “¡Que se mejore!”.",
         examples: [p("Tengo que descansar", "I have to rest"), p("Tiene que descansar", "You have to rest (polite)"), p("Desde hace dos días", "For two days now")],
       },
@@ -678,7 +678,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Ayer trabajé mucho", "Yesterday I worked a lot"), p("Ayer comí con mi madre", "Yesterday I had lunch with my mother"), p("Me gustó mucho", "I liked it a lot")],
       },
       {
-        title: "Fui, hice, estuve",
+        title: "Fui, hice, estuve", show: [0, 3],
         text: "The most common verbs are irregular, and they have no written accent. Ir (to go) and ser (to be) share the same forms, so “fui al cine” is I went to the movies and “fue genial” is it was great. Hacer (to do): hice, hiciste, hizo. Estar (to be): estuve, estuviste, estuvo. For “we went”, say fuimos.",
         examples: [p("El sábado fui al cine", "On Saturday I went to the movies"), p("Fue genial", "It was great"), p("No hice nada", "I did not do anything"), p("Estuve en casa", "I was at home")],
       },
@@ -753,7 +753,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Jugaba en la calle", "I used to play in the street"), p("Vivía en un pueblo", "I used to live in a village"), p("Siempre íbamos a la playa", "We always used to go to the beach")],
       },
       {
-        title: "Imperfect or preterite?",
+        title: "Imperfect or preterite?", show: [0, 2],
         text: "Use the imperfect for habits (what you used to do) and descriptions (what something was like). Use the preterite for one event that happened and finished. Think of a film: the imperfect is the background, the preterite is what happens. “Cuando era pequeña, vivía en un pueblo” sets the scene; “El sábado fui al cine” is one event.",
         examples: [p("Iba al colegio andando", "I used to walk to school"), p("Mi casa era muy grande", "My house was very big"), p("El sábado fui al cine", "On Saturday I went to the movies")],
       },
@@ -793,7 +793,7 @@ export const guides: Record<number, Guide> = {
         examples: [p("Quería pedir una cita", "I would like to make an appointment"), p("Quería enviar un paquete", "I would like to send a package"), p("¿Puede hablar más despacio?", "Can you speak more slowly?")],
       },
       {
-        title: "Le and la: “you” with usted",
+        title: "Le and la: “you” with usted", show: [0, 2],
         text: "With usted, “you” before the verb is le or la. “¿Le va bien a las diez?” means “Does ten work for you?”. It is built like “me gusta”: “me va bien” (it works for me), and to a friend “¿te va bien?”. With llamar (to call), la means “her”, or “you” to a woman you call usted: “La llamo más tarde” (I will call her later). For a man it is “lo”, though in Spain you will often hear “le”.",
         examples: [p("¿Le va bien a las diez?", "Does ten o'clock work for you? (polite)"), p("Sí, me va bien", "Yes, that works for me"), p("La llamo más tarde", "I will call her later"), p("Lo llamo más tarde", "I will call him later")],
       },
@@ -860,12 +860,12 @@ export const guides: Record<number, Guide> = {
     intro: "Opinions, agreeing and disagreeing, comparisons and your town.",
     notes: [
       {
-        title: "Creo que and me parece",
+        title: "Creo que and me parece", show: [0, 2],
         text: "“Creo que” + a sentence means “I think (that)…”: “Creo que es caro”. For a quick answer: “Creo que sí” (I think so), “Creo que no” (I don’t think so). “Me parece” works like “me gusta”: “Me parece interesante” (I find it interesting). To ask a friend: “¿Qué te parece?” (What do you think of it?).",
         examples: [p("Creo que es caro", "I think it is expensive"), p("Creo que no", "I don't think so"), p("Me parece interesante", "I find it interesting"), p("¿Qué te parece?", "What do you think of it?")],
       },
       {
-        title: "Más… que, menos… que, tan… como",
+        title: "Más… que, menos… que, tan… como", show: [0, 2],
         text: "To compare, put más (more) or menos (less) before the describing word and que (than) after it: “más rápido que el autobús” (faster than the bus). To say two things are equal, use tan… como: “tan bonita como Sevilla” (as pretty as Seville). The describing word still matches: Valencia is una ciudad, so it is “bonita”.",
         examples: [p("El tren es más rápido que el autobús", "The train is faster than the bus"), p("Es menos caro", "It is less expensive"), p("Valencia es tan bonita como Sevilla", "Valencia is as pretty as Seville")],
       },

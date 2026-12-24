@@ -37,7 +37,7 @@ export function ReminderHourSelect({ value, onChange, disabled, className }: { v
 }
 
 const offerNotes: Record<Exclude<TurnOnResult, "on">, string> = {
-  blocked: "Notifications are blocked for Talkly. To get reminders, allow them in your browser’s settings, then turn them on in Settings.",
+  blocked: "Notifications are blocked for Voquilo. To get reminders, allow them in your browser’s settings, then turn them on in Settings.",
   dismissed: "No problem. You can turn reminders on in Settings any time.",
   failed: "Couldn’t turn reminders on just now. Try again, or later from Settings.",
 };
@@ -92,9 +92,9 @@ export function InstallCard({ className }: { className?: string }) {
   if (dismissed || state === "installed" || state === "unavailable") return null;
   return (
     <section className={cx(panel, "flex flex-wrap items-center gap-4 p-5 text-left", className)}>
-      <Buddy kind="maya" mood="smile" className="w-14 shrink-0" />
+      <Cast kind="maya" mood="happy" className="w-20 shrink-0" />
       <div className="min-w-[12rem] flex-1">
-        <h2 className="font-display text-xl">Put Talkly on your home screen</h2>
+        <h2 className="font-display text-xl">Put Voquilo on your home screen</h2>
         <p className="text-ink-muted">One tap to your daily lesson, full screen, like any other app.</p>
       </div>
       <div className="flex gap-2">

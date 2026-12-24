@@ -1,4 +1,4 @@
-/** Role-play scenarios for free talk: Lucía plays a role, the learner has goals to reach. */
+/** Role-play scenarios for free talk: Maya plays a role, the learner has goals to reach. */
 import type { Scenario, TasteLine } from "@/lib/course/types";
 
 /** The example chat shown before free talk opens. */

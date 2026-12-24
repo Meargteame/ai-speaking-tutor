@@ -62,9 +62,9 @@ function Sparkle({ x, y, size, delay, shape }: { x: string; y: string; size: num
 const stageFor = (language: string): Record<Step, { bg: string; kind: BuddyKind; mood: BuddyMood; pose: "wave" | "cheer" | "rest"; say: string }> => ({
   welcome: { bg: "var(--tint-blue)", kind: "maya", mood: "talk", pose: "wave", say: "Hi, I’m Maya! I’ll be your speaking buddy. Ready to talk?" },
   language: { bg: "var(--tint-green)", kind: "maya", mood: "smile", pose: "wave", say: "Great! First, let’s pick your language." },
-  goal: { bg: "var(--tint-peach)", kind: "sunny", mood: "think", pose: "wave", say: `Why ${language}? Tell me and I’ll pick the best situations for you.` },
+  goal: { bg: "var(--tint-peach)", kind: "maya", mood: "think", pose: "wave", say: `Why ${language}? Tell me and I’ll pick the best situations for you.` },
   mic: { bg: "var(--tint-pink)", kind: "maya", mood: "listen", pose: "wave", say: `Let’s test your microphone. Say hello in ${language}!` },
-  habit: { bg: "var(--tint-yellow)", kind: "sunny", mood: "smile", pose: "wave", say: "Tiny steps win. A few minutes a day adds up fast." },
+  habit: { bg: "var(--tint-yellow)", kind: "maya", mood: "smile", pose: "wave", say: "Tiny steps win. A few minutes a day adds up fast." },
   install: { bg: "var(--tint-blue)", kind: "maya", mood: "grin", pose: "cheer", say: "You’re all set! Keep me on your home screen so I can wait for you." },
 });
 
@@ -261,12 +261,12 @@ function MicCheck({ onReady }: { onReady: () => void }) {
 /** The real install prompt where the browser offers one; the iPhone steps otherwise. */
 function InstallStep() {
   const { state, install } = useInstall();
-  if (state === "installed") return <p className={cx(panel, "p-5")}>Talkly is already on your home screen.</p>;
+  if (state === "installed") return <p className={cx(panel, "p-5")}>Voquilo is already on your home screen.</p>;
   if (state === "ready") {
     return (
       <div className={cx(panel, "flex flex-wrap items-center justify-between gap-4 p-5")}>
-        <p>Your browser can add Talkly in one tap.</p>
-        <Button size="xl" onClick={() => { void install(); }}>Install Talkly</Button>
+        <p>Your browser can add Voquilo in one tap.</p>
+        <Button size="xl" onClick={() => { void install(); }}>Install Voquilo</Button>
       </div>
     );
   }
@@ -279,5 +279,5 @@ function InstallStep() {
       </ol>
     );
   }
-  return <p className={cx(panel, "p-5 text-ink-muted")}>You can install Talkly later from your browser’s menu (look for “Install app” or “Add to Home screen”).</p>;
+  return <p className={cx(panel, "p-5 text-ink-muted")}>You can install Voquilo later from your browser’s menu (look for “Install app” or “Add to Home screen”).</p>;
 }

@@ -9,10 +9,11 @@ import { useCourseId } from "@/lib/courseStore";
  * Hearing what the learner says, in one of two ways:
  * - "browser": the browser's own recogniser (Web Speech API). Free and quick;
  *   Chrome, Edge, Safari and Firefox 160+ have one.
- * - "server": we record the answer and our server has Gemini write down
- *   exactly what was said (see /api/transcribe). Used in the installed iPhone
- *   app, where the browser's recogniser has been reported missing; in browsers
- *   without a recogniser; and on a device where the recogniser failed.
+ * - "server": we record the answer and our server writes down exactly what was
+ *   said, with our own speech server or Gemini (see /api/transcribe). Used in
+ *   the installed iPhone app, where the browser's recogniser has been reported
+ *   missing; in browsers without a recogniser; and on a device where the
+ *   recogniser failed.
  * Either way we learn which words were heard, not how well they were
  * pronounced.
  */
@@ -114,7 +115,7 @@ export const listenMessage: Record<Reason, string> = {
   blocked: "The microphone is blocked. Allow it in your browser’s site settings, then try again.",
   silence: "I didn’t hear anything. Tap the mic and speak a little louder.",
   network: typeof navigator !== "undefined" && "brave" in navigator
-    ? "Brave blocks the speech service this app uses. Open Talkly in Chrome or Edge to practise speaking."
+    ? "Brave blocks the speech service this app uses. Open Voquilo in Chrome or Edge to practise speaking."
     : "Checking your speech needs an internet connection. Check it and try again.",
   retry: "Let’s try that once more. Tap the mic and say it again.",
   unavailable: "Speech checking isn’t available right now. Try again in a minute, or skip this one.",

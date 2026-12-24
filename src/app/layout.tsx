@@ -11,9 +11,9 @@ import "./globals.css";
 
 
 export const metadata: Metadata = {
-  title: { default: "Talkly: UI playground", template: "%s · Talkly" },
-  description: "UI and design-system playground for an AI speaking tutor. Mock data only.",
-  appleWebApp: { capable: true, title: "Talkly", statusBarStyle: "default" },
+  title: { default: "Voquilo", template: "%s · Voquilo" },
+  description: "Practice speaking a new language out loud with an AI tutor.",
+  appleWebApp: { capable: true, title: "Voquilo", statusBarStyle: "default" },
 };
 
 export const viewport: Viewport = {

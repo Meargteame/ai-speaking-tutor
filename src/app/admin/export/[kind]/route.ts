@@ -21,7 +21,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ kind: st
   return new Response(toCsv(header, rows), {
     headers: {
       "Content-Type": "text/csv; charset=utf-8",
-      "Content-Disposition": `attachment; filename="talkly-${kind}-${days}d-${new Date().toISOString().slice(0, 10)}.csv"`,
+      "Content-Disposition": `attachment; filename="voquilo-${kind}-${days}d-${new Date().toISOString().slice(0, 10)}.csv"`,
       "Cache-Control": "no-store",
     },
   });

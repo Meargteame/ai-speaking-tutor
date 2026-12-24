@@ -146,7 +146,8 @@ export type CheckpointDef = {
 
 /* ---------- Guides ---------- */
 
-export type GuideNote = { title: string; text: string; examples: Phrase[] };
+/** `show`: the two examples the guidebook shows (by position), when the first two don't make the point. All are recorded and listed for review. */
+export type GuideNote = { title: string; text: string; examples: Phrase[]; show?: [number, number] };
 export type GuideSound = { word: string; tip: string };
 /** How a phrase differs between the course's variety and the other main one (Spain and Latin America; France and Canada). */
 export type GuideRegional = { en: string; spain: string; latam: string; note?: string };

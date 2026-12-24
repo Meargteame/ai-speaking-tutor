@@ -32,6 +32,12 @@ test("a provider is down only when all of 3+ recent calls failed, and says why",
   assert.match(a[0].detail, /key or account/);
 });
 
+test("our own speech server being down says what learners get meanwhile", () => {
+  const [a] = evaluateAlerts({ ...calm, providers: [{ provider: "speech", calls: 3, failed: 3, lastError: "busy: too many at once" }] }, T);
+  assert.equal(a.title, "The speech server is down for us");
+  assert.match(a.detail, /more people are speaking at once.*Gemini listens/);
+});
+
 test("many learners at the AI limit", () => {
   assert.deepEqual(keys({ ...calm, atLimit: 2 }), []);
   assert.deepEqual(keys({ ...calm, atLimit: 3 }), ["limits:warning"]);

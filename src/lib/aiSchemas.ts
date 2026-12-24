@@ -11,6 +11,14 @@ import type { CourseId, CourseMeta } from "@/lib/course";
  * schemasFor(course.meta).
  */
 
+/** The translator's answer for any pair of languages that isn't English into the course's own. */
+export const PlainTranslation = z.object({
+  translation: z.string().describe("the best, natural translation"),
+  alternatives: z.array(z.object({ text: z.string(), note: z.string().describe("when to use it, 6 words or fewer, in the source language") })).describe("up to 2 other natural ways to say it"),
+  words: z.array(z.object({ word: z.string().describe("in the target language, nouns with their article if it has them"), meaning: z.string().describe("in the source language") })).describe("up to 6 key words"),
+  tip: z.string().describe("one short grammar or usage tip, in the source language, or empty"),
+});
+
 function build(m: CourseMeta) {
   const L = m.language;
   const correction = z.object({
