@@ -1,0 +1,435 @@
+{
+  "unit": 3,
+  "stories": [
+    {
+      "title": "Where Is the Pharmacy?",
+      "intro": "Ana is on a busy street and needs to find a pharmacy.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Com licença, onde fica a farmácia?",
+          "en": "Excuse me, where is the pharmacy?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Boa tarde! A farmácia fica perto.",
+          "en": "Good afternoon! The pharmacy is close."
+        },
+        {
+          "who": "Ana",
+          "es": "Fica à direita?",
+          "en": "Is it on the right?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Siga em frente e vire à esquerda.",
+          "en": "Go straight ahead and turn left."
+        },
+        {
+          "who": "Ana",
+          "es": "Vire à esquerda?",
+          "en": "Turn left?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Vire à esquerda. A farmácia fica à direita.",
+          "en": "Turn left. The pharmacy is on the right."
+        },
+        {
+          "who": "Ana",
+          "es": "E o supermercado? Fica perto?",
+          "en": "And the supermarket? Is it close?"
+        },
+        {
+          "who": "Pedro",
+          "es": "O supermercado fica muito longe.",
+          "en": "The supermarket is very far."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu pego o ônibus. Muito obrigada!",
+          "en": "I'll take the bus. Thank you very much!"
+        },
+        {
+          "who": "Pedro",
+          "es": "Tchau, boa tarde!",
+          "en": "Bye, have a good afternoon!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana looking for first?",
+          "options": [
+            "The pharmacy",
+            "The museum",
+            "The station"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is the pharmacy far?",
+          "options": [
+            "Yes, it is very far",
+            "No, it is close",
+            "It is in another city"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "After Ana turns left, where is the pharmacy?",
+          "options": [
+            "On the left",
+            "Behind the station",
+            "On the right"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How will Ana get to the supermarket?",
+          "options": [
+            "On foot",
+            "By bus",
+            "By subway"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Too Far to Walk",
+      "intro": "Ana wants to walk to the museum, but a man tells her it is a long way.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Com licença, onde fica o museu?",
+          "en": "Excuse me, where is the museum?"
+        },
+        {
+          "who": "Pedro",
+          "es": "O museu? Fica muito longe.",
+          "en": "The museum? It's very far."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu vou a pé.",
+          "en": "I'm going on foot."
+        },
+        {
+          "who": "Pedro",
+          "es": "A pé? É muito longe! Eu pego o metrô para o museu.",
+          "en": "On foot? It's very far! I take the subway to the museum."
+        },
+        {
+          "who": "Ana",
+          "es": "Onde fica a estação?",
+          "en": "Where is the station?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Fica perto. Eu vou para o museu. Eu me chamo Pedro.",
+          "en": "It's close. I'm going to the museum. My name is Pedro."
+        },
+        {
+          "who": "Ana",
+          "es": "Prazer, Pedro! Eu me chamo Ana.",
+          "en": "Nice to meet you, Pedro! My name is Ana."
+        },
+        {
+          "who": "Pedro",
+          "es": "De onde você é, Ana?",
+          "en": "Where are you from, Ana?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu sou de Londres. E você?",
+          "en": "I'm from London. And you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu sou do Brasil. Eu moro em São Paulo.",
+          "en": "I'm from Brazil. I live in São Paulo."
+        },
+        {
+          "who": "Ana",
+          "es": "Quanto custa o metrô?",
+          "en": "How much is the subway?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Custa cinco reais. É barato. Aqui está a estação!",
+          "en": "It costs five reais. It's cheap. Here's the station!"
+        },
+        {
+          "who": "Ana",
+          "es": "Muito bem, eu pego o metrô!",
+          "en": "Great, I'll take the subway!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Ana want to go?",
+          "options": [
+            "The pharmacy",
+            "The museum",
+            "The supermarket"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How did Ana first plan to get there?",
+          "options": [
+            "By bus",
+            "By subway",
+            "On foot"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is Ana from?",
+          "options": [
+            "London",
+            "São Paulo",
+            "Brazil"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much does the subway cost?",
+          "options": [
+            "Twelve reais",
+            "Five reais",
+            "It is free"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "com",
+      "meaning": "with (in com licença)"
+    },
+    {
+      "word": "licença",
+      "meaning": "permission (com licença = excuse me)"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); on, by (in a pé = on foot)"
+    },
+    {
+      "word": "farmácia",
+      "meaning": "pharmacy"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "perto",
+      "meaning": "near, close"
+    },
+    {
+      "word": "à",
+      "meaning": "to the, on the (a + a)"
+    },
+    {
+      "word": "direita",
+      "meaning": "right (direction)"
+    },
+    {
+      "word": "siga",
+      "meaning": "go on, follow (from seguir)"
+    },
+    {
+      "word": "em",
+      "meaning": "in, on (em frente = straight ahead)"
+    },
+    {
+      "word": "frente",
+      "meaning": "front (em frente = straight ahead)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "vire",
+      "meaning": "turn (from virar)"
+    },
+    {
+      "word": "esquerda",
+      "meaning": "left (direction)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "supermercado",
+      "meaning": "supermarket"
+    },
+    {
+      "word": "muito",
+      "meaning": "very; much"
+    },
+    {
+      "word": "longe",
+      "meaning": "far"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "pego",
+      "meaning": "I take, I catch (from pegar)"
+    },
+    {
+      "word": "ônibus",
+      "meaning": "bus"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "tchau",
+      "meaning": "bye"
+    },
+    {
+      "word": "museu",
+      "meaning": "museum"
+    },
+    {
+      "word": "vou",
+      "meaning": "I go, I'm going (from ir)"
+    },
+    {
+      "word": "pé",
+      "meaning": "foot (a pé = on foot)"
+    },
+    {
+      "word": "é",
+      "meaning": "is; are (from ser)"
+    },
+    {
+      "word": "metrô",
+      "meaning": "subway"
+    },
+    {
+      "word": "estação",
+      "meaning": "station"
+    },
+    {
+      "word": "para",
+      "meaning": "to, for"
+    },
+    {
+      "word": "me",
+      "meaning": "myself (eu me chamo = my name is)"
+    },
+    {
+      "word": "chamo",
+      "meaning": "I call (from chamar; me chamo = my name is)"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "prazer",
+      "meaning": "nice to meet you; pleasure"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "de",
+      "meaning": "from, of"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "londres",
+      "meaning": "London"
+    },
+    {
+      "word": "do",
+      "meaning": "from the, of the (de + o)"
+    },
+    {
+      "word": "brasil",
+      "meaning": "Brazil"
+    },
+    {
+      "word": "moro",
+      "meaning": "I live (from morar)"
+    },
+    {
+      "word": "são",
+      "meaning": "Saint (in São Paulo)"
+    },
+    {
+      "word": "paulo",
+      "meaning": "Paulo (in São Paulo)"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "custa",
+      "meaning": "costs (from custar)"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "reais",
+      "meaning": "reais (Brazilian money)"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "bem",
+      "meaning": "well (muito bem = great)"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar); aqui está = here is"
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "unit": 5,
+  "stories": [
+    {
+      "title": "Coffee on Saturday",
+      "intro": "Pedro meets Ana and wants to have coffee with her.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! Tudo bem?",
+          "en": "Hi, Ana! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tudo bem, e você?",
+          "en": "Good, and you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Bem, obrigado. Você está livre amanhã?",
+          "en": "Fine, thanks. Are you free tomorrow?"
+        },
+        {
+          "who": "Ana",
+          "es": "Amanhã não posso. Vou trabalhar.",
+          "en": "I can't tomorrow. I'm going to work."
+        },
+        {
+          "who": "Pedro",
+          "es": "E no sábado?",
+          "en": "And on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Estou livre no sábado.",
+          "en": "I'm free on Saturday."
+        },
+        {
+          "who": "Pedro",
+          "es": "Vamos tomar um café?",
+          "en": "How about a coffee?"
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos, sim! Onde a gente se encontra?",
+          "en": "Yes, let's! Where do we meet?"
+        },
+        {
+          "who": "Pedro",
+          "es": "A gente se encontra no café. Às sete?",
+          "en": "Let's meet at the café. At seven?"
+        },
+        {
+          "who": "Ana",
+          "es": "Às sete, combinado. Tchau, Pedro!",
+          "en": "Seven it is. Bye, Pedro!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why can't Ana meet tomorrow?",
+          "options": [
+            "She is going to work",
+            "She is going to the museum",
+            "She is sick"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which day is Ana free?",
+          "options": [
+            "Monday",
+            "Saturday",
+            "Sunday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the station",
+            "At the supermarket",
+            "At the café"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time will they meet?",
+          "options": [
+            "At seven",
+            "At three",
+            "At noon"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Trip to the Museum",
+      "intro": "Júlia wants to see Ana, but Ana is busy today.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Júlia",
+          "es": "Oi, Ana! Que horas são?",
+          "en": "Hi, Ana! What time is it?"
+        },
+        {
+          "who": "Ana",
+          "es": "São três horas.",
+          "en": "It's three o'clock."
+        },
+        {
+          "who": "Júlia",
+          "es": "Vamos tomar um café hoje?",
+          "en": "How about a coffee today?"
+        },
+        {
+          "who": "Ana",
+          "es": "Hoje não posso. Vou trabalhar.",
+          "en": "I can't today. I'm going to work."
+        },
+        {
+          "who": "Júlia",
+          "es": "Você está livre amanhã?",
+          "en": "Are you free tomorrow?"
+        },
+        {
+          "who": "Ana",
+          "es": "Que dia é hoje?",
+          "en": "What day is it today?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Hoje é sexta-feira. Amanhã é sábado.",
+          "en": "Today is Friday. Tomorrow is Saturday."
+        },
+        {
+          "who": "Ana",
+          "es": "Estou livre no sábado!",
+          "en": "I'm free on Saturday!"
+        },
+        {
+          "who": "Júlia",
+          "es": "Vamos para o museu?",
+          "en": "Want to go to the museum?"
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos, sim! Fica longe?",
+          "en": "Yes, let's! Is it far?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Fica muito longe. Eu pego o metrô.",
+          "en": "It's very far. I take the subway."
+        },
+        {
+          "who": "Ana",
+          "es": "Onde a gente se encontra?",
+          "en": "Where do we meet?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Na estação. Às oito?",
+          "en": "At the station. At eight?"
+        },
+        {
+          "who": "Ana",
+          "es": "Às oito não posso. Às dez?",
+          "en": "I can't at eight. At ten?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Às dez, combinado! Até amanhã.",
+          "en": "Ten it is! See you tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time is it at the start?",
+          "options": [
+            "Ten o'clock",
+            "Three o'clock",
+            "Seven thirty"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What day is it today?",
+          "options": [
+            "Sunday",
+            "Wednesday",
+            "Friday"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they go on Saturday?",
+          "options": [
+            "To the museum",
+            "To the pharmacy",
+            "To the supermarket"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time will they meet at the station?",
+          "options": [
+            "At eight",
+            "At noon",
+            "At ten"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / all good)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "está",
+      "meaning": "are, is (from estar)"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from poder)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I'm going (from ir)"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, in the, at the (em + o)"
+    },
+    {
+      "word": "na",
+      "meaning": "at the, in the (em + a)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee; café"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "gente",
+      "meaning": "a gente = we"
+    },
+    {
+      "word": "se",
+      "meaning": "each other (se encontra = meet)"
+    },
+    {
+      "word": "encontra",
+      "meaning": "meets (from encontrar)"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "sete",
+      "meaning": "seven"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "dez",
+      "meaning": "ten"
+    },
+    {
+      "word": "três",
+      "meaning": "three"
+    },
+    {
+      "word": "combinado",
+      "meaning": "agreed, it's a deal"
+    },
+    {
+      "word": "até",
+      "meaning": "until (até amanhã = see you tomorrow)"
+    },
+    {
+      "word": "tchau",
+      "meaning": "bye"
+    },
+    {
+      "word": "que",
+      "meaning": "what"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours, o'clock"
+    },
+    {
+      "word": "são",
+      "meaning": "are, it is (from ser)"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "sexta-feira",
+      "meaning": "Friday"
+    },
+    {
+      "word": "para",
+      "meaning": "to"
+    },
+    {
+      "word": "museu",
+      "meaning": "museum"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "longe",
+      "meaning": "far"
+    },
+    {
+      "word": "muito",
+      "meaning": "very"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "pego",
+      "meaning": "I take (from pegar)"
+    },
+    {
+      "word": "metrô",
+      "meaning": "subway"
+    },
+    {
+      "word": "estação",
+      "meaning": "station"
+    }
+  ]
+}

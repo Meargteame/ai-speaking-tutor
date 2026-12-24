@@ -1,0 +1,474 @@
+{
+  "unit": 4,
+  "stories": [
+    {
+      "title": "No Avocados Today",
+      "intro": "Ana is at a fruit stall at the market in the morning.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Vendedora",
+          "es": "Bom dia! Tudo bem?",
+          "en": "Good morning! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Bem, obrigada. Tem abacate?",
+          "en": "Fine, thanks. Do you have avocados?"
+        },
+        {
+          "who": "Vendedora",
+          "es": "Não tem. Tem maçãs e bananas.",
+          "en": "We don't. We have apples and bananas."
+        },
+        {
+          "who": "Ana",
+          "es": "Quanto custa o quilo de maçãs?",
+          "en": "How much is a kilo of apples?"
+        },
+        {
+          "who": "Vendedora",
+          "es": "Dez reais o quilo.",
+          "en": "Ten reais a kilo."
+        },
+        {
+          "who": "Ana",
+          "es": "É muito caro! Tem mais barato?",
+          "en": "That's very expensive! Do you have anything cheaper?"
+        },
+        {
+          "who": "Vendedora",
+          "es": "Tem, sim. Bananas, cinco reais o quilo.",
+          "en": "Yes, we do. Bananas, five reais a kilo."
+        },
+        {
+          "who": "Ana",
+          "es": "Um quilo de bananas, por favor.",
+          "en": "A kilo of bananas, please."
+        },
+        {
+          "who": "Vendedora",
+          "es": "Aqui está. Mais alguma coisa?",
+          "en": "Here you go. Anything else?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não, só isso, obrigada. Tchau!",
+          "en": "No, that's all, thanks. Bye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ana ask for first?",
+          "options": [
+            "Apples",
+            "An avocado",
+            "Cheese"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is a kilo of apples?",
+          "options": [
+            "Ten reais",
+            "Five reais",
+            "One real"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana buy?",
+          "options": [
+            "Two oranges",
+            "A kilo of apples",
+            "A kilo of bananas"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much is a kilo of bananas?",
+          "options": [
+            "Twenty reais",
+            "Five reais",
+            "Ten reais"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Cheese, Oranges and a Bag",
+      "intro": "Pedro and Ana are buying food at a market stall in the afternoon.",
+      "hero": "Pedro",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Vendedor",
+          "es": "Boa tarde! Tudo bem?",
+          "en": "Good afternoon! How are you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Tudo bem, e o senhor?",
+          "en": "Fine, and you?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Bem, obrigado.",
+          "en": "Fine, thank you."
+        },
+        {
+          "who": "Pedro",
+          "es": "Queria meio quilo de queijo, por favor.",
+          "en": "I would like half a kilo of cheese, please."
+        },
+        {
+          "who": "Vendedor",
+          "es": "Aqui está. Mais alguma coisa?",
+          "en": "Here you go. Anything else?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tem laranjas? Quanto custa a laranja?",
+          "en": "Do you have oranges? How much is an orange?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Tem, sim. Um real.",
+          "en": "Yes, we do. One real."
+        },
+        {
+          "who": "Ana",
+          "es": "É barato! Duas laranjas, por favor.",
+          "en": "That's cheap! Two oranges, please."
+        },
+        {
+          "who": "Pedro",
+          "es": "Só isso, obrigado. Quanto é?",
+          "en": "That's all, thanks. How much is it?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "São doze reais.",
+          "en": "It's twelve reais."
+        },
+        {
+          "who": "Pedro",
+          "es": "Posso pagar com Pix?",
+          "en": "Can I pay with Pix?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Pix, não. Com cartão, sim.",
+          "en": "Not Pix. By card, yes."
+        },
+        {
+          "who": "Pedro",
+          "es": "Com cartão. Aqui está.",
+          "en": "By card, then. Here you go."
+        },
+        {
+          "who": "Ana",
+          "es": "Pode colocar numa sacola?",
+          "en": "Can you put it in a bag?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Pode, sim. Muito obrigado. Tchau!",
+          "en": "Sure. Thank you very much. Bye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Pedro buy?",
+          "options": [
+            "Half a kilo of cheese",
+            "A kilo of cheese",
+            "A kilo of apples"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is one orange?",
+          "options": [
+            "Five reais",
+            "One real",
+            "Ten reais"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Pedro pay?",
+          "options": [
+            "With Pix",
+            "In cash",
+            "By card"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Ana ask for at the end?",
+          "options": [
+            "A coffee",
+            "A bag",
+            "The way to the station"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Vendedora",
+      "gender": "f"
+    },
+    {
+      "name": "Vendedor",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / all good)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "tem",
+      "meaning": "there is / have (from ter; tem abacate? = do you have avocados?; tem, sim = yes, we have; não tem = we don't have any)"
+    },
+    {
+      "word": "abacate",
+      "meaning": "avocado"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "maçãs",
+      "meaning": "apples"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "bananas",
+      "meaning": "bananas"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "custa",
+      "meaning": "costs (from custar)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "quilo",
+      "meaning": "kilo"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "dez",
+      "meaning": "ten"
+    },
+    {
+      "word": "reais",
+      "meaning": "reais (Brazilian money, plural)"
+    },
+    {
+      "word": "real",
+      "meaning": "real (Brazilian money)"
+    },
+    {
+      "word": "é",
+      "meaning": "is, it's (from ser)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, very much"
+    },
+    {
+      "word": "caro",
+      "meaning": "expensive"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "por",
+      "meaning": "for (por favor = please)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor (por favor = please)"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar; aqui está = here you go)"
+    },
+    {
+      "word": "alguma",
+      "meaning": "some, any"
+    },
+    {
+      "word": "coisa",
+      "meaning": "thing"
+    },
+    {
+      "word": "só",
+      "meaning": "only, just"
+    },
+    {
+      "word": "isso",
+      "meaning": "that"
+    },
+    {
+      "word": "tchau",
+      "meaning": "bye"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "senhor",
+      "meaning": "sir (o senhor = you, polite)"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "meio",
+      "meaning": "half"
+    },
+    {
+      "word": "queijo",
+      "meaning": "cheese"
+    },
+    {
+      "word": "laranjas",
+      "meaning": "oranges"
+    },
+    {
+      "word": "laranja",
+      "meaning": "orange"
+    },
+    {
+      "word": "duas",
+      "meaning": "two (feminine)"
+    },
+    {
+      "word": "são",
+      "meaning": "it's, they are (from ser)"
+    },
+    {
+      "word": "doze",
+      "meaning": "twelve"
+    },
+    {
+      "word": "posso",
+      "meaning": "can I (from poder)"
+    },
+    {
+      "word": "pagar",
+      "meaning": "to pay"
+    },
+    {
+      "word": "com",
+      "meaning": "with, by"
+    },
+    {
+      "word": "pix",
+      "meaning": "Pix (Brazilian instant payment)"
+    },
+    {
+      "word": "cartão",
+      "meaning": "card"
+    },
+    {
+      "word": "pode",
+      "meaning": "can you, you can (from poder)"
+    },
+    {
+      "word": "colocar",
+      "meaning": "to put"
+    },
+    {
+      "word": "numa",
+      "meaning": "in a (em + uma)"
+    },
+    {
+      "word": "sacola",
+      "meaning": "bag, shopping bag"
+    }
+  ]
+}

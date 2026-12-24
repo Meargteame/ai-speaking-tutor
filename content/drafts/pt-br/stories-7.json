@@ -1,0 +1,514 @@
+{
+  "unit": 7,
+  "stories": [
+    {
+      "title": "Meet My Friend",
+      "intro": "Ana runs into Pedro and introduces her friend Júlia.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Oi, Pedro! Tudo bem?",
+          "en": "Hi, Pedro! How are you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Tudo bem, e você?",
+          "en": "I'm good, and you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Bem, obrigada. Esta é a minha amiga Júlia.",
+          "en": "Good, thanks. This is my friend Júlia."
+        },
+        {
+          "who": "Pedro",
+          "es": "Muito prazer, Júlia. Eu me chamo Pedro.",
+          "en": "Nice to meet you, Júlia. My name is Pedro."
+        },
+        {
+          "who": "Júlia",
+          "es": "Igualmente! De onde você é?",
+          "en": "Likewise! Where are you from?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu sou do Brasil. E você?",
+          "en": "I'm from Brazil. And you?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Eu sou da Inglaterra, como a Ana.",
+          "en": "I'm from England, like Ana."
+        },
+        {
+          "who": "Pedro",
+          "es": "Vamos tomar um café?",
+          "en": "Shall we get a coffee?"
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos, sim! Tem um café perto.",
+          "en": "Yes, let's! There's a café close by."
+        },
+        {
+          "who": "Pedro",
+          "es": "Combinado! A gente vai a pé.",
+          "en": "Deal! We'll walk."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Júlia?",
+          "options": [
+            "Ana's sister",
+            "Ana's friend",
+            "Pedro's wife"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is Pedro from?",
+          "options": [
+            "Brazil",
+            "England",
+            "London"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Júlia from?",
+          "options": [
+            "Brazil",
+            "São Paulo",
+            "England"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Pedro suggest?",
+          "options": [
+            "Going to the museum",
+            "Getting a coffee",
+            "Taking the bus"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Pedro's Mother",
+      "intro": "Pedro introduces Ana to his mother, Lúcia.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Boa tarde, Ana! Esta é a minha mãe.",
+          "en": "Good afternoon, Ana! This is my mother."
+        },
+        {
+          "who": "Lúcia",
+          "es": "Muito prazer, Ana. Eu me chamo Lúcia.",
+          "en": "Very nice to meet you, Ana. My name is Lúcia."
+        },
+        {
+          "who": "Ana",
+          "es": "Igualmente! Tudo bem?",
+          "en": "Likewise! How are you?"
+        },
+        {
+          "who": "Lúcia",
+          "es": "Tudo bem, obrigada. De onde você é?",
+          "en": "I'm fine, thank you. Where are you from?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu sou de Londres, na Inglaterra.",
+          "en": "I'm from London, in England."
+        },
+        {
+          "who": "Lúcia",
+          "es": "Você tem filhos, Ana?",
+          "en": "Do you have children, Ana?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não tenho filhos. Eu tenho um irmão.",
+          "en": "I don't have children. I have a brother."
+        },
+        {
+          "who": "Pedro",
+          "es": "Quantos anos ele tem?",
+          "en": "How old is he?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ele tem vinte e cinco anos.",
+          "en": "He's twenty-five."
+        },
+        {
+          "who": "Lúcia",
+          "es": "Você está livre amanhã? Vamos tomar um café?",
+          "en": "Are you free tomorrow? Shall we get a coffee?"
+        },
+        {
+          "who": "Ana",
+          "es": "Amanhã não posso. Vou trabalhar.",
+          "en": "I can't tomorrow. I'm going to work."
+        },
+        {
+          "who": "Pedro",
+          "es": "E no sábado?",
+          "en": "And on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Estou livre no sábado. Onde a gente se encontra?",
+          "en": "I'm free on Saturday. Where shall we meet?"
+        },
+        {
+          "who": "Lúcia",
+          "es": "A gente se encontra no café, às oito?",
+          "en": "Shall we meet at the café, at eight?"
+        },
+        {
+          "who": "Ana",
+          "es": "Às oito, combinado! Tchau!",
+          "en": "Eight o'clock, deal! Bye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who does Pedro introduce to Ana?",
+          "options": [
+            "His mother",
+            "His sister",
+            "His wife"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Ana from?",
+          "options": [
+            "Rio",
+            "London",
+            "São Paulo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Ana's brother?",
+          "options": [
+            "Thirty",
+            "Twenty",
+            "Twenty-five"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will they meet for coffee?",
+          "options": [
+            "Tomorrow at seven",
+            "Saturday at eight",
+            "Sunday at noon"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    },
+    {
+      "name": "Lúcia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / all good)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "esta",
+      "meaning": "this (feminine)"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); also part of a gente; a pé = on foot"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "amiga",
+      "meaning": "friend (female)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very"
+    },
+    {
+      "word": "prazer",
+      "meaning": "pleasure (nice to meet you)"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "me",
+      "meaning": "myself (me chamo = my name is)"
+    },
+    {
+      "word": "chamo",
+      "meaning": "I call (from chamar); me chamo = my name is"
+    },
+    {
+      "word": "igualmente",
+      "meaning": "likewise"
+    },
+    {
+      "word": "de",
+      "meaning": "from, of"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "do",
+      "meaning": "from the (de + o)"
+    },
+    {
+      "word": "brasil",
+      "meaning": "Brazil"
+    },
+    {
+      "word": "da",
+      "meaning": "from the (de + a)"
+    },
+    {
+      "word": "inglaterra",
+      "meaning": "England"
+    },
+    {
+      "word": "como",
+      "meaning": "like, as"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee; café"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "fica",
+      "meaning": "is located (from ficar)"
+    },
+    {
+      "word": "perto",
+      "meaning": "near, close by"
+    },
+    {
+      "word": "combinado",
+      "meaning": "deal, agreed"
+    },
+    {
+      "word": "gente",
+      "meaning": "a gente = we"
+    },
+    {
+      "word": "vai",
+      "meaning": "goes (from ir)"
+    },
+    {
+      "word": "pé",
+      "meaning": "foot (a pé = on foot)"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "mãe",
+      "meaning": "mother"
+    },
+    {
+      "word": "lúcia",
+      "meaning": "Lúcia (a name)"
+    },
+    {
+      "word": "londres",
+      "meaning": "London"
+    },
+    {
+      "word": "na",
+      "meaning": "in the (em + a)"
+    },
+    {
+      "word": "tem",
+      "meaning": "have, has (from ter)"
+    },
+    {
+      "word": "filhos",
+      "meaning": "children"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "irmão",
+      "meaning": "brother"
+    },
+    {
+      "word": "quantos",
+      "meaning": "how many"
+    },
+    {
+      "word": "anos",
+      "meaning": "years"
+    },
+    {
+      "word": "ele",
+      "meaning": "he"
+    },
+    {
+      "word": "vinte",
+      "meaning": "twenty"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "está",
+      "meaning": "are, is (from estar)"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from poder)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I'm going (from ir)"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, in the, at the (em + o)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "se",
+      "meaning": "each other, ourselves (se encontra = meet)"
+    },
+    {
+      "word": "encontra",
+      "meaning": "meet (from encontrar)"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "tchau",
+      "meaning": "bye"
+    }
+  ]
+}

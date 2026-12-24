@@ -1,0 +1,559 @@
+{
+  "unit": 13,
+  "stories": [
+    {
+      "title": "Beach on Saturday?",
+      "intro": "Pedro calls Ana with an idea for the weekend, but today it is raining.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! Tudo bem?",
+          "en": "Hi, Ana! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tudo bem, e você?",
+          "en": "I'm fine, and you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Bem, obrigado. Vamos à praia no sábado?",
+          "en": "Fine, thanks. Shall we go to the beach on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Boa ideia! Como está o tempo?",
+          "en": "Good idea! What's the weather like?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Hoje está chovendo.",
+          "en": "Today it's raining."
+        },
+        {
+          "who": "Ana",
+          "es": "Vai chover amanhã?",
+          "en": "Is it going to rain tomorrow?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Vai, sim. No sábado vai fazer sol.",
+          "en": "Yes, it is. On Saturday it's going to be sunny."
+        },
+        {
+          "who": "Ana",
+          "es": "Claro, vamos! Eu gosto do verão.",
+          "en": "Of course, let's go! I like summer."
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu também. Onde a gente se encontra?",
+          "en": "Me too. Where should we meet?"
+        },
+        {
+          "who": "Ana",
+          "es": "Na estação, às oito?",
+          "en": "At the station, at eight?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Combinado! Até sábado.",
+          "en": "Deal! See you Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Pedro suggest?",
+          "options": [
+            "Going to the beach on Saturday",
+            "Going to the movies tonight",
+            "Having coffee tomorrow"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the weather like today?",
+          "options": [
+            "It's sunny",
+            "It's raining",
+            "It's very hot"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What will the weather be like on Saturday?",
+          "options": [
+            "Cold",
+            "Rainy",
+            "Sunny"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the café",
+            "At the station",
+            "At the beach"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Birthday Today",
+      "intro": "Pedro introduces his friend Júlia to Ana, and they talk about dates and birthdays.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! Esta é a minha amiga Júlia.",
+          "en": "Hi, Ana! This is my friend Júlia."
+        },
+        {
+          "who": "Ana",
+          "es": "Oi, Júlia! Muito prazer.",
+          "en": "Hi, Júlia! Very nice to meet you."
+        },
+        {
+          "who": "Júlia",
+          "es": "Igualmente. Tudo bem?",
+          "en": "Likewise. How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tudo bem, obrigada. Que dia é hoje?",
+          "en": "I'm fine, thanks. What's the date today?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Hoje é dia três de junho.",
+          "en": "Today is June third."
+        },
+        {
+          "who": "Júlia",
+          "es": "Hoje é o meu aniversário!",
+          "en": "Today is my birthday!"
+        },
+        {
+          "who": "Ana",
+          "es": "Parabéns! Quantos anos você tem?",
+          "en": "Happy birthday! How old are you?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Eu tenho trinta anos.",
+          "en": "I'm thirty."
+        },
+        {
+          "who": "Ana",
+          "es": "E você, Pedro? Quando é o seu aniversário?",
+          "en": "And you, Pedro? When is your birthday?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Meu aniversário é em dezembro.",
+          "en": "My birthday is in December."
+        },
+        {
+          "who": "Júlia",
+          "es": "Em dezembro faz calor. Eu gosto do verão.",
+          "en": "It's hot in December. I like summer."
+        },
+        {
+          "who": "Ana",
+          "es": "Meu aniversário é em julho. Faz frio em julho.",
+          "en": "My birthday is in July. It's cold in July."
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos tomar um café? E um pedaço de bolo!",
+          "en": "Shall we have a coffee? And a piece of cake!"
+        },
+        {
+          "who": "Júlia",
+          "es": "Claro, vamos! Como está o tempo?",
+          "en": "Of course, let's go! What's the weather like?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Está chovendo. Leve um guarda-chuva, Júlia.",
+          "en": "It's raining. Take an umbrella, Júlia."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the date today?",
+          "options": [
+            "May first",
+            "June third",
+            "December third"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Júlia?",
+          "options": [
+            "Twenty",
+            "Fifty",
+            "Thirty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When is Pedro's birthday?",
+          "options": [
+            "In December",
+            "In March",
+            "In July"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana suggest?",
+          "options": [
+            "Going to the beach",
+            "Having coffee and a piece of cake",
+            "Going to the movies"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / all good)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thanks (said by a man)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thanks (said by a woman)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's go, shall we (from ir)"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "praia",
+      "meaning": "beach (a praia)"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, in the (em + o)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday (o sábado)"
+    },
+    {
+      "word": "boa",
+      "meaning": "good"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea (a ideia)"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what ... like"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "tempo",
+      "meaning": "weather (o tempo)"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "chovendo",
+      "meaning": "raining (from chover)"
+    },
+    {
+      "word": "vai",
+      "meaning": "is going to (from ir)"
+    },
+    {
+      "word": "chover",
+      "meaning": "to rain"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "fazer",
+      "meaning": "to make, to do (vai fazer sol = it will be sunny)"
+    },
+    {
+      "word": "sol",
+      "meaning": "sun (o sol)"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "gosto",
+      "meaning": "I like (from gostar)"
+    },
+    {
+      "word": "do",
+      "meaning": "of the (de + o)"
+    },
+    {
+      "word": "verão",
+      "meaning": "summer (o verão)"
+    },
+    {
+      "word": "também",
+      "meaning": "too, also"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "gente",
+      "meaning": "people (a gente = we)"
+    },
+    {
+      "word": "se",
+      "meaning": "each other, oneself"
+    },
+    {
+      "word": "encontra",
+      "meaning": "meet (from encontrar; a gente se encontra = we meet)"
+    },
+    {
+      "word": "na",
+      "meaning": "at the, in the (em + a)"
+    },
+    {
+      "word": "estação",
+      "meaning": "station (a estação)"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "combinado",
+      "meaning": "deal, agreed"
+    },
+    {
+      "word": "até",
+      "meaning": "until (até sábado = see you Saturday)"
+    },
+    {
+      "word": "esta",
+      "meaning": "this (feminine)"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "amiga",
+      "meaning": "friend (a woman, a amiga)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very"
+    },
+    {
+      "word": "prazer",
+      "meaning": "pleasure, nice to meet you"
+    },
+    {
+      "word": "igualmente",
+      "meaning": "likewise"
+    },
+    {
+      "word": "que",
+      "meaning": "what"
+    },
+    {
+      "word": "dia",
+      "meaning": "day, date (o dia)"
+    },
+    {
+      "word": "três",
+      "meaning": "three"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "junho",
+      "meaning": "June"
+    },
+    {
+      "word": "meu",
+      "meaning": "my (masculine)"
+    },
+    {
+      "word": "aniversário",
+      "meaning": "birthday (o aniversário)"
+    },
+    {
+      "word": "parabéns",
+      "meaning": "happy birthday, congratulations"
+    },
+    {
+      "word": "quantos",
+      "meaning": "how many"
+    },
+    {
+      "word": "anos",
+      "meaning": "years (o ano)"
+    },
+    {
+      "word": "tem",
+      "meaning": "you have, has (from ter)"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "trinta",
+      "meaning": "thirty"
+    },
+    {
+      "word": "quando",
+      "meaning": "when"
+    },
+    {
+      "word": "seu",
+      "meaning": "your (masculine)"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "dezembro",
+      "meaning": "December"
+    },
+    {
+      "word": "faz",
+      "meaning": "it is (weather, from fazer)"
+    },
+    {
+      "word": "calor",
+      "meaning": "heat (faz calor = it's hot)"
+    },
+    {
+      "word": "julho",
+      "meaning": "July"
+    },
+    {
+      "word": "frio",
+      "meaning": "cold (faz frio = it's cold)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink), to take"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee (o café)"
+    },
+    {
+      "word": "pedaço",
+      "meaning": "piece (o pedaço)"
+    },
+    {
+      "word": "bolo",
+      "meaning": "cake (o bolo)"
+    },
+    {
+      "word": "leve",
+      "meaning": "take (command, from levar)"
+    },
+    {
+      "word": "guarda-chuva",
+      "meaning": "umbrella (o guarda-chuva)"
+    }
+  ]
+}

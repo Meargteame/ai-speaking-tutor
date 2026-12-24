@@ -1,0 +1,495 @@
+{
+  "unit": 12,
+  "stories": [
+    {
+      "title": "A Day at the Beach",
+      "intro": "On Friday, Pedro and Ana talk about what they like to do.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! Tudo bem?",
+          "en": "Hi, Ana! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tudo bem, e você?",
+          "en": "I'm fine, and you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Bem, obrigado. Você gosta de música?",
+          "en": "Fine, thanks. Do you like music?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sim, eu gosto muito de música. E você?",
+          "en": "Yes, I really like music. And you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu também gosto. Eu toco violão.",
+          "en": "I like it too. I play the guitar."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu gosto de ir à praia.",
+          "en": "I like going to the beach."
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu também! Vamos à praia no sábado?",
+          "en": "Me too! Shall we go to the beach on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Claro, vamos! Onde a gente se encontra?",
+          "en": "Sure, let's go! Where do we meet?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Na estação. Às oito?",
+          "en": "At the station. At eight?"
+        },
+        {
+          "who": "Ana",
+          "es": "Às oito, combinado!",
+          "en": "At eight, it's a deal!"
+        },
+        {
+          "who": "Pedro",
+          "es": "Até amanhã, Ana!",
+          "en": "See you tomorrow, Ana!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What instrument does Pedro play?",
+          "options": [
+            "The piano",
+            "The guitar",
+            "The drums"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where do they want to go on Saturday?",
+          "options": [
+            "To the beach",
+            "To the movies",
+            "To the museum"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the café",
+            "At the park",
+            "At the station"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time will they meet?",
+          "options": [
+            "At seven",
+            "At eight",
+            "At ten"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Movie on Sunday",
+      "intro": "Ana meets Pedro and his friend Júlia at a café and wants to go to the movies.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Oi, Pedro! Quer ir ao cinema hoje?",
+          "en": "Hi, Pedro! Do you want to go to the movies today?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Hoje não posso. Vou trabalhar.",
+          "en": "I can't today. I'm going to work."
+        },
+        {
+          "who": "Ana",
+          "es": "Você está livre amanhã?",
+          "en": "Are you free tomorrow?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Não, eu jogo futebol. Estou livre no sábado.",
+          "en": "No, I play soccer. I'm free on Saturday."
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos ao cinema no sábado?",
+          "en": "Shall we go to the movies on Saturday?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Claro, vamos! Esta é a minha amiga Júlia.",
+          "en": "Sure, let's go! This is my friend Júlia."
+        },
+        {
+          "who": "Ana",
+          "es": "Muito prazer, Júlia. Eu me chamo Ana.",
+          "en": "Nice to meet you, Júlia. My name is Ana."
+        },
+        {
+          "who": "Júlia",
+          "es": "Igualmente. Você gosta de cinema?",
+          "en": "Likewise. Do you like movies?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sim, eu gosto muito. E você?",
+          "en": "Yes, I like them a lot. And you?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Eu também! No sábado eu vou trabalhar.",
+          "en": "Me too! On Saturday I'm going to work."
+        },
+        {
+          "who": "Pedro",
+          "es": "E no domingo? Você está livre?",
+          "en": "And on Sunday? Are you free?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Eu não trabalho no domingo.",
+          "en": "I don't work on Sunday."
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos no domingo?",
+          "en": "Shall we go on Sunday?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Boa ideia! A gente se encontra no café, às sete?",
+          "en": "Good idea! We meet at the café, at seven?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Às sete, combinado!",
+          "en": "At seven, it's a deal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why can't Pedro go to the movies today?",
+          "options": [
+            "He is sick",
+            "He is going to work",
+            "He doesn't like movies"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Pedro do tomorrow?",
+          "options": [
+            "He plays soccer",
+            "He goes to the beach",
+            "He cooks"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why can't Júlia go on Saturday?",
+          "options": [
+            "She is tired",
+            "She doesn't like movies",
+            "She is going to work"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will they go to the movies?",
+          "options": [
+            "On Sunday",
+            "On Saturday",
+            "Today"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / all good)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thanks (said by a man)"
+    },
+    {
+      "word": "gosta",
+      "meaning": "you like (from gostar)"
+    },
+    {
+      "word": "de",
+      "meaning": "of; used after gostar (to like)"
+    },
+    {
+      "word": "música",
+      "meaning": "music"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "gosto",
+      "meaning": "I like (from gostar)"
+    },
+    {
+      "word": "muito",
+      "meaning": "a lot, very much"
+    },
+    {
+      "word": "também",
+      "meaning": "too, also"
+    },
+    {
+      "word": "toco",
+      "meaning": "I play an instrument (from tocar)"
+    },
+    {
+      "word": "violão",
+      "meaning": "guitar"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "praia",
+      "meaning": "beach"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's go, shall we (from ir)"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, at the (em + o)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course, sure"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); a gente = we"
+    },
+    {
+      "word": "gente",
+      "meaning": "people; a gente = we"
+    },
+    {
+      "word": "se",
+      "meaning": "each other, oneself"
+    },
+    {
+      "word": "encontra",
+      "meaning": "meets (from encontrar); a gente se encontra = we meet"
+    },
+    {
+      "word": "na",
+      "meaning": "at the, in the (em + a)"
+    },
+    {
+      "word": "estação",
+      "meaning": "station"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "combinado",
+      "meaning": "agreed, it's a deal"
+    },
+    {
+      "word": "até",
+      "meaning": "until; até amanhã = see you tomorrow"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "quer",
+      "meaning": "do you want (from querer)"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o)"
+    },
+    {
+      "word": "cinema",
+      "meaning": "movies, movie theater"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from poder)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I'm going (from ir)"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "está",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "jogo",
+      "meaning": "I play a sport (from jogar)"
+    },
+    {
+      "word": "futebol",
+      "meaning": "soccer"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "esta",
+      "meaning": "this (feminine)"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "amiga",
+      "meaning": "friend (female)"
+    },
+    {
+      "word": "prazer",
+      "meaning": "pleasure; muito prazer = nice to meet you"
+    },
+    {
+      "word": "me",
+      "meaning": "myself; eu me chamo = my name is"
+    },
+    {
+      "word": "chamo",
+      "meaning": "I call (from chamar); eu me chamo = my name is"
+    },
+    {
+      "word": "igualmente",
+      "meaning": "likewise"
+    },
+    {
+      "word": "trabalho",
+      "meaning": "I work (from trabalhar)"
+    },
+    {
+      "word": "domingo",
+      "meaning": "Sunday"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "café",
+      "meaning": "café, coffee shop"
+    },
+    {
+      "word": "sete",
+      "meaning": "seven"
+    }
+  ]
+}

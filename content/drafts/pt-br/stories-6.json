@@ -1,0 +1,530 @@
+{
+  "unit": 6,
+  "stories": [
+    {
+      "title": "A Key and a Password",
+      "intro": "Ana arrives at a hotel in the evening and checks in at the front desk.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Marcos",
+          "es": "Boa noite!",
+          "en": "Good evening!"
+        },
+        {
+          "who": "Ana",
+          "es": "Boa noite. Tenho uma reserva.",
+          "en": "Good evening. I have a reservation."
+        },
+        {
+          "who": "Marcos",
+          "es": "Qual é o seu nome?",
+          "en": "What is your name?"
+        },
+        {
+          "who": "Ana",
+          "es": "Meu nome é Ana Souza.",
+          "en": "My name is Ana Souza."
+        },
+        {
+          "who": "Marcos",
+          "es": "Ana Souza, para duas noites?",
+          "en": "Ana Souza, for two nights?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sim. O café da manhã está incluído?",
+          "en": "Yes. Is breakfast included?"
+        },
+        {
+          "who": "Marcos",
+          "es": "Está, sim. É às sete.",
+          "en": "Yes, it is. It's at seven."
+        },
+        {
+          "who": "Ana",
+          "es": "Tem wi-fi?",
+          "en": "Is there wi-fi?"
+        },
+        {
+          "who": "Marcos",
+          "es": "Tem, sim. A senha é pão de queijo.",
+          "en": "Yes, there is. The password is cheese bread."
+        },
+        {
+          "who": "Ana",
+          "es": "Obrigada! A chave do quarto, por favor.",
+          "en": "Thank you! The room key, please."
+        },
+        {
+          "who": "Marcos",
+          "es": "Aqui está. O elevador fica à direita.",
+          "en": "Here it is. The elevator is on the right."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many nights is Ana staying?",
+          "options": [
+            "One night",
+            "Two nights",
+            "Five nights"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time is breakfast?",
+          "options": [
+            "At seven",
+            "At noon",
+            "At ten"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the wi-fi password?",
+          "options": [
+            "Ana Souza",
+            "Good evening",
+            "Cheese bread"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the elevator?",
+          "options": [
+            "On the right",
+            "On the left",
+            "Very far away"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "No Hot Water",
+      "intro": "Pedro walks into a hotel without a reservation, and later he comes back to the front desk with a problem.",
+      "hero": "Pedro",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Boa tarde. Não tenho reserva. Preciso de um quarto.",
+          "en": "Good afternoon. I don't have a reservation. I need a room."
+        },
+        {
+          "who": "Carla",
+          "es": "Boa tarde. Um quarto para uma pessoa?",
+          "en": "Good afternoon. A room for one person?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Sim, para uma noite. Quanto custa por noite?",
+          "en": "Yes, for one night. How much is it per night?"
+        },
+        {
+          "who": "Carla",
+          "es": "Cem reais por noite.",
+          "en": "A hundred reais per night."
+        },
+        {
+          "who": "Pedro",
+          "es": "É muito caro. Tem um quarto mais barato?",
+          "en": "That's very expensive. Do you have a cheaper room?"
+        },
+        {
+          "who": "Carla",
+          "es": "Tem, sim. Não tem ar-condicionado.",
+          "en": "Yes, we do. It doesn't have air conditioning."
+        },
+        {
+          "who": "Pedro",
+          "es": "Não tem problema. Posso pagar com Pix?",
+          "en": "No problem. Can I pay with Pix?"
+        },
+        {
+          "who": "Carla",
+          "es": "Pode, sim. Aqui está a chave do quarto.",
+          "en": "Yes, you can. Here is the room key."
+        },
+        {
+          "who": "Pedro",
+          "es": "Com licença. Desculpe, tenho um problema.",
+          "en": "Excuse me. Sorry, I have a problem."
+        },
+        {
+          "who": "Carla",
+          "es": "Qual é o problema?",
+          "en": "What is the problem?"
+        },
+        {
+          "who": "Pedro",
+          "es": "O chuveiro não funciona. Não tem água quente.",
+          "en": "The shower doesn't work. There's no hot water."
+        },
+        {
+          "who": "Carla",
+          "es": "Desculpe! O quarto doze tem água quente.",
+          "en": "I'm sorry! Room twelve has hot water."
+        },
+        {
+          "who": "Pedro",
+          "es": "Muito obrigado! Preciso de uma toalha.",
+          "en": "Thank you very much! I need a towel."
+        },
+        {
+          "who": "Carla",
+          "es": "Aqui está. Boa noite!",
+          "en": "Here you go. Good night!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does Pedro think the first room is a problem?",
+          "options": [
+            "It has no wi-fi",
+            "It is far away",
+            "It is very expensive"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Pedro pay?",
+          "options": [
+            "In cash",
+            "With Pix",
+            "With a card"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is wrong in Pedro's room?",
+          "options": [
+            "There is no hot water",
+            "The wi-fi doesn't work",
+            "There is no key"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Carla give Pedro at the end?",
+          "options": [
+            "A coffee",
+            "A bag",
+            "A towel"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Marcos",
+      "gender": "m"
+    },
+    {
+      "name": "Carla",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "noite",
+      "meaning": "night, evening"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "reserva",
+      "meaning": "reservation"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "seu",
+      "meaning": "your"
+    },
+    {
+      "word": "nome",
+      "meaning": "name"
+    },
+    {
+      "word": "meu",
+      "meaning": "my"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "souza",
+      "meaning": "Souza (a surname)"
+    },
+    {
+      "word": "para",
+      "meaning": "for"
+    },
+    {
+      "word": "duas",
+      "meaning": "two (feminine)"
+    },
+    {
+      "word": "noites",
+      "meaning": "nights"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee; café da manhã = breakfast"
+    },
+    {
+      "word": "da",
+      "meaning": "of the (de + a)"
+    },
+    {
+      "word": "manhã",
+      "meaning": "morning"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar); aqui está = here it is"
+    },
+    {
+      "word": "incluído",
+      "meaning": "included"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "sete",
+      "meaning": "seven"
+    },
+    {
+      "word": "tem",
+      "meaning": "there is; has, have (from ter); tem? = is there? / do you have?"
+    },
+    {
+      "word": "wi-fi",
+      "meaning": "wi-fi"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "senha",
+      "meaning": "password"
+    },
+    {
+      "word": "pão",
+      "meaning": "bread"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "queijo",
+      "meaning": "cheese"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "chave",
+      "meaning": "key"
+    },
+    {
+      "word": "do",
+      "meaning": "of the (de + o)"
+    },
+    {
+      "word": "quarto",
+      "meaning": "room, bedroom"
+    },
+    {
+      "word": "por",
+      "meaning": "per; por favor = please"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor; por favor = please"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "elevador",
+      "meaning": "elevator"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "à",
+      "meaning": "to the, on the (a + a)"
+    },
+    {
+      "word": "direita",
+      "meaning": "right"
+    },
+    {
+      "word": "marcos",
+      "meaning": "Marcos (a name)"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "carla",
+      "meaning": "Carla (a name)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "preciso",
+      "meaning": "I need (from precisar)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "pessoa",
+      "meaning": "person"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "custa",
+      "meaning": "costs (from custar)"
+    },
+    {
+      "word": "cem",
+      "meaning": "a hundred"
+    },
+    {
+      "word": "reais",
+      "meaning": "reais (Brazilian money)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, much; muito obrigado = thank you very much"
+    },
+    {
+      "word": "caro",
+      "meaning": "expensive"
+    },
+    {
+      "word": "mais",
+      "meaning": "more; mais barato = cheaper"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "ar-condicionado",
+      "meaning": "air conditioning"
+    },
+    {
+      "word": "problema",
+      "meaning": "problem"
+    },
+    {
+      "word": "posso",
+      "meaning": "can I (from poder)"
+    },
+    {
+      "word": "pagar",
+      "meaning": "to pay"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "pix",
+      "meaning": "Pix (Brazilian instant payment)"
+    },
+    {
+      "word": "pode",
+      "meaning": "you can (from poder)"
+    },
+    {
+      "word": "licença",
+      "meaning": "permission; com licença = excuse me"
+    },
+    {
+      "word": "desculpe",
+      "meaning": "sorry, excuse me"
+    },
+    {
+      "word": "chuveiro",
+      "meaning": "shower"
+    },
+    {
+      "word": "funciona",
+      "meaning": "works (from funcionar)"
+    },
+    {
+      "word": "água",
+      "meaning": "water"
+    },
+    {
+      "word": "quente",
+      "meaning": "hot"
+    },
+    {
+      "word": "doze",
+      "meaning": "twelve"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "toalha",
+      "meaning": "towel"
+    }
+  ]
+}

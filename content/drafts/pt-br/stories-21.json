@@ -1,0 +1,575 @@
+{
+  "unit": 21,
+  "stories": [
+    {
+      "title": "A Cat and a Dog",
+      "intro": "Ana and Pedro are talking about when they were little.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Ana, onde você morava quando era pequena?",
+          "en": "Ana, where did you live when you were little?"
+        },
+        {
+          "who": "Ana",
+          "es": "Quando eu era pequena, eu morava numa cidade pequena.",
+          "en": "When I was little, I lived in a small town."
+        },
+        {
+          "who": "Pedro",
+          "es": "A casa era grande?",
+          "en": "Was the house big?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não, a casa era pequena. Eu tinha um gato.",
+          "en": "No, the house was small. I had a cat."
+        },
+        {
+          "who": "Pedro",
+          "es": "Que legal! Eu tinha um cachorro.",
+          "en": "How cool! I had a dog."
+        },
+        {
+          "who": "Ana",
+          "es": "O que você fazia?",
+          "en": "What did you use to do?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu jogava futebol com meus primos. Eu era tímido.",
+          "en": "I used to play soccer with my cousins. I was shy."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu também! Antes eu era tímida.",
+          "en": "Me too! I used to be shy."
+        },
+        {
+          "who": "Pedro",
+          "es": "Hoje eu sou mais aberto. Gosto muito de dançar.",
+          "en": "Today I'm more outgoing. I really like dancing."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu também gosto. Vamos dançar no sábado?",
+          "en": "I like it too. Shall we go dancing on Saturday?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Claro, vamos!",
+          "en": "Sure, let's go!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Ana live as a child?",
+          "options": [
+            "In a big city",
+            "In a small town",
+            "By the beach"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What pet did Ana have?",
+          "options": [
+            "A cat",
+            "A dog",
+            "No pet"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Pedro do with his cousins?",
+          "options": [
+            "Rode bikes",
+            "Danced",
+            "Played soccer"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they plan to do on Saturday?",
+          "options": [
+            "Play soccer",
+            "Go dancing",
+            "Visit a museum"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Sundays at Grandma's",
+      "intro": "Ana and her friend Júlia talk about then and now, and make a plan.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Júlia",
+          "es": "Ana, de onde você é?",
+          "en": "Ana, where are you from?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu sou da Inglaterra. Antes eu morava em Londres.",
+          "en": "I'm from England. I used to live in London."
+        },
+        {
+          "who": "Júlia",
+          "es": "Fazia frio em Londres?",
+          "en": "Was it cold in London?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sim, fazia frio. Agora eu moro em São Paulo.",
+          "en": "Yes, it was cold. Now I live in São Paulo."
+        },
+        {
+          "who": "Júlia",
+          "es": "E quando você era pequena?",
+          "en": "And when you were little?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu brincava na rua com meu irmão.",
+          "en": "I used to play in the street with my brother."
+        },
+        {
+          "who": "Júlia",
+          "es": "Eu morava numa cidade pequena. Fazia calor.",
+          "en": "I lived in a small town. It was hot."
+        },
+        {
+          "who": "Ana",
+          "es": "O que você fazia no domingo?",
+          "en": "What did you use to do on Sundays?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Todo domingo a gente visitava a minha avó.",
+          "en": "Every Sunday we visited my grandmother."
+        },
+        {
+          "who": "Ana",
+          "es": "Que legal! Como ela é?",
+          "en": "How nice! What is she like?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Ela é muito engraçada e simpática.",
+          "en": "She's very funny and nice."
+        },
+        {
+          "who": "Júlia",
+          "es": "No domingo vou visitar minha avó. Quer ir?",
+          "en": "On Sunday I'm going to visit my grandmother. Do you want to come?"
+        },
+        {
+          "who": "Ana",
+          "es": "Claro, vamos! A que horas?",
+          "en": "Sure, let's go! What time?"
+        },
+        {
+          "who": "Júlia",
+          "es": "A gente se encontra na estação às dez.",
+          "en": "We'll meet at the station at ten."
+        },
+        {
+          "who": "Ana",
+          "es": "Combinado! Até domingo.",
+          "en": "Deal! See you Sunday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Ana live before São Paulo?",
+          "options": [
+            "In Salvador",
+            "In London",
+            "In Rio"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was the weather like in Júlia's small town?",
+          "options": [
+            "Hot",
+            "Cold",
+            "Rainy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Júlia's family do every Sunday?",
+          "options": [
+            "Went to the beach",
+            "Played soccer",
+            "Visited her grandmother"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will Ana and Júlia meet?",
+          "options": [
+            "At the station",
+            "At the café",
+            "At the hotel"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "morava",
+      "meaning": "lived, used to live (from morar)"
+    },
+    {
+      "word": "quando",
+      "meaning": "when"
+    },
+    {
+      "word": "era",
+      "meaning": "was, used to be (from ser)"
+    },
+    {
+      "word": "pequena",
+      "meaning": "small, little (feminine)"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "numa",
+      "meaning": "in a (em + uma)"
+    },
+    {
+      "word": "cidade",
+      "meaning": "city, town"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); also to/at"
+    },
+    {
+      "word": "casa",
+      "meaning": "house, home"
+    },
+    {
+      "word": "grande",
+      "meaning": "big"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "tinha",
+      "meaning": "had, used to have (from ter)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "gato",
+      "meaning": "cat"
+    },
+    {
+      "word": "que",
+      "meaning": "what; how (in Que legal!)"
+    },
+    {
+      "word": "legal",
+      "meaning": "cool, nice"
+    },
+    {
+      "word": "cachorro",
+      "meaning": "dog"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "fazia",
+      "meaning": "did, used to do; with weather, it was (from fazer)"
+    },
+    {
+      "word": "jogava",
+      "meaning": "played, used to play (from jogar)"
+    },
+    {
+      "word": "futebol",
+      "meaning": "soccer"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "meus",
+      "meaning": "my (masculine plural)"
+    },
+    {
+      "word": "primos",
+      "meaning": "cousins"
+    },
+    {
+      "word": "tímido",
+      "meaning": "shy (masculine)"
+    },
+    {
+      "word": "também",
+      "meaning": "too, also"
+    },
+    {
+      "word": "antes",
+      "meaning": "before, in the past"
+    },
+    {
+      "word": "tímida",
+      "meaning": "shy (feminine)"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "aberto",
+      "meaning": "open, outgoing (masculine)"
+    },
+    {
+      "word": "gosto",
+      "meaning": "I like (from gostar)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "de",
+      "meaning": "of, from"
+    },
+    {
+      "word": "dançar",
+      "meaning": "to dance"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's go, shall we (from ir)"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, in the (em + o)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course, sure"
+    },
+    {
+      "word": "é",
+      "meaning": "is, are (from ser)"
+    },
+    {
+      "word": "da",
+      "meaning": "from the, of the (de + a)"
+    },
+    {
+      "word": "inglaterra",
+      "meaning": "England"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "londres",
+      "meaning": "London"
+    },
+    {
+      "word": "frio",
+      "meaning": "cold"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "agora",
+      "meaning": "now"
+    },
+    {
+      "word": "moro",
+      "meaning": "I live (from morar)"
+    },
+    {
+      "word": "são",
+      "meaning": "Saint (in São Paulo)"
+    },
+    {
+      "word": "paulo",
+      "meaning": "Paulo (in São Paulo, a city)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "brincava",
+      "meaning": "played, used to play (from brincar)"
+    },
+    {
+      "word": "na",
+      "meaning": "in the, at the (em + a)"
+    },
+    {
+      "word": "rua",
+      "meaning": "street"
+    },
+    {
+      "word": "meu",
+      "meaning": "my (masculine)"
+    },
+    {
+      "word": "irmão",
+      "meaning": "brother"
+    },
+    {
+      "word": "calor",
+      "meaning": "heat (fazia calor: it was hot)"
+    },
+    {
+      "word": "domingo",
+      "meaning": "Sunday"
+    },
+    {
+      "word": "todo",
+      "meaning": "every"
+    },
+    {
+      "word": "gente",
+      "meaning": "a gente: we, us"
+    },
+    {
+      "word": "visitava",
+      "meaning": "visited, used to visit (from visitar)"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "avó",
+      "meaning": "grandmother"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what ... like"
+    },
+    {
+      "word": "ela",
+      "meaning": "she"
+    },
+    {
+      "word": "engraçada",
+      "meaning": "funny (feminine)"
+    },
+    {
+      "word": "simpática",
+      "meaning": "nice, friendly (feminine)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I'm going to (from ir)"
+    },
+    {
+      "word": "visitar",
+      "meaning": "to visit"
+    },
+    {
+      "word": "quer",
+      "meaning": "do you want (from querer)"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours (a que horas: at what time)"
+    },
+    {
+      "word": "se",
+      "meaning": "each other (a gente se encontra: we meet)"
+    },
+    {
+      "word": "encontra",
+      "meaning": "meets (from encontrar)"
+    },
+    {
+      "word": "estação",
+      "meaning": "station"
+    },
+    {
+      "word": "às",
+      "meaning": "at (time) (a + as)"
+    },
+    {
+      "word": "dez",
+      "meaning": "ten"
+    },
+    {
+      "word": "combinado",
+      "meaning": "deal, agreed"
+    },
+    {
+      "word": "até",
+      "meaning": "until, see you"
+    }
+  ]
+}

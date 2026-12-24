@@ -1,0 +1,475 @@
+{
+  "unit": 10,
+  "stories": [
+    {
+      "title": "Where Is the Key?",
+      "intro": "Ana can't find her apartment key, and her friend Pedro helps her look for it.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Pedro, onde está a chave?",
+          "en": "Pedro, where is the key?"
+        },
+        {
+          "who": "Pedro",
+          "es": "A chave do quarto?",
+          "en": "The bedroom key?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não, a chave do apartamento.",
+          "en": "No, the apartment key."
+        },
+        {
+          "who": "Pedro",
+          "es": "Está em cima da mesa?",
+          "en": "Is it on the table?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não, não está.",
+          "en": "No, it isn't."
+        },
+        {
+          "who": "Pedro",
+          "es": "Ao lado da janela?",
+          "en": "Next to the window?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não. Pode me ajudar?",
+          "en": "No. Can you help me?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Está embaixo do sofá?",
+          "en": "Is it under the sofa?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sim, aqui está! Muito obrigada, Pedro!",
+          "en": "Yes, here it is! Thank you so much, Pedro!"
+        },
+        {
+          "who": "Pedro",
+          "es": "Vamos tomar um café?",
+          "en": "Shall we go have a coffee?"
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos, sim!",
+          "en": "Yes, let's!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana looking for?",
+          "options": [
+            "The apartment key",
+            "Her phone",
+            "A towel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where was the key?",
+          "options": [
+            "On the table",
+            "Under the sofa",
+            "Next to the window"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where did Pedro tell Ana to look first?",
+          "options": [
+            "Under the bed",
+            "In the kitchen",
+            "On the table"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they decide to do at the end?",
+          "options": [
+            "Have a coffee",
+            "Go to the museum",
+            "Take the bus"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "An Apartment to Rent",
+      "intro": "Ana wants to rent an apartment and asks the owner, Carlos, some questions.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Bom dia! Quero alugar um apartamento.",
+          "en": "Good morning! I want to rent an apartment."
+        },
+        {
+          "who": "Carlos",
+          "es": "Bom dia! Tem um apartamento novo aqui.",
+          "en": "Good morning! There's a new apartment here."
+        },
+        {
+          "who": "Ana",
+          "es": "Tem dois quartos?",
+          "en": "Does it have two bedrooms?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Não, tem um quarto e um banheiro.",
+          "en": "No, it has one bedroom and one bathroom."
+        },
+        {
+          "who": "Ana",
+          "es": "Tem varanda?",
+          "en": "Does it have a balcony?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Tem, sim. E o apartamento é bem claro.",
+          "en": "Yes, it does. And the apartment is very bright."
+        },
+        {
+          "who": "Ana",
+          "es": "Tem garagem?",
+          "en": "Does it have a garage?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Não tem.",
+          "en": "No, it doesn't."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu pego o metrô. Quanto é o aluguel?",
+          "en": "I take the subway. How much is the rent?"
+        },
+        {
+          "who": "Carlos",
+          "es": "É barato.",
+          "en": "It's cheap."
+        },
+        {
+          "who": "Ana",
+          "es": "O condomínio está incluído?",
+          "en": "Are the building fees included?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Sim, está incluído.",
+          "en": "Yes, they're included."
+        },
+        {
+          "who": "Ana",
+          "es": "Posso ver o apartamento?",
+          "en": "Can I see the apartment?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Pode, sim. A cozinha fica ao lado da sala.",
+          "en": "Yes, you can. The kitchen is next to the living room."
+        },
+        {
+          "who": "Ana",
+          "es": "Muito obrigada! Quero alugar o apartamento!",
+          "en": "Thank you so much! I want to rent the apartment!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ana want to do?",
+          "options": [
+            "Buy a house",
+            "Rent an apartment",
+            "Book a hotel room"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many bedrooms does the apartment have?",
+          "options": [
+            "Two",
+            "Three",
+            "One"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Does the apartment have a garage?",
+          "options": [
+            "No",
+            "Yes, two",
+            "Yes, one"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Ana get around?",
+          "options": [
+            "By car",
+            "By subway",
+            "By bus"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Carlos",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "carlos",
+      "meaning": "Carlos (a name)"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "chave",
+      "meaning": "key"
+    },
+    {
+      "word": "do",
+      "meaning": "of the (de + o)"
+    },
+    {
+      "word": "da",
+      "meaning": "of the (de + a)"
+    },
+    {
+      "word": "quarto",
+      "meaning": "bedroom"
+    },
+    {
+      "word": "quartos",
+      "meaning": "bedrooms"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "apartamento",
+      "meaning": "apartment"
+    },
+    {
+      "word": "em",
+      "meaning": "on, in"
+    },
+    {
+      "word": "cima",
+      "meaning": "top (em cima de = on)"
+    },
+    {
+      "word": "mesa",
+      "meaning": "table"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o); ao lado de = next to"
+    },
+    {
+      "word": "lado",
+      "meaning": "side"
+    },
+    {
+      "word": "janela",
+      "meaning": "window"
+    },
+    {
+      "word": "pode",
+      "meaning": "can you, you can (from poder)"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from poder)"
+    },
+    {
+      "word": "me",
+      "meaning": "me"
+    },
+    {
+      "word": "ajudar",
+      "meaning": "to help"
+    },
+    {
+      "word": "embaixo",
+      "meaning": "under, below"
+    },
+    {
+      "word": "sofá",
+      "meaning": "sofa"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, so much"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee"
+    },
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "quero",
+      "meaning": "I want (from querer)"
+    },
+    {
+      "word": "alugar",
+      "meaning": "to rent"
+    },
+    {
+      "word": "tem",
+      "meaning": "there is, it has (from ter)"
+    },
+    {
+      "word": "novo",
+      "meaning": "new"
+    },
+    {
+      "word": "dois",
+      "meaning": "two"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "banheiro",
+      "meaning": "bathroom"
+    },
+    {
+      "word": "varanda",
+      "meaning": "balcony"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "bem",
+      "meaning": "very, well"
+    },
+    {
+      "word": "claro",
+      "meaning": "bright, full of light"
+    },
+    {
+      "word": "garagem",
+      "meaning": "garage"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "pego",
+      "meaning": "I take (from pegar)"
+    },
+    {
+      "word": "metrô",
+      "meaning": "subway"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "aluguel",
+      "meaning": "rent"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "condomínio",
+      "meaning": "building fees"
+    },
+    {
+      "word": "incluído",
+      "meaning": "included"
+    },
+    {
+      "word": "ver",
+      "meaning": "to see"
+    },
+    {
+      "word": "cozinha",
+      "meaning": "kitchen"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "sala",
+      "meaning": "living room"
+    }
+  ]
+}

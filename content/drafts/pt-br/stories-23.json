@@ -1,0 +1,590 @@
+{
+  "unit": 23,
+  "stories": [
+    {
+      "title": "Where Is the Pharmacy?",
+      "intro": "Ana is on a busy street and asks a man how to get to the pharmacy.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Com licença, onde fica a farmácia?",
+          "en": "Excuse me, where is the pharmacy?"
+        },
+        {
+          "who": "Carlos",
+          "es": "A farmácia? Fica perto.",
+          "en": "The pharmacy? It's close."
+        },
+        {
+          "who": "Ana",
+          "es": "Pode falar mais devagar?",
+          "en": "Can you speak more slowly?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Fica perto. Siga em frente e vire à esquerda.",
+          "en": "It's close. Go straight ahead and turn left."
+        },
+        {
+          "who": "Ana",
+          "es": "Vire à esquerda?",
+          "en": "Turn left?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Sim. Atravesse a rua e pegue a segunda rua.",
+          "en": "Yes. Cross the street and take the second street."
+        },
+        {
+          "who": "Ana",
+          "es": "A segunda rua à direita?",
+          "en": "The second street on the right?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Não, à esquerda. Fica na esquina.",
+          "en": "No, on the left. It's on the corner."
+        },
+        {
+          "who": "Ana",
+          "es": "Muito obrigada!",
+          "en": "Thank you very much!"
+        },
+        {
+          "who": "Carlos",
+          "es": "Boa tarde!",
+          "en": "Have a good afternoon!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana looking for?",
+          "options": [
+            "The museum",
+            "The pharmacy",
+            "The station"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Ana ask the man to do?",
+          "options": [
+            "Speak more slowly",
+            "Write it down",
+            "Take her there"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which way is the second street?",
+          "options": [
+            "To the right",
+            "Back the way she came",
+            "To the left"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where exactly is the pharmacy?",
+          "options": [
+            "On the corner",
+            "Next to the station",
+            "Very far away"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Pedro Cooks for Ana",
+      "intro": "Pedro visits Ana at home because she is not feeling well.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Oi, Pedro! Entre, por favor.",
+          "en": "Hi, Pedro! Come in, please."
+        },
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! Como você está se sentindo?",
+          "en": "Hi, Ana! How are you feeling?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não estou me sentindo bem. Estou com dor de cabeça.",
+          "en": "I'm not feeling well. I have a headache."
+        },
+        {
+          "who": "Pedro",
+          "es": "Você deveria ir ao médico.",
+          "en": "You should go to the doctor."
+        },
+        {
+          "who": "Ana",
+          "es": "Não, eu estou cansada. Eu trabalho muito.",
+          "en": "No, I'm tired. I work a lot."
+        },
+        {
+          "who": "Pedro",
+          "es": "Você não deveria trabalhar tanto. Descanse um pouco.",
+          "en": "You shouldn't work so much. Rest a little."
+        },
+        {
+          "who": "Ana",
+          "es": "Estou com fome. Tem ovos e tomate.",
+          "en": "I'm hungry. There are eggs and tomatoes."
+        },
+        {
+          "who": "Pedro",
+          "es": "Sente-se, por favor. Eu gosto de cozinhar. Pode me ajudar?",
+          "en": "Sit down, please. I like to cook. Can you help me?"
+        },
+        {
+          "who": "Ana",
+          "es": "Lave os tomates e corte a cebola.",
+          "en": "Wash the tomatoes and cut the onion."
+        },
+        {
+          "who": "Pedro",
+          "es": "E depois?",
+          "en": "And then?"
+        },
+        {
+          "who": "Ana",
+          "es": "Misture os ovos e coloque o sal.",
+          "en": "Mix the eggs and add the salt."
+        },
+        {
+          "who": "Pedro",
+          "es": "Mais alguma coisa?",
+          "en": "Anything else?"
+        },
+        {
+          "who": "Ana",
+          "es": "Coloque no forno por vinte minutos.",
+          "en": "Put it in the oven for twenty minutes."
+        },
+        {
+          "who": "Pedro",
+          "es": "Vinte minutos? Tome um chá e beba mais água.",
+          "en": "Twenty minutes? Have some tea and drink more water."
+        },
+        {
+          "who": "Ana",
+          "es": "Está uma delícia! Muito obrigada, Pedro.",
+          "en": "It's delicious! Thank you very much, Pedro."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with Ana?",
+          "options": [
+            "She has a toothache",
+            "She has a headache",
+            "Her leg hurts"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Pedro first tell Ana to do?",
+          "options": [
+            "Go to the beach",
+            "Eat a sandwich",
+            "Go to the doctor"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who gives the cooking steps?",
+          "options": [
+            "Pedro",
+            "Ana",
+            "A doctor"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How long does the food go in the oven?",
+          "options": [
+            "Twenty minutes",
+            "Ten minutes",
+            "One hour"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Carlos",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "licença",
+      "meaning": "permission (com licença = excuse me)"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "fica",
+      "meaning": "is located (from ficar)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "farmácia",
+      "meaning": "pharmacy"
+    },
+    {
+      "word": "perto",
+      "meaning": "close, near"
+    },
+    {
+      "word": "pode",
+      "meaning": "can you (from poder)"
+    },
+    {
+      "word": "falar",
+      "meaning": "to speak"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "devagar",
+      "meaning": "slowly"
+    },
+    {
+      "word": "siga",
+      "meaning": "go, continue (instruction, from seguir)"
+    },
+    {
+      "word": "em",
+      "meaning": "in, on (em frente = straight ahead)"
+    },
+    {
+      "word": "frente",
+      "meaning": "front (em frente = straight ahead)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "vire",
+      "meaning": "turn (instruction, from virar)"
+    },
+    {
+      "word": "à",
+      "meaning": "to the, on the (a + a)"
+    },
+    {
+      "word": "esquerda",
+      "meaning": "left"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "atravesse",
+      "meaning": "cross (instruction, from atravessar)"
+    },
+    {
+      "word": "rua",
+      "meaning": "street"
+    },
+    {
+      "word": "pegue",
+      "meaning": "take (instruction, from pegar)"
+    },
+    {
+      "word": "segunda",
+      "meaning": "second"
+    },
+    {
+      "word": "direita",
+      "meaning": "right"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "na",
+      "meaning": "on the, in the (em + a)"
+    },
+    {
+      "word": "esquina",
+      "meaning": "corner"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "entre",
+      "meaning": "come in (instruction, from entrar)"
+    },
+    {
+      "word": "por",
+      "meaning": "for (por favor = please)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor (por favor = please)"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "está",
+      "meaning": "are, is (from estar)"
+    },
+    {
+      "word": "se",
+      "meaning": "yourself (with sentir)"
+    },
+    {
+      "word": "sentindo",
+      "meaning": "feeling (from sentir)"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "me",
+      "meaning": "myself, me"
+    },
+    {
+      "word": "bem",
+      "meaning": "well"
+    },
+    {
+      "word": "dor",
+      "meaning": "pain, ache"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "cabeça",
+      "meaning": "head"
+    },
+    {
+      "word": "deveria",
+      "meaning": "should (from dever)"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o)"
+    },
+    {
+      "word": "médico",
+      "meaning": "doctor"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "cansada",
+      "meaning": "tired (feminine)"
+    },
+    {
+      "word": "trabalho",
+      "meaning": "I work (from trabalhar)"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "tanto",
+      "meaning": "so much"
+    },
+    {
+      "word": "descanse",
+      "meaning": "rest (instruction, from descansar)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "pouco",
+      "meaning": "little (um pouco = a little)"
+    },
+    {
+      "word": "fome",
+      "meaning": "hunger (estou com fome = I'm hungry)"
+    },
+    {
+      "word": "tem",
+      "meaning": "there is, there are (from ter)"
+    },
+    {
+      "word": "ovos",
+      "meaning": "eggs"
+    },
+    {
+      "word": "tomate",
+      "meaning": "tomato, tomatoes"
+    },
+    {
+      "word": "sente-se",
+      "meaning": "sit down (instruction, from sentar-se)"
+    },
+    {
+      "word": "gosto",
+      "meaning": "I like (from gostar)"
+    },
+    {
+      "word": "cozinhar",
+      "meaning": "to cook"
+    },
+    {
+      "word": "ajudar",
+      "meaning": "to help"
+    },
+    {
+      "word": "lave",
+      "meaning": "wash (instruction, from lavar)"
+    },
+    {
+      "word": "os",
+      "meaning": "the (masculine plural)"
+    },
+    {
+      "word": "tomates",
+      "meaning": "tomatoes"
+    },
+    {
+      "word": "corte",
+      "meaning": "cut (instruction, from cortar)"
+    },
+    {
+      "word": "cebola",
+      "meaning": "onion"
+    },
+    {
+      "word": "depois",
+      "meaning": "then, after"
+    },
+    {
+      "word": "misture",
+      "meaning": "mix (instruction, from misturar)"
+    },
+    {
+      "word": "coloque",
+      "meaning": "put, add (instruction, from colocar)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "sal",
+      "meaning": "salt"
+    },
+    {
+      "word": "alguma",
+      "meaning": "some, any"
+    },
+    {
+      "word": "coisa",
+      "meaning": "thing (mais alguma coisa = anything else)"
+    },
+    {
+      "word": "no",
+      "meaning": "in the (em + o)"
+    },
+    {
+      "word": "forno",
+      "meaning": "oven"
+    },
+    {
+      "word": "vinte",
+      "meaning": "twenty"
+    },
+    {
+      "word": "minutos",
+      "meaning": "minutes"
+    },
+    {
+      "word": "tome",
+      "meaning": "have, drink (instruction, from tomar)"
+    },
+    {
+      "word": "chá",
+      "meaning": "tea"
+    },
+    {
+      "word": "beba",
+      "meaning": "drink (instruction, from beber)"
+    },
+    {
+      "word": "água",
+      "meaning": "water"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "delícia",
+      "meaning": "delight (está uma delícia = it's delicious)"
+    }
+  ]
+}

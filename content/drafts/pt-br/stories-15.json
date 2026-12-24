@@ -1,0 +1,519 @@
+{
+  "unit": 15,
+  "stories": [
+    {
+      "title": "A Table for Tonight",
+      "intro": "Ana calls a restaurant to book a table for dinner.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Garçom",
+          "es": "Boa tarde!",
+          "en": "Good afternoon!"
+        },
+        {
+          "who": "Ana",
+          "es": "Boa tarde! Queria reservar uma mesa.",
+          "en": "Good afternoon! I would like to book a table."
+        },
+        {
+          "who": "Garçom",
+          "es": "Para hoje à noite?",
+          "en": "For tonight?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sim, para hoje à noite.",
+          "en": "Yes, for tonight."
+        },
+        {
+          "who": "Garçom",
+          "es": "Uma mesa para dois?",
+          "en": "A table for two?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não, uma mesa para quatro, por favor.",
+          "en": "No, a table for four, please."
+        },
+        {
+          "who": "Garçom",
+          "es": "Para as oito horas?",
+          "en": "For eight o'clock?"
+        },
+        {
+          "who": "Ana",
+          "es": "Para as sete e meia, por favor.",
+          "en": "For seven thirty, please."
+        },
+        {
+          "who": "Garçom",
+          "es": "Qual é o seu nome?",
+          "en": "What is your name?"
+        },
+        {
+          "who": "Ana",
+          "es": "Em nome de Ana Souza.",
+          "en": "Under the name Ana Souza."
+        },
+        {
+          "who": "Garçom",
+          "es": "Combinado! Muito obrigado.",
+          "en": "All set! Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ana want to do?",
+          "options": [
+            "Book a table",
+            "Pay the bill",
+            "Buy a jacket"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How many people is the table for?",
+          "options": [
+            "Two",
+            "Four",
+            "Eight"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time is the table for?",
+          "options": [
+            "Eight o'clock",
+            "Seven o'clock",
+            "Seven thirty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Whose name is the booking under?",
+          "options": [
+            "Ana Souza",
+            "Pedro",
+            "Júlia"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Dinner with Pedro",
+      "intro": "Ana and Pedro have dinner at a restaurant where Pedro booked a table.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Garçom",
+          "es": "Boa noite! Tem reserva?",
+          "en": "Good evening! Do you have a reservation?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Tenho uma reserva. Em nome de Pedro.",
+          "en": "I have a reservation. Under the name Pedro."
+        },
+        {
+          "who": "Garçom",
+          "es": "Uma mesa para dois. Aqui está o cardápio.",
+          "en": "A table for two. Here is the menu."
+        },
+        {
+          "who": "Ana",
+          "es": "Obrigada. Tem prato vegetariano?",
+          "en": "Thank you. Do you have a vegetarian dish?"
+        },
+        {
+          "who": "Garçom",
+          "es": "Tem, sim. O prato do dia é sem carne.",
+          "en": "Yes, we do. The dish of the day has no meat."
+        },
+        {
+          "who": "Ana",
+          "es": "Para mim, o prato do dia, por favor.",
+          "en": "For me, the dish of the day, please."
+        },
+        {
+          "who": "Pedro",
+          "es": "O que você recomenda?",
+          "en": "What do you recommend?"
+        },
+        {
+          "who": "Garçom",
+          "es": "O peixe é uma delícia.",
+          "en": "The fish is delicious."
+        },
+        {
+          "who": "Pedro",
+          "es": "Para mim, o peixe, por favor.",
+          "en": "For me, the fish, please."
+        },
+        {
+          "who": "Garçom",
+          "es": "E para beber?",
+          "en": "And to drink?"
+        },
+        {
+          "who": "Ana",
+          "es": "Uma água com gás, sem gelo, por favor.",
+          "en": "A sparkling water, no ice, please."
+        },
+        {
+          "who": "Pedro",
+          "es": "Um suco de laranja, por favor.",
+          "en": "An orange juice, please."
+        },
+        {
+          "who": "Garçom",
+          "es": "Aqui está o peixe. E aqui está o prato do dia.",
+          "en": "Here is the fish. And here is the dish of the day."
+        },
+        {
+          "who": "Pedro",
+          "es": "Está uma delícia! Pode trazer mais pão?",
+          "en": "This is delicious! Could you bring more bread?"
+        },
+        {
+          "who": "Ana",
+          "es": "Está tudo ótimo. Pode trazer a conta?",
+          "en": "Everything is great. Could you bring the bill?"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Whose name is the reservation under?",
+          "options": [
+            "Ana",
+            "Pedro",
+            "Ana Souza"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Ana order to eat?",
+          "options": [
+            "The fish",
+            "Chicken with rice",
+            "The dish of the day"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Pedro drink?",
+          "options": [
+            "Orange juice",
+            "Sparkling water",
+            "Coffee"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Pedro ask for more of?",
+          "options": [
+            "Ice",
+            "Bread",
+            "Fish"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Garçom",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "reservar",
+      "meaning": "to book, to reserve"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "mesa",
+      "meaning": "table"
+    },
+    {
+      "word": "para",
+      "meaning": "for"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "à",
+      "meaning": "at the (a + a)"
+    },
+    {
+      "word": "noite",
+      "meaning": "night, evening"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "dois",
+      "meaning": "two"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "quatro",
+      "meaning": "four"
+    },
+    {
+      "word": "por",
+      "meaning": "by, for (in por favor)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor (por favor = please)"
+    },
+    {
+      "word": "as",
+      "meaning": "the (feminine plural)"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours, o'clock"
+    },
+    {
+      "word": "sete",
+      "meaning": "seven"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "meia",
+      "meaning": "half (e meia = thirty)"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "seu",
+      "meaning": "your"
+    },
+    {
+      "word": "nome",
+      "meaning": "name"
+    },
+    {
+      "word": "em",
+      "meaning": "in, under (em nome de = under the name of)"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "souza",
+      "meaning": "Souza (a name)"
+    },
+    {
+      "word": "combinado",
+      "meaning": "agreed, all set"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "tem",
+      "meaning": "have, there is (from ter)"
+    },
+    {
+      "word": "reserva",
+      "meaning": "reservation"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar)"
+    },
+    {
+      "word": "cardápio",
+      "meaning": "menu"
+    },
+    {
+      "word": "prato",
+      "meaning": "dish"
+    },
+    {
+      "word": "vegetariano",
+      "meaning": "vegetarian"
+    },
+    {
+      "word": "do",
+      "meaning": "of the (de + o)"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "sem",
+      "meaning": "without"
+    },
+    {
+      "word": "carne",
+      "meaning": "meat"
+    },
+    {
+      "word": "mim",
+      "meaning": "me (para mim = for me)"
+    },
+    {
+      "word": "que",
+      "meaning": "what (o que = what)"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "recomenda",
+      "meaning": "recommend (from recomendar)"
+    },
+    {
+      "word": "peixe",
+      "meaning": "fish"
+    },
+    {
+      "word": "delícia",
+      "meaning": "delight (uma delícia = delicious)"
+    },
+    {
+      "word": "beber",
+      "meaning": "to drink"
+    },
+    {
+      "word": "água",
+      "meaning": "water"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "gás",
+      "meaning": "gas (com gás = sparkling)"
+    },
+    {
+      "word": "gelo",
+      "meaning": "ice"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "suco",
+      "meaning": "juice"
+    },
+    {
+      "word": "laranja",
+      "meaning": "orange"
+    },
+    {
+      "word": "pode",
+      "meaning": "can you, could you (from poder)"
+    },
+    {
+      "word": "trazer",
+      "meaning": "to bring"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "pão",
+      "meaning": "bread"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything"
+    },
+    {
+      "word": "ótimo",
+      "meaning": "great"
+    },
+    {
+      "word": "conta",
+      "meaning": "bill, check"
+    }
+  ]
+}

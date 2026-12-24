@@ -1,0 +1,511 @@
+{
+  "unit": 19,
+  "stories": [
+    {
+      "title": "A Quiet Weekend",
+      "intro": "On Monday, Ana and Pedro talk about their weekend.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Oi, Pedro! Tudo bem?",
+          "en": "Hi, Pedro! How are you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Tudo bem, e você?",
+          "en": "I'm fine, and you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Bem, obrigada. O que você fez no fim de semana?",
+          "en": "Fine, thanks. What did you do on the weekend?"
+        },
+        {
+          "who": "Pedro",
+          "es": "No sábado eu fui à praia.",
+          "en": "On Saturday I went to the beach."
+        },
+        {
+          "who": "Ana",
+          "es": "Que legal! Como foi?",
+          "en": "How cool! How was it?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Foi ótimo. E você? Aonde você foi?",
+          "en": "It was great. And you? Where did you go?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu fiquei em casa. Eu li um livro.",
+          "en": "I stayed home. I read a book."
+        },
+        {
+          "who": "Pedro",
+          "es": "Foi chato?",
+          "en": "Was it boring?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não foi muito bom. Eu gosto de ir à praia.",
+          "en": "It wasn't very good. I like going to the beach."
+        },
+        {
+          "who": "Pedro",
+          "es": "Vamos à praia no sábado?",
+          "en": "Shall we go to the beach on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "Claro, vamos!",
+          "en": "Of course, let's go!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Pedro go on Saturday?",
+          "options": [
+            "To the beach",
+            "To the museum",
+            "To the hospital"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How was Pedro's weekend?",
+          "options": [
+            "It was boring",
+            "It was great",
+            "He was sick"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Ana do on the weekend?",
+          "options": [
+            "She went to the movies",
+            "She cooked for her family",
+            "She stayed home and read a book"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do Ana and Pedro plan to do?",
+          "options": [
+            "Go to the movies on Friday",
+            "Go to the beach on Saturday",
+            "Have coffee tomorrow"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Dinner, the Park and the Movies",
+      "intro": "Júlia asks Ana and Pedro about their weekend, and they make a plan.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Júlia",
+          "es": "Oi, Ana! O que você fez no fim de semana?",
+          "en": "Hi, Ana! What did you do on the weekend?"
+        },
+        {
+          "who": "Ana",
+          "es": "Na sexta à noite, fomos a um restaurante.",
+          "en": "On Friday night, we went to a restaurant."
+        },
+        {
+          "who": "Júlia",
+          "es": "Que legal! Como foi?",
+          "en": "How cool! How was it?"
+        },
+        {
+          "who": "Ana",
+          "es": "Foi ótimo. Eu comi o peixe.",
+          "en": "It was great. I had the fish."
+        },
+        {
+          "who": "Pedro",
+          "es": "E eu comi o frango com arroz.",
+          "en": "And I had the chicken with rice."
+        },
+        {
+          "who": "Júlia",
+          "es": "E no sábado?",
+          "en": "And on Saturday?"
+        },
+        {
+          "who": "Ana",
+          "es": "No sábado à tarde eu fui ao parque.",
+          "en": "On Saturday afternoon I went to the park."
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu fiquei em casa. Estou gripado.",
+          "en": "I stayed home. I have the flu."
+        },
+        {
+          "who": "Júlia",
+          "es": "Que pena! Como você está se sentindo?",
+          "en": "That's too bad! How are you feeling?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Bem, obrigado. Eu descansei muito.",
+          "en": "Fine, thanks. I rested a lot."
+        },
+        {
+          "who": "Ana",
+          "es": "E você, Júlia? Aonde você foi?",
+          "en": "And you, Júlia? Where did you go?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Fui ao cinema com amigos. Foi chato.",
+          "en": "I went to the movies with friends. It was boring."
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos ao restaurante na sexta à noite?",
+          "en": "Shall we go to the restaurant on Friday night?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Boa ideia! Às oito?",
+          "en": "Good idea! At eight?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Às oito, combinado!",
+          "en": "At eight, it's a deal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When did Ana and Pedro go to the restaurant?",
+          "options": [
+            "On Friday night",
+            "On Sunday morning",
+            "On Saturday afternoon"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Pedro eat at the restaurant?",
+          "options": [
+            "The fish",
+            "A salad",
+            "The chicken with rice"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why did Pedro stay home on Saturday?",
+          "options": [
+            "He had to work",
+            "He has the flu",
+            "It was raining"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How was the movie for Júlia?",
+          "options": [
+            "It was great",
+            "It was fun",
+            "It was boring"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / all good)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine); o que = what"
+    },
+    {
+      "word": "que",
+      "meaning": "what; que legal = how cool"
+    },
+    {
+      "word": "fez",
+      "meaning": "did (you), from fazer"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, in the (em + o)"
+    },
+    {
+      "word": "na",
+      "meaning": "on the, in the (em + a)"
+    },
+    {
+      "word": "fim",
+      "meaning": "end (fim de semana = weekend)"
+    },
+    {
+      "word": "de",
+      "meaning": "of; de semana = of the week"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "sexta",
+      "meaning": "Friday"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "fui",
+      "meaning": "I went (from ir)"
+    },
+    {
+      "word": "foi",
+      "meaning": "it was / you went (from ser, ir)"
+    },
+    {
+      "word": "fomos",
+      "meaning": "we went (from ir)"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o)"
+    },
+    {
+      "word": "a",
+      "meaning": "to"
+    },
+    {
+      "word": "às",
+      "meaning": "at (time)"
+    },
+    {
+      "word": "praia",
+      "meaning": "beach"
+    },
+    {
+      "word": "legal",
+      "meaning": "cool, nice"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "ótimo",
+      "meaning": "great"
+    },
+    {
+      "word": "aonde",
+      "meaning": "where (to)"
+    },
+    {
+      "word": "fiquei",
+      "meaning": "I stayed (from ficar)"
+    },
+    {
+      "word": "em",
+      "meaning": "in, at"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "li",
+      "meaning": "I read (from ler)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "livro",
+      "meaning": "book"
+    },
+    {
+      "word": "chato",
+      "meaning": "boring"
+    },
+    {
+      "word": "não",
+      "meaning": "not, no"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "gosto",
+      "meaning": "I like (from gostar)"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's go, shall we (from ir)"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course"
+    },
+    {
+      "word": "noite",
+      "meaning": "night, evening"
+    },
+    {
+      "word": "restaurante",
+      "meaning": "restaurant"
+    },
+    {
+      "word": "comi",
+      "meaning": "I ate (from comer)"
+    },
+    {
+      "word": "peixe",
+      "meaning": "fish"
+    },
+    {
+      "word": "frango",
+      "meaning": "chicken"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "arroz",
+      "meaning": "rice"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "parque",
+      "meaning": "park"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "gripado",
+      "meaning": "sick with the flu (man)"
+    },
+    {
+      "word": "pena",
+      "meaning": "pity (que pena = that's too bad)"
+    },
+    {
+      "word": "está",
+      "meaning": "you are, is (from estar)"
+    },
+    {
+      "word": "se",
+      "meaning": "yourself (se sentindo = feeling)"
+    },
+    {
+      "word": "sentindo",
+      "meaning": "feeling (from sentir)"
+    },
+    {
+      "word": "descansei",
+      "meaning": "I rested (from descansar)"
+    },
+    {
+      "word": "cinema",
+      "meaning": "movie theater, the movies"
+    },
+    {
+      "word": "amigos",
+      "meaning": "friends"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "combinado",
+      "meaning": "it's a deal, agreed"
+    }
+  ]
+}

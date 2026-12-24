@@ -1,0 +1,537 @@
+{
+  "unit": 24,
+  "stories": [
+    {
+      "title": "After the Movie",
+      "intro": "Ana and Pedro are leaving the movie theater and need to decide how to get home.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "O que você achou do filme?",
+          "en": "What did you think of the movie?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu gostei muito do filme. E você?",
+          "en": "I really liked the movie. And you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu também. Foi divertido.",
+          "en": "Me too. It was fun."
+        },
+        {
+          "who": "Ana",
+          "es": "Agora, vamos para casa de táxi?",
+          "en": "Now, shall we go home by taxi?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu acho que não. O táxi é mais caro que o ônibus.",
+          "en": "I don't think so. The taxi is more expensive than the bus."
+        },
+        {
+          "who": "Ana",
+          "es": "Você tem razão. E o metrô?",
+          "en": "You're right. What about the subway?"
+        },
+        {
+          "who": "Pedro",
+          "es": "O metrô é mais rápido. E é barato.",
+          "en": "The subway is faster. And it's cheap."
+        },
+        {
+          "who": "Ana",
+          "es": "Fica perto?",
+          "en": "Is it close?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Fica, sim. Vamos a pé!",
+          "en": "Yes, it is. Let's walk!"
+        },
+        {
+          "who": "Ana",
+          "es": "Concordo, é melhor. Vamos!",
+          "en": "I agree, it's better. Let's go!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did Ana think of the movie?",
+          "options": [
+            "She liked it a lot",
+            "She found it boring",
+            "She didn't see it"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why doesn't Pedro want to take a taxi?",
+          "options": [
+            "It is too slow",
+            "It is more expensive than the bus",
+            "It is very far"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Pedro say about the subway?",
+          "options": [
+            "It is expensive",
+            "It is closed",
+            "It is faster"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How do they get to the subway?",
+          "options": [
+            "By taxi",
+            "On foot",
+            "By bus"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Two Cities",
+      "intro": "Ana and Pedro compare São Paulo with Pedro's hometown.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Pedro, como é a sua cidade?",
+          "en": "Pedro, what is your city like?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Minha cidade é pequena. Tem muitos parques.",
+          "en": "My city is small. It has a lot of parks."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu acho que São Paulo é melhor. Tem muitos restaurantes.",
+          "en": "I think São Paulo is better. It has a lot of restaurants."
+        },
+        {
+          "who": "Pedro",
+          "es": "Depende. O trânsito é pior em São Paulo.",
+          "en": "It depends. The traffic is worse in São Paulo."
+        },
+        {
+          "who": "Ana",
+          "es": "Você tem razão. O trânsito é muito chato.",
+          "en": "You're right. The traffic is really annoying."
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu acho que minha cidade é bonita. É mais tranquila que São Paulo.",
+          "en": "I think my city is pretty. It's calmer than São Paulo."
+        },
+        {
+          "who": "Ana",
+          "es": "Tem praia?",
+          "en": "Is there a beach?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Tem, sim. Em dezembro faz calor.",
+          "en": "Yes, there is. In December it's hot."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu gosto de ir à praia!",
+          "en": "I like going to the beach!"
+        },
+        {
+          "who": "Pedro",
+          "es": "Quer visitar a minha cidade no mês que vem?",
+          "en": "Do you want to visit my city next month?"
+        },
+        {
+          "who": "Ana",
+          "es": "Claro, vamos! Vou de ônibus?",
+          "en": "Sure, let's go! Should I go by bus?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Não, vamos de carro. É mais rápido.",
+          "en": "No, let's go by car. It's faster."
+        },
+        {
+          "who": "Ana",
+          "es": "Que legal! O seu carro é novo?",
+          "en": "How cool! Is your car new?"
+        },
+        {
+          "who": "Pedro",
+          "es": "É, sim. Comprei um carro novo.",
+          "en": "Yes, it is. I bought a new car."
+        },
+        {
+          "who": "Ana",
+          "es": "Que ótimo! Combinado!",
+          "en": "That's great! It's a deal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Pedro's city like?",
+          "options": [
+            "Big and busy",
+            "Small with a lot of parks",
+            "It has no parks"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Pedro say is worse in São Paulo?",
+          "options": [
+            "The traffic",
+            "The restaurants",
+            "The weather"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When will Ana visit Pedro's city?",
+          "options": [
+            "Tomorrow",
+            "In December",
+            "Next month"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How will they travel there?",
+          "options": [
+            "By car",
+            "By bus",
+            "By plane"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "que",
+      "meaning": "what, that, than"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "achou",
+      "meaning": "you thought (from achar)"
+    },
+    {
+      "word": "do",
+      "meaning": "of the (de + o)"
+    },
+    {
+      "word": "filme",
+      "meaning": "movie"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "gostei",
+      "meaning": "I liked (from gostar)"
+    },
+    {
+      "word": "muito",
+      "meaning": "a lot, very"
+    },
+    {
+      "word": "muitos",
+      "meaning": "many, a lot of"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "também",
+      "meaning": "too, also"
+    },
+    {
+      "word": "foi",
+      "meaning": "it was (from ser)"
+    },
+    {
+      "word": "divertido",
+      "meaning": "fun"
+    },
+    {
+      "word": "agora",
+      "meaning": "now"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's go, shall we (from ir)"
+    },
+    {
+      "word": "para",
+      "meaning": "to, for"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "de",
+      "meaning": "by, of, from"
+    },
+    {
+      "word": "táxi",
+      "meaning": "taxi"
+    },
+    {
+      "word": "acho",
+      "meaning": "I think (from achar)"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "é",
+      "meaning": "it is, is (from ser)"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "caro",
+      "meaning": "expensive"
+    },
+    {
+      "word": "ônibus",
+      "meaning": "bus"
+    },
+    {
+      "word": "tem",
+      "meaning": "you have, there is (from ter)"
+    },
+    {
+      "word": "razão",
+      "meaning": "reason; ter razão = to be right"
+    },
+    {
+      "word": "metrô",
+      "meaning": "subway"
+    },
+    {
+      "word": "rápido",
+      "meaning": "fast"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "fica",
+      "meaning": "it is located (from ficar)"
+    },
+    {
+      "word": "perto",
+      "meaning": "close, near"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); on (a pé)"
+    },
+    {
+      "word": "pé",
+      "meaning": "foot; a pé = on foot"
+    },
+    {
+      "word": "concordo",
+      "meaning": "I agree (from concordar)"
+    },
+    {
+      "word": "melhor",
+      "meaning": "better"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what like"
+    },
+    {
+      "word": "sua",
+      "meaning": "your (feminine)"
+    },
+    {
+      "word": "seu",
+      "meaning": "your (masculine)"
+    },
+    {
+      "word": "cidade",
+      "meaning": "city"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "pequena",
+      "meaning": "small (feminine)"
+    },
+    {
+      "word": "parques",
+      "meaning": "parks"
+    },
+    {
+      "word": "são",
+      "meaning": "São (part of the city name São Paulo)"
+    },
+    {
+      "word": "paulo",
+      "meaning": "Paulo (part of the city name São Paulo)"
+    },
+    {
+      "word": "restaurantes",
+      "meaning": "restaurants"
+    },
+    {
+      "word": "depende",
+      "meaning": "it depends (from depender)"
+    },
+    {
+      "word": "trânsito",
+      "meaning": "traffic"
+    },
+    {
+      "word": "pior",
+      "meaning": "worse"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "chato",
+      "meaning": "annoying, boring"
+    },
+    {
+      "word": "bonita",
+      "meaning": "pretty (feminine)"
+    },
+    {
+      "word": "tranquila",
+      "meaning": "calm, quiet (feminine)"
+    },
+    {
+      "word": "praia",
+      "meaning": "beach"
+    },
+    {
+      "word": "dezembro",
+      "meaning": "December"
+    },
+    {
+      "word": "faz",
+      "meaning": "it is (weather; from fazer)"
+    },
+    {
+      "word": "calor",
+      "meaning": "heat; faz calor = it's hot"
+    },
+    {
+      "word": "gosto",
+      "meaning": "I like (from gostar)"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "quer",
+      "meaning": "do you want (from querer)"
+    },
+    {
+      "word": "visitar",
+      "meaning": "to visit"
+    },
+    {
+      "word": "no",
+      "meaning": "in the (em + o)"
+    },
+    {
+      "word": "mês",
+      "meaning": "month"
+    },
+    {
+      "word": "vem",
+      "meaning": "comes; que vem = next (from vir)"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course, sure"
+    },
+    {
+      "word": "vou",
+      "meaning": "I go, I will go (from ir)"
+    },
+    {
+      "word": "carro",
+      "meaning": "car"
+    },
+    {
+      "word": "legal",
+      "meaning": "cool, nice"
+    },
+    {
+      "word": "novo",
+      "meaning": "new"
+    },
+    {
+      "word": "comprei",
+      "meaning": "I bought (from comprar)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "ótimo",
+      "meaning": "great"
+    },
+    {
+      "word": "combinado",
+      "meaning": "agreed, it's a deal"
+    }
+  ]
+}

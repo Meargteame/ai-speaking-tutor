@@ -1,0 +1,500 @@
+{
+  "unit": 25,
+  "stories": [
+    {
+      "title": "A Thing for Bottles",
+      "intro": "Ana comes into the living room looking for something, but she doesn't know its name.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! O que você está fazendo?",
+          "en": "Hi, Ana! What are you doing?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oi, Pedro! Estou com sede. Preciso de uma coisa.",
+          "en": "Hi, Pedro! I'm thirsty. I need something."
+        },
+        {
+          "who": "Pedro",
+          "es": "Que coisa?",
+          "en": "What thing?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não sei a palavra. É uma coisa para abrir garrafas.",
+          "en": "I don't know the word. It's a thing for opening bottles."
+        },
+        {
+          "who": "Pedro",
+          "es": "Desculpe, não entendi. Pode falar mais alto?",
+          "en": "Sorry, I didn't understand. Can you speak louder?"
+        },
+        {
+          "who": "Ana",
+          "es": "É uma coisa para abrir garrafas!",
+          "en": "It's a thing for opening bottles!"
+        },
+        {
+          "who": "Pedro",
+          "es": "Deixa eu pensar. Está na cozinha, em cima da mesa.",
+          "en": "Let me think. It's in the kitchen, on the table."
+        },
+        {
+          "who": "Ana",
+          "es": "Deixa eu ver. Não, não tem.",
+          "en": "Let me see. No, it's not there."
+        },
+        {
+          "who": "Pedro",
+          "es": "Ao lado da janela?",
+          "en": "Next to the window?"
+        },
+        {
+          "who": "Ana",
+          "es": "Aqui está! Muito obrigada, Pedro.",
+          "en": "Here it is! Thank you very much, Pedro."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does Ana need something?",
+          "options": [
+            "She is thirsty.",
+            "She is hungry.",
+            "She is tired."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Ana describe the thing?",
+          "options": [
+            "A thing for washing tomatoes.",
+            "A thing for opening bottles.",
+            "A place to buy medicine."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Pedro ask Ana to do?",
+          "options": [
+            "Write the word.",
+            "Speak more slowly.",
+            "Speak louder."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where does Ana find the thing?",
+          "options": [
+            "On the table.",
+            "Next to the window.",
+            "Under the bed."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Meeting in the Park",
+      "intro": "Pedro calls Ana because they are both in the park but can't find each other.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Alô, Ana? Onde você está?",
+          "en": "Hello, Ana? Where are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oi, Pedro! Estou no parque, perto do café.",
+          "en": "Hi, Pedro! I'm in the park, near the café."
+        },
+        {
+          "who": "Pedro",
+          "es": "Desculpe, não entendi. Pode falar mais devagar?",
+          "en": "Sorry, I didn't understand. Can you speak more slowly?"
+        },
+        {
+          "who": "Ana",
+          "es": "Estou no parque. Perto do café.",
+          "en": "I'm in the park. Near the café."
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu também estou no parque. O que você está vendo?",
+          "en": "I'm in the park too. What do you see?"
+        },
+        {
+          "who": "Ana",
+          "es": "Deixa eu ver. Estou vendo uma mulher alta.",
+          "en": "Let me see. I see a tall woman."
+        },
+        {
+          "who": "Pedro",
+          "es": "O que ela está fazendo?",
+          "en": "What is she doing?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ela está lendo um livro. Ela tem cabelo comprido.",
+          "en": "She's reading a book. She has long hair."
+        },
+        {
+          "who": "Pedro",
+          "es": "Um momento. Estou vendo uma mulher alta com um livro!",
+          "en": "One moment. I see a tall woman with a book!"
+        },
+        {
+          "who": "Ana",
+          "es": "E você? O que você está fazendo?",
+          "en": "And you? What are you doing?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Estou correndo para o café.",
+          "en": "I'm running to the café."
+        },
+        {
+          "who": "Ana",
+          "es": "Estou vendo você! Oi, Pedro!",
+          "en": "I can see you! Hi, Pedro!"
+        },
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! Vamos tomar um café?",
+          "en": "Hi, Ana! Shall we have a coffee?"
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos, sim!",
+          "en": "Yes, let's!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Ana?",
+          "options": [
+            "At the station.",
+            "In the park, near the café.",
+            "At the museum."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Pedro ask Ana to do?",
+          "options": [
+            "Speak more slowly.",
+            "Speak louder.",
+            "Call later."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the tall woman doing?",
+          "options": [
+            "Eating.",
+            "Running.",
+            "Reading a book."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Pedro suggest at the end?",
+          "options": [
+            "Going to the movies.",
+            "Having a coffee.",
+            "Going to the beach."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine); in o que, what"
+    },
+    {
+      "word": "que",
+      "meaning": "what"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "está",
+      "meaning": "is, are (from estar)"
+    },
+    {
+      "word": "fazendo",
+      "meaning": "doing (from fazer)"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "com",
+      "meaning": "with; in estou com sede, I am thirsty"
+    },
+    {
+      "word": "sede",
+      "meaning": "thirst"
+    },
+    {
+      "word": "preciso",
+      "meaning": "I need (from precisar)"
+    },
+    {
+      "word": "de",
+      "meaning": "of; preciso de, I need"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "coisa",
+      "meaning": "thing"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "sei",
+      "meaning": "I know (from saber)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "palavra",
+      "meaning": "word"
+    },
+    {
+      "word": "é",
+      "meaning": "it is (from ser)"
+    },
+    {
+      "word": "para",
+      "meaning": "for, to"
+    },
+    {
+      "word": "abrir",
+      "meaning": "to open"
+    },
+    {
+      "word": "garrafas",
+      "meaning": "bottles"
+    },
+    {
+      "word": "desculpe",
+      "meaning": "sorry, excuse me"
+    },
+    {
+      "word": "entendi",
+      "meaning": "I understood (from entender)"
+    },
+    {
+      "word": "pode",
+      "meaning": "can you (from poder)"
+    },
+    {
+      "word": "falar",
+      "meaning": "to speak"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "alto",
+      "meaning": "loud, loudly"
+    },
+    {
+      "word": "deixa",
+      "meaning": "let (from deixar)"
+    },
+    {
+      "word": "eu",
+      "meaning": "I, me"
+    },
+    {
+      "word": "pensar",
+      "meaning": "to think"
+    },
+    {
+      "word": "na",
+      "meaning": "in the (em + a)"
+    },
+    {
+      "word": "cozinha",
+      "meaning": "kitchen"
+    },
+    {
+      "word": "em",
+      "meaning": "in, on; em cima de, on top of"
+    },
+    {
+      "word": "cima",
+      "meaning": "top; em cima da, on"
+    },
+    {
+      "word": "da",
+      "meaning": "of the (de + a)"
+    },
+    {
+      "word": "mesa",
+      "meaning": "table"
+    },
+    {
+      "word": "ver",
+      "meaning": "to see"
+    },
+    {
+      "word": "tem",
+      "meaning": "there is; she has (from ter)"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o); ao lado de, next to"
+    },
+    {
+      "word": "lado",
+      "meaning": "side; ao lado da, next to"
+    },
+    {
+      "word": "janela",
+      "meaning": "window"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, very much"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "alô",
+      "meaning": "hello (on the phone)"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "no",
+      "meaning": "in the (em + o)"
+    },
+    {
+      "word": "parque",
+      "meaning": "park"
+    },
+    {
+      "word": "perto",
+      "meaning": "near"
+    },
+    {
+      "word": "do",
+      "meaning": "of the (de + o)"
+    },
+    {
+      "word": "café",
+      "meaning": "café; coffee"
+    },
+    {
+      "word": "devagar",
+      "meaning": "slowly"
+    },
+    {
+      "word": "também",
+      "meaning": "too, also"
+    },
+    {
+      "word": "vendo",
+      "meaning": "seeing (from ver)"
+    },
+    {
+      "word": "mulher",
+      "meaning": "woman"
+    },
+    {
+      "word": "alta",
+      "meaning": "tall (feminine)"
+    },
+    {
+      "word": "ela",
+      "meaning": "she"
+    },
+    {
+      "word": "lendo",
+      "meaning": "reading (from ler)"
+    },
+    {
+      "word": "livro",
+      "meaning": "book"
+    },
+    {
+      "word": "cabelo",
+      "meaning": "hair"
+    },
+    {
+      "word": "comprido",
+      "meaning": "long"
+    },
+    {
+      "word": "momento",
+      "meaning": "moment"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "correndo",
+      "meaning": "running (from correr)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink)"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    }
+  ]
+}

@@ -1,0 +1,535 @@
+{
+  "unit": 9,
+  "stories": [
+    {
+      "title": "A Friend at the Station",
+      "intro": "Ana needs Pedro to meet her friend Júlia at the station tomorrow.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Oi, Pedro! Pode me ajudar?",
+          "en": "Hi, Pedro! Can you help me?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Sim. Qual é o problema?",
+          "en": "Sure. What's the problem?"
+        },
+        {
+          "who": "Ana",
+          "es": "Amanhã eu vou trabalhar às oito.",
+          "en": "Tomorrow I'm working at eight."
+        },
+        {
+          "who": "Ana",
+          "es": "Minha amiga Júlia está na estação às oito.",
+          "en": "My friend Júlia will be at the station at eight."
+        },
+        {
+          "who": "Pedro",
+          "es": "Como é a sua amiga?",
+          "en": "What does your friend look like?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ela é alta e simpática.",
+          "en": "She's tall and friendly."
+        },
+        {
+          "who": "Pedro",
+          "es": "Ela tem cabelo curto?",
+          "en": "Does she have short hair?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não, ela tem cabelo comprido.",
+          "en": "No, she has long hair."
+        },
+        {
+          "who": "Ana",
+          "es": "E ela tem olhos castanhos.",
+          "en": "And she has brown eyes."
+        },
+        {
+          "who": "Pedro",
+          "es": "Combinado! Eu vou para a estação.",
+          "en": "Deal! I'll go to the station."
+        },
+        {
+          "who": "Ana",
+          "es": "Muito obrigada, Pedro!",
+          "en": "Thank you so much, Pedro!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where will Júlia be tomorrow at eight?",
+          "options": [
+            "At the station",
+            "At the museum",
+            "At the hospital"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Júlia like?",
+          "options": [
+            "Short and shy",
+            "Tall and friendly",
+            "Funny and tired"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What hair does Júlia have?",
+          "options": [
+            "Short hair",
+            "Blue hair",
+            "Long hair"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why can't Ana go to the station?",
+          "options": [
+            "She is working",
+            "She is sick",
+            "She has no ticket"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Júlia's Shy Brother",
+      "intro": "Ana meets Júlia at a café, and Pedro joins them later.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Oi, Júlia! Tudo bem?",
+          "en": "Hi, Júlia! How are you?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Tudo bem, e você?",
+          "en": "I'm fine, and you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu estou cansada e estou com fome.",
+          "en": "I'm tired and I'm hungry."
+        },
+        {
+          "who": "Júlia",
+          "es": "Um pão de queijo e um café?",
+          "en": "A cheese bread and a coffee?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sim, por favor! Como está o seu irmão?",
+          "en": "Yes, please! How is your brother?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Ele está triste. Ele é muito tímido.",
+          "en": "He's sad. He's very shy."
+        },
+        {
+          "who": "Ana",
+          "es": "Quantos anos ele tem?",
+          "en": "How old is he?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Ele tem vinte anos. Ele é estudante.",
+          "en": "He's twenty. He's a student."
+        },
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! Oi, Júlia!",
+          "en": "Hi, Ana! Hi, Júlia!"
+        },
+        {
+          "who": "Ana",
+          "es": "Júlia, este é o meu amigo Pedro.",
+          "en": "Júlia, this is my friend Pedro."
+        },
+        {
+          "who": "Júlia",
+          "es": "Muito prazer, Pedro.",
+          "en": "Nice to meet you, Pedro."
+        },
+        {
+          "who": "Ana",
+          "es": "Pedro, você está livre no sábado?",
+          "en": "Pedro, are you free on Saturday?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Estou livre no sábado.",
+          "en": "I'm free on Saturday."
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos tomar um café com o irmão da Júlia?",
+          "en": "Shall we have coffee with Júlia's brother?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Vamos, sim! Às sete, combinado.",
+          "en": "Yes, let's! At seven, it's a deal."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Ana feel at the start?",
+          "options": [
+            "Happy",
+            "Tired and hungry",
+            "Sad and thirsty"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How is Júlia's brother?",
+          "options": [
+            "He is sad",
+            "He is happy",
+            "He is tired"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How old is Júlia's brother?",
+          "options": [
+            "Thirty",
+            "Twenty-five",
+            "Twenty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they plan at the end?",
+          "options": [
+            "Going to the museum on Sunday",
+            "Working on Saturday",
+            "Coffee on Saturday at seven"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "pode",
+      "meaning": "can you (from poder)"
+    },
+    {
+      "word": "me",
+      "meaning": "me"
+    },
+    {
+      "word": "ajudar",
+      "meaning": "to help"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "problema",
+      "meaning": "problem"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "vou",
+      "meaning": "I go, I'm going (from ir)"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "sete",
+      "meaning": "seven"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "meu",
+      "meaning": "my (masculine)"
+    },
+    {
+      "word": "amiga",
+      "meaning": "friend (female)"
+    },
+    {
+      "word": "amigo",
+      "meaning": "friend (male)"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar)"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "na",
+      "meaning": "at the, in the (em + a)"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, in the (em + o)"
+    },
+    {
+      "word": "da",
+      "meaning": "of the, 's (de + a)"
+    },
+    {
+      "word": "estação",
+      "meaning": "station"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what like"
+    },
+    {
+      "word": "sua",
+      "meaning": "your (feminine)"
+    },
+    {
+      "word": "seu",
+      "meaning": "your (masculine)"
+    },
+    {
+      "word": "ela",
+      "meaning": "she"
+    },
+    {
+      "word": "ele",
+      "meaning": "he"
+    },
+    {
+      "word": "alta",
+      "meaning": "tall (feminine)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "simpática",
+      "meaning": "friendly, nice (feminine)"
+    },
+    {
+      "word": "tem",
+      "meaning": "has (from ter)"
+    },
+    {
+      "word": "cabelo",
+      "meaning": "hair"
+    },
+    {
+      "word": "curto",
+      "meaning": "short"
+    },
+    {
+      "word": "comprido",
+      "meaning": "long"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "olhos",
+      "meaning": "eyes"
+    },
+    {
+      "word": "castanhos",
+      "meaning": "brown"
+    },
+    {
+      "word": "combinado",
+      "meaning": "deal, agreed"
+    },
+    {
+      "word": "para",
+      "meaning": "to"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, so much"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "cansada",
+      "meaning": "tired (feminine)"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "fome",
+      "meaning": "hunger (estar com fome: to be hungry)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "pão",
+      "meaning": "bread"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "queijo",
+      "meaning": "cheese"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee"
+    },
+    {
+      "word": "por",
+      "meaning": "for (por favor: please)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor (por favor: please)"
+    },
+    {
+      "word": "irmão",
+      "meaning": "brother"
+    },
+    {
+      "word": "triste",
+      "meaning": "sad"
+    },
+    {
+      "word": "tímido",
+      "meaning": "shy (masculine)"
+    },
+    {
+      "word": "quantos",
+      "meaning": "how many"
+    },
+    {
+      "word": "anos",
+      "meaning": "years"
+    },
+    {
+      "word": "vinte",
+      "meaning": "twenty"
+    },
+    {
+      "word": "estudante",
+      "meaning": "student"
+    },
+    {
+      "word": "este",
+      "meaning": "this (masculine)"
+    },
+    {
+      "word": "prazer",
+      "meaning": "pleasure (muito prazer: nice to meet you)"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink)"
+    }
+  ]
+}

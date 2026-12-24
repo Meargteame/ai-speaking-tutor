@@ -1,0 +1,539 @@
+{
+  "unit": 11,
+  "stories": [
+    {
+      "title": "Breakfast? Never!",
+      "intro": "Ana meets her friend Pedro in the morning, and he does not look well.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! Tudo bem?",
+          "en": "Hi, Ana! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tudo bem, e você?",
+          "en": "I'm fine, and you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Estou cansado e estou com fome.",
+          "en": "I'm tired and I'm hungry."
+        },
+        {
+          "who": "Ana",
+          "es": "A que horas você acorda?",
+          "en": "What time do you wake up?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu acordo às sete e vou trabalhar.",
+          "en": "I wake up at seven and go to work."
+        },
+        {
+          "who": "Ana",
+          "es": "E o café da manhã?",
+          "en": "And breakfast?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu nunca tomo café da manhã.",
+          "en": "I never have breakfast."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu sempre tomo café da manhã.",
+          "en": "I always have breakfast."
+        },
+        {
+          "who": "Ana",
+          "es": "Primeiro eu tomo café, depois eu tomo banho.",
+          "en": "First I have coffee, then I take a shower."
+        },
+        {
+          "who": "Pedro",
+          "es": "Vamos tomar um café?",
+          "en": "Shall we go for a coffee?"
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos, sim! Com um pão de queijo.",
+          "en": "Yes, let's! With a cheese bread."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Pedro feel?",
+          "options": [
+            "Tired and hungry",
+            "Happy and free",
+            "Sad and thirsty"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time does Pedro wake up?",
+          "options": [
+            "At six",
+            "At seven",
+            "At eleven"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How often does Pedro have breakfast?",
+          "options": [
+            "Always",
+            "Sometimes",
+            "Never"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do Ana and Pedro decide to do?",
+          "options": [
+            "Go to the gym",
+            "Have a coffee",
+            "Go to the museum"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Friend at the Gym",
+      "intro": "In the afternoon, Ana tells her friend Júlia about her day.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Júlia",
+          "es": "Boa tarde, Ana! Como vai você?",
+          "en": "Good afternoon, Ana! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Bem, obrigada. Eu estou cansada.",
+          "en": "Fine, thanks. I'm tired."
+        },
+        {
+          "who": "Júlia",
+          "es": "Como é o seu dia?",
+          "en": "What is your day like?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu acordo às sete. Eu me levanto e tomo banho.",
+          "en": "I wake up at seven. I get up and take a shower."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu começo às oito e termino às cinco.",
+          "en": "I start at eight and finish at five."
+        },
+        {
+          "who": "Júlia",
+          "es": "E depois?",
+          "en": "And then?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu volto para casa às seis. À noite eu janto.",
+          "en": "I go back home at six. In the evening I have dinner."
+        },
+        {
+          "who": "Júlia",
+          "es": "Você vai à academia?",
+          "en": "Do you go to the gym?"
+        },
+        {
+          "who": "Ana",
+          "es": "Às vezes. E você?",
+          "en": "Sometimes. And you?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Eu vou à academia todos os dias.",
+          "en": "I go to the gym every day."
+        },
+        {
+          "who": "Ana",
+          "es": "Todos os dias? A que horas?",
+          "en": "Every day? What time?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Às sete e meia. Você está livre amanhã?",
+          "en": "At seven thirty. Are you free tomorrow?"
+        },
+        {
+          "who": "Ana",
+          "es": "Amanhã? Estou livre, sim.",
+          "en": "Tomorrow? Yes, I'm free."
+        },
+        {
+          "who": "Júlia",
+          "es": "A gente se encontra na academia às sete e meia?",
+          "en": "Shall we meet at the gym at seven thirty?"
+        },
+        {
+          "who": "Ana",
+          "es": "Combinado! Até amanhã.",
+          "en": "Deal! See you tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time does Ana finish work?",
+          "options": [
+            "At eight",
+            "At six",
+            "At five"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How often does Ana go to the gym?",
+          "options": [
+            "Sometimes",
+            "Every day",
+            "Never"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How often does Júlia go to the gym?",
+          "options": [
+            "Never",
+            "Every day",
+            "Sometimes"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When and where will they meet?",
+          "options": [
+            "Today at eight at the café",
+            "On Saturday at noon at the station",
+            "Tomorrow at seven thirty at the gym"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / all good)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "está",
+      "meaning": "you are, is (from estar)"
+    },
+    {
+      "word": "cansado",
+      "meaning": "tired (man)"
+    },
+    {
+      "word": "cansada",
+      "meaning": "tired (woman)"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "fome",
+      "meaning": "hunger (estou com fome = I'm hungry)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); a gente = we; a que horas = at what time"
+    },
+    {
+      "word": "que",
+      "meaning": "what"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours, o'clock"
+    },
+    {
+      "word": "acorda",
+      "meaning": "you wake up (from acordar)"
+    },
+    {
+      "word": "acordo",
+      "meaning": "I wake up (from acordar)"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "às",
+      "meaning": "at (with times); às vezes = sometimes"
+    },
+    {
+      "word": "sete",
+      "meaning": "seven"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "seis",
+      "meaning": "six"
+    },
+    {
+      "word": "meia",
+      "meaning": "half (e meia = thirty, half past)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I go (from ir)"
+    },
+    {
+      "word": "vai",
+      "meaning": "you go (from ir); como vai = how are you"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "os",
+      "meaning": "the (masculine plural)"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee; café da manhã = breakfast"
+    },
+    {
+      "word": "da",
+      "meaning": "of the (de + a)"
+    },
+    {
+      "word": "manhã",
+      "meaning": "morning"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "sempre",
+      "meaning": "always"
+    },
+    {
+      "word": "tomo",
+      "meaning": "I have, I take (from tomar)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have, to take (a drink, a shower)"
+    },
+    {
+      "word": "primeiro",
+      "meaning": "first"
+    },
+    {
+      "word": "depois",
+      "meaning": "then, after"
+    },
+    {
+      "word": "banho",
+      "meaning": "shower, bath (tomar banho = take a shower)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "pão",
+      "meaning": "bread (pão de queijo = cheese bread)"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "queijo",
+      "meaning": "cheese"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what ... like"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "seu",
+      "meaning": "your"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "dias",
+      "meaning": "days"
+    },
+    {
+      "word": "me",
+      "meaning": "myself (me levanto = I get up)"
+    },
+    {
+      "word": "levanto",
+      "meaning": "I get up (from levantar-se)"
+    },
+    {
+      "word": "começo",
+      "meaning": "I start (from começar)"
+    },
+    {
+      "word": "termino",
+      "meaning": "I finish (from terminar)"
+    },
+    {
+      "word": "volto",
+      "meaning": "I go back (from voltar)"
+    },
+    {
+      "word": "para",
+      "meaning": "to, for"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "à",
+      "meaning": "to the, in the (a + a); à noite = in the evening"
+    },
+    {
+      "word": "noite",
+      "meaning": "night, evening"
+    },
+    {
+      "word": "janto",
+      "meaning": "I have dinner (from jantar)"
+    },
+    {
+      "word": "academia",
+      "meaning": "gym"
+    },
+    {
+      "word": "vezes",
+      "meaning": "times (às vezes = sometimes)"
+    },
+    {
+      "word": "todos",
+      "meaning": "all, every (todos os dias = every day)"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "gente",
+      "meaning": "people (a gente = we)"
+    },
+    {
+      "word": "se",
+      "meaning": "each other (a gente se encontra = we meet)"
+    },
+    {
+      "word": "encontra",
+      "meaning": "meets (from encontrar)"
+    },
+    {
+      "word": "na",
+      "meaning": "at the, in the (em + a)"
+    },
+    {
+      "word": "combinado",
+      "meaning": "deal, agreed"
+    },
+    {
+      "word": "até",
+      "meaning": "until (até amanhã = see you tomorrow)"
+    }
+  ]
+}

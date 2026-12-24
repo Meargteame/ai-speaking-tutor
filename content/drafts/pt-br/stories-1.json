@@ -1,0 +1,377 @@
+{
+  "unit": 1,
+  "stories": [
+    {
+      "title": "Two People in São Paulo",
+      "intro": "Ana and Pedro meet for the first time and introduce themselves.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Oi, tudo bem?",
+          "en": "Hi, how are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tudo bem, e você?",
+          "en": "I'm fine, and you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Bem, obrigado. Como você se chama?",
+          "en": "Fine, thank you. What's your name?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu me chamo Ana. Qual é o seu nome?",
+          "en": "My name is Ana. What's your name?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Meu nome é Pedro. Prazer.",
+          "en": "My name is Pedro. Nice to meet you."
+        },
+        {
+          "who": "Ana",
+          "es": "Prazer, Pedro. De onde você é?",
+          "en": "Nice to meet you, Pedro. Where are you from?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu sou do Brasil. E você?",
+          "en": "I'm from Brazil. And you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu sou da Inglaterra, de Londres. Eu moro em São Paulo.",
+          "en": "I'm from England, from London. I live in São Paulo."
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu moro em São Paulo, Ana!",
+          "en": "I live in São Paulo, Ana!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the man's name?",
+          "options": [
+            "Paulo",
+            "Pedro",
+            "Londres"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is Pedro from?",
+          "options": [
+            "Brazil",
+            "England",
+            "London"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which city is Ana from?",
+          "options": [
+            "São Paulo",
+            "Rio",
+            "London"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do Ana and Pedro find out at the end?",
+          "options": [
+            "They both live in São Paulo",
+            "They are both from England",
+            "They have the same name"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Good Evening, Mr. Paulo",
+      "intro": "One evening, Ana meets an older man, and then her friend Pedro arrives.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Boa noite! Tudo bem?",
+          "en": "Good evening! How are you?"
+        },
+        {
+          "who": "Paulo",
+          "es": "Tudo bem, e você?",
+          "en": "I'm fine, and you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Bem, obrigada. Como o senhor se chama?",
+          "en": "Fine, thank you. What's your name, sir?"
+        },
+        {
+          "who": "Paulo",
+          "es": "Eu me chamo Paulo. E você?",
+          "en": "My name is Paulo. And you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Meu nome é Ana. Prazer.",
+          "en": "My name is Ana. Nice to meet you."
+        },
+        {
+          "who": "Paulo",
+          "es": "Prazer, Ana. De onde você é?",
+          "en": "Nice to meet you, Ana. Where are you from?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu sou de Londres. De onde o senhor é?",
+          "en": "I'm from London. Where are you from, sir?"
+        },
+        {
+          "who": "Paulo",
+          "es": "Eu sou do Brasil. Eu moro em São Paulo.",
+          "en": "I'm from Brazil. I live in São Paulo."
+        },
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! Boa noite, senhor.",
+          "en": "Hi, Ana! Good evening, sir."
+        },
+        {
+          "who": "Ana",
+          "es": "Oi, Pedro! Tudo bem?",
+          "en": "Hi, Pedro! How are you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Bem, obrigado. Como o senhor se chama?",
+          "en": "Fine, thank you. What's your name, sir?"
+        },
+        {
+          "who": "Paulo",
+          "es": "Meu nome é Paulo. Prazer.",
+          "en": "My name is Paulo. Nice to meet you."
+        },
+        {
+          "who": "Pedro",
+          "es": "Prazer. Eu me chamo Pedro.",
+          "en": "Nice to meet you. My name is Pedro."
+        },
+        {
+          "who": "Ana",
+          "es": "Tchau, senhor Paulo! Boa noite!",
+          "en": "Bye, Mr. Paulo! Good night!"
+        },
+        {
+          "who": "Paulo",
+          "es": "Tchau, boa noite!",
+          "en": "Bye, good night!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time of day is it?",
+          "options": [
+            "Morning",
+            "Afternoon",
+            "Evening"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where does Mr. Paulo live?",
+          "options": [
+            "In London",
+            "In São Paulo",
+            "In England"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who arrives later in the story?",
+          "options": [
+            "Pedro",
+            "Ana's mother",
+            "A waiter"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Pedro ask Mr. Paulo?",
+          "options": [
+            "Where he lives",
+            "His name",
+            "How old he is"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Paulo",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / I'm fine)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "como",
+      "meaning": "how (como você se chama? = what's your name?, literally: how do you call yourself?)"
+    },
+    {
+      "word": "se",
+      "meaning": "yourself, himself (in se chama)"
+    },
+    {
+      "word": "chama",
+      "meaning": "call (from chamar-se: you are called / he is called)"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "me",
+      "meaning": "myself (in me chamo)"
+    },
+    {
+      "word": "chamo",
+      "meaning": "I call (from chamar-se: I am called)"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "é",
+      "meaning": "is, are (from ser: ele é = he is; você é = you are)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "seu",
+      "meaning": "your"
+    },
+    {
+      "word": "nome",
+      "meaning": "name"
+    },
+    {
+      "word": "meu",
+      "meaning": "my"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "prazer",
+      "meaning": "nice to meet you (literally: pleasure)"
+    },
+    {
+      "word": "de",
+      "meaning": "from, of"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "do",
+      "meaning": "from the (de + o)"
+    },
+    {
+      "word": "brasil",
+      "meaning": "Brazil"
+    },
+    {
+      "word": "da",
+      "meaning": "from the (de + a)"
+    },
+    {
+      "word": "inglaterra",
+      "meaning": "England"
+    },
+    {
+      "word": "londres",
+      "meaning": "London"
+    },
+    {
+      "word": "moro",
+      "meaning": "I live (from morar)"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "são",
+      "meaning": "Saint (in São Paulo)"
+    },
+    {
+      "word": "paulo",
+      "meaning": "Paulo (a name; also in São Paulo)"
+    },
+    {
+      "word": "tchau",
+      "meaning": "bye"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine; boa noite = good evening / good night)"
+    },
+    {
+      "word": "noite",
+      "meaning": "evening, night"
+    },
+    {
+      "word": "senhor",
+      "meaning": "sir, Mr.; o senhor = you (polite, to an older man)"
+    }
+  ]
+}

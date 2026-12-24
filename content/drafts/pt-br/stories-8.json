@@ -1,0 +1,558 @@
+{
+  "unit": 8,
+  "stories": [
+    {
+      "title": "What Do You Do?",
+      "intro": "Ana meets Pedro for the first time and they talk about their jobs.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Oi, eu me chamo Pedro. Tudo bem?",
+          "en": "Hi, my name is Pedro. How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tudo bem, e você? Meu nome é Ana.",
+          "en": "I'm fine, and you? My name is Ana."
+        },
+        {
+          "who": "Pedro",
+          "es": "Bem, obrigado. Prazer, Ana. O que você faz?",
+          "en": "Fine, thanks. Nice to meet you, Ana. What do you do?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu sou professora. Eu trabalho numa escola.",
+          "en": "I'm a teacher. I work at a school."
+        },
+        {
+          "who": "Ana",
+          "es": "E você? Onde você trabalha?",
+          "en": "And you? Where do you work?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu sou engenheiro. Eu trabalho num escritório.",
+          "en": "I'm an engineer. I work in an office."
+        },
+        {
+          "who": "Ana",
+          "es": "Qual é o seu telefone, Pedro?",
+          "en": "What's your phone number, Pedro?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Desculpe, pode repetir, por favor?",
+          "en": "Sorry, can you repeat that, please?"
+        },
+        {
+          "who": "Ana",
+          "es": "Qual é o seu telefone? Pode escrever?",
+          "en": "What's your phone number? Can you write it down?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Sim. Aqui está.",
+          "en": "Yes. Here it is."
+        },
+        {
+          "who": "Ana",
+          "es": "Muito obrigada! Tchau, Pedro.",
+          "en": "Thank you very much! Bye, Pedro."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana's job?",
+          "options": [
+            "She is a teacher",
+            "She is a doctor",
+            "She is a nurse"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Pedro work?",
+          "options": [
+            "At a school",
+            "In an office",
+            "At a hospital"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Ana ask for?",
+          "options": [
+            "Pedro's e-mail",
+            "Pedro's address",
+            "Pedro's phone number"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Pedro do at the end?",
+          "options": [
+            "He leaves without answering",
+            "He writes down his number",
+            "He calls Ana"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Coffee on Saturday",
+      "intro": "Ana introduces her friend Pedro to Júlia, and the three talk about their working days.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Júlia, este é o meu amigo Pedro.",
+          "en": "Júlia, this is my friend Pedro."
+        },
+        {
+          "who": "Júlia",
+          "es": "Muito prazer, Pedro.",
+          "en": "Very nice to meet you, Pedro."
+        },
+        {
+          "who": "Pedro",
+          "es": "Igualmente. O que você faz, Júlia?",
+          "en": "Likewise. What do you do, Júlia?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Eu sou médica. Eu trabalho num hospital.",
+          "en": "I'm a doctor. I work at a hospital."
+        },
+        {
+          "who": "Pedro",
+          "es": "A que horas você começa?",
+          "en": "What time do you start?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Eu começo às sete. Eu termino às cinco.",
+          "en": "I start at seven. I finish at five."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu trabalho numa escola. Eu almoço ao meio-dia.",
+          "en": "I work at a school. I have lunch at noon."
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu trabalho de segunda a sexta.",
+          "en": "I work Monday to Friday."
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos tomar um café no sábado?",
+          "en": "Shall we get a coffee on Saturday?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Vamos, sim! Estou livre no sábado.",
+          "en": "Yes, let's! I'm free on Saturday."
+        },
+        {
+          "who": "Pedro",
+          "es": "Vamos, sim! Às oito?",
+          "en": "Yes, let's! At eight?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Às oito não posso. Às dez?",
+          "en": "I can't at eight. At ten?"
+        },
+        {
+          "who": "Ana",
+          "es": "Às dez, combinado. Onde a gente se encontra?",
+          "en": "At ten, deal. Where do we meet?"
+        },
+        {
+          "who": "Pedro",
+          "es": "A gente se encontra no café. Até sábado!",
+          "en": "We'll meet at the café. See you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Júlia's job?",
+          "options": [
+            "She is a teacher",
+            "She is an engineer",
+            "She is a doctor"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time does Júlia start work?",
+          "options": [
+            "At seven",
+            "At eight",
+            "At noon"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Ana work?",
+          "options": [
+            "At a hospital",
+            "At a school",
+            "In an office"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When will they meet on Saturday?",
+          "options": [
+            "At eight",
+            "At five",
+            "At ten"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "me",
+      "meaning": "myself (me chamo = my name is)"
+    },
+    {
+      "word": "chamo",
+      "meaning": "I call (from chamar); me chamo = my name is"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / I'm fine)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "meu",
+      "meaning": "my"
+    },
+    {
+      "word": "nome",
+      "meaning": "name"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "prazer",
+      "meaning": "nice to meet you (pleasure)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "que",
+      "meaning": "what"
+    },
+    {
+      "word": "faz",
+      "meaning": "you do (from fazer)"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "professora",
+      "meaning": "teacher (woman)"
+    },
+    {
+      "word": "trabalho",
+      "meaning": "I work (from trabalhar)"
+    },
+    {
+      "word": "numa",
+      "meaning": "in a, at a (em + uma)"
+    },
+    {
+      "word": "escola",
+      "meaning": "school"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "trabalha",
+      "meaning": "you work (from trabalhar)"
+    },
+    {
+      "word": "engenheiro",
+      "meaning": "engineer (man)"
+    },
+    {
+      "word": "num",
+      "meaning": "in a, at a (em + um)"
+    },
+    {
+      "word": "escritório",
+      "meaning": "office"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "seu",
+      "meaning": "your"
+    },
+    {
+      "word": "telefone",
+      "meaning": "phone number, phone"
+    },
+    {
+      "word": "desculpe",
+      "meaning": "sorry, excuse me"
+    },
+    {
+      "word": "pode",
+      "meaning": "can you (from poder)"
+    },
+    {
+      "word": "repetir",
+      "meaning": "to repeat"
+    },
+    {
+      "word": "por",
+      "meaning": "for (por favor = please)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor (por favor = please)"
+    },
+    {
+      "word": "escrever",
+      "meaning": "to write"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, very much"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "tchau",
+      "meaning": "bye"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "este",
+      "meaning": "this (masculine)"
+    },
+    {
+      "word": "amigo",
+      "meaning": "friend (man)"
+    },
+    {
+      "word": "igualmente",
+      "meaning": "likewise"
+    },
+    {
+      "word": "médica",
+      "meaning": "doctor (woman)"
+    },
+    {
+      "word": "hospital",
+      "meaning": "hospital"
+    },
+    {
+      "word": "a",
+      "meaning": "to, at (a que horas = at what time; de segunda a sexta = Monday to Friday); in a gente = we"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours, o'clock (a que horas = what time)"
+    },
+    {
+      "word": "começa",
+      "meaning": "you start (from começar)"
+    },
+    {
+      "word": "começo",
+      "meaning": "I start (from começar)"
+    },
+    {
+      "word": "às",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "sete",
+      "meaning": "seven"
+    },
+    {
+      "word": "termino",
+      "meaning": "I finish (from terminar)"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "em",
+      "meaning": "in, at"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "almoço",
+      "meaning": "I have lunch (from almoçar)"
+    },
+    {
+      "word": "ao",
+      "meaning": "at (a + o)"
+    },
+    {
+      "word": "meio-dia",
+      "meaning": "noon"
+    },
+    {
+      "word": "de",
+      "meaning": "from"
+    },
+    {
+      "word": "segunda",
+      "meaning": "Monday (short for segunda-feira)"
+    },
+    {
+      "word": "sexta",
+      "meaning": "Friday (short for sexta-feira)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have, to drink"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee; café"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, at the (em + o)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "não",
+      "meaning": "not, no"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from poder)"
+    },
+    {
+      "word": "dez",
+      "meaning": "ten"
+    },
+    {
+      "word": "combinado",
+      "meaning": "deal, agreed"
+    },
+    {
+      "word": "gente",
+      "meaning": "people (a gente = we)"
+    },
+    {
+      "word": "se",
+      "meaning": "each other (a gente se encontra = we meet)"
+    },
+    {
+      "word": "encontra",
+      "meaning": "meets (from encontrar)"
+    },
+    {
+      "word": "até",
+      "meaning": "until (até sábado = see you Saturday)"
+    }
+  ]
+}

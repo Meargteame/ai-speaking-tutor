@@ -1,0 +1,497 @@
+{
+  "unit": 20,
+  "stories": [
+    {
+      "title": "Ana's Trip to Portugal",
+      "intro": "Pedro meets Ana after her vacation and asks her about the trip.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! Aonde você foi?",
+          "en": "Hi, Ana! Where did you go?"
+        },
+        {
+          "who": "Ana",
+          "es": "Oi, Pedro! Eu viajei para Portugal.",
+          "en": "Hi, Pedro! I traveled to Portugal."
+        },
+        {
+          "who": "Pedro",
+          "es": "Que legal! Você foi de avião?",
+          "en": "How cool! Did you go by plane?"
+        },
+        {
+          "who": "Ana",
+          "es": "Fui de avião. O voo atrasou.",
+          "en": "I went by plane. The flight was delayed."
+        },
+        {
+          "who": "Pedro",
+          "es": "Que pena! E depois?",
+          "en": "What a shame! And then?"
+        },
+        {
+          "who": "Ana",
+          "es": "Primeiro fomos a Lisboa. Depois visitamos o Porto.",
+          "en": "First we went to Lisbon. Then we visited Porto."
+        },
+        {
+          "who": "Pedro",
+          "es": "Como foi?",
+          "en": "How was it?"
+        },
+        {
+          "who": "Ana",
+          "es": "Perdi a mala no Porto!",
+          "en": "I lost my suitcase in Porto!"
+        },
+        {
+          "who": "Pedro",
+          "es": "E no final?",
+          "en": "And in the end?"
+        },
+        {
+          "who": "Ana",
+          "es": "No final, foi ótimo. Eu adorei a viagem.",
+          "en": "In the end, it was great. I loved the trip."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Ana travel?",
+          "options": [
+            "To Portugal",
+            "To Salvador",
+            "To London"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What happened to the flight?",
+          "options": [
+            "It was canceled",
+            "It was early",
+            "It was delayed"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Ana lose?",
+          "options": [
+            "Her passport",
+            "Her suitcase",
+            "Her phone"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where did Ana go first?",
+          "options": [
+            "To Lisbon",
+            "To Porto",
+            "To Rio"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Rain in Salvador",
+      "intro": "Ana asks Pedro about his trip to Salvador, and it was not a good one.",
+      "hero": "Pedro",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Oi, Pedro! Como vai você?",
+          "en": "Hi, Pedro! How are you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Bem, obrigado. Eu fui a Salvador.",
+          "en": "Fine, thanks. I went to Salvador."
+        },
+        {
+          "who": "Ana",
+          "es": "Que legal! Quando você foi?",
+          "en": "How cool! When did you go?"
+        },
+        {
+          "who": "Pedro",
+          "es": "No sábado. Fui com a minha família.",
+          "en": "On Saturday. I went with my family."
+        },
+        {
+          "who": "Ana",
+          "es": "Você foi de avião?",
+          "en": "Did you go by plane?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Não, fui de ônibus. Fiquei num hotel.",
+          "en": "No, I went by bus. I stayed in a hotel."
+        },
+        {
+          "who": "Ana",
+          "es": "Como foi?",
+          "en": "How was it?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Não foi muito bom. Choveu o tempo todo.",
+          "en": "It wasn't very good. It rained the whole time."
+        },
+        {
+          "who": "Ana",
+          "es": "Que pena! Você foi à praia?",
+          "en": "What a shame! Did you go to the beach?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Não. E o hotel não foi muito bom.",
+          "en": "No. And the hotel wasn't very good."
+        },
+        {
+          "who": "Ana",
+          "es": "E depois?",
+          "en": "And then?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Depois fiquei doente.",
+          "en": "Then I got sick."
+        },
+        {
+          "who": "Ana",
+          "es": "Que pena! Vamos à praia no sábado?",
+          "en": "What a shame! Shall we go to the beach on Saturday?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Claro, vamos! Onde a gente se encontra?",
+          "en": "Sure, let's go! Where do we meet?"
+        },
+        {
+          "who": "Ana",
+          "es": "Na estação, às oito. Combinado!",
+          "en": "At the station, at eight. It's a deal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How did Pedro travel to Salvador?",
+          "options": [
+            "By plane",
+            "By bus",
+            "By car"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was the weather like in Salvador?",
+          "options": [
+            "It rained the whole time",
+            "It was sunny every day",
+            "It was very cold"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who did Pedro go with?",
+          "options": [
+            "With Ana",
+            "Alone",
+            "With his family"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will Ana and Pedro meet on Saturday?",
+          "options": [
+            "At the hotel",
+            "At the station",
+            "At the museum"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "aonde",
+      "meaning": "where (to)"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "foi",
+      "meaning": "went / was (from ir / ser)"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "viajei",
+      "meaning": "I traveled (from viajar)"
+    },
+    {
+      "word": "para",
+      "meaning": "to"
+    },
+    {
+      "word": "portugal",
+      "meaning": "Portugal"
+    },
+    {
+      "word": "que",
+      "meaning": "how, what (in exclamations)"
+    },
+    {
+      "word": "legal",
+      "meaning": "cool, nice"
+    },
+    {
+      "word": "de",
+      "meaning": "by (de avião, by plane)"
+    },
+    {
+      "word": "avião",
+      "meaning": "plane"
+    },
+    {
+      "word": "fui",
+      "meaning": "I went (from ir)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "voo",
+      "meaning": "flight"
+    },
+    {
+      "word": "atrasou",
+      "meaning": "was delayed (from atrasar)"
+    },
+    {
+      "word": "pena",
+      "meaning": "shame, pity"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "depois",
+      "meaning": "then, after"
+    },
+    {
+      "word": "primeiro",
+      "meaning": "first"
+    },
+    {
+      "word": "fomos",
+      "meaning": "we went (from ir)"
+    },
+    {
+      "word": "a",
+      "meaning": "to; the (feminine)"
+    },
+    {
+      "word": "lisboa",
+      "meaning": "Lisbon"
+    },
+    {
+      "word": "visitamos",
+      "meaning": "we visited (from visitar)"
+    },
+    {
+      "word": "porto",
+      "meaning": "Porto (a city in Portugal)"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "perdi",
+      "meaning": "I lost (from perder)"
+    },
+    {
+      "word": "mala",
+      "meaning": "suitcase"
+    },
+    {
+      "word": "no",
+      "meaning": "in the, on the (em + o)"
+    },
+    {
+      "word": "final",
+      "meaning": "end"
+    },
+    {
+      "word": "ótimo",
+      "meaning": "great"
+    },
+    {
+      "word": "adorei",
+      "meaning": "I loved (from adorar)"
+    },
+    {
+      "word": "viagem",
+      "meaning": "trip"
+    },
+    {
+      "word": "vai",
+      "meaning": "goes, are (from ir; como vai, how are you)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "salvador",
+      "meaning": "Salvador (a city in Brazil)"
+    },
+    {
+      "word": "quando",
+      "meaning": "when"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "família",
+      "meaning": "family"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "ônibus",
+      "meaning": "bus"
+    },
+    {
+      "word": "fiquei",
+      "meaning": "I stayed / I got (from ficar)"
+    },
+    {
+      "word": "num",
+      "meaning": "in a (em + um)"
+    },
+    {
+      "word": "hotel",
+      "meaning": "hotel"
+    },
+    {
+      "word": "muito",
+      "meaning": "very"
+    },
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "choveu",
+      "meaning": "it rained (from chover)"
+    },
+    {
+      "word": "tempo",
+      "meaning": "time"
+    },
+    {
+      "word": "todo",
+      "meaning": "whole, all"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "praia",
+      "meaning": "beach"
+    },
+    {
+      "word": "doente",
+      "meaning": "sick"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's go, shall we (from ir)"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course, sure"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "gente",
+      "meaning": "a gente, we"
+    },
+    {
+      "word": "se",
+      "meaning": "each other (se encontra, meet)"
+    },
+    {
+      "word": "encontra",
+      "meaning": "meet (from encontrar)"
+    },
+    {
+      "word": "na",
+      "meaning": "at the, in the (em + a)"
+    },
+    {
+      "word": "estação",
+      "meaning": "station"
+    },
+    {
+      "word": "às",
+      "meaning": "at (for times)"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "combinado",
+      "meaning": "it's a deal, agreed"
+    }
+  ]
+}

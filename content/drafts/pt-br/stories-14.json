@@ -1,0 +1,491 @@
+{
+  "unit": 14,
+  "stories": [
+    {
+      "title": "A Blue T-shirt",
+      "intro": "Ana walks into a clothing store and looks for a T-shirt.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Vendedora",
+          "es": "Boa tarde! Tudo bem?",
+          "en": "Good afternoon! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tudo bem, obrigada. Queria uma camiseta.",
+          "en": "I'm fine, thanks. I would like a T-shirt."
+        },
+        {
+          "who": "Vendedora",
+          "es": "Qual é o seu tamanho?",
+          "en": "What is your size?"
+        },
+        {
+          "who": "Ana",
+          "es": "Meu tamanho é M. Tem em azul?",
+          "en": "My size is M. Do you have it in blue?"
+        },
+        {
+          "who": "Vendedora",
+          "es": "Tem, sim. Esta é azul.",
+          "en": "Yes, we do. This one is blue."
+        },
+        {
+          "who": "Ana",
+          "es": "Quanto custa essa camiseta?",
+          "en": "How much is that T-shirt?"
+        },
+        {
+          "who": "Vendedora",
+          "es": "Custa vinte reais.",
+          "en": "It costs twenty reais."
+        },
+        {
+          "who": "Ana",
+          "es": "É barato! Posso experimentar?",
+          "en": "That's cheap! Can I try it on?"
+        },
+        {
+          "who": "Vendedora",
+          "es": "Claro. O provador fica à direita.",
+          "en": "Of course. The fitting room is on the right."
+        },
+        {
+          "who": "Ana",
+          "es": "Ficou bom! Vou levar esta. Posso pagar com Pix?",
+          "en": "It fits well! I'll take this one. Can I pay with Pix?"
+        },
+        {
+          "who": "Vendedora",
+          "es": "Pode, sim. Muito obrigada!",
+          "en": "Yes, you can. Thank you very much!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ana want to buy?",
+          "options": [
+            "A jacket",
+            "A T-shirt",
+            "A dress"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What color does Ana ask for?",
+          "options": [
+            "Blue",
+            "Black",
+            "Red"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the fitting room?",
+          "options": [
+            "On the left",
+            "Upstairs",
+            "On the right"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Ana pay?",
+          "options": [
+            "In cash",
+            "With Pix",
+            "With a card"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Jacket for Pedro",
+      "intro": "It is cold, so Pedro goes with Ana to a store to buy a jacket.",
+      "hero": "Pedro",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Boa tarde! Queria uma jaqueta.",
+          "en": "Good afternoon! I would like a jacket."
+        },
+        {
+          "who": "Vendedor",
+          "es": "Qual é o seu tamanho?",
+          "en": "What is your size?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Meu tamanho é M. Tem em preto?",
+          "en": "My size is M. Do you have it in black?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Tem, sim. Aqui está.",
+          "en": "Yes, we do. Here it is."
+        },
+        {
+          "who": "Pedro",
+          "es": "Posso experimentar? Onde fica o provador?",
+          "en": "Can I try it on? Where is the fitting room?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "O provador fica à esquerda.",
+          "en": "The fitting room is on the left."
+        },
+        {
+          "who": "Ana",
+          "es": "Ficou boa, Pedro?",
+          "en": "Does it fit, Pedro?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Não, ficou pequena. Tem um tamanho maior?",
+          "en": "No, it's too small. Do you have a bigger size?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Tem, sim. Aqui está.",
+          "en": "Yes, we do. Here it is."
+        },
+        {
+          "who": "Pedro",
+          "es": "Ficou boa! Quanto custa essa jaqueta?",
+          "en": "This one fits! How much is this jacket?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Custa cem reais.",
+          "en": "It costs a hundred reais."
+        },
+        {
+          "who": "Pedro",
+          "es": "É muito caro! Tem mais barato?",
+          "en": "That's very expensive! Do you have anything cheaper?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Tem, sim. Esta jaqueta azul custa cinquenta reais.",
+          "en": "Yes, we do. This blue jacket costs fifty reais."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu gosto dessa, Pedro. Ela é mais barata.",
+          "en": "I like that one, Pedro. It's cheaper."
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu também gosto. Vou levar esta!",
+          "en": "I like it too. I'll take this one!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What size does Pedro first say he is?",
+          "options": [
+            "M",
+            "S",
+            "L"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What was wrong with the first jacket?",
+          "options": [
+            "It was too big",
+            "It was too small",
+            "It was dirty"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much does the blue jacket cost?",
+          "options": [
+            "A hundred reais",
+            "Twenty reais",
+            "Fifty reais"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the fitting room?",
+          "options": [
+            "On the left",
+            "On the right",
+            "Next to the door"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Vendedora",
+      "gender": "f"
+    },
+    {
+      "name": "Vendedor",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "boa",
+      "meaning": "good (feminine); fits well (ficou boa)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / fine)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "camiseta",
+      "meaning": "T-shirt (a camiseta)"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "seu",
+      "meaning": "your"
+    },
+    {
+      "word": "tamanho",
+      "meaning": "size (o tamanho)"
+    },
+    {
+      "word": "meu",
+      "meaning": "my"
+    },
+    {
+      "word": "m",
+      "meaning": "M, medium (clothing size)"
+    },
+    {
+      "word": "tem",
+      "meaning": "do you have, there is (from ter)"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "azul",
+      "meaning": "blue"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "esta",
+      "meaning": "this (one), feminine"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "custa",
+      "meaning": "costs (from custar)"
+    },
+    {
+      "word": "essa",
+      "meaning": "that, this (feminine)"
+    },
+    {
+      "word": "vinte",
+      "meaning": "twenty"
+    },
+    {
+      "word": "reais",
+      "meaning": "reais (Brazilian money)"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "barata",
+      "meaning": "cheap (feminine)"
+    },
+    {
+      "word": "posso",
+      "meaning": "can I (from poder)"
+    },
+    {
+      "word": "pode",
+      "meaning": "you can (from poder)"
+    },
+    {
+      "word": "experimentar",
+      "meaning": "to try on"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course"
+    },
+    {
+      "word": "provador",
+      "meaning": "fitting room (o provador)"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "à",
+      "meaning": "to the, on the (a + a)"
+    },
+    {
+      "word": "direita",
+      "meaning": "right (à direita = on the right)"
+    },
+    {
+      "word": "esquerda",
+      "meaning": "left (à esquerda = on the left)"
+    },
+    {
+      "word": "ficou",
+      "meaning": "it fits, it turned out (from ficar)"
+    },
+    {
+      "word": "bom",
+      "meaning": "good; fits well (ficou bom)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I'm going to (from ir)"
+    },
+    {
+      "word": "levar",
+      "meaning": "to take, to buy"
+    },
+    {
+      "word": "pagar",
+      "meaning": "to pay"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "pix",
+      "meaning": "Pix (Brazilian instant payment)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, very much"
+    },
+    {
+      "word": "jaqueta",
+      "meaning": "jacket (a jaqueta)"
+    },
+    {
+      "word": "preto",
+      "meaning": "black"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar)"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "pequena",
+      "meaning": "small (feminine)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "maior",
+      "meaning": "bigger"
+    },
+    {
+      "word": "cem",
+      "meaning": "a hundred"
+    },
+    {
+      "word": "caro",
+      "meaning": "expensive"
+    },
+    {
+      "word": "mais",
+      "meaning": "more (mais barato = cheaper)"
+    },
+    {
+      "word": "cinquenta",
+      "meaning": "fifty"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "gosto",
+      "meaning": "I like (from gostar)"
+    },
+    {
+      "word": "dessa",
+      "meaning": "of that one (de + essa)"
+    },
+    {
+      "word": "ela",
+      "meaning": "she, it"
+    },
+    {
+      "word": "também",
+      "meaning": "too, also"
+    }
+  ]
+}

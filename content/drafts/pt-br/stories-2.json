@@ -1,0 +1,427 @@
+{
+  "unit": 2,
+  "stories": [
+    {
+      "title": "Coffee in the Morning",
+      "intro": "Ana stops at a small café in the morning for breakfast.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Garçom",
+          "es": "Bom dia! Tudo bem?",
+          "en": "Good morning! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tudo bem, e você?",
+          "en": "I'm fine, and you?"
+        },
+        {
+          "who": "Garçom",
+          "es": "Bem, obrigado.",
+          "en": "Fine, thank you."
+        },
+        {
+          "who": "Ana",
+          "es": "Um café, por favor. E um pão de queijo.",
+          "en": "A coffee, please. And a cheese bread."
+        },
+        {
+          "who": "Garçom",
+          "es": "Aqui está.",
+          "en": "Here you go."
+        },
+        {
+          "who": "Ana",
+          "es": "Muito obrigada. Quanto é?",
+          "en": "Thank you very much. How much is it?"
+        },
+        {
+          "who": "Garçom",
+          "es": "São cinco reais.",
+          "en": "It's five reais."
+        },
+        {
+          "who": "Ana",
+          "es": "Posso pagar com cartão?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "who": "Garçom",
+          "es": "Com cartão? Em dinheiro, por favor.",
+          "en": "By card? In cash, please."
+        },
+        {
+          "who": "Ana",
+          "es": "Aqui está. Cinco reais.",
+          "en": "Here you go. Five reais."
+        },
+        {
+          "who": "Garçom",
+          "es": "Muito obrigado! Tchau!",
+          "en": "Thank you very much! Bye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ana order?",
+          "options": [
+            "A coffee and a cheese bread",
+            "A tea and a salad",
+            "An orange juice"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much does Ana pay?",
+          "options": [
+            "Twelve reais",
+            "Five reais",
+            "Two reais"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Ana pay in the end?",
+          "options": [
+            "By card",
+            "With Pix",
+            "In cash"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time of day is it?",
+          "options": [
+            "Night",
+            "Morning",
+            "Afternoon"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "The Expensive Cake",
+      "intro": "Ana and Pedro have an afternoon snack at a café.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Atendente",
+          "es": "Boa tarde! Tudo bem?",
+          "en": "Good afternoon! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tudo bem, e você?",
+          "en": "I'm fine, and you?"
+        },
+        {
+          "who": "Atendente",
+          "es": "Bem, obrigada.",
+          "en": "Fine, thank you."
+        },
+        {
+          "who": "Ana",
+          "es": "Queria um suco de laranja, por favor.",
+          "en": "I would like an orange juice, please."
+        },
+        {
+          "who": "Pedro",
+          "es": "E para mim, um café.",
+          "en": "And for me, a coffee."
+        },
+        {
+          "who": "Ana",
+          "es": "Quanto custa um pedaço de bolo?",
+          "en": "How much is a piece of cake?"
+        },
+        {
+          "who": "Atendente",
+          "es": "Custa doze reais.",
+          "en": "It costs twelve reais."
+        },
+        {
+          "who": "Ana",
+          "es": "Doze reais? É muito caro!",
+          "en": "Twelve reais? That's very expensive!"
+        },
+        {
+          "who": "Pedro",
+          "es": "E um pão de queijo? Quanto é?",
+          "en": "And a cheese bread? How much is it?"
+        },
+        {
+          "who": "Atendente",
+          "es": "Custa cinco reais.",
+          "en": "It costs five reais."
+        },
+        {
+          "who": "Ana",
+          "es": "É barato! Queria um pão de queijo.",
+          "en": "That's cheap! I would like a cheese bread."
+        },
+        {
+          "who": "Pedro",
+          "es": "A conta, por favor.",
+          "en": "The check, please."
+        },
+        {
+          "who": "Atendente",
+          "es": "Um suco, um café e um pão de queijo. São doze reais.",
+          "en": "A juice, a coffee and a cheese bread. That's twelve reais."
+        },
+        {
+          "who": "Pedro",
+          "es": "Posso pagar com cartão? Aqui está.",
+          "en": "Can I pay by card? Here you go."
+        },
+        {
+          "who": "Ana",
+          "es": "Muito obrigada, Pedro!",
+          "en": "Thank you so much, Pedro!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Ana order to drink?",
+          "options": [
+            "A coffee",
+            "A tea",
+            "An orange juice"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why doesn't Ana order the cake?",
+          "options": [
+            "It is very expensive",
+            "She doesn't like cake",
+            "The café has no cake"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is a cheese bread?",
+          "options": [
+            "Twelve reais",
+            "Five reais",
+            "Ten reais"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who pays, and how?",
+          "options": [
+            "Ana, in cash",
+            "Ana, with Pix",
+            "Pedro, by card"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Garçom",
+      "gender": "m"
+    },
+    {
+      "name": "Atendente",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / all good)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee"
+    },
+    {
+      "word": "por",
+      "meaning": "for, by (por favor = please)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor (por favor = please)"
+    },
+    {
+      "word": "pão",
+      "meaning": "bread (pão de queijo = cheese bread)"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "queijo",
+      "meaning": "cheese"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar); aqui está = here you go"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, very much"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "são",
+      "meaning": "are (from ser); são cinco reais = it's five reais"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "reais",
+      "meaning": "reais (Brazilian money, plural of real)"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from poder)"
+    },
+    {
+      "word": "pagar",
+      "meaning": "to pay"
+    },
+    {
+      "word": "com",
+      "meaning": "with, by"
+    },
+    {
+      "word": "cartão",
+      "meaning": "card"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "dinheiro",
+      "meaning": "money, cash"
+    },
+    {
+      "word": "tchau",
+      "meaning": "bye"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "suco",
+      "meaning": "juice"
+    },
+    {
+      "word": "laranja",
+      "meaning": "orange"
+    },
+    {
+      "word": "para",
+      "meaning": "for"
+    },
+    {
+      "word": "mim",
+      "meaning": "me (after para)"
+    },
+    {
+      "word": "custa",
+      "meaning": "it costs (from custar)"
+    },
+    {
+      "word": "pedaço",
+      "meaning": "piece"
+    },
+    {
+      "word": "bolo",
+      "meaning": "cake"
+    },
+    {
+      "word": "doze",
+      "meaning": "twelve"
+    },
+    {
+      "word": "caro",
+      "meaning": "expensive"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "conta",
+      "meaning": "check, bill"
+    }
+  ]
+}

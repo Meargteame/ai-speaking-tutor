@@ -1,0 +1,487 @@
+{
+  "unit": 16,
+  "stories": [
+    {
+      "title": "A Headache",
+      "intro": "Ana goes into a pharmacy because she has a headache.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Farmacêutico",
+          "es": "Bom dia, tudo bem?",
+          "en": "Good morning, how are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não estou me sentindo bem. Estou com dor de cabeça.",
+          "en": "I'm not feeling well. I have a headache."
+        },
+        {
+          "who": "Farmacêutico",
+          "es": "Desde quando?",
+          "en": "Since when?"
+        },
+        {
+          "who": "Ana",
+          "es": "Desde hoje de manhã. Tem algo para dor de cabeça?",
+          "en": "Since this morning. Do you have something for a headache?"
+        },
+        {
+          "who": "Farmacêutico",
+          "es": "Tem, sim. Aqui está.",
+          "en": "Yes, we do. Here it is."
+        },
+        {
+          "who": "Ana",
+          "es": "Preciso de receita?",
+          "en": "Do I need a prescription?"
+        },
+        {
+          "who": "Farmacêutico",
+          "es": "Não precisa de receita.",
+          "en": "You don't need a prescription."
+        },
+        {
+          "who": "Ana",
+          "es": "Quantas vezes por dia?",
+          "en": "How many times a day?"
+        },
+        {
+          "who": "Farmacêutico",
+          "es": "Um comprimido três vezes por dia.",
+          "en": "One pill three times a day."
+        },
+        {
+          "who": "Ana",
+          "es": "Muito obrigada. Quanto é?",
+          "en": "Thank you very much. How much is it?"
+        },
+        {
+          "who": "Farmacêutico",
+          "es": "São doze reais.",
+          "en": "It's twelve reais."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with Ana?",
+          "options": [
+            "She has a headache.",
+            "She has a toothache.",
+            "Her leg hurts."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Since when has Ana felt bad?",
+          "options": [
+            "Since yesterday",
+            "Since this morning",
+            "Since Monday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Does Ana need a prescription?",
+          "options": [
+            "Yes, from a doctor",
+            "Yes, from the hospital",
+            "No, she doesn't"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much does the medicine cost?",
+          "options": [
+            "Five reais",
+            "Twelve reais",
+            "One hundred reais"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "At the Doctor's",
+      "intro": "Ana has the flu and goes to see a doctor.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Médico",
+          "es": "Boa tarde. Como você está se sentindo?",
+          "en": "Good afternoon. How are you feeling?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não estou me sentindo bem. Estou gripada.",
+          "en": "I'm not feeling well. I have the flu."
+        },
+        {
+          "who": "Médico",
+          "es": "Está com febre?",
+          "en": "Do you have a fever?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sim, estou com febre e com tosse.",
+          "en": "Yes, I have a fever and a cough."
+        },
+        {
+          "who": "Médico",
+          "es": "Desde quando?",
+          "en": "Since when?"
+        },
+        {
+          "who": "Ana",
+          "es": "Estou doente desde ontem.",
+          "en": "I've been sick since yesterday."
+        },
+        {
+          "who": "Médico",
+          "es": "Está com dor de garganta?",
+          "en": "Do you have a sore throat?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sim, e dói a barriga também.",
+          "en": "Yes, and my stomach hurts too."
+        },
+        {
+          "who": "Médico",
+          "es": "Onde dói?",
+          "en": "Where does it hurt?"
+        },
+        {
+          "who": "Ana",
+          "es": "Dói aqui. Dói muito.",
+          "en": "It hurts here. It hurts a lot."
+        },
+        {
+          "who": "Médico",
+          "es": "Você precisa de um remédio para tosse.",
+          "en": "You need a cough medicine."
+        },
+        {
+          "who": "Ana",
+          "es": "Preciso de receita?",
+          "en": "Do I need a prescription?"
+        },
+        {
+          "who": "Médico",
+          "es": "Precisa, sim. Aqui está. Um comprimido três vezes por dia.",
+          "en": "Yes, you do. Here it is. One pill three times a day."
+        },
+        {
+          "who": "Ana",
+          "es": "Posso trabalhar amanhã?",
+          "en": "Can I work tomorrow?"
+        },
+        {
+          "who": "Médico",
+          "es": "Amanhã não. Você trabalha na segunda-feira.",
+          "en": "Not tomorrow. You'll work on Monday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Ana feel?",
+          "options": [
+            "She feels great.",
+            "She has the flu.",
+            "She is only hungry."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Since when has Ana been sick?",
+          "options": [
+            "Since yesterday",
+            "Since last month",
+            "Since this evening"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What else hurts besides her throat?",
+          "options": [
+            "Her tooth",
+            "Her leg",
+            "Her stomach"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When can Ana go back to work?",
+          "options": [
+            "Tomorrow",
+            "On Monday",
+            "Never"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Farmacêutico",
+      "gender": "m"
+    },
+    {
+      "name": "Médico",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "me",
+      "meaning": "myself"
+    },
+    {
+      "word": "se",
+      "meaning": "yourself (está se sentindo = are you feeling)"
+    },
+    {
+      "word": "sentindo",
+      "meaning": "feeling (from sentir)"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "dor",
+      "meaning": "pain, ache"
+    },
+    {
+      "word": "de",
+      "meaning": "of, from"
+    },
+    {
+      "word": "cabeça",
+      "meaning": "head"
+    },
+    {
+      "word": "desde",
+      "meaning": "since"
+    },
+    {
+      "word": "quando",
+      "meaning": "when"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "manhã",
+      "meaning": "morning"
+    },
+    {
+      "word": "tem",
+      "meaning": "there is, do you have (from ter)"
+    },
+    {
+      "word": "algo",
+      "meaning": "something"
+    },
+    {
+      "word": "para",
+      "meaning": "for"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "está",
+      "meaning": "is, are (from estar)"
+    },
+    {
+      "word": "preciso",
+      "meaning": "I need (from precisar)"
+    },
+    {
+      "word": "receita",
+      "meaning": "prescription"
+    },
+    {
+      "word": "precisa",
+      "meaning": "you need, it is needed (from precisar)"
+    },
+    {
+      "word": "quantas",
+      "meaning": "how many"
+    },
+    {
+      "word": "vezes",
+      "meaning": "times"
+    },
+    {
+      "word": "por",
+      "meaning": "per, a"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one"
+    },
+    {
+      "word": "comprimido",
+      "meaning": "pill, tablet"
+    },
+    {
+      "word": "três",
+      "meaning": "three"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "são",
+      "meaning": "are (from ser)"
+    },
+    {
+      "word": "doze",
+      "meaning": "twelve"
+    },
+    {
+      "word": "reais",
+      "meaning": "reais (Brazilian money)"
+    },
+    {
+      "word": "boa",
+      "meaning": "good"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "gripada",
+      "meaning": "sick with the flu (woman)"
+    },
+    {
+      "word": "febre",
+      "meaning": "fever"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tosse",
+      "meaning": "cough"
+    },
+    {
+      "word": "doente",
+      "meaning": "sick"
+    },
+    {
+      "word": "ontem",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "garganta",
+      "meaning": "throat"
+    },
+    {
+      "word": "dói",
+      "meaning": "it hurts (from doer)"
+    },
+    {
+      "word": "a",
+      "meaning": "the"
+    },
+    {
+      "word": "barriga",
+      "meaning": "stomach, belly"
+    },
+    {
+      "word": "também",
+      "meaning": "too, also"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "remédio",
+      "meaning": "medicine"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from poder)"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "trabalha",
+      "meaning": "you work (from trabalhar)"
+    },
+    {
+      "word": "na",
+      "meaning": "on the, in the (em + a)"
+    },
+    {
+      "word": "segunda-feira",
+      "meaning": "Monday"
+    }
+  ]
+}

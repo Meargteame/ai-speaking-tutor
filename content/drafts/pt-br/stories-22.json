@@ -1,0 +1,518 @@
+{
+  "unit": 22,
+  "stories": [
+    {
+      "title": "Booking an Appointment",
+      "intro": "Ana calls a clinic to book an appointment.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Lúcia",
+          "es": "Alô, bom dia!",
+          "en": "Hello, good morning!"
+        },
+        {
+          "who": "Ana",
+          "es": "Bom dia! Queria marcar uma consulta.",
+          "en": "Good morning! I would like to book an appointment."
+        },
+        {
+          "who": "Lúcia",
+          "es": "Claro. Qual é o seu nome?",
+          "en": "Of course. What is your name?"
+        },
+        {
+          "who": "Ana",
+          "es": "Meu nome é Ana Souza.",
+          "en": "My name is Ana Souza."
+        },
+        {
+          "who": "Lúcia",
+          "es": "Na segunda, às dez horas está bom?",
+          "en": "Is Monday at ten o'clock good?"
+        },
+        {
+          "who": "Ana",
+          "es": "Na segunda eu trabalho. Tem horário amanhã?",
+          "en": "On Monday I work. Is there a time tomorrow?"
+        },
+        {
+          "who": "Lúcia",
+          "es": "Amanhã tem, sim. Às duas?",
+          "en": "Yes, there is one tomorrow. At two?"
+        },
+        {
+          "who": "Ana",
+          "es": "Às duas está bom.",
+          "en": "Two o'clock is good."
+        },
+        {
+          "who": "Lúcia",
+          "es": "Combinado! Até amanhã, Ana.",
+          "en": "Deal! See you tomorrow, Ana."
+        },
+        {
+          "who": "Ana",
+          "es": "Muito obrigada! Tchau.",
+          "en": "Thank you very much! Bye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does Ana call?",
+          "options": [
+            "To book an appointment",
+            "To book a table",
+            "To open a bank account"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Ana's full name?",
+          "options": [
+            "Ana Marta",
+            "Ana Souza",
+            "Ana Lúcia"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Ana come on Monday?",
+          "options": [
+            "She is sick",
+            "She is traveling",
+            "She works"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When is Ana's appointment?",
+          "options": [
+            "Monday at ten",
+            "Tomorrow at two",
+            "Today at eight"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Message for Dona Marta",
+      "intro": "Ana calls an office to speak with Dona Marta about something urgent.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Carlos",
+          "es": "Alô, bom dia!",
+          "en": "Hello, good morning!"
+        },
+        {
+          "who": "Ana",
+          "es": "Bom dia! Posso falar com a dona Marta?",
+          "en": "Good morning! May I speak with Dona Marta?"
+        },
+        {
+          "who": "Carlos",
+          "es": "Quem fala?",
+          "en": "Who's calling?"
+        },
+        {
+          "who": "Ana",
+          "es": "Aqui é a Ana Souza.",
+          "en": "This is Ana Souza."
+        },
+        {
+          "who": "Carlos",
+          "es": "Um momento, vou transferir.",
+          "en": "One moment, I'll transfer you."
+        },
+        {
+          "who": "Carlos",
+          "es": "Desculpe, Ana. Ela não está.",
+          "en": "Sorry, Ana. She isn't in."
+        },
+        {
+          "who": "Ana",
+          "es": "Que pena! É urgente.",
+          "en": "What a shame! It's urgent."
+        },
+        {
+          "who": "Carlos",
+          "es": "Quer deixar um recado?",
+          "en": "Do you want to leave a message?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sim. Peça para ela me ligar, por favor.",
+          "en": "Yes. Please ask her to call me."
+        },
+        {
+          "who": "Carlos",
+          "es": "Pode falar mais devagar?",
+          "en": "Can you speak more slowly?"
+        },
+        {
+          "who": "Ana",
+          "es": "Claro. Peça para ela me ligar hoje.",
+          "en": "Of course. Ask her to call me today."
+        },
+        {
+          "who": "Carlos",
+          "es": "Às três ela está aqui.",
+          "en": "She'll be here at three."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu ligo mais tarde, às três.",
+          "en": "I'll call later, at three."
+        },
+        {
+          "who": "Carlos",
+          "es": "Combinado! Tchau, Ana.",
+          "en": "Deal! Bye, Ana."
+        },
+        {
+          "who": "Ana",
+          "es": "Muito obrigada! Tchau.",
+          "en": "Thank you very much! Bye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who does Ana want to talk to?",
+          "options": [
+            "Carlos",
+            "Dona Marta",
+            "Pedro"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Carlos ask Ana to do?",
+          "options": [
+            "Speak more slowly",
+            "Write her e-mail",
+            "Come to the office"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana say about her call?",
+          "options": [
+            "It is cheap",
+            "It is funny",
+            "It is urgent"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What will Ana do?",
+          "options": [
+            "Send a package",
+            "Call again at three",
+            "Go to the bank"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lúcia",
+      "gender": "f"
+    },
+    {
+      "name": "Carlos",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "alô",
+      "meaning": "hello (on the phone)"
+    },
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "marcar",
+      "meaning": "to book, to schedule"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, an (feminine)"
+    },
+    {
+      "word": "consulta",
+      "meaning": "appointment (with a doctor)"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "seu",
+      "meaning": "your"
+    },
+    {
+      "word": "nome",
+      "meaning": "name"
+    },
+    {
+      "word": "meu",
+      "meaning": "my"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "souza",
+      "meaning": "Souza (a name)"
+    },
+    {
+      "word": "na",
+      "meaning": "on the, in the (em + a)"
+    },
+    {
+      "word": "segunda",
+      "meaning": "Monday (short for segunda-feira)"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "dez",
+      "meaning": "ten"
+    },
+    {
+      "word": "horas",
+      "meaning": "o'clock, hours"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar)"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "trabalho",
+      "meaning": "I work (from trabalhar)"
+    },
+    {
+      "word": "tem",
+      "meaning": "there is, has (from ter)"
+    },
+    {
+      "word": "horário",
+      "meaning": "time slot, opening"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "duas",
+      "meaning": "two (feminine); two o'clock"
+    },
+    {
+      "word": "combinado",
+      "meaning": "deal, agreed"
+    },
+    {
+      "word": "até",
+      "meaning": "until, see you"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, very much"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "tchau",
+      "meaning": "bye"
+    },
+    {
+      "word": "posso",
+      "meaning": "may I, can I (from poder)"
+    },
+    {
+      "word": "falar",
+      "meaning": "to speak"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "dona",
+      "meaning": "Mrs., title for a woman"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "quem",
+      "meaning": "who"
+    },
+    {
+      "word": "fala",
+      "meaning": "speaks (from falar)"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "momento",
+      "meaning": "moment"
+    },
+    {
+      "word": "vou",
+      "meaning": "I'm going to (from ir)"
+    },
+    {
+      "word": "transferir",
+      "meaning": "to transfer"
+    },
+    {
+      "word": "desculpe",
+      "meaning": "sorry, excuse me"
+    },
+    {
+      "word": "ela",
+      "meaning": "she, her"
+    },
+    {
+      "word": "não",
+      "meaning": "not, no"
+    },
+    {
+      "word": "que",
+      "meaning": "what (in exclamations)"
+    },
+    {
+      "word": "pena",
+      "meaning": "shame, pity"
+    },
+    {
+      "word": "urgente",
+      "meaning": "urgent"
+    },
+    {
+      "word": "quer",
+      "meaning": "do you want (from querer)"
+    },
+    {
+      "word": "deixar",
+      "meaning": "to leave"
+    },
+    {
+      "word": "recado",
+      "meaning": "message"
+    },
+    {
+      "word": "peça",
+      "meaning": "ask (from pedir)"
+    },
+    {
+      "word": "para",
+      "meaning": "to, for"
+    },
+    {
+      "word": "me",
+      "meaning": "me"
+    },
+    {
+      "word": "ligar",
+      "meaning": "to call (on the phone)"
+    },
+    {
+      "word": "por",
+      "meaning": "by, for (in por favor)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor (por favor = please)"
+    },
+    {
+      "word": "pode",
+      "meaning": "can you (from poder)"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "devagar",
+      "meaning": "slowly"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "três",
+      "meaning": "three"
+    },
+    {
+      "word": "ligo",
+      "meaning": "I call (from ligar)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "late (mais tarde = later)"
+    },
+    {
+      "word": "carlos",
+      "meaning": "Carlos (a name)"
+    },
+    {
+      "word": "lúcia",
+      "meaning": "Lúcia (a name)"
+    }
+  ]
+}

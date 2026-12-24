@@ -1,0 +1,529 @@
+{
+  "unit": 17,
+  "stories": [
+    {
+      "title": "Have You Had Lunch?",
+      "intro": "Pedro meets Ana in the afternoon, and they are both hungry.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! Tudo bem?",
+          "en": "Hi, Ana! How are things?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tudo bem, e você?",
+          "en": "Fine, and you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Bem, obrigado. Você já almoçou?",
+          "en": "Good, thanks. Have you had lunch yet?"
+        },
+        {
+          "who": "Ana",
+          "es": "Ainda não almocei. Estou com fome.",
+          "en": "I haven't had lunch yet. I'm hungry."
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu também não. Hoje eu acordei cedo.",
+          "en": "Me neither. Today I woke up early."
+        },
+        {
+          "who": "Ana",
+          "es": "Eu também. Eu tomei café, só isso.",
+          "en": "Me too. I had coffee, that's all."
+        },
+        {
+          "who": "Pedro",
+          "es": "Vamos ao café?",
+          "en": "Shall we go to the café?"
+        },
+        {
+          "who": "Ana",
+          "es": "Claro, vamos! Queria um pão de queijo.",
+          "en": "Sure, let's go! I would like a cheese bread."
+        },
+        {
+          "who": "Pedro",
+          "es": "Boa ideia! O café fica perto.",
+          "en": "Good idea! The café is close."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Has Ana had lunch?",
+          "options": [
+            "Yes, a sandwich",
+            "No, not yet",
+            "Yes, at the café"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Pedro do today?",
+          "options": [
+            "He woke up early",
+            "He went to the beach",
+            "He bought a car"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Ana have this morning?",
+          "options": [
+            "A salad",
+            "Orange juice",
+            "Only coffee"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where do they decide to go?",
+          "options": [
+            "To the café",
+            "To the museum",
+            "Home"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Good News",
+      "intro": "Ana meets her friends Júlia and Pedro and has something to tell them.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Júlia",
+          "es": "Oi, Ana! Como vai você?",
+          "en": "Hi, Ana! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Bem, obrigada. Tenho uma notícia!",
+          "en": "Good, thanks. I have some news!"
+        },
+        {
+          "who": "Júlia",
+          "es": "Que notícia?",
+          "en": "What news?"
+        },
+        {
+          "who": "Ana",
+          "es": "Consegui um emprego novo!",
+          "en": "I got a new job!"
+        },
+        {
+          "who": "Júlia",
+          "es": "Que ótimo! Onde você trabalha?",
+          "en": "That's great! Where do you work?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu trabalho numa escola. Eu sou professora.",
+          "en": "I work at a school. I'm a teacher."
+        },
+        {
+          "who": "Pedro",
+          "es": "Que legal! E eu comprei um carro novo.",
+          "en": "How cool! And I bought a new car."
+        },
+        {
+          "who": "Júlia",
+          "es": "Que ótimo! Ana, você já foi ao Rio?",
+          "en": "That's great! Ana, have you ever been to Rio?"
+        },
+        {
+          "who": "Ana",
+          "es": "Nunca fui ao Rio. Já fui a Salvador.",
+          "en": "I've never been to Rio. I've been to Salvador."
+        },
+        {
+          "who": "Pedro",
+          "es": "Vamos ao Rio no sábado? De carro!",
+          "en": "Shall we go to Rio on Saturday? By car!"
+        },
+        {
+          "who": "Ana",
+          "es": "Claro, vamos! Boa ideia!",
+          "en": "Sure, let's go! Good idea!"
+        },
+        {
+          "who": "Júlia",
+          "es": "Que pena! No sábado eu vou trabalhar.",
+          "en": "What a shame! On Saturday I'm going to work."
+        },
+        {
+          "who": "Pedro",
+          "es": "E no domingo? Você está livre?",
+          "en": "And on Sunday? Are you free?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Estou livre no domingo. Vamos, sim!",
+          "en": "I'm free on Sunday. Yes, let's go!"
+        },
+        {
+          "who": "Ana",
+          "es": "Combinado! Vamos ao Rio no domingo.",
+          "en": "Deal! We'll go to Rio on Sunday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Ana's news?",
+          "options": [
+            "She bought a car",
+            "She got a new job",
+            "She went to Rio"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Ana work now?",
+          "options": [
+            "In a hospital",
+            "In an office",
+            "In a school"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Pedro buy?",
+          "options": [
+            "A new car",
+            "A new apartment",
+            "A jacket"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When do they go to Rio?",
+          "options": [
+            "On Saturday",
+            "On Sunday",
+            "Tomorrow morning"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem: how are things / fine)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "já",
+      "meaning": "already, yet, ever"
+    },
+    {
+      "word": "almoçou",
+      "meaning": "had lunch (you, from almoçar)"
+    },
+    {
+      "word": "ainda",
+      "meaning": "still, yet"
+    },
+    {
+      "word": "não",
+      "meaning": "not, no"
+    },
+    {
+      "word": "almocei",
+      "meaning": "I had lunch (from almoçar)"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "com",
+      "meaning": "with (estou com fome: I'm hungry)"
+    },
+    {
+      "word": "fome",
+      "meaning": "hunger"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "também",
+      "meaning": "also, too (também não: neither)"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "acordei",
+      "meaning": "I woke up (from acordar)"
+    },
+    {
+      "word": "cedo",
+      "meaning": "early"
+    },
+    {
+      "word": "tomei",
+      "meaning": "I had, I drank (from tomar)"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee; café"
+    },
+    {
+      "word": "só",
+      "meaning": "only"
+    },
+    {
+      "word": "isso",
+      "meaning": "that"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's go, shall we go (from ir)"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o)"
+    },
+    {
+      "word": "claro",
+      "meaning": "of course, sure"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one"
+    },
+    {
+      "word": "pão",
+      "meaning": "bread (pão de queijo: cheese bread)"
+    },
+    {
+      "word": "de",
+      "meaning": "of, by"
+    },
+    {
+      "word": "queijo",
+      "meaning": "cheese"
+    },
+    {
+      "word": "boa",
+      "meaning": "good"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "o",
+      "meaning": "the"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "perto",
+      "meaning": "close, nearby"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "vai",
+      "meaning": "goes (como vai você: how are you) (from ir)"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "notícia",
+      "meaning": "news"
+    },
+    {
+      "word": "que",
+      "meaning": "what; how (in exclamations)"
+    },
+    {
+      "word": "consegui",
+      "meaning": "I got, I managed (from conseguir)"
+    },
+    {
+      "word": "emprego",
+      "meaning": "job"
+    },
+    {
+      "word": "novo",
+      "meaning": "new"
+    },
+    {
+      "word": "ótimo",
+      "meaning": "great"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "trabalha",
+      "meaning": "you work (from trabalhar)"
+    },
+    {
+      "word": "trabalho",
+      "meaning": "I work (from trabalhar)"
+    },
+    {
+      "word": "numa",
+      "meaning": "in a (em + uma)"
+    },
+    {
+      "word": "escola",
+      "meaning": "school"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "professora",
+      "meaning": "teacher (woman)"
+    },
+    {
+      "word": "legal",
+      "meaning": "cool, nice"
+    },
+    {
+      "word": "comprei",
+      "meaning": "I bought (from comprar)"
+    },
+    {
+      "word": "carro",
+      "meaning": "car"
+    },
+    {
+      "word": "foi",
+      "meaning": "went, have been (you, from ir)"
+    },
+    {
+      "word": "rio",
+      "meaning": "Rio (Rio de Janeiro, a city)"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "fui",
+      "meaning": "I went, I have been (from ir)"
+    },
+    {
+      "word": "a",
+      "meaning": "to"
+    },
+    {
+      "word": "salvador",
+      "meaning": "Salvador (a city)"
+    },
+    {
+      "word": "no",
+      "meaning": "on the (em + o)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "pena",
+      "meaning": "pity (que pena: what a shame)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I am going to (from ir)"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "domingo",
+      "meaning": "Sunday"
+    },
+    {
+      "word": "está",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "combinado",
+      "meaning": "deal, agreed"
+    }
+  ]
+}

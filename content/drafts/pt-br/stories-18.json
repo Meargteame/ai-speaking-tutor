@@ -1,0 +1,559 @@
+{
+  "unit": 18,
+  "stories": [
+    {
+      "title": "Weekend Plans",
+      "intro": "Pedro and Ana talk about what they will do this weekend.",
+      "hero": "Ana",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pedro",
+          "es": "Oi, Ana! Tudo bem?",
+          "en": "Hi, Ana! How are you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Tudo bem, e você?",
+          "en": "I'm fine, and you?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Bem, obrigado. O que você vai fazer no fim de semana?",
+          "en": "Fine, thanks. What are you going to do this weekend?"
+        },
+        {
+          "who": "Ana",
+          "es": "No sábado, vou visitar minha avó.",
+          "en": "On Saturday, I'm going to visit my grandmother."
+        },
+        {
+          "who": "Pedro",
+          "es": "Que legal! Fica longe?",
+          "en": "How nice! Is it far?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não, fica perto. Eu vou a pé.",
+          "en": "No, it's close. I'm going on foot."
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu vou ficar em casa. Vou descansar.",
+          "en": "I'm going to stay home. I'm going to rest."
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos à praia no domingo?",
+          "en": "Shall we go to the beach on Sunday?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Claro, vamos! Eu gosto de ir à praia.",
+          "en": "Sure, let's go! I like going to the beach."
+        },
+        {
+          "who": "Ana",
+          "es": "A gente se encontra na estação às oito?",
+          "en": "Shall we meet at the station at eight?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Às oito, combinado! Até domingo!",
+          "en": "At eight, it's a deal! See you Sunday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What will Ana do on Saturday?",
+          "options": [
+            "Visit her grandmother",
+            "Go to work",
+            "Go to the beach"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How will Ana get to her grandmother's?",
+          "options": [
+            "By bus",
+            "On foot",
+            "By subway"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What will Pedro do this weekend before the beach?",
+          "options": [
+            "Travel",
+            "Work",
+            "Stay home and rest"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet on Sunday?",
+          "options": [
+            "At the station",
+            "At the café",
+            "At the museum"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Trip in July",
+      "intro": "Ana tells her friends Júlia and Pedro about her vacation plans.",
+      "hero": "Ana",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Júlia",
+          "es": "Ana, quando você vai viajar?",
+          "en": "Ana, when are you going to travel?"
+        },
+        {
+          "who": "Ana",
+          "es": "Vou viajar em julho. Vou para Salvador.",
+          "en": "I'm going to travel in July. I'm going to Salvador."
+        },
+        {
+          "who": "Júlia",
+          "es": "Que legal! Você vai de avião?",
+          "en": "How cool! Are you going by plane?"
+        },
+        {
+          "who": "Ana",
+          "es": "Não, vou de ônibus. É mais barato.",
+          "en": "No, I'm going by bus. It's cheaper."
+        },
+        {
+          "who": "Pedro",
+          "es": "Você já foi a Salvador, Júlia?",
+          "en": "Have you ever been to Salvador, Júlia?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Já fui a Salvador. Eu gosto muito.",
+          "en": "I've been to Salvador. I like it a lot."
+        },
+        {
+          "who": "Júlia",
+          "es": "Ana, você vai ficar num hotel?",
+          "en": "Ana, are you going to stay in a hotel?"
+        },
+        {
+          "who": "Ana",
+          "es": "Sim, vou ficar uma semana num hotel.",
+          "en": "Yes, I'm going to stay a week in a hotel."
+        },
+        {
+          "who": "Pedro",
+          "es": "E o que você gostaria de fazer?",
+          "en": "And what would you like to do?"
+        },
+        {
+          "who": "Ana",
+          "es": "Eu gostaria de ir à praia e aprender a dançar.",
+          "en": "I would like to go to the beach and learn to dance."
+        },
+        {
+          "who": "Júlia",
+          "es": "Boa ideia! E você, Pedro?",
+          "en": "Good idea! And you, Pedro?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Eu nunca fui ao Rio. Eu gostaria de conhecer o Rio.",
+          "en": "I've never been to Rio. I would like to see Rio."
+        },
+        {
+          "who": "Ana",
+          "es": "Vamos ao Rio no mês que vem?",
+          "en": "Shall we go to Rio next month?"
+        },
+        {
+          "who": "Pedro",
+          "es": "Vamos, sim! Quero viajar mais.",
+          "en": "Yes, let's go! I want to travel more."
+        },
+        {
+          "who": "Júlia",
+          "es": "Eu também!",
+          "en": "Me too!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is Ana going to travel to Salvador?",
+          "options": [
+            "In December",
+            "In July",
+            "Tomorrow"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How is Ana going to Salvador?",
+          "options": [
+            "By plane",
+            "By car",
+            "By bus"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What would Ana like to do in Salvador?",
+          "options": [
+            "Go to the beach and learn to dance",
+            "Cook and read",
+            "Play soccer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Pedro say about Rio?",
+          "options": [
+            "He lives there",
+            "He has never been there",
+            "He went there last week"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "oi",
+      "meaning": "hi"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "pedro",
+      "meaning": "Pedro (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / all good)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "você",
+      "meaning": "you"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "que",
+      "meaning": "what; how (que legal); that (mês que vem)"
+    },
+    {
+      "word": "vai",
+      "meaning": "are going, will (from ir)"
+    },
+    {
+      "word": "fazer",
+      "meaning": "to do"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, in the (em + o)"
+    },
+    {
+      "word": "fim",
+      "meaning": "end (fim de semana = weekend)"
+    },
+    {
+      "word": "de",
+      "meaning": "of; by (de avião); to (gosto de)"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "vou",
+      "meaning": "I'm going, I will (from ir)"
+    },
+    {
+      "word": "visitar",
+      "meaning": "to visit"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "avó",
+      "meaning": "grandmother"
+    },
+    {
+      "word": "legal",
+      "meaning": "cool, nice"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "longe",
+      "meaning": "far"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "perto",
+      "meaning": "close, near"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); to (a Salvador, aprender a); on (a pé)"
+    },
+    {
+      "word": "pé",
+      "meaning": "foot (a pé = on foot)"
+    },
+    {
+      "word": "ficar",
+      "meaning": "to stay"
+    },
+    {
+      "word": "em",
+      "meaning": "in, at"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "descansar",
+      "meaning": "to rest"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's go, shall we (from ir)"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "praia",
+      "meaning": "beach"
+    },
+    {
+      "word": "domingo",
+      "meaning": "Sunday"
+    },
+    {
+      "word": "claro",
+      "meaning": "sure, of course"
+    },
+    {
+      "word": "gosto",
+      "meaning": "I like (from gostar)"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "gente",
+      "meaning": "people (a gente = we)"
+    },
+    {
+      "word": "se",
+      "meaning": "each other, ourselves"
+    },
+    {
+      "word": "encontra",
+      "meaning": "meet (from encontrar)"
+    },
+    {
+      "word": "na",
+      "meaning": "at the, in the (em + a)"
+    },
+    {
+      "word": "estação",
+      "meaning": "station"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time) (a + as)"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "combinado",
+      "meaning": "agreed, it's a deal"
+    },
+    {
+      "word": "até",
+      "meaning": "see you, until"
+    },
+    {
+      "word": "quando",
+      "meaning": "when"
+    },
+    {
+      "word": "viajar",
+      "meaning": "to travel"
+    },
+    {
+      "word": "julho",
+      "meaning": "July"
+    },
+    {
+      "word": "para",
+      "meaning": "to"
+    },
+    {
+      "word": "salvador",
+      "meaning": "Salvador (a city in Brazil)"
+    },
+    {
+      "word": "avião",
+      "meaning": "plane"
+    },
+    {
+      "word": "ônibus",
+      "meaning": "bus"
+    },
+    {
+      "word": "é",
+      "meaning": "it is (from ser)"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "já",
+      "meaning": "ever, already"
+    },
+    {
+      "word": "foi",
+      "meaning": "went, have been (from ir)"
+    },
+    {
+      "word": "fui",
+      "meaning": "I went, I have been (from ir)"
+    },
+    {
+      "word": "muito",
+      "meaning": "a lot, very"
+    },
+    {
+      "word": "num",
+      "meaning": "in a (em + um)"
+    },
+    {
+      "word": "hotel",
+      "meaning": "hotel"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "gostaria",
+      "meaning": "would like (from gostar)"
+    },
+    {
+      "word": "aprender",
+      "meaning": "to learn"
+    },
+    {
+      "word": "dançar",
+      "meaning": "to dance"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o)"
+    },
+    {
+      "word": "rio",
+      "meaning": "Rio (Rio de Janeiro)"
+    },
+    {
+      "word": "conhecer",
+      "meaning": "to get to know, to see (a place)"
+    },
+    {
+      "word": "mês",
+      "meaning": "month"
+    },
+    {
+      "word": "vem",
+      "meaning": "comes (from vir); mês que vem = next month"
+    },
+    {
+      "word": "quero",
+      "meaning": "I want (from querer)"
+    },
+    {
+      "word": "também",
+      "meaning": "too, also"
+    }
+  ]
+}
