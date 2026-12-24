@@ -166,7 +166,7 @@ export type StageArt = string | { src: string; w: number; h: number };
 export function Stage({ art, top, children }: { art: StageArt; /** Controls across the top, over the words and the picture. */ top?: ReactNode; children: ReactNode }) {
   const scene = typeof art === "string" ? null : art;
   return (
-    <section className="overflow-hidden border-b-2 border-line bg-bg px-5 pt-5 md:px-8 lg:border-r-2 lg:border-b-0 lg:sticky lg:top-0 lg:flex lg:h-dvh lg:w-[42%] lg:shrink-0 lg:flex-col lg:px-10 lg:pt-12 short:lg:pt-8">
+    <section className="overflow-hidden border-b-2 border-line bg-bg px-5 pt-5 md:px-8 lg:border-b-0 lg:sticky lg:top-0 lg:flex lg:h-dvh lg:w-[42%] lg:shrink-0 lg:flex-col lg:px-10 lg:pt-12 short:lg:pt-8">
       {top && <div className="mb-4 lg:mb-8 lg:-mt-4 short:lg:mt-0 short:lg:mb-5">{top}</div>}
       <div className="flex items-end gap-3 lg:min-h-0 lg:flex-1 lg:flex-col lg:items-stretch lg:justify-between lg:gap-5">
         <div className="min-w-0 flex-1 self-center pb-5 lg:flex-none lg:self-auto lg:pb-0">{children}</div>

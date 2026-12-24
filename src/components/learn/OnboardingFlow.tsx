@@ -76,7 +76,7 @@ export function OnboardingFlow() {
 
   return (
     <div className="flex h-dvh flex-col overflow-hidden lg:flex-row">
-      <aside className="relative flex shrink-0 items-end gap-3 border-b-2 border-line bg-bg px-5 pt-16 lg:border-r-2 lg:border-b-0 lg:h-full lg:w-[42%] lg:flex-col lg:items-stretch lg:justify-between lg:gap-5 lg:px-12 lg:pt-24 short:lg:pt-20">
+      <aside className="relative flex shrink-0 items-end gap-3 border-b-2 border-line bg-bg px-5 pt-16 lg:border-b-0 lg:h-full lg:w-[42%] lg:flex-col lg:items-stretch lg:justify-between lg:gap-5 lg:px-12 lg:pt-24 short:lg:pt-20">
         <Link href={hasCourse ? "/course" : "/"} aria-label="Leave set-up" className="absolute top-4 left-4 grid size-11 place-items-center rounded-full bg-surface-2 text-ink-muted transition-colors duration-fast hover:text-ink lg:top-8 lg:left-12 short:lg:top-6">
           <Icon name="close" size={20} />
         </Link>
