@@ -1,0 +1,571 @@
+{
+  "id": 22,
+  "topic": "Phone calls and errands (level A2)\nGrammar for this unit: Could you…?; I'd like to.\nThe learner should be able to say: I can make a call and leave a message; I can book an appointment; I can use the post office and bank.\nCheckpoint role-play (pass it on, played by maya): Making a phone call to book an appointment and running an errand at the post office (Maya).\nThe guide covers: Polite intonation: \"Could you…?\" rising; numbers read one by one; \"at\" in appointment times..\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. On the phone: Hello, this is Sam (starting); Could I speak to Dr. Smith? (asking for someone); Could you hold on, please? (wait); Sorry, wrong number (a mistake)\n2. Messages: Could you take a message? (asking); Please tell her I called (a message); Could you call me back? (asking); My number is five five five, one two three (numbers)\n3. Appointments: I'd like to make an appointment (a booking); Are you free on Tuesday? (asking); Ten o'clock is fine (accepting); I need to cancel (changing)\n4. Post office and bank: I'd like to send this to Spain (sending); How long will it take? (asking); I'd like to open an account (a bank); Could you help me, please? (asking)\n5. Review: Could I speak to Anna? (ask); Could you call me back? (ask); I'd like to make an appointment (book); Thank you for your help (thanks)",
+  "unit": {
+    "title": "Phone calls and errands",
+    "goal": "Make a phone call, leave a message, book an appointment, and use the post office and bank",
+    "example": "Could I speak to Dr. Smith? I'd like to make an appointment.",
+    "canDo": "I can make a call and leave a message, book an appointment, and use the post office and bank",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "On the phone",
+      "phrases": [
+        {
+          "es": "Hello, this is Sam",
+          "en": "Saying your name at the start of a call"
+        },
+        {
+          "es": "Could I speak to Dr. Smith?",
+          "en": "Politely asking for a person on the phone"
+        },
+        {
+          "es": "Could you hold on, please?",
+          "en": "Please wait a moment on the line"
+        },
+        {
+          "es": "Sorry, wrong number",
+          "en": "You called the wrong person by mistake"
+        },
+        {
+          "es": "Who's calling, please?",
+          "en": "Asking the caller's name"
+        },
+        {
+          "es": "She isn't here right now",
+          "en": "The person is not available at the moment"
+        }
+      ],
+      "speak": {
+        "es": "Could I speak to Dr. Smith?",
+        "en": "Politely asking for a person on the phone"
+      },
+      "tip": "In “could” the l is silent: say “kood”, like “good” with a k. Let your voice go up at the end to sound polite. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hello, Dr. Smith's office. Who's calling, please?",
+        "en": "The office answers and asks your name.",
+        "accept": [
+          "this is _",
+          "hello this is _",
+          "hi this is _",
+          "it s _",
+          "it is _",
+          "my name is _",
+          "i m _",
+          "i am _",
+          "could i speak to _",
+          "could i speak to dr _",
+          "can i speak to _",
+          "can i speak to dr _",
+          "_"
+        ],
+        "hint": "Hello, this is …. Could I speak to Dr. Smith?",
+        "tip": "Say your name with “This is…”, then ask for Dr. Smith.",
+        "reply": "Thank you. Could you hold on, please?",
+        "replyEn": "Thanks. Please wait a moment."
+      }
+    },
+    {
+      "title": "Messages",
+      "phrases": [
+        {
+          "es": "Could you take a message?",
+          "en": "Asking someone to write down your message"
+        },
+        {
+          "es": "Can I leave a message?",
+          "en": "Asking if you can give a message for someone"
+        },
+        {
+          "es": "Please tell her I called",
+          "en": "Let her know about your call"
+        },
+        {
+          "es": "Could you call me back?",
+          "en": "Please phone me again later"
+        },
+        {
+          "es": "My number is five five five, one two three",
+          "en": "Giving your phone number digit by digit"
+        },
+        {
+          "es": "I'll call again later",
+          "en": "I will phone another time"
+        }
+      ],
+      "speak": {
+        "es": "Could you call me back?",
+        "en": "Please phone me again later"
+      },
+      "tip": "Americans join “could you” into one quick sound: “KOO-joo”. Keep “back” short, with the a like in “cat”, and let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sorry, Dr. Smith isn't here right now. Can I take a message?",
+        "en": "The doctor is out. Do you want to leave a message?",
+        "accept": [
+          "please tell _ i called",
+          "tell _ i called",
+          "could you call me back",
+          "could _ call me back",
+          "can _ call me back",
+          "could you take a message",
+          "can i leave a message",
+          "my number is _",
+          "i ll call again later",
+          "i will call again later",
+          "yes please",
+          "yes",
+          "number is _",
+          "call back later"
+        ],
+        "hint": "Yes, please. Could you call me back? My number is ….",
+        "tip": "Leave a message: “Please tell her I called” or “Could you call me back?” and give your number.",
+        "reply": "Of course. I'll tell her you called. Goodbye!",
+        "replyEn": "Sure, I will give her your message. Bye!"
+      }
+    },
+    {
+      "title": "Appointments",
+      "phrases": [
+        {
+          "es": "I'd like to make an appointment",
+          "en": "Asking to book a time to see someone"
+        },
+        {
+          "es": "Are you free on Tuesday?",
+          "en": "Asking if Tuesday is possible"
+        },
+        {
+          "es": "Ten o'clock is fine",
+          "en": "Saying yes to the time"
+        },
+        {
+          "es": "Is three o'clock OK?",
+          "en": "Asking if three is a good time"
+        },
+        {
+          "es": "I need to cancel",
+          "en": "I can't come to my appointment"
+        },
+        {
+          "es": "I need to change my appointment",
+          "en": "I want a different day or time"
+        }
+      ],
+      "speak": {
+        "es": "Ten o'clock is fine",
+        "en": "Saying yes to the time"
+      },
+      "tip": "In “o'clock” the o is a tiny, weak “uh”: “uh-KLOCK”. In “fine” the i sounds like the word “eye”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "We have Tuesday at ten or Thursday at three. What's good for you?",
+        "en": "There are two times. Which one do you want?",
+        "accept": [
+          "_ o clock is fine",
+          "_ is fine",
+          "_ at _ is fine",
+          "is _ o clock ok",
+          "tuesday",
+          "thursday",
+          "tuesday at ten",
+          "thursday at three",
+          "at ten",
+          "at three",
+          "ten",
+          "three",
+          "ten o clock",
+          "three o clock",
+          "tuesday please",
+          "thursday please"
+        ],
+        "hint": "Ten o'clock is fine.",
+        "tip": "Choose a time: “Ten o'clock is fine” or “Thursday at three is fine”.",
+        "reply": "Great. See you then!",
+        "replyEn": "Perfect, your appointment is booked."
+      }
+    },
+    {
+      "title": "Post office and bank",
+      "phrases": [
+        {
+          "es": "I'd like to send this to Spain",
+          "en": "Asking to mail something to another country"
+        },
+        {
+          "es": "How long will it take?",
+          "en": "Asking how many days it needs to arrive"
+        },
+        {
+          "es": "Can I have some stamps, please?",
+          "en": "Asking to buy stamps for letters"
+        },
+        {
+          "es": "I'd like to open an account",
+          "en": "Asking to start a bank account"
+        },
+        {
+          "es": "I'd like to change some money",
+          "en": "Asking to get a different currency"
+        },
+        {
+          "es": "Could you help me, please?",
+          "en": "Politely asking for help"
+        }
+      ],
+      "speak": {
+        "es": "I'd like to send this to Spain",
+        "en": "Asking to mail something to another country"
+      },
+      "tip": "For “this”, put your tongue between your teeth: not “dis” or “zis”. Start “Spain” right on the s, with no “e” before it: not “es-pain”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hi! What can I do for you today?",
+        "en": "The clerk asks how they can help you.",
+        "accept": [
+          "i d like to send this to _",
+          "i would like to send this to _",
+          "i d like to send _",
+          "i would like to send _",
+          "send this to _",
+          "i d like to open an account",
+          "i would like to open an account",
+          "open an account",
+          "can i have some stamps",
+          "can i have _ stamps",
+          "some stamps please",
+          "stamps please",
+          "i d like to change some money",
+          "i would like to change some money",
+          "could you help me",
+          "can you help me"
+        ],
+        "hint": "I'd like to send this to ….",
+        "tip": "Say what you need: send something, buy stamps, or open an account.",
+        "reply": "Sure! I can help you with that.",
+        "replyEn": "Of course, no problem."
+      }
+    },
+    {
+      "title": "Phone and errands review",
+      "phrases": [
+        {
+          "es": "Hello, this is Sam",
+          "en": "Saying your name at the start of a call"
+        },
+        {
+          "es": "Could I speak to Anna?",
+          "en": "Politely asking for a person on the phone"
+        },
+        {
+          "es": "Could you call me back?",
+          "en": "Please phone me again later"
+        },
+        {
+          "es": "I'd like to make an appointment",
+          "en": "Asking to book a time to see someone"
+        },
+        {
+          "es": "I'd like to send this to Spain",
+          "en": "Asking to mail something to another country"
+        },
+        {
+          "es": "Thank you for your help",
+          "en": "Saying thanks when someone helped you"
+        }
+      ],
+      "speak": {
+        "es": "Thank you for your help",
+        "en": "Saying thanks when someone helped you"
+      },
+      "tip": "For “thank”, put your tongue between your teeth and blow softly: not “tank” or “sank”. In “help”, say the h as a soft breath, not silent and not hard from the throat. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hello, Dr. Smith's office. How can I help you?",
+        "en": "The office answers. What do you want?",
+        "accept": [
+          "i d like to make an appointment",
+          "i would like to make an appointment",
+          "make an appointment",
+          "an appointment please",
+          "could i speak to _",
+          "could i speak to dr _",
+          "can i speak to _",
+          "can i speak to dr _",
+          "i need to cancel",
+          "i need to change my appointment",
+          "could you call me back",
+          "this is _"
+        ],
+        "hint": "Hello, this is …. I'd like to make an appointment.",
+        "tip": "Say who you are, then book an appointment or ask for someone.",
+        "reply": "Sure! Are you free on Tuesday?",
+        "replyEn": "Okay. Is Tuesday good for you?"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Could you take a message?",
+      "Can I leave a message?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Please tell her I called",
+      "words": [
+        "him"
+      ]
+    },
+    {
+      "phrase": "Could I speak to Dr. Smith?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could I speak to Anna?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could you call me back?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could you help me, please?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Ten o'clock is fine",
+      "words": [
+        "OK",
+        "good"
+      ]
+    },
+    {
+      "phrase": "She isn't here right now",
+      "words": [
+        "He"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "A call and an errand",
+    "who": "the receptionist and the post office clerk",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You call Dr. Smith's office to book an appointment. Later, you go to the post office to send a package to Spain.",
+    "headline": "You can make a call, book an appointment and send a package",
+    "tasks": [
+      {
+        "id": "call",
+        "label": "Start the call",
+        "doneWhen": "You said who you are"
+      },
+      {
+        "id": "book",
+        "label": "Book an appointment",
+        "doneWhen": "You asked for an appointment"
+      },
+      {
+        "id": "time",
+        "label": "Choose a time",
+        "doneWhen": "You said a time is fine or asked about a time"
+      },
+      {
+        "id": "send",
+        "label": "Send a package",
+        "doneWhen": "You said where you want to send it"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hello, Dr. Smith's office. Who's calling, please?",
+        "en": "The office answers and asks your name.",
+        "you": "Hello, this is Sam.",
+        "keys": [
+          "this",
+          "name",
+          "i",
+          "it",
+          "hello",
+          "hi",
+          "speak"
+        ],
+        "hint": "Hello, this is …",
+        "note": "You can also say “My name is…” or “It's…”.",
+        "completes": "call"
+      },
+      {
+        "waiter": "Hi! How can I help you?",
+        "en": "The receptionist asks what you need.",
+        "you": "I'd like to make an appointment.",
+        "keys": [
+          "appointment",
+          "book"
+        ],
+        "hint": "I'd like to make an appointment.",
+        "note": "",
+        "completes": "book"
+      },
+      {
+        "waiter": "Sure. Are you free on Tuesday? We have ten o'clock.",
+        "en": "Is Tuesday at ten good for you?",
+        "you": "Yes, ten o'clock is fine.",
+        "keys": [
+          "fine",
+          "ok",
+          "okay",
+          "good",
+          "great",
+          "yes",
+          "ten",
+          "tuesday",
+          "three"
+        ],
+        "hint": "Ten o'clock is fine.",
+        "note": "Or “Is three o'clock OK?” to ask for a different time.",
+        "completes": "time"
+      },
+      {
+        "waiter": "Great, see you on Tuesday! … Later, at the post office: Hi! What can I do for you today?",
+        "en": "Your appointment is booked. Then the post office clerk asks how they can help.",
+        "you": "I'd like to send this to Spain.",
+        "keys": [
+          "send",
+          "to",
+          "spain",
+          "mexico",
+          "brazil",
+          "france",
+          "italy",
+          "germany",
+          "stamps",
+          "mail"
+        ],
+        "hint": "I'd like to send this to …",
+        "note": "You can also ask “How long will it take?”",
+        "completes": "send"
+      }
+    ],
+    "closing": {
+      "waiter": "Sure! It'll take about five days. Have a nice day!",
+      "en": "The package arrives in about five days. Goodbye!"
+    },
+    "words": [
+      "appointment",
+      "hold on",
+      "post office"
+    ]
+  },
+  "guide": {
+    "intro": "Making phone calls, leaving messages, booking appointments, and asking for help at the post office and the bank.",
+    "notes": [
+      {
+        "title": "Polite requests: Could you…? and I'd like to…",
+        "text": "English has no polite “you”. You sound polite through other words. “Could you…?” and “Could I…?” are softer than “Can you…?”, so they’re great with people you don’t know. Let your voice rise at the end: “Could you call me back?” goes up on “back”. A flat or falling voice can sound like an order. “I’d like to…” (I would like to) is the polite way to say what you want, followed by an action word: “I’d like to send…”, “I’d like to open…”. Add “please” to sound even nicer. Staff may call you “sir” (to a man) or “ma’am” (to a woman). This is polite, not formal.",
+        "examples": [
+          {
+            "es": "Could I speak to Dr. Smith?",
+            "en": "Politely asking for a person on the phone"
+          },
+          {
+            "es": "Could you help me, please?",
+            "en": "Politely asking for help"
+          },
+          {
+            "es": "I'd like to make an appointment",
+            "en": "Asking to book a time to see someone"
+          }
+        ]
+      },
+      {
+        "title": "Phone numbers: one by one",
+        "text": "Say phone numbers one digit at a time, not as big numbers: 555-123 is “five five five, one two three”, not “five hundred fifty-five”. Make a short pause between the groups. For 0, most Americans say “oh”, like the letter O: 555-0123 is “five five five, oh one two three”. Say the number slowly. The other person is writing it down.",
+        "examples": [
+          {
+            "es": "My number is five five five, one two three",
+            "en": "Giving your phone number digit by digit"
+          },
+          {
+            "es": "It's five five five, oh four two",
+            "en": "A number with 0, said as “oh”"
+          }
+        ]
+      },
+      {
+        "title": "At ten, on Tuesday",
+        "text": "Use “at” for a clock time and “on” for a day: “at ten o’clock”, “on Tuesday”. Together, the day usually comes first: “on Tuesday at ten”. You can also just say the time, with “o’clock” or without it: “Ten is fine” and “Ten o’clock is fine” are both natural.",
+        "examples": [
+          {
+            "es": "Are you free on Tuesday?",
+            "en": "Asking if Tuesday is possible"
+          },
+          {
+            "es": "Ten o'clock is fine",
+            "en": "Saying yes to the time"
+          },
+          {
+            "es": "My appointment is at ten",
+            "en": "Saying the time of your appointment"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Could",
+        "tip": "The l is silent. Say “kood”, like “good” with a k, and use the short oo in “book”. In fast speech, “could you” becomes one word: “KOO-joo”. Let your voice rise at the end of the question."
+      },
+      {
+        "word": "This / Thank you",
+        "tip": "For th, put your tongue lightly between your teeth. “This” is buzzy (not “dis” or “zis”). “Thank” is just air (not “tank” or “sank”)."
+      },
+      {
+        "word": "Spain / Stamps",
+        "tip": "Start right on the s, with no extra “e” before it: “SPAYN”, not “es-PAYN”, and “STAMPS”, not “es-TAMPS”. Say the final ps in “stamps” clearly."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A phone you carry with you",
+        "spain": "Cell phone",
+        "latam": "Mobile (phone)",
+        "note": "Americans often just say “my cell” or “my phone”."
+      },
+      {
+        "en": "Please wait on the line",
+        "spain": "Could you hold on, please?",
+        "latam": "Could you hold the line, please?",
+        "note": "In everyday speech, Americans also say “Hold on a sec” or “One moment, please”."
+      },
+      {
+        "en": "Phone me again later",
+        "spain": "Could you call me back?",
+        "latam": "Could you ring me back?",
+        "note": "In the US, people “call”. They don’t “ring” someone."
+      },
+      {
+        "en": "Send a letter",
+        "spain": "Mail a letter",
+        "latam": "Post a letter",
+        "note": "Both say “post office”, but Americans talk about “the mail”. “I'd like to send this” works everywhere."
+      },
+      {
+        "en": "The number for your address",
+        "spain": "Zip code",
+        "latam": "Postcode",
+        "note": ""
+      },
+      {
+        "en": "A normal bank account for everyday money",
+        "spain": "Checking account",
+        "latam": "Current account",
+        "note": "“I'd like to open an account” works in both."
+      }
+    ]
+  }
+}

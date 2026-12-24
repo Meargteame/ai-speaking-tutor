@@ -1060,6 +1060,280 @@ export const guides: Record<number, Guide> = {
       },
     ],
   },
+  21: {
+    intro: "Talking about your childhood, and comparing then and now.",
+    notes: [
+      {
+        title: "Was and were: describing the past",
+        text: "Was and were are the past of am, is and are. Use was with I, he, she and it. Use were with you, we and they. For the negative, add n't: wasn't, weren't. To say something existed, use “There was” for one thing and “There were” for more than one. In questions, was or were goes before the subject: “Were you shy?”, “Where were you born?”",
+        examples: [p("I was very shy", "Describes how you were as a child"), p("The houses were small", "Describes the homes in your town"), p("There weren't many cars", "Says there were only a few cars"), p("Where were you born?", "Asks where someone's life started")],
+      },
+      {
+        title: "Used to: then, but not now",
+        text: "“Used to” plus a verb means something was true or happened often in the past, but not today. It's the same for everyone: I used to, she used to, we used to. In negatives and questions, say “use to” with no d, after did or didn't: “I didn't use to like fish”, “Did you use to play outside?” Add “Now…” to compare with today. For one single event, use the normal past: “I was born in Peru”, not “I used to be born”.",
+        examples: [p("I used to be shy", "Says you were shy before, but not now"), p("I didn't use to like fish", "Says you didn't like fish before"), p("Now I love it", "Says you really like it today"), p("What did you use to do?", "Asks about someone's old habits")],
+      },
+      {
+        title: "Friendly and polite questions",
+        text: "Questions about someone's childhood are friendly small talk in the US. “Where were you born?” and “What did you use to do?” are fine with anyone. To be extra polite with someone new, add a soft start: “Can I ask, where were you born?” With an older person you can say ma'am or sir, but between friends just use their name.",
+        examples: [p("Can I ask, where were you born?", "A softer, polite way to ask"), p("Did you use to play outside?", "Asks about someone's childhood habit")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Used to",
+        tip: "Americans say it like one word: “YOOS-ta”. The d is silent, the s is soft like in “yes”, and “to” becomes a quick, weak “ta”. Don't say “yoozed too”.",
+      },
+      {
+        word: "Was / Were",
+        tip: "In fast speech they are short and weak. “I was born” sounds like “I wuz born”, and “we were” sounds like “we wer”, with the vowel of “her”. Only stress them in short answers: “Yes, it WAS.”",
+      },
+      {
+        word: "Little",
+        tip: "The i is short, like the i in ship or lit, not long like the ee in see: say “LIT-l”, not “lee-tle”. Americans make the tt a quick, soft d sound: “LID-l”. The end is just an l, with no vowel after it.",
+      },
+    ],
+    regional: [
+      {
+        en: "The sport with a round ball and goals",
+        spain: "Soccer",
+        latam: "Football",
+        note: "In the US, football is a different game. Americans say “We used to play soccer.”",
+      },
+      { en: "A child", spain: "A kid", latam: "A child (a kid)", note: "In everyday speech Americans often say “When I was a kid” instead of “When I was little”." },
+      {
+        en: "Your grandmother and grandfather",
+        spain: "Grandma and Grandpa",
+        latam: "Gran (Nan) and Grandad",
+        note: "An American says “I lived with my grandma and grandpa” when talking casually.",
+      },
+      { en: "The first school, for ages 6 to 11", spain: "Elementary school", latam: "Primary school" },
+      { en: "Where you live", spain: "Apartment, neighborhood", latam: "Flat, neighbourhood", note: "American spelling drops the u: neighborhood, color, favorite." },
+    ],
+  },
+  22: {
+    intro: "Making phone calls, leaving messages, booking appointments, and asking for help at the post office and the bank.",
+    notes: [
+      {
+        title: "Polite requests: Could you…? and I'd like to…",
+        text: "English has no polite “you”. You sound polite through other words. “Could you…?” and “Could I…?” are softer than “Can you…?”, so they’re great with people you don’t know. Let your voice rise at the end: “Could you call me back?” goes up on “back”. A flat or falling voice can sound like an order. “I’d like to…” (I would like to) is the polite way to say what you want, followed by an action word: “I’d like to send…”, “I’d like to open…”. Add “please” to sound even nicer. Staff may call you “sir” (to a man) or “ma’am” (to a woman). This is polite, not formal.",
+        examples: [p("Could I speak to Dr. Smith?", "Politely asking for a person on the phone"), p("Could you help me, please?", "Politely asking for help"), p("I'd like to make an appointment", "Asking to book a time to see someone")],
+      },
+      {
+        title: "Phone numbers: one by one",
+        text: "Say phone numbers one digit at a time, not as big numbers: 555-123 is “five five five, one two three”, not “five hundred fifty-five”. Make a short pause between the groups. For 0, most Americans say “oh”, like the letter O: 555-0123 is “five five five, oh one two three”. Say the number slowly. The other person is writing it down.",
+        examples: [p("My number is five five five, one two three", "Giving your phone number digit by digit"), p("It's five five five, oh four two", "A number with 0, said as “oh”")],
+      },
+      {
+        title: "At ten, on Tuesday",
+        text: "Use “at” for a clock time and “on” for a day: “at ten o’clock”, “on Tuesday”. Together, the day usually comes first: “on Tuesday at ten”. You can also just say the time, with “o’clock” or without it: “Ten is fine” and “Ten o’clock is fine” are both natural.",
+        examples: [p("Are you free on Tuesday?", "Asking if Tuesday is possible"), p("Ten o'clock is fine", "Saying yes to the time"), p("My appointment is at ten", "Saying the time of your appointment")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Could",
+        tip: "The l is silent. Say “kood”, like “good” with a k, and use the short oo in “book”. In fast speech, “could you” becomes one word: “KOO-joo”. Let your voice rise at the end of the question.",
+      },
+      {
+        word: "This / Thank you",
+        tip: "For th, put your tongue lightly between your teeth. “This” is buzzy (not “dis” or “zis”). “Thank” is just air (not “tank” or “sank”).",
+      },
+      {
+        word: "Spain / Stamps",
+        tip: "Start right on the s, with no extra “e” before it: “SPAYN”, not “es-PAYN”, and “STAMPS”, not “es-TAMPS”. Say the final ps in “stamps” clearly.",
+      },
+    ],
+    regional: [
+      { en: "A phone you carry with you", spain: "Cell phone", latam: "Mobile (phone)", note: "Americans often just say “my cell” or “my phone”." },
+      {
+        en: "Please wait on the line",
+        spain: "Could you hold on, please?",
+        latam: "Could you hold the line, please?",
+        note: "In everyday speech, Americans also say “Hold on a sec” or “One moment, please”.",
+      },
+      { en: "Phone me again later", spain: "Could you call me back?", latam: "Could you ring me back?", note: "In the US, people “call”. They don’t “ring” someone." },
+      {
+        en: "Send a letter",
+        spain: "Mail a letter",
+        latam: "Post a letter",
+        note: "Both say “post office”, but Americans talk about “the mail”. “I'd like to send this” works everywhere.",
+      },
+      { en: "The number for your address", spain: "Zip code", latam: "Postcode" },
+      { en: "A normal bank account for everyday money", spain: "Checking account", latam: "Current account", note: "“I'd like to open an account” works in both." },
+    ],
+  },
+  23: {
+    intro: "Giving directions, polite instructions, cooking steps and advice. Most of these phrases start with a verb, and many use “if”.",
+    notes: [
+      {
+        title: "Start with the verb",
+        text: "To give an instruction, start with the verb. Don't say “you”: just “Turn left”, “Cut the onions”, “Wait here”. To say “not”, put “Don't” before the verb: “Don't turn here”. The verb is the same for one person or many people. To make an instruction polite, add “please” at the start or the end: “Please sit down”, “Wait here, please”. For a very polite request, use “Could you…?”: “Could you close the door, please?” With a stranger, you can add “sir” or “ma'am”: “Wait here, please, ma'am.”",
+        examples: [p("Turn left at the corner", "An instruction: start with the verb"), p("Don't touch that", "Don't + verb: telling someone not to do it"), p("Please sit down", "Please makes it polite"), p("Could you close the door, please?", "A very polite request")],
+      },
+      {
+        title: "If + present",
+        text: "Use “if” to say when something happens. After “if”, use the present, not “will”: “If it rains”, not “If it will rain”. Then give the instruction or the result: “If it rains, take an umbrella.” When “if” comes first, write a comma. You can also put the “if” part at the end, with no comma: “Please call me if you're late.”",
+        examples: [p("If it rains, take an umbrella", "If + present, then an instruction"), p("If you see the bank, you're close", "If + present, then a fact"), p("Please call me if you're late", "The if part can come at the end")],
+      },
+      {
+        title: "Three ways to give advice",
+        text: "An instruction is strong advice: “Go to bed.” “You should…” is softer and very common: “You should drink more water.” “Why don't you…?” is the friendliest: it sounds like an idea, not an order. After “should” and “Why don't you”, use the verb with no ending: “You should rest”, “Why don't you try it?” To answer advice, say “That's a good idea” or “Thanks!”.",
+        examples: [p("If you're tired, go to bed", "Strong advice"), p("You should drink more water", "Softer advice"), p("Why don't you try it?", "A friendly suggestion"), p("That's a good idea", "Answering advice")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Turn left / Cut the onions",
+        tip: "In an instruction, the verb is strong and clear: TURN left, CUT the onions, ADD some salt. Say the final consonant too: the n in “turn”, the t in “cut”, the d in “add”. Don't add a vowel after it: “cut”, not “cut-uh”.",
+      },
+      {
+        word: "If you're",
+        tip: "Americans join these words into one sound: i-fyer. Don't stop between “if” and “you”. The same in “if it”: i-fit. And “Why don't you” often sounds like “why-DOAN-chuh”.",
+      },
+      {
+        word: "To / The",
+        tip: "In a sentence, “to” and “the” are short and weak, like “tuh” and “thuh”: go-tuh-BED, take-thuh-SEK-und-street. Before a vowel, “the” sounds like “thee”: thee-UN-yunz. For “th”, put your tongue lightly between your teeth: it is not a d, a z or an f.",
+      },
+    ],
+    regional: [
+      {
+        en: "Go straight",
+        spain: "Go straight / Go straight ahead",
+        latam: "Go straight on",
+        note: "In everyday American speech: “Go straight two blocks and turn left.” Americans count blocks.",
+      },
+      {
+        en: "Phone me if you're late",
+        spain: "Call me if you're late",
+        latam: "Ring me if you're late",
+        note: "Americans always say “call”. A common casual form is “Give me a call”.",
+      },
+      { en: "Where you cook with heat", spain: "Stove", latam: "Hob / Cooker", note: "An American says: “Cook it on the stove for ten minutes.”" },
+      { en: "A green herb for salads", spain: "Cilantro", latam: "Coriander" },
+      {
+        en: "Polite words to a stranger",
+        spain: "Sir / Ma'am",
+        latam: "Sir / Madam",
+        note: "“Ma'am” is very common in the US, especially in the South. You can always just say “please”.",
+      },
+    ],
+  },
+  24: {
+    intro: "Giving your opinion, agreeing and disagreeing, and comparing places.",
+    notes: [
+      {
+        title: "I think… and I don't think…",
+        text: "To give an opinion, start with “I think” and then say the rest: “I think it's great.” For a negative opinion, Americans usually make “think” negative: “I don't think it's good.” This is more natural than “I think it's not good.” To ask someone's opinion, say “What do you think?” A short answer is “I think so” (yes, probably). “In my opinion” means the same as “I think”, but it's a little stronger.",
+        examples: [p("I think it's great", "Gives a good opinion"), p("I don't think it's good", "Gives a negative opinion"), p("What do you think?", "Asks for someone's opinion"), p("I think so", "Says yes, probably")],
+      },
+      {
+        title: "Bigger, more interesting, the best",
+        text: "To compare two things, add -er to short words and use “than”: cheap, cheaper than. Some words double the last letter: big, bigger. For long words, say “more”: more interesting than, more beautiful than. To say something is number one, use “the” and add -est: the cheapest, the biggest. For long words, say “the most”: the most interesting. Two words are different: good, better, the best, and bad, worse, the worst.",
+        examples: [p("It's bigger than my town", "Compares size"), p("This is more interesting than that", "Compares two things"), p("It's the cheapest", "Says it costs the least"), p("The worst thing is the traffic", "Says the bad thing")],
+      },
+      {
+        title: "Disagreeing politely",
+        text: "“I don't agree” is fine, but it can sound strong. To be softer, start with a question or show doubt: “Really? I think it's the same” or “I'm not sure.” When you agree, “You're right” and “That's true” are warm and friendly. To invite someone politely, use “would”: “Would you like to visit?” With people you don't know, you can add “please”, “sir” or “ma'am”.",
+        examples: [p("Really? I think it's the same", "A polite doubt: there's no difference"), p("I'm not sure", "Says you don't know yet"), p("You're right", "Says the other person is correct"), p("Would you like to visit?", "Invites someone to come")],
+      },
+    ],
+    sounds: [
+      {
+        word: "I think it's great",
+        tip: "To show your opinion, say the important words louder and a little longer: i THINK it's GREAT. To disagree, stress the word that changes: i DON'T agree. Small words like “it's” and “the” stay short and quick.",
+      },
+      {
+        word: "The best, the cheapest",
+        tip: "Say the whole end: s and then a clear t, like “BEST”, “CHEE-pist”, “BIG-ist”. Don't drop the t, and don't add a vowel after it (not “beste”). In “cheapest” and “biggest”, the -est is weak, like the i in ship: “-ist”.",
+      },
+      {
+        word: "Interesting, beautiful",
+        tip: "Stress the first syllable and keep the rest weak and quick. Many Americans say “interesting” with three syllables: IN-truh-sting. “Beautiful” is BYOO-tuh-full. Don't stress the end, and don't say every vowel clearly.",
+      },
+    ],
+    regional: [
+      {
+        en: "An informal “I think”",
+        spain: "I guess",
+        latam: "I reckon",
+        note: "In everyday talk, Americans often say “I guess it's OK” for a soft opinion. “I think” works everywhere.",
+      },
+      {
+        en: "A very good opinion",
+        spain: "It's awesome",
+        latam: "It's brilliant",
+        note: "Americans say “awesome” all the time: “That place is awesome!” In the US, “brilliant” usually means very smart.",
+      },
+      { en: "The center of a city", spain: "Downtown", latam: "The city centre", note: "Americans say “I live downtown” and spell it “center”: “the city center”." },
+      {
+        en: "A long wait in a row of people",
+        spain: "The lines",
+        latam: "The queues",
+        note: "“The worst thing is the lines” is very American. In the US, “queue” is not an everyday word.",
+      },
+      {
+        en: "Strong agreement",
+        spain: "Totally!",
+        latam: "Absolutely!",
+        note: "Americans often agree with “Yeah, totally!” or “For sure!” in everyday speech. “I agree” is fine everywhere.",
+      },
+    ],
+  },
+  25: {
+    intro: "How to ask for help when you're stuck, how to talk about a thing when you don't know its name, and how to keep talking while you think.",
+    notes: [
+      {
+        title: "Polite requests with “Could you…?”",
+        text: "“Could you…?” is the polite way to ask someone to do something. Put the action right after it: “Could you repeat that?”, “Could you speak more slowly?”, “Could you write it down?”. Add “please” to be extra polite. With a stranger, you can add “sir” (to a man) or “ma'am” (to a woman): “Could you repeat that, sir?”. “Sorry, what was that?” is shorter and very friendly, good with people you know.",
+        examples: [p("Could you repeat that, please?", "Polite: say it again"), p("Could you speak more slowly, ma'am?", "Polite: slow down (to a woman)"), p("Sorry, what was that?", "Quick and friendly: say it again")],
+      },
+      {
+        title: "Talking around a word",
+        text: "Don't know the word? Describe it. Say what it does: “It's a thing for” + a verb with -ing (cutting, opening). Say what type it is: “It's a kind of fruit”. Say how people use it: “It's something you” + a verb (wear, eat). Compare it: “It's like a big spoon”. Then give the size, color or shape: “It's small and round”. People will help you find the word.",
+        examples: [p("It's a thing for cutting paper", "Say what it does"), p("It's something you wear", "Say how people use it"), p("It's like a big spoon", "Compare it to something")],
+      },
+      {
+        title: "Fillers: “um”, “well”, “let me see”",
+        text: "Americans don't stay silent when they think. They say “um”, “well” or “let me see”, and the other person waits. Say the filler with your voice going up a little, then pause: “Well… let me see.” This tells people you're not finished. “That's a good question” and “Give me a second” also buy you time in a nice way.",
+        examples: [p("Um, how can I say it?", "Look for the right words"), p("Well, let me see", "Start slowly while you think"), p("That's a good question. Let me think.", "Buy time before you answer")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Um… Well…",
+        tip: "Let your voice go up a little at the end, then pause: “well?” not a flat “well.”. A falling voice sounds like you're finished. Start “well” with round lips, like a quick “oo”, not a v: WEL.",
+      },
+      {
+        word: "Could you speak more SLOWLY?",
+        tip: "Put the strongest stress on the word that matters most. Make it louder and longer: “more SLOW-lee”, “What does THAT mean?”, “Sorry, what was THAT?”. The small words (you, does, was) stay short and soft, like “yuh”, “duz”, “wuz”.",
+      },
+      {
+        word: "Could you repeat that?",
+        tip: "Say it slowly and clearly, one word at a time if you need to. The l in “could” is silent and “could you” joins: COOD-joo. Then ri-PEET, with a long ee like in “see”. Finish the t in “that” with a small stop: don't add an extra vowel after it.",
+      },
+    ],
+    regional: [
+      {
+        en: "Asking someone to say it again (short)",
+        spain: "Sorry? / Excuse me?",
+        latam: "Sorry? / Pardon?",
+        note: "In everyday speech, Americans often just say “Sorry?” or, with friends, “What?” or “Huh?”. “Pardon?” sounds a little formal in the US.",
+      },
+      {
+        en: "A filler while you think",
+        spain: "Um…",
+        latam: "Erm…",
+        note: "Americans say “um” or “uh”. In British writing you often see “erm”, but it sounds about the same.",
+      },
+      {
+        en: "Asking someone to wait a little",
+        spain: "Just a second / Give me a second",
+        latam: "Hang on a sec / Half a mo",
+        note: "Americans also say “One sec” or “Hold on” with friends.",
+      },
+    ],
+  },
 };
 
 export const phraseNotes: Record<string, string> = {};
