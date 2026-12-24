@@ -1,0 +1,595 @@
+{
+  "id": 4,
+  "topic": "At the market (level A1)\nGrammar for this unit: this/that; How much is/are…?; plural -s.\nThe learner should be able to say: I can ask for food by amount; I can understand a price; I can finish an order.\nCheckpoint role-play (get it done, played by momo): Buying fruit and vegetables at a market stall (Momo), asking prices and quantities.\nThe guide covers: Plural -s sounds (cats, dogs, oranges); \"th\" in \"this\" and \"that\"; numbers 13 vs 30 (stress)..\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Buying food: I'd like some apples (buying fruit); Two kilos of tomatoes, please (a quantity); A bottle of olive oil (one item); Half a kilo, please (a smaller amount)\n2. Asking what they have: Do you have any oranges? (asking if there are any); Are these fresh? (asking about quality); What's this? (asking about a thing); That one, please (pointing and choosing)\n3. Prices and numbers: How much is this? (price of one); How much are these? (price of many); It's three fifty a kilo (a price); That's expensive (an opinion)\n4. Finishing the order: Anything else? (a question from the seller); No, that's all (ending the order); Can I have a bag? (asking for a bag); Keep the change (letting them keep it)\n5. Review: Do you have any apples? (ask); How much are they? (price); Two kilos, please (quantity); Thanks, goodbye (close)",
+  "unit": {
+    "title": "At the market",
+    "goal": "Buy fruit and vegetables, ask about prices and amounts, and finish your order",
+    "example": "Two kilos of tomatoes, please. How much are these?",
+    "canDo": "I can ask for food by amount, understand a price and finish an order",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Buying food",
+      "phrases": [
+        {
+          "es": "I'd like some apples",
+          "en": "Asking for some apples"
+        },
+        {
+          "es": "Two kilos of tomatoes, please",
+          "en": "Asking for an amount of tomatoes"
+        },
+        {
+          "es": "A bottle of olive oil",
+          "en": "Asking for one bottle of oil"
+        },
+        {
+          "es": "Half a kilo, please",
+          "en": "Asking for a smaller amount"
+        },
+        {
+          "es": "A kilo of potatoes, please",
+          "en": "Asking for one kilo of potatoes"
+        },
+        {
+          "es": "Can I have some bananas?",
+          "en": "Politely asking for bananas"
+        }
+      ],
+      "speak": {
+        "es": "Two kilos of tomatoes, please",
+        "en": "Asking for an amount of tomatoes"
+      },
+      "tip": "The -s at the end of “kilos” and “tomatoes” sounds like a buzzing z, not a soft s: KEE-lohz, tuh-MAY-tohz. Put the stress on MAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hi! What would you like today?",
+        "en": "The seller asks what you want to buy.",
+        "accept": [
+          "i d like some _",
+          "i would like some _",
+          "i d like _",
+          "i would like _",
+          "can i have some _",
+          "can i have _",
+          "a kilo of _",
+          "two kilos of _",
+          "half a kilo _",
+          "half a kilo",
+          "_ please",
+          "apples",
+          "tomatoes",
+          "bananas",
+          "potatoes",
+          "olive oil"
+        ],
+        "hint": "I'd like some …, please.",
+        "tip": "Ask for some food: “I'd like some apples” or “A kilo of potatoes, please”.",
+        "reply": "Sure! Here you are.",
+        "replyEn": "The seller says yes and gives it to you."
+      }
+    },
+    {
+      "title": "Asking what they have",
+      "phrases": [
+        {
+          "es": "Do you have any oranges?",
+          "en": "Asking if they have oranges"
+        },
+        {
+          "es": "Are these fresh?",
+          "en": "Asking about quality"
+        },
+        {
+          "es": "What's this?",
+          "en": "Asking about a thing you don't know"
+        },
+        {
+          "es": "That one, please",
+          "en": "Pointing and choosing"
+        },
+        {
+          "es": "This one or that one?",
+          "en": "The seller asks which one"
+        },
+        {
+          "es": "Yes, they're fresh",
+          "en": "The seller says they're good"
+        }
+      ],
+      "speak": {
+        "es": "Do you have any oranges?",
+        "en": "Asking if they have oranges"
+      },
+      "tip": "After a j sound, the plural -es adds a whole extra syllable: OR-in-jiz, three beats. Let your voice go up at the end of the question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hi there! What are you looking for?",
+        "en": "The seller asks what you want.",
+        "accept": [
+          "do you have any _",
+          "do you have _",
+          "are these fresh",
+          "what s this",
+          "what is this",
+          "that one please",
+          "that one",
+          "i d like some _",
+          "i would like some _",
+          "can i have some _",
+          "_ please",
+          "oranges",
+          "apples",
+          "bananas",
+          "tomatoes",
+          "potatoes"
+        ],
+        "hint": "Do you have any …?",
+        "tip": "Ask if they have something: “Do you have any oranges?”",
+        "reply": "Yes, we do! They're fresh today.",
+        "replyEn": "The seller has them, and they're fresh."
+      }
+    },
+    {
+      "title": "Prices and numbers",
+      "phrases": [
+        {
+          "es": "How much is this?",
+          "en": "Asking the price of one thing"
+        },
+        {
+          "es": "How much are these?",
+          "en": "Asking the price of many things"
+        },
+        {
+          "es": "It's three fifty a kilo",
+          "en": "A price: $3.50 for one kilo"
+        },
+        {
+          "es": "That's expensive",
+          "en": "Saying the price is high"
+        },
+        {
+          "es": "That's cheap",
+          "en": "Saying the price is low"
+        },
+        {
+          "es": "Thirteen or thirty?",
+          "en": "Checking a number you heard"
+        }
+      ],
+      "speak": {
+        "es": "How much are these?",
+        "en": "Asking the price of many things"
+      },
+      "tip": "For “these”, put the tip of your tongue between your teeth and buzz: it isn't a d or a z. The ee is long, like in “see”: theez. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Good morning! The tomatoes are very fresh today.",
+        "en": "The seller tells you about the tomatoes.",
+        "accept": [
+          "how much is this",
+          "how much are these",
+          "how much are they",
+          "how much is it",
+          "how much is _",
+          "how much are _",
+          "how much are the _",
+          "how much"
+        ],
+        "hint": "How much are these?",
+        "tip": "Ask the price: “How much is this?” or “How much are these?”",
+        "reply": "They're three fifty a kilo.",
+        "replyEn": "They cost $3.50 for one kilo."
+      }
+    },
+    {
+      "title": "Finishing the order",
+      "phrases": [
+        {
+          "es": "Anything else?",
+          "en": "The seller asks if you want more"
+        },
+        {
+          "es": "No, that's all",
+          "en": "Ending the order"
+        },
+        {
+          "es": "Can I have a bag?",
+          "en": "Asking for a bag"
+        },
+        {
+          "es": "Keep the change",
+          "en": "Letting them keep the extra money"
+        },
+        {
+          "es": "Here's your change",
+          "en": "The seller gives you money back"
+        },
+        {
+          "es": "Yes, some onions, please",
+          "en": "Asking for one more thing"
+        }
+      ],
+      "speak": {
+        "es": "Keep the change",
+        "en": "Letting them keep the extra money"
+      },
+      "tip": "“Keep the change” has a long ee in “keep”, like in “see”, and a clear p at the end. “Change” is one beat, ending in the j sound of “jam”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Here you are. Anything else?",
+        "en": "The seller asks if you want more.",
+        "accept": [
+          "no that s all",
+          "no that is all",
+          "that s all",
+          "that is all",
+          "no that s all thanks",
+          "no thanks",
+          "no thank you",
+          "no",
+          "can i have a bag",
+          "yes some _ please",
+          "yes _",
+          "_ please"
+        ],
+        "hint": "No, that's all, thanks.",
+        "tip": "Finish your order: “No, that's all” or ask for a bag: “Can I have a bag?”",
+        "reply": "Great. That's eight dollars.",
+        "replyEn": "Your total is $8."
+      }
+    },
+    {
+      "title": "Market review",
+      "phrases": [
+        {
+          "es": "Do you have any apples?",
+          "en": "Asking if they have apples"
+        },
+        {
+          "es": "How much are they?",
+          "en": "Asking the price of many things"
+        },
+        {
+          "es": "Two kilos, please",
+          "en": "Asking for an amount"
+        },
+        {
+          "es": "No, that's all",
+          "en": "Ending the order"
+        },
+        {
+          "es": "Can I have a bag?",
+          "en": "Asking for a bag"
+        },
+        {
+          "es": "Thanks, goodbye",
+          "en": "Saying thank you and leaving"
+        }
+      ],
+      "speak": {
+        "es": "Two kilos, please",
+        "en": "Asking for an amount"
+      },
+      "tip": "Stress the first part of “kilos”: KEE-lohz, with a long ee and a buzzing z at the end. Say it in one smooth breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Good morning! What would you like?",
+        "en": "The seller asks what you want.",
+        "accept": [
+          "do you have any _",
+          "do you have _",
+          "i d like some _",
+          "i would like some _",
+          "i d like _",
+          "i would like _",
+          "can i have some _",
+          "can i have _",
+          "two kilos of _",
+          "a kilo of _",
+          "half a kilo _",
+          "two kilos _",
+          "two kilos please",
+          "half a kilo please",
+          "_ please",
+          "apples",
+          "oranges",
+          "tomatoes",
+          "bananas",
+          "potatoes"
+        ],
+        "hint": "Two kilos of …, please.",
+        "tip": "Ask for some food and an amount: “Two kilos of apples, please”.",
+        "reply": "Sure! Two kilos. Anything else?",
+        "replyEn": "The seller gives you two kilos and asks if you want more."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "How much are these?",
+      "How much are they?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Do you have any oranges?",
+      "words": [
+        "some"
+      ]
+    },
+    {
+      "phrase": "Do you have any apples?",
+      "words": [
+        "some"
+      ]
+    },
+    {
+      "phrase": "How much is this?",
+      "words": [
+        "that",
+        "it"
+      ]
+    },
+    {
+      "phrase": "How much are these?",
+      "words": [
+        "those",
+        "they"
+      ]
+    },
+    {
+      "phrase": "How much are they?",
+      "words": [
+        "these",
+        "those"
+      ]
+    },
+    {
+      "phrase": "That one, please",
+      "words": [
+        "This"
+      ]
+    },
+    {
+      "phrase": "That's expensive",
+      "words": [
+        "It's"
+      ]
+    },
+    {
+      "phrase": "That's cheap",
+      "words": [
+        "It's"
+      ]
+    },
+    {
+      "phrase": "Can I have a bag?",
+      "words": [
+        "Could"
+      ]
+    },
+    {
+      "phrase": "Can I have some bananas?",
+      "words": [
+        "Could"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the market",
+    "who": "the seller",
+    "kind": "momo",
+    "prop": "",
+    "scene": "You are at a fruit and vegetable stall at a farmers market. Ask if they have what you want, ask the price, say how much you want, and finish your order.",
+    "headline": "You can buy food at a market",
+    "tasks": [
+      {
+        "id": "have",
+        "label": "Ask what they have",
+        "doneWhen": "You asked for some fruit or vegetables"
+      },
+      {
+        "id": "price",
+        "label": "Ask the price",
+        "doneWhen": "You asked how much it is"
+      },
+      {
+        "id": "amount",
+        "label": "Ask for an amount",
+        "doneWhen": "You said how much you want"
+      },
+      {
+        "id": "finish",
+        "label": "Finish your order",
+        "doneWhen": "You said that's all or asked for a bag"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! What would you like today?",
+        "en": "The seller asks what you want to buy.",
+        "you": "Hi. Do you have any apples?",
+        "keys": [
+          "do you have",
+          "have",
+          "any",
+          "some",
+          "i d like",
+          "i would like",
+          "can i have",
+          "apples",
+          "oranges",
+          "tomatoes",
+          "bananas",
+          "potatoes",
+          "onions"
+        ],
+        "hint": "Do you have any …?",
+        "note": "",
+        "completes": "have"
+      },
+      {
+        "waiter": "Yes, we do! They're fresh today.",
+        "en": "The seller has them, and they're fresh.",
+        "you": "Great. How much are they?",
+        "keys": [
+          "how much",
+          "much"
+        ],
+        "hint": "How much are they?",
+        "note": "Or “How much are these?”",
+        "completes": "price"
+      },
+      {
+        "waiter": "They're three fifty a kilo.",
+        "en": "They cost $3.50 for one kilo.",
+        "you": "Two kilos, please.",
+        "keys": [
+          "kilo",
+          "kilos",
+          "half",
+          "two",
+          "one",
+          "three"
+        ],
+        "hint": "Two kilos, please.",
+        "note": "Or “Half a kilo, please” for a smaller amount.",
+        "completes": "amount"
+      },
+      {
+        "waiter": "Here you are. Two kilos. Anything else?",
+        "en": "The seller gives you two kilos and asks if you want more.",
+        "you": "No, that's all, thanks.",
+        "keys": [
+          "that s all",
+          "that is all",
+          "no",
+          "bag",
+          "thanks",
+          "thank you"
+        ],
+        "hint": "No, that's all, thanks.",
+        "note": "You can also ask “Can I have a bag?”",
+        "completes": "finish"
+      }
+    ],
+    "closing": {
+      "waiter": "Great. That's seven dollars. Have a nice day!",
+      "en": "Your total is $7. The seller says goodbye."
+    },
+    "words": [
+      "kilo",
+      "fresh",
+      "apples"
+    ]
+  },
+  "guide": {
+    "intro": "Buying fruit and vegetables: asking for amounts, asking prices, and finishing your order.",
+    "notes": [
+      {
+        "title": "This, that, these, those",
+        "text": "Use this for one thing near you and that for one thing farther away. For more than one thing, this becomes these and that becomes those. At a market, point and say “this one” or “that one”. “What's this?” asks about a thing you don't know.",
+        "examples": [
+          {
+            "es": "What's this?",
+            "en": "Asking about one thing near you"
+          },
+          {
+            "es": "That one, please",
+            "en": "Choosing one thing a little far away"
+          },
+          {
+            "es": "Are these fresh?",
+            "en": "Asking about many things near you"
+          }
+        ]
+      },
+      {
+        "title": "One or many: -s and How much is/are…?",
+        "text": "Most words add -s for more than one: apple, apples; kilo, kilos. Some add -es: tomato, tomatoes; potato, potatoes. To ask a price, use is for one thing and are for many: “How much is this?”, “How much are these?” The answer follows the same rule: “It's three fifty” for one, “They're two dollars” for many. “Do you have any…?” goes with many: “Do you have any oranges?”",
+        "examples": [
+          {
+            "es": "How much is this?",
+            "en": "The price of one thing"
+          },
+          {
+            "es": "How much are these?",
+            "en": "The price of many things"
+          },
+          {
+            "es": "Two kilos of tomatoes, please",
+            "en": "Asking for an amount of many tomatoes"
+          }
+        ]
+      },
+      {
+        "title": "Asking politely",
+        "text": "English has only one “you”, so you show politeness with other words. Add please at the end. Use “I'd like…” or “Can I have…?”; “Could I have…?” is a little more polite. Sellers may call you sir (to a man) or ma'am (to a woman): “Anything else, ma'am?” You can answer with a simple “No, that's all, thanks.”",
+        "examples": [
+          {
+            "es": "I'd like some apples, please",
+            "en": "A polite way to ask"
+          },
+          {
+            "es": "Could I have a bag?",
+            "en": "A very polite request"
+          },
+          {
+            "es": "Anything else, sir?",
+            "en": "The seller speaking politely to a man"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Cats, dogs, oranges",
+        "tip": "The plural -s has three sounds. After p, t, k it is a soft s: cats. After most other sounds it buzzes like a bee: dogz, appelz, KEE-lohz. After s, sh, ch, j sounds it adds a whole beat: OR-in-jiz, three beats. Don't drop the ending; it tells people you mean more than one."
+      },
+      {
+        "word": "This, that",
+        "tip": "Put the tip of your tongue lightly between your top and bottom teeth and let your voice buzz. It is not a d (dis) and not a z (zis). Keep the tongue out for a moment, then say the rest: this, that, these, those."
+      },
+      {
+        "word": "Thirteen, thirty",
+        "tip": "Stress tells them apart. Thirteen: thur-TEEN, strong on the end, with a long ee and a clear n. Thirty: THUR-tee, strong at the start, and Americans often make the t soft, like a quick d: THUR-dee. If you aren't sure, ask: “Thirteen or thirty?”"
+      }
+    ],
+    "regional": [
+      {
+        "en": "Asking for food in a shop",
+        "spain": "Can I get some apples?",
+        "latam": "Could I have some apples?",
+        "note": "Americans often say “Can I get…?” in shops and cafés. It's friendly, not rude. “I'd like…” works everywhere."
+      },
+      {
+        "en": "Weight at the market",
+        "spain": "A pound of tomatoes",
+        "latam": "A kilo of tomatoes",
+        "note": "In the US, prices are usually per pound (about half a kilo). Saying “a kilo” is fine, and sellers will understand you."
+      },
+      {
+        "en": "A long green vegetable",
+        "spain": "Zucchini",
+        "latam": "Courgette",
+        "note": ""
+      },
+      {
+        "en": "A purple vegetable",
+        "spain": "Eggplant",
+        "latam": "Aubergine",
+        "note": ""
+      },
+      {
+        "en": "A green herb",
+        "spain": "Cilantro",
+        "latam": "Coriander",
+        "note": ""
+      },
+      {
+        "en": "Saying a price",
+        "spain": "Three fifty ($3.50)",
+        "latam": "Three pounds fifty (£3.50)",
+        "note": "In everyday speech Americans drop the word dollars: “It's three fifty a kilo.” They also run words together: “How much're these?”"
+      }
+    ]
+  }
+}
