@@ -258,6 +258,364 @@ export const guides: Record<number, Guide> = {
       { en: "I'm going to see a movie", spain: "A movie", latam: "A film", note: "Americans say movie and “go to the movies”." },
     ],
   },
+  6: {
+    intro: "Checking in, choosing a room, asking about the hotel and reporting a problem.",
+    notes: [
+      {
+        title: "“I have” and “Is there…?”",
+        text: "Use “I have” to say something is yours or you booked it: “I have a reservation.” You already know “There's a bank near here.” To ask, put “is” first: “Is there a view?” The answer is “Yes, there is” or “No, there isn't.” “There's no…” says something is missing: “There's no hot water.”",
+        examples: [p("I have a reservation", "Saying you booked a room"), p("Is there a view?", "Asking if you can see something nice"), p("There's no hot water", "The water isn't hot")],
+      },
+      {
+        title: "“Doesn't work” for broken things",
+        text: "When one thing is broken, say “The … doesn't work.” “Doesn't” is “does not” made short. Use it after one thing: the TV, the air conditioning, the shower. The verb after it stays simple: “work”, never “works”.",
+        examples: [p("The air conditioning doesn't work", "The cooling machine is broken"), p("The TV doesn't work", "The television is broken"), p("The TV does not work", "The same, but slower and more formal")],
+      },
+      {
+        title: "Polite words at a hotel",
+        text: "English has only one “you”, so politeness comes from other words. “Could you…?” is softer than “Can you…?” and is good for asking a favor. Add “please” at the end. Hotel staff often say “sir” to a man and “ma'am” to a woman: “Here's your key, ma'am.” You don't need to say them back, but “please” and “thanks” are always welcome.",
+        examples: [p("Could you send someone?", "Politely asking for help"), p("Can I check in, please?", "Asking to arrive and get your room"), p("Here's your key, sir", "The receptionist speaking politely to a man")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Room, key",
+        tip: "Both are long vowels. “Room” has the long oo of “food”: rooom, not a short o. “Key” has a long ee: keee, like the i in “machine”. Start the k with a small puff of air.",
+      },
+      {
+        word: "Booked, stayed",
+        tip: "The -ed is not a new syllable. After a k sound it sounds like t: “booked” is bookt. After a vowel it sounds like d: “stayed” is stayd. Only after t or d do you add “id”: in-KLOO-did.",
+      },
+      {
+        word: "Check",
+        tip: "“ch” is t plus sh, like the tch in “match”: chek. Not sh, and not the throat sound of German “ach”. The e is short, like the e in “bed”.",
+      },
+    ],
+    regional: [
+      { en: "The machine that takes you up and down", spain: "Elevator", latam: "Lift", note: "Americans always say “elevator”: “Where's the elevator?”" },
+      {
+        en: "The floor at street level",
+        spain: "First floor",
+        latam: "Ground floor",
+        note: "In the US the first floor is at the street. In the UK the first floor is one level up.",
+      },
+      { en: "The hotel's front counter", spain: "Front desk (or reception)", latam: "Reception", note: "Americans often say “Call the front desk.”" },
+      { en: "Air conditioning", spain: "The A/C", latam: "Air con", note: "In everyday speech Americans say “the A/C” (ay-see): “The A/C doesn't work.”" },
+      { en: "A room you booked", spain: "A reservation", latam: "A booking (or a reservation)", note: "Both are understood. Americans say “I have a reservation.”" },
+    ],
+  },
+  7: {
+    intro: "Talking about your family, saying ages, and introducing friends.",
+    notes: [
+      {
+        title: "My, his, her",
+        text: "Use my for you, his for a man or boy, and her for a woman or girl. The word matches the person who has the thing, not the thing. So for Leo's mother, you say “his mother”, because Leo is a boy. In English, his and her don't change for the word after them: “her brother”, “her sister”, “her brothers”.",
+        examples: [p("This is my mother", "Introducing your mom"), p("His name is Leo", "He is called Leo"), p("Her name is Maria", "She is called Maria")],
+      },
+      {
+        title: "The 's of belonging",
+        text: "Add 's to a person to show something is theirs: “my sister's name” means the name of my sister. English doesn't say “the name of my sister”. Don't mix it up with He's and She's: there, 's is short for is. “He's my best friend” means “He is my best friend”.",
+        examples: [p("My sister's name is Ana", "Ana is what my sister is called"), p("My brother's name is Tom", "Tom is what my brother is called"), p("He's my best friend", "He is my closest friend")],
+      },
+      {
+        title: "How old…? Use “be”, not “have”",
+        text: "In English you are an age, you don't have it. Say “I'm twenty-eight”, never “I have twenty-eight”. “Years old” is optional: “She's ten” and “She is ten years old” are both right. Asking an adult's age can feel personal, so say it kindly. To be extra polite with older people, Americans often add sir or ma'am: “Nice to meet you, ma'am.”",
+        examples: [p("How old are you?", "Asking someone's age"), p("I'm twenty-eight", "Saying your age: 28"), p("She is ten years old", "Saying a girl's age: 10")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Mother, father, brother",
+        tip: "The th is not a d, z or v. Put the tip of your tongue softly between your teeth and buzz: MUH-ther, FAH-ther, BRUH-ther. The same sound starts this, than and the.",
+      },
+      {
+        word: "Sister",
+        tip: "The first i is short, like the i in ship, not long like “see”: SIS-ter. Start with a hissing s, not a buzzing z. The end is a soft, relaxed “er”.",
+      },
+      {
+        word: "Sister's",
+        tip: "After a vowel or a buzzing sound, 's sounds like z: SIS-terz, BRUH-therz. After sounds like t or k, it's a hissing s: “Pat's” sounds like pats.",
+      },
+    ],
+    regional: [
+      {
+        en: "Your mother, in everyday speech",
+        spain: "Mom",
+        latam: "Mum",
+        note: "Americans say “my mom” and “my dad” much more than “my mother” and “my father”: “This is my mom.”",
+      },
+      { en: "Your grandmother", spain: "Grandma", latam: "Gran or Nan", note: "Americans say Grandma and Grandpa: “My grandma lives in Chicago.”" },
+      {
+        en: "Where you studied after high school",
+        spain: "College",
+        latam: "University (or uni)",
+        note: "Americans say “We met in college” for any university. “Kids” is also more common than “children” in everyday speech: “I have two kids.”",
+      },
+    ],
+  },
+  8: {
+    intro: "Saying what you do and where, talking about your working day, and giving your phone number and email.",
+    notes: [
+      {
+        title: "A or an with jobs",
+        text: "In English you put a or an before a job: “I'm a teacher”, not “I'm teacher”. Use a before a consonant sound and an before a vowel sound (a, e, i, o, u). It's about the sound, not the letter. “University” starts with a “you” sound, so it's “a university”. When the job comes after “I'm”, “he's” or “she's”, you always need a or an.",
+        examples: [p("I'm a teacher", "Your job (a before a consonant sound)"), p("She's an engineer", "Her job (an before a vowel sound)"), p("I'm a student", "Saying you study")],
+      },
+      {
+        title: "He works, she studies: the -s",
+        text: "With he, she or it, the verb gets an -s: “I work”, but “he works”. “I start”, but “she starts”. With I, you, we and they, there is no -s. Some verbs change a little: study becomes studies, and finish becomes finishes. In questions about he or she, the -s moves to does, and do stays the same: “What does he do?”, not “What does he does?”.",
+        examples: [p("He works at a bank", "Where he works (-s with he)"), p("She starts at eight", "Her start time (-s with she)"), p("What does he do?", "Asking a man's job")],
+      },
+      {
+        title: "Polite words at work",
+        text: "English has only one “you”, for friends and for your boss. To be polite, Americans use other words. “Could you…?” is softer than “Can you…?”, and please makes any request friendly. In a shop or office, people may say sir to a man and ma'am to a woman. With a colleague, “Can you spell that?” is fine. With a client, try “Could you spell that, please?”.",
+        examples: [p("Could you say that again?", "Asking someone to repeat (polite)"), p("Can you spell that, please?", "Asking for the letters (friendly)"), p("Thank you, ma'am", "Thanking a woman politely")],
+      },
+    ],
+    sounds: [
+      {
+        word: "works, lives, finishes",
+        tip: "The -s has three sounds. After k, p or t, it's a soft s: “wurks”, “starts”. After most other sounds, it's a buzzing z: “livz”, “STUH-deez”. After sh, ch or s, it's a new syllable, “iz”: “FIN-ish-iz”. Don't drop it, even at the end of a sentence.",
+      },
+      {
+        word: "engineer",
+        tip: "The stress is at the end: en-juh-NEER. The middle is a short, soft “juh”. Most jobs stress the first part: TEE-cher, STOO-dent, DOK-ter. Make the end of teacher and doctor short, like “er”, with a soft American r.",
+      },
+      {
+        word: "an engineer",
+        tip: "Join an to the next word, so they sound like one word: “a-nen-juh-NEER”. The a in “a” and “an” is short and soft, like the a in “about”: “uh TEE-cher”.",
+      },
+    ],
+    regional: [
+      { en: "A phone you carry with you", spain: "Cell phone", latam: "Mobile (phone)", note: "Americans often just say “What's your cell?” or “my cell number”." },
+      {
+        en: "Studying at a university",
+        spain: "I'm in college / I go to college",
+        latam: "I'm at university",
+        note: "Americans use “college” for almost any university. “I study English at the university” is also fine.",
+      },
+      {
+        en: "The days you work",
+        spain: "Monday through Friday",
+        latam: "Monday to Friday",
+        note: "Americans say “through” a lot, but “from Monday to Friday” is understood everywhere.",
+      },
+      {
+        en: "Saying a phone number",
+        spain: "Five five five, oh one two",
+        latam: "Double five five, oh one two",
+        note: "Americans say each number one by one. For 0, they say “zero” or “oh”.",
+      },
+    ],
+  },
+  9: {
+    intro: "Saying what someone looks like, what they're like and how they feel.",
+    notes: [
+      {
+        title: "Be or have?",
+        text: "Use be (I'm, he's, she's) for height, age, character and feelings: “She's tall”, “He's funny”, “I'm tired”. Use have for things a person has, like hair and eyes: “He has blue eyes”. Don't say “She has thirty”. Age uses be: “She's about thirty”. In everyday speech many Americans also say “He's got blue eyes”. It means the same as “He has blue eyes”.",
+        examples: [p("She's tall", "Be: her height"), p("He's worried about work", "Be: how he feels"), p("He has short dark hair", "Have: his hair"), p("He's got blue eyes", "Same as “He has blue eyes”, very common in speech")],
+      },
+      {
+        title: "The adjective comes first",
+        text: "In English, the describing word comes before the noun: “blue eyes”, not “eyes blue”. With two words, size comes before color: “short dark hair”, “long black hair”. The adjective never changes. It's the same for a man or a woman, and for one thing or many: “a tall man”, “a tall woman”, “blue eyes”.",
+        examples: [p("He has blue eyes", "Blue comes before eyes"), p("She has long dark hair", "Size, then color, then hair"), p("He's tall and she's tall", "Tall doesn't change")],
+      },
+      {
+        title: "Asking kindly",
+        text: "“What's he like?” asks about character. “What does he look like?” asks about looks. To check on someone, say “Are you OK?”. It's warm and kind. With people you don't know, add please, or use “Could you…?”, sir or ma'am. To be gentle, Americans often say “a little” or “not very”: “He's not very tall” sounds kinder than “He's short”.",
+        examples: [p("What's she like?", "Asking about her character"), p("What does she look like?", "Asking about her looks"), p("Are you OK, ma'am?", "Asking a woman you don't know if she's all right"), p("I'm a little sad", "A soft way to say you feel unhappy")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Tall, short",
+        tip: "Both have a long, open vowel. “Tall” is like ball: tawl, not tell or tale. Say the l at the end clearly. “Short” is like sport: short. Say the r lightly, and say the t at the end. Don't drop it.",
+      },
+      {
+        word: "Tired, worried",
+        tip: "The -ed is just a d sound, not an extra syllable. “Tired” is TIE-erd, two short beats, not tie-RED. “Worried” is WUR-eed, not wor-ree-ED. Round your lips for the w.",
+      },
+      {
+        word: "Friendly, funny, about",
+        tip: "Most describing words have the stress on the first part: FREND-lee, FUN-ee, HAP-ee, WUR-eed. Say the second part short and light. In “about”, the first a is the weak schwa sound, a quick uh: uh-BOUT.",
+      },
+    ],
+    regional: [
+      {
+        en: "He has blue eyes",
+        spain: "He has blue eyes",
+        latam: "He's got blue eyes",
+        note: "Americans say both in everyday speech. “He has” is more common in the US.",
+      },
+      {
+        en: "Are you all right?",
+        spain: "Are you OK?",
+        latam: "Are you alright?",
+        note: "In Britain, “You alright?” is often just “Hi, how are you?”. In the US, “Are you OK?” really asks if something is wrong.",
+      },
+      {
+        en: "Good at thinking and learning",
+        spain: "Smart",
+        latam: "Clever",
+        note: "Americans say “She's really smart”. In Britain, “smart” often means well dressed.",
+      },
+      { en: "Short hair over the forehead", spain: "Bangs", latam: "A fringe", note: "An American says “She has long hair and bangs”." },
+    ],
+  },
+  10: {
+    intro: "Describing your home, saying where things are, and asking about an apartment to rent.",
+    notes: [
+      {
+        title: "There's and there are",
+        text: "Use “there's” (there is) for one thing and “there are” for two or more. In everyday speech Americans almost always say “there's”, not “there is”. To ask, swap the words: “Is there a balcony?” You already know this from “Is there a pharmacy near here?” You can also say “It has”: “It has a balcony” means the same as “There's a balcony”.",
+        examples: [p("There's a big living room", "One room: there's"), p("There are two bedrooms", "Two or more: there are"), p("It has a balcony", "Another way to say what your home has")],
+      },
+      {
+        title: "In, on, under, next to, behind",
+        text: "These little words say where things are. “In” is inside something (in the drawer). “On” is on top of something (on the table). “Under” is below it, “behind” is at the back of it, and “next to” is at its side. Floors use “on”: “It's on the second floor”. Put “the” before the place: “next to the window”, not “next to window”.",
+        examples: [p("The keys are in the drawer", "Inside the drawer"), p("The lamp is on the table", "On top of the table"), p("The sofa is next to the window", "At the side of the window")],
+      },
+      {
+        title: "Polite questions to a landlord",
+        text: "English has one “you” for everyone. To sound polite, use “Could I…?” or “Can I…?” and add “please”. “Could” is a little softer and more polite than “can”. You can also say “sir” or “ma'am” to someone older, but “Excuse me” and “please” are enough.",
+        examples: [p("Can I see it tomorrow?", "A friendly way to ask for a visit"), p("Could I see it tomorrow, please?", "A softer, more polite way"), p("Excuse me, how much is the rent?", "Starting a question politely")],
+      },
+    ],
+    sounds: [
+      {
+        word: "bed, bad, bird",
+        tip: "Three different vowels. “Bed” is a short e, like the e in “rent”. “Bad” opens your mouth wider, almost like a smile: the a in “cat”. “Bird” has no clear vowel: say “brrd”, with the r doing the work. Don't say “bad” like “bed”, or “bird” like “beard”.",
+      },
+      {
+        word: "bedrooms",
+        tip: "The s at the end buzzes like a z: BED-roomz. The same goes for “keys” (keez) and “bills” (bilz). Don't drop it: it tells people there's more than one.",
+      },
+      {
+        word: "there is / there are",
+        tip: "Say them fast and soft. “There's” is one syllable: “thairz”. “There are” sounds like “thair-ruh”. Put your tongue between your teeth for “th”, not d or z.",
+      },
+    ],
+    regional: [
+      { en: "A home in a big building", spain: "Apartment", latam: "Flat", note: "Americans say “apartment”; “flat” sounds British." },
+      {
+        en: "The floor at street level",
+        spain: "First floor",
+        latam: "Ground floor",
+        note: "Important! An American “second floor” is a British “first floor”. In the US you count from the street.",
+      },
+      { en: "Water, gas and power you pay for", spain: "Utilities", latam: "Bills", note: "Americans say both: “Are utilities included?” or “Are bills included?”" },
+      { en: "A long soft seat", spain: "Couch", latam: "Sofa", note: "Both are fine in the US; in everyday speech “couch” is more common." },
+      { en: "A machine that goes up and down", spain: "Elevator", latam: "Lift" },
+      { en: "A small room for clothes", spain: "Closet", latam: "Wardrobe", note: "In the US a closet is usually built into the wall." },
+    ],
+  },
+  11: {
+    intro: "Talking about your day: what you do, when you do it, and how often.",
+    notes: [
+      {
+        title: "I get up, she gets up",
+        text: "For your normal day, use the simple form of the verb: I get up, I work, I go. This is the present simple. With he, she or it, add -s: she gets up, he works, she goes. Some verbs change more: “have” becomes “has”, and “go” becomes “goes”. You already know this from Unit 8: “She starts at eight”, “He works at a bank”. For yesterday, the verb changes: “get up” becomes “got up”.",
+        examples: [p("I get up at seven", "Me: no -s"), p("She gets up at seven", "She: add -s"), p("He has breakfast at eight", "He: have becomes has"), p("Yesterday I got up at nine", "Yesterday: get up becomes got up")],
+      },
+      {
+        title: "Always, usually, sometimes, never",
+        text: "These words say how often. Put them after I and before the action: “I always have coffee”, not “I have always coffee”. Never means “not at all”, so don't add “don't”: say “I never eat meat”. To ask, say “How often do you…?” and answer with once a week, twice a week or three times a week.",
+        examples: [p("I always have coffee", "Every day"), p("I usually walk to work", "Most days"), p("I sometimes go to the gym", "Some days"), p("I never eat meat", "Not at all"), p("I go to the gym twice a week", "Two times every week")],
+      },
+      {
+        title: "At seven, in the evening",
+        text: "Use “at” with a clock time: at seven, at eight thirty. Use “in the” with parts of the day: in the morning, in the afternoon, in the evening. But say “at night”. To put your day in order, use first, then, after that and finally. Asking people about their day is friendly. If you don't understand the answer, ask politely: “Could you say that again?”",
+        examples: [p("I cook dinner at seven", "At + a clock time"), p("In the evening, I relax", "In the + part of the day"), p("First I have breakfast, then I go to work", "Two steps in order"), p("Could you say that again?", "A polite way to ask someone to repeat")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Gets up",
+        tip: "Say the t and s together, like the end of “cats”, then join it to “up”: “geh-tsup”. Don't drop the s: “she gets up”, not “she get up”.",
+      },
+      {
+        word: "Has",
+        tip: "Start with a soft breath for the h, like breathing on cold glass. The s at the end buzzes like a z: “haz”. In “goes” and “does” it's a z sound too, and in “watches” it's an extra “iz”: WAH-chiz.",
+      },
+      {
+        word: "At seven, in the morning",
+        tip: "In fast speech, “at” and “the” are tiny and weak. “At seven” sounds like “uh-SEV-un”, and “in the morning” sounds like “in-thuh-MOR-nin”. Put the stress on the time word, not on “at” or “in”.",
+      },
+    ],
+    regional: [
+      {
+        en: "Washing in the morning",
+        spain: "I take a shower",
+        latam: "I take a shower",
+        note: "Both are fine. Most Americans say “I take a shower”, and “I take the bus”.",
+      },
+      {
+        en: "8:30",
+        spain: "Eight thirty",
+        latam: "Eight thirty",
+        note: "Americans understand “eight thirty”, but in everyday speech they usually just say “eight thirty”.",
+      },
+      { en: "8:45", spain: "A quarter to nine (or quarter of nine)", latam: "A quarter to nine", note: "Many Americans just say “eight forty-five”." },
+      { en: "Saturday and Sunday", spain: "On the weekend", latam: "At the weekend", note: "An American says “What do you do on the weekend?”" },
+      { en: "The evening meal", spain: "Dinner", latam: "Dinner (or tea in some parts of Britain)", note: "In the US, dinner is always the evening meal." },
+    ],
+  },
+  12: {
+    intro: "Saying what you like and can do, agreeing with a friend, and inviting someone out.",
+    notes: [
+      {
+        title: "Like + -ing",
+        text: "To talk about an activity you like, put -ing on the action word: cook → cooking, read → reading, swim → swimming. Use the same pattern with love and don't like. For things, just say the word: “I like music”, “I love pizza”. To ask, start with Do: “Do you like football?” The short answers are “Yes, I do” and “No, I don't”. In everyday speech, Americans say “don't”, not “do not”.",
+        examples: [p("I like cooking", "Cooking is a hobby I enjoy"), p("I love reading", "I enjoy books a lot"), p("I don't like swimming", "Swimming is not nice for me"), p("Do you like music? Yes, I do", "A question and a short yes")],
+      },
+      {
+        title: "Can, can't and polite invitations",
+        text: "Can shows what you're able to do. It never changes: I can, you can, she can. The next word has no -ing and no to: “I can swim”, not “I can swimming”. The no form is can't: “I can't swim”. “Sorry, I can't” is also a kind way to say no to a plan. To invite someone, “Would you like to come?” is the most polite. “Do you want to come?” is friendly and easy. In fast speech, Americans often say “Wanna come?” You'll hear it a lot, but use the full form yourself.",
+        examples: [p("I can play the guitar", "I'm able to play the guitar"), p("Can you swim?", "Asking about an ability"), p("Would you like to come?", "A very polite invitation"), p("Do you want to come?", "A friendly invitation")],
+      },
+      {
+        title: "Me too or me neither?",
+        text: "To agree, look at what the other person said. After a yes sentence (“I like pizza”), say “Me too” or “So do I”. After a no sentence (“I don't like cold weather”), say “Me neither” or “Neither do I”. Don't say “me too” after a no. If you feel differently, say “Really? I don't” or “Really? I do”.",
+        examples: [p("I love pizza. Me too!", "Both people love pizza"), p("I don't like cold weather. Me neither", "Both people don't like it"), p("I like it, but she doesn't", "Two people feel differently")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Cooking",
+        tip: "The -ing has a short i, like the i in ship, then a soft ng made in the nose: COOK-ing. Not “cook-eeng”, and no hard g at the end. The same for reading, swimming and playing.",
+      },
+      {
+        word: "Like",
+        tip: "Like has a long i, the same sound as the word “eye”: l-EYE-k. With a short i, like the i in ship, it becomes lick, a different word. Say “I like it” with the same sound twice: EYE l-EYE-k it.",
+      },
+      {
+        word: "Me too",
+        tip: "Put the stress on the second word: me TOO. Keep “me” short and light, and make the oo long, like in “food”. The same with “me NEI-ther”: say it “NEE-ther”, with th like in “the”, your tongue between your teeth.",
+      },
+    ],
+    regional: [
+      {
+        en: "The sport with a round ball and goals",
+        spain: "Soccer",
+        latam: "Football",
+        note: "In the US, “football” means American football, with an oval ball. Say “soccer” for the world's football.",
+      },
+      {
+        en: "Going to see a film",
+        spain: "See a movie / go to the movies",
+        latam: "See a film / go to the cinema",
+        note: "Americans say “movie” and “movie theater”. “Film” is understood but sounds more formal.",
+      },
+      {
+        en: "Inviting a friend in everyday speech",
+        spain: "Wanna come? / Do you want to come?",
+        latam: "Do you fancy coming?",
+        note: "“Wanna” is how many Americans say “want to” in fast speech. Write and say “want to” yourself.",
+      },
+      { en: "Time off from work or school", spain: "Vacation", latam: "Holiday", note: "In the US, a “holiday” is a special day, like Thanksgiving." },
+    ],
+  },
 };
 
 export const phraseNotes: Record<string, string> = {};

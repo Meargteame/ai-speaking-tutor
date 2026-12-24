@@ -1,0 +1,589 @@
+{
+  "id": 14,
+  "topic": "Shopping for clothes (level A2)\nGrammar for this unit: too; comparatives; Can I try it on?.\nThe learner should be able to say: I can ask for a color and size; I can try things on; I can choose.\nCheckpoint role-play (get it done, played by maya): Shopping for a jacket and trying it on (Maya, the shop assistant).\nThe guide covers: \"Too\" vs \"two\"; the -er in \"bigger\" (schwa); stress in \"comfortable\" and \"expensive\"..\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Clothes: I need a jacket (need); I'm looking for jeans (looking); Do you have this in black? (a color); These shoes are nice (an opinion)\n2. Colors and sizes: What size are you? (asking size); I'm a medium (my size); Do you have a bigger size? (bigger); It's too small (a problem)\n3. Trying it on: Can I try it on? (trying); Where are the fitting rooms? (where); It fits well (correct size); It's too expensive (a price problem)\n4. Choosing: It's cheaper than that one (a comparison); This one is better (a comparison); I'll take it (buying); Can I pay by card? (paying)\n5. Review: Can I try this on? (try); It's too big (problem); It's cheaper than that (compare); I'll take it (buy)",
+  "unit": {
+    "title": "Shopping for clothes",
+    "goal": "Ask for a color and size, try clothes on, compare and buy",
+    "example": "Do you have this in black? Can I try it on? It's too small. I'll take it.",
+    "canDo": "I can ask for a color and size, try things on and choose",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Clothes",
+      "phrases": [
+        {
+          "es": "I need a jacket",
+          "en": "Says what clothes you must buy"
+        },
+        {
+          "es": "I'm looking for jeans",
+          "en": "Tells the assistant what you want to find"
+        },
+        {
+          "es": "Do you have this in black?",
+          "en": "Asks for the same thing in another color"
+        },
+        {
+          "es": "These shoes are nice",
+          "en": "Gives your opinion about some shoes"
+        },
+        {
+          "es": "Can I help you?",
+          "en": "The assistant offers help"
+        },
+        {
+          "es": "I'm just looking",
+          "en": "Says you don't need help right now"
+        }
+      ],
+      "speak": {
+        "es": "I'm looking for jeans",
+        "en": "Tells the assistant what you want to find"
+      },
+      "tip": "In “looking”, the oo is short, like the u in “put”, not a long “loo”. “Jeans” starts with a soft dj sound and ends with a buzzing z: DJEENZ. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hi! Can I help you?",
+        "en": "The assistant asks if you need help",
+        "accept": [
+          "i m looking for _",
+          "i am looking for _",
+          "i m looking for a _",
+          "i am looking for a _",
+          "i m looking for some _",
+          "i am looking for some _",
+          "i need a _",
+          "i need _",
+          "i need some _",
+          "a _",
+          "some _",
+          "_",
+          "i m just looking",
+          "i am just looking",
+          "just looking",
+          "no thanks i m just looking",
+          "no thank you i m just looking",
+          "yes i m looking for _",
+          "yes i need a _"
+        ],
+        "hint": "I'm looking for …",
+        "tip": "Say what you want: “I need a jacket” or “I'm looking for jeans”. Or say “I'm just looking”.",
+        "reply": "Sure! They're over here.",
+        "replyEn": "Of course! They are in this part of the shop."
+      }
+    },
+    {
+      "title": "Colors and sizes",
+      "phrases": [
+        {
+          "es": "What size are you?",
+          "en": "Asks which size you wear"
+        },
+        {
+          "es": "I'm a medium",
+          "en": "Says your size"
+        },
+        {
+          "es": "Do you have a bigger size?",
+          "en": "Asks for the same thing, but bigger"
+        },
+        {
+          "es": "Do you have a smaller size?",
+          "en": "Asks for the same thing, but smaller"
+        },
+        {
+          "es": "It's too small",
+          "en": "Says it is smaller than you need"
+        },
+        {
+          "es": "It's too big",
+          "en": "Says it is bigger than you need"
+        }
+      ],
+      "speak": {
+        "es": "Do you have a bigger size?",
+        "en": "Asks for the same thing, but bigger"
+      },
+      "tip": "In “bigger”, the i is short, like the i in “ship”, and the -er at the end is a soft, weak sound: BIG-er, not big-AIR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "What size are you?",
+        "en": "The assistant asks your size",
+        "accept": [
+          "i m a _",
+          "i am a _",
+          "i m an _",
+          "i am an _",
+          "i m a _ _",
+          "i am a _ _",
+          "i m an _ _",
+          "i am an _ _",
+          "i m _",
+          "i am _",
+          "a _",
+          "an _",
+          "_",
+          "_ _",
+          "size _",
+          "i m a size _",
+          "i am a size _",
+          "i m size _",
+          "i am size _"
+        ],
+        "hint": "I'm a …",
+        "tip": "Say your size: small, medium or large. “I'm a medium.”",
+        "reply": "OK, here's one in your size.",
+        "replyEn": "Good, here is one that is your size."
+      }
+    },
+    {
+      "title": "Trying it on",
+      "phrases": [
+        {
+          "es": "Can I try it on?",
+          "en": "Asks to put it on in the shop"
+        },
+        {
+          "es": "Where are the fitting rooms?",
+          "en": "Asks where you can try clothes on"
+        },
+        {
+          "es": "The fitting rooms are over there",
+          "en": "Says where you can try clothes on"
+        },
+        {
+          "es": "It fits well",
+          "en": "Says it is the right size"
+        },
+        {
+          "es": "It doesn't fit",
+          "en": "Says it is the wrong size"
+        },
+        {
+          "es": "It's too expensive",
+          "en": "Says the price is too high"
+        }
+      ],
+      "speak": {
+        "es": "Can I try it on?",
+        "en": "Asks to put it on in the shop"
+      },
+      "tip": "Say it as one smooth line: “try-it-on”. Americans make the t in “it on” soft, almost like a quick d: TRY-ih-DAHN. Let your voice go up at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "How does it fit?",
+        "en": "The assistant asks if it is the right size",
+        "accept": [
+          "it fits well",
+          "it fits",
+          "fits well",
+          "it fits well thanks",
+          "it fits well thank you",
+          "it doesn t fit",
+          "it does not fit",
+          "it s too _",
+          "it is too _",
+          "too _",
+          "it s _",
+          "it is _",
+          "well",
+          "great",
+          "good",
+          "fine",
+          "okay",
+          "ok",
+          "very well",
+          "really well"
+        ],
+        "hint": "It fits well.",
+        "tip": "Say if it's the right size: “It fits well” or “It's too small”.",
+        "reply": "Great! It looks nice on you.",
+        "replyEn": "Very good! You look nice in it."
+      }
+    },
+    {
+      "title": "Choosing",
+      "phrases": [
+        {
+          "es": "It's cheaper than that one",
+          "en": "Compares two prices"
+        },
+        {
+          "es": "This one is better",
+          "en": "Says which one you prefer"
+        },
+        {
+          "es": "It's more comfortable",
+          "en": "Says it feels better to wear"
+        },
+        {
+          "es": "I like the blue one",
+          "en": "Chooses by color"
+        },
+        {
+          "es": "I'll take it",
+          "en": "Says you want to buy it"
+        },
+        {
+          "es": "Can I pay by card?",
+          "en": "Asks to pay with a card"
+        }
+      ],
+      "speak": {
+        "es": "It's cheaper than that one",
+        "en": "Compares two prices"
+      },
+      "tip": "For “than” and “that”, put your tongue between your teeth and let your voice buzz. It is not a d or a z. “Cheaper” is CHEE-per, with a soft -er. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Do you like the blue one or the black one?",
+        "en": "The assistant asks you to choose a color",
+        "accept": [
+          "the _ one",
+          "_ one",
+          "_",
+          "i like the _ one",
+          "i like the _ one better",
+          "the _ one please",
+          "the _ one is better",
+          "this one",
+          "that one",
+          "this one is better",
+          "that one is better",
+          "this one please",
+          "that one please",
+          "i ll take the _ one",
+          "i will take the _ one",
+          "i like the _ one i ll take it",
+          "i like the _ one i will take it"
+        ],
+        "hint": "I like the … one.",
+        "tip": "Choose one: “I like the blue one” or “This one is better”.",
+        "reply": "Good choice! It's cheaper too.",
+        "replyEn": "You chose well! It costs less too."
+      }
+    },
+    {
+      "title": "Clothes review",
+      "phrases": [
+        {
+          "es": "Do you have this in black?",
+          "en": "Asks for the same thing in another color"
+        },
+        {
+          "es": "I'm a medium",
+          "en": "Says your size"
+        },
+        {
+          "es": "Can I try this on?",
+          "en": "Asks to put this on in the shop"
+        },
+        {
+          "es": "It's too big",
+          "en": "Says it is bigger than you need"
+        },
+        {
+          "es": "It's cheaper than that",
+          "en": "Compares two prices"
+        },
+        {
+          "es": "I'll take it",
+          "en": "Says you want to buy it"
+        }
+      ],
+      "speak": {
+        "es": "It's too big",
+        "en": "Says it is bigger than you need"
+      },
+      "tip": "“Too” sounds just like “two”: a long oo, with round lips. “Big” has a short i, like the i in “ship”, and you must hear the g at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "This jacket is eighty dollars. Do you want it?",
+        "en": "The assistant tells you the price and asks if you will buy",
+        "accept": [
+          "i ll take it",
+          "i will take it",
+          "yes i ll take it",
+          "yes i will take it",
+          "yes please",
+          "yes",
+          "yes thanks",
+          "it s too expensive",
+          "it is too expensive",
+          "too expensive",
+          "no it s too expensive",
+          "no it is too expensive",
+          "no thanks",
+          "no thank you",
+          "can i try it on",
+          "can i try this on",
+          "yes can i pay by card",
+          "i ll take it can i pay by card",
+          "i will take it can i pay by card"
+        ],
+        "hint": "Yes, I'll take it.",
+        "tip": "Say if you will buy it: “I'll take it” or “It's too expensive”.",
+        "reply": "OK, no problem!",
+        "replyEn": "That is fine!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Can I try it on?",
+      "Can I try this on?"
+    ],
+    [
+      "It's cheaper than that one",
+      "It's cheaper than that"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Can I try it on?",
+      "words": [
+        "this"
+      ]
+    },
+    {
+      "phrase": "Can I try this on?",
+      "words": [
+        "it"
+      ]
+    },
+    {
+      "phrase": "Do you have a bigger size?",
+      "words": [
+        "larger"
+      ]
+    },
+    {
+      "phrase": "These shoes are nice",
+      "words": [
+        "great"
+      ]
+    },
+    {
+      "phrase": "It's cheaper than that one",
+      "words": [
+        "this"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Shopping for a jacket",
+    "who": "Maya, the shop assistant",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You're in a clothes shop in Chicago, and you need a new jacket. Maya works there. Ask for a jacket in your color, say your size, try it on, and buy it.",
+    "headline": "You can ask for a color and size, try things on and choose",
+    "tasks": [
+      {
+        "id": "ask",
+        "label": "Ask for a jacket",
+        "doneWhen": "You said what you need or asked for a color"
+      },
+      {
+        "id": "size",
+        "label": "Say your size",
+        "doneWhen": "You said small, medium or large"
+      },
+      {
+        "id": "try",
+        "label": "Try it on",
+        "doneWhen": "You asked to try it on"
+      },
+      {
+        "id": "buy",
+        "label": "Choose and buy",
+        "doneWhen": "You said you'll take it or how it fits"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! Can I help you?",
+        "en": "The assistant asks if you need help",
+        "you": "Yes, I'm looking for a jacket. Do you have this in black?",
+        "keys": [
+          "jacket",
+          "looking",
+          "need",
+          "black",
+          "blue",
+          "white",
+          "red",
+          "green",
+          "gray",
+          "brown",
+          "have"
+        ],
+        "hint": "I'm looking for a jacket.",
+        "note": "Or say “I need a jacket”.",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Sure, we have it in black. What size are you?",
+        "en": "The assistant says they have your color and asks your size",
+        "you": "I'm a medium.",
+        "keys": [
+          "small",
+          "medium",
+          "large",
+          "size"
+        ],
+        "hint": "I'm a …",
+        "note": "Or “I'm a small” or “I'm a large”.",
+        "completes": "size"
+      },
+      {
+        "waiter": "OK, here's a medium in black.",
+        "en": "The assistant gives you the jacket in your size",
+        "you": "Thanks. Can I try it on?",
+        "keys": [
+          "try",
+          "fitting"
+        ],
+        "hint": "Can I try it on?",
+        "note": "Or “Where are the fitting rooms?”",
+        "completes": "try"
+      },
+      {
+        "waiter": "Sure! The fitting rooms are over there. So, how does it fit? It's sixty dollars.",
+        "en": "The assistant asks if it is the right size and says the price",
+        "you": "It fits well. I'll take it.",
+        "keys": [
+          "take",
+          "fits",
+          "yes",
+          "card",
+          "cash",
+          "better",
+          "cheaper"
+        ],
+        "hint": "It fits well. I'll take it.",
+        "note": "Add “Can I pay by card?” if you like.",
+        "completes": "buy"
+      }
+    ],
+    "closing": {
+      "waiter": "Great choice! It looks really nice on you.",
+      "en": "The assistant says you chose well and look nice in it"
+    },
+    "words": [
+      "jacket",
+      "medium",
+      "fitting rooms"
+    ]
+  },
+  "guide": {
+    "intro": "Asking for a color and size, trying clothes on, and choosing what to buy.",
+    "notes": [
+      {
+        "title": "Too: more than you want",
+        "text": "Put “too” before a describing word when something is a problem: “It's too small” means it is smaller than you need. You can't wear it. “Very” is different. It only makes the word stronger: “It's very nice” is good news. Careful: “too” at the end of a sentence means “also”, like in “Nice to meet you too”.",
+        "examples": [
+          {
+            "es": "It's too small",
+            "en": "It is smaller than you need (a problem)"
+          },
+          {
+            "es": "It's too expensive",
+            "en": "The price is too high for you"
+          },
+          {
+            "es": "It's very nice",
+            "en": "It is really nice (no problem)"
+          }
+        ]
+      },
+      {
+        "title": "Bigger, cheaper, more comfortable",
+        "text": "To compare two things, add -er to short words: small → smaller, cheap → cheaper. If a short word ends in one vowel and one consonant, write the consonant twice: big → bigger. Long words don't change. Put “more” before them instead: more comfortable, more expensive. “Good” is special: good → better. Use “than” before the second thing: “It's cheaper than that one.”",
+        "examples": [
+          {
+            "es": "Do you have a bigger size?",
+            "en": "Asks for the same thing, but bigger"
+          },
+          {
+            "es": "It's cheaper than that one",
+            "en": "Compares two prices"
+          },
+          {
+            "es": "It's more comfortable",
+            "en": "Says it feels better to wear"
+          },
+          {
+            "es": "This one is better",
+            "en": "Says which one you prefer"
+          }
+        ]
+      },
+      {
+        "title": "Can I try it on? and polite words",
+        "text": "“Try on” is one idea in two parts: you put on clothes to see if they fit. A small word like “it” or “this” goes in the middle: “try it on”, never “try on it”. “Can I…?” is friendly and normal in a shop. “Could I…?” is a little more polite. Shop assistants often say “sir” or “ma'am” to customers. Add “please” and “thanks”, and you are always polite.",
+        "examples": [
+          {
+            "es": "Can I try it on?",
+            "en": "Asks to put it on in the shop"
+          },
+          {
+            "es": "Could I try this on, please?",
+            "en": "The same question, a little more polite"
+          },
+          {
+            "es": "Can I help you, ma'am?",
+            "en": "The assistant offers help to a woman, politely"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Too / two",
+        "tip": "These words sound exactly the same: a long oo with round lips, like “TOO”. Only the meaning is different. “It's too big” and “It's two dollars” start the same way."
+      },
+      {
+        "word": "Bigger, cheaper, smaller",
+        "tip": "The -er at the end is a short, weak sound, like the a in “about”. Americans say a soft r, and they don't roll it. Say BIG-er and CHEE-per, never big-AIR. The i in “bigger” is short, like the i in ship."
+      },
+      {
+        "word": "Comfortable / expensive",
+        "tip": "“Comfortable” has its stress at the start, and Americans say only three parts: KUMF-ter-bul. Don't say com-for-TA-ble. “Expensive” has its stress in the middle: ik-SPEN-siv, with a short i at the end, like the i in ship."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Clothes for your legs",
+        "spain": "Pants",
+        "latam": "Trousers",
+        "note": "In British English “pants” means underwear, so be careful in London!"
+      },
+      {
+        "en": "A warm top with long sleeves",
+        "spain": "A sweater",
+        "latam": "A jumper",
+        "note": "Americans never say “jumper” for this."
+      },
+      {
+        "en": "Sports shoes",
+        "spain": "Sneakers",
+        "latam": "Trainers",
+        "note": ""
+      },
+      {
+        "en": "The room where you try clothes on",
+        "spain": "The fitting room",
+        "latam": "The changing room",
+        "note": "Americans also say “dressing room”."
+      },
+      {
+        "en": "A place that sells clothes",
+        "spain": "A store (a clothing store)",
+        "latam": "A shop (a clothes shop)",
+        "note": "Americans understand “shop” too, but “store” is the everyday word."
+      },
+      {
+        "en": "I'll take it",
+        "spain": "I'll take it",
+        "latam": "I'll take it",
+        "note": "The same in both. In everyday speech Americans join the words: “all-TAY-kit”."
+      }
+    ]
+  }
+}

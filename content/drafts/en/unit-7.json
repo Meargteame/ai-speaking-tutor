@@ -1,0 +1,611 @@
+{
+  "id": 7,
+  "topic": "My family (level A1)\nGrammar for this unit: my/his/her; 's; How old…?.\nThe learner should be able to say: I can talk about my family; I can say ages; I can introduce friends.\nCheckpoint role-play (meet someone, played by momo): Talking about your family with a new friend (Momo).\nThe guide covers: \"Mother, father, brother\" with the th sound; short \"i\" in \"sister\"; the 's in \"my sister's name\"..\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Your family: This is my mother (introducing someone); I have two brothers (how many); My sister's name is Ana (the 's of belonging); I have a big family (a size)\n2. How old?: How old are you? (asking age); I'm twenty-eight (your age); She is ten years old (someone's age); He's older than me (a comparison)\n3. Partners and children: Are you married? (asking about marriage); I have a boyfriend (a partner); We have a daughter (children); My husband is a doctor (a partner's job)\n4. Friends: He is my best friend (a close friend); We met at school (how you met); She lives in Chicago (where someone lives); Do you have any children? (asking about kids)\n5. Review: This is my sister (introduce); She's twenty-five (age); I have two children (family); He's my best friend (friend)",
+  "unit": {
+    "title": "My family",
+    "goal": "Talk about your family, say ages, and introduce friends",
+    "example": "This is my sister. She's twenty-five.",
+    "canDo": "I can talk about my family, say ages and introduce friends",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Your family",
+      "phrases": [
+        {
+          "es": "This is my mother",
+          "en": "Introducing your mom to someone"
+        },
+        {
+          "es": "This is my father",
+          "en": "Introducing your dad to someone"
+        },
+        {
+          "es": "I have two brothers",
+          "en": "Saying how many brothers you have"
+        },
+        {
+          "es": "My sister's name is Ana",
+          "en": "Ana is what my sister is called"
+        },
+        {
+          "es": "Her name is Maria",
+          "en": "She is called Maria"
+        },
+        {
+          "es": "I have a big family",
+          "en": "There are many people in my family"
+        }
+      ],
+      "speak": {
+        "es": "My sister's name is Ana",
+        "en": "Ana is what my sister is called"
+      },
+      "tip": "The 's in “sister's” sounds like a soft z: SIS-terz. The i is short, like the i in ship, not like “see”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tell me about your family. Do you have a big family?",
+        "en": "Maya asks about the size of your family",
+        "accept": [
+          "i have a big family",
+          "i have a small family",
+          "i have a _ family",
+          "yes i have a big family",
+          "no i have a small family",
+          "yes",
+          "no",
+          "big",
+          "small",
+          "a big family",
+          "a small family",
+          "yes big",
+          "no small",
+          "i have _ brothers",
+          "i have _ sisters",
+          "i have a brother",
+          "i have a sister",
+          "i have _ brothers and _ sisters",
+          "yes i do",
+          "no i don t",
+          "no i do not",
+          "i have one _",
+          "i have _ children",
+          "i have _ kids",
+          "i have a son",
+          "i have a daughter",
+          "i have one brother",
+          "i have one sister"
+        ],
+        "hint": "Yes, I have a big family.",
+        "tip": "Say the size: “I have a big family” or “I have a small family”.",
+        "reply": "That's nice! I have a small family.",
+        "replyEn": "Maya says her family is small."
+      }
+    },
+    {
+      "title": "How old?",
+      "phrases": [
+        {
+          "es": "How old are you?",
+          "en": "Asking someone's age"
+        },
+        {
+          "es": "I'm twenty-eight",
+          "en": "Saying your age: 28"
+        },
+        {
+          "es": "She is ten years old",
+          "en": "Saying a girl's age: 10"
+        },
+        {
+          "es": "How old is your brother?",
+          "en": "Asking your brother's age"
+        },
+        {
+          "es": "He's thirty",
+          "en": "Saying a man's age: 30"
+        },
+        {
+          "es": "He's older than me",
+          "en": "He has more years than I do"
+        }
+      ],
+      "speak": {
+        "es": "He's older than me",
+        "en": "He has more years than I do"
+      },
+      "tip": "In “than”, put your tongue softly between your teeth and buzz: not “dan” and not “zan”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Can I ask? How old are you?",
+        "en": "Maya asks your age",
+        "accept": [
+          "i m _",
+          "i am _",
+          "i m _ _",
+          "i am _ _",
+          "i m _ years old",
+          "i am _ years old",
+          "i m _ _ years old",
+          "i am _ _ years old",
+          "_",
+          "_ years old",
+          "_ _ years old"
+        ],
+        "hint": "I'm … years old.",
+        "tip": "Say your age: “I'm twenty-eight” or “I'm … years old”.",
+        "reply": "Thanks! I'm thirty-two.",
+        "replyEn": "Maya says she is 32."
+      }
+    },
+    {
+      "title": "Partners and children",
+      "phrases": [
+        {
+          "es": "Are you married?",
+          "en": "Asking if someone has a husband or wife"
+        },
+        {
+          "es": "I'm married",
+          "en": "I have a husband or wife"
+        },
+        {
+          "es": "I'm single",
+          "en": "I don't have a partner"
+        },
+        {
+          "es": "I have a boyfriend",
+          "en": "Saying you have a partner (a man)"
+        },
+        {
+          "es": "We have a daughter",
+          "en": "Saying you have a girl child"
+        },
+        {
+          "es": "My husband is a doctor",
+          "en": "Saying your husband's job"
+        }
+      ],
+      "speak": {
+        "es": "We have a daughter",
+        "en": "Saying you have a girl child"
+      },
+      "tip": "In “daughter” the gh is silent, and Americans say the t like a quick, soft d: DAW-der. Hear it slowly, then try again.",
+      "ask": {
+        "q": "So tell me, are you married?",
+        "en": "Maya asks if you are married",
+        "accept": [
+          "yes",
+          "no",
+          "married",
+          "single",
+          "i m married",
+          "i am married",
+          "i m single",
+          "i am single",
+          "yes i m married",
+          "yes i am married",
+          "no i m single",
+          "no i am single",
+          "i have a boyfriend",
+          "i have a girlfriend",
+          "i have a _",
+          "no i have a boyfriend",
+          "no i have a girlfriend",
+          "i m not married",
+          "i am not married",
+          "no i m not",
+          "no i am not",
+          "yes i am"
+        ],
+        "hint": "No, I'm single.",
+        "tip": "Answer yes or no: “I'm married”, “I'm single” or “I have a boyfriend”.",
+        "reply": "Okay! I'm married. We have a son.",
+        "replyEn": "Maya says she is married and has a son."
+      }
+    },
+    {
+      "title": "Friends",
+      "phrases": [
+        {
+          "es": "He is my best friend",
+          "en": "He is my closest friend"
+        },
+        {
+          "es": "This is my friend Tom",
+          "en": "Introducing your friend Tom"
+        },
+        {
+          "es": "We met at school",
+          "en": "Saying how you know someone: from school"
+        },
+        {
+          "es": "We met at work",
+          "en": "Saying how you know someone: from your job"
+        },
+        {
+          "es": "She lives in Chicago",
+          "en": "Saying where a woman lives"
+        },
+        {
+          "es": "Do you have any children?",
+          "en": "Asking if someone has kids"
+        }
+      ],
+      "speak": {
+        "es": "She lives in Chicago",
+        "en": "Saying where a woman lives"
+      },
+      "tip": "The i in “lives” and “in” is short, like the i in ship. Chicago starts with a sh sound: shi-KAH-go. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tell me about your best friend. Where does your friend live?",
+        "en": "Maya asks where your best friend lives",
+        "accept": [
+          "he lives in _",
+          "she lives in _",
+          "he lives in _ _",
+          "she lives in _ _",
+          "in _",
+          "in _ _",
+          "_",
+          "my best friend lives in _",
+          "my best friend lives in _ _",
+          "he lives here",
+          "she lives here",
+          "he lives in _ too",
+          "she lives in _ too"
+        ],
+        "hint": "She lives in ….",
+        "tip": "Say the place: “He lives in …” or “She lives in …”.",
+        "reply": "Oh, nice! My best friend lives in Chicago.",
+        "replyEn": "Maya says her best friend lives in Chicago."
+      }
+    },
+    {
+      "title": "Family review",
+      "phrases": [
+        {
+          "es": "This is my sister",
+          "en": "Introducing your sister"
+        },
+        {
+          "es": "She's twenty-five",
+          "en": "Saying her age: 25"
+        },
+        {
+          "es": "I have two children",
+          "en": "Saying you have two kids"
+        },
+        {
+          "es": "He's my best friend",
+          "en": "Introducing your closest friend"
+        },
+        {
+          "es": "How old is she?",
+          "en": "Asking a woman's age"
+        },
+        {
+          "es": "His name is Leo",
+          "en": "He is called Leo"
+        }
+      ],
+      "speak": {
+        "es": "This is my sister",
+        "en": "Introducing your sister"
+      },
+      "tip": "Three short i sounds, like the i in ship: thiss iz my SIS-ter. Start “this” with your tongue between your teeth. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Look at this photo! Who's this?",
+        "en": "Maya asks who is in your photo",
+        "accept": [
+          "this is my _",
+          "this is my _ _",
+          "that s my _",
+          "that is my _",
+          "it s my _",
+          "it is my _",
+          "my _",
+          "my _ _",
+          "he s my _",
+          "he is my _",
+          "she s my _",
+          "she is my _",
+          "he s my best friend",
+          "she s my best friend",
+          "my best friend",
+          "this is my best friend",
+          "his name is _",
+          "her name is _"
+        ],
+        "hint": "This is my ….",
+        "tip": "Introduce the person: “This is my sister” or “He's my best friend”.",
+        "reply": "Oh, what a nice photo!",
+        "replyEn": "Maya likes your photo."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "He is my best friend",
+      "He's my best friend"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "This is my mother",
+      "words": [
+        "mom"
+      ]
+    },
+    {
+      "phrase": "This is my father",
+      "words": [
+        "dad"
+      ]
+    },
+    {
+      "phrase": "I have a big family",
+      "words": [
+        "large"
+      ]
+    },
+    {
+      "phrase": "I have a boyfriend",
+      "words": [
+        "girlfriend"
+      ]
+    },
+    {
+      "phrase": "We have a daughter",
+      "words": [
+        "son"
+      ]
+    },
+    {
+      "phrase": "My husband is a doctor",
+      "words": [
+        "wife"
+      ]
+    },
+    {
+      "phrase": "We met at school",
+      "words": [
+        "work",
+        "college"
+      ]
+    },
+    {
+      "phrase": "We met at work",
+      "words": [
+        "school",
+        "college"
+      ]
+    },
+    {
+      "phrase": "I have two children",
+      "words": [
+        "kids"
+      ]
+    },
+    {
+      "phrase": "I have two brothers",
+      "words": [
+        "sisters"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Meeting a new friend",
+    "who": "Momo, a new friend",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "You're at a party in Chicago. You meet Momo. Talk about your family, say how old you are, answer a question about marriage, and introduce your friend.",
+    "headline": "You can talk about your family, say your age and introduce a friend",
+    "tasks": [
+      {
+        "id": "family",
+        "label": "Talk about your family",
+        "doneWhen": "You said the size of your family or who is in it"
+      },
+      {
+        "id": "age",
+        "label": "Say your age",
+        "doneWhen": "You said how old you are"
+      },
+      {
+        "id": "partner",
+        "label": "Say if you're married",
+        "doneWhen": "You said married, single, or that you have a partner"
+      },
+      {
+        "id": "friend",
+        "label": "Introduce your friend",
+        "doneWhen": "You introduced your friend to Momo"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi, I'm Momo! Nice to meet you. Do you have a big family?",
+        "en": "Momo says hello and asks about the size of your family",
+        "you": "Nice to meet you too. Yes, I have a big family.",
+        "keys": [
+          "family",
+          "big",
+          "small",
+          "large",
+          "brother",
+          "brothers",
+          "sister",
+          "sisters",
+          "children",
+          "kids",
+          "yes",
+          "no"
+        ],
+        "hint": "Yes, I have a big family.",
+        "note": "Or say who is in it: “I have two brothers.”",
+        "completes": "family"
+      },
+      {
+        "waiter": "Oh, nice! I have a small family. How old are you?",
+        "en": "Momo says her family is small and asks your age",
+        "you": "I'm twenty-eight.",
+        "keys": [
+          "i m",
+          "i am",
+          "old",
+          "years",
+          "eighteen",
+          "nineteen",
+          "twenty",
+          "thirty",
+          "forty",
+          "fifty",
+          "sixty",
+          "seventy",
+          "eighty"
+        ],
+        "hint": "I'm … years old.",
+        "note": "",
+        "completes": "age"
+      },
+      {
+        "waiter": "Cool! I'm thirty. Are you married?",
+        "en": "Momo says she is 30 and asks if you are married",
+        "you": "No, I'm single.",
+        "keys": [
+          "married",
+          "single",
+          "boyfriend",
+          "girlfriend",
+          "husband",
+          "wife",
+          "yes",
+          "no"
+        ],
+        "hint": "No, I'm single.",
+        "note": "Or “I'm married” or “I have a boyfriend”.",
+        "completes": "partner"
+      },
+      {
+        "waiter": "Oh, okay! And who is this?",
+        "en": "Momo asks who is with you",
+        "you": "This is my friend Tom. We met at school.",
+        "keys": [
+          "friend",
+          "this",
+          "he",
+          "she",
+          "his",
+          "her",
+          "name",
+          "met"
+        ],
+        "hint": "This is my friend ….",
+        "note": "Or “He's my best friend.”",
+        "completes": "friend"
+      }
+    ],
+    "closing": {
+      "waiter": "Hi! Nice to meet you.",
+      "en": "Momo says hello to your friend"
+    },
+    "words": [
+      "family",
+      "married",
+      "single",
+      "best friend"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your family, saying ages, and introducing friends.",
+    "notes": [
+      {
+        "title": "My, his, her",
+        "text": "Use my for you, his for a man or boy, and her for a woman or girl. The word matches the person who has the thing, not the thing. So for Leo's mother, you say “his mother”, because Leo is a boy. In English, his and her don't change for the word after them: “her brother”, “her sister”, “her brothers”.",
+        "examples": [
+          {
+            "es": "This is my mother",
+            "en": "Introducing your mom"
+          },
+          {
+            "es": "His name is Leo",
+            "en": "He is called Leo"
+          },
+          {
+            "es": "Her name is Maria",
+            "en": "She is called Maria"
+          }
+        ]
+      },
+      {
+        "title": "The 's of belonging",
+        "text": "Add 's to a person to show something is theirs: “my sister's name” means the name of my sister. English doesn't say “the name of my sister”. Don't mix it up with He's and She's: there, 's is short for is. “He's my best friend” means “He is my best friend”.",
+        "examples": [
+          {
+            "es": "My sister's name is Ana",
+            "en": "Ana is what my sister is called"
+          },
+          {
+            "es": "My brother's name is Tom",
+            "en": "Tom is what my brother is called"
+          },
+          {
+            "es": "He's my best friend",
+            "en": "He is my closest friend"
+          }
+        ]
+      },
+      {
+        "title": "How old…? Use “be”, not “have”",
+        "text": "In English you are an age, you don't have it. Say “I'm twenty-eight”, never “I have twenty-eight”. “Years old” is optional: “She's ten” and “She is ten years old” are both right. Asking an adult's age can feel personal, so say it kindly. To be extra polite with older people, Americans often add sir or ma'am: “Nice to meet you, ma'am.”",
+        "examples": [
+          {
+            "es": "How old are you?",
+            "en": "Asking someone's age"
+          },
+          {
+            "es": "I'm twenty-eight",
+            "en": "Saying your age: 28"
+          },
+          {
+            "es": "She is ten years old",
+            "en": "Saying a girl's age: 10"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Mother, father, brother",
+        "tip": "The th is not a d, z or v. Put the tip of your tongue softly between your teeth and buzz: MUH-ther, FAH-ther, BRUH-ther. The same sound starts this, than and the."
+      },
+      {
+        "word": "Sister",
+        "tip": "The first i is short, like the i in ship, not long like “see”: SIS-ter. Start with a hissing s, not a buzzing z. The end is a soft, relaxed “er”."
+      },
+      {
+        "word": "Sister's",
+        "tip": "After a vowel or a buzzing sound, 's sounds like z: SIS-terz, BRUH-therz. After sounds like t or k, it's a hissing s: “Pat's” sounds like pats."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Your mother, in everyday speech",
+        "spain": "Mom",
+        "latam": "Mum",
+        "note": "Americans say “my mom” and “my dad” much more than “my mother” and “my father”: “This is my mom.”"
+      },
+      {
+        "en": "Your grandmother",
+        "spain": "Grandma",
+        "latam": "Gran or Nan",
+        "note": "Americans say Grandma and Grandpa: “My grandma lives in Chicago.”"
+      },
+      {
+        "en": "Where you studied after high school",
+        "spain": "College",
+        "latam": "University (or uni)",
+        "note": "Americans say “We met in college” for any university. “Kids” is also more common than “children” in everyday speech: “I have two kids.”"
+      }
+    ]
+  }
+}

@@ -1,0 +1,604 @@
+{
+  "id": 11,
+  "topic": "My day (level A1)\nGrammar for this unit: present simple and frequency; first past simple.\nThe learner should be able to say: I can talk about my daily routine; I can say how often.\nCheckpoint role-play (tell me about, played by maya): Telling Maya about a normal day, from the morning to the evening.\nThe guide covers: The present simple -s; \"gets up\", \"has\"; \"at\" and \"in the morning\" in fast speech..\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Mornings: I get up at seven (waking up); I take a shower (washing); I have breakfast at eight (a meal); I leave home at eight thirty (leaving)\n2. Afternoons and evenings: I work until five (working time); I go home by bus (transport); I cook dinner at seven (an evening); I go to bed at eleven (sleeping)\n3. How often: I always have coffee (always); I usually walk to work (usually); I sometimes go to the gym (sometimes); I never eat meat (never)\n4. First, then: First I have breakfast (the first step); Then I go to work (the next step); After that I have lunch (a later step); Finally I go home (the last step)\n5. Review: I get up at seven (time); I usually take the bus (habit); First, then, after that (order); I go to bed at eleven (night)",
+  "unit": {
+    "title": "My day",
+    "goal": "Talk about your daily routine and say how often you do things",
+    "example": "I get up at seven. I usually walk to work. First I have breakfast, then I go to work.",
+    "canDo": "I can talk about my daily routine and say how often I do things",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Mornings",
+      "phrases": [
+        {
+          "es": "I get up at seven",
+          "en": "I leave my bed at 7:00"
+        },
+        {
+          "es": "I take a shower",
+          "en": "I wash in the shower"
+        },
+        {
+          "es": "I have breakfast at eight",
+          "en": "I eat my morning meal at 8:00"
+        },
+        {
+          "es": "I leave home at eight thirty",
+          "en": "I go out of my house at 8:30"
+        },
+        {
+          "es": "I get dressed",
+          "en": "I put on my clothes"
+        },
+        {
+          "es": "What time do you get up?",
+          "en": "Asking when someone starts their day"
+        }
+      ],
+      "speak": {
+        "es": "I get up at seven",
+        "en": "I leave my bed at 7:00"
+      },
+      "tip": "Join the words: “get up at” sounds like one word, “geh-duh-pat”. The t between vowels becomes a quick, soft d. In “seven”, the v is a buzz with your top teeth on your lower lip, not a b. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Good morning! What time do you get up?",
+        "en": "Maya asks when you get up",
+        "accept": [
+          "i get up at _",
+          "i get up at _ _",
+          "i get up at half past _",
+          "i get up at _ o clock",
+          "i wake up at _",
+          "i wake up at _ _",
+          "i usually get up at _",
+          "i usually get up at _ _",
+          "at _",
+          "at _ _",
+          "at half past _",
+          "at _ o clock",
+          "around _",
+          "around _ _",
+          "_ o clock",
+          "_"
+        ],
+        "hint": "I get up at …",
+        "tip": "Say a time: “I get up at seven” or “At six thirty”.",
+        "reply": "Oh, nice!",
+        "replyEn": "Maya says nice"
+      }
+    },
+    {
+      "title": "Afternoons and evenings",
+      "phrases": [
+        {
+          "es": "I work until five",
+          "en": "My work ends at 5:00"
+        },
+        {
+          "es": "I go home by bus",
+          "en": "I take the bus to my house"
+        },
+        {
+          "es": "I cook dinner at seven",
+          "en": "I make my evening meal at 7:00"
+        },
+        {
+          "es": "I go to bed at eleven",
+          "en": "I go to sleep at 11:00"
+        },
+        {
+          "es": "I watch TV in the evening",
+          "en": "I look at TV after work"
+        },
+        {
+          "es": "What time do you go to bed?",
+          "en": "Asking when someone goes to sleep"
+        }
+      ],
+      "speak": {
+        "es": "I go to bed at eleven",
+        "en": "I go to sleep at 11:00"
+      },
+      "tip": "Say “to” fast and soft, like “tuh”. “Bed” has a short e, like in “red”, and you hear the d at the end. Stress the middle of “eleven”: ih-LEV-un. Hear it slowly, then try again.",
+      "ask": {
+        "q": "And at night? What time do you go to bed?",
+        "en": "Maya asks when you go to sleep",
+        "accept": [
+          "i go to bed at _",
+          "i go to bed at _ _",
+          "i go to bed at half past _",
+          "i go to bed at _ o clock",
+          "i usually go to bed at _",
+          "i usually go to bed at _ _",
+          "at _",
+          "at _ _",
+          "at half past _",
+          "at _ o clock",
+          "around _",
+          "around _ _",
+          "_ o clock",
+          "_"
+        ],
+        "hint": "I go to bed at …",
+        "tip": "Say a time: “I go to bed at eleven” or “At midnight”.",
+        "reply": "Good! Sleep is important.",
+        "replyEn": "Maya says sleep is important"
+      }
+    },
+    {
+      "title": "How often",
+      "phrases": [
+        {
+          "es": "I always have coffee",
+          "en": "I drink coffee every day"
+        },
+        {
+          "es": "I usually walk to work",
+          "en": "Most days, I go to work on foot"
+        },
+        {
+          "es": "I sometimes go to the gym",
+          "en": "I go to the gym some days"
+        },
+        {
+          "es": "I never eat meat",
+          "en": "I don't eat meat at all"
+        },
+        {
+          "es": "How often do you go to the gym?",
+          "en": "Asking how many times someone goes"
+        },
+        {
+          "es": "I go to the gym twice a week",
+          "en": "I go to the gym two times every week"
+        }
+      ],
+      "speak": {
+        "es": "I usually walk to work",
+        "en": "Most days, I go to work on foot"
+      },
+      "tip": "“Usually” is YOO-zhoo-uh-lee, with a soft “zh” like the s in “pleasure”. In “walk” the l is silent: “wawk”. “Work” has the “ur” sound, like in “her”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "How often do you go to the gym?",
+        "en": "Maya asks how many times you go to the gym",
+        "accept": [
+          "always",
+          "usually",
+          "sometimes",
+          "never",
+          "not often",
+          "every day",
+          "once a week",
+          "twice a week",
+          "_ times a week",
+          "_ a week",
+          "i _ go to the gym",
+          "i go to the gym every day",
+          "i go to the gym once a week",
+          "i go to the gym twice a week",
+          "i go to the gym _ times a week",
+          "i go to the gym _ a week",
+          "i don t go to the gym",
+          "i do not go to the gym",
+          "i never go"
+        ],
+        "hint": "I sometimes go to the gym.",
+        "tip": "Use always, usually, sometimes or never: “I never go to the gym.”",
+        "reply": "Great! Me too, sometimes.",
+        "replyEn": "Maya says she goes sometimes too"
+      }
+    },
+    {
+      "title": "First, then",
+      "phrases": [
+        {
+          "es": "First I have breakfast",
+          "en": "The first thing I do is eat breakfast"
+        },
+        {
+          "es": "Then I go to work",
+          "en": "Next, I go to my job"
+        },
+        {
+          "es": "After that I have lunch",
+          "en": "Later, I eat my midday meal"
+        },
+        {
+          "es": "Finally I go home",
+          "en": "The last thing: I go back to my house"
+        },
+        {
+          "es": "What do you do in the evening?",
+          "en": "Asking about someone's evening"
+        },
+        {
+          "es": "In the evening, I relax",
+          "en": "After work, I rest and take it easy"
+        }
+      ],
+      "speak": {
+        "es": "First I have breakfast",
+        "en": "The first thing I do is eat breakfast"
+      },
+      "tip": "“First” has the “ur” sound, like in “her”, and ends with a clear s-t. Say “breakfast” as BREK-fust, not “break-fast”. The h in “have” is a soft breath, not silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "What do you do in the evening?",
+        "en": "Maya asks about your evening",
+        "accept": [
+          "first i _ _ then i _ _",
+          "first i _ _ then i _ _ _",
+          "first i _ dinner then i _ _",
+          "i cook dinner",
+          "i _ dinner",
+          "i watch tv",
+          "i _ tv",
+          "i relax",
+          "i go to the gym",
+          "i go to bed at _",
+          "i _ _",
+          "i _ _ _",
+          "i _",
+          "first i _ _",
+          "then i _ _",
+          "cook dinner",
+          "watch tv",
+          "relax"
+        ],
+        "hint": "First I cook dinner, then I watch TV.",
+        "tip": "Use “first” and “then”: “First I cook dinner, then I relax.”",
+        "reply": "That sounds like a nice evening!",
+        "replyEn": "Maya says your evening sounds nice"
+      }
+    },
+    {
+      "title": "My day: review",
+      "phrases": [
+        {
+          "es": "I get up at seven",
+          "en": "I leave my bed at 7:00"
+        },
+        {
+          "es": "I usually take the bus",
+          "en": "Most days, I go by bus"
+        },
+        {
+          "es": "First I have breakfast, then I go to work",
+          "en": "Breakfast first, then my job"
+        },
+        {
+          "es": "I go to bed at eleven",
+          "en": "I go to sleep at 11:00"
+        },
+        {
+          "es": "I always have coffee",
+          "en": "I drink coffee every day"
+        },
+        {
+          "es": "Yesterday I got up at nine",
+          "en": "The day before today, I left my bed at 9:00"
+        }
+      ],
+      "speak": {
+        "es": "First I have breakfast, then I go to work",
+        "en": "Breakfast first, then my job"
+      },
+      "tip": "For “then”, put your tongue between your teeth and buzz: it's not a d or a z. Make a small pause after “breakfast”, then keep going in one breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "And yesterday? What time did you get up?",
+        "en": "Maya asks when you got up yesterday",
+        "accept": [
+          "i got up at _",
+          "i got up at _ _",
+          "i got up at half past _",
+          "i got up at _ o clock",
+          "yesterday i got up at _",
+          "yesterday i got up at _ _",
+          "yesterday i got up at half past _",
+          "i woke up at _",
+          "i woke up at _ _",
+          "at _",
+          "at _ _",
+          "at half past _",
+          "at _ o clock",
+          "around _",
+          "around _ _",
+          "_"
+        ],
+        "hint": "Yesterday I got up at …",
+        "tip": "Talk about yesterday with “got up”, not “get up”: “I got up at nine.”",
+        "reply": "Nice! A slow morning.",
+        "replyEn": "Maya says it was a slow morning"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "I take a shower",
+      "words": [
+        "take"
+      ]
+    },
+    {
+      "phrase": "I have breakfast at eight",
+      "words": [
+        "eat"
+      ]
+    },
+    {
+      "phrase": "I cook dinner at seven",
+      "words": [
+        "make"
+      ]
+    },
+    {
+      "phrase": "I usually take the bus",
+      "words": [
+        "catch"
+      ]
+    },
+    {
+      "phrase": "Then I go to work",
+      "words": [
+        "Next"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "My day",
+    "who": "Maya, your tutor",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You're having a chat with Maya. Tell her about a normal day, from the morning to the evening.",
+    "headline": "You can talk about your daily routine and say how often you do things",
+    "tasks": [
+      {
+        "id": "morning",
+        "label": "Say when you get up",
+        "doneWhen": "You said a time in the morning"
+      },
+      {
+        "id": "often",
+        "label": "Say how you get to work",
+        "doneWhen": "You named a way to travel, or used always, usually, sometimes or never"
+      },
+      {
+        "id": "order",
+        "label": "Say what you do next",
+        "doneWhen": "You used first, then, after that or finally, or named an activity"
+      },
+      {
+        "id": "evening",
+        "label": "Talk about your evening",
+        "doneWhen": "You talked about dinner, TV, relaxing or going to bed"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi! Tell me about a normal day. What time do you get up?",
+        "en": "Maya asks when you get up on a normal day",
+        "you": "I get up at seven.",
+        "keys": [
+          "up",
+          "at",
+          "around",
+          "half",
+          "one",
+          "two",
+          "three",
+          "four",
+          "five",
+          "six",
+          "seven",
+          "eight",
+          "nine",
+          "ten",
+          "eleven",
+          "twelve",
+          "thirty",
+          "fifteen"
+        ],
+        "hint": "I get up at …",
+        "note": "",
+        "completes": "morning"
+      },
+      {
+        "waiter": "Oh, nice! And how do you go to work?",
+        "en": "Maya asks how you travel to work",
+        "you": "I usually take the bus.",
+        "keys": [
+          "always",
+          "usually",
+          "sometimes",
+          "never",
+          "bus",
+          "walk",
+          "train",
+          "foot",
+          "car",
+          "home",
+          "take",
+          "go",
+          "drive",
+          "by",
+          "subway",
+          "bike",
+          "work"
+        ],
+        "hint": "I usually take the bus.",
+        "note": "Or “I always walk to work.”",
+        "completes": "often"
+      },
+      {
+        "waiter": "Nice. And what do you do after that?",
+        "en": "Maya asks what you do next in your day",
+        "you": "Then I work until five, and after that I go home.",
+        "keys": [
+          "first",
+          "then",
+          "after",
+          "finally",
+          "work",
+          "lunch",
+          "home",
+          "study",
+          "gym"
+        ],
+        "hint": "Then I work until five, and after that I go home.",
+        "note": "",
+        "completes": "order"
+      },
+      {
+        "waiter": "Great. And in the evening?",
+        "en": "Maya asks about your evening",
+        "you": "I cook dinner, then I go to bed at eleven.",
+        "keys": [
+          "dinner",
+          "cook",
+          "tv",
+          "relax",
+          "bed",
+          "sleep",
+          "gym",
+          "watch"
+        ],
+        "hint": "I cook dinner, then I go to bed at …",
+        "note": "Or “In the evening, I relax.”",
+        "completes": "evening"
+      }
+    ],
+    "closing": {
+      "waiter": "That sounds like a really nice day. Thanks for telling me!",
+      "en": "Maya says your day sounds nice and thanks you"
+    },
+    "words": [
+      "get up",
+      "usually",
+      "then",
+      "go to bed"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your day: what you do, when you do it, and how often.",
+    "notes": [
+      {
+        "title": "I get up, she gets up",
+        "text": "For your normal day, use the simple form of the verb: I get up, I work, I go. This is the present simple. With he, she or it, add -s: she gets up, he works, she goes. Some verbs change more: “have” becomes “has”, and “go” becomes “goes”. You already know this from Unit 8: “She starts at eight”, “He works at a bank”. For yesterday, the verb changes: “get up” becomes “got up”.",
+        "examples": [
+          {
+            "es": "I get up at seven",
+            "en": "Me: no -s"
+          },
+          {
+            "es": "She gets up at seven",
+            "en": "She: add -s"
+          },
+          {
+            "es": "He has breakfast at eight",
+            "en": "He: have becomes has"
+          },
+          {
+            "es": "Yesterday I got up at nine",
+            "en": "Yesterday: get up becomes got up"
+          }
+        ]
+      },
+      {
+        "title": "Always, usually, sometimes, never",
+        "text": "These words say how often. Put them after I and before the action: “I always have coffee”, not “I have always coffee”. Never means “not at all”, so don't add “don't”: say “I never eat meat”. To ask, say “How often do you…?” and answer with once a week, twice a week or three times a week.",
+        "examples": [
+          {
+            "es": "I always have coffee",
+            "en": "Every day"
+          },
+          {
+            "es": "I usually walk to work",
+            "en": "Most days"
+          },
+          {
+            "es": "I sometimes go to the gym",
+            "en": "Some days"
+          },
+          {
+            "es": "I never eat meat",
+            "en": "Not at all"
+          },
+          {
+            "es": "I go to the gym twice a week",
+            "en": "Two times every week"
+          }
+        ]
+      },
+      {
+        "title": "At seven, in the evening",
+        "text": "Use “at” with a clock time: at seven, at eight thirty. Use “in the” with parts of the day: in the morning, in the afternoon, in the evening. But say “at night”. To put your day in order, use first, then, after that and finally. Asking people about their day is friendly. If you don't understand the answer, ask politely: “Could you say that again?”",
+        "examples": [
+          {
+            "es": "I cook dinner at seven",
+            "en": "At + a clock time"
+          },
+          {
+            "es": "In the evening, I relax",
+            "en": "In the + part of the day"
+          },
+          {
+            "es": "First I have breakfast, then I go to work",
+            "en": "Two steps in order"
+          },
+          {
+            "es": "Could you say that again?",
+            "en": "A polite way to ask someone to repeat"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Gets up",
+        "tip": "Say the t and s together, like the end of “cats”, then join it to “up”: “geh-tsup”. Don't drop the s: “she gets up”, not “she get up”."
+      },
+      {
+        "word": "Has",
+        "tip": "Start with a soft breath for the h, like breathing on cold glass. The s at the end buzzes like a z: “haz”. In “goes” and “does” it's a z sound too, and in “watches” it's an extra “iz”: WAH-chiz."
+      },
+      {
+        "word": "At seven, in the morning",
+        "tip": "In fast speech, “at” and “the” are tiny and weak. “At seven” sounds like “uh-SEV-un”, and “in the morning” sounds like “in-thuh-MOR-nin”. Put the stress on the time word, not on “at” or “in”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Washing in the morning",
+        "spain": "I take a shower",
+        "latam": "I take a shower",
+        "note": "Both are fine. Most Americans say “I take a shower”, and “I take the bus”."
+      },
+      {
+        "en": "8:30",
+        "spain": "Eight thirty",
+        "latam": "Eight thirty",
+        "note": "Americans understand “eight thirty”, but in everyday speech they usually just say “eight thirty”."
+      },
+      {
+        "en": "8:45",
+        "spain": "A quarter to nine (or quarter of nine)",
+        "latam": "A quarter to nine",
+        "note": "Many Americans just say “eight forty-five”."
+      },
+      {
+        "en": "Saturday and Sunday",
+        "spain": "On the weekend",
+        "latam": "At the weekend",
+        "note": "An American says “What do you do on the weekend?”"
+      },
+      {
+        "en": "The evening meal",
+        "spain": "Dinner",
+        "latam": "Dinner (or tea in some parts of Britain)",
+        "note": "In the US, dinner is always the evening meal."
+      }
+    ]
+  }
+}

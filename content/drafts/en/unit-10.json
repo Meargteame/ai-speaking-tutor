@@ -1,0 +1,606 @@
+{
+  "id": 10,
+  "topic": "My home (level A1)\nGrammar for this unit: there is/are; place prepositions.\nThe learner should be able to say: I can describe my home; I can say where things are; I can ask about a rental.\nCheckpoint role-play (find out, played by pip): Asking about a flat to rent and describing your home (Pip, the landlord).\nThe guide covers: Vowels in \"bed\", \"bad\", \"bird\"; the \"-s\" in \"bedrooms\"; weak \"there is\"..\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Rooms: This is the kitchen (a room); There are two bedrooms (how many); There's a big living room (what there is); Where's the bathroom? (asking for a room)\n2. What it is like: It's small but nice (an opinion); It's very bright (with light); It's on the second floor (which floor); It has a balcony (a feature)\n3. Where things are: The sofa is next to the window (a place); The lamp is on the table (a place); The keys are in the drawer (a place); It's behind the door (a place)\n4. Renting: How much is the rent? (asking the price); Are bills included? (what the rent covers); When can I move in? (asking the date); Can I see it tomorrow? (arranging a visit)\n5. Review: There's a big kitchen (describe); It's next to the park (place); How much is the rent? (ask); Can I see it? (visit)",
+  "unit": {
+    "title": "My home",
+    "goal": "Describe your home, say where things are, and ask about an apartment to rent",
+    "example": "There are two bedrooms. How much is the rent?",
+    "canDo": "I can describe my home, say where things are and ask about a rental",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "Rooms",
+      "phrases": [
+        {
+          "es": "This is the kitchen",
+          "en": "Showing someone a room"
+        },
+        {
+          "es": "There are two bedrooms",
+          "en": "Saying how many bedrooms"
+        },
+        {
+          "es": "There's a big living room",
+          "en": "Saying what your home has"
+        },
+        {
+          "es": "Where's the bathroom?",
+          "en": "Asking where a room is"
+        },
+        {
+          "es": "The bathroom is on the left",
+          "en": "Saying where a room is"
+        },
+        {
+          "es": "I live in an apartment",
+          "en": "Saying what kind of home you have"
+        }
+      ],
+      "speak": {
+        "es": "There are two bedrooms",
+        "en": "Saying how many bedrooms"
+      },
+      "tip": "Say “there are” fast and soft, like one word: “thair-ruh”. Put your tongue between your teeth for “th”. The “s” in “bedrooms” buzzes like a z: BED-roomz. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hi! Tell me about your home. How many bedrooms are there?",
+        "en": "Maya asks how many bedrooms your home has.",
+        "accept": [
+          "there are _ bedrooms",
+          "there are _",
+          "there s one bedroom",
+          "there is one bedroom",
+          "there s a bedroom",
+          "there is a bedroom",
+          "it has _ bedrooms",
+          "it has one bedroom",
+          "i have _ bedrooms",
+          "_ bedrooms",
+          "one bedroom",
+          "_"
+        ],
+        "hint": "There are … bedrooms.",
+        "tip": "Say a number: “There are two bedrooms” or “There's one bedroom”.",
+        "reply": "Nice! That's a good size.",
+        "replyEn": "Maya says that's a good size."
+      }
+    },
+    {
+      "title": "What it is like",
+      "phrases": [
+        {
+          "es": "It's small but nice",
+          "en": "Giving your opinion of a place"
+        },
+        {
+          "es": "It's very bright",
+          "en": "Saying it has a lot of light"
+        },
+        {
+          "es": "It's on the second floor",
+          "en": "Saying which floor it's on"
+        },
+        {
+          "es": "It has a balcony",
+          "en": "Saying what your home has"
+        },
+        {
+          "es": "It's very quiet",
+          "en": "Saying there's no noise"
+        },
+        {
+          "es": "My apartment is big",
+          "en": "Saying the size of your home"
+        }
+      ],
+      "speak": {
+        "es": "It's on the second floor",
+        "en": "Saying which floor it's on"
+      },
+      "tip": "Join “it's on” into one sound: “it-SON”. In “second” the middle is a soft “uh”: SEK-und. Say the r in “floor” but don't roll it. Hear it slowly, then try again.",
+      "ask": {
+        "q": "So, what's your home like?",
+        "en": "Maya asks what your home is like.",
+        "accept": [
+          "it s _",
+          "it is _",
+          "it s very _",
+          "it is very _",
+          "it s _ but _",
+          "it is _ but _",
+          "it s _ and _",
+          "it is _ and _",
+          "it has a _",
+          "it s on the _ floor",
+          "it is on the _ floor",
+          "my apartment is _",
+          "my house is _",
+          "very _",
+          "_"
+        ],
+        "hint": "It's … but nice.",
+        "tip": "Say what it's like: “It's small but nice” or “It's very bright”.",
+        "reply": "That sounds really nice!",
+        "replyEn": "Maya says it sounds really nice."
+      }
+    },
+    {
+      "title": "Where things are",
+      "phrases": [
+        {
+          "es": "The sofa is next to the window",
+          "en": "Saying where something is"
+        },
+        {
+          "es": "The lamp is on the table",
+          "en": "Saying where something is"
+        },
+        {
+          "es": "The keys are in the drawer",
+          "en": "Saying where something is"
+        },
+        {
+          "es": "It's behind the door",
+          "en": "Saying where something is"
+        },
+        {
+          "es": "The bag is under the bed",
+          "en": "Saying where something is"
+        },
+        {
+          "es": "Where are my keys?",
+          "en": "Asking where something is"
+        }
+      ],
+      "speak": {
+        "es": "The keys are in the drawer",
+        "en": "Saying where something is"
+      },
+      "tip": "Tongue between your teeth for “the”. The “s” in “keys” buzzes like a z: keez. Americans say “drawer” almost like one syllable: “dror”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oh no, where are my keys? Can you see them?",
+        "en": "Maya can't find her keys and asks you where they are.",
+        "accept": [
+          "they re in the _",
+          "they are in the _",
+          "they re on the _",
+          "they are on the _",
+          "they re next to the _",
+          "they are next to the _",
+          "they re behind the _",
+          "they are behind the _",
+          "they re under the _",
+          "they are under the _",
+          "the keys are in the _",
+          "the keys are on the _",
+          "the keys are next to the _",
+          "the keys are behind the _",
+          "the keys are under the _",
+          "in the _",
+          "on the _",
+          "next to the _",
+          "behind the _",
+          "under the _",
+          "they re in your _",
+          "they are in your _",
+          "they re on your _",
+          "they are on your _",
+          "in your _",
+          "on your _",
+          "here they are",
+          "they re here",
+          "they re there"
+        ],
+        "hint": "They're on the …",
+        "tip": "Say a place: “They're in the drawer” or “On the table”.",
+        "reply": "Thanks! There they are.",
+        "replyEn": "Maya thanks you; she found her keys."
+      }
+    },
+    {
+      "title": "Renting",
+      "phrases": [
+        {
+          "es": "How much is the rent?",
+          "en": "Asking the price of an apartment"
+        },
+        {
+          "es": "Are bills included?",
+          "en": "Asking what the rent covers"
+        },
+        {
+          "es": "When can I move in?",
+          "en": "Asking the start date"
+        },
+        {
+          "es": "Can I see it tomorrow?",
+          "en": "Arranging a visit"
+        },
+        {
+          "es": "Is it near the station?",
+          "en": "Asking where it is"
+        },
+        {
+          "es": "It's nine hundred dollars a month",
+          "en": "Saying the rent"
+        }
+      ],
+      "speak": {
+        "es": "How much is the rent?",
+        "en": "Asking the price of an apartment"
+      },
+      "tip": "Breathe out for the h in “how”. “Rent” has the short e of “bed”, and say the t at the end: rent, not ren. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Here's an apartment for rent. What's your question for the landlord?",
+        "en": "Maya asks what you'd like to ask the landlord.",
+        "accept": [
+          "how much is the rent",
+          "how much is it",
+          "how much",
+          "are bills included",
+          "are the bills included",
+          "when can i move in",
+          "can i see it",
+          "can i see it _",
+          "is it near the _",
+          "is it near _",
+          "is it far",
+          "is there a _ near here",
+          "is there a _",
+          "could i see it",
+          "could i see it _",
+          "are utilities included",
+          "are the utilities included",
+          "what s the rent",
+          "what is the rent"
+        ],
+        "hint": "How much is the rent?",
+        "tip": "Ask the price, the bills, the date or a visit: “Are bills included?”",
+        "reply": "Good question! Let's ask him.",
+        "replyEn": "Maya says it's a good question and you can ask the landlord."
+      }
+    },
+    {
+      "title": "Home review",
+      "phrases": [
+        {
+          "es": "There's a big kitchen",
+          "en": "Describing your home"
+        },
+        {
+          "es": "It's next to the park",
+          "en": "Saying where it is"
+        },
+        {
+          "es": "How much is the rent?",
+          "en": "Asking the price of an apartment"
+        },
+        {
+          "es": "Can I see it?",
+          "en": "Asking to visit"
+        },
+        {
+          "es": "There are two bedrooms",
+          "en": "Saying how many bedrooms"
+        },
+        {
+          "es": "It has a balcony",
+          "en": "Saying what your home has"
+        }
+      ],
+      "speak": {
+        "es": "There's a big kitchen",
+        "en": "Describing your home"
+      },
+      "tip": "“There's” is one short syllable: “thairz”, tongue between your teeth. “Big” and “kitchen” have the short i of “ship”: KIT-chun. Hear it slowly, then try again.",
+      "ask": {
+        "q": "So, tell me about your home!",
+        "en": "Maya asks you to describe your home.",
+        "accept": [
+          "there s a _ _",
+          "there is a _ _",
+          "there s a _",
+          "there is a _",
+          "there are _ _",
+          "there are _ bedrooms",
+          "it s _",
+          "it is _",
+          "it s _ but _",
+          "it is _ but _",
+          "it has a _",
+          "it s next to the _",
+          "it is next to the _",
+          "it s on the _ floor",
+          "it is on the _ floor",
+          "i live in an apartment",
+          "i live in a house",
+          "my apartment is _",
+          "my house is _",
+          "i live in a _",
+          "i live in a _ _",
+          "my home is _",
+          "i have _ bedrooms",
+          "it has _ bedrooms",
+          "it s very _"
+        ],
+        "hint": "There's a big …",
+        "tip": "Say what there is, what it's like or where it is: “There's a big kitchen”.",
+        "reply": "It sounds great. I'd like to see it!",
+        "replyEn": "Maya says it sounds great and she'd like to see it."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "There's a big living room",
+      "words": [
+        "large"
+      ]
+    },
+    {
+      "phrase": "There's a big kitchen",
+      "words": [
+        "large"
+      ]
+    },
+    {
+      "phrase": "It's very bright",
+      "words": [
+        "really"
+      ]
+    },
+    {
+      "phrase": "It's very quiet",
+      "words": [
+        "really"
+      ]
+    },
+    {
+      "phrase": "The sofa is next to the window",
+      "words": [
+        "couch"
+      ]
+    },
+    {
+      "phrase": "Are bills included?",
+      "words": [
+        "utilities"
+      ]
+    },
+    {
+      "phrase": "Can I see it tomorrow?",
+      "words": [
+        "Could"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Renting an apartment",
+    "who": "Pip, the landlord",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You want to rent an apartment in Chicago. You call Pip, the landlord. Tell him about your home now, ask about the rent and the bills, and arrange a visit.",
+    "headline": "You can ask about an apartment to rent and describe your home",
+    "tasks": [
+      {
+        "id": "home",
+        "label": "Describe your home",
+        "doneWhen": "You said what your home is like or what it has"
+      },
+      {
+        "id": "rent",
+        "label": "Ask the rent",
+        "doneWhen": "You asked how much the rent is"
+      },
+      {
+        "id": "bills",
+        "label": "Ask about the bills",
+        "doneWhen": "You asked if bills are included"
+      },
+      {
+        "id": "visit",
+        "label": "Arrange a visit",
+        "doneWhen": "You asked to see the apartment"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi, I'm Pip. Nice to meet you! So, where do you live now? What's your home like?",
+        "en": "Pip says hello and asks what your home is like now.",
+        "you": "I live in an apartment. It's small but nice.",
+        "keys": [
+          "small",
+          "big",
+          "nice",
+          "bright",
+          "quiet",
+          "bedroom",
+          "bedrooms",
+          "balcony",
+          "kitchen",
+          "living",
+          "floor",
+          "apartment",
+          "house",
+          "there",
+          "has",
+          "next",
+          "near"
+        ],
+        "hint": "It's small but nice.",
+        "note": "Or say what it has: “There are two bedrooms.”",
+        "completes": "home"
+      },
+      {
+        "waiter": "OK! Well, this apartment is very bright. There are two bedrooms and a balcony. Any questions?",
+        "en": "Pip describes the apartment and asks if you have questions.",
+        "you": "How much is the rent?",
+        "keys": [
+          "how much",
+          "rent"
+        ],
+        "hint": "How much is the rent?",
+        "note": "",
+        "completes": "rent"
+      },
+      {
+        "waiter": "It's nine hundred dollars a month.",
+        "en": "Pip says the rent is nine hundred dollars a month.",
+        "you": "Are bills included?",
+        "keys": [
+          "bills",
+          "utilities",
+          "included"
+        ],
+        "hint": "Are bills included?",
+        "note": "Americans often say “utilities” for bills.",
+        "completes": "bills"
+      },
+      {
+        "waiter": "Yes, bills are included. Do you want to see the apartment?",
+        "en": "Pip says the bills are included and asks if you want to see it.",
+        "you": "Yes! Can I see it tomorrow?",
+        "keys": [
+          "see",
+          "tomorrow",
+          "visit",
+          "come",
+          "monday",
+          "tuesday",
+          "wednesday",
+          "thursday",
+          "friday",
+          "saturday",
+          "sunday",
+          "free",
+          "today"
+        ],
+        "hint": "Can I see it tomorrow?",
+        "note": "Or name a day: “Can I see it on Saturday?”",
+        "completes": "visit"
+      }
+    ],
+    "closing": {
+      "waiter": "Sure! See you then, at ten. Have a nice day!",
+      "en": "Pip agrees, says he'll see you then at ten and says goodbye."
+    },
+    "words": [
+      "rent",
+      "bills",
+      "balcony",
+      "bright"
+    ]
+  },
+  "guide": {
+    "intro": "Describing your home, saying where things are, and asking about an apartment to rent.",
+    "notes": [
+      {
+        "title": "There's and there are",
+        "text": "Use “there's” (there is) for one thing and “there are” for two or more. In everyday speech Americans almost always say “there's”, not “there is”. To ask, swap the words: “Is there a balcony?” You already know this from “Is there a pharmacy near here?” You can also say “It has”: “It has a balcony” means the same as “There's a balcony”.",
+        "examples": [
+          {
+            "es": "There's a big living room",
+            "en": "One room: there's"
+          },
+          {
+            "es": "There are two bedrooms",
+            "en": "Two or more: there are"
+          },
+          {
+            "es": "It has a balcony",
+            "en": "Another way to say what your home has"
+          }
+        ]
+      },
+      {
+        "title": "In, on, under, next to, behind",
+        "text": "These little words say where things are. “In” is inside something (in the drawer). “On” is on top of something (on the table). “Under” is below it, “behind” is at the back of it, and “next to” is at its side. Floors use “on”: “It's on the second floor”. Put “the” before the place: “next to the window”, not “next to window”.",
+        "examples": [
+          {
+            "es": "The keys are in the drawer",
+            "en": "Inside the drawer"
+          },
+          {
+            "es": "The lamp is on the table",
+            "en": "On top of the table"
+          },
+          {
+            "es": "The sofa is next to the window",
+            "en": "At the side of the window"
+          }
+        ]
+      },
+      {
+        "title": "Polite questions to a landlord",
+        "text": "English has one “you” for everyone. To sound polite, use “Could I…?” or “Can I…?” and add “please”. “Could” is a little softer and more polite than “can”. You can also say “sir” or “ma'am” to someone older, but “Excuse me” and “please” are enough.",
+        "examples": [
+          {
+            "es": "Can I see it tomorrow?",
+            "en": "A friendly way to ask for a visit"
+          },
+          {
+            "es": "Could I see it tomorrow, please?",
+            "en": "A softer, more polite way"
+          },
+          {
+            "es": "Excuse me, how much is the rent?",
+            "en": "Starting a question politely"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "bed, bad, bird",
+        "tip": "Three different vowels. “Bed” is a short e, like the e in “rent”. “Bad” opens your mouth wider, almost like a smile: the a in “cat”. “Bird” has no clear vowel: say “brrd”, with the r doing the work. Don't say “bad” like “bed”, or “bird” like “beard”."
+      },
+      {
+        "word": "bedrooms",
+        "tip": "The s at the end buzzes like a z: BED-roomz. The same goes for “keys” (keez) and “bills” (bilz). Don't drop it: it tells people there's more than one."
+      },
+      {
+        "word": "there is / there are",
+        "tip": "Say them fast and soft. “There's” is one syllable: “thairz”. “There are” sounds like “thair-ruh”. Put your tongue between your teeth for “th”, not d or z."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A home in a big building",
+        "spain": "Apartment",
+        "latam": "Flat",
+        "note": "Americans say “apartment”; “flat” sounds British."
+      },
+      {
+        "en": "The floor at street level",
+        "spain": "First floor",
+        "latam": "Ground floor",
+        "note": "Important! An American “second floor” is a British “first floor”. In the US you count from the street."
+      },
+      {
+        "en": "Water, gas and power you pay for",
+        "spain": "Utilities",
+        "latam": "Bills",
+        "note": "Americans say both: “Are utilities included?” or “Are bills included?”"
+      },
+      {
+        "en": "A long soft seat",
+        "spain": "Couch",
+        "latam": "Sofa",
+        "note": "Both are fine in the US; in everyday speech “couch” is more common."
+      },
+      {
+        "en": "A machine that goes up and down",
+        "spain": "Elevator",
+        "latam": "Lift",
+        "note": ""
+      },
+      {
+        "en": "A small room for clothes",
+        "spain": "Closet",
+        "latam": "Wardrobe",
+        "note": "In the US a closet is usually built into the wall."
+      }
+    ]
+  }
+}

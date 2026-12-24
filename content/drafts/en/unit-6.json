@@ -1,0 +1,544 @@
+{
+  "id": 6,
+  "topic": "Checking into a hotel (level A1)\nGrammar for this unit: I have; Is there…?; doesn't.\nThe learner should be able to say: I can check in; I can choose a room; I can report a problem.\nCheckpoint role-play (get it done, played by pip): Checking into a hotel at reception (Pip, the receptionist).\nThe guide covers: \"Room\" and \"key\" sounds; \"-ed\" in \"booked\" and \"stayed\"; the \"ch\" in \"check\"..\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. At reception: I have a reservation (saying you booked); It's under Garcia (the name on the booking); Can I check in, please? (asking to arrive); Here is my passport (showing ID)\n2. Choosing a room: A room for two nights, please (asking for a room); Is there a view? (asking about a view); Is breakfast included? (what the price covers); How much is it per night? (price of a night)\n3. Keys, wifi and elevator: Here's your key (the room key); What's the wifi password? (asking for wifi); Where's the elevator? (asking where it is); What time is breakfast? (meal time)\n4. A problem in the room: There's no hot water (a problem); The air conditioning doesn't work (something broken); Could you send someone? (asking for help); Can I have another towel? (asking for more)\n5. Review: I have a reservation (check in); Is breakfast included? (ask); There's no hot water (problem); Thanks for your help (thanks)",
+  "unit": {
+    "title": "Checking into a hotel",
+    "goal": "Check in, choose a room, ask about the hotel and report a problem",
+    "example": "I have a reservation. Is breakfast included?",
+    "canDo": "I can check in, choose a room and report a problem at a hotel",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "At reception",
+      "phrases": [
+        {
+          "es": "Good evening",
+          "en": "A greeting for later in the day"
+        },
+        {
+          "es": "Do you have a reservation?",
+          "en": "The receptionist asks if you booked"
+        },
+        {
+          "es": "I have a reservation",
+          "en": "Saying you booked a room"
+        },
+        {
+          "es": "It's under Garcia",
+          "en": "The booking is in the name Garcia"
+        },
+        {
+          "es": "Can I check in, please?",
+          "en": "Asking to arrive and get your room"
+        },
+        {
+          "es": "Here is my passport",
+          "en": "Showing your ID"
+        }
+      ],
+      "speak": {
+        "es": "I have a reservation",
+        "en": "Saying you booked a room"
+      },
+      "tip": "The h in “have” is a soft breath, not silent and not rough. End “have” with a v: top teeth on your lower lip. Put the stress on “VAY”: rez-er-VAY-shun. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hi, welcome! What's the name on the reservation?",
+        "en": "The receptionist asks what name you booked under.",
+        "accept": [
+          "it s under _",
+          "it is under _",
+          "it s under _ _",
+          "it is under _ _",
+          "under _",
+          "under _ _",
+          "_",
+          "my name is _",
+          "my name is _ _",
+          "i m _",
+          "i am _",
+          "i have a reservation it s under _",
+          "i have a reservation it is under _"
+        ],
+        "hint": "It's under …",
+        "tip": "Say your name: “It's under …” or just your last name.",
+        "reply": "Great, I have it here. Can I see your passport, please?",
+        "replyEn": "Great, I found it. Can I see your passport, please?"
+      }
+    },
+    {
+      "title": "Choosing a room",
+      "phrases": [
+        {
+          "es": "A room for two nights, please",
+          "en": "Asking for a room for two nights"
+        },
+        {
+          "es": "A double room, please",
+          "en": "Asking for a room with a big bed for two"
+        },
+        {
+          "es": "Is there a view?",
+          "en": "Asking if you can see something nice from the room"
+        },
+        {
+          "es": "Is breakfast included?",
+          "en": "Asking if the price covers breakfast"
+        },
+        {
+          "es": "How much is it per night?",
+          "en": "Asking the price of one night"
+        },
+        {
+          "es": "It's ninety dollars per night",
+          "en": "One night costs ninety dollars"
+        }
+      ],
+      "speak": {
+        "es": "Is breakfast included?",
+        "en": "Asking if the price covers breakfast"
+      },
+      "tip": "“Breakfast” is short: BREK-fust, with the e of “bed”. In “included” the -ed is a full extra sound, “id”: in-KLOO-did. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "How many nights would you like to stay?",
+        "en": "The receptionist asks how long you will stay.",
+        "accept": [
+          "a room for _ nights",
+          "a room for _ nights please",
+          "a room for one night",
+          "a room for one night please",
+          "for _ nights",
+          "for _ nights please",
+          "for one night",
+          "_ nights",
+          "_ nights please",
+          "one night",
+          "one night please",
+          "_"
+        ],
+        "hint": "A room for … nights, please.",
+        "tip": "Say how many nights: “A room for … nights, please.”",
+        "reply": "No problem. I have a nice room for you.",
+        "replyEn": "That's fine. There's a good room for you."
+      }
+    },
+    {
+      "title": "Keys, wifi and elevator",
+      "phrases": [
+        {
+          "es": "Here's your key",
+          "en": "The receptionist gives you the room key"
+        },
+        {
+          "es": "Your room is on the fifth floor",
+          "en": "Your room is on floor number five"
+        },
+        {
+          "es": "What's the wifi password?",
+          "en": "Asking for the code for the internet"
+        },
+        {
+          "es": "Where's the elevator?",
+          "en": "Asking where the machine that takes you up and down is"
+        },
+        {
+          "es": "What time is breakfast?",
+          "en": "Asking when breakfast is"
+        },
+        {
+          "es": "Breakfast is from seven to ten",
+          "en": "Breakfast starts at seven and ends at ten"
+        }
+      ],
+      "speak": {
+        "es": "Where's the elevator?",
+        "en": "Asking where the machine that takes you up and down is"
+      },
+      "tip": "Put the stress on the first part: EL-uh-vay-ter. The middle sounds are short and soft. In “where's”, the s sounds like a z: wairz. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Here's your key. Do you have any questions?",
+        "en": "The receptionist gives you the key and asks if you need anything.",
+        "accept": [
+          "what s the wifi password",
+          "what is the wifi password",
+          "where s the elevator",
+          "where is the elevator",
+          "what time is breakfast",
+          "the wifi password",
+          "wifi password",
+          "the elevator",
+          "breakfast",
+          "yes what s the wifi password",
+          "yes where s the elevator",
+          "yes what time is breakfast",
+          "no",
+          "no thanks",
+          "no thank you"
+        ],
+        "hint": "What's the wifi password?",
+        "tip": "Ask one question: about the wifi, the elevator or breakfast.",
+        "reply": "Sure! It's all on this card. Have a nice stay!",
+        "replyEn": "Of course! Everything is on this card. Enjoy your stay!"
+      }
+    },
+    {
+      "title": "A problem in the room",
+      "phrases": [
+        {
+          "es": "Excuse me, there's a problem",
+          "en": "Telling reception something is wrong"
+        },
+        {
+          "es": "There's no hot water",
+          "en": "The water isn't hot"
+        },
+        {
+          "es": "The air conditioning doesn't work",
+          "en": "The cooling machine is broken"
+        },
+        {
+          "es": "The TV doesn't work",
+          "en": "The television is broken"
+        },
+        {
+          "es": "Could you send someone?",
+          "en": "Politely asking for a person to come and help"
+        },
+        {
+          "es": "Can I have another towel?",
+          "en": "Asking for one more towel"
+        }
+      ],
+      "speak": {
+        "es": "The air conditioning doesn't work",
+        "en": "The cooling machine is broken"
+      },
+      "tip": "“Work” has the vowel of “her”, not the o of “port”: werk. “Doesn't” is one quick word: DUZ-nt, with a z sound. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hi, this is reception. How can I help you?",
+        "en": "Reception answers the phone and asks what you need.",
+        "accept": [
+          "there s no hot water",
+          "there is no hot water",
+          "no hot water",
+          "the _ doesn t work",
+          "the _ _ doesn t work",
+          "the _ does not work",
+          "the _ _ does not work",
+          "_ doesn t work",
+          "there s a problem",
+          "there is a problem",
+          "can i have another towel",
+          "another towel",
+          "could you send someone",
+          "excuse me there s a problem"
+        ],
+        "hint": "The … doesn't work.",
+        "tip": "Say what's wrong: “There's no hot water” or “The … doesn't work.”",
+        "reply": "I'm sorry! I can send someone now.",
+        "replyEn": "Sorry about that! Someone is coming now."
+      }
+    },
+    {
+      "title": "Hotel review",
+      "phrases": [
+        {
+          "es": "I have a reservation",
+          "en": "Saying you booked a room"
+        },
+        {
+          "es": "Can I check in, please?",
+          "en": "Asking to arrive and get your room"
+        },
+        {
+          "es": "Is breakfast included?",
+          "en": "Asking if the price covers breakfast"
+        },
+        {
+          "es": "What's the wifi password?",
+          "en": "Asking for the code for the internet"
+        },
+        {
+          "es": "There's no hot water",
+          "en": "The water isn't hot"
+        },
+        {
+          "es": "Thanks for your help",
+          "en": "Thanking someone who helped you"
+        }
+      ],
+      "speak": {
+        "es": "Thanks for your help",
+        "en": "Thanking someone who helped you"
+      },
+      "tip": "For the th in “thanks”, put your tongue lightly between your teeth and blow: not t, s or f. Then a clear h in “help”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Good evening! How can I help you?",
+        "en": "The receptionist greets you and asks what you need.",
+        "accept": [
+          "i have a reservation",
+          "i have a reservation it s under _",
+          "i have a reservation it is under _",
+          "i have a reservation it s under _ _",
+          "can i check in",
+          "can i check in please",
+          "it s under _",
+          "it is under _",
+          "a room for _ nights",
+          "a room for _ nights please",
+          "a double room please",
+          "a double room"
+        ],
+        "hint": "I have a reservation. It's under …",
+        "tip": "Say you booked, or ask for a room.",
+        "reply": "Welcome! Can I see your passport, please?",
+        "replyEn": "Hello and welcome! Please show me your passport."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "A room for two nights, please",
+      "A double room, please"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "How much is it per night?",
+      "words": [
+        "a"
+      ]
+    },
+    {
+      "phrase": "It's ninety dollars per night",
+      "words": [
+        "a"
+      ]
+    },
+    {
+      "phrase": "Could you send someone?",
+      "words": [
+        "somebody"
+      ]
+    },
+    {
+      "phrase": "Here is my passport",
+      "words": [
+        "Here's"
+      ]
+    },
+    {
+      "phrase": "Can I have another towel?",
+      "words": [
+        "a"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Checking into a hotel",
+    "who": "Pip, the receptionist",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You arrive at a hotel in Chicago in the evening. Check in, show your passport and ask a question about the hotel. Later, call reception about a problem in your room.",
+    "headline": "You can check in, ask about your room and report a problem at a hotel",
+    "tasks": [
+      {
+        "id": "checkin",
+        "label": "Check in",
+        "doneWhen": "You said you have a reservation or asked to check in"
+      },
+      {
+        "id": "id",
+        "label": "Show your ID",
+        "doneWhen": "You gave your passport"
+      },
+      {
+        "id": "ask",
+        "label": "Ask about the hotel",
+        "doneWhen": "You asked about breakfast, the wifi, the elevator, the view or the price"
+      },
+      {
+        "id": "problem",
+        "label": "Report a problem",
+        "doneWhen": "You said what's wrong in your room or asked for help"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Good evening! Welcome. How can I help you?",
+        "en": "The receptionist greets you and asks what you need.",
+        "you": "Good evening. I have a reservation. It's under Garcia.",
+        "keys": [
+          "reservation",
+          "check",
+          "room",
+          "under"
+        ],
+        "hint": "I have a reservation. It's under …",
+        "note": "Or: “Can I check in, please?”",
+        "completes": "checkin"
+      },
+      {
+        "waiter": "Great, I have it here. Can I see your passport, please?",
+        "en": "The receptionist found your booking and asks for your ID.",
+        "you": "Sure. Here is my passport.",
+        "keys": [
+          "passport",
+          "here",
+          "here s"
+        ],
+        "hint": "Here is my passport.",
+        "note": "“Here's my passport” and “Here you are” are fine too.",
+        "completes": "id"
+      },
+      {
+        "waiter": "Thank you. Here's your key. Your room is on the fifth floor. Any questions?",
+        "en": "The receptionist gives you the key and asks if you need anything.",
+        "you": "Yes. Is breakfast included?",
+        "keys": [
+          "breakfast",
+          "wifi",
+          "password",
+          "elevator",
+          "view",
+          "included",
+          "how much"
+        ],
+        "hint": "Is breakfast included?",
+        "note": "Or ask: “What's the wifi password?” or “Where's the elevator?”",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Hi, this is reception. Is everything okay in your room?",
+        "en": "Later, reception calls to ask if your room is okay.",
+        "you": "Not really. There's no hot water. Could you send someone?",
+        "keys": [
+          "water",
+          "work",
+          "towel",
+          "send",
+          "problem"
+        ],
+        "hint": "There's no hot water.",
+        "note": "Or: “The air conditioning doesn't work.”",
+        "completes": "problem"
+      }
+    ],
+    "closing": {
+      "waiter": "I'm sorry! I can send someone now.",
+      "en": "Sorry about that! Someone is coming now."
+    },
+    "words": [
+      "reservation",
+      "passport",
+      "included",
+      "elevator",
+      "hot water"
+    ]
+  },
+  "guide": {
+    "intro": "Checking in, choosing a room, asking about the hotel and reporting a problem.",
+    "notes": [
+      {
+        "title": "“I have” and “Is there…?”",
+        "text": "Use “I have” to say something is yours or you booked it: “I have a reservation.” You already know “There's a bank near here.” To ask, put “is” first: “Is there a view?” The answer is “Yes, there is” or “No, there isn't.” “There's no…” says something is missing: “There's no hot water.”",
+        "examples": [
+          {
+            "es": "I have a reservation",
+            "en": "Saying you booked a room"
+          },
+          {
+            "es": "Is there a view?",
+            "en": "Asking if you can see something nice"
+          },
+          {
+            "es": "There's no hot water",
+            "en": "The water isn't hot"
+          }
+        ]
+      },
+      {
+        "title": "“Doesn't work” for broken things",
+        "text": "When one thing is broken, say “The … doesn't work.” “Doesn't” is “does not” made short. Use it after one thing: the TV, the air conditioning, the shower. The verb after it stays simple: “work”, never “works”.",
+        "examples": [
+          {
+            "es": "The air conditioning doesn't work",
+            "en": "The cooling machine is broken"
+          },
+          {
+            "es": "The TV doesn't work",
+            "en": "The television is broken"
+          },
+          {
+            "es": "The TV does not work",
+            "en": "The same, but slower and more formal"
+          }
+        ]
+      },
+      {
+        "title": "Polite words at a hotel",
+        "text": "English has only one “you”, so politeness comes from other words. “Could you…?” is softer than “Can you…?” and is good for asking a favor. Add “please” at the end. Hotel staff often say “sir” to a man and “ma'am” to a woman: “Here's your key, ma'am.” You don't need to say them back, but “please” and “thanks” are always welcome.",
+        "examples": [
+          {
+            "es": "Could you send someone?",
+            "en": "Politely asking for help"
+          },
+          {
+            "es": "Can I check in, please?",
+            "en": "Asking to arrive and get your room"
+          },
+          {
+            "es": "Here's your key, sir",
+            "en": "The receptionist speaking politely to a man"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Room, key",
+        "tip": "Both are long vowels. “Room” has the long oo of “food”: rooom, not a short o. “Key” has a long ee: keee, like the i in “machine”. Start the k with a small puff of air."
+      },
+      {
+        "word": "Booked, stayed",
+        "tip": "The -ed is not a new syllable. After a k sound it sounds like t: “booked” is bookt. After a vowel it sounds like d: “stayed” is stayd. Only after t or d do you add “id”: in-KLOO-did."
+      },
+      {
+        "word": "Check",
+        "tip": "“ch” is t plus sh, like the tch in “match”: chek. Not sh, and not the throat sound of German “ach”. The e is short, like the e in “bed”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The machine that takes you up and down",
+        "spain": "Elevator",
+        "latam": "Lift",
+        "note": "Americans always say “elevator”: “Where's the elevator?”"
+      },
+      {
+        "en": "The floor at street level",
+        "spain": "First floor",
+        "latam": "Ground floor",
+        "note": "In the US the first floor is at the street. In the UK the first floor is one level up."
+      },
+      {
+        "en": "The hotel's front counter",
+        "spain": "Front desk (or reception)",
+        "latam": "Reception",
+        "note": "Americans often say “Call the front desk.”"
+      },
+      {
+        "en": "Air conditioning",
+        "spain": "The A/C",
+        "latam": "Air con",
+        "note": "In everyday speech Americans say “the A/C” (ay-see): “The A/C doesn't work.”"
+      },
+      {
+        "en": "A room you booked",
+        "spain": "A reservation",
+        "latam": "A booking (or a reservation)",
+        "note": "Both are understood. Americans say “I have a reservation.”"
+      }
+    ]
+  }
+}
