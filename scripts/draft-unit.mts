@@ -13,6 +13,10 @@
  *       adds the reviewed draft to the course's files (src/lib/courses/<id>/);
  *       then run `npm test` (the content check)
  *
+ *   npm run content:draft -- --course en --base es 4
+ *       (English course) writes the explanations of the existing English draft
+ *       in the learner's own language, to content/drafts/en/base-es/unit-4.json
+ *
  * Each draft is checked, then reviewed by Claude as a native-speaking teacher
  * would (--no-review skips that). The findings go in unit-N.review.md beside it.
  * The draft is a starting point, not finished content: a speaker of the
@@ -26,6 +30,7 @@ import { flushAiLog } from "@/lib/aiLog";
 import { getCourse, getDraftCourse, isCourseId, type Course, type CourseId } from "@/lib/course";
 import { fitsPattern, heardAny } from "@/lib/speechMatch";
 import { norm } from "@/lib/textNorm";
+import { BASE_LANGS, BASE_NAMES, isBaseLang } from "@/lib/baseLanguage";
 import { BRITISH, PROFILE } from "./contentRules";
 import { outlineTopic } from "./outline";
 
@@ -35,14 +40,20 @@ import { outlineTopic } from "./outline";
 const args = process.argv.slice(2);
 const flagAt = args.indexOf("--course");
 const courseId = flagAt >= 0 ? args.splice(flagAt, 2)[1] : "es";
+const baseAt = args.indexOf("--base");
+const baseCode = baseAt >= 0 ? args.splice(baseAt, 2)[1] : null;
 const noReviewAt = args.indexOf("--no-review");
 const noReview = noReviewAt >= 0 && !!args.splice(noReviewAt, 1);
 if (!isCourseId(courseId)) { console.error(`Unknown course “${courseId}”.`); process.exit(1); }
+if (baseCode !== null && (courseId !== "en" || !isBaseLang(baseCode))) { console.error(`--base <code> works only with --course en, and the code is one of: ${BASE_LANGS.join(", ")}.`); process.exit(1); }
 const course: Course = getDraftCourse(courseId);
 const { units } = course;
 const profile = PROFILE[courseId];
 const draftsDir = `content/drafts/${courseId}`;
 const dir = `src/lib/courses/${courseId}`;
+/** Who the course is for, and who its tips are written for. English is taught to speakers of other languages. */
+const audience = courseId === "en" ? "speakers of Spanish, French, Italian, German and Portuguese" : "English speakers";
+const learnersIn = courseId === "en" ? "Latin America, Spain, France, Italy, Germany and Brazil" : "Brazil, Mexico, Indonesia and Vietnam";
 
 /* ---------- The shape of a draft ---------- */
 
@@ -176,7 +187,7 @@ const Review = z.object({
 });
 
 async function review(d: Draft, id: number, known: string[]) {
-  const system = `You review new units of Talkly, a ${profile.language} course for English speakers at level A1. It teaches ${profile.variety}. The learners are nervous adults in Brazil, Mexico, Indonesia and Vietnam, so the English must be simple and not British-only.
+  const system = `You review new units of Talkly, a ${profile.language} course for ${audience} at level A1. It teaches ${profile.variety}. The learners are nervous adults in ${learnersIn}, so the English must be simple and not British-only.
 You are a careful native speaker and language teacher. Check every line of the unit for:
 1. Errors: spelling, accents, grammar, agreement, wrong translations, wrong grammar explanations in the guide.
 2. Region: words or forms that aren't ${profile.variety} (outside the guide's \`latam\` column, which is for the other variety on purpose).
@@ -185,7 +196,7 @@ You are a careful native speaker and language teacher. Check every line of the u
 5. Answers: \`accept\` patterns and checkpoint \`keys\` that would mark a correct answer wrong (short answers, feminine forms, other natural ways to say it). Patterns are lower case with no accents or punctuation, and an apostrophe becomes a space. A pattern or key matches as whole words ANYWHERE in the answer, not the whole answer: "j ai _ enfants" accepts "Oui, j'ai deux enfants et un chien", and "_" is one word. Before reporting a rejected answer, check that no pattern or key appears inside it. Prefixes never match ("veinti" does not match "veintiocho"). \`alsoRight\` only stops a word being offered as a wrong choice; it never builds a sentence.
 6. The checkpoint: each model answer must reply naturally to the line before it, and the closing line must fit the last answer.
 7. Consistency: the same phrase translated differently; a tip or note that contradicts the course.
-8. Pronunciation tips and respellings that would mislead an English speaker.
+8. Pronunciation tips and respellings that would mislead ${audience}.
 Report only real problems, each with an exact fix. No praise. An empty list is fine.`;
   const user = `Phrases already taught before this unit: ${known.join(" | ")}\n\nUnit ${id} to review:\n${JSON.stringify(d)}`;
   console.log(`Reviewing Unit ${id} with Claude…`);
@@ -235,11 +246,11 @@ function pendingDrafts(before: number): (Draft & { id: number })[] {
   return out;
 }
 
-const SYSTEM = `You write lessons for Talkly, a ${profile.language} course for English speakers at level A1. It teaches ${profile.variety}.
+const SYSTEM = `You write lessons for Talkly, a ${profile.language} course for ${audience} at level A1. It teaches ${profile.variety}.
 Write a new unit in exactly the course's format. Rules:
 - Each lesson teaches 6 short, useful phrases, a learner can say them in a real situation. Build on phrases already taught; never assume grammar the course has not shown.
 - The last lesson is a review: it reuses this unit's phrases (it may add one or two).
-- "speak" is one sentence from the lesson to say out loud; "tip" is a concrete pronunciation tip for it, written for an English speaker, ending "Hear it slowly, then try again."
+- "speak" is one sentence from the lesson to say out loud; "tip" is a concrete pronunciation tip for it, written for ${audience}, ending "Hear it slowly, then try again."
 - "ask" is Maya, the tutor, asking a real question the learner answers in their own words. "accept" lists the word patterns that count as a good answer: lower case, no accents, no punctuation, "_" is any single word. Be generous: list every natural way to answer. "hint" is a model answer that matches one pattern; put "…" where the learner's own detail goes.
 - The checkpoint is a short role-play that uses only this unit's phrases: 4 tasks, one turn each, in a natural order. "keys" are words (lower case, no accents) any good answer would contain; "you" is a model answer containing one key.
 - The guide explains the grammar and sounds behind the phrases in 2 or 3 short notes, 2 or 3 sound tips, and ${profile.regional}.
@@ -247,7 +258,7 @@ Write a new unit in exactly the course's format. Rules:
 - In "accept" and "keys", also allow short answers (just the detail, like "de _") and feminine forms.
 - Hints and model answers use only words the learner has been taught.
 - Pronunciation respellings use plain English sounds ("ray-zair-va-SYON"), never letters with accents.
-${profile.extra}- Plain, warm English. Short sentences. No jargon. The learners are in Brazil, Mexico, Indonesia and Vietnam: no British-only words (punnet, lift, queue, return ticket); use the American word or give both ("lift (elevator)").
+${profile.extra}- Plain, warm English. Short sentences. No jargon. The learners are in ${learnersIn}: no British-only words (punnet, lift, queue, return ticket); use the American word or give both ("lift (elevator)").
 Follow the style of the example unit exactly${courseId === "es" ? "" : `, but write in ${profile.language}: the example is from the Spanish course, for its format and tone only`}.`;
 
 async function draft(id: number, topic: string) {
@@ -295,6 +306,50 @@ ${JSON.stringify(example)}`;
   const r = noReview ? null : await review(d, id, known);
   writeNotes(file, id, bad, warnings(d, known), r);
   console.log(`\nNext: have a ${profile.language} speaker review it, then: npm run content:draft -- --course ${courseId} --apply ${file}`);
+}
+
+/* ---------- The base-language layer (English course only) ---------- */
+
+/*
+ * `--base es` rewrites the explanation text of an English-course draft in the
+ * learner's own language. Only the fields in ENGLISH (glosses, tips, titles,
+ * notes, scenes...) are translated; every English line the learner reads, says
+ * or is matched against stays exactly as drafted. The result goes to
+ * content/drafts/en/base-<code>/unit-N.json. Applying it to the course (the
+ * `tr` field on phrases and the per-base fields) is still to do: see
+ * content/outlines/base-language.md.
+ */
+const Translated = z.object({ items: z.array(z.object({ path: z.string(), text: z.string() })) });
+
+async function translateBase(id: number, base: string) {
+  const lang = BASE_NAMES[base as keyof typeof BASE_NAMES];
+  const src = `${draftsDir}/unit-${id}.json`;
+  if (!existsSync(src)) throw new Error(`Draft the unit first: no ${src}.`);
+  const draftJson = JSON.parse(readFileSync(src, "utf8"));
+  const todo = strings(draftJson).filter(([, field, text]) => ENGLISH.has(field) && text.trim() !== "");
+  const system = `You translate the explanation text of Talkly, an English course for ${lang.name} speakers at level A1 to A2, into ${lang.name}. The text is a lesson title, a short gloss of an English phrase, a pronunciation tip, a grammar note or a scene description. Rules:
+- Translate the meaning into natural, simple ${lang.name} for a nervous adult beginner. Keep each item as short as the original. Warm, plain, never technical.
+- For a gloss of an English phrase (a field called "en"), give what a ${lang.name} speaker would say for the same thing; keep a bracketed note such as "(polite)", in ${lang.name}.
+- English words the learner is being taught (inside quotes) stay in English exactly. Do not translate them.
+- A pronunciation tip must stay true for a ${lang.name} speaker: you may compare with ${lang.name} sounds, but keep the English example words.
+- Return every item, with the same path, in the same order.`;
+  console.log(`Translating Unit ${id}'s ${todo.length} explanation lines into ${lang.name}...`);
+  const out = await generate(Translated, system, JSON.stringify(todo.map(([path, , text]) => ({ path, text }))), { name: "content_base", maxTokens: 16000, claude: "claude-opus-5-5", effort: "medium" });
+  const byPath = new Map(out.items.map((i) => [i.path, i.text]));
+  const missing = todo.filter(([path]) => !byPath.get(path)?.trim());
+  if (missing.length) throw new Error(`The translation skipped ${missing.length} lines (first: ${missing[0][0]}). Run it again.`);
+  const set = (obj: unknown, path: string, text: string) => {
+    const keys = path.split(".");
+    let o = obj as Record<string, unknown>;
+    for (const k of keys.slice(0, -1)) o = o[k] as Record<string, unknown>;
+    o[keys[keys.length - 1]] = text;
+  };
+  for (const [path] of todo) set(draftJson, path, byPath.get(path)!);
+  const outDir = `${draftsDir}/base-${base}`;
+  mkdirSync(outDir, { recursive: true });
+  const file = `${outDir}/unit-${id}.json`;
+  writeFileSync(file, `${JSON.stringify(draftJson, null, 2)}\n`);
+  console.log(`Wrote ${file}. The English lines are unchanged; ${todo.length} explanation lines are in ${lang.name}.`);
 }
 
 /* ---------- Applying a reviewed draft ---------- */
@@ -384,6 +439,7 @@ async function reviewFile(path: string) {
 try {
   if (args[0] === "--apply") apply(args[1] ?? "");
   else if (args[0] === "--review") await reviewFile(args[1] ?? "");
+  else if (baseCode) await translateBase(Number(args[0]), baseCode);
   else {
     const id = Number(args[0]);
     const given = args.slice(1).join(" ").trim();

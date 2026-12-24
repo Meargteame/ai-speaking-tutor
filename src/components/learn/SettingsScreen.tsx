@@ -8,6 +8,8 @@ import { useLocale } from "@/hooks/useLocale";
 // import { useThemePreference } from "@/hooks/useTheme";
 import { cx } from "@/lib/cx";
 import { useActiveCourse } from "@/lib/courseStore";
+import { BASE_LANGS, BASE_NAMES } from "@/lib/baseLanguage";
+import { setBase, useBase } from "@/lib/baseStore";
 import { localeNames, locales, type Locale } from "@/lib/i18n";
 import { useRouter } from "next/navigation";
 import { useAccount } from "@/lib/account";
@@ -178,6 +180,7 @@ export function SettingsScreen() {
   const premium = usePremium();
   const router = useRouter();
   const saved = useSaved();
+  const base = useBase();
   const facts = useFacts();
   const [didReset, setDidReset] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
@@ -218,6 +221,7 @@ export function SettingsScreen() {
           <section id="learning" className={cx(panel, "scroll-mt-8")} aria-labelledby="h-learning">
             <h2 id="h-learning" className="mb-4 font-display text-2xl">Learning</h2>
             <Row label="Course" hint={`${meta.language} · ${meta.level} beginner · you speak ${meta.forSpeakers}. More languages are coming.`}><span className="text-ink-muted">{meta.language}</span></Row>
+            {meta.id === "en" && <Row label="Explained in" hint="The language the English course explains things in" stack><Segmented label="Explained in" value={base} onChange={setBase} options={BASE_LANGS.map((b) => ({ v: b, l: BASE_NAMES[b].own }))} /></Row>}
             <Row label="Goal" hint="Why you’re learning" stack>
               <Chips label="Goal" value={saved.goal} onChange={(g) => setPrefs({ goal: g })} options={[["travel", "Travel"], ["work", "Work"], ["exam", "An exam"], ["abroad", "Moving abroad"], ["family", "Family"], ["school", "School"]].map(([v, l]) => ({ v, l }))} />
             </Row>

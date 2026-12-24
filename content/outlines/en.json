@@ -1,31 +1,2956 @@
 {
-  "course": "en",
-  "language": "English (American)",
-  "units": [
-    {"n":1,"slot":1,"level":"A1","title":"Hello and introductions","grammar":"I'm, I'm from; to be and questions"},
-    {"n":2,"slot":2,"level":"A1","title":"At the café","grammar":"I'd like, Can I have…?; a/an"},
-    {"n":3,"slot":3,"level":"A1","title":"Getting around","grammar":"Where's…?; there is; directions"},
-    {"n":4,"slot":4,"level":"A1","title":"At the market","grammar":"this/that; How much is/are…?; plural -s"},
-    {"n":5,"slot":5,"level":"A1","title":"Days, times and making plans","grammar":"on/at; Are you free?; going to"},
-    {"n":6,"slot":6,"level":"A1","title":"Checking into a hotel","grammar":"I have; Is there…?; doesn't"},
-    {"n":7,"slot":7,"level":"A1","title":"My family","grammar":"my/his/her; 's; How old…?"},
-    {"n":8,"slot":8,"level":"A1","title":"Work and studies","grammar":"a/an with jobs; third-person -s"},
-    {"n":9,"slot":9,"level":"A1","title":"Describing people","grammar":"be and have got; adjective before the noun"},
-    {"n":10,"slot":10,"level":"A1","title":"My home","grammar":"there is/are; place prepositions"},
-    {"n":11,"slot":11,"level":"A1","title":"My day","grammar":"present simple and frequency; first past simple"},
-    {"n":12,"slot":12,"level":"A1","title":"Free time and likes","grammar":"like + -ing; can; me too, me neither"},
-    {"n":13,"slot":13,"level":"A1","title":"Weather, months and dates","grammar":"it's raining; it as subject; dates; was"},
-    {"n":14,"slot":14,"level":"A2","title":"Shopping for clothes","grammar":"too; comparatives; Can I try it on?"},
-    {"n":15,"slot":15,"level":"A2","title":"At the restaurant","grammar":"Could I have…?; some/any"},
-    {"n":16,"slot":16,"level":"A2","title":"Health","grammar":"should; have to"},
-    {"n":17,"slot":17,"level":"A2","title":"What have you done?","grammar":"present perfect"},
-    {"n":18,"slot":18,"level":"A2","title":"Plans and wishes","grammar":"going to in depth; I'll; would like to"},
-    {"n":19,"slot":19,"level":"A2","title":"Last weekend","grammar":"past simple questions and answers"},
-    {"n":20,"slot":20,"level":"A2","title":"Your last vacation","grammar":"past simple storytelling with then, after that"},
-    {"n":21,"slot":21,"level":"A2","title":"When I was little","grammar":"used to; was/were"},
-    {"n":22,"slot":22,"level":"A2","title":"Phone calls and errands","grammar":"Could you…?; I'd like to"},
-    {"n":23,"slot":23,"level":"A2","title":"Instructions and advice","grammar":"imperatives; if + present"},
-    {"n":24,"slot":24,"level":"A2","title":"Opinions and comparisons","grammar":"I think; superlatives"},
-    {"n":25,"slot":25,"level":"A2","title":"Keep talking","grammar":"Could you repeat that?; It's a thing for…; fillers"}
-  ]
+ "course": "en",
+ "language": "English (American)",
+ "units": [
+  {
+   "n": 1,
+   "slot": 1,
+   "level": "A1",
+   "title": "Hello and introductions",
+   "grammar": "I'm, I'm from; to be and questions",
+   "guidePoints": [
+    "Spanish, French, Italian, German and Portuguese speakers: say the h in \"hello\" and the th in \"thanks\"; learn short vs long vowels in \"ship / sheep\" later."
+   ],
+   "checkpoint": "Hearing \"I'm Sam\" and answering at a hostel desk (Pip): greeting, names, where you are from",
+   "lessons": [
+    {
+     "title": "Hello and goodbye",
+     "anchors": [
+      [
+       "Hello",
+       "a greeting"
+      ],
+      [
+       "Good morning",
+       "morning greeting"
+      ],
+      [
+       "Hi, how are you?",
+       "a friendly start"
+      ],
+      [
+       "Goodbye",
+       "leaving words"
+      ]
+     ]
+    },
+    {
+     "title": "Your name",
+     "anchors": [
+      [
+       "What's your name?",
+       "asking a name"
+      ],
+      [
+       "My name is Anna",
+       "saying your name"
+      ],
+      [
+       "Nice to meet you",
+       "after meeting"
+      ],
+      [
+       "I'm Sam",
+       "short way to say your name"
+      ]
+     ]
+    },
+    {
+     "title": "Where you are from",
+     "anchors": [
+      [
+       "Where are you from?",
+       "asking the country"
+      ],
+      [
+       "I'm from Brazil",
+       "saying where you are from"
+      ],
+      [
+       "I live in Madrid",
+       "where you live"
+      ],
+      [
+       "And you?",
+       "asking back"
+      ]
+     ]
+    },
+    {
+     "title": "How are you?",
+     "anchors": [
+      [
+       "How are you?",
+       "asking about a person"
+      ],
+      [
+       "I'm fine, thanks",
+       "a good answer"
+      ],
+      [
+       "Not bad",
+       "so-so"
+      ],
+      [
+       "I'm tired",
+       "how you feel"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "Hello, I'm Sam",
+       "greet and name"
+      ],
+      [
+       "Where are you from?",
+       "asking the country"
+      ],
+      [
+       "I'm from Italy",
+       "answer"
+      ],
+      [
+       "Nice to meet you",
+       "a polite end"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "slot": 2,
+   "level": "A1",
+   "title": "At the café",
+   "grammar": "I'd like, Can I have…?; a/an",
+   "guidePoints": [
+    "The \"I'd\" contraction and the schwa in \"a coffee\"; stress in \"coffee\" and \"water\"; the final \"-s\" in drinks."
+   ],
+   "checkpoint": "Ordering a coffee and a sandwich at a café counter and paying (Sunny, the server)",
+   "lessons": [
+    {
+     "title": "Ordering a drink",
+     "anchors": [
+      [
+       "I'd like a coffee",
+       "a polite order"
+      ],
+      [
+       "Can I have a tea?",
+       "another way to ask"
+      ],
+      [
+       "A glass of water, please",
+       "asking for water"
+      ],
+      [
+       "Large or small?",
+       "a size question"
+      ]
+     ]
+    },
+    {
+     "title": "Ordering food",
+     "anchors": [
+      [
+       "I'd like a sandwich",
+       "ordering food"
+      ],
+      [
+       "What do you have?",
+       "asking about the menu"
+      ],
+      [
+       "With cheese, please",
+       "choosing what is inside"
+      ],
+      [
+       "That's all, thanks",
+       "finishing an order"
+      ]
+     ]
+    },
+    {
+     "title": "Asking the price",
+     "anchors": [
+      [
+       "How much is it?",
+       "asking one price"
+      ],
+      [
+       "How much are the cookies?",
+       "asking prices for many"
+      ],
+      [
+       "It's four dollars",
+       "an answer with a price"
+      ],
+      [
+       "That's fine",
+       "accepting the price"
+      ]
+     ]
+    },
+    {
+     "title": "Paying",
+     "anchors": [
+      [
+       "Can I pay by card?",
+       "asking how to pay"
+      ],
+      [
+       "Here you are",
+       "giving money"
+      ],
+      [
+       "Can I have the receipt?",
+       "asking for proof of payment"
+      ],
+      [
+       "Have a nice day",
+       "a goodbye to staff"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "I'd like a coffee, please",
+       "ordering"
+      ],
+      [
+       "How much is it?",
+       "price"
+      ],
+      [
+       "Can I pay by card?",
+       "paying"
+      ],
+      [
+       "Thank you",
+       "thanks"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "slot": 3,
+   "level": "A1",
+   "title": "Getting around",
+   "grammar": "Where's…?; there is; directions",
+   "guidePoints": [
+    "Word stress in \"station\", \"hotel\", \"museum\"; the \"r\" and \"l\" sounds; sentence stress when giving directions."
+   ],
+   "checkpoint": "Asking a passer-by (Pip) the way to the station and understanding the directions",
+   "lessons": [
+    {
+     "title": "Places in town",
+     "anchors": [
+      [
+       "Where's the station?",
+       "asking for a place"
+      ],
+      [
+       "It's near here",
+       "close by"
+      ],
+      [
+       "The bank is on Main Street",
+       "where a place is"
+      ],
+      [
+       "Is there a pharmacy near here?",
+       "looking for a pharmacy"
+      ]
+     ]
+    },
+    {
+     "title": "Left and right",
+     "anchors": [
+      [
+       "Turn left",
+       "a direction"
+      ],
+      [
+       "Turn right",
+       "a direction"
+      ],
+      [
+       "Go straight ahead",
+       "keep going"
+      ],
+      [
+       "It's on the left",
+       "where it is"
+      ]
+     ]
+    },
+    {
+     "title": "Asking the way",
+     "anchors": [
+      [
+       "Excuse me",
+       "getting attention"
+      ],
+      [
+       "How do I get to the station?",
+       "asking directions"
+      ],
+      [
+       "Is it far?",
+       "asking the distance"
+      ],
+      [
+       "It's five minutes on foot",
+       "a short walk"
+      ]
+     ]
+    },
+    {
+     "title": "Transport",
+     "anchors": [
+      [
+       "Which bus goes to the airport?",
+       "asking about a bus"
+      ],
+      [
+       "One ticket to the center, please",
+       "buying a ticket"
+      ],
+      [
+       "What time is the next train?",
+       "asking time"
+      ],
+      [
+       "Does this bus stop at the museum?",
+       "checking a route"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "Excuse me, where's the bank?",
+       "ask the way"
+      ],
+      [
+       "Turn left",
+       "direction"
+      ],
+      [
+       "Is it far?",
+       "distance"
+      ],
+      [
+       "Thank you very much",
+       "thanks"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "slot": 4,
+   "level": "A1",
+   "title": "At the market",
+   "grammar": "this/that; How much is/are…?; plural -s",
+   "guidePoints": [
+    "Plural -s sounds (cats, dogs, oranges); \"th\" in \"this\" and \"that\"; numbers 13 vs 30 (stress)."
+   ],
+   "checkpoint": "Buying fruit and vegetables at a market stall (Momo), asking prices and quantities",
+   "lessons": [
+    {
+     "title": "Buying food",
+     "anchors": [
+      [
+       "I'd like some apples",
+       "buying fruit"
+      ],
+      [
+       "Two kilos of tomatoes, please",
+       "a quantity"
+      ],
+      [
+       "A bottle of olive oil",
+       "one item"
+      ],
+      [
+       "Half a kilo, please",
+       "a smaller amount"
+      ]
+     ]
+    },
+    {
+     "title": "Asking what they have",
+     "anchors": [
+      [
+       "Do you have any oranges?",
+       "asking if there are any"
+      ],
+      [
+       "Are these fresh?",
+       "asking about quality"
+      ],
+      [
+       "What's this?",
+       "asking about a thing"
+      ],
+      [
+       "That one, please",
+       "pointing and choosing"
+      ]
+     ]
+    },
+    {
+     "title": "Prices and numbers",
+     "anchors": [
+      [
+       "How much is this?",
+       "price of one"
+      ],
+      [
+       "How much are these?",
+       "price of many"
+      ],
+      [
+       "It's three fifty a kilo",
+       "a price"
+      ],
+      [
+       "That's expensive",
+       "an opinion"
+      ]
+     ]
+    },
+    {
+     "title": "Finishing the order",
+     "anchors": [
+      [
+       "Anything else?",
+       "a question from the seller"
+      ],
+      [
+       "No, that's all",
+       "ending the order"
+      ],
+      [
+       "Can I have a bag?",
+       "asking for a bag"
+      ],
+      [
+       "Keep the change",
+       "letting them keep it"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "Do you have any apples?",
+       "ask"
+      ],
+      [
+       "How much are they?",
+       "price"
+      ],
+      [
+       "Two kilos, please",
+       "quantity"
+      ],
+      [
+       "Thanks, goodbye",
+       "close"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "slot": 5,
+   "level": "A1",
+   "title": "Days, times and making plans",
+   "grammar": "on/at; Are you free?; going to",
+   "guidePoints": [
+    "\"Thirteen\" vs \"thirty\", \"-teen\" vs \"-ty\" stress; \"th\" in \"Thursday\"; weak \"at\" and \"on\" in fast speech."
+   ],
+   "checkpoint": "Making a plan with a new friend (Pip) for the weekend: day, time and place",
+   "lessons": [
+    {
+     "title": "Days",
+     "anchors": [
+      [
+       "What day is it?",
+       "asking the day"
+      ],
+      [
+       "It's Monday",
+       "the day today"
+      ],
+      [
+       "I'm free on Saturday",
+       "an open day"
+      ],
+      [
+       "See you on Friday",
+       "planning to meet"
+      ]
+     ]
+    },
+    {
+     "title": "Telling the time",
+     "anchors": [
+      [
+       "What time is it?",
+       "asking the time"
+      ],
+      [
+       "It's half past three",
+       "3:30"
+      ],
+      [
+       "It's a quarter to five",
+       "4:45"
+      ],
+      [
+       "At seven o'clock",
+       "a clock time"
+      ]
+     ]
+    },
+    {
+     "title": "Are you free?",
+     "anchors": [
+      [
+       "Are you free tomorrow?",
+       "asking a friend"
+      ],
+      [
+       "Sorry, I'm busy",
+       "saying no politely"
+      ],
+      [
+       "I'm free after six",
+       "a free time"
+      ],
+      [
+       "How about Sunday?",
+       "a suggestion"
+      ]
+     ]
+    },
+    {
+     "title": "Making a plan",
+     "anchors": [
+      [
+       "Let's meet at the park",
+       "a plan with a place"
+      ],
+      [
+       "What time shall we meet?",
+       "asking the time"
+      ],
+      [
+       "I'm going to see a movie",
+       "a plan"
+      ],
+      [
+       "Sounds good!",
+       "agreeing"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "Are you free on Saturday?",
+       "invite"
+      ],
+      [
+       "I'm going to be at home",
+       "a plan"
+      ],
+      [
+       "See you at six",
+       "time"
+      ],
+      [
+       "Sounds good",
+       "agree"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "slot": 6,
+   "level": "A1",
+   "title": "Checking into a hotel",
+   "grammar": "I have; Is there…?; doesn't",
+   "guidePoints": [
+    "\"Room\" and \"key\" sounds; \"-ed\" in \"booked\" and \"stayed\"; the \"ch\" in \"check\"."
+   ],
+   "checkpoint": "Checking into a hotel at reception (Pip, the receptionist)",
+   "lessons": [
+    {
+     "title": "At reception",
+     "anchors": [
+      [
+       "I have a reservation",
+       "saying you booked"
+      ],
+      [
+       "It's under Garcia",
+       "the name on the booking"
+      ],
+      [
+       "Can I check in, please?",
+       "asking to arrive"
+      ],
+      [
+       "Here is my passport",
+       "showing ID"
+      ]
+     ]
+    },
+    {
+     "title": "Choosing a room",
+     "anchors": [
+      [
+       "A room for two nights, please",
+       "asking for a room"
+      ],
+      [
+       "Is there a view?",
+       "asking about a view"
+      ],
+      [
+       "Is breakfast included?",
+       "what the price covers"
+      ],
+      [
+       "How much is it per night?",
+       "price of a night"
+      ]
+     ]
+    },
+    {
+     "title": "Keys, wifi and elevator",
+     "anchors": [
+      [
+       "Here's your key",
+       "the room key"
+      ],
+      [
+       "What's the wifi password?",
+       "asking for wifi"
+      ],
+      [
+       "Where's the elevator?",
+       "asking where it is"
+      ],
+      [
+       "What time is breakfast?",
+       "meal time"
+      ]
+     ]
+    },
+    {
+     "title": "A problem in the room",
+     "anchors": [
+      [
+       "There's no hot water",
+       "a problem"
+      ],
+      [
+       "The air conditioning doesn't work",
+       "something broken"
+      ],
+      [
+       "Could you send someone?",
+       "asking for help"
+      ],
+      [
+       "Can I have another towel?",
+       "asking for more"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "I have a reservation",
+       "check in"
+      ],
+      [
+       "Is breakfast included?",
+       "ask"
+      ],
+      [
+       "There's no hot water",
+       "problem"
+      ],
+      [
+       "Thanks for your help",
+       "thanks"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "slot": 7,
+   "level": "A1",
+   "title": "My family",
+   "grammar": "my/his/her; 's; How old…?",
+   "guidePoints": [
+    "\"Mother, father, brother\" with the th sound; short \"i\" in \"sister\"; the 's in \"my sister's name\"."
+   ],
+   "checkpoint": "Talking about your family with a new friend (Momo)",
+   "lessons": [
+    {
+     "title": "Your family",
+     "anchors": [
+      [
+       "This is my mother",
+       "introducing someone"
+      ],
+      [
+       "I have two brothers",
+       "how many"
+      ],
+      [
+       "My sister's name is Ana",
+       "the 's of belonging"
+      ],
+      [
+       "I have a big family",
+       "a size"
+      ]
+     ]
+    },
+    {
+     "title": "How old?",
+     "anchors": [
+      [
+       "How old are you?",
+       "asking age"
+      ],
+      [
+       "I'm twenty-eight",
+       "your age"
+      ],
+      [
+       "She is ten years old",
+       "someone's age"
+      ],
+      [
+       "He's older than me",
+       "a comparison"
+      ]
+     ]
+    },
+    {
+     "title": "Partners and children",
+     "anchors": [
+      [
+       "Are you married?",
+       "asking about marriage"
+      ],
+      [
+       "I have a boyfriend",
+       "a partner"
+      ],
+      [
+       "We have a daughter",
+       "children"
+      ],
+      [
+       "My husband is a doctor",
+       "a partner's job"
+      ]
+     ]
+    },
+    {
+     "title": "Friends",
+     "anchors": [
+      [
+       "He is my best friend",
+       "a close friend"
+      ],
+      [
+       "We met at school",
+       "how you met"
+      ],
+      [
+       "She lives in Chicago",
+       "where someone lives"
+      ],
+      [
+       "Do you have any children?",
+       "asking about kids"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "This is my sister",
+       "introduce"
+      ],
+      [
+       "She's twenty-five",
+       "age"
+      ],
+      [
+       "I have two children",
+       "family"
+      ],
+      [
+       "He's my best friend",
+       "friend"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "slot": 8,
+   "level": "A1",
+   "title": "Work and studies",
+   "grammar": "a/an with jobs; third-person -s",
+   "guidePoints": [
+    "Third-person -s (\"works\", \"studies\"): three sounds; job words with stress (engineer, teacher); \"a\" vs \"an\"."
+   ],
+   "checkpoint": "Telling a colleague (Maya) about your job and passing on your contact details",
+   "lessons": [
+    {
+     "title": "Jobs",
+     "anchors": [
+      [
+       "I'm a teacher",
+       "your job"
+      ],
+      [
+       "She's an engineer",
+       "a/an with a job"
+      ],
+      [
+       "What do you do?",
+       "asking about work"
+      ],
+      [
+       "I'm a student",
+       "studying"
+      ]
+     ]
+    },
+    {
+     "title": "Where you work and study",
+     "anchors": [
+      [
+       "I work in a hospital",
+       "where you work"
+      ],
+      [
+       "He works at a bank",
+       "where someone works"
+      ],
+      [
+       "I study English at university",
+       "studying"
+      ],
+      [
+       "Where do you work?",
+       "asking about work"
+      ]
+     ]
+    },
+    {
+     "title": "Contact details",
+     "anchors": [
+      [
+       "What's your phone number?",
+       "asking a number"
+      ],
+      [
+       "My email is sam at gmail dot com",
+       "giving an email"
+      ],
+      [
+       "Can you spell that?",
+       "asking for spelling"
+      ],
+      [
+       "Here's my card",
+       "giving details"
+      ]
+     ]
+    },
+    {
+     "title": "Your working day",
+     "anchors": [
+      [
+       "I start at nine",
+       "starting time"
+      ],
+      [
+       "I finish at five",
+       "ending time"
+      ],
+      [
+       "I work from Monday to Friday",
+       "days of work"
+      ],
+      [
+       "I have lunch at noon",
+       "a break"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "What do you do?",
+       "ask"
+      ],
+      [
+       "I'm an engineer",
+       "answer"
+      ],
+      [
+       "I work from nine to five",
+       "hours"
+      ],
+      [
+       "Here's my number",
+       "contact"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "slot": 9,
+   "level": "A1",
+   "title": "Describing people",
+   "grammar": "be and have got; adjective before the noun",
+   "guidePoints": [
+    "Adjective stress; \"tall\", \"short\" (short a); \"-ed\" in \"tired\", \"worried\"; the schwa in \"friendly\"."
+   ],
+   "checkpoint": "Telling Sunny about a friend: how they look, their character and how they feel",
+   "lessons": [
+    {
+     "title": "Looks",
+     "anchors": [
+      [
+       "She's tall",
+       "a person's height"
+      ],
+      [
+       "He has short dark hair",
+       "hair"
+      ],
+      [
+       "He has blue eyes",
+       "eyes"
+      ],
+      [
+       "She's about thirty",
+       "a guess at age"
+      ]
+     ]
+    },
+    {
+     "title": "Character",
+     "anchors": [
+      [
+       "He's very friendly",
+       "his character"
+      ],
+      [
+       "She's shy",
+       "her character"
+      ],
+      [
+       "He's funny",
+       "a good trait"
+      ],
+      [
+       "She's really kind",
+       "a good trait"
+      ]
+     ]
+    },
+    {
+     "title": "How someone feels",
+     "anchors": [
+      [
+       "I'm tired",
+       "how you feel"
+      ],
+      [
+       "She's happy today",
+       "someone's mood"
+      ],
+      [
+       "He's worried about work",
+       "a worry"
+      ],
+      [
+       "Are you OK?",
+       "asking how someone feels"
+      ]
+     ]
+    },
+    {
+     "title": "Asking about someone",
+     "anchors": [
+      [
+       "What's he like?",
+       "asking about character"
+      ],
+      [
+       "What does she look like?",
+       "asking about looks"
+      ],
+      [
+       "Is he married?",
+       "a question about a person"
+      ],
+      [
+       "Who's that?",
+       "asking who"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "She's tall and kind",
+       "describe"
+      ],
+      [
+       "He has short hair",
+       "looks"
+      ],
+      [
+       "I'm tired today",
+       "feeling"
+      ],
+      [
+       "What's she like?",
+       "ask"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "slot": 10,
+   "level": "A1",
+   "title": "My home",
+   "grammar": "there is/are; place prepositions",
+   "guidePoints": [
+    "Vowels in \"bed\", \"bad\", \"bird\"; the \"-s\" in \"bedrooms\"; weak \"there is\"."
+   ],
+   "checkpoint": "Asking about a flat to rent and describing your home (Pip, the landlord)",
+   "lessons": [
+    {
+     "title": "Rooms",
+     "anchors": [
+      [
+       "This is the kitchen",
+       "a room"
+      ],
+      [
+       "There are two bedrooms",
+       "how many"
+      ],
+      [
+       "There's a big living room",
+       "what there is"
+      ],
+      [
+       "Where's the bathroom?",
+       "asking for a room"
+      ]
+     ]
+    },
+    {
+     "title": "What it is like",
+     "anchors": [
+      [
+       "It's small but nice",
+       "an opinion"
+      ],
+      [
+       "It's very bright",
+       "with light"
+      ],
+      [
+       "It's on the second floor",
+       "which floor"
+      ],
+      [
+       "It has a balcony",
+       "a feature"
+      ]
+     ]
+    },
+    {
+     "title": "Where things are",
+     "anchors": [
+      [
+       "The sofa is next to the window",
+       "a place"
+      ],
+      [
+       "The lamp is on the table",
+       "a place"
+      ],
+      [
+       "The keys are in the drawer",
+       "a place"
+      ],
+      [
+       "It's behind the door",
+       "a place"
+      ]
+     ]
+    },
+    {
+     "title": "Renting",
+     "anchors": [
+      [
+       "How much is the rent?",
+       "asking the price"
+      ],
+      [
+       "Are bills included?",
+       "what the rent covers"
+      ],
+      [
+       "When can I move in?",
+       "asking the date"
+      ],
+      [
+       "Can I see it tomorrow?",
+       "arranging a visit"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "There's a big kitchen",
+       "describe"
+      ],
+      [
+       "It's next to the park",
+       "place"
+      ],
+      [
+       "How much is the rent?",
+       "ask"
+      ],
+      [
+       "Can I see it?",
+       "visit"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "slot": 11,
+   "level": "A1",
+   "title": "My day",
+   "grammar": "present simple and frequency; first past simple",
+   "guidePoints": [
+    "The present simple -s; \"gets up\", \"has\"; \"at\" and \"in the morning\" in fast speech."
+   ],
+   "checkpoint": "Telling Maya about a normal day, from the morning to the evening",
+   "lessons": [
+    {
+     "title": "Mornings",
+     "anchors": [
+      [
+       "I get up at seven",
+       "waking up"
+      ],
+      [
+       "I have a shower",
+       "washing"
+      ],
+      [
+       "I have breakfast at eight",
+       "a meal"
+      ],
+      [
+       "I leave home at half past eight",
+       "leaving"
+      ]
+     ]
+    },
+    {
+     "title": "Afternoons and evenings",
+     "anchors": [
+      [
+       "I work until five",
+       "working time"
+      ],
+      [
+       "I go home by bus",
+       "transport"
+      ],
+      [
+       "I cook dinner at seven",
+       "an evening"
+      ],
+      [
+       "I go to bed at eleven",
+       "sleeping"
+      ]
+     ]
+    },
+    {
+     "title": "How often",
+     "anchors": [
+      [
+       "I always have coffee",
+       "always"
+      ],
+      [
+       "I usually walk to work",
+       "usually"
+      ],
+      [
+       "I sometimes go to the gym",
+       "sometimes"
+      ],
+      [
+       "I never eat meat",
+       "never"
+      ]
+     ]
+    },
+    {
+     "title": "First, then",
+     "anchors": [
+      [
+       "First I have breakfast",
+       "the first step"
+      ],
+      [
+       "Then I go to work",
+       "the next step"
+      ],
+      [
+       "After that I have lunch",
+       "a later step"
+      ],
+      [
+       "Finally I go home",
+       "the last step"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "I get up at seven",
+       "time"
+      ],
+      [
+       "I usually take the bus",
+       "habit"
+      ],
+      [
+       "First, then, after that",
+       "order"
+      ],
+      [
+       "I go to bed at eleven",
+       "night"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "slot": 12,
+   "level": "A1",
+   "title": "Free time and likes",
+   "grammar": "like + -ing; can; me too, me neither",
+   "guidePoints": [
+    "\"-ing\" endings (not \"-eeng\"); \"like\" vs \"lick\" (long and short i); \"me too\" with stress."
+   ],
+   "checkpoint": "Making plans with Momo for a free evening: what you like, hobbies and an invitation",
+   "lessons": [
+    {
+     "title": "What you like",
+     "anchors": [
+      [
+       "I like music",
+       "liking"
+      ],
+      [
+       "I love pizza",
+       "strong liking"
+      ],
+      [
+       "I don't like cold weather",
+       "not liking"
+      ],
+      [
+       "Do you like football?",
+       "a question"
+      ]
+     ]
+    },
+    {
+     "title": "Me too, me neither",
+     "anchors": [
+      [
+       "Me too",
+       "same as you"
+      ],
+      [
+       "Me neither",
+       "same, with a no"
+      ],
+      [
+       "I like it, but she doesn't",
+       "different"
+      ],
+      [
+       "So do I",
+       "agreeing"
+      ]
+     ]
+    },
+    {
+     "title": "Hobbies",
+     "anchors": [
+      [
+       "I like cooking",
+       "a hobby with -ing"
+      ],
+      [
+       "I can play the guitar",
+       "an ability"
+      ],
+      [
+       "I can't swim",
+       "no ability"
+      ],
+      [
+       "What do you do in your free time?",
+       "asking about a hobby"
+      ]
+     ]
+    },
+    {
+     "title": "Invitations",
+     "anchors": [
+      [
+       "Would you like to come?",
+       "an invitation"
+      ],
+      [
+       "Do you want to see a movie?",
+       "a plan"
+      ],
+      [
+       "I'd love to",
+       "accepting"
+      ],
+      [
+       "Sorry, I can't",
+       "refusing"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "I like cooking",
+       "like"
+      ],
+      [
+       "Me too",
+       "agree"
+      ],
+      [
+       "Do you want to come?",
+       "invite"
+      ],
+      [
+       "I'd love to",
+       "accept"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "slot": 13,
+   "level": "A1",
+   "title": "Weather, months and dates",
+   "grammar": "it's raining; it as subject; dates; was",
+   "guidePoints": [
+    "\"th\" in \"month\", \"Thursday\", \"weather\" vs \"whether\"; ordinal -th (fourth, fifth); \"it's\" for weather."
+   ],
+   "checkpoint": "Asking Sunny about the weather and dates, and when your birthday is",
+   "lessons": [
+    {
+     "title": "The weather",
+     "anchors": [
+      [
+       "It's sunny",
+       "weather"
+      ],
+      [
+       "It's raining",
+       "weather"
+      ],
+      [
+       "It's cold today",
+       "temperature"
+      ],
+      [
+       "What's the weather like?",
+       "asking"
+      ]
+     ]
+    },
+    {
+     "title": "Seasons and months",
+     "anchors": [
+      [
+       "My favorite season is summer",
+       "a season"
+      ],
+      [
+       "It's hot in July",
+       "a month"
+      ],
+      [
+       "It snows in January",
+       "a month"
+      ],
+      [
+       "When is the rainy season?",
+       "asking when"
+      ]
+     ]
+    },
+    {
+     "title": "Dates and birthdays",
+     "anchors": [
+      [
+       "What's the date today?",
+       "asking the date"
+      ],
+      [
+       "It's June fifth",
+       "today's date"
+      ],
+      [
+       "My birthday is on March tenth",
+       "a date"
+      ],
+      [
+       "When's your birthday?",
+       "asking"
+      ]
+     ]
+    },
+    {
+     "title": "Talking about the weather",
+     "anchors": [
+      [
+       "It was cold yesterday",
+       "past weather"
+      ],
+      [
+       "It's going to rain",
+       "future weather"
+      ],
+      [
+       "Take an umbrella",
+       "advice"
+      ],
+      [
+       "Lovely day, isn't it?",
+       "small talk"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "It's sunny today",
+       "weather"
+      ],
+      [
+       "When's your birthday?",
+       "ask"
+      ],
+      [
+       "It's on May third",
+       "date"
+      ],
+      [
+       "It was cold yesterday",
+       "past"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "slot": 14,
+   "level": "A2",
+   "title": "Shopping for clothes",
+   "grammar": "too; comparatives; Can I try it on?",
+   "guidePoints": [
+    "\"Too\" vs \"two\"; the -er in \"bigger\" (schwa); stress in \"comfortable\" and \"expensive\"."
+   ],
+   "checkpoint": "Shopping for a jacket and trying it on (Maya, the shop assistant)",
+   "lessons": [
+    {
+     "title": "Clothes",
+     "anchors": [
+      [
+       "I need a jacket",
+       "need"
+      ],
+      [
+       "I'm looking for jeans",
+       "looking"
+      ],
+      [
+       "Do you have this in black?",
+       "a color"
+      ],
+      [
+       "These shoes are nice",
+       "an opinion"
+      ]
+     ]
+    },
+    {
+     "title": "Colors and sizes",
+     "anchors": [
+      [
+       "What size are you?",
+       "asking size"
+      ],
+      [
+       "I'm a medium",
+       "my size"
+      ],
+      [
+       "Do you have a bigger size?",
+       "bigger"
+      ],
+      [
+       "It's too small",
+       "a problem"
+      ]
+     ]
+    },
+    {
+     "title": "Trying it on",
+     "anchors": [
+      [
+       "Can I try it on?",
+       "trying"
+      ],
+      [
+       "Where are the fitting rooms?",
+       "where"
+      ],
+      [
+       "It fits well",
+       "correct size"
+      ],
+      [
+       "It's too expensive",
+       "a price problem"
+      ]
+     ]
+    },
+    {
+     "title": "Choosing",
+     "anchors": [
+      [
+       "It's cheaper than that one",
+       "a comparison"
+      ],
+      [
+       "This one is better",
+       "a comparison"
+      ],
+      [
+       "I'll take it",
+       "buying"
+      ],
+      [
+       "Can I pay by card?",
+       "paying"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "Can I try this on?",
+       "try"
+      ],
+      [
+       "It's too big",
+       "problem"
+      ],
+      [
+       "It's cheaper than that",
+       "compare"
+      ],
+      [
+       "I'll take it",
+       "buy"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "slot": 15,
+   "level": "A2",
+   "title": "At the restaurant",
+   "grammar": "Could I have…?; some/any",
+   "guidePoints": [
+    "Linking \"Could I\" and \"Can I\"; stress in \"menu\", \"dessert\"; \"some\" vs \"any\"; \"-ed\" in \"ordered\"."
+   ],
+   "checkpoint": "Booking a table and ordering a meal (Sunny, the waiter)",
+   "lessons": [
+    {
+     "title": "Booking a table",
+     "anchors": [
+      [
+       "I'd like to book a table for two",
+       "a booking"
+      ],
+      [
+       "At seven thirty, please",
+       "a time"
+      ],
+      [
+       "Do you have a table by the window?",
+       "a preference"
+      ],
+      [
+       "Under the name Lopez",
+       "a name"
+      ]
+     ]
+    },
+    {
+     "title": "The menu",
+     "anchors": [
+      [
+       "What do you recommend?",
+       "asking for advice"
+      ],
+      [
+       "Is there any meat in it?",
+       "asking"
+      ],
+      [
+       "I'm allergic to nuts",
+       "a health need"
+      ],
+      [
+       "Could I see the menu?",
+       "asking"
+      ]
+     ]
+    },
+    {
+     "title": "Ordering",
+     "anchors": [
+      [
+       "Could I have the soup?",
+       "ordering"
+      ],
+      [
+       "I'll have the chicken",
+       "choosing"
+      ],
+      [
+       "Some water, please",
+       "asking"
+      ],
+      [
+       "No onions, please",
+       "a request"
+      ]
+     ]
+    },
+    {
+     "title": "During the meal",
+     "anchors": [
+      [
+       "This is delicious",
+       "compliment"
+      ],
+      [
+       "Could we have some more bread?",
+       "asking for more"
+      ],
+      [
+       "Could we have the check, please?",
+       "asking to pay"
+      ],
+      [
+       "Is service included?",
+       "tip"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "Could I have a table for two?",
+       "book"
+      ],
+      [
+       "What do you recommend?",
+       "ask"
+      ],
+      [
+       "I'll have the fish",
+       "order"
+      ],
+      [
+       "The check, please",
+       "pay"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "slot": 16,
+   "level": "A2",
+   "title": "Health",
+   "grammar": "should; have to",
+   "guidePoints": [
+    "\"-ache\" words (headache); \"should\" with the weak vowel; stress in \"doctor\", \"medicine\"."
+   ],
+   "checkpoint": "Telling the doctor (Pip) what is wrong and what you should do",
+   "lessons": [
+    {
+     "title": "Where it hurts",
+     "anchors": [
+      [
+       "I have a headache",
+       "a pain"
+      ],
+      [
+       "My back hurts",
+       "a pain"
+      ],
+      [
+       "My throat is sore",
+       "a pain"
+      ],
+      [
+       "It hurts here",
+       "pointing"
+      ]
+     ]
+    },
+    {
+     "title": "How you feel",
+     "anchors": [
+      [
+       "I feel sick",
+       "how you feel"
+      ],
+      [
+       "I have a fever",
+       "a symptom"
+      ],
+      [
+       "I've had a cough for three days",
+       "how long"
+      ],
+      [
+       "I can't sleep",
+       "a problem"
+      ]
+     ]
+    },
+    {
+     "title": "At the doctor's",
+     "anchors": [
+      [
+       "I have an appointment",
+       "a booking"
+      ],
+      [
+       "You should rest",
+       "advice"
+      ],
+      [
+       "You have to take this twice a day",
+       "a rule"
+      ],
+      [
+       "Do you have any allergies?",
+       "a question"
+      ]
+     ]
+    },
+    {
+     "title": "At the pharmacy",
+     "anchors": [
+      [
+       "Do you have something for a cold?",
+       "asking for medicine"
+      ],
+      [
+       "Take one pill after meals",
+       "how to take it"
+      ],
+      [
+       "How much is it?",
+       "price"
+      ],
+      [
+       "Is it safe for children?",
+       "asking"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "I have a headache",
+       "pain"
+      ],
+      [
+       "I should rest",
+       "advice"
+      ],
+      [
+       "I have to take it twice a day",
+       "instruction"
+      ],
+      [
+       "Thank you, doctor",
+       "thanks"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "slot": 17,
+   "level": "A2",
+   "title": "What have you done?",
+   "grammar": "present perfect",
+   "guidePoints": [
+    "\"-ed\" endings /t/ /d/ /id/ in \"worked\", \"played\", \"wanted\"; \"have\" weak in \"I've\"; irregular past participles."
+   ],
+   "checkpoint": "Telling Momo what you have done today and what is new",
+   "lessons": [
+    {
+     "title": "Today",
+     "anchors": [
+      [
+       "I've had breakfast",
+       "done today"
+      ],
+      [
+       "I've just arrived",
+       "a moment ago"
+      ],
+      [
+       "I haven't eaten yet",
+       "not yet"
+      ],
+      [
+       "Have you finished?",
+       "asking"
+      ]
+     ]
+    },
+    {
+     "title": "Already, not yet",
+     "anchors": [
+      [
+       "I've already seen it",
+       "already"
+      ],
+      [
+       "I haven't called her yet",
+       "not yet"
+      ],
+      [
+       "Has he arrived yet?",
+       "asking"
+      ],
+      [
+       "Not yet",
+       "a short answer"
+      ]
+     ]
+    },
+    {
+     "title": "Experiences",
+     "anchors": [
+      [
+       "I've been to Mexico",
+       "a place"
+      ],
+      [
+       "I've never tried sushi",
+       "never"
+      ],
+      [
+       "Have you ever ridden a horse?",
+       "asking"
+      ],
+      [
+       "Yes, I have",
+       "short answer"
+      ]
+     ]
+    },
+    {
+     "title": "News",
+     "anchors": [
+      [
+       "I've got a new job",
+       "news"
+      ],
+      [
+       "She's moved to Boston",
+       "news"
+      ],
+      [
+       "We've bought a car",
+       "news"
+      ],
+      [
+       "Guess what! I've passed my exam",
+       "sharing news"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "I've had breakfast",
+       "done"
+      ],
+      [
+       "I haven't eaten yet",
+       "not yet"
+      ],
+      [
+       "Have you ever been to Spain?",
+       "ask"
+      ],
+      [
+       "I've got news",
+       "news"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "slot": 18,
+   "level": "A2",
+   "title": "Plans and wishes",
+   "grammar": "going to in depth; I'll; would like to",
+   "guidePoints": [
+    "\"going to\" as \"gonna\"; \"I'll\" contraction; \"would like to\" as \"I'd like to\"; the t in \"want to\"."
+   ],
+   "checkpoint": "Making plans and wishes with Maya for the next holiday",
+   "lessons": [
+    {
+     "title": "Going to",
+     "anchors": [
+      [
+       "I'm going to study tonight",
+       "a plan"
+      ],
+      [
+       "We're going to visit my aunt",
+       "a plan"
+      ],
+      [
+       "What are you going to do?",
+       "asking"
+      ],
+      [
+       "I'm not going to go",
+       "no plan"
+      ]
+     ]
+    },
+    {
+     "title": "When",
+     "anchors": [
+      [
+       "I'm leaving next week",
+       "a time"
+      ],
+      [
+       "On Friday afternoon",
+       "a time"
+      ],
+      [
+       "In two weeks",
+       "a time"
+      ],
+      [
+       "After the class",
+       "a time"
+      ]
+     ]
+    },
+    {
+     "title": "Wishes",
+     "anchors": [
+      [
+       "I'd like to learn to drive",
+       "a wish"
+      ],
+      [
+       "I'd like to live by the sea",
+       "a wish"
+      ],
+      [
+       "I hope to travel more",
+       "a wish"
+      ],
+      [
+       "What would you like to do?",
+       "asking"
+      ]
+     ]
+    },
+    {
+     "title": "A trip ahead",
+     "anchors": [
+      [
+       "I'll book the hotel",
+       "offering"
+      ],
+      [
+       "I'll call you tomorrow",
+       "promising"
+      ],
+      [
+       "I think it'll be fun",
+       "a prediction"
+      ],
+      [
+       "Let's go together",
+       "suggesting"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "I'm going to travel",
+       "plan"
+      ],
+      [
+       "I'd like to see Paris",
+       "wish"
+      ],
+      [
+       "I'll call you",
+       "promise"
+      ],
+      [
+       "When are you leaving?",
+       "ask"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "slot": 19,
+   "level": "A2",
+   "title": "Last weekend",
+   "grammar": "past simple questions and answers",
+   "guidePoints": [
+    "The past simple -ed again; \"was\" and \"were\" weak; irregular past (went, saw, had) stress."
+   ],
+   "checkpoint": "Telling Sunny about last weekend: where you went and how it was",
+   "lessons": [
+    {
+     "title": "Yesterday",
+     "anchors": [
+      [
+       "What did you do yesterday?",
+       "asking"
+      ],
+      [
+       "I stayed at home",
+       "answer"
+      ],
+      [
+       "I watched a movie",
+       "activity"
+      ],
+      [
+       "I didn't go out",
+       "a no"
+      ]
+     ]
+    },
+    {
+     "title": "Where you went",
+     "anchors": [
+      [
+       "We went to the beach",
+       "a place"
+      ],
+      [
+       "I met my friends",
+       "people"
+      ],
+      [
+       "Did you go anywhere?",
+       "asking"
+      ],
+      [
+       "No, I didn't",
+       "a short no"
+      ]
+     ]
+    },
+    {
+     "title": "How was it?",
+     "anchors": [
+      [
+       "It was great",
+       "opinion"
+      ],
+      [
+       "It wasn't very good",
+       "a no opinion"
+      ],
+      [
+       "How was your weekend?",
+       "asking"
+      ],
+      [
+       "The food was delicious",
+       "a detail"
+      ]
+     ]
+    },
+    {
+     "title": "When it happened",
+     "anchors": [
+      [
+       "On Saturday morning",
+       "a time"
+      ],
+      [
+       "Two days ago",
+       "how long ago"
+      ],
+      [
+       "Last night",
+       "a time"
+      ],
+      [
+       "At about nine",
+       "a time"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "What did you do last weekend?",
+       "ask"
+      ],
+      [
+       "I went to the park",
+       "place"
+      ],
+      [
+       "It was great",
+       "opinion"
+      ],
+      [
+       "Two days ago",
+       "time"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "slot": 20,
+   "level": "A2",
+   "title": "Your last vacation",
+   "grammar": "past simple storytelling with then, after that",
+   "guidePoints": [
+    "Sentence rhythm in stories; \"then\" and \"after that\"; irregular past forms (took, bought, lost)."
+   ],
+   "checkpoint": "Telling Pip the story of your last trip: where and how, what you did and what went wrong",
+   "lessons": [
+    {
+     "title": "Where and how",
+     "anchors": [
+      [
+       "We went to Lisbon by plane",
+       "where and how"
+      ],
+      [
+       "I traveled with my sister",
+       "who with"
+      ],
+      [
+       "We stayed in a small hotel",
+       "where"
+      ],
+      [
+       "It took five hours",
+       "how long"
+      ]
+     ]
+    },
+    {
+     "title": "What you did",
+     "anchors": [
+      [
+       "We visited the old town",
+       "activity"
+      ],
+      [
+       "I took a lot of photos",
+       "activity"
+      ],
+      [
+       "We ate at a little restaurant",
+       "activity"
+      ],
+      [
+       "I bought some presents",
+       "activity"
+      ]
+     ]
+    },
+    {
+     "title": "Things that went wrong",
+     "anchors": [
+      [
+       "I lost my bag",
+       "a problem"
+      ],
+      [
+       "The train was late",
+       "a problem"
+      ],
+      [
+       "It rained all day",
+       "a problem"
+      ],
+      [
+       "We missed the bus",
+       "a problem"
+      ]
+     ]
+    },
+    {
+     "title": "Telling the story",
+     "anchors": [
+      [
+       "First we arrived at the hotel",
+       "a story step"
+      ],
+      [
+       "Then we went out",
+       "a story step"
+      ],
+      [
+       "After that it started to rain",
+       "a story step"
+      ],
+      [
+       "In the end we had a great time",
+       "a final step"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "Where did you go?",
+       "ask"
+      ],
+      [
+       "We stayed in a hotel",
+       "answer"
+      ],
+      [
+       "I lost my bag",
+       "problem"
+      ],
+      [
+       "In the end it was great",
+       "story"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "slot": 21,
+   "level": "A2",
+   "title": "When I was little",
+   "grammar": "used to; was/were",
+   "guidePoints": [
+    "\"used to\" as \"yoos-ta\"; \"was\" and \"were\" in fast speech; the vowel in \"little\" vs \"lit\"."
+   ],
+   "checkpoint": "Talking about when you were little and how life has changed (Momo)",
+   "lessons": [
+    {
+     "title": "Childhood",
+     "anchors": [
+      [
+       "I was born in a small town",
+       "birth"
+      ],
+      [
+       "I lived with my grandparents",
+       "family"
+      ],
+      [
+       "We had a dog",
+       "what you had"
+      ],
+      [
+       "I was very shy",
+       "a trait"
+      ]
+     ]
+    },
+    {
+     "title": "Then and now",
+     "anchors": [
+      [
+       "I used to be shy",
+       "a change"
+      ],
+      [
+       "I didn't use to like fish",
+       "a change"
+      ],
+      [
+       "Now I love it",
+       "the present"
+      ],
+      [
+       "Did you use to play outside?",
+       "asking"
+      ]
+     ]
+    },
+    {
+     "title": "Describing the past",
+     "anchors": [
+      [
+       "The house was big",
+       "the past"
+      ],
+      [
+       "My teacher was strict",
+       "the past"
+      ],
+      [
+       "There weren't many cars",
+       "the past"
+      ],
+      [
+       "It was a quiet street",
+       "the past"
+      ]
+     ]
+    },
+    {
+     "title": "What you used to do",
+     "anchors": [
+      [
+       "I used to ride my bike",
+       "a habit"
+      ],
+      [
+       "We used to play football",
+       "a habit"
+      ],
+      [
+       "I used to read every night",
+       "a habit"
+      ],
+      [
+       "What did you use to do?",
+       "asking"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "I was born in Peru",
+       "birth"
+      ],
+      [
+       "I used to be shy",
+       "change"
+      ],
+      [
+       "There weren't many cars",
+       "past"
+      ],
+      [
+       "What did you use to do?",
+       "ask"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "slot": 22,
+   "level": "A2",
+   "title": "Phone calls and errands",
+   "grammar": "Could you…?; I'd like to",
+   "guidePoints": [
+    "Polite intonation: \"Could you…?\" rising; numbers read one by one; \"at\" in appointment times."
+   ],
+   "checkpoint": "Making a phone call to book an appointment and running an errand at the post office (Maya)",
+   "lessons": [
+    {
+     "title": "On the phone",
+     "anchors": [
+      [
+       "Hello, this is Sam",
+       "starting"
+      ],
+      [
+       "Could I speak to Dr. Smith?",
+       "asking for someone"
+      ],
+      [
+       "Could you hold on, please?",
+       "wait"
+      ],
+      [
+       "Sorry, wrong number",
+       "a mistake"
+      ]
+     ]
+    },
+    {
+     "title": "Messages",
+     "anchors": [
+      [
+       "Could you take a message?",
+       "asking"
+      ],
+      [
+       "Please tell her I called",
+       "a message"
+      ],
+      [
+       "Could you call me back?",
+       "asking"
+      ],
+      [
+       "My number is five five five, one two three",
+       "numbers"
+      ]
+     ]
+    },
+    {
+     "title": "Appointments",
+     "anchors": [
+      [
+       "I'd like to make an appointment",
+       "a booking"
+      ],
+      [
+       "Are you free on Tuesday?",
+       "asking"
+      ],
+      [
+       "Ten o'clock is fine",
+       "accepting"
+      ],
+      [
+       "I need to cancel",
+       "changing"
+      ]
+     ]
+    },
+    {
+     "title": "Post office and bank",
+     "anchors": [
+      [
+       "I'd like to send this to Spain",
+       "sending"
+      ],
+      [
+       "How long will it take?",
+       "asking"
+      ],
+      [
+       "I'd like to open an account",
+       "a bank"
+      ],
+      [
+       "Could you help me, please?",
+       "asking"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "Could I speak to Anna?",
+       "ask"
+      ],
+      [
+       "Could you call me back?",
+       "ask"
+      ],
+      [
+       "I'd like to make an appointment",
+       "book"
+      ],
+      [
+       "Thank you for your help",
+       "thanks"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "slot": 23,
+   "level": "A2",
+   "title": "Instructions and advice",
+   "grammar": "imperatives; if + present",
+   "guidePoints": [
+    "Imperatives: strong verb stress; \"if you\" linking; the schwa in \"to\" and \"the\" when giving steps."
+   ],
+   "checkpoint": "Giving a friend directions and a simple recipe (Sunny)",
+   "lessons": [
+    {
+     "title": "Directions for a friend",
+     "anchors": [
+      [
+       "Go straight and turn left",
+       "an instruction"
+      ],
+      [
+       "Take the second street on the right",
+       "an instruction"
+      ],
+      [
+       "Don't turn here",
+       "a don't"
+      ],
+      [
+       "If you see the bank, you're close",
+       "if + present"
+      ]
+     ]
+    },
+    {
+     "title": "Polite instructions",
+     "anchors": [
+      [
+       "Please sit down",
+       "polite"
+      ],
+      [
+       "Don't touch that",
+       "a don't"
+      ],
+      [
+       "Wait here, please",
+       "polite"
+      ],
+      [
+       "Please call me if you're late",
+       "a request"
+      ]
+     ]
+    },
+    {
+     "title": "Advice",
+     "anchors": [
+      [
+       "If you're tired, go to bed",
+       "advice"
+      ],
+      [
+       "If it rains, take an umbrella",
+       "advice"
+      ],
+      [
+       "You should drink more water",
+       "advice"
+      ],
+      [
+       "Why don't you try it?",
+       "a suggestion"
+      ]
+     ]
+    },
+    {
+     "title": "Cooking",
+     "anchors": [
+      [
+       "Cut the onions",
+       "a step"
+      ],
+      [
+       "Add some salt",
+       "a step"
+      ],
+      [
+       "Don't forget the pepper",
+       "a reminder"
+      ],
+      [
+       "If it's too hot, wait",
+       "an instruction"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "Turn left at the corner",
+       "direction"
+      ],
+      [
+       "Don't forget your keys",
+       "reminder"
+      ],
+      [
+       "If you're tired, rest",
+       "advice"
+      ],
+      [
+       "Add some salt",
+       "cook"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "slot": 24,
+   "level": "A2",
+   "title": "Opinions and comparisons",
+   "grammar": "I think; superlatives",
+   "guidePoints": [
+    "Sentence stress to show opinion; \"-est\" in \"the best\"; stress in \"interesting\", \"beautiful\"."
+   ],
+   "checkpoint": "Giving opinions and comparing places with Pip, to make a plan",
+   "lessons": [
+    {
+     "title": "What you think",
+     "anchors": [
+      [
+       "I think it's great",
+       "an opinion"
+      ],
+      [
+       "In my opinion, it's too busy",
+       "an opinion"
+      ],
+      [
+       "I don't think it's good",
+       "a negative opinion"
+      ],
+      [
+       "What do you think?",
+       "asking"
+      ]
+     ]
+    },
+    {
+     "title": "Agreeing",
+     "anchors": [
+      [
+       "I agree",
+       "yes"
+      ],
+      [
+       "I don't agree",
+       "no"
+      ],
+      [
+       "Really? I think it's the same",
+       "a polite doubt"
+      ],
+      [
+       "You're right",
+       "agreeing"
+      ]
+     ]
+    },
+    {
+     "title": "Comparing",
+     "anchors": [
+      [
+       "It's bigger than my town",
+       "a comparison"
+      ],
+      [
+       "This is more interesting than that",
+       "a comparison"
+      ],
+      [
+       "It's the best place in the city",
+       "a superlative"
+      ],
+      [
+       "It's the cheapest",
+       "a superlative"
+      ]
+     ]
+    },
+    {
+     "title": "Your town",
+     "anchors": [
+      [
+       "My town is quiet and small",
+       "describing"
+      ],
+      [
+       "The best thing is the food",
+       "a favorite"
+      ],
+      [
+       "The worst thing is the traffic",
+       "a bad thing"
+      ],
+      [
+       "Would you like to visit?",
+       "an invitation"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "I think it's beautiful",
+       "opinion"
+      ],
+      [
+       "I agree with you",
+       "agree"
+      ],
+      [
+       "It's the best restaurant",
+       "superlative"
+      ],
+      [
+       "What do you think?",
+       "ask"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "slot": 25,
+   "level": "A2",
+   "title": "Keep talking",
+   "grammar": "Could you repeat that?; It's a thing for…; fillers",
+   "guidePoints": [
+    "Fillers with a rising tone (\"um\", \"well\"); stress on the word you want repeated; speaking slowly and clearly."
+   ],
+   "checkpoint": "Meeting a stranger who speaks fast, and coping when you are stuck (Maya)",
+   "lessons": [
+    {
+     "title": "Ask again",
+     "anchors": [
+      [
+       "Could you repeat that, please?",
+       "repeat"
+      ],
+      [
+       "Could you speak more slowly?",
+       "slow down"
+      ],
+      [
+       "Sorry, I didn't catch that",
+       "you missed it"
+      ],
+      [
+       "What does that mean?",
+       "meaning"
+      ]
+     ]
+    },
+    {
+     "title": "Around the word",
+     "anchors": [
+      [
+       "It's a thing for cutting paper",
+       "describing an object"
+      ],
+      [
+       "It's like a big spoon",
+       "comparing"
+      ],
+      [
+       "What's the word for this?",
+       "asking"
+      ],
+      [
+       "How do you say it in English?",
+       "asking"
+      ]
+     ]
+    },
+    {
+     "title": "Buying time",
+     "anchors": [
+      [
+       "Let me think",
+       "thinking"
+      ],
+      [
+       "Well, let me see",
+       "thinking"
+      ],
+      [
+       "Just a moment, please",
+       "waiting"
+      ],
+      [
+       "That's a good question",
+       "thinking"
+      ]
+     ]
+    },
+    {
+     "title": "Describing what you see",
+     "anchors": [
+      [
+       "It's a kind of fruit",
+       "a type"
+      ],
+      [
+       "It's something you wear",
+       "a use"
+      ],
+      [
+       "It's big and red",
+       "color and size"
+      ],
+      [
+       "I don't know the word",
+       "honesty"
+      ]
+     ]
+    },
+    {
+     "title": "Review",
+     "anchors": [
+      [
+       "Could you repeat that?",
+       "ask"
+      ],
+      [
+       "Let me think",
+       "time"
+      ],
+      [
+       "It's a thing for…",
+       "around"
+      ],
+      [
+       "How do you say this?",
+       "ask"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
 }
