@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState, type ReactNode, type CSSProperties } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import { useAccount } from "@/lib/account";
 import { authClient } from "@/lib/auth-client";
@@ -19,19 +19,11 @@ import { pauseSpeaking, useSpeakingPause } from "@/lib/speakingPause";
 import { useOnline } from "@/lib/online";
 import { Button } from "@/components/ui/Button";
 
-/*
- * Solid box colors (review and translate pages). Put data-theme="light" on the box too: the colors are the
- * same in both themes, with the tokens inside changed to suit the fill.
- */
-/** Dark text and green buttons. */
-export const yellowFill = { background: "#f5b301", color: "#23193f", "--color-ink-muted": "#4a3a12", "--color-accent-ink": "#23193f", "--color-primary": "#12805a", "--ledge-primary": "#0a4f37", "--color-primary-soft": "#ffffff", "--color-success": "#064d24", "--color-warning": "#6b2d00", "--color-line": "#c28e00" } as CSSProperties;
-/** White text; white cards and buttons inside. */
-export const greenFill = { background: "#12805a", color: "#ffffff", "--color-accent-ink": "#23193f", "--color-primary": "#23193f", "--ledge-primary": "#000000", "--color-primary-soft": "#ffffff", "--color-line": "#0a4f37" } as CSSProperties;
-
 export const panel = "rounded-[24px] border-2 border-line bg-surface p-6 shadow-[4px_4px_0_var(--color-line)]";
 
 const sideItems: { key?: NavKey; href: string; clay: keyof typeof tones; label: string }[] = [
   { key: "learn", href: "/course", clay: "target", label: "Learn" },
+  { key: "talk", href: "/free-talk", clay: "mic", label: "Free talk" },
   { key: "stories", href: "/story", clay: "stories", label: "Stories" },
   { key: "review", href: "/review", clay: "book", label: "Review" },
   { key: "translate", href: "/translate", clay: "chat", label: "Translate" },
@@ -49,10 +41,10 @@ export function Avatar({ size = 36 }: { size?: number }) {
   );
 }
 
-/** Each sidebar icon takes one of three colours: yellow, orange or green. On the selected item it sits on a white disc so it stands out from the fill. */
-const tones = { target: "green", book: "orange", stories: "yellow", chat: "yellow", chart: "green", profile: "orange", more: "yellow", headphones: "green", settings: "yellow", install: "green", logout: "orange" } as const;
+/** Each sidebar icon is yellow, orange or green, and Free talk's microphone is purple. On the selected item it sits on a white disc so it stands out from the fill. */
+const tones = { target: "green", mic: "purple", book: "orange", stories: "yellow", chat: "yellow", chart: "green", profile: "orange", more: "yellow", headphones: "green", settings: "yellow", install: "green", logout: "orange" } as const;
 function SideIcon({ name, on }: { name: keyof typeof tones; on: boolean }) {
-  return <span className={cx("grid size-10 shrink-0 place-items-center rounded-full", on && "bg-white")}><ClayIcon name={name} size={30} tone={tones[name]} /></span>;
+  return <span className={cx("grid size-10 shrink-0 place-items-center rounded-full", on && "bg-[#ffffff]")}><ClayIcon name={name} size={30} tone={tones[name]} /></span>;
 }
 
 const itemClass = (on: boolean) => cx("flex h-14 w-full items-center gap-3 rounded-md border-2 px-3 text-left text-[16px] font-bold uppercase tracking-[0.06em] transition-colors", on ? "border-nav-on bg-nav-on text-on-nav-on" : "border-transparent text-ink-muted hover:bg-surface-2");
@@ -79,7 +71,6 @@ function MoreMenu({ current }: { current: NavKey }) {
       </button>
       {open && (
         <div role="menu" className="absolute bottom-full left-0 z-30 mb-2 w-max min-w-full whitespace-nowrap rounded-md border border-line bg-surface p-2 shadow-float">
-          <Link role="menuitem" href="/free-talk" className={row}><ClayIcon name="chat" size={32} tone={tones.chat} /> Free talk</Link>
           <Link role="menuitem" href="/friends" className={row}><ClayIcon name="profile" size={32} tone={tones.profile} /> Friends</Link>
           <Link role="menuitem" href="/sound-clinic" className={row}><ClayIcon name="headphones" size={32} tone={tones.headphones} /> Sound clinic</Link>
           <Link role="menuitem" href="/settings" className={row}><ClayIcon name="settings" size={32} tone={tones.settings} /> Settings</Link>
@@ -194,6 +185,62 @@ function RightRail({ children }: { children: ReactNode }) {
     return () => { size.disconnect(); window.removeEventListener("scroll", place); window.removeEventListener("resize", place); window.removeEventListener(RAIL_TO_TOP, toTop); };
   }, []);
   return <aside ref={ref} aria-label="Your day" className="sticky top-8 hidden w-[300px] shrink-0 self-start min-[1120px]:block xl:w-[320px]">{children}</aside>;
+}
+
+/**
+ * The colored panel beside a page's one task: the page's title and a big character. A strip above the task on a
+ * phone; on a computer it stays in view while the task scrolls. The picture gives way first in a short window.
+ */
+export function Stage({ tint, art, children }: { /** A --tint-* color, so it follows the theme. */ tint: string; /** Picture under /cast, without its ending: "momo-ready" */ art: string; children: ReactNode }) {
+  return (
+    <section className="flex items-end gap-3 overflow-hidden px-5 pt-5 md:px-8 lg:sticky lg:top-0 lg:h-dvh lg:w-[42%] lg:shrink-0 lg:flex-col lg:items-stretch lg:justify-between lg:gap-5 lg:px-10 lg:pt-12 short:lg:pt-8" style={{ background: tint }}>
+      <div className="min-w-0 flex-1 self-center pb-5 lg:flex-none lg:self-auto lg:pb-0">{children}</div>
+      <Image src={`/cast/${art}.webp`} alt="" aria-hidden="true" width={512} height={512} unoptimized loading="eager" draggable={false} className="h-auto w-28 shrink-0 select-none sm:w-36 lg:h-auto lg:max-h-[400px] lg:min-h-0 lg:w-full lg:flex-1 lg:object-contain lg:object-bottom" />
+    </section>
+  );
+}
+
+/** The title inside a Stage. */
+export function StageTitle({ title, note }: { title: string; note?: ReactNode }) {
+  return (
+    <>
+      <h1 className="font-display text-3xl leading-[1.08] text-balance lg:text-5xl lg:leading-[1.05]">{title}</h1>
+      {note && <p className="mt-2 text-pretty lg:mt-3 lg:text-xl">{note}</p>}
+    </>
+  );
+}
+
+/** A page built around one task: a Stage, and the task beside it. `fill` stretches the task to the window's height. */
+export function StagePage({ current, stage, children, fill }: { current: NavKey; stage: ReactNode; children: ReactNode; fill?: boolean }) {
+  return (
+    <div className="min-h-dvh lg:flex">
+      <Sidebar current={current} />
+      <div className="flex min-h-dvh min-w-0 flex-1 flex-col">
+        <div className="pb-3 lg:hidden"><PhoneTop /></div>
+        <main className="flex flex-1 flex-col lg:flex-row">
+          {stage}
+          <div className="flex min-w-0 flex-1 flex-col px-5 py-6 md:px-8 lg:px-10 lg:py-8 xl:px-12">
+            <div className={cx("mx-auto w-full max-w-[640px]", fill ? "flex flex-1 flex-col" : "my-auto")}>{children}</div>
+          </div>
+        </main>
+        <TabBar current={current} />
+      </div>
+    </div>
+  );
+}
+
+/** A page's title, said by a character in a speech bubble. */
+export function CoachTitle({ art, title, note }: { /** As in Stage */ art: string; title: string; note: string }) {
+  return (
+    <header className="flex items-end gap-4 sm:gap-6">
+      <Image src={`/cast/${art}.webp`} alt="" aria-hidden="true" width={512} height={512} unoptimized loading="eager" className="h-auto w-20 shrink-0 select-none sm:w-32" />
+      <div className="relative mb-3 min-w-0 rounded-[22px] border-2 border-line bg-surface px-5 py-3 sm:px-6 sm:py-4">
+        <span aria-hidden="true" className="absolute bottom-5 -left-2.5 size-4 rotate-45 border-b-2 border-l-2 border-line bg-surface" />
+        <h1 className="font-display text-2xl text-balance sm:text-3xl">{title}</h1>
+        <p className="mt-1 text-ink-muted sm:text-lg">{note}</p>
+      </div>
+    </header>
+  );
 }
 
 /** An app page: left sidebar (desktop), content column, optional right rail, phone header and tab bar. */
@@ -320,4 +367,9 @@ export function FlowBar({ exit, title, progress, right }: { exit: string; title:
 export function Chip({ children, tone = "plain" }: { children: ReactNode; tone?: "plain" | "good" | "warn" | "blue" }) {
   const t = { plain: "bg-surface-2 text-ink-muted", good: "bg-success-soft text-success", warn: "bg-warning-soft text-warning", blue: "bg-primary-soft text-accent-ink" }[tone];
   return <span className={cx("inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-[14px] font-bold", t)}>{children}</span>;
+}
+
+/** The round mark before something you can do: a check, or a lock for what comes next. */
+export function Tick({ ok }: { ok?: boolean }) {
+  return <span aria-hidden="true" className={cx("grid size-8 shrink-0 place-items-center rounded-full", ok ? "bg-success text-surface" : "bg-surface-2 text-ink-muted")}><Icon name={ok ? "check" : "lock"} size={16} strokeWidth={ok ? 3 : 2} /></span>;
 }
