@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import { useAccount } from "@/lib/account";
 import { authClient } from "@/lib/auth-client";
@@ -150,52 +150,22 @@ export function Coach({ say, kind = "maya", mood = "talk", tone = "var(--color-s
   );
 }
 
-const RAIL_TO_TOP = "rail:to-top";
-/** Shows the right rail from its top again. Call it after a scroll the page made itself, not the learner. */
-export const railToTop = () => window.dispatchEvent(new Event(RAIL_TO_TOP));
-
-/**
- * The right rail. It moves with the page until its far edge is in view, then holds there: its bottom on the
- * way down, its top on the way up. CSS sticky can only hold one edge, so the sticky offset follows the scroll.
- */
-function RightRail({ children }: { children: ReactNode }) {
-  const ref = useRef<HTMLElement>(null);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    const gap = 32;
-    let top = gap;
-    let last = window.scrollY;
-    const place = () => {
-      const lowest = Math.min(gap, window.innerHeight - el.offsetHeight - gap);
-      top = Math.max(lowest, Math.min(gap, top - (window.scrollY - last)));
-      last = window.scrollY;
-      el.style.top = `${top}px`;
-    };
-    const toTop = () => {
-      top = gap;
-      last = window.scrollY;
-      el.style.top = `${top}px`;
-    };
-    const size = new ResizeObserver(place);
-    size.observe(el);
-    window.addEventListener("scroll", place, { passive: true });
-    window.addEventListener("resize", place);
-    window.addEventListener(RAIL_TO_TOP, toTop);
-    return () => { size.disconnect(); window.removeEventListener("scroll", place); window.removeEventListener("resize", place); window.removeEventListener(RAIL_TO_TOP, toTop); };
-  }, []);
-  return <aside ref={ref} aria-label="Your day" className="sticky top-8 hidden w-[300px] shrink-0 self-start min-[1120px]:block xl:w-[320px]">{children}</aside>;
-}
+/** A Stage's picture: one under /cast, without its ending ("momo-ready"), or a wide scene of its own. */
+export type StageArt = string | { src: string; w: number; h: number };
 
 /**
  * The colored panel beside a page's one task: the page's title and a big character. A strip above the task on a
  * phone; on a computer it stays in view while the task scrolls. The picture gives way first in a short window.
  */
-export function Stage({ tint, art, children }: { /** A --tint-* color, so it follows the theme. */ tint: string; /** Picture under /cast, without its ending: "momo-ready" */ art: string; children: ReactNode }) {
+export function Stage({ tint, art, top, children }: { /** A --tint-* color, so it follows the theme. */ tint: string; art: StageArt; /** Controls across the top, over the words and the picture. */ top?: ReactNode; children: ReactNode }) {
+  const scene = typeof art === "string" ? null : art;
   return (
-    <section className="flex items-end gap-3 overflow-hidden px-5 pt-5 md:px-8 lg:sticky lg:top-0 lg:h-dvh lg:w-[42%] lg:shrink-0 lg:flex-col lg:items-stretch lg:justify-between lg:gap-5 lg:px-10 lg:pt-12 short:lg:pt-8" style={{ background: tint }}>
-      <div className="min-w-0 flex-1 self-center pb-5 lg:flex-none lg:self-auto lg:pb-0">{children}</div>
-      <Image src={`/cast/${art}.webp`} alt="" aria-hidden="true" width={512} height={512} unoptimized loading="eager" draggable={false} className="h-auto w-28 shrink-0 select-none sm:w-36 lg:h-auto lg:max-h-[400px] lg:min-h-0 lg:w-full lg:flex-1 lg:object-contain lg:object-bottom" />
+    <section className="overflow-hidden px-5 pt-5 md:px-8 lg:sticky lg:top-0 lg:flex lg:h-dvh lg:w-[42%] lg:shrink-0 lg:flex-col lg:px-10 lg:pt-12 short:lg:pt-8" style={{ background: tint, "--color-line": "color-mix(in srgb, var(--color-ink) 20%, transparent)" } as CSSProperties}>
+      {top && <div className="mb-4 lg:mb-8 lg:-mt-4 short:lg:mt-0 short:lg:mb-5">{top}</div>}
+      <div className="flex items-end gap-3 lg:min-h-0 lg:flex-1 lg:flex-col lg:items-stretch lg:justify-between lg:gap-5">
+        <div className="min-w-0 flex-1 self-center pb-5 lg:flex-none lg:self-auto lg:pb-0">{children}</div>
+        <Image key={scene?.src ?? String(art)} src={scene?.src ?? `/cast/${String(art)}.webp`} alt="" aria-hidden="true" width={scene?.w ?? 512} height={scene?.h ?? 512} unoptimized loading="eager" draggable={false} className={cx("h-auto shrink-0 select-none lg:h-auto lg:max-h-[400px] lg:min-h-0 lg:flex-1 lg:object-contain lg:object-bottom", scene ? "w-40 sm:w-56 lg:-mx-6 lg:w-[calc(100%+3rem)]" : "w-28 sm:w-36 lg:w-full")} />
+      </div>
     </section>
   );
 }
@@ -229,30 +199,15 @@ export function StagePage({ current, stage, children, fill }: { current: NavKey;
   );
 }
 
-/** A page's title, said by a character in a speech bubble. */
-export function CoachTitle({ art, title, note }: { /** As in Stage */ art: string; title: string; note: string }) {
-  return (
-    <header className="flex items-end gap-4 sm:gap-6">
-      <Image src={`/cast/${art}.webp`} alt="" aria-hidden="true" width={512} height={512} unoptimized loading="eager" className="h-auto w-20 shrink-0 select-none sm:w-32" />
-      <div className="relative mb-3 min-w-0 rounded-[22px] border-2 border-line bg-surface px-5 py-3 sm:px-6 sm:py-4">
-        <span aria-hidden="true" className="absolute bottom-5 -left-2.5 size-4 rotate-45 border-b-2 border-l-2 border-line bg-surface" />
-        <h1 className="font-display text-2xl text-balance sm:text-3xl">{title}</h1>
-        <p className="mt-1 text-ink-muted sm:text-lg">{note}</p>
-      </div>
-    </header>
-  );
-}
-
-/** An app page: left sidebar (desktop), content column, optional right rail, phone header and tab bar. */
-export function AppPage({ current, children, rail, wide, fit }: { current: NavKey; children: ReactNode; rail?: ReactNode; wide?: boolean; /** Tighter space above and below on a computer, for a page that fits the window. */ fit?: boolean }) {
+/** An app page: left sidebar (desktop), content column, phone header and tab bar. */
+export function AppPage({ current, children, wide }: { current: NavKey; children: ReactNode; wide?: boolean }) {
   return (
     <div className="min-h-dvh lg:flex">
       <Sidebar current={current} />
       <div className="flex min-w-0 flex-1 flex-col">
         <div className="lg:hidden"><PhoneTop /></div>
-        <div className={cx("flex flex-1 justify-center gap-6 px-5 pt-6 pb-10 md:px-8 xl:gap-8 xl:px-10", fit ? "lg:py-4 lg:short:py-2" : "lg:pt-8")}>
+        <div className="flex flex-1 justify-center px-5 pt-6 pb-10 md:px-8 lg:pt-8 xl:px-10">
           <main className="min-w-0 w-full" style={{ maxWidth: wide ? 1000 : 600 }}>{children}</main>
-          {rail && <RightRail>{rail}</RightRail>}
         </div>
         <TabBar current={current} />
       </div>
