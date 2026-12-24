@@ -1,0 +1,566 @@
+{
+  "unit": 22,
+  "stories": [
+    {
+      "title": "An Appointment for Tomorrow",
+      "intro": "Marta calls a clinic to book an appointment.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Rececionista",
+          "es": "Estou? Bom dia.",
+          "en": "Hello? Good morning."
+        },
+        {
+          "who": "Marta",
+          "es": "Bom dia. Fala a Marta Silva. Queria marcar uma consulta.",
+          "en": "Good morning. This is Marta Silva. I would like to book an appointment."
+        },
+        {
+          "who": "Rececionista",
+          "es": "Muito bem. Para quando?",
+          "en": "Very well. For when?"
+        },
+        {
+          "who": "Marta",
+          "es": "A senhora tem vaga na segunda-feira?",
+          "en": "Do you have an opening on Monday?"
+        },
+        {
+          "who": "Rececionista",
+          "es": "Na segunda-feira não. Pode ser amanhã?",
+          "en": "Not on Monday. Could it be tomorrow?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim, amanhã estou livre. Prefiro de manhã.",
+          "en": "Yes, I'm free tomorrow. I prefer the morning."
+        },
+        {
+          "who": "Rececionista",
+          "es": "Às dez horas está bem?",
+          "en": "Is ten o'clock okay?"
+        },
+        {
+          "who": "Marta",
+          "es": "Às dez horas está bem.",
+          "en": "Ten o'clock is fine."
+        },
+        {
+          "who": "Rececionista",
+          "es": "Combinado. Até amanhã, dona Marta.",
+          "en": "It's settled. See you tomorrow, Ms. Marta."
+        },
+        {
+          "who": "Marta",
+          "es": "Obrigada. Adeus!",
+          "en": "Thank you. Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does Marta call?",
+          "options": [
+            "To book an appointment",
+            "To order a taxi",
+            "To book a hotel room"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is there an opening on Monday?",
+          "options": [
+            "Yes, at ten",
+            "No, but there is one tomorrow",
+            "Yes, in the afternoon"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When does Marta prefer to go?",
+          "options": [
+            "In the evening",
+            "In the afternoon",
+            "In the morning"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time is the appointment?",
+          "options": [
+            "At ten o'clock",
+            "At seven o'clock",
+            "At noon"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Package for Spain",
+      "intro": "Marta is at the post office with a package to send.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Funcionário",
+          "es": "Bom dia. Como está a senhora?",
+          "en": "Good morning. How are you, ma'am?"
+        },
+        {
+          "who": "Marta",
+          "es": "Bem, obrigada. Queria enviar este pacote para Espanha.",
+          "en": "Fine, thanks. I would like to send this package to Spain."
+        },
+        {
+          "who": "Funcionário",
+          "es": "Para Espanha? São dez euros e cinquenta.",
+          "en": "To Spain? That's ten euros fifty."
+        },
+        {
+          "who": "Marta",
+          "es": "Posso pagar com cartão?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "who": "Funcionário",
+          "es": "Não, só em dinheiro.",
+          "en": "No, only in cash."
+        },
+        {
+          "who": "Marta",
+          "es": "Não tenho dinheiro. Onde fica o multibanco?",
+          "en": "I don't have any cash. Where is the ATM?"
+        },
+        {
+          "who": "Funcionário",
+          "es": "Fica perto. Siga em frente e vire à direita.",
+          "en": "It's close. Go straight ahead and turn right."
+        },
+        {
+          "who": "Marta",
+          "es": "Muito obrigada. Volto mais tarde.",
+          "en": "Thank you very much. I'll come back later."
+        },
+        {
+          "who": "Funcionário",
+          "es": "Então, até logo.",
+          "en": "Well then, see you later."
+        },
+        {
+          "who": "Marta",
+          "es": "Olá! Aqui tem dez euros e cinquenta.",
+          "en": "Hi! Here's ten euros fifty."
+        },
+        {
+          "who": "Funcionário",
+          "es": "Obrigado. Mais alguma coisa?",
+          "en": "Thank you. Anything else?"
+        },
+        {
+          "who": "Marta",
+          "es": "Quanto custa enviar uma carta?",
+          "en": "How much does it cost to send a letter?"
+        },
+        {
+          "who": "Funcionário",
+          "es": "São cinquenta cêntimos.",
+          "en": "It's fifty cents."
+        },
+        {
+          "who": "Marta",
+          "es": "Então, um selo, por favor.",
+          "en": "Then a stamp, please."
+        },
+        {
+          "who": "Funcionário",
+          "es": "Aqui tem. Até logo!",
+          "en": "Here you go. See you later!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Marta send the package?",
+          "options": [
+            "To Italy",
+            "To Spain",
+            "To England"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much does it cost to send the package?",
+          "options": [
+            "Five euros",
+            "Twenty euros",
+            "Ten euros fifty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does Marta go to the ATM?",
+          "options": [
+            "She can't pay by card and has no cash",
+            "She wants to open an account",
+            "She lost her bag"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What else does Marta buy?",
+          "options": [
+            "A bag",
+            "A stamp",
+            "A coffee"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Rececionista",
+      "gender": "f"
+    },
+    {
+      "name": "Funcionário",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "estou",
+      "meaning": "hello (answering the phone); I am (from estar)"
+    },
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "fala",
+      "meaning": "speaks, this is (on the phone) (from falar)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); also used before people names (a Marta = Marta)"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "silva",
+      "meaning": "Silva (a name)"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "marcar",
+      "meaning": "to book, to schedule"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "consulta",
+      "meaning": "appointment (with a doctor)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, very much"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "para",
+      "meaning": "for, to"
+    },
+    {
+      "word": "quando",
+      "meaning": "when"
+    },
+    {
+      "word": "senhora",
+      "meaning": "ma'am, lady (polite you)"
+    },
+    {
+      "word": "tem",
+      "meaning": "you have (polite) / has (from ter)"
+    },
+    {
+      "word": "vaga",
+      "meaning": "opening, free slot"
+    },
+    {
+      "word": "na",
+      "meaning": "on the, in the (em + a)"
+    },
+    {
+      "word": "segunda-feira",
+      "meaning": "Monday"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "pode",
+      "meaning": "can, could (from poder)"
+    },
+    {
+      "word": "ser",
+      "meaning": "to be"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "prefiro",
+      "meaning": "I prefer (from preferir)"
+    },
+    {
+      "word": "de",
+      "meaning": "of, from, in"
+    },
+    {
+      "word": "manhã",
+      "meaning": "morning"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time) (a + as)"
+    },
+    {
+      "word": "dez",
+      "meaning": "ten"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours, o'clock"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar)"
+    },
+    {
+      "word": "combinado",
+      "meaning": "agreed, it's settled"
+    },
+    {
+      "word": "até",
+      "meaning": "until, see you"
+    },
+    {
+      "word": "dona",
+      "meaning": "Ms., Mrs. (polite title before a woman's first name)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "adeus",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "enviar",
+      "meaning": "to send"
+    },
+    {
+      "word": "este",
+      "meaning": "this (masculine)"
+    },
+    {
+      "word": "pacote",
+      "meaning": "package"
+    },
+    {
+      "word": "espanha",
+      "meaning": "Spain"
+    },
+    {
+      "word": "são",
+      "meaning": "it's, they are (from ser; for prices)"
+    },
+    {
+      "word": "euros",
+      "meaning": "euros"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "cinquenta",
+      "meaning": "fifty"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can, may I (from poder)"
+    },
+    {
+      "word": "pagar",
+      "meaning": "to pay"
+    },
+    {
+      "word": "com",
+      "meaning": "with, by"
+    },
+    {
+      "word": "cartão",
+      "meaning": "card"
+    },
+    {
+      "word": "só",
+      "meaning": "only"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "dinheiro",
+      "meaning": "money, cash"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "multibanco",
+      "meaning": "ATM"
+    },
+    {
+      "word": "perto",
+      "meaning": "near, close"
+    },
+    {
+      "word": "siga",
+      "meaning": "go, continue (polite command, from seguir)"
+    },
+    {
+      "word": "frente",
+      "meaning": "front (em frente = straight ahead)"
+    },
+    {
+      "word": "vire",
+      "meaning": "turn (polite command, from virar)"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "direita",
+      "meaning": "right"
+    },
+    {
+      "word": "volto",
+      "meaning": "I come back (from voltar)"
+    },
+    {
+      "word": "mais",
+      "meaning": "more, else"
+    },
+    {
+      "word": "tarde",
+      "meaning": "late (mais tarde = later)"
+    },
+    {
+      "word": "então",
+      "meaning": "then, well then"
+    },
+    {
+      "word": "logo",
+      "meaning": "later (até logo = see you later)"
+    },
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "alguma",
+      "meaning": "some, any (feminine)"
+    },
+    {
+      "word": "coisa",
+      "meaning": "thing"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "custa",
+      "meaning": "costs (from custar)"
+    },
+    {
+      "word": "carta",
+      "meaning": "letter"
+    },
+    {
+      "word": "cêntimos",
+      "meaning": "cents"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "selo",
+      "meaning": "stamp"
+    },
+    {
+      "word": "por",
+      "meaning": "for, by (por favor = please)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor (por favor = please)"
+    }
+  ]
+}

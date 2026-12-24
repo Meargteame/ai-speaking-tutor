@@ -1,0 +1,587 @@
+{
+  "unit": 25,
+  "stories": [
+    {
+      "title": "A Thing for Bottles",
+      "intro": "Marta is cooking dinner at home, and Tiago comes into the kitchen.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! O que estás a fazer?",
+          "en": "Hi, Marta! What are you doing?"
+        },
+        {
+          "who": "Marta",
+          "es": "Estou a cozinhar. Preciso de uma coisa.",
+          "en": "I'm cooking. I need something."
+        },
+        {
+          "who": "Tiago",
+          "es": "Desculpa? Não percebi.",
+          "en": "Sorry? I didn't understand."
+        },
+        {
+          "who": "Marta",
+          "es": "Preciso de uma coisa. Não sei a palavra.",
+          "en": "I need something. I don't know the word."
+        },
+        {
+          "who": "Tiago",
+          "es": "Como é?",
+          "en": "What is it like?"
+        },
+        {
+          "who": "Marta",
+          "es": "É uma coisa para abrir garrafas.",
+          "en": "It's a thing for opening bottles."
+        },
+        {
+          "who": "Tiago",
+          "es": "Percebi! Está em cima da mesa.",
+          "en": "Got it! It's on the table."
+        },
+        {
+          "who": "Marta",
+          "es": "Na mesa da cozinha?",
+          "en": "On the kitchen table?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Sim, ao lado da janela.",
+          "en": "Yes, next to the window."
+        },
+        {
+          "who": "Marta",
+          "es": "Está aqui! Obrigada. Um copo de vinho tinto?",
+          "en": "Here it is! Thanks. A glass of red wine?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Boa ideia!",
+          "en": "Good idea!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Marta doing when Tiago comes in?",
+          "options": [
+            "Cooking",
+            "Reading a book",
+            "Watching TV"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Marta need?",
+          "options": [
+            "A towel",
+            "A thing for opening bottles",
+            "A new phone"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the thing she needs?",
+          "options": [
+            "Under the bed",
+            "In the living room",
+            "On the kitchen table, next to the window"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they decide to drink?",
+          "options": [
+            "Orange juice",
+            "Red wine",
+            "Tea"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Looking for Júlia",
+      "intro": "Marta is at the train station when Tiago calls her about his friend.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Estou? Fala a Marta Silva.",
+          "en": "Hello? Marta Silva speaking."
+        },
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! É o Tiago. Onde estás?",
+          "en": "Hi, Marta! It's Tiago. Where are you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Estou na estação. Estou a ver muitas pessoas.",
+          "en": "I'm at the station. I can see a lot of people."
+        },
+        {
+          "who": "Tiago",
+          "es": "A minha amiga Júlia também está na estação.",
+          "en": "My friend Júlia is at the station too."
+        },
+        {
+          "who": "Marta",
+          "es": "Desculpa? Podes repetir, por favor?",
+          "en": "Sorry? Can you repeat that, please?"
+        },
+        {
+          "who": "Tiago",
+          "es": "A minha amiga Júlia. Ela é alta e simpática.",
+          "en": "My friend Júlia. She's tall and nice."
+        },
+        {
+          "who": "Marta",
+          "es": "Um momento. Ela tem cabelo comprido?",
+          "en": "Just a moment. Does she have long hair?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Sim, tem cabelo comprido e olhos azuis.",
+          "en": "Yes, she has long hair and blue eyes."
+        },
+        {
+          "who": "Marta",
+          "es": "Estou a ver uma mulher alta. Ela está a ler um livro.",
+          "en": "I can see a tall woman. She's reading a book."
+        },
+        {
+          "who": "Tiago",
+          "es": "Acho que é ela!",
+          "en": "I think that's her!"
+        },
+        {
+          "who": "Marta",
+          "es": "Com licença, como se chama a senhora?",
+          "en": "Excuse me, what's your name?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Chamo-me Júlia.",
+          "en": "My name is Júlia."
+        },
+        {
+          "who": "Marta",
+          "es": "Muito prazer. Sou amiga do Tiago.",
+          "en": "Nice to meet you. I'm a friend of Tiago's."
+        },
+        {
+          "who": "Júlia",
+          "es": "Que bom! O prazer é meu.",
+          "en": "How nice! The pleasure is mine."
+        },
+        {
+          "who": "Tiago",
+          "es": "Ótimo! Vamos tomar um café?",
+          "en": "Great! Shall we go for a coffee?"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Marta when Tiago calls?",
+          "options": [
+            "At a hotel",
+            "At the pharmacy",
+            "At the station"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Marta ask Tiago to do?",
+          "options": [
+            "Repeat what he said",
+            "Call back later",
+            "Write his e-mail"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the tall woman doing?",
+          "options": [
+            "Eating",
+            "Reading a book",
+            "Running"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What color are Júlia's eyes?",
+          "options": [
+            "Brown",
+            "Green",
+            "Blue"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "silva",
+      "meaning": "Silva (a surname)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine); o que = what"
+    },
+    {
+      "word": "que",
+      "meaning": "what (in o que); how (in que bom)"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); also links estar to a verb (estou a cozinhar)"
+    },
+    {
+      "word": "fazer",
+      "meaning": "to do"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar); estou? = hello? on the phone"
+    },
+    {
+      "word": "cozinhar",
+      "meaning": "to cook"
+    },
+    {
+      "word": "preciso",
+      "meaning": "I need (from precisar)"
+    },
+    {
+      "word": "de",
+      "meaning": "of; preciso de = I need"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "coisa",
+      "meaning": "thing"
+    },
+    {
+      "word": "desculpa",
+      "meaning": "sorry (to a friend)"
+    },
+    {
+      "word": "não",
+      "meaning": "not, no"
+    },
+    {
+      "word": "percebi",
+      "meaning": "I understood, got it (from perceber)"
+    },
+    {
+      "word": "sei",
+      "meaning": "I know (from saber)"
+    },
+    {
+      "word": "palavra",
+      "meaning": "word"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what ... like"
+    },
+    {
+      "word": "é",
+      "meaning": "is, it is (from ser)"
+    },
+    {
+      "word": "para",
+      "meaning": "for"
+    },
+    {
+      "word": "abrir",
+      "meaning": "to open"
+    },
+    {
+      "word": "garrafas",
+      "meaning": "bottles"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar)"
+    },
+    {
+      "word": "em",
+      "meaning": "in, on"
+    },
+    {
+      "word": "cima",
+      "meaning": "top; em cima de = on"
+    },
+    {
+      "word": "da",
+      "meaning": "of the (de + a)"
+    },
+    {
+      "word": "do",
+      "meaning": "of the (de + o)"
+    },
+    {
+      "word": "mesa",
+      "meaning": "table"
+    },
+    {
+      "word": "na",
+      "meaning": "in the, on the, at the (em + a)"
+    },
+    {
+      "word": "cozinha",
+      "meaning": "kitchen"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "ao",
+      "meaning": "at the, to the (a + o); ao lado de = next to"
+    },
+    {
+      "word": "lado",
+      "meaning": "side"
+    },
+    {
+      "word": "janela",
+      "meaning": "window"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "copo",
+      "meaning": "glass"
+    },
+    {
+      "word": "vinho",
+      "meaning": "wine"
+    },
+    {
+      "word": "tinto",
+      "meaning": "red (of wine)"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "fala",
+      "meaning": "speaks, is speaking (from falar)"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "estação",
+      "meaning": "station"
+    },
+    {
+      "word": "ver",
+      "meaning": "to see"
+    },
+    {
+      "word": "muitas",
+      "meaning": "many, a lot of (feminine)"
+    },
+    {
+      "word": "pessoas",
+      "meaning": "people"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "amiga",
+      "meaning": "friend (female)"
+    },
+    {
+      "word": "também",
+      "meaning": "too, also"
+    },
+    {
+      "word": "podes",
+      "meaning": "you can (from poder)"
+    },
+    {
+      "word": "repetir",
+      "meaning": "to repeat"
+    },
+    {
+      "word": "por",
+      "meaning": "by; por favor = please"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor; por favor = please"
+    },
+    {
+      "word": "ela",
+      "meaning": "she"
+    },
+    {
+      "word": "alta",
+      "meaning": "tall (feminine)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "simpática",
+      "meaning": "nice, friendly (feminine)"
+    },
+    {
+      "word": "momento",
+      "meaning": "moment"
+    },
+    {
+      "word": "tem",
+      "meaning": "has (from ter)"
+    },
+    {
+      "word": "cabelo",
+      "meaning": "hair"
+    },
+    {
+      "word": "comprido",
+      "meaning": "long"
+    },
+    {
+      "word": "olhos",
+      "meaning": "eyes"
+    },
+    {
+      "word": "azuis",
+      "meaning": "blue (plural)"
+    },
+    {
+      "word": "mulher",
+      "meaning": "woman"
+    },
+    {
+      "word": "ler",
+      "meaning": "to read"
+    },
+    {
+      "word": "livro",
+      "meaning": "book"
+    },
+    {
+      "word": "acho",
+      "meaning": "I think (from achar)"
+    },
+    {
+      "word": "com",
+      "meaning": "with; com licença = excuse me"
+    },
+    {
+      "word": "licença",
+      "meaning": "permission; com licença = excuse me"
+    },
+    {
+      "word": "se",
+      "meaning": "oneself (in se chama = is called)"
+    },
+    {
+      "word": "chama",
+      "meaning": "is called (from chamar-se)"
+    },
+    {
+      "word": "senhora",
+      "meaning": "madam; a senhora = you (polite, to a woman)"
+    },
+    {
+      "word": "chamo-me",
+      "meaning": "my name is (from chamar-se)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, much"
+    },
+    {
+      "word": "prazer",
+      "meaning": "pleasure; muito prazer = nice to meet you"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "bom",
+      "meaning": "good; que bom = how nice"
+    },
+    {
+      "word": "meu",
+      "meaning": "mine, my (masculine)"
+    },
+    {
+      "word": "ótimo",
+      "meaning": "great"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink), to take"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee"
+    }
+  ]
+}

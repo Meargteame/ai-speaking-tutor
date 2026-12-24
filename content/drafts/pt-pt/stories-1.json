@@ -1,0 +1,406 @@
+{
+  "unit": 1,
+  "stories": [
+    {
+      "title": "A New Friend",
+      "intro": "One morning, Marta meets a young man and they introduce themselves.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, bom dia!",
+          "en": "Hi, good morning!"
+        },
+        {
+          "who": "Marta",
+          "es": "Bom dia! Como te chamas?",
+          "en": "Good morning! What's your name?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Chamo-me Tiago. E tu?",
+          "en": "My name is Tiago. And you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Chamo-me Marta. Muito prazer.",
+          "en": "My name is Marta. Very nice to meet you."
+        },
+        {
+          "who": "Tiago",
+          "es": "Prazer. De onde és?",
+          "en": "Nice to meet you. Where are you from?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sou da Inglaterra. E tu?",
+          "en": "I'm from England. And you?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Sou do Brasil. Vivo no Porto.",
+          "en": "I'm from Brazil. I live in Porto."
+        },
+        {
+          "who": "Marta",
+          "es": "Vivo em Lisboa.",
+          "en": "I live in Lisbon."
+        },
+        {
+          "who": "Tiago",
+          "es": "Até logo, Marta!",
+          "en": "See you later, Marta!"
+        },
+        {
+          "who": "Marta",
+          "es": "Adeus, Tiago! Bom dia!",
+          "en": "Bye, Tiago! Have a good day!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Tiago from?",
+          "options": [
+            "England",
+            "Brazil",
+            "Lisbon"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Marta live?",
+          "options": [
+            "Lisbon",
+            "Porto",
+            "Brazil"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time of day is it?",
+          "options": [
+            "Night",
+            "Afternoon",
+            "Morning"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who lives in Porto?",
+          "options": [
+            "Marta",
+            "Tiago",
+            "Nobody"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Good Evening, Senhor Rui",
+      "intro": "One evening, Marta meets an older man, and then a woman he knows arrives.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Boa noite! Como está o senhor?",
+          "en": "Good evening! How are you, sir?"
+        },
+        {
+          "who": "Rui",
+          "es": "Bem, obrigado. E tu?",
+          "en": "Fine, thank you. And you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Bem, obrigada. Como se chama o senhor?",
+          "en": "Fine, thank you. What is your name, sir?"
+        },
+        {
+          "who": "Rui",
+          "es": "Chamo-me Rui. Muito prazer.",
+          "en": "My name is Rui. Very nice to meet you."
+        },
+        {
+          "who": "Marta",
+          "es": "Muito prazer. Chamo-me Marta.",
+          "en": "Very nice to meet you. My name is Marta."
+        },
+        {
+          "who": "Rui",
+          "es": "De onde és, Marta?",
+          "en": "Where are you from, Marta?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sou da Inglaterra. De onde é o senhor?",
+          "en": "I'm from England. Where are you from, sir?"
+        },
+        {
+          "who": "Rui",
+          "es": "Sou do Brasil. Vivo no Porto.",
+          "en": "I'm from Brazil. I live in Porto."
+        },
+        {
+          "who": "Ana",
+          "es": "Olá, boa noite! Tudo bem?",
+          "en": "Hi, good evening! How's it going?"
+        },
+        {
+          "who": "Rui",
+          "es": "Tudo bem, Ana. E tu?",
+          "en": "All good, Ana. And you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Bem, obrigada. Como te chamas?",
+          "en": "Fine, thanks. What's your name?"
+        },
+        {
+          "who": "Marta",
+          "es": "Chamo-me Marta. Sou da Inglaterra. E tu?",
+          "en": "My name is Marta. I am from England. And you?"
+        },
+        {
+          "who": "Ana",
+          "es": "Muito prazer, Marta. Sou do Brasil. Vivo em Lisboa.",
+          "en": "Very nice to meet you, Marta. I am from Brazil. I live in Lisbon."
+        },
+        {
+          "who": "Marta",
+          "es": "Adeus, Ana! Boa noite, senhor Rui!",
+          "en": "Bye, Ana! Good night, Senhor Rui!"
+        },
+        {
+          "who": "Rui",
+          "es": "Até logo, Marta!",
+          "en": "See you later, Marta!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Rui from?",
+          "options": [
+            "Brazil",
+            "England",
+            "Portugal"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Rui live?",
+          "options": [
+            "Lisbon",
+            "England",
+            "Porto"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where does Ana live?",
+          "options": [
+            "Porto",
+            "Lisbon",
+            "Brazil"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time of day is it?",
+          "options": [
+            "Evening",
+            "Morning",
+            "Noon"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Rui",
+      "gender": "m"
+    },
+    {
+      "name": "Ana",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "bom",
+      "meaning": "good (masculine)"
+    },
+    {
+      "word": "dia",
+      "meaning": "day; bom dia = good morning"
+    },
+    {
+      "word": "como",
+      "meaning": "how; what (in 'what's your name')"
+    },
+    {
+      "word": "te",
+      "meaning": "yourself (with tu); como te chamas = what's your name"
+    },
+    {
+      "word": "chamas",
+      "meaning": "you call (from chamar-se, tu form)"
+    },
+    {
+      "word": "chamo-me",
+      "meaning": "my name is, I call myself (from chamar-se)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, much"
+    },
+    {
+      "word": "prazer",
+      "meaning": "pleasure; nice to meet you"
+    },
+    {
+      "word": "de",
+      "meaning": "from, of"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "és",
+      "meaning": "you are (from ser, tu form)"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "da",
+      "meaning": "from the (de + a)"
+    },
+    {
+      "word": "inglaterra",
+      "meaning": "England"
+    },
+    {
+      "word": "do",
+      "meaning": "from the (de + o)"
+    },
+    {
+      "word": "brasil",
+      "meaning": "Brazil"
+    },
+    {
+      "word": "vivo",
+      "meaning": "I live (from viver)"
+    },
+    {
+      "word": "no",
+      "meaning": "in the (em + o)"
+    },
+    {
+      "word": "porto",
+      "meaning": "Porto (a city in Portugal)"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "lisboa",
+      "meaning": "Lisbon"
+    },
+    {
+      "word": "até",
+      "meaning": "until"
+    },
+    {
+      "word": "logo",
+      "meaning": "later; até logo = see you later"
+    },
+    {
+      "word": "adeus",
+      "meaning": "goodbye, bye"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "noite",
+      "meaning": "night, evening; boa noite = good evening, good night"
+    },
+    {
+      "word": "está",
+      "meaning": "is, are (from estar, he/she form; used with o senhor)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "senhor",
+      "meaning": "sir, Mr. (polite you for a man)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "se",
+      "meaning": "himself, herself (in como se chama = what is your name)"
+    },
+    {
+      "word": "chama",
+      "meaning": "calls (from chamar-se, he/she form)"
+    },
+    {
+      "word": "é",
+      "meaning": "is, are (from ser, he/she form; used with o senhor)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything; tudo bem = all good, how's it going"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "rui",
+      "meaning": "Rui (a name)"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    }
+  ]
+}

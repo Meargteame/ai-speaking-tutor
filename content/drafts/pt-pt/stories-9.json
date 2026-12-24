@@ -1,0 +1,494 @@
+{
+  "unit": 9,
+  "stories": [
+    {
+      "title": "Waiting for Júlia",
+      "intro": "Marta and Tiago are waiting at the station for Marta's friend Júlia.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Marta, como é a tua amiga?",
+          "en": "Marta, what is your friend like?"
+        },
+        {
+          "who": "Marta",
+          "es": "Ela é alta, simpática e engraçada.",
+          "en": "She is tall, nice and funny."
+        },
+        {
+          "who": "Tiago",
+          "es": "Tem cabelo curto?",
+          "en": "Does she have short hair?"
+        },
+        {
+          "who": "Marta",
+          "es": "Não, ela tem cabelo comprido e olhos castanhos.",
+          "en": "No, she has long hair and brown eyes."
+        },
+        {
+          "who": "Tiago",
+          "es": "É ela, ali, à direita?",
+          "en": "Is that her, over there on the right?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim! Olá, Júlia! Este é o meu amigo Tiago.",
+          "en": "Yes! Hi, Júlia! This is my friend Tiago."
+        },
+        {
+          "who": "Júlia",
+          "es": "Olá, Tiago! Muito prazer.",
+          "en": "Hi, Tiago! Nice to meet you."
+        },
+        {
+          "who": "Tiago",
+          "es": "O prazer é meu.",
+          "en": "The pleasure is mine."
+        },
+        {
+          "who": "Júlia",
+          "es": "Estou cansada e com sede.",
+          "en": "I'm tired and thirsty."
+        },
+        {
+          "who": "Tiago",
+          "es": "Vamos tomar um café?",
+          "en": "Shall we go for a coffee?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Boa ideia!",
+          "en": "Good idea!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Júlia like, according to Marta?",
+          "options": [
+            "Tall, nice and funny",
+            "Short and shy",
+            "Sad and tired"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What kind of hair does Júlia have?",
+          "options": [
+            "Short hair",
+            "Long hair",
+            "Curly red hair"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Júlia feel when she arrives?",
+          "options": [
+            "Happy and hungry",
+            "Sad",
+            "Tired and thirsty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Tiago suggest at the end?",
+          "options": [
+            "Going for a coffee",
+            "Taking a taxi",
+            "Going to the museum"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Where Is Ana?",
+      "intro": "At a busy supermarket, Marta cannot find her little sister and asks an employee for help.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Com licença, pode ajudar-me?",
+          "en": "Excuse me, can you help me?"
+        },
+        {
+          "who": "Funcionário",
+          "es": "Sim. Qual é o problema?",
+          "en": "Yes. What is the problem?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim. A minha irmã não está aqui.",
+          "en": "Yes. My sister isn't here."
+        },
+        {
+          "who": "Funcionário",
+          "es": "Quantos anos tem ela?",
+          "en": "How old is she?"
+        },
+        {
+          "who": "Marta",
+          "es": "Ela tem dez anos.",
+          "en": "She's ten."
+        },
+        {
+          "who": "Funcionário",
+          "es": "Como é ela?",
+          "en": "What does she look like?"
+        },
+        {
+          "who": "Marta",
+          "es": "Ela tem cabelo curto e é muito simpática.",
+          "en": "She has short hair and is very nice."
+        },
+        {
+          "who": "Funcionário",
+          "es": "Tem olhos azuis?",
+          "en": "Does she have blue eyes?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim, tem olhos azuis.",
+          "en": "Yes, she has blue eyes."
+        },
+        {
+          "who": "Funcionário",
+          "es": "É ela? Ali, à direita, perto do café.",
+          "en": "Is that her? Over there on the right, near the café."
+        },
+        {
+          "who": "Marta",
+          "es": "Sim, é ela! Muito obrigada!",
+          "en": "Yes, that's her! Thank you so much!"
+        },
+        {
+          "who": "Ana",
+          "es": "Olá, Marta! Estou com fome.",
+          "en": "Hi, Marta! I'm hungry."
+        },
+        {
+          "who": "Marta",
+          "es": "Uma sandes e um sumo de laranja?",
+          "en": "A sandwich and an orange juice?"
+        },
+        {
+          "who": "Ana",
+          "es": "Boa ideia!",
+          "en": "Good idea!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How old is Marta's sister?",
+          "options": [
+            "Five",
+            "Ten",
+            "Thirty"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What color are Ana's eyes?",
+          "options": [
+            "Blue",
+            "Green",
+            "Brown"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Ana found?",
+          "options": [
+            "Near the café",
+            "At the pharmacy",
+            "On the bus"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana say when she sees Marta?",
+          "options": [
+            "She is tired",
+            "She is hungry",
+            "She is sad"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    },
+    {
+      "name": "Funcionário",
+      "gender": "m"
+    },
+    {
+      "name": "Ana",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what ... like"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "tua",
+      "meaning": "your (to a friend, feminine)"
+    },
+    {
+      "word": "amiga",
+      "meaning": "friend (female)"
+    },
+    {
+      "word": "ela",
+      "meaning": "she"
+    },
+    {
+      "word": "alta",
+      "meaning": "tall (feminine)"
+    },
+    {
+      "word": "simpática",
+      "meaning": "nice, friendly (feminine)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "engraçada",
+      "meaning": "funny (feminine)"
+    },
+    {
+      "word": "tem",
+      "meaning": "has, do you have (from ter)"
+    },
+    {
+      "word": "cabelo",
+      "meaning": "hair"
+    },
+    {
+      "word": "curto",
+      "meaning": "short"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "comprido",
+      "meaning": "long"
+    },
+    {
+      "word": "olhos",
+      "meaning": "eyes"
+    },
+    {
+      "word": "castanhos",
+      "meaning": "brown"
+    },
+    {
+      "word": "ali",
+      "meaning": "over there"
+    },
+    {
+      "word": "à",
+      "meaning": "on the, to the (a + a)"
+    },
+    {
+      "word": "direita",
+      "meaning": "right"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "este",
+      "meaning": "this (masculine)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "meu",
+      "meaning": "my, mine (masculine)"
+    },
+    {
+      "word": "amigo",
+      "meaning": "friend (male)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, much"
+    },
+    {
+      "word": "prazer",
+      "meaning": "pleasure"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "cansada",
+      "meaning": "tired (feminine)"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "sede",
+      "meaning": "thirst (com sede: thirsty)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee, café"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "licença",
+      "meaning": "permission (com licença: excuse me)"
+    },
+    {
+      "word": "pode",
+      "meaning": "can you (from poder, polite)"
+    },
+    {
+      "word": "ajudar-me",
+      "meaning": "help me"
+    },
+    {
+      "word": "problema",
+      "meaning": "problem"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "irmã",
+      "meaning": "sister"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar)"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "quantos",
+      "meaning": "how many"
+    },
+    {
+      "word": "anos",
+      "meaning": "years"
+    },
+    {
+      "word": "dez",
+      "meaning": "ten"
+    },
+    {
+      "word": "azuis",
+      "meaning": "blue (plural)"
+    },
+    {
+      "word": "perto",
+      "meaning": "near"
+    },
+    {
+      "word": "do",
+      "meaning": "of the (de + o)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "fome",
+      "meaning": "hunger (com fome: hungry)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "sandes",
+      "meaning": "sandwich"
+    },
+    {
+      "word": "sumo",
+      "meaning": "juice"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "laranja",
+      "meaning": "orange"
+    },
+    {
+      "word": "qual",
+      "meaning": "what (qual é o problema? = what is the problem?)"
+    }
+  ]
+}

@@ -1,0 +1,522 @@
+{
+  "unit": 10,
+  "stories": [
+    {
+      "title": "Where Is the Cat?",
+      "intro": "Tiago visits Marta's apartment for the first time.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! Tudo bem?",
+          "en": "Hi, Marta! How's it going?"
+        },
+        {
+          "who": "Marta",
+          "es": "Tudo bem, e tu? Esta é a sala.",
+          "en": "All good, and you? This is the living room."
+        },
+        {
+          "who": "Tiago",
+          "es": "A sala é muito clara!",
+          "en": "The living room is very bright!"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim, e a cozinha fica ao lado da sala.",
+          "en": "Yes, and the kitchen is next to the living room."
+        },
+        {
+          "who": "Tiago",
+          "es": "Há dois quartos?",
+          "en": "Are there two bedrooms?"
+        },
+        {
+          "who": "Marta",
+          "es": "Não, há um quarto. O apartamento é pequeno.",
+          "en": "No, there's one bedroom. The apartment is small."
+        },
+        {
+          "who": "Tiago",
+          "es": "Onde está o gato?",
+          "en": "Where is the cat?"
+        },
+        {
+          "who": "Marta",
+          "es": "Não está na sala?",
+          "en": "Isn't it in the living room?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Não. Está no quarto, debaixo da cama!",
+          "en": "No. It's in the bedroom, under the bed!"
+        },
+        {
+          "who": "Marta",
+          "es": "Ele é muito tímido!",
+          "en": "He's very shy!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the living room like?",
+          "options": [
+            "Very bright",
+            "Very small",
+            "Very dark"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the kitchen?",
+          "options": [
+            "Next to the bedroom",
+            "Next to the living room",
+            "Under the stairs"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many bedrooms are there?",
+          "options": [
+            "Two",
+            "Three",
+            "One"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Marta say about the cat?",
+          "options": [
+            "It is hungry",
+            "It is very shy",
+            "It is very big"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "An Apartment to Rent",
+      "intro": "Marta and her friend Tiago go to see an apartment for rent.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Rui",
+          "es": "Bom dia! Como se chama a senhora?",
+          "en": "Good morning! What's your name, ma'am?"
+        },
+        {
+          "who": "Marta",
+          "es": "Chamo-me Marta. Este é o meu amigo Tiago.",
+          "en": "My name is Marta. This is my friend Tiago."
+        },
+        {
+          "who": "Tiago",
+          "es": "Muito prazer.",
+          "en": "Nice to meet you."
+        },
+        {
+          "who": "Marta",
+          "es": "Posso ver o apartamento?",
+          "en": "Can I see the apartment?"
+        },
+        {
+          "who": "Rui",
+          "es": "Sim. Esta é a sala.",
+          "en": "Yes. This is the living room."
+        },
+        {
+          "who": "Tiago",
+          "es": "A sala é grande e muito clara!",
+          "en": "The living room is big and very bright!"
+        },
+        {
+          "who": "Rui",
+          "es": "Há dois quartos e uma casa de banho.",
+          "en": "There are two bedrooms and one bathroom."
+        },
+        {
+          "who": "Marta",
+          "es": "Tem varanda?",
+          "en": "Does it have a balcony?"
+        },
+        {
+          "who": "Rui",
+          "es": "Tem, sim. Fica ao lado da cozinha.",
+          "en": "Yes, it does. It's next to the kitchen."
+        },
+        {
+          "who": "Tiago",
+          "es": "E garagem? Tem garagem?",
+          "en": "And a garage? Does it have a garage?"
+        },
+        {
+          "who": "Rui",
+          "es": "Não, não tem.",
+          "en": "No, it doesn't."
+        },
+        {
+          "who": "Marta",
+          "es": "Não preciso de garagem. Quanto é a renda?",
+          "en": "I don't need a garage. How much is the rent?"
+        },
+        {
+          "who": "Rui",
+          "es": "São setecentos euros por mês. O condomínio está incluído.",
+          "en": "It's seven hundred euros a month. The building fees are included."
+        },
+        {
+          "who": "Marta",
+          "es": "Queria o apartamento, por favor!",
+          "en": "I'd like the apartment, please!"
+        },
+        {
+          "who": "Rui",
+          "es": "Muito bem! Aqui tem a chave.",
+          "en": "Very good! Here's the key."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Tiago?",
+          "options": [
+            "Marta's friend",
+            "Marta's brother",
+            "Marta's husband"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the balcony?",
+          "options": [
+            "Next to the living room",
+            "Next to the kitchen",
+            "In the bedroom"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is the rent?",
+          "options": [
+            "70 euros a month",
+            "7 euros a month",
+            "700 euros a month"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Rui give Marta at the end?",
+          "options": [
+            "The key",
+            "A coffee",
+            "A book"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Rui",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "rui",
+      "meaning": "Rui (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything, all"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, good"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (friendly)"
+    },
+    {
+      "word": "esta",
+      "meaning": "this (feminine)"
+    },
+    {
+      "word": "este",
+      "meaning": "this (masculine)"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "sala",
+      "meaning": "living room"
+    },
+    {
+      "word": "muito",
+      "meaning": "very"
+    },
+    {
+      "word": "clara",
+      "meaning": "bright, full of light"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "cozinha",
+      "meaning": "kitchen"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o); in ao lado de, next to"
+    },
+    {
+      "word": "lado",
+      "meaning": "side; ao lado de, next to"
+    },
+    {
+      "word": "da",
+      "meaning": "of the (de + a)"
+    },
+    {
+      "word": "há",
+      "meaning": "there is, there are"
+    },
+    {
+      "word": "dois",
+      "meaning": "two"
+    },
+    {
+      "word": "quartos",
+      "meaning": "bedrooms"
+    },
+    {
+      "word": "quarto",
+      "meaning": "bedroom"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "apartamento",
+      "meaning": "apartment"
+    },
+    {
+      "word": "pequeno",
+      "meaning": "small"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar)"
+    },
+    {
+      "word": "gato",
+      "meaning": "cat"
+    },
+    {
+      "word": "na",
+      "meaning": "in the (em + a)"
+    },
+    {
+      "word": "no",
+      "meaning": "in the (em + o)"
+    },
+    {
+      "word": "debaixo",
+      "meaning": "under; debaixo de, underneath"
+    },
+    {
+      "word": "cama",
+      "meaning": "bed"
+    },
+    {
+      "word": "ele",
+      "meaning": "he, it"
+    },
+    {
+      "word": "tímido",
+      "meaning": "shy"
+    },
+    {
+      "word": "bom",
+      "meaning": "good; bom dia, good morning"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what"
+    },
+    {
+      "word": "se",
+      "meaning": "yourself (in como se chama, what is your name)"
+    },
+    {
+      "word": "chama",
+      "meaning": "is called (from chamar-se)"
+    },
+    {
+      "word": "senhora",
+      "meaning": "ma'am, lady (polite you)"
+    },
+    {
+      "word": "chamo-me",
+      "meaning": "my name is (from chamar-se)"
+    },
+    {
+      "word": "meu",
+      "meaning": "my (masculine)"
+    },
+    {
+      "word": "amigo",
+      "meaning": "friend (male)"
+    },
+    {
+      "word": "prazer",
+      "meaning": "pleasure; muito prazer, nice to meet you"
+    },
+    {
+      "word": "posso",
+      "meaning": "can I (from poder)"
+    },
+    {
+      "word": "ver",
+      "meaning": "to see"
+    },
+    {
+      "word": "grande",
+      "meaning": "big"
+    },
+    {
+      "word": "casa",
+      "meaning": "house; casa de banho, bathroom"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "banho",
+      "meaning": "bath; casa de banho, bathroom"
+    },
+    {
+      "word": "tem",
+      "meaning": "has, does it have (from ter)"
+    },
+    {
+      "word": "varanda",
+      "meaning": "balcony"
+    },
+    {
+      "word": "garagem",
+      "meaning": "garage"
+    },
+    {
+      "word": "preciso",
+      "meaning": "I need (from precisar)"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "renda",
+      "meaning": "rent"
+    },
+    {
+      "word": "são",
+      "meaning": "are, it's (from ser)"
+    },
+    {
+      "word": "setecentos",
+      "meaning": "seven hundred"
+    },
+    {
+      "word": "euros",
+      "meaning": "euros"
+    },
+    {
+      "word": "por",
+      "meaning": "per, for; por favor, please"
+    },
+    {
+      "word": "mês",
+      "meaning": "month"
+    },
+    {
+      "word": "condomínio",
+      "meaning": "building fees, condo fees"
+    },
+    {
+      "word": "incluído",
+      "meaning": "included"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor; por favor, please"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here; aqui tem, here you are"
+    },
+    {
+      "word": "chave",
+      "meaning": "key"
+    }
+  ]
+}

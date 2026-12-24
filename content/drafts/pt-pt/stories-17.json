@@ -1,0 +1,565 @@
+{
+  "unit": 17,
+  "stories": [
+    {
+      "title": "Lunch After Work",
+      "intro": "Tiago runs into Marta after her busy morning.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! Tudo bem?",
+          "en": "Hi, Marta! How's it going?"
+        },
+        {
+          "who": "Marta",
+          "es": "Tudo bem, e tu? Estou cansada.",
+          "en": "Fine, and you? I'm tired."
+        },
+        {
+          "who": "Tiago",
+          "es": "O que fizeste hoje?",
+          "en": "What did you do today?"
+        },
+        {
+          "who": "Marta",
+          "es": "Hoje acordei cedo e fui trabalhar.",
+          "en": "Today I woke up early and went to work."
+        },
+        {
+          "who": "Tiago",
+          "es": "Já almoçaste?",
+          "en": "Have you had lunch yet?"
+        },
+        {
+          "who": "Marta",
+          "es": "Ainda não. Estou com fome.",
+          "en": "Not yet. I'm hungry."
+        },
+        {
+          "who": "Tiago",
+          "es": "Eu também não almocei. Vamos ao café?",
+          "en": "I haven't had lunch either. Shall we go to the café?"
+        },
+        {
+          "who": "Marta",
+          "es": "Boa ideia! Fica longe?",
+          "en": "Good idea! Is it far?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Não, fica perto. Vamos a pé.",
+          "en": "No, it's close. Let's walk."
+        },
+        {
+          "who": "Marta",
+          "es": "Que bom! Queria uma sandes e um sumo de laranja.",
+          "en": "Great! I'd like a sandwich and an orange juice."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did Marta do today?",
+          "options": [
+            "She woke up early and went to work",
+            "She stayed home all day",
+            "She went to the beach"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Has Marta had lunch?",
+          "options": [
+            "Yes, at noon",
+            "No, not yet",
+            "Yes, at the café"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How do they get to the café?",
+          "options": [
+            "By bus",
+            "By taxi",
+            "On foot"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What would Marta like?",
+          "options": [
+            "A sandwich and an orange juice",
+            "Fish and rice",
+            "Only a coffee"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Júlia's Big News",
+      "intro": "Marta meets her friend Júlia, who has some news to share.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Júlia",
+          "es": "Olá, Marta! Como estás?",
+          "en": "Hi, Marta! How are you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Bem, obrigada. Há novidades?",
+          "en": "Fine, thanks. Any news?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Sim! Tenho uma novidade. Arranjei um emprego novo.",
+          "en": "Yes! I have some news. I got a new job."
+        },
+        {
+          "who": "Marta",
+          "es": "Que ótimo! Onde trabalhas?",
+          "en": "That's great! Where do you work?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Trabalho num hospital. Sou médica.",
+          "en": "I work in a hospital. I'm a doctor."
+        },
+        {
+          "who": "Marta",
+          "es": "Que bom! E o hospital fica em Lisboa?",
+          "en": "How nice! And is the hospital in Lisbon?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Não, fica no Porto. Mudei de casa.",
+          "en": "No, it's in Porto. I moved."
+        },
+        {
+          "who": "Marta",
+          "es": "No Porto? Nunca fui ao Porto.",
+          "en": "In Porto? I've never been to Porto."
+        },
+        {
+          "who": "Júlia",
+          "es": "Nunca? Estás livre no sábado?",
+          "en": "Never? Are you free on Saturday?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim, estou livre. Apanho o autocarro.",
+          "en": "Yes, I'm free. I'll take the bus."
+        },
+        {
+          "who": "Júlia",
+          "es": "Ótimo! Vamos encontrar-nos na estação?",
+          "en": "Great! Shall we meet at the station?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim! A que horas?",
+          "en": "Yes! What time?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Às onze. E depois vamos ao museu.",
+          "en": "At eleven. And then we'll go to the museum."
+        },
+        {
+          "who": "Marta",
+          "es": "Boa ideia! Combinado, até sábado.",
+          "en": "Good idea! It's a deal, see you Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Júlia's news?",
+          "options": [
+            "She got a new job",
+            "She has a new cat",
+            "She is sick"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Júlia work now?",
+          "options": [
+            "In a school",
+            "In a hospital",
+            "In an office"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Has Marta been to Porto before?",
+          "options": [
+            "Yes, many times",
+            "Yes, last Saturday",
+            "No, never"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet on Saturday?",
+          "options": [
+            "At the museum",
+            "At the station",
+            "At the hospital"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how's it going / all good)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "cansada",
+      "meaning": "tired (said by a woman)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "que",
+      "meaning": "what; how (que bom = how nice)"
+    },
+    {
+      "word": "fizeste",
+      "meaning": "you did (from fazer)"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "acordei",
+      "meaning": "I woke up (from acordar)"
+    },
+    {
+      "word": "cedo",
+      "meaning": "early"
+    },
+    {
+      "word": "fui",
+      "meaning": "I went; I have been (from ir)"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "já",
+      "meaning": "already, yet"
+    },
+    {
+      "word": "almoçaste",
+      "meaning": "you had lunch (from almoçar)"
+    },
+    {
+      "word": "ainda",
+      "meaning": "still, yet (ainda não = not yet)"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "com",
+      "meaning": "with (estou com fome = I'm hungry)"
+    },
+    {
+      "word": "fome",
+      "meaning": "hunger"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "também",
+      "meaning": "also, too (também não = not either)"
+    },
+    {
+      "word": "almocei",
+      "meaning": "I had lunch (from almoçar)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's go, we go (from ir)"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o)"
+    },
+    {
+      "word": "café",
+      "meaning": "café; coffee"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "fica",
+      "meaning": "it is (located) (from ficar)"
+    },
+    {
+      "word": "longe",
+      "meaning": "far"
+    },
+    {
+      "word": "perto",
+      "meaning": "close, nearby"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); on (a pé = on foot)"
+    },
+    {
+      "word": "pé",
+      "meaning": "foot"
+    },
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "sandes",
+      "meaning": "sandwich"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "sumo",
+      "meaning": "juice"
+    },
+    {
+      "word": "de",
+      "meaning": "of; from"
+    },
+    {
+      "word": "laranja",
+      "meaning": "orange"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "há",
+      "meaning": "there is, there are (from haver)"
+    },
+    {
+      "word": "novidades",
+      "meaning": "news (plural)"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "novidade",
+      "meaning": "piece of news"
+    },
+    {
+      "word": "arranjei",
+      "meaning": "I got, I found (from arranjar)"
+    },
+    {
+      "word": "emprego",
+      "meaning": "job"
+    },
+    {
+      "word": "novo",
+      "meaning": "new"
+    },
+    {
+      "word": "ótimo",
+      "meaning": "great"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "trabalhas",
+      "meaning": "you work (from trabalhar)"
+    },
+    {
+      "word": "trabalho",
+      "meaning": "I work (from trabalhar)"
+    },
+    {
+      "word": "num",
+      "meaning": "in a (em + um)"
+    },
+    {
+      "word": "hospital",
+      "meaning": "hospital"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "médica",
+      "meaning": "doctor (woman)"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "lisboa",
+      "meaning": "Lisbon"
+    },
+    {
+      "word": "no",
+      "meaning": "in the, on the (em + o)"
+    },
+    {
+      "word": "porto",
+      "meaning": "Porto (a city)"
+    },
+    {
+      "word": "mudei",
+      "meaning": "I changed (from mudar; mudei de casa = I moved)"
+    },
+    {
+      "word": "casa",
+      "meaning": "house, home"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "apanho",
+      "meaning": "I take, I catch (from apanhar)"
+    },
+    {
+      "word": "autocarro",
+      "meaning": "bus"
+    },
+    {
+      "word": "encontrar-nos",
+      "meaning": "to meet (each other)"
+    },
+    {
+      "word": "na",
+      "meaning": "at the, in the (em + a)"
+    },
+    {
+      "word": "estação",
+      "meaning": "station"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours (a que horas = at what time)"
+    },
+    {
+      "word": "às",
+      "meaning": "at (for time, a + as)"
+    },
+    {
+      "word": "onze",
+      "meaning": "eleven"
+    },
+    {
+      "word": "depois",
+      "meaning": "then, after"
+    },
+    {
+      "word": "museu",
+      "meaning": "museum"
+    },
+    {
+      "word": "combinado",
+      "meaning": "agreed, it's a deal"
+    },
+    {
+      "word": "até",
+      "meaning": "until (até sábado = see you Saturday)"
+    }
+  ]
+}

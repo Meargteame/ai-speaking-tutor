@@ -1,0 +1,522 @@
+{
+  "unit": 24,
+  "stories": [
+    {
+      "title": "The Best Way to the Station",
+      "intro": "Marta and Tiago are both going to the station and talk about the best way to get there.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! Vou para a estação.",
+          "en": "Hi, Marta! I'm going to the station."
+        },
+        {
+          "who": "Marta",
+          "es": "Eu também. Apanho o autocarro?",
+          "en": "Me too. Should I take the bus?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Acho que não. O autocarro é mais lento do que o metro.",
+          "en": "I don't think so. The bus is slower than the subway."
+        },
+        {
+          "who": "Marta",
+          "es": "Tens razão. Há muito trânsito.",
+          "en": "You're right. There's a lot of traffic."
+        },
+        {
+          "who": "Tiago",
+          "es": "E o táxi? O que achas?",
+          "en": "What about a taxi? What do you think?"
+        },
+        {
+          "who": "Marta",
+          "es": "Acho que é muito caro.",
+          "en": "I think it's very expensive."
+        },
+        {
+          "who": "Tiago",
+          "es": "Concordo. O metro é mais rápido.",
+          "en": "I agree. The subway is faster."
+        },
+        {
+          "who": "Marta",
+          "es": "A estação fica longe?",
+          "en": "Is the station far?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Não, fica perto.",
+          "en": "No, it's close."
+        },
+        {
+          "who": "Marta",
+          "es": "Então é melhor ir a pé!",
+          "en": "Then it's better to walk!"
+        },
+        {
+          "who": "Tiago",
+          "es": "Boa ideia! Vamos?",
+          "en": "Good idea! Shall we go?"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where are Marta and Tiago going?",
+          "options": [
+            "To the station",
+            "To the museum",
+            "To the beach"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why doesn't Marta take the bus?",
+          "options": [
+            "It is very expensive",
+            "There is a lot of traffic and it is slow",
+            "The bus stop is far away"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Marta think about the taxi?",
+          "options": [
+            "It is very fast",
+            "It is very slow",
+            "It is very expensive"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How do they decide to go in the end?",
+          "options": [
+            "By subway",
+            "On foot",
+            "By taxi"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Lisbon or Porto?",
+      "intro": "Tiago used to live in Porto, and he tells Marta what he thinks of the city.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Marta, já foste ao Porto?",
+          "en": "Marta, have you ever been to Porto?"
+        },
+        {
+          "who": "Marta",
+          "es": "Não, nunca fui ao Porto. Como é?",
+          "en": "No, I've never been to Porto. What's it like?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Antes vivia no Porto. É muito bonito.",
+          "en": "I used to live in Porto. It is very beautiful."
+        },
+        {
+          "who": "Tiago",
+          "es": "Tem muitos parques e muitos restaurantes.",
+          "en": "It has lots of parks and lots of restaurants."
+        },
+        {
+          "who": "Marta",
+          "es": "É maior do que Lisboa?",
+          "en": "Is it bigger than Lisbon?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Não. A cidade é mais calma do que Lisboa.",
+          "en": "No. The city is calmer than Lisbon."
+        },
+        {
+          "who": "Marta",
+          "es": "Em Lisboa há muito trânsito.",
+          "en": "In Lisbon there's a lot of traffic."
+        },
+        {
+          "who": "Tiago",
+          "es": "Tens razão. E o Porto é mais barato.",
+          "en": "You're right. And Porto is cheaper."
+        },
+        {
+          "who": "Marta",
+          "es": "Acho que Lisboa é melhor. Tem praia.",
+          "en": "I think Lisbon is better. It has a beach."
+        },
+        {
+          "who": "Tiago",
+          "es": "Não concordo. O Porto também tem praia!",
+          "en": "I don't agree. Porto has a beach too!"
+        },
+        {
+          "who": "Marta",
+          "es": "Então gostava de ir ao Porto.",
+          "en": "Then I'd like to go to Porto."
+        },
+        {
+          "who": "Tiago",
+          "es": "Acho que é uma boa ideia. Vais de comboio?",
+          "en": "I think that's a good idea. Are you going by train?"
+        },
+        {
+          "who": "Marta",
+          "es": "É melhor ir de avião?",
+          "en": "Is it better to go by plane?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Acho que não. O comboio é mais barato.",
+          "en": "I don't think so. The train is cheaper."
+        },
+        {
+          "who": "Marta",
+          "es": "Concordo. Vou de comboio no próximo mês!",
+          "en": "I agree. I'm going by train next month!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Has Marta been to Porto before?",
+          "options": [
+            "Yes, many times",
+            "Yes, once",
+            "No, never"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "According to Tiago, how is Porto different from Lisbon?",
+          "options": [
+            "It is calmer",
+            "It is bigger",
+            "It has more traffic"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Tiago disagree with Marta about the beach?",
+          "options": [
+            "Lisbon has no beach",
+            "Porto has a beach too",
+            "He doesn't like the beach"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How will Marta travel to Porto?",
+          "options": [
+            "By plane",
+            "By bus",
+            "By train"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I go, I'm going (from ir)"
+    },
+    {
+      "word": "para",
+      "meaning": "to, toward"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "estação",
+      "meaning": "station"
+    },
+    {
+      "word": "eu",
+      "meaning": "I, me"
+    },
+    {
+      "word": "também",
+      "meaning": "too, also"
+    },
+    {
+      "word": "apanho",
+      "meaning": "I take, I catch (from apanhar)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "autocarro",
+      "meaning": "bus"
+    },
+    {
+      "word": "acho",
+      "meaning": "I think (from achar)"
+    },
+    {
+      "word": "que",
+      "meaning": "that; what (in o que)"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "é",
+      "meaning": "is, it is (from ser)"
+    },
+    {
+      "word": "mais",
+      "meaning": "more; -er (in comparisons)"
+    },
+    {
+      "word": "lento",
+      "meaning": "slow"
+    },
+    {
+      "word": "do",
+      "meaning": "than (in do que); of the"
+    },
+    {
+      "word": "metro",
+      "meaning": "subway"
+    },
+    {
+      "word": "tens",
+      "meaning": "you have (from ter)"
+    },
+    {
+      "word": "razão",
+      "meaning": "reason; tens razão = you're right"
+    },
+    {
+      "word": "há",
+      "meaning": "there is, there are (from haver)"
+    },
+    {
+      "word": "muito",
+      "meaning": "a lot of; very"
+    },
+    {
+      "word": "trânsito",
+      "meaning": "traffic"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "táxi",
+      "meaning": "taxi"
+    },
+    {
+      "word": "achas",
+      "meaning": "you think (from achar)"
+    },
+    {
+      "word": "caro",
+      "meaning": "expensive"
+    },
+    {
+      "word": "concordo",
+      "meaning": "I agree (from concordar)"
+    },
+    {
+      "word": "rápido",
+      "meaning": "fast"
+    },
+    {
+      "word": "fica",
+      "meaning": "it is located (from ficar)"
+    },
+    {
+      "word": "longe",
+      "meaning": "far"
+    },
+    {
+      "word": "perto",
+      "meaning": "close, near"
+    },
+    {
+      "word": "então",
+      "meaning": "then, so"
+    },
+    {
+      "word": "melhor",
+      "meaning": "better"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "pé",
+      "meaning": "foot; a pé = on foot"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's go, shall we go (from ir)"
+    },
+    {
+      "word": "já",
+      "meaning": "already, ever"
+    },
+    {
+      "word": "foste",
+      "meaning": "you went, have you been (from ir)"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o)"
+    },
+    {
+      "word": "porto",
+      "meaning": "Porto (a city)"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "fui",
+      "meaning": "I went, I have been (from ir)"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what like"
+    },
+    {
+      "word": "antes",
+      "meaning": "before"
+    },
+    {
+      "word": "vivia",
+      "meaning": "I used to live (from viver)"
+    },
+    {
+      "word": "no",
+      "meaning": "in the (em + o)"
+    },
+    {
+      "word": "tem",
+      "meaning": "it has (from ter)"
+    },
+    {
+      "word": "muitos",
+      "meaning": "many, lots of"
+    },
+    {
+      "word": "parques",
+      "meaning": "parks"
+    },
+    {
+      "word": "restaurantes",
+      "meaning": "restaurants"
+    },
+    {
+      "word": "maior",
+      "meaning": "bigger"
+    },
+    {
+      "word": "lisboa",
+      "meaning": "Lisbon (a city)"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "certeza",
+      "meaning": "certainty; não tenho a certeza = I'm not sure"
+    },
+    {
+      "word": "praia",
+      "meaning": "beach"
+    },
+    {
+      "word": "gostava",
+      "meaning": "I would like (from gostar)"
+    },
+    {
+      "word": "de",
+      "meaning": "of; by (de comboio); to (gostava de)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, an (feminine)"
+    },
+    {
+      "word": "vais",
+      "meaning": "you go, are you going (from ir)"
+    },
+    {
+      "word": "comboio",
+      "meaning": "train"
+    },
+    {
+      "word": "avião",
+      "meaning": "plane"
+    },
+    {
+      "word": "próximo",
+      "meaning": "next"
+    },
+    {
+      "word": "mês",
+      "meaning": "month"
+    },
+    {
+      "word": "bonito",
+      "meaning": "pretty, beautiful"
+    },
+    {
+      "word": "calma",
+      "meaning": "calm, quiet (feminine)"
+    },
+    {
+      "word": "cidade",
+      "meaning": "city, town"
+    }
+  ]
+}

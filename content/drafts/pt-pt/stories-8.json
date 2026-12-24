@@ -1,0 +1,547 @@
+{
+  "unit": 8,
+  "stories": [
+    {
+      "title": "A New Friend",
+      "intro": "Marta meets Tiago for the first time and they talk about what they do.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, como te chamas?",
+          "en": "Hi, what's your name?"
+        },
+        {
+          "who": "Marta",
+          "es": "Olá, chamo-me Marta. E tu?",
+          "en": "Hi, my name is Marta. And you?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Chamo-me Tiago. Muito prazer.",
+          "en": "My name is Tiago. Very nice to meet you."
+        },
+        {
+          "who": "Marta",
+          "es": "Prazer. O que fazes, Tiago?",
+          "en": "Nice to meet you. What do you do, Tiago?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Sou enfermeiro. Trabalho num hospital.",
+          "en": "I'm a nurse. I work in a hospital."
+        },
+        {
+          "who": "Marta",
+          "es": "Sou estudante. Estudo português.",
+          "en": "I'm a student. I study Portuguese."
+        },
+        {
+          "who": "Tiago",
+          "es": "Vamos tomar um café amanhã?",
+          "en": "Shall we have a coffee tomorrow?"
+        },
+        {
+          "who": "Marta",
+          "es": "Boa ideia! Qual é o teu e-mail?",
+          "en": "Good idea! What's your email?"
+        },
+        {
+          "who": "Tiago",
+          "es": "O meu e-mail é tiago arroba gmail ponto com.",
+          "en": "My email is tiago at gmail dot com."
+        },
+        {
+          "who": "Marta",
+          "es": "O meu e-mail é marta arroba gmail ponto com.",
+          "en": "My email is marta at gmail dot com."
+        },
+        {
+          "who": "Tiago",
+          "es": "Combinado! Até amanhã.",
+          "en": "Deal! See you tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Tiago's job?",
+          "options": [
+            "He is a nurse",
+            "He is a teacher",
+            "He is an engineer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Tiago work?",
+          "options": [
+            "In a school",
+            "In a hospital",
+            "In an office"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Marta study?",
+          "options": [
+            "English",
+            "Medicine",
+            "Portuguese"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will they have coffee?",
+          "options": [
+            "Today",
+            "Tomorrow",
+            "On Sunday"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Coffee on Saturday",
+      "intro": "Marta introduces her friend Júlia to Tiago, and they make plans.",
+      "hero": "Tiago",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Olá, Tiago! Esta é a minha amiga Júlia.",
+          "en": "Hi, Tiago! This is my friend Júlia."
+        },
+        {
+          "who": "Tiago",
+          "es": "Olá, Júlia. Muito prazer.",
+          "en": "Hi, Júlia. Very nice to meet you."
+        },
+        {
+          "who": "Júlia",
+          "es": "O prazer é meu. De onde és?",
+          "en": "The pleasure is mine. Where are you from?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Sou do Brasil. Vivo em Lisboa.",
+          "en": "I'm from Brazil. I live in Lisbon."
+        },
+        {
+          "who": "Júlia",
+          "es": "O que fazes, Tiago?",
+          "en": "What do you do, Tiago?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Sou enfermeiro. Trabalho num hospital. E tu?",
+          "en": "I am a nurse. I work in a hospital. And you?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Sou professora. Trabalho numa escola.",
+          "en": "I'm a teacher. I work at a school."
+        },
+        {
+          "who": "Tiago",
+          "es": "Trabalhas ao sábado?",
+          "en": "Do you work on Saturdays?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Não, não trabalho ao fim de semana.",
+          "en": "No, I don't work on the weekend."
+        },
+        {
+          "who": "Tiago",
+          "es": "Vamos tomar um café no sábado?",
+          "en": "Shall we have a coffee on Saturday?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Boa ideia! A que horas?",
+          "en": "Good idea! At what time?"
+        },
+        {
+          "who": "Marta",
+          "es": "Às sete e meia, no café.",
+          "en": "At seven thirty, at the café."
+        },
+        {
+          "who": "Tiago",
+          "es": "Combinado! Podes escrever o teu número de telemóvel?",
+          "en": "Deal! Can you write down your cell phone number?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Sim, aqui tens.",
+          "en": "Yes, here you go."
+        },
+        {
+          "who": "Tiago",
+          "es": "Muito obrigado. Até sábado!",
+          "en": "Thank you very much. See you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Júlia?",
+          "options": [
+            "Marta's friend",
+            "Tiago's sister",
+            "Marta's mother"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Tiago from?",
+          "options": [
+            "England",
+            "Portugal",
+            "Brazil"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Júlia do?",
+          "options": [
+            "She is a doctor",
+            "She is a teacher",
+            "She is a student"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When do they meet for coffee?",
+          "options": [
+            "Monday at noon",
+            "Sunday at eight",
+            "Saturday at seven thirty"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what (as in what's your name)"
+    },
+    {
+      "word": "te",
+      "meaning": "yourself (with chamas)"
+    },
+    {
+      "word": "chamas",
+      "meaning": "you are called (from chamar-se)"
+    },
+    {
+      "word": "chamo-me",
+      "meaning": "my name is, I am called (from chamar-se)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, much"
+    },
+    {
+      "word": "prazer",
+      "meaning": "pleasure; nice to meet you"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "que",
+      "meaning": "what"
+    },
+    {
+      "word": "fazes",
+      "meaning": "you do (from fazer)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "enfermeiro",
+      "meaning": "nurse (man)"
+    },
+    {
+      "word": "trabalho",
+      "meaning": "I work (from trabalhar)"
+    },
+    {
+      "word": "num",
+      "meaning": "in a (em + um)"
+    },
+    {
+      "word": "numa",
+      "meaning": "in a, at a (em + uma)"
+    },
+    {
+      "word": "hospital",
+      "meaning": "hospital"
+    },
+    {
+      "word": "estudante",
+      "meaning": "student"
+    },
+    {
+      "word": "estudo",
+      "meaning": "I study (from estudar)"
+    },
+    {
+      "word": "português",
+      "meaning": "Portuguese (language)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee; café"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "teu",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "e-mail",
+      "meaning": "email"
+    },
+    {
+      "word": "meu",
+      "meaning": "my, mine"
+    },
+    {
+      "word": "arroba",
+      "meaning": "at (@ in an email)"
+    },
+    {
+      "word": "gmail",
+      "meaning": "Gmail"
+    },
+    {
+      "word": "ponto",
+      "meaning": "dot"
+    },
+    {
+      "word": "com",
+      "meaning": "com (in an email address)"
+    },
+    {
+      "word": "combinado",
+      "meaning": "deal, agreed"
+    },
+    {
+      "word": "até",
+      "meaning": "until; see you (até amanhã)"
+    },
+    {
+      "word": "esta",
+      "meaning": "this (feminine)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "amiga",
+      "meaning": "friend (woman)"
+    },
+    {
+      "word": "de",
+      "meaning": "of, from"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "és",
+      "meaning": "you are (from ser)"
+    },
+    {
+      "word": "do",
+      "meaning": "from the (de + o)"
+    },
+    {
+      "word": "brasil",
+      "meaning": "Brazil"
+    },
+    {
+      "word": "vivo",
+      "meaning": "I live (from viver)"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "lisboa",
+      "meaning": "Lisbon"
+    },
+    {
+      "word": "engenheiro",
+      "meaning": "engineer (man)"
+    },
+    {
+      "word": "escritório",
+      "meaning": "office"
+    },
+    {
+      "word": "professora",
+      "meaning": "teacher (woman)"
+    },
+    {
+      "word": "escola",
+      "meaning": "school"
+    },
+    {
+      "word": "trabalhas",
+      "meaning": "you work (from trabalhar)"
+    },
+    {
+      "word": "ao",
+      "meaning": "on the (a + o)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "fim",
+      "meaning": "end (fim de semana = weekend)"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, at the (em + o)"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours, time (a que horas = at what time)"
+    },
+    {
+      "word": "às",
+      "meaning": "at (time, a + as)"
+    },
+    {
+      "word": "sete",
+      "meaning": "seven"
+    },
+    {
+      "word": "meia",
+      "meaning": "half (e meia = thirty)"
+    },
+    {
+      "word": "podes",
+      "meaning": "you can (from poder)"
+    },
+    {
+      "word": "escrever",
+      "meaning": "to write"
+    },
+    {
+      "word": "número",
+      "meaning": "number"
+    },
+    {
+      "word": "telemóvel",
+      "meaning": "cell phone"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "tem",
+      "meaning": "have (aqui tem = here you go, from ter)"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "tens",
+      "meaning": "have (you, informal)"
+    }
+  ]
+}

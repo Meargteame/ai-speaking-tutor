@@ -1,0 +1,573 @@
+{
+  "unit": 23,
+  "stories": [
+    {
+      "title": "Where Is the ATM?",
+      "intro": "Marta needs cash and asks a man in the street where the ATM is.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Bom dia. Com licença, onde fica o multibanco?",
+          "en": "Good morning. Excuse me, where is the ATM?"
+        },
+        {
+          "who": "Paulo",
+          "es": "Bom dia. O multibanco? Fica perto.",
+          "en": "Good morning. The ATM? It's close."
+        },
+        {
+          "who": "Marta",
+          "es": "Vou a pé?",
+          "en": "Can I walk there?"
+        },
+        {
+          "who": "Paulo",
+          "es": "Sim, a pé. Siga em frente e vire à esquerda.",
+          "en": "Yes, on foot. Go straight ahead and turn left."
+        },
+        {
+          "who": "Marta",
+          "es": "Fale mais devagar, por favor.",
+          "en": "Please speak more slowly."
+        },
+        {
+          "who": "Paulo",
+          "es": "Siga em frente. Depois, vire à esquerda.",
+          "en": "Go straight ahead. Then turn left."
+        },
+        {
+          "who": "Marta",
+          "es": "E depois?",
+          "en": "And then?"
+        },
+        {
+          "who": "Paulo",
+          "es": "Atravesse a rua. Fica ao lado da farmácia.",
+          "en": "Cross the street. It's next to the pharmacy."
+        },
+        {
+          "who": "Marta",
+          "es": "Ao lado da farmácia? Muito obrigada!",
+          "en": "Next to the pharmacy? Thank you very much!"
+        },
+        {
+          "who": "Paulo",
+          "es": "Adeus, bom dia!",
+          "en": "Goodbye, have a good day!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Marta looking for?",
+          "options": [
+            "The ATM",
+            "The train station",
+            "A hotel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is it far?",
+          "options": [
+            "Yes, she needs a taxi",
+            "No, it's close",
+            "Yes, she needs the subway"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Marta ask Paulo to do?",
+          "options": [
+            "Write it down",
+            "Go with her",
+            "Speak more slowly"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the ATM next to?",
+          "options": [
+            "The pharmacy",
+            "The museum",
+            "The supermarket"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Cooking with Júlia",
+      "intro": "Júlia is teaching Marta a simple recipe when Tiago arrives, not feeling well.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Júlia, gosto de cozinhar. Podes ajudar-me?",
+          "en": "Júlia, I like cooking. Can you help me?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Sim! Primeiro, corta a cebola.",
+          "en": "Yes! First, cut the onion."
+        },
+        {
+          "who": "Marta",
+          "es": "E depois?",
+          "en": "And then?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Mistura os ovos e põe sal.",
+          "en": "Mix the eggs and add salt."
+        },
+        {
+          "who": "Marta",
+          "es": "E agora, no forno?",
+          "en": "And now, in the oven?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Sim. Põe no forno vinte minutos.",
+          "en": "Yes. Put it in the oven for twenty minutes."
+        },
+        {
+          "who": "Tiago",
+          "es": "Olá! Estou com fome!",
+          "en": "Hi! I'm hungry!"
+        },
+        {
+          "who": "Marta",
+          "es": "Olá, Tiago! Como estás?",
+          "en": "Hi, Tiago! How are you?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Não me sinto bem. Dói-me a cabeça.",
+          "en": "I don't feel well. My head hurts."
+        },
+        {
+          "who": "Júlia",
+          "es": "Bebe um chá e descansa um pouco.",
+          "en": "Drink some tea and rest a little."
+        },
+        {
+          "who": "Marta",
+          "es": "Devias dormir mais, Tiago.",
+          "en": "You should sleep more, Tiago."
+        },
+        {
+          "who": "Júlia",
+          "es": "Já está! Aqui tem, Tiago.",
+          "en": "It is ready! Here you are, Tiago."
+        },
+        {
+          "who": "Tiago",
+          "es": "Está delicioso! Sinto-me melhor.",
+          "en": "It's delicious! I feel better."
+        },
+        {
+          "who": "Júlia",
+          "es": "Que bom!",
+          "en": "That's great!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Júlia tell Marta to do first?",
+          "options": [
+            "Mix the eggs",
+            "Cut the onion",
+            "Turn on the oven"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How long does the food go in the oven?",
+          "options": [
+            "Ten minutes",
+            "Five minutes",
+            "Twenty minutes"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is wrong with Tiago?",
+          "options": [
+            "His head hurts",
+            "His arm hurts",
+            "He has a fever"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Tiago feel at the end?",
+          "options": [
+            "Worse",
+            "Better",
+            "Very tired"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Paulo",
+      "gender": "m"
+    },
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "licença",
+      "meaning": "permission (com licença = excuse me)"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "multibanco",
+      "meaning": "ATM, cash machine"
+    },
+    {
+      "word": "paulo",
+      "meaning": "Paulo (a name)"
+    },
+    {
+      "word": "perto",
+      "meaning": "near, close"
+    },
+    {
+      "word": "vou",
+      "meaning": "I go (from ir)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); on/to (a pé = on foot)"
+    },
+    {
+      "word": "pé",
+      "meaning": "foot (a pé = on foot)"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "siga",
+      "meaning": "go on, continue (polite command, from seguir)"
+    },
+    {
+      "word": "em",
+      "meaning": "in, on (em frente = straight ahead)"
+    },
+    {
+      "word": "frente",
+      "meaning": "front (em frente = straight ahead)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "vire",
+      "meaning": "turn (polite command, from virar)"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "esquerda",
+      "meaning": "left"
+    },
+    {
+      "word": "fale",
+      "meaning": "speak (polite command, from falar)"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "devagar",
+      "meaning": "slowly"
+    },
+    {
+      "word": "por",
+      "meaning": "for, by (por favor = please)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor (por favor = please)"
+    },
+    {
+      "word": "depois",
+      "meaning": "then, after"
+    },
+    {
+      "word": "atravesse",
+      "meaning": "cross (polite command, from atravessar)"
+    },
+    {
+      "word": "rua",
+      "meaning": "street"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o); ao lado de = next to"
+    },
+    {
+      "word": "lado",
+      "meaning": "side (ao lado de = next to)"
+    },
+    {
+      "word": "da",
+      "meaning": "of the (de + a)"
+    },
+    {
+      "word": "farmácia",
+      "meaning": "pharmacy"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "adeus",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "gosto",
+      "meaning": "I like (from gostar)"
+    },
+    {
+      "word": "de",
+      "meaning": "of (gostar de = to like)"
+    },
+    {
+      "word": "cozinhar",
+      "meaning": "to cook"
+    },
+    {
+      "word": "podes",
+      "meaning": "you can (from poder)"
+    },
+    {
+      "word": "ajudar-me",
+      "meaning": "help me (from ajudar)"
+    },
+    {
+      "word": "primeiro",
+      "meaning": "first"
+    },
+    {
+      "word": "corta",
+      "meaning": "cut (command, from cortar)"
+    },
+    {
+      "word": "cebola",
+      "meaning": "onion"
+    },
+    {
+      "word": "mistura",
+      "meaning": "mix (command, from misturar)"
+    },
+    {
+      "word": "os",
+      "meaning": "the (masculine plural)"
+    },
+    {
+      "word": "ovos",
+      "meaning": "eggs"
+    },
+    {
+      "word": "põe",
+      "meaning": "put (command, from pôr)"
+    },
+    {
+      "word": "sal",
+      "meaning": "salt"
+    },
+    {
+      "word": "há",
+      "meaning": "there is, there are (from haver)"
+    },
+    {
+      "word": "tomate",
+      "meaning": "tomato"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything"
+    },
+    {
+      "word": "agora",
+      "meaning": "now"
+    },
+    {
+      "word": "no",
+      "meaning": "in the (em + o)"
+    },
+    {
+      "word": "forno",
+      "meaning": "oven"
+    },
+    {
+      "word": "vinte",
+      "meaning": "twenty"
+    },
+    {
+      "word": "minutos",
+      "meaning": "minutes"
+    },
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "fome",
+      "meaning": "hunger (estou com fome = I'm hungry)"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "não",
+      "meaning": "not, no"
+    },
+    {
+      "word": "me",
+      "meaning": "myself, me"
+    },
+    {
+      "word": "sinto",
+      "meaning": "I feel (from sentir)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well"
+    },
+    {
+      "word": "dói-me",
+      "meaning": "it hurts me (from doer)"
+    },
+    {
+      "word": "cabeça",
+      "meaning": "head"
+    },
+    {
+      "word": "bebe",
+      "meaning": "drink (command, from beber)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "chá",
+      "meaning": "tea"
+    },
+    {
+      "word": "descansa",
+      "meaning": "rest (command, from descansar)"
+    },
+    {
+      "word": "pouco",
+      "meaning": "a little (um pouco)"
+    },
+    {
+      "word": "devias",
+      "meaning": "you should (from dever)"
+    },
+    {
+      "word": "dormir",
+      "meaning": "to sleep"
+    },
+    {
+      "word": "está",
+      "meaning": "it is (from estar)"
+    },
+    {
+      "word": "delicioso",
+      "meaning": "delicious"
+    },
+    {
+      "word": "sinto-me",
+      "meaning": "I feel (from sentir-se)"
+    },
+    {
+      "word": "melhor",
+      "meaning": "better"
+    },
+    {
+      "word": "que",
+      "meaning": "how, what (que bom = how nice)"
+    },
+    {
+      "word": "já",
+      "meaning": "already; Já está! = It is ready!"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "tem",
+      "meaning": "has; aqui tem = here you are"
+    }
+  ]
+}

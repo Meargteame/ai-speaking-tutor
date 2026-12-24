@@ -1,0 +1,575 @@
+{
+  "unit": 19,
+  "stories": [
+    {
+      "title": "Tiago's Weekend",
+      "intro": "On Monday, Marta asks Tiago about his weekend.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Olá, Tiago! Como foi o fim de semana?",
+          "en": "Hi, Tiago! How was the weekend?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Foi muito bom. No sábado fui à praia.",
+          "en": "It was very good. On Saturday I went to the beach."
+        },
+        {
+          "who": "Marta",
+          "es": "Que bom! E no domingo?",
+          "en": "How nice! And on Sunday?"
+        },
+        {
+          "who": "Tiago",
+          "es": "No domingo de manhã descansei. Depois fui visitar a minha avó.",
+          "en": "On Sunday morning I rested. Then I went to visit my grandmother."
+        },
+        {
+          "who": "Marta",
+          "es": "Como foi?",
+          "en": "How was it?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Foi divertido. A minha avó é engraçada. E tu?",
+          "en": "It was fun. My grandmother is funny. And you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Ontem fiquei em casa. Estou constipada.",
+          "en": "Yesterday I stayed home. I have a cold."
+        },
+        {
+          "who": "Tiago",
+          "es": "Como estás hoje?",
+          "en": "How are you today?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sinto-me melhor, obrigada. Vi um filme e descansei.",
+          "en": "I feel better, thanks. I watched a movie and rested."
+        },
+        {
+          "who": "Tiago",
+          "es": "Que bom! Até amanhã, Marta.",
+          "en": "Good! See you tomorrow, Marta."
+        },
+        {
+          "who": "Marta",
+          "es": "Até amanhã, Tiago!",
+          "en": "See you tomorrow, Tiago!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Tiago go on Saturday?",
+          "options": [
+            "To the beach",
+            "To the movies",
+            "To the gym"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who did Tiago visit on Sunday?",
+          "options": [
+            "His brother",
+            "His grandmother",
+            "His friend"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why did Marta stay home?",
+          "options": [
+            "She was working",
+            "It was raining",
+            "She has a cold"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Marta feel today?",
+          "options": [
+            "Worse",
+            "Better",
+            "Very tired"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Trip to Porto",
+      "intro": "Marta meets her friend Júlia, who has just come back from a weekend in Porto.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Júlia",
+          "es": "Bom dia, Marta! Tudo bem?",
+          "en": "Good morning, Marta! How's it going?"
+        },
+        {
+          "who": "Marta",
+          "es": "Tudo bem, e tu? Como foi o fim de semana?",
+          "en": "Fine, and you? How was the weekend?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Foi ótimo! Fomos ao Porto.",
+          "en": "It was great! We went to Porto."
+        },
+        {
+          "who": "Marta",
+          "es": "Que bom! Foste de comboio?",
+          "en": "How nice! Did you go by train?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Sim, fui de comboio com os meus amigos.",
+          "en": "Yes, I went by train with my friends."
+        },
+        {
+          "who": "Marta",
+          "es": "E como foi?",
+          "en": "And how was it?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Na sexta-feira à noite fomos a um restaurante.",
+          "en": "On Friday night we went to a restaurant."
+        },
+        {
+          "who": "Júlia",
+          "es": "Comi peixe. Foi delicioso.",
+          "en": "I had fish. It was delicious."
+        },
+        {
+          "who": "Marta",
+          "es": "E no sábado?",
+          "en": "And on Saturday?"
+        },
+        {
+          "who": "Júlia",
+          "es": "No sábado à tarde fomos ao museu. Foi aborrecido!",
+          "en": "On Saturday afternoon we went to the museum. It was boring!"
+        },
+        {
+          "who": "Marta",
+          "es": "Eu nunca fui ao Porto.",
+          "en": "I've never been to Porto."
+        },
+        {
+          "who": "Júlia",
+          "es": "Nunca? Gostavas de ir?",
+          "en": "Never? Would you like to go?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim! Gostava de ir no próximo mês.",
+          "en": "Yes! I'd like to go next month."
+        },
+        {
+          "who": "Júlia",
+          "es": "Boa ideia! Vamos de comboio?",
+          "en": "Good idea! Shall we go by train?"
+        },
+        {
+          "who": "Marta",
+          "es": "Combinado! Vamos ficar num hotel.",
+          "en": "Deal! We'll stay in a hotel."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How did Júlia travel to Porto?",
+          "options": [
+            "By plane",
+            "By bus",
+            "By train"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Júlia eat at the restaurant?",
+          "options": [
+            "Fish",
+            "Chicken",
+            "Soup"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Júlia think of the museum?",
+          "options": [
+            "It was great",
+            "It was boring",
+            "It was fun"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When would Marta like to go to Porto?",
+          "options": [
+            "Tomorrow",
+            "Next year",
+            "Next month"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "foi",
+      "meaning": "it was (from ser)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "fim",
+      "meaning": "end"
+    },
+    {
+      "word": "de",
+      "meaning": "of, by, to"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "muito",
+      "meaning": "very"
+    },
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, in the (em + o)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "fui",
+      "meaning": "I went (from ir)"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "praia",
+      "meaning": "beach"
+    },
+    {
+      "word": "que",
+      "meaning": "how, what"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "domingo",
+      "meaning": "Sunday"
+    },
+    {
+      "word": "manhã",
+      "meaning": "morning"
+    },
+    {
+      "word": "descansei",
+      "meaning": "I rested (from descansar)"
+    },
+    {
+      "word": "depois",
+      "meaning": "then, afterwards"
+    },
+    {
+      "word": "visitar",
+      "meaning": "to visit"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); to"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "avó",
+      "meaning": "grandmother"
+    },
+    {
+      "word": "divertido",
+      "meaning": "fun"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "engraçada",
+      "meaning": "funny (feminine)"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "ontem",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "fiquei",
+      "meaning": "I stayed (from ficar)"
+    },
+    {
+      "word": "em",
+      "meaning": "in, at"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "constipada",
+      "meaning": "having a cold (feminine)"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "sinto-me",
+      "meaning": "I feel (from sentir-se)"
+    },
+    {
+      "word": "melhor",
+      "meaning": "better"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "vi",
+      "meaning": "I saw, I watched (from ver)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "filme",
+      "meaning": "movie"
+    },
+    {
+      "word": "até",
+      "meaning": "until; see you"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything, all"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "ótimo",
+      "meaning": "great"
+    },
+    {
+      "word": "fomos",
+      "meaning": "we went (from ir)"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o)"
+    },
+    {
+      "word": "porto",
+      "meaning": "Porto (a city)"
+    },
+    {
+      "word": "foste",
+      "meaning": "you went (from ir)"
+    },
+    {
+      "word": "comboio",
+      "meaning": "train"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "os",
+      "meaning": "the (masculine plural)"
+    },
+    {
+      "word": "meus",
+      "meaning": "my (masculine plural)"
+    },
+    {
+      "word": "amigos",
+      "meaning": "friends"
+    },
+    {
+      "word": "na",
+      "meaning": "on the, in the (em + a)"
+    },
+    {
+      "word": "sexta-feira",
+      "meaning": "Friday"
+    },
+    {
+      "word": "noite",
+      "meaning": "night"
+    },
+    {
+      "word": "restaurante",
+      "meaning": "restaurant"
+    },
+    {
+      "word": "comi",
+      "meaning": "I ate (from comer)"
+    },
+    {
+      "word": "peixe",
+      "meaning": "fish"
+    },
+    {
+      "word": "delicioso",
+      "meaning": "delicious"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "museu",
+      "meaning": "museum"
+    },
+    {
+      "word": "aborrecido",
+      "meaning": "boring"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "gostavas",
+      "meaning": "you would like (from gostar)"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "gostava",
+      "meaning": "I would like (from gostar)"
+    },
+    {
+      "word": "próximo",
+      "meaning": "next"
+    },
+    {
+      "word": "mês",
+      "meaning": "month"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "vamos",
+      "meaning": "we go, let's go, shall we go (from ir)"
+    },
+    {
+      "word": "combinado",
+      "meaning": "deal, agreed"
+    },
+    {
+      "word": "ficar",
+      "meaning": "to stay"
+    },
+    {
+      "word": "num",
+      "meaning": "in a (em + um)"
+    },
+    {
+      "word": "hotel",
+      "meaning": "hotel"
+    }
+  ]
+}

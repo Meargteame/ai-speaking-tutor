@@ -1,0 +1,508 @@
+{
+  "unit": 7,
+  "stories": [
+    {
+      "title": "Meet Júlia",
+      "intro": "Marta runs into Tiago in the street and introduces her friend.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Olá, Tiago! Tudo bem?",
+          "en": "Hi, Tiago! How's it going?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Tudo bem, e tu?",
+          "en": "All good, and you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Bem, obrigada. Esta é a minha amiga Júlia.",
+          "en": "Good, thanks. This is my friend Júlia."
+        },
+        {
+          "who": "Tiago",
+          "es": "Olá, Júlia. Muito prazer.",
+          "en": "Hi, Júlia. Very nice to meet you."
+        },
+        {
+          "who": "Júlia",
+          "es": "O prazer é meu. De onde és?",
+          "en": "The pleasure is mine. Where are you from?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Sou do Brasil. Vivo em Lisboa.",
+          "en": "I'm from Brazil. I live in Lisbon."
+        },
+        {
+          "who": "Júlia",
+          "es": "Vivo no Porto.",
+          "en": "I live in Porto."
+        },
+        {
+          "who": "Tiago",
+          "es": "Vamos tomar um café?",
+          "en": "Shall we go for a coffee?"
+        },
+        {
+          "who": "Marta",
+          "es": "Boa ideia!",
+          "en": "Good idea!"
+        },
+        {
+          "who": "Júlia",
+          "es": "Sim! Um café e um pastel de nata.",
+          "en": "Yes! A coffee and a custard tart."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Júlia?",
+          "options": [
+            "Marta's friend",
+            "Marta's sister",
+            "Tiago's mother"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Tiago from?",
+          "options": [
+            "England",
+            "Porto",
+            "Brazil"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where does Júlia live?",
+          "options": [
+            "In Lisbon",
+            "In Porto",
+            "In Brazil"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What do they decide to do?",
+          "options": [
+            "Take a taxi",
+            "Go to the museum",
+            "Go for a coffee"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "Marta's Mother",
+      "intro": "Marta introduces her mother to Tiago, and they try to plan a coffee.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Bom dia, Tiago! Esta é a minha mãe.",
+          "en": "Good morning, Tiago! This is my mother."
+        },
+        {
+          "who": "Tiago",
+          "es": "Bom dia. Como se chama a senhora?",
+          "en": "Good morning. What is your name, ma'am?"
+        },
+        {
+          "who": "Helena",
+          "es": "Chamo-me Helena. Muito prazer.",
+          "en": "My name is Helena. Very nice to meet you."
+        },
+        {
+          "who": "Tiago",
+          "es": "O prazer é meu. De onde é a senhora?",
+          "en": "The pleasure is mine. Where are you from?"
+        },
+        {
+          "who": "Helena",
+          "es": "Sou da Inglaterra. E o senhor tem filhos?",
+          "en": "I'm from England. And do you have children?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Sim, tenho uma filha. Tem dez anos.",
+          "en": "Yes, I have a daughter. She's ten."
+        },
+        {
+          "who": "Marta",
+          "es": "A minha irmã tem dez anos!",
+          "en": "My sister is ten!"
+        },
+        {
+          "who": "Helena",
+          "es": "Vamos tomar um café?",
+          "en": "Shall we go for a coffee?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Hoje não posso. Vou trabalhar.",
+          "en": "I can't today. I'm going to work."
+        },
+        {
+          "who": "Marta",
+          "es": "Estás livre amanhã?",
+          "en": "Are you free tomorrow?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Sim, estou livre.",
+          "en": "Yes, I'm free."
+        },
+        {
+          "who": "Helena",
+          "es": "Às sete e meia, no café?",
+          "en": "At seven thirty, at the café?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Às sete e meia, combinado! Até amanhã!",
+          "en": "Seven thirty, it's a deal! See you tomorrow!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Helena?",
+          "options": [
+            "Tiago's daughter",
+            "Marta's mother",
+            "Marta's friend"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Tiago's daughter?",
+          "options": [
+            "Ten",
+            "Twenty",
+            "Thirty"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why can't Tiago have coffee today?",
+          "options": [
+            "He is tired",
+            "He has no money",
+            "He is going to work"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will they meet?",
+          "options": [
+            "Today at seven",
+            "Tomorrow at seven thirty",
+            "On Sunday at noon"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    },
+    {
+      "name": "Helena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything, all"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "esta",
+      "meaning": "this (feminine)"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "amiga",
+      "meaning": "friend (female)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, much"
+    },
+    {
+      "word": "prazer",
+      "meaning": "pleasure, nice to meet you"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "meu",
+      "meaning": "my, mine (masculine)"
+    },
+    {
+      "word": "de",
+      "meaning": "from, of"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "és",
+      "meaning": "you are (from ser, tu form)"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "do",
+      "meaning": "from the (de + o)"
+    },
+    {
+      "word": "brasil",
+      "meaning": "Brazil"
+    },
+    {
+      "word": "vivo",
+      "meaning": "I live (from viver)"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "lisboa",
+      "meaning": "Lisbon"
+    },
+    {
+      "word": "no",
+      "meaning": "in the, at the (em + o)"
+    },
+    {
+      "word": "porto",
+      "meaning": "Porto (a city)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee; café"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "pastel",
+      "meaning": "pastry"
+    },
+    {
+      "word": "nata",
+      "meaning": "cream (pastel de nata: custard tart)"
+    },
+    {
+      "word": "bom",
+      "meaning": "good (masculine)"
+    },
+    {
+      "word": "dia",
+      "meaning": "day (bom dia: good morning)"
+    },
+    {
+      "word": "mãe",
+      "meaning": "mother"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what"
+    },
+    {
+      "word": "se",
+      "meaning": "yourself, himself, herself (reflexive)"
+    },
+    {
+      "word": "chama",
+      "meaning": "is called (from chamar-se)"
+    },
+    {
+      "word": "senhora",
+      "meaning": "ma'am, you (polite, to a woman)"
+    },
+    {
+      "word": "chamo-me",
+      "meaning": "my name is (from chamar-se)"
+    },
+    {
+      "word": "helena",
+      "meaning": "Helena (a name)"
+    },
+    {
+      "word": "da",
+      "meaning": "from the (de + a)"
+    },
+    {
+      "word": "inglaterra",
+      "meaning": "England"
+    },
+    {
+      "word": "senhor",
+      "meaning": "sir, you (polite, to a man)"
+    },
+    {
+      "word": "tem",
+      "meaning": "has, have (from ter, he/she or polite form)"
+    },
+    {
+      "word": "filhos",
+      "meaning": "children"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "filha",
+      "meaning": "daughter"
+    },
+    {
+      "word": "dez",
+      "meaning": "ten"
+    },
+    {
+      "word": "anos",
+      "meaning": "years (tem dez anos: is ten years old)"
+    },
+    {
+      "word": "irmã",
+      "meaning": "sister"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "não",
+      "meaning": "not, no"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from poder)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I am going (from ir)"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar, tu form)"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "às",
+      "meaning": "at (time), a + as"
+    },
+    {
+      "word": "sete",
+      "meaning": "seven"
+    },
+    {
+      "word": "meia",
+      "meaning": "half (e meia: thirty)"
+    },
+    {
+      "word": "combinado",
+      "meaning": "agreed, it's a deal"
+    },
+    {
+      "word": "até",
+      "meaning": "until (até amanhã: see you tomorrow)"
+    }
+  ]
+}

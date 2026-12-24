@@ -1,0 +1,587 @@
+{
+  "unit": 21,
+  "stories": [
+    {
+      "title": "A Game on Saturday",
+      "intro": "Marta and Tiago are talking about where they lived and what they did as children.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! Onde vivias antes?",
+          "en": "Hi, Marta! Where did you live before?"
+        },
+        {
+          "who": "Marta",
+          "es": "Quando era pequena, vivia numa cidade pequena.",
+          "en": "When I was little, I lived in a small town."
+        },
+        {
+          "who": "Tiago",
+          "es": "Como era a tua casa?",
+          "en": "What was your house like?"
+        },
+        {
+          "who": "Marta",
+          "es": "A casa era grande. Tinha um gato.",
+          "en": "The house was big. I had a cat."
+        },
+        {
+          "who": "Tiago",
+          "es": "Eu tinha um cão.",
+          "en": "I had a dog."
+        },
+        {
+          "who": "Marta",
+          "es": "O que fazias ao fim de semana?",
+          "en": "What did you do on weekends?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Jogava futebol com os meus primos.",
+          "en": "I played soccer with my cousins."
+        },
+        {
+          "who": "Marta",
+          "es": "Eu brincava na rua. Era muito divertido.",
+          "en": "I played in the street. It was a lot of fun."
+        },
+        {
+          "who": "Tiago",
+          "es": "Agora nunca jogo futebol. Que saudades!",
+          "en": "Now I never play soccer. I really miss it!"
+        },
+        {
+          "who": "Marta",
+          "es": "Vamos jogar futebol no sábado?",
+          "en": "Shall we play soccer on Saturday?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Boa ideia! Até sábado.",
+          "en": "Good idea! See you Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Marta live when she was little?",
+          "options": [
+            "In a small town",
+            "In Lisbon",
+            "In a village"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What pet did Marta have?",
+          "options": [
+            "A dog",
+            "A cat",
+            "No pet"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Tiago do with his cousins?",
+          "options": [
+            "He went to the beach",
+            "He visited museums",
+            "He played soccer"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do Marta and Tiago plan to do?",
+          "options": [
+            "Go to the movies on Sunday",
+            "Play soccer on Saturday",
+            "Have coffee tomorrow"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Tiago Was Shy",
+      "intro": "Tiago introduces Marta to his mother, and they talk about when they were children.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Mãe, esta é a minha amiga Marta.",
+          "en": "Mom, this is my friend Marta."
+        },
+        {
+          "who": "Ana",
+          "es": "Muito prazer, Marta.",
+          "en": "Very nice to meet you, Marta."
+        },
+        {
+          "who": "Marta",
+          "es": "O prazer é meu.",
+          "en": "The pleasure is mine."
+        },
+        {
+          "who": "Ana",
+          "es": "De onde és?",
+          "en": "Where are you from?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sou da Inglaterra. Agora vivo em Lisboa.",
+          "en": "I'm from England. Now I live in Lisbon."
+        },
+        {
+          "who": "Ana",
+          "es": "E antes, onde vivias?",
+          "en": "And before, where did you live?"
+        },
+        {
+          "who": "Marta",
+          "es": "Vivia numa cidade pequena. Tinha um gato.",
+          "en": "I lived in a small town. I had a cat."
+        },
+        {
+          "who": "Ana",
+          "es": "O Tiago vivia numa aldeia.",
+          "en": "Tiago lived in a village."
+        },
+        {
+          "who": "Tiago",
+          "es": "Sim, e todos os domingos visitávamos a avó.",
+          "en": "Yes, and every Sunday we visited Grandma."
+        },
+        {
+          "who": "Ana",
+          "es": "Quando era pequeno, o Tiago era muito tímido.",
+          "en": "When he was little, Tiago was very shy."
+        },
+        {
+          "who": "Marta",
+          "es": "Eu também! Antes era tímida. Hoje sou mais aberta.",
+          "en": "Me too! I used to be shy. Today I'm more outgoing."
+        },
+        {
+          "who": "Tiago",
+          "es": "E eu? Hoje sou muito simpático!",
+          "en": "And me? Today I'm very nice!"
+        },
+        {
+          "who": "Ana",
+          "es": "E muito engraçado.",
+          "en": "And very funny."
+        },
+        {
+          "who": "Ana",
+          "es": "Marta, queres uma fatia de bolo?",
+          "en": "Marta, would you like a slice of cake?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim, quero. Muito obrigada!",
+          "en": "Yes, please. Thank you very much!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who does Tiago introduce Marta to?",
+          "options": [
+            "His sister",
+            "His mother",
+            "His grandmother"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where did Marta live before Lisbon?",
+          "options": [
+            "In Porto",
+            "In a small town",
+            "In a village"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was Tiago like when he was little?",
+          "options": [
+            "Very shy",
+            "Very tall",
+            "Very sad"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana offer Marta?",
+          "options": [
+            "A slice of cake",
+            "A coffee",
+            "A sandwich"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Ana",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "vivias",
+      "meaning": "you lived, used to live (from viver)"
+    },
+    {
+      "word": "antes",
+      "meaning": "before"
+    },
+    {
+      "word": "quando",
+      "meaning": "when"
+    },
+    {
+      "word": "era",
+      "meaning": "I was / he was, used to be (from ser)"
+    },
+    {
+      "word": "pequena",
+      "meaning": "little, small (feminine)"
+    },
+    {
+      "word": "pequeno",
+      "meaning": "little, small (masculine)"
+    },
+    {
+      "word": "vivia",
+      "meaning": "I lived / he lived, used to live (from viver)"
+    },
+    {
+      "word": "numa",
+      "meaning": "in a (em + uma)"
+    },
+    {
+      "word": "cidade",
+      "meaning": "town, city"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what ... like"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "tua",
+      "meaning": "your (feminine)"
+    },
+    {
+      "word": "casa",
+      "meaning": "house, home"
+    },
+    {
+      "word": "grande",
+      "meaning": "big"
+    },
+    {
+      "word": "tinha",
+      "meaning": "I had (from ter)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "gato",
+      "meaning": "cat"
+    },
+    {
+      "word": "eu",
+      "meaning": "I, me"
+    },
+    {
+      "word": "cão",
+      "meaning": "dog"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "que",
+      "meaning": "what"
+    },
+    {
+      "word": "fazias",
+      "meaning": "you did, used to do (from fazer)"
+    },
+    {
+      "word": "ao",
+      "meaning": "on the, at the (a + o)"
+    },
+    {
+      "word": "fim",
+      "meaning": "end"
+    },
+    {
+      "word": "de",
+      "meaning": "of, from"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "jogava",
+      "meaning": "I played, used to play (from jogar)"
+    },
+    {
+      "word": "futebol",
+      "meaning": "soccer"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "os",
+      "meaning": "the (masculine plural)"
+    },
+    {
+      "word": "meus",
+      "meaning": "my (masculine plural)"
+    },
+    {
+      "word": "primos",
+      "meaning": "cousins"
+    },
+    {
+      "word": "brincava",
+      "meaning": "I played, used to play (from brincar)"
+    },
+    {
+      "word": "na",
+      "meaning": "in the (em + a)"
+    },
+    {
+      "word": "rua",
+      "meaning": "street"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "divertido",
+      "meaning": "fun"
+    },
+    {
+      "word": "agora",
+      "meaning": "now"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "jogo",
+      "meaning": "I play (from jogar)"
+    },
+    {
+      "word": "saudades",
+      "meaning": "longing; que saudades = I really miss it"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "jogar",
+      "meaning": "to play (a game, sport)"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, in the (em + o)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "até",
+      "meaning": "until; see you"
+    },
+    {
+      "word": "mãe",
+      "meaning": "mother, mom"
+    },
+    {
+      "word": "esta",
+      "meaning": "this (feminine)"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "amiga",
+      "meaning": "friend (female)"
+    },
+    {
+      "word": "prazer",
+      "meaning": "pleasure; muito prazer = nice to meet you"
+    },
+    {
+      "word": "meu",
+      "meaning": "my, mine (masculine)"
+    },
+    {
+      "word": "és",
+      "meaning": "you are (from ser)"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "da",
+      "meaning": "from the (de + a)"
+    },
+    {
+      "word": "inglaterra",
+      "meaning": "England"
+    },
+    {
+      "word": "vivo",
+      "meaning": "I live (from viver)"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "lisboa",
+      "meaning": "Lisbon"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "aldeia",
+      "meaning": "village"
+    },
+    {
+      "word": "também",
+      "meaning": "also, too"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "todos",
+      "meaning": "every, all (masculine plural)"
+    },
+    {
+      "word": "domingos",
+      "meaning": "Sundays"
+    },
+    {
+      "word": "visitávamos",
+      "meaning": "we visited, used to visit (from visitar)"
+    },
+    {
+      "word": "avó",
+      "meaning": "grandmother"
+    },
+    {
+      "word": "tímido",
+      "meaning": "shy (masculine)"
+    },
+    {
+      "word": "tímida",
+      "meaning": "shy (feminine)"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "aberta",
+      "meaning": "open, outgoing (feminine)"
+    },
+    {
+      "word": "simpático",
+      "meaning": "nice, friendly (masculine)"
+    },
+    {
+      "word": "engraçado",
+      "meaning": "funny (masculine)"
+    },
+    {
+      "word": "queres",
+      "meaning": "you want, would you like (from querer)"
+    },
+    {
+      "word": "fatia",
+      "meaning": "slice"
+    },
+    {
+      "word": "bolo",
+      "meaning": "cake"
+    },
+    {
+      "word": "quero",
+      "meaning": "I want (from querer)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "unit": 14,
+  "stories": [
+    {
+      "title": "The Blue Coat",
+      "intro": "Marta is in a clothing store and likes a coat.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Bom dia. Queria este casaco.",
+          "en": "Good morning. I would like this coat."
+        },
+        {
+          "who": "Empregada",
+          "es": "Bom dia. Qual é o seu tamanho?",
+          "en": "Good morning. What is your size?"
+        },
+        {
+          "who": "Marta",
+          "es": "O meu tamanho é o 38. Tem em azul?",
+          "en": "My size is 38. Do you have it in blue?"
+        },
+        {
+          "who": "Empregada",
+          "es": "Temos, sim. Aqui tem.",
+          "en": "Yes, we do. Here you go."
+        },
+        {
+          "who": "Marta",
+          "es": "Posso provar? Onde ficam os provadores?",
+          "en": "Can I try it on? Where are the fitting rooms?"
+        },
+        {
+          "who": "Empregada",
+          "es": "Ficam ali, à direita.",
+          "en": "They're over there, on the right."
+        },
+        {
+          "who": "Marta",
+          "es": "É muito grande. Tem um tamanho mais pequeno?",
+          "en": "It's too big. Do you have a smaller size?"
+        },
+        {
+          "who": "Empregada",
+          "es": "Temos, sim. Aqui tem.",
+          "en": "Yes, we do. Here you go."
+        },
+        {
+          "who": "Marta",
+          "es": "Fica-me bem! Quanto custa?",
+          "en": "It fits me well! How much is it?"
+        },
+        {
+          "who": "Empregada",
+          "es": "São setenta euros.",
+          "en": "It's seventy euros."
+        },
+        {
+          "who": "Marta",
+          "es": "Vou levar este. Pago com cartão.",
+          "en": "I'll take this one. I'll pay by card."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Marta want to buy?",
+          "options": [
+            "A coat",
+            "A dress",
+            "A t-shirt"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What color does Marta ask for?",
+          "options": [
+            "Black",
+            "Blue",
+            "Green"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Marta ask for another size?",
+          "options": [
+            "It is too expensive",
+            "It is the wrong color",
+            "It is too big"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much does the coat cost?",
+          "options": [
+            "Twenty euros",
+            "Seventy euros",
+            "Ten euros"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Cheaper T-shirt",
+      "intro": "Tiago and Marta are shopping, and Tiago likes a t-shirt.",
+      "hero": "Tiago",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Marta, gosto desta t-shirt. E tu?",
+          "en": "Marta, I like this t-shirt. What about you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Eu também. Quanto custa esta t-shirt?",
+          "en": "Me too. How much is this t-shirt?"
+        },
+        {
+          "who": "Empregada",
+          "es": "São vinte euros.",
+          "en": "It's twenty euros."
+        },
+        {
+          "who": "Tiago",
+          "es": "É muito caro. Tem mais barato?",
+          "en": "That's very expensive. Do you have anything cheaper?"
+        },
+        {
+          "who": "Empregada",
+          "es": "Temos, sim. Esta é mais barata do que aquela.",
+          "en": "Yes, we do. This one is cheaper than that one."
+        },
+        {
+          "who": "Tiago",
+          "es": "Tem em preto?",
+          "en": "Do you have it in black?"
+        },
+        {
+          "who": "Empregada",
+          "es": "Não, não temos. Só em azul.",
+          "en": "No, we don't. Only in blue."
+        },
+        {
+          "who": "Marta",
+          "es": "Gosto mais desta, Tiago.",
+          "en": "I like this one better, Tiago."
+        },
+        {
+          "who": "Tiago",
+          "es": "Posso provar?",
+          "en": "Can I try it on?"
+        },
+        {
+          "who": "Empregada",
+          "es": "Sim. Os provadores ficam ali, à esquerda.",
+          "en": "Yes. The fitting rooms are over there, on the left."
+        },
+        {
+          "who": "Tiago",
+          "es": "Marta, fica-me bem?",
+          "en": "Marta, does it look good on me?"
+        },
+        {
+          "who": "Marta",
+          "es": "Não. É muito grande.",
+          "en": "No. It's too big."
+        },
+        {
+          "who": "Tiago",
+          "es": "Tem um tamanho mais pequeno?",
+          "en": "Do you have a smaller size?"
+        },
+        {
+          "who": "Empregada",
+          "es": "Temos, sim. Aqui tem.",
+          "en": "Yes, we do. Here you go."
+        },
+        {
+          "who": "Tiago",
+          "es": "Fica-me bem! Vou levar esta.",
+          "en": "It fits me well! I'll take this one."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does Tiago ask for something cheaper?",
+          "options": [
+            "The first t-shirt is too big",
+            "There is no blue t-shirt",
+            "Twenty euros is too expensive"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What color is the cheaper t-shirt available in?",
+          "options": [
+            "Only blue",
+            "Only black",
+            "Black and blue"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where are the fitting rooms?",
+          "options": [
+            "On the right",
+            "On the left",
+            "Next to the window"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Tiago do at the end?",
+          "options": [
+            "He leaves without buying anything",
+            "He asks for a black t-shirt",
+            "He takes the smaller t-shirt"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Empregada",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "este",
+      "meaning": "this (masculine)"
+    },
+    {
+      "word": "casaco",
+      "meaning": "coat"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "é",
+      "meaning": "is, it's (from ser)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "seu",
+      "meaning": "your (polite)"
+    },
+    {
+      "word": "tamanho",
+      "meaning": "size"
+    },
+    {
+      "word": "meu",
+      "meaning": "my"
+    },
+    {
+      "word": "38",
+      "meaning": "thirty-eight"
+    },
+    {
+      "word": "tem",
+      "meaning": "do you have, you have (polite, from ter)"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "azul",
+      "meaning": "blue"
+    },
+    {
+      "word": "temos",
+      "meaning": "we have (from ter)"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "posso",
+      "meaning": "can I (from poder)"
+    },
+    {
+      "word": "provar",
+      "meaning": "to try on"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "ficam",
+      "meaning": "they are (located) (from ficar)"
+    },
+    {
+      "word": "os",
+      "meaning": "the (masculine plural)"
+    },
+    {
+      "word": "provadores",
+      "meaning": "fitting rooms"
+    },
+    {
+      "word": "ali",
+      "meaning": "over there"
+    },
+    {
+      "word": "à",
+      "meaning": "on the, to the (a + a)"
+    },
+    {
+      "word": "direita",
+      "meaning": "right"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, too"
+    },
+    {
+      "word": "grande",
+      "meaning": "big"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "pequeno",
+      "meaning": "small"
+    },
+    {
+      "word": "fica-me",
+      "meaning": "it looks/fits on me (from ficar)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, good"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "custa",
+      "meaning": "it costs (from custar)"
+    },
+    {
+      "word": "são",
+      "meaning": "it's, they are (from ser)"
+    },
+    {
+      "word": "setenta",
+      "meaning": "seventy"
+    },
+    {
+      "word": "euros",
+      "meaning": "euros"
+    },
+    {
+      "word": "vou",
+      "meaning": "I'm going to (from ir)"
+    },
+    {
+      "word": "levar",
+      "meaning": "to take"
+    },
+    {
+      "word": "pago",
+      "meaning": "I pay (from pagar)"
+    },
+    {
+      "word": "com",
+      "meaning": "with, by"
+    },
+    {
+      "word": "cartão",
+      "meaning": "card"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "gosto",
+      "meaning": "I like (from gostar)"
+    },
+    {
+      "word": "desta",
+      "meaning": "of this one (de + esta)"
+    },
+    {
+      "word": "t-shirt",
+      "meaning": "t-shirt"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "também",
+      "meaning": "also, too"
+    },
+    {
+      "word": "esta",
+      "meaning": "this, this one (feminine)"
+    },
+    {
+      "word": "vinte",
+      "meaning": "twenty"
+    },
+    {
+      "word": "caro",
+      "meaning": "expensive"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "barata",
+      "meaning": "cheap (feminine)"
+    },
+    {
+      "word": "do",
+      "meaning": "than (in do que)"
+    },
+    {
+      "word": "que",
+      "meaning": "than (in do que)"
+    },
+    {
+      "word": "aquela",
+      "meaning": "that one (feminine, over there)"
+    },
+    {
+      "word": "preto",
+      "meaning": "black"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "só",
+      "meaning": "only"
+    },
+    {
+      "word": "esquerda",
+      "meaning": "left"
+    }
+  ]
+}

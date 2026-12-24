@@ -1,0 +1,474 @@
+{
+  "unit": 4,
+  "stories": [
+    {
+      "title": "Apples and Bananas",
+      "intro": "Marta is buying fruit at a stall in the market.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Vendedor",
+          "es": "Bom dia, tudo bem?",
+          "en": "Good morning, how are you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Tudo bem, obrigada. Um quilo de maçãs, por favor.",
+          "en": "Fine, thanks. A kilo of apples, please."
+        },
+        {
+          "who": "Vendedor",
+          "es": "Aqui tem. Mais alguma coisa?",
+          "en": "Here you go. Anything else?"
+        },
+        {
+          "who": "Marta",
+          "es": "Obrigada. Tem morangos?",
+          "en": "Thanks. Do you have strawberries?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Não, não temos.",
+          "en": "No, we don't."
+        },
+        {
+          "who": "Marta",
+          "es": "Queria um quilo de bananas.",
+          "en": "I would like a kilo of bananas."
+        },
+        {
+          "who": "Vendedor",
+          "es": "Aqui tem. Mais alguma coisa?",
+          "en": "Here you go. Anything else?"
+        },
+        {
+          "who": "Marta",
+          "es": "Só isto, obrigada. Quanto é?",
+          "en": "Just this, thanks. How much is it?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "São cinco euros.",
+          "en": "That's five euros."
+        },
+        {
+          "who": "Marta",
+          "es": "Aqui tem. Pode pôr num saco?",
+          "en": "Here you go. Can you put it in a bag?"
+        },
+        {
+          "who": "Vendedor",
+          "es": "Sim, aqui tem. Muito obrigado, adeus!",
+          "en": "Yes, here you go. Thank you very much, goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Marta ask for first?",
+          "options": [
+            "A kilo of apples",
+            "Strawberries",
+            "A melon"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Does the seller have strawberries?",
+          "options": [
+            "Yes, a lot",
+            "No, he doesn't",
+            "Only half a kilo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much does Marta pay?",
+          "options": [
+            "Twenty euros",
+            "Three euros and twenty",
+            "Five euros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Marta ask at the end?",
+          "options": [
+            "If she can pay by card",
+            "If he can put it in a bag",
+            "Where the station is"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Too Expensive",
+      "intro": "Tiago wants to buy an avocado at the market, but the price surprises him.",
+      "hero": "Tiago",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Vendedora",
+          "es": "Boa tarde, como está o senhor?",
+          "en": "Good afternoon, how are you, sir?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Bem, obrigado. Tem abacate?",
+          "en": "Fine, thanks. Do you have avocado?"
+        },
+        {
+          "who": "Vendedora",
+          "es": "Temos, sim. Dez euros o quilo.",
+          "en": "Yes, we do. Ten euros a kilo."
+        },
+        {
+          "who": "Tiago",
+          "es": "Dez euros? É muito caro. Tem mais barato?",
+          "en": "Ten euros? That's very expensive. Do you have anything cheaper?"
+        },
+        {
+          "who": "Vendedora",
+          "es": "Não, não temos. O tomate é barato.",
+          "en": "No, we don't. The tomatoes are cheap."
+        },
+        {
+          "who": "Tiago",
+          "es": "Quanto custa o quilo?",
+          "en": "How much is a kilo?"
+        },
+        {
+          "who": "Vendedora",
+          "es": "Dois euros e cinquenta.",
+          "en": "Two euros fifty."
+        },
+        {
+          "who": "Tiago",
+          "es": "Queria um quilo de tomate, por favor.",
+          "en": "I would like a kilo of tomatoes, please."
+        },
+        {
+          "who": "Vendedora",
+          "es": "Aqui tem. Mais alguma coisa?",
+          "en": "Here you go. Anything else?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Sim, meio quilo de queijo e uma dúzia de ovos.",
+          "en": "Yes, half a kilo of cheese and a dozen eggs."
+        },
+        {
+          "who": "Vendedora",
+          "es": "Aqui tem. São dez euros.",
+          "en": "Here you go. That's ten euros."
+        },
+        {
+          "who": "Tiago",
+          "es": "Pago com cartão. Tenho saco.",
+          "en": "I'll pay by card. I have a bag."
+        },
+        {
+          "who": "Vendedora",
+          "es": "Muito obrigada. Boa tarde!",
+          "en": "Thank you very much. Good afternoon!"
+        },
+        {
+          "who": "Tiago",
+          "es": "Obrigado, boa tarde!",
+          "en": "Thanks, good afternoon!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why doesn't Tiago buy the avocado?",
+          "options": [
+            "They have no avocados",
+            "It looks bad",
+            "It is too expensive"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much is a kilo of tomatoes?",
+          "options": [
+            "Two euros fifty",
+            "Ten euros",
+            "Five euros"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What else does Tiago buy?",
+          "options": [
+            "A melon",
+            "Cheese and eggs",
+            "Bananas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Tiago pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "He doesn't pay"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Vendedor",
+      "gender": "m"
+    },
+    {
+      "name": "Vendedora",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how are you / fine)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "quilo",
+      "meaning": "kilo"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "maçãs",
+      "meaning": "apples"
+    },
+    {
+      "word": "por",
+      "meaning": "for (por favor = please)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor (por favor = please)"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "tem",
+      "meaning": "have, has (from ter); aqui tem = here you go"
+    },
+    {
+      "word": "mais",
+      "meaning": "more, else"
+    },
+    {
+      "word": "alguma",
+      "meaning": "any, some"
+    },
+    {
+      "word": "coisa",
+      "meaning": "thing"
+    },
+    {
+      "word": "morangos",
+      "meaning": "strawberries"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "temos",
+      "meaning": "we have (from ter)"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "bananas",
+      "meaning": "bananas"
+    },
+    {
+      "word": "só",
+      "meaning": "only, just"
+    },
+    {
+      "word": "isto",
+      "meaning": "this"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "são",
+      "meaning": "are, it comes to (from ser)"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "euros",
+      "meaning": "euros"
+    },
+    {
+      "word": "pode",
+      "meaning": "can you (from poder)"
+    },
+    {
+      "word": "pôr",
+      "meaning": "to put"
+    },
+    {
+      "word": "num",
+      "meaning": "in a (em + um)"
+    },
+    {
+      "word": "saco",
+      "meaning": "bag"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, very much"
+    },
+    {
+      "word": "adeus",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "está",
+      "meaning": "are, is (from estar); how are you"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "senhor",
+      "meaning": "sir, you (polite)"
+    },
+    {
+      "word": "abacate",
+      "meaning": "avocado"
+    },
+    {
+      "word": "dez",
+      "meaning": "ten"
+    },
+    {
+      "word": "caro",
+      "meaning": "expensive"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "tomate",
+      "meaning": "tomato, tomatoes"
+    },
+    {
+      "word": "custa",
+      "meaning": "costs (from custar)"
+    },
+    {
+      "word": "dois",
+      "meaning": "two"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "cinquenta",
+      "meaning": "fifty"
+    },
+    {
+      "word": "meio",
+      "meaning": "half"
+    },
+    {
+      "word": "queijo",
+      "meaning": "cheese"
+    },
+    {
+      "word": "dúzia",
+      "meaning": "dozen"
+    },
+    {
+      "word": "ovos",
+      "meaning": "eggs"
+    },
+    {
+      "word": "pago",
+      "meaning": "I pay (from pagar)"
+    },
+    {
+      "word": "com",
+      "meaning": "with, by"
+    },
+    {
+      "word": "cartão",
+      "meaning": "card"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    }
+  ]
+}

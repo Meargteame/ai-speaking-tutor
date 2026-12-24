@@ -1,0 +1,534 @@
+{
+  "unit": 15,
+  "stories": [
+    {
+      "title": "A Table for Two",
+      "intro": "Marta and Tiago arrive at a restaurant in the evening, where they have a reservation.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Empregada",
+          "es": "Boa noite.",
+          "en": "Good evening."
+        },
+        {
+          "who": "Marta",
+          "es": "Boa noite, tenho uma reserva.",
+          "en": "Good evening, I have a reservation."
+        },
+        {
+          "who": "Empregada",
+          "es": "Como se chama a senhora?",
+          "en": "What is your name, ma'am?"
+        },
+        {
+          "who": "Marta",
+          "es": "Em nome de Silva, para as oito horas.",
+          "en": "Under the name Silva, for eight o'clock."
+        },
+        {
+          "who": "Empregada",
+          "es": "Uma mesa para dois?",
+          "en": "A table for two?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim, para dois.",
+          "en": "Yes, for two."
+        },
+        {
+          "who": "Empregada",
+          "es": "Fica ali, à direita.",
+          "en": "It's over there, on the right."
+        },
+        {
+          "who": "Tiago",
+          "es": "Muito obrigado. A ementa, por favor.",
+          "en": "Thank you very much. The menu, please."
+        },
+        {
+          "who": "Empregada",
+          "es": "Aqui tem. Para beber?",
+          "en": "Here you go. Anything to drink?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Um copo de vinho tinto.",
+          "en": "A glass of red wine."
+        },
+        {
+          "who": "Marta",
+          "es": "Para mim, uma água, por favor.",
+          "en": "For me, a water, please."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What name is the reservation under?",
+          "options": [
+            "Silva",
+            "Tiago",
+            "Lisboa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time is the reservation for?",
+          "options": [
+            "Seven o'clock",
+            "Eight o'clock",
+            "Noon"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is their table?",
+          "options": [
+            "On the left",
+            "Next to the window",
+            "On the right"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Tiago want to drink?",
+          "options": [
+            "A glass of red wine",
+            "A coffee",
+            "An orange juice"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "The Cold Soup",
+      "intro": "Marta and Tiago stop at a restaurant for lunch without a reservation.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Boa tarde. Tem uma mesa livre?",
+          "en": "Good afternoon. Do you have a free table?"
+        },
+        {
+          "who": "Empregada",
+          "es": "Temos, sim. Fica ali, à esquerda.",
+          "en": "Yes, we do. It's over there, on the left."
+        },
+        {
+          "who": "Tiago",
+          "es": "Estou com fome. Qual é o prato do dia?",
+          "en": "I'm hungry. What's the dish of the day?"
+        },
+        {
+          "who": "Empregada",
+          "es": "O frango com arroz. Está delicioso.",
+          "en": "The chicken with rice. It's delicious."
+        },
+        {
+          "who": "Tiago",
+          "es": "Queria o frango com arroz, por favor.",
+          "en": "I would like the chicken with rice, please."
+        },
+        {
+          "who": "Marta",
+          "es": "Tem algum prato vegetariano?",
+          "en": "Do you have any vegetarian dish?"
+        },
+        {
+          "who": "Empregada",
+          "es": "Temos, sim. A sopa do dia.",
+          "en": "Yes, we do. The soup of the day."
+        },
+        {
+          "who": "Marta",
+          "es": "Para mim, a sopa, sem cebola, por favor.",
+          "en": "For me, the soup, without onion, please."
+        },
+        {
+          "who": "Empregada",
+          "es": "Aqui tem o frango e a sopa.",
+          "en": "Here are the chicken and the soup."
+        },
+        {
+          "who": "Marta",
+          "es": "Com licença, a sopa está fria.",
+          "en": "Excuse me, the soup is cold."
+        },
+        {
+          "who": "Empregada",
+          "es": "Fria? Muito bem. Aqui tem a sopa.",
+          "en": "Cold? Very well. Here is the soup."
+        },
+        {
+          "who": "Tiago",
+          "es": "Pode trazer-me a conta?",
+          "en": "Could you bring me the check?"
+        },
+        {
+          "who": "Empregada",
+          "es": "São vinte euros.",
+          "en": "That's twenty euros."
+        },
+        {
+          "who": "Tiago",
+          "es": "Pago com cartão.",
+          "en": "I'll pay by card."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the dish of the day?",
+          "options": [
+            "Fish",
+            "Chicken with rice",
+            "Soup"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Marta ask not to have in her soup?",
+          "options": [
+            "Bread",
+            "Rice",
+            "Onion"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is wrong with Marta's soup?",
+          "options": [
+            "It is cold",
+            "It has chicken in it",
+            "It is too expensive"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is the check and how does Tiago pay?",
+          "options": [
+            "Ten euros, in cash",
+            "Twenty euros, by card",
+            "Seventy euros, by card"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Empregada",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "noite",
+      "meaning": "night, evening"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "reserva",
+      "meaning": "reservation"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what"
+    },
+    {
+      "word": "se",
+      "meaning": "himself/herself (in se chama)"
+    },
+    {
+      "word": "chama",
+      "meaning": "is called (from chamar-se)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "senhora",
+      "meaning": "ma'am, lady (polite you)"
+    },
+    {
+      "word": "em",
+      "meaning": "in, under (a name)"
+    },
+    {
+      "word": "nome",
+      "meaning": "name"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "silva",
+      "meaning": "Silva (a name)"
+    },
+    {
+      "word": "para",
+      "meaning": "for"
+    },
+    {
+      "word": "as",
+      "meaning": "the (feminine plural)"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours, o'clock"
+    },
+    {
+      "word": "mesa",
+      "meaning": "table"
+    },
+    {
+      "word": "dois",
+      "meaning": "two"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "fica",
+      "meaning": "it is (located) (from ficar)"
+    },
+    {
+      "word": "ali",
+      "meaning": "over there"
+    },
+    {
+      "word": "à",
+      "meaning": "on the, to the (a + a)"
+    },
+    {
+      "word": "direita",
+      "meaning": "right"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, very much"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "ementa",
+      "meaning": "menu"
+    },
+    {
+      "word": "por",
+      "meaning": "by, for (in por favor)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor (por favor = please)"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "tem",
+      "meaning": "you have, there is (from ter)"
+    },
+    {
+      "word": "beber",
+      "meaning": "to drink"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "copo",
+      "meaning": "glass"
+    },
+    {
+      "word": "vinho",
+      "meaning": "wine"
+    },
+    {
+      "word": "tinto",
+      "meaning": "red (of wine)"
+    },
+    {
+      "word": "mim",
+      "meaning": "me (after a preposition)"
+    },
+    {
+      "word": "água",
+      "meaning": "water"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "livre",
+      "meaning": "free, available"
+    },
+    {
+      "word": "temos",
+      "meaning": "we have (from ter)"
+    },
+    {
+      "word": "esquerda",
+      "meaning": "left"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "fome",
+      "meaning": "hunger (estou com fome = I'm hungry)"
+    },
+    {
+      "word": "qual",
+      "meaning": "which, what"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "prato",
+      "meaning": "dish"
+    },
+    {
+      "word": "do",
+      "meaning": "of the (de + o)"
+    },
+    {
+      "word": "dia",
+      "meaning": "day"
+    },
+    {
+      "word": "frango",
+      "meaning": "chicken"
+    },
+    {
+      "word": "arroz",
+      "meaning": "rice"
+    },
+    {
+      "word": "está",
+      "meaning": "it is (from estar)"
+    },
+    {
+      "word": "delicioso",
+      "meaning": "delicious"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "algum",
+      "meaning": "any, some"
+    },
+    {
+      "word": "vegetariano",
+      "meaning": "vegetarian"
+    },
+    {
+      "word": "sopa",
+      "meaning": "soup"
+    },
+    {
+      "word": "sem",
+      "meaning": "without"
+    },
+    {
+      "word": "cebola",
+      "meaning": "onion"
+    },
+    {
+      "word": "licença",
+      "meaning": "permission (com licença = excuse me)"
+    },
+    {
+      "word": "fria",
+      "meaning": "cold (feminine)"
+    },
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "pode",
+      "meaning": "can you, could you (from poder)"
+    },
+    {
+      "word": "trazer-me",
+      "meaning": "to bring me"
+    },
+    {
+      "word": "conta",
+      "meaning": "check, bill"
+    },
+    {
+      "word": "são",
+      "meaning": "they are, that's (from ser)"
+    },
+    {
+      "word": "vinte",
+      "meaning": "twenty"
+    },
+    {
+      "word": "euros",
+      "meaning": "euros"
+    },
+    {
+      "word": "pago",
+      "meaning": "I pay (from pagar)"
+    },
+    {
+      "word": "cartão",
+      "meaning": "card"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, good"
+    }
+  ]
+}

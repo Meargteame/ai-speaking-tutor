@@ -1,0 +1,441 @@
+{
+  "unit": 5,
+  "stories": [
+    {
+      "title": "Seven O'Clock at the Station",
+      "intro": "Marta is waiting for Tiago at the station and asks a woman for the time.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Com licença, que horas são?",
+          "en": "Excuse me, what time is it?"
+        },
+        {
+          "who": "Senhora",
+          "es": "São sete horas.",
+          "en": "It's seven o'clock."
+        },
+        {
+          "who": "Marta",
+          "es": "Muito obrigada.",
+          "en": "Thank you very much."
+        },
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! Tudo bem?",
+          "en": "Hi, Marta! How's it going?"
+        },
+        {
+          "who": "Marta",
+          "es": "Tudo bem, e tu?",
+          "en": "All good, and you?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Bem, obrigado. Vamos tomar um café?",
+          "en": "Good, thanks. Shall we go for a coffee?"
+        },
+        {
+          "who": "Marta",
+          "es": "Boa ideia! Onde fica o café?",
+          "en": "Good idea! Where is the café?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Fica perto, à direita.",
+          "en": "It's close, on the right."
+        },
+        {
+          "who": "Marta",
+          "es": "Vamos a pé?",
+          "en": "Shall we walk?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Sim, vamos a pé.",
+          "en": "Yes, let's walk."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time is it?",
+          "options": [
+            "Seven o'clock",
+            "Three o'clock",
+            "Noon"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who tells Marta the time?",
+          "options": [
+            "Tiago",
+            "A woman",
+            "A waiter"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the café?",
+          "options": [
+            "Far away, on the left",
+            "Next to the museum",
+            "Close, on the right"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How do Marta and Tiago go to the café?",
+          "options": [
+            "By taxi",
+            "On foot",
+            "By bus"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Plans for Sunday",
+      "intro": "Tiago meets Marta and wants to arrange a coffee at the weekend.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! Como estás?",
+          "en": "Hi, Marta! How are you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Bem, obrigada, e tu?",
+          "en": "Fine, thanks, and you?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Bem. Estás livre no fim de semana?",
+          "en": "Good. Are you free on the weekend?"
+        },
+        {
+          "who": "Marta",
+          "es": "No sábado não posso. Vou trabalhar.",
+          "en": "I can't on Saturday. I'm working."
+        },
+        {
+          "who": "Tiago",
+          "es": "E no domingo?",
+          "en": "And on Sunday?"
+        },
+        {
+          "who": "Marta",
+          "es": "No domingo estou livre.",
+          "en": "On Sunday I'm free."
+        },
+        {
+          "who": "Tiago",
+          "es": "Vamos tomar um café?",
+          "en": "Shall we go for a coffee?"
+        },
+        {
+          "who": "Marta",
+          "es": "Boa ideia! A que horas?",
+          "en": "Good idea! What time?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Às três horas?",
+          "en": "At three o'clock?"
+        },
+        {
+          "who": "Marta",
+          "es": "Às três não posso. Às sete e meia?",
+          "en": "I can't at three. At seven thirty?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Às sete e meia, combinado. Onde nos encontramos?",
+          "en": "Seven thirty, it's a deal. Where shall we meet?"
+        },
+        {
+          "who": "Marta",
+          "es": "No café da estação?",
+          "en": "At the station café?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Fica perto. Vou a pé.",
+          "en": "It's close. I'll walk."
+        },
+        {
+          "who": "Marta",
+          "es": "Combinado! Até domingo.",
+          "en": "Deal! See you Sunday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why can't Marta meet on Saturday?",
+          "options": [
+            "She is working",
+            "She is in Porto",
+            "She is sick"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What day do they meet?",
+          "options": [
+            "Saturday",
+            "Wednesday",
+            "Sunday"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time do they agree on?",
+          "options": [
+            "Three o'clock",
+            "Seven thirty",
+            "Noon"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where do they meet?",
+          "options": [
+            "At the museum",
+            "At the hotel",
+            "At the station café"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Senhora",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "licença",
+      "meaning": "permission (com licença, excuse me)"
+    },
+    {
+      "word": "que",
+      "meaning": "what"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours, o'clock"
+    },
+    {
+      "word": "são",
+      "meaning": "they are, it is (for times; from ser)"
+    },
+    {
+      "word": "sete",
+      "meaning": "seven"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, very much"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything, all"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine, good"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (friendly)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee; café"
+    },
+    {
+      "word": "boa",
+      "meaning": "good"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "fica",
+      "meaning": "it is (located)"
+    },
+    {
+      "word": "o",
+      "meaning": "the"
+    },
+    {
+      "word": "perto",
+      "meaning": "near, close"
+    },
+    {
+      "word": "à",
+      "meaning": "on the, to the (a + a)"
+    },
+    {
+      "word": "direita",
+      "meaning": "right"
+    },
+    {
+      "word": "a",
+      "meaning": "at (a que horas?, at what time?); on (a pé, on foot)"
+    },
+    {
+      "word": "pé",
+      "meaning": "foot (a pé, on foot)"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, at the, in the (em + o)"
+    },
+    {
+      "word": "fim",
+      "meaning": "end"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "semana",
+      "meaning": "week (fim de semana, weekend)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "não",
+      "meaning": "not, no"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from poder)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I'm going, I'll (from ir)"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "domingo",
+      "meaning": "Sunday"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "três",
+      "meaning": "three"
+    },
+    {
+      "word": "meia",
+      "meaning": "half (e meia, thirty)"
+    },
+    {
+      "word": "combinado",
+      "meaning": "agreed, it's a deal"
+    },
+    {
+      "word": "nos",
+      "meaning": "ourselves, each other"
+    },
+    {
+      "word": "encontramos",
+      "meaning": "we meet (from encontrar)"
+    },
+    {
+      "word": "da",
+      "meaning": "of the (de + a)"
+    },
+    {
+      "word": "estação",
+      "meaning": "station"
+    },
+    {
+      "word": "até",
+      "meaning": "until (até domingo, see you Sunday)"
+    }
+  ]
+}

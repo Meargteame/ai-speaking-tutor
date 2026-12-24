@@ -1,0 +1,550 @@
+{
+  "unit": 13,
+  "stories": [
+    {
+      "title": "A Sunny Day Tomorrow",
+      "intro": "Tiago calls Marta on a hot day to talk about the weather and the beach.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! Tudo bem?",
+          "en": "Hi, Marta! How are you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Tudo bem, e tu? Como está o tempo?",
+          "en": "Fine, and you? What's the weather like?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Hoje está bastante calor. Faz sol.",
+          "en": "It's pretty hot today. It's sunny."
+        },
+        {
+          "who": "Marta",
+          "es": "Gosto muito de ir à praia.",
+          "en": "I really like going to the beach."
+        },
+        {
+          "who": "Tiago",
+          "es": "Eu também. Vamos à praia hoje?",
+          "en": "Me too. Shall we go to the beach today?"
+        },
+        {
+          "who": "Marta",
+          "es": "Hoje não posso, desculpa. Vou trabalhar.",
+          "en": "I can't today, sorry. I'm going to work."
+        },
+        {
+          "who": "Tiago",
+          "es": "E amanhã? Estás livre?",
+          "en": "And tomorrow? Are you free?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim, estou livre. Amanhã vai chover?",
+          "en": "Yes, I'm free. Is it going to rain tomorrow?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Não, amanhã vai estar sol. Vamos?",
+          "en": "No, it's going to be sunny tomorrow. Shall we go?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim, quero! Às dez?",
+          "en": "Yes, I'd love to! At ten?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Às dez, combinado! Até amanhã.",
+          "en": "Ten o'clock, it's a deal! See you tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the weather like today?",
+          "options": [
+            "Cold and rainy",
+            "Hot and sunny",
+            "Windy and cloudy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Marta go to the beach today?",
+          "options": [
+            "She is going to work",
+            "She is tired",
+            "It is raining"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What will the weather be like tomorrow?",
+          "options": [
+            "Rainy",
+            "Very cold",
+            "Sunny"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "At what time will they go tomorrow?",
+          "options": [
+            "At seven",
+            "At ten",
+            "At eight"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Special Day in March",
+      "intro": "Júlia introduces her friend Marta to Tiago on a cold, windy morning.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Júlia",
+          "es": "Bom dia, Tiago! Esta é a minha amiga Marta.",
+          "en": "Good morning, Tiago! This is my friend Marta."
+        },
+        {
+          "who": "Tiago",
+          "es": "Muito prazer, Marta. Sou o Tiago.",
+          "en": "Very nice to meet you, Marta. I'm Tiago."
+        },
+        {
+          "who": "Marta",
+          "es": "O prazer é meu.",
+          "en": "The pleasure is mine."
+        },
+        {
+          "who": "Tiago",
+          "es": "Está muito frio hoje, e está vento.",
+          "en": "It's very cold today, and it's windy."
+        },
+        {
+          "who": "Marta",
+          "es": "Na Inglaterra está frio em março.",
+          "en": "In England it's cold in March."
+        },
+        {
+          "who": "Júlia",
+          "es": "Tiago, que dia é hoje?",
+          "en": "Tiago, what's the date today?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Hoje é dia vinte de março.",
+          "en": "Today is March twentieth."
+        },
+        {
+          "who": "Júlia",
+          "es": "É o aniversário da Marta!",
+          "en": "It's Marta's birthday!"
+        },
+        {
+          "who": "Tiago",
+          "es": "Parabéns, Marta! Quantos anos tens?",
+          "en": "Happy birthday, Marta! How old are you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Obrigada! Tenho trinta anos.",
+          "en": "Thank you! I'm thirty."
+        },
+        {
+          "who": "Tiago",
+          "es": "E tu, Júlia? Quando é o teu aniversário?",
+          "en": "And you, Júlia? When is your birthday?"
+        },
+        {
+          "who": "Júlia",
+          "es": "O meu aniversário é em agosto.",
+          "en": "My birthday is in August."
+        },
+        {
+          "who": "Tiago",
+          "es": "Marta, vamos tomar um café? Eu pago.",
+          "en": "Marta, shall we get a coffee? I'll pay."
+        },
+        {
+          "who": "Marta",
+          "es": "Boa ideia! Muito obrigada, Tiago.",
+          "en": "Good idea! Thank you very much, Tiago."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who introduces Marta to Tiago?",
+          "options": [
+            "Júlia",
+            "Marta's mother",
+            "Nobody"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the date today?",
+          "options": [
+            "June third",
+            "May first",
+            "March twentieth"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How old is Marta?",
+          "options": [
+            "Twenty",
+            "Thirty",
+            "Twenty-five"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When is Júlia's birthday?",
+          "options": [
+            "In August",
+            "In March",
+            "In January"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything, all"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what ... like"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar; weather, state)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "tempo",
+      "meaning": "the weather"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "bastante",
+      "meaning": "quite, pretty"
+    },
+    {
+      "word": "calor",
+      "meaning": "heat; está calor = it's hot"
+    },
+    {
+      "word": "faz",
+      "meaning": "makes; faz sol = it's sunny (from fazer)"
+    },
+    {
+      "word": "sol",
+      "meaning": "sun"
+    },
+    {
+      "word": "gosto",
+      "meaning": "I like (from gostar)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "de",
+      "meaning": "of, from"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "praia",
+      "meaning": "beach"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "também",
+      "meaning": "too, also"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's go, shall we (from ir)"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from poder)"
+    },
+    {
+      "word": "desculpa",
+      "meaning": "sorry (informal)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I go, I'm going (from ir)"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "vai",
+      "meaning": "is going to (from ir)"
+    },
+    {
+      "word": "chover",
+      "meaning": "to rain"
+    },
+    {
+      "word": "estar",
+      "meaning": "to be"
+    },
+    {
+      "word": "quero",
+      "meaning": "I want (from querer)"
+    },
+    {
+      "word": "às",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "dez",
+      "meaning": "ten"
+    },
+    {
+      "word": "combinado",
+      "meaning": "agreed, it's a deal"
+    },
+    {
+      "word": "até",
+      "meaning": "until; até amanhã = see you tomorrow"
+    },
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "dia",
+      "meaning": "day; date"
+    },
+    {
+      "word": "esta",
+      "meaning": "this (feminine)"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "amiga",
+      "meaning": "friend (female)"
+    },
+    {
+      "word": "prazer",
+      "meaning": "pleasure; nice to meet you"
+    },
+    {
+      "word": "sou",
+      "meaning": "I am (from ser)"
+    },
+    {
+      "word": "meu",
+      "meaning": "my, mine (masculine)"
+    },
+    {
+      "word": "frio",
+      "meaning": "cold"
+    },
+    {
+      "word": "vento",
+      "meaning": "wind; está vento = it's windy"
+    },
+    {
+      "word": "na",
+      "meaning": "in the (em + a)"
+    },
+    {
+      "word": "inglaterra",
+      "meaning": "England"
+    },
+    {
+      "word": "em",
+      "meaning": "in"
+    },
+    {
+      "word": "março",
+      "meaning": "March"
+    },
+    {
+      "word": "que",
+      "meaning": "what"
+    },
+    {
+      "word": "vinte",
+      "meaning": "twenty"
+    },
+    {
+      "word": "aniversário",
+      "meaning": "birthday"
+    },
+    {
+      "word": "da",
+      "meaning": "of the (de + a)"
+    },
+    {
+      "word": "parabéns",
+      "meaning": "happy birthday, congratulations"
+    },
+    {
+      "word": "quantos",
+      "meaning": "how many"
+    },
+    {
+      "word": "anos",
+      "meaning": "years"
+    },
+    {
+      "word": "tens",
+      "meaning": "you have (from ter)"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "trinta",
+      "meaning": "thirty"
+    },
+    {
+      "word": "quando",
+      "meaning": "when"
+    },
+    {
+      "word": "teu",
+      "meaning": "your (informal, masculine)"
+    },
+    {
+      "word": "agosto",
+      "meaning": "August"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink), to take"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee"
+    },
+    {
+      "word": "pago",
+      "meaning": "I pay (from pagar)"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    }
+  ]
+}

@@ -1,0 +1,559 @@
+{
+  "unit": 18,
+  "stories": [
+    {
+      "title": "Marta's News",
+      "intro": "Marta meets her friend Tiago and tells him about her trip.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! Tudo bem?",
+          "en": "Hi, Marta! How's it going?"
+        },
+        {
+          "who": "Marta",
+          "es": "Tudo bem, e tu? Tenho uma novidade.",
+          "en": "All good, and you? I have some news."
+        },
+        {
+          "who": "Tiago",
+          "es": "Que bom! O que é?",
+          "en": "Great! What is it?"
+        },
+        {
+          "who": "Marta",
+          "es": "Vou viajar na próxima semana.",
+          "en": "I'm going to travel next week."
+        },
+        {
+          "who": "Tiago",
+          "es": "Que ótimo! Para onde vais?",
+          "en": "That's great! Where are you going?"
+        },
+        {
+          "who": "Marta",
+          "es": "Vou para o Algarve. Gostava de ir à praia.",
+          "en": "I'm going to the Algarve. I'd like to go to the beach."
+        },
+        {
+          "who": "Tiago",
+          "es": "Vais de comboio?",
+          "en": "Are you going by train?"
+        },
+        {
+          "who": "Marta",
+          "es": "Não, vou de avião. Vou ficar uma semana.",
+          "en": "No, I'm going by plane. I'm staying for a week."
+        },
+        {
+          "who": "Tiago",
+          "es": "Vais ficar num hotel?",
+          "en": "Are you staying in a hotel?"
+        },
+        {
+          "who": "Marta",
+          "es": "Não, vou ficar com a minha avó.",
+          "en": "No, I'm staying with my grandmother."
+        },
+        {
+          "who": "Tiago",
+          "es": "Que bom! Eu também gostava de ir.",
+          "en": "How nice! I'd like to go too."
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is Marta going to travel?",
+          "options": [
+            "Next week",
+            "Tomorrow",
+            "Next year"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Marta going?",
+          "options": [
+            "To Porto",
+            "To the Algarve",
+            "To Lisbon"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How is Marta traveling?",
+          "options": [
+            "By train",
+            "By bus",
+            "By plane"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will Marta stay?",
+          "options": [
+            "In a hotel",
+            "With her grandmother",
+            "With Tiago"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Learning to Dance",
+      "intro": "Marta, Júlia and Tiago talk about what they would like to do.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Júlia",
+          "es": "Marta, o que vais fazer amanhã?",
+          "en": "Marta, what are you doing tomorrow?"
+        },
+        {
+          "who": "Marta",
+          "es": "Vou descansar. Gosto de ler.",
+          "en": "I'm going to rest. I like reading."
+        },
+        {
+          "who": "Júlia",
+          "es": "E no próximo ano? O que gostavas de fazer?",
+          "en": "And next year? What would you like to do?"
+        },
+        {
+          "who": "Marta",
+          "es": "Gostava de falar bem português.",
+          "en": "I'd like to speak Portuguese well."
+        },
+        {
+          "who": "Tiago",
+          "es": "Eu também gostava. E tu, Júlia?",
+          "en": "I'd like that too. And you, Júlia?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Quero viajar mais. E gostava de aprender a dançar.",
+          "en": "I want to travel more. And I'd like to learn to dance."
+        },
+        {
+          "who": "Tiago",
+          "es": "Eu também! Gosto muito de música.",
+          "en": "Me too! I really like music."
+        },
+        {
+          "who": "Marta",
+          "es": "Tenho uma ideia. Vamos aprender a dançar?",
+          "en": "I have an idea. Shall we learn to dance?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Boa ideia! Quando?",
+          "en": "Good idea! When?"
+        },
+        {
+          "who": "Marta",
+          "es": "Estás livre no sábado, Tiago?",
+          "en": "Are you free on Saturday, Tiago?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Sim, estou livre. A que horas?",
+          "en": "Yes, I'm free. What time?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Às sete e meia?",
+          "en": "At seven thirty?"
+        },
+        {
+          "who": "Marta",
+          "es": "Combinado! Onde nos encontramos?",
+          "en": "Deal! Where shall we meet?"
+        },
+        {
+          "who": "Tiago",
+          "es": "No café, ao lado da estação.",
+          "en": "At the café, next to the station."
+        },
+        {
+          "who": "Júlia",
+          "es": "Até sábado!",
+          "en": "See you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Marta doing tomorrow?",
+          "options": [
+            "Resting",
+            "Working",
+            "Traveling"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What would Júlia like to learn?",
+          "options": [
+            "To cook",
+            "To dance",
+            "To play soccer"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time will they meet on Saturday?",
+          "options": [
+            "At eight",
+            "At six",
+            "At seven thirty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the café next to the station",
+            "At the hotel",
+            "At the beach"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything, all"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (friendly)"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "novidade",
+      "meaning": "news, something new"
+    },
+    {
+      "word": "que",
+      "meaning": "what, how (in que bom: how nice)"
+    },
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine); o que: what"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); to"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I go, I'm going to (from ir)"
+    },
+    {
+      "word": "vais",
+      "meaning": "you go, you're going to (from ir)"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "viajar",
+      "meaning": "to travel"
+    },
+    {
+      "word": "na",
+      "meaning": "in the, on the (em + a)"
+    },
+    {
+      "word": "no",
+      "meaning": "in the, on the, at the (em + o)"
+    },
+    {
+      "word": "próxima",
+      "meaning": "next (feminine)"
+    },
+    {
+      "word": "próximo",
+      "meaning": "next (masculine)"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "ótimo",
+      "meaning": "great"
+    },
+    {
+      "word": "para",
+      "meaning": "to, for"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "algarve",
+      "meaning": "the Algarve (a region in southern Portugal)"
+    },
+    {
+      "word": "gostava",
+      "meaning": "I would like (from gostar)"
+    },
+    {
+      "word": "gostavas",
+      "meaning": "you would like (from gostar)"
+    },
+    {
+      "word": "gosto",
+      "meaning": "I like (from gostar)"
+    },
+    {
+      "word": "de",
+      "meaning": "of, by, from"
+    },
+    {
+      "word": "ir",
+      "meaning": "to go"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "praia",
+      "meaning": "beach"
+    },
+    {
+      "word": "comboio",
+      "meaning": "train"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "avião",
+      "meaning": "plane"
+    },
+    {
+      "word": "ficar",
+      "meaning": "to stay"
+    },
+    {
+      "word": "num",
+      "meaning": "in a (em + um)"
+    },
+    {
+      "word": "hotel",
+      "meaning": "hotel"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "minha",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "avó",
+      "meaning": "grandmother"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "também",
+      "meaning": "too, also"
+    },
+    {
+      "word": "fazer",
+      "meaning": "to do"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "descansar",
+      "meaning": "to rest"
+    },
+    {
+      "word": "ler",
+      "meaning": "to read"
+    },
+    {
+      "word": "ano",
+      "meaning": "year"
+    },
+    {
+      "word": "falar",
+      "meaning": "to speak"
+    },
+    {
+      "word": "português",
+      "meaning": "Portuguese"
+    },
+    {
+      "word": "quero",
+      "meaning": "I want (from querer)"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "aprender",
+      "meaning": "to learn"
+    },
+    {
+      "word": "dançar",
+      "meaning": "to dance"
+    },
+    {
+      "word": "muito",
+      "meaning": "a lot, very much"
+    },
+    {
+      "word": "música",
+      "meaning": "music"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "quando",
+      "meaning": "when"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours; a que horas: at what time"
+    },
+    {
+      "word": "às",
+      "meaning": "at the (a + as), for times"
+    },
+    {
+      "word": "sete",
+      "meaning": "seven"
+    },
+    {
+      "word": "meia",
+      "meaning": "half (e meia: thirty)"
+    },
+    {
+      "word": "combinado",
+      "meaning": "agreed, deal"
+    },
+    {
+      "word": "nos",
+      "meaning": "each other, ourselves"
+    },
+    {
+      "word": "encontramos",
+      "meaning": "we meet (from encontrar)"
+    },
+    {
+      "word": "café",
+      "meaning": "café, coffee"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o); ao lado da: next to"
+    },
+    {
+      "word": "lado",
+      "meaning": "side"
+    },
+    {
+      "word": "da",
+      "meaning": "of the (de + a)"
+    },
+    {
+      "word": "estação",
+      "meaning": "station"
+    },
+    {
+      "word": "até",
+      "meaning": "until; até sábado: see you Saturday"
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "unit": 3,
+  "stories": [
+    {
+      "title": "The Way to the Station",
+      "intro": "Marta is in the street and asks a man how to get to the station.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Marta",
+          "es": "Boa tarde. Com licença, onde fica a estação?",
+          "en": "Good afternoon. Excuse me, where is the station?"
+        },
+        {
+          "who": "Senhor",
+          "es": "Boa tarde. A estação? Siga em frente.",
+          "en": "Good afternoon. The station? Go straight ahead."
+        },
+        {
+          "who": "Marta",
+          "es": "A estação fica longe?",
+          "en": "Is the station far?"
+        },
+        {
+          "who": "Senhor",
+          "es": "Fica perto. Vire à esquerda.",
+          "en": "It's close. Turn left."
+        },
+        {
+          "who": "Marta",
+          "es": "Vire à esquerda?",
+          "en": "Turn left?"
+        },
+        {
+          "who": "Senhor",
+          "es": "À esquerda. A estação fica ali, à direita.",
+          "en": "Left. The station is there, on the right."
+        },
+        {
+          "who": "Marta",
+          "es": "Bem. Vou a pé.",
+          "en": "Good. I'll walk."
+        },
+        {
+          "who": "Senhor",
+          "es": "Muito bem. Fica muito perto.",
+          "en": "Very good. It's very close."
+        },
+        {
+          "who": "Marta",
+          "es": "Muito obrigada! Adeus.",
+          "en": "Thank you very much! Goodbye."
+        },
+        {
+          "who": "Senhor",
+          "es": "Adeus, boa tarde.",
+          "en": "Goodbye, have a good afternoon."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Marta want to go?",
+          "options": [
+            "The station",
+            "The museum",
+            "The pharmacy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is the station far?",
+          "options": [
+            "Yes, very far",
+            "No, it's close",
+            "It's in Porto"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which way does the man tell her to turn?",
+          "options": [
+            "Right",
+            "Back",
+            "Left"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How will Marta get there?",
+          "options": [
+            "On foot",
+            "By taxi",
+            "By bus"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Coffee Before the Museum",
+      "intro": "Marta meets Tiago at a café before she goes to the museum.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! Tudo bem?",
+          "en": "Hi, Marta! How's it going?"
+        },
+        {
+          "who": "Marta",
+          "es": "Tudo bem, e tu? Como estás?",
+          "en": "All good, and you? How are you?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Bem, obrigado. Um café, por favor.",
+          "en": "Fine, thanks. A coffee, please."
+        },
+        {
+          "who": "Empregada",
+          "es": "Um café. E a senhora?",
+          "en": "A coffee. And for you, ma'am?"
+        },
+        {
+          "who": "Marta",
+          "es": "Queria um chá e um pastel de nata.",
+          "en": "I would like a tea and a custard tart."
+        },
+        {
+          "who": "Empregada",
+          "es": "Um chá e um pastel de nata. Muito bem.",
+          "en": "A tea and a custard tart. Very good."
+        },
+        {
+          "who": "Marta",
+          "es": "Tiago, vou para o museu. Fica longe?",
+          "en": "Tiago, I'm going to the museum. Is it far?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Fica longe. Apanho o autocarro para o museu.",
+          "en": "It's far. I take the bus to the museum."
+        },
+        {
+          "who": "Marta",
+          "es": "Apanho o metro. Onde fica a estação?",
+          "en": "I'll take the metro. Where is the station?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Fica perto. Fica à direita.",
+          "en": "It is near. It is on the right."
+        },
+        {
+          "who": "Empregada",
+          "es": "Aqui tem. São três euros e vinte.",
+          "en": "Here you are. That's three euros twenty."
+        },
+        {
+          "who": "Marta",
+          "es": "Posso pagar com cartão?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "who": "Empregada",
+          "es": "Com cartão? Muito bem.",
+          "en": "By card? Very good."
+        },
+        {
+          "who": "Tiago",
+          "es": "Muito obrigado, Marta!",
+          "en": "Thank you very much, Marta!"
+        },
+        {
+          "who": "Marta",
+          "es": "Adeus, Tiago. Até logo!",
+          "en": "Bye, Tiago. See you later!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Marta order?",
+          "options": [
+            "A coffee",
+            "A tea and a custard tart",
+            "An orange juice"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is Marta going?",
+          "options": [
+            "To the hotel",
+            "To the supermarket",
+            "To the museum"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Marta decide to travel?",
+          "options": [
+            "By metro",
+            "By taxi",
+            "On foot"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Marta pay?",
+          "options": [
+            "In cash",
+            "By card",
+            "Tiago pays"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Senhor",
+      "gender": "m"
+    },
+    {
+      "name": "Empregada",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "boa",
+      "meaning": "good (with tarde: good afternoon)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "com",
+      "meaning": "with; by (com cartão)"
+    },
+    {
+      "word": "licença",
+      "meaning": "permission (com licença: excuse me)"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); to (a pé: on foot)"
+    },
+    {
+      "word": "estação",
+      "meaning": "the station (a estação)"
+    },
+    {
+      "word": "siga",
+      "meaning": "go on, continue (from seguir)"
+    },
+    {
+      "word": "em",
+      "meaning": "in (em frente: straight ahead)"
+    },
+    {
+      "word": "frente",
+      "meaning": "front (em frente: straight ahead)"
+    },
+    {
+      "word": "longe",
+      "meaning": "far"
+    },
+    {
+      "word": "perto",
+      "meaning": "close, near"
+    },
+    {
+      "word": "vire",
+      "meaning": "turn (from virar)"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "esquerda",
+      "meaning": "left"
+    },
+    {
+      "word": "ali",
+      "meaning": "there"
+    },
+    {
+      "word": "direita",
+      "meaning": "right"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, good"
+    },
+    {
+      "word": "vou",
+      "meaning": "I go, I'm going (from ir)"
+    },
+    {
+      "word": "pé",
+      "meaning": "foot (a pé: on foot)"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, very much"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "adeus",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem: all good)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar)"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "café",
+      "meaning": "a coffee (um café)"
+    },
+    {
+      "word": "por",
+      "meaning": "for (por favor: please)"
+    },
+    {
+      "word": "favor",
+      "meaning": "favor (por favor: please)"
+    },
+    {
+      "word": "senhora",
+      "meaning": "lady, ma'am (a senhora: you, polite)"
+    },
+    {
+      "word": "queria",
+      "meaning": "I would like (from querer)"
+    },
+    {
+      "word": "chá",
+      "meaning": "a tea (um chá)"
+    },
+    {
+      "word": "pastel",
+      "meaning": "a pastry (um pastel de nata: a custard tart)"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "nata",
+      "meaning": "cream (pastel de nata: custard tart)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "para",
+      "meaning": "to, for"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "museu",
+      "meaning": "the museum (o museu)"
+    },
+    {
+      "word": "apanho",
+      "meaning": "I take, I catch (from apanhar)"
+    },
+    {
+      "word": "autocarro",
+      "meaning": "the bus (o autocarro)"
+    },
+    {
+      "word": "metro",
+      "meaning": "the metro, subway (o metro)"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "tem",
+      "meaning": "you have (aqui tem: here you are) (from ter)"
+    },
+    {
+      "word": "são",
+      "meaning": "they are; that's (for prices) (from ser)"
+    },
+    {
+      "word": "três",
+      "meaning": "three"
+    },
+    {
+      "word": "euros",
+      "meaning": "euros"
+    },
+    {
+      "word": "vinte",
+      "meaning": "twenty"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can, may I (from poder)"
+    },
+    {
+      "word": "pagar",
+      "meaning": "to pay"
+    },
+    {
+      "word": "cartão",
+      "meaning": "card (o cartão)"
+    },
+    {
+      "word": "até",
+      "meaning": "until (até logo: see you later)"
+    },
+    {
+      "word": "logo",
+      "meaning": "later (até logo: see you later)"
+    }
+  ]
+}

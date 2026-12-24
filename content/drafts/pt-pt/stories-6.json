@@ -1,0 +1,531 @@
+{
+  "unit": 6,
+  "stories": [
+    {
+      "title": "A Reservation for Three Nights",
+      "intro": "Marta arrives at a hotel in the evening and goes to the front desk.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Rui",
+          "es": "Boa noite!",
+          "en": "Good evening!"
+        },
+        {
+          "who": "Marta",
+          "es": "Boa noite, tenho uma reserva.",
+          "en": "Good evening, I have a reservation."
+        },
+        {
+          "who": "Rui",
+          "es": "Como se chama a senhora?",
+          "en": "What is your name, ma'am?"
+        },
+        {
+          "who": "Marta",
+          "es": "O meu nome é Marta Silva.",
+          "en": "My name is Marta Silva."
+        },
+        {
+          "who": "Rui",
+          "es": "Para três noites?",
+          "en": "For three nights?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim. Aqui tem o meu passaporte.",
+          "en": "Yes. Here is my passport."
+        },
+        {
+          "who": "Rui",
+          "es": "Obrigado. Aqui tem a chave do quarto.",
+          "en": "Thank you. Here is the room key."
+        },
+        {
+          "who": "Marta",
+          "es": "O pequeno-almoço está incluído?",
+          "en": "Is breakfast included?"
+        },
+        {
+          "who": "Rui",
+          "es": "Está incluído, sim. É às oito.",
+          "en": "Yes, it's included. It's at eight."
+        },
+        {
+          "who": "Marta",
+          "es": "Onde fica o elevador?",
+          "en": "Where is the elevator?"
+        },
+        {
+          "who": "Rui",
+          "es": "Fica ali, à direita. Boa noite!",
+          "en": "It's over there, on the right. Good night!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many nights is Marta's reservation for?",
+          "options": [
+            "Two nights",
+            "Three nights",
+            "Seven nights"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Marta give Rui?",
+          "options": [
+            "Her passport",
+            "Her card",
+            "Some money"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time is breakfast?",
+          "options": [
+            "At seven",
+            "At noon",
+            "At eight"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the elevator?",
+          "options": [
+            "Over there, on the right",
+            "On the left",
+            "Far away"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "No Hot Water",
+      "intro": "Tiago and Marta arrive at a hotel without a reservation. Later, they come back to the front desk.",
+      "hero": "Tiago",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Boa tarde. Preciso de um quarto.",
+          "en": "Good afternoon. I need a room."
+        },
+        {
+          "who": "Rui",
+          "es": "Um quarto para uma pessoa?",
+          "en": "A room for one person?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Não. Tem um quarto para duas pessoas?",
+          "en": "No. Do you have a room for two people?"
+        },
+        {
+          "who": "Rui",
+          "es": "Temos, sim.",
+          "en": "Yes, we do."
+        },
+        {
+          "who": "Marta",
+          "es": "Quanto custa por noite?",
+          "en": "How much is it per night?"
+        },
+        {
+          "who": "Rui",
+          "es": "São setenta euros por noite.",
+          "en": "It's seventy euros per night."
+        },
+        {
+          "who": "Tiago",
+          "es": "É muito caro! Tem mais barato?",
+          "en": "That's very expensive! Do you have anything cheaper?"
+        },
+        {
+          "who": "Rui",
+          "es": "Não, não temos. O pequeno-almoço está incluído.",
+          "en": "No, we don't. Breakfast is included."
+        },
+        {
+          "who": "Marta",
+          "es": "Está bem. Posso pagar com cartão?",
+          "en": "Okay. Can I pay by card?"
+        },
+        {
+          "who": "Rui",
+          "es": "Sim. Aqui tem a chave do quarto.",
+          "en": "Yes. Here is the room key."
+        },
+        {
+          "who": "Tiago",
+          "es": "Com licença. Tenho um problema no quarto.",
+          "en": "Excuse me. I have a problem in the room."
+        },
+        {
+          "who": "Rui",
+          "es": "Qual é o problema?",
+          "en": "What is the problem?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Não há água quente no duche.",
+          "en": "There's no hot water in the shower."
+        },
+        {
+          "who": "Rui",
+          "es": "Tenho um quarto livre. Aqui tem a chave.",
+          "en": "I have a free room. Here is the key."
+        },
+        {
+          "who": "Marta",
+          "es": "Muito obrigada!",
+          "en": "Thank you very much!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What kind of room do Tiago and Marta want?",
+          "options": [
+            "A room for one person",
+            "A room for two people",
+            "A room for three people"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is the room per night?",
+          "options": [
+            "Twenty euros",
+            "Fifty euros",
+            "Seventy euros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Marta want to pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "She doesn't pay"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the problem in the room?",
+          "options": [
+            "The wi-fi doesn't work",
+            "There is no hot water in the shower",
+            "The air conditioning doesn't work"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Rui",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "boa",
+      "meaning": "good (used in greetings)"
+    },
+    {
+      "word": "noite",
+      "meaning": "night, evening"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "reserva",
+      "meaning": "reservation"
+    },
+    {
+      "word": "como",
+      "meaning": "how, what"
+    },
+    {
+      "word": "se",
+      "meaning": "yourself/himself/herself (reflexive pronoun)"
+    },
+    {
+      "word": "chama",
+      "meaning": "is called, your name is (from chamar-se)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "senhora",
+      "meaning": "madam, ma'am (polite you)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "meu",
+      "meaning": "my (masculine)"
+    },
+    {
+      "word": "nome",
+      "meaning": "name"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "silva",
+      "meaning": "Silva (a surname)"
+    },
+    {
+      "word": "para",
+      "meaning": "for"
+    },
+    {
+      "word": "três",
+      "meaning": "three"
+    },
+    {
+      "word": "noites",
+      "meaning": "nights"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "tem",
+      "meaning": "you have, here is (from ter)"
+    },
+    {
+      "word": "passaporte",
+      "meaning": "passport"
+    },
+    {
+      "word": "obrigado",
+      "meaning": "thank you (said by a man)"
+    },
+    {
+      "word": "chave",
+      "meaning": "key"
+    },
+    {
+      "word": "do",
+      "meaning": "of the (de + o)"
+    },
+    {
+      "word": "quarto",
+      "meaning": "room, bedroom"
+    },
+    {
+      "word": "pequeno-almoço",
+      "meaning": "breakfast"
+    },
+    {
+      "word": "está",
+      "meaning": "is (from estar)"
+    },
+    {
+      "word": "incluído",
+      "meaning": "included"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "oito",
+      "meaning": "eight"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "elevador",
+      "meaning": "elevator"
+    },
+    {
+      "word": "ali",
+      "meaning": "over there"
+    },
+    {
+      "word": "à",
+      "meaning": "to the, on the (a + a)"
+    },
+    {
+      "word": "direita",
+      "meaning": "right"
+    },
+    {
+      "word": "rui",
+      "meaning": "Rui (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "tarde",
+      "meaning": "afternoon"
+    },
+    {
+      "word": "preciso",
+      "meaning": "I need (from precisar)"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "pessoa",
+      "meaning": "person"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "duas",
+      "meaning": "two (feminine)"
+    },
+    {
+      "word": "pessoas",
+      "meaning": "people"
+    },
+    {
+      "word": "temos",
+      "meaning": "we have (from ter)"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "custa",
+      "meaning": "costs (from custar)"
+    },
+    {
+      "word": "por",
+      "meaning": "per"
+    },
+    {
+      "word": "são",
+      "meaning": "it is, they are (from ser)"
+    },
+    {
+      "word": "setenta",
+      "meaning": "seventy"
+    },
+    {
+      "word": "euros",
+      "meaning": "euros"
+    },
+    {
+      "word": "muito",
+      "meaning": "very"
+    },
+    {
+      "word": "caro",
+      "meaning": "expensive"
+    },
+    {
+      "word": "mais",
+      "meaning": "more"
+    },
+    {
+      "word": "barato",
+      "meaning": "cheap"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, okay (in está bem)"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from poder)"
+    },
+    {
+      "word": "pagar",
+      "meaning": "to pay"
+    },
+    {
+      "word": "com",
+      "meaning": "with, by"
+    },
+    {
+      "word": "cartão",
+      "meaning": "card"
+    },
+    {
+      "word": "problema",
+      "meaning": "problem"
+    },
+    {
+      "word": "no",
+      "meaning": "in the (em + o)"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "há",
+      "meaning": "there is (from haver)"
+    },
+    {
+      "word": "água",
+      "meaning": "water"
+    },
+    {
+      "word": "quente",
+      "meaning": "hot"
+    },
+    {
+      "word": "duche",
+      "meaning": "shower"
+    },
+    {
+      "word": "livre",
+      "meaning": "free, available"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "licença",
+      "meaning": "permission; com licença = excuse me"
+    }
+  ]
+}

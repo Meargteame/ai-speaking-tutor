@@ -1,0 +1,505 @@
+{
+  "unit": 11,
+  "stories": [
+    {
+      "title": "A Very Early Saturday",
+      "intro": "Tiago meets Marta in the morning and she looks tired.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Bom dia, Marta! Como estás?",
+          "en": "Good morning, Marta! How are you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Bem, obrigada. Estou cansada, Tiago.",
+          "en": "Fine, thanks. I'm tired, Tiago."
+        },
+        {
+          "who": "Tiago",
+          "es": "A que horas acordas?",
+          "en": "What time do you wake up?"
+        },
+        {
+          "who": "Marta",
+          "es": "Acordo às sete todos os dias.",
+          "en": "I wake up at seven every day."
+        },
+        {
+          "who": "Tiago",
+          "es": "E depois?",
+          "en": "And then?"
+        },
+        {
+          "who": "Marta",
+          "es": "Levanto-me, tomo duche e visto-me.",
+          "en": "I get up, take a shower and get dressed."
+        },
+        {
+          "who": "Tiago",
+          "es": "E à noite?",
+          "en": "And in the evening?"
+        },
+        {
+          "who": "Marta",
+          "es": "À noite janto e vejo televisão. Deito-me às onze.",
+          "en": "In the evening I have dinner and watch TV. I go to bed at eleven."
+        },
+        {
+          "who": "Tiago",
+          "es": "Hoje é sábado, Marta!",
+          "en": "Today is Saturday, Marta!"
+        },
+        {
+          "who": "Marta",
+          "es": "Hoje é sábado? Vamos tomar um café?",
+          "en": "Today is Saturday? Shall we go for a coffee?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Boa ideia!",
+          "en": "Good idea!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time does Marta wake up?",
+          "options": [
+            "At seven",
+            "At eleven",
+            "At six"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Marta do in the evening?",
+          "options": [
+            "She goes to the gym",
+            "She has dinner and watches TV",
+            "She works"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Marta feel?",
+          "options": [
+            "Happy",
+            "Hungry",
+            "Tired"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What day is it?",
+          "options": [
+            "Saturday",
+            "Monday",
+            "Wednesday"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Gym Date",
+      "intro": "Marta wants to see her friend Júlia and asks about her day.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Júlia",
+          "es": "Olá, Marta! Tudo bem?",
+          "en": "Hi, Marta! How's it going?"
+        },
+        {
+          "who": "Marta",
+          "es": "Tudo bem, e tu? Estás livre amanhã?",
+          "en": "Good, and you? Are you free tomorrow?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Amanhã não posso. Vou trabalhar.",
+          "en": "I can't tomorrow. I'm going to work."
+        },
+        {
+          "who": "Marta",
+          "es": "O que fazes depois do trabalho?",
+          "en": "What do you do after work?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Acabo às cinco. Depois vou ao ginásio.",
+          "en": "I finish at five. Then I go to the gym."
+        },
+        {
+          "who": "Marta",
+          "es": "Todos os dias?",
+          "en": "Every day?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Não, às vezes. E tu?",
+          "en": "No, sometimes. And you?"
+        },
+        {
+          "who": "Marta",
+          "es": "Nunca vou ao ginásio. Chego a casa às seis.",
+          "en": "I never go to the gym. I get home at six."
+        },
+        {
+          "who": "Júlia",
+          "es": "E depois?",
+          "en": "And then?"
+        },
+        {
+          "who": "Marta",
+          "es": "À noite janto e vejo televisão.",
+          "en": "In the evening I have dinner and watch TV."
+        },
+        {
+          "who": "Júlia",
+          "es": "Vamos ao ginásio amanhã? Às seis?",
+          "en": "Shall we go to the gym tomorrow? At six?"
+        },
+        {
+          "who": "Marta",
+          "es": "Às seis, combinado! Até amanhã.",
+          "en": "At six, it's a deal! See you tomorrow."
+        },
+        {
+          "who": "Júlia",
+          "es": "Até amanhã, Marta!",
+          "en": "See you tomorrow, Marta!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why can't Júlia meet during the day tomorrow?",
+          "options": [
+            "She is going to work",
+            "She is tired",
+            "She is on vacation"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time does Júlia finish work?",
+          "options": [
+            "At eight",
+            "At five",
+            "At seven"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How often does Marta go to the gym?",
+          "options": [
+            "Always",
+            "Sometimes",
+            "Never"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will they go to the gym together?",
+          "options": [
+            "Today at five",
+            "Tomorrow at six",
+            "On Saturday at seven"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "dia",
+      "meaning": "day (bom dia = good morning)"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (from estar, tu form)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "cansada",
+      "meaning": "tired (feminine)"
+    },
+    {
+      "word": "a",
+      "meaning": "at / to (a que horas = at what time; a casa = home)"
+    },
+    {
+      "word": "que",
+      "meaning": "what"
+    },
+    {
+      "word": "horas",
+      "meaning": "hours, o'clock (a que horas = what time)"
+    },
+    {
+      "word": "acordas",
+      "meaning": "you wake up (from acordar)"
+    },
+    {
+      "word": "acordo",
+      "meaning": "I wake up (from acordar)"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "sete",
+      "meaning": "seven"
+    },
+    {
+      "word": "todos",
+      "meaning": "all, every"
+    },
+    {
+      "word": "os",
+      "meaning": "the (masculine plural)"
+    },
+    {
+      "word": "dias",
+      "meaning": "days"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "depois",
+      "meaning": "then, after"
+    },
+    {
+      "word": "levanto-me",
+      "meaning": "I get up (from levantar-se)"
+    },
+    {
+      "word": "tomo",
+      "meaning": "I take, I have (from tomar)"
+    },
+    {
+      "word": "duche",
+      "meaning": "shower"
+    },
+    {
+      "word": "visto-me",
+      "meaning": "I get dressed (from vestir-se)"
+    },
+    {
+      "word": "à",
+      "meaning": "in the, at the (à noite = in the evening)"
+    },
+    {
+      "word": "noite",
+      "meaning": "night, evening"
+    },
+    {
+      "word": "janto",
+      "meaning": "I have dinner (from jantar)"
+    },
+    {
+      "word": "vejo",
+      "meaning": "I watch, I see (from ver)"
+    },
+    {
+      "word": "televisão",
+      "meaning": "television, TV"
+    },
+    {
+      "word": "deito-me",
+      "meaning": "I go to bed (from deitar-se)"
+    },
+    {
+      "word": "onze",
+      "meaning": "eleven"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "trabalho",
+      "meaning": "I work (from trabalhar); work (noun)"
+    },
+    {
+      "word": "ao",
+      "meaning": "on the, to the (a + o)"
+    },
+    {
+      "word": "fim",
+      "meaning": "end (fim de semana = weekend)"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "semana",
+      "meaning": "week"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "é",
+      "meaning": "is (from ser)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have, to take"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea"
+    },
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything (tudo bem = how's it going / all good)"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "livre",
+      "meaning": "free"
+    },
+    {
+      "word": "amanhã",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from poder)"
+    },
+    {
+      "word": "vou",
+      "meaning": "I go, I'm going (from ir)"
+    },
+    {
+      "word": "trabalhar",
+      "meaning": "to work"
+    },
+    {
+      "word": "o",
+      "meaning": "the; o que = what"
+    },
+    {
+      "word": "fazes",
+      "meaning": "you do (from fazer)"
+    },
+    {
+      "word": "do",
+      "meaning": "of the, after the (de + o)"
+    },
+    {
+      "word": "acabo",
+      "meaning": "I finish (from acabar)"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "ginásio",
+      "meaning": "gym"
+    },
+    {
+      "word": "vezes",
+      "meaning": "times (às vezes = sometimes)"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "chego",
+      "meaning": "I arrive, I get (from chegar)"
+    },
+    {
+      "word": "casa",
+      "meaning": "house, home"
+    },
+    {
+      "word": "seis",
+      "meaning": "six"
+    },
+    {
+      "word": "combinado",
+      "meaning": "agreed, it's a deal"
+    },
+    {
+      "word": "até",
+      "meaning": "until (até amanhã = see you tomorrow)"
+    }
+  ]
+}

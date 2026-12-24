@@ -1,0 +1,521 @@
+{
+  "unit": 20,
+  "stories": [
+    {
+      "title": "A Bad Trip to Italy",
+      "intro": "Tiago meets Marta after her vacation and asks how it went.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! Como foi a viagem?",
+          "en": "Hi, Marta! How was the trip?"
+        },
+        {
+          "who": "Marta",
+          "es": "Olá, Tiago! Não foi muito bom.",
+          "en": "Hi, Tiago! It wasn't very good."
+        },
+        {
+          "who": "Tiago",
+          "es": "Para onde viajaste?",
+          "en": "Where did you travel to?"
+        },
+        {
+          "who": "Marta",
+          "es": "Viajei para Itália. O voo atrasou-se.",
+          "en": "I traveled to Italy. The flight was delayed."
+        },
+        {
+          "who": "Tiago",
+          "es": "E depois?",
+          "en": "And then?"
+        },
+        {
+          "who": "Marta",
+          "es": "Perdi a mala no primeiro dia.",
+          "en": "I lost my suitcase on the first day."
+        },
+        {
+          "who": "Tiago",
+          "es": "E o hotel? Como foi?",
+          "en": "And the hotel? How was it?"
+        },
+        {
+          "who": "Marta",
+          "es": "O ar condicionado não funcionou. E choveu o tempo todo.",
+          "en": "The air conditioning didn't work. And it rained the whole time."
+        },
+        {
+          "who": "Tiago",
+          "es": "Correu tudo mal! Vamos tomar um café?",
+          "en": "Everything went wrong! Shall we go for a coffee?"
+        },
+        {
+          "who": "Marta",
+          "es": "Boa ideia! Estou com sede.",
+          "en": "Good idea! I'm thirsty."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Marta travel?",
+          "options": [
+            "To Italy",
+            "To Porto",
+            "To the Algarve"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What happened to her flight?",
+          "options": [
+            "It was canceled",
+            "It was delayed",
+            "It left early"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What didn't work at the hotel?",
+          "options": [
+            "The shower",
+            "The wi-fi",
+            "The air conditioning"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they decide to do at the end?",
+          "options": [
+            "Go for a coffee",
+            "Go to the movies",
+            "Go to the beach"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Weekend in Porto",
+      "intro": "Júlia asks Marta and Tiago about their weekend trip to Porto.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Júlia",
+          "es": "Olá, Marta! Como foi o fim de semana?",
+          "en": "Hi, Marta! How was the weekend?"
+        },
+        {
+          "who": "Marta",
+          "es": "Olá, Júlia! Fomos ao Porto, eu e o Tiago.",
+          "en": "Hi, Júlia! We went to Porto, Tiago and I."
+        },
+        {
+          "who": "Júlia",
+          "es": "Que bom! Como foi a viagem?",
+          "en": "How nice! How was the trip?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Primeiro, perdi o comboio!",
+          "en": "First, I missed the train!"
+        },
+        {
+          "who": "Júlia",
+          "es": "E depois?",
+          "en": "And then?"
+        },
+        {
+          "who": "Tiago",
+          "es": "Fui de avião, e o voo atrasou-se.",
+          "en": "I went by plane, and the flight was delayed."
+        },
+        {
+          "who": "Marta",
+          "es": "E no primeiro dia choveu o tempo todo.",
+          "en": "And on the first day it rained the whole time."
+        },
+        {
+          "who": "Júlia",
+          "es": "Correu tudo mal?",
+          "en": "Did everything go wrong?"
+        },
+        {
+          "who": "Marta",
+          "es": "Não! No domingo fomos à praia.",
+          "en": "No! On Sunday we went to the beach."
+        },
+        {
+          "who": "Tiago",
+          "es": "Visitámos museus e comi muito.",
+          "en": "We visited museums and I ate a lot."
+        },
+        {
+          "who": "Marta",
+          "es": "Tirámos muitas fotografias. Foi uma viagem inesquecível.",
+          "en": "We took lots of photos. It was an unforgettable trip."
+        },
+        {
+          "who": "Júlia",
+          "es": "Que ótimo! Nunca fui ao Porto.",
+          "en": "How great! I've never been to Porto."
+        },
+        {
+          "who": "Tiago",
+          "es": "No próximo mês, vamos?",
+          "en": "Next month, shall we go?"
+        },
+        {
+          "who": "Júlia",
+          "es": "Sim, quero! Boa ideia.",
+          "en": "Yes, I'd love to! Good idea."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Marta and Tiago go?",
+          "options": [
+            "To Lisbon",
+            "To Porto",
+            "To Italy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What happened to Tiago first?",
+          "options": [
+            "He missed the train",
+            "He lost his suitcase",
+            "He got sick"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did they do on Sunday?",
+          "options": [
+            "They stayed at the hotel",
+            "They went to the movies",
+            "They went to the beach"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Tiago suggest at the end?",
+          "options": [
+            "Staying home next weekend",
+            "Going to Porto next month",
+            "Going to Italy tomorrow"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Júlia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "júlia",
+      "meaning": "Júlia (a name)"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "foi",
+      "meaning": "was, went (from ser / ir)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "viagem",
+      "meaning": "trip (a viagem)"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "muito",
+      "meaning": "very"
+    },
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "para",
+      "meaning": "to, for"
+    },
+    {
+      "word": "onde",
+      "meaning": "where"
+    },
+    {
+      "word": "viajaste",
+      "meaning": "you traveled (from viajar)"
+    },
+    {
+      "word": "viajei",
+      "meaning": "I traveled (from viajar)"
+    },
+    {
+      "word": "itália",
+      "meaning": "Italy"
+    },
+    {
+      "word": "voo",
+      "meaning": "flight (o voo)"
+    },
+    {
+      "word": "atrasou-se",
+      "meaning": "was delayed (from atrasar-se)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "depois",
+      "meaning": "then, afterwards"
+    },
+    {
+      "word": "perdi",
+      "meaning": "I lost, I missed (from perder)"
+    },
+    {
+      "word": "mala",
+      "meaning": "suitcase (a mala)"
+    },
+    {
+      "word": "no",
+      "meaning": "on the, in the (em + o)"
+    },
+    {
+      "word": "primeiro",
+      "meaning": "first"
+    },
+    {
+      "word": "dia",
+      "meaning": "day (o dia)"
+    },
+    {
+      "word": "hotel",
+      "meaning": "hotel (o hotel)"
+    },
+    {
+      "word": "ar",
+      "meaning": "air (o ar)"
+    },
+    {
+      "word": "condicionado",
+      "meaning": "conditioned (o ar condicionado = air conditioning)"
+    },
+    {
+      "word": "funcionou",
+      "meaning": "worked (from funcionar)"
+    },
+    {
+      "word": "choveu",
+      "meaning": "it rained (from chover)"
+    },
+    {
+      "word": "tempo",
+      "meaning": "time (o tempo)"
+    },
+    {
+      "word": "todo",
+      "meaning": "whole, all"
+    },
+    {
+      "word": "correu",
+      "meaning": "went (from correr; correu mal = went wrong)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything"
+    },
+    {
+      "word": "mal",
+      "meaning": "badly, wrong"
+    },
+    {
+      "word": "vamos",
+      "meaning": "let's, shall we (from ir)"
+    },
+    {
+      "word": "tomar",
+      "meaning": "to have (a drink)"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "café",
+      "meaning": "coffee (o café)"
+    },
+    {
+      "word": "boa",
+      "meaning": "good (feminine)"
+    },
+    {
+      "word": "ideia",
+      "meaning": "idea (a ideia)"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "com",
+      "meaning": "with"
+    },
+    {
+      "word": "sede",
+      "meaning": "thirst (estou com sede = I'm thirsty)"
+    },
+    {
+      "word": "fim",
+      "meaning": "end (o fim de semana = the weekend)"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "semana",
+      "meaning": "week (a semana)"
+    },
+    {
+      "word": "fomos",
+      "meaning": "we went (from ir)"
+    },
+    {
+      "word": "ao",
+      "meaning": "to the (a + o)"
+    },
+    {
+      "word": "porto",
+      "meaning": "Porto (a city)"
+    },
+    {
+      "word": "eu",
+      "meaning": "I"
+    },
+    {
+      "word": "que",
+      "meaning": "how (in exclamations)"
+    },
+    {
+      "word": "comboio",
+      "meaning": "train (o comboio)"
+    },
+    {
+      "word": "fui",
+      "meaning": "I went (from ir)"
+    },
+    {
+      "word": "avião",
+      "meaning": "plane (o avião)"
+    },
+    {
+      "word": "sábado",
+      "meaning": "Saturday (o sábado)"
+    },
+    {
+      "word": "à",
+      "meaning": "to the (a + a)"
+    },
+    {
+      "word": "praia",
+      "meaning": "beach (a praia)"
+    },
+    {
+      "word": "visitámos",
+      "meaning": "we visited (from visitar)"
+    },
+    {
+      "word": "museus",
+      "meaning": "museums (os museus)"
+    },
+    {
+      "word": "comi",
+      "meaning": "I ate (from comer)"
+    },
+    {
+      "word": "tirámos",
+      "meaning": "we took (from tirar)"
+    },
+    {
+      "word": "muitas",
+      "meaning": "many, lots of (feminine)"
+    },
+    {
+      "word": "fotografias",
+      "meaning": "photos (as fotografias)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "inesquecível",
+      "meaning": "unforgettable"
+    },
+    {
+      "word": "ótimo",
+      "meaning": "great"
+    },
+    {
+      "word": "nunca",
+      "meaning": "never"
+    },
+    {
+      "word": "próximo",
+      "meaning": "next"
+    },
+    {
+      "word": "mês",
+      "meaning": "month (o mês)"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "quero",
+      "meaning": "I want (from querer)"
+    },
+    {
+      "word": "domingo",
+      "meaning": "Sunday"
+    }
+  ]
+}

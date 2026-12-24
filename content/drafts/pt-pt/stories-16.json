@@ -1,0 +1,527 @@
+{
+  "unit": 16,
+  "stories": [
+    {
+      "title": "At the Pharmacy",
+      "intro": "Marta has a headache and goes into a pharmacy in Lisbon.",
+      "hero": "Marta",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Farmacêutico",
+          "es": "Bom dia. Como está a senhora?",
+          "en": "Good morning. How are you, ma'am?"
+        },
+        {
+          "who": "Marta",
+          "es": "Não me sinto bem. Dói-me a cabeça.",
+          "en": "I don't feel well. My head hurts."
+        },
+        {
+          "who": "Farmacêutico",
+          "es": "Desde quando? Está com febre?",
+          "en": "Since when? Do you have a fever?"
+        },
+        {
+          "who": "Marta",
+          "es": "Estou doente desde ontem. Não tenho febre.",
+          "en": "I've been sick since yesterday. I don't have a fever."
+        },
+        {
+          "who": "Marta",
+          "es": "Tem algo para dores de cabeça?",
+          "en": "Do you have something for headaches?"
+        },
+        {
+          "who": "Farmacêutico",
+          "es": "Temos, sim. Aqui tem o medicamento.",
+          "en": "Yes, we do. Here is the medicine."
+        },
+        {
+          "who": "Marta",
+          "es": "Preciso de receita?",
+          "en": "Do I need a prescription?"
+        },
+        {
+          "who": "Farmacêutico",
+          "es": "Não. Um comprimido três vezes por dia.",
+          "en": "No. One pill three times a day."
+        },
+        {
+          "who": "Marta",
+          "es": "Quanto custa?",
+          "en": "How much is it?"
+        },
+        {
+          "who": "Farmacêutico",
+          "es": "São cinco euros.",
+          "en": "That's five euros."
+        },
+        {
+          "who": "Marta",
+          "es": "Pago com cartão. Muito obrigada.",
+          "en": "I'll pay by card. Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What hurts Marta?",
+          "options": [
+            "Her head",
+            "Her leg",
+            "Her arm"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Since when has Marta been sick?",
+          "options": [
+            "Since Monday",
+            "Since yesterday",
+            "Since Saturday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How often should she take a pill?",
+          "options": [
+            "Once a day",
+            "Twice a day",
+            "Three times a day"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Marta pay?",
+          "options": [
+            "In cash",
+            "By card",
+            "She doesn't pay"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Cough and a Fever",
+      "intro": "Marta meets Tiago while she is feeling sick, then sees a doctor.",
+      "hero": "Marta",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! Tudo bem?",
+          "en": "Hi, Marta! How's it going?"
+        },
+        {
+          "who": "Marta",
+          "es": "Não, não me sinto bem.",
+          "en": "No, I don't feel well."
+        },
+        {
+          "who": "Tiago",
+          "es": "Estás com febre?",
+          "en": "Do you have a fever?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sim. Tenho uma consulta às dez.",
+          "en": "Yes. I have an appointment at ten."
+        },
+        {
+          "who": "Tiago",
+          "es": "Fica longe?",
+          "en": "Is it far?"
+        },
+        {
+          "who": "Marta",
+          "es": "Não, fica perto. Vou a pé.",
+          "en": "No, it's close. I'm walking."
+        },
+        {
+          "who": "Médica",
+          "es": "Bom dia. Como se chama a senhora?",
+          "en": "Good morning. What's your name, ma'am?"
+        },
+        {
+          "who": "Marta",
+          "es": "Chamo-me Marta Silva.",
+          "en": "My name is Marta Silva."
+        },
+        {
+          "who": "Médica",
+          "es": "Desde quando está doente?",
+          "en": "Since when have you been sick?"
+        },
+        {
+          "who": "Marta",
+          "es": "Desde segunda-feira. Estou com tosse e febre.",
+          "en": "Since Monday. I have a cough and a fever."
+        },
+        {
+          "who": "Médica",
+          "es": "Está constipada. Aqui tem a receita.",
+          "en": "You have a cold. Here is the prescription."
+        },
+        {
+          "who": "Marta",
+          "es": "Quantas vezes por dia?",
+          "en": "How many times a day?"
+        },
+        {
+          "who": "Médica",
+          "es": "Um comprimido três vezes por dia.",
+          "en": "One pill three times a day."
+        },
+        {
+          "who": "Tiago",
+          "es": "Olá, Marta! Como estás hoje?",
+          "en": "Hi, Marta! How are you today?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sinto-me melhor, obrigada!",
+          "en": "I feel better, thanks!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time is Marta's appointment?",
+          "options": [
+            "At eight",
+            "At seven",
+            "At ten"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Marta get to the doctor's?",
+          "options": [
+            "By taxi",
+            "On foot",
+            "By bus"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does the doctor say Marta has?",
+          "options": [
+            "A cold",
+            "A broken arm",
+            "Nothing at all"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Marta feel at the end?",
+          "options": [
+            "Worse",
+            "Better",
+            "Very tired"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Farmacêutico",
+      "gender": "m"
+    },
+    {
+      "name": "Médica",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "bom",
+      "meaning": "good"
+    },
+    {
+      "word": "dia",
+      "meaning": "day; bom dia = good morning"
+    },
+    {
+      "word": "como",
+      "meaning": "how"
+    },
+    {
+      "word": "está",
+      "meaning": "is, are (from estar)"
+    },
+    {
+      "word": "a",
+      "meaning": "the (feminine); a pé = on foot"
+    },
+    {
+      "word": "senhora",
+      "meaning": "lady; a senhora = you (polite, to a woman)"
+    },
+    {
+      "word": "não",
+      "meaning": "no, not"
+    },
+    {
+      "word": "me",
+      "meaning": "myself, me"
+    },
+    {
+      "word": "sinto",
+      "meaning": "I feel (from sentir)"
+    },
+    {
+      "word": "bem",
+      "meaning": "well"
+    },
+    {
+      "word": "dói-me",
+      "meaning": "it hurts me, my ... hurts (from doer)"
+    },
+    {
+      "word": "cabeça",
+      "meaning": "head"
+    },
+    {
+      "word": "desde",
+      "meaning": "since"
+    },
+    {
+      "word": "quando",
+      "meaning": "when"
+    },
+    {
+      "word": "com",
+      "meaning": "with; com cartão = by card"
+    },
+    {
+      "word": "febre",
+      "meaning": "fever"
+    },
+    {
+      "word": "estou",
+      "meaning": "I am (from estar)"
+    },
+    {
+      "word": "doente",
+      "meaning": "sick"
+    },
+    {
+      "word": "ontem",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "tenho",
+      "meaning": "I have (from ter)"
+    },
+    {
+      "word": "tem",
+      "meaning": "do you have, have (polite, from ter); aqui tem = here is"
+    },
+    {
+      "word": "algo",
+      "meaning": "something"
+    },
+    {
+      "word": "para",
+      "meaning": "for"
+    },
+    {
+      "word": "dores",
+      "meaning": "pains, aches"
+    },
+    {
+      "word": "de",
+      "meaning": "of"
+    },
+    {
+      "word": "temos",
+      "meaning": "we have (from ter)"
+    },
+    {
+      "word": "sim",
+      "meaning": "yes"
+    },
+    {
+      "word": "aqui",
+      "meaning": "here"
+    },
+    {
+      "word": "o",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "medicamento",
+      "meaning": "medicine"
+    },
+    {
+      "word": "preciso",
+      "meaning": "I need (from precisar)"
+    },
+    {
+      "word": "receita",
+      "meaning": "prescription"
+    },
+    {
+      "word": "um",
+      "meaning": "a, one (masculine)"
+    },
+    {
+      "word": "comprimido",
+      "meaning": "pill, tablet"
+    },
+    {
+      "word": "três",
+      "meaning": "three"
+    },
+    {
+      "word": "vezes",
+      "meaning": "times"
+    },
+    {
+      "word": "por",
+      "meaning": "per, a"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "custa",
+      "meaning": "costs (from custar)"
+    },
+    {
+      "word": "são",
+      "meaning": "they are; that's (for prices, from ser)"
+    },
+    {
+      "word": "cinco",
+      "meaning": "five"
+    },
+    {
+      "word": "euros",
+      "meaning": "euros"
+    },
+    {
+      "word": "pago",
+      "meaning": "I pay (from pagar)"
+    },
+    {
+      "word": "cartão",
+      "meaning": "card"
+    },
+    {
+      "word": "muito",
+      "meaning": "very, very much"
+    },
+    {
+      "word": "obrigada",
+      "meaning": "thank you (said by a woman)"
+    },
+    {
+      "word": "olá",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "marta",
+      "meaning": "Marta (a name)"
+    },
+    {
+      "word": "tudo",
+      "meaning": "everything; tudo bem? = how's it going?"
+    },
+    {
+      "word": "estás",
+      "meaning": "you are (informal, from estar)"
+    },
+    {
+      "word": "uma",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "consulta",
+      "meaning": "doctor's appointment"
+    },
+    {
+      "word": "às",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "dez",
+      "meaning": "ten"
+    },
+    {
+      "word": "fica",
+      "meaning": "is (located) (from ficar)"
+    },
+    {
+      "word": "longe",
+      "meaning": "far"
+    },
+    {
+      "word": "perto",
+      "meaning": "close, near"
+    },
+    {
+      "word": "vou",
+      "meaning": "I go (from ir)"
+    },
+    {
+      "word": "pé",
+      "meaning": "foot; a pé = on foot"
+    },
+    {
+      "word": "se",
+      "meaning": "yourself (polite); se chama = are called"
+    },
+    {
+      "word": "chama",
+      "meaning": "is called (from chamar-se)"
+    },
+    {
+      "word": "chamo-me",
+      "meaning": "my name is (from chamar-se)"
+    },
+    {
+      "word": "silva",
+      "meaning": "Silva (a name)"
+    },
+    {
+      "word": "segunda-feira",
+      "meaning": "Monday"
+    },
+    {
+      "word": "tosse",
+      "meaning": "cough"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "constipada",
+      "meaning": "with a cold (woman)"
+    },
+    {
+      "word": "quantas",
+      "meaning": "how many (feminine)"
+    },
+    {
+      "word": "tiago",
+      "meaning": "Tiago (a name)"
+    },
+    {
+      "word": "hoje",
+      "meaning": "today"
+    },
+    {
+      "word": "sinto-me",
+      "meaning": "I feel (from sentir-se)"
+    },
+    {
+      "word": "melhor",
+      "meaning": "better"
+    }
+  ]
+}
