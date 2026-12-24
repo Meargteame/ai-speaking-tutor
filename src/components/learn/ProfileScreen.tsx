@@ -29,7 +29,7 @@ export function ProfileScreen() {
   ];
   return (
     <StagePage current="profile" stage={
-      <Stage tint="var(--tint-blue)" art="maya-happy">
+      <Stage art="maya-happy">
         <h1 className={cx("font-display leading-[0.95] tracking-[-0.03em] break-words", (name ?? "").length > 9 ? "text-3xl lg:text-5xl" : "text-5xl lg:text-8xl short:lg:text-7xl")}>{name ?? "Guest"}</h1>
         <p className="mt-2 lg:mt-4 lg:text-xl">Learning {course.language}, {course.level} beginner</p>
         <p className="lg:text-xl">Goal: {goalName}, {today.goal} minutes a day</p>

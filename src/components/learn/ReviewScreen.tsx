@@ -55,7 +55,7 @@ export function ReviewScreen() {
 
   return (
     <StagePage current="review" fill={inSession} stage={
-      <Stage tint="var(--tint-yellow)" art={inSession ? "momo-cards" : caughtUp ? "momo-trophy" : "momo-ready"}>
+      <Stage art={inSession ? "momo-cards" : caughtUp ? "momo-trophy" : "momo-ready"}>
         {inSession && <p className="font-display text-5xl leading-none tracking-[-0.03em] lg:mb-2 lg:text-[7.5rem] short:lg:text-8xl"><span className="sr-only">Phrase </span>{i + 1}<span aria-hidden="true">/</span><span className="sr-only"> of </span>{deck.length}</p>}
         <StageTitle title="Daily review" note={inSession ? "Say each phrase out loud." : <span className="hidden lg:inline">{note}</span>} />
       </Stage>

@@ -39,20 +39,20 @@ const Choice = ({ on, onClick, title, sub, icon }: { on: boolean; onClick: () =>
   </button>
 );
 
-const perks: { icon: ClayIconName; title: string; sub: string; bg: string }[] = [
-  { icon: "mic", title: "Speak from day one", sub: "Real phrases you can use today, out loud", bg: "var(--tint-pink)" },
-  { icon: "headphones", title: "Hear it, say it, fix it", sub: "Kind feedback after every try", bg: "var(--tint-lilac)" },
-  { icon: "flame", title: "A few minutes a day", sub: "Build a streak and watch it grow", bg: "var(--tint-peach)" },
+const perks: { icon: ClayIconName; title: string; sub: string }[] = [
+  { icon: "mic", title: "Speak from day one", sub: "Real phrases you can use today, out loud" },
+  { icon: "headphones", title: "Hear it, say it, fix it", sub: "Kind feedback after every try" },
+  { icon: "flame", title: "A few minutes a day", sub: "Build a streak and watch it grow" },
 ];
 
-/** The colored side at each step: the question, and Maya with something to say about it. `language` is the course's: "Spanish". */
-const stageFor = (language: string): Record<Step, { bg: string; mood: CastMood; title: string; say: string }> => ({
-  welcome: { bg: "var(--tint-blue)", mood: "talk", title: "Learn to speak, out loud.", say: "Hi, I’m Maya! I’ll be your speaking buddy. Ready to talk?" },
-  language: { bg: "var(--tint-green)", mood: "happy", title: "Which language do you want to learn?", say: "You can switch later from the course page." },
-  goal: { bg: "var(--tint-peach)", mood: "think", title: `What do you want ${language} for?`, say: "Tell me and I’ll pick the best situations for you." },
-  mic: { bg: "var(--tint-pink)", mood: "listen", title: "Check your microphone", say: `Say hello in ${language}, so I know I can hear you.` },
-  habit: { bg: "var(--tint-yellow)", mood: "happy", title: "Set a daily habit", say: "Tiny steps win. A few minutes a day adds up fast." },
-  install: { bg: "var(--tint-blue)", mood: "cheer", title: "Add the app to your home screen", say: "You’re all set! Keep me there and your daily lesson is one tap away." },
+/** The side panel at each step: the question, and Maya with something to say about it. `language` is the course's: "Spanish". */
+const stageFor = (language: string): Record<Step, { mood: CastMood; title: string; say: string }> => ({
+  welcome: { mood: "talk", title: "Learn to speak, out loud.", say: "Hi, I’m Maya! I’ll be your speaking buddy. Ready to talk?" },
+  language: { mood: "happy", title: "Which language do you want to learn?", say: "You can switch later from the course page." },
+  goal: { mood: "think", title: `What do you want ${language} for?`, say: "Tell me and I’ll pick the best situations for you." },
+  mic: { mood: "listen", title: "Check your microphone", say: `Say hello in ${language}, so I know I can hear you.` },
+  habit: { mood: "happy", title: "Set a daily habit", say: "Tiny steps win. A few minutes a day adds up fast." },
+  install: { mood: "cheer", title: "Add the app to your home screen", say: "You’re all set! Keep me there and your daily lesson is one tap away." },
 });
 
 /** About 2 minutes: language, goal, mic check, daily habit, install. Everyone starts at Unit 1 in V1. */
@@ -76,8 +76,8 @@ export function OnboardingFlow() {
 
   return (
     <div className="flex h-dvh flex-col overflow-hidden lg:flex-row">
-      <aside className="relative flex shrink-0 items-end gap-3 px-5 pt-16 lg:h-full lg:w-[42%] lg:flex-col lg:items-stretch lg:justify-between lg:gap-5 lg:px-12 lg:pt-24 short:lg:pt-20" style={{ background: st.bg }}>
-        <Link href={hasCourse ? "/course" : "/"} aria-label="Leave set-up" className="absolute top-4 left-4 grid size-11 place-items-center rounded-full bg-surface text-ink-muted transition-colors duration-fast hover:text-ink lg:top-8 lg:left-12 short:lg:top-6">
+      <aside className="relative flex shrink-0 items-end gap-3 border-b-2 border-line bg-bg px-5 pt-16 lg:border-r-2 lg:border-b-0 lg:h-full lg:w-[42%] lg:flex-col lg:items-stretch lg:justify-between lg:gap-5 lg:px-12 lg:pt-24 short:lg:pt-20">
+        <Link href={hasCourse ? "/course" : "/"} aria-label="Leave set-up" className="absolute top-4 left-4 grid size-11 place-items-center rounded-full bg-surface-2 text-ink-muted transition-colors duration-fast hover:text-ink lg:top-8 lg:left-12 short:lg:top-6">
           <Icon name="close" size={20} />
         </Link>
         <div className="min-w-0 flex-1 self-center pb-4 lg:flex-none lg:self-auto lg:pb-0" aria-live="polite"><StageTitle title={st.title} note={st.say} /></div>

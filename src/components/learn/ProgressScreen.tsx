@@ -47,7 +47,7 @@ export function ProgressScreen() {
   const praise = streakOn && p.streak > 1 ? `${p.streak} days in a row. ` : today.practisedToday ? "You practiced today. " : "";
   return (
     <StagePage current="progress" stage={
-      <Stage tint="var(--tint-peach)" art={p.streak > 0 ? "sunny-cheer" : "sunny-progress"}>
+      <Stage art={p.streak > 0 ? "sunny-cheer" : "sunny-progress"}>
         <h1 className="font-display">
           <span className="block text-6xl leading-[0.95] tracking-[-0.03em] lg:text-[7.5rem] short:lg:text-8xl">{weekMinutes}</span>{" "}
           <span className="block text-2xl leading-tight lg:text-4xl">minute{weekMinutes === 1 ? "" : "s"} this week</span>

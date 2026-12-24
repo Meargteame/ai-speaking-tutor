@@ -210,8 +210,8 @@ export function FreeTalkScreen() {
 
   const talking = !locked && gate !== "down" && topic !== null && !ended;
   const stage = (
-    <Stage tint="var(--tint-lilac)" art={`maya-${gate === "down" ? "sad" : !talking ? (ended ? "cheer" : "talk") : listening ? "listen" : busy ? "think" : "happy"}`}>
-      {premium && !talking && <p className="mb-2"><span className="inline-flex items-center gap-1 rounded-full bg-surface px-3 py-1 text-sm font-bold text-warning">★ Premium</span></p>}
+    <Stage art={`maya-${gate === "down" ? "sad" : !talking ? (ended ? "cheer" : "talk") : listening ? "listen" : busy ? "think" : "happy"}`}>
+      {premium && !talking && <p className="mb-2"><span className="inline-flex items-center gap-1 rounded-full bg-warning-soft px-3 py-1 text-sm font-bold text-warning">★ Premium</span></p>}
       {talking ? (
         <>
           <StageTitle title={scenario?.title ?? topic} note={scenario ? `${meta.partner} plays a role. Reach your goals in ${meta.language}.` : `Talk with ${meta.partner}, no goals.`} />
@@ -219,7 +219,7 @@ export function FreeTalkScreen() {
             <ul aria-label="Your goals" className="mt-4 grid gap-1.5 lg:mt-6 lg:gap-2.5">
               {scenario.goals.map((g) => {
                 const ok = goals.includes(g.id);
-                return <li key={g.id} className="flex items-center gap-2.5 font-bold lg:text-lg"><span className={cx("grid size-7 shrink-0 place-items-center rounded-full", ok ? "bg-success text-surface" : "bg-surface text-accent-ink")}><Icon name={ok ? "check" : "plus"} size={15} strokeWidth={3} /></span>{g.label}{ok && <span className="sr-only"> (reached)</span>}</li>;
+                return <li key={g.id} className="flex items-center gap-2.5 font-bold lg:text-lg"><span className={cx("grid size-7 shrink-0 place-items-center rounded-full", ok ? "bg-success text-surface" : "bg-primary-soft text-accent-ink")}><Icon name={ok ? "check" : "plus"} size={15} strokeWidth={3} /></span>{g.label}{ok && <span className="sr-only"> (reached)</span>}</li>;
               })}
             </ul>
           )}

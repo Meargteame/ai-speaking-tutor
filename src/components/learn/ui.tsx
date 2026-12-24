@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState, ViewTransition, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useRef, useState, ViewTransition, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import { useAccount } from "@/lib/account";
 import { authClient } from "@/lib/auth-client";
@@ -160,13 +160,13 @@ export function Turn({ id, children }: { id: string | number; children: ReactNod
 export type StageArt = string | { src: string; w: number; h: number };
 
 /**
- * The colored panel beside a page's one task: the page's title and a big character. A strip above the task on a
+ * The panel beside a page's one task: the page's title and a big character. A strip above the task on a
  * phone; on a computer it stays in view while the task scrolls. The picture gives way first in a short window.
  */
-export function Stage({ tint, art, top, children }: { /** A --tint-* color, so it follows the theme. */ tint: string; art: StageArt; /** Controls across the top, over the words and the picture. */ top?: ReactNode; children: ReactNode }) {
+export function Stage({ art, top, children }: { art: StageArt; /** Controls across the top, over the words and the picture. */ top?: ReactNode; children: ReactNode }) {
   const scene = typeof art === "string" ? null : art;
   return (
-    <section className="overflow-hidden px-5 pt-5 transition-[background-color] duration-[450ms] md:px-8 lg:sticky lg:top-0 lg:flex lg:h-dvh lg:w-[42%] lg:shrink-0 lg:flex-col lg:px-10 lg:pt-12 short:lg:pt-8" style={{ background: tint, "--color-line": "color-mix(in srgb, var(--color-ink) 20%, transparent)" } as CSSProperties}>
+    <section className="overflow-hidden border-b-2 border-line bg-bg px-5 pt-5 md:px-8 lg:border-r-2 lg:border-b-0 lg:sticky lg:top-0 lg:flex lg:h-dvh lg:w-[42%] lg:shrink-0 lg:flex-col lg:px-10 lg:pt-12 short:lg:pt-8">
       {top && <div className="mb-4 lg:mb-8 lg:-mt-4 short:lg:mt-0 short:lg:mb-5">{top}</div>}
       <div className="flex items-end gap-3 lg:min-h-0 lg:flex-1 lg:flex-col lg:items-stretch lg:justify-between lg:gap-5">
         <div className="min-w-0 flex-1 self-center pb-5 lg:flex-none lg:self-auto lg:pb-0">{children}</div>

@@ -33,8 +33,7 @@ function dismissWelcome() {
 }
 const subscribeWelcome = (cb: () => void) => { welcomeSubs.add(cb); return () => { welcomeSubs.delete(cb); }; };
 
-/* Each unit has its own color: a tint for its panel, and a coin (face and base) for the lesson to do next. */
-const tints = ["blue", "green", "peach", "yellow", "pink"];
+/* Each unit has its own color: a coin (face and base) for the lesson to do next. */
 const coins = [["#6a3fd8", "#4a24a6"], ["#14816e", "#0c5a4c"], ["#cf4a22", "#8f2f10"], ["#7a45e8", "#4f27b0"], ["#c93358", "#8f1f3c"], ["#1d6fc9", "#124a8a"]];
 /* Each unit's scene (public/illustrations), drawn with Gemini and cut out. There are no words in them, so every course
    can use them, except Spanish's own first two, which have Spanish speech bubbles. */
@@ -119,17 +118,16 @@ function Course() {
     for (const id of [u.id - 1, u.id + 1]) if (units.some((x) => x.id === id)) void loadArt(artOf(meta.id, id));
     // eslint-disable-next-line react-hooks/exhaustive-deps -- only when another unit is shown; the list of units is rebuilt on every render
   }, [u.id, meta.id]);
-  const round = "grid size-12 shrink-0 place-items-center rounded-full bg-surface text-accent-ink transition-colors hover:bg-primary-soft disabled:opacity-45";
+  const round = "grid size-12 shrink-0 place-items-center rounded-full bg-primary-soft text-accent-ink transition-colors hover:bg-surface-2 disabled:opacity-45";
 
   return (
     <StagePage current="learn" fill fixed stage={
       <Stage
-        tint={`var(--tint-${tints[(u.id - 1) % tints.length]})`}
         art={artOf(meta.id, u.id)}
         top={
           <nav aria-label="Units" className="flex items-center gap-2.5">
             <button type="button" aria-label="Previous unit" disabled={at === 0} onClick={() => step(-1)} className={round}><Icon name="back" size={22} /></button>
-            <button type="button" aria-expanded={map} onClick={() => setMap(!map)} className="min-h-12 flex-1 rounded-full bg-surface px-4 font-display font-extrabold text-accent-ink transition-colors hover:bg-primary-soft">{map ? "Close the list" : `All ${units.length} units`}</button>
+            <button type="button" aria-expanded={map} onClick={() => setMap(!map)} className="min-h-12 flex-1 rounded-full bg-primary-soft px-4 font-display font-extrabold text-accent-ink transition-colors hover:bg-surface-2">{map ? "Close the list" : `All ${units.length} units`}</button>
             <button type="button" aria-label="Next unit" disabled={at === units.length - 1} onClick={() => step(1)} className={round}><Icon name="back" size={22} className="rotate-180" /></button>
           </nav>
         }

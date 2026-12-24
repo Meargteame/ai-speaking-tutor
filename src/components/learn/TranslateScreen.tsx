@@ -187,7 +187,7 @@ function TranslateScreenFor() {
 
   return (
     <StagePage current="translate" fill={view !== "translate" || thread.length > 0} stage={
-      <Stage tint="var(--tint-green)" art={art}>
+      <Stage art={art}>
         {/* On a phone, a chat needs the room more than the note does. */}
         <StageTitle title={titles[view].title} note={<span className={cx(view === "translate" && thread.length > 0 && "hidden lg:inline")}>{titles[view].note}</span>} />
         <div className="mt-4 flex flex-wrap gap-2.5 lg:mt-6">
