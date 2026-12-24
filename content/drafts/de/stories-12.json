@@ -1,0 +1,478 @@
+{
+  "unit": 12,
+  "stories": [
+    {
+      "title": "Where Is My Phone?",
+      "intro": "Anna is at home with Paul and can't find her phone.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Paul, wo ist mein Handy?",
+          "en": "Paul, where is my phone?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ist es auf dem Sofa?",
+          "en": "Is it on the sofa?"
+        },
+        {
+          "who": "Anna",
+          "es": "Nein, es ist nicht auf dem Sofa.",
+          "en": "No, it isn't on the sofa."
+        },
+        {
+          "who": "Paul",
+          "es": "Ist es in der Küche?",
+          "en": "Is it in the kitchen?"
+        },
+        {
+          "who": "Anna",
+          "es": "Nein. Wo ist meine Tasche?",
+          "en": "No. Where is my bag?"
+        },
+        {
+          "who": "Paul",
+          "es": "Die Tasche ist im Flur.",
+          "en": "The bag is in the hallway."
+        },
+        {
+          "who": "Anna",
+          "es": "Das Handy ist nicht in der Tasche.",
+          "en": "The phone isn't in the bag."
+        },
+        {
+          "who": "Paul",
+          "es": "Hier, es ist neben dem Computer!",
+          "en": "Here, it's next to the computer!"
+        },
+        {
+          "who": "Anna",
+          "es": "Ach, da ist es! Vielen Dank!",
+          "en": "Oh, there it is! Thank you so much!"
+        },
+        {
+          "who": "Paul",
+          "es": "Bitte. Und der Schlüssel ist auf dem Tisch.",
+          "en": "You're welcome. And the key is on the table."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Anna looking for?",
+          "options": [
+            "Her phone",
+            "Her book",
+            "Her car"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Anna's bag?",
+          "options": [
+            "In the car",
+            "In the hallway",
+            "On the sofa"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the phone in the end?",
+          "options": [
+            "On the sofa",
+            "In the kitchen",
+            "Next to the computer"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the key?",
+          "options": [
+            "On the table",
+            "In the bag",
+            "In the kitchen"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Where Are You, Paul?",
+      "intro": "Anna and Lena are waiting at the train station, but Paul isn't there yet.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Lena",
+          "es": "Anna, wie spät ist es?",
+          "en": "Anna, what time is it?"
+        },
+        {
+          "who": "Anna",
+          "es": "Es ist halb sieben.",
+          "en": "It's half past six."
+        },
+        {
+          "who": "Lena",
+          "es": "Und wo ist Paul?",
+          "en": "And where is Paul?"
+        },
+        {
+          "who": "Anna",
+          "es": "Hallo Paul! Wo bist du?",
+          "en": "Hi Paul! Where are you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich bin im Supermarkt. Und du?",
+          "en": "I'm at the supermarket. And you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich bin am Bahnhof. Lena ist auch hier.",
+          "en": "I'm at the train station. Lena is here too."
+        },
+        {
+          "who": "Anna",
+          "es": "Ist der Supermarkt weit von hier?",
+          "en": "Is the supermarket far from here?"
+        },
+        {
+          "who": "Paul",
+          "es": "Nein, es ist nicht weit.",
+          "en": "No, it isn't far."
+        },
+        {
+          "who": "Anna",
+          "es": "Gut. Bis dann!",
+          "en": "Good. See you soon!"
+        },
+        {
+          "who": "Lena",
+          "es": "Und? Wo ist er?",
+          "en": "Well? Where is he?"
+        },
+        {
+          "who": "Anna",
+          "es": "Er ist im Supermarkt.",
+          "en": "He's at the supermarket."
+        },
+        {
+          "who": "Lena",
+          "es": "Im Supermarkt? Er ist lustig.",
+          "en": "At the supermarket? He's funny."
+        },
+        {
+          "who": "Paul",
+          "es": "Hallo! Hier bin ich!",
+          "en": "Hi! Here I am!"
+        },
+        {
+          "who": "Lena",
+          "es": "Hallo Paul! Wollen wir ins Kino gehen?",
+          "en": "Hi Paul! Shall we go to the movies?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, gern! Ich habe Zeit.",
+          "en": "Yes, I'd love to! I have time."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time is it at the start?",
+          "options": [
+            "Seven o'clock",
+            "Half past six",
+            "Eight o'clock"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is Paul when Anna calls him?",
+          "options": [
+            "At the movies",
+            "In the office",
+            "At the supermarket"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where are Anna and Lena?",
+          "options": [
+            "At the train station",
+            "At the supermarket",
+            "At home"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What do they want to do at the end?",
+          "options": [
+            "Eat in a restaurant",
+            "Go to the movies",
+            "Go home"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "mein",
+      "meaning": "my"
+    },
+    {
+      "word": "meine",
+      "meaning": "my (with feminine nouns)"
+    },
+    {
+      "word": "handy",
+      "meaning": "cell phone (das Handy)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "auf",
+      "meaning": "on"
+    },
+    {
+      "word": "dem",
+      "meaning": "the (after auf, neben, von)"
+    },
+    {
+      "word": "sofa",
+      "meaning": "sofa (das Sofa)"
+    },
+    {
+      "word": "nein",
+      "meaning": "no"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "der",
+      "meaning": "the"
+    },
+    {
+      "word": "küche",
+      "meaning": "kitchen (die Küche)"
+    },
+    {
+      "word": "tasche",
+      "meaning": "bag (die Tasche)"
+    },
+    {
+      "word": "die",
+      "meaning": "the"
+    },
+    {
+      "word": "im",
+      "meaning": "in the, at the"
+    },
+    {
+      "word": "flur",
+      "meaning": "hallway (der Flur)"
+    },
+    {
+      "word": "das",
+      "meaning": "the"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "neben",
+      "meaning": "next to"
+    },
+    {
+      "word": "computer",
+      "meaning": "computer (der Computer)"
+    },
+    {
+      "word": "ach",
+      "meaning": "oh"
+    },
+    {
+      "word": "da",
+      "meaning": "there"
+    },
+    {
+      "word": "vielen",
+      "meaning": "many (in vielen Dank)"
+    },
+    {
+      "word": "dank",
+      "meaning": "thanks"
+    },
+    {
+      "word": "bitte",
+      "meaning": "you're welcome"
+    },
+    {
+      "word": "und",
+      "meaning": "and; well"
+    },
+    {
+      "word": "schlüssel",
+      "meaning": "key (der Schlüssel)"
+    },
+    {
+      "word": "tisch",
+      "meaning": "table (der Tisch)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "spät",
+      "meaning": "late (wie spät = what time)"
+    },
+    {
+      "word": "halb",
+      "meaning": "half (halb sieben = 6:30)"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "bist",
+      "meaning": "are (from sein)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "bin",
+      "meaning": "am (from sein)"
+    },
+    {
+      "word": "supermarkt",
+      "meaning": "supermarket (der Supermarkt)"
+    },
+    {
+      "word": "am",
+      "meaning": "at the"
+    },
+    {
+      "word": "bahnhof",
+      "meaning": "train station (der Bahnhof)"
+    },
+    {
+      "word": "auch",
+      "meaning": "too, also"
+    },
+    {
+      "word": "weit",
+      "meaning": "far"
+    },
+    {
+      "word": "von",
+      "meaning": "from"
+    },
+    {
+      "word": "gut",
+      "meaning": "good"
+    },
+    {
+      "word": "bis",
+      "meaning": "until (bis dann = see you)"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "er",
+      "meaning": "he"
+    },
+    {
+      "word": "lustig",
+      "meaning": "funny"
+    },
+    {
+      "word": "wollen",
+      "meaning": "want (from wollen); wollen wir = shall we"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "ins",
+      "meaning": "to the, into the"
+    },
+    {
+      "word": "kino",
+      "meaning": "movie theater (das Kino)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "to go"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly"
+    },
+    {
+      "word": "habe",
+      "meaning": "have (from haben)"
+    },
+    {
+      "word": "zeit",
+      "meaning": "time (die Zeit)"
+    }
+  ]
+}

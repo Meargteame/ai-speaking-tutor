@@ -1,0 +1,493 @@
+{
+  "unit": 14,
+  "stories": [
+    {
+      "title": "Guitar on Saturday",
+      "intro": "Anna and Paul talk about what they like to do in their free time.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Was machst du am Wochenende?",
+          "en": "Hi Anna! What are you doing on the weekend?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich fahre gern Fahrrad. Und du?",
+          "en": "I like riding my bike. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich spiele Fußball. Und ich schwimme gern.",
+          "en": "I play soccer. And I like swimming."
+        },
+        {
+          "who": "Anna",
+          "es": "Ich schwimme auch gern!",
+          "en": "I like swimming too!"
+        },
+        {
+          "who": "Paul",
+          "es": "Was machst du abends?",
+          "en": "What do you do in the evenings?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich höre gern Musik. Ich spiele Gitarre.",
+          "en": "I like listening to music. I play the guitar."
+        },
+        {
+          "who": "Paul",
+          "es": "Wirklich? Ich spiele auch Gitarre!",
+          "en": "Really? I play the guitar too!"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich sehe nicht gern fern.",
+          "en": "I don't like watching TV."
+        },
+        {
+          "who": "Paul",
+          "es": "Ich auch nicht. Ich spiele am Samstag Gitarre. Kommst du mit?",
+          "en": "Me neither. I'm playing guitar on Saturday. Are you coming along?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, gern! Um sieben Uhr?",
+          "en": "Yes, I'd love to! At seven o'clock?"
+        },
+        {
+          "who": "Paul",
+          "es": "Gute Idee! Bis dann!",
+          "en": "Good idea! See you then!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna like to do on the weekend?",
+          "options": [
+            "Ride her bike",
+            "Play soccer",
+            "Watch TV"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What do Anna and Paul both play?",
+          "options": [
+            "Soccer",
+            "The guitar",
+            "Tennis"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How do they feel about watching TV?",
+          "options": [
+            "They both love it",
+            "Only Paul likes it",
+            "Neither of them likes it"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time do they agree on for Saturday?",
+          "options": [
+            "Eight o'clock",
+            "Eleven o'clock",
+            "Seven o'clock"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "A Movie with Friends",
+      "intro": "Anna wants to go to the movies and asks her friend Lena, and then Paul comes along.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Hallo Lena! Hast du Lust, ins Kino zu gehen?",
+          "en": "Hi Lena! Do you feel like going to the movies?"
+        },
+        {
+          "who": "Lena",
+          "es": "Heute Abend kann ich nicht. Ich bin müde.",
+          "en": "I can't tonight. I'm tired."
+        },
+        {
+          "who": "Anna",
+          "es": "Hast du morgen Zeit?",
+          "en": "Do you have time tomorrow?"
+        },
+        {
+          "who": "Lena",
+          "es": "Morgen habe ich keine Zeit. Ich arbeite.",
+          "en": "I don't have time tomorrow. I'm working."
+        },
+        {
+          "who": "Anna",
+          "es": "Und am Samstag?",
+          "en": "And on Saturday?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, am Samstag habe ich Zeit.",
+          "en": "Yes, I have time on Saturday."
+        },
+        {
+          "who": "Paul",
+          "es": "Hallo! Kino am Samstag? Gern, ich komme mit!",
+          "en": "Hi! The movies on Saturday? Sure, I'll come along!"
+        },
+        {
+          "who": "Anna",
+          "es": "Gute Idee! Um acht Uhr?",
+          "en": "Good idea! At eight o'clock?"
+        },
+        {
+          "who": "Paul",
+          "es": "Um acht Uhr kann ich nicht. Um sieben Uhr?",
+          "en": "I can't at eight. At seven?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, gern! Wo treffen wir uns?",
+          "en": "Yes, sure! Where should we meet?"
+        },
+        {
+          "who": "Anna",
+          "es": "Am Bahnhof. Es ist nicht weit.",
+          "en": "At the train station. It's not far."
+        },
+        {
+          "who": "Paul",
+          "es": "Danach trinke ich ein Bier.",
+          "en": "Afterward I'll have a beer."
+        },
+        {
+          "who": "Lena",
+          "es": "Ich auch! Bis dann!",
+          "en": "Me too! See you then!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why can't Lena go tonight?",
+          "options": [
+            "She is tired",
+            "She has no money",
+            "She is at the hotel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When does Lena have time?",
+          "options": [
+            "Tomorrow",
+            "On Saturday",
+            "Tonight"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time do they choose for the movie?",
+          "options": [
+            "Eight o'clock",
+            "Six o'clock",
+            "Seven o'clock"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where do they meet?",
+          "options": [
+            "At the café",
+            "At the train station",
+            "At the hotel"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "machst",
+      "meaning": "you do (from machen)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "am",
+      "meaning": "on the, at the"
+    },
+    {
+      "word": "wochenende",
+      "meaning": "weekend (das Wochenende)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "fahre",
+      "meaning": "I ride, I drive (from fahren)"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly; with a verb: like to"
+    },
+    {
+      "word": "fahrrad",
+      "meaning": "bicycle (das Fahrrad)"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "spiele",
+      "meaning": "I play (from spielen)"
+    },
+    {
+      "word": "fußball",
+      "meaning": "soccer (der Fußball)"
+    },
+    {
+      "word": "schwimme",
+      "meaning": "I swim (from schwimmen)"
+    },
+    {
+      "word": "auch",
+      "meaning": "too, also"
+    },
+    {
+      "word": "abends",
+      "meaning": "in the evenings"
+    },
+    {
+      "word": "höre",
+      "meaning": "I listen to, I hear (from hören)"
+    },
+    {
+      "word": "musik",
+      "meaning": "music (die Musik)"
+    },
+    {
+      "word": "gitarre",
+      "meaning": "guitar (die Gitarre)"
+    },
+    {
+      "word": "wirklich",
+      "meaning": "really"
+    },
+    {
+      "word": "sehe",
+      "meaning": "I see; with fern: I watch TV (from sehen)"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "fern",
+      "meaning": "with sehen: watch TV"
+    },
+    {
+      "word": "hast",
+      "meaning": "you have (from haben)"
+    },
+    {
+      "word": "samstag",
+      "meaning": "Saturday (der Samstag)"
+    },
+    {
+      "word": "zeit",
+      "meaning": "time (die Zeit)"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "um",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "uhr",
+      "meaning": "o'clock (die Uhr)"
+    },
+    {
+      "word": "bis",
+      "meaning": "until; bis dann: see you then"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "lust",
+      "meaning": "desire; Lust haben: feel like (die Lust)"
+    },
+    {
+      "word": "ins",
+      "meaning": "into the, to the"
+    },
+    {
+      "word": "kino",
+      "meaning": "movie theater, the movies (das Kino)"
+    },
+    {
+      "word": "zu",
+      "meaning": "to (before a verb)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "to go"
+    },
+    {
+      "word": "heute",
+      "meaning": "today"
+    },
+    {
+      "word": "abend",
+      "meaning": "evening; heute Abend: tonight (der Abend)"
+    },
+    {
+      "word": "kann",
+      "meaning": "I can (from können)"
+    },
+    {
+      "word": "bin",
+      "meaning": "I am (from sein)"
+    },
+    {
+      "word": "müde",
+      "meaning": "tired"
+    },
+    {
+      "word": "morgen",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "keine",
+      "meaning": "no, not any"
+    },
+    {
+      "word": "arbeite",
+      "meaning": "I work (from arbeiten)"
+    },
+    {
+      "word": "komme",
+      "meaning": "I come; mitkommen: come along (from kommen)"
+    },
+    {
+      "word": "mit",
+      "meaning": "along, with"
+    },
+    {
+      "word": "gute",
+      "meaning": "good"
+    },
+    {
+      "word": "idee",
+      "meaning": "idea (die Idee)"
+    },
+    {
+      "word": "acht",
+      "meaning": "eight"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "treffen",
+      "meaning": "meet (from treffen)"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "uns",
+      "meaning": "us, each other"
+    },
+    {
+      "word": "bahnhof",
+      "meaning": "train station (der Bahnhof)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "weit",
+      "meaning": "far"
+    },
+    {
+      "word": "danach",
+      "meaning": "afterward, after that"
+    },
+    {
+      "word": "trinke",
+      "meaning": "I drink (from trinken)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, an"
+    },
+    {
+      "word": "bier",
+      "meaning": "beer (das Bier)"
+    },
+    {
+      "word": "kommst",
+      "meaning": "come (du kommst = you come)"
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+{
+  "unit": 18,
+  "stories": [
+    {
+      "title": "At the Pharmacy",
+      "intro": "Anna doesn't feel well and goes into a pharmacy.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Apothekerin",
+          "es": "Guten Tag! Kann ich Ihnen helfen?",
+          "en": "Hello! Can I help you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Guten Tag. Ich habe Kopfschmerzen.",
+          "en": "Hello. I have a headache."
+        },
+        {
+          "who": "Apothekerin",
+          "es": "Haben Sie auch Fieber?",
+          "en": "Do you also have a fever?"
+        },
+        {
+          "who": "Anna",
+          "es": "Nein. Seit gestern habe ich Husten.",
+          "en": "No. I've had a cough since yesterday."
+        },
+        {
+          "who": "Apothekerin",
+          "es": "Hier, bitte. Das ist gut gegen Husten und Kopfschmerzen.",
+          "en": "Here you go. This is good for a cough and headaches."
+        },
+        {
+          "who": "Anna",
+          "es": "Wie oft muss ich das nehmen?",
+          "en": "How often do I have to take it?"
+        },
+        {
+          "who": "Apothekerin",
+          "es": "Dreimal am Tag. Und Sie sollen viel trinken.",
+          "en": "Three times a day. And you should drink a lot."
+        },
+        {
+          "who": "Anna",
+          "es": "Was kostet das?",
+          "en": "How much is it?"
+        },
+        {
+          "who": "Apothekerin",
+          "es": "Das macht sieben Euro.",
+          "en": "That's seven euros."
+        },
+        {
+          "who": "Anna",
+          "es": "Kann ich mit Karte zahlen?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "who": "Apothekerin",
+          "es": "Ja, gern. Gute Besserung!",
+          "en": "Yes, of course. Get well soon!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with Anna?",
+          "options": [
+            "She has a headache and a cough",
+            "She has a stomachache",
+            "Her feet hurt"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Does Anna have a fever?",
+          "options": [
+            "Yes, a high one",
+            "No",
+            "She doesn't know"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How often should Anna take the medicine?",
+          "options": [
+            "Once a day",
+            "Every hour",
+            "Three times a day"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much does it cost?",
+          "options": [
+            "Four euros",
+            "Seven euros",
+            "Twelve euros"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "At the Doctor's",
+      "intro": "Anna has a doctor's appointment because she feels sick.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Arzt",
+          "es": "Guten Morgen! Wie heißen Sie?",
+          "en": "Good morning! What's your name?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich heiße Anna. Ich habe einen Termin um zehn.",
+          "en": "My name is Anna. I have an appointment at ten."
+        },
+        {
+          "who": "Arzt",
+          "es": "Wie geht es Ihnen?",
+          "en": "How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich fühle mich nicht gut. Mein Kopf tut weh.",
+          "en": "I don't feel well. My head hurts."
+        },
+        {
+          "who": "Arzt",
+          "es": "Haben Sie Fieber?",
+          "en": "Do you have a fever?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja. Und seit gestern habe ich Husten.",
+          "en": "Yes. And I've had a cough since yesterday."
+        },
+        {
+          "who": "Arzt",
+          "es": "Sie sind erkältet.",
+          "en": "You have a cold."
+        },
+        {
+          "who": "Anna",
+          "es": "Was soll ich tun?",
+          "en": "What should I do?"
+        },
+        {
+          "who": "Arzt",
+          "es": "Sie sollen im Bett bleiben und viel trinken.",
+          "en": "You should stay in bed and drink a lot."
+        },
+        {
+          "who": "Anna",
+          "es": "Ich arbeite von Montag bis Freitag.",
+          "en": "I work Monday to Friday."
+        },
+        {
+          "who": "Arzt",
+          "es": "Morgen bleiben Sie zu Hause. Hier ist ein Rezept.",
+          "en": "Tomorrow you stay home. Here is a prescription."
+        },
+        {
+          "who": "Anna",
+          "es": "Danke. Wo ist die Apotheke?",
+          "en": "Thanks. Where is the pharmacy?"
+        },
+        {
+          "who": "Arzt",
+          "es": "Gehen Sie geradeaus. Es ist nicht weit.",
+          "en": "Go straight ahead. It's not far."
+        },
+        {
+          "who": "Anna",
+          "es": "Vielen Dank. Auf Wiedersehen!",
+          "en": "Thank you very much. Goodbye!"
+        },
+        {
+          "who": "Arzt",
+          "es": "Gute Besserung!",
+          "en": "Get well soon!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is Anna's appointment?",
+          "options": [
+            "At ten",
+            "At eight",
+            "At three"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does the doctor say Anna has?",
+          "options": [
+            "Back pain",
+            "A cold",
+            "A stomachache"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What should Anna do tomorrow?",
+          "options": [
+            "Go to work",
+            "Go to the gym",
+            "Stay home"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the pharmacy?",
+          "options": [
+            "Straight ahead, not far",
+            "Next to the train station",
+            "Far away"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Apothekerin",
+      "gender": "f"
+    },
+    {
+      "name": "Arzt",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "guten",
+      "meaning": "good (as in Guten Tag)"
+    },
+    {
+      "word": "tag",
+      "meaning": "day (der Tag)"
+    },
+    {
+      "word": "kann",
+      "meaning": "can (from können)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "ihnen",
+      "meaning": "you (formal, to you)"
+    },
+    {
+      "word": "helfen",
+      "meaning": "to help"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "kopfschmerzen",
+      "meaning": "headache (die Kopfschmerzen)"
+    },
+    {
+      "word": "haben",
+      "meaning": "to have / do you have (formal)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (formal)"
+    },
+    {
+      "word": "auch",
+      "meaning": "also, too"
+    },
+    {
+      "word": "fieber",
+      "meaning": "fever (das Fieber)"
+    },
+    {
+      "word": "nein",
+      "meaning": "no"
+    },
+    {
+      "word": "seit",
+      "meaning": "since"
+    },
+    {
+      "word": "gestern",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "husten",
+      "meaning": "cough (der Husten)"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please / here you go"
+    },
+    {
+      "word": "das",
+      "meaning": "this, that, it / the (neuter)"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "gut",
+      "meaning": "good"
+    },
+    {
+      "word": "gegen",
+      "meaning": "against, for (a symptom)"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "oft",
+      "meaning": "often"
+    },
+    {
+      "word": "muss",
+      "meaning": "must, have to (from müssen)"
+    },
+    {
+      "word": "nehmen",
+      "meaning": "to take"
+    },
+    {
+      "word": "dreimal",
+      "meaning": "three times"
+    },
+    {
+      "word": "am",
+      "meaning": "on the, per (am Tag)"
+    },
+    {
+      "word": "sollen",
+      "meaning": "should (from sollen)"
+    },
+    {
+      "word": "viel",
+      "meaning": "a lot"
+    },
+    {
+      "word": "trinken",
+      "meaning": "to drink"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "kostet",
+      "meaning": "costs (from kosten)"
+    },
+    {
+      "word": "macht",
+      "meaning": "makes, comes to (from machen)"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro (der Euro)"
+    },
+    {
+      "word": "mit",
+      "meaning": "with, by"
+    },
+    {
+      "word": "karte",
+      "meaning": "card (die Karte)"
+    },
+    {
+      "word": "zahlen",
+      "meaning": "to pay"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly, of course"
+    },
+    {
+      "word": "gute",
+      "meaning": "good"
+    },
+    {
+      "word": "besserung",
+      "meaning": "recovery (die Besserung); Gute Besserung = get well soon"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "morning (der Morgen) / tomorrow"
+    },
+    {
+      "word": "heißen",
+      "meaning": "are called (from heißen)"
+    },
+    {
+      "word": "heiße",
+      "meaning": "I am called (from heißen)"
+    },
+    {
+      "word": "einen",
+      "meaning": "a, an (masculine object)"
+    },
+    {
+      "word": "termin",
+      "meaning": "appointment (der Termin)"
+    },
+    {
+      "word": "um",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "zehn",
+      "meaning": "ten"
+    },
+    {
+      "word": "geht",
+      "meaning": "goes (from gehen); Wie geht es = how are you"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "fühle",
+      "meaning": "I feel (from sich fühlen)"
+    },
+    {
+      "word": "mich",
+      "meaning": "myself, me"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "mein",
+      "meaning": "my"
+    },
+    {
+      "word": "kopf",
+      "meaning": "head (der Kopf)"
+    },
+    {
+      "word": "tut",
+      "meaning": "does (from tun); tut weh = hurts"
+    },
+    {
+      "word": "weh",
+      "meaning": "sore; weh tun = to hurt"
+    },
+    {
+      "word": "sind",
+      "meaning": "are (from sein)"
+    },
+    {
+      "word": "erkältet",
+      "meaning": "having a cold"
+    },
+    {
+      "word": "soll",
+      "meaning": "should (from sollen)"
+    },
+    {
+      "word": "tun",
+      "meaning": "to do"
+    },
+    {
+      "word": "im",
+      "meaning": "in the"
+    },
+    {
+      "word": "bett",
+      "meaning": "bed (das Bett)"
+    },
+    {
+      "word": "bleiben",
+      "meaning": "to stay"
+    },
+    {
+      "word": "arbeite",
+      "meaning": "I work (from arbeiten)"
+    },
+    {
+      "word": "von",
+      "meaning": "from"
+    },
+    {
+      "word": "montag",
+      "meaning": "Monday (der Montag)"
+    },
+    {
+      "word": "bis",
+      "meaning": "until, to"
+    },
+    {
+      "word": "freitag",
+      "meaning": "Friday (der Freitag)"
+    },
+    {
+      "word": "zu",
+      "meaning": "at (zu Hause = at home)"
+    },
+    {
+      "word": "hause",
+      "meaning": "home (zu Hause)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, an"
+    },
+    {
+      "word": "rezept",
+      "meaning": "prescription (das Rezept)"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "apotheke",
+      "meaning": "pharmacy (die Apotheke)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "go (from gehen)"
+    },
+    {
+      "word": "geradeaus",
+      "meaning": "straight ahead"
+    },
+    {
+      "word": "weit",
+      "meaning": "far"
+    },
+    {
+      "word": "vielen",
+      "meaning": "many (Vielen Dank = thank you very much)"
+    },
+    {
+      "word": "dank",
+      "meaning": "thanks (der Dank)"
+    },
+    {
+      "word": "auf",
+      "meaning": "on (Auf Wiedersehen = goodbye)"
+    },
+    {
+      "word": "wiedersehen",
+      "meaning": "seeing again (Auf Wiedersehen = goodbye)"
+    }
+  ]
+}

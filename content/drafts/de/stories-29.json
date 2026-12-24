@@ -1,0 +1,591 @@
+{
+  "unit": 29,
+  "stories": [
+    {
+      "title": "Small and Round",
+      "intro": "Anna is at a bakery in the morning, but she can't remember the word for what she wants.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Verkäuferin",
+          "es": "Guten Morgen! Kann ich Ihnen helfen?",
+          "en": "Good morning! Can I help you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Guten Morgen! Moment, ich überlege.",
+          "en": "Good morning! One moment, I'm thinking."
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Einen Kaffee? Eine Brezel?",
+          "en": "A coffee? A pretzel?"
+        },
+        {
+          "who": "Anna",
+          "es": "Nein. Mir fällt das Wort nicht ein.",
+          "en": "No. I can't think of the word."
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Mal sehen. Wie ist es?",
+          "en": "Let's see. What is it like?"
+        },
+        {
+          "who": "Anna",
+          "es": "Es ist klein und rund. Ich esse das zum Frühstück.",
+          "en": "It's small and round. I eat it for breakfast."
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Ein Brötchen?",
+          "en": "A roll?"
+        },
+        {
+          "who": "Anna",
+          "es": "Wie bitte? Noch mal, bitte.",
+          "en": "Sorry? Once more, please."
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Das Brötchen. Ein Brötchen, zwei Brötchen.",
+          "en": "The roll. One roll, two rolls."
+        },
+        {
+          "who": "Anna",
+          "es": "Ja! Zwei Brötchen, bitte. Das ist alles.",
+          "en": "Yes! Two rolls, please. That's all."
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Hier, bitte. Das macht zwei Euro.",
+          "en": "Here you go. That's two euros."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Anna?",
+          "options": [
+            "At a bakery",
+            "At a hotel",
+            "At the doctor's office"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What problem does Anna have?",
+          "options": [
+            "She has no money",
+            "She can't remember a word",
+            "She feels sick"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Anna describe the thing she wants?",
+          "options": [
+            "Long and black",
+            "Big and cold",
+            "Small and round"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How many rolls does Anna buy?",
+          "options": [
+            "One",
+            "Two",
+            "Ten"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "The Soup Mystery",
+      "intro": "Paul and Anna talk about their weekends, and Anna needs help with some words.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Wie war dein Wochenende?",
+          "en": "Hi Anna! How was your weekend?"
+        },
+        {
+          "who": "Anna",
+          "es": "Es war richtig schön. Und du?",
+          "en": "It was really nice. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich habe am Fluss einen Spaziergang gemacht.",
+          "en": "I went for a walk by the river."
+        },
+        {
+          "who": "Anna",
+          "es": "Etwas langsamer, bitte. Was bedeutet Spaziergang?",
+          "en": "A bit slower, please. What does Spaziergang mean?"
+        },
+        {
+          "who": "Paul",
+          "es": "Gute Frage! Also, ich bin zu Fuß gegangen.",
+          "en": "Good question! Well, I went on foot."
+        },
+        {
+          "who": "Anna",
+          "es": "Wie schön! Ich gehe auch gern spazieren.",
+          "en": "How nice! I like going for walks too."
+        },
+        {
+          "who": "Paul",
+          "es": "Und du? Was hast du am Wochenende gemacht?",
+          "en": "And you? What did you do on the weekend?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich habe eine Suppe gemacht.",
+          "en": "I made a soup."
+        },
+        {
+          "who": "Paul",
+          "es": "Lecker! Was ist in der Suppe?",
+          "en": "Yum! What's in the soup?"
+        },
+        {
+          "who": "Anna",
+          "es": "Kartoffeln und, na ja. Mir fällt das Wort nicht ein.",
+          "en": "Potatoes and, well. I can't think of the word."
+        },
+        {
+          "who": "Paul",
+          "es": "Moment, wie sieht es aus?",
+          "en": "Wait, what does it look like?"
+        },
+        {
+          "who": "Anna",
+          "es": "Es ist klein und rund. Man braucht das zum Kochen.",
+          "en": "It's small and round. You need it for cooking."
+        },
+        {
+          "who": "Paul",
+          "es": "Tomaten? Oder eine Zwiebel?",
+          "en": "Tomatoes? Or an onion?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, eine Zwiebel! Am Samstag koche ich. Hast du Zeit?",
+          "en": "Yes, an onion! I'm cooking on Saturday. Do you have time?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, gern! Ich freue mich schon darauf!",
+          "en": "Yes, I'd love to! I'm already looking forward to it!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How was Anna's weekend?",
+          "options": [
+            "Really nice",
+            "Very boring",
+            "She was sick"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Anna ask Paul to do?",
+          "options": [
+            "Speak louder",
+            "Speak more slowly",
+            "Call her later"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Anna make on the weekend?",
+          "options": [
+            "A pizza",
+            "A cake",
+            "A soup"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Anna ask Paul at the end?",
+          "options": [
+            "If he has time on Saturday",
+            "Where the river is",
+            "What time it is"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Verkäuferin",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "guten",
+      "meaning": "good (in greetings)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "morning (in Guten Morgen)"
+    },
+    {
+      "word": "kann",
+      "meaning": "can (from können)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "ihnen",
+      "meaning": "you (formal, to you)"
+    },
+    {
+      "word": "helfen",
+      "meaning": "to help"
+    },
+    {
+      "word": "moment",
+      "meaning": "moment, one moment"
+    },
+    {
+      "word": "überlege",
+      "meaning": "I think, I consider (from überlegen)"
+    },
+    {
+      "word": "einen",
+      "meaning": "a, an (masculine, accusative)"
+    },
+    {
+      "word": "kaffee",
+      "meaning": "coffee (der Kaffee)"
+    },
+    {
+      "word": "eine",
+      "meaning": "a, an (feminine)"
+    },
+    {
+      "word": "brezel",
+      "meaning": "pretzel (die Brezel)"
+    },
+    {
+      "word": "nein",
+      "meaning": "no"
+    },
+    {
+      "word": "mir",
+      "meaning": "me, to me"
+    },
+    {
+      "word": "fällt",
+      "meaning": "falls (from fallen; mir fällt ... nicht ein: I can't think of)"
+    },
+    {
+      "word": "das",
+      "meaning": "the (neuter); that, it"
+    },
+    {
+      "word": "wort",
+      "meaning": "word (das Wort)"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, an; part of einfallen (to come to mind)"
+    },
+    {
+      "word": "mal",
+      "meaning": "just (in Mal sehen: let's see)"
+    },
+    {
+      "word": "sehen",
+      "meaning": "to see"
+    },
+    {
+      "word": "wie",
+      "meaning": "how, what ... like"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "klein",
+      "meaning": "small"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "rund",
+      "meaning": "round"
+    },
+    {
+      "word": "esse",
+      "meaning": "I eat (from essen)"
+    },
+    {
+      "word": "zum",
+      "meaning": "for the, to the (zu + dem)"
+    },
+    {
+      "word": "frühstück",
+      "meaning": "breakfast (das Frühstück)"
+    },
+    {
+      "word": "brötchen",
+      "meaning": "roll, rolls (das Brötchen)"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please; here you go; Wie bitte? = Sorry?"
+    },
+    {
+      "word": "noch",
+      "meaning": "again (in noch mal: once more)"
+    },
+    {
+      "word": "zwei",
+      "meaning": "two"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes; well (in na ja)"
+    },
+    {
+      "word": "alles",
+      "meaning": "everything, all"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "macht",
+      "meaning": "makes, comes to (from machen)"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro (der Euro)"
+    },
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "war",
+      "meaning": "was (from sein)"
+    },
+    {
+      "word": "dein",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "wochenende",
+      "meaning": "weekend (das Wochenende)"
+    },
+    {
+      "word": "richtig",
+      "meaning": "really"
+    },
+    {
+      "word": "schön",
+      "meaning": "nice, beautiful"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "am",
+      "meaning": "at the, by the, on (an + dem)"
+    },
+    {
+      "word": "fluss",
+      "meaning": "river (der Fluss)"
+    },
+    {
+      "word": "spaziergang",
+      "meaning": "walk (der Spaziergang)"
+    },
+    {
+      "word": "gemacht",
+      "meaning": "done, made (from machen)"
+    },
+    {
+      "word": "etwas",
+      "meaning": "a bit, somewhat"
+    },
+    {
+      "word": "langsamer",
+      "meaning": "slower"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "bedeutet",
+      "meaning": "means (from bedeuten)"
+    },
+    {
+      "word": "gute",
+      "meaning": "good"
+    },
+    {
+      "word": "frage",
+      "meaning": "question (die Frage)"
+    },
+    {
+      "word": "also",
+      "meaning": "well, so"
+    },
+    {
+      "word": "bin",
+      "meaning": "am (from sein; also used to form the past)"
+    },
+    {
+      "word": "zu",
+      "meaning": "on (in zu Fuß: on foot)"
+    },
+    {
+      "word": "fuß",
+      "meaning": "foot (der Fuß)"
+    },
+    {
+      "word": "gegangen",
+      "meaning": "gone, walked (from gehen)"
+    },
+    {
+      "word": "gehe",
+      "meaning": "I go (from gehen)"
+    },
+    {
+      "word": "auch",
+      "meaning": "also, too"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly; I like to"
+    },
+    {
+      "word": "spazieren",
+      "meaning": "to stroll (spazieren gehen: go for a walk)"
+    },
+    {
+      "word": "hast",
+      "meaning": "you have (from haben)"
+    },
+    {
+      "word": "suppe",
+      "meaning": "soup (die Suppe)"
+    },
+    {
+      "word": "lecker",
+      "meaning": "tasty, yum"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine; feminine after in)"
+    },
+    {
+      "word": "kartoffeln",
+      "meaning": "potatoes (die Kartoffel)"
+    },
+    {
+      "word": "na",
+      "meaning": "well (in na ja)"
+    },
+    {
+      "word": "sieht",
+      "meaning": "looks (from aussehen)"
+    },
+    {
+      "word": "aus",
+      "meaning": "part of aussehen (to look like)"
+    },
+    {
+      "word": "man",
+      "meaning": "you, one (people in general)"
+    },
+    {
+      "word": "braucht",
+      "meaning": "needs (from brauchen)"
+    },
+    {
+      "word": "kochen",
+      "meaning": "cooking, to cook"
+    },
+    {
+      "word": "tomaten",
+      "meaning": "tomatoes (die Tomate)"
+    },
+    {
+      "word": "oder",
+      "meaning": "or"
+    },
+    {
+      "word": "zwiebel",
+      "meaning": "onion (die Zwiebel)"
+    },
+    {
+      "word": "samstag",
+      "meaning": "Saturday (der Samstag)"
+    },
+    {
+      "word": "koche",
+      "meaning": "I cook (from kochen)"
+    },
+    {
+      "word": "zeit",
+      "meaning": "time (die Zeit)"
+    },
+    {
+      "word": "freue",
+      "meaning": "I'm glad (from sich freuen)"
+    },
+    {
+      "word": "mich",
+      "meaning": "myself, me"
+    },
+    {
+      "word": "schon",
+      "meaning": "already"
+    },
+    {
+      "word": "darauf",
+      "meaning": "to it (freue mich darauf: look forward to it)"
+    }
+  ]
+}

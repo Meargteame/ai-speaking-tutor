@@ -1,0 +1,457 @@
+{
+  "unit": 3,
+  "stories": [
+    {
+      "title": "The Way to the Station",
+      "intro": "Anna is in a new city and asks a man on the street for directions.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Entschuldigung, wo ist der Bahnhof?",
+          "en": "Excuse me, where is the train station?"
+        },
+        {
+          "who": "Passant",
+          "es": "Der Bahnhof? Gehen Sie geradeaus.",
+          "en": "The train station? Go straight ahead."
+        },
+        {
+          "who": "Anna",
+          "es": "Ist es weit von hier?",
+          "en": "Is it far from here?"
+        },
+        {
+          "who": "Passant",
+          "es": "Es ist nicht weit. Biegen Sie rechts ab.",
+          "en": "It's not far. Turn right."
+        },
+        {
+          "who": "Anna",
+          "es": "Rechts. Und wo ist die Post?",
+          "en": "Right. And where is the post office?"
+        },
+        {
+          "who": "Passant",
+          "es": "Die Post? Die erste Straße links.",
+          "en": "The post office? The first street on the left."
+        },
+        {
+          "who": "Anna",
+          "es": "Die erste Straße links. Vielen Dank!",
+          "en": "The first street on the left. Thank you very much!"
+        },
+        {
+          "who": "Passant",
+          "es": "Bitte. Auf Wiedersehen!",
+          "en": "You're welcome. Goodbye!"
+        },
+        {
+          "who": "Anna",
+          "es": "Auf Wiedersehen!",
+          "en": "Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna ask about first?",
+          "options": [
+            "The train station",
+            "The bank",
+            "The hotel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is the train station far?",
+          "options": [
+            "Yes, very far",
+            "No, it's not far",
+            "The man doesn't know"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the post office?",
+          "options": [
+            "Straight ahead",
+            "On the right",
+            "The first street on the left"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Anna say at the end?",
+          "options": [
+            "Goodbye",
+            "Good morning",
+            "Excuse me"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Ticket to Hamburg",
+      "intro": "Paul buys a train ticket at the station and asks a few questions.",
+      "hero": "Paul",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Guten Morgen!",
+          "en": "Good morning!"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Guten Morgen! Bitte?",
+          "en": "Good morning! What can I do for you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ein Ticket nach Hamburg, bitte.",
+          "en": "A ticket to Hamburg, please."
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Ein Ticket nach Hamburg. Das macht sieben Euro.",
+          "en": "A ticket to Hamburg. That's seven euros."
+        },
+        {
+          "who": "Paul",
+          "es": "Kann ich mit Karte zahlen?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Mit Karte? Gut. Danke schön.",
+          "en": "By card? Fine. Thank you."
+        },
+        {
+          "who": "Paul",
+          "es": "Von welchem Gleis fährt der Zug?",
+          "en": "Which platform does the train leave from?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Der Zug fährt von Gleis drei.",
+          "en": "The train leaves from platform three."
+        },
+        {
+          "who": "Paul",
+          "es": "Gleis drei. Und wo ist die Toilette?",
+          "en": "Platform three. And where is the restroom?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Gehen Sie geradeaus. Biegen Sie links ab.",
+          "en": "Go straight ahead. Turn left."
+        },
+        {
+          "who": "Paul",
+          "es": "Links. Ist es weit von hier?",
+          "en": "Left. Is it far from here?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Es ist nicht weit.",
+          "en": "It's not far."
+        },
+        {
+          "who": "Paul",
+          "es": "Und wo ist das Café? Ich möchte einen Kaffee.",
+          "en": "And where is the café? I would like a coffee."
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Das Café ist rechts.",
+          "en": "The café is on the right."
+        },
+        {
+          "who": "Paul",
+          "es": "Vielen Dank! Auf Wiedersehen!",
+          "en": "Thank you very much! Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Paul want to go by train?",
+          "options": [
+            "Berlin",
+            "Hamburg",
+            "The airport"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Paul pay?",
+          "options": [
+            "In cash",
+            "He doesn't pay",
+            "By card"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which platform does the train leave from?",
+          "options": [
+            "Platform three",
+            "Platform four",
+            "Platform seven"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Paul ask about the café?",
+          "options": [
+            "He wants a cake",
+            "He would like a coffee",
+            "He wants to meet a friend"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Passant",
+      "gender": "m"
+    },
+    {
+      "name": "Verkäuferin",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "entschuldigung",
+      "meaning": "excuse me"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "bahnhof",
+      "meaning": "train station (der Bahnhof)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "go (from gehen)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (formal)"
+    },
+    {
+      "word": "geradeaus",
+      "meaning": "straight ahead"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "weit",
+      "meaning": "far"
+    },
+    {
+      "word": "von",
+      "meaning": "from"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "biegen",
+      "meaning": "turn (from abbiegen, with ab)"
+    },
+    {
+      "word": "rechts",
+      "meaning": "right, on the right"
+    },
+    {
+      "word": "ab",
+      "meaning": "part of abbiegen (turn)"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "post",
+      "meaning": "post office (die Post)"
+    },
+    {
+      "word": "erste",
+      "meaning": "first"
+    },
+    {
+      "word": "straße",
+      "meaning": "street (die Straße)"
+    },
+    {
+      "word": "links",
+      "meaning": "left, on the left"
+    },
+    {
+      "word": "vielen",
+      "meaning": "many (in vielen Dank)"
+    },
+    {
+      "word": "dank",
+      "meaning": "thanks (vielen Dank: thank you very much)"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please; you're welcome; what can I do for you?"
+    },
+    {
+      "word": "auf",
+      "meaning": "part of auf Wiedersehen"
+    },
+    {
+      "word": "wiedersehen",
+      "meaning": "auf Wiedersehen: goodbye"
+    },
+    {
+      "word": "guten",
+      "meaning": "good (in greetings)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "morning (Guten Morgen)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, one"
+    },
+    {
+      "word": "ticket",
+      "meaning": "ticket (das Ticket)"
+    },
+    {
+      "word": "nach",
+      "meaning": "to (a city)"
+    },
+    {
+      "word": "hamburg",
+      "meaning": "Hamburg (a city)"
+    },
+    {
+      "word": "das",
+      "meaning": "that; the (neuter)"
+    },
+    {
+      "word": "macht",
+      "meaning": "makes, comes to (from machen)"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro (der Euro)"
+    },
+    {
+      "word": "kann",
+      "meaning": "can (from können)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "mit",
+      "meaning": "with, by"
+    },
+    {
+      "word": "karte",
+      "meaning": "card (die Karte)"
+    },
+    {
+      "word": "zahlen",
+      "meaning": "pay"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, fine"
+    },
+    {
+      "word": "danke",
+      "meaning": "thank you"
+    },
+    {
+      "word": "schön",
+      "meaning": "nice (danke schön: thank you)"
+    },
+    {
+      "word": "welchem",
+      "meaning": "which (from welcher)"
+    },
+    {
+      "word": "gleis",
+      "meaning": "platform, track (das Gleis)"
+    },
+    {
+      "word": "fährt",
+      "meaning": "leaves, goes (from fahren)"
+    },
+    {
+      "word": "zug",
+      "meaning": "train (der Zug)"
+    },
+    {
+      "word": "drei",
+      "meaning": "three"
+    },
+    {
+      "word": "toilette",
+      "meaning": "restroom (die Toilette)"
+    },
+    {
+      "word": "café",
+      "meaning": "café (das Café)"
+    },
+    {
+      "word": "möchte",
+      "meaning": "would like (from mögen)"
+    },
+    {
+      "word": "einen",
+      "meaning": "a (masculine, object)"
+    },
+    {
+      "word": "kaffee",
+      "meaning": "coffee (der Kaffee)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    }
+  ]
+}

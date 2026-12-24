@@ -1,0 +1,611 @@
+{
+  "unit": 25,
+  "stories": [
+    {
+      "title": "A Message for Frau Becker",
+      "intro": "Anna calls an office because she wants to speak to Frau Becker.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Guten Tag, hier spricht Anna Meyer.",
+          "en": "Hello, this is Anna Meyer speaking."
+        },
+        {
+          "who": "Herr Müller",
+          "es": "Guten Tag! Kann ich Ihnen helfen?",
+          "en": "Hello! Can I help you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Kann ich bitte mit Frau Becker sprechen?",
+          "en": "Could I please speak to Ms. Becker?"
+        },
+        {
+          "who": "Herr Müller",
+          "es": "Einen Moment, ich verbinde Sie.",
+          "en": "One moment, I'll put you through."
+        },
+        {
+          "who": "Herr Müller",
+          "es": "Frau Becker ist leider nicht da.",
+          "en": "Unfortunately, Ms. Becker isn't here."
+        },
+        {
+          "who": "Anna",
+          "es": "Kann ich eine Nachricht hinterlassen?",
+          "en": "Can I leave a message?"
+        },
+        {
+          "who": "Herr Müller",
+          "es": "Ja, gern. Wie ist Ihre Telefonnummer?",
+          "en": "Yes, of course. What is your phone number?"
+        },
+        {
+          "who": "Anna",
+          "es": "Meine Nummer ist null, eins, sieben, zwei.",
+          "en": "My number is zero, one, seven, two."
+        },
+        {
+          "who": "Anna",
+          "es": "Können Sie ihr etwas ausrichten? Am Montag habe ich leider keine Zeit.",
+          "en": "Could you give her a message? Unfortunately, I don't have time on Monday."
+        },
+        {
+          "who": "Herr Müller",
+          "es": "Gut, Frau Meyer. Wir rufen Sie zurück. Auf Wiedersehen!",
+          "en": "Okay, Ms. Meyer. We'll call you back. Goodbye!"
+        },
+        {
+          "who": "Anna",
+          "es": "Vielen Dank. Auf Wiedersehen!",
+          "en": "Thank you very much. Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who does Anna want to speak to?",
+          "options": [
+            "Frau Becker",
+            "Her mother",
+            "Her boss Paul"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why can't Anna speak to her?",
+          "options": [
+            "The phone doesn't work",
+            "She isn't there",
+            "She is on vacation in Spain"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Anna say about Monday?",
+          "options": [
+            "She has a doctor's appointment",
+            "She is going to Hamburg",
+            "She has no time"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Anna leave?",
+          "options": [
+            "A package",
+            "A message with her phone number",
+            "A letter"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "At the Post Office",
+      "intro": "Anna and Paul are at the post office in the morning.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Frau Schmidt",
+          "es": "Guten Morgen! Kann ich Ihnen helfen?",
+          "en": "Good morning! Can I help you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, ich möchte dieses Paket nach Spanien schicken.",
+          "en": "Yes, I would like to send this package to Spain."
+        },
+        {
+          "who": "Frau Schmidt",
+          "es": "Gern. Das macht zwölf Euro.",
+          "en": "Sure. That's twelve euros."
+        },
+        {
+          "who": "Anna",
+          "es": "Kann ich mit Karte zahlen?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "who": "Frau Schmidt",
+          "es": "Ja, das geht.",
+          "en": "Yes, that works."
+        },
+        {
+          "who": "Anna",
+          "es": "Hier, bitte. Vielen Dank.",
+          "en": "Here you go. Thank you very much."
+        },
+        {
+          "who": "Paul",
+          "es": "Eine Briefmarke für einen Brief, bitte.",
+          "en": "A stamp for a letter, please."
+        },
+        {
+          "who": "Frau Schmidt",
+          "es": "Hier, bitte. Sonst noch etwas?",
+          "en": "Here you go. Anything else?"
+        },
+        {
+          "who": "Paul",
+          "es": "Nein, das ist alles, danke.",
+          "en": "No, that's all, thanks."
+        },
+        {
+          "who": "Anna",
+          "es": "Entschuldigung, wo ist die Bank?",
+          "en": "Excuse me, where is the bank?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich möchte Geld abheben.",
+          "en": "I would like to withdraw money."
+        },
+        {
+          "who": "Frau Schmidt",
+          "es": "Gehen Sie geradeaus. Die erste Straße links.",
+          "en": "Go straight ahead. The first street on the left."
+        },
+        {
+          "who": "Paul",
+          "es": "Ist es weit von hier?",
+          "en": "Is it far from here?"
+        },
+        {
+          "who": "Frau Schmidt",
+          "es": "Nein, es ist nicht weit.",
+          "en": "No, it isn't far."
+        },
+        {
+          "who": "Anna",
+          "es": "Danke schön. Auf Wiedersehen!",
+          "en": "Thank you. Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Anna send the package?",
+          "options": [
+            "To Italy",
+            "To Spain",
+            "To Japan"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Anna pay?",
+          "options": [
+            "In cash",
+            "She doesn't pay",
+            "By card"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Paul buy?",
+          "options": [
+            "A stamp for a letter",
+            "A package",
+            "A train ticket"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Anna want to go to the bank?",
+          "options": [
+            "To open an account",
+            "To withdraw money",
+            "To meet her friend"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Herr Müller",
+      "gender": "m"
+    },
+    {
+      "name": "Frau Schmidt",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "guten",
+      "meaning": "good (in greetings)"
+    },
+    {
+      "word": "tag",
+      "meaning": "day (Guten Tag = hello)"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "spricht",
+      "meaning": "speaks, is speaking (from sprechen)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "meyer",
+      "meaning": "Meyer (a name)"
+    },
+    {
+      "word": "kann",
+      "meaning": "can (from können)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "ihnen",
+      "meaning": "you (formal, to you)"
+    },
+    {
+      "word": "helfen",
+      "meaning": "to help"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please; here you go"
+    },
+    {
+      "word": "mit",
+      "meaning": "with; by (card)"
+    },
+    {
+      "word": "frau",
+      "meaning": "Ms., Mrs.; woman"
+    },
+    {
+      "word": "becker",
+      "meaning": "Becker (a name)"
+    },
+    {
+      "word": "sprechen",
+      "meaning": "to speak"
+    },
+    {
+      "word": "einen",
+      "meaning": "a, one (masculine, object)"
+    },
+    {
+      "word": "moment",
+      "meaning": "moment (der Moment)"
+    },
+    {
+      "word": "verbinde",
+      "meaning": "I connect, put through (from verbinden)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (formal)"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "leider",
+      "meaning": "unfortunately"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "da",
+      "meaning": "here, there, in"
+    },
+    {
+      "word": "eine",
+      "meaning": "a, one (feminine)"
+    },
+    {
+      "word": "nachricht",
+      "meaning": "message (die Nachricht)"
+    },
+    {
+      "word": "hinterlassen",
+      "meaning": "to leave (a message)"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly, sure"
+    },
+    {
+      "word": "wie",
+      "meaning": "how, what"
+    },
+    {
+      "word": "ihre",
+      "meaning": "your (formal)"
+    },
+    {
+      "word": "telefonnummer",
+      "meaning": "phone number (die Telefonnummer)"
+    },
+    {
+      "word": "meine",
+      "meaning": "my"
+    },
+    {
+      "word": "nummer",
+      "meaning": "number (die Nummer)"
+    },
+    {
+      "word": "null",
+      "meaning": "zero"
+    },
+    {
+      "word": "eins",
+      "meaning": "one"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "zwei",
+      "meaning": "two"
+    },
+    {
+      "word": "am",
+      "meaning": "on (a day)"
+    },
+    {
+      "word": "montag",
+      "meaning": "Monday (der Montag)"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "keine",
+      "meaning": "no, not any"
+    },
+    {
+      "word": "zeit",
+      "meaning": "time (die Zeit)"
+    },
+    {
+      "word": "rufen",
+      "meaning": "call (rufen ... zurück = call back)"
+    },
+    {
+      "word": "mich",
+      "meaning": "me"
+    },
+    {
+      "word": "zurück",
+      "meaning": "back"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, okay"
+    },
+    {
+      "word": "auf",
+      "meaning": "on (Auf Wiedersehen = goodbye)"
+    },
+    {
+      "word": "wiedersehen",
+      "meaning": "seeing again (Auf Wiedersehen = goodbye)"
+    },
+    {
+      "word": "vielen",
+      "meaning": "many (Vielen Dank = thank you very much)"
+    },
+    {
+      "word": "dank",
+      "meaning": "thanks (der Dank)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "morning (Guten Morgen = good morning)"
+    },
+    {
+      "word": "möchte",
+      "meaning": "would like (from mögen)"
+    },
+    {
+      "word": "dieses",
+      "meaning": "this"
+    },
+    {
+      "word": "paket",
+      "meaning": "package (das Paket)"
+    },
+    {
+      "word": "nach",
+      "meaning": "to (a country or city)"
+    },
+    {
+      "word": "spanien",
+      "meaning": "Spain"
+    },
+    {
+      "word": "schicken",
+      "meaning": "to send"
+    },
+    {
+      "word": "das",
+      "meaning": "that; the (neuter)"
+    },
+    {
+      "word": "macht",
+      "meaning": "makes, comes to (from machen)"
+    },
+    {
+      "word": "zwölf",
+      "meaning": "twelve"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro, euros (der Euro)"
+    },
+    {
+      "word": "karte",
+      "meaning": "card (die Karte)"
+    },
+    {
+      "word": "zahlen",
+      "meaning": "to pay"
+    },
+    {
+      "word": "geht",
+      "meaning": "works, is possible (from gehen)"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks"
+    },
+    {
+      "word": "briefmarke",
+      "meaning": "stamp (die Briefmarke)"
+    },
+    {
+      "word": "für",
+      "meaning": "for"
+    },
+    {
+      "word": "brief",
+      "meaning": "letter (der Brief)"
+    },
+    {
+      "word": "sonst",
+      "meaning": "else, otherwise"
+    },
+    {
+      "word": "noch",
+      "meaning": "still, else"
+    },
+    {
+      "word": "etwas",
+      "meaning": "something, anything"
+    },
+    {
+      "word": "nein",
+      "meaning": "no"
+    },
+    {
+      "word": "alles",
+      "meaning": "everything, all"
+    },
+    {
+      "word": "entschuldigung",
+      "meaning": "excuse me"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "bank",
+      "meaning": "bank (die Bank)"
+    },
+    {
+      "word": "geld",
+      "meaning": "money (das Geld)"
+    },
+    {
+      "word": "abheben",
+      "meaning": "to withdraw (money)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "go (from gehen)"
+    },
+    {
+      "word": "geradeaus",
+      "meaning": "straight ahead"
+    },
+    {
+      "word": "erste",
+      "meaning": "first"
+    },
+    {
+      "word": "straße",
+      "meaning": "street (die Straße)"
+    },
+    {
+      "word": "links",
+      "meaning": "on the left"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "weit",
+      "meaning": "far"
+    },
+    {
+      "word": "von",
+      "meaning": "from"
+    },
+    {
+      "word": "schön",
+      "meaning": "nice (Danke schön = thank you)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "ihr",
+      "meaning": "(to) her"
+    },
+    {
+      "word": "ausrichten",
+      "meaning": "to pass on (a message)"
+    },
+    {
+      "word": "können",
+      "meaning": "can, to be able to"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    }
+  ]
+}

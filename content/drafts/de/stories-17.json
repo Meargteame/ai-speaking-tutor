@@ -1,0 +1,530 @@
+{
+  "unit": 17,
+  "stories": [
+    {
+      "title": "A Table by the Window",
+      "intro": "Anna goes into a restaurant to book a table for tomorrow.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Kellnerin",
+          "es": "Guten Tag! Kann ich Ihnen helfen?",
+          "en": "Hello! Can I help you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Guten Tag. Ich möchte einen Tisch reservieren.",
+          "en": "Hello. I would like to reserve a table."
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Für heute Abend?",
+          "en": "For this evening?"
+        },
+        {
+          "who": "Anna",
+          "es": "Nein, für morgen Abend.",
+          "en": "No, for tomorrow evening."
+        },
+        {
+          "who": "Anna",
+          "es": "Für vier Personen, um acht Uhr.",
+          "en": "For four people, at eight o'clock."
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Auf welchen Namen?",
+          "en": "Under what name?"
+        },
+        {
+          "who": "Anna",
+          "es": "Auf den Namen Anna.",
+          "en": "Under the name Anna."
+        },
+        {
+          "who": "Anna",
+          "es": "Haben Sie einen Tisch am Fenster?",
+          "en": "Do you have a table by the window?"
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Ja, der Tisch am Fenster ist frei.",
+          "en": "Yes, the table by the window is free."
+        },
+        {
+          "who": "Anna",
+          "es": "Vielen Dank. Auf Wiedersehen!",
+          "en": "Thank you very much. Goodbye!"
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Auf Wiedersehen!",
+          "en": "Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "At what time is the table for?",
+          "options": [
+            "Eight o'clock",
+            "Seven o'clock",
+            "Three o'clock"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How many people is the table for?",
+          "options": [
+            "Two",
+            "Six",
+            "Four"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When is the reservation?",
+          "options": [
+            "This evening",
+            "Tomorrow evening",
+            "On the weekend"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Anna want to sit?",
+          "options": [
+            "By the window",
+            "Next to the door",
+            "On the balcony"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Soup Without Meat",
+      "intro": "Anna and Paul are having dinner at a restaurant.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Kellner",
+          "es": "Guten Abend! Was nehmen Sie?",
+          "en": "Good evening! What will you have?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich hätte gern das Schnitzel.",
+          "en": "I'd like the schnitzel."
+        },
+        {
+          "who": "Anna",
+          "es": "Ich bin Vegetarierin. Ist die Suppe ohne Fleisch?",
+          "en": "I'm a vegetarian. Is the soup without meat?"
+        },
+        {
+          "who": "Kellner",
+          "es": "Ja, die Suppe ist ohne Fleisch.",
+          "en": "Yes, the soup is without meat."
+        },
+        {
+          "who": "Anna",
+          "es": "Gut, dann nehme ich die Suppe.",
+          "en": "Good, then I'll take the soup."
+        },
+        {
+          "who": "Paul",
+          "es": "Ich trinke ein Bier.",
+          "en": "I'll drink a beer."
+        },
+        {
+          "who": "Anna",
+          "es": "Dazu ein Wasser, bitte.",
+          "en": "And a water with it, please."
+        },
+        {
+          "who": "Kellner",
+          "es": "Guten Appetit!",
+          "en": "Enjoy your meal!"
+        },
+        {
+          "who": "Anna",
+          "es": "Danke. Könnten Sie mir bitte Brot bringen?",
+          "en": "Thank you. Could you bring me some bread, please?"
+        },
+        {
+          "who": "Kellner",
+          "es": "Ja, gern. Hier, bitte.",
+          "en": "Yes, of course. Here you go."
+        },
+        {
+          "who": "Paul",
+          "es": "Das Schnitzel schmeckt sehr gut.",
+          "en": "The schnitzel tastes very good."
+        },
+        {
+          "who": "Anna",
+          "es": "Die Suppe auch. Das war lecker!",
+          "en": "The soup too. That was delicious!"
+        },
+        {
+          "who": "Paul",
+          "es": "Als Nachtisch nehme ich ein Eis.",
+          "en": "For dessert I'll have an ice cream."
+        },
+        {
+          "who": "Anna",
+          "es": "Für mich auch, bitte.",
+          "en": "The same for me, please."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Paul order to eat?",
+          "options": [
+            "Fish",
+            "The schnitzel",
+            "A salad"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Anna ask about the soup?",
+          "options": [
+            "She is a vegetarian",
+            "The soup is cold",
+            "Paul wants soup too"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Anna ask the waiter to bring?",
+          "options": [
+            "Salt",
+            "A fork",
+            "Bread"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do Anna and Paul have for dessert?",
+          "options": [
+            "Cake",
+            "Ice cream",
+            "Coffee"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Kellnerin",
+      "gender": "f"
+    },
+    {
+      "name": "Kellner",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "guten",
+      "meaning": "good (in greetings)"
+    },
+    {
+      "word": "tag",
+      "meaning": "day (Guten Tag = hello)"
+    },
+    {
+      "word": "kann",
+      "meaning": "can (from können)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "ihnen",
+      "meaning": "you (formal, to you)"
+    },
+    {
+      "word": "helfen",
+      "meaning": "to help"
+    },
+    {
+      "word": "möchte",
+      "meaning": "would like (from mögen)"
+    },
+    {
+      "word": "einen",
+      "meaning": "a (masculine object)"
+    },
+    {
+      "word": "tisch",
+      "meaning": "table (der Tisch)"
+    },
+    {
+      "word": "reservieren",
+      "meaning": "to reserve"
+    },
+    {
+      "word": "für",
+      "meaning": "for"
+    },
+    {
+      "word": "heute",
+      "meaning": "today"
+    },
+    {
+      "word": "abend",
+      "meaning": "evening (der Abend)"
+    },
+    {
+      "word": "nein",
+      "meaning": "no"
+    },
+    {
+      "word": "morgen",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "vier",
+      "meaning": "four"
+    },
+    {
+      "word": "personen",
+      "meaning": "people (die Person, die Personen)"
+    },
+    {
+      "word": "um",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "acht",
+      "meaning": "eight"
+    },
+    {
+      "word": "uhr",
+      "meaning": "o'clock (die Uhr)"
+    },
+    {
+      "word": "auf",
+      "meaning": "under (a name); on"
+    },
+    {
+      "word": "welchen",
+      "meaning": "which, what"
+    },
+    {
+      "word": "namen",
+      "meaning": "name (der Name)"
+    },
+    {
+      "word": "den",
+      "meaning": "the (masculine object)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "haben",
+      "meaning": "have (from haben)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (formal)"
+    },
+    {
+      "word": "am",
+      "meaning": "by the, at the"
+    },
+    {
+      "word": "fenster",
+      "meaning": "window (das Fenster)"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "frei",
+      "meaning": "free, available"
+    },
+    {
+      "word": "vielen",
+      "meaning": "many (Vielen Dank = thanks a lot)"
+    },
+    {
+      "word": "dank",
+      "meaning": "thanks (der Dank)"
+    },
+    {
+      "word": "wiedersehen",
+      "meaning": "Auf Wiedersehen = goodbye"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "nehmen",
+      "meaning": "take, have (from nehmen)"
+    },
+    {
+      "word": "hätte",
+      "meaning": "would have (Ich hätte gern = I'd like)"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly; of course"
+    },
+    {
+      "word": "das",
+      "meaning": "the (neuter); that"
+    },
+    {
+      "word": "schnitzel",
+      "meaning": "schnitzel (das Schnitzel)"
+    },
+    {
+      "word": "bin",
+      "meaning": "am (from sein)"
+    },
+    {
+      "word": "vegetarierin",
+      "meaning": "vegetarian (woman) (die Vegetarierin)"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "suppe",
+      "meaning": "soup (die Suppe)"
+    },
+    {
+      "word": "ohne",
+      "meaning": "without"
+    },
+    {
+      "word": "fleisch",
+      "meaning": "meat (das Fleisch)"
+    },
+    {
+      "word": "gut",
+      "meaning": "good"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "nehme",
+      "meaning": "I take, I'll have (from nehmen)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "trinke",
+      "meaning": "I drink (from trinken)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, an"
+    },
+    {
+      "word": "bier",
+      "meaning": "beer (das Bier)"
+    },
+    {
+      "word": "dazu",
+      "meaning": "with it, in addition"
+    },
+    {
+      "word": "wasser",
+      "meaning": "water (das Wasser)"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please; here you go"
+    },
+    {
+      "word": "appetit",
+      "meaning": "appetite (Guten Appetit = enjoy your meal)"
+    },
+    {
+      "word": "danke",
+      "meaning": "thank you"
+    },
+    {
+      "word": "könnten",
+      "meaning": "could (from können)"
+    },
+    {
+      "word": "mir",
+      "meaning": "me, to me"
+    },
+    {
+      "word": "brot",
+      "meaning": "bread (das Brot)"
+    },
+    {
+      "word": "bringen",
+      "meaning": "to bring"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "schmeckt",
+      "meaning": "tastes (from schmecken)"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "auch",
+      "meaning": "too, also"
+    },
+    {
+      "word": "war",
+      "meaning": "was (from sein)"
+    },
+    {
+      "word": "lecker",
+      "meaning": "delicious"
+    },
+    {
+      "word": "als",
+      "meaning": "as, for"
+    },
+    {
+      "word": "nachtisch",
+      "meaning": "dessert (der Nachtisch)"
+    },
+    {
+      "word": "eis",
+      "meaning": "ice cream (das Eis)"
+    },
+    {
+      "word": "mich",
+      "meaning": "me"
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "unit": 2,
+  "stories": [
+    {
+      "title": "Coffee in the Morning",
+      "intro": "Anna goes into a café in the morning and wants a coffee.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Kellner",
+          "es": "Guten Morgen! Wie geht es Ihnen?",
+          "en": "Good morning! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Gut, danke. Und Ihnen?",
+          "en": "Good, thanks. And you?"
+        },
+        {
+          "who": "Kellner",
+          "es": "Sehr gut, danke.",
+          "en": "Very good, thanks."
+        },
+        {
+          "who": "Anna",
+          "es": "Was kostet ein Kaffee?",
+          "en": "How much is a coffee?"
+        },
+        {
+          "who": "Kellner",
+          "es": "Ein Kaffee kostet vier Euro.",
+          "en": "A coffee is four euros."
+        },
+        {
+          "who": "Anna",
+          "es": "Ein Kaffee und ein Brötchen, bitte.",
+          "en": "A coffee and a roll, please."
+        },
+        {
+          "who": "Kellner",
+          "es": "Ein Kaffee und ein Brötchen. Das macht sieben Euro.",
+          "en": "A coffee and a roll. That comes to seven euros."
+        },
+        {
+          "who": "Anna",
+          "es": "Kann ich mit Karte zahlen?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "who": "Kellner",
+          "es": "Mit Karte, bitte schön.",
+          "en": "By card, here you go."
+        },
+        {
+          "who": "Anna",
+          "es": "Danke schön. Auf Wiedersehen!",
+          "en": "Thank you very much. Goodbye!"
+        },
+        {
+          "who": "Kellner",
+          "es": "Auf Wiedersehen!",
+          "en": "Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time of day is it?",
+          "options": [
+            "Morning",
+            "Evening",
+            "Night"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is a coffee?",
+          "options": [
+            "Seven euros",
+            "Four euros",
+            "One euro"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Anna order?",
+          "options": [
+            "A tea and a cake",
+            "A cola",
+            "A coffee and a roll"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Anna pay?",
+          "options": [
+            "By card",
+            "With cash",
+            "Her friend pays"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Paul Pays",
+      "intro": "Anna and Paul meet at a café in the evening.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Wie geht's?",
+          "en": "Hi Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sehr gut, danke. Und dir?",
+          "en": "Very good, thanks. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Gut, danke, Anna.",
+          "en": "Good, thanks, Anna."
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Guten Abend! Kaffee oder Tee?",
+          "en": "Good evening! Coffee or tea?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich möchte einen Tee.",
+          "en": "I would like a tea."
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Und Sie? Ein Kaffee?",
+          "en": "And you? A coffee?"
+        },
+        {
+          "who": "Paul",
+          "es": "Eine Cola, bitte.",
+          "en": "A cola, please."
+        },
+        {
+          "who": "Anna",
+          "es": "Und ein Stück Apfelkuchen, bitte.",
+          "en": "And a piece of apple cake, please."
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Ein Tee, eine Cola, ein Stück Apfelkuchen.",
+          "en": "One tea, one cola, one piece of apple cake."
+        },
+        {
+          "who": "Paul",
+          "es": "Die Rechnung, bitte.",
+          "en": "The check, please."
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Zusammen oder getrennt?",
+          "en": "Together or separate?"
+        },
+        {
+          "who": "Paul",
+          "es": "Zusammen, bitte.",
+          "en": "Together, please."
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Das macht sieben Euro.",
+          "en": "That comes to seven euros."
+        },
+        {
+          "who": "Paul",
+          "es": "Danke, stimmt so.",
+          "en": "Thanks, keep the change."
+        },
+        {
+          "who": "Anna",
+          "es": "Danke schön, Paul!",
+          "en": "Thank you very much, Paul!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna drink?",
+          "options": [
+            "Coffee",
+            "Tea",
+            "Water"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Paul order?",
+          "options": [
+            "A coffee",
+            "A pretzel",
+            "A cola"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who pays the check?",
+          "options": [
+            "Paul",
+            "Anna",
+            "They pay separately"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is the check?",
+          "options": [
+            "Four euros",
+            "Seven euros",
+            "Ten euros"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Kellner",
+      "gender": "m"
+    },
+    {
+      "name": "Kellnerin",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "guten",
+      "meaning": "good (in greetings)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "morning (der Morgen)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "geht",
+      "meaning": "goes (from gehen); wie geht es = how are you"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "ihnen",
+      "meaning": "you (formal, to you)"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, well"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "kostet",
+      "meaning": "costs (from kosten)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, one"
+    },
+    {
+      "word": "kaffee",
+      "meaning": "coffee (der Kaffee)"
+    },
+    {
+      "word": "vier",
+      "meaning": "four"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro (der Euro)"
+    },
+    {
+      "word": "brötchen",
+      "meaning": "bread roll (das Brötchen)"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please"
+    },
+    {
+      "word": "das",
+      "meaning": "that, the"
+    },
+    {
+      "word": "macht",
+      "meaning": "makes, comes to (from machen)"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "kann",
+      "meaning": "can (from können)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "mit",
+      "meaning": "with, by"
+    },
+    {
+      "word": "karte",
+      "meaning": "card (die Karte)"
+    },
+    {
+      "word": "zahlen",
+      "meaning": "to pay"
+    },
+    {
+      "word": "schön",
+      "meaning": "nicely; danke schön = thank you very much"
+    },
+    {
+      "word": "auf",
+      "meaning": "on; auf Wiedersehen = goodbye"
+    },
+    {
+      "word": "wiedersehen",
+      "meaning": "seeing again; auf Wiedersehen = goodbye"
+    },
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "geht's",
+      "meaning": "goes it; wie geht's = how are you"
+    },
+    {
+      "word": "dir",
+      "meaning": "you (informal, to you)"
+    },
+    {
+      "word": "abend",
+      "meaning": "evening (der Abend)"
+    },
+    {
+      "word": "oder",
+      "meaning": "or"
+    },
+    {
+      "word": "tee",
+      "meaning": "tea (der Tee)"
+    },
+    {
+      "word": "möchte",
+      "meaning": "would like (from mögen)"
+    },
+    {
+      "word": "einen",
+      "meaning": "a (for der words as object)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (formal)"
+    },
+    {
+      "word": "eine",
+      "meaning": "a, one (for die words)"
+    },
+    {
+      "word": "cola",
+      "meaning": "cola (die Cola)"
+    },
+    {
+      "word": "stück",
+      "meaning": "piece (das Stück)"
+    },
+    {
+      "word": "apfelkuchen",
+      "meaning": "apple cake (der Apfelkuchen)"
+    },
+    {
+      "word": "die",
+      "meaning": "the (for die words)"
+    },
+    {
+      "word": "rechnung",
+      "meaning": "check, bill (die Rechnung)"
+    },
+    {
+      "word": "zusammen",
+      "meaning": "together"
+    },
+    {
+      "word": "getrennt",
+      "meaning": "separate"
+    },
+    {
+      "word": "stimmt",
+      "meaning": "is right (from stimmen); stimmt so = keep the change"
+    },
+    {
+      "word": "so",
+      "meaning": "so, like that"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    }
+  ]
+}

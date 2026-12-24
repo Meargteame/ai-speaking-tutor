@@ -1,0 +1,507 @@
+{
+  "unit": 5,
+  "stories": [
+    {
+      "title": "A Table for Two",
+      "intro": "Anna and Paul walk into a restaurant one evening without a reservation.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Kellnerin",
+          "es": "Guten Abend!",
+          "en": "Good evening!"
+        },
+        {
+          "who": "Anna",
+          "es": "Guten Abend. Haben Sie einen Tisch frei?",
+          "en": "Good evening. Do you have a table free?"
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Für zwei? Hier, bitte. Die Speisekarte.",
+          "en": "For two? Here you go. The menu."
+        },
+        {
+          "who": "Paul",
+          "es": "Danke. Was empfehlen Sie?",
+          "en": "Thank you. What do you recommend?"
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Ich empfehle den Fisch.",
+          "en": "I recommend the fish."
+        },
+        {
+          "who": "Paul",
+          "es": "Ich habe Hunger. Ich nehme den Fisch.",
+          "en": "I'm hungry. I'll have the fish."
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Und Sie? Was nehmen Sie?",
+          "en": "And you? What will you have?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich hätte gern die Suppe, bitte.",
+          "en": "I'd like the soup, please."
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Sonst noch etwas?",
+          "en": "Anything else?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich habe Durst. Ein Wasser, bitte.",
+          "en": "I'm thirsty. A water, please."
+        },
+        {
+          "who": "Paul",
+          "es": "Und ich trinke ein Bier.",
+          "en": "And I'll drink a beer."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna ask the waitress first?",
+          "options": [
+            "If they have a free table",
+            "Where the restroom is",
+            "How much the fish costs"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does the waitress recommend?",
+          "options": [
+            "The soup",
+            "The fish",
+            "The salad"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Anna order to eat?",
+          "options": [
+            "The schnitzel",
+            "The fish",
+            "The soup"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Paul drink?",
+          "options": [
+            "A beer",
+            "A water",
+            "A coffee"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Dinner and the Check",
+      "intro": "Paul has reserved a table for himself and Anna, and they enjoy their dinner.",
+      "hero": "Paul",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Kellner",
+          "es": "Guten Abend!",
+          "en": "Good evening!"
+        },
+        {
+          "who": "Paul",
+          "es": "Guten Abend. Ich habe reserviert. Auf den Namen Paul.",
+          "en": "Good evening. I have a reservation. Under the name Paul."
+        },
+        {
+          "who": "Kellner",
+          "es": "Hier ist der Tisch. Was nehmen Sie?",
+          "en": "Here is the table. What will you have?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich nehme das Schnitzel. Und einen Wein, bitte.",
+          "en": "I'll have the schnitzel. And a wine, please."
+        },
+        {
+          "who": "Paul",
+          "es": "Ich nehme den Salat. Ich trinke ein Bier.",
+          "en": "I'll have the salad. I'll drink a beer."
+        },
+        {
+          "who": "Paul",
+          "es": "Guten Appetit, Anna!",
+          "en": "Enjoy your meal, Anna!"
+        },
+        {
+          "who": "Anna",
+          "es": "Danke, gleichfalls. Prost!",
+          "en": "Thanks, you too. Cheers!"
+        },
+        {
+          "who": "Paul",
+          "es": "Der Salat schmeckt gut.",
+          "en": "The salad tastes good."
+        },
+        {
+          "who": "Anna",
+          "es": "Das Schnitzel war lecker.",
+          "en": "The schnitzel was delicious."
+        },
+        {
+          "who": "Paul",
+          "es": "Zahlen, bitte!",
+          "en": "Check, please!"
+        },
+        {
+          "who": "Kellner",
+          "es": "Zusammen oder getrennt?",
+          "en": "Together or separate?"
+        },
+        {
+          "who": "Paul",
+          "es": "Zusammen, bitte. Wie viel macht das?",
+          "en": "Together, please. How much is that?"
+        },
+        {
+          "who": "Kellner",
+          "es": "Das macht dreißig Euro.",
+          "en": "That comes to thirty euros."
+        },
+        {
+          "who": "Paul",
+          "es": "Hier, bitte. Stimmt so.",
+          "en": "Here you go. Keep the change."
+        },
+        {
+          "who": "Kellner",
+          "es": "Danke schön! Auf Wiedersehen!",
+          "en": "Thank you very much! Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Whose name is the reservation under?",
+          "options": [
+            "Anna",
+            "Paul",
+            "Tom"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Anna eat?",
+          "options": [
+            "The salad",
+            "The fish",
+            "The schnitzel"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How do they pay?",
+          "options": [
+            "Together",
+            "Separately",
+            "Anna pays for herself"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is the bill?",
+          "options": [
+            "Twelve euros",
+            "Thirty euros",
+            "Seven euros"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Kellnerin",
+      "gender": "f"
+    },
+    {
+      "name": "Kellner",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "guten",
+      "meaning": "good (in greetings)"
+    },
+    {
+      "word": "abend",
+      "meaning": "der Abend, evening"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "haben",
+      "meaning": "have (from haben)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "einen",
+      "meaning": "a, one (before masculine nouns as object)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, one"
+    },
+    {
+      "word": "tisch",
+      "meaning": "der Tisch, table"
+    },
+    {
+      "word": "frei",
+      "meaning": "free, available"
+    },
+    {
+      "word": "für",
+      "meaning": "for"
+    },
+    {
+      "word": "zwei",
+      "meaning": "two"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please; here you go"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "das",
+      "meaning": "the (neuter); that"
+    },
+    {
+      "word": "den",
+      "meaning": "the (masculine, as object)"
+    },
+    {
+      "word": "speisekarte",
+      "meaning": "die Speisekarte, menu"
+    },
+    {
+      "word": "danke",
+      "meaning": "thank you, thanks"
+    },
+    {
+      "word": "schön",
+      "meaning": "nicely (in danke schön, thank you very much)"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "empfehlen",
+      "meaning": "recommend (from empfehlen)"
+    },
+    {
+      "word": "empfehle",
+      "meaning": "I recommend (from empfehlen)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "fisch",
+      "meaning": "der Fisch, fish"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "hunger",
+      "meaning": "der Hunger, hunger"
+    },
+    {
+      "word": "durst",
+      "meaning": "der Durst, thirst"
+    },
+    {
+      "word": "nehme",
+      "meaning": "I take, I'll have (from nehmen)"
+    },
+    {
+      "word": "nehmen",
+      "meaning": "take, have (from nehmen)"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "hätte",
+      "meaning": "would have (from haben)"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly (hätte gern, would like)"
+    },
+    {
+      "word": "suppe",
+      "meaning": "die Suppe, soup"
+    },
+    {
+      "word": "sonst",
+      "meaning": "else"
+    },
+    {
+      "word": "noch",
+      "meaning": "still, more"
+    },
+    {
+      "word": "etwas",
+      "meaning": "something, anything"
+    },
+    {
+      "word": "wasser",
+      "meaning": "das Wasser, water"
+    },
+    {
+      "word": "trinke",
+      "meaning": "I drink (from trinken)"
+    },
+    {
+      "word": "bier",
+      "meaning": "das Bier, beer"
+    },
+    {
+      "word": "reserviert",
+      "meaning": "reserved (from reservieren)"
+    },
+    {
+      "word": "auf",
+      "meaning": "on, under (auf den Namen, under the name)"
+    },
+    {
+      "word": "namen",
+      "meaning": "der Name, name"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "schnitzel",
+      "meaning": "das Schnitzel, breaded cutlet"
+    },
+    {
+      "word": "wein",
+      "meaning": "der Wein, wine"
+    },
+    {
+      "word": "salat",
+      "meaning": "der Salat, salad"
+    },
+    {
+      "word": "appetit",
+      "meaning": "der Appetit, appetite (guten Appetit, enjoy your meal)"
+    },
+    {
+      "word": "gleichfalls",
+      "meaning": "likewise, you too"
+    },
+    {
+      "word": "prost",
+      "meaning": "cheers"
+    },
+    {
+      "word": "schmeckt",
+      "meaning": "tastes (from schmecken)"
+    },
+    {
+      "word": "gut",
+      "meaning": "good"
+    },
+    {
+      "word": "war",
+      "meaning": "was (from sein)"
+    },
+    {
+      "word": "lecker",
+      "meaning": "delicious"
+    },
+    {
+      "word": "zahlen",
+      "meaning": "pay (zahlen, bitte, the check, please)"
+    },
+    {
+      "word": "zusammen",
+      "meaning": "together"
+    },
+    {
+      "word": "oder",
+      "meaning": "or"
+    },
+    {
+      "word": "getrennt",
+      "meaning": "separately"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "viel",
+      "meaning": "much"
+    },
+    {
+      "word": "macht",
+      "meaning": "makes, comes to (from machen)"
+    },
+    {
+      "word": "dreißig",
+      "meaning": "thirty"
+    },
+    {
+      "word": "euro",
+      "meaning": "der Euro, euro"
+    },
+    {
+      "word": "stimmt",
+      "meaning": "is right (stimmt so, keep the change)"
+    },
+    {
+      "word": "so",
+      "meaning": "so, like that"
+    },
+    {
+      "word": "wiedersehen",
+      "meaning": "das Wiedersehen, seeing again (auf Wiedersehen, goodbye)"
+    }
+  ]
+}

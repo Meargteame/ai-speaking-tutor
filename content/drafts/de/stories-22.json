@@ -1,0 +1,571 @@
+{
+  "unit": 22,
+  "stories": [
+    {
+      "title": "A Weekend in Hamburg",
+      "intro": "On Monday, Paul meets Anna and asks about her weekend.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Wie war dein Wochenende?",
+          "en": "Hi Anna! How was your weekend?"
+        },
+        {
+          "who": "Anna",
+          "es": "Es war richtig schön. Ich bin nach Hamburg gefahren.",
+          "en": "It was really nice. I went to Hamburg."
+        },
+        {
+          "who": "Paul",
+          "es": "Wirklich? Bist du allein gefahren?",
+          "en": "Really? Did you go alone?"
+        },
+        {
+          "who": "Anna",
+          "es": "Nein, ich bin mit Freunden gefahren.",
+          "en": "No, I went with friends."
+        },
+        {
+          "who": "Paul",
+          "es": "Bist du mit dem Zug gefahren?",
+          "en": "Did you go by train?"
+        },
+        {
+          "who": "Anna",
+          "es": "Nein, wir sind mit dem Bus gefahren. Das war günstig.",
+          "en": "No, we went by bus. That was cheap."
+        },
+        {
+          "who": "Paul",
+          "es": "Wann bist du zurückgekommen?",
+          "en": "When did you come back?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich bin am Sonntag zurückgekommen. Wir sind spät angekommen.",
+          "en": "I came back on Sunday. We arrived late."
+        },
+        {
+          "who": "Paul",
+          "es": "Bist du müde?",
+          "en": "Are you tired?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, sehr müde! Heute Abend gehe ich früh ins Bett.",
+          "en": "Yes, very tired! Tonight I'm going to bed early."
+        },
+        {
+          "who": "Paul",
+          "es": "Gute Idee! Bis dann!",
+          "en": "Good idea! See you!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Anna go on the weekend?",
+          "options": [
+            "To Hamburg",
+            "To Vienna",
+            "To Berlin"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who did Anna travel with?",
+          "options": [
+            "Alone",
+            "With her mother",
+            "With friends"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How did they travel?",
+          "options": [
+            "By train",
+            "By bus",
+            "By plane"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What will Anna do tonight?",
+          "options": [
+            "Go to bed early",
+            "Go to the movies",
+            "Visit Paul"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Back from Vienna",
+      "intro": "Anna and Lena see Paul again after his trip.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Lena",
+          "es": "Hallo Paul! Wo warst du am Sonntag?",
+          "en": "Hi Paul! Where were you on Sunday?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich bin nach Wien geflogen.",
+          "en": "I flew to Vienna."
+        },
+        {
+          "who": "Anna",
+          "es": "Wirklich? Bist du allein geflogen?",
+          "en": "Really? Did you fly alone?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, ich bin allein geflogen. Ich war bei meiner Oma.",
+          "en": "Yes, I flew alone. I was at my grandma's."
+        },
+        {
+          "who": "Lena",
+          "es": "Wie schön! Wie war das Wetter?",
+          "en": "How nice! How was the weather?"
+        },
+        {
+          "who": "Paul",
+          "es": "Das Wetter war schlecht. Wir sind zu Hause geblieben.",
+          "en": "The weather was bad. We stayed at home."
+        },
+        {
+          "who": "Anna",
+          "es": "Und wann bist du zurückgekommen?",
+          "en": "And when did you come back?"
+        },
+        {
+          "who": "Paul",
+          "es": "Gestern. Ich bin mit dem Zug gefahren.",
+          "en": "Yesterday. I went by train."
+        },
+        {
+          "who": "Lena",
+          "es": "Mit dem Zug? Von Wien nach Berlin?",
+          "en": "By train? From Vienna to Berlin?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja! Ich bin um zehn Uhr angekommen.",
+          "en": "Yes! I arrived at ten o'clock."
+        },
+        {
+          "who": "Anna",
+          "es": "Hast du schon gegessen?",
+          "en": "Have you eaten yet?"
+        },
+        {
+          "who": "Paul",
+          "es": "Nein, noch nicht. Ich habe Hunger!",
+          "en": "No, not yet. I'm hungry!"
+        },
+        {
+          "who": "Lena",
+          "es": "Wollen wir ins Café gehen?",
+          "en": "Shall we go to the café?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, gern! Ich möchte ein Stück Kuchen.",
+          "en": "Yes, gladly! I would like a piece of cake."
+        },
+        {
+          "who": "Anna",
+          "es": "Gute Idee! Ich komme mit.",
+          "en": "Good idea! I'm coming along."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Paul go on Sunday?",
+          "options": [
+            "To Hamburg",
+            "To Vienna",
+            "To Italy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who did Paul visit?",
+          "options": [
+            "His grandma",
+            "His brother",
+            "His boss"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How did Paul come back?",
+          "options": [
+            "By plane",
+            "By bus",
+            "By train"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What would Paul like at the café?",
+          "options": [
+            "Fish",
+            "A piece of cake",
+            "A beer"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "war",
+      "meaning": "was (from sein)"
+    },
+    {
+      "word": "warst",
+      "meaning": "you were (from sein)"
+    },
+    {
+      "word": "dein",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "wochenende",
+      "meaning": "weekend (das Wochenende)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "richtig",
+      "meaning": "really"
+    },
+    {
+      "word": "schön",
+      "meaning": "nice, lovely"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "bin",
+      "meaning": "I am; with a past participle: I have/did (from sein)"
+    },
+    {
+      "word": "bist",
+      "meaning": "you are; with a past participle: did you (from sein)"
+    },
+    {
+      "word": "sind",
+      "meaning": "we are; with a past participle: we have/did (from sein)"
+    },
+    {
+      "word": "nach",
+      "meaning": "to (a city or country)"
+    },
+    {
+      "word": "hamburg",
+      "meaning": "Hamburg (a city)"
+    },
+    {
+      "word": "wien",
+      "meaning": "Vienna (a city)"
+    },
+    {
+      "word": "berlin",
+      "meaning": "Berlin (a city)"
+    },
+    {
+      "word": "gefahren",
+      "meaning": "gone, traveled (from fahren)"
+    },
+    {
+      "word": "geflogen",
+      "meaning": "flown (from fliegen)"
+    },
+    {
+      "word": "wirklich",
+      "meaning": "really"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "allein",
+      "meaning": "alone"
+    },
+    {
+      "word": "nein",
+      "meaning": "no"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "mit",
+      "meaning": "with; by (bus, train)"
+    },
+    {
+      "word": "freunden",
+      "meaning": "friends (die Freunde, after mit)"
+    },
+    {
+      "word": "dem",
+      "meaning": "the (after mit)"
+    },
+    {
+      "word": "zug",
+      "meaning": "train (der Zug)"
+    },
+    {
+      "word": "bus",
+      "meaning": "bus (der Bus)"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "das",
+      "meaning": "that; the (neuter)"
+    },
+    {
+      "word": "günstig",
+      "meaning": "cheap, a good price"
+    },
+    {
+      "word": "wann",
+      "meaning": "when"
+    },
+    {
+      "word": "zurückgekommen",
+      "meaning": "come back (from zurückkommen)"
+    },
+    {
+      "word": "am",
+      "meaning": "on (a day)"
+    },
+    {
+      "word": "sonntag",
+      "meaning": "Sunday (der Sonntag)"
+    },
+    {
+      "word": "spät",
+      "meaning": "late"
+    },
+    {
+      "word": "angekommen",
+      "meaning": "arrived (from ankommen)"
+    },
+    {
+      "word": "müde",
+      "meaning": "tired"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "heute",
+      "meaning": "today"
+    },
+    {
+      "word": "abend",
+      "meaning": "evening (der Abend); heute Abend = tonight"
+    },
+    {
+      "word": "gehe",
+      "meaning": "I go (from gehen)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "to go"
+    },
+    {
+      "word": "früh",
+      "meaning": "early"
+    },
+    {
+      "word": "ins",
+      "meaning": "into the, to the"
+    },
+    {
+      "word": "bett",
+      "meaning": "bed (das Bett)"
+    },
+    {
+      "word": "gute",
+      "meaning": "good"
+    },
+    {
+      "word": "idee",
+      "meaning": "idea (die Idee)"
+    },
+    {
+      "word": "bis",
+      "meaning": "until; bis dann = see you"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "meiner",
+      "meaning": "my (after bei)"
+    },
+    {
+      "word": "bei",
+      "meaning": "at (someone's place)"
+    },
+    {
+      "word": "oma",
+      "meaning": "grandma (die Oma)"
+    },
+    {
+      "word": "wetter",
+      "meaning": "weather (das Wetter)"
+    },
+    {
+      "word": "schlecht",
+      "meaning": "bad"
+    },
+    {
+      "word": "zu",
+      "meaning": "zu Hause = at home"
+    },
+    {
+      "word": "hause",
+      "meaning": "zu Hause = at home"
+    },
+    {
+      "word": "geblieben",
+      "meaning": "stayed (from bleiben)"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "gestern",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "von",
+      "meaning": "from"
+    },
+    {
+      "word": "um",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "zehn",
+      "meaning": "ten"
+    },
+    {
+      "word": "uhr",
+      "meaning": "o'clock (die Uhr)"
+    },
+    {
+      "word": "hast",
+      "meaning": "you have (from haben)"
+    },
+    {
+      "word": "schon",
+      "meaning": "already, yet"
+    },
+    {
+      "word": "gegessen",
+      "meaning": "eaten (from essen)"
+    },
+    {
+      "word": "noch",
+      "meaning": "still; noch nicht = not yet"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "hunger",
+      "meaning": "hunger (der Hunger); Ich habe Hunger = I'm hungry"
+    },
+    {
+      "word": "wollen",
+      "meaning": "want; Wollen wir? = Shall we? (from wollen)"
+    },
+    {
+      "word": "café",
+      "meaning": "café (das Café)"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly"
+    },
+    {
+      "word": "möchte",
+      "meaning": "I would like (from mögen)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, an"
+    },
+    {
+      "word": "stück",
+      "meaning": "piece (das Stück)"
+    },
+    {
+      "word": "kuchen",
+      "meaning": "cake (der Kuchen)"
+    },
+    {
+      "word": "komme",
+      "meaning": "I come; ich komme mit = I'm coming along (from kommen)"
+    }
+  ]
+}

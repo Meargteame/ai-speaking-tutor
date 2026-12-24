@@ -1,0 +1,515 @@
+{
+  "unit": 9,
+  "stories": [
+    {
+      "title": "A New Colleague?",
+      "intro": "Anna meets Paul at a party in Berlin, and they talk about work.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo! Ich heiße Paul. Wie heißt du?",
+          "en": "Hi! My name is Paul. What's your name?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich heiße Anna. Freut mich.",
+          "en": "My name is Anna. Nice to meet you."
+        },
+        {
+          "who": "Paul",
+          "es": "Freut mich. Was machst du beruflich?",
+          "en": "Nice to meet you. What do you do for a living?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich bin Lehrerin. Und du?",
+          "en": "I'm a teacher. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich bin Ingenieur. Ich arbeite bei Siemens in einem Büro. Wann arbeitest du?",
+          "en": "I'm an engineer. I work at Siemens in an office. When do you work?"
+        },
+        {
+          "who": "Anna",
+          "es": "Von Montag bis Freitag. Am Wochenende habe ich Zeit.",
+          "en": "From Monday to Friday. On the weekend I have time."
+        },
+        {
+          "who": "Paul",
+          "es": "Wie ist deine Telefonnummer?",
+          "en": "What's your phone number?"
+        },
+        {
+          "who": "Anna",
+          "es": "Meine Nummer ist null, eins, sieben, zwei.",
+          "en": "My number is zero, one, seven, two."
+        },
+        {
+          "who": "Paul",
+          "es": "Hast du am Samstag Zeit?",
+          "en": "Are you free on Saturday?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, gern!",
+          "en": "Yes, I'd love to!"
+        },
+        {
+          "who": "Paul",
+          "es": "Danke! Bis dann!",
+          "en": "Thanks! See you then!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Anna's job?",
+          "options": [
+            "She is a teacher.",
+            "She is an engineer.",
+            "She is a student."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Paul work?",
+          "options": [
+            "From home",
+            "At Siemens",
+            "At a school"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When does Anna work?",
+          "options": [
+            "Only on the weekend",
+            "On Saturday and Sunday",
+            "From Monday to Friday"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Paul ask for at the end?",
+          "options": [
+            "Anna's address",
+            "Anna's phone number",
+            "Anna's name"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Lunch at One",
+      "intro": "Paul introduces his friend Lena to Anna, and they plan to meet.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Darf ich vorstellen? Das ist Lena, eine Freundin.",
+          "en": "Hi Anna! Let me introduce you to someone. This is Lena, a friend of mine."
+        },
+        {
+          "who": "Anna",
+          "es": "Hallo Lena! Ich heiße Anna. Freut mich.",
+          "en": "Hi Lena! My name is Anna. Nice to meet you."
+        },
+        {
+          "who": "Lena",
+          "es": "Freut mich. Was machst du beruflich?",
+          "en": "Nice to meet you. What do you do for a living?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich bin Lehrerin. Und du?",
+          "en": "I'm a teacher. And you?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ich bin Studentin. Ich studiere Medizin.",
+          "en": "I'm a student. I study medicine."
+        },
+        {
+          "who": "Anna",
+          "es": "In Berlin?",
+          "en": "In Berlin?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, ich studiere in Berlin. Wann arbeitest du?",
+          "en": "Yes, I study in Berlin. When do you work?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich arbeite von neun bis fünf. Um eins habe ich Mittagspause.",
+          "en": "I work from nine to five. At one I have my lunch break."
+        },
+        {
+          "who": "Lena",
+          "es": "Hast du morgen Zeit? Um eins?",
+          "en": "Do you have time tomorrow? At one?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, gern! Wo treffen wir uns?",
+          "en": "Yes, I'd love to! Where shall we meet?"
+        },
+        {
+          "who": "Lena",
+          "es": "Am Bahnhof.",
+          "en": "At the station."
+        },
+        {
+          "who": "Paul",
+          "es": "Ich habe um eins auch Mittagspause!",
+          "en": "I have my lunch break at one too!"
+        },
+        {
+          "who": "Lena",
+          "es": "Gut! Anna, wie ist deine Telefonnummer?",
+          "en": "Great! Anna, what's your phone number?"
+        },
+        {
+          "who": "Anna",
+          "es": "Meine Nummer ist null, eins, sieben, zwei.",
+          "en": "My number is zero, one, seven, two."
+        },
+        {
+          "who": "Lena",
+          "es": "Danke! Bis dann!",
+          "en": "Thanks! See you then!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Lena?",
+          "options": [
+            "Anna's sister",
+            "Paul's friend",
+            "Anna's teacher"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Lena study?",
+          "options": [
+            "Medicine",
+            "Engineering",
+            "English"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When is Anna's lunch break?",
+          "options": [
+            "At nine",
+            "At five",
+            "At one"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet tomorrow?",
+          "options": [
+            "At the station",
+            "At the office",
+            "At Anna's home"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "heiße",
+      "meaning": "am called (from heißen)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how, what"
+    },
+    {
+      "word": "heißt",
+      "meaning": "are called (from heißen)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (friendly)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "freut",
+      "meaning": "pleases (from freuen); freut mich = nice to meet you"
+    },
+    {
+      "word": "mich",
+      "meaning": "me"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "machst",
+      "meaning": "do (from machen)"
+    },
+    {
+      "word": "beruflich",
+      "meaning": "for work, professionally"
+    },
+    {
+      "word": "bin",
+      "meaning": "am (from sein)"
+    },
+    {
+      "word": "lehrerin",
+      "meaning": "teacher (woman), die Lehrerin"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "ingenieur",
+      "meaning": "engineer, der Ingenieur"
+    },
+    {
+      "word": "arbeite",
+      "meaning": "I work (from arbeiten)"
+    },
+    {
+      "word": "bei",
+      "meaning": "at (a company)"
+    },
+    {
+      "word": "siemens",
+      "meaning": "Siemens (a company)"
+    },
+    {
+      "word": "arbeitest",
+      "meaning": "you work (from arbeiten)"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "berlin",
+      "meaning": "Berlin (a city)"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "einem",
+      "meaning": "a (after in)"
+    },
+    {
+      "word": "büro",
+      "meaning": "office, das Büro"
+    },
+    {
+      "word": "wann",
+      "meaning": "when"
+    },
+    {
+      "word": "von",
+      "meaning": "from"
+    },
+    {
+      "word": "montag",
+      "meaning": "Monday, der Montag"
+    },
+    {
+      "word": "bis",
+      "meaning": "until, to"
+    },
+    {
+      "word": "freitag",
+      "meaning": "Friday, der Freitag"
+    },
+    {
+      "word": "am",
+      "meaning": "on the, at the"
+    },
+    {
+      "word": "wochenende",
+      "meaning": "weekend, das Wochenende"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "zeit",
+      "meaning": "time, die Zeit"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "deine",
+      "meaning": "your (friendly)"
+    },
+    {
+      "word": "telefonnummer",
+      "meaning": "phone number, die Telefonnummer"
+    },
+    {
+      "word": "meine",
+      "meaning": "my"
+    },
+    {
+      "word": "nummer",
+      "meaning": "number, die Nummer"
+    },
+    {
+      "word": "null",
+      "meaning": "zero"
+    },
+    {
+      "word": "eins",
+      "meaning": "one; um eins = at one o'clock"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "zwei",
+      "meaning": "two"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks"
+    },
+    {
+      "word": "dann",
+      "meaning": "then; bis dann = see you then"
+    },
+    {
+      "word": "darf",
+      "meaning": "may (from dürfen)"
+    },
+    {
+      "word": "vorstellen",
+      "meaning": "to introduce"
+    },
+    {
+      "word": "das",
+      "meaning": "this, that"
+    },
+    {
+      "word": "freundin",
+      "meaning": "friend (woman), die Freundin"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "studentin",
+      "meaning": "student (woman), die Studentin"
+    },
+    {
+      "word": "studiere",
+      "meaning": "I study (from studieren)"
+    },
+    {
+      "word": "medizin",
+      "meaning": "medicine, die Medizin"
+    },
+    {
+      "word": "neun",
+      "meaning": "nine"
+    },
+    {
+      "word": "fünf",
+      "meaning": "five"
+    },
+    {
+      "word": "um",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "mittagspause",
+      "meaning": "lunch break, die Mittagspause"
+    },
+    {
+      "word": "hast",
+      "meaning": "you have (from haben)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly; ja, gern = yes, I'd love to"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "treffen",
+      "meaning": "meet (from treffen)"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "uns",
+      "meaning": "us, each other"
+    },
+    {
+      "word": "bahnhof",
+      "meaning": "train station, der Bahnhof"
+    },
+    {
+      "word": "auch",
+      "meaning": "too, also"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, great"
+    },
+    {
+      "word": "samstag",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "eine",
+      "meaning": "a (feminine)"
+    }
+  ]
+}

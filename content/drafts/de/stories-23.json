@@ -1,0 +1,556 @@
+{
+  "unit": 23,
+  "stories": [
+    {
+      "title": "A Rainy Trip to Vienna",
+      "intro": "Paul meets Anna after her vacation and asks how it went.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Wie war deine Reise?",
+          "en": "Hi Anna! How was your trip?"
+        },
+        {
+          "who": "Anna",
+          "es": "Hallo Paul! Es war trotzdem eine tolle Reise.",
+          "en": "Hi Paul! It was a great trip anyway."
+        },
+        {
+          "who": "Paul",
+          "es": "Trotzdem? Wo warst du im Urlaub?",
+          "en": "Anyway? Where did you go on vacation?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich bin mit Freunden nach Wien geflogen.",
+          "en": "I flew to Vienna with friends."
+        },
+        {
+          "who": "Paul",
+          "es": "Wie war das Wetter?",
+          "en": "How was the weather?"
+        },
+        {
+          "who": "Anna",
+          "es": "Leider hat es geregnet. Und der Koffer ist nicht angekommen.",
+          "en": "Unfortunately it rained. And my suitcase didn't arrive."
+        },
+        {
+          "who": "Paul",
+          "es": "Nein! Wirklich?",
+          "en": "No! Really?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja. Er ist am Sonntag angekommen. Am Ende war alles gut.",
+          "en": "Yes. It arrived on Sunday. In the end everything was fine."
+        },
+        {
+          "who": "Paul",
+          "es": "Was hast du im Urlaub gemacht?",
+          "en": "What did you do on vacation?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich habe die Stadt besichtigt. Das Essen hat super geschmeckt.",
+          "en": "I went sightseeing in the city. The food tasted great."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Anna go on vacation?",
+          "options": [
+            "Hamburg",
+            "Vienna",
+            "Spain"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who did Anna travel with?",
+          "options": [
+            "Alone",
+            "With her mother",
+            "With friends"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What was the weather like?",
+          "options": [
+            "It rained",
+            "It was sunny",
+            "It snowed"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When did the suitcase arrive?",
+          "options": [
+            "On Friday",
+            "On Sunday",
+            "On Monday"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Weekend in Hamburg",
+      "intro": "Anna asks Paul about his weekend trip to Hamburg.",
+      "hero": "Paul",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Hallo Paul! Wie war dein Wochenende?",
+          "en": "Hi Paul! How was your weekend?"
+        },
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Ich bin nach Hamburg gefahren.",
+          "en": "Hi Anna! I went to Hamburg."
+        },
+        {
+          "who": "Anna",
+          "es": "Bist du mit dem Auto gefahren?",
+          "en": "Did you go by car?"
+        },
+        {
+          "who": "Paul",
+          "es": "Nein, ich bin mit dem Zug gefahren. Der Zug hatte Verspätung.",
+          "en": "No, I went by train. The train was late."
+        },
+        {
+          "who": "Anna",
+          "es": "Wann bist du angekommen?",
+          "en": "When did you arrive?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich bin um elf Uhr angekommen.",
+          "en": "I arrived at eleven o'clock."
+        },
+        {
+          "who": "Anna",
+          "es": "Und das Hotel? Wie war das Zimmer?",
+          "en": "And the hotel? How was the room?"
+        },
+        {
+          "who": "Paul",
+          "es": "Leider war das Zimmer sehr kalt.",
+          "en": "Unfortunately the room was very cold."
+        },
+        {
+          "who": "Anna",
+          "es": "Nein! Und dann?",
+          "en": "Oh no! And then?"
+        },
+        {
+          "who": "Paul",
+          "es": "Dann habe ich meinen Pass verloren.",
+          "en": "Then I lost my passport."
+        },
+        {
+          "who": "Anna",
+          "es": "Wirklich? Wo war der Pass?",
+          "en": "Really? Where was the passport?"
+        },
+        {
+          "who": "Paul",
+          "es": "Er war in der Tasche, neben dem Bett!",
+          "en": "It was in my bag, next to the bed!"
+        },
+        {
+          "who": "Anna",
+          "es": "War es trotzdem schön?",
+          "en": "Was it nice anyway?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja! Am Abend habe ich Freunde getroffen. Es war richtig schön.",
+          "en": "Yes! In the evening I met friends. It was really nice."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How did Paul travel to Hamburg?",
+          "options": [
+            "By car",
+            "By train",
+            "By plane"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time did Paul arrive?",
+          "options": [
+            "At eleven o'clock",
+            "At seven o'clock",
+            "At eight o'clock"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What was wrong with the hotel room?",
+          "options": [
+            "It had no balcony",
+            "It was too small",
+            "It was very cold"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where was Paul's passport?",
+          "options": [
+            "In the car",
+            "In his bag next to the bed",
+            "At the train station"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "war",
+      "meaning": "was (from sein)"
+    },
+    {
+      "word": "deine",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "dein",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "reise",
+      "meaning": "trip (die Reise)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "trotzdem",
+      "meaning": "anyway, still"
+    },
+    {
+      "word": "eine",
+      "meaning": "a, an"
+    },
+    {
+      "word": "tolle",
+      "meaning": "great"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "warst",
+      "meaning": "were (from sein, du form)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "im",
+      "meaning": "in the, on"
+    },
+    {
+      "word": "urlaub",
+      "meaning": "vacation (der Urlaub)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "bin",
+      "meaning": "am (from sein); with past forms: have"
+    },
+    {
+      "word": "bist",
+      "meaning": "are (from sein, du form); with past forms: have"
+    },
+    {
+      "word": "mit",
+      "meaning": "with, by"
+    },
+    {
+      "word": "freunden",
+      "meaning": "friends (after mit)"
+    },
+    {
+      "word": "freunde",
+      "meaning": "friends (die Freunde)"
+    },
+    {
+      "word": "nach",
+      "meaning": "to (a city or country)"
+    },
+    {
+      "word": "wien",
+      "meaning": "Vienna"
+    },
+    {
+      "word": "hamburg",
+      "meaning": "Hamburg (a city)"
+    },
+    {
+      "word": "geflogen",
+      "meaning": "flown (from fliegen)"
+    },
+    {
+      "word": "gefahren",
+      "meaning": "gone, traveled (from fahren)"
+    },
+    {
+      "word": "das",
+      "meaning": "the (neuter)"
+    },
+    {
+      "word": "wetter",
+      "meaning": "weather (das Wetter)"
+    },
+    {
+      "word": "leider",
+      "meaning": "unfortunately"
+    },
+    {
+      "word": "hat",
+      "meaning": "has (from haben)"
+    },
+    {
+      "word": "geregnet",
+      "meaning": "rained (from regnen)"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine); the (after in, feminine)"
+    },
+    {
+      "word": "koffer",
+      "meaning": "suitcase (der Koffer)"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein); with past forms: has"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "angekommen",
+      "meaning": "arrived (from ankommen)"
+    },
+    {
+      "word": "nein",
+      "meaning": "no"
+    },
+    {
+      "word": "wirklich",
+      "meaning": "really"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "er",
+      "meaning": "he, it (for a masculine noun)"
+    },
+    {
+      "word": "am",
+      "meaning": "on the, in the, at the"
+    },
+    {
+      "word": "sonntag",
+      "meaning": "Sunday (der Sonntag)"
+    },
+    {
+      "word": "ende",
+      "meaning": "end (das Ende)"
+    },
+    {
+      "word": "alles",
+      "meaning": "everything"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, fine"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "hast",
+      "meaning": "have (from haben, du form)"
+    },
+    {
+      "word": "habe",
+      "meaning": "have (from haben)"
+    },
+    {
+      "word": "gemacht",
+      "meaning": "done, made (from machen)"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "stadt",
+      "meaning": "city (die Stadt)"
+    },
+    {
+      "word": "besichtigt",
+      "meaning": "visited, toured (from besichtigen)"
+    },
+    {
+      "word": "essen",
+      "meaning": "food (das Essen)"
+    },
+    {
+      "word": "super",
+      "meaning": "great"
+    },
+    {
+      "word": "geschmeckt",
+      "meaning": "tasted (from schmecken)"
+    },
+    {
+      "word": "wochenende",
+      "meaning": "weekend (das Wochenende)"
+    },
+    {
+      "word": "dem",
+      "meaning": "the (after mit, neben)"
+    },
+    {
+      "word": "auto",
+      "meaning": "car (das Auto)"
+    },
+    {
+      "word": "zug",
+      "meaning": "train (der Zug)"
+    },
+    {
+      "word": "hatte",
+      "meaning": "had (from haben)"
+    },
+    {
+      "word": "verspätung",
+      "meaning": "delay (die Verspätung)"
+    },
+    {
+      "word": "wann",
+      "meaning": "when"
+    },
+    {
+      "word": "um",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "elf",
+      "meaning": "eleven"
+    },
+    {
+      "word": "uhr",
+      "meaning": "o'clock (die Uhr)"
+    },
+    {
+      "word": "hotel",
+      "meaning": "hotel (das Hotel)"
+    },
+    {
+      "word": "zimmer",
+      "meaning": "room (das Zimmer)"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "kalt",
+      "meaning": "cold"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "meinen",
+      "meaning": "my (masculine, as object)"
+    },
+    {
+      "word": "pass",
+      "meaning": "passport (der Pass)"
+    },
+    {
+      "word": "verloren",
+      "meaning": "lost (from verlieren)"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "tasche",
+      "meaning": "bag (die Tasche)"
+    },
+    {
+      "word": "neben",
+      "meaning": "next to"
+    },
+    {
+      "word": "bett",
+      "meaning": "bed (das Bett)"
+    },
+    {
+      "word": "schön",
+      "meaning": "nice, beautiful"
+    },
+    {
+      "word": "abend",
+      "meaning": "evening (der Abend)"
+    },
+    {
+      "word": "getroffen",
+      "meaning": "met (from treffen)"
+    },
+    {
+      "word": "richtig",
+      "meaning": "really"
+    }
+  ]
+}

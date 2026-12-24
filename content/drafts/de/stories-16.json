@@ -1,0 +1,487 @@
+{
+  "unit": 16,
+  "stories": [
+    {
+      "title": "A Blue Jacket",
+      "intro": "Anna is in a clothing store and wants to buy a jacket.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Verkäuferin",
+          "es": "Guten Tag! Kann ich Ihnen helfen?",
+          "en": "Hello! Can I help you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Guten Tag. Ich suche eine Jacke.",
+          "en": "Hello. I'm looking for a jacket."
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Welche Größe tragen Sie?",
+          "en": "What size do you wear?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich trage Größe M. Haben Sie die Jacke in Blau?",
+          "en": "I wear a medium. Do you have the jacket in blue?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Ja, hier, bitte.",
+          "en": "Yes, here you go."
+        },
+        {
+          "who": "Anna",
+          "es": "Kann ich das anprobieren? Wo ist die Umkleidekabine?",
+          "en": "Can I try it on? Where is the fitting room?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Die Umkleidekabine ist links.",
+          "en": "The fitting room is on the left."
+        },
+        {
+          "who": "Anna",
+          "es": "Das ist zu eng. Haben Sie das eine Nummer größer?",
+          "en": "It's too tight. Do you have it one size bigger?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Gern. Hier, bitte.",
+          "en": "Of course. Here you go."
+        },
+        {
+          "who": "Anna",
+          "es": "Die Jacke passt mir gut. Ich nehme die Jacke.",
+          "en": "The jacket fits me well. I'll take the jacket."
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Gut. Das macht dreißig Euro.",
+          "en": "Good. That's thirty euros."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Anna looking for?",
+          "options": [
+            "A jacket",
+            "Shoes",
+            "A shirt"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which color does Anna ask for?",
+          "options": [
+            "Black",
+            "Blue",
+            "Red"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the fitting room?",
+          "options": [
+            "On the right",
+            "Next to the door",
+            "On the left"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does Anna need a bigger size?",
+          "options": [
+            "The first jacket is too tight",
+            "The first jacket is too long",
+            "The first jacket is the wrong color"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "The Black Pants or the Blue Pants?",
+      "intro": "Anna and her friend Paul are shopping for pants.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Verkäuferin",
+          "es": "Guten Tag! Kann ich Ihnen helfen?",
+          "en": "Hello! Can I help you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich schaue nur, danke.",
+          "en": "I'm just looking, thanks."
+        },
+        {
+          "who": "Anna",
+          "es": "Paul, wie ist die Hose in Schwarz?",
+          "en": "Paul, what do you think of the pants in black?"
+        },
+        {
+          "who": "Paul",
+          "es": "Sie ist sehr schön.",
+          "en": "They're very nice."
+        },
+        {
+          "who": "Anna",
+          "es": "Entschuldigung, kann ich die Hose anprobieren?",
+          "en": "Excuse me, can I try on the pants?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Ja, gern. Welche Größe tragen Sie?",
+          "en": "Yes, of course. What size do you wear?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich trage Größe M. Wo ist die Umkleidekabine?",
+          "en": "I wear a medium. Where is the fitting room?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Die Umkleidekabine ist rechts.",
+          "en": "The fitting room is on the right."
+        },
+        {
+          "who": "Anna",
+          "es": "Das ist zu eng. Haben Sie das eine Nummer größer?",
+          "en": "They're too tight. Do you have them one size bigger?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Nein, leider nicht. Die blaue Hose ist größer.",
+          "en": "No, unfortunately not. The blue pants are bigger."
+        },
+        {
+          "who": "Anna",
+          "es": "Die blaue Hose passt mir gut.",
+          "en": "The blue pants fit me well."
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, und sie ist billiger!",
+          "en": "Yes, and they're cheaper!"
+        },
+        {
+          "who": "Anna",
+          "es": "Gut, ich nehme die blaue Hose. Kann ich mit Karte zahlen?",
+          "en": "Good, I'll take the blue pants. Can I pay by card?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Ja, gern. Das macht zwanzig Euro.",
+          "en": "Yes, of course. That's twenty euros."
+        },
+        {
+          "who": "Anna",
+          "es": "Hier, bitte. Auf Wiedersehen!",
+          "en": "Here you go. Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna first say to the sales assistant?",
+          "options": [
+            "She needs a new jacket",
+            "She is just looking",
+            "She wants to pay"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What size does Anna wear?",
+          "options": [
+            "Small",
+            "Large",
+            "Medium"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the problem with the black pants?",
+          "options": [
+            "They are too tight",
+            "They are too expensive",
+            "They are the wrong color"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Anna pay?",
+          "options": [
+            "In cash",
+            "By card",
+            "Paul pays"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Verkäuferin",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "guten",
+      "meaning": "good (as in Guten Tag)"
+    },
+    {
+      "word": "tag",
+      "meaning": "day (Guten Tag = hello)"
+    },
+    {
+      "word": "kann",
+      "meaning": "can (from können)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "ihnen",
+      "meaning": "you (formal, to you)"
+    },
+    {
+      "word": "helfen",
+      "meaning": "to help"
+    },
+    {
+      "word": "suche",
+      "meaning": "I am looking for (from suchen)"
+    },
+    {
+      "word": "eine",
+      "meaning": "a, an (feminine)"
+    },
+    {
+      "word": "jacke",
+      "meaning": "die Jacke, jacket"
+    },
+    {
+      "word": "welche",
+      "meaning": "which, what"
+    },
+    {
+      "word": "größe",
+      "meaning": "die Größe, size"
+    },
+    {
+      "word": "tragen",
+      "meaning": "to wear (you wear, formal)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (formal, Sie) / she, it, they"
+    },
+    {
+      "word": "trage",
+      "meaning": "I wear (from tragen)"
+    },
+    {
+      "word": "m",
+      "meaning": "M, medium (size)"
+    },
+    {
+      "word": "haben",
+      "meaning": "to have (you have, formal)"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "blau",
+      "meaning": "blue"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please, here you go"
+    },
+    {
+      "word": "das",
+      "meaning": "that, it, the (neuter)"
+    },
+    {
+      "word": "anprobieren",
+      "meaning": "to try on"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "umkleidekabine",
+      "meaning": "die Umkleidekabine, fitting room"
+    },
+    {
+      "word": "links",
+      "meaning": "on the left"
+    },
+    {
+      "word": "zu",
+      "meaning": "too"
+    },
+    {
+      "word": "eng",
+      "meaning": "tight"
+    },
+    {
+      "word": "nummer",
+      "meaning": "die Nummer, number, size"
+    },
+    {
+      "word": "größer",
+      "meaning": "bigger"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly, of course"
+    },
+    {
+      "word": "passt",
+      "meaning": "fits (from passen)"
+    },
+    {
+      "word": "mir",
+      "meaning": "me, to me"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, well"
+    },
+    {
+      "word": "nehme",
+      "meaning": "I take (from nehmen)"
+    },
+    {
+      "word": "macht",
+      "meaning": "makes, comes to (from machen)"
+    },
+    {
+      "word": "dreißig",
+      "meaning": "thirty"
+    },
+    {
+      "word": "euro",
+      "meaning": "der Euro, euro"
+    },
+    {
+      "word": "schaue",
+      "meaning": "I look (from schauen)"
+    },
+    {
+      "word": "nur",
+      "meaning": "only, just"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "hose",
+      "meaning": "die Hose, pants"
+    },
+    {
+      "word": "schwarz",
+      "meaning": "black"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "schön",
+      "meaning": "nice, beautiful"
+    },
+    {
+      "word": "entschuldigung",
+      "meaning": "excuse me"
+    },
+    {
+      "word": "rechts",
+      "meaning": "on the right"
+    },
+    {
+      "word": "nein",
+      "meaning": "no"
+    },
+    {
+      "word": "leider",
+      "meaning": "unfortunately"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "blaue",
+      "meaning": "blue (before a noun)"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "billiger",
+      "meaning": "cheaper"
+    },
+    {
+      "word": "mit",
+      "meaning": "with, by"
+    },
+    {
+      "word": "karte",
+      "meaning": "die Karte, card"
+    },
+    {
+      "word": "zahlen",
+      "meaning": "to pay"
+    },
+    {
+      "word": "zwanzig",
+      "meaning": "twenty"
+    },
+    {
+      "word": "auf",
+      "meaning": "on (Auf Wiedersehen = goodbye)"
+    },
+    {
+      "word": "wiedersehen",
+      "meaning": "seeing again (Auf Wiedersehen = goodbye)"
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "unit": 1,
+  "stories": [
+    {
+      "title": "A New Friend",
+      "intro": "Anna meets a young man named Tom one morning in Berlin.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "Guten Morgen! Wie heißt du?",
+          "en": "Good morning! What's your name?"
+        },
+        {
+          "who": "Anna",
+          "es": "Guten Morgen! Ich heiße Anna. Und du?",
+          "en": "Good morning! My name is Anna. And you?"
+        },
+        {
+          "who": "Tom",
+          "es": "Ich bin Tom. Freut mich!",
+          "en": "I'm Tom. Nice to meet you!"
+        },
+        {
+          "who": "Anna",
+          "es": "Freut mich, Tom. Woher kommst du?",
+          "en": "Nice to meet you, Tom. Where are you from?"
+        },
+        {
+          "who": "Tom",
+          "es": "Ich komme aus England. Und du?",
+          "en": "I'm from England. And you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich komme aus Mexiko.",
+          "en": "I'm from Mexico."
+        },
+        {
+          "who": "Tom",
+          "es": "Wo wohnst du, Anna?",
+          "en": "Where do you live, Anna?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich wohne in Berlin. Und du?",
+          "en": "I live in Berlin. And you?"
+        },
+        {
+          "who": "Tom",
+          "es": "Ich wohne in Berlin.",
+          "en": "I live in Berlin."
+        },
+        {
+          "who": "Anna",
+          "es": "Tschüss, Tom!",
+          "en": "Bye, Tom!"
+        },
+        {
+          "who": "Tom",
+          "es": "Tschüss, Anna!",
+          "en": "Bye, Anna!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Tom from?",
+          "options": [
+            "England",
+            "Mexico",
+            "Berlin"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Anna from?",
+          "options": [
+            "England",
+            "Mexico",
+            "Berlin"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where do Anna and Tom live?",
+          "options": [
+            "In England",
+            "In Mexico",
+            "In Berlin"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time of day is it?",
+          "options": [
+            "Morning",
+            "Evening",
+            "Night"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Good Evening, Greta",
+      "intro": "One evening, Anna meets an older woman named Greta, and then Anna's friend Paul arrives.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Greta",
+          "es": "Guten Abend! Wie heißen Sie?",
+          "en": "Good evening! What's your name?"
+        },
+        {
+          "who": "Anna",
+          "es": "Guten Abend! Ich heiße Anna.",
+          "en": "Good evening! My name is Anna."
+        },
+        {
+          "who": "Greta",
+          "es": "Freut mich, Anna. Woher kommen Sie?",
+          "en": "Nice to meet you, Anna. Where are you from?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich komme aus Mexiko. Und Sie?",
+          "en": "I'm from Mexico. And you?"
+        },
+        {
+          "who": "Greta",
+          "es": "Ich komme aus Berlin.",
+          "en": "I'm from Berlin."
+        },
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Wie geht's?",
+          "en": "Hi Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Hallo Paul! Sehr gut, danke. Und dir?",
+          "en": "Hi Paul! Very well, thanks. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Gut, danke. Guten Abend! Wie geht es Ihnen?",
+          "en": "Fine, thanks. Good evening! How are you?"
+        },
+        {
+          "who": "Greta",
+          "es": "Sehr gut, danke. Und Ihnen?",
+          "en": "Very well, thank you. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Gut, danke. Wie heißen Sie?",
+          "en": "Fine, thank you. What's your name?"
+        },
+        {
+          "who": "Greta",
+          "es": "Ich heiße Greta.",
+          "en": "My name is Greta."
+        },
+        {
+          "who": "Paul",
+          "es": "Freut mich. Ich bin Paul.",
+          "en": "Nice to meet you. I'm Paul."
+        },
+        {
+          "who": "Greta",
+          "es": "Woher kommen Sie, Paul?",
+          "en": "Where are you from, Paul?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich komme aus England.",
+          "en": "I'm from England."
+        },
+        {
+          "who": "Greta",
+          "es": "Auf Wiedersehen, Anna! Auf Wiedersehen, Paul!",
+          "en": "Goodbye, Anna! Goodbye, Paul!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Greta from?",
+          "options": [
+            "Mexico",
+            "Berlin",
+            "England"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How is Anna?",
+          "options": [
+            "Not well",
+            "Fine",
+            "Very well"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is Paul from?",
+          "options": [
+            "England",
+            "Mexico",
+            "Berlin"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Greta say at the end?",
+          "options": [
+            "Good morning",
+            "Goodbye",
+            "Nice to meet you"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Greta",
+      "gender": "f"
+    },
+    {
+      "name": "Paul",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "guten",
+      "meaning": "good (in greetings)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "morning (Guten Morgen = good morning)"
+    },
+    {
+      "word": "abend",
+      "meaning": "evening (Guten Abend = good evening)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how, what"
+    },
+    {
+      "word": "heißt",
+      "meaning": "are called (from heißen, du form)"
+    },
+    {
+      "word": "heißen",
+      "meaning": "are called (from heißen, Sie form)"
+    },
+    {
+      "word": "heiße",
+      "meaning": "I am called (from heißen)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (formal, Sie)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "bin",
+      "meaning": "I am (from sein)"
+    },
+    {
+      "word": "freut",
+      "meaning": "pleases (Freut mich = nice to meet you)"
+    },
+    {
+      "word": "mich",
+      "meaning": "me"
+    },
+    {
+      "word": "woher",
+      "meaning": "where from"
+    },
+    {
+      "word": "kommst",
+      "meaning": "you come (from kommen, du form)"
+    },
+    {
+      "word": "kommen",
+      "meaning": "you come (from kommen, Sie form)"
+    },
+    {
+      "word": "komme",
+      "meaning": "I come (from kommen)"
+    },
+    {
+      "word": "aus",
+      "meaning": "from"
+    },
+    {
+      "word": "england",
+      "meaning": "England"
+    },
+    {
+      "word": "mexiko",
+      "meaning": "Mexico"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "wohnst",
+      "meaning": "you live (from wohnen, du form)"
+    },
+    {
+      "word": "wohne",
+      "meaning": "I live (from wohnen)"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "berlin",
+      "meaning": "Berlin"
+    },
+    {
+      "word": "tschüss",
+      "meaning": "bye"
+    },
+    {
+      "word": "hallo",
+      "meaning": "hello, hi"
+    },
+    {
+      "word": "wie geht's",
+      "meaning": "how are you? (informal)"
+    },
+    {
+      "word": "geht's",
+      "meaning": "it goes (from gehen, short for geht es; Wie geht's? = how are you?)"
+    },
+    {
+      "word": "geht",
+      "meaning": "goes (from gehen; Wie geht es Ihnen? = how are you?)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "ihnen",
+      "meaning": "you (formal, Ihnen)"
+    },
+    {
+      "word": "dir",
+      "meaning": "you (informal; Und dir? = and you?)"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, well, fine"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks, thank you"
+    },
+    {
+      "word": "auf",
+      "meaning": "on (Auf Wiedersehen = goodbye)"
+    },
+    {
+      "word": "wiedersehen",
+      "meaning": "seeing again (Auf Wiedersehen = goodbye)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "greta",
+      "meaning": "Greta (a name)"
+    }
+  ]
+}

@@ -1,0 +1,467 @@
+{
+  "unit": 4,
+  "stories": [
+    {
+      "title": "Apples and Cheese",
+      "intro": "Anna is at a market stall on a Saturday morning.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Verkäuferin",
+          "es": "Guten Morgen! Wie geht es Ihnen?",
+          "en": "Good morning! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Gut, danke. Was kosten die Äpfel?",
+          "en": "Fine, thanks. How much are the apples?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Zwei Euro das Kilo.",
+          "en": "Two euros a kilo."
+        },
+        {
+          "who": "Anna",
+          "es": "Das ist günstig. Ein Kilo Äpfel, bitte.",
+          "en": "That's cheap. A kilo of apples, please."
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Sonst noch etwas?",
+          "en": "Anything else?"
+        },
+        {
+          "who": "Anna",
+          "es": "Haben Sie auch Käse?",
+          "en": "Do you have cheese too?"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Ein Stück Käse kostet drei Euro fünfzig.",
+          "en": "A piece of cheese costs three fifty."
+        },
+        {
+          "who": "Anna",
+          "es": "Und ein Stück Käse, bitte. Das ist alles, danke.",
+          "en": "And a piece of cheese, please. That's all, thanks."
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Das macht fünf Euro fünfzig.",
+          "en": "That's five euros fifty."
+        },
+        {
+          "who": "Anna",
+          "es": "Hier, bitte. Auf Wiedersehen!",
+          "en": "Here you go. Goodbye!"
+        },
+        {
+          "who": "Verkäuferin",
+          "es": "Danke schön! Auf Wiedersehen!",
+          "en": "Thank you! Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How much are the apples?",
+          "options": [
+            "Two euros a kilo",
+            "Four euros a kilo",
+            "Twelve euros a kilo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What else does Anna ask for?",
+          "options": [
+            "Strawberries",
+            "Cheese",
+            "Bananas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much does Anna pay in total?",
+          "options": [
+            "Twelve euros",
+            "Seven euros",
+            "Five euros fifty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Anna say about the apple price?",
+          "options": [
+            "It is expensive",
+            "It is cheap",
+            "It is far too much"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Shopping for Two",
+      "intro": "Anna and Paul buy food together at the market.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Verkäufer",
+          "es": "Guten Tag! Wie geht es Ihnen?",
+          "en": "Hello! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Gut, danke. Zwei Kilo Kartoffeln, bitte.",
+          "en": "Fine, thanks. Two kilos of potatoes, please."
+        },
+        {
+          "who": "Paul",
+          "es": "Und ein Pfund Tomaten, bitte.",
+          "en": "And a pound of tomatoes, please."
+        },
+        {
+          "who": "Verkäufer",
+          "es": "Hier, bitte. Sonst noch etwas?",
+          "en": "Here you go. Anything else?"
+        },
+        {
+          "who": "Anna",
+          "es": "Haben Sie Erdbeeren?",
+          "en": "Do you have strawberries?"
+        },
+        {
+          "who": "Verkäufer",
+          "es": "Die Erdbeeren kosten vier Euro das Kilo.",
+          "en": "The strawberries are four euros a kilo."
+        },
+        {
+          "who": "Anna",
+          "es": "Ein Kilo Erdbeeren, bitte.",
+          "en": "A kilo of strawberries, please."
+        },
+        {
+          "who": "Paul",
+          "es": "Was ist das?",
+          "en": "What is that?"
+        },
+        {
+          "who": "Verkäufer",
+          "es": "Das ist Käse aus der Region.",
+          "en": "That's cheese from the region."
+        },
+        {
+          "who": "Paul",
+          "es": "Wie viel kostet der Käse?",
+          "en": "How much is the cheese?"
+        },
+        {
+          "who": "Verkäufer",
+          "es": "Ein Stück kostet drei Euro.",
+          "en": "A piece costs three euros."
+        },
+        {
+          "who": "Paul",
+          "es": "Ein Stück Käse, bitte. Das ist alles, danke.",
+          "en": "A piece of cheese, please. That's all, thanks."
+        },
+        {
+          "who": "Verkäufer",
+          "es": "Das macht zwölf Euro.",
+          "en": "That's twelve euros."
+        },
+        {
+          "who": "Anna",
+          "es": "Kann ich mit Karte zahlen?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "who": "Verkäufer",
+          "es": "Mit Karte, bitte. Danke schön! Auf Wiedersehen!",
+          "en": "By card, please. Thank you! Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many kilos of potatoes does Anna want?",
+          "options": [
+            "One",
+            "Two",
+            "Five"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the cheese from?",
+          "options": [
+            "From the region",
+            "From England",
+            "From Mexico"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is everything together?",
+          "options": [
+            "Seven euros",
+            "Four euros",
+            "Twelve euros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Anna want to pay?",
+          "options": [
+            "In cash",
+            "Separately",
+            "By card"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Verkäuferin",
+      "gender": "f"
+    },
+    {
+      "name": "Verkäufer",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "guten",
+      "meaning": "good (in greetings)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "morning (Guten Morgen = good morning)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "geht",
+      "meaning": "goes (from gehen); Wie geht es Ihnen? = How are you?"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "ihnen",
+      "meaning": "you (formal, to you)"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, fine"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "kosten",
+      "meaning": "cost (from kosten, plural)"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine or plural)"
+    },
+    {
+      "word": "äpfel",
+      "meaning": "apples (der Apfel, die Äpfel)"
+    },
+    {
+      "word": "zwei",
+      "meaning": "two"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro(s) (der Euro)"
+    },
+    {
+      "word": "das",
+      "meaning": "the (neuter); that"
+    },
+    {
+      "word": "kilo",
+      "meaning": "kilo (das Kilo)"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "günstig",
+      "meaning": "cheap, a good price"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, one"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please; here you go"
+    },
+    {
+      "word": "sonst",
+      "meaning": "else"
+    },
+    {
+      "word": "noch",
+      "meaning": "still, more"
+    },
+    {
+      "word": "etwas",
+      "meaning": "something"
+    },
+    {
+      "word": "haben",
+      "meaning": "have (from haben)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (formal, Sie)"
+    },
+    {
+      "word": "auch",
+      "meaning": "also, too"
+    },
+    {
+      "word": "käse",
+      "meaning": "cheese (der Käse)"
+    },
+    {
+      "word": "stück",
+      "meaning": "piece (das Stück)"
+    },
+    {
+      "word": "kostet",
+      "meaning": "costs (from kosten)"
+    },
+    {
+      "word": "drei",
+      "meaning": "three"
+    },
+    {
+      "word": "fünfzig",
+      "meaning": "fifty"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "alles",
+      "meaning": "everything, all"
+    },
+    {
+      "word": "macht",
+      "meaning": "makes (from machen); Das macht = that comes to"
+    },
+    {
+      "word": "fünf",
+      "meaning": "five"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "auf",
+      "meaning": "on (Auf Wiedersehen = goodbye)"
+    },
+    {
+      "word": "wiedersehen",
+      "meaning": "seeing again (Auf Wiedersehen = goodbye)"
+    },
+    {
+      "word": "schön",
+      "meaning": "nicely (Danke schön = thank you very much)"
+    },
+    {
+      "word": "tag",
+      "meaning": "day (der Tag); Guten Tag = hello"
+    },
+    {
+      "word": "kartoffeln",
+      "meaning": "potatoes (die Kartoffel, die Kartoffeln)"
+    },
+    {
+      "word": "pfund",
+      "meaning": "pound, half a kilo (das Pfund)"
+    },
+    {
+      "word": "tomaten",
+      "meaning": "tomatoes (die Tomate, die Tomaten)"
+    },
+    {
+      "word": "erdbeeren",
+      "meaning": "strawberries (die Erdbeere, die Erdbeeren)"
+    },
+    {
+      "word": "vier",
+      "meaning": "four"
+    },
+    {
+      "word": "aus",
+      "meaning": "from"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine; also feminine after aus)"
+    },
+    {
+      "word": "region",
+      "meaning": "region, local area (die Region)"
+    },
+    {
+      "word": "viel",
+      "meaning": "much (Wie viel = how much)"
+    },
+    {
+      "word": "zwölf",
+      "meaning": "twelve"
+    },
+    {
+      "word": "kann",
+      "meaning": "can (from können)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "mit",
+      "meaning": "with, by"
+    },
+    {
+      "word": "karte",
+      "meaning": "card (die Karte)"
+    },
+    {
+      "word": "zahlen",
+      "meaning": "to pay"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    }
+  ]
+}

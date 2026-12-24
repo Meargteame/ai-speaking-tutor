@@ -1,0 +1,545 @@
+{
+  "unit": 27,
+  "stories": [
+    {
+      "title": "After the Movie",
+      "intro": "Anna and Paul are leaving the movie theater and talking about the film.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Wie findest du den Film, Anna?",
+          "en": "What do you think of the movie, Anna?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich finde den Film super. Und du?",
+          "en": "I think the movie is great. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich finde das langweilig.",
+          "en": "I think it's boring."
+        },
+        {
+          "who": "Anna",
+          "es": "Wirklich? Die Musik ist schön.",
+          "en": "Really? The music is beautiful."
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, das stimmt. Die Musik gefällt mir.",
+          "en": "Yes, that's true. I like the music."
+        },
+        {
+          "who": "Anna",
+          "es": "Und das Kino ist auch schön.",
+          "en": "And the movie theater is nice too."
+        },
+        {
+          "who": "Paul",
+          "es": "Ich glaube, das Kino ist zu teuer.",
+          "en": "I think the movie theater is too expensive."
+        },
+        {
+          "who": "Anna",
+          "es": "Da bin ich anderer Meinung. Das ist günstig.",
+          "en": "I disagree. It's cheap."
+        },
+        {
+          "who": "Paul",
+          "es": "Ich bin nicht sicher. Hast du Hunger?",
+          "en": "I'm not sure. Are you hungry?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, ich habe Hunger. Wollen wir ins Café gehen?",
+          "en": "Yes, I'm hungry. Shall we go to the café?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, gern! Gute Idee!",
+          "en": "Yes, I'd love to! Good idea!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna think of the movie?",
+          "options": [
+            "She thinks it is great",
+            "She thinks it is boring",
+            "She thinks it is too long"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Paul like about the movie?",
+          "options": [
+            "The actors",
+            "The music",
+            "The ending"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Paul think about the movie theater?",
+          "options": [
+            "It is too small",
+            "It is beautiful",
+            "It is too expensive"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where do they want to go at the end?",
+          "options": [
+            "Home",
+            "To a café",
+            "To the park"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Train or Bus?",
+      "intro": "Paul is planning a weekend trip to Hamburg. He asks Anna to come along, and Anna asks Lena.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Am Wochenende fahre ich nach Hamburg. Kommst du mit, Anna?",
+          "en": "This weekend I'm going to Hamburg. Are you coming along, Anna?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, gern! Lena, kommst du mit?",
+          "en": "Yes, I'd love to! Lena, are you coming along?"
+        },
+        {
+          "who": "Lena",
+          "es": "Gute Idee! Ich komme mit.",
+          "en": "Good idea! I'm coming along."
+        },
+        {
+          "who": "Anna",
+          "es": "Fahren wir mit dem Bus? Der Bus ist billiger.",
+          "en": "Shall we take the bus? The bus is cheaper."
+        },
+        {
+          "who": "Paul",
+          "es": "Der Zug ist schneller als der Bus.",
+          "en": "The train is faster than the bus."
+        },
+        {
+          "who": "Lena",
+          "es": "Da hast du recht. Ich fahre lieber mit dem Zug.",
+          "en": "You're right. I'd rather take the train."
+        },
+        {
+          "who": "Anna",
+          "es": "Gut, wir fahren mit dem Zug.",
+          "en": "Okay, we'll take the train."
+        },
+        {
+          "who": "Lena",
+          "es": "Wie findest du Hamburg, Paul?",
+          "en": "What do you think of Hamburg, Paul?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich finde Hamburg super. Ich glaube, Hamburg ist schöner als Berlin.",
+          "en": "I think Hamburg is great. I think Hamburg is prettier than Berlin."
+        },
+        {
+          "who": "Lena",
+          "es": "Das stimmt nicht! Berlin ist so schön wie Hamburg.",
+          "en": "That's not true! Berlin is as beautiful as Hamburg."
+        },
+        {
+          "who": "Anna",
+          "es": "Ich bin nicht sicher. Ich war noch nie in Hamburg.",
+          "en": "I'm not sure. I've never been to Hamburg."
+        },
+        {
+          "who": "Paul",
+          "es": "Wirklich? Dann buche ich ein Hotel.",
+          "en": "Really? Then I'll book a hotel."
+        },
+        {
+          "who": "Anna",
+          "es": "Ich freue mich schon darauf!",
+          "en": "I'm already looking forward to it!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Paul going this weekend?",
+          "options": [
+            "Berlin",
+            "Hamburg",
+            "Vienna"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Anna suggest the bus?",
+          "options": [
+            "It is cheaper",
+            "It is faster",
+            "It is closer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How do they decide to travel?",
+          "options": [
+            "By car",
+            "By bus",
+            "By train"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Lena say about Berlin?",
+          "options": [
+            "It is boring",
+            "It is as beautiful as Hamburg",
+            "It is smaller than Hamburg"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "wie",
+      "meaning": "how; as (in so ... wie)"
+    },
+    {
+      "word": "findest",
+      "meaning": "you find, you think (from finden)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "den",
+      "meaning": "the (masculine, accusative)"
+    },
+    {
+      "word": "film",
+      "meaning": "der Film, the movie"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "finde",
+      "meaning": "I find, I think (from finden)"
+    },
+    {
+      "word": "super",
+      "meaning": "great"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "das",
+      "meaning": "that, it; the (neuter)"
+    },
+    {
+      "word": "langweilig",
+      "meaning": "boring"
+    },
+    {
+      "word": "wirklich",
+      "meaning": "really"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "musik",
+      "meaning": "die Musik, the music"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "schön",
+      "meaning": "beautiful, nice"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "stimmt",
+      "meaning": "is true, is right (from stimmen)"
+    },
+    {
+      "word": "gefällt",
+      "meaning": "pleases (from gefallen); gefällt mir = I like"
+    },
+    {
+      "word": "mir",
+      "meaning": "me, to me"
+    },
+    {
+      "word": "kino",
+      "meaning": "das Kino, the movie theater"
+    },
+    {
+      "word": "auch",
+      "meaning": "also, too"
+    },
+    {
+      "word": "glaube",
+      "meaning": "I think, I believe (from glauben)"
+    },
+    {
+      "word": "zu",
+      "meaning": "too"
+    },
+    {
+      "word": "teuer",
+      "meaning": "expensive"
+    },
+    {
+      "word": "da",
+      "meaning": "there; da bin ich anderer Meinung = I disagree"
+    },
+    {
+      "word": "bin",
+      "meaning": "I am (from sein)"
+    },
+    {
+      "word": "anderer",
+      "meaning": "other, different"
+    },
+    {
+      "word": "meinung",
+      "meaning": "die Meinung, the opinion"
+    },
+    {
+      "word": "günstig",
+      "meaning": "cheap, a good price"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "sicher",
+      "meaning": "sure"
+    },
+    {
+      "word": "hast",
+      "meaning": "you have (from haben)"
+    },
+    {
+      "word": "hunger",
+      "meaning": "der Hunger, hunger"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "wollen",
+      "meaning": "want; wollen wir = shall we (from wollen)"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "ins",
+      "meaning": "into the, to the (in das)"
+    },
+    {
+      "word": "café",
+      "meaning": "das Café, the café"
+    },
+    {
+      "word": "gehen",
+      "meaning": "to go"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly; ja, gern = I'd love to"
+    },
+    {
+      "word": "gute",
+      "meaning": "good"
+    },
+    {
+      "word": "idee",
+      "meaning": "die Idee, the idea"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "am",
+      "meaning": "on the, at the (an dem)"
+    },
+    {
+      "word": "wochenende",
+      "meaning": "das Wochenende, the weekend"
+    },
+    {
+      "word": "fahre",
+      "meaning": "I go, I travel (from fahren)"
+    },
+    {
+      "word": "nach",
+      "meaning": "to (a city or country)"
+    },
+    {
+      "word": "hamburg",
+      "meaning": "Hamburg (a city)"
+    },
+    {
+      "word": "kommst",
+      "meaning": "you come (from kommen); kommst du mit = are you coming along"
+    },
+    {
+      "word": "mit",
+      "meaning": "with; along"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "komme",
+      "meaning": "I come (from kommen); ich komme mit = I'm coming along"
+    },
+    {
+      "word": "fahren",
+      "meaning": "to go, to travel; we go (from fahren)"
+    },
+    {
+      "word": "dem",
+      "meaning": "the (after mit)"
+    },
+    {
+      "word": "bus",
+      "meaning": "der Bus, the bus"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "billiger",
+      "meaning": "cheaper"
+    },
+    {
+      "word": "zug",
+      "meaning": "der Zug, the train"
+    },
+    {
+      "word": "schneller",
+      "meaning": "faster"
+    },
+    {
+      "word": "als",
+      "meaning": "than"
+    },
+    {
+      "word": "recht",
+      "meaning": "right; du hast recht = you are right"
+    },
+    {
+      "word": "lieber",
+      "meaning": "rather, preferably"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, okay"
+    },
+    {
+      "word": "schöner",
+      "meaning": "prettier, nicer"
+    },
+    {
+      "word": "berlin",
+      "meaning": "Berlin (a city)"
+    },
+    {
+      "word": "so",
+      "meaning": "so, as (in so ... wie)"
+    },
+    {
+      "word": "war",
+      "meaning": "was; ich war = I was, I have been (from sein)"
+    },
+    {
+      "word": "noch",
+      "meaning": "still, yet; noch nie = never yet"
+    },
+    {
+      "word": "nie",
+      "meaning": "never"
+    },
+    {
+      "word": "in",
+      "meaning": "in, to"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "buche",
+      "meaning": "I book (from buchen)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, an"
+    },
+    {
+      "word": "hotel",
+      "meaning": "das Hotel, the hotel"
+    },
+    {
+      "word": "freue",
+      "meaning": "ich freue mich = I'm happy, I look forward (from sich freuen)"
+    },
+    {
+      "word": "mich",
+      "meaning": "myself, me"
+    },
+    {
+      "word": "schon",
+      "meaning": "already"
+    },
+    {
+      "word": "darauf",
+      "meaning": "to it; ich freue mich darauf = I look forward to it"
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "unit": 10,
+  "stories": [
+    {
+      "title": "Where Is Lena?",
+      "intro": "Anna and Paul are waiting at the train station to meet Anna's friend Lena.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Wie spät ist es?",
+          "en": "What time is it?"
+        },
+        {
+          "who": "Anna",
+          "es": "Es ist sieben Uhr. Wir sind am Bahnhof.",
+          "en": "It's seven o'clock. We're at the train station."
+        },
+        {
+          "who": "Paul",
+          "es": "Wie sieht deine Freundin aus?",
+          "en": "What does your friend look like?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sie ist klein. Sie hat lange Haare.",
+          "en": "She's short. She has long hair."
+        },
+        {
+          "who": "Paul",
+          "es": "Und wie ist sie?",
+          "en": "And what is she like?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sie ist sehr freundlich und lustig.",
+          "en": "She's very friendly and funny."
+        },
+        {
+          "who": "Paul",
+          "es": "Ist das Lena? Die Frau links?",
+          "en": "Is that Lena? The woman on the left?"
+        },
+        {
+          "who": "Anna",
+          "es": "Das ist nicht Lena. Die Frau ist groß.",
+          "en": "That's not Lena. That woman is tall."
+        },
+        {
+          "who": "Paul",
+          "es": "Und die Frau rechts? Sie ist klein.",
+          "en": "And the woman on the right? She's short."
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, das ist Lena! Hallo, Lena!",
+          "en": "Yes, that's Lena! Hi, Lena!"
+        },
+        {
+          "who": "Lena",
+          "es": "Hallo, Anna! Wie geht's?",
+          "en": "Hi, Anna! How are you?"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where do they meet Lena?",
+          "options": [
+            "At the train station",
+            "At the hotel",
+            "At the movie theater"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Lena look like?",
+          "options": [
+            "She is tall with short hair",
+            "She is short with long hair",
+            "She is tall with blue eyes"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who is the woman on the left?",
+          "options": [
+            "Lena",
+            "Anna's mother",
+            "A tall woman who is not Lena"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Lena like, according to Anna?",
+          "options": [
+            "Very friendly and funny",
+            "Shy and quiet",
+            "Sad and tired"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Paul's New Boss",
+      "intro": "Anna meets Paul after work and asks him about his boss.",
+      "hero": "Paul",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Hallo, Paul! Wie geht's?",
+          "en": "Hi, Paul! How are you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich bin müde und ein bisschen gestresst.",
+          "en": "I'm tired and a little stressed."
+        },
+        {
+          "who": "Anna",
+          "es": "Wie ist dein Chef?",
+          "en": "What's your boss like?"
+        },
+        {
+          "who": "Paul",
+          "es": "Er ist ziemlich nett und ruhig.",
+          "en": "He's pretty nice and calm."
+        },
+        {
+          "who": "Anna",
+          "es": "Wie sieht er aus?",
+          "en": "What does he look like?"
+        },
+        {
+          "who": "Paul",
+          "es": "Er ist groß. Er hat kurze Haare und blaue Augen.",
+          "en": "He's tall. He has short hair and blue eyes."
+        },
+        {
+          "who": "Anna",
+          "es": "Hast du am Samstag Zeit?",
+          "en": "Do you have time on Saturday?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, ich habe Zeit.",
+          "en": "Yes, I have time."
+        },
+        {
+          "who": "Anna",
+          "es": "Wollen wir ins Kino gehen? Mit Lena?",
+          "en": "Shall we go to the movies? With Lena?"
+        },
+        {
+          "who": "Paul",
+          "es": "Mit Lena? Ja, sie ist sehr lustig! Um acht Uhr?",
+          "en": "With Lena? Yes, she's very funny! At eight o'clock?"
+        },
+        {
+          "who": "Anna",
+          "es": "Gut. Wir treffen uns am Kino.",
+          "en": "Good. We'll meet at the movie theater."
+        },
+        {
+          "who": "Paul",
+          "es": "Bis dann, Anna!",
+          "en": "See you then, Anna!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Paul feel?",
+          "options": [
+            "Very happy",
+            "Tired and a little stressed",
+            "Cold"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Paul's boss like?",
+          "options": [
+            "Funny and shy",
+            "Sad",
+            "Pretty nice and calm"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Paul's boss look like?",
+          "options": [
+            "Tall, with short hair and blue eyes",
+            "Short, with long hair",
+            "Short, with blue eyes and long hair"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When are they going to the movies?",
+          "options": [
+            "On Friday at seven",
+            "On Saturday at eight",
+            "On Sunday at eight"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "treffen",
+      "meaning": "meet (from treffen)"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "am",
+      "meaning": "at the, on (a day)"
+    },
+    {
+      "word": "bahnhof",
+      "meaning": "train station (der Bahnhof)"
+    },
+    {
+      "word": "um",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "uhr",
+      "meaning": "o'clock (die Uhr)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how, what ... like"
+    },
+    {
+      "word": "sieht",
+      "meaning": "looks (from aussehen)"
+    },
+    {
+      "word": "deine",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "freundin",
+      "meaning": "friend, female (die Freundin)"
+    },
+    {
+      "word": "aus",
+      "meaning": "part of aussehen, to look like"
+    },
+    {
+      "word": "sie",
+      "meaning": "she"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "klein",
+      "meaning": "short, small"
+    },
+    {
+      "word": "hat",
+      "meaning": "has (from haben)"
+    },
+    {
+      "word": "lange",
+      "meaning": "long"
+    },
+    {
+      "word": "haare",
+      "meaning": "hair (die Haare)"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "freundlich",
+      "meaning": "friendly"
+    },
+    {
+      "word": "lustig",
+      "meaning": "funny"
+    },
+    {
+      "word": "das",
+      "meaning": "that"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "frau",
+      "meaning": "woman (die Frau)"
+    },
+    {
+      "word": "links",
+      "meaning": "on the left"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "groß",
+      "meaning": "tall, big"
+    },
+    {
+      "word": "rechts",
+      "meaning": "on the right"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "geht's",
+      "meaning": "goes, in Wie geht's? how are you"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "bin",
+      "meaning": "am (from sein)"
+    },
+    {
+      "word": "müde",
+      "meaning": "tired"
+    },
+    {
+      "word": "ein",
+      "meaning": "a"
+    },
+    {
+      "word": "bisschen",
+      "meaning": "bit, in ein bisschen a little"
+    },
+    {
+      "word": "gestresst",
+      "meaning": "stressed"
+    },
+    {
+      "word": "dein",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "chef",
+      "meaning": "boss (der Chef)"
+    },
+    {
+      "word": "er",
+      "meaning": "he"
+    },
+    {
+      "word": "ziemlich",
+      "meaning": "pretty, quite"
+    },
+    {
+      "word": "nett",
+      "meaning": "nice"
+    },
+    {
+      "word": "ruhig",
+      "meaning": "calm, quiet"
+    },
+    {
+      "word": "kurze",
+      "meaning": "short"
+    },
+    {
+      "word": "blaue",
+      "meaning": "blue"
+    },
+    {
+      "word": "augen",
+      "meaning": "eyes (das Auge, die Augen)"
+    },
+    {
+      "word": "hast",
+      "meaning": "have (from haben, du form)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "samstag",
+      "meaning": "Saturday (der Samstag)"
+    },
+    {
+      "word": "zeit",
+      "meaning": "time (die Zeit)"
+    },
+    {
+      "word": "habe",
+      "meaning": "have (from haben)"
+    },
+    {
+      "word": "wollen",
+      "meaning": "want, in Wollen wir? shall we"
+    },
+    {
+      "word": "ins",
+      "meaning": "into the, to the"
+    },
+    {
+      "word": "kino",
+      "meaning": "movie theater, the movies (das Kino)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "go (from gehen)"
+    },
+    {
+      "word": "mit",
+      "meaning": "with"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly, in Ja, gern! I'd love to"
+    },
+    {
+      "word": "acht",
+      "meaning": "eight"
+    },
+    {
+      "word": "gut",
+      "meaning": "good"
+    },
+    {
+      "word": "uns",
+      "meaning": "us, each other"
+    },
+    {
+      "word": "bis",
+      "meaning": "until, in Bis dann see you then"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "spät",
+      "meaning": "late (wie spät = what time)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "sind",
+      "meaning": "are (wir sind = we are)"
+    }
+  ]
+}

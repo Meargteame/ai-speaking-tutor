@@ -1,0 +1,575 @@
+{
+  "unit": 21,
+  "stories": [
+    {
+      "title": "Biking in the Rain",
+      "intro": "On Monday morning, Paul asks Anna about her weekend.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Guten Morgen, Anna! Wie war dein Wochenende?",
+          "en": "Good morning, Anna! How was your weekend?"
+        },
+        {
+          "who": "Anna",
+          "es": "Es war richtig schön, danke. Und du?",
+          "en": "It was really nice, thanks. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Das Wetter war schlecht. Ich habe lange geschlafen.",
+          "en": "The weather was bad. I slept in."
+        },
+        {
+          "who": "Anna",
+          "es": "Am Samstag war ich im Kino.",
+          "en": "On Saturday I was at the movies."
+        },
+        {
+          "who": "Paul",
+          "es": "Wie war der Film?",
+          "en": "How was the movie?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sehr gut! Danach haben wir Pizza gegessen.",
+          "en": "Very good! After that we ate pizza."
+        },
+        {
+          "who": "Paul",
+          "es": "Und am Sonntag?",
+          "en": "And on Sunday?"
+        },
+        {
+          "who": "Anna",
+          "es": "Am Sonntagmorgen bin ich Fahrrad gefahren.",
+          "en": "On Sunday morning I went biking."
+        },
+        {
+          "who": "Paul",
+          "es": "Im Regen?",
+          "en": "In the rain?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, im Regen. Wir hatten viel Spaß!",
+          "en": "Yes, in the rain. We had a lot of fun!"
+        },
+        {
+          "who": "Paul",
+          "es": "Nächstes Wochenende fahre ich auch Fahrrad!",
+          "en": "Next weekend I'm going biking too!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How was the weather on the weekend?",
+          "options": [
+            "It was sunny",
+            "It was bad",
+            "It was hot"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where was Anna on Saturday?",
+          "options": [
+            "At the movies",
+            "In the park",
+            "At her grandma's"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Anna eat after the movie?",
+          "options": [
+            "Fish",
+            "Pizza",
+            "Soup"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Paul want to do next weekend?",
+          "options": [
+            "Go to the movies",
+            "Sleep in",
+            "Go biking"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "A Sunday at Grandma's",
+      "intro": "Anna's friend Lena wants to know where Anna was on Sunday.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Lena",
+          "es": "Hallo, Anna! Wo warst du am Sonntag?",
+          "en": "Hi, Anna! Where were you on Sunday?"
+        },
+        {
+          "who": "Anna",
+          "es": "Hallo, Lena! Ich war bei meiner Oma.",
+          "en": "Hi, Lena! I was at my grandma's."
+        },
+        {
+          "who": "Lena",
+          "es": "Wie war es?",
+          "en": "How was it?"
+        },
+        {
+          "who": "Anna",
+          "es": "Es war richtig schön. Zuerst haben wir Kuchen gegessen.",
+          "en": "It was really nice. First we ate cake."
+        },
+        {
+          "who": "Anna",
+          "es": "Danach haben wir einen Spaziergang gemacht.",
+          "en": "After that we went for a walk."
+        },
+        {
+          "who": "Lena",
+          "es": "Wie war das Wetter?",
+          "en": "How was the weather?"
+        },
+        {
+          "who": "Anna",
+          "es": "Es war sonnig und warm.",
+          "en": "It was sunny and warm."
+        },
+        {
+          "who": "Anna",
+          "es": "Und du? Was hast du am Wochenende gemacht?",
+          "en": "And you? What did you do on the weekend?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ich hatte keine Zeit. Ich habe viel gearbeitet.",
+          "en": "I had no time. I worked a lot."
+        },
+        {
+          "who": "Lena",
+          "es": "Ich bin müde.",
+          "en": "I'm tired."
+        },
+        {
+          "who": "Anna",
+          "es": "Hast du Lust, ins Kino zu gehen?",
+          "en": "Do you feel like going to the movies?"
+        },
+        {
+          "who": "Lena",
+          "es": "Heute Abend kann ich nicht. Am Samstag habe ich Zeit.",
+          "en": "I can't tonight. I have time on Saturday."
+        },
+        {
+          "who": "Anna",
+          "es": "Gut, am Samstag. Um sieben Uhr?",
+          "en": "Okay, on Saturday. At seven o'clock?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, gern! Wo treffen wir uns?",
+          "en": "Yes, I'd love to! Where shall we meet?"
+        },
+        {
+          "who": "Anna",
+          "es": "Am Bahnhof. Bis dann!",
+          "en": "At the train station. See you then!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where was Anna on Sunday?",
+          "options": [
+            "At the office",
+            "At her grandma's",
+            "In the park"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was the weather like on Sunday?",
+          "options": [
+            "Rainy",
+            "Cold",
+            "Sunny and warm"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why is Lena tired?",
+          "options": [
+            "She worked a lot",
+            "She went biking",
+            "She was sick"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where will Anna and Lena meet?",
+          "options": [
+            "At the café",
+            "At the train station",
+            "At the park"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "guten",
+      "meaning": "good (as in Guten Morgen)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "morning (in Guten Morgen)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "war",
+      "meaning": "was (from sein)"
+    },
+    {
+      "word": "dein",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "wochenende",
+      "meaning": "weekend (das Wochenende)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "richtig",
+      "meaning": "really"
+    },
+    {
+      "word": "schön",
+      "meaning": "nice, beautiful"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "das",
+      "meaning": "the (neuter)"
+    },
+    {
+      "word": "wetter",
+      "meaning": "weather (das Wetter)"
+    },
+    {
+      "word": "schlecht",
+      "meaning": "bad"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "lange",
+      "meaning": "long, for a long time"
+    },
+    {
+      "word": "geschlafen",
+      "meaning": "slept (from schlafen)"
+    },
+    {
+      "word": "am",
+      "meaning": "on the, at the"
+    },
+    {
+      "word": "samstag",
+      "meaning": "Saturday (der Samstag)"
+    },
+    {
+      "word": "im",
+      "meaning": "in the, at the"
+    },
+    {
+      "word": "kino",
+      "meaning": "movie theater (das Kino)"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "film",
+      "meaning": "movie (der Film)"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, okay"
+    },
+    {
+      "word": "danach",
+      "meaning": "after that"
+    },
+    {
+      "word": "haben",
+      "meaning": "we have (from haben)"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "pizza",
+      "meaning": "pizza (die Pizza)"
+    },
+    {
+      "word": "gegessen",
+      "meaning": "eaten (from essen)"
+    },
+    {
+      "word": "sonntag",
+      "meaning": "Sunday (der Sonntag)"
+    },
+    {
+      "word": "sonntagmorgen",
+      "meaning": "Sunday morning (der Sonntagmorgen)"
+    },
+    {
+      "word": "bin",
+      "meaning": "I am (from sein)"
+    },
+    {
+      "word": "fahrrad",
+      "meaning": "bicycle (das Fahrrad)"
+    },
+    {
+      "word": "gefahren",
+      "meaning": "ridden, gone (from fahren)"
+    },
+    {
+      "word": "regen",
+      "meaning": "rain (der Regen)"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "hatten",
+      "meaning": "we had (from haben)"
+    },
+    {
+      "word": "viel",
+      "meaning": "a lot"
+    },
+    {
+      "word": "spaß",
+      "meaning": "fun (der Spaß)"
+    },
+    {
+      "word": "nächstes",
+      "meaning": "next"
+    },
+    {
+      "word": "fahre",
+      "meaning": "I ride, I go (from fahren)"
+    },
+    {
+      "word": "auch",
+      "meaning": "too, also"
+    },
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "warst",
+      "meaning": "you were (from sein)"
+    },
+    {
+      "word": "bei",
+      "meaning": "at (someone's place)"
+    },
+    {
+      "word": "meiner",
+      "meaning": "my"
+    },
+    {
+      "word": "oma",
+      "meaning": "grandma (die Oma)"
+    },
+    {
+      "word": "zuerst",
+      "meaning": "first"
+    },
+    {
+      "word": "kuchen",
+      "meaning": "cake (der Kuchen)"
+    },
+    {
+      "word": "einen",
+      "meaning": "a (masculine)"
+    },
+    {
+      "word": "spaziergang",
+      "meaning": "walk (der Spaziergang)"
+    },
+    {
+      "word": "gemacht",
+      "meaning": "done, made (from machen)"
+    },
+    {
+      "word": "sonnig",
+      "meaning": "sunny"
+    },
+    {
+      "word": "warm",
+      "meaning": "warm"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "hast",
+      "meaning": "you have (from haben)"
+    },
+    {
+      "word": "hatte",
+      "meaning": "I had (from haben)"
+    },
+    {
+      "word": "keine",
+      "meaning": "no, not any"
+    },
+    {
+      "word": "zeit",
+      "meaning": "time (die Zeit)"
+    },
+    {
+      "word": "gearbeitet",
+      "meaning": "worked (from arbeiten)"
+    },
+    {
+      "word": "müde",
+      "meaning": "tired"
+    },
+    {
+      "word": "lust",
+      "meaning": "desire (die Lust); Lust haben = to feel like"
+    },
+    {
+      "word": "ins",
+      "meaning": "to the, into the"
+    },
+    {
+      "word": "zu",
+      "meaning": "to"
+    },
+    {
+      "word": "gehen",
+      "meaning": "to go"
+    },
+    {
+      "word": "heute",
+      "meaning": "today"
+    },
+    {
+      "word": "abend",
+      "meaning": "evening (der Abend)"
+    },
+    {
+      "word": "kann",
+      "meaning": "I can (from können)"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "um",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "uhr",
+      "meaning": "o'clock (die Uhr)"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly, I'd love to"
+    },
+    {
+      "word": "treffen",
+      "meaning": "meet (from treffen)"
+    },
+    {
+      "word": "uns",
+      "meaning": "us, each other"
+    },
+    {
+      "word": "bahnhof",
+      "meaning": "train station (der Bahnhof)"
+    },
+    {
+      "word": "bis",
+      "meaning": "until"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    }
+  ]
+}

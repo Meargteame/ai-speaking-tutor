@@ -1,0 +1,459 @@
+{
+  "unit": 6,
+  "stories": [
+    {
+      "title": "A Plan for Friday",
+      "intro": "Paul meets Anna and wants to make a plan with her.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Wie geht's?",
+          "en": "Hi Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Gut, danke. Und dir?",
+          "en": "Good, thanks. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Sehr gut, danke. Hast du morgen Zeit?",
+          "en": "Very good, thanks. Do you have time tomorrow?"
+        },
+        {
+          "who": "Anna",
+          "es": "Welcher Tag ist heute?",
+          "en": "What day is it today?"
+        },
+        {
+          "who": "Paul",
+          "es": "Heute ist Montag. Morgen ist Dienstag.",
+          "en": "Today is Monday. Tomorrow is Tuesday."
+        },
+        {
+          "who": "Anna",
+          "es": "Morgen habe ich keine Zeit.",
+          "en": "I don't have time tomorrow."
+        },
+        {
+          "who": "Paul",
+          "es": "Und am Freitag?",
+          "en": "And on Friday?"
+        },
+        {
+          "who": "Anna",
+          "es": "Am Freitag habe ich Zeit.",
+          "en": "I have time on Friday."
+        },
+        {
+          "who": "Paul",
+          "es": "Wollen wir ins Kino gehen?",
+          "en": "Shall we go to the movies?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, gern! Um sieben Uhr?",
+          "en": "Yes, I'd love to! At seven o'clock?"
+        },
+        {
+          "who": "Paul",
+          "es": "Gut, um sieben Uhr. Bis dann!",
+          "en": "Good, at seven o'clock. See you then!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What day is it today?",
+          "options": [
+            "Monday",
+            "Friday",
+            "Sunday"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When does Anna have time?",
+          "options": [
+            "Tomorrow",
+            "On Friday",
+            "On Sunday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Paul suggest?",
+          "options": [
+            "Going to the train station",
+            "Having a coffee",
+            "Going to the movies"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "At what time do they want to meet?",
+          "options": [
+            "At three o'clock",
+            "At seven o'clock",
+            "At eight o'clock"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Café on Saturday",
+      "intro": "Anna and Lena are together in the afternoon when Paul comes by with an idea.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Lena, wie spät ist es?",
+          "en": "Lena, what time is it?"
+        },
+        {
+          "who": "Lena",
+          "es": "Es ist halb vier.",
+          "en": "It's half past three."
+        },
+        {
+          "who": "Paul",
+          "es": "Hallo Anna, hallo Lena! Wie geht's?",
+          "en": "Hi Anna, hi Lena! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Gut, danke. Und dir?",
+          "en": "Good, thanks. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Sehr gut, danke. Wollen wir heute Abend ins Café gehen?",
+          "en": "Very good, thanks. Shall we go to the café tonight?"
+        },
+        {
+          "who": "Lena",
+          "es": "Heute Abend kann ich nicht.",
+          "en": "I can't tonight."
+        },
+        {
+          "who": "Anna",
+          "es": "Am Samstag habe ich Zeit. Und du, Lena?",
+          "en": "I have time on Saturday. And you, Lena?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, ich habe Zeit.",
+          "en": "Yes, I have time."
+        },
+        {
+          "who": "Paul",
+          "es": "Gut! Um acht Uhr?",
+          "en": "Good! At eight o'clock?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, gern! Wo treffen wir uns?",
+          "en": "Yes, I'd love to! Where shall we meet?"
+        },
+        {
+          "who": "Paul",
+          "es": "Wir treffen uns am Bahnhof.",
+          "en": "We'll meet at the train station."
+        },
+        {
+          "who": "Lena",
+          "es": "Ist es weit von hier?",
+          "en": "Is it far from here?"
+        },
+        {
+          "who": "Paul",
+          "es": "Es ist nicht weit.",
+          "en": "It's not far."
+        },
+        {
+          "who": "Anna",
+          "es": "Gut. Bis Samstag, Paul!",
+          "en": "Good. See you Saturday, Paul!"
+        },
+        {
+          "who": "Paul",
+          "es": "Bis dann! Tschüss!",
+          "en": "See you then! Bye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time is it at the start?",
+          "options": [
+            "Half past four",
+            "Half past three",
+            "Eight o'clock"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who can't go tonight?",
+          "options": [
+            "Lena",
+            "Anna",
+            "Paul"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When will they go to the café?",
+          "options": [
+            "Tonight at seven",
+            "On Sunday at three",
+            "On Saturday at eight"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the train station",
+            "At the post office",
+            "At the hotel"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "geht's",
+      "meaning": "goes it (in Wie geht's? how are you?)"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, well"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "dir",
+      "meaning": "you (informal, after und: and you?)"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "hast",
+      "meaning": "you have (from haben, informal)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "zeit",
+      "meaning": "time (die Zeit)"
+    },
+    {
+      "word": "welcher",
+      "meaning": "which, what"
+    },
+    {
+      "word": "tag",
+      "meaning": "day (der Tag)"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "heute",
+      "meaning": "today"
+    },
+    {
+      "word": "montag",
+      "meaning": "Monday (der Montag)"
+    },
+    {
+      "word": "dienstag",
+      "meaning": "Tuesday (der Dienstag)"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "keine",
+      "meaning": "no, not any"
+    },
+    {
+      "word": "am",
+      "meaning": "on the, at the"
+    },
+    {
+      "word": "freitag",
+      "meaning": "Friday (der Freitag)"
+    },
+    {
+      "word": "samstag",
+      "meaning": "Saturday (der Samstag)"
+    },
+    {
+      "word": "wollen",
+      "meaning": "want to, shall (from wollen; Wollen wir...? shall we...?)"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "ins",
+      "meaning": "into the, to the"
+    },
+    {
+      "word": "kino",
+      "meaning": "movie theater (das Kino)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "to go"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly (Ja, gern! I'd love to!)"
+    },
+    {
+      "word": "um",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "acht",
+      "meaning": "eight"
+    },
+    {
+      "word": "uhr",
+      "meaning": "o'clock (die Uhr, clock)"
+    },
+    {
+      "word": "bis",
+      "meaning": "until (Bis dann! see you then!)"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "spät",
+      "meaning": "late (Wie spät ist es? what time is it?)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "halb",
+      "meaning": "half (halb vier, half past three)"
+    },
+    {
+      "word": "vier",
+      "meaning": "four"
+    },
+    {
+      "word": "abend",
+      "meaning": "evening (der Abend; heute Abend, tonight)"
+    },
+    {
+      "word": "kann",
+      "meaning": "I can (from können)"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "treffen",
+      "meaning": "meet (from treffen)"
+    },
+    {
+      "word": "uns",
+      "meaning": "us, each other"
+    },
+    {
+      "word": "bahnhof",
+      "meaning": "train station (der Bahnhof)"
+    },
+    {
+      "word": "weit",
+      "meaning": "far"
+    },
+    {
+      "word": "von",
+      "meaning": "from"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "tschüss",
+      "meaning": "bye"
+    },
+    {
+      "word": "café",
+      "meaning": "café (das Café)"
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "unit": 26,
+  "stories": [
+    {
+      "title": "The Way to the Station",
+      "intro": "Anna is in a new city and asks a woman on the street how to get to the train station.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Entschuldigung, wie komme ich zum Bahnhof?",
+          "en": "Excuse me, how do I get to the train station?"
+        },
+        {
+          "who": "Frau Becker",
+          "es": "Zum Bahnhof? Gehen Sie geradeaus.",
+          "en": "To the train station? Go straight ahead."
+        },
+        {
+          "who": "Anna",
+          "es": "Ist es weit von hier?",
+          "en": "Is it far from here?"
+        },
+        {
+          "who": "Frau Becker",
+          "es": "Nein, es ist nicht weit.",
+          "en": "No, it's not far."
+        },
+        {
+          "who": "Frau Becker",
+          "es": "Gehen Sie bis zur Kreuzung.",
+          "en": "Go as far as the intersection."
+        },
+        {
+          "who": "Frau Becker",
+          "es": "Dann biegen Sie an der Ampel links ab.",
+          "en": "Then turn left at the traffic light."
+        },
+        {
+          "who": "Anna",
+          "es": "An der Ampel links?",
+          "en": "Left at the traffic light?"
+        },
+        {
+          "who": "Frau Becker",
+          "es": "Ja. Der Bahnhof ist neben der Post.",
+          "en": "Yes. The train station is next to the post office."
+        },
+        {
+          "who": "Anna",
+          "es": "Vielen Dank!",
+          "en": "Thank you very much!"
+        },
+        {
+          "who": "Frau Becker",
+          "es": "Gern. Auf Wiedersehen!",
+          "en": "You're welcome. Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Anna want to go?",
+          "options": [
+            "To the train station",
+            "To the hotel",
+            "To the bank"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is the station far?",
+          "options": [
+            "Yes, very far",
+            "No, it's not far",
+            "Anna has to take the bus"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Anna turn left?",
+          "options": [
+            "At the post office",
+            "At the café",
+            "At the traffic light"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is next to the station?",
+          "options": [
+            "A supermarket",
+            "The post office",
+            "A park"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Soup for Two",
+      "intro": "Paul comes home hungry, and Anna tells him how to help her cook.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Ich habe Hunger.",
+          "en": "Hi Anna! I'm hungry."
+        },
+        {
+          "who": "Anna",
+          "es": "Ich auch. Ich koche eine Suppe mit Nudeln.",
+          "en": "Me too. I'm making a noodle soup."
+        },
+        {
+          "who": "Paul",
+          "es": "Gute Idee! Was soll ich tun?",
+          "en": "Good idea! What should I do?"
+        },
+        {
+          "who": "Anna",
+          "es": "Mach den Herd an, bitte.",
+          "en": "Turn on the stove, please."
+        },
+        {
+          "who": "Paul",
+          "es": "Gut. Und dann?",
+          "en": "Okay. And then?"
+        },
+        {
+          "who": "Anna",
+          "es": "Schneide die Zwiebel.",
+          "en": "Cut the onion."
+        },
+        {
+          "who": "Paul",
+          "es": "Ich bin müde. Ich habe viel gearbeitet.",
+          "en": "I'm tired. I worked a lot."
+        },
+        {
+          "who": "Anna",
+          "es": "Du solltest mehr schlafen. Mach eine Pause!",
+          "en": "You should sleep more. Take a break!"
+        },
+        {
+          "who": "Paul",
+          "es": "Nein, ich koche mit dir.",
+          "en": "No, I'm cooking with you."
+        },
+        {
+          "who": "Anna",
+          "es": "Koch die Nudeln zehn Minuten.",
+          "en": "Cook the noodles for ten minutes."
+        },
+        {
+          "who": "Paul",
+          "es": "Und das Salz? Wo ist das Salz?",
+          "en": "And the salt? Where is the salt?"
+        },
+        {
+          "who": "Anna",
+          "es": "Es ist neben dem Herd.",
+          "en": "It's next to the stove."
+        },
+        {
+          "who": "Paul",
+          "es": "Ach, da ist es!",
+          "en": "Oh, there it is!"
+        },
+        {
+          "who": "Anna",
+          "es": "Gib das Salz in die Suppe und rühr alles gut um.",
+          "en": "Put the salt in the soup and stir everything well."
+        },
+        {
+          "who": "Paul",
+          "es": "Das schmeckt gut! Guten Appetit!",
+          "en": "That tastes good! Enjoy your meal!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Anna cooking?",
+          "options": [
+            "Fish",
+            "A soup with noodles",
+            "Pizza"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Paul do first?",
+          "options": [
+            "He turns on the stove",
+            "He buys bread",
+            "He makes coffee"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why is Paul tired?",
+          "options": [
+            "He played soccer",
+            "He was sick",
+            "He worked a lot"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the salt?",
+          "options": [
+            "In the bag",
+            "Next to the stove",
+            "On the sofa"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Frau Becker",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "entschuldigung",
+      "meaning": "excuse me"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "komme",
+      "meaning": "I come, I get (from kommen)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "zum",
+      "meaning": "to the (zu + dem)"
+    },
+    {
+      "word": "bahnhof",
+      "meaning": "train station (der Bahnhof)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "go (from gehen, polite command)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "geradeaus",
+      "meaning": "straight ahead"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "weit",
+      "meaning": "far"
+    },
+    {
+      "word": "von",
+      "meaning": "from"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "nein",
+      "meaning": "no"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "bis",
+      "meaning": "as far as, until"
+    },
+    {
+      "word": "zur",
+      "meaning": "to the (zu + der)"
+    },
+    {
+      "word": "kreuzung",
+      "meaning": "intersection (die Kreuzung)"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "biegen",
+      "meaning": "turn (from abbiegen, polite command)"
+    },
+    {
+      "word": "an",
+      "meaning": "at; on (with anmachen)"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine; feminine after a preposition)"
+    },
+    {
+      "word": "ampel",
+      "meaning": "traffic light (die Ampel)"
+    },
+    {
+      "word": "links",
+      "meaning": "left"
+    },
+    {
+      "word": "ab",
+      "meaning": "off (part of abbiegen)"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "neben",
+      "meaning": "next to"
+    },
+    {
+      "word": "post",
+      "meaning": "post office (die Post)"
+    },
+    {
+      "word": "vielen",
+      "meaning": "many (in vielen Dank)"
+    },
+    {
+      "word": "dank",
+      "meaning": "thanks (der Dank)"
+    },
+    {
+      "word": "gern",
+      "meaning": "you're welcome, gladly"
+    },
+    {
+      "word": "auf",
+      "meaning": "on (in auf Wiedersehen)"
+    },
+    {
+      "word": "wiedersehen",
+      "meaning": "seeing again (auf Wiedersehen: goodbye)"
+    },
+    {
+      "word": "frau",
+      "meaning": "Mrs., woman (die Frau)"
+    },
+    {
+      "word": "becker",
+      "meaning": "Becker (a name)"
+    },
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "hunger",
+      "meaning": "hunger (der Hunger)"
+    },
+    {
+      "word": "auch",
+      "meaning": "too, also"
+    },
+    {
+      "word": "koche",
+      "meaning": "I cook (from kochen)"
+    },
+    {
+      "word": "eine",
+      "meaning": "a, an (feminine)"
+    },
+    {
+      "word": "suppe",
+      "meaning": "soup (die Suppe)"
+    },
+    {
+      "word": "mit",
+      "meaning": "with"
+    },
+    {
+      "word": "nudeln",
+      "meaning": "noodles, pasta (die Nudeln)"
+    },
+    {
+      "word": "gute",
+      "meaning": "good"
+    },
+    {
+      "word": "idee",
+      "meaning": "idea (die Idee)"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "soll",
+      "meaning": "should (from sollen)"
+    },
+    {
+      "word": "tun",
+      "meaning": "to do"
+    },
+    {
+      "word": "mach",
+      "meaning": "do, make (from machen, command); mach an: turn on"
+    },
+    {
+      "word": "den",
+      "meaning": "the (masculine, object)"
+    },
+    {
+      "word": "herd",
+      "meaning": "stove (der Herd)"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, well, okay"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "schneide",
+      "meaning": "cut (from schneiden, command)"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine or plural)"
+    },
+    {
+      "word": "zwiebel",
+      "meaning": "onion (die Zwiebel)"
+    },
+    {
+      "word": "bin",
+      "meaning": "I am (from sein)"
+    },
+    {
+      "word": "müde",
+      "meaning": "tired"
+    },
+    {
+      "word": "viel",
+      "meaning": "a lot"
+    },
+    {
+      "word": "gearbeitet",
+      "meaning": "worked (from arbeiten)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "solltest",
+      "meaning": "you should (from sollen)"
+    },
+    {
+      "word": "mehr",
+      "meaning": "more"
+    },
+    {
+      "word": "schlafen",
+      "meaning": "to sleep"
+    },
+    {
+      "word": "pause",
+      "meaning": "break (die Pause)"
+    },
+    {
+      "word": "dir",
+      "meaning": "you (informal, after mit)"
+    },
+    {
+      "word": "koch",
+      "meaning": "cook (from kochen, command)"
+    },
+    {
+      "word": "zehn",
+      "meaning": "ten"
+    },
+    {
+      "word": "minuten",
+      "meaning": "minutes (die Minute, die Minuten)"
+    },
+    {
+      "word": "das",
+      "meaning": "the (neuter); that"
+    },
+    {
+      "word": "salz",
+      "meaning": "salt (das Salz)"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "dem",
+      "meaning": "the (masculine or neuter, after a preposition)"
+    },
+    {
+      "word": "ach",
+      "meaning": "oh"
+    },
+    {
+      "word": "da",
+      "meaning": "there"
+    },
+    {
+      "word": "gib",
+      "meaning": "put, give (from geben, command)"
+    },
+    {
+      "word": "in",
+      "meaning": "in, into"
+    },
+    {
+      "word": "rühr",
+      "meaning": "stir (from umrühren, command)"
+    },
+    {
+      "word": "alles",
+      "meaning": "everything"
+    },
+    {
+      "word": "um",
+      "meaning": "around (part of umrühren)"
+    },
+    {
+      "word": "schmeckt",
+      "meaning": "tastes (from schmecken)"
+    },
+    {
+      "word": "guten",
+      "meaning": "good"
+    },
+    {
+      "word": "appetit",
+      "meaning": "appetite (guten Appetit: enjoy your meal)"
+    }
+  ]
+}

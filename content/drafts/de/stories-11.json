@@ -1,0 +1,547 @@
+{
+  "unit": 11,
+  "stories": [
+    {
+      "title": "Where Is the Key?",
+      "intro": "Paul visits Anna's new apartment, and then they want to go out.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Die Wohnung ist hell.",
+          "en": "Hi Anna! The apartment is bright."
+        },
+        {
+          "who": "Anna",
+          "es": "Danke! Und es ist ruhig hier.",
+          "en": "Thanks! And it's quiet here."
+        },
+        {
+          "who": "Anna",
+          "es": "Das ist die Küche. Das Bad ist klein.",
+          "en": "This is the kitchen. The bathroom is small."
+        },
+        {
+          "who": "Paul",
+          "es": "Das Wohnzimmer ist groß. Gibt es einen Balkon?",
+          "en": "The living room is big. Is there a balcony?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, es gibt einen Balkon.",
+          "en": "Yes, there is a balcony."
+        },
+        {
+          "who": "Paul",
+          "es": "Schön! Wollen wir ins Kino gehen?",
+          "en": "Nice! Shall we go to the movies?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, gern! Wo ist der Schlüssel?",
+          "en": "Yes, I'd love to! Where is the key?"
+        },
+        {
+          "who": "Paul",
+          "es": "Der Schlüssel ist auf dem Tisch, neben dem Sofa.",
+          "en": "The key is on the table, next to the sofa."
+        },
+        {
+          "who": "Anna",
+          "es": "Vielen Dank! Wie spät ist es?",
+          "en": "Thanks a lot! What time is it?"
+        },
+        {
+          "who": "Paul",
+          "es": "Es ist sieben Uhr.",
+          "en": "It's seven o'clock."
+        },
+        {
+          "who": "Anna",
+          "es": "Gut! Wir gehen ins Kino.",
+          "en": "Good! Let's go to the movies."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Paul say about the apartment at the start?",
+          "options": [
+            "It is bright.",
+            "It is cold.",
+            "It is small."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which room is small?",
+          "options": [
+            "The kitchen",
+            "The bathroom",
+            "The living room"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the key?",
+          "options": [
+            "In the hallway",
+            "In the kitchen",
+            "On the table next to the sofa"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do Anna and Paul want to do?",
+          "options": [
+            "Eat at a restaurant",
+            "Go to the movies",
+            "Go to the train station"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "An Apartment for Anna",
+      "intro": "Anna looks at an apartment for rent and talks to the landlady, Frau Müller.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Guten Tag! Ist die Wohnung noch frei?",
+          "en": "Hello! Is the apartment still available?"
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Guten Tag! Ja, die Wohnung ist noch frei.",
+          "en": "Hello! Yes, the apartment is still available."
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Mein Name ist Müller. Wie heißen Sie?",
+          "en": "My name is Müller. What's your name?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich heiße Anna. Gibt es einen Aufzug?",
+          "en": "My name is Anna. Is there an elevator?"
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Ja, der Aufzug ist links.",
+          "en": "Yes, the elevator is on the left."
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Es gibt zwei Zimmer. Das ist das Schlafzimmer.",
+          "en": "There are two rooms. This is the bedroom."
+        },
+        {
+          "who": "Anna",
+          "es": "Das Schlafzimmer ist ein bisschen dunkel.",
+          "en": "The bedroom is a little dark."
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Das Wohnzimmer ist groß und hell.",
+          "en": "The living room is big and bright."
+        },
+        {
+          "who": "Anna",
+          "es": "Wie hoch ist die Miete?",
+          "en": "How much is the rent?"
+        },
+        {
+          "who": "Frau Müller",
+          "es": "800 Euro. Das ist günstig.",
+          "en": "800 euros. That's a good price."
+        },
+        {
+          "who": "Anna",
+          "es": "Ist das mit Nebenkosten?",
+          "en": "Does that include utilities?"
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Ja, das ist mit Nebenkosten.",
+          "en": "Yes, that includes utilities."
+        },
+        {
+          "who": "Anna",
+          "es": "Sehr gut! Wann kann ich einziehen?",
+          "en": "Very good! When can I move in?"
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Am Samstag. Hier ist Ihr Schlüssel.",
+          "en": "On Saturday. Here is your key."
+        },
+        {
+          "who": "Anna",
+          "es": "Vielen Dank! Ich bin glücklich.",
+          "en": "Thank you so much! I'm happy."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna ask first?",
+          "options": [
+            "If there is a balcony",
+            "How much the rent is",
+            "If the apartment is still available"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the elevator?",
+          "options": [
+            "On the left",
+            "On the right",
+            "There is no elevator"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Anna say about the bedroom?",
+          "options": [
+            "It is very big.",
+            "It is a little dark.",
+            "It is warm."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When can Anna move in?",
+          "options": [
+            "On Monday",
+            "On Friday",
+            "On Saturday"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Frau Müller",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "wohnung",
+      "meaning": "apartment (die Wohnung)"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "hell",
+      "meaning": "bright, light"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "ruhig",
+      "meaning": "quiet"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "das",
+      "meaning": "this, that; the (neuter)"
+    },
+    {
+      "word": "küche",
+      "meaning": "kitchen (die Küche)"
+    },
+    {
+      "word": "bad",
+      "meaning": "bathroom (das Bad)"
+    },
+    {
+      "word": "klein",
+      "meaning": "small"
+    },
+    {
+      "word": "wohnzimmer",
+      "meaning": "living room (das Wohnzimmer)"
+    },
+    {
+      "word": "groß",
+      "meaning": "big"
+    },
+    {
+      "word": "gibt",
+      "meaning": "gives; es gibt = there is (from geben)"
+    },
+    {
+      "word": "einen",
+      "meaning": "a, an (masculine, object)"
+    },
+    {
+      "word": "balkon",
+      "meaning": "balcony (der Balkon)"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "schön",
+      "meaning": "nice, beautiful"
+    },
+    {
+      "word": "wollen",
+      "meaning": "want (from wollen); wollen wir = shall we"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "ins",
+      "meaning": "into the, to the (in das)"
+    },
+    {
+      "word": "kino",
+      "meaning": "movie theater (das Kino)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "go (from gehen)"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly; ja, gern = I'd love to"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "schlüssel",
+      "meaning": "key (der Schlüssel)"
+    },
+    {
+      "word": "auf",
+      "meaning": "on"
+    },
+    {
+      "word": "dem",
+      "meaning": "the (after auf, neben)"
+    },
+    {
+      "word": "tisch",
+      "meaning": "table (der Tisch)"
+    },
+    {
+      "word": "neben",
+      "meaning": "next to"
+    },
+    {
+      "word": "sofa",
+      "meaning": "sofa (das Sofa)"
+    },
+    {
+      "word": "vielen",
+      "meaning": "many; vielen Dank = thanks a lot"
+    },
+    {
+      "word": "dank",
+      "meaning": "thanks"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "spät",
+      "meaning": "late; wie spät = what time"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "uhr",
+      "meaning": "o'clock (die Uhr)"
+    },
+    {
+      "word": "gut",
+      "meaning": "good"
+    },
+    {
+      "word": "guten",
+      "meaning": "good (in greetings)"
+    },
+    {
+      "word": "tag",
+      "meaning": "day (der Tag); guten Tag = hello"
+    },
+    {
+      "word": "noch",
+      "meaning": "still"
+    },
+    {
+      "word": "frei",
+      "meaning": "free, available"
+    },
+    {
+      "word": "mein",
+      "meaning": "my"
+    },
+    {
+      "word": "name",
+      "meaning": "name (der Name)"
+    },
+    {
+      "word": "müller",
+      "meaning": "Müller (a name)"
+    },
+    {
+      "word": "heißen",
+      "meaning": "are called (from heißen)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "heiße",
+      "meaning": "am called (from heißen)"
+    },
+    {
+      "word": "aufzug",
+      "meaning": "elevator (der Aufzug)"
+    },
+    {
+      "word": "links",
+      "meaning": "on the left"
+    },
+    {
+      "word": "zwei",
+      "meaning": "two"
+    },
+    {
+      "word": "zimmer",
+      "meaning": "rooms (das Zimmer)"
+    },
+    {
+      "word": "schlafzimmer",
+      "meaning": "bedroom (das Schlafzimmer)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a; ein bisschen = a little"
+    },
+    {
+      "word": "bisschen",
+      "meaning": "bit; ein bisschen = a little"
+    },
+    {
+      "word": "dunkel",
+      "meaning": "dark"
+    },
+    {
+      "word": "hoch",
+      "meaning": "high; wie hoch = how much"
+    },
+    {
+      "word": "miete",
+      "meaning": "rent (die Miete)"
+    },
+    {
+      "word": "günstig",
+      "meaning": "cheap, a good price"
+    },
+    {
+      "word": "mit",
+      "meaning": "with, including"
+    },
+    {
+      "word": "nebenkosten",
+      "meaning": "utilities, extra costs (die Nebenkosten)"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "wann",
+      "meaning": "when"
+    },
+    {
+      "word": "kann",
+      "meaning": "can (from können)"
+    },
+    {
+      "word": "einziehen",
+      "meaning": "move in"
+    },
+    {
+      "word": "am",
+      "meaning": "on (a day)"
+    },
+    {
+      "word": "samstag",
+      "meaning": "Saturday (der Samstag)"
+    },
+    {
+      "word": "ihr",
+      "meaning": "your (polite)"
+    },
+    {
+      "word": "bin",
+      "meaning": "am (from sein)"
+    },
+    {
+      "word": "glücklich",
+      "meaning": "happy"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro"
+    },
+    {
+      "word": "800",
+      "meaning": "eight hundred (achthundert)"
+    }
+  ]
+}

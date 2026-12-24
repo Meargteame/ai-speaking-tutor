@@ -1,0 +1,554 @@
+{
+  "unit": 13,
+  "stories": [
+    {
+      "title": "An Early Morning",
+      "intro": "On a Friday morning, Anna meets her friend Paul, who looks very tired.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Guten Morgen, Paul! Wie geht's?",
+          "en": "Good morning, Paul! How are you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Guten Morgen, Anna. Ich bin müde.",
+          "en": "Good morning, Anna. I'm tired."
+        },
+        {
+          "who": "Anna",
+          "es": "Wann stehst du auf?",
+          "en": "When do you get up?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich stehe um sechs auf.",
+          "en": "I get up at six."
+        },
+        {
+          "who": "Anna",
+          "es": "Um sechs? Ich stehe nie früh auf.",
+          "en": "At six? I never get up early."
+        },
+        {
+          "who": "Paul",
+          "es": "Zuerst dusche ich. Danach trinke ich einen Kaffee.",
+          "en": "First I take a shower. After that I drink a coffee."
+        },
+        {
+          "who": "Paul",
+          "es": "Dann fahre ich zur Arbeit. Und du?",
+          "en": "Then I go to work. And you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich arbeite von zu Hause. Morgens trinke ich Tee.",
+          "en": "I work from home. In the mornings I drink tea."
+        },
+        {
+          "who": "Paul",
+          "es": "Heute ist Freitag. Am Wochenende stehe ich nie früh auf!",
+          "en": "Today is Friday. On the weekend I never get up early!"
+        },
+        {
+          "who": "Anna",
+          "es": "Am Samstag habe ich Zeit. Wollen wir ins Kino gehen?",
+          "en": "I'm free on Saturday. Shall we go to the movies?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, gern! Um acht Uhr?",
+          "en": "Yes, I'd love to! At eight o'clock?"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Paul feel?",
+          "options": [
+            "Tired",
+            "Happy",
+            "Cold"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When does Paul get up?",
+          "options": [
+            "At eight",
+            "At six",
+            "At eleven"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Anna work?",
+          "options": [
+            "In an office",
+            "In a supermarket",
+            "From home"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Anna suggest for Saturday?",
+          "options": [
+            "Going to the gym",
+            "Going to the movies",
+            "Cooking together"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Who Cooks?",
+      "intro": "In the evening, Paul runs into Anna at the supermarket.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo, Anna! Was machst du hier?",
+          "en": "Hi, Anna! What are you doing here?"
+        },
+        {
+          "who": "Anna",
+          "es": "Hallo, Paul! Abends kaufe ich ein.",
+          "en": "Hi, Paul! I go shopping in the evenings."
+        },
+        {
+          "who": "Anna",
+          "es": "Ich koche jeden Tag. Wie oft kochst du?",
+          "en": "I cook every day. How often do you cook?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich koche nie.",
+          "en": "I never cook."
+        },
+        {
+          "who": "Anna",
+          "es": "Nie? Was machst du abends?",
+          "en": "Never? What do you do in the evenings?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich komme um sechs nach Hause. Oft sehe ich fern.",
+          "en": "I get home at six. I often watch TV."
+        },
+        {
+          "who": "Paul",
+          "es": "Manchmal gehe ich ins Fitnessstudio.",
+          "en": "Sometimes I go to the gym."
+        },
+        {
+          "who": "Anna",
+          "es": "Hast du morgen Zeit? Ich koche um sieben.",
+          "en": "Are you free tomorrow? I'm cooking at seven."
+        },
+        {
+          "who": "Paul",
+          "es": "Morgen habe ich keine Zeit. Ich gehe ins Fitnessstudio.",
+          "en": "I'm not free tomorrow. I'm going to the gym."
+        },
+        {
+          "who": "Anna",
+          "es": "Und am Freitag?",
+          "en": "And on Friday?"
+        },
+        {
+          "who": "Paul",
+          "es": "Am Freitag habe ich Zeit. Ja, gern!",
+          "en": "I'm free on Friday. Yes, I'd love to!"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich koche Fisch. Das ist lecker!",
+          "en": "I'm cooking fish. It's delicious!"
+        },
+        {
+          "who": "Paul",
+          "es": "Sehr gut! Um sieben Uhr?",
+          "en": "Great! At seven o'clock?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, um sieben Uhr. Bis dann!",
+          "en": "Yes, at seven o'clock. See you then!"
+        },
+        {
+          "who": "Paul",
+          "es": "Bis dann, Anna! Tschüss!",
+          "en": "See you then, Anna! Bye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How often does Anna cook?",
+          "options": [
+            "Every day",
+            "Never",
+            "Only on the weekend"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Paul often do in the evening?",
+          "options": [
+            "He cooks",
+            "He goes to the movies",
+            "He watches TV"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why can't Paul come tomorrow?",
+          "options": [
+            "He visits his mother",
+            "He goes to the gym",
+            "He is at the train station"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What will Anna cook on Friday?",
+          "options": [
+            "Soup",
+            "Schnitzel",
+            "Fish"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [],
+  "glossary": [
+    {
+      "word": "guten",
+      "meaning": "good (in greetings)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "morning (der Morgen); tomorrow (morgen)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "geht's",
+      "meaning": "is it going (from gehen); wie geht's = how are you"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "bin",
+      "meaning": "am (from sein)"
+    },
+    {
+      "word": "müde",
+      "meaning": "tired"
+    },
+    {
+      "word": "wann",
+      "meaning": "when"
+    },
+    {
+      "word": "stehst",
+      "meaning": "you stand (from stehen); aufstehen = to get up"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "auf",
+      "meaning": "up (part of aufstehen)"
+    },
+    {
+      "word": "stehe",
+      "meaning": "I stand (from stehen); ich stehe auf = I get up"
+    },
+    {
+      "word": "um",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "sechs",
+      "meaning": "six"
+    },
+    {
+      "word": "nie",
+      "meaning": "never"
+    },
+    {
+      "word": "früh",
+      "meaning": "early"
+    },
+    {
+      "word": "zuerst",
+      "meaning": "first"
+    },
+    {
+      "word": "dusche",
+      "meaning": "I shower (from duschen)"
+    },
+    {
+      "word": "danach",
+      "meaning": "after that"
+    },
+    {
+      "word": "trinke",
+      "meaning": "I drink (from trinken)"
+    },
+    {
+      "word": "einen",
+      "meaning": "a (masculine, object form)"
+    },
+    {
+      "word": "kaffee",
+      "meaning": "der Kaffee, coffee"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "fahre",
+      "meaning": "I go, I drive (from fahren)"
+    },
+    {
+      "word": "zur",
+      "meaning": "to the (zu der)"
+    },
+    {
+      "word": "arbeit",
+      "meaning": "die Arbeit, work"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "arbeite",
+      "meaning": "I work (from arbeiten)"
+    },
+    {
+      "word": "von",
+      "meaning": "from"
+    },
+    {
+      "word": "zu",
+      "meaning": "at; von zu Hause = from home"
+    },
+    {
+      "word": "hause",
+      "meaning": "home (zu Hause = at home, nach Hause = home)"
+    },
+    {
+      "word": "morgens",
+      "meaning": "in the mornings"
+    },
+    {
+      "word": "tee",
+      "meaning": "der Tee, tea"
+    },
+    {
+      "word": "heute",
+      "meaning": "today"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "freitag",
+      "meaning": "der Freitag, Friday"
+    },
+    {
+      "word": "am",
+      "meaning": "on the (an dem), with days"
+    },
+    {
+      "word": "wochenende",
+      "meaning": "das Wochenende, weekend"
+    },
+    {
+      "word": "samstag",
+      "meaning": "der Samstag, Saturday"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "zeit",
+      "meaning": "die Zeit, time"
+    },
+    {
+      "word": "wollen",
+      "meaning": "want (from wollen); wollen wir = shall we"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "ins",
+      "meaning": "into the, to the (in das)"
+    },
+    {
+      "word": "kino",
+      "meaning": "das Kino, movie theater"
+    },
+    {
+      "word": "gehen",
+      "meaning": "to go"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly; ja, gern = yes, I'd love to"
+    },
+    {
+      "word": "acht",
+      "meaning": "eight"
+    },
+    {
+      "word": "uhr",
+      "meaning": "o'clock (die Uhr, clock)"
+    },
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "machst",
+      "meaning": "you do (from machen)"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "abends",
+      "meaning": "in the evenings"
+    },
+    {
+      "word": "kaufe",
+      "meaning": "I buy (from kaufen); ich kaufe ein = I go shopping"
+    },
+    {
+      "word": "ein",
+      "meaning": "part of einkaufen (to shop)"
+    },
+    {
+      "word": "koche",
+      "meaning": "I cook (from kochen)"
+    },
+    {
+      "word": "jeden",
+      "meaning": "every"
+    },
+    {
+      "word": "tag",
+      "meaning": "der Tag, day"
+    },
+    {
+      "word": "oft",
+      "meaning": "often"
+    },
+    {
+      "word": "kochst",
+      "meaning": "you cook (from kochen)"
+    },
+    {
+      "word": "keine",
+      "meaning": "no, not any"
+    },
+    {
+      "word": "komme",
+      "meaning": "I come (from kommen)"
+    },
+    {
+      "word": "nach",
+      "meaning": "to; nach Hause = home"
+    },
+    {
+      "word": "sehe",
+      "meaning": "I see (from sehen); ich sehe fern = I watch TV"
+    },
+    {
+      "word": "fern",
+      "meaning": "part of fernsehen (to watch TV)"
+    },
+    {
+      "word": "manchmal",
+      "meaning": "sometimes"
+    },
+    {
+      "word": "gehe",
+      "meaning": "I go (from gehen)"
+    },
+    {
+      "word": "fitnessstudio",
+      "meaning": "das Fitnessstudio, gym"
+    },
+    {
+      "word": "hast",
+      "meaning": "you have (from haben)"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "fisch",
+      "meaning": "der Fisch, fish"
+    },
+    {
+      "word": "das",
+      "meaning": "that, it"
+    },
+    {
+      "word": "lecker",
+      "meaning": "delicious"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "gut",
+      "meaning": "good"
+    },
+    {
+      "word": "bis",
+      "meaning": "until; bis dann = see you then"
+    },
+    {
+      "word": "tschüss",
+      "meaning": "bye"
+    }
+  ]
+}

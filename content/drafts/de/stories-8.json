@@ -1,0 +1,538 @@
+{
+  "unit": 8,
+  "stories": [
+    {
+      "title": "Meet My Friend Lena",
+      "intro": "Anna runs into Paul and introduces her friend Lena.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Wie geht's?",
+          "en": "Hi Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Gut, danke. Und dir?",
+          "en": "Good, thanks. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Sehr gut, danke.",
+          "en": "Very good, thanks."
+        },
+        {
+          "who": "Anna",
+          "es": "Paul, darf ich vorstellen? Das ist meine Freundin Lena.",
+          "en": "Paul, may I introduce you? This is my friend Lena."
+        },
+        {
+          "who": "Lena",
+          "es": "Hallo Paul! Freut mich.",
+          "en": "Hi Paul! Nice to meet you."
+        },
+        {
+          "who": "Paul",
+          "es": "Freut mich auch. Woher kommst du?",
+          "en": "Nice to meet you too. Where are you from?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ich komme aus Hamburg. Und du?",
+          "en": "I'm from Hamburg. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich komme aus Mexiko. Ich wohne in Berlin.",
+          "en": "I'm from Mexico. I live in Berlin."
+        },
+        {
+          "who": "Anna",
+          "es": "Wir haben Zeit. Wollen wir ins Kino gehen?",
+          "en": "We have time. Shall we go to the movies?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, gern! Um sieben Uhr?",
+          "en": "Yes, I'd love to! At seven o'clock?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, um sieben Uhr. Bis dann!",
+          "en": "Yes, at seven o'clock. See you then!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Lena?",
+          "options": [
+            "Anna's friend",
+            "Anna's sister",
+            "Paul's mother"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Lena from?",
+          "options": [
+            "England",
+            "Hamburg",
+            "Mexico"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is Paul from?",
+          "options": [
+            "Hamburg",
+            "England",
+            "Mexico"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they plan to do?",
+          "options": [
+            "Eat at a restaurant",
+            "Go to the movies",
+            "Take a train to Hamburg"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Paul's Mother",
+      "intro": "Paul introduces Anna to his mother, and she asks Anna about her family.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Anna, darf ich vorstellen? Das ist meine Mutter.",
+          "en": "Anna, may I introduce you? This is my mother."
+        },
+        {
+          "who": "Anna",
+          "es": "Guten Tag! Ich heiße Anna. Freut mich.",
+          "en": "Hello! My name is Anna. Nice to meet you."
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Guten Tag, Anna! Woher kommen Sie?",
+          "en": "Hello, Anna! Where are you from?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich komme aus England. Ich wohne in Berlin.",
+          "en": "I'm from England. I live in Berlin."
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Haben Sie Geschwister?",
+          "en": "Do you have any brothers or sisters?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, ich habe einen Bruder und eine Schwester.",
+          "en": "Yes, I have a brother and a sister."
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Und wie alt sind Sie?",
+          "en": "And how old are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich bin dreißig Jahre alt. Meine Schwester ist zwölf.",
+          "en": "I'm thirty years old. My sister is twelve."
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Haben Sie Kinder?",
+          "en": "Do you have children?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich habe keine Kinder. Ich bin nicht verheiratet.",
+          "en": "I don't have any children. I'm not married."
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Ich habe zwei Kinder, Paul und Tom.",
+          "en": "I have two children, Paul and Tom."
+        },
+        {
+          "who": "Paul",
+          "es": "Tom ist mein Bruder. Er ist zwanzig.",
+          "en": "Tom is my brother. He's twenty."
+        },
+        {
+          "who": "Frau Müller",
+          "es": "Haben Sie Hunger? Ich habe Apfelkuchen.",
+          "en": "Are you hungry? I have apple cake."
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, gern! Danke schön.",
+          "en": "Yes, please! Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Frau Müller?",
+          "options": [
+            "Anna's sister",
+            "Paul's friend",
+            "Paul's mother"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How old is Anna's sister?",
+          "options": [
+            "Twelve",
+            "Twenty",
+            "Thirty"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Does Anna have children?",
+          "options": [
+            "Yes, two children",
+            "No, she has no children",
+            "Yes, one child"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Paul's mother offer Anna?",
+          "options": [
+            "A beer",
+            "Soup",
+            "Apple cake"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    },
+    {
+      "name": "Frau Müller",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "geht's",
+      "meaning": "it goes (wie geht's = how are you)"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, well"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "dir",
+      "meaning": "you (informal; und dir = and you)"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "darf",
+      "meaning": "may (from dürfen)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "vorstellen",
+      "meaning": "to introduce"
+    },
+    {
+      "word": "das",
+      "meaning": "this, that"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "meine",
+      "meaning": "my"
+    },
+    {
+      "word": "freundin",
+      "meaning": "die Freundin, (female) friend"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "freut",
+      "meaning": "pleases (freut mich = nice to meet you)"
+    },
+    {
+      "word": "mich",
+      "meaning": "me"
+    },
+    {
+      "word": "auch",
+      "meaning": "too, also"
+    },
+    {
+      "word": "woher",
+      "meaning": "where from"
+    },
+    {
+      "word": "kommst",
+      "meaning": "you come (from kommen)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "komme",
+      "meaning": "I come (from kommen)"
+    },
+    {
+      "word": "aus",
+      "meaning": "from"
+    },
+    {
+      "word": "hamburg",
+      "meaning": "Hamburg (a city)"
+    },
+    {
+      "word": "mexiko",
+      "meaning": "Mexico"
+    },
+    {
+      "word": "wohne",
+      "meaning": "I live (from wohnen)"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "berlin",
+      "meaning": "Berlin (a city)"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "haben",
+      "meaning": "have (from haben)"
+    },
+    {
+      "word": "zeit",
+      "meaning": "die Zeit, time"
+    },
+    {
+      "word": "wollen",
+      "meaning": "want (wollen wir = shall we)"
+    },
+    {
+      "word": "ins",
+      "meaning": "into the, to the"
+    },
+    {
+      "word": "kino",
+      "meaning": "das Kino, movie theater"
+    },
+    {
+      "word": "gehen",
+      "meaning": "to go"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly (ja, gern = I'd love to)"
+    },
+    {
+      "word": "um",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "uhr",
+      "meaning": "die Uhr, o'clock"
+    },
+    {
+      "word": "bis",
+      "meaning": "until (bis dann = see you then)"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "mutter",
+      "meaning": "die Mutter, mother"
+    },
+    {
+      "word": "guten",
+      "meaning": "good (guten Tag = hello)"
+    },
+    {
+      "word": "tag",
+      "meaning": "der Tag, day"
+    },
+    {
+      "word": "heiße",
+      "meaning": "I am called (from heißen)"
+    },
+    {
+      "word": "kommen",
+      "meaning": "come (from kommen)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (formal)"
+    },
+    {
+      "word": "england",
+      "meaning": "England"
+    },
+    {
+      "word": "geschwister",
+      "meaning": "die Geschwister, brothers and sisters"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "einen",
+      "meaning": "a, an"
+    },
+    {
+      "word": "bruder",
+      "meaning": "der Bruder, brother"
+    },
+    {
+      "word": "eine",
+      "meaning": "a, an"
+    },
+    {
+      "word": "schwester",
+      "meaning": "die Schwester, sister"
+    },
+    {
+      "word": "alt",
+      "meaning": "old"
+    },
+    {
+      "word": "sind",
+      "meaning": "are (from sein)"
+    },
+    {
+      "word": "bin",
+      "meaning": "I am (from sein)"
+    },
+    {
+      "word": "dreißig",
+      "meaning": "thirty"
+    },
+    {
+      "word": "jahre",
+      "meaning": "die Jahre, years"
+    },
+    {
+      "word": "zwölf",
+      "meaning": "twelve"
+    },
+    {
+      "word": "kinder",
+      "meaning": "die Kinder, children"
+    },
+    {
+      "word": "keine",
+      "meaning": "no, not any"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "verheiratet",
+      "meaning": "married"
+    },
+    {
+      "word": "zwei",
+      "meaning": "two"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "mein",
+      "meaning": "my"
+    },
+    {
+      "word": "er",
+      "meaning": "he"
+    },
+    {
+      "word": "zwanzig",
+      "meaning": "twenty"
+    },
+    {
+      "word": "hunger",
+      "meaning": "der Hunger, hunger (Hunger haben = to be hungry)"
+    },
+    {
+      "word": "apfelkuchen",
+      "meaning": "der Apfelkuchen, apple cake"
+    },
+    {
+      "word": "schön",
+      "meaning": "nice (danke schön = thank you very much)"
+    }
+  ]
+}

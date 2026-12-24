@@ -1,0 +1,491 @@
+{
+  "unit": 15,
+  "stories": [
+    {
+      "title": "A Rainy Day",
+      "intro": "Anna calls her friend Paul on a cold, rainy afternoon.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Hallo, Paul! Wie ist das Wetter?",
+          "en": "Hi, Paul! What's the weather like?"
+        },
+        {
+          "who": "Paul",
+          "es": "Es regnet, und es ist windig.",
+          "en": "It's raining, and it's windy."
+        },
+        {
+          "who": "Anna",
+          "es": "Mir ist kalt.",
+          "en": "I'm cold."
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, es ist heute kalt.",
+          "en": "Yes, it's cold today."
+        },
+        {
+          "who": "Anna",
+          "es": "Wollen wir ins Kino gehen?",
+          "en": "Shall we go to the movies?"
+        },
+        {
+          "who": "Paul",
+          "es": "Gute Idee! Um sieben Uhr?",
+          "en": "Good idea! At seven o'clock?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, gern! Wo treffen wir uns?",
+          "en": "Yes, I'd love to! Where shall we meet?"
+        },
+        {
+          "who": "Paul",
+          "es": "Am Bahnhof.",
+          "en": "At the train station."
+        },
+        {
+          "who": "Anna",
+          "es": "Gut. Bis dann!",
+          "en": "Good. See you then!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the weather like?",
+          "options": [
+            "Rainy and windy",
+            "Sunny and warm",
+            "It is snowing"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Anna feel?",
+          "options": [
+            "Warm",
+            "Cold",
+            "Tired"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What do Anna and Paul decide to do?",
+          "options": [
+            "Go swimming",
+            "Ride bikes",
+            "Go to the movies"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where do they meet?",
+          "options": [
+            "At the café",
+            "At the train station",
+            "At the hotel"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Birthday Surprise",
+      "intro": "On a sunny morning, Anna and Paul meet their friend Lena.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Guten Morgen, Lena! Guten Morgen, Paul!",
+          "en": "Good morning, Lena! Good morning, Paul!"
+        },
+        {
+          "who": "Paul",
+          "es": "Guten Morgen! Die Sonne scheint.",
+          "en": "Good morning! The sun is shining."
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, es ist sonnig und warm.",
+          "en": "Yes, it's sunny and warm."
+        },
+        {
+          "who": "Anna",
+          "es": "Welches Datum ist heute?",
+          "en": "What's the date today?"
+        },
+        {
+          "who": "Paul",
+          "es": "Heute ist der fünfte Mai.",
+          "en": "Today is May fifth."
+        },
+        {
+          "who": "Lena",
+          "es": "Ich habe heute Geburtstag!",
+          "en": "It's my birthday today!"
+        },
+        {
+          "who": "Paul",
+          "es": "Wirklich? Alles Gute zum Geburtstag!",
+          "en": "Really? Happy birthday!"
+        },
+        {
+          "who": "Anna",
+          "es": "Alles Gute zum Geburtstag, Lena! Wie alt bist du?",
+          "en": "Happy birthday, Lena! How old are you?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ich bin dreißig Jahre alt. Wann hast du Geburtstag?",
+          "en": "I'm thirty years old. When is your birthday?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich habe am dritten Juni Geburtstag.",
+          "en": "My birthday is on June third."
+        },
+        {
+          "who": "Paul",
+          "es": "Wollen wir ins Café gehen?",
+          "en": "Shall we go to the café?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, gern! Ich habe Hunger.",
+          "en": "Yes, I'd love to! I'm hungry."
+        },
+        {
+          "who": "Anna",
+          "es": "Ein Stück Apfelkuchen für Lena!",
+          "en": "A piece of apple cake for Lena!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the date today?",
+          "options": [
+            "May fifth",
+            "June third",
+            "July first"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why is today special for Lena?",
+          "options": [
+            "She starts a new job",
+            "It is her birthday",
+            "She moves to Berlin"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Lena?",
+          "options": [
+            "Twelve",
+            "Twenty",
+            "Thirty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When is Anna's birthday?",
+          "options": [
+            "On June third",
+            "On May fifth",
+            "In October"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how, what (like)"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "das",
+      "meaning": "the (neuter)"
+    },
+    {
+      "word": "wetter",
+      "meaning": "weather (das Wetter)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "regnet",
+      "meaning": "is raining (from regnen)"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "windig",
+      "meaning": "windy"
+    },
+    {
+      "word": "mir",
+      "meaning": "to me (mir ist kalt: I'm cold)"
+    },
+    {
+      "word": "kalt",
+      "meaning": "cold"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "heute",
+      "meaning": "today"
+    },
+    {
+      "word": "wollen",
+      "meaning": "want; wollen wir: shall we (from wollen)"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "ins",
+      "meaning": "into the, to the"
+    },
+    {
+      "word": "kino",
+      "meaning": "movie theater (das Kino)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "to go"
+    },
+    {
+      "word": "gute",
+      "meaning": "good"
+    },
+    {
+      "word": "idee",
+      "meaning": "idea (die Idee)"
+    },
+    {
+      "word": "um",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "uhr",
+      "meaning": "o'clock (die Uhr)"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly, I'd love to"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "treffen",
+      "meaning": "meet (from treffen)"
+    },
+    {
+      "word": "uns",
+      "meaning": "us, each other"
+    },
+    {
+      "word": "am",
+      "meaning": "at the, on the"
+    },
+    {
+      "word": "bahnhof",
+      "meaning": "train station (der Bahnhof)"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, fine"
+    },
+    {
+      "word": "bis",
+      "meaning": "until; bis dann: see you then"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "guten",
+      "meaning": "good (in greetings)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "morning (der Morgen)"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "sonne",
+      "meaning": "sun (die Sonne)"
+    },
+    {
+      "word": "scheint",
+      "meaning": "is shining (from scheinen)"
+    },
+    {
+      "word": "sonnig",
+      "meaning": "sunny"
+    },
+    {
+      "word": "warm",
+      "meaning": "warm"
+    },
+    {
+      "word": "welches",
+      "meaning": "which, what"
+    },
+    {
+      "word": "datum",
+      "meaning": "date (das Datum)"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "fünfte",
+      "meaning": "fifth"
+    },
+    {
+      "word": "mai",
+      "meaning": "May (der Mai)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "geburtstag",
+      "meaning": "birthday (der Geburtstag)"
+    },
+    {
+      "word": "wirklich",
+      "meaning": "really"
+    },
+    {
+      "word": "alles",
+      "meaning": "everything; alles Gute: all the best"
+    },
+    {
+      "word": "zum",
+      "meaning": "for the, to the"
+    },
+    {
+      "word": "bist",
+      "meaning": "you are (from sein)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "bin",
+      "meaning": "I am (from sein)"
+    },
+    {
+      "word": "dreißig",
+      "meaning": "thirty"
+    },
+    {
+      "word": "jahre",
+      "meaning": "years (das Jahr, die Jahre)"
+    },
+    {
+      "word": "alt",
+      "meaning": "old"
+    },
+    {
+      "word": "wann",
+      "meaning": "when"
+    },
+    {
+      "word": "hast",
+      "meaning": "you have (from haben)"
+    },
+    {
+      "word": "dritten",
+      "meaning": "third (am dritten: on the third)"
+    },
+    {
+      "word": "juni",
+      "meaning": "June (der Juni)"
+    },
+    {
+      "word": "café",
+      "meaning": "café (das Café)"
+    },
+    {
+      "word": "hunger",
+      "meaning": "hunger; ich habe Hunger: I'm hungry (der Hunger)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, one"
+    },
+    {
+      "word": "stück",
+      "meaning": "piece (das Stück)"
+    },
+    {
+      "word": "apfelkuchen",
+      "meaning": "apple cake (der Apfelkuchen)"
+    },
+    {
+      "word": "für",
+      "meaning": "for"
+    }
+  ]
+}

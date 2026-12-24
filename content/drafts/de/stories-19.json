@@ -1,0 +1,571 @@
+{
+  "unit": 19,
+  "stories": [
+    {
+      "title": "A Long Day",
+      "intro": "Anna comes home tired, and her friend Paul asks about her day.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Hallo Paul! Wie geht's?",
+          "en": "Hi Paul! How are you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Gut, danke. Und dir?",
+          "en": "Good, thanks. And you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich bin müde.",
+          "en": "I'm tired."
+        },
+        {
+          "who": "Paul",
+          "es": "Was hast du heute gemacht?",
+          "en": "What did you do today?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich habe heute Morgen Sport gemacht.",
+          "en": "I worked out this morning."
+        },
+        {
+          "who": "Paul",
+          "es": "Und dann?",
+          "en": "And then?"
+        },
+        {
+          "who": "Anna",
+          "es": "Dann habe ich viel gearbeitet.",
+          "en": "Then I worked a lot."
+        },
+        {
+          "who": "Paul",
+          "es": "Hast du schon gegessen?",
+          "en": "Have you eaten yet?"
+        },
+        {
+          "who": "Anna",
+          "es": "Nein, noch nicht. Ich habe Hunger.",
+          "en": "No, not yet. I'm hungry."
+        },
+        {
+          "who": "Paul",
+          "es": "Ich habe Brötchen gekauft. Sie sind in der Küche.",
+          "en": "I bought some rolls. They're in the kitchen."
+        },
+        {
+          "who": "Anna",
+          "es": "Wie schön! Vielen Dank, Paul!",
+          "en": "How nice! Thanks a lot, Paul!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Anna feel?",
+          "options": [
+            "Tired",
+            "Happy",
+            "Sick"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Anna do this morning?",
+          "options": [
+            "She bought rolls",
+            "She worked out",
+            "She watched a movie"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Has Anna eaten yet?",
+          "options": [
+            "Yes, at a café",
+            "Yes, some sushi",
+            "No, not yet"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where are the rolls?",
+          "options": [
+            "On the sofa",
+            "In the kitchen",
+            "In the bag"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Good News",
+      "intro": "Anna meets her friend Lena, and they both have news to share.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Lena",
+          "es": "Hallo Anna! Hast du schon das Neueste gehört?",
+          "en": "Hi Anna! Have you heard the latest news?"
+        },
+        {
+          "who": "Anna",
+          "es": "Nein! Was gibt's?",
+          "en": "No! What's up?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ich habe eine neue Arbeit gefunden!",
+          "en": "I found a new job!"
+        },
+        {
+          "who": "Anna",
+          "es": "Wirklich? Wie schön, ich freue mich für dich!",
+          "en": "Really? How nice, I'm happy for you!"
+        },
+        {
+          "who": "Lena",
+          "es": "Danke schön! Ich arbeite bei Siemens.",
+          "en": "Thank you! I work at Siemens."
+        },
+        {
+          "who": "Anna",
+          "es": "Das habe ich nicht gewusst! Arbeitest du in einem Büro?",
+          "en": "I didn't know that! Do you work in an office?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, von neun bis fünf. Ich bin glücklich.",
+          "en": "Yes, from nine to five. I'm happy."
+        },
+        {
+          "who": "Anna",
+          "es": "Und Paul und ich haben ein Auto gekauft!",
+          "en": "And Paul and I bought a car!"
+        },
+        {
+          "who": "Lena",
+          "es": "Wie schön! Ist das Auto groß?",
+          "en": "How nice! Is the car big?"
+        },
+        {
+          "who": "Anna",
+          "es": "Nein, es ist klein und schön.",
+          "en": "No, it's small and pretty."
+        },
+        {
+          "who": "Lena",
+          "es": "Hast du schon gegessen?",
+          "en": "Have you eaten yet?"
+        },
+        {
+          "who": "Anna",
+          "es": "Nein, noch nicht. Ich habe Hunger.",
+          "en": "No, not yet. I'm hungry."
+        },
+        {
+          "who": "Lena",
+          "es": "Ich auch. Wollen wir ins Café gehen?",
+          "en": "Me too. Shall we go to the café?"
+        },
+        {
+          "who": "Anna",
+          "es": "Gute Idee! Ein Stück Apfelkuchen für die neue Arbeit!",
+          "en": "Good idea! A piece of apple cake for the new job!"
+        },
+        {
+          "who": "Lena",
+          "es": "Und ein Stück für das Auto!",
+          "en": "And a piece for the car!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Lena's news?",
+          "options": [
+            "She found a new job",
+            "She found a new apartment",
+            "She bought a new car"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Lena work now?",
+          "options": [
+            "From home",
+            "At Siemens",
+            "At a hotel"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Anna and Paul buy?",
+          "options": [
+            "A house",
+            "A dog",
+            "A car"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do Anna and Lena decide to do at the end?",
+          "options": [
+            "Go to the movies",
+            "Go to the café",
+            "Go home"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "geht's",
+      "meaning": "goes (Wie geht's? = How are you?)"
+    },
+    {
+      "word": "gut",
+      "meaning": "good, well"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "dir",
+      "meaning": "you (informal; Und dir? = And you?)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "bin",
+      "meaning": "am (from sein)"
+    },
+    {
+      "word": "müde",
+      "meaning": "tired"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "hast",
+      "meaning": "have (du form, from haben)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "heute",
+      "meaning": "today"
+    },
+    {
+      "word": "gemacht",
+      "meaning": "done, made (past participle of machen)"
+    },
+    {
+      "word": "habe",
+      "meaning": "have (ich form, from haben)"
+    },
+    {
+      "word": "morgen",
+      "meaning": "morning (heute Morgen = this morning)"
+    },
+    {
+      "word": "sport",
+      "meaning": "sports, exercise (der Sport)"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "viel",
+      "meaning": "a lot"
+    },
+    {
+      "word": "gearbeitet",
+      "meaning": "worked (past participle of arbeiten)"
+    },
+    {
+      "word": "schon",
+      "meaning": "already, yet"
+    },
+    {
+      "word": "gegessen",
+      "meaning": "eaten (past participle of essen)"
+    },
+    {
+      "word": "nein",
+      "meaning": "no"
+    },
+    {
+      "word": "noch",
+      "meaning": "still (noch nicht = not yet)"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "hunger",
+      "meaning": "hunger (der Hunger; Ich habe Hunger = I'm hungry)"
+    },
+    {
+      "word": "brötchen",
+      "meaning": "roll(s) (das Brötchen, die Brötchen)"
+    },
+    {
+      "word": "gekauft",
+      "meaning": "bought (past participle of kaufen)"
+    },
+    {
+      "word": "sie",
+      "meaning": "they (here)"
+    },
+    {
+      "word": "sind",
+      "meaning": "are (from sein)"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "der",
+      "meaning": "the (in der Küche = in the kitchen)"
+    },
+    {
+      "word": "küche",
+      "meaning": "kitchen (die Küche)"
+    },
+    {
+      "word": "schön",
+      "meaning": "nice, pretty (Wie schön! = How nice!)"
+    },
+    {
+      "word": "vielen",
+      "meaning": "many (Vielen Dank = Thanks a lot)"
+    },
+    {
+      "word": "dank",
+      "meaning": "thanks (der Dank)"
+    },
+    {
+      "word": "das",
+      "meaning": "the (neuter); that, it"
+    },
+    {
+      "word": "neueste",
+      "meaning": "newest (das Neueste = the latest news)"
+    },
+    {
+      "word": "gehört",
+      "meaning": "heard (past participle of hören)"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "eine",
+      "meaning": "a (feminine)"
+    },
+    {
+      "word": "neue",
+      "meaning": "new"
+    },
+    {
+      "word": "arbeit",
+      "meaning": "job, work (die Arbeit)"
+    },
+    {
+      "word": "gefunden",
+      "meaning": "found (past participle of finden)"
+    },
+    {
+      "word": "wirklich",
+      "meaning": "really"
+    },
+    {
+      "word": "freue",
+      "meaning": "am glad (ich freue mich = I'm happy, from sich freuen)"
+    },
+    {
+      "word": "mich",
+      "meaning": "myself, me"
+    },
+    {
+      "word": "für",
+      "meaning": "for"
+    },
+    {
+      "word": "dich",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "arbeite",
+      "meaning": "work (ich form, from arbeiten)"
+    },
+    {
+      "word": "bei",
+      "meaning": "at (a company)"
+    },
+    {
+      "word": "siemens",
+      "meaning": "Siemens (a company)"
+    },
+    {
+      "word": "gewusst",
+      "meaning": "known (past participle of wissen)"
+    },
+    {
+      "word": "arbeitest",
+      "meaning": "work (du form, from arbeiten)"
+    },
+    {
+      "word": "einem",
+      "meaning": "a (in einem Büro = in an office)"
+    },
+    {
+      "word": "büro",
+      "meaning": "office (das Büro)"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "von",
+      "meaning": "from"
+    },
+    {
+      "word": "neun",
+      "meaning": "nine"
+    },
+    {
+      "word": "bis",
+      "meaning": "until, to"
+    },
+    {
+      "word": "fünf",
+      "meaning": "five"
+    },
+    {
+      "word": "glücklich",
+      "meaning": "happy"
+    },
+    {
+      "word": "haben",
+      "meaning": "have (wir form, from haben)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, one (masculine or neuter)"
+    },
+    {
+      "word": "auto",
+      "meaning": "car (das Auto)"
+    },
+    {
+      "word": "groß",
+      "meaning": "big"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "klein",
+      "meaning": "small"
+    },
+    {
+      "word": "auch",
+      "meaning": "also, too (Ich auch = Me too)"
+    },
+    {
+      "word": "wollen",
+      "meaning": "want (wir form; Wollen wir...? = Shall we...?)"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "ins",
+      "meaning": "to the, into the (in das)"
+    },
+    {
+      "word": "café",
+      "meaning": "café (das Café)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "to go"
+    },
+    {
+      "word": "gute",
+      "meaning": "good"
+    },
+    {
+      "word": "idee",
+      "meaning": "idea (die Idee)"
+    },
+    {
+      "word": "stück",
+      "meaning": "piece (das Stück)"
+    },
+    {
+      "word": "apfelkuchen",
+      "meaning": "apple cake (der Apfelkuchen)"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine or plural)"
+    },
+    {
+      "word": "gibt's",
+      "meaning": "is there (Was gibt's? = What's up?)"
+    }
+  ]
+}

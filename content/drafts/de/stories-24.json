@@ -1,0 +1,583 @@
+{
+  "unit": 24,
+  "stories": [
+    {
+      "title": "Where Did You Grow Up?",
+      "intro": "Anna and Paul are talking about their childhoods.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Anna, wo bist du aufgewachsen?",
+          "en": "Anna, where did you grow up?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich bin in einem Dorf aufgewachsen. Und du?",
+          "en": "I grew up in a village. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich bin in Berlin aufgewachsen.",
+          "en": "I grew up in Berlin."
+        },
+        {
+          "who": "Anna",
+          "es": "Unser Haus hatte einen großen Garten. Wir hatten einen Hund.",
+          "en": "Our house had a big garden. We had a dog."
+        },
+        {
+          "who": "Paul",
+          "es": "Wirklich? Was hast du als Kind gern gemacht?",
+          "en": "Really? What did you like to do as a child?"
+        },
+        {
+          "who": "Anna",
+          "es": "Wir haben oft draußen gespielt. Ich hatte viele Freunde.",
+          "en": "We often played outside. I had a lot of friends."
+        },
+        {
+          "who": "Paul",
+          "es": "Als Kind war ich sehr schüchtern.",
+          "en": "As a child, I was very shy."
+        },
+        {
+          "who": "Anna",
+          "es": "Und heute bist du sehr lustig!",
+          "en": "And today you're really funny!"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, heute ist alles anders. Hast du jetzt einen Hund?",
+          "en": "Yes, today everything is different. Do you have a dog now?"
+        },
+        {
+          "who": "Anna",
+          "es": "Nein, noch nicht. Ich möchte einen Hund!",
+          "en": "No, not yet. I would like a dog!"
+        },
+        {
+          "who": "Paul",
+          "es": "Gute Idee!",
+          "en": "Good idea!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Anna grow up?",
+          "options": [
+            "In a village",
+            "In Berlin",
+            "In Hamburg"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Anna's house have?",
+          "options": [
+            "A balcony",
+            "A big garden",
+            "An elevator"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was Paul like as a child?",
+          "options": [
+            "Very funny",
+            "Very strict",
+            "Very shy"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Does Anna have a dog now?",
+          "options": [
+            "Yes, two dogs",
+            "No, not yet",
+            "Yes, and a cat too"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "The Old School Photo",
+      "intro": "Anna finds an old photo at her friend Lena's place.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Lena, was ist das? Ist das ein Foto?",
+          "en": "Lena, what's that? Is that a photo?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, das ist meine Schule. Ich war zwölf.",
+          "en": "Yes, that's my school. I was twelve."
+        },
+        {
+          "who": "Anna",
+          "es": "Wie war deine Schule?",
+          "en": "What was your school like?"
+        },
+        {
+          "who": "Lena",
+          "es": "Die Schule war weit weg. Ich musste jeden Tag früh aufstehen.",
+          "en": "The school was far away. I had to get up early every day."
+        },
+        {
+          "who": "Anna",
+          "es": "Wie bist du zur Schule gefahren?",
+          "en": "How did you get to school?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ich bin mit dem Fahrrad gefahren.",
+          "en": "I rode my bike."
+        },
+        {
+          "who": "Anna",
+          "es": "Und das ist deine Lehrerin?",
+          "en": "And that's your teacher?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, das ist meine Lehrerin. Sie war streng!",
+          "en": "Yes, that's my teacher. She was strict!"
+        },
+        {
+          "who": "Anna",
+          "es": "Mein Lehrer war sehr nett und lustig.",
+          "en": "My teacher was very nice and funny."
+        },
+        {
+          "who": "Lena",
+          "es": "Und was hast du als Kind gern gemacht?",
+          "en": "And what did you like to do as a child?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich habe oft Fußball gespielt. Ich konnte schon früh schwimmen.",
+          "en": "I often played soccer. I could swim from an early age."
+        },
+        {
+          "who": "Lena",
+          "es": "Ich auch. Heute bin ich Lehrerin!",
+          "en": "Me too. Today I'm a teacher!"
+        },
+        {
+          "who": "Anna",
+          "es": "Bist du auch streng?",
+          "en": "Are you strict too?"
+        },
+        {
+          "who": "Lena",
+          "es": "Nein! Ich bin sehr nett und freundlich.",
+          "en": "No! I'm very nice and friendly."
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, heute ist alles anders!",
+          "en": "Yes, today everything is different!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is in the photo?",
+          "options": [
+            "Lena's school",
+            "Lena's house",
+            "A hotel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How did Lena get to school?",
+          "options": [
+            "By bus",
+            "By bike",
+            "By car"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was Lena's teacher like?",
+          "options": [
+            "Strict",
+            "Funny",
+            "Shy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Lena's job today?",
+          "options": [
+            "Engineer",
+            "Doctor",
+            "Teacher"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "bist",
+      "meaning": "are (from sein, with du)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "aufgewachsen",
+      "meaning": "grown up (from aufwachsen)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "bin",
+      "meaning": "am (from sein)"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "einem",
+      "meaning": "a (after in)"
+    },
+    {
+      "word": "dorf",
+      "meaning": "village (das Dorf)"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "berlin",
+      "meaning": "Berlin (a city)"
+    },
+    {
+      "word": "unser",
+      "meaning": "our"
+    },
+    {
+      "word": "haus",
+      "meaning": "house (das Haus)"
+    },
+    {
+      "word": "hatte",
+      "meaning": "had (from haben)"
+    },
+    {
+      "word": "einen",
+      "meaning": "a (masculine object)"
+    },
+    {
+      "word": "großen",
+      "meaning": "big"
+    },
+    {
+      "word": "garten",
+      "meaning": "garden (der Garten)"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "hatten",
+      "meaning": "had (from haben, with wir)"
+    },
+    {
+      "word": "hund",
+      "meaning": "dog (der Hund)"
+    },
+    {
+      "word": "wirklich",
+      "meaning": "really"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "hast",
+      "meaning": "have (from haben, with du)"
+    },
+    {
+      "word": "als",
+      "meaning": "as"
+    },
+    {
+      "word": "kind",
+      "meaning": "child (das Kind)"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly, like to"
+    },
+    {
+      "word": "gemacht",
+      "meaning": "done (from machen)"
+    },
+    {
+      "word": "haben",
+      "meaning": "have (from haben)"
+    },
+    {
+      "word": "oft",
+      "meaning": "often"
+    },
+    {
+      "word": "draußen",
+      "meaning": "outside"
+    },
+    {
+      "word": "gespielt",
+      "meaning": "played (from spielen)"
+    },
+    {
+      "word": "viele",
+      "meaning": "many, a lot of"
+    },
+    {
+      "word": "freunde",
+      "meaning": "friends (die Freunde)"
+    },
+    {
+      "word": "war",
+      "meaning": "was (from sein)"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "schüchtern",
+      "meaning": "shy"
+    },
+    {
+      "word": "heute",
+      "meaning": "today"
+    },
+    {
+      "word": "lustig",
+      "meaning": "funny"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "alles",
+      "meaning": "everything"
+    },
+    {
+      "word": "anders",
+      "meaning": "different"
+    },
+    {
+      "word": "jetzt",
+      "meaning": "now"
+    },
+    {
+      "word": "nein",
+      "meaning": "no"
+    },
+    {
+      "word": "noch",
+      "meaning": "yet, still"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "möchte",
+      "meaning": "would like (from mögen)"
+    },
+    {
+      "word": "gute",
+      "meaning": "good"
+    },
+    {
+      "word": "idee",
+      "meaning": "idea (die Idee)"
+    },
+    {
+      "word": "das",
+      "meaning": "that, this; the (neuter)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a"
+    },
+    {
+      "word": "foto",
+      "meaning": "photo (das Foto)"
+    },
+    {
+      "word": "meine",
+      "meaning": "my"
+    },
+    {
+      "word": "schule",
+      "meaning": "school (die Schule)"
+    },
+    {
+      "word": "zwölf",
+      "meaning": "twelve"
+    },
+    {
+      "word": "wie",
+      "meaning": "how, what ... like"
+    },
+    {
+      "word": "deine",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "weit",
+      "meaning": "far"
+    },
+    {
+      "word": "weg",
+      "meaning": "away"
+    },
+    {
+      "word": "musste",
+      "meaning": "had to (from müssen)"
+    },
+    {
+      "word": "jeden",
+      "meaning": "every"
+    },
+    {
+      "word": "tag",
+      "meaning": "day (der Tag)"
+    },
+    {
+      "word": "früh",
+      "meaning": "early"
+    },
+    {
+      "word": "aufstehen",
+      "meaning": "to get up"
+    },
+    {
+      "word": "zur",
+      "meaning": "to the"
+    },
+    {
+      "word": "gefahren",
+      "meaning": "gone, ridden (from fahren)"
+    },
+    {
+      "word": "mit",
+      "meaning": "with, by"
+    },
+    {
+      "word": "dem",
+      "meaning": "the (after mit)"
+    },
+    {
+      "word": "fahrrad",
+      "meaning": "bike (das Fahrrad)"
+    },
+    {
+      "word": "dein",
+      "meaning": "your (informal)"
+    },
+    {
+      "word": "lehrer",
+      "meaning": "teacher, male (der Lehrer)"
+    },
+    {
+      "word": "lehrerin",
+      "meaning": "teacher, female (die Lehrerin)"
+    },
+    {
+      "word": "sie",
+      "meaning": "she"
+    },
+    {
+      "word": "streng",
+      "meaning": "strict"
+    },
+    {
+      "word": "mein",
+      "meaning": "my"
+    },
+    {
+      "word": "fußball",
+      "meaning": "soccer (der Fußball)"
+    },
+    {
+      "word": "konnte",
+      "meaning": "could (from können)"
+    },
+    {
+      "word": "schon",
+      "meaning": "already"
+    },
+    {
+      "word": "schwimmen",
+      "meaning": "to swim"
+    },
+    {
+      "word": "auch",
+      "meaning": "too, also"
+    },
+    {
+      "word": "nett",
+      "meaning": "nice"
+    },
+    {
+      "word": "freundlich",
+      "meaning": "friendly"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "habe",
+      "meaning": "have (from haben, with ich)"
+    }
+  ]
+}

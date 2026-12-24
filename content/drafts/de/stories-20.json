@@ -1,0 +1,510 @@
+{
+  "unit": 20,
+  "stories": [
+    {
+      "title": "A Trip to Hamburg",
+      "intro": "Paul asks Anna about her plans for the weekend.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Was machst du am Wochenende?",
+          "en": "Hi Anna! What are you doing this weekend?"
+        },
+        {
+          "who": "Anna",
+          "es": "Am Samstag habe ich Zeit. Und du?",
+          "en": "I'm free on Saturday. And you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Am Wochenende fahre ich nach Hamburg.",
+          "en": "This weekend I'm going to Hamburg."
+        },
+        {
+          "who": "Anna",
+          "es": "Wirklich? Wann fährst du?",
+          "en": "Really? When are you leaving?"
+        },
+        {
+          "who": "Paul",
+          "es": "Am Samstag um acht Uhr. Kommst du mit?",
+          "en": "On Saturday at eight. Do you want to come along?"
+        },
+        {
+          "who": "Anna",
+          "es": "Gern, ich komme mit! Fahren wir mit dem Zug?",
+          "en": "Sure, I'll come along! Are we going by train?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, wir fahren mit dem Zug.",
+          "en": "Yes, we're going by train."
+        },
+        {
+          "who": "Anna",
+          "es": "Gute Idee! Ich buche ein Hotel. Für eine Nacht?",
+          "en": "Good idea! I'll book a hotel. For one night?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, für eine Nacht. Vielen Dank!",
+          "en": "Yes, for one night. Thanks a lot!"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich freue mich schon darauf!",
+          "en": "I'm already looking forward to it!"
+        },
+        {
+          "who": "Paul",
+          "es": "Ich auch! Bis dann!",
+          "en": "Me too! See you then!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Paul going this weekend?",
+          "options": [
+            "To Hamburg",
+            "To Vienna",
+            "To Italy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When is Paul leaving?",
+          "options": [
+            "On Friday at seven",
+            "On Saturday at eight",
+            "On Sunday at noon"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How are they traveling?",
+          "options": [
+            "By car",
+            "By bus",
+            "By train"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Anna book?",
+          "options": [
+            "A hotel for one night",
+            "A table at a restaurant",
+            "Movie tickets"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Wishes for Next Year",
+      "intro": "Anna, Paul and Lena talk about what they would like to do.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Anna, was möchtest du nächstes Jahr machen?",
+          "en": "Anna, what would you like to do next year?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich will Deutsch sprechen lernen. Und ich möchte mehr reisen.",
+          "en": "I want to learn to speak German. And I'd like to travel more."
+        },
+        {
+          "who": "Paul",
+          "es": "Ich möchte ein Haus am Meer.",
+          "en": "I'd like a house by the sea."
+        },
+        {
+          "who": "Lena",
+          "es": "Ein Haus am Meer? Wie schön!",
+          "en": "A house by the sea? How lovely!"
+        },
+        {
+          "who": "Anna",
+          "es": "Und du, Lena? Was möchtest du machen?",
+          "en": "And you, Lena? What would you like to do?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ich will nach Wien fahren.",
+          "en": "I want to go to Vienna."
+        },
+        {
+          "who": "Paul",
+          "es": "Wirklich? Wann fährst du?",
+          "en": "Really? When are you going?"
+        },
+        {
+          "who": "Lena",
+          "es": "In zwei Wochen. Ich buche ein Hotel.",
+          "en": "In two weeks. I'm booking a hotel."
+        },
+        {
+          "who": "Anna",
+          "es": "Wien? Ich möchte nach Wien fahren!",
+          "en": "Vienna? I'd like to go to Vienna!"
+        },
+        {
+          "who": "Lena",
+          "es": "Kommst du mit, Anna?",
+          "en": "Do you want to come along, Anna?"
+        },
+        {
+          "who": "Anna",
+          "es": "Gern, ich komme mit!",
+          "en": "Sure, I'll come along!"
+        },
+        {
+          "who": "Paul",
+          "es": "Und ich? Hast du ein Zimmer für mich?",
+          "en": "And me? Do you have a room for me?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, gern! Wir fahren mit dem Zug.",
+          "en": "Yes, of course! We'll go by train."
+        },
+        {
+          "who": "Paul",
+          "es": "Gute Idee! Ich freue mich schon darauf!",
+          "en": "Good idea! I'm already looking forward to it!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What would Paul like?",
+          "options": [
+            "A new car",
+            "A job in Japan",
+            "A house by the sea"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where does Lena want to go?",
+          "options": [
+            "To Vienna",
+            "To Hamburg",
+            "To Japan"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When is Lena going?",
+          "options": [
+            "Next year",
+            "In two weeks",
+            "Tomorrow"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How will they travel?",
+          "options": [
+            "By plane",
+            "By bike",
+            "By train"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "machst",
+      "meaning": "(you) do (from machen)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "am",
+      "meaning": "on the, at the, by the"
+    },
+    {
+      "word": "wochenende",
+      "meaning": "das Wochenende, the weekend"
+    },
+    {
+      "word": "samstag",
+      "meaning": "der Samstag, Saturday"
+    },
+    {
+      "word": "habe",
+      "meaning": "(I) have (from haben)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "zeit",
+      "meaning": "die Zeit, time"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "fahre",
+      "meaning": "(I) go, travel (from fahren)"
+    },
+    {
+      "word": "nach",
+      "meaning": "to (a city or country)"
+    },
+    {
+      "word": "hamburg",
+      "meaning": "Hamburg (a city)"
+    },
+    {
+      "word": "wirklich",
+      "meaning": "really"
+    },
+    {
+      "word": "wann",
+      "meaning": "when"
+    },
+    {
+      "word": "fährst",
+      "meaning": "(you) go, travel (from fahren)"
+    },
+    {
+      "word": "um",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "acht",
+      "meaning": "eight"
+    },
+    {
+      "word": "uhr",
+      "meaning": "o'clock"
+    },
+    {
+      "word": "kommst",
+      "meaning": "(you) come (from kommen)"
+    },
+    {
+      "word": "mit",
+      "meaning": "with, along, by"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly, sure"
+    },
+    {
+      "word": "komme",
+      "meaning": "(I) come (from kommen)"
+    },
+    {
+      "word": "fahren",
+      "meaning": "to go, travel; (we) go"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "dem",
+      "meaning": "the (after mit)"
+    },
+    {
+      "word": "zug",
+      "meaning": "der Zug, the train"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "gute",
+      "meaning": "good"
+    },
+    {
+      "word": "idee",
+      "meaning": "die Idee, the idea"
+    },
+    {
+      "word": "buche",
+      "meaning": "(I) book (from buchen)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, an"
+    },
+    {
+      "word": "eine",
+      "meaning": "a, one"
+    },
+    {
+      "word": "hotel",
+      "meaning": "das Hotel, the hotel"
+    },
+    {
+      "word": "für",
+      "meaning": "for"
+    },
+    {
+      "word": "nacht",
+      "meaning": "die Nacht, the night"
+    },
+    {
+      "word": "vielen",
+      "meaning": "many (in vielen Dank)"
+    },
+    {
+      "word": "dank",
+      "meaning": "der Dank, thanks"
+    },
+    {
+      "word": "freue",
+      "meaning": "(I) am glad (from sich freuen)"
+    },
+    {
+      "word": "mich",
+      "meaning": "me, myself"
+    },
+    {
+      "word": "schon",
+      "meaning": "already"
+    },
+    {
+      "word": "darauf",
+      "meaning": "to it (freue mich darauf, look forward to it)"
+    },
+    {
+      "word": "auch",
+      "meaning": "too, also"
+    },
+    {
+      "word": "bis",
+      "meaning": "until"
+    },
+    {
+      "word": "dann",
+      "meaning": "then"
+    },
+    {
+      "word": "möchtest",
+      "meaning": "(you) would like (from mögen)"
+    },
+    {
+      "word": "nächstes",
+      "meaning": "next"
+    },
+    {
+      "word": "jahr",
+      "meaning": "das Jahr, the year"
+    },
+    {
+      "word": "machen",
+      "meaning": "to do"
+    },
+    {
+      "word": "will",
+      "meaning": "(I) want (from wollen)"
+    },
+    {
+      "word": "deutsch",
+      "meaning": "das Deutsch, German (language)"
+    },
+    {
+      "word": "sprechen",
+      "meaning": "to speak"
+    },
+    {
+      "word": "lernen",
+      "meaning": "to learn"
+    },
+    {
+      "word": "möchte",
+      "meaning": "(I) would like (from mögen)"
+    },
+    {
+      "word": "mehr",
+      "meaning": "more"
+    },
+    {
+      "word": "reisen",
+      "meaning": "to travel"
+    },
+    {
+      "word": "haus",
+      "meaning": "das Haus, the house"
+    },
+    {
+      "word": "meer",
+      "meaning": "das Meer, the sea"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "schön",
+      "meaning": "lovely, nice"
+    },
+    {
+      "word": "wien",
+      "meaning": "Vienna (a city)"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "zwei",
+      "meaning": "two"
+    },
+    {
+      "word": "wochen",
+      "meaning": "die Wochen, weeks (plural of die Woche)"
+    },
+    {
+      "word": "hast",
+      "meaning": "(you) have (from haben)"
+    },
+    {
+      "word": "zimmer",
+      "meaning": "das Zimmer, the room"
+    }
+  ]
+}

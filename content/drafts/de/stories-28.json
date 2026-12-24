@@ -1,0 +1,579 @@
+{
+  "unit": 28,
+  "stories": [
+    {
+      "title": "Not Tonight",
+      "intro": "Paul wants to go to the movies with Anna, but she is not feeling well.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Hast du heute Abend Zeit?",
+          "en": "Hi Anna! Do you have time tonight?"
+        },
+        {
+          "who": "Anna",
+          "es": "Hallo Paul! Warum?",
+          "en": "Hi Paul! Why?"
+        },
+        {
+          "who": "Paul",
+          "es": "Wollen wir ins Kino gehen?",
+          "en": "Shall we go to the movies?"
+        },
+        {
+          "who": "Anna",
+          "es": "Heute Abend kann ich nicht. Ich bin krank.",
+          "en": "I can't tonight. I'm sick."
+        },
+        {
+          "who": "Paul",
+          "es": "Wirklich? Was hast du?",
+          "en": "Really? What's wrong?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich habe Fieber und Kopfschmerzen.",
+          "en": "I have a fever and a headache."
+        },
+        {
+          "who": "Paul",
+          "es": "Du sollst viel trinken und im Bett bleiben.",
+          "en": "You should drink a lot and stay in bed."
+        },
+        {
+          "who": "Anna",
+          "es": "Ja, das stimmt. Vielleicht ein anderes Mal?",
+          "en": "Yes, that's right. Maybe another time?"
+        },
+        {
+          "who": "Paul",
+          "es": "Gern! Ich hoffe, dass du am Samstag Zeit hast.",
+          "en": "Sure! I hope you have time on Saturday."
+        },
+        {
+          "who": "Anna",
+          "es": "Das hoffe ich auch.",
+          "en": "I hope so too."
+        },
+        {
+          "who": "Paul",
+          "es": "Gute Besserung, Anna! Tschüss!",
+          "en": "Get well soon, Anna! Bye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Paul suggest?",
+          "options": [
+            "Going swimming",
+            "Going to the movies",
+            "Going to the train station"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Anna go tonight?",
+          "options": [
+            "She is sick",
+            "She has to work",
+            "She is visiting her parents"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is wrong with Anna?",
+          "options": [
+            "Her back hurts",
+            "She has a cough",
+            "She has a fever and a headache"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When does Paul hope Anna has time?",
+          "options": [
+            "On Monday",
+            "On Saturday",
+            "Tonight"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Where Is Lena?",
+      "intro": "Anna arrives late at a café, where Paul is waiting for her.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Hallo Anna! Wo warst du?",
+          "en": "Hi Anna! Where were you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Entschuldigung! Ich bin spät gekommen, weil der Zug Verspätung hatte.",
+          "en": "Sorry! I'm late because the train was delayed."
+        },
+        {
+          "who": "Paul",
+          "es": "Es ist schön, dass du hier bist.",
+          "en": "It's nice that you're here."
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Guten Tag! Was nehmen Sie?",
+          "en": "Hello! What will you have?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich möchte einen Kaffee, bitte.",
+          "en": "I would like a coffee, please."
+        },
+        {
+          "who": "Paul",
+          "es": "Und ich hätte gern einen Tee.",
+          "en": "And I'd like a tea."
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Ja, gern!",
+          "en": "Yes, of course!"
+        },
+        {
+          "who": "Paul",
+          "es": "Weißt du, wo Lena ist?",
+          "en": "Do you know where Lena is?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ich habe gehört, dass sie krank ist.",
+          "en": "I heard that she's sick."
+        },
+        {
+          "who": "Paul",
+          "es": "Wirklich? Das habe ich nicht gewusst.",
+          "en": "Really? I didn't know that."
+        },
+        {
+          "who": "Anna",
+          "es": "Sie hat Husten und Fieber.",
+          "en": "She has a cough and a fever."
+        },
+        {
+          "who": "Paul",
+          "es": "Es ist schade, dass sie nicht hier ist.",
+          "en": "It's a shame she isn't here."
+        },
+        {
+          "who": "Kellnerin",
+          "es": "Hier, bitte. Ein Kaffee und ein Tee.",
+          "en": "Here you go. A coffee and a tea."
+        },
+        {
+          "who": "Anna",
+          "es": "Danke schön! Wir rufen Lena später an, ja?",
+          "en": "Thank you! Let's call Lena later, okay?"
+        },
+        {
+          "who": "Paul",
+          "es": "Ja, ich finde, dass das eine gute Idee ist.",
+          "en": "Yes, I think that's a good idea."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why was Anna late?",
+          "options": [
+            "She slept late",
+            "She lost her key",
+            "Her train was delayed"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Paul order?",
+          "options": [
+            "A coffee",
+            "A tea",
+            "A beer"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What has Anna heard about Lena?",
+          "options": [
+            "She is sick",
+            "She is on vacation",
+            "She has a new job"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What do Anna and Paul plan to do?",
+          "options": [
+            "Visit Lena tonight",
+            "Call Lena later",
+            "Go to the movies"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Kellnerin",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hallo",
+      "meaning": "hi, hello"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paul",
+      "meaning": "Paul (a name)"
+    },
+    {
+      "word": "lena",
+      "meaning": "Lena (a name)"
+    },
+    {
+      "word": "hast",
+      "meaning": "you have (from haben, du form)"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "heute",
+      "meaning": "today"
+    },
+    {
+      "word": "abend",
+      "meaning": "evening (der Abend); heute Abend = tonight"
+    },
+    {
+      "word": "zeit",
+      "meaning": "time (die Zeit)"
+    },
+    {
+      "word": "warum",
+      "meaning": "why"
+    },
+    {
+      "word": "wollen",
+      "meaning": "want; wollen wir = shall we (from wollen)"
+    },
+    {
+      "word": "wir",
+      "meaning": "we"
+    },
+    {
+      "word": "ins",
+      "meaning": "into the, to the (in + das)"
+    },
+    {
+      "word": "kino",
+      "meaning": "movie theater (das Kino)"
+    },
+    {
+      "word": "gehen",
+      "meaning": "to go"
+    },
+    {
+      "word": "kann",
+      "meaning": "I can (from können)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "bin",
+      "meaning": "I am (from sein)"
+    },
+    {
+      "word": "krank",
+      "meaning": "sick"
+    },
+    {
+      "word": "wirklich",
+      "meaning": "really"
+    },
+    {
+      "word": "was",
+      "meaning": "what"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "fieber",
+      "meaning": "fever (das Fieber)"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "kopfschmerzen",
+      "meaning": "headache (die Kopfschmerzen, plural)"
+    },
+    {
+      "word": "sollst",
+      "meaning": "you should (from sollen, du form)"
+    },
+    {
+      "word": "viel",
+      "meaning": "a lot, much"
+    },
+    {
+      "word": "trinken",
+      "meaning": "to drink"
+    },
+    {
+      "word": "im",
+      "meaning": "in the (in + dem)"
+    },
+    {
+      "word": "bett",
+      "meaning": "bed (das Bett)"
+    },
+    {
+      "word": "bleiben",
+      "meaning": "to stay"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes; okay?"
+    },
+    {
+      "word": "das",
+      "meaning": "that; the (neuter)"
+    },
+    {
+      "word": "stimmt",
+      "meaning": "is right (from stimmen); das stimmt = that's right"
+    },
+    {
+      "word": "vielleicht",
+      "meaning": "maybe"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, an"
+    },
+    {
+      "word": "anderes",
+      "meaning": "another, other"
+    },
+    {
+      "word": "mal",
+      "meaning": "time, occasion (das Mal)"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly, sure"
+    },
+    {
+      "word": "hoffe",
+      "meaning": "I hope (from hoffen)"
+    },
+    {
+      "word": "dass",
+      "meaning": "that (starts a clause, verb goes last)"
+    },
+    {
+      "word": "am",
+      "meaning": "on the (an + dem)"
+    },
+    {
+      "word": "samstag",
+      "meaning": "Saturday (der Samstag)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "auch",
+      "meaning": "too, also"
+    },
+    {
+      "word": "gute",
+      "meaning": "good"
+    },
+    {
+      "word": "besserung",
+      "meaning": "recovery (die Besserung); gute Besserung = get well soon"
+    },
+    {
+      "word": "tschüss",
+      "meaning": "bye"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "warst",
+      "meaning": "you were (from sein, du form)"
+    },
+    {
+      "word": "entschuldigung",
+      "meaning": "sorry, excuse me"
+    },
+    {
+      "word": "spät",
+      "meaning": "late"
+    },
+    {
+      "word": "gekommen",
+      "meaning": "come (past participle of kommen)"
+    },
+    {
+      "word": "weil",
+      "meaning": "because (verb goes last)"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "zug",
+      "meaning": "train (der Zug)"
+    },
+    {
+      "word": "verspätung",
+      "meaning": "delay (die Verspätung)"
+    },
+    {
+      "word": "hatte",
+      "meaning": "had (from haben)"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "schön",
+      "meaning": "nice, beautiful"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "bist",
+      "meaning": "you are (from sein, du form)"
+    },
+    {
+      "word": "guten",
+      "meaning": "good (as in Guten Tag)"
+    },
+    {
+      "word": "tag",
+      "meaning": "day (der Tag); Guten Tag = hello"
+    },
+    {
+      "word": "nehmen",
+      "meaning": "to take, to have (food or drinks)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (formal, Sie); she (sie)"
+    },
+    {
+      "word": "möchte",
+      "meaning": "I would like (from mögen)"
+    },
+    {
+      "word": "einen",
+      "meaning": "a, an (masculine, object)"
+    },
+    {
+      "word": "kaffee",
+      "meaning": "coffee (der Kaffee)"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please; here you go"
+    },
+    {
+      "word": "hätte",
+      "meaning": "would have; ich hätte gern = I'd like (from haben)"
+    },
+    {
+      "word": "tee",
+      "meaning": "tea (der Tee)"
+    },
+    {
+      "word": "weißt",
+      "meaning": "you know (from wissen, du form)"
+    },
+    {
+      "word": "gehört",
+      "meaning": "heard (past participle of hören)"
+    },
+    {
+      "word": "hat",
+      "meaning": "has (from haben)"
+    },
+    {
+      "word": "husten",
+      "meaning": "cough (der Husten)"
+    },
+    {
+      "word": "gewusst",
+      "meaning": "known (past participle of wissen)"
+    },
+    {
+      "word": "schade",
+      "meaning": "a shame, too bad"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks; danke schön = thank you"
+    },
+    {
+      "word": "rufen",
+      "meaning": "call; anrufen = to phone (from rufen)"
+    },
+    {
+      "word": "später",
+      "meaning": "later"
+    },
+    {
+      "word": "an",
+      "meaning": "part of anrufen (to call on the phone)"
+    },
+    {
+      "word": "finde",
+      "meaning": "I think, I find (from finden)"
+    },
+    {
+      "word": "eine",
+      "meaning": "a, an (feminine)"
+    },
+    {
+      "word": "idee",
+      "meaning": "idea (die Idee)"
+    }
+  ]
+}

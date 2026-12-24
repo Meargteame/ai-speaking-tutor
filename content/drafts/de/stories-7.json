@@ -1,0 +1,510 @@
+{
+  "unit": 7,
+  "stories": [
+    {
+      "title": "Room Twelve",
+      "intro": "Anna arrives at a hotel in the evening and goes to the front desk.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Lena",
+          "es": "Guten Abend! Wie kann ich Ihnen helfen?",
+          "en": "Good evening! How can I help you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Guten Abend. Ich habe ein Zimmer reserviert.",
+          "en": "Good evening. I reserved a room."
+        },
+        {
+          "who": "Lena",
+          "es": "Wie heißen Sie, bitte?",
+          "en": "What is your name, please?"
+        },
+        {
+          "who": "Anna",
+          "es": "Mein Name ist Müller. Hier ist mein Pass.",
+          "en": "My name is Müller. Here is my passport."
+        },
+        {
+          "who": "Lena",
+          "es": "Danke. Ein Einzelzimmer für zwei Nächte.",
+          "en": "Thank you. A single room for two nights."
+        },
+        {
+          "who": "Anna",
+          "es": "Ist das Frühstück inklusive?",
+          "en": "Is breakfast included?"
+        },
+        {
+          "who": "Lena",
+          "es": "Ja, Frühstück gibt es ab sieben Uhr.",
+          "en": "Yes, breakfast is served from seven o'clock."
+        },
+        {
+          "who": "Lena",
+          "es": "Hier ist Ihr Schlüssel. Zimmer zwölf.",
+          "en": "Here is your key. Room twelve."
+        },
+        {
+          "who": "Anna",
+          "es": "Danke schön. Wo ist der Aufzug?",
+          "en": "Thank you. Where is the elevator?"
+        },
+        {
+          "who": "Lena",
+          "es": "Der Aufzug ist rechts.",
+          "en": "The elevator is on the right."
+        },
+        {
+          "who": "Anna",
+          "es": "Vielen Dank!",
+          "en": "Thanks a lot!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many nights is Anna staying?",
+          "options": [
+            "One night",
+            "Two nights",
+            "Three nights"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "From what time is breakfast served?",
+          "options": [
+            "From seven o'clock",
+            "From eight o'clock",
+            "There is no breakfast"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the elevator?",
+          "options": [
+            "On the left",
+            "Straight ahead",
+            "On the right"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Anna show Lena?",
+          "options": [
+            "Her ticket",
+            "Her passport",
+            "Her card"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Cold Room",
+      "intro": "Paul and Anna come back down to the front desk because their room has problems.",
+      "hero": "Paul",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paul",
+          "es": "Guten Abend. Können Sie mir helfen?",
+          "en": "Good evening. Can you help me?"
+        },
+        {
+          "who": "Max",
+          "es": "Guten Abend! Ja, gern. Wie kann ich Ihnen helfen?",
+          "en": "Good evening! Yes, of course. How can I help you?"
+        },
+        {
+          "who": "Paul",
+          "es": "Zimmer fünf ist sehr kalt.",
+          "en": "Room five is very cold."
+        },
+        {
+          "who": "Anna",
+          "es": "Die Heizung funktioniert nicht.",
+          "en": "The heating doesn't work."
+        },
+        {
+          "who": "Max",
+          "es": "Entschuldigung! Und das Wasser?",
+          "en": "I'm sorry! And the water?"
+        },
+        {
+          "who": "Anna",
+          "es": "Es gibt kein warmes Wasser.",
+          "en": "There is no hot water."
+        },
+        {
+          "who": "Paul",
+          "es": "Und das WLAN geht nicht.",
+          "en": "And the Wi-Fi isn't working."
+        },
+        {
+          "who": "Max",
+          "es": "Zimmer acht ist frei. Es ist ein Doppelzimmer.",
+          "en": "Room eight is free. It is a double room."
+        },
+        {
+          "who": "Anna",
+          "es": "Gibt es einen Balkon?",
+          "en": "Is there a balcony?"
+        },
+        {
+          "who": "Max",
+          "es": "Ja, mit Balkon. Hier ist Ihr Schlüssel.",
+          "en": "Yes, with a balcony. Here is your key."
+        },
+        {
+          "who": "Paul",
+          "es": "Vielen Dank! Wo ist der Aufzug?",
+          "en": "Thanks a lot! Where is the elevator?"
+        },
+        {
+          "who": "Max",
+          "es": "Der Aufzug ist links.",
+          "en": "The elevator is on the left."
+        },
+        {
+          "who": "Anna",
+          "es": "Das ist sehr gut. Danke schön!",
+          "en": "That's very good. Thank you!"
+        },
+        {
+          "who": "Max",
+          "es": "Bitte schön! Guten Abend!",
+          "en": "You're welcome! Have a good evening!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with room five?",
+          "options": [
+            "It is very cold",
+            "It is too small",
+            "It is very loud"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who says there is no hot water?",
+          "options": [
+            "Max",
+            "Paul",
+            "Anna"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does room eight have?",
+          "options": [
+            "A kitchen",
+            "A balcony",
+            "Two bathrooms"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which room do Paul and Anna get now?",
+          "options": [
+            "Room five",
+            "Room twelve",
+            "Room eight"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Lena",
+      "gender": "f"
+    },
+    {
+      "name": "Max",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "guten",
+      "meaning": "good (in greetings)"
+    },
+    {
+      "word": "abend",
+      "meaning": "evening (der Abend)"
+    },
+    {
+      "word": "wie",
+      "meaning": "how"
+    },
+    {
+      "word": "kann",
+      "meaning": "can (from können)"
+    },
+    {
+      "word": "ich",
+      "meaning": "I"
+    },
+    {
+      "word": "ihnen",
+      "meaning": "you (polite, to you)"
+    },
+    {
+      "word": "helfen",
+      "meaning": "to help"
+    },
+    {
+      "word": "habe",
+      "meaning": "I have (from haben)"
+    },
+    {
+      "word": "ein",
+      "meaning": "a, an"
+    },
+    {
+      "word": "einen",
+      "meaning": "a, an (masculine object)"
+    },
+    {
+      "word": "zimmer",
+      "meaning": "room (das Zimmer)"
+    },
+    {
+      "word": "reserviert",
+      "meaning": "reserved (from reservieren)"
+    },
+    {
+      "word": "heißen",
+      "meaning": "are called (from heißen)"
+    },
+    {
+      "word": "sie",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please; you're welcome"
+    },
+    {
+      "word": "mein",
+      "meaning": "my"
+    },
+    {
+      "word": "name",
+      "meaning": "name (der Name)"
+    },
+    {
+      "word": "ist",
+      "meaning": "is (from sein)"
+    },
+    {
+      "word": "müller",
+      "meaning": "Müller (a name)"
+    },
+    {
+      "word": "hier",
+      "meaning": "here"
+    },
+    {
+      "word": "pass",
+      "meaning": "passport (der Pass)"
+    },
+    {
+      "word": "danke",
+      "meaning": "thanks"
+    },
+    {
+      "word": "einzelzimmer",
+      "meaning": "single room (das Einzelzimmer)"
+    },
+    {
+      "word": "für",
+      "meaning": "for"
+    },
+    {
+      "word": "zwei",
+      "meaning": "two"
+    },
+    {
+      "word": "nächte",
+      "meaning": "nights (die Nacht, die Nächte)"
+    },
+    {
+      "word": "das",
+      "meaning": "the (neuter); that"
+    },
+    {
+      "word": "frühstück",
+      "meaning": "breakfast (das Frühstück)"
+    },
+    {
+      "word": "inklusive",
+      "meaning": "included"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes"
+    },
+    {
+      "word": "gibt",
+      "meaning": "gives; es gibt = there is (from geben)"
+    },
+    {
+      "word": "es",
+      "meaning": "it"
+    },
+    {
+      "word": "ab",
+      "meaning": "from (a time)"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven"
+    },
+    {
+      "word": "uhr",
+      "meaning": "o'clock (die Uhr)"
+    },
+    {
+      "word": "ihr",
+      "meaning": "your (polite)"
+    },
+    {
+      "word": "schlüssel",
+      "meaning": "key (der Schlüssel)"
+    },
+    {
+      "word": "zwölf",
+      "meaning": "twelve"
+    },
+    {
+      "word": "schön",
+      "meaning": "nice; danke schön = thank you very much"
+    },
+    {
+      "word": "wo",
+      "meaning": "where"
+    },
+    {
+      "word": "der",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "die",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "aufzug",
+      "meaning": "elevator (der Aufzug)"
+    },
+    {
+      "word": "rechts",
+      "meaning": "on the right"
+    },
+    {
+      "word": "links",
+      "meaning": "on the left"
+    },
+    {
+      "word": "vielen",
+      "meaning": "many; vielen Dank = thanks a lot"
+    },
+    {
+      "word": "dank",
+      "meaning": "thanks (der Dank)"
+    },
+    {
+      "word": "können",
+      "meaning": "can (polite form, from können)"
+    },
+    {
+      "word": "mir",
+      "meaning": "me (to me)"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly, of course"
+    },
+    {
+      "word": "fünf",
+      "meaning": "five"
+    },
+    {
+      "word": "acht",
+      "meaning": "eight"
+    },
+    {
+      "word": "sehr",
+      "meaning": "very"
+    },
+    {
+      "word": "kalt",
+      "meaning": "cold"
+    },
+    {
+      "word": "heizung",
+      "meaning": "heating (die Heizung)"
+    },
+    {
+      "word": "funktioniert",
+      "meaning": "works (from funktionieren)"
+    },
+    {
+      "word": "nicht",
+      "meaning": "not"
+    },
+    {
+      "word": "entschuldigung",
+      "meaning": "sorry; excuse me"
+    },
+    {
+      "word": "und",
+      "meaning": "and"
+    },
+    {
+      "word": "wasser",
+      "meaning": "water (das Wasser)"
+    },
+    {
+      "word": "kein",
+      "meaning": "no, not any"
+    },
+    {
+      "word": "warmes",
+      "meaning": "warm, hot (warm)"
+    },
+    {
+      "word": "wlan",
+      "meaning": "Wi-Fi (das WLAN)"
+    },
+    {
+      "word": "geht",
+      "meaning": "works, goes (from gehen)"
+    },
+    {
+      "word": "frei",
+      "meaning": "free, available"
+    },
+    {
+      "word": "doppelzimmer",
+      "meaning": "double room (das Doppelzimmer)"
+    },
+    {
+      "word": "balkon",
+      "meaning": "balcony (der Balkon)"
+    },
+    {
+      "word": "mit",
+      "meaning": "with"
+    },
+    {
+      "word": "gut",
+      "meaning": "good"
+    }
+  ]
+}
