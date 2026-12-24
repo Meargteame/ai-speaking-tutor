@@ -141,7 +141,8 @@ function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: n
   const go = () => { const n = i + 1; setShow(false); if (n >= warmUp.length) onDone(); else { setI(n); onProgress(n / warmUp.length); } };
   return (
     <LessonStep
-      left={show && <Button variant="secondary" size="xl" onClick={go}>Not yet</Button>}
+      // Skip leaves out the whole warm-up, not just this phrase.
+      left={show ? <Button variant="secondary" size="xl" onClick={go}>Not yet</Button> : <Button variant="secondary" size="xl" onClick={onDone}><span>Skip <span className="whitespace-nowrap">warm-up</span></span></Button>}
       action={show ? <Button size="xl" className="min-w-40" onClick={go}>I knew it</Button> : <Button size="xl" className="min-w-40" onClick={() => setShow(true)}>Show meaning</Button>}
     >
       <Coach say="Quick memory check! Do you remember this?" kind="momo" mood="think" />
