@@ -1,0 +1,599 @@
+{
+  "unit": 20,
+  "stories": [
+    {
+      "title": "The Lost Bag",
+      "intro": "Tom meets Emma after her trip to Lisbon.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "Hi, Emma! How are you?",
+          "en": "Tom greets Emma and asks how she is."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm good, thanks. I'm tired today.",
+          "en": "She is well but tired."
+        },
+        {
+          "who": "Tom",
+          "es": "Did you go anywhere?",
+          "en": "He asks if she went on a trip."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, I did. We went to Lisbon by plane.",
+          "en": "She flew to Lisbon."
+        },
+        {
+          "who": "Tom",
+          "es": "Really? What did you do there?",
+          "en": "He asks what she did in Lisbon."
+        },
+        {
+          "who": "Emma",
+          "es": "We visited the old town and walked a lot.",
+          "en": "They saw the old part of the city on foot."
+        },
+        {
+          "who": "Tom",
+          "es": "Was it great?",
+          "en": "He asks if the trip was very good."
+        },
+        {
+          "who": "Emma",
+          "es": "Not really. I lost my bag.",
+          "en": "No, because her bag was lost."
+        },
+        {
+          "who": "Tom",
+          "es": "Oh no, that's too bad!",
+          "en": "He is sorry to hear it."
+        },
+        {
+          "who": "Emma",
+          "es": "In the end I found it at the hotel.",
+          "en": "Later her bag was at the hotel."
+        },
+        {
+          "who": "Tom",
+          "es": "That's great news!",
+          "en": "He is happy for her."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Emma go?",
+          "options": [
+            "To Lisbon",
+            "To Japan",
+            "To Boston"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How did Emma travel there?",
+          "options": [
+            "By car",
+            "By plane",
+            "By bus"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Emma lose?",
+          "options": [
+            "Her keys",
+            "Her passport",
+            "Her bag"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where did Emma find it?",
+          "options": [
+            "At the hotel",
+            "At the station",
+            "At the beach"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Rainy Saturday",
+      "intro": "Emma tells Anna and Leo about her weekend trip with her sister.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Good morning, Emma! Where did you go last weekend?",
+          "en": "Anna asks about Emma's weekend trip."
+        },
+        {
+          "who": "Emma",
+          "es": "I traveled with my sister. We went by car.",
+          "en": "She went with her sister in a car."
+        },
+        {
+          "who": "Leo",
+          "es": "How long did it take?",
+          "en": "He asks how long the trip was."
+        },
+        {
+          "who": "Emma",
+          "es": "It took five hours. We stayed in a small hotel.",
+          "en": "Five hours, and they slept in a small hotel."
+        },
+        {
+          "who": "Anna",
+          "es": "Was it nice?",
+          "en": "She asks if it was good."
+        },
+        {
+          "who": "Emma",
+          "es": "Not really. It rained all day on Saturday.",
+          "en": "No, it was rainy the whole of Saturday."
+        },
+        {
+          "who": "Leo",
+          "es": "Oh no, that's too bad! What did you do?",
+          "en": "He is sorry and asks what they did."
+        },
+        {
+          "who": "Emma",
+          "es": "We stayed in the hotel and watched a movie.",
+          "en": "They didn't go out and saw a film."
+        },
+        {
+          "who": "Anna",
+          "es": "What happened then?",
+          "en": "She asks what came next."
+        },
+        {
+          "who": "Emma",
+          "es": "On Sunday, it was sunny.",
+          "en": "The weather was good on Sunday."
+        },
+        {
+          "who": "Leo",
+          "es": "Did you go to the beach?",
+          "en": "He asks if they went to the beach."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, we did. And we ate at a little restaurant.",
+          "en": "Yes, and they had a meal at a small restaurant."
+        },
+        {
+          "who": "Anna",
+          "es": "Was the food good?",
+          "en": "She asks about the food."
+        },
+        {
+          "who": "Emma",
+          "es": "The food was delicious. In the end it was great.",
+          "en": "The food was very good, and the trip was good after all."
+        },
+        {
+          "who": "Leo",
+          "es": "Sounds good!",
+          "en": "He thinks it was a good trip."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who did Emma travel with?",
+          "options": [
+            "Her mother",
+            "Her sister",
+            "Her friend Tom"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How did they travel?",
+          "options": [
+            "By plane",
+            "By train",
+            "By car"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What was the weather like on Saturday?",
+          "options": [
+            "It rained all day",
+            "It was sunny",
+            "It snowed"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did they do on Sunday?",
+          "options": [
+            "They stayed in the hotel",
+            "They went to the beach",
+            "They visited a museum"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    },
+    {
+      "name": "Leo",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hi",
+      "meaning": "hello"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "leo",
+      "meaning": "Leo (a name)"
+    },
+    {
+      "word": "lisbon",
+      "meaning": "Lisbon (a city in Portugal)"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way, how much"
+    },
+    {
+      "word": "are",
+      "meaning": "is (with you, we, they; from to be)"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am"
+    },
+    {
+      "word": "good",
+      "meaning": "fine, nice"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "tired",
+      "meaning": "needing rest"
+    },
+    {
+      "word": "today",
+      "meaning": "this day"
+    },
+    {
+      "word": "did",
+      "meaning": "past of do; used in past questions"
+    },
+    {
+      "word": "go",
+      "meaning": "move to a place"
+    },
+    {
+      "word": "anywhere",
+      "meaning": "to any place"
+    },
+    {
+      "word": "yes",
+      "meaning": "yes"
+    },
+    {
+      "word": "i",
+      "meaning": "me, the speaker"
+    },
+    {
+      "word": "we",
+      "meaning": "me and other people"
+    },
+    {
+      "word": "went",
+      "meaning": "past of go"
+    },
+    {
+      "word": "to",
+      "meaning": "toward a place"
+    },
+    {
+      "word": "by",
+      "meaning": "using (a car, a plane)"
+    },
+    {
+      "word": "plane",
+      "meaning": "airplane"
+    },
+    {
+      "word": "really",
+      "meaning": "truly; Really? = is that so?"
+    },
+    {
+      "word": "what",
+      "meaning": "which thing"
+    },
+    {
+      "word": "do",
+      "meaning": "make, act"
+    },
+    {
+      "word": "there",
+      "meaning": "in that place"
+    },
+    {
+      "word": "visited",
+      "meaning": "past of visit, went to see"
+    },
+    {
+      "word": "the",
+      "meaning": "the"
+    },
+    {
+      "word": "old",
+      "meaning": "not new"
+    },
+    {
+      "word": "town",
+      "meaning": "small city; old town = old part of a city"
+    },
+    {
+      "word": "and",
+      "meaning": "and"
+    },
+    {
+      "word": "walked",
+      "meaning": "past of walk, went on foot"
+    },
+    {
+      "word": "a",
+      "meaning": "one, a"
+    },
+    {
+      "word": "lot",
+      "meaning": "a lot = much"
+    },
+    {
+      "word": "was",
+      "meaning": "past of is (from to be)"
+    },
+    {
+      "word": "it",
+      "meaning": "that thing"
+    },
+    {
+      "word": "great",
+      "meaning": "very good"
+    },
+    {
+      "word": "not",
+      "meaning": "no, the negative"
+    },
+    {
+      "word": "lost",
+      "meaning": "past of lose, could not find"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "bag",
+      "meaning": "something to carry things in"
+    },
+    {
+      "word": "oh",
+      "meaning": "a sound of surprise"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "too",
+      "meaning": "very; too bad = sad news"
+    },
+    {
+      "word": "bad",
+      "meaning": "not good"
+    },
+    {
+      "word": "in",
+      "meaning": "inside; in the end = finally"
+    },
+    {
+      "word": "end",
+      "meaning": "the last part"
+    },
+    {
+      "word": "found",
+      "meaning": "past of find"
+    },
+    {
+      "word": "at",
+      "meaning": "in a place, at a time"
+    },
+    {
+      "word": "hotel",
+      "meaning": "a place to stay on a trip"
+    },
+    {
+      "word": "news",
+      "meaning": "new information"
+    },
+    {
+      "word": "morning",
+      "meaning": "the first part of the day"
+    },
+    {
+      "word": "where",
+      "meaning": "in or to which place"
+    },
+    {
+      "word": "last",
+      "meaning": "the one before now"
+    },
+    {
+      "word": "weekend",
+      "meaning": "Saturday and Sunday"
+    },
+    {
+      "word": "traveled",
+      "meaning": "past of travel, went on a trip"
+    },
+    {
+      "word": "with",
+      "meaning": "together with"
+    },
+    {
+      "word": "sister",
+      "meaning": "a girl with the same parents"
+    },
+    {
+      "word": "car",
+      "meaning": "a car"
+    },
+    {
+      "word": "long",
+      "meaning": "how long = how much time"
+    },
+    {
+      "word": "take",
+      "meaning": "need (time)"
+    },
+    {
+      "word": "took",
+      "meaning": "past of take, needed (time)"
+    },
+    {
+      "word": "five",
+      "meaning": "5"
+    },
+    {
+      "word": "hours",
+      "meaning": "periods of 60 minutes"
+    },
+    {
+      "word": "stayed",
+      "meaning": "past of stay, remained or slept"
+    },
+    {
+      "word": "small",
+      "meaning": "little, not big"
+    },
+    {
+      "word": "nice",
+      "meaning": "pleasant, good"
+    },
+    {
+      "word": "rained",
+      "meaning": "past of rain, water fell from the sky"
+    },
+    {
+      "word": "all",
+      "meaning": "the whole"
+    },
+    {
+      "word": "day",
+      "meaning": "a day"
+    },
+    {
+      "word": "on",
+      "meaning": "on (a day)"
+    },
+    {
+      "word": "saturday",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "watched",
+      "meaning": "past of watch, looked at"
+    },
+    {
+      "word": "movie",
+      "meaning": "a film"
+    },
+    {
+      "word": "happened",
+      "meaning": "past of happen, took place"
+    },
+    {
+      "word": "then",
+      "meaning": "after that"
+    },
+    {
+      "word": "sunday",
+      "meaning": "Sunday"
+    },
+    {
+      "word": "sunny",
+      "meaning": "with a lot of sun"
+    },
+    {
+      "word": "beach",
+      "meaning": "sand by the sea"
+    },
+    {
+      "word": "ate",
+      "meaning": "past of eat"
+    },
+    {
+      "word": "little",
+      "meaning": "small"
+    },
+    {
+      "word": "restaurant",
+      "meaning": "a place to eat meals"
+    },
+    {
+      "word": "food",
+      "meaning": "things you eat"
+    },
+    {
+      "word": "delicious",
+      "meaning": "very good to eat"
+    },
+    {
+      "word": "sounds",
+      "meaning": "seems (from sound); Sounds good = good idea"
+    }
+  ]
+}

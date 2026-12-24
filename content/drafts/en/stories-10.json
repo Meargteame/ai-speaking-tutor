@@ -1,0 +1,555 @@
+{
+  "unit": 10,
+  "stories": [
+    {
+      "title": "Where Are My Keys?",
+      "intro": "Emma is at home and she can't find her keys.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Tom, where are my keys?",
+          "en": "Emma asks Tom where her keys are."
+        },
+        {
+          "who": "Tom",
+          "es": "Are they in the drawer?",
+          "en": "Tom asks if the keys are in the drawer."
+        },
+        {
+          "who": "Emma",
+          "es": "No, they're not in the drawer.",
+          "en": "The keys are not in the drawer."
+        },
+        {
+          "who": "Tom",
+          "es": "Is your bag on the sofa?",
+          "en": "Tom asks if her bag is on the sofa."
+        },
+        {
+          "who": "Emma",
+          "es": "No, the bag is under the bed.",
+          "en": "Her bag is under the bed."
+        },
+        {
+          "who": "Tom",
+          "es": "And the keys? Are they in the bag?",
+          "en": "Tom asks if the keys are in the bag."
+        },
+        {
+          "who": "Emma",
+          "es": "No. Where are they?",
+          "en": "They are not in the bag. Emma asks where they are."
+        },
+        {
+          "who": "Tom",
+          "es": "Look, they're on the table, next to the lamp.",
+          "en": "Tom finds the keys on the table, beside the lamp."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes! Thank you very much, Tom.",
+          "en": "Emma thanks Tom a lot."
+        },
+        {
+          "who": "Tom",
+          "es": "Are you going to the station?",
+          "en": "Tom asks if she is going to the station."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes. See you later!",
+          "en": "Yes, and she says goodbye for now."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Emma looking for?",
+          "options": [
+            "Her keys",
+            "Her bag",
+            "Her passport"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the bag?",
+          "options": [
+            "On the sofa",
+            "Under the bed",
+            "In the drawer"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where are the keys?",
+          "options": [
+            "In the bag",
+            "Behind the door",
+            "On the table, next to the lamp"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is Emma going?",
+          "options": [
+            "To the park",
+            "To the station",
+            "To the bank"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "An Apartment to Rent",
+      "intro": "Emma visits an apartment to rent, and Maria shows it to her.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Maria",
+          "es": "Good morning, Emma. This is the apartment.",
+          "en": "Maria says hello and shows Emma the apartment."
+        },
+        {
+          "who": "Emma",
+          "es": "Hello! It's very bright.",
+          "en": "Emma says hello. The apartment has a lot of light."
+        },
+        {
+          "who": "Maria",
+          "es": "Yes, and it's very quiet. This is the kitchen.",
+          "en": "It is also quiet. Maria shows the kitchen."
+        },
+        {
+          "who": "Emma",
+          "es": "It's small but nice. Where's the bathroom?",
+          "en": "The kitchen is small but good. Emma asks where the bathroom is."
+        },
+        {
+          "who": "Maria",
+          "es": "The bathroom is on the left.",
+          "en": "The bathroom is on the left side."
+        },
+        {
+          "who": "Emma",
+          "es": "Are there two bedrooms?",
+          "en": "Emma asks if it has two bedrooms."
+        },
+        {
+          "who": "Maria",
+          "es": "Yes, there are two bedrooms. And it has a balcony.",
+          "en": "It has two bedrooms and a balcony."
+        },
+        {
+          "who": "Emma",
+          "es": "How much is the rent?",
+          "en": "Emma asks the price per month."
+        },
+        {
+          "who": "Maria",
+          "es": "It's nine hundred dollars a month.",
+          "en": "The rent is 900 dollars every month."
+        },
+        {
+          "who": "Emma",
+          "es": "Are bills included?",
+          "en": "Emma asks if bills are part of the price."
+        },
+        {
+          "who": "Maria",
+          "es": "No, they're not included.",
+          "en": "No, she pays the bills too."
+        },
+        {
+          "who": "Emma",
+          "es": "Is it near the station?",
+          "en": "Emma asks if the station is close."
+        },
+        {
+          "who": "Maria",
+          "es": "Yes, it's five minutes on foot.",
+          "en": "Yes, it's a five-minute walk."
+        },
+        {
+          "who": "Emma",
+          "es": "Sounds good! When can I move in?",
+          "en": "Emma likes it and asks when she can start living there."
+        },
+        {
+          "who": "Maria",
+          "es": "On Monday. Here's your key.",
+          "en": "She can move in on Monday. Maria gives her the key."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many bedrooms are there?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is the rent?",
+          "options": [
+            "Nine hundred dollars a month",
+            "Ninety dollars a month",
+            "Five hundred dollars a month"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Are bills included?",
+          "options": [
+            "Yes, all bills",
+            "Only the water",
+            "No, they're not included"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When can Emma move in?",
+          "options": [
+            "Tomorrow",
+            "On Friday",
+            "On Monday"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Maria",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "maria",
+      "meaning": "Maria (a name)"
+    },
+    {
+      "word": "where",
+      "meaning": "in what place"
+    },
+    {
+      "word": "are",
+      "meaning": "form of be, used with you, we, they"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "keys",
+      "meaning": "small metal things that open a door"
+    },
+    {
+      "word": "key",
+      "meaning": "a small metal thing that opens a door"
+    },
+    {
+      "word": "they",
+      "meaning": "those things or people"
+    },
+    {
+      "word": "in",
+      "meaning": "inside"
+    },
+    {
+      "word": "the",
+      "meaning": "used before a known thing"
+    },
+    {
+      "word": "drawer",
+      "meaning": "a box in a table that slides out"
+    },
+    {
+      "word": "no",
+      "meaning": "not yes"
+    },
+    {
+      "word": "they're",
+      "meaning": "they are"
+    },
+    {
+      "word": "not",
+      "meaning": "makes a sentence negative"
+    },
+    {
+      "word": "is",
+      "meaning": "form of be, used with he, she, it"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "bag",
+      "meaning": "a thing to carry your things in"
+    },
+    {
+      "word": "on",
+      "meaning": "on top of; also used with days"
+    },
+    {
+      "word": "sofa",
+      "meaning": "a long soft seat for two or three people"
+    },
+    {
+      "word": "under",
+      "meaning": "below"
+    },
+    {
+      "word": "bed",
+      "meaning": "the thing you sleep on"
+    },
+    {
+      "word": "and",
+      "meaning": "also, plus"
+    },
+    {
+      "word": "look",
+      "meaning": "see here (from look)"
+    },
+    {
+      "word": "table",
+      "meaning": "furniture with a flat top"
+    },
+    {
+      "word": "next",
+      "meaning": "next to: beside"
+    },
+    {
+      "word": "to",
+      "meaning": "toward; also part of next to"
+    },
+    {
+      "word": "lamp",
+      "meaning": "a thing that gives light"
+    },
+    {
+      "word": "yes",
+      "meaning": "used to agree"
+    },
+    {
+      "word": "thank",
+      "meaning": "thank you: words to show you are happy for help"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "very",
+      "meaning": "a lot"
+    },
+    {
+      "word": "much",
+      "meaning": "a lot; how much: what price"
+    },
+    {
+      "word": "going",
+      "meaning": "moving to a place (from go)"
+    },
+    {
+      "word": "station",
+      "meaning": "a place where trains stop"
+    },
+    {
+      "word": "see",
+      "meaning": "see you later: goodbye for now"
+    },
+    {
+      "word": "later",
+      "meaning": "after now"
+    },
+    {
+      "word": "good",
+      "meaning": "nice, fine"
+    },
+    {
+      "word": "morning",
+      "meaning": "the first part of the day"
+    },
+    {
+      "word": "this",
+      "meaning": "the thing here"
+    },
+    {
+      "word": "apartment",
+      "meaning": "a home on one floor of a building"
+    },
+    {
+      "word": "hello",
+      "meaning": "a greeting"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "bright",
+      "meaning": "with a lot of light"
+    },
+    {
+      "word": "quiet",
+      "meaning": "with little noise"
+    },
+    {
+      "word": "kitchen",
+      "meaning": "the room where you cook"
+    },
+    {
+      "word": "small",
+      "meaning": "not big"
+    },
+    {
+      "word": "but",
+      "meaning": "used to show a difference"
+    },
+    {
+      "word": "nice",
+      "meaning": "good, pleasant"
+    },
+    {
+      "word": "where's",
+      "meaning": "where is"
+    },
+    {
+      "word": "bathroom",
+      "meaning": "the room with a shower and toilet"
+    },
+    {
+      "word": "left",
+      "meaning": "the opposite side to right"
+    },
+    {
+      "word": "there",
+      "meaning": "there are, there's: it has, it exists"
+    },
+    {
+      "word": "two",
+      "meaning": "the number 2"
+    },
+    {
+      "word": "bedrooms",
+      "meaning": "rooms where you sleep"
+    },
+    {
+      "word": "has",
+      "meaning": "form of have, used with he, she, it"
+    },
+    {
+      "word": "balcony",
+      "meaning": "a small outside space on a building"
+    },
+    {
+      "word": "a",
+      "meaning": "one; also every (a month)"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way; how much: what price"
+    },
+    {
+      "word": "rent",
+      "meaning": "the money you pay each month for a home"
+    },
+    {
+      "word": "nine",
+      "meaning": "the number 9"
+    },
+    {
+      "word": "hundred",
+      "meaning": "the number 100"
+    },
+    {
+      "word": "dollars",
+      "meaning": "money of the United States"
+    },
+    {
+      "word": "month",
+      "meaning": "about thirty days"
+    },
+    {
+      "word": "bills",
+      "meaning": "money for water, gas and light"
+    },
+    {
+      "word": "included",
+      "meaning": "part of the price"
+    },
+    {
+      "word": "near",
+      "meaning": "close to"
+    },
+    {
+      "word": "it",
+      "meaning": "that thing"
+    },
+    {
+      "word": "five",
+      "meaning": "the number 5"
+    },
+    {
+      "word": "minutes",
+      "meaning": "short parts of an hour"
+    },
+    {
+      "word": "foot",
+      "meaning": "on foot: walking"
+    },
+    {
+      "word": "sounds",
+      "meaning": "sounds good: that's fine (from sound)"
+    },
+    {
+      "word": "when",
+      "meaning": "at what time"
+    },
+    {
+      "word": "can",
+      "meaning": "is able to, is allowed to"
+    },
+    {
+      "word": "i",
+      "meaning": "me, the person talking"
+    },
+    {
+      "word": "move",
+      "meaning": "move in: start living in a home"
+    },
+    {
+      "word": "monday",
+      "meaning": "the first day of the week"
+    },
+    {
+      "word": "here's",
+      "meaning": "here is, used when giving something"
+    }
+  ]
+}

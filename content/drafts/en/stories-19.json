@@ -1,0 +1,526 @@
+{
+  "unit": 19,
+  "stories": [
+    {
+      "title": "A Great Weekend",
+      "intro": "On Monday, Tom asks Emma about her weekend.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "Hi Emma! How was your weekend?",
+          "en": "Tom greets Emma and asks about her weekend."
+        },
+        {
+          "who": "Emma",
+          "es": "It was great, thanks. And you?",
+          "en": "Emma says her weekend was very good and asks Tom."
+        },
+        {
+          "who": "Tom",
+          "es": "Not bad. What did you do?",
+          "en": "Tom says it was okay and asks what she did."
+        },
+        {
+          "who": "Emma",
+          "es": "We went to the beach on Saturday.",
+          "en": "Emma says they went to the beach on Saturday."
+        },
+        {
+          "who": "Tom",
+          "es": "Was it sunny?",
+          "en": "Tom asks if the weather was sunny."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, it was beautiful. What did you do?",
+          "en": "Emma says the day was lovely and asks Tom."
+        },
+        {
+          "who": "Tom",
+          "es": "I stayed at home. I cleaned the apartment.",
+          "en": "Tom says he was at home and cleaned."
+        },
+        {
+          "who": "Emma",
+          "es": "Did you go out?",
+          "en": "Emma asks if he left the house."
+        },
+        {
+          "who": "Tom",
+          "es": "No, I didn't. It was boring!",
+          "en": "Tom says no, and it was not fun."
+        },
+        {
+          "who": "Emma",
+          "es": "Let's go together next weekend!",
+          "en": "Emma suggests going out together next weekend."
+        },
+        {
+          "who": "Tom",
+          "es": "Good idea! See you on Saturday.",
+          "en": "Tom agrees and says they will meet on Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Emma go on Saturday?",
+          "options": [
+            "To the beach",
+            "To the museum",
+            "To the gym"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What was the weather like at the beach?",
+          "options": [
+            "It was raining",
+            "It was sunny",
+            "It snowed"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Tom do last weekend?",
+          "options": [
+            "He went to the beach",
+            "He visited his parents",
+            "He cleaned the apartment"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do Emma and Tom want to do next weekend?",
+          "options": [
+            "Stay at home",
+            "Go out together",
+            "Go to work"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Cold Weekend",
+      "intro": "On Monday morning, Emma talks with Sam and Anna about the weekend.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sam",
+          "es": "Good morning, Emma! How was your weekend?",
+          "en": "Sam greets Emma and asks about her weekend."
+        },
+        {
+          "who": "Emma",
+          "es": "It wasn't very good.",
+          "en": "Emma says her weekend was not good."
+        },
+        {
+          "who": "Sam",
+          "es": "Really? What's wrong?",
+          "en": "Sam is surprised and asks what the problem is."
+        },
+        {
+          "who": "Emma",
+          "es": "On Saturday morning I went to the park.",
+          "en": "Emma says she went to the park on Saturday morning."
+        },
+        {
+          "who": "Sam",
+          "es": "Was it sunny?",
+          "en": "Sam asks if the weather was sunny."
+        },
+        {
+          "who": "Emma",
+          "es": "No, it was raining and cold.",
+          "en": "Emma says it was wet and cold."
+        },
+        {
+          "who": "Sam",
+          "es": "And on Sunday?",
+          "en": "Sam asks what happened on Sunday."
+        },
+        {
+          "who": "Emma",
+          "es": "I stayed at home. I have a cold.",
+          "en": "Emma says she was at home and she is ill."
+        },
+        {
+          "who": "Anna",
+          "es": "Hi Emma! Are you OK?",
+          "en": "Anna arrives and asks if Emma is well."
+        },
+        {
+          "who": "Emma",
+          "es": "Not really. I have a headache.",
+          "en": "Emma says no, her head hurts."
+        },
+        {
+          "who": "Sam",
+          "es": "You should rest. How was your weekend, Anna?",
+          "en": "Sam gives advice and asks Anna about her weekend."
+        },
+        {
+          "who": "Anna",
+          "es": "It was great! My mother cooked dinner.",
+          "en": "Anna says her weekend was good and her mother made dinner."
+        },
+        {
+          "who": "Emma",
+          "es": "That's great! I should go home.",
+          "en": "Emma is happy for Anna and decides to go home."
+        },
+        {
+          "who": "Sam",
+          "es": "Good idea! I'll call you tomorrow.",
+          "en": "Sam agrees and promises to phone her tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How was Emma's weekend?",
+          "options": [
+            "It was great",
+            "It wasn't very good",
+            "It was boring"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where did Emma go on Saturday morning?",
+          "options": [
+            "To the park",
+            "To the beach",
+            "To the hospital"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What's wrong with Emma?",
+          "options": [
+            "Her back hurts",
+            "She has a stomachache",
+            "She has a cold and a headache"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who cooked dinner for Anna?",
+          "options": [
+            "Sam",
+            "Her mother",
+            "Emma"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Sam",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hi",
+      "meaning": "hello"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "sam",
+      "meaning": "Sam (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way, what it was like"
+    },
+    {
+      "word": "was",
+      "meaning": "past of is (from be)"
+    },
+    {
+      "word": "wasn't",
+      "meaning": "was not (from be)"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "weekend",
+      "meaning": "Saturday and Sunday"
+    },
+    {
+      "word": "it",
+      "meaning": "that thing, the situation"
+    },
+    {
+      "word": "great",
+      "meaning": "very good"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "and",
+      "meaning": "also, plus"
+    },
+    {
+      "word": "you",
+      "meaning": "the person spoken to"
+    },
+    {
+      "word": "not",
+      "meaning": "makes a sentence negative"
+    },
+    {
+      "word": "bad",
+      "meaning": "not good"
+    },
+    {
+      "word": "what",
+      "meaning": "which thing"
+    },
+    {
+      "word": "what's",
+      "meaning": "what is"
+    },
+    {
+      "word": "did",
+      "meaning": "past of do, used in questions"
+    },
+    {
+      "word": "didn't",
+      "meaning": "did not"
+    },
+    {
+      "word": "do",
+      "meaning": "to make or carry out an action"
+    },
+    {
+      "word": "we",
+      "meaning": "I and other people"
+    },
+    {
+      "word": "went",
+      "meaning": "past of go"
+    },
+    {
+      "word": "to",
+      "meaning": "toward a place"
+    },
+    {
+      "word": "the",
+      "meaning": "a specific one"
+    },
+    {
+      "word": "beach",
+      "meaning": "sand by the sea"
+    },
+    {
+      "word": "on",
+      "meaning": "used before days"
+    },
+    {
+      "word": "saturday",
+      "meaning": "the day after Friday"
+    },
+    {
+      "word": "sunday",
+      "meaning": "the day after Saturday"
+    },
+    {
+      "word": "sunny",
+      "meaning": "with a lot of sun"
+    },
+    {
+      "word": "yes",
+      "meaning": "a positive answer"
+    },
+    {
+      "word": "no",
+      "meaning": "a negative answer"
+    },
+    {
+      "word": "beautiful",
+      "meaning": "very nice, lovely"
+    },
+    {
+      "word": "i",
+      "meaning": "the person speaking"
+    },
+    {
+      "word": "stayed",
+      "meaning": "past of stay, remained"
+    },
+    {
+      "word": "at",
+      "meaning": "in a place"
+    },
+    {
+      "word": "home",
+      "meaning": "the place where you live"
+    },
+    {
+      "word": "cleaned",
+      "meaning": "past of clean"
+    },
+    {
+      "word": "apartment",
+      "meaning": "a home in a building"
+    },
+    {
+      "word": "go",
+      "meaning": "to move to a place"
+    },
+    {
+      "word": "out",
+      "meaning": "away from home"
+    },
+    {
+      "word": "boring",
+      "meaning": "not interesting"
+    },
+    {
+      "word": "let's",
+      "meaning": "let us, a suggestion"
+    },
+    {
+      "word": "together",
+      "meaning": "with each other"
+    },
+    {
+      "word": "next",
+      "meaning": "the one after this"
+    },
+    {
+      "word": "good",
+      "meaning": "nice, fine"
+    },
+    {
+      "word": "idea",
+      "meaning": "a plan or thought"
+    },
+    {
+      "word": "see",
+      "meaning": "to meet, to look at"
+    },
+    {
+      "word": "morning",
+      "meaning": "the early part of the day"
+    },
+    {
+      "word": "very",
+      "meaning": "really, a lot"
+    },
+    {
+      "word": "really",
+      "meaning": "truly, used to show surprise"
+    },
+    {
+      "word": "wrong",
+      "meaning": "not right, a problem"
+    },
+    {
+      "word": "park",
+      "meaning": "a green public place"
+    },
+    {
+      "word": "raining",
+      "meaning": "rain is falling (from rain)"
+    },
+    {
+      "word": "cold",
+      "meaning": "not warm, also a small illness"
+    },
+    {
+      "word": "have",
+      "meaning": "to own or to suffer from"
+    },
+    {
+      "word": "a",
+      "meaning": "one, any"
+    },
+    {
+      "word": "are",
+      "meaning": "form of be"
+    },
+    {
+      "word": "ok",
+      "meaning": "fine, well"
+    },
+    {
+      "word": "headache",
+      "meaning": "a pain in the head"
+    },
+    {
+      "word": "should",
+      "meaning": "it is a good idea to"
+    },
+    {
+      "word": "rest",
+      "meaning": "to relax and not work"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "mother",
+      "meaning": "your female parent"
+    },
+    {
+      "word": "cooked",
+      "meaning": "past of cook, made food"
+    },
+    {
+      "word": "dinner",
+      "meaning": "the evening meal"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "i'll",
+      "meaning": "I will"
+    },
+    {
+      "word": "call",
+      "meaning": "to phone"
+    },
+    {
+      "word": "tomorrow",
+      "meaning": "the day after today"
+    }
+  ]
+}

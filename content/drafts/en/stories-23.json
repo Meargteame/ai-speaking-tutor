@@ -1,0 +1,587 @@
+{
+  "unit": 23,
+  "stories": [
+    {
+      "title": "The Way to the Station",
+      "intro": "Emma is in the street and asks a man how to get to the station.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Excuse me, how do I get to the station?",
+          "en": "Politely asks for directions to the station"
+        },
+        {
+          "who": "Sam",
+          "es": "Go straight and turn left.",
+          "en": "Says to walk ahead, then go left"
+        },
+        {
+          "who": "Emma",
+          "es": "Is it far?",
+          "en": "Asks if the station is a long way"
+        },
+        {
+          "who": "Sam",
+          "es": "No, it's five minutes on foot.",
+          "en": "Says it is a short walk"
+        },
+        {
+          "who": "Emma",
+          "es": "Turn left at the bank?",
+          "en": "Checks where to go left"
+        },
+        {
+          "who": "Sam",
+          "es": "Yes. If you see the bank, you're close.",
+          "en": "Says the bank means the station is near"
+        },
+        {
+          "who": "Emma",
+          "es": "And then?",
+          "en": "Asks for the next step"
+        },
+        {
+          "who": "Sam",
+          "es": "Cross the street. It's on your left.",
+          "en": "Says to go over the street and look left"
+        },
+        {
+          "who": "Emma",
+          "es": "Thank you very much.",
+          "en": "Says a big thank you"
+        },
+        {
+          "who": "Sam",
+          "es": "Have a nice day!",
+          "en": "Wishes her a good day"
+        },
+        {
+          "who": "Emma",
+          "es": "Thanks, you too.",
+          "en": "Thanks him and wishes him the same"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Emma want to go?",
+          "options": [
+            "The station",
+            "The hotel",
+            "The bank"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How far is it?",
+          "options": [
+            "Ten minutes by bus",
+            "Five minutes on foot",
+            "One hour by car"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Emma do after the bank?",
+          "options": [
+            "She takes the bus",
+            "She turns right",
+            "She crosses the street"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the station?",
+          "options": [
+            "On her left",
+            "On her right",
+            "Behind the bank"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Dinner for a Tired Friend",
+      "intro": "Tom is tired after work, and Emma helps him cook dinner.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Hi Tom, are you OK?",
+          "en": "Greets Tom and asks how he is"
+        },
+        {
+          "who": "Tom",
+          "es": "I'm tired. I've worked a lot today.",
+          "en": "Says he is tired from a lot of work"
+        },
+        {
+          "who": "Emma",
+          "es": "You should rest.",
+          "en": "Advises him to relax"
+        },
+        {
+          "who": "Tom",
+          "es": "I can't. I have to cook dinner.",
+          "en": "Says he must make dinner"
+        },
+        {
+          "who": "Emma",
+          "es": "Don't worry. Let's cook together.",
+          "en": "Calms him and offers to help cook"
+        },
+        {
+          "who": "Tom",
+          "es": "That's a good idea!",
+          "en": "Likes her plan"
+        },
+        {
+          "who": "Emma",
+          "es": "First, wash the tomatoes.",
+          "en": "Gives the first cooking step"
+        },
+        {
+          "who": "Tom",
+          "es": "OK. Then?",
+          "en": "Asks for the next step"
+        },
+        {
+          "who": "Emma",
+          "es": "Cut the onions and add some salt.",
+          "en": "Gives the next steps"
+        },
+        {
+          "who": "Tom",
+          "es": "Don't forget the pepper!",
+          "en": "Reminds her about the pepper"
+        },
+        {
+          "who": "Emma",
+          "es": "Cook it for ten minutes.",
+          "en": "Says how long to cook it"
+        },
+        {
+          "who": "Tom",
+          "es": "It's too hot!",
+          "en": "Says the food is very hot"
+        },
+        {
+          "who": "Emma",
+          "es": "If it's too hot, wait.",
+          "en": "Advises him to wait a little"
+        },
+        {
+          "who": "Tom",
+          "es": "This is delicious! Thanks for your help.",
+          "en": "Says the food is very good and thanks her"
+        },
+        {
+          "who": "Emma",
+          "es": "If you're tired, go to bed.",
+          "en": "Advises him to sleep"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How is Tom?",
+          "options": [
+            "He's happy",
+            "He's tired",
+            "He's on vacation"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What do they wash first?",
+          "options": [
+            "The tomatoes",
+            "The onions",
+            "The potatoes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Tom say about the pepper?",
+          "options": [
+            "It's too expensive",
+            "He doesn't like it",
+            "Don't forget it"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Emma say at the end?",
+          "options": [
+            "Let's see a movie",
+            "If you're tired, go to bed",
+            "Call me tomorrow"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Sam",
+      "gender": "m"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "sam",
+      "meaning": "Sam (a name)"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "excuse",
+      "meaning": "excuse me: a polite way to start asking"
+    },
+    {
+      "word": "me",
+      "meaning": "me (object form of I)"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way"
+    },
+    {
+      "word": "do",
+      "meaning": "helper verb for questions"
+    },
+    {
+      "word": "i",
+      "meaning": "I (myself)"
+    },
+    {
+      "word": "get",
+      "meaning": "arrive, reach"
+    },
+    {
+      "word": "to",
+      "meaning": "toward, in the direction of; also before a verb"
+    },
+    {
+      "word": "the",
+      "meaning": "the (a specific thing)"
+    },
+    {
+      "word": "station",
+      "meaning": "train station"
+    },
+    {
+      "word": "go",
+      "meaning": "move, walk"
+    },
+    {
+      "word": "straight",
+      "meaning": "straight ahead, not turning"
+    },
+    {
+      "word": "and",
+      "meaning": "and (joins words)"
+    },
+    {
+      "word": "turn",
+      "meaning": "change direction"
+    },
+    {
+      "word": "left",
+      "meaning": "left side"
+    },
+    {
+      "word": "is",
+      "meaning": "is (from be)"
+    },
+    {
+      "word": "it",
+      "meaning": "it (a thing)"
+    },
+    {
+      "word": "far",
+      "meaning": "a long way away"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "five",
+      "meaning": "5"
+    },
+    {
+      "word": "minutes",
+      "meaning": "minutes (of time)"
+    },
+    {
+      "word": "on",
+      "meaning": "on; on foot = walking"
+    },
+    {
+      "word": "foot",
+      "meaning": "foot; on foot = walking"
+    },
+    {
+      "word": "at",
+      "meaning": "at (a place)"
+    },
+    {
+      "word": "bank",
+      "meaning": "a bank (for money)"
+    },
+    {
+      "word": "yes",
+      "meaning": "yes"
+    },
+    {
+      "word": "if",
+      "meaning": "if (on condition that)"
+    },
+    {
+      "word": "you",
+      "meaning": "you"
+    },
+    {
+      "word": "see",
+      "meaning": "see (with your eyes)"
+    },
+    {
+      "word": "you're",
+      "meaning": "you are"
+    },
+    {
+      "word": "close",
+      "meaning": "near"
+    },
+    {
+      "word": "then",
+      "meaning": "next, after that"
+    },
+    {
+      "word": "cross",
+      "meaning": "go to the other side of"
+    },
+    {
+      "word": "street",
+      "meaning": "street, road"
+    },
+    {
+      "word": "your",
+      "meaning": "your (belongs to you)"
+    },
+    {
+      "word": "thank",
+      "meaning": "thank (thank you)"
+    },
+    {
+      "word": "very",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "much",
+      "meaning": "much; very much = a lot"
+    },
+    {
+      "word": "have",
+      "meaning": "have (from have); have to = must"
+    },
+    {
+      "word": "a",
+      "meaning": "a, one"
+    },
+    {
+      "word": "nice",
+      "meaning": "good, pleasant"
+    },
+    {
+      "word": "day",
+      "meaning": "day"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "too",
+      "meaning": "also; or more than is good (too hot)"
+    },
+    {
+      "word": "hi",
+      "meaning": "hello"
+    },
+    {
+      "word": "are",
+      "meaning": "are (from be)"
+    },
+    {
+      "word": "ok",
+      "meaning": "fine, all right"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am"
+    },
+    {
+      "word": "tired",
+      "meaning": "needing rest"
+    },
+    {
+      "word": "i've",
+      "meaning": "I have"
+    },
+    {
+      "word": "worked",
+      "meaning": "worked (from work)"
+    },
+    {
+      "word": "lot",
+      "meaning": "a lot = much"
+    },
+    {
+      "word": "today",
+      "meaning": "this day"
+    },
+    {
+      "word": "should",
+      "meaning": "should (gives advice)"
+    },
+    {
+      "word": "rest",
+      "meaning": "relax, not work"
+    },
+    {
+      "word": "can't",
+      "meaning": "cannot"
+    },
+    {
+      "word": "cook",
+      "meaning": "make food with heat"
+    },
+    {
+      "word": "dinner",
+      "meaning": "the evening meal"
+    },
+    {
+      "word": "don't",
+      "meaning": "do not"
+    },
+    {
+      "word": "worry",
+      "meaning": "feel nervous about something"
+    },
+    {
+      "word": "let's",
+      "meaning": "let us (a suggestion)"
+    },
+    {
+      "word": "together",
+      "meaning": "with each other"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "good",
+      "meaning": "good"
+    },
+    {
+      "word": "idea",
+      "meaning": "plan, thought"
+    },
+    {
+      "word": "first",
+      "meaning": "at the start, before other steps"
+    },
+    {
+      "word": "wash",
+      "meaning": "clean with water"
+    },
+    {
+      "word": "tomatoes",
+      "meaning": "tomatoes (red vegetables)"
+    },
+    {
+      "word": "cut",
+      "meaning": "cut with a knife"
+    },
+    {
+      "word": "onions",
+      "meaning": "onions (a vegetable)"
+    },
+    {
+      "word": "add",
+      "meaning": "put in"
+    },
+    {
+      "word": "some",
+      "meaning": "a little"
+    },
+    {
+      "word": "salt",
+      "meaning": "salt"
+    },
+    {
+      "word": "forget",
+      "meaning": "not remember"
+    },
+    {
+      "word": "pepper",
+      "meaning": "pepper (a spice)"
+    },
+    {
+      "word": "for",
+      "meaning": "for (how long, or the reason)"
+    },
+    {
+      "word": "ten",
+      "meaning": "10"
+    },
+    {
+      "word": "hot",
+      "meaning": "very warm"
+    },
+    {
+      "word": "wait",
+      "meaning": "stay and not act yet"
+    },
+    {
+      "word": "this",
+      "meaning": "this (the thing here)"
+    },
+    {
+      "word": "delicious",
+      "meaning": "very good to eat"
+    },
+    {
+      "word": "help",
+      "meaning": "help"
+    },
+    {
+      "word": "bed",
+      "meaning": "bed; go to bed = go to sleep"
+    }
+  ]
+}

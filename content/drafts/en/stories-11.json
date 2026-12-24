@@ -1,0 +1,522 @@
+{
+  "unit": 11,
+  "stories": [
+    {
+      "title": "Emma Is Tired",
+      "intro": "Emma and Tom meet in the morning, and Emma looks very tired.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "Good morning, Emma. Are you OK?",
+          "en": "Tom says hello and asks if Emma is all right."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, I'm OK, thanks. I'm tired today.",
+          "en": "Emma is fine, but she is tired."
+        },
+        {
+          "who": "Tom",
+          "es": "What time do you get up?",
+          "en": "Tom asks when Emma gets out of bed."
+        },
+        {
+          "who": "Emma",
+          "es": "I get up at six. I start at seven.",
+          "en": "She gets up at 6 and starts work at 7."
+        },
+        {
+          "who": "Tom",
+          "es": "What time do you go to bed?",
+          "en": "Tom asks when she goes to sleep."
+        },
+        {
+          "who": "Emma",
+          "es": "I usually watch TV until one.",
+          "en": "She often watches TV until 1 a.m."
+        },
+        {
+          "who": "Tom",
+          "es": "Until one? That's not good, Emma.",
+          "en": "Tom thinks 1 a.m. is a bad idea."
+        },
+        {
+          "who": "Emma",
+          "es": "What time do you go to bed?",
+          "en": "Emma asks Tom the same question."
+        },
+        {
+          "who": "Tom",
+          "es": "I go to bed at ten. I never watch TV.",
+          "en": "Tom sleeps at 10 and doesn't watch TV."
+        },
+        {
+          "who": "Emma",
+          "es": "OK. Today I go to bed at ten too.",
+          "en": "Emma decides to sleep at 10 today."
+        },
+        {
+          "who": "Tom",
+          "es": "Sounds good! See you tomorrow.",
+          "en": "Tom likes the plan and says goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How is Emma today?",
+          "options": [
+            "She's tired",
+            "She's very happy",
+            "She's sad"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time does Emma get up?",
+          "options": [
+            "At ten",
+            "At six",
+            "At one"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Emma usually do until one?",
+          "options": [
+            "She cooks dinner",
+            "She goes to the gym",
+            "She watches TV"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time does Tom go to bed?",
+          "options": [
+            "At ten",
+            "At eleven",
+            "At one"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Thursday at the Gym",
+      "intro": "Emma meets her friend Anna, who is going to the gym.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Hi Emma, how are you?",
+          "en": "Anna greets Emma."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm good, thanks. And you?",
+          "en": "Emma is well and asks about Anna."
+        },
+        {
+          "who": "Anna",
+          "es": "Not bad. I'm going to the gym.",
+          "en": "Anna is OK and is on her way to the gym."
+        },
+        {
+          "who": "Emma",
+          "es": "How often do you go to the gym?",
+          "en": "Emma asks how many times Anna goes."
+        },
+        {
+          "who": "Anna",
+          "es": "I go to the gym twice a week.",
+          "en": "Anna goes two times every week."
+        },
+        {
+          "who": "Emma",
+          "es": "I sometimes go to the gym, but not very often.",
+          "en": "Emma goes only now and then."
+        },
+        {
+          "who": "Anna",
+          "es": "I go on Monday and Thursday, after six.",
+          "en": "Anna's gym days and time."
+        },
+        {
+          "who": "Emma",
+          "es": "Sorry, I'm busy on Monday. I work until seven.",
+          "en": "Emma can't go on Monday because of work."
+        },
+        {
+          "who": "Anna",
+          "es": "How about Thursday?",
+          "en": "Anna suggests Thursday."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, I'm free on Thursday. I finish at five.",
+          "en": "Emma can go on Thursday after work."
+        },
+        {
+          "who": "Anna",
+          "es": "Let's meet at the gym at six.",
+          "en": "Anna suggests a place and a time."
+        },
+        {
+          "who": "Emma",
+          "es": "Sounds good! After that, let's have dinner.",
+          "en": "Emma agrees and suggests dinner later."
+        },
+        {
+          "who": "Anna",
+          "es": "Yes! Let's have dinner at my apartment.",
+          "en": "Anna invites Emma to eat at her home."
+        },
+        {
+          "who": "Emma",
+          "es": "See you on Thursday at six!",
+          "en": "Emma confirms the plan and says goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How often does Anna go to the gym?",
+          "options": [
+            "Twice a week",
+            "Never",
+            "Once a month"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why can't Emma go on Monday?",
+          "options": [
+            "She is tired",
+            "She is at the doctor",
+            "She works until seven"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where do they meet on Thursday?",
+          "options": [
+            "At the station",
+            "At the gym",
+            "At the park"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What do they do after the gym?",
+          "options": [
+            "They have dinner at Anna's apartment",
+            "They see a movie",
+            "They visit the museum"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "good",
+      "meaning": "fine, nice; well"
+    },
+    {
+      "word": "morning",
+      "meaning": "the early part of the day"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "are",
+      "meaning": "is, for you, we, they (from be)"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "ok",
+      "meaning": "all right, fine"
+    },
+    {
+      "word": "yes",
+      "meaning": "a positive answer"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "tired",
+      "meaning": "needing rest or sleep"
+    },
+    {
+      "word": "today",
+      "meaning": "on this day"
+    },
+    {
+      "word": "what",
+      "meaning": "which thing; used in questions"
+    },
+    {
+      "word": "time",
+      "meaning": "the hour on the clock"
+    },
+    {
+      "word": "do",
+      "meaning": "helper word in questions; to make or act"
+    },
+    {
+      "word": "get",
+      "meaning": "in get up, to leave your bed"
+    },
+    {
+      "word": "up",
+      "meaning": "in get up, out of bed"
+    },
+    {
+      "word": "at",
+      "meaning": "used before a time or a place"
+    },
+    {
+      "word": "six",
+      "meaning": "the number 6"
+    },
+    {
+      "word": "i",
+      "meaning": "me, the person speaking"
+    },
+    {
+      "word": "start",
+      "meaning": "to begin work"
+    },
+    {
+      "word": "seven",
+      "meaning": "the number 7"
+    },
+    {
+      "word": "go",
+      "meaning": "to move to a place"
+    },
+    {
+      "word": "to",
+      "meaning": "toward a place"
+    },
+    {
+      "word": "bed",
+      "meaning": "the thing you sleep on; go to bed, to go to sleep"
+    },
+    {
+      "word": "usually",
+      "meaning": "most of the time"
+    },
+    {
+      "word": "watch",
+      "meaning": "to look at, for example TV"
+    },
+    {
+      "word": "tv",
+      "meaning": "television"
+    },
+    {
+      "word": "until",
+      "meaning": "up to a time"
+    },
+    {
+      "word": "one",
+      "meaning": "the number 1; here, one o'clock"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "not",
+      "meaning": "makes a sentence negative"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "ten",
+      "meaning": "the number 10"
+    },
+    {
+      "word": "never",
+      "meaning": "at no time"
+    },
+    {
+      "word": "too",
+      "meaning": "also"
+    },
+    {
+      "word": "sounds",
+      "meaning": "in sounds good, that seems a good idea (from sound)"
+    },
+    {
+      "word": "see",
+      "meaning": "to meet; see you, goodbye"
+    },
+    {
+      "word": "tomorrow",
+      "meaning": "the day after today"
+    },
+    {
+      "word": "hi",
+      "meaning": "hello"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way; how often, how many times"
+    },
+    {
+      "word": "and",
+      "meaning": "plus, also"
+    },
+    {
+      "word": "bad",
+      "meaning": "not good; not bad, OK"
+    },
+    {
+      "word": "going",
+      "meaning": "moving to a place (from go)"
+    },
+    {
+      "word": "the",
+      "meaning": "a word before a known thing"
+    },
+    {
+      "word": "gym",
+      "meaning": "a place to exercise"
+    },
+    {
+      "word": "often",
+      "meaning": "many times"
+    },
+    {
+      "word": "twice",
+      "meaning": "two times"
+    },
+    {
+      "word": "a",
+      "meaning": "one; here, each (twice a week)"
+    },
+    {
+      "word": "week",
+      "meaning": "seven days"
+    },
+    {
+      "word": "sometimes",
+      "meaning": "some of the time"
+    },
+    {
+      "word": "but",
+      "meaning": "used to show a contrast"
+    },
+    {
+      "word": "very",
+      "meaning": "a lot"
+    },
+    {
+      "word": "on",
+      "meaning": "used before a day"
+    },
+    {
+      "word": "monday",
+      "meaning": "the day after Sunday"
+    },
+    {
+      "word": "thursday",
+      "meaning": "the day after Wednesday"
+    },
+    {
+      "word": "after",
+      "meaning": "later than"
+    },
+    {
+      "word": "that",
+      "meaning": "the thing just said; after that, later"
+    },
+    {
+      "word": "sorry",
+      "meaning": "a polite word when you say no"
+    },
+    {
+      "word": "busy",
+      "meaning": "with a lot to do, not free"
+    },
+    {
+      "word": "work",
+      "meaning": "to do your job"
+    },
+    {
+      "word": "about",
+      "meaning": "in how about, used to suggest"
+    },
+    {
+      "word": "free",
+      "meaning": "not busy"
+    },
+    {
+      "word": "finish",
+      "meaning": "to stop work, to end"
+    },
+    {
+      "word": "five",
+      "meaning": "the number 5"
+    },
+    {
+      "word": "let's",
+      "meaning": "let us; used to suggest a plan"
+    },
+    {
+      "word": "meet",
+      "meaning": "to see someone at a place"
+    },
+    {
+      "word": "have",
+      "meaning": "here, to eat (have dinner)"
+    },
+    {
+      "word": "dinner",
+      "meaning": "the meal in the evening"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "apartment",
+      "meaning": "a home in a building"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    }
+  ]
+}

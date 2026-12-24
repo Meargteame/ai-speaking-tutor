@@ -1,0 +1,497 @@
+{
+  "unit": 7,
+  "stories": [
+    {
+      "title": "Emma's Sister",
+      "intro": "Emma meets her sister Ana in the street and introduces her friend Tom.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Ana",
+          "es": "Hi Emma! How are you?",
+          "en": "A friendly greeting, asking how Emma is."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm good, thanks. This is my friend Tom.",
+          "en": "I'm well. I'm introducing my friend Tom."
+        },
+        {
+          "who": "Tom",
+          "es": "Hello, I'm Tom. Nice to meet you.",
+          "en": "Tom greets Ana and says his name."
+        },
+        {
+          "who": "Ana",
+          "es": "Nice to meet you too. I'm her sister, Ana.",
+          "en": "Ana says she is Emma's sister."
+        },
+        {
+          "who": "Tom",
+          "es": "Where are you from, Ana?",
+          "en": "Tom asks Ana about her home country."
+        },
+        {
+          "who": "Ana",
+          "es": "I'm from Madrid. I live in Chicago. And you?",
+          "en": "Ana is from Madrid but lives in Chicago."
+        },
+        {
+          "who": "Tom",
+          "es": "I'm from Mexico. Emma and I met at work.",
+          "en": "Tom is from Mexico and met Emma at work."
+        },
+        {
+          "who": "Emma",
+          "es": "He's my best friend.",
+          "en": "Tom is Emma's closest friend."
+        },
+        {
+          "who": "Ana",
+          "es": "Nice! Let's have a coffee!",
+          "en": "Ana suggests they all get a coffee."
+        },
+        {
+          "who": "Tom",
+          "es": "Sounds good!",
+          "en": "Tom agrees to the idea."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Ana?",
+          "options": [
+            "Emma's mother",
+            "Emma's sister",
+            "Tom's sister"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Ana live?",
+          "options": [
+            "In Chicago",
+            "In Madrid",
+            "In Mexico"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where did Emma and Tom meet?",
+          "options": [
+            "At school",
+            "At the park",
+            "At work"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is Tom from?",
+          "options": [
+            "Madrid",
+            "Mexico",
+            "Chicago"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Emma's Brothers",
+      "intro": "Emma's friend Maria asks about Emma's family, and they make a plan.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Maria",
+          "es": "Hi Emma! Do you have a big family?",
+          "en": "Maria asks if Emma's family is big."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, I have a big family. I have two brothers.",
+          "en": "Emma's family is big and she has two brothers."
+        },
+        {
+          "who": "Maria",
+          "es": "How old are they?",
+          "en": "Maria asks the brothers' ages."
+        },
+        {
+          "who": "Emma",
+          "es": "Sam is thirty. Leo is twenty-eight.",
+          "en": "Sam is 30 years old and Leo is 28."
+        },
+        {
+          "who": "Maria",
+          "es": "Are they married?",
+          "en": "Maria asks if the brothers have wives."
+        },
+        {
+          "who": "Emma",
+          "es": "Sam is married. They have a daughter.",
+          "en": "Sam has a wife and a little girl."
+        },
+        {
+          "who": "Maria",
+          "es": "And Leo?",
+          "en": "Maria asks about Leo now."
+        },
+        {
+          "who": "Emma",
+          "es": "Leo is single. He's a doctor in Chicago.",
+          "en": "Leo isn't married and works as a doctor in Chicago."
+        },
+        {
+          "who": "Maria",
+          "es": "I live in Chicago too! Is he nice?",
+          "en": "Maria lives in the same city and asks if Leo is nice."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, very nice! He's my best friend.",
+          "en": "Leo is very nice and Emma's closest friend."
+        },
+        {
+          "who": "Emma",
+          "es": "Are you free on Saturday?",
+          "en": "Emma asks if Maria has time on Saturday."
+        },
+        {
+          "who": "Maria",
+          "es": "Yes, I'm free.",
+          "en": "Maria has no plans on Saturday."
+        },
+        {
+          "who": "Emma",
+          "es": "Let's meet at the park at six. Leo too!",
+          "en": "Emma plans to meet at the park at 6 with Leo."
+        },
+        {
+          "who": "Maria",
+          "es": "Sounds good! See you on Saturday.",
+          "en": "Maria agrees and says goodbye until Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many brothers does Emma have?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Leo?",
+          "options": [
+            "Twenty-eight",
+            "Thirty",
+            "Twenty-five"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Leo's job?",
+          "options": [
+            "He's a teacher",
+            "He's a waiter",
+            "He's a doctor"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will they meet at the park?",
+          "options": [
+            "On Monday at ten",
+            "On Saturday at six",
+            "On Sunday at seven"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Ana",
+      "gender": "f"
+    },
+    {
+      "name": "Maria",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hi",
+      "meaning": "hello (informal)"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way, how much"
+    },
+    {
+      "word": "are",
+      "meaning": "are (from to be)"
+    },
+    {
+      "word": "you",
+      "meaning": "you"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am (from to be)"
+    },
+    {
+      "word": "good",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "this",
+      "meaning": "this (person or thing here)"
+    },
+    {
+      "word": "is",
+      "meaning": "is (from to be)"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "friend",
+      "meaning": "a person you like and know well"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "hello",
+      "meaning": "a greeting"
+    },
+    {
+      "word": "nice",
+      "meaning": "pleasant, kind"
+    },
+    {
+      "word": "to",
+      "meaning": "to (before a verb)"
+    },
+    {
+      "word": "meet",
+      "meaning": "to see someone, or get to know them"
+    },
+    {
+      "word": "too",
+      "meaning": "also"
+    },
+    {
+      "word": "her",
+      "meaning": "belonging to her"
+    },
+    {
+      "word": "sister",
+      "meaning": "a girl or woman with the same parents"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "where",
+      "meaning": "in what place"
+    },
+    {
+      "word": "from",
+      "meaning": "coming from (a place)"
+    },
+    {
+      "word": "madrid",
+      "meaning": "Madrid (a city in Spain)"
+    },
+    {
+      "word": "i",
+      "meaning": "I, me"
+    },
+    {
+      "word": "live",
+      "meaning": "to have your home"
+    },
+    {
+      "word": "in",
+      "meaning": "in, inside"
+    },
+    {
+      "word": "chicago",
+      "meaning": "Chicago (a city in the US)"
+    },
+    {
+      "word": "and",
+      "meaning": "and"
+    },
+    {
+      "word": "mexico",
+      "meaning": "Mexico (a country)"
+    },
+    {
+      "word": "met",
+      "meaning": "met (from to meet)"
+    },
+    {
+      "word": "at",
+      "meaning": "at (a place or time)"
+    },
+    {
+      "word": "work",
+      "meaning": "your job, workplace"
+    },
+    {
+      "word": "he's",
+      "meaning": "he is (from to be)"
+    },
+    {
+      "word": "best",
+      "meaning": "the most good"
+    },
+    {
+      "word": "let's",
+      "meaning": "let us (a suggestion)"
+    },
+    {
+      "word": "have",
+      "meaning": "to have, to eat or drink"
+    },
+    {
+      "word": "a",
+      "meaning": "one, a"
+    },
+    {
+      "word": "coffee",
+      "meaning": "coffee (a drink)"
+    },
+    {
+      "word": "sounds",
+      "meaning": "seems (from to sound)"
+    },
+    {
+      "word": "do",
+      "meaning": "helper verb for questions"
+    },
+    {
+      "word": "big",
+      "meaning": "large"
+    },
+    {
+      "word": "family",
+      "meaning": "parents, children, brothers and sisters"
+    },
+    {
+      "word": "yes",
+      "meaning": "yes"
+    },
+    {
+      "word": "two",
+      "meaning": "the number 2"
+    },
+    {
+      "word": "brothers",
+      "meaning": "boys or men with the same parents"
+    },
+    {
+      "word": "old",
+      "meaning": "of a certain age"
+    },
+    {
+      "word": "they",
+      "meaning": "those people"
+    },
+    {
+      "word": "sam",
+      "meaning": "Sam (a name)"
+    },
+    {
+      "word": "thirty",
+      "meaning": "the number 30"
+    },
+    {
+      "word": "leo",
+      "meaning": "Leo (a name)"
+    },
+    {
+      "word": "twenty-eight",
+      "meaning": "the number 28"
+    },
+    {
+      "word": "married",
+      "meaning": "having a husband or wife"
+    },
+    {
+      "word": "daughter",
+      "meaning": "a female child"
+    },
+    {
+      "word": "single",
+      "meaning": "not married"
+    },
+    {
+      "word": "doctor",
+      "meaning": "a person who helps sick people"
+    },
+    {
+      "word": "he",
+      "meaning": "that man or boy"
+    },
+    {
+      "word": "very",
+      "meaning": "really, a lot"
+    },
+    {
+      "word": "free",
+      "meaning": "not busy"
+    },
+    {
+      "word": "on",
+      "meaning": "on (a day)"
+    },
+    {
+      "word": "saturday",
+      "meaning": "the day after Friday"
+    },
+    {
+      "word": "the",
+      "meaning": "the"
+    },
+    {
+      "word": "park",
+      "meaning": "a green public place"
+    },
+    {
+      "word": "six",
+      "meaning": "the number 6"
+    },
+    {
+      "word": "see",
+      "meaning": "to see"
+    }
+  ]
+}

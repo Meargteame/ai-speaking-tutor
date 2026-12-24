@@ -1,0 +1,519 @@
+{
+  "unit": 15,
+  "stories": [
+    {
+      "title": "A Table by the Window",
+      "intro": "Emma calls a restaurant to book a table for tonight.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Waiter",
+          "es": "Good evening. Can I help you?",
+          "en": "The waiter greets Emma and offers help."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes. I'd like to book a table for two.",
+          "en": "Emma wants a table for two people."
+        },
+        {
+          "who": "Waiter",
+          "es": "Is it for tonight?",
+          "en": "He asks if the table is for this evening."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, at seven thirty, please.",
+          "en": "Yes, for 7:30."
+        },
+        {
+          "who": "Waiter",
+          "es": "What's your name?",
+          "en": "He asks for her name."
+        },
+        {
+          "who": "Emma",
+          "es": "Under the name Lopez.",
+          "en": "The booking is for the name Lopez."
+        },
+        {
+          "who": "Waiter",
+          "es": "OK. A table for two at seven thirty.",
+          "en": "He repeats the booking."
+        },
+        {
+          "who": "Emma",
+          "es": "Do you have a table by the window?",
+          "en": "She asks for a table next to the window."
+        },
+        {
+          "who": "Waiter",
+          "es": "Yes, we have a table by the window.",
+          "en": "Yes, there is one by the window."
+        },
+        {
+          "who": "Emma",
+          "es": "Thank you very much.",
+          "en": "She thanks him a lot."
+        },
+        {
+          "who": "Waiter",
+          "es": "Thanks, see you later.",
+          "en": "He thanks her and says goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many people is the table for?",
+          "options": [
+            "Four",
+            "Two",
+            "Six"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time is the table for?",
+          "options": [
+            "At seven thirty",
+            "At six",
+            "At nine"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What name is the table under?",
+          "options": [
+            "Garcia",
+            "Lopez",
+            "Anna"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is Emma's table?",
+          "options": [
+            "By the door",
+            "In the kitchen",
+            "By the window"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "Dinner for Two",
+      "intro": "Emma and Jack have dinner at a restaurant, order and pay.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Waitress",
+          "es": "Good evening. Do you have a reservation?",
+          "en": "She greets them and asks about a booking."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, it's under Lopez.",
+          "en": "Yes, the booking is for the name Lopez."
+        },
+        {
+          "who": "Waitress",
+          "es": "Here's your table by the window.",
+          "en": "She shows them their table next to the window."
+        },
+        {
+          "who": "Jack",
+          "es": "Thank you. Could I see the menu?",
+          "en": "Jack politely asks for the menu."
+        },
+        {
+          "who": "Emma",
+          "es": "What do you recommend?",
+          "en": "Emma asks what is good to eat."
+        },
+        {
+          "who": "Waitress",
+          "es": "The fish is delicious.",
+          "en": "She says the fish is very good."
+        },
+        {
+          "who": "Emma",
+          "es": "Is it spicy?",
+          "en": "Emma asks if it is hot to eat."
+        },
+        {
+          "who": "Waitress",
+          "es": "No, it's not spicy.",
+          "en": "No, it is not hot."
+        },
+        {
+          "who": "Emma",
+          "es": "OK, I'll have the fish.",
+          "en": "Emma orders the fish."
+        },
+        {
+          "who": "Jack",
+          "es": "I'll have the chicken. No onions, please.",
+          "en": "Jack orders chicken without onions."
+        },
+        {
+          "who": "Waitress",
+          "es": "Anything else?",
+          "en": "She asks if they want more."
+        },
+        {
+          "who": "Jack",
+          "es": "Some water, please.",
+          "en": "Jack asks for water."
+        },
+        {
+          "who": "Emma",
+          "es": "It was delicious. The check, please.",
+          "en": "After eating, Emma asks for the bill."
+        },
+        {
+          "who": "Waitress",
+          "es": "Thank you. It's thirty dollars.",
+          "en": "The bill is thirty dollars."
+        },
+        {
+          "who": "Emma",
+          "es": "Here you are. Keep the change.",
+          "en": "Emma pays and leaves the extra money."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is their table?",
+          "options": [
+            "By the window",
+            "Next to the door",
+            "On the balcony"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does the waitress recommend?",
+          "options": [
+            "The chicken",
+            "The fish",
+            "The soup"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What doesn't Jack want with his chicken?",
+          "options": [
+            "Fries",
+            "Bread",
+            "Onions"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much is the check?",
+          "options": [
+            "Ninety dollars",
+            "Thirty dollars",
+            "Three dollars"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Jack",
+      "gender": "m"
+    },
+    {
+      "name": "Waiter",
+      "gender": "m"
+    },
+    {
+      "name": "Waitress",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "good",
+      "meaning": "nice, fine (in greetings)"
+    },
+    {
+      "word": "evening",
+      "meaning": "the late part of the day"
+    },
+    {
+      "word": "can",
+      "meaning": "to be able to (used to offer or ask)"
+    },
+    {
+      "word": "i",
+      "meaning": "me, the speaker"
+    },
+    {
+      "word": "help",
+      "meaning": "to make things easier for someone"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "yes",
+      "meaning": "word to agree"
+    },
+    {
+      "word": "i'd",
+      "meaning": "I would"
+    },
+    {
+      "word": "like",
+      "meaning": "to want (in I'd like)"
+    },
+    {
+      "word": "to",
+      "meaning": "word before a verb"
+    },
+    {
+      "word": "book",
+      "meaning": "to reserve"
+    },
+    {
+      "word": "a",
+      "meaning": "one"
+    },
+    {
+      "word": "table",
+      "meaning": "a place to sit and eat in a restaurant"
+    },
+    {
+      "word": "for",
+      "meaning": "meant for"
+    },
+    {
+      "word": "two",
+      "meaning": "the number 2"
+    },
+    {
+      "word": "is",
+      "meaning": "form of be"
+    },
+    {
+      "word": "it",
+      "meaning": "that thing"
+    },
+    {
+      "word": "tonight",
+      "meaning": "this evening"
+    },
+    {
+      "word": "at",
+      "meaning": "used with a time"
+    },
+    {
+      "word": "seven",
+      "meaning": "the number 7"
+    },
+    {
+      "word": "thirty",
+      "meaning": "the number 30"
+    },
+    {
+      "word": "please",
+      "meaning": "polite word when asking"
+    },
+    {
+      "word": "what's",
+      "meaning": "what is"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "name",
+      "meaning": "what a person is called"
+    },
+    {
+      "word": "under",
+      "meaning": "in the name of (a booking)"
+    },
+    {
+      "word": "the",
+      "meaning": "word before a known thing"
+    },
+    {
+      "word": "lopez",
+      "meaning": "Lopez (a name)"
+    },
+    {
+      "word": "ok",
+      "meaning": "all right"
+    },
+    {
+      "word": "do",
+      "meaning": "helper verb for questions"
+    },
+    {
+      "word": "have",
+      "meaning": "to own, to get (food or drink)"
+    },
+    {
+      "word": "by",
+      "meaning": "next to"
+    },
+    {
+      "word": "window",
+      "meaning": "glass opening in a wall"
+    },
+    {
+      "word": "we",
+      "meaning": "the speaker and others"
+    },
+    {
+      "word": "thank",
+      "meaning": "to say thanks"
+    },
+    {
+      "word": "very",
+      "meaning": "a lot"
+    },
+    {
+      "word": "much",
+      "meaning": "a lot"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "see",
+      "meaning": "to look at, to meet"
+    },
+    {
+      "word": "later",
+      "meaning": "after now"
+    },
+    {
+      "word": "reservation",
+      "meaning": "a booking"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "here's",
+      "meaning": "here is"
+    },
+    {
+      "word": "could",
+      "meaning": "polite form of can"
+    },
+    {
+      "word": "menu",
+      "meaning": "list of food in a restaurant"
+    },
+    {
+      "word": "what",
+      "meaning": "question word for things"
+    },
+    {
+      "word": "recommend",
+      "meaning": "to say something is good to choose"
+    },
+    {
+      "word": "fish",
+      "meaning": "animal from water, as food"
+    },
+    {
+      "word": "delicious",
+      "meaning": "very good to eat"
+    },
+    {
+      "word": "spicy",
+      "meaning": "hot in the mouth, with strong spices"
+    },
+    {
+      "word": "no",
+      "meaning": "word to say not"
+    },
+    {
+      "word": "not",
+      "meaning": "makes a sentence negative"
+    },
+    {
+      "word": "i'll",
+      "meaning": "I will"
+    },
+    {
+      "word": "chicken",
+      "meaning": "a bird, as food"
+    },
+    {
+      "word": "onions",
+      "meaning": "strong-tasting vegetables"
+    },
+    {
+      "word": "anything",
+      "meaning": "some thing, any thing"
+    },
+    {
+      "word": "else",
+      "meaning": "more, other"
+    },
+    {
+      "word": "some",
+      "meaning": "a little, an amount of"
+    },
+    {
+      "word": "water",
+      "meaning": "the drink from the tap"
+    },
+    {
+      "word": "was",
+      "meaning": "past form of is"
+    },
+    {
+      "word": "check",
+      "meaning": "the bill in a restaurant"
+    },
+    {
+      "word": "dollars",
+      "meaning": "US money"
+    },
+    {
+      "word": "here",
+      "meaning": "in this place"
+    },
+    {
+      "word": "are",
+      "meaning": "form of be"
+    },
+    {
+      "word": "keep",
+      "meaning": "to not give back"
+    },
+    {
+      "word": "change",
+      "meaning": "money given back after paying"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "jack",
+      "meaning": "Jack (a name)"
+    }
+  ]
+}

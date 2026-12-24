@@ -1,0 +1,467 @@
+{
+  "unit": 2,
+  "stories": [
+    {
+      "title": "A Coffee and a Cookie",
+      "intro": "Emma goes into a small café in the morning and orders from Sam.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Sam",
+          "es": "Good morning! How are you?",
+          "en": "A friendly morning greeting from the café worker."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm fine, thanks. And you?",
+          "en": "She is well and asks how he is."
+        },
+        {
+          "who": "Sam",
+          "es": "Not bad, thanks.",
+          "en": "He is okay."
+        },
+        {
+          "who": "Emma",
+          "es": "I'd like a coffee, please.",
+          "en": "She politely orders a coffee."
+        },
+        {
+          "who": "Sam",
+          "es": "Large or small?",
+          "en": "He asks what size she wants."
+        },
+        {
+          "who": "Emma",
+          "es": "Small, please. Can I have a cookie?",
+          "en": "She wants a small coffee and also a cookie."
+        },
+        {
+          "who": "Sam",
+          "es": "Here you are.",
+          "en": "He gives her the coffee and the cookie."
+        },
+        {
+          "who": "Emma",
+          "es": "That's all, thanks. How much is it?",
+          "en": "She wants nothing more and asks the price."
+        },
+        {
+          "who": "Sam",
+          "es": "It's four dollars.",
+          "en": "The price is four dollars."
+        },
+        {
+          "who": "Emma",
+          "es": "Can I pay by card?",
+          "en": "She asks to pay with a card."
+        },
+        {
+          "who": "Sam",
+          "es": "That's fine. Have a nice day!",
+          "en": "Yes, a card is okay, and he says goodbye kindly."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What drink does Emma order?",
+          "options": [
+            "A coffee",
+            "A tea",
+            "An orange juice"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What size is Emma's coffee?",
+          "options": [
+            "Large",
+            "Small",
+            "Two coffees"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is it?",
+          "options": [
+            "Two dollars",
+            "Ten dollars",
+            "Four dollars"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Emma pay?",
+          "options": [
+            "In cash",
+            "By card",
+            "With a cookie"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Tea, a Sandwich and the Receipt",
+      "intro": "Emma and her friend Anna order food and drinks from Sam at a café.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sam",
+          "es": "Hi, how are you?",
+          "en": "A friendly greeting from the café worker."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm good, thanks.",
+          "en": "She is well."
+        },
+        {
+          "who": "Anna",
+          "es": "I'm tired. Can I have a tea?",
+          "en": "She is tired and orders a tea."
+        },
+        {
+          "who": "Sam",
+          "es": "Large or small?",
+          "en": "He asks what size she wants."
+        },
+        {
+          "who": "Anna",
+          "es": "Large, please.",
+          "en": "She wants a large tea."
+        },
+        {
+          "who": "Emma",
+          "es": "I'd like a sandwich. What do you have?",
+          "en": "She wants a sandwich and asks what kinds there are."
+        },
+        {
+          "who": "Sam",
+          "es": "An egg sandwich or a cheese sandwich.",
+          "en": "He tells her the two kinds of sandwich."
+        },
+        {
+          "who": "Emma",
+          "es": "An egg sandwich, please.",
+          "en": "She chooses the egg sandwich."
+        },
+        {
+          "who": "Anna",
+          "es": "How much are the cookies?",
+          "en": "She asks the price of the cookies."
+        },
+        {
+          "who": "Sam",
+          "es": "They're two dollars.",
+          "en": "The cookies cost two dollars."
+        },
+        {
+          "who": "Anna",
+          "es": "Can I have a cookie, please?",
+          "en": "She orders a cookie."
+        },
+        {
+          "who": "Emma",
+          "es": "That's all, thanks. Can I pay in cash?",
+          "en": "They want nothing more, and she asks to pay with money."
+        },
+        {
+          "who": "Sam",
+          "es": "That's fine.",
+          "en": "Yes, cash is okay."
+        },
+        {
+          "who": "Emma",
+          "es": "Here you are. Can I have the receipt?",
+          "en": "She gives him the money and asks for the receipt."
+        },
+        {
+          "who": "Sam",
+          "es": "Here you are. Have a nice day!",
+          "en": "He gives her the receipt and says goodbye kindly."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How is Anna?",
+          "options": [
+            "Fine",
+            "Tired",
+            "Not bad"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Anna drink?",
+          "options": [
+            "A large tea",
+            "A small coffee",
+            "A glass of water"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much are the cookies?",
+          "options": [
+            "Four dollars",
+            "Ten dollars",
+            "Two dollars"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Emma ask for at the end?",
+          "options": [
+            "A coffee",
+            "The receipt",
+            "An orange juice"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Sam",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "sam",
+      "meaning": "Sam (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "good",
+      "meaning": "good, well"
+    },
+    {
+      "word": "morning",
+      "meaning": "morning, the early part of the day"
+    },
+    {
+      "word": "how",
+      "meaning": "how, in what way"
+    },
+    {
+      "word": "are",
+      "meaning": "are (from be)"
+    },
+    {
+      "word": "you",
+      "meaning": "you"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am (from be)"
+    },
+    {
+      "word": "fine",
+      "meaning": "well, okay"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "and",
+      "meaning": "and"
+    },
+    {
+      "word": "not",
+      "meaning": "not"
+    },
+    {
+      "word": "bad",
+      "meaning": "bad"
+    },
+    {
+      "word": "i'd",
+      "meaning": "I would (I'd like = I want, politely)"
+    },
+    {
+      "word": "like",
+      "meaning": "want (in I'd like)"
+    },
+    {
+      "word": "a",
+      "meaning": "a, one"
+    },
+    {
+      "word": "an",
+      "meaning": "a, one (before a vowel sound)"
+    },
+    {
+      "word": "coffee",
+      "meaning": "coffee"
+    },
+    {
+      "word": "please",
+      "meaning": "please, a polite word"
+    },
+    {
+      "word": "large",
+      "meaning": "big"
+    },
+    {
+      "word": "or",
+      "meaning": "or"
+    },
+    {
+      "word": "small",
+      "meaning": "small, little"
+    },
+    {
+      "word": "can",
+      "meaning": "can, be able to (Can I = may I)"
+    },
+    {
+      "word": "i",
+      "meaning": "I"
+    },
+    {
+      "word": "have",
+      "meaning": "have, get (Can I have = please give me)"
+    },
+    {
+      "word": "cookie",
+      "meaning": "a small sweet baked snack"
+    },
+    {
+      "word": "cookies",
+      "meaning": "more than one cookie"
+    },
+    {
+      "word": "here",
+      "meaning": "here (Here you are = this is for you)"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is (from be)"
+    },
+    {
+      "word": "all",
+      "meaning": "all, everything"
+    },
+    {
+      "word": "much",
+      "meaning": "much (How much = what price)"
+    },
+    {
+      "word": "is",
+      "meaning": "is (from be)"
+    },
+    {
+      "word": "it",
+      "meaning": "it"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is (from be)"
+    },
+    {
+      "word": "four",
+      "meaning": "four, the number 4"
+    },
+    {
+      "word": "two",
+      "meaning": "two, the number 2"
+    },
+    {
+      "word": "dollars",
+      "meaning": "dollars, money of the United States"
+    },
+    {
+      "word": "pay",
+      "meaning": "pay, give money for something"
+    },
+    {
+      "word": "by",
+      "meaning": "by, with (pay by card)"
+    },
+    {
+      "word": "card",
+      "meaning": "a bank card"
+    },
+    {
+      "word": "in",
+      "meaning": "in (pay in cash)"
+    },
+    {
+      "word": "cash",
+      "meaning": "money in notes and coins"
+    },
+    {
+      "word": "nice",
+      "meaning": "nice, good"
+    },
+    {
+      "word": "day",
+      "meaning": "day"
+    },
+    {
+      "word": "hi",
+      "meaning": "hello"
+    },
+    {
+      "word": "tired",
+      "meaning": "tired, needing rest"
+    },
+    {
+      "word": "tea",
+      "meaning": "tea, a hot drink"
+    },
+    {
+      "word": "what",
+      "meaning": "what"
+    },
+    {
+      "word": "do",
+      "meaning": "do (helps make a question)"
+    },
+    {
+      "word": "sandwich",
+      "meaning": "bread with food inside"
+    },
+    {
+      "word": "egg",
+      "meaning": "egg"
+    },
+    {
+      "word": "cheese",
+      "meaning": "cheese"
+    },
+    {
+      "word": "the",
+      "meaning": "the"
+    },
+    {
+      "word": "they're",
+      "meaning": "they are (from be)"
+    },
+    {
+      "word": "receipt",
+      "meaning": "the paper that shows what you paid"
+    }
+  ]
+}

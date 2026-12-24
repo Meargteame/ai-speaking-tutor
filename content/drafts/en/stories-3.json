@@ -1,0 +1,518 @@
+{
+  "unit": 3,
+  "stories": [
+    {
+      "title": "Where's the Pharmacy?",
+      "intro": "Emma is in a new town and needs to find a pharmacy, so she asks a man on the street.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Excuse me. Is there a pharmacy near here?",
+          "en": "Sorry to bother you. Is there a drugstore close by?"
+        },
+        {
+          "who": "Sam",
+          "es": "There's a pharmacy on Main Street.",
+          "en": "You can find a pharmacy on Main Street."
+        },
+        {
+          "who": "Emma",
+          "es": "How do I get to Main Street?",
+          "en": "How can I go to Main Street?"
+        },
+        {
+          "who": "Sam",
+          "es": "Go straight ahead and turn left at the bank.",
+          "en": "Walk forward, then go left when you see the bank."
+        },
+        {
+          "who": "Emma",
+          "es": "Turn left at the bank?",
+          "en": "I go left at the bank, right?"
+        },
+        {
+          "who": "Sam",
+          "es": "That's right. The pharmacy is on the right.",
+          "en": "Yes, correct. The pharmacy is on your right side."
+        },
+        {
+          "who": "Emma",
+          "es": "Is it far?",
+          "en": "Is it a long way?"
+        },
+        {
+          "who": "Sam",
+          "es": "It's not far. It's five minutes on foot.",
+          "en": "It's close. You can walk there in five minutes."
+        },
+        {
+          "who": "Emma",
+          "es": "Thank you very much.",
+          "en": "Thanks a lot."
+        },
+        {
+          "who": "Sam",
+          "es": "Have a nice day.",
+          "en": "I hope your day goes well."
+        },
+        {
+          "who": "Emma",
+          "es": "Thanks, you too.",
+          "en": "Thank you, I hope yours is good too."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Emma looking for?",
+          "options": [
+            "A pharmacy",
+            "A hotel",
+            "A bank"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Emma turn left?",
+          "options": [
+            "At the station",
+            "At the bank",
+            "At the museum"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the pharmacy on Main Street?",
+          "options": [
+            "On the left",
+            "Straight ahead at the station",
+            "On the right"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How far is the pharmacy?",
+          "options": [
+            "Twenty minutes by bus",
+            "Five minutes on foot",
+            "One hour on foot"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "The Bus to the Museum",
+      "intro": "Emma wants to visit the museum, so she looks for the right bus and buys a ticket.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Excuse me, where's the bus stop?",
+          "en": "Sorry, where can I find the bus stop?"
+        },
+        {
+          "who": "Anna",
+          "es": "It's near here. Go straight ahead.",
+          "en": "It's close. Just walk forward."
+        },
+        {
+          "who": "Emma",
+          "es": "Which bus goes to the museum?",
+          "en": "What bus can take me to the museum?"
+        },
+        {
+          "who": "Anna",
+          "es": "Bus four goes to the museum.",
+          "en": "Take bus number four to the museum."
+        },
+        {
+          "who": "Emma",
+          "es": "Thank you very much.",
+          "en": "Thanks a lot."
+        },
+        {
+          "who": "Emma",
+          "es": "Hello. Does this bus stop at the museum?",
+          "en": "Hi. Will this bus go to the museum?"
+        },
+        {
+          "who": "Sam",
+          "es": "It does. One ticket?",
+          "en": "Yes, it does. Do you want one ticket?"
+        },
+        {
+          "who": "Emma",
+          "es": "One ticket to the museum, please. How much is it?",
+          "en": "I'd like one ticket to the museum. What's the price?"
+        },
+        {
+          "who": "Sam",
+          "es": "It's two dollars.",
+          "en": "The price is two dollars."
+        },
+        {
+          "who": "Emma",
+          "es": "Can I pay by card?",
+          "en": "Is it okay to pay with a card?"
+        },
+        {
+          "who": "Sam",
+          "es": "Not on the bus. Cash, please.",
+          "en": "You can't use a card here. Please pay with money."
+        },
+        {
+          "who": "Emma",
+          "es": "That's fine. Here you are. Is it far?",
+          "en": "Okay. Take this. Is it a long way?"
+        },
+        {
+          "who": "Sam",
+          "es": "It's not far. The museum is the next stop.",
+          "en": "It's close. You get off at the next stop."
+        },
+        {
+          "who": "Emma",
+          "es": "Thank you.",
+          "en": "Thanks."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which bus goes to the museum?",
+          "options": [
+            "Bus two",
+            "Bus five",
+            "Bus four"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much is the ticket?",
+          "options": [
+            "Two dollars",
+            "Four dollars",
+            "Five dollars"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Emma pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "She doesn't pay"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the museum?",
+          "options": [
+            "At the airport",
+            "Very far from the bus stop",
+            "At the next stop"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Sam",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "sam",
+      "meaning": "Sam (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "excuse",
+      "meaning": "pardon (in excuse me, to get attention politely)"
+    },
+    {
+      "word": "me",
+      "meaning": "me (the speaker)"
+    },
+    {
+      "word": "is",
+      "meaning": "is (from be)"
+    },
+    {
+      "word": "there",
+      "meaning": "there (in is there, to ask if something exists)"
+    },
+    {
+      "word": "there's",
+      "meaning": "there is"
+    },
+    {
+      "word": "a",
+      "meaning": "a, one"
+    },
+    {
+      "word": "pharmacy",
+      "meaning": "a shop that sells medicine"
+    },
+    {
+      "word": "near",
+      "meaning": "close to"
+    },
+    {
+      "word": "here",
+      "meaning": "in this place"
+    },
+    {
+      "word": "on",
+      "meaning": "on, at (a street, a side)"
+    },
+    {
+      "word": "main",
+      "meaning": "main, most important (Main Street)"
+    },
+    {
+      "word": "street",
+      "meaning": "a road in a town"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way"
+    },
+    {
+      "word": "do",
+      "meaning": "helping verb for questions"
+    },
+    {
+      "word": "i",
+      "meaning": "I (the speaker)"
+    },
+    {
+      "word": "get",
+      "meaning": "get to, arrive at"
+    },
+    {
+      "word": "to",
+      "meaning": "to, toward"
+    },
+    {
+      "word": "go",
+      "meaning": "go, walk"
+    },
+    {
+      "word": "straight",
+      "meaning": "in a straight line"
+    },
+    {
+      "word": "ahead",
+      "meaning": "forward, in front"
+    },
+    {
+      "word": "and",
+      "meaning": "and"
+    },
+    {
+      "word": "turn",
+      "meaning": "change direction"
+    },
+    {
+      "word": "left",
+      "meaning": "the left side"
+    },
+    {
+      "word": "right",
+      "meaning": "the right side; also correct (that's right)"
+    },
+    {
+      "word": "at",
+      "meaning": "at (a place)"
+    },
+    {
+      "word": "the",
+      "meaning": "the"
+    },
+    {
+      "word": "bank",
+      "meaning": "a place for money"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "it",
+      "meaning": "it"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "far",
+      "meaning": "a long way away"
+    },
+    {
+      "word": "not",
+      "meaning": "not"
+    },
+    {
+      "word": "five",
+      "meaning": "the number 5"
+    },
+    {
+      "word": "minutes",
+      "meaning": "minutes (units of time)"
+    },
+    {
+      "word": "foot",
+      "meaning": "foot (on foot means walking)"
+    },
+    {
+      "word": "thank",
+      "meaning": "thank (in thank you)"
+    },
+    {
+      "word": "you",
+      "meaning": "you"
+    },
+    {
+      "word": "very",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "much",
+      "meaning": "much (very much, how much)"
+    },
+    {
+      "word": "have",
+      "meaning": "have (from have; have a nice day is a wish)"
+    },
+    {
+      "word": "nice",
+      "meaning": "nice, good"
+    },
+    {
+      "word": "day",
+      "meaning": "day"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "too",
+      "meaning": "also"
+    },
+    {
+      "word": "where's",
+      "meaning": "where is"
+    },
+    {
+      "word": "bus",
+      "meaning": "a big vehicle for many people"
+    },
+    {
+      "word": "stop",
+      "meaning": "a place where a bus stops; also to stop (verb)"
+    },
+    {
+      "word": "which",
+      "meaning": "what one"
+    },
+    {
+      "word": "goes",
+      "meaning": "goes (from go)"
+    },
+    {
+      "word": "museum",
+      "meaning": "a building with art or history to see"
+    },
+    {
+      "word": "four",
+      "meaning": "the number 4"
+    },
+    {
+      "word": "hello",
+      "meaning": "hi, a greeting"
+    },
+    {
+      "word": "does",
+      "meaning": "does (from do; helping verb)"
+    },
+    {
+      "word": "this",
+      "meaning": "this"
+    },
+    {
+      "word": "one",
+      "meaning": "the number 1"
+    },
+    {
+      "word": "ticket",
+      "meaning": "a paper you pay for to travel"
+    },
+    {
+      "word": "please",
+      "meaning": "a polite word when asking"
+    },
+    {
+      "word": "two",
+      "meaning": "the number 2"
+    },
+    {
+      "word": "dollars",
+      "meaning": "dollars (US money)"
+    },
+    {
+      "word": "can",
+      "meaning": "can, be able to"
+    },
+    {
+      "word": "pay",
+      "meaning": "give money for something"
+    },
+    {
+      "word": "by",
+      "meaning": "by, with (by card)"
+    },
+    {
+      "word": "card",
+      "meaning": "a bank card"
+    },
+    {
+      "word": "cash",
+      "meaning": "paper money and coins"
+    },
+    {
+      "word": "fine",
+      "meaning": "okay"
+    },
+    {
+      "word": "are",
+      "meaning": "are (from be)"
+    },
+    {
+      "word": "next",
+      "meaning": "the one after this"
+    }
+  ]
+}

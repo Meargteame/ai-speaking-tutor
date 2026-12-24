@@ -1,0 +1,558 @@
+{
+  "unit": 22,
+  "stories": [
+    {
+      "title": "An Appointment on Thursday",
+      "intro": "Emma calls a doctor's office to make an appointment.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Receptionist",
+          "es": "Good morning. Can I help you?",
+          "en": "A polite greeting on the phone, offering help."
+        },
+        {
+          "who": "Emma",
+          "es": "Hello, this is Emma. I'd like to make an appointment.",
+          "en": "Emma says who she is and asks for an appointment."
+        },
+        {
+          "who": "Receptionist",
+          "es": "Are you free on Tuesday?",
+          "en": "She asks if Tuesday is possible."
+        },
+        {
+          "who": "Emma",
+          "es": "Sorry, I'm busy on Tuesday. How about Thursday?",
+          "en": "Emma can't come on Tuesday and suggests Thursday."
+        },
+        {
+          "who": "Receptionist",
+          "es": "Yes. Is three o'clock OK?",
+          "en": "She offers a time on Thursday."
+        },
+        {
+          "who": "Emma",
+          "es": "Sorry, I'm free after five.",
+          "en": "Emma can only come later, after five."
+        },
+        {
+          "who": "Receptionist",
+          "es": "Is five thirty OK?",
+          "en": "She offers half past five."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, five thirty is fine.",
+          "en": "Emma accepts the time."
+        },
+        {
+          "who": "Receptionist",
+          "es": "What's your phone number?",
+          "en": "She asks for Emma's number."
+        },
+        {
+          "who": "Emma",
+          "es": "My number is five five five, one two three.",
+          "en": "Emma gives her phone number."
+        },
+        {
+          "who": "Receptionist",
+          "es": "Thank you, see you on Thursday.",
+          "en": "She thanks Emma and confirms the day."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does Emma call?",
+          "options": [
+            "To make an appointment",
+            "To cancel an appointment",
+            "To send a present"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which day is the appointment?",
+          "options": [
+            "Tuesday",
+            "Thursday",
+            "Monday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time is the appointment?",
+          "options": [
+            "Three o'clock",
+            "Ten o'clock",
+            "Five thirty"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why can't Emma go on Tuesday?",
+          "options": [
+            "She's busy",
+            "She's sick",
+            "She's in Spain"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Presents for Spain",
+      "intro": "Emma is at the post office with presents for her sister.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Clerk",
+          "es": "Good morning. Can I help you?",
+          "en": "A polite greeting, offering help."
+        },
+        {
+          "who": "Emma",
+          "es": "Hi. I'd like to send this to Spain.",
+          "en": "Emma wants to mail something to Spain."
+        },
+        {
+          "who": "Clerk",
+          "es": "Sure. What's this?",
+          "en": "He agrees and asks what it is."
+        },
+        {
+          "who": "Emma",
+          "es": "They're presents for my sister.",
+          "en": "Emma says they're gifts for her sister."
+        },
+        {
+          "who": "Clerk",
+          "es": "OK. It's ten dollars.",
+          "en": "He tells her the price."
+        },
+        {
+          "who": "Emma",
+          "es": "How long will it take?",
+          "en": "Emma asks how many days it needs."
+        },
+        {
+          "who": "Clerk",
+          "es": "About five days.",
+          "en": "It needs around five days."
+        },
+        {
+          "who": "Emma",
+          "es": "Oh no! Her birthday is on Friday.",
+          "en": "Emma is worried, the birthday is soon."
+        },
+        {
+          "who": "Clerk",
+          "es": "This one is two days, but it's thirty dollars.",
+          "en": "He offers a faster option that costs more."
+        },
+        {
+          "who": "Emma",
+          "es": "That's expensive, but I'll take it.",
+          "en": "Emma thinks it costs a lot but chooses it."
+        },
+        {
+          "who": "Clerk",
+          "es": "Anything else?",
+          "en": "He asks if she needs something more."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, can I have some stamps, please?",
+          "en": "Emma asks for stamps."
+        },
+        {
+          "who": "Emma",
+          "es": "Can I pay by card?",
+          "en": "Emma asks if she can pay with a card."
+        },
+        {
+          "who": "Clerk",
+          "es": "Yes, that's fine. Here's your receipt.",
+          "en": "He says yes and gives her the receipt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Emma sending the presents?",
+          "options": [
+            "Spain",
+            "France",
+            "Mexico"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who are the presents for?",
+          "options": [
+            "Her mother",
+            "Her sister",
+            "Her friend Tom"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Emma choose the thirty-dollar one?",
+          "options": [
+            "It's cheap",
+            "The clerk is friendly",
+            "Her sister's birthday is on Friday"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What else does Emma buy?",
+          "options": [
+            "A bag",
+            "Some stamps",
+            "A cookie"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Receptionist",
+      "gender": "f"
+    },
+    {
+      "name": "Clerk",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "good",
+      "meaning": "nice, used in greetings"
+    },
+    {
+      "word": "morning",
+      "meaning": "the early part of the day"
+    },
+    {
+      "word": "can",
+      "meaning": "be able to, used to ask for things"
+    },
+    {
+      "word": "i",
+      "meaning": "me, the speaker"
+    },
+    {
+      "word": "help",
+      "meaning": "to make things easier for someone"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "hello",
+      "meaning": "a greeting"
+    },
+    {
+      "word": "hi",
+      "meaning": "an informal greeting"
+    },
+    {
+      "word": "this",
+      "meaning": "the thing here, or the person speaking on the phone"
+    },
+    {
+      "word": "is",
+      "meaning": "form of to be (he, she, it)"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "i'd",
+      "meaning": "I would"
+    },
+    {
+      "word": "like",
+      "meaning": "to want, in I'd like"
+    },
+    {
+      "word": "to",
+      "meaning": "used before a verb, or toward a place"
+    },
+    {
+      "word": "make",
+      "meaning": "to arrange, to create"
+    },
+    {
+      "word": "an",
+      "meaning": "a, before a vowel sound"
+    },
+    {
+      "word": "a",
+      "meaning": "one, any"
+    },
+    {
+      "word": "appointment",
+      "meaning": "a fixed time to see someone"
+    },
+    {
+      "word": "are",
+      "meaning": "form of to be (you, we, they)"
+    },
+    {
+      "word": "free",
+      "meaning": "not busy"
+    },
+    {
+      "word": "on",
+      "meaning": "used before days"
+    },
+    {
+      "word": "tuesday",
+      "meaning": "the day after Monday"
+    },
+    {
+      "word": "thursday",
+      "meaning": "the day after Wednesday"
+    },
+    {
+      "word": "friday",
+      "meaning": "the day after Thursday"
+    },
+    {
+      "word": "sorry",
+      "meaning": "used to say no politely"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am"
+    },
+    {
+      "word": "busy",
+      "meaning": "with a lot to do, not free"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way, how much"
+    },
+    {
+      "word": "about",
+      "meaning": "around, more or less; in how about, a suggestion"
+    },
+    {
+      "word": "yes",
+      "meaning": "a positive answer"
+    },
+    {
+      "word": "no",
+      "meaning": "a negative word; oh no shows worry"
+    },
+    {
+      "word": "three",
+      "meaning": "the number 3"
+    },
+    {
+      "word": "five",
+      "meaning": "the number 5"
+    },
+    {
+      "word": "ten",
+      "meaning": "the number 10"
+    },
+    {
+      "word": "thirty",
+      "meaning": "the number 30; five thirty is half past five"
+    },
+    {
+      "word": "one",
+      "meaning": "the number 1; this one means this option"
+    },
+    {
+      "word": "two",
+      "meaning": "the number 2"
+    },
+    {
+      "word": "o'clock",
+      "meaning": "used to say the exact hour"
+    },
+    {
+      "word": "ok",
+      "meaning": "all right, acceptable"
+    },
+    {
+      "word": "after",
+      "meaning": "later than"
+    },
+    {
+      "word": "fine",
+      "meaning": "all right, good"
+    },
+    {
+      "word": "what's",
+      "meaning": "what is"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "her",
+      "meaning": "belonging to her"
+    },
+    {
+      "word": "phone",
+      "meaning": "telephone"
+    },
+    {
+      "word": "number",
+      "meaning": "a phone number"
+    },
+    {
+      "word": "thank",
+      "meaning": "to say thanks, in thank you"
+    },
+    {
+      "word": "see",
+      "meaning": "to meet, in see you"
+    },
+    {
+      "word": "send",
+      "meaning": "to mail something to a place"
+    },
+    {
+      "word": "spain",
+      "meaning": "a country in Europe"
+    },
+    {
+      "word": "sure",
+      "meaning": "yes, of course"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "it",
+      "meaning": "the thing"
+    },
+    {
+      "word": "they're",
+      "meaning": "they are"
+    },
+    {
+      "word": "presents",
+      "meaning": "gifts"
+    },
+    {
+      "word": "for",
+      "meaning": "given to"
+    },
+    {
+      "word": "sister",
+      "meaning": "a girl with the same parents as you"
+    },
+    {
+      "word": "dollars",
+      "meaning": "US money"
+    },
+    {
+      "word": "long",
+      "meaning": "in how long, how much time"
+    },
+    {
+      "word": "will",
+      "meaning": "used to talk about the future"
+    },
+    {
+      "word": "take",
+      "meaning": "to need time; also to choose and buy, in I'll take it"
+    },
+    {
+      "word": "days",
+      "meaning": "more than one day"
+    },
+    {
+      "word": "oh",
+      "meaning": "a sound showing surprise"
+    },
+    {
+      "word": "birthday",
+      "meaning": "the day someone was born, each year"
+    },
+    {
+      "word": "but",
+      "meaning": "used to show a contrast"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "expensive",
+      "meaning": "costing a lot of money"
+    },
+    {
+      "word": "i'll",
+      "meaning": "I will"
+    },
+    {
+      "word": "anything",
+      "meaning": "any thing"
+    },
+    {
+      "word": "else",
+      "meaning": "more, other"
+    },
+    {
+      "word": "have",
+      "meaning": "to get, in can I have"
+    },
+    {
+      "word": "some",
+      "meaning": "a few, an amount of"
+    },
+    {
+      "word": "stamps",
+      "meaning": "small paper labels to pay for mail"
+    },
+    {
+      "word": "please",
+      "meaning": "a polite word when asking"
+    },
+    {
+      "word": "pay",
+      "meaning": "to give money for something"
+    },
+    {
+      "word": "by",
+      "meaning": "using, in by card"
+    },
+    {
+      "word": "card",
+      "meaning": "a bank card"
+    },
+    {
+      "word": "here's",
+      "meaning": "here is, when giving something"
+    },
+    {
+      "word": "receipt",
+      "meaning": "a paper that shows what you paid"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+{
+  "unit": 14,
+  "stories": [
+    {
+      "title": "A Black Jacket",
+      "intro": "Emma goes into a clothes shop because she needs a new jacket.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Shop assistant",
+          "es": "Good morning! Can I help you?",
+          "en": "The assistant greets Emma and offers help."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, please. I need a jacket.",
+          "en": "Emma says she wants to buy a jacket."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "What size are you?",
+          "en": "The assistant asks for Emma's size."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm a medium. Do you have this in black?",
+          "en": "Emma gives her size and asks for the color black."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Yes, here you are.",
+          "en": "The assistant gives her a black jacket."
+        },
+        {
+          "who": "Emma",
+          "es": "Can I try it on?",
+          "en": "Emma asks to put the jacket on to check it."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Sure. The fitting rooms are over there.",
+          "en": "The assistant says yes and shows where to change."
+        },
+        {
+          "who": "Emma",
+          "es": "It fits well. How much is it?",
+          "en": "The jacket is a good size. Emma asks the price."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "It's ninety dollars.",
+          "en": "The price is ninety dollars."
+        },
+        {
+          "who": "Emma",
+          "es": "That's fine. I'll take it.",
+          "en": "Emma is happy with the price and buys it."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Emma need?",
+          "options": [
+            "A jacket",
+            "Jeans",
+            "Shoes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What size is Emma?",
+          "options": [
+            "Small",
+            "Medium",
+            "Large"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What color does Emma ask for?",
+          "options": [
+            "Blue",
+            "Red",
+            "Black"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much is the jacket?",
+          "options": [
+            "Ninety dollars",
+            "Fifty dollars",
+            "Four dollars"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "The Right Jeans",
+      "intro": "Emma and her friend Tom are in a shop looking for jeans.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Shop assistant",
+          "es": "Hi, can I help you?",
+          "en": "The assistant greets them and offers help."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, please. I'm looking for jeans.",
+          "en": "Emma says she wants jeans."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "What size are you?",
+          "en": "The assistant asks for her size."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm a medium.",
+          "en": "Emma's size is medium."
+        },
+        {
+          "who": "Tom",
+          "es": "Emma, these jeans are nice.",
+          "en": "Tom shows Emma some jeans he likes."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes! Can I try these on?",
+          "en": "Emma agrees and asks to try them."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Sure. The fitting rooms are over there.",
+          "en": "The assistant shows where to change."
+        },
+        {
+          "who": "Emma",
+          "es": "They're too small. Do you have a bigger size?",
+          "en": "The jeans are small, so Emma asks for a bigger size."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Yes, here you are.",
+          "en": "The assistant gives her a bigger size."
+        },
+        {
+          "who": "Emma",
+          "es": "They fit well. How much are they?",
+          "en": "The new jeans are good. Emma asks the price."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "They're ninety dollars.",
+          "en": "The price is ninety dollars."
+        },
+        {
+          "who": "Tom",
+          "es": "That's expensive.",
+          "en": "Tom thinks the price is high."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "The black jeans are cheaper. They're fifty dollars.",
+          "en": "The assistant offers black jeans for less money."
+        },
+        {
+          "who": "Emma",
+          "es": "Sounds good! I like black. Can I pay by card?",
+          "en": "Emma chooses the black jeans and asks to pay by card."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Sure. Here's your receipt.",
+          "en": "The assistant says yes and gives her the receipt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Emma looking for?",
+          "options": [
+            "A jacket",
+            "Jeans",
+            "A bag"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the problem with the first jeans?",
+          "options": [
+            "They are too big",
+            "They are too small",
+            "They are too long"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Tom say about ninety dollars?",
+          "options": [
+            "That's cheap",
+            "That's fine",
+            "That's expensive"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Emma want to pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "She doesn't pay"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Shop assistant",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "good",
+      "meaning": "nice, fine (in greetings)"
+    },
+    {
+      "word": "morning",
+      "meaning": "the early part of the day"
+    },
+    {
+      "word": "can",
+      "meaning": "be able to; used to ask for something"
+    },
+    {
+      "word": "i",
+      "meaning": "me, the person speaking"
+    },
+    {
+      "word": "help",
+      "meaning": "to make things easier for someone"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "yes",
+      "meaning": "word to agree"
+    },
+    {
+      "word": "please",
+      "meaning": "polite word when you ask"
+    },
+    {
+      "word": "need",
+      "meaning": "must have"
+    },
+    {
+      "word": "a",
+      "meaning": "one (before a word)"
+    },
+    {
+      "word": "jacket",
+      "meaning": "short coat"
+    },
+    {
+      "word": "what",
+      "meaning": "question word for a thing"
+    },
+    {
+      "word": "size",
+      "meaning": "how big clothes are"
+    },
+    {
+      "word": "are",
+      "meaning": "form of be (you are, they are)"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am"
+    },
+    {
+      "word": "medium",
+      "meaning": "middle size, not small or large"
+    },
+    {
+      "word": "do",
+      "meaning": "helper verb for questions"
+    },
+    {
+      "word": "have",
+      "meaning": "to own, to sell in a shop"
+    },
+    {
+      "word": "this",
+      "meaning": "the thing here"
+    },
+    {
+      "word": "in",
+      "meaning": "here, with a color: in black"
+    },
+    {
+      "word": "black",
+      "meaning": "the darkest color"
+    },
+    {
+      "word": "here",
+      "meaning": "in this place"
+    },
+    {
+      "word": "try",
+      "meaning": "to test; try on = put on clothes to check"
+    },
+    {
+      "word": "it",
+      "meaning": "the thing we talk about"
+    },
+    {
+      "word": "on",
+      "meaning": "try on = put clothes on to check"
+    },
+    {
+      "word": "sure",
+      "meaning": "yes, of course"
+    },
+    {
+      "word": "the",
+      "meaning": "word before a known thing"
+    },
+    {
+      "word": "fitting",
+      "meaning": "fitting room = room to try clothes on"
+    },
+    {
+      "word": "rooms",
+      "meaning": "spaces inside a building (plural of room)"
+    },
+    {
+      "word": "over",
+      "meaning": "over there = in that place"
+    },
+    {
+      "word": "there",
+      "meaning": "in that place"
+    },
+    {
+      "word": "fits",
+      "meaning": "is the right size (from fit)"
+    },
+    {
+      "word": "well",
+      "meaning": "in a good way"
+    },
+    {
+      "word": "how",
+      "meaning": "question word; how much = what price"
+    },
+    {
+      "word": "much",
+      "meaning": "how much = what price"
+    },
+    {
+      "word": "is",
+      "meaning": "form of be (it is)"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "ninety",
+      "meaning": "the number 90"
+    },
+    {
+      "word": "dollars",
+      "meaning": "US money (plural of dollar)"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "fine",
+      "meaning": "OK, good"
+    },
+    {
+      "word": "i'll",
+      "meaning": "I will"
+    },
+    {
+      "word": "take",
+      "meaning": "here: buy"
+    },
+    {
+      "word": "hi",
+      "meaning": "hello"
+    },
+    {
+      "word": "looking",
+      "meaning": "looking for = trying to find (from look)"
+    },
+    {
+      "word": "for",
+      "meaning": "looking for = trying to find"
+    },
+    {
+      "word": "jeans",
+      "meaning": "blue or black cotton pants"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "these",
+      "meaning": "the things here (plural of this)"
+    },
+    {
+      "word": "nice",
+      "meaning": "good, pretty"
+    },
+    {
+      "word": "they're",
+      "meaning": "they are"
+    },
+    {
+      "word": "too",
+      "meaning": "more than is good"
+    },
+    {
+      "word": "small",
+      "meaning": "little, not big"
+    },
+    {
+      "word": "bigger",
+      "meaning": "more big"
+    },
+    {
+      "word": "they",
+      "meaning": "those things or people"
+    },
+    {
+      "word": "fit",
+      "meaning": "to be the right size"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "expensive",
+      "meaning": "costs a lot of money"
+    },
+    {
+      "word": "cheaper",
+      "meaning": "costs less money"
+    },
+    {
+      "word": "fifty",
+      "meaning": "the number 50"
+    },
+    {
+      "word": "sounds",
+      "meaning": "sounds good = that's a good idea (from sound)"
+    },
+    {
+      "word": "like",
+      "meaning": "to think something is nice"
+    },
+    {
+      "word": "pay",
+      "meaning": "to give money for something"
+    },
+    {
+      "word": "by",
+      "meaning": "by card = using a card"
+    },
+    {
+      "word": "card",
+      "meaning": "bank card for paying"
+    },
+    {
+      "word": "here's",
+      "meaning": "here is"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "receipt",
+      "meaning": "paper that shows what you paid"
+    }
+  ]
+}

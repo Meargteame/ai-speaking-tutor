@@ -1,0 +1,543 @@
+{
+  "unit": 6,
+  "stories": [
+    {
+      "title": "A Room with a View",
+      "intro": "Emma arrives at a hotel in the evening and checks in at the front desk.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Receptionist",
+          "es": "Good evening. Do you have a reservation?",
+          "en": "Hello (in the evening). Have you booked a room?"
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, I have a reservation. It's under Garcia.",
+          "en": "Yes, I booked. The booking is in the name Garcia."
+        },
+        {
+          "who": "Receptionist",
+          "es": "Can I have your passport, please?",
+          "en": "Please give me your passport."
+        },
+        {
+          "who": "Emma",
+          "es": "Here you are. Is there a view?",
+          "en": "Here it is. Can I see something nice from the room?"
+        },
+        {
+          "who": "Receptionist",
+          "es": "Yes, there's a view of the park.",
+          "en": "Yes, you can see the park."
+        },
+        {
+          "who": "Emma",
+          "es": "Is breakfast included?",
+          "en": "Is breakfast part of the price?"
+        },
+        {
+          "who": "Receptionist",
+          "es": "Yes, breakfast is from seven to ten.",
+          "en": "Yes, breakfast starts at seven and ends at ten."
+        },
+        {
+          "who": "Emma",
+          "es": "Sounds good!",
+          "en": "That's great!"
+        },
+        {
+          "who": "Receptionist",
+          "es": "Here's your key. Your room is on the fifth floor.",
+          "en": "This is your key. The room is on floor five."
+        },
+        {
+          "who": "Emma",
+          "es": "Thank you. Where's the elevator?",
+          "en": "Thanks. Where can I find the elevator?"
+        },
+        {
+          "who": "Receptionist",
+          "es": "It's on the right.",
+          "en": "It's on your right side."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What name is the reservation under?",
+          "options": [
+            "Garcia",
+            "Anna",
+            "Sam"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What can Emma see from her room?",
+          "options": [
+            "The station",
+            "The park",
+            "The airport"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When is breakfast?",
+          "options": [
+            "There is no breakfast",
+            "From ten to two",
+            "From seven to ten"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Which floor is Emma's room on?",
+          "options": [
+            "The second floor",
+            "The fifth floor",
+            "The tenth floor"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "No Hot Water",
+      "intro": "Emma and Jack find problems in their hotel room and go to the front desk.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Jack",
+          "es": "Emma, there's no hot water.",
+          "en": "Emma, the water isn't hot."
+        },
+        {
+          "who": "Emma",
+          "es": "Does the TV work?",
+          "en": "Is the TV okay?"
+        },
+        {
+          "who": "Jack",
+          "es": "No, the TV doesn't work.",
+          "en": "No, the TV is broken."
+        },
+        {
+          "who": "Receptionist",
+          "es": "Good evening. Can I help you?",
+          "en": "Hello. What can I do for you?"
+        },
+        {
+          "who": "Emma",
+          "es": "Excuse me, there's a problem. There's no hot water.",
+          "en": "Sorry, something is wrong. The water isn't hot."
+        },
+        {
+          "who": "Receptionist",
+          "es": "I'm sorry. Is it a double room on the fifth floor?",
+          "en": "Sorry about that. Is it the room for two on floor five?"
+        },
+        {
+          "who": "Jack",
+          "es": "Yes. And the TV doesn't work.",
+          "en": "Yes. Also, the TV is broken."
+        },
+        {
+          "who": "Emma",
+          "es": "Could you send someone, please?",
+          "en": "Please ask a person to come and help."
+        },
+        {
+          "who": "Receptionist",
+          "es": "Yes. Someone is free at seven o'clock.",
+          "en": "Yes. A person can come at seven."
+        },
+        {
+          "who": "Jack",
+          "es": "What time is it?",
+          "en": "What is the time now?"
+        },
+        {
+          "who": "Receptionist",
+          "es": "It's six forty-five.",
+          "en": "It's a quarter to seven."
+        },
+        {
+          "who": "Jack",
+          "es": "Sounds good! Can I have another towel, please?",
+          "en": "Great! Please give me one more towel."
+        },
+        {
+          "who": "Receptionist",
+          "es": "Yes, here you are.",
+          "en": "Yes, here it is."
+        },
+        {
+          "who": "Emma",
+          "es": "Thanks for your help.",
+          "en": "Thank you for helping us."
+        },
+        {
+          "who": "Receptionist",
+          "es": "Have a nice evening.",
+          "en": "Enjoy your evening."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the first problem in the room?",
+          "options": [
+            "There's no hot water",
+            "There's no towel",
+            "The elevator doesn't work"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What else doesn't work?",
+          "options": [
+            "The air conditioning",
+            "The TV",
+            "The wifi"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When is someone free to help?",
+          "options": [
+            "At six forty-five",
+            "At ten o'clock",
+            "At seven o'clock"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Jack ask for?",
+          "options": [
+            "Another towel",
+            "A coffee",
+            "A new key"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Jack",
+      "gender": "m"
+    },
+    {
+      "name": "Receptionist",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "good",
+      "meaning": "nice, fine (in greetings)"
+    },
+    {
+      "word": "evening",
+      "meaning": "the time after the afternoon"
+    },
+    {
+      "word": "do",
+      "meaning": "helper verb for questions"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "have",
+      "meaning": "to own, to get (verb)"
+    },
+    {
+      "word": "a",
+      "meaning": "one (before a word)"
+    },
+    {
+      "word": "reservation",
+      "meaning": "a booking"
+    },
+    {
+      "word": "yes",
+      "meaning": "word to agree"
+    },
+    {
+      "word": "i",
+      "meaning": "me, the speaker"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "under",
+      "meaning": "in the name of"
+    },
+    {
+      "word": "garcia",
+      "meaning": "Garcia (a name)"
+    },
+    {
+      "word": "can",
+      "meaning": "to be able to, may (verb)"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "passport",
+      "meaning": "travel document with your photo"
+    },
+    {
+      "word": "please",
+      "meaning": "polite word when asking"
+    },
+    {
+      "word": "here",
+      "meaning": "in this place"
+    },
+    {
+      "word": "are",
+      "meaning": "form of be, used with you"
+    },
+    {
+      "word": "is",
+      "meaning": "form of be"
+    },
+    {
+      "word": "there",
+      "meaning": "used in there is"
+    },
+    {
+      "word": "view",
+      "meaning": "what you can see from a window"
+    },
+    {
+      "word": "there's",
+      "meaning": "there is"
+    },
+    {
+      "word": "of",
+      "meaning": "showing what something is about"
+    },
+    {
+      "word": "the",
+      "meaning": "word before a known thing"
+    },
+    {
+      "word": "park",
+      "meaning": "green public place with trees"
+    },
+    {
+      "word": "breakfast",
+      "meaning": "the first meal of the day"
+    },
+    {
+      "word": "included",
+      "meaning": "part of the price"
+    },
+    {
+      "word": "from",
+      "meaning": "starting at"
+    },
+    {
+      "word": "seven",
+      "meaning": "the number 7"
+    },
+    {
+      "word": "to",
+      "meaning": "until"
+    },
+    {
+      "word": "ten",
+      "meaning": "the number 10"
+    },
+    {
+      "word": "sounds",
+      "meaning": "seems (from sound)"
+    },
+    {
+      "word": "here's",
+      "meaning": "here is"
+    },
+    {
+      "word": "key",
+      "meaning": "thing that opens a door"
+    },
+    {
+      "word": "room",
+      "meaning": "a space in a building"
+    },
+    {
+      "word": "on",
+      "meaning": "at (a floor or side)"
+    },
+    {
+      "word": "fifth",
+      "meaning": "number 5 in order"
+    },
+    {
+      "word": "floor",
+      "meaning": "a level of a building"
+    },
+    {
+      "word": "thank",
+      "meaning": "to say thanks (verb)"
+    },
+    {
+      "word": "where's",
+      "meaning": "where is"
+    },
+    {
+      "word": "elevator",
+      "meaning": "machine that takes you up and down"
+    },
+    {
+      "word": "right",
+      "meaning": "the opposite of left"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "jack",
+      "meaning": "Jack (a name)"
+    },
+    {
+      "word": "no",
+      "meaning": "not any, or the opposite of yes"
+    },
+    {
+      "word": "hot",
+      "meaning": "very warm"
+    },
+    {
+      "word": "water",
+      "meaning": "the clear drink from the tap"
+    },
+    {
+      "word": "does",
+      "meaning": "helper verb for questions (from do)"
+    },
+    {
+      "word": "tv",
+      "meaning": "television"
+    },
+    {
+      "word": "work",
+      "meaning": "to run correctly (verb)"
+    },
+    {
+      "word": "doesn't",
+      "meaning": "does not"
+    },
+    {
+      "word": "help",
+      "meaning": "to make things easier (verb), or support"
+    },
+    {
+      "word": "excuse",
+      "meaning": "used in excuse me"
+    },
+    {
+      "word": "me",
+      "meaning": "the speaker (object form of I)"
+    },
+    {
+      "word": "problem",
+      "meaning": "something wrong"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am"
+    },
+    {
+      "word": "sorry",
+      "meaning": "word to say you feel bad"
+    },
+    {
+      "word": "it",
+      "meaning": "that thing"
+    },
+    {
+      "word": "double",
+      "meaning": "for two people"
+    },
+    {
+      "word": "and",
+      "meaning": "also, plus"
+    },
+    {
+      "word": "could",
+      "meaning": "polite form of can"
+    },
+    {
+      "word": "send",
+      "meaning": "to make someone go somewhere (verb)"
+    },
+    {
+      "word": "someone",
+      "meaning": "a person"
+    },
+    {
+      "word": "free",
+      "meaning": "not busy"
+    },
+    {
+      "word": "at",
+      "meaning": "used before a time"
+    },
+    {
+      "word": "o'clock",
+      "meaning": "used for full hours"
+    },
+    {
+      "word": "what",
+      "meaning": "question word for things"
+    },
+    {
+      "word": "time",
+      "meaning": "the hour of the day"
+    },
+    {
+      "word": "six",
+      "meaning": "the number 6"
+    },
+    {
+      "word": "forty-five",
+      "meaning": "the number 45"
+    },
+    {
+      "word": "another",
+      "meaning": "one more"
+    },
+    {
+      "word": "towel",
+      "meaning": "cloth to dry your body"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "for",
+      "meaning": "because of"
+    },
+    {
+      "word": "nice",
+      "meaning": "pleasant, good"
+    }
+  ]
+}

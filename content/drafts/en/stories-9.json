@@ -1,0 +1,578 @@
+{
+  "unit": 9,
+  "stories": [
+    {
+      "title": "Tom's Brother",
+      "intro": "Emma sees Tom in the park with a man she doesn't know.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Hi, Tom! Who's that?",
+          "en": "Emma greets Tom and asks about the man with him."
+        },
+        {
+          "who": "Tom",
+          "es": "That's my brother. His name is Leo.",
+          "en": "Tom says the man is his brother, Leo."
+        },
+        {
+          "who": "Emma",
+          "es": "Is he older than you?",
+          "en": "Emma asks if Leo is older than Tom."
+        },
+        {
+          "who": "Tom",
+          "es": "Yes, he's thirty. He's older than me.",
+          "en": "Tom says Leo is thirty and older than him."
+        },
+        {
+          "who": "Emma",
+          "es": "What's he like?",
+          "en": "Emma asks about Leo's personality."
+        },
+        {
+          "who": "Tom",
+          "es": "He's very friendly and really funny.",
+          "en": "Tom says Leo is friendly and funny."
+        },
+        {
+          "who": "Emma",
+          "es": "Is he married?",
+          "en": "Emma asks if Leo has a wife."
+        },
+        {
+          "who": "Tom",
+          "es": "No, he's single. He works at a bank.",
+          "en": "Tom says Leo is not married and works at a bank."
+        },
+        {
+          "who": "Emma",
+          "es": "He has blue eyes. Let's say hello!",
+          "en": "Emma notices Leo's blue eyes and wants to meet him."
+        },
+        {
+          "who": "Tom",
+          "es": "Sounds good! Leo, this is my friend Emma.",
+          "en": "Tom agrees and introduces Emma to Leo."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Leo?",
+          "options": [
+            "Tom's brother",
+            "Tom's father",
+            "Emma's brother"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How old is Leo?",
+          "options": [
+            "He's twenty-five",
+            "He's thirty",
+            "He's ten"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Leo work?",
+          "options": [
+            "At a hospital",
+            "At a school",
+            "At a bank"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What's Leo like?",
+          "options": [
+            "Shy and quiet",
+            "Friendly and funny",
+            "Sad and tired"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Waiting at the Station",
+      "intro": "Emma helps Tom meet his sister at the train station.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "Hi, Emma! Thanks for your help today.",
+          "en": "Tom greets Emma and thanks her for coming."
+        },
+        {
+          "who": "Emma",
+          "es": "Hi, Tom! What time is the next train?",
+          "en": "Emma asks when the next train arrives."
+        },
+        {
+          "who": "Tom",
+          "es": "It's three thirty. My sister is on the train.",
+          "en": "Tom says the train is at 3:30 and his sister is on it."
+        },
+        {
+          "who": "Emma",
+          "es": "What does she look like?",
+          "en": "Emma asks how Tom's sister looks."
+        },
+        {
+          "who": "Tom",
+          "es": "She's tall. She has long dark hair.",
+          "en": "Tom says his sister is tall with long dark hair."
+        },
+        {
+          "who": "Emma",
+          "es": "What's she like?",
+          "en": "Emma asks about his sister's personality."
+        },
+        {
+          "who": "Tom",
+          "es": "She's really kind. She's a little shy.",
+          "en": "Tom says his sister is kind and a bit shy."
+        },
+        {
+          "who": "Emma",
+          "es": "Is that her? With the blue bag?",
+          "en": "Emma points to a woman with a blue bag."
+        },
+        {
+          "who": "Tom",
+          "es": "No, she has short hair.",
+          "en": "Tom says no, that woman has short hair."
+        },
+        {
+          "who": "Emma",
+          "es": "And that one, near the bus stop?",
+          "en": "Emma points to another woman by the bus stop."
+        },
+        {
+          "who": "Tom",
+          "es": "Yes! Ana! Hello!",
+          "en": "Tom sees his sister Ana and calls to her."
+        },
+        {
+          "who": "Ana",
+          "es": "Hi, Tom! Sorry, I'm tired today.",
+          "en": "Ana greets Tom and says she is tired."
+        },
+        {
+          "who": "Tom",
+          "es": "Ana, this is my friend Emma.",
+          "en": "Tom introduces Emma to Ana."
+        },
+        {
+          "who": "Emma",
+          "es": "Nice to meet you, Ana.",
+          "en": "Emma is happy to meet Ana."
+        },
+        {
+          "who": "Ana",
+          "es": "Nice to meet you too, Emma.",
+          "en": "Ana is happy to meet Emma too."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is on the train?",
+          "options": [
+            "Tom's sister",
+            "Tom's mother",
+            "Emma's brother"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Ana look like?",
+          "options": [
+            "She's short with short hair",
+            "She's short with blue eyes",
+            "She's tall with long dark hair"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What's Ana like?",
+          "options": [
+            "Kind and a little shy",
+            "Funny and very busy",
+            "Worried about work"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How is Ana today?",
+          "options": [
+            "Very happy",
+            "Tired",
+            "Sad"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Ana",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hi",
+      "meaning": "a friendly hello"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "who's",
+      "meaning": "who is"
+    },
+    {
+      "word": "that",
+      "meaning": "that person or thing"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "brother",
+      "meaning": "a male sibling"
+    },
+    {
+      "word": "his",
+      "meaning": "belonging to him"
+    },
+    {
+      "word": "name",
+      "meaning": "what a person is called"
+    },
+    {
+      "word": "is",
+      "meaning": "form of to be"
+    },
+    {
+      "word": "leo",
+      "meaning": "Leo (a name)"
+    },
+    {
+      "word": "he",
+      "meaning": "that man or boy"
+    },
+    {
+      "word": "older",
+      "meaning": "more years old"
+    },
+    {
+      "word": "than",
+      "meaning": "used to compare"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "yes",
+      "meaning": "used to agree"
+    },
+    {
+      "word": "he's",
+      "meaning": "he is"
+    },
+    {
+      "word": "thirty",
+      "meaning": "the number 30"
+    },
+    {
+      "word": "me",
+      "meaning": "the speaker (object form of I)"
+    },
+    {
+      "word": "what's",
+      "meaning": "what is"
+    },
+    {
+      "word": "like",
+      "meaning": "what's he like = his personality"
+    },
+    {
+      "word": "very",
+      "meaning": "a lot, extremely"
+    },
+    {
+      "word": "friendly",
+      "meaning": "nice and open with people"
+    },
+    {
+      "word": "and",
+      "meaning": "joins two words or ideas"
+    },
+    {
+      "word": "really",
+      "meaning": "very"
+    },
+    {
+      "word": "funny",
+      "meaning": "makes people laugh"
+    },
+    {
+      "word": "married",
+      "meaning": "has a husband or wife"
+    },
+    {
+      "word": "no",
+      "meaning": "used to say not true"
+    },
+    {
+      "word": "single",
+      "meaning": "not married"
+    },
+    {
+      "word": "works",
+      "meaning": "has a job (from work)"
+    },
+    {
+      "word": "at",
+      "meaning": "in a place or at a time"
+    },
+    {
+      "word": "a",
+      "meaning": "one, any"
+    },
+    {
+      "word": "bank",
+      "meaning": "a place for money"
+    },
+    {
+      "word": "has",
+      "meaning": "he or she has (from have)"
+    },
+    {
+      "word": "blue",
+      "meaning": "the color of the sky"
+    },
+    {
+      "word": "eyes",
+      "meaning": "what you see with"
+    },
+    {
+      "word": "let's",
+      "meaning": "let us, a suggestion"
+    },
+    {
+      "word": "say",
+      "meaning": "to speak words"
+    },
+    {
+      "word": "hello",
+      "meaning": "a greeting"
+    },
+    {
+      "word": "sounds",
+      "meaning": "seems (from sound)"
+    },
+    {
+      "word": "good",
+      "meaning": "fine, OK"
+    },
+    {
+      "word": "this",
+      "meaning": "this person, used to introduce"
+    },
+    {
+      "word": "friend",
+      "meaning": "a person you like and know well"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "for",
+      "meaning": "because of"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "help",
+      "meaning": "support"
+    },
+    {
+      "word": "today",
+      "meaning": "this day"
+    },
+    {
+      "word": "what",
+      "meaning": "asks for information"
+    },
+    {
+      "word": "time",
+      "meaning": "the hour"
+    },
+    {
+      "word": "the",
+      "meaning": "a specific one"
+    },
+    {
+      "word": "next",
+      "meaning": "coming after now"
+    },
+    {
+      "word": "train",
+      "meaning": "a vehicle on rails"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "three",
+      "meaning": "the number 3"
+    },
+    {
+      "word": "sister",
+      "meaning": "a female sibling"
+    },
+    {
+      "word": "on",
+      "meaning": "in or riding (a train, bus)"
+    },
+    {
+      "word": "does",
+      "meaning": "helper verb in questions (from do)"
+    },
+    {
+      "word": "she",
+      "meaning": "that woman or girl"
+    },
+    {
+      "word": "look",
+      "meaning": "to appear"
+    },
+    {
+      "word": "she's",
+      "meaning": "she is"
+    },
+    {
+      "word": "tall",
+      "meaning": "big in height"
+    },
+    {
+      "word": "long",
+      "meaning": "not short"
+    },
+    {
+      "word": "dark",
+      "meaning": "black or brown in color"
+    },
+    {
+      "word": "hair",
+      "meaning": "what grows on your head"
+    },
+    {
+      "word": "kind",
+      "meaning": "nice and helpful"
+    },
+    {
+      "word": "little",
+      "meaning": "a little = a bit"
+    },
+    {
+      "word": "shy",
+      "meaning": "quiet and nervous with people"
+    },
+    {
+      "word": "her",
+      "meaning": "that woman (object form of she)"
+    },
+    {
+      "word": "with",
+      "meaning": "having"
+    },
+    {
+      "word": "bag",
+      "meaning": "something to carry things in"
+    },
+    {
+      "word": "short",
+      "meaning": "not long"
+    },
+    {
+      "word": "one",
+      "meaning": "that one = that person"
+    },
+    {
+      "word": "near",
+      "meaning": "close to"
+    },
+    {
+      "word": "bus",
+      "meaning": "a big vehicle for many people"
+    },
+    {
+      "word": "stop",
+      "meaning": "bus stop = where the bus stops"
+    },
+    {
+      "word": "ana",
+      "meaning": "Ana (a name)"
+    },
+    {
+      "word": "sorry",
+      "meaning": "used to apologize"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am"
+    },
+    {
+      "word": "tired",
+      "meaning": "needs rest or sleep"
+    },
+    {
+      "word": "nice",
+      "meaning": "pleasant"
+    },
+    {
+      "word": "to",
+      "meaning": "used before a verb"
+    },
+    {
+      "word": "meet",
+      "meaning": "to see someone for the first time"
+    },
+    {
+      "word": "too",
+      "meaning": "also"
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "unit": 4,
+  "stories": [
+    {
+      "title": "Apples and Bananas",
+      "intro": "Emma buys some fruit from Sam at the market in the morning.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Sam",
+          "es": "Good morning! How are you?",
+          "en": "A friendly hello in the morning."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm fine, thanks. Do you have any apples?",
+          "en": "She is well and asks if he sells apples."
+        },
+        {
+          "who": "Sam",
+          "es": "Yes, they're fresh.",
+          "en": "Yes, the apples are new and good."
+        },
+        {
+          "who": "Emma",
+          "es": "How much are they?",
+          "en": "She asks the price of the apples."
+        },
+        {
+          "who": "Sam",
+          "es": "They're two dollars a kilo.",
+          "en": "One kilo costs two dollars."
+        },
+        {
+          "who": "Emma",
+          "es": "Two kilos, please.",
+          "en": "She asks for two kilos."
+        },
+        {
+          "who": "Sam",
+          "es": "Here you are. Anything else?",
+          "en": "He gives her the apples and asks if she wants more."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, half a kilo of bananas, please.",
+          "en": "She also wants half a kilo of bananas."
+        },
+        {
+          "who": "Sam",
+          "es": "Here you are. It's five dollars.",
+          "en": "He gives her the bananas and says the total."
+        },
+        {
+          "who": "Emma",
+          "es": "Here you are. Thank you!",
+          "en": "She pays and thanks him."
+        },
+        {
+          "who": "Sam",
+          "es": "Thank you. Have a nice day!",
+          "en": "He thanks her and wishes her a good day."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Emma ask for first?",
+          "options": [
+            "Apples",
+            "Tomatoes",
+            "Oranges"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much are the apples?",
+          "options": [
+            "Four dollars a kilo",
+            "Two dollars a kilo",
+            "Thirteen dollars a kilo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many kilos of apples does Emma buy?",
+          "options": [
+            "Half a kilo",
+            "One kilo",
+            "Two kilos"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much does Emma pay in the end?",
+          "options": [
+            "Three dollars",
+            "Five dollars",
+            "Fifty dollars"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Thirteen or Thirty?",
+      "intro": "Emma and Sam buy tomatoes and onions from Anna at a market stall.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Hello. Two kilos of tomatoes, please.",
+          "en": "She greets Anna and asks for tomatoes."
+        },
+        {
+          "who": "Anna",
+          "es": "This one or that one?",
+          "en": "She asks which tomatoes Emma wants."
+        },
+        {
+          "who": "Emma",
+          "es": "How much is this one?",
+          "en": "She asks the price of these tomatoes."
+        },
+        {
+          "who": "Anna",
+          "es": "This one is thirteen dollars a kilo.",
+          "en": "These tomatoes cost thirteen dollars a kilo."
+        },
+        {
+          "who": "Emma",
+          "es": "Thirteen or thirty?",
+          "en": "She checks the number."
+        },
+        {
+          "who": "Anna",
+          "es": "Thirteen. That one is three fifty a kilo.",
+          "en": "It's thirteen, and the other tomatoes are cheaper."
+        },
+        {
+          "who": "Sam",
+          "es": "Thirteen? That's expensive. Are these fresh?",
+          "en": "He thinks it costs a lot and asks about the cheap ones."
+        },
+        {
+          "who": "Anna",
+          "es": "Yes, they're fresh.",
+          "en": "Yes, the cheap tomatoes are good and new."
+        },
+        {
+          "who": "Emma",
+          "es": "Good. That one, please. Two kilos.",
+          "en": "She chooses the cheap tomatoes."
+        },
+        {
+          "who": "Anna",
+          "es": "Here you are. Anything else?",
+          "en": "She gives them and asks if they want more."
+        },
+        {
+          "who": "Sam",
+          "es": "Yes, a kilo of onions, please.",
+          "en": "He also wants one kilo of onions."
+        },
+        {
+          "who": "Emma",
+          "es": "And can I have a bag?",
+          "en": "She asks for a bag."
+        },
+        {
+          "who": "Anna",
+          "es": "Here you are. It's thirteen dollars.",
+          "en": "She gives the bag and says the total."
+        },
+        {
+          "who": "Sam",
+          "es": "Here you are. Keep the change.",
+          "en": "He pays and tells her to keep the extra money."
+        },
+        {
+          "who": "Anna",
+          "es": "Thank you very much! Have a nice day.",
+          "en": "She thanks them a lot and says goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Emma ask for first?",
+          "options": [
+            "A bottle of olive oil",
+            "Some bananas",
+            "Two kilos of tomatoes"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much are the expensive tomatoes?",
+          "options": [
+            "Thirteen dollars a kilo",
+            "Thirty dollars a kilo",
+            "Three fifty a kilo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Sam ask for?",
+          "options": [
+            "Some apples",
+            "A kilo of onions",
+            "Two kilos of potatoes"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Sam say when he pays?",
+          "options": [
+            "Can I pay by card?",
+            "Can I have the receipt?",
+            "Keep the change."
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Sam",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "good",
+      "meaning": "fine, okay; also used in greetings"
+    },
+    {
+      "word": "morning",
+      "meaning": "the early part of the day"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way; used to ask about state or amount"
+    },
+    {
+      "word": "are",
+      "meaning": "form of the verb be (you are, they are)"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am (from be)"
+    },
+    {
+      "word": "fine",
+      "meaning": "well, okay"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "do",
+      "meaning": "helper verb for questions"
+    },
+    {
+      "word": "have",
+      "meaning": "to own, to sell, to get"
+    },
+    {
+      "word": "any",
+      "meaning": "some, used in questions"
+    },
+    {
+      "word": "apples",
+      "meaning": "a round red or green fruit"
+    },
+    {
+      "word": "yes",
+      "meaning": "used to agree or say it is true"
+    },
+    {
+      "word": "they're",
+      "meaning": "they are (from be)"
+    },
+    {
+      "word": "fresh",
+      "meaning": "new and good, not old"
+    },
+    {
+      "word": "much",
+      "meaning": "a lot; how much asks the price"
+    },
+    {
+      "word": "they",
+      "meaning": "those things or people"
+    },
+    {
+      "word": "two",
+      "meaning": "the number 2"
+    },
+    {
+      "word": "dollars",
+      "meaning": "money of the United States"
+    },
+    {
+      "word": "a",
+      "meaning": "one; also means each, per"
+    },
+    {
+      "word": "kilo",
+      "meaning": "a kilogram, a measure of weight"
+    },
+    {
+      "word": "kilos",
+      "meaning": "more than one kilo"
+    },
+    {
+      "word": "please",
+      "meaning": "a polite word when asking"
+    },
+    {
+      "word": "here",
+      "meaning": "in this place; here you are means take this"
+    },
+    {
+      "word": "anything",
+      "meaning": "any thing"
+    },
+    {
+      "word": "else",
+      "meaning": "more, other"
+    },
+    {
+      "word": "half",
+      "meaning": "one of two equal parts"
+    },
+    {
+      "word": "of",
+      "meaning": "shows an amount of something"
+    },
+    {
+      "word": "bananas",
+      "meaning": "a long yellow fruit"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is (from be)"
+    },
+    {
+      "word": "five",
+      "meaning": "the number 5"
+    },
+    {
+      "word": "thank",
+      "meaning": "to say thanks; thank you"
+    },
+    {
+      "word": "nice",
+      "meaning": "good, pleasant"
+    },
+    {
+      "word": "day",
+      "meaning": "one day of 24 hours"
+    },
+    {
+      "word": "hello",
+      "meaning": "a greeting"
+    },
+    {
+      "word": "tomatoes",
+      "meaning": "a red vegetable"
+    },
+    {
+      "word": "this",
+      "meaning": "the thing near me"
+    },
+    {
+      "word": "one",
+      "meaning": "the number 1; also a thing (this one)"
+    },
+    {
+      "word": "or",
+      "meaning": "shows a choice"
+    },
+    {
+      "word": "that",
+      "meaning": "the thing over there"
+    },
+    {
+      "word": "is",
+      "meaning": "form of the verb be (it is)"
+    },
+    {
+      "word": "thirteen",
+      "meaning": "the number 13"
+    },
+    {
+      "word": "thirty",
+      "meaning": "the number 30"
+    },
+    {
+      "word": "three",
+      "meaning": "the number 3"
+    },
+    {
+      "word": "fifty",
+      "meaning": "the number 50; three fifty means 3.50"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is (from be)"
+    },
+    {
+      "word": "expensive",
+      "meaning": "costs a lot of money"
+    },
+    {
+      "word": "these",
+      "meaning": "the things near me"
+    },
+    {
+      "word": "onions",
+      "meaning": "a round vegetable with a strong taste"
+    },
+    {
+      "word": "and",
+      "meaning": "also, plus"
+    },
+    {
+      "word": "can",
+      "meaning": "to be able to; used to ask for things"
+    },
+    {
+      "word": "i",
+      "meaning": "me, the person speaking"
+    },
+    {
+      "word": "bag",
+      "meaning": "a thing to carry shopping in"
+    },
+    {
+      "word": "keep",
+      "meaning": "to have and not give back"
+    },
+    {
+      "word": "the",
+      "meaning": "used before a known thing"
+    },
+    {
+      "word": "change",
+      "meaning": "money you get back when you pay"
+    },
+    {
+      "word": "very",
+      "meaning": "a lot, really"
+    }
+  ]
+}

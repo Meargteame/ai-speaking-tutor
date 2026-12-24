@@ -1,0 +1,449 @@
+{
+  "unit": 5,
+  "stories": [
+    {
+      "title": "A Plan for Sunday",
+      "intro": "Emma meets her friend Sam and asks if he is free this weekend.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Hi, Sam! How are you?",
+          "en": "Emma greets Sam and asks how he is."
+        },
+        {
+          "who": "Sam",
+          "es": "I'm good, thanks. And you?",
+          "en": "Sam is well and asks Emma how she is."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm fine, thanks. Are you free on Saturday?",
+          "en": "Emma is fine and asks if Sam has time on Saturday."
+        },
+        {
+          "who": "Sam",
+          "es": "Sorry, I'm busy on Saturday. How about Sunday?",
+          "en": "Sam can't on Saturday and suggests Sunday."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, I'm free on Sunday.",
+          "en": "Emma has time on Sunday."
+        },
+        {
+          "who": "Sam",
+          "es": "I'm going to visit the museum.",
+          "en": "Sam says his plan is to go to the museum."
+        },
+        {
+          "who": "Emma",
+          "es": "Sounds good! What time should we meet?",
+          "en": "Emma likes the idea and asks about the time."
+        },
+        {
+          "who": "Sam",
+          "es": "At ten o'clock?",
+          "en": "Sam suggests ten o'clock."
+        },
+        {
+          "who": "Emma",
+          "es": "Ten o'clock is fine.",
+          "en": "Emma agrees to ten o'clock."
+        },
+        {
+          "who": "Sam",
+          "es": "Let's meet at the station.",
+          "en": "Sam suggests meeting at the station."
+        },
+        {
+          "who": "Emma",
+          "es": "See you on Sunday! Goodbye, Sam!",
+          "en": "Emma says goodbye until Sunday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is Sam busy?",
+          "options": [
+            "On Saturday",
+            "On Sunday",
+            "On Friday"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where are they going on Sunday?",
+          "options": [
+            "To the park",
+            "To the museum",
+            "To the airport"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time do they meet?",
+          "options": [
+            "At six o'clock",
+            "At seven o'clock",
+            "At ten o'clock"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where do they meet?",
+          "options": [
+            "At the bank",
+            "At the station",
+            "At the hotel"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Movie on Friday",
+      "intro": "Emma wants to see a movie and asks her friends Anna and Sam when they are free.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Good morning, Emma!",
+          "en": "Anna greets Emma in the morning."
+        },
+        {
+          "who": "Emma",
+          "es": "Hi, Anna! What day is it today?",
+          "en": "Emma greets Anna and asks what day it is."
+        },
+        {
+          "who": "Anna",
+          "es": "Today is Wednesday.",
+          "en": "Anna says it is Wednesday."
+        },
+        {
+          "who": "Emma",
+          "es": "Are you free tomorrow? I'm going to see a movie.",
+          "en": "Emma asks if Anna has time tomorrow for a movie."
+        },
+        {
+          "who": "Anna",
+          "es": "Sorry, I'm busy tomorrow. I'm free on Friday.",
+          "en": "Anna can't tomorrow but has time on Friday."
+        },
+        {
+          "who": "Emma",
+          "es": "Friday is good. What time should we meet?",
+          "en": "Emma agrees to Friday and asks about the time."
+        },
+        {
+          "who": "Anna",
+          "es": "I'm free after six.",
+          "en": "Anna has time from six o'clock."
+        },
+        {
+          "who": "Sam",
+          "es": "Hello! A movie on Friday? I'm free too!",
+          "en": "Sam hears the plan and wants to come."
+        },
+        {
+          "who": "Emma",
+          "es": "Sounds good! Let's meet at the station at six thirty.",
+          "en": "Emma is happy and suggests the station at 6:30."
+        },
+        {
+          "who": "Sam",
+          "es": "Sorry, I'm busy at six thirty. How about seven?",
+          "en": "Sam can't at 6:30 and suggests seven."
+        },
+        {
+          "who": "Anna",
+          "es": "Seven o'clock is fine.",
+          "en": "Anna agrees to seven o'clock."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, see you at the station at seven.",
+          "en": "Emma confirms the place and time."
+        },
+        {
+          "who": "Sam",
+          "es": "See you on Friday!",
+          "en": "Sam says goodbye until Friday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What day is it today?",
+          "options": [
+            "Monday",
+            "Wednesday",
+            "Friday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Anna go tomorrow?",
+          "options": [
+            "She is busy",
+            "She is tired",
+            "She is at the airport"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who else wants to see the movie?",
+          "options": [
+            "Nobody",
+            "Anna's mother",
+            "Sam"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time do they meet on Friday?",
+          "options": [
+            "At seven o'clock",
+            "At ten o'clock",
+            "At three thirty"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Sam",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hi",
+      "meaning": "a friendly hello"
+    },
+    {
+      "word": "sam",
+      "meaning": "Sam (a name)"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way, asking about someone's state"
+    },
+    {
+      "word": "are",
+      "meaning": "form of be, used with you and we"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am"
+    },
+    {
+      "word": "good",
+      "meaning": "well, nice, fine"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "and",
+      "meaning": "also, plus"
+    },
+    {
+      "word": "fine",
+      "meaning": "okay, well"
+    },
+    {
+      "word": "free",
+      "meaning": "with no plans, available"
+    },
+    {
+      "word": "on",
+      "meaning": "used before days, on Monday"
+    },
+    {
+      "word": "saturday",
+      "meaning": "the sixth day of the week"
+    },
+    {
+      "word": "sorry",
+      "meaning": "a word to say you can't or to apologize"
+    },
+    {
+      "word": "busy",
+      "meaning": "with plans, no time"
+    },
+    {
+      "word": "about",
+      "meaning": "used in how about, to suggest something"
+    },
+    {
+      "word": "sunday",
+      "meaning": "the last day of the week"
+    },
+    {
+      "word": "yes",
+      "meaning": "the opposite of no"
+    },
+    {
+      "word": "going",
+      "meaning": "form of go, in going to for future plans"
+    },
+    {
+      "word": "to",
+      "meaning": "used before a verb, or to show where"
+    },
+    {
+      "word": "visit",
+      "meaning": "to go and see a place"
+    },
+    {
+      "word": "the",
+      "meaning": "used before a specific thing"
+    },
+    {
+      "word": "museum",
+      "meaning": "a building with art or old things to see"
+    },
+    {
+      "word": "sounds",
+      "meaning": "form of sound, in sounds good for great"
+    },
+    {
+      "word": "what",
+      "meaning": "which thing, used in questions"
+    },
+    {
+      "word": "time",
+      "meaning": "the hour of the day"
+    },
+    {
+      "word": "should",
+      "meaning": "used to ask what is best"
+    },
+    {
+      "word": "we",
+      "meaning": "you and I"
+    },
+    {
+      "word": "meet",
+      "meaning": "to see each other at a place"
+    },
+    {
+      "word": "at",
+      "meaning": "used before a place or a time"
+    },
+    {
+      "word": "ten",
+      "meaning": "the number 10"
+    },
+    {
+      "word": "o'clock",
+      "meaning": "used for the exact hour"
+    },
+    {
+      "word": "is",
+      "meaning": "form of be, used with he, she, it"
+    },
+    {
+      "word": "let's",
+      "meaning": "let us, to suggest a plan"
+    },
+    {
+      "word": "station",
+      "meaning": "a place for trains"
+    },
+    {
+      "word": "see",
+      "meaning": "to look at, or to meet someone"
+    },
+    {
+      "word": "goodbye",
+      "meaning": "a word you say when you leave"
+    },
+    {
+      "word": "morning",
+      "meaning": "the early part of the day"
+    },
+    {
+      "word": "day",
+      "meaning": "a day of the week"
+    },
+    {
+      "word": "it",
+      "meaning": "that thing, used for days and times"
+    },
+    {
+      "word": "today",
+      "meaning": "this day"
+    },
+    {
+      "word": "wednesday",
+      "meaning": "the third day of the week"
+    },
+    {
+      "word": "tomorrow",
+      "meaning": "the day after today"
+    },
+    {
+      "word": "a",
+      "meaning": "one, any"
+    },
+    {
+      "word": "movie",
+      "meaning": "a film"
+    },
+    {
+      "word": "friday",
+      "meaning": "the fifth day of the week"
+    },
+    {
+      "word": "after",
+      "meaning": "later than"
+    },
+    {
+      "word": "six",
+      "meaning": "the number 6"
+    },
+    {
+      "word": "hello",
+      "meaning": "a greeting"
+    },
+    {
+      "word": "too",
+      "meaning": "also"
+    },
+    {
+      "word": "thirty",
+      "meaning": "the number 30, half past in times"
+    },
+    {
+      "word": "seven",
+      "meaning": "the number 7"
+    }
+  ]
+}

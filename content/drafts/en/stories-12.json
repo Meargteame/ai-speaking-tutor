@@ -1,0 +1,534 @@
+{
+  "unit": 12,
+  "stories": [
+    {
+      "title": "Pizza on Saturday",
+      "intro": "Emma and her friend Tom talk about what they like to do in their free time.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "Hi Emma, how are you?",
+          "en": "Greets Emma and asks how she is"
+        },
+        {
+          "who": "Emma",
+          "es": "I'm good, thanks. And you?",
+          "en": "Says she is well and asks back"
+        },
+        {
+          "who": "Tom",
+          "es": "Not bad. What do you do in your free time?",
+          "en": "Says he is okay and asks about her hobbies"
+        },
+        {
+          "who": "Emma",
+          "es": "I like reading and I like music.",
+          "en": "Says she enjoys books and music"
+        },
+        {
+          "who": "Tom",
+          "es": "Me too! I can play the guitar.",
+          "en": "Agrees and says he plays the guitar"
+        },
+        {
+          "who": "Emma",
+          "es": "Really? I can't play, but I love music.",
+          "en": "Is surprised, says she doesn't play but loves music"
+        },
+        {
+          "who": "Tom",
+          "es": "Do you like cooking?",
+          "en": "Asks if she enjoys cooking"
+        },
+        {
+          "who": "Emma",
+          "es": "No, I don't. But I love pizza!",
+          "en": "Says she doesn't like cooking but loves pizza"
+        },
+        {
+          "who": "Tom",
+          "es": "So do I. I can cook pizza.",
+          "en": "Agrees and says he can make pizza"
+        },
+        {
+          "who": "Emma",
+          "es": "Sounds good! Let's eat pizza on Saturday.",
+          "en": "Likes the idea and suggests pizza on Saturday"
+        },
+        {
+          "who": "Tom",
+          "es": "Sure, why not? See you on Saturday.",
+          "en": "Agrees and says goodbye until Saturday"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Emma like?",
+          "options": [
+            "Reading and music",
+            "Cooking and swimming",
+            "Football"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What can Tom play?",
+          "options": [
+            "The piano",
+            "The guitar",
+            "Tennis"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Does Emma like cooking?",
+          "options": [
+            "Yes, a lot",
+            "Only on Sunday",
+            "No, she doesn't"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When are they going to eat pizza?",
+          "options": [
+            "On Monday",
+            "On Saturday",
+            "Tonight"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Movie with Friends",
+      "intro": "Emma wants to do something with her friend Maria on Saturday.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Hi Maria! Are you free on Saturday?",
+          "en": "Greets Maria and asks if she has time on Saturday"
+        },
+        {
+          "who": "Maria",
+          "es": "Yes, I'm free. Why?",
+          "en": "Says she has time and asks the reason"
+        },
+        {
+          "who": "Emma",
+          "es": "I'm going to swim. Do you want to come?",
+          "en": "Says she plans to swim and invites Maria"
+        },
+        {
+          "who": "Maria",
+          "es": "Sorry, I can't swim.",
+          "en": "Apologizes and says she doesn't know how to swim"
+        },
+        {
+          "who": "Emma",
+          "es": "That's OK. Do you want to see a movie?",
+          "en": "Says it's fine and suggests a movie"
+        },
+        {
+          "who": "Maria",
+          "es": "I'd love to! What time should we meet?",
+          "en": "Happily accepts and asks about the time"
+        },
+        {
+          "who": "Emma",
+          "es": "How about seven o'clock?",
+          "en": "Suggests seven"
+        },
+        {
+          "who": "Maria",
+          "es": "I work until seven. How about eight?",
+          "en": "Says she works until seven and suggests eight"
+        },
+        {
+          "who": "Emma",
+          "es": "Sounds good! Let's meet at the station.",
+          "en": "Agrees and suggests meeting at the station"
+        },
+        {
+          "who": "Leo",
+          "es": "Hello! Are you going to see a movie?",
+          "en": "Greets them and asks about their plan"
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, on Saturday. Would you like to come?",
+          "en": "Says yes and invites Leo"
+        },
+        {
+          "who": "Leo",
+          "es": "Sure, why not? What time?",
+          "en": "Accepts and asks the time"
+        },
+        {
+          "who": "Maria",
+          "es": "At eight o'clock, at the station.",
+          "en": "Gives the time and place"
+        },
+        {
+          "who": "Leo",
+          "es": "Sounds good! See you on Saturday.",
+          "en": "Agrees and says goodbye until Saturday"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why doesn't Maria go swimming?",
+          "options": [
+            "She can't swim",
+            "She's busy",
+            "She's tired"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time do they meet?",
+          "options": [
+            "At seven",
+            "At six",
+            "At eight"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where do they meet?",
+          "options": [
+            "At the park",
+            "At the station",
+            "At the museum"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who else comes to the movie?",
+          "options": [
+            "Nobody else",
+            "Emma's sister",
+            "Leo"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Maria",
+      "gender": "f"
+    },
+    {
+      "name": "Leo",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hi",
+      "meaning": "a friendly greeting"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way, what condition"
+    },
+    {
+      "word": "are",
+      "meaning": "form of to be (you are, we are)"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am (from to be)"
+    },
+    {
+      "word": "good",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "and",
+      "meaning": "also, plus"
+    },
+    {
+      "word": "not",
+      "meaning": "makes a sentence negative"
+    },
+    {
+      "word": "bad",
+      "meaning": "not good"
+    },
+    {
+      "word": "what",
+      "meaning": "which thing"
+    },
+    {
+      "word": "do",
+      "meaning": "helper verb for questions, or to do"
+    },
+    {
+      "word": "in",
+      "meaning": "inside, during"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "free",
+      "meaning": "not busy"
+    },
+    {
+      "word": "time",
+      "meaning": "hours of the day, a moment"
+    },
+    {
+      "word": "i",
+      "meaning": "me, the speaker"
+    },
+    {
+      "word": "like",
+      "meaning": "to enjoy"
+    },
+    {
+      "word": "reading",
+      "meaning": "looking at books, from to read"
+    },
+    {
+      "word": "music",
+      "meaning": "songs and sounds you listen to"
+    },
+    {
+      "word": "me",
+      "meaning": "the speaker (object form of I)"
+    },
+    {
+      "word": "too",
+      "meaning": "also"
+    },
+    {
+      "word": "can",
+      "meaning": "to be able to"
+    },
+    {
+      "word": "play",
+      "meaning": "to make music on an instrument"
+    },
+    {
+      "word": "the",
+      "meaning": "a specific one"
+    },
+    {
+      "word": "guitar",
+      "meaning": "a music instrument with strings"
+    },
+    {
+      "word": "really",
+      "meaning": "is that true?"
+    },
+    {
+      "word": "can't",
+      "meaning": "cannot, not able to"
+    },
+    {
+      "word": "but",
+      "meaning": "however"
+    },
+    {
+      "word": "love",
+      "meaning": "to like very much"
+    },
+    {
+      "word": "cooking",
+      "meaning": "making food, from to cook"
+    },
+    {
+      "word": "no",
+      "meaning": "the opposite of yes"
+    },
+    {
+      "word": "don't",
+      "meaning": "do not"
+    },
+    {
+      "word": "pizza",
+      "meaning": "a round Italian food with cheese"
+    },
+    {
+      "word": "so",
+      "meaning": "so do I, me too"
+    },
+    {
+      "word": "cook",
+      "meaning": "to make food"
+    },
+    {
+      "word": "sounds",
+      "meaning": "seems (sounds good), from to sound"
+    },
+    {
+      "word": "let's",
+      "meaning": "let us, a suggestion"
+    },
+    {
+      "word": "eat",
+      "meaning": "to have food"
+    },
+    {
+      "word": "on",
+      "meaning": "used with days (on Saturday)"
+    },
+    {
+      "word": "saturday",
+      "meaning": "a day of the weekend"
+    },
+    {
+      "word": "sure",
+      "meaning": "yes, of course"
+    },
+    {
+      "word": "why",
+      "meaning": "for what reason"
+    },
+    {
+      "word": "see",
+      "meaning": "to look at, to meet"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "maria",
+      "meaning": "Maria (a name)"
+    },
+    {
+      "word": "yes",
+      "meaning": "the opposite of no"
+    },
+    {
+      "word": "going",
+      "meaning": "plan to (I'm going to), from to go"
+    },
+    {
+      "word": "to",
+      "meaning": "used before a verb, or toward"
+    },
+    {
+      "word": "swim",
+      "meaning": "to move in water"
+    },
+    {
+      "word": "want",
+      "meaning": "to wish for"
+    },
+    {
+      "word": "come",
+      "meaning": "to go with someone, to join"
+    },
+    {
+      "word": "sorry",
+      "meaning": "an apology"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "ok",
+      "meaning": "fine, all right"
+    },
+    {
+      "word": "a",
+      "meaning": "one"
+    },
+    {
+      "word": "movie",
+      "meaning": "a film"
+    },
+    {
+      "word": "i'd",
+      "meaning": "I would"
+    },
+    {
+      "word": "should",
+      "meaning": "is it a good idea to"
+    },
+    {
+      "word": "we",
+      "meaning": "you and I"
+    },
+    {
+      "word": "meet",
+      "meaning": "to see each other at a place"
+    },
+    {
+      "word": "about",
+      "meaning": "how about, what do you think of"
+    },
+    {
+      "word": "seven",
+      "meaning": "the number 7"
+    },
+    {
+      "word": "o'clock",
+      "meaning": "used for exact hours"
+    },
+    {
+      "word": "work",
+      "meaning": "to do a job"
+    },
+    {
+      "word": "until",
+      "meaning": "up to a time"
+    },
+    {
+      "word": "eight",
+      "meaning": "the number 8"
+    },
+    {
+      "word": "at",
+      "meaning": "used for a time or a place"
+    },
+    {
+      "word": "station",
+      "meaning": "a place for trains"
+    },
+    {
+      "word": "leo",
+      "meaning": "Leo (a name)"
+    },
+    {
+      "word": "hello",
+      "meaning": "a greeting"
+    },
+    {
+      "word": "would",
+      "meaning": "polite form (would you like)"
+    }
+  ]
+}

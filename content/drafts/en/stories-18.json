@@ -1,0 +1,572 @@
+{
+  "unit": 18,
+  "stories": [
+    {
+      "title": "Plans for Saturday",
+      "intro": "Tom meets Emma and asks about her plans for the weekend.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "Hi Emma, how are you?",
+          "en": "Tom greets Emma and asks how she is."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm good, thanks. And you?",
+          "en": "She is well and asks him back."
+        },
+        {
+          "who": "Tom",
+          "es": "Not bad. What are you going to do this weekend?",
+          "en": "He is okay and asks about her weekend plans."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm going to visit the museum on Saturday.",
+          "en": "Her plan is to go to the museum on Saturday."
+        },
+        {
+          "who": "Tom",
+          "es": "Sounds good! Can I come?",
+          "en": "He likes the idea and asks to join her."
+        },
+        {
+          "who": "Emma",
+          "es": "Sure, why not? Let's go together.",
+          "en": "She says yes and suggests going together."
+        },
+        {
+          "who": "Tom",
+          "es": "What time should we meet?",
+          "en": "He asks what time to meet."
+        },
+        {
+          "who": "Emma",
+          "es": "At ten o'clock. Let's meet at the station.",
+          "en": "She suggests meeting at the station at 10."
+        },
+        {
+          "who": "Tom",
+          "es": "Good idea! I'll buy the tickets.",
+          "en": "He agrees and offers to get the tickets."
+        },
+        {
+          "who": "Emma",
+          "es": "Thank you! See you on Saturday.",
+          "en": "She thanks him and says goodbye until Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Emma going on Saturday?",
+          "options": [
+            "To the museum",
+            "To the park",
+            "To the airport"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time are they going to meet?",
+          "options": [
+            "At seven o'clock",
+            "At ten o'clock",
+            "At six"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where are they going to meet?",
+          "options": [
+            "At the park",
+            "At the hotel",
+            "At the station"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who is going to buy the tickets?",
+          "options": [
+            "Emma",
+            "Tom",
+            "Anna"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Trip to New York",
+      "intro": "Emma, Anna and Sam talk about what they would like to do this summer.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Emma, what would you like to do this summer?",
+          "en": "Anna asks about Emma's wishes for the summer."
+        },
+        {
+          "who": "Emma",
+          "es": "I hope to travel more. I'd love to see New York.",
+          "en": "Emma wants to travel and dreams of New York."
+        },
+        {
+          "who": "Anna",
+          "es": "Really? I've never been to New York.",
+          "en": "Anna is surprised and has not visited New York."
+        },
+        {
+          "who": "Sam",
+          "es": "I've been to New York. It's beautiful.",
+          "en": "Sam has visited New York and thinks it's lovely."
+        },
+        {
+          "who": "Anna",
+          "es": "When are you going to travel?",
+          "en": "Anna asks when Emma will go."
+        },
+        {
+          "who": "Emma",
+          "es": "In July. I want to buy a car.",
+          "en": "She will go in July and plans to get a car."
+        },
+        {
+          "who": "Sam",
+          "es": "A car? But you can't drive!",
+          "en": "Sam is surprised because Emma can't drive."
+        },
+        {
+          "who": "Emma",
+          "es": "Not yet. I'd like to learn to drive.",
+          "en": "She can't drive now but wants to learn."
+        },
+        {
+          "who": "Sam",
+          "es": "I can drive. Let's go together!",
+          "en": "Sam can drive and suggests a trip together."
+        },
+        {
+          "who": "Emma",
+          "es": "Really? That's great news!",
+          "en": "Emma is happy about the idea."
+        },
+        {
+          "who": "Anna",
+          "es": "Can I come too?",
+          "en": "Anna asks to join them."
+        },
+        {
+          "who": "Sam",
+          "es": "Sure, why not? I'll book the hotel.",
+          "en": "Sam says yes and offers to reserve the hotel."
+        },
+        {
+          "who": "Emma",
+          "es": "Good idea! I think it'll be fun.",
+          "en": "Emma agrees and expects a fun trip."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where would Emma love to go?",
+          "options": [
+            "Paris",
+            "New York",
+            "Japan"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When is Emma going to travel?",
+          "options": [
+            "In July",
+            "In January",
+            "In April"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who can drive?",
+          "options": [
+            "Emma",
+            "Anna",
+            "Sam"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is Sam going to do?",
+          "options": [
+            "Book the hotel",
+            "Buy a car",
+            "Learn to drive"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    },
+    {
+      "name": "Sam",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hi",
+      "meaning": "hello (informal)"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way, how"
+    },
+    {
+      "word": "are",
+      "meaning": "are (from to be)"
+    },
+    {
+      "word": "you",
+      "meaning": "you"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am"
+    },
+    {
+      "word": "good",
+      "meaning": "good, well"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "and",
+      "meaning": "and"
+    },
+    {
+      "word": "not",
+      "meaning": "not"
+    },
+    {
+      "word": "bad",
+      "meaning": "bad"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "what",
+      "meaning": "what"
+    },
+    {
+      "word": "going",
+      "meaning": "going (going to = future plan)"
+    },
+    {
+      "word": "to",
+      "meaning": "to"
+    },
+    {
+      "word": "do",
+      "meaning": "do (verb)"
+    },
+    {
+      "word": "this",
+      "meaning": "this"
+    },
+    {
+      "word": "weekend",
+      "meaning": "Saturday and Sunday"
+    },
+    {
+      "word": "visit",
+      "meaning": "go to see"
+    },
+    {
+      "word": "the",
+      "meaning": "the"
+    },
+    {
+      "word": "museum",
+      "meaning": "a building with art or history to see"
+    },
+    {
+      "word": "on",
+      "meaning": "on (a day)"
+    },
+    {
+      "word": "saturday",
+      "meaning": "Saturday, a day of the week"
+    },
+    {
+      "word": "sounds",
+      "meaning": "seems (sounds good = good idea)"
+    },
+    {
+      "word": "can",
+      "meaning": "can, be able to, may"
+    },
+    {
+      "word": "i",
+      "meaning": "I"
+    },
+    {
+      "word": "come",
+      "meaning": "come"
+    },
+    {
+      "word": "sure",
+      "meaning": "yes, of course"
+    },
+    {
+      "word": "why",
+      "meaning": "why (why not = yes, okay)"
+    },
+    {
+      "word": "let's",
+      "meaning": "let us (a suggestion)"
+    },
+    {
+      "word": "go",
+      "meaning": "go"
+    },
+    {
+      "word": "together",
+      "meaning": "with each other"
+    },
+    {
+      "word": "time",
+      "meaning": "time, hour"
+    },
+    {
+      "word": "should",
+      "meaning": "should, ought to"
+    },
+    {
+      "word": "we",
+      "meaning": "we"
+    },
+    {
+      "word": "meet",
+      "meaning": "see each other at a place"
+    },
+    {
+      "word": "at",
+      "meaning": "at (a time or place)"
+    },
+    {
+      "word": "ten",
+      "meaning": "10"
+    },
+    {
+      "word": "o'clock",
+      "meaning": "exact hour"
+    },
+    {
+      "word": "station",
+      "meaning": "train station"
+    },
+    {
+      "word": "idea",
+      "meaning": "idea, plan"
+    },
+    {
+      "word": "i'll",
+      "meaning": "I will"
+    },
+    {
+      "word": "buy",
+      "meaning": "pay for and get"
+    },
+    {
+      "word": "tickets",
+      "meaning": "papers to enter or travel"
+    },
+    {
+      "word": "thank",
+      "meaning": "thank (thank you)"
+    },
+    {
+      "word": "see",
+      "meaning": "see"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "would",
+      "meaning": "would (polite wish)"
+    },
+    {
+      "word": "like",
+      "meaning": "like, want"
+    },
+    {
+      "word": "summer",
+      "meaning": "the hot season"
+    },
+    {
+      "word": "hope",
+      "meaning": "wish, want"
+    },
+    {
+      "word": "travel",
+      "meaning": "go on a trip"
+    },
+    {
+      "word": "more",
+      "meaning": "more"
+    },
+    {
+      "word": "i'd",
+      "meaning": "I would"
+    },
+    {
+      "word": "love",
+      "meaning": "love, really want"
+    },
+    {
+      "word": "new",
+      "meaning": "new (New York = a city)"
+    },
+    {
+      "word": "york",
+      "meaning": "York (New York = a city)"
+    },
+    {
+      "word": "really",
+      "meaning": "really, truly"
+    },
+    {
+      "word": "i've",
+      "meaning": "I have"
+    },
+    {
+      "word": "never",
+      "meaning": "not at any time"
+    },
+    {
+      "word": "been",
+      "meaning": "been (from to be)"
+    },
+    {
+      "word": "sam",
+      "meaning": "Sam (a name)"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "beautiful",
+      "meaning": "very nice to see"
+    },
+    {
+      "word": "when",
+      "meaning": "at what time"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "july",
+      "meaning": "July, a month"
+    },
+    {
+      "word": "want",
+      "meaning": "want"
+    },
+    {
+      "word": "a",
+      "meaning": "a, one"
+    },
+    {
+      "word": "car",
+      "meaning": "car"
+    },
+    {
+      "word": "but",
+      "meaning": "but"
+    },
+    {
+      "word": "can't",
+      "meaning": "cannot"
+    },
+    {
+      "word": "drive",
+      "meaning": "drive a car"
+    },
+    {
+      "word": "yet",
+      "meaning": "until now (not yet)"
+    },
+    {
+      "word": "learn",
+      "meaning": "learn"
+    },
+    {
+      "word": "too",
+      "meaning": "also"
+    },
+    {
+      "word": "book",
+      "meaning": "reserve"
+    },
+    {
+      "word": "hotel",
+      "meaning": "hotel"
+    },
+    {
+      "word": "think",
+      "meaning": "think, believe"
+    },
+    {
+      "word": "it'll",
+      "meaning": "it will"
+    },
+    {
+      "word": "be",
+      "meaning": "be"
+    },
+    {
+      "word": "fun",
+      "meaning": "fun, enjoyable"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "great",
+      "meaning": "great, very good"
+    },
+    {
+      "word": "news",
+      "meaning": "new information"
+    }
+  ]
+}

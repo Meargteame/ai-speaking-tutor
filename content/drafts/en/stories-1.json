@@ -1,0 +1,390 @@
+{
+  "unit": 1,
+  "stories": [
+    {
+      "title": "Hello, Sam",
+      "intro": "Emma meets a man called Sam and they talk about where they're from.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Sam",
+          "es": "Hello, I'm Sam.",
+          "en": "Sam says hello and gives his name."
+        },
+        {
+          "who": "Emma",
+          "es": "Hi, I'm Emma.",
+          "en": "Emma says hi and gives her name."
+        },
+        {
+          "who": "Sam",
+          "es": "Nice to meet you, Emma.",
+          "en": "Sam is happy to meet Emma."
+        },
+        {
+          "who": "Emma",
+          "es": "Nice to meet you too.",
+          "en": "Emma is happy to meet him too."
+        },
+        {
+          "who": "Sam",
+          "es": "Where are you from?",
+          "en": "Sam asks what country Emma is from."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm from Brazil. And you?",
+          "en": "Emma is from Brazil and asks Sam."
+        },
+        {
+          "who": "Sam",
+          "es": "I'm from Mexico. I live in Madrid.",
+          "en": "Sam is from Mexico and lives in Madrid."
+        },
+        {
+          "who": "Emma",
+          "es": "I live in Madrid too!",
+          "en": "Emma also lives in Madrid."
+        },
+        {
+          "who": "Emma",
+          "es": "See you later, Sam.",
+          "en": "Emma says she will see Sam again."
+        },
+        {
+          "who": "Sam",
+          "es": "Goodbye, Emma.",
+          "en": "Sam says goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Emma from?",
+          "options": [
+            "Mexico",
+            "Brazil",
+            "Italy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is Sam from?",
+          "options": [
+            "Mexico",
+            "France",
+            "Brazil"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Sam live?",
+          "options": [
+            "In Italy",
+            "In Mexico",
+            "In Madrid"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who lives in Madrid?",
+          "options": [
+            "Only Sam",
+            "Sam and Emma",
+            "Only Emma"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Tired Morning",
+      "intro": "One morning Emma sees Sam again, and they meet a woman called Anna.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Good morning, Sam!",
+          "en": "Emma greets Sam in the morning."
+        },
+        {
+          "who": "Sam",
+          "es": "Good morning, Emma. How are you?",
+          "en": "Sam greets Emma and asks how she is."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm good, thanks. And you?",
+          "en": "Emma is well and asks Sam."
+        },
+        {
+          "who": "Sam",
+          "es": "Not bad. I'm tired.",
+          "en": "Sam is okay, but tired."
+        },
+        {
+          "who": "Anna",
+          "es": "Hi, how are you?",
+          "en": "A woman says hi and asks how Emma is."
+        },
+        {
+          "who": "Emma",
+          "es": "Fine, thanks. What's your name?",
+          "en": "Emma is fine and asks the woman's name."
+        },
+        {
+          "who": "Anna",
+          "es": "My name is Anna. What's your name?",
+          "en": "She is Anna and asks Emma's name."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm Emma. Nice to meet you, Anna.",
+          "en": "Emma gives her name and is happy to meet Anna."
+        },
+        {
+          "who": "Anna",
+          "es": "Nice to meet you too.",
+          "en": "Anna is happy to meet Emma too."
+        },
+        {
+          "who": "Sam",
+          "es": "Where are you from, Anna?",
+          "en": "Sam asks Anna what country she is from."
+        },
+        {
+          "who": "Anna",
+          "es": "I'm from Italy. And you?",
+          "en": "Anna is from Italy and asks Sam."
+        },
+        {
+          "who": "Sam",
+          "es": "I'm from Mexico. I live in Madrid.",
+          "en": "Sam is from Mexico and lives in Madrid."
+        },
+        {
+          "who": "Anna",
+          "es": "I live in Madrid too!",
+          "en": "Anna also lives in Madrid."
+        },
+        {
+          "who": "Sam",
+          "es": "I'm tired. See you later!",
+          "en": "Sam is tired and says he will see them again."
+        },
+        {
+          "who": "Emma",
+          "es": "Goodbye, Sam!",
+          "en": "Emma says goodbye to Sam."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How is Sam this morning?",
+          "options": [
+            "Tired",
+            "Very happy",
+            "Sick"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the woman's name?",
+          "options": [
+            "Emma",
+            "Sam",
+            "Anna"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is Anna from?",
+          "options": [
+            "France",
+            "Italy",
+            "Mexico"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Anna live?",
+          "options": [
+            "In Madrid",
+            "In Italy",
+            "In Brazil"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Sam",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hello",
+      "meaning": "a greeting"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am (from to be)"
+    },
+    {
+      "word": "sam",
+      "meaning": "Sam (a name)"
+    },
+    {
+      "word": "hi",
+      "meaning": "an informal greeting"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "nice",
+      "meaning": "pleasant, good"
+    },
+    {
+      "word": "to",
+      "meaning": "used before a verb (to meet)"
+    },
+    {
+      "word": "meet",
+      "meaning": "to see someone for the first time"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "too",
+      "meaning": "also"
+    },
+    {
+      "word": "where",
+      "meaning": "in what place"
+    },
+    {
+      "word": "are",
+      "meaning": "from to be (you are)"
+    },
+    {
+      "word": "from",
+      "meaning": "tells the place someone comes from"
+    },
+    {
+      "word": "brazil",
+      "meaning": "a country in South America"
+    },
+    {
+      "word": "mexico",
+      "meaning": "a country in North America"
+    },
+    {
+      "word": "italy",
+      "meaning": "a country in Europe"
+    },
+    {
+      "word": "madrid",
+      "meaning": "the capital city of Spain"
+    },
+    {
+      "word": "and",
+      "meaning": "joins words or ideas"
+    },
+    {
+      "word": "i",
+      "meaning": "the person speaking"
+    },
+    {
+      "word": "live",
+      "meaning": "to have your home in a place"
+    },
+    {
+      "word": "in",
+      "meaning": "inside a place"
+    },
+    {
+      "word": "see",
+      "meaning": "to look at, to meet again"
+    },
+    {
+      "word": "later",
+      "meaning": "at another time, after now"
+    },
+    {
+      "word": "goodbye",
+      "meaning": "what you say when you leave"
+    },
+    {
+      "word": "good",
+      "meaning": "fine, well"
+    },
+    {
+      "word": "morning",
+      "meaning": "the first part of the day"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way, in what state"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "not",
+      "meaning": "makes a word negative"
+    },
+    {
+      "word": "bad",
+      "meaning": "not good"
+    },
+    {
+      "word": "tired",
+      "meaning": "needing rest or sleep"
+    },
+    {
+      "word": "fine",
+      "meaning": "well, okay"
+    },
+    {
+      "word": "what's",
+      "meaning": "what is"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "name",
+      "meaning": "what a person is called"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "is",
+      "meaning": "from to be (he, she, it is)"
+    }
+  ]
+}

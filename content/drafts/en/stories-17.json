@@ -1,0 +1,509 @@
+{
+  "unit": 17,
+  "stories": [
+    {
+      "title": "A Long Day",
+      "intro": "Emma meets her friend Tom after a busy day at work.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "Hi, Emma! How are you?",
+          "en": "Tom greets Emma and asks how she is."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm tired. I've worked a lot today.",
+          "en": "Emma says she is tired because she worked a lot."
+        },
+        {
+          "who": "Tom",
+          "es": "Have you finished?",
+          "en": "Tom asks if her work is done."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, I've finished my work.",
+          "en": "Emma says her work is done."
+        },
+        {
+          "who": "Tom",
+          "es": "Have you eaten?",
+          "en": "Tom asks if she has had food."
+        },
+        {
+          "who": "Emma",
+          "es": "No, I haven't. I haven't eaten yet.",
+          "en": "Emma says she has not had food."
+        },
+        {
+          "who": "Tom",
+          "es": "I'm going to cook dinner. Would you like to come?",
+          "en": "Tom invites Emma to his dinner."
+        },
+        {
+          "who": "Emma",
+          "es": "I'd love to! What time?",
+          "en": "Emma says yes and asks the time."
+        },
+        {
+          "who": "Tom",
+          "es": "At seven o'clock.",
+          "en": "Tom says dinner is at seven."
+        },
+        {
+          "who": "Emma",
+          "es": "Sounds good! See you at seven.",
+          "en": "Emma agrees and says goodbye until seven."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why is Emma tired?",
+          "options": [
+            "She has worked a lot today.",
+            "She can't sleep.",
+            "She has been to Japan."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Has Emma eaten?",
+          "options": [
+            "Yes, she has had breakfast.",
+            "No, not yet.",
+            "Yes, she has had sushi."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Tom going to cook?",
+          "options": [
+            "Lunch",
+            "Breakfast",
+            "Dinner"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time is dinner?",
+          "options": [
+            "At six",
+            "At seven",
+            "At ten"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Anna's Big News",
+      "intro": "Anna meets Emma and Tom because she has some news.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Hi, Emma! Hi, Tom! I've got news.",
+          "en": "Anna says hello and tells them she has news."
+        },
+        {
+          "who": "Emma",
+          "es": "Really? What's the news?",
+          "en": "Emma asks what the news is."
+        },
+        {
+          "who": "Anna",
+          "es": "Guess what! I've found a new job.",
+          "en": "Anna says she has a new job."
+        },
+        {
+          "who": "Emma",
+          "es": "Congratulations! That's great news!",
+          "en": "Emma is happy for Anna."
+        },
+        {
+          "who": "Tom",
+          "es": "Where is it?",
+          "en": "Tom asks where the job is."
+        },
+        {
+          "who": "Anna",
+          "es": "It's in Japan!",
+          "en": "Anna says the job is in Japan."
+        },
+        {
+          "who": "Emma",
+          "es": "Japan? I've never been to Japan.",
+          "en": "Emma says she has not visited Japan."
+        },
+        {
+          "who": "Tom",
+          "es": "I've been to Japan. It's beautiful.",
+          "en": "Tom says he visited Japan and liked it."
+        },
+        {
+          "who": "Anna",
+          "es": "Emma, have you ever tried sushi?",
+          "en": "Anna asks if Emma has eaten sushi."
+        },
+        {
+          "who": "Emma",
+          "es": "No, I haven't. I've never tried sushi.",
+          "en": "Emma says she has never eaten sushi."
+        },
+        {
+          "who": "Anna",
+          "es": "I'm going to cook sushi on Saturday.",
+          "en": "Anna says she will make sushi on Saturday."
+        },
+        {
+          "who": "Tom",
+          "es": "I love sushi!",
+          "en": "Tom says he really likes sushi."
+        },
+        {
+          "who": "Anna",
+          "es": "Do you want to come?",
+          "en": "Anna invites them both."
+        },
+        {
+          "who": "Emma",
+          "es": "I'd love to! See you on Saturday!",
+          "en": "Emma says yes and goodbye until Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Anna's news?",
+          "options": [
+            "She has bought a car.",
+            "She has passed her exam.",
+            "She has found a new job."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is Anna's new job?",
+          "options": [
+            "In Boston",
+            "In Japan",
+            "In Spain"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who has been to Japan?",
+          "options": [
+            "Tom",
+            "Emma",
+            "Nobody"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Anna going to cook on Saturday?",
+          "options": [
+            "Pizza",
+            "Soup",
+            "Sushi"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hi",
+      "meaning": "hello"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way, asking about state"
+    },
+    {
+      "word": "are",
+      "meaning": "form of be (you are)"
+    },
+    {
+      "word": "you",
+      "meaning": "the person spoken to"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am"
+    },
+    {
+      "word": "tired",
+      "meaning": "needing rest"
+    },
+    {
+      "word": "i've",
+      "meaning": "I have (before a past participle)"
+    },
+    {
+      "word": "worked",
+      "meaning": "done work (from work)"
+    },
+    {
+      "word": "a",
+      "meaning": "one, any"
+    },
+    {
+      "word": "lot",
+      "meaning": "a lot, much"
+    },
+    {
+      "word": "today",
+      "meaning": "this day"
+    },
+    {
+      "word": "have",
+      "meaning": "helper verb for past actions; also to own or eat"
+    },
+    {
+      "word": "finished",
+      "meaning": "ended, completed (from finish)"
+    },
+    {
+      "word": "yes",
+      "meaning": "word to agree"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "work",
+      "meaning": "job tasks"
+    },
+    {
+      "word": "eaten",
+      "meaning": "had food (from eat)"
+    },
+    {
+      "word": "no",
+      "meaning": "word to say not"
+    },
+    {
+      "word": "i",
+      "meaning": "the speaker"
+    },
+    {
+      "word": "haven't",
+      "meaning": "have not"
+    },
+    {
+      "word": "yet",
+      "meaning": "until now"
+    },
+    {
+      "word": "going",
+      "meaning": "going to, plan for the future"
+    },
+    {
+      "word": "to",
+      "meaning": "toward; part of a verb"
+    },
+    {
+      "word": "cook",
+      "meaning": "make food"
+    },
+    {
+      "word": "dinner",
+      "meaning": "evening meal"
+    },
+    {
+      "word": "would",
+      "meaning": "polite word for wishes and offers"
+    },
+    {
+      "word": "like",
+      "meaning": "want, enjoy"
+    },
+    {
+      "word": "come",
+      "meaning": "move toward, join"
+    },
+    {
+      "word": "i'd",
+      "meaning": "I would"
+    },
+    {
+      "word": "love",
+      "meaning": "like very much"
+    },
+    {
+      "word": "what",
+      "meaning": "which thing"
+    },
+    {
+      "word": "time",
+      "meaning": "hour of the day"
+    },
+    {
+      "word": "at",
+      "meaning": "used with times and places"
+    },
+    {
+      "word": "seven",
+      "meaning": "the number 7"
+    },
+    {
+      "word": "o'clock",
+      "meaning": "exactly on the hour"
+    },
+    {
+      "word": "sounds",
+      "meaning": "seems (from sound)"
+    },
+    {
+      "word": "good",
+      "meaning": "nice, fine"
+    },
+    {
+      "word": "see",
+      "meaning": "meet, look at"
+    },
+    {
+      "word": "got",
+      "meaning": "have got, have"
+    },
+    {
+      "word": "news",
+      "meaning": "new information"
+    },
+    {
+      "word": "really",
+      "meaning": "is that true?"
+    },
+    {
+      "word": "what's",
+      "meaning": "what is"
+    },
+    {
+      "word": "the",
+      "meaning": "that specific one"
+    },
+    {
+      "word": "guess",
+      "meaning": "say without knowing"
+    },
+    {
+      "word": "found",
+      "meaning": "got, discovered (from find)"
+    },
+    {
+      "word": "new",
+      "meaning": "not old"
+    },
+    {
+      "word": "job",
+      "meaning": "paid work"
+    },
+    {
+      "word": "congratulations",
+      "meaning": "well done!"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "great",
+      "meaning": "very good"
+    },
+    {
+      "word": "where",
+      "meaning": "in what place"
+    },
+    {
+      "word": "is",
+      "meaning": "form of be (it is)"
+    },
+    {
+      "word": "it",
+      "meaning": "that thing"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "in",
+      "meaning": "inside, at a place"
+    },
+    {
+      "word": "japan",
+      "meaning": "Japan (a country)"
+    },
+    {
+      "word": "never",
+      "meaning": "not at any time"
+    },
+    {
+      "word": "been",
+      "meaning": "visited, gone (from be)"
+    },
+    {
+      "word": "beautiful",
+      "meaning": "very nice to see"
+    },
+    {
+      "word": "ever",
+      "meaning": "at any time"
+    },
+    {
+      "word": "tried",
+      "meaning": "tested, tasted (from try)"
+    },
+    {
+      "word": "sushi",
+      "meaning": "Japanese rice and fish food"
+    },
+    {
+      "word": "on",
+      "meaning": "used with days"
+    },
+    {
+      "word": "saturday",
+      "meaning": "day after Friday"
+    },
+    {
+      "word": "do",
+      "meaning": "helper verb for questions"
+    },
+    {
+      "word": "want",
+      "meaning": "wish for"
+    }
+  ]
+}

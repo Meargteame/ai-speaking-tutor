@@ -1,0 +1,594 @@
+{
+  "unit": 13,
+  "stories": [
+    {
+      "title": "A Sunny Day in the Park",
+      "intro": "Emma meets her friend Tom in the morning and wants to go to the park.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Good morning, Tom! Beautiful day, isn't it?",
+          "en": "Emma greets Tom and says the day is lovely."
+        },
+        {
+          "who": "Tom",
+          "es": "Yes, it's beautiful. It's sunny today.",
+          "en": "Tom agrees. The sun is out today."
+        },
+        {
+          "who": "Emma",
+          "es": "Are you free today? Let's go to the park.",
+          "en": "Emma asks if Tom has time and invites him to the park."
+        },
+        {
+          "who": "Tom",
+          "es": "Sorry, I'm busy. I work until five.",
+          "en": "Tom can't now. He works until five o'clock."
+        },
+        {
+          "who": "Emma",
+          "es": "How about six?",
+          "en": "Emma suggests six o'clock."
+        },
+        {
+          "who": "Tom",
+          "es": "Sounds good! But it's going to rain.",
+          "en": "Tom says yes, but he thinks rain is coming."
+        },
+        {
+          "who": "Emma",
+          "es": "Really? It's not cloudy.",
+          "en": "Emma is surprised. There are no clouds."
+        },
+        {
+          "who": "Tom",
+          "es": "It rains a lot in April. Take an umbrella.",
+          "en": "Tom says April is rainy and tells her to bring an umbrella."
+        },
+        {
+          "who": "Emma",
+          "es": "OK. Let's meet at the park at six.",
+          "en": "Emma agrees to meet at the park at six."
+        },
+        {
+          "who": "Tom",
+          "es": "See you at six, Emma!",
+          "en": "Tom says goodbye until six."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What's the weather like in the morning?",
+          "options": [
+            "It's sunny",
+            "It's raining",
+            "It's snowing"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why can't Tom go to the park early?",
+          "options": [
+            "He's tired",
+            "He works until five",
+            "He's at the gym"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time do they meet?",
+          "options": [
+            "At five",
+            "At seven",
+            "At six"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Tom tell Emma to take?",
+          "options": [
+            "A bag",
+            "An umbrella",
+            "A coffee"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Birthday in June",
+      "intro": "Emma asks her friend Leo the date and finds out something special.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Hi Leo! What's the date today?",
+          "en": "Emma greets Leo and asks for today's date."
+        },
+        {
+          "who": "Leo",
+          "es": "It's June fifth.",
+          "en": "Leo says today is the fifth of June."
+        },
+        {
+          "who": "Emma",
+          "es": "Thanks. When's your birthday?",
+          "en": "Emma thanks him and asks about his birthday."
+        },
+        {
+          "who": "Leo",
+          "es": "It's today!",
+          "en": "Leo says his birthday is today."
+        },
+        {
+          "who": "Emma",
+          "es": "Really? Happy birthday, Leo!",
+          "en": "Emma is surprised and wishes him a happy birthday."
+        },
+        {
+          "who": "Leo",
+          "es": "Thank you! And you?",
+          "en": "Leo thanks her and asks about her birthday."
+        },
+        {
+          "who": "Emma",
+          "es": "My birthday is on March tenth.",
+          "en": "Emma's birthday is the tenth of March."
+        },
+        {
+          "who": "Leo",
+          "es": "I love June. My favorite season is summer.",
+          "en": "Leo loves June. He likes summer best."
+        },
+        {
+          "who": "Emma",
+          "es": "Me too. It's hot and sunny.",
+          "en": "Emma agrees. Summer is warm and bright."
+        },
+        {
+          "who": "Maria",
+          "es": "Happy birthday, Leo! Emma, do you want to come to dinner?",
+          "en": "Maria wishes Leo a happy birthday and invites Emma to dinner."
+        },
+        {
+          "who": "Leo",
+          "es": "We have pizza at seven, at my apartment.",
+          "en": "Leo says there's pizza at his apartment at seven."
+        },
+        {
+          "who": "Emma",
+          "es": "I'd love to! Is it far?",
+          "en": "Emma happily says yes and asks if it's far."
+        },
+        {
+          "who": "Leo",
+          "es": "No, it's next to the park.",
+          "en": "Leo says it's close, beside the park."
+        },
+        {
+          "who": "Maria",
+          "es": "It's going to rain. Take an umbrella.",
+          "en": "Maria warns that rain is coming and says to bring an umbrella."
+        },
+        {
+          "who": "Emma",
+          "es": "OK. See you at seven!",
+          "en": "Emma agrees and says goodbye until seven."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What's the date today?",
+          "options": [
+            "June fifth",
+            "March tenth",
+            "May first"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When is Emma's birthday?",
+          "options": [
+            "June fifth",
+            "July first",
+            "March tenth"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What's Leo's favorite season?",
+          "options": [
+            "Winter",
+            "Summer",
+            "Fall"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the birthday dinner?",
+          "options": [
+            "At a hotel",
+            "At Leo's apartment",
+            "At the museum"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Leo",
+      "gender": "m"
+    },
+    {
+      "name": "Maria",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "good",
+      "meaning": "nice, pleasant (in a greeting)"
+    },
+    {
+      "word": "morning",
+      "meaning": "the early part of the day"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "leo",
+      "meaning": "Leo (a name)"
+    },
+    {
+      "word": "maria",
+      "meaning": "Maria (a name)"
+    },
+    {
+      "word": "beautiful",
+      "meaning": "very nice, lovely"
+    },
+    {
+      "word": "day",
+      "meaning": "a day, 24 hours"
+    },
+    {
+      "word": "isn't",
+      "meaning": "is not (from be)"
+    },
+    {
+      "word": "it",
+      "meaning": "it"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is (from be)"
+    },
+    {
+      "word": "yes",
+      "meaning": "yes"
+    },
+    {
+      "word": "sunny",
+      "meaning": "with a lot of sun"
+    },
+    {
+      "word": "today",
+      "meaning": "on this day"
+    },
+    {
+      "word": "are",
+      "meaning": "are (from be)"
+    },
+    {
+      "word": "you",
+      "meaning": "you"
+    },
+    {
+      "word": "free",
+      "meaning": "not busy, with time"
+    },
+    {
+      "word": "let's",
+      "meaning": "let us, used to suggest doing something together"
+    },
+    {
+      "word": "go",
+      "meaning": "to go"
+    },
+    {
+      "word": "to",
+      "meaning": "to, toward"
+    },
+    {
+      "word": "the",
+      "meaning": "the"
+    },
+    {
+      "word": "park",
+      "meaning": "a green public place with trees"
+    },
+    {
+      "word": "sorry",
+      "meaning": "used to say no politely or apologize"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am (from be)"
+    },
+    {
+      "word": "busy",
+      "meaning": "with a lot to do, not free"
+    },
+    {
+      "word": "i",
+      "meaning": "I, me"
+    },
+    {
+      "word": "work",
+      "meaning": "to work, to do a job"
+    },
+    {
+      "word": "until",
+      "meaning": "up to (a time)"
+    },
+    {
+      "word": "five",
+      "meaning": "5"
+    },
+    {
+      "word": "how",
+      "meaning": "how; how about means what do you think of"
+    },
+    {
+      "word": "about",
+      "meaning": "in how about, used to suggest something"
+    },
+    {
+      "word": "six",
+      "meaning": "6"
+    },
+    {
+      "word": "sounds",
+      "meaning": "seems (from sound); sounds good means that's a good idea"
+    },
+    {
+      "word": "but",
+      "meaning": "but"
+    },
+    {
+      "word": "going",
+      "meaning": "in going to, used for the future (from go)"
+    },
+    {
+      "word": "rain",
+      "meaning": "to have water falling from the sky"
+    },
+    {
+      "word": "really",
+      "meaning": "is that true?"
+    },
+    {
+      "word": "not",
+      "meaning": "not"
+    },
+    {
+      "word": "cloudy",
+      "meaning": "with a lot of clouds"
+    },
+    {
+      "word": "rains",
+      "meaning": "rain falls (from rain)"
+    },
+    {
+      "word": "a",
+      "meaning": "a, one"
+    },
+    {
+      "word": "lot",
+      "meaning": "in a lot, much"
+    },
+    {
+      "word": "in",
+      "meaning": "in, during"
+    },
+    {
+      "word": "april",
+      "meaning": "the fourth month"
+    },
+    {
+      "word": "take",
+      "meaning": "to bring with you"
+    },
+    {
+      "word": "an",
+      "meaning": "a, one (before a vowel sound)"
+    },
+    {
+      "word": "umbrella",
+      "meaning": "a thing that keeps rain off you"
+    },
+    {
+      "word": "ok",
+      "meaning": "all right, fine"
+    },
+    {
+      "word": "meet",
+      "meaning": "to see each other at a place"
+    },
+    {
+      "word": "at",
+      "meaning": "at (a place or a time)"
+    },
+    {
+      "word": "see",
+      "meaning": "to see"
+    },
+    {
+      "word": "hi",
+      "meaning": "hello"
+    },
+    {
+      "word": "what's",
+      "meaning": "what is (from be)"
+    },
+    {
+      "word": "date",
+      "meaning": "the day and month"
+    },
+    {
+      "word": "june",
+      "meaning": "the sixth month"
+    },
+    {
+      "word": "fifth",
+      "meaning": "5th"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "when's",
+      "meaning": "when is (from be)"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "birthday",
+      "meaning": "the day you were born, every year"
+    },
+    {
+      "word": "happy",
+      "meaning": "glad; happy birthday is a birthday wish"
+    },
+    {
+      "word": "thank",
+      "meaning": "in thank you, said for something nice"
+    },
+    {
+      "word": "and",
+      "meaning": "and"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "is",
+      "meaning": "is (from be)"
+    },
+    {
+      "word": "on",
+      "meaning": "on (a date or day)"
+    },
+    {
+      "word": "march",
+      "meaning": "the third month"
+    },
+    {
+      "word": "tenth",
+      "meaning": "10th"
+    },
+    {
+      "word": "love",
+      "meaning": "to like very much"
+    },
+    {
+      "word": "favorite",
+      "meaning": "liked best"
+    },
+    {
+      "word": "season",
+      "meaning": "one of four parts of the year"
+    },
+    {
+      "word": "summer",
+      "meaning": "the hot season"
+    },
+    {
+      "word": "me",
+      "meaning": "me; me too means I do too"
+    },
+    {
+      "word": "too",
+      "meaning": "also"
+    },
+    {
+      "word": "hot",
+      "meaning": "very warm"
+    },
+    {
+      "word": "do",
+      "meaning": "used to make a question (from do)"
+    },
+    {
+      "word": "want",
+      "meaning": "to wish to have or do"
+    },
+    {
+      "word": "come",
+      "meaning": "to come"
+    },
+    {
+      "word": "dinner",
+      "meaning": "the evening meal"
+    },
+    {
+      "word": "we",
+      "meaning": "we"
+    },
+    {
+      "word": "have",
+      "meaning": "to have"
+    },
+    {
+      "word": "pizza",
+      "meaning": "pizza, an Italian food"
+    },
+    {
+      "word": "seven",
+      "meaning": "7"
+    },
+    {
+      "word": "apartment",
+      "meaning": "a home on one floor of a building"
+    },
+    {
+      "word": "i'd",
+      "meaning": "I would; I'd love to means yes, gladly"
+    },
+    {
+      "word": "far",
+      "meaning": "a long way away"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "next",
+      "meaning": "in next to, beside"
+    }
+  ]
+}

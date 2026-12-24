@@ -1,0 +1,591 @@
+{
+  "unit": 24,
+  "stories": [
+    {
+      "title": "A Day in Chicago",
+      "intro": "Tom asks Emma what she thinks of Chicago.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "What do you think of Chicago?",
+          "en": "Tom asks for Emma's opinion of Chicago."
+        },
+        {
+          "who": "Emma",
+          "es": "I think it's beautiful.",
+          "en": "Emma says she finds Chicago beautiful."
+        },
+        {
+          "who": "Tom",
+          "es": "Is it bigger than your town?",
+          "en": "Tom asks if Chicago is bigger than her town."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes! My town is quiet and small.",
+          "en": "Emma says her town is small and quiet."
+        },
+        {
+          "who": "Tom",
+          "es": "What's the best thing in Chicago?",
+          "en": "Tom asks what she likes most in Chicago."
+        },
+        {
+          "who": "Emma",
+          "es": "The best thing is the food.",
+          "en": "Emma says the food is the best part."
+        },
+        {
+          "who": "Tom",
+          "es": "I agree. And the worst thing?",
+          "en": "Tom agrees and asks what is the worst part."
+        },
+        {
+          "who": "Emma",
+          "es": "The worst thing is the traffic.",
+          "en": "Emma says the traffic is the worst part."
+        },
+        {
+          "who": "Tom",
+          "es": "That's true. Would you like to visit the museum?",
+          "en": "Tom agrees and invites her to the museum."
+        },
+        {
+          "who": "Emma",
+          "es": "I'd love to! Let's go together.",
+          "en": "Emma happily accepts and suggests going together."
+        },
+        {
+          "who": "Tom",
+          "es": "Good idea!",
+          "en": "Tom likes the plan."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Emma think of Chicago?",
+          "options": [
+            "It's beautiful",
+            "It's boring",
+            "It's too small"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Emma's town like?",
+          "options": [
+            "Big and busy",
+            "Quiet and small",
+            "Hot and sunny"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the worst thing in Chicago?",
+          "options": [
+            "The food",
+            "The people",
+            "The traffic"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where are Emma and Tom going to go?",
+          "options": [
+            "The beach",
+            "The museum",
+            "The park"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Where Should We Eat?",
+      "intro": "Emma, Tom and Anna choose a place for dinner.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "Where should we have dinner tonight?",
+          "en": "Tom asks where they should eat tonight."
+        },
+        {
+          "who": "Anna",
+          "es": "Let's go to the little restaurant on Main Street.",
+          "en": "Anna suggests a small restaurant on Main Street."
+        },
+        {
+          "who": "Tom",
+          "es": "In my opinion, it's too busy.",
+          "en": "Tom thinks that restaurant has too many people."
+        },
+        {
+          "who": "Anna",
+          "es": "Really? I think it's the best restaurant.",
+          "en": "Anna disagrees and says it's the best one."
+        },
+        {
+          "who": "Tom",
+          "es": "Let's eat at the hotel. It's very quiet.",
+          "en": "Tom suggests the hotel because it's quiet."
+        },
+        {
+          "who": "Anna",
+          "es": "The hotel is too expensive.",
+          "en": "Anna says the hotel costs too much."
+        },
+        {
+          "who": "Emma",
+          "es": "That's true. The restaurant is cheaper.",
+          "en": "Emma agrees that the restaurant costs less."
+        },
+        {
+          "who": "Tom",
+          "es": "What do you think, Emma?",
+          "en": "Tom asks for Emma's opinion."
+        },
+        {
+          "who": "Emma",
+          "es": "I think the food is more interesting there.",
+          "en": "Emma prefers the food at the restaurant."
+        },
+        {
+          "who": "Tom",
+          "es": "Do they have any vegetarian dishes?",
+          "en": "Tom asks if there is food without meat."
+        },
+        {
+          "who": "Anna",
+          "es": "Yes, they do. The salad is delicious.",
+          "en": "Anna says yes, and the salad is very good."
+        },
+        {
+          "who": "Tom",
+          "es": "OK, you're right. Let's go there.",
+          "en": "Tom agrees to go to the restaurant."
+        },
+        {
+          "who": "Emma",
+          "es": "I'll book a table for three.",
+          "en": "Emma offers to reserve a table for them."
+        },
+        {
+          "who": "Anna",
+          "es": "Great! At seven thirty?",
+          "en": "Anna is happy and suggests seven thirty."
+        },
+        {
+          "who": "Tom",
+          "es": "Sounds good!",
+          "en": "Tom agrees with the time."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Tom think of the little restaurant at first?",
+          "options": [
+            "It's too busy",
+            "It's too cheap",
+            "It's too far"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why doesn't Anna want to eat at the hotel?",
+          "options": [
+            "It's too quiet",
+            "It's too far",
+            "It's too expensive"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Tom ask about?",
+          "options": [
+            "The check",
+            "Vegetarian dishes",
+            "The wifi password"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who is going to book the table?",
+          "options": [
+            "Tom",
+            "Anna",
+            "Emma"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "what",
+      "meaning": "which thing (question word)"
+    },
+    {
+      "word": "do",
+      "meaning": "helper verb for questions"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "think",
+      "meaning": "to have an opinion"
+    },
+    {
+      "word": "of",
+      "meaning": "about (think of)"
+    },
+    {
+      "word": "chicago",
+      "meaning": "Chicago (a city in the USA)"
+    },
+    {
+      "word": "i",
+      "meaning": "me, the speaker"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "beautiful",
+      "meaning": "very nice to look at"
+    },
+    {
+      "word": "is",
+      "meaning": "form of be (he, she, it)"
+    },
+    {
+      "word": "it",
+      "meaning": "the thing or place talked about"
+    },
+    {
+      "word": "bigger",
+      "meaning": "more big"
+    },
+    {
+      "word": "than",
+      "meaning": "used to compare two things"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "town",
+      "meaning": "a small city"
+    },
+    {
+      "word": "yes",
+      "meaning": "word to say something is right"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "quiet",
+      "meaning": "with little noise"
+    },
+    {
+      "word": "and",
+      "meaning": "joins two words or ideas"
+    },
+    {
+      "word": "small",
+      "meaning": "not big"
+    },
+    {
+      "word": "what's",
+      "meaning": "what is"
+    },
+    {
+      "word": "the",
+      "meaning": "a specific one"
+    },
+    {
+      "word": "best",
+      "meaning": "better than all others"
+    },
+    {
+      "word": "thing",
+      "meaning": "an object or part"
+    },
+    {
+      "word": "in",
+      "meaning": "inside, at (a place)"
+    },
+    {
+      "word": "food",
+      "meaning": "things you eat"
+    },
+    {
+      "word": "agree",
+      "meaning": "to have the same opinion"
+    },
+    {
+      "word": "worst",
+      "meaning": "worse than all others"
+    },
+    {
+      "word": "traffic",
+      "meaning": "many cars on the street"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "true",
+      "meaning": "right, correct"
+    },
+    {
+      "word": "would",
+      "meaning": "polite form for offers (would you like)"
+    },
+    {
+      "word": "like",
+      "meaning": "to want (would like), to enjoy"
+    },
+    {
+      "word": "to",
+      "meaning": "toward a place, or before a verb"
+    },
+    {
+      "word": "visit",
+      "meaning": "to go and see a place"
+    },
+    {
+      "word": "museum",
+      "meaning": "a building with art or old things"
+    },
+    {
+      "word": "i'd",
+      "meaning": "I would"
+    },
+    {
+      "word": "love",
+      "meaning": "to like very much"
+    },
+    {
+      "word": "let's",
+      "meaning": "let us, a suggestion"
+    },
+    {
+      "word": "go",
+      "meaning": "to move to a place"
+    },
+    {
+      "word": "together",
+      "meaning": "with each other"
+    },
+    {
+      "word": "good",
+      "meaning": "nice, fine"
+    },
+    {
+      "word": "idea",
+      "meaning": "a plan or thought"
+    },
+    {
+      "word": "where",
+      "meaning": "in which place"
+    },
+    {
+      "word": "should",
+      "meaning": "word for advice or a plan"
+    },
+    {
+      "word": "we",
+      "meaning": "me and other people"
+    },
+    {
+      "word": "have",
+      "meaning": "to eat (have dinner), to own"
+    },
+    {
+      "word": "dinner",
+      "meaning": "the evening meal"
+    },
+    {
+      "word": "tonight",
+      "meaning": "this evening"
+    },
+    {
+      "word": "little",
+      "meaning": "small"
+    },
+    {
+      "word": "restaurant",
+      "meaning": "a place where you buy and eat meals"
+    },
+    {
+      "word": "on",
+      "meaning": "at (a street)"
+    },
+    {
+      "word": "main",
+      "meaning": "Main (part of a street name)"
+    },
+    {
+      "word": "street",
+      "meaning": "a road in a town"
+    },
+    {
+      "word": "opinion",
+      "meaning": "what you think about something"
+    },
+    {
+      "word": "too",
+      "meaning": "more than is good"
+    },
+    {
+      "word": "busy",
+      "meaning": "with many people"
+    },
+    {
+      "word": "really",
+      "meaning": "is that so? (surprise)"
+    },
+    {
+      "word": "eat",
+      "meaning": "to have food"
+    },
+    {
+      "word": "at",
+      "meaning": "in a place, or a time"
+    },
+    {
+      "word": "hotel",
+      "meaning": "a place where you pay to sleep"
+    },
+    {
+      "word": "very",
+      "meaning": "a lot"
+    },
+    {
+      "word": "expensive",
+      "meaning": "costs a lot of money"
+    },
+    {
+      "word": "cheaper",
+      "meaning": "costs less money"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "more",
+      "meaning": "a bigger amount, used to compare"
+    },
+    {
+      "word": "interesting",
+      "meaning": "good to know or try, not boring"
+    },
+    {
+      "word": "there",
+      "meaning": "in that place"
+    },
+    {
+      "word": "they",
+      "meaning": "those people"
+    },
+    {
+      "word": "any",
+      "meaning": "some (in questions)"
+    },
+    {
+      "word": "vegetarian",
+      "meaning": "without meat"
+    },
+    {
+      "word": "dishes",
+      "meaning": "meals, kinds of food on a menu"
+    },
+    {
+      "word": "salad",
+      "meaning": "a dish of cold vegetables"
+    },
+    {
+      "word": "delicious",
+      "meaning": "very good to eat"
+    },
+    {
+      "word": "ok",
+      "meaning": "all right"
+    },
+    {
+      "word": "you're",
+      "meaning": "you are"
+    },
+    {
+      "word": "right",
+      "meaning": "correct"
+    },
+    {
+      "word": "i'll",
+      "meaning": "I will"
+    },
+    {
+      "word": "book",
+      "meaning": "to reserve"
+    },
+    {
+      "word": "a",
+      "meaning": "one"
+    },
+    {
+      "word": "table",
+      "meaning": "furniture where you eat"
+    },
+    {
+      "word": "for",
+      "meaning": "meant for (a number of people)"
+    },
+    {
+      "word": "three",
+      "meaning": "the number 3"
+    },
+    {
+      "word": "great",
+      "meaning": "very good"
+    },
+    {
+      "word": "seven",
+      "meaning": "the number 7"
+    },
+    {
+      "word": "thirty",
+      "meaning": "the number 30 (seven thirty is 7:30)"
+    },
+    {
+      "word": "sounds",
+      "meaning": "seems (from sound)"
+    }
+  ]
+}

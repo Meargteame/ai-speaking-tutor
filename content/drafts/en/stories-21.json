@@ -1,0 +1,549 @@
+{
+  "unit": 21,
+  "stories": [
+    {
+      "title": "Where Were You Born?",
+      "intro": "Tom asks his friend Emma about her childhood.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "Where were you born, Emma?",
+          "en": "Tom asks Emma where she was born."
+        },
+        {
+          "who": "Emma",
+          "es": "I was born in a small town.",
+          "en": "Emma says she was born in a small town."
+        },
+        {
+          "who": "Tom",
+          "es": "Was it a quiet town?",
+          "en": "Tom asks if the town was quiet."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, it was very quiet. There weren't many cars.",
+          "en": "It was very quiet, with few cars."
+        },
+        {
+          "who": "Tom",
+          "es": "Did you live with your parents?",
+          "en": "Tom asks if she lived with her mom and dad."
+        },
+        {
+          "who": "Emma",
+          "es": "No, I lived with my grandparents.",
+          "en": "She lived with her grandparents."
+        },
+        {
+          "who": "Emma",
+          "es": "We had a dog.",
+          "en": "They had a dog."
+        },
+        {
+          "who": "Tom",
+          "es": "What did you use to do?",
+          "en": "Tom asks what she did as a child."
+        },
+        {
+          "who": "Emma",
+          "es": "I used to ride my bike.",
+          "en": "She rode her bike often as a child."
+        },
+        {
+          "who": "Tom",
+          "es": "And now?",
+          "en": "Tom asks about her life today."
+        },
+        {
+          "who": "Emma",
+          "es": "Now I live in an apartment. Things are different now.",
+          "en": "Today she lives in an apartment, and life has changed."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where was Emma born?",
+          "options": [
+            "In a small town",
+            "In a big city",
+            "In Boston"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who did Emma live with?",
+          "options": [
+            "Her parents",
+            "Her grandparents",
+            "Her sister"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Emma use to do?",
+          "options": [
+            "Play soccer",
+            "Read every night",
+            "Ride her bike"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where does Emma live now?",
+          "options": [
+            "In a big house",
+            "In an apartment",
+            "With her grandparents"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "The Fish",
+      "intro": "Emma and Sam are having dinner at a restaurant.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "I'll have the fish, please.",
+          "en": "Emma orders the fish."
+        },
+        {
+          "who": "Sam",
+          "es": "The fish? You didn't use to like fish.",
+          "en": "Sam is surprised, because she didn't like fish before."
+        },
+        {
+          "who": "Emma",
+          "es": "That's right. When I was little, I never ate fish.",
+          "en": "She agrees. As a child she never ate fish."
+        },
+        {
+          "who": "Emma",
+          "es": "Now I love it.",
+          "en": "Today she loves fish."
+        },
+        {
+          "who": "Sam",
+          "es": "What did you use to eat?",
+          "en": "Sam asks what she ate as a child."
+        },
+        {
+          "who": "Emma",
+          "es": "I used to love pizza.",
+          "en": "She loved pizza as a child."
+        },
+        {
+          "who": "Emma",
+          "es": "And you? Did you use to play outside?",
+          "en": "She asks if Sam played outside as a child."
+        },
+        {
+          "who": "Sam",
+          "es": "Yes, I did. We used to play soccer.",
+          "en": "Sam says yes, they played soccer."
+        },
+        {
+          "who": "Sam",
+          "es": "There was a park near my house.",
+          "en": "He had a park close to his home."
+        },
+        {
+          "who": "Emma",
+          "es": "We used to go to the beach.",
+          "en": "Emma's family often went to the beach."
+        },
+        {
+          "who": "Sam",
+          "es": "I love the beach!",
+          "en": "Sam says he loves the beach."
+        },
+        {
+          "who": "Emma",
+          "es": "Let's go together this weekend.",
+          "en": "Emma suggests going to the beach this weekend."
+        },
+        {
+          "who": "Sam",
+          "es": "Good idea! I'll call you tomorrow.",
+          "en": "Sam agrees and will phone her tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Emma order?",
+          "options": [
+            "Pizza",
+            "Chicken",
+            "Fish"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Emma use to love?",
+          "options": [
+            "Pizza",
+            "Fish",
+            "Soup"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Sam use to play?",
+          "options": [
+            "Tennis",
+            "Soccer",
+            "The guitar"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What are they going to do this weekend?",
+          "options": [
+            "Go to a park",
+            "Go to a restaurant",
+            "Go to the beach"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Sam",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "where",
+      "meaning": "in what place"
+    },
+    {
+      "word": "were",
+      "meaning": "past of are (from be)"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "born",
+      "meaning": "came into the world (was born)"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "sam",
+      "meaning": "Sam (a name)"
+    },
+    {
+      "word": "i",
+      "meaning": "me, the person speaking"
+    },
+    {
+      "word": "was",
+      "meaning": "past of is / am (from be)"
+    },
+    {
+      "word": "in",
+      "meaning": "inside, at a place"
+    },
+    {
+      "word": "a",
+      "meaning": "one, any (before a word)"
+    },
+    {
+      "word": "an",
+      "meaning": "one, any (before a vowel sound)"
+    },
+    {
+      "word": "small",
+      "meaning": "little, not big"
+    },
+    {
+      "word": "town",
+      "meaning": "a small city"
+    },
+    {
+      "word": "it",
+      "meaning": "that thing"
+    },
+    {
+      "word": "quiet",
+      "meaning": "with little noise"
+    },
+    {
+      "word": "yes",
+      "meaning": "word to agree"
+    },
+    {
+      "word": "no",
+      "meaning": "word to say not"
+    },
+    {
+      "word": "very",
+      "meaning": "a lot, really"
+    },
+    {
+      "word": "there",
+      "meaning": "used in there was / there weren't"
+    },
+    {
+      "word": "weren't",
+      "meaning": "were not (from be)"
+    },
+    {
+      "word": "many",
+      "meaning": "a lot of"
+    },
+    {
+      "word": "cars",
+      "meaning": "vehicles you drive"
+    },
+    {
+      "word": "did",
+      "meaning": "past of do; used in past questions"
+    },
+    {
+      "word": "didn't",
+      "meaning": "did not"
+    },
+    {
+      "word": "live",
+      "meaning": "to have your home somewhere"
+    },
+    {
+      "word": "lived",
+      "meaning": "past of live"
+    },
+    {
+      "word": "with",
+      "meaning": "together with"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "parents",
+      "meaning": "mother and father"
+    },
+    {
+      "word": "grandparents",
+      "meaning": "the parents of your mother or father"
+    },
+    {
+      "word": "we",
+      "meaning": "me and other people"
+    },
+    {
+      "word": "had",
+      "meaning": "past of have"
+    },
+    {
+      "word": "have",
+      "meaning": "to order or eat (I'll have)"
+    },
+    {
+      "word": "dog",
+      "meaning": "a pet animal that barks"
+    },
+    {
+      "word": "what",
+      "meaning": "which thing"
+    },
+    {
+      "word": "use",
+      "meaning": "used in did you use to (did often in the past)"
+    },
+    {
+      "word": "used",
+      "meaning": "used to = did often in the past"
+    },
+    {
+      "word": "to",
+      "meaning": "word before a verb, or toward a place"
+    },
+    {
+      "word": "do",
+      "meaning": "to make, to act"
+    },
+    {
+      "word": "ride",
+      "meaning": "to go on a bike or horse"
+    },
+    {
+      "word": "bike",
+      "meaning": "bicycle"
+    },
+    {
+      "word": "and",
+      "meaning": "also, plus"
+    },
+    {
+      "word": "now",
+      "meaning": "at this time, today"
+    },
+    {
+      "word": "apartment",
+      "meaning": "home on one floor of a building"
+    },
+    {
+      "word": "things",
+      "meaning": "stuff, here life in general"
+    },
+    {
+      "word": "are",
+      "meaning": "form of be (you are, they are)"
+    },
+    {
+      "word": "different",
+      "meaning": "not the same"
+    },
+    {
+      "word": "i'll",
+      "meaning": "I will"
+    },
+    {
+      "word": "the",
+      "meaning": "word before a known thing"
+    },
+    {
+      "word": "fish",
+      "meaning": "animal from the water, as food"
+    },
+    {
+      "word": "please",
+      "meaning": "polite word when you ask"
+    },
+    {
+      "word": "like",
+      "meaning": "to enjoy"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "right",
+      "meaning": "correct, true"
+    },
+    {
+      "word": "when",
+      "meaning": "at the time that"
+    },
+    {
+      "word": "little",
+      "meaning": "small, here a child"
+    },
+    {
+      "word": "never",
+      "meaning": "not at any time"
+    },
+    {
+      "word": "ate",
+      "meaning": "past of eat"
+    },
+    {
+      "word": "eat",
+      "meaning": "to have food"
+    },
+    {
+      "word": "love",
+      "meaning": "to like very much"
+    },
+    {
+      "word": "pizza",
+      "meaning": "Italian food with cheese and tomato"
+    },
+    {
+      "word": "play",
+      "meaning": "to have fun, or do a sport"
+    },
+    {
+      "word": "outside",
+      "meaning": "out of the house"
+    },
+    {
+      "word": "soccer",
+      "meaning": "a ball game played with the feet"
+    },
+    {
+      "word": "park",
+      "meaning": "green public place with trees"
+    },
+    {
+      "word": "near",
+      "meaning": "close to"
+    },
+    {
+      "word": "house",
+      "meaning": "a home, a building to live in"
+    },
+    {
+      "word": "go",
+      "meaning": "to move to a place"
+    },
+    {
+      "word": "beach",
+      "meaning": "sand next to the sea"
+    },
+    {
+      "word": "let's",
+      "meaning": "let us, a suggestion"
+    },
+    {
+      "word": "together",
+      "meaning": "with each other"
+    },
+    {
+      "word": "this",
+      "meaning": "the one near now"
+    },
+    {
+      "word": "weekend",
+      "meaning": "Saturday and Sunday"
+    },
+    {
+      "word": "good",
+      "meaning": "nice, fine"
+    },
+    {
+      "word": "idea",
+      "meaning": "a plan or thought"
+    },
+    {
+      "word": "call",
+      "meaning": "to phone"
+    },
+    {
+      "word": "tomorrow",
+      "meaning": "the day after today"
+    }
+  ]
+}

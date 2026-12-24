@@ -1,0 +1,558 @@
+{
+  "unit": 8,
+  "stories": [
+    {
+      "title": "A New Friend",
+      "intro": "Emma meets Tom at a café in the morning, and they talk about their work.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "Hi, I'm Tom. What's your name?",
+          "en": "Tom says hello and asks Emma's name."
+        },
+        {
+          "who": "Emma",
+          "es": "My name is Emma. Nice to meet you.",
+          "en": "Emma gives her name and greets him."
+        },
+        {
+          "who": "Tom",
+          "es": "Nice to meet you too. What do you do?",
+          "en": "Tom greets her and asks about her job."
+        },
+        {
+          "who": "Emma",
+          "es": "I'm a nurse. I work in a hospital.",
+          "en": "Emma says her job and where she works."
+        },
+        {
+          "who": "Tom",
+          "es": "Is it near here?",
+          "en": "Tom asks if the hospital is close."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, it's five minutes on foot. And you?",
+          "en": "Emma says it is a short walk and asks about him."
+        },
+        {
+          "who": "Tom",
+          "es": "I'm an engineer. I work from home.",
+          "en": "Tom says his job and that he works at home."
+        },
+        {
+          "who": "Emma",
+          "es": "What time do you start?",
+          "en": "Emma asks when his working day begins."
+        },
+        {
+          "who": "Tom",
+          "es": "I start at nine. And you?",
+          "en": "Tom begins at nine and asks her."
+        },
+        {
+          "who": "Emma",
+          "es": "I start at seven. I'm tired!",
+          "en": "Emma begins at seven and feels tired."
+        },
+        {
+          "who": "Tom",
+          "es": "Let's have a coffee!",
+          "en": "Tom suggests they drink a coffee."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Emma do?",
+          "options": [
+            "She's a nurse.",
+            "She's a teacher.",
+            "She's an engineer."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is the hospital far?",
+          "options": [
+            "It's ten minutes by bus.",
+            "It's five minutes on foot.",
+            "Yes, it's very far."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where does Tom work?",
+          "options": [
+            "At a bank.",
+            "In a school.",
+            "From home."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What time does Emma start?",
+          "options": [
+            "At nine.",
+            "At seven.",
+            "At five."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Numbers and a Plan",
+      "intro": "Emma meets Anna, a teacher, and they make a plan for the weekend.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Hello, I'm Anna. Are you a student?",
+          "en": "Anna says hello and asks if Emma studies."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, I study English at the university.",
+          "en": "Emma says she studies English at university."
+        },
+        {
+          "who": "Anna",
+          "es": "I'm a teacher. I work in a school.",
+          "en": "Anna says her job and where she works."
+        },
+        {
+          "who": "Emma",
+          "es": "Where's the school?",
+          "en": "Emma asks where the school is."
+        },
+        {
+          "who": "Anna",
+          "es": "It's on Main Street, near the bank.",
+          "en": "Anna says the school is on Main Street by the bank."
+        },
+        {
+          "who": "Emma",
+          "es": "What time do you finish?",
+          "en": "Emma asks when Anna's working day ends."
+        },
+        {
+          "who": "Anna",
+          "es": "I finish at five. Are you free on Saturday?",
+          "en": "Anna ends at five and asks about Saturday."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, I'm free. Let's meet at the park.",
+          "en": "Emma is free and suggests the park."
+        },
+        {
+          "who": "Anna",
+          "es": "Sounds good! What's your phone number?",
+          "en": "Anna agrees and asks for Emma's number."
+        },
+        {
+          "who": "Emma",
+          "es": "My number is five five five, two nine eight four.",
+          "en": "Emma gives her phone number."
+        },
+        {
+          "who": "Anna",
+          "es": "Could you say that again?",
+          "en": "Anna politely asks her to repeat it."
+        },
+        {
+          "who": "Emma",
+          "es": "Five five five, two nine eight four.",
+          "en": "Emma repeats her phone number."
+        },
+        {
+          "who": "Anna",
+          "es": "Thanks. Here's my card. My email is on it.",
+          "en": "Anna gives her card with her email."
+        },
+        {
+          "who": "Emma",
+          "es": "Thank you. See you on Saturday!",
+          "en": "Emma thanks her and says goodbye until Saturday."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Emma study at the university?",
+          "options": [
+            "English.",
+            "Engineering.",
+            "Teaching."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Anna's school?",
+          "options": [
+            "Near the station.",
+            "Near the hospital.",
+            "On Main Street, near the bank."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where do Emma and Anna want to meet on Saturday?",
+          "options": [
+            "At the station.",
+            "At the park.",
+            "At the school."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Anna give Emma?",
+          "options": [
+            "Her card.",
+            "A coffee.",
+            "A ticket."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hi",
+      "meaning": "hello (informal greeting)"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "what's",
+      "meaning": "what is"
+    },
+    {
+      "word": "your",
+      "meaning": "belonging to you"
+    },
+    {
+      "word": "name",
+      "meaning": "what a person is called"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "is",
+      "meaning": "from be (he, she, it form)"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "nice",
+      "meaning": "pleasant, good"
+    },
+    {
+      "word": "to",
+      "meaning": "used before a verb; also toward"
+    },
+    {
+      "word": "meet",
+      "meaning": "to see someone for the first time, or get together"
+    },
+    {
+      "word": "you",
+      "meaning": "the person spoken to"
+    },
+    {
+      "word": "too",
+      "meaning": "also"
+    },
+    {
+      "word": "what",
+      "meaning": "which thing (question word)"
+    },
+    {
+      "word": "do",
+      "meaning": "helping verb for questions; also to act"
+    },
+    {
+      "word": "a",
+      "meaning": "one, any (before a consonant sound)"
+    },
+    {
+      "word": "nurse",
+      "meaning": "a person who cares for sick people"
+    },
+    {
+      "word": "i",
+      "meaning": "the speaker"
+    },
+    {
+      "word": "work",
+      "meaning": "to have a job"
+    },
+    {
+      "word": "in",
+      "meaning": "inside"
+    },
+    {
+      "word": "hospital",
+      "meaning": "a place where sick people get help"
+    },
+    {
+      "word": "it",
+      "meaning": "that thing"
+    },
+    {
+      "word": "near",
+      "meaning": "close to"
+    },
+    {
+      "word": "here",
+      "meaning": "this place"
+    },
+    {
+      "word": "yes",
+      "meaning": "a positive answer"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "five",
+      "meaning": "the number 5"
+    },
+    {
+      "word": "minutes",
+      "meaning": "units of time, 60 seconds each"
+    },
+    {
+      "word": "on",
+      "meaning": "on top of; on foot means walking; on a day"
+    },
+    {
+      "word": "foot",
+      "meaning": "on foot: walking"
+    },
+    {
+      "word": "and",
+      "meaning": "also, plus"
+    },
+    {
+      "word": "an",
+      "meaning": "one, any (before a vowel sound)"
+    },
+    {
+      "word": "engineer",
+      "meaning": "a person who designs and builds things"
+    },
+    {
+      "word": "from",
+      "meaning": "from home: at home, not in an office"
+    },
+    {
+      "word": "home",
+      "meaning": "the place where you live"
+    },
+    {
+      "word": "time",
+      "meaning": "the hour of the day"
+    },
+    {
+      "word": "start",
+      "meaning": "to begin"
+    },
+    {
+      "word": "at",
+      "meaning": "used with times and places"
+    },
+    {
+      "word": "nine",
+      "meaning": "the number 9"
+    },
+    {
+      "word": "seven",
+      "meaning": "the number 7"
+    },
+    {
+      "word": "tired",
+      "meaning": "needing rest or sleep"
+    },
+    {
+      "word": "let's",
+      "meaning": "let us, a suggestion"
+    },
+    {
+      "word": "have",
+      "meaning": "to drink or eat; also to own"
+    },
+    {
+      "word": "coffee",
+      "meaning": "a hot brown drink"
+    },
+    {
+      "word": "hello",
+      "meaning": "a greeting"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "are",
+      "meaning": "from be (you, we, they form)"
+    },
+    {
+      "word": "student",
+      "meaning": "a person who studies"
+    },
+    {
+      "word": "study",
+      "meaning": "to learn at a school or university"
+    },
+    {
+      "word": "english",
+      "meaning": "the English language"
+    },
+    {
+      "word": "the",
+      "meaning": "a specific one"
+    },
+    {
+      "word": "university",
+      "meaning": "a place for higher studies"
+    },
+    {
+      "word": "teacher",
+      "meaning": "a person who teaches"
+    },
+    {
+      "word": "school",
+      "meaning": "a place where children learn"
+    },
+    {
+      "word": "where's",
+      "meaning": "where is"
+    },
+    {
+      "word": "main",
+      "meaning": "Main Street: a street name"
+    },
+    {
+      "word": "street",
+      "meaning": "a road in a town"
+    },
+    {
+      "word": "bank",
+      "meaning": "a place for money"
+    },
+    {
+      "word": "finish",
+      "meaning": "to end"
+    },
+    {
+      "word": "free",
+      "meaning": "not busy"
+    },
+    {
+      "word": "saturday",
+      "meaning": "the day after Friday"
+    },
+    {
+      "word": "park",
+      "meaning": "a green public place"
+    },
+    {
+      "word": "sounds",
+      "meaning": "from sound; sounds good means that's a good idea"
+    },
+    {
+      "word": "good",
+      "meaning": "fine, nice"
+    },
+    {
+      "word": "phone",
+      "meaning": "telephone"
+    },
+    {
+      "word": "number",
+      "meaning": "digits to call someone"
+    },
+    {
+      "word": "two",
+      "meaning": "the number 2"
+    },
+    {
+      "word": "eight",
+      "meaning": "the number 8"
+    },
+    {
+      "word": "four",
+      "meaning": "the number 4"
+    },
+    {
+      "word": "could",
+      "meaning": "polite form for a request"
+    },
+    {
+      "word": "say",
+      "meaning": "to speak words"
+    },
+    {
+      "word": "that",
+      "meaning": "the thing just said"
+    },
+    {
+      "word": "again",
+      "meaning": "one more time"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you (informal)"
+    },
+    {
+      "word": "here's",
+      "meaning": "here is"
+    },
+    {
+      "word": "card",
+      "meaning": "a small business card with contact details"
+    },
+    {
+      "word": "email",
+      "meaning": "electronic mail address"
+    },
+    {
+      "word": "thank",
+      "meaning": "thank you: words of thanks"
+    },
+    {
+      "word": "see",
+      "meaning": "see you: goodbye until next time"
+    }
+  ]
+}

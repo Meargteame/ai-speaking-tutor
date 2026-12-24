@@ -1,0 +1,619 @@
+{
+  "unit": 25,
+  "stories": [
+    {
+      "title": "A Kind of Fruit",
+      "intro": "Emma is at a market and wants to buy some fruit, but she doesn't know the word.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Excuse me, could you help me, please?",
+          "en": "Politely asks for help."
+        },
+        {
+          "who": "Sam",
+          "es": "Sure. What do you need?",
+          "en": "Says yes and asks what she wants."
+        },
+        {
+          "who": "Emma",
+          "es": "I don't know the word. It's a kind of fruit.",
+          "en": "Says she can't name it, but it's a fruit."
+        },
+        {
+          "who": "Sam",
+          "es": "Is it big and red?",
+          "en": "Asks about its size and color."
+        },
+        {
+          "who": "Emma",
+          "es": "No, it's small and round.",
+          "en": "Describes the shape and size."
+        },
+        {
+          "who": "Sam",
+          "es": "Are they apples?",
+          "en": "Guesses it's apples."
+        },
+        {
+          "who": "Emma",
+          "es": "No. You use it for juice.",
+          "en": "Says what people do with it."
+        },
+        {
+          "who": "Sam",
+          "es": "Oh, oranges! Here they are.",
+          "en": "Understands and shows the oranges."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes! How much are they?",
+          "en": "Agrees and asks the price."
+        },
+        {
+          "who": "Sam",
+          "es": "They're two dollars a kilo.",
+          "en": "Gives the price per kilo."
+        },
+        {
+          "who": "Emma",
+          "es": "Two kilos, please. Thank you!",
+          "en": "Buys two kilos and says thanks."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Emma want to buy?",
+          "options": [
+            "Apples",
+            "Oranges",
+            "Bananas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Emma describe the fruit?",
+          "options": [
+            "It's small and round",
+            "It's big and red",
+            "It's long and green"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much are the oranges?",
+          "options": [
+            "Four dollars a kilo",
+            "Three fifty a kilo",
+            "Two dollars a kilo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How many kilos does Emma buy?",
+          "options": [
+            "Two kilos",
+            "One kilo",
+            "Half a kilo"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Cooking with Tom",
+      "intro": "Emma helps her friend Tom cook dinner in his kitchen.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tom",
+          "es": "Emma, could you help me, please?",
+          "en": "Politely asks Emma for help."
+        },
+        {
+          "who": "Emma",
+          "es": "Sure. What should I do?",
+          "en": "Says yes and asks what to do."
+        },
+        {
+          "who": "Tom",
+          "es": "Cut the onions and wash the tomatoes.",
+          "en": "Gives her two jobs."
+        },
+        {
+          "who": "Emma",
+          "es": "Sorry, could you speak more slowly?",
+          "en": "Asks him to talk slower."
+        },
+        {
+          "who": "Tom",
+          "es": "Cut the onions. Then wash the tomatoes.",
+          "en": "Says it again, slower."
+        },
+        {
+          "who": "Emma",
+          "es": "OK. Um, I need a thing for cutting.",
+          "en": "Describes a tool she can't name."
+        },
+        {
+          "who": "Tom",
+          "es": "It's in the drawer, on the left.",
+          "en": "Tells her where it is."
+        },
+        {
+          "who": "Emma",
+          "es": "Thanks. What's next?",
+          "en": "Thanks him and asks what to do now."
+        },
+        {
+          "who": "Tom",
+          "es": "Add some salt. Don't forget the pepper.",
+          "en": "Tells her to put in salt and pepper."
+        },
+        {
+          "who": "Emma",
+          "es": "Pepper? Sorry, what does that mean?",
+          "en": "Asks the meaning of a word."
+        },
+        {
+          "who": "Tom",
+          "es": "It's something you eat. It's small and black.",
+          "en": "Explains the word."
+        },
+        {
+          "who": "Emma",
+          "es": "Oh, this one? Here you are.",
+          "en": "Finds it and gives it to him."
+        },
+        {
+          "who": "Tom",
+          "es": "Thanks. Now cook it for ten minutes.",
+          "en": "Says how long to cook it."
+        },
+        {
+          "who": "Emma",
+          "es": "Can I try it now?",
+          "en": "Asks to taste the food."
+        },
+        {
+          "who": "Tom",
+          "es": "Sure, but if it's too hot, wait!",
+          "en": "Says yes, but be careful."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who asks for help?",
+          "options": [
+            "Emma",
+            "Tom",
+            "A waiter"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Emma ask Tom to do?",
+          "options": [
+            "To speak more slowly",
+            "To go home",
+            "To buy tomatoes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the thing for cutting?",
+          "options": [
+            "Under the bed",
+            "Behind the door",
+            "In the drawer"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Tom say at the end?",
+          "options": [
+            "Add some fish",
+            "Wait if it's too hot",
+            "It's cold"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Sam",
+      "gender": "m"
+    },
+    {
+      "name": "Tom",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "sam",
+      "meaning": "Sam (a name)"
+    },
+    {
+      "word": "tom",
+      "meaning": "Tom (a name)"
+    },
+    {
+      "word": "excuse",
+      "meaning": "pardon (in excuse me)"
+    },
+    {
+      "word": "me",
+      "meaning": "me, the speaker"
+    },
+    {
+      "word": "could",
+      "meaning": "polite can (could you...?)"
+    },
+    {
+      "word": "you",
+      "meaning": "you"
+    },
+    {
+      "word": "help",
+      "meaning": "to help, aid"
+    },
+    {
+      "word": "please",
+      "meaning": "polite word when asking"
+    },
+    {
+      "word": "sure",
+      "meaning": "yes, of course"
+    },
+    {
+      "word": "what",
+      "meaning": "what, which thing"
+    },
+    {
+      "word": "do",
+      "meaning": "to do (also helper verb in questions)"
+    },
+    {
+      "word": "need",
+      "meaning": "to need, want"
+    },
+    {
+      "word": "i",
+      "meaning": "I, the speaker"
+    },
+    {
+      "word": "don't",
+      "meaning": "do not"
+    },
+    {
+      "word": "know",
+      "meaning": "to know"
+    },
+    {
+      "word": "the",
+      "meaning": "the"
+    },
+    {
+      "word": "word",
+      "meaning": "word"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "a",
+      "meaning": "a, one"
+    },
+    {
+      "word": "kind",
+      "meaning": "type, sort"
+    },
+    {
+      "word": "of",
+      "meaning": "of"
+    },
+    {
+      "word": "fruit",
+      "meaning": "fruit"
+    },
+    {
+      "word": "is",
+      "meaning": "is (from to be)"
+    },
+    {
+      "word": "it",
+      "meaning": "it"
+    },
+    {
+      "word": "big",
+      "meaning": "large"
+    },
+    {
+      "word": "and",
+      "meaning": "and"
+    },
+    {
+      "word": "red",
+      "meaning": "red (color)"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "small",
+      "meaning": "little, not big"
+    },
+    {
+      "word": "round",
+      "meaning": "shaped like a ball"
+    },
+    {
+      "word": "are",
+      "meaning": "are (from to be)"
+    },
+    {
+      "word": "they",
+      "meaning": "they"
+    },
+    {
+      "word": "apples",
+      "meaning": "apples (fruit)"
+    },
+    {
+      "word": "use",
+      "meaning": "to use"
+    },
+    {
+      "word": "for",
+      "meaning": "for"
+    },
+    {
+      "word": "juice",
+      "meaning": "juice, drink from fruit"
+    },
+    {
+      "word": "oh",
+      "meaning": "oh, shows surprise"
+    },
+    {
+      "word": "oranges",
+      "meaning": "oranges (fruit)"
+    },
+    {
+      "word": "here",
+      "meaning": "here, in this place"
+    },
+    {
+      "word": "yes",
+      "meaning": "yes"
+    },
+    {
+      "word": "how",
+      "meaning": "how"
+    },
+    {
+      "word": "much",
+      "meaning": "much (how much = what price)"
+    },
+    {
+      "word": "they're",
+      "meaning": "they are"
+    },
+    {
+      "word": "two",
+      "meaning": "two (2)"
+    },
+    {
+      "word": "dollars",
+      "meaning": "dollars (money)"
+    },
+    {
+      "word": "kilo",
+      "meaning": "kilo, kilogram"
+    },
+    {
+      "word": "kilos",
+      "meaning": "kilos, kilograms"
+    },
+    {
+      "word": "thank",
+      "meaning": "to thank (thank you)"
+    },
+    {
+      "word": "should",
+      "meaning": "should, ought to"
+    },
+    {
+      "word": "cut",
+      "meaning": "to cut"
+    },
+    {
+      "word": "onions",
+      "meaning": "onions (vegetable)"
+    },
+    {
+      "word": "wash",
+      "meaning": "to wash, clean with water"
+    },
+    {
+      "word": "tomatoes",
+      "meaning": "tomatoes"
+    },
+    {
+      "word": "sorry",
+      "meaning": "sorry, excuse me"
+    },
+    {
+      "word": "speak",
+      "meaning": "to speak, talk"
+    },
+    {
+      "word": "more",
+      "meaning": "more"
+    },
+    {
+      "word": "slowly",
+      "meaning": "slowly, not fast"
+    },
+    {
+      "word": "then",
+      "meaning": "then, after that"
+    },
+    {
+      "word": "ok",
+      "meaning": "okay, all right"
+    },
+    {
+      "word": "um",
+      "meaning": "um, sound when thinking"
+    },
+    {
+      "word": "thing",
+      "meaning": "thing, object"
+    },
+    {
+      "word": "cutting",
+      "meaning": "cutting (from to cut)"
+    },
+    {
+      "word": "in",
+      "meaning": "in, inside"
+    },
+    {
+      "word": "drawer",
+      "meaning": "drawer in a table or cabinet"
+    },
+    {
+      "word": "on",
+      "meaning": "on"
+    },
+    {
+      "word": "left",
+      "meaning": "left side"
+    },
+    {
+      "word": "thanks",
+      "meaning": "thank you"
+    },
+    {
+      "word": "what's",
+      "meaning": "what is"
+    },
+    {
+      "word": "next",
+      "meaning": "next, the one after"
+    },
+    {
+      "word": "add",
+      "meaning": "to add, put in"
+    },
+    {
+      "word": "some",
+      "meaning": "some, a little"
+    },
+    {
+      "word": "salt",
+      "meaning": "salt"
+    },
+    {
+      "word": "forget",
+      "meaning": "to forget"
+    },
+    {
+      "word": "pepper",
+      "meaning": "pepper (spice)"
+    },
+    {
+      "word": "does",
+      "meaning": "does (from to do)"
+    },
+    {
+      "word": "that",
+      "meaning": "that"
+    },
+    {
+      "word": "mean",
+      "meaning": "to mean"
+    },
+    {
+      "word": "something",
+      "meaning": "something, a thing"
+    },
+    {
+      "word": "eat",
+      "meaning": "to eat"
+    },
+    {
+      "word": "black",
+      "meaning": "black (color)"
+    },
+    {
+      "word": "this",
+      "meaning": "this"
+    },
+    {
+      "word": "one",
+      "meaning": "one (this one = this thing)"
+    },
+    {
+      "word": "now",
+      "meaning": "now, at this time"
+    },
+    {
+      "word": "cook",
+      "meaning": "to cook"
+    },
+    {
+      "word": "ten",
+      "meaning": "ten (10)"
+    },
+    {
+      "word": "minutes",
+      "meaning": "minutes"
+    },
+    {
+      "word": "can",
+      "meaning": "can, be able to"
+    },
+    {
+      "word": "try",
+      "meaning": "to try, taste"
+    },
+    {
+      "word": "but",
+      "meaning": "but"
+    },
+    {
+      "word": "if",
+      "meaning": "if"
+    },
+    {
+      "word": "too",
+      "meaning": "too, more than good"
+    },
+    {
+      "word": "hot",
+      "meaning": "hot, very warm"
+    },
+    {
+      "word": "wait",
+      "meaning": "to wait"
+    }
+  ]
+}

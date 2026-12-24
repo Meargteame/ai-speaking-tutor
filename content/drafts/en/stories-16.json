@@ -1,0 +1,582 @@
+{
+  "unit": 16,
+  "stories": [
+    {
+      "title": "At the Doctor's",
+      "intro": "Emma feels ill and goes to see the doctor in the morning.",
+      "hero": "Emma",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Doctor",
+          "es": "Good morning. What's wrong?",
+          "en": "The doctor greets Emma and asks what the problem is."
+        },
+        {
+          "who": "Emma",
+          "es": "Good morning, doctor. I have a headache.",
+          "en": "Emma says her head hurts."
+        },
+        {
+          "who": "Doctor",
+          "es": "Do you have a fever?",
+          "en": "The doctor asks if her body is too hot."
+        },
+        {
+          "who": "Emma",
+          "es": "Yes, and I've had a cough for three days.",
+          "en": "Emma has a fever and has been coughing for three days."
+        },
+        {
+          "who": "Doctor",
+          "es": "You have a cold. You should rest.",
+          "en": "The doctor says it's a cold and tells her to rest."
+        },
+        {
+          "who": "Emma",
+          "es": "I can't sleep, and my throat is sore.",
+          "en": "Emma says she can't sleep and her throat hurts."
+        },
+        {
+          "who": "Doctor",
+          "es": "You have to take this twice a day.",
+          "en": "The doctor gives her medicine for two times a day."
+        },
+        {
+          "who": "Emma",
+          "es": "Should I take it with water?",
+          "en": "Emma asks if she should drink water with it."
+        },
+        {
+          "who": "Doctor",
+          "es": "Yes. Take one pill after meals.",
+          "en": "The doctor says to take one pill after eating."
+        },
+        {
+          "who": "Emma",
+          "es": "Thank you, doctor.",
+          "en": "Emma thanks the doctor."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What hurts Emma at the start?",
+          "options": [
+            "Her head",
+            "Her back",
+            "Her stomach"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How long has Emma had a cough?",
+          "options": [
+            "One day",
+            "Three days",
+            "Ten days"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does the doctor say Emma has?",
+          "options": [
+            "An allergy",
+            "A stomachache",
+            "A cold"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When should Emma take the pill?",
+          "options": [
+            "Before bed",
+            "After meals",
+            "In the morning only"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "At the Pharmacy",
+      "intro": "Jack feels sick, so Emma helps him find a pharmacy.",
+      "hero": "Emma",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Emma",
+          "es": "Hi, Jack. Are you OK?",
+          "en": "Emma asks Jack if he is all right."
+        },
+        {
+          "who": "Jack",
+          "es": "No, I feel sick. My head hurts.",
+          "en": "Jack says he is ill and has a headache."
+        },
+        {
+          "who": "Emma",
+          "es": "Is there a pharmacy near here?",
+          "en": "Emma asks where they can buy medicine nearby."
+        },
+        {
+          "who": "Jack",
+          "es": "Yes, it's on Main Street. It's not far.",
+          "en": "Jack says the pharmacy is close, on Main Street."
+        },
+        {
+          "who": "Pharmacist",
+          "es": "Good evening. Can I help you?",
+          "en": "The pharmacist greets them and offers help."
+        },
+        {
+          "who": "Jack",
+          "es": "Do you have something for a headache?",
+          "en": "Jack asks for medicine for his head."
+        },
+        {
+          "who": "Pharmacist",
+          "es": "Yes. Do you have any allergies?",
+          "en": "The pharmacist asks if he is allergic to anything."
+        },
+        {
+          "who": "Jack",
+          "es": "Yes, I'm allergic to nuts.",
+          "en": "Jack says nuts make him ill."
+        },
+        {
+          "who": "Pharmacist",
+          "es": "That's fine. Take this one twice a day.",
+          "en": "The pharmacist says this medicine is OK, two times a day."
+        },
+        {
+          "who": "Emma",
+          "es": "I have a cold too. Do you have something for a cold?",
+          "en": "Emma says she has a cold and asks for medicine."
+        },
+        {
+          "who": "Pharmacist",
+          "es": "Yes, this one is good.",
+          "en": "The pharmacist recommends a medicine."
+        },
+        {
+          "who": "Jack",
+          "es": "How much are they?",
+          "en": "Jack asks the price of both medicines."
+        },
+        {
+          "who": "Pharmacist",
+          "es": "They're ten dollars.",
+          "en": "The pharmacist says the price is ten dollars."
+        },
+        {
+          "who": "Jack",
+          "es": "Can I pay by card?",
+          "en": "Jack asks to pay with a card."
+        },
+        {
+          "who": "Pharmacist",
+          "es": "Sure. Have a nice day.",
+          "en": "The pharmacist says yes and says goodbye politely."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is the pharmacy?",
+          "options": [
+            "Next to the park",
+            "On Main Street",
+            "Near the station"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Jack allergic to?",
+          "options": [
+            "Nuts",
+            "Meat",
+            "Onions"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Emma want?",
+          "options": [
+            "Something for a headache",
+            "Something for a stomachache",
+            "Something for a cold"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Jack pay?",
+          "options": [
+            "In cash",
+            "By card",
+            "He doesn't pay"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Emma",
+      "gender": "f"
+    },
+    {
+      "name": "Jack",
+      "gender": "m"
+    },
+    {
+      "name": "Doctor",
+      "gender": "m"
+    },
+    {
+      "name": "Pharmacist",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "good",
+      "meaning": "nice, fine; useful"
+    },
+    {
+      "word": "morning",
+      "meaning": "the early part of the day"
+    },
+    {
+      "word": "what's",
+      "meaning": "what is"
+    },
+    {
+      "word": "wrong",
+      "meaning": "not right; the problem"
+    },
+    {
+      "word": "doctor",
+      "meaning": "a person who helps sick people"
+    },
+    {
+      "word": "i",
+      "meaning": "me, the speaker"
+    },
+    {
+      "word": "have",
+      "meaning": "to own or to have (an illness)"
+    },
+    {
+      "word": "a",
+      "meaning": "one (before a word)"
+    },
+    {
+      "word": "headache",
+      "meaning": "a pain in the head"
+    },
+    {
+      "word": "do",
+      "meaning": "helper word for questions"
+    },
+    {
+      "word": "you",
+      "meaning": "the person you talk to"
+    },
+    {
+      "word": "fever",
+      "meaning": "when your body is too hot because you are ill"
+    },
+    {
+      "word": "yes",
+      "meaning": "the answer that agrees"
+    },
+    {
+      "word": "and",
+      "meaning": "also, plus"
+    },
+    {
+      "word": "i've",
+      "meaning": "I have"
+    },
+    {
+      "word": "had",
+      "meaning": "from have, past form"
+    },
+    {
+      "word": "cough",
+      "meaning": "pushing air out of your throat with a noise"
+    },
+    {
+      "word": "for",
+      "meaning": "during (a time); to help with"
+    },
+    {
+      "word": "three",
+      "meaning": "the number 3"
+    },
+    {
+      "word": "days",
+      "meaning": "more than one day"
+    },
+    {
+      "word": "cold",
+      "meaning": "a small illness with a sore throat and cough"
+    },
+    {
+      "word": "should",
+      "meaning": "it is a good idea to"
+    },
+    {
+      "word": "rest",
+      "meaning": "to relax and not work"
+    },
+    {
+      "word": "can't",
+      "meaning": "cannot, am not able to"
+    },
+    {
+      "word": "sleep",
+      "meaning": "to rest at night with closed eyes"
+    },
+    {
+      "word": "my",
+      "meaning": "belonging to me"
+    },
+    {
+      "word": "throat",
+      "meaning": "the inside of the neck"
+    },
+    {
+      "word": "is",
+      "meaning": "from be"
+    },
+    {
+      "word": "sore",
+      "meaning": "hurting, painful"
+    },
+    {
+      "word": "to",
+      "meaning": "word before a verb; toward"
+    },
+    {
+      "word": "take",
+      "meaning": "to swallow (medicine)"
+    },
+    {
+      "word": "this",
+      "meaning": "the thing here"
+    },
+    {
+      "word": "twice",
+      "meaning": "two times"
+    },
+    {
+      "word": "day",
+      "meaning": "24 hours"
+    },
+    {
+      "word": "it",
+      "meaning": "the thing"
+    },
+    {
+      "word": "with",
+      "meaning": "together with"
+    },
+    {
+      "word": "water",
+      "meaning": "the clear drink"
+    },
+    {
+      "word": "one",
+      "meaning": "the number 1; a thing"
+    },
+    {
+      "word": "pill",
+      "meaning": "a small piece of medicine"
+    },
+    {
+      "word": "after",
+      "meaning": "later than"
+    },
+    {
+      "word": "meals",
+      "meaning": "times when you eat, like lunch"
+    },
+    {
+      "word": "thank",
+      "meaning": "to say thanks"
+    },
+    {
+      "word": "emma",
+      "meaning": "Emma (a name)"
+    },
+    {
+      "word": "hi",
+      "meaning": "hello"
+    },
+    {
+      "word": "jack",
+      "meaning": "Jack (a name)"
+    },
+    {
+      "word": "are",
+      "meaning": "from be"
+    },
+    {
+      "word": "ok",
+      "meaning": "all right"
+    },
+    {
+      "word": "no",
+      "meaning": "the answer that does not agree"
+    },
+    {
+      "word": "feel",
+      "meaning": "to be (well, sick) in your body"
+    },
+    {
+      "word": "sick",
+      "meaning": "ill, not well"
+    },
+    {
+      "word": "head",
+      "meaning": "the top part of the body"
+    },
+    {
+      "word": "hurts",
+      "meaning": "from hurt, gives pain"
+    },
+    {
+      "word": "there",
+      "meaning": "used in is there, to say something exists"
+    },
+    {
+      "word": "pharmacy",
+      "meaning": "a shop that sells medicine"
+    },
+    {
+      "word": "near",
+      "meaning": "close to"
+    },
+    {
+      "word": "here",
+      "meaning": "in this place"
+    },
+    {
+      "word": "it's",
+      "meaning": "it is"
+    },
+    {
+      "word": "on",
+      "meaning": "at (a street)"
+    },
+    {
+      "word": "main",
+      "meaning": "most important; part of a street name"
+    },
+    {
+      "word": "street",
+      "meaning": "a road in a town"
+    },
+    {
+      "word": "not",
+      "meaning": "makes a sentence negative"
+    },
+    {
+      "word": "far",
+      "meaning": "a long way away"
+    },
+    {
+      "word": "evening",
+      "meaning": "the late part of the day"
+    },
+    {
+      "word": "can",
+      "meaning": "to be able to; may"
+    },
+    {
+      "word": "help",
+      "meaning": "to make things easier for someone"
+    },
+    {
+      "word": "something",
+      "meaning": "a thing"
+    },
+    {
+      "word": "any",
+      "meaning": "some (in questions)"
+    },
+    {
+      "word": "allergies",
+      "meaning": "problems your body has with some foods or things"
+    },
+    {
+      "word": "i'm",
+      "meaning": "I am"
+    },
+    {
+      "word": "allergic",
+      "meaning": "made ill by a food or thing"
+    },
+    {
+      "word": "nuts",
+      "meaning": "small hard fruits like peanuts"
+    },
+    {
+      "word": "that's",
+      "meaning": "that is"
+    },
+    {
+      "word": "fine",
+      "meaning": "OK, good"
+    },
+    {
+      "word": "too",
+      "meaning": "also"
+    },
+    {
+      "word": "how",
+      "meaning": "in what way; how much asks a price"
+    },
+    {
+      "word": "much",
+      "meaning": "how much asks the price"
+    },
+    {
+      "word": "they",
+      "meaning": "those things"
+    },
+    {
+      "word": "they're",
+      "meaning": "they are"
+    },
+    {
+      "word": "ten",
+      "meaning": "the number 10"
+    },
+    {
+      "word": "dollars",
+      "meaning": "US money"
+    },
+    {
+      "word": "pay",
+      "meaning": "to give money for something"
+    },
+    {
+      "word": "by",
+      "meaning": "using"
+    },
+    {
+      "word": "card",
+      "meaning": "a bank card to pay"
+    },
+    {
+      "word": "sure",
+      "meaning": "yes, of course"
+    },
+    {
+      "word": "nice",
+      "meaning": "good, pleasant"
+    }
+  ]
+}
