@@ -14,7 +14,7 @@ export const phrasebook: Category[] = [
     { es: "¿Qué recomienda?", en: "What do you recommend?" }, { es: "La cuenta, por favor", en: "The bill, please" }, { es: "Estaba delicioso", en: "It was delicious" },
   ] },
   { id: "around", title: "Getting around", phrases: [
-    { es: "¿Dónde está la estación?", en: "Where is the station?" }, { es: "¿Cómo llego al centro?", en: "How do I get to the centre?" }, { es: "¿Está lejos?", en: "Is it far?" },
+    { es: "¿Dónde está la estación?", en: "Where is the station?" }, { es: "¿Cómo llego al centro?", en: "How do I get to the center?" }, { es: "¿Está lejos?", en: "Is it far?" },
     { es: "Un billete de ida y vuelta", en: "A return (round-trip) ticket" }, { es: "¿A qué hora sale el tren?", en: "What time does the train leave?" }, { es: "¿Cuánto cuesta el taxi al aeropuerto?", en: "How much is a taxi to the airport?" },
     { es: "Pare aquí, por favor", en: "Stop here, please" }, { es: "Estoy perdido", en: "I’m lost", note: "Say perdida if you are a woman." },
   ] },

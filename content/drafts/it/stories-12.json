@@ -1,0 +1,470 @@
+{
+  "unit": 12,
+  "stories": [
+    {
+      "title": "A Movie on Saturday",
+      "intro": "Anna runs into her friend Luca and they talk about what they like.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Luca",
+          "es": "Ciao, Anna! Come stai?",
+          "en": "Hi, Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Bene, grazie. E tu?",
+          "en": "Fine, thanks. And you?"
+        },
+        {
+          "who": "Luca",
+          "es": "Molto bene. Ti piace il cinema?",
+          "en": "Very well. Do you like the movies?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, mi piace il cinema. Non mi piace il calcio.",
+          "en": "Yes, I like the movies. I don't like soccer."
+        },
+        {
+          "who": "Luca",
+          "es": "Anche a me piace il cinema. Andiamo al cinema sabato?",
+          "en": "I like the movies too. Shall we go to the movies on Saturday?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sabato sera?",
+          "en": "Saturday evening?"
+        },
+        {
+          "who": "Luca",
+          "es": "Sì, sabato sera.",
+          "en": "Yes, Saturday evening."
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, certo! A che ora?",
+          "en": "Yes, of course! What time?"
+        },
+        {
+          "who": "Luca",
+          "es": "Alle sette. Ci vediamo al bar?",
+          "en": "At seven. Shall we meet at the café?"
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene. A sabato!",
+          "en": "Okay. See you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna not like?",
+          "options": [
+            "Soccer",
+            "The movies",
+            "Coffee"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where do they plan to go?",
+          "options": [
+            "To a museum",
+            "To the movies",
+            "To the station"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What day do they plan to go?",
+          "options": [
+            "Monday",
+            "Tomorrow",
+            "Saturday"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where and when do they meet?",
+          "options": [
+            "At the café at seven",
+            "At the station at nine",
+            "At home at eight"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Bike Ride",
+      "intro": "Anna and her friend Sara talk about their free time and make a plan.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sara",
+          "es": "Ciao, Anna! Che cosa fai nel tempo libero?",
+          "en": "Hi, Anna! What do you do in your free time?"
+        },
+        {
+          "who": "Anna",
+          "es": "Leggo molto. E ascolto la musica.",
+          "en": "I read a lot. And I listen to music."
+        },
+        {
+          "who": "Sara",
+          "es": "Anche a me piace la musica. Suono la chitarra.",
+          "en": "I like music too. I play the guitar."
+        },
+        {
+          "who": "Anna",
+          "es": "Mi piace molto la chitarra!",
+          "en": "I really like the guitar!"
+        },
+        {
+          "who": "Sara",
+          "es": "Ti piace il calcio?",
+          "en": "Do you like soccer?"
+        },
+        {
+          "who": "Anna",
+          "es": "No, non mi piace il calcio.",
+          "en": "No, I don't like soccer."
+        },
+        {
+          "who": "Sara",
+          "es": "Neanche a me. Vado in bicicletta.",
+          "en": "Me neither. I go cycling."
+        },
+        {
+          "who": "Anna",
+          "es": "A volte vado in bicicletta.",
+          "en": "Sometimes I go cycling."
+        },
+        {
+          "who": "Sara",
+          "es": "Vuoi venire in bicicletta sabato?",
+          "en": "Do you want to come cycling on Saturday?"
+        },
+        {
+          "who": "Anna",
+          "es": "Mi dispiace, sabato non posso. Lavoro.",
+          "en": "I'm sorry, I can't on Saturday. I'm working."
+        },
+        {
+          "who": "Sara",
+          "es": "E domani?",
+          "en": "And tomorrow?"
+        },
+        {
+          "who": "Anna",
+          "es": "Domani sì! A che ora?",
+          "en": "Tomorrow, yes! What time?"
+        },
+        {
+          "who": "Sara",
+          "es": "Alle nove?",
+          "en": "At nine?"
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene. Ci vediamo alla stazione?",
+          "en": "Okay. Shall we meet at the station?"
+        },
+        {
+          "who": "Sara",
+          "es": "Sì, alla stazione. A domani!",
+          "en": "Yes, at the station. See you tomorrow!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Sara play?",
+          "options": [
+            "Soccer",
+            "The guitar",
+            "The piano"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Anna go on Saturday?",
+          "options": [
+            "She is sick",
+            "She has no bike",
+            "She is working"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When do they go cycling?",
+          "options": [
+            "Tomorrow at nine",
+            "Saturday at seven",
+            "Monday at one"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What do Anna and Sara both not like?",
+          "options": [
+            "Music",
+            "Soccer",
+            "Cycling"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Sara",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ciao",
+      "meaning": "hi, bye"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare)"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "molto",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "ti",
+      "meaning": "to you"
+    },
+    {
+      "word": "piace",
+      "meaning": "is pleasing (from piacere), like"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "la",
+      "meaning": "the"
+    },
+    {
+      "word": "cinema",
+      "meaning": "movies, movie theater"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "mi",
+      "meaning": "to me"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "calcio",
+      "meaning": "soccer"
+    },
+    {
+      "word": "anche",
+      "meaning": "also, too"
+    },
+    {
+      "word": "a",
+      "meaning": "to, at"
+    },
+    {
+      "word": "me",
+      "meaning": "me"
+    },
+    {
+      "word": "andiamo",
+      "meaning": "we go, let's go (from andare)"
+    },
+    {
+      "word": "al",
+      "meaning": "to the, at the"
+    },
+    {
+      "word": "sabato",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "sera",
+      "meaning": "evening"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "che",
+      "meaning": "what"
+    },
+    {
+      "word": "ora",
+      "meaning": "hour, time"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (time)"
+    },
+    {
+      "word": "sette",
+      "meaning": "seven"
+    },
+    {
+      "word": "nove",
+      "meaning": "nine"
+    },
+    {
+      "word": "ci",
+      "meaning": "each other, us"
+    },
+    {
+      "word": "vediamo",
+      "meaning": "we see (from vedere); ci vediamo = we meet"
+    },
+    {
+      "word": "bar",
+      "meaning": "café"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (from andare); va bene = okay"
+    },
+    {
+      "word": "cosa",
+      "meaning": "thing; che cosa = what"
+    },
+    {
+      "word": "fai",
+      "meaning": "you do (from fare)"
+    },
+    {
+      "word": "nel",
+      "meaning": "in the"
+    },
+    {
+      "word": "tempo",
+      "meaning": "time"
+    },
+    {
+      "word": "libero",
+      "meaning": "free"
+    },
+    {
+      "word": "leggo",
+      "meaning": "I read (from leggere)"
+    },
+    {
+      "word": "ascolto",
+      "meaning": "I listen to (from ascoltare)"
+    },
+    {
+      "word": "musica",
+      "meaning": "music"
+    },
+    {
+      "word": "suono",
+      "meaning": "I play (from suonare)"
+    },
+    {
+      "word": "chitarra",
+      "meaning": "guitar"
+    },
+    {
+      "word": "neanche",
+      "meaning": "neither, not even"
+    },
+    {
+      "word": "vado",
+      "meaning": "I go (from andare)"
+    },
+    {
+      "word": "in",
+      "meaning": "in, by"
+    },
+    {
+      "word": "bicicletta",
+      "meaning": "bicycle"
+    },
+    {
+      "word": "volte",
+      "meaning": "times; a volte = sometimes"
+    },
+    {
+      "word": "vuoi",
+      "meaning": "you want (from volere)"
+    },
+    {
+      "word": "venire",
+      "meaning": "to come"
+    },
+    {
+      "word": "dispiace",
+      "meaning": "is sorry (from dispiacere); mi dispiace = I'm sorry"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from potere)"
+    },
+    {
+      "word": "lavoro",
+      "meaning": "I work (from lavorare)"
+    },
+    {
+      "word": "domani",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "alla",
+      "meaning": "at the (feminine)"
+    },
+    {
+      "word": "stazione",
+      "meaning": "station"
+    }
+  ]
+}

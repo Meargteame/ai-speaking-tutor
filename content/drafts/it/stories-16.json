@@ -1,0 +1,498 @@
+{
+  "unit": 16,
+  "stories": [
+    {
+      "title": "A Headache",
+      "intro": "Anna goes into a pharmacy because she has a headache.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buongiorno!",
+          "en": "Good morning!"
+        },
+        {
+          "who": "Farmacista",
+          "es": "Buongiorno. Come sta?",
+          "en": "Good morning. How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Non sto bene. Ho mal di testa.",
+          "en": "I'm not well. I have a headache."
+        },
+        {
+          "who": "Farmacista",
+          "es": "Da quando?",
+          "en": "Since when?"
+        },
+        {
+          "who": "Anna",
+          "es": "Da ieri. Ha qualcosa per il mal di testa?",
+          "en": "Since yesterday. Do you have something for a headache?"
+        },
+        {
+          "who": "Farmacista",
+          "es": "Sì, certo. Prenda questo.",
+          "en": "Yes, of course. Take this."
+        },
+        {
+          "who": "Anna",
+          "es": "Serve la ricetta?",
+          "en": "Do I need a prescription?"
+        },
+        {
+          "who": "Farmacista",
+          "es": "No, non serve. Tre volte al giorno, dopo i pasti.",
+          "en": "No, you don't. Three times a day, after meals."
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie mille. Quanto costa?",
+          "en": "Thank you very much. How much is it?"
+        },
+        {
+          "who": "Farmacista",
+          "es": "Sono sei euro.",
+          "en": "It's six euros."
+        },
+        {
+          "who": "Anna",
+          "es": "Ecco a Lei. Arrivederci!",
+          "en": "Here you are. Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with Anna?",
+          "options": [
+            "She has a headache",
+            "Her back hurts",
+            "She has a toothache"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Since when has Anna felt this way?",
+          "options": [
+            "For three days",
+            "Since yesterday",
+            "Since this morning"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Does Anna need a prescription?",
+          "options": [
+            "Yes, she needs one",
+            "The pharmacist doesn't know",
+            "No, she doesn't"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much does the medicine cost?",
+          "options": [
+            "Six euros",
+            "Two euros",
+            "Twenty euros"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "At the Doctor's",
+      "intro": "Anna feels sick and goes to see a doctor.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Medico",
+          "es": "Buongiorno. Si sieda, prego.",
+          "en": "Good morning. Please, have a seat."
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie. Non mi sento bene.",
+          "en": "Thank you. I don't feel well."
+        },
+        {
+          "who": "Medico",
+          "es": "Che cosa ha?",
+          "en": "What's wrong?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ho la febbre e ho la tosse.",
+          "en": "I have a fever and a cough."
+        },
+        {
+          "who": "Medico",
+          "es": "Da quando?",
+          "en": "Since when?"
+        },
+        {
+          "who": "Anna",
+          "es": "Da tre giorni. E mi gira la testa.",
+          "en": "For three days. And I feel dizzy."
+        },
+        {
+          "who": "Medico",
+          "es": "Ha mal di gola?",
+          "en": "Do you have a sore throat?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, un po'.",
+          "en": "Yes, a little."
+        },
+        {
+          "who": "Medico",
+          "es": "Ha il raffreddore. Prenda questo, tre volte al giorno.",
+          "en": "You have a cold. Take this, three times a day."
+        },
+        {
+          "who": "Anna",
+          "es": "Dopo i pasti?",
+          "en": "After meals?"
+        },
+        {
+          "who": "Medico",
+          "es": "Sì, dopo i pasti.",
+          "en": "Yes, after meals."
+        },
+        {
+          "who": "Anna",
+          "es": "Domani lavoro.",
+          "en": "I'm working tomorrow."
+        },
+        {
+          "who": "Medico",
+          "es": "No, domani non lavora. Vada a letto presto.",
+          "en": "No, you're not working tomorrow. Go to bed early."
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene. Grazie mille, arrivederci!",
+          "en": "Okay. Thank you very much, goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What symptoms does Anna tell the doctor about?",
+          "options": [
+            "She has a fever and a cough",
+            "Her back hurts",
+            "She has a toothache"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How long has Anna been sick?",
+          "options": [
+            "Since yesterday",
+            "For three days",
+            "Since today"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How often must Anna take the medicine?",
+          "options": [
+            "Once a day",
+            "Twice a day",
+            "Three times a day"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does the doctor say about tomorrow?",
+          "options": [
+            "She should go to work early",
+            "She shouldn't work",
+            "She should come back to see him"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Farmacista",
+      "gender": "f"
+    },
+    {
+      "name": "Medico",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "buongiorno",
+      "meaning": "good morning, hello"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "sta",
+      "meaning": "you are (polite, from stare)"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "sto",
+      "meaning": "I am (from stare)"
+    },
+    {
+      "word": "bene",
+      "meaning": "well"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere)"
+    },
+    {
+      "word": "mal",
+      "meaning": "ache, pain"
+    },
+    {
+      "word": "di",
+      "meaning": "of"
+    },
+    {
+      "word": "testa",
+      "meaning": "head"
+    },
+    {
+      "word": "da",
+      "meaning": "since, for (time)"
+    },
+    {
+      "word": "quando",
+      "meaning": "when"
+    },
+    {
+      "word": "ieri",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "ha",
+      "meaning": "you have (polite) / he, she has (from avere)"
+    },
+    {
+      "word": "qualcosa",
+      "meaning": "something"
+    },
+    {
+      "word": "per",
+      "meaning": "for"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "prenda",
+      "meaning": "take (polite command, from prendere)"
+    },
+    {
+      "word": "questo",
+      "meaning": "this"
+    },
+    {
+      "word": "serve",
+      "meaning": "is needed (from servire)"
+    },
+    {
+      "word": "la",
+      "meaning": "the"
+    },
+    {
+      "word": "ricetta",
+      "meaning": "prescription"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "tre",
+      "meaning": "three"
+    },
+    {
+      "word": "volte",
+      "meaning": "times"
+    },
+    {
+      "word": "al",
+      "meaning": "a + il, per, at the"
+    },
+    {
+      "word": "giorno",
+      "meaning": "day"
+    },
+    {
+      "word": "dopo",
+      "meaning": "after"
+    },
+    {
+      "word": "i",
+      "meaning": "the (plural)"
+    },
+    {
+      "word": "pasti",
+      "meaning": "meals"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand (grazie mille, thanks a lot)"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "costa",
+      "meaning": "it costs (from costare)"
+    },
+    {
+      "word": "sono",
+      "meaning": "they are, it's (from essere)"
+    },
+    {
+      "word": "sei",
+      "meaning": "six"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro, euros"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here is, here you are"
+    },
+    {
+      "word": "a",
+      "meaning": "to, at"
+    },
+    {
+      "word": "lei",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "arrivederci",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "si",
+      "meaning": "yourself (polite, in si sieda)"
+    },
+    {
+      "word": "sieda",
+      "meaning": "sit down (polite command, from sedersi)"
+    },
+    {
+      "word": "prego",
+      "meaning": "please (when offering)"
+    },
+    {
+      "word": "mi",
+      "meaning": "me, myself, to me"
+    },
+    {
+      "word": "sento",
+      "meaning": "I feel (from sentirsi)"
+    },
+    {
+      "word": "che",
+      "meaning": "what"
+    },
+    {
+      "word": "cosa",
+      "meaning": "thing (che cosa, what)"
+    },
+    {
+      "word": "febbre",
+      "meaning": "fever"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tosse",
+      "meaning": "cough"
+    },
+    {
+      "word": "giorni",
+      "meaning": "days"
+    },
+    {
+      "word": "gira",
+      "meaning": "spins (from girare; mi gira la testa, I feel dizzy)"
+    },
+    {
+      "word": "gola",
+      "meaning": "throat"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "po'",
+      "meaning": "bit (un po', a little)"
+    },
+    {
+      "word": "raffreddore",
+      "meaning": "cold (illness)"
+    },
+    {
+      "word": "domani",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "lavoro",
+      "meaning": "I work (from lavorare)"
+    },
+    {
+      "word": "lavora",
+      "meaning": "you work (polite, from lavorare)"
+    },
+    {
+      "word": "va",
+      "meaning": "you go (polite, from andare); va bene, okay"
+    },
+    {
+      "word": "letto",
+      "meaning": "bed"
+    },
+    {
+      "word": "presto",
+      "meaning": "early"
+    },
+    {
+      "word": "vada",
+      "meaning": "go (polite command, from andare)"
+    }
+  ]
+}

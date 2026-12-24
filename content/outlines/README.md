@@ -24,9 +24,9 @@ speaker of each language should check them before lessons are generated.**
 | Course | Units (A1/A2) | Detail |
 |---|---|---|
 | `fr`, `it` | 25 (13/12) | grammar, guide points, checkpoint, lessons with anchor phrases |
+| `de` | 29 (15/14) | the same, written by AI, to be read by a German speaker |
 | `es` | 25 (13/12) | grammar order only (the lessons are live) |
 | `pt-br`, `pt-pt`, `en` | 25 (13/12) | grammar order only |
-| `de` | 29 (15/14) | grammar order only |
 | `ja` | 32 (15/17) | grammar order only |
 
 Add a course's lesson detail when it is about to be built. The drafter stops at

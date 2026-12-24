@@ -1,0 +1,611 @@
+{
+  "unit": 8,
+  "stories": [
+    {
+      "title": "A Doctor and a Student",
+      "intro": "Anna runs into Paolo, someone she met recently, and they talk about work and studies.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Paolo",
+          "es": "Ciao, Anna! Come stai?",
+          "en": "Hi, Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Bene, grazie. E tu?",
+          "en": "Fine, thanks. And you?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Molto bene. Che lavoro fai?",
+          "en": "Very well. What do you do for work?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sono studentessa. Studio italiano all'università. E tu?",
+          "en": "I'm a student. I study Italian at the university. And you?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Faccio il medico. Lavoro in un ospedale.",
+          "en": "I'm a doctor. I work in a hospital."
+        },
+        {
+          "who": "Anna",
+          "es": "È lontano?",
+          "en": "Is it far?"
+        },
+        {
+          "who": "Paolo",
+          "es": "No, è vicino. Vado a piedi.",
+          "en": "No, it's close. I go on foot."
+        },
+        {
+          "who": "Anna",
+          "es": "A che ora cominci?",
+          "en": "What time do you start?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Comincio alle nove e finisco alle sei.",
+          "en": "I start at nine and finish at six."
+        },
+        {
+          "who": "Anna",
+          "es": "Sei libero domani? Ci vediamo al bar?",
+          "en": "Are you free tomorrow? Shall we meet at the café?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Sì, certo! A domani!",
+          "en": "Yes, of course! See you tomorrow!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna do?",
+          "options": [
+            "She is a student",
+            "She is a doctor",
+            "She is a waitress"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Paolo work?",
+          "options": [
+            "In an office",
+            "In a hospital",
+            "At a café"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Paolo get to work?",
+          "options": [
+            "By bus",
+            "By taxi",
+            "On foot"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will Anna and Paolo meet?",
+          "options": [
+            "Saturday",
+            "Tomorrow",
+            "Friday"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Teacher for Anna",
+      "intro": "At the university, Anna meets a teacher and asks him for help with her Italian.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buongiorno! Scusi, Lei fa l'insegnante?",
+          "en": "Good morning! Excuse me, are you a teacher?"
+        },
+        {
+          "who": "Luca",
+          "es": "Sì, faccio l'insegnante. Come si chiama?",
+          "en": "Yes, I'm a teacher. What's your name?"
+        },
+        {
+          "who": "Anna",
+          "es": "Mi chiamo Anna. Sono di Londra.",
+          "en": "My name is Anna. I'm from London."
+        },
+        {
+          "who": "Luca",
+          "es": "Piacere. Che lavoro fa?",
+          "en": "Nice to meet you. What do you do for work?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sono studentessa. Lavoro in un ufficio e studio italiano la sera.",
+          "en": "I'm a student. I work in an office and I study Italian in the evening."
+        },
+        {
+          "who": "Luca",
+          "es": "Molto bene! Dove abita?",
+          "en": "Very good! Where do you live?"
+        },
+        {
+          "who": "Anna",
+          "es": "Abito a Roma, vicino alla stazione.",
+          "en": "I live in Rome, near the station."
+        },
+        {
+          "who": "Luca",
+          "es": "Lavoro dal lunedì al venerdì. Il fine settimana non lavoro.",
+          "en": "I work Monday to Friday. I don't work on weekends."
+        },
+        {
+          "who": "Anna",
+          "es": "Sabato è libero? Mi può aiutare?",
+          "en": "Are you free on Saturday? Can you help me?"
+        },
+        {
+          "who": "Luca",
+          "es": "Sì, certo! Qual è il Suo numero?",
+          "en": "Yes, of course! What's your number?"
+        },
+        {
+          "who": "Anna",
+          "es": "Tre tre sette, otto nove, dodici, venti.",
+          "en": "Three three seven, eight nine, twelve, twenty."
+        },
+        {
+          "who": "Luca",
+          "es": "Può ripetere? Più piano, per favore.",
+          "en": "Can you repeat that? More slowly, please."
+        },
+        {
+          "who": "Anna",
+          "es": "Tre, tre, sette. Otto, nove. Dodici. Venti.",
+          "en": "Three, three, seven. Eight, nine. Twelve. Twenty."
+        },
+        {
+          "who": "Luca",
+          "es": "Grazie. Sabato alle dieci? Ci vediamo al bar?",
+          "en": "Thanks. Saturday at ten? Shall we meet at the café?"
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene! Grazie mille. A sabato!",
+          "en": "OK! Thanks so much. See you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Anna from?",
+          "options": [
+            "Rome",
+            "Milan",
+            "London"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where does Anna work?",
+          "options": [
+            "In an office",
+            "In a hospital",
+            "At the university"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Luca ask Anna to do?",
+          "options": [
+            "Pay the bill",
+            "Repeat her number more slowly",
+            "Take the bus"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When will they meet?",
+          "options": [
+            "Saturday at ten",
+            "Monday at nine",
+            "Friday at six"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Paolo",
+      "gender": "m"
+    },
+    {
+      "name": "Luca",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ciao",
+      "meaning": "hi"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "paolo",
+      "meaning": "Paolo (a name)"
+    },
+    {
+      "word": "luca",
+      "meaning": "Luca (a name)"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare, informal)"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "molto",
+      "meaning": "very"
+    },
+    {
+      "word": "che",
+      "meaning": "what"
+    },
+    {
+      "word": "lavoro",
+      "meaning": "job, work; I work (from lavorare)"
+    },
+    {
+      "word": "fai",
+      "meaning": "you do (from fare, informal)"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am (from essere)"
+    },
+    {
+      "word": "studentessa",
+      "meaning": "student (woman)"
+    },
+    {
+      "word": "studio",
+      "meaning": "I study (from studiare)"
+    },
+    {
+      "word": "italiano",
+      "meaning": "Italian"
+    },
+    {
+      "word": "all'università",
+      "meaning": "at the university"
+    },
+    {
+      "word": "faccio",
+      "meaning": "I do, I work as (from fare)"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "medico",
+      "meaning": "doctor"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "ospedale",
+      "meaning": "hospital"
+    },
+    {
+      "word": "è",
+      "meaning": "it is, you are (from essere)"
+    },
+    {
+      "word": "lontano",
+      "meaning": "far"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "vicino",
+      "meaning": "near, close"
+    },
+    {
+      "word": "vado",
+      "meaning": "I go (from andare)"
+    },
+    {
+      "word": "a",
+      "meaning": "to, in, at"
+    },
+    {
+      "word": "piedi",
+      "meaning": "feet (a piedi: on foot)"
+    },
+    {
+      "word": "ora",
+      "meaning": "hour, time"
+    },
+    {
+      "word": "cominci",
+      "meaning": "you start (from cominciare, informal)"
+    },
+    {
+      "word": "comincio",
+      "meaning": "I start (from cominciare)"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "nove",
+      "meaning": "nine"
+    },
+    {
+      "word": "finisco",
+      "meaning": "I finish (from finire)"
+    },
+    {
+      "word": "sei",
+      "meaning": "six; you are (from essere, informal)"
+    },
+    {
+      "word": "libero",
+      "meaning": "free"
+    },
+    {
+      "word": "sabato",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "ci",
+      "meaning": "each other, us"
+    },
+    {
+      "word": "vediamo",
+      "meaning": "we see (from vedere); ci vediamo: we meet"
+    },
+    {
+      "word": "al",
+      "meaning": "at the, to the"
+    },
+    {
+      "word": "bar",
+      "meaning": "café, bar"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "buongiorno",
+      "meaning": "good morning"
+    },
+    {
+      "word": "scusi",
+      "meaning": "excuse me (formal)"
+    },
+    {
+      "word": "lei",
+      "meaning": "you (formal)"
+    },
+    {
+      "word": "fa",
+      "meaning": "you do (from fare, formal)"
+    },
+    {
+      "word": "l'insegnante",
+      "meaning": "the teacher"
+    },
+    {
+      "word": "si",
+      "meaning": "yourself (in come si chiama)"
+    },
+    {
+      "word": "chiama",
+      "meaning": "you are called (from chiamarsi, formal)"
+    },
+    {
+      "word": "mi",
+      "meaning": "me, myself"
+    },
+    {
+      "word": "chiamo",
+      "meaning": "I am called (from chiamarsi)"
+    },
+    {
+      "word": "di",
+      "meaning": "from, of"
+    },
+    {
+      "word": "londra",
+      "meaning": "London"
+    },
+    {
+      "word": "piacere",
+      "meaning": "nice to meet you"
+    },
+    {
+      "word": "ufficio",
+      "meaning": "office"
+    },
+    {
+      "word": "la",
+      "meaning": "the"
+    },
+    {
+      "word": "sera",
+      "meaning": "evening"
+    },
+    {
+      "word": "dove",
+      "meaning": "where"
+    },
+    {
+      "word": "abita",
+      "meaning": "you live (from abitare, formal)"
+    },
+    {
+      "word": "abito",
+      "meaning": "I live (from abitare)"
+    },
+    {
+      "word": "roma",
+      "meaning": "Rome"
+    },
+    {
+      "word": "alla",
+      "meaning": "to the, at the"
+    },
+    {
+      "word": "stazione",
+      "meaning": "station"
+    },
+    {
+      "word": "fine",
+      "meaning": "end (fine settimana: weekend)"
+    },
+    {
+      "word": "settimana",
+      "meaning": "week"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "può",
+      "meaning": "you can (from potere, formal)"
+    },
+    {
+      "word": "aiutare",
+      "meaning": "to help"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "suo",
+      "meaning": "your (formal)"
+    },
+    {
+      "word": "numero",
+      "meaning": "number"
+    },
+    {
+      "word": "tre",
+      "meaning": "three"
+    },
+    {
+      "word": "sette",
+      "meaning": "seven"
+    },
+    {
+      "word": "otto",
+      "meaning": "eight"
+    },
+    {
+      "word": "dodici",
+      "meaning": "twelve"
+    },
+    {
+      "word": "venti",
+      "meaning": "twenty"
+    },
+    {
+      "word": "ripetere",
+      "meaning": "to repeat"
+    },
+    {
+      "word": "più",
+      "meaning": "more"
+    },
+    {
+      "word": "piano",
+      "meaning": "slowly"
+    },
+    {
+      "word": "per",
+      "meaning": "for"
+    },
+    {
+      "word": "favore",
+      "meaning": "favor (per favore: please)"
+    },
+    {
+      "word": "dieci",
+      "meaning": "ten"
+    },
+    {
+      "word": "va",
+      "meaning": "it goes (from andare); va bene: OK"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand (grazie mille: thanks so much)"
+    },
+    {
+      "word": "domani",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "dal",
+      "meaning": "from"
+    },
+    {
+      "word": "lunedì",
+      "meaning": "Monday"
+    },
+    {
+      "word": "venerdì",
+      "meaning": "Friday"
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "id": 17,
+  "topic": "What have you done? (level A2)\nGrammar for this unit: passato prossimo with avere; già, non ancora, mai.\nThe learner should be able to say: I can say what I have done; I can share news.\nCheckpoint role-play (tell me about, played by momo): Catching up with a friend and sharing news.\nThe guide covers: Ho + a past word; Già, non ancora, mai.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Today: Che cosa hai fatto oggi? (What did you do today?); Ho preso la metro (I took the metro); Ho bevuto un caffè (I drank a coffee)\n2. Already, not yet: Ho già mangiato (I've already eaten); Non ho ancora finito (I haven't finished yet); Non ancora (Not yet)\n3. Experiences: Hai mai visto Venezia? (Have you ever seen Venice?); Non l'ho mai fatto (I've never done it); Ho visto il mare (I've seen the sea)\n4. News: Che c'è di nuovo? (What's new?); Ho trovato una casa (I found a home); Congratulazioni! (Congratulations!)\n5. Review: Ho già mangiato (I've already eaten); Che c'è di nuovo? (What's new?); Non ho ancora finito (I haven't finished yet)",
+  "unit": {
+    "title": "What have you done? (level A2)",
+    "goal": "Say what you have done, what you haven't done yet, and share your news",
+    "example": "Ho già mangiato. Ho trovato una casa!",
+    "canDo": "I can say what I have done and share news",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Today",
+      "phrases": [
+        {
+          "es": "Che cosa hai fatto oggi?",
+          "en": "What did you do today?"
+        },
+        {
+          "es": "Ho fatto colazione",
+          "en": "I had breakfast"
+        },
+        {
+          "es": "Ho preso la metro",
+          "en": "I took the metro"
+        },
+        {
+          "es": "Ho bevuto un caffè",
+          "en": "I drank a coffee"
+        },
+        {
+          "es": "Ho mangiato un panino",
+          "en": "I ate a sandwich"
+        },
+        {
+          "es": "Ho lavorato molto",
+          "en": "I worked a lot"
+        }
+      ],
+      "speak": {
+        "es": "Ho preso la metro",
+        "en": "I took the metro"
+      },
+      "tip": "The h in “ho” is silent, so “ho” sounds like “o”. Then say “preso” with a short, clear e: o PREH-so la MEH-tro. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ciao! Che cosa hai fatto oggi?",
+        "en": "Hi! What did you do today?",
+        "accept": [
+          "ho preso",
+          "ho bevuto",
+          "ho mangiato",
+          "ho fatto",
+          "ho lavorato",
+          "ho studiato",
+          "ho cucinato",
+          "ho guardato",
+          "ho _",
+          "ho _ _",
+          "ho _ _ _",
+          "ho _ _ _ _",
+          "oggi ho _",
+          "oggi ho _ _",
+          "oggi ho _ _ _",
+          "oggi ho _ _ _ _"
+        ],
+        "hint": "Oggi ho mangiato …",
+        "tip": "Start with “Ho” and a past word: “Ho preso…”, “Ho bevuto…”, “Ho mangiato…”.",
+        "reply": "Bene! Io ho bevuto un cappuccino.",
+        "replyEn": "Good! I drank a cappuccino."
+      }
+    },
+    {
+      "title": "Already, not yet",
+      "phrases": [
+        {
+          "es": "Hai già mangiato?",
+          "en": "Have you already eaten?"
+        },
+        {
+          "es": "Ho già mangiato",
+          "en": "I've already eaten"
+        },
+        {
+          "es": "Ho già pagato",
+          "en": "I've already paid"
+        },
+        {
+          "es": "Hai finito?",
+          "en": "Have you finished?"
+        },
+        {
+          "es": "Non ho ancora finito",
+          "en": "I haven't finished yet"
+        },
+        {
+          "es": "Non ancora",
+          "en": "Not yet"
+        }
+      ],
+      "speak": {
+        "es": "Non ho ancora finito",
+        "en": "I haven't finished yet"
+      },
+      "tip": "Put the stress on the first syllable of “ancora”: AHN-ko-ra, not an-KOR-a. Then “finito” is fee-NEE-toe. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hai già mangiato?",
+        "en": "Have you already eaten?",
+        "accept": [
+          "ho gia mangiato",
+          "gia mangiato",
+          "si gia",
+          "si ho mangiato",
+          "si",
+          "gia",
+          "non ancora",
+          "no non ancora",
+          "non ho ancora mangiato",
+          "no non ho ancora mangiato",
+          "no"
+        ],
+        "hint": "Sì, ho già mangiato.",
+        "tip": "Say yes with “Ho già mangiato” or no with “Non ancora”.",
+        "reply": "Va bene! Un caffè?",
+        "replyEn": "OK! A coffee?"
+      }
+    },
+    {
+      "title": "Experiences",
+      "phrases": [
+        {
+          "es": "Hai mai visto Venezia?",
+          "en": "Have you ever seen Venice?"
+        },
+        {
+          "es": "Sì, una volta",
+          "en": "Yes, once"
+        },
+        {
+          "es": "Non ho mai visto Roma",
+          "en": "I've never seen Rome"
+        },
+        {
+          "es": "Non l'ho mai fatto",
+          "en": "I've never done it"
+        },
+        {
+          "es": "Ho visto il mare",
+          "en": "I've seen the sea"
+        },
+        {
+          "es": "Ho mangiato la pizza a Napoli",
+          "en": "I've eaten pizza in Naples"
+        }
+      ],
+      "speak": {
+        "es": "Hai mai visto Venezia?",
+        "en": "Have you ever seen Venice?"
+      },
+      "tip": "“Hai” sounds like “eye”, and the z in “Venezia” is a “ts” sound: eye my VEE-sto veh-NETS-ya. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hai mai visto Venezia?",
+        "en": "Have you ever seen Venice?",
+        "accept": [
+          "si una volta",
+          "una volta",
+          "ho visto venezia",
+          "si ho visto venezia",
+          "non ho mai visto venezia",
+          "no non ho mai visto venezia",
+          "non l ho mai vista",
+          "no mai",
+          "mai",
+          "non ancora",
+          "no non ancora",
+          "si",
+          "no"
+        ],
+        "hint": "No, non ho mai visto Venezia.",
+        "tip": "Say “Sì, una volta” or “Non ho mai visto Venezia”.",
+        "reply": "È bellissima!",
+        "replyEn": "It's beautiful!"
+      }
+    },
+    {
+      "title": "News",
+      "phrases": [
+        {
+          "es": "Che c'è di nuovo?",
+          "en": "What's new?"
+        },
+        {
+          "es": "Ho trovato una casa",
+          "en": "I found a home"
+        },
+        {
+          "es": "Ho trovato lavoro",
+          "en": "I found a job"
+        },
+        {
+          "es": "Ho finito l'università",
+          "en": "I finished university"
+        },
+        {
+          "es": "Congratulazioni!",
+          "en": "Congratulations!"
+        },
+        {
+          "es": "Che bello!",
+          "en": "How nice!"
+        }
+      ],
+      "speak": {
+        "es": "Che c'è di nuovo?",
+        "en": "What's new?"
+      },
+      "tip": "“Che” is a hard k sound, but “c'è” is a ch sound: kay CHEH dee NWO-vo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ciao! Che c'è di nuovo?",
+        "en": "Hi! What's new?",
+        "accept": [
+          "ho trovato",
+          "ho finito",
+          "ho visto",
+          "ho preso",
+          "ho _",
+          "ho _ _",
+          "ho _ _ _",
+          "ho _ _ _ _",
+          "ho _ _ _ _ _"
+        ],
+        "hint": "Ho trovato una casa a …",
+        "tip": "Share some news with “Ho” and a past word: “Ho trovato…”, “Ho finito…”.",
+        "reply": "Che bello!",
+        "replyEn": "How nice!"
+      }
+    },
+    {
+      "title": "Review: sharing news",
+      "phrases": [
+        {
+          "es": "Ho già mangiato",
+          "en": "I've already eaten"
+        },
+        {
+          "es": "Che c'è di nuovo?",
+          "en": "What's new?"
+        },
+        {
+          "es": "Non ho ancora finito",
+          "en": "I haven't finished yet"
+        },
+        {
+          "es": "Ho preso la metro",
+          "en": "I took the metro"
+        },
+        {
+          "es": "Hai mai visto Venezia?",
+          "en": "Have you ever seen Venice?"
+        },
+        {
+          "es": "Congratulazioni!",
+          "en": "Congratulations!"
+        }
+      ],
+      "speak": {
+        "es": "Ho già mangiato",
+        "en": "I've already eaten"
+      },
+      "tip": "“Già” is one quick syllable, like “jah”: the i is silent. Say o jah mahn-JAH-toe. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ciao! Che c'è di nuovo? Che cosa hai fatto questa settimana?",
+        "en": "Hi! What's new? What did you do this week?",
+        "accept": [
+          "ho trovato",
+          "ho finito",
+          "ho visto",
+          "ho preso",
+          "ho mangiato",
+          "ho lavorato",
+          "ho studiato",
+          "ho _",
+          "ho _ _",
+          "ho _ _ _",
+          "ho _ _ _ _",
+          "ho _ _ _ _ _"
+        ],
+        "hint": "Ho trovato lavoro e ho visto …",
+        "tip": "Say one or two things you have done: “Ho trovato…”, “Ho visto…”.",
+        "reply": "Che bello!",
+        "replyEn": "How nice!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Che cosa hai fatto oggi?",
+      "words": [
+        "Cosa",
+        "Che"
+      ]
+    },
+    {
+      "phrase": "Ho trovato lavoro",
+      "words": [
+        "un lavoro"
+      ]
+    },
+    {
+      "phrase": "Ho trovato una casa",
+      "words": [
+        "un appartamento"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Catching up",
+    "who": "your friend",
+    "kind": "momo",
+    "prop": "coffee",
+    "scene": "You meet your friend at a café in Rome after a long time. Tell your friend what you did today, say if you have eaten yet, talk about Venice, and share your news.",
+    "headline": "You can say what you have done and share news",
+    "tasks": [
+      {
+        "id": "today",
+        "label": "Say what you did today",
+        "doneWhen": "You said one thing you did today"
+      },
+      {
+        "id": "yet",
+        "label": "Say if you have eaten yet",
+        "doneWhen": "You answered with “già” or “non ancora”"
+      },
+      {
+        "id": "ever",
+        "label": "Say if you have ever seen Venice",
+        "doneWhen": "You answered yes or no about Venice"
+      },
+      {
+        "id": "news",
+        "label": "Share your news",
+        "doneWhen": "You said something new you have done"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Ciao! Come stai? Che cosa hai fatto oggi?",
+        "en": "Hi! How are you? What did you do today?",
+        "you": "Bene, grazie! Ho preso la metro e ho lavorato molto.",
+        "keys": [
+          "ho",
+          "preso",
+          "bevuto",
+          "mangiato",
+          "fatto",
+          "lavorato",
+          "studiato",
+          "cucinato",
+          "guardato",
+          "metro",
+          "caffe",
+          "panino",
+          "colazione"
+        ],
+        "hint": "Ho preso la metro.",
+        "note": "",
+        "completes": "today"
+      },
+      {
+        "waiter": "Ah, bene! Hai già mangiato?",
+        "en": "Oh, good! Have you already eaten?",
+        "you": "Non ancora.",
+        "keys": [
+          "gia",
+          "ancora",
+          "mangiato",
+          "si",
+          "no"
+        ],
+        "hint": "Non ancora.",
+        "note": "Or “Sì, ho già mangiato.”",
+        "completes": "yet"
+      },
+      {
+        "waiter": "Io ho già mangiato. Hai mai visto Venezia?",
+        "en": "I've already eaten. Have you ever seen Venice?",
+        "you": "No, non ho mai visto Venezia.",
+        "keys": [
+          "mai",
+          "volta",
+          "visto",
+          "venezia",
+          "ancora",
+          "si",
+          "no"
+        ],
+        "hint": "No, non ho mai visto Venezia.",
+        "note": "Or “Sì, una volta.”",
+        "completes": "ever"
+      },
+      {
+        "waiter": "Io sì, una volta. È bellissima! E che c'è di nuovo?",
+        "en": "I have, once. It's beautiful! And what's new?",
+        "you": "Ho trovato una casa!",
+        "keys": [
+          "trovato",
+          "finito",
+          "ho",
+          "casa",
+          "appartamento",
+          "lavoro",
+          "universita"
+        ],
+        "hint": "Ho trovato lavoro.",
+        "note": "",
+        "completes": "news"
+      }
+    ],
+    "closing": {
+      "waiter": "Che bello! A presto!",
+      "en": "How nice! See you soon!"
+    },
+    "words": [
+      "già",
+      "ancora",
+      "mai",
+      "trovato"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you have done, what you haven't done yet, and sharing your news.",
+    "notes": [
+      {
+        "title": "Ho + a past word",
+        "text": "To talk about something done, use “ho” (I have) and a past word: “Ho mangiato” (I ate, or I have eaten). To a friend, say “hai”: “Che cosa hai fatto?” (What did you do?). Many past words follow a pattern: -are verbs end in -ato (mangiare → mangiato), -ere verbs often end in -uto (bere → bevuto), and -ire verbs end in -ito (finire → finito). Some common ones are different, so learn them as they come: fatto (done), preso (taken), visto (seen). One Italian form covers both English forms: “Ho visto il mare” can be “I saw the sea” or “I've seen the sea”.",
+        "examples": [
+          {
+            "es": "Ho mangiato un panino",
+            "en": "I ate a sandwich"
+          },
+          {
+            "es": "Ho bevuto un caffè",
+            "en": "I drank a coffee"
+          },
+          {
+            "es": "Ho finito l'università",
+            "en": "I finished university"
+          },
+          {
+            "es": "Ho preso la metro",
+            "en": "I took the metro"
+          }
+        ]
+      },
+      {
+        "title": "Già, non ancora, mai",
+        "text": "These three words go between “ho” and the past word. “Già” means already: “Ho già mangiato”. “Non… ancora” means not yet: put “non” before “ho” and “ancora” after it: “Non ho ancora finito”. “Mai” means ever in a question (“Hai mai visto Venezia?”) and never with “non” (“Non ho mai visto Roma”). For a quick answer, just say “Non ancora” (Not yet) or “Sì, una volta” (Yes, once).",
+        "examples": [
+          {
+            "es": "Ho già pagato",
+            "en": "I've already paid"
+          },
+          {
+            "es": "Non ho ancora finito",
+            "en": "I haven't finished yet"
+          },
+          {
+            "es": "Hai mai visto Venezia?",
+            "en": "Have you ever seen Venice?"
+          },
+          {
+            "es": "Non ho mai visto Roma",
+            "en": "I've never seen Rome"
+          }
+        ]
+      },
+      {
+        "title": "Non l'ho mai fatto",
+        "text": "In “Non l'ho mai fatto” (I've never done it), the little “l'” means “it”. It goes right before “ho”, and the two words join with an apostrophe: l'ho. If “it” is a feminine thing, the past word ends in -a: “Venezia? Non l'ho mai vista.” To a waiter or a stranger, use the polite “ha” instead of “hai”: “Ha già pagato?” (Have you already paid?).",
+        "examples": [
+          {
+            "es": "Non l'ho mai fatto",
+            "en": "I've never done it"
+          },
+          {
+            "es": "Hai già mangiato?",
+            "en": "Have you already eaten? (to a friend)"
+          },
+          {
+            "es": "Ha già pagato?",
+            "en": "Have you already paid? (polite)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Ho",
+        "tip": "The h is always silent, so “ho” sounds just like “o”: o man-JAH-toe."
+      },
+      {
+        "word": "Già",
+        "tip": "The i is silent and only softens the g: one quick syllable, “jah”, with the stress on the a."
+      },
+      {
+        "word": "Che c'è",
+        "tip": "“Che” is a hard k sound, “kay”, but “c'è” is a ch sound, “cheh”: kay CHEH dee NWO-vo."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I took the bus",
+        "spain": "Ho preso l'autobus",
+        "latam": "Ho preso il bus",
+        "note": "In Ticino people often say “il bus”. Lugano has no metro (subway), so you'll hear about the bus or the train more often."
+      },
+      {
+        "en": "A cell phone (mobile phone)",
+        "spain": "Il cellulare",
+        "latam": "Il natel",
+        "note": "“Natel” is a Swiss word; Italians in Italy may not know it."
+      },
+      {
+        "en": "Congratulations!",
+        "spain": "Congratulazioni! / Complimenti!",
+        "latam": "Congratulazioni! / Auguri!",
+        "note": "“Congratulazioni!” works everywhere."
+      }
+    ]
+  }
+}

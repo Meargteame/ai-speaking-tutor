@@ -1,0 +1,566 @@
+{
+  "unit": 20,
+  "stories": [
+    {
+      "title": "A Suitcase in Sicily",
+      "intro": "Anna meets her friend Luca after her vacation in Sicily.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Luca",
+          "es": "Ciao Anna! Dove sei andata in vacanza?",
+          "en": "Hi Anna! Where did you go on vacation?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ciao Luca! Sono andata in Sicilia.",
+          "en": "Hi Luca! I went to Sicily."
+        },
+        {
+          "who": "Luca",
+          "es": "Che bello! Com'è stato?",
+          "en": "How nice! How was it?"
+        },
+        {
+          "who": "Anna",
+          "es": "Era bellissimo. Faceva caldo.",
+          "en": "It was beautiful. It was hot."
+        },
+        {
+          "who": "Luca",
+          "es": "Sei andata in spiaggia?",
+          "en": "Did you go to the beach?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, tutti i giorni. Poi ho avuto un problema.",
+          "en": "Yes, every day. Then I had a problem."
+        },
+        {
+          "who": "Luca",
+          "es": "Che problema?",
+          "en": "What problem?"
+        },
+        {
+          "who": "Anna",
+          "es": "La mia valigia non è arrivata.",
+          "en": "My suitcase didn't arrive."
+        },
+        {
+          "who": "Luca",
+          "es": "Che peccato! E alla fine?",
+          "en": "What a shame! And in the end?"
+        },
+        {
+          "who": "Anna",
+          "es": "Alla fine è arrivata l'ultimo giorno!",
+          "en": "In the end, it arrived on the last day!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Anna go on vacation?",
+          "options": [
+            "To Sicily",
+            "To Venice",
+            "To Spain"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What was the weather like?",
+          "options": [
+            "It was cold",
+            "It was hot",
+            "It rained every day"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What went wrong on the trip?",
+          "options": [
+            "Anna lost her passport",
+            "Anna missed the train",
+            "Anna's suitcase didn't arrive"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When did the suitcase arrive?",
+          "options": [
+            "On the first day",
+            "On the last day",
+            "It never arrived"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Trip to Venice",
+      "intro": "Anna tells her friend Sara about her trip to Venice with her husband.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Sara",
+          "es": "Ciao Anna! Che c'è di nuovo?",
+          "en": "Hi Anna! What's new?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sono andata a Venezia con mio marito.",
+          "en": "I went to Venice with my husband."
+        },
+        {
+          "who": "Sara",
+          "es": "Che bello! Avete preso il treno?",
+          "en": "How nice! Did you take the train?"
+        },
+        {
+          "who": "Anna",
+          "es": "No, abbiamo perso il treno!",
+          "en": "No, we missed the train!"
+        },
+        {
+          "who": "Sara",
+          "es": "Che peccato! E poi?",
+          "en": "What a shame! And then?"
+        },
+        {
+          "who": "Anna",
+          "es": "Abbiamo preso l'aereo. Il volo è partito in ritardo.",
+          "en": "We took the plane. The flight left late."
+        },
+        {
+          "who": "Sara",
+          "es": "E la camera? Com'era?",
+          "en": "And the room? What was it like?"
+        },
+        {
+          "who": "Anna",
+          "es": "Il primo giorno non c'era acqua calda.",
+          "en": "On the first day there was no hot water."
+        },
+        {
+          "who": "Sara",
+          "es": "Mi dispiace!",
+          "en": "I'm sorry!"
+        },
+        {
+          "who": "Anna",
+          "es": "E c'era tanta gente.",
+          "en": "And there were so many people."
+        },
+        {
+          "who": "Sara",
+          "es": "Ti sei divertita?",
+          "en": "Did you have fun?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, alla fine. Abbiamo mangiato benissimo.",
+          "en": "Yes, in the end. We ate really well."
+        },
+        {
+          "who": "Sara",
+          "es": "Hai fatto tante foto?",
+          "en": "Did you take lots of photos?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, tante! Vuoi vedere?",
+          "en": "Yes, lots! Do you want to see?"
+        },
+        {
+          "who": "Sara",
+          "es": "Sì, certo! Mi piacerebbe vedere Venezia.",
+          "en": "Yes, of course! I would like to see Venice."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who did Anna go to Venice with?",
+          "options": [
+            "Her husband",
+            "Her sister",
+            "Sara"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why didn't they take the train?",
+          "options": [
+            "The train was too expensive",
+            "They missed the train",
+            "There was no train"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was the problem on the first day?",
+          "options": [
+            "The wifi didn't work",
+            "The room was too small",
+            "There was no hot water"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Sara say at the end?",
+          "options": [
+            "She is going to Venice tomorrow",
+            "She would like to see Venice",
+            "She doesn't like photos"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Sara",
+      "gender": "f"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ciao",
+      "meaning": "hi"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "luca",
+      "meaning": "Luca (a name)"
+    },
+    {
+      "word": "sara",
+      "meaning": "Sara (a name)"
+    },
+    {
+      "word": "dove",
+      "meaning": "where"
+    },
+    {
+      "word": "sei",
+      "meaning": "you are (from essere); with andata: you went"
+    },
+    {
+      "word": "andata",
+      "meaning": "gone, went (from andare, feminine)"
+    },
+    {
+      "word": "in",
+      "meaning": "in, to"
+    },
+    {
+      "word": "vacanza",
+      "meaning": "vacation"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am (from essere); with andata: I went"
+    },
+    {
+      "word": "sicilia",
+      "meaning": "Sicily"
+    },
+    {
+      "word": "che",
+      "meaning": "what, how"
+    },
+    {
+      "word": "bello",
+      "meaning": "nice, beautiful"
+    },
+    {
+      "word": "com'è",
+      "meaning": "how is, what is it like"
+    },
+    {
+      "word": "stato",
+      "meaning": "been (from essere)"
+    },
+    {
+      "word": "era",
+      "meaning": "it was (from essere)"
+    },
+    {
+      "word": "bellissimo",
+      "meaning": "very beautiful"
+    },
+    {
+      "word": "faceva",
+      "meaning": "it was (weather, from fare)"
+    },
+    {
+      "word": "caldo",
+      "meaning": "hot"
+    },
+    {
+      "word": "spiaggia",
+      "meaning": "beach"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "tutti",
+      "meaning": "all, every"
+    },
+    {
+      "word": "i",
+      "meaning": "the (plural)"
+    },
+    {
+      "word": "giorni",
+      "meaning": "days"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere)"
+    },
+    {
+      "word": "avuto",
+      "meaning": "had (from avere)"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "problema",
+      "meaning": "problem"
+    },
+    {
+      "word": "la",
+      "meaning": "the"
+    },
+    {
+      "word": "mia",
+      "meaning": "my"
+    },
+    {
+      "word": "valigia",
+      "meaning": "suitcase"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "è",
+      "meaning": "is (from essere); with arrivata/partito: has"
+    },
+    {
+      "word": "arrivata",
+      "meaning": "arrived (from arrivare, feminine)"
+    },
+    {
+      "word": "peccato",
+      "meaning": "shame, pity"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "alla",
+      "meaning": "at the"
+    },
+    {
+      "word": "fine",
+      "meaning": "end"
+    },
+    {
+      "word": "l'ultimo",
+      "meaning": "the last"
+    },
+    {
+      "word": "giorno",
+      "meaning": "day"
+    },
+    {
+      "word": "c'è",
+      "meaning": "there is"
+    },
+    {
+      "word": "di",
+      "meaning": "of"
+    },
+    {
+      "word": "nuovo",
+      "meaning": "new"
+    },
+    {
+      "word": "a",
+      "meaning": "to"
+    },
+    {
+      "word": "venezia",
+      "meaning": "Venice"
+    },
+    {
+      "word": "con",
+      "meaning": "with"
+    },
+    {
+      "word": "mio",
+      "meaning": "my"
+    },
+    {
+      "word": "marito",
+      "meaning": "husband"
+    },
+    {
+      "word": "avete",
+      "meaning": "you have (plural, from avere)"
+    },
+    {
+      "word": "preso",
+      "meaning": "taken (from prendere)"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "treno",
+      "meaning": "train"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "abbiamo",
+      "meaning": "we have (from avere)"
+    },
+    {
+      "word": "perso",
+      "meaning": "missed, lost (from perdere)"
+    },
+    {
+      "word": "poi",
+      "meaning": "then"
+    },
+    {
+      "word": "l'aereo",
+      "meaning": "the plane"
+    },
+    {
+      "word": "volo",
+      "meaning": "flight"
+    },
+    {
+      "word": "partito",
+      "meaning": "left, departed (from partire)"
+    },
+    {
+      "word": "ritardo",
+      "meaning": "delay; in ritardo: late"
+    },
+    {
+      "word": "camera",
+      "meaning": "room"
+    },
+    {
+      "word": "primo",
+      "meaning": "first"
+    },
+    {
+      "word": "c'era",
+      "meaning": "there was"
+    },
+    {
+      "word": "acqua",
+      "meaning": "water"
+    },
+    {
+      "word": "calda",
+      "meaning": "hot"
+    },
+    {
+      "word": "mi",
+      "meaning": "me, to me"
+    },
+    {
+      "word": "dispiace",
+      "meaning": "mi dispiace: I'm sorry (from dispiacere)"
+    },
+    {
+      "word": "tanta",
+      "meaning": "so much, so many"
+    },
+    {
+      "word": "gente",
+      "meaning": "people"
+    },
+    {
+      "word": "ti",
+      "meaning": "yourself (ti sei divertita: did you have fun)"
+    },
+    {
+      "word": "divertita",
+      "meaning": "had fun (from divertirsi, feminine)"
+    },
+    {
+      "word": "mangiato",
+      "meaning": "eaten (from mangiare)"
+    },
+    {
+      "word": "benissimo",
+      "meaning": "very well"
+    },
+    {
+      "word": "hai",
+      "meaning": "you have (from avere)"
+    },
+    {
+      "word": "fatto",
+      "meaning": "done, made, taken (from fare)"
+    },
+    {
+      "word": "tante",
+      "meaning": "lots, many"
+    },
+    {
+      "word": "foto",
+      "meaning": "photos"
+    },
+    {
+      "word": "vuoi",
+      "meaning": "you want (from volere)"
+    },
+    {
+      "word": "vedere",
+      "meaning": "to see"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "piacerebbe",
+      "meaning": "mi piacerebbe: I would like (from piacere)"
+    },
+    {
+      "word": "com'era",
+      "meaning": "what was it like, how was it"
+    }
+  ]
+}

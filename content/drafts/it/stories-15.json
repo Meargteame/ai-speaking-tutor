@@ -1,0 +1,503 @@
+{
+  "unit": 15,
+  "stories": [
+    {
+      "title": "A Table for Tonight",
+      "intro": "Anna calls a restaurant to book a table for the evening.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buonasera, vorrei prenotare un tavolo.",
+          "en": "Good evening, I would like to book a table."
+        },
+        {
+          "who": "Cameriere",
+          "es": "Per quante persone?",
+          "en": "For how many people?"
+        },
+        {
+          "who": "Anna",
+          "es": "Per due persone, per stasera.",
+          "en": "For two people, for tonight."
+        },
+        {
+          "who": "Cameriere",
+          "es": "A che ora?",
+          "en": "At what time?"
+        },
+        {
+          "who": "Anna",
+          "es": "Alle otto e mezza.",
+          "en": "At eight thirty."
+        },
+        {
+          "who": "Cameriere",
+          "es": "Alle otto e mezza no, mi dispiace. Alle sette?",
+          "en": "Not at eight thirty, I'm sorry. At seven?"
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene, alle sette.",
+          "en": "Okay, at seven."
+        },
+        {
+          "who": "Cameriere",
+          "es": "A che nome?",
+          "en": "Under what name?"
+        },
+        {
+          "who": "Anna",
+          "es": "A nome Smith.",
+          "en": "Under the name Smith."
+        },
+        {
+          "who": "Cameriere",
+          "es": "Grazie, a stasera!",
+          "en": "Thank you, see you tonight!"
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie mille, arrivederci!",
+          "en": "Thanks a lot, goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many people is the table for?",
+          "options": [
+            "Two",
+            "Four",
+            "Six"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time does Anna ask for first?",
+          "options": [
+            "Seven",
+            "Eight thirty",
+            "Nine"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time is the table booked for in the end?",
+          "options": [
+            "Eight thirty",
+            "Eight",
+            "Seven"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What name is the booking under?",
+          "options": [
+            "Rossi",
+            "Smith",
+            "Sara"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Dinner with Sara",
+      "intro": "Anna and her friend Sara arrive at the restaurant for dinner.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buonasera, ho una prenotazione.",
+          "en": "Good evening, I have a reservation."
+        },
+        {
+          "who": "Cameriere",
+          "es": "A che nome?",
+          "en": "Under what name?"
+        },
+        {
+          "who": "Anna",
+          "es": "A nome Smith, per due persone.",
+          "en": "Under the name Smith, for two people."
+        },
+        {
+          "who": "Cameriere",
+          "es": "Ecco il tavolo e il menù.",
+          "en": "Here's your table, and here's the menu."
+        },
+        {
+          "who": "Sara",
+          "es": "Che cosa consiglia?",
+          "en": "What do you recommend?"
+        },
+        {
+          "who": "Cameriere",
+          "es": "Il piatto del giorno, il pesce.",
+          "en": "The dish of the day, the fish."
+        },
+        {
+          "who": "Sara",
+          "es": "Va bene, vorrei il pesce.",
+          "en": "Okay, I would like the fish."
+        },
+        {
+          "who": "Anna",
+          "es": "Non mangio pesce. Per me, la pasta, senza formaggio.",
+          "en": "I don't eat fish. For me, the pasta, without cheese."
+        },
+        {
+          "who": "Cameriere",
+          "es": "E da bere?",
+          "en": "And to drink?"
+        },
+        {
+          "who": "Sara",
+          "es": "Una bottiglia d'acqua, per favore.",
+          "en": "A bottle of water, please."
+        },
+        {
+          "who": "Anna",
+          "es": "E per me un bicchiere di vino.",
+          "en": "And a glass of wine for me."
+        },
+        {
+          "who": "Sara",
+          "es": "Il pesce è buonissimo!",
+          "en": "The fish is delicious!"
+        },
+        {
+          "who": "Anna",
+          "es": "Mi porta il conto? Posso pagare con la carta?",
+          "en": "Can you bring me the check? Can I pay by card?"
+        },
+        {
+          "who": "Cameriere",
+          "es": "Sì, certo! Ecco a Lei.",
+          "en": "Yes, of course! Here you are."
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie mille, arrivederci!",
+          "en": "Thanks a lot, goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does the waiter recommend?",
+          "options": [
+            "The pasta",
+            "The fish",
+            "A pizza"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Anna order to eat?",
+          "options": [
+            "Pasta without cheese",
+            "The dish of the day",
+            "A pizza"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Sara order to drink?",
+          "options": [
+            "A glass of wine",
+            "A coffee",
+            "A bottle of water"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Anna want to pay?",
+          "options": [
+            "In cash",
+            "By card",
+            "She doesn't pay"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Cameriere",
+      "gender": "m"
+    },
+    {
+      "name": "Sara",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "buonasera",
+      "meaning": "good evening"
+    },
+    {
+      "word": "vorrei",
+      "meaning": "I would like (from volere)"
+    },
+    {
+      "word": "prenotare",
+      "meaning": "to book, to reserve"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "tavolo",
+      "meaning": "table"
+    },
+    {
+      "word": "per",
+      "meaning": "for"
+    },
+    {
+      "word": "quante",
+      "meaning": "how many (feminine)"
+    },
+    {
+      "word": "persone",
+      "meaning": "people"
+    },
+    {
+      "word": "due",
+      "meaning": "two"
+    },
+    {
+      "word": "stasera",
+      "meaning": "tonight, this evening"
+    },
+    {
+      "word": "a",
+      "meaning": "at, under (a name), see you (a stasera)"
+    },
+    {
+      "word": "che",
+      "meaning": "what"
+    },
+    {
+      "word": "ora",
+      "meaning": "time, hour"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "otto",
+      "meaning": "eight"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "mezza",
+      "meaning": "half (e mezza = thirty)"
+    },
+    {
+      "word": "no",
+      "meaning": "no, not"
+    },
+    {
+      "word": "mi",
+      "meaning": "to me, me"
+    },
+    {
+      "word": "dispiace",
+      "meaning": "is sorry (mi dispiace = I'm sorry)"
+    },
+    {
+      "word": "sette",
+      "meaning": "seven"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (va bene = okay, from andare)"
+    },
+    {
+      "word": "bene",
+      "meaning": "well (va bene = okay)"
+    },
+    {
+      "word": "nome",
+      "meaning": "name"
+    },
+    {
+      "word": "smith",
+      "meaning": "Smith (a name)"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand (grazie mille = thanks a lot)"
+    },
+    {
+      "word": "arrivederci",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere)"
+    },
+    {
+      "word": "una",
+      "meaning": "a, an (feminine)"
+    },
+    {
+      "word": "prenotazione",
+      "meaning": "reservation"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here is, here are"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "menù",
+      "meaning": "menu"
+    },
+    {
+      "word": "cosa",
+      "meaning": "thing (che cosa = what)"
+    },
+    {
+      "word": "consiglia",
+      "meaning": "you recommend (polite, from consigliare)"
+    },
+    {
+      "word": "piatto",
+      "meaning": "dish"
+    },
+    {
+      "word": "del",
+      "meaning": "of the"
+    },
+    {
+      "word": "giorno",
+      "meaning": "day"
+    },
+    {
+      "word": "pesce",
+      "meaning": "fish"
+    },
+    {
+      "word": "me",
+      "meaning": "me"
+    },
+    {
+      "word": "la",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "pasta",
+      "meaning": "pasta"
+    },
+    {
+      "word": "senza",
+      "meaning": "without"
+    },
+    {
+      "word": "formaggio",
+      "meaning": "cheese"
+    },
+    {
+      "word": "da",
+      "meaning": "to (da bere = to drink)"
+    },
+    {
+      "word": "bere",
+      "meaning": "to drink"
+    },
+    {
+      "word": "bottiglia",
+      "meaning": "bottle"
+    },
+    {
+      "word": "d'acqua",
+      "meaning": "of water"
+    },
+    {
+      "word": "favore",
+      "meaning": "favor (per favore = please)"
+    },
+    {
+      "word": "bicchiere",
+      "meaning": "glass"
+    },
+    {
+      "word": "di",
+      "meaning": "of"
+    },
+    {
+      "word": "vino",
+      "meaning": "wine"
+    },
+    {
+      "word": "è",
+      "meaning": "is (from essere)"
+    },
+    {
+      "word": "buonissimo",
+      "meaning": "delicious, very good"
+    },
+    {
+      "word": "porta",
+      "meaning": "you bring (polite, from portare)"
+    },
+    {
+      "word": "conto",
+      "meaning": "check, bill"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from potere)"
+    },
+    {
+      "word": "pagare",
+      "meaning": "to pay"
+    },
+    {
+      "word": "con",
+      "meaning": "with, by"
+    },
+    {
+      "word": "carta",
+      "meaning": "card"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "lei",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "mangio",
+      "meaning": "I eat (from mangiare)"
+    },
+    {
+      "word": "non",
+      "meaning": "not, don't"
+    }
+  ]
+}

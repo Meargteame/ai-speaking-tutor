@@ -1,0 +1,591 @@
+{
+  "unit": 23,
+  "stories": [
+    {
+      "title": "Come to My Place",
+      "intro": "Luca invites Anna to his home and tells her how to get there.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Luca",
+          "es": "Ciao Anna! Vieni a casa mia sabato?",
+          "en": "Hi Anna! Will you come to my place on Saturday?"
+        },
+        {
+          "who": "Anna",
+          "es": "Volentieri! Dove abiti?",
+          "en": "Gladly! Where do you live?"
+        },
+        {
+          "who": "Luca",
+          "es": "Abito vicino alla stazione.",
+          "en": "I live near the station."
+        },
+        {
+          "who": "Anna",
+          "es": "È lontano? Prendo l'autobus?",
+          "en": "Is it far? Should I take the bus?"
+        },
+        {
+          "who": "Luca",
+          "es": "No, prendi la metro. Scendi alla stazione.",
+          "en": "No, take the subway. Get off at the station."
+        },
+        {
+          "who": "Anna",
+          "es": "E poi?",
+          "en": "And then?"
+        },
+        {
+          "who": "Luca",
+          "es": "Attraversa la strada e gira a destra.",
+          "en": "Cross the street and turn right."
+        },
+        {
+          "who": "Anna",
+          "es": "Gira a destra, va bene.",
+          "en": "Turn right, okay."
+        },
+        {
+          "who": "Luca",
+          "es": "Poi vai sempre dritto. È a sinistra.",
+          "en": "Then go straight ahead. It's on the left."
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene. A che ora?",
+          "en": "Okay. At what time?"
+        },
+        {
+          "who": "Luca",
+          "es": "Alle sette. A sabato!",
+          "en": "At seven. See you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Luca live?",
+          "options": [
+            "Near the station",
+            "Near the museum",
+            "Near the pharmacy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How should Anna travel?",
+          "options": [
+            "By bus",
+            "By subway",
+            "By taxi"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What should Anna do after crossing the street?",
+          "options": [
+            "Turn left",
+            "Take a taxi",
+            "Turn right"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "At what time will Anna come?",
+          "options": [
+            "At eight",
+            "At seven",
+            "At nine"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Pasta at Luca's",
+      "intro": "Anna arrives hungry at Luca's home, and they cook pasta together.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Luca",
+          "es": "Ciao Anna! Vieni in cucina.",
+          "en": "Hi Anna! Come into the kitchen."
+        },
+        {
+          "who": "Anna",
+          "es": "Ciao Luca! Ho fame. Ho lavorato molto oggi.",
+          "en": "Hi Luca! I'm hungry. I worked a lot today."
+        },
+        {
+          "who": "Luca",
+          "es": "Hai già mangiato?",
+          "en": "Have you eaten yet?"
+        },
+        {
+          "who": "Anna",
+          "es": "Non ancora. Ho bevuto un caffè.",
+          "en": "Not yet. I had a coffee."
+        },
+        {
+          "who": "Luca",
+          "es": "Non lavorare troppo! Metti l'acqua sul fuoco, per favore.",
+          "en": "Don't work too much! Put the water on the stove, please."
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene. E poi?",
+          "en": "Okay. And then?"
+        },
+        {
+          "who": "Luca",
+          "es": "Taglia i pomodori.",
+          "en": "Cut the tomatoes."
+        },
+        {
+          "who": "Anna",
+          "es": "Ecco. Il sale?",
+          "en": "Here you go. The salt?"
+        },
+        {
+          "who": "Luca",
+          "es": "Sì, aggiungi il sale e mescola bene.",
+          "en": "Yes, add the salt and stir well."
+        },
+        {
+          "who": "Anna",
+          "es": "E la pasta?",
+          "en": "And the pasta?"
+        },
+        {
+          "who": "Luca",
+          "es": "Cuoci la pasta per dieci minuti.",
+          "en": "Cook the pasta for ten minutes."
+        },
+        {
+          "who": "Luca",
+          "es": "Assaggia!",
+          "en": "Taste it!"
+        },
+        {
+          "who": "Anna",
+          "es": "È buonissima! Grazie mille, Luca.",
+          "en": "It's delicious! Thanks a lot, Luca."
+        },
+        {
+          "who": "Luca",
+          "es": "Dovresti riposare. Non uscire stasera.",
+          "en": "You should rest. Don't go out tonight."
+        },
+        {
+          "who": "Anna",
+          "es": "Sono d'accordo. Resterò a casa.",
+          "en": "I agree. I'll stay home."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did Anna have today before dinner?",
+          "options": [
+            "A pizza",
+            "A coffee",
+            "A sandwich"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Luca ask Anna to cut?",
+          "options": [
+            "The tomatoes",
+            "The apples",
+            "The cheese"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How long does the pasta cook?",
+          "options": [
+            "Three minutes",
+            "Seven minutes",
+            "Ten minutes"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Luca advise Anna to do?",
+          "options": [
+            "Go to the doctor",
+            "Rest and not go out",
+            "Work more"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ciao",
+      "meaning": "hi"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "luca",
+      "meaning": "Luca (a name)"
+    },
+    {
+      "word": "vieni",
+      "meaning": "come (from venire, tu command / you come)"
+    },
+    {
+      "word": "a",
+      "meaning": "to, at"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "mia",
+      "meaning": "my"
+    },
+    {
+      "word": "sabato",
+      "meaning": "Saturday, on Saturday"
+    },
+    {
+      "word": "volentieri",
+      "meaning": "gladly"
+    },
+    {
+      "word": "dove",
+      "meaning": "where"
+    },
+    {
+      "word": "abiti",
+      "meaning": "you live (from abitare)"
+    },
+    {
+      "word": "abito",
+      "meaning": "I live (from abitare)"
+    },
+    {
+      "word": "vicino",
+      "meaning": "near"
+    },
+    {
+      "word": "alla",
+      "meaning": "to the, at the"
+    },
+    {
+      "word": "stazione",
+      "meaning": "station"
+    },
+    {
+      "word": "è",
+      "meaning": "it is (from essere)"
+    },
+    {
+      "word": "lontano",
+      "meaning": "far"
+    },
+    {
+      "word": "prendo",
+      "meaning": "I take (from prendere)"
+    },
+    {
+      "word": "l'autobus",
+      "meaning": "the bus"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "prendi",
+      "meaning": "take (from prendere, tu command)"
+    },
+    {
+      "word": "la",
+      "meaning": "the"
+    },
+    {
+      "word": "metro",
+      "meaning": "subway"
+    },
+    {
+      "word": "scendi",
+      "meaning": "get off (from scendere, tu command)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "poi",
+      "meaning": "then"
+    },
+    {
+      "word": "attraversa",
+      "meaning": "cross (from attraversare, tu command)"
+    },
+    {
+      "word": "strada",
+      "meaning": "street"
+    },
+    {
+      "word": "gira",
+      "meaning": "turn (from girare, tu command)"
+    },
+    {
+      "word": "destra",
+      "meaning": "right"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (from andare); va bene = okay"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "vai",
+      "meaning": "go (from andare, tu command)"
+    },
+    {
+      "word": "sempre",
+      "meaning": "always; sempre dritto = straight ahead"
+    },
+    {
+      "word": "dritto",
+      "meaning": "straight"
+    },
+    {
+      "word": "sinistra",
+      "meaning": "left"
+    },
+    {
+      "word": "che",
+      "meaning": "what"
+    },
+    {
+      "word": "ora",
+      "meaning": "hour, time"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "sette",
+      "meaning": "seven"
+    },
+    {
+      "word": "in",
+      "meaning": "in, into"
+    },
+    {
+      "word": "cucina",
+      "meaning": "kitchen"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere)"
+    },
+    {
+      "word": "fame",
+      "meaning": "hunger; ho fame = I'm hungry"
+    },
+    {
+      "word": "lavorato",
+      "meaning": "worked (from lavorare)"
+    },
+    {
+      "word": "molto",
+      "meaning": "a lot"
+    },
+    {
+      "word": "oggi",
+      "meaning": "today"
+    },
+    {
+      "word": "hai",
+      "meaning": "you have (from avere)"
+    },
+    {
+      "word": "già",
+      "meaning": "already, yet"
+    },
+    {
+      "word": "mangiato",
+      "meaning": "eaten (from mangiare)"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "ancora",
+      "meaning": "yet, still"
+    },
+    {
+      "word": "bevuto",
+      "meaning": "drunk, had (from bere)"
+    },
+    {
+      "word": "un",
+      "meaning": "a"
+    },
+    {
+      "word": "caffè",
+      "meaning": "coffee"
+    },
+    {
+      "word": "lavorare",
+      "meaning": "to work; non lavorare = don't work"
+    },
+    {
+      "word": "troppo",
+      "meaning": "too much"
+    },
+    {
+      "word": "metti",
+      "meaning": "put (from mettere, tu command)"
+    },
+    {
+      "word": "l'acqua",
+      "meaning": "the water"
+    },
+    {
+      "word": "sul",
+      "meaning": "on the"
+    },
+    {
+      "word": "fuoco",
+      "meaning": "fire, stove burner"
+    },
+    {
+      "word": "per",
+      "meaning": "for"
+    },
+    {
+      "word": "favore",
+      "meaning": "favor; per favore = please"
+    },
+    {
+      "word": "taglia",
+      "meaning": "cut (from tagliare, tu command)"
+    },
+    {
+      "word": "i",
+      "meaning": "the (plural)"
+    },
+    {
+      "word": "pomodori",
+      "meaning": "tomatoes"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here you go, here is"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "sale",
+      "meaning": "salt"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "aggiungi",
+      "meaning": "add (from aggiungere, tu command)"
+    },
+    {
+      "word": "mescola",
+      "meaning": "stir (from mescolare, tu command)"
+    },
+    {
+      "word": "pasta",
+      "meaning": "pasta"
+    },
+    {
+      "word": "cuoci",
+      "meaning": "cook (from cuocere, tu command)"
+    },
+    {
+      "word": "dieci",
+      "meaning": "ten"
+    },
+    {
+      "word": "minuti",
+      "meaning": "minutes"
+    },
+    {
+      "word": "assaggia",
+      "meaning": "taste (from assaggiare, tu command)"
+    },
+    {
+      "word": "buonissimo",
+      "meaning": "delicious, very good"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand; grazie mille = thanks a lot"
+    },
+    {
+      "word": "dovresti",
+      "meaning": "you should (from dovere)"
+    },
+    {
+      "word": "riposare",
+      "meaning": "to rest"
+    },
+    {
+      "word": "uscire",
+      "meaning": "to go out; non uscire = don't go out"
+    },
+    {
+      "word": "stasera",
+      "meaning": "tonight"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am (from essere)"
+    },
+    {
+      "word": "d'accordo",
+      "meaning": "in agreement; sono d'accordo = I agree"
+    },
+    {
+      "word": "resterò",
+      "meaning": "I will stay (from restare)"
+    },
+    {
+      "word": "buonissima",
+      "meaning": "delicious, very good (feminine)"
+    }
+  ]
+}

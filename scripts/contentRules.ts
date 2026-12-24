@@ -6,17 +6,37 @@
 import type { CourseId } from "@/lib/course";
 
 /** What the writer needs to know about each language, beyond the course itself. */
-export const PROFILE: Record<CourseId, { language: string; variety: string; regional: string; extra: string; avoid: Record<string, string> }> = {
+export const PROFILE: Record<CourseId, { language: string; /** The two heroes of the stories: a woman (the learner's mirror, Maya's voice) and a man (Pip's). */ hero: { f: string; m: string }; variety: string; regional: string; extra: string; avoid: Record<string, string> }> = {
   es: {
     language: "Spanish",
+    hero: { f: "Ana", m: "Pablo" },
     variety: "the Spanish of Spain",
     regional: "where Spain and Latin America differ",
     extra: "- Use only words of Spain outside the guide's `latam` column: patata (not papa), coche (not carro), móvil (not celular), zumo (not jugo), billete (not boleto), ordenador (not computadora), piso (not departamento), conducir (not manejar).\n- Translate what the Spanish says: “Quiero…” is “I want…”, not “I would like…”.\n",
     // Latin American words a draft for Spain shouldn't use (the guide's `latam` column may).
     avoid: { papa: "patata (papa is the Pope in Spain)", papas: "patatas", carro: "coche", celular: "móvil", jugo: "zumo", boleto: "billete", computadora: "ordenador", departamento: "piso", manejar: "conducir", ahorita: "ahora", platicar: "hablar", lentes: "gafas", cuadra: "manzana", mesero: "camarero" },
   },
+  it: {
+    language: "Italian",
+    hero: { f: "Anna", m: "Paolo" },
+    variety: "the Italian of Italy",
+    regional: "where Italy and Switzerland (Ticino) differ, with a regional word when it helps; put Italy in `spain` and the other in `latam`",
+    extra: "- Write the straight apostrophe (l'acqua, un'amica) and accents always (è, perché, città, più). A final stressed vowel always has its accent (caffè, papà).\n- Give a feminine form in the English when it matters (Sono stanco / stanca), and accept both forms in `accept` and `alsoRight`.\n- In `accept` patterns and checkpoint `keys`, an apostrophe becomes a space, never nothing: \"c e\", \"l acqua\", \"sono di _\" (not \"ce\", \"lacqua\").\n- Double consonants matter: a draft must spell them (sette, nonno, penne).\n- Waiters, shop and hotel staff and strangers say Lei, and the learner says Lei to them; friends say tu. Subject pronouns are usually dropped (Sono di Londra, not Io sono di Londra), so never write them unless they mean something.\n- Translate what the Italian says: “Vorrei…” is “I would like…”, “Voglio…” is “I want…”.\n",
+    // Words of other regions, or of the other Romance languages, a draft for Italy shouldn't use.
+    avoid: {},
+  },
+  de: {
+    language: "German",
+    hero: { f: "Anna", m: "Paul" },
+    variety: "the German of Germany",
+    regional: "where Germany, Austria and Switzerland differ; put Germany in `spain` and the other in `latam`",
+    extra: "- Nouns always start with a capital letter. Write ß and the umlauts (ä, ö, ü) always: never ae, oe, ue, and ss only where German writes it (dass, muss, essen). Sie and its forms (Ihnen, Ihr) are capitalized.\n- Give the article with every noun the learner meets (der Tisch, die Tür, das Haus), so gender is learned with the word.\n- Strangers, staff, shops, hotels and older people get Sie, and the learner says Sie to them; friends, family, children and peers get du. Teach each where the outline says so.\n- Verb second: the verb is the second element of a main clause (Heute gehe ich nach Hause). At the end of a subordinate clause (weil, dass) the verb goes last, but keep A1 sentences simple and avoid subordinate clauses before the unit teaches them.\n- In `accept` patterns and checkpoint `keys`, ä, ö, ü and ß are matched without their marks (ä is a, ö is o, ü is u, ß is ss): write \"ich mochte\", \"fur mich\", \"heisse\", never the marked letter, and keep the words whole.\n- A speech recognizer writes numbers as digits, so accept both for numbers when it matters.\n- Translate what the German says: “Ich möchte…” is “I would like…”, “Ich will…” is “I want…”.\n",
+    // Words of Austrian or Swiss German a draft for Germany shouldn't use.
+    avoid: { servus: "Hallo or Tschüss", grüezi: "Guten Tag", jänner: "Januar", paradeiser: "Tomate", erdäpfel: "Kartoffeln", sackerl: "Tüte" },
+  },
   fr: {
     language: "French",
+    hero: { f: "Ana", m: "Hugo" },
     variety: "the French of France",
     regional: "where France and Canada (Québec) differ, with Belgium, Switzerland or West Africa when it helps; put France in `spain` and the other in `latam`",
     extra: "- Write questions and exclamations with no space before ? or ! (Ça va?), and the straight apostrophe (J'ai, l'eau). Accents always.\n- Give a feminine form in the English when it matters (Je suis fatigué / fatiguée), and accept both forms in `accept` and `alsoRight`.\n- In `accept` patterns and checkpoint `keys`, an apostrophe becomes a space, never nothing: \"c est combien\", \"j habite a _\", \"qu est ce que\" (not \"cest\", \"jhabite\").\n- With countries, de changes: du Brésil, d'Indonésie, des États-Unis. Answers about countries must accept de, du, des and d' (\"je viens d _\").\n- Waiters, shop and hotel staff and strangers say vous, and the learner says vous to them.\n",

@@ -1,0 +1,522 @@
+{
+  "id": 4,
+  "topic": "At the market (level A1)\nGrammar for this unit: quantities (un chilo di, un etto di); numbers.\nThe learner should be able to say: I can ask for food by amount; I can understand a price; I can finish an order.\nCheckpoint role-play (get it done, played by momo): Buying food from a market stallholder.\nThe guide covers: Un etto, un chilo di; Numbers.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Buying food: Un chilo di mele (A kilo of apples); Vorrei del pane (I'd like some bread); Due etti di formaggio (200 grams of cheese)\n2. Asking what they have: Avete le fragole? (Do you have strawberries?); Che cosa avete oggi? (What do you have today?); Questo cos'è? (What is this?)\n3. Prices and numbers: Quanto costa al chilo? (How much per kilo?); Dodici euro (Twelve euros); Settantacinque centesimi (Seventy-five cents)\n4. Finishing the order: Altro? (Anything else?); Basta così, grazie (That's all, thank you); Quant'è in tutto? (How much altogether?)\n5. Review: Un chilo di mele (A kilo of apples); Avete le fragole? (Do you have strawberries?); Basta così, grazie (That's all, thank you)",
+  "unit": {
+    "title": "At the market",
+    "goal": "Ask for food by amount, understand prices, finish your order",
+    "example": "Un chilo di mele, per favore. Quant'è in tutto?",
+    "canDo": "I can ask for food by amount, understand a price and finish an order",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Buying food",
+      "phrases": [
+        {
+          "es": "Un chilo di mele",
+          "en": "A kilo of apples"
+        },
+        {
+          "es": "Vorrei del pane",
+          "en": "I would like some bread"
+        },
+        {
+          "es": "Due etti di formaggio",
+          "en": "200 grams of cheese"
+        },
+        {
+          "es": "Un etto di prosciutto",
+          "en": "100 grams of ham"
+        },
+        {
+          "es": "Mezzo chilo di pomodori",
+          "en": "Half a kilo of tomatoes"
+        },
+        {
+          "es": "Vorrei un chilo di mele",
+          "en": "I would like a kilo of apples"
+        }
+      ],
+      "speak": {
+        "es": "Vorrei un chilo di mele",
+        "en": "I would like a kilo of apples"
+      },
+      "tip": "In “chilo” the ch is a hard k sound: KEE-loh. In “mele” say both vowels clearly: MEH-leh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buongiorno! Che cosa desidera?",
+        "en": "Good morning! What would you like?",
+        "accept": [
+          "mele",
+          "pane",
+          "formaggio",
+          "prosciutto",
+          "pomodori",
+          "un chilo di _",
+          "mezzo chilo di _",
+          "un etto di _",
+          "_ etti di _",
+          "vorrei _",
+          "vorrei del _"
+        ],
+        "hint": "Vorrei un chilo di mele, per favore.",
+        "tip": "Ask for food by amount: “Un chilo di…”, “Un etto di…” or “Due etti di…”.",
+        "reply": "Certo, ecco a Lei!",
+        "replyEn": "Of course, here you are!"
+      }
+    },
+    {
+      "title": "Asking what they have",
+      "phrases": [
+        {
+          "es": "Avete le fragole?",
+          "en": "Do you have strawberries?"
+        },
+        {
+          "es": "Che cosa avete oggi?",
+          "en": "What do you have today?"
+        },
+        {
+          "es": "Questo cos'è?",
+          "en": "What is this?"
+        },
+        {
+          "es": "Avete le pesche?",
+          "en": "Do you have peaches?"
+        },
+        {
+          "es": "Sì, abbiamo le fragole",
+          "en": "Yes, we have strawberries"
+        },
+        {
+          "es": "No, oggi no",
+          "en": "No, not today"
+        }
+      ],
+      "speak": {
+        "es": "Avete le fragole?",
+        "en": "Do you have strawberries?"
+      },
+      "tip": "Stress the middle of “avete”: a-VEH-teh. “Fragole” is stressed on the first part: FRAH-go-leh. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buongiorno! Oggi abbiamo fragole e pesche. Che cosa desidera?",
+        "en": "Good morning! Today we have strawberries and peaches. What would you like?",
+        "accept": [
+          "fragole",
+          "pesche",
+          "mele",
+          "avete _",
+          "avete le _",
+          "che cosa avete",
+          "cosa avete",
+          "cos e",
+          "questo cos e",
+          "un chilo di _",
+          "vorrei _"
+        ],
+        "hint": "Avete le mele?",
+        "tip": "Ask about some fruit: “Avete le…?”, or ask for strawberries or peaches.",
+        "reply": "Certo! Guardi qui.",
+        "replyEn": "Of course! Look here."
+      }
+    },
+    {
+      "title": "Prices and numbers",
+      "phrases": [
+        {
+          "es": "Quanto costa al chilo?",
+          "en": "How much per kilo?"
+        },
+        {
+          "es": "Dodici euro",
+          "en": "Twelve euros"
+        },
+        {
+          "es": "Settantacinque centesimi",
+          "en": "Seventy-five cents"
+        },
+        {
+          "es": "Tre euro al chilo",
+          "en": "Three euros a kilo"
+        },
+        {
+          "es": "Due euro e cinquanta",
+          "en": "Two euros fifty"
+        },
+        {
+          "es": "Venti euro",
+          "en": "Twenty euros"
+        }
+      ],
+      "speak": {
+        "es": "Settantacinque centesimi",
+        "en": "Seventy-five cents"
+      },
+      "tip": "Hold the double t a little longer: set-tan-ta-CHEEN-kweh. Then “centesimi”: chen-TEH-zee-mee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quanto costa un chilo di mele qui?",
+        "en": "How much is a kilo of apples here?",
+        "accept": [
+          "costa _ euro",
+          "_ euro al chilo",
+          "_ euro",
+          "costa _ euro e _",
+          "_ euro e _",
+          "_ centesimi",
+          "costa _ centesimi",
+          "e _ euro",
+          "e _ centesimi"
+        ],
+        "hint": "Tre euro al chilo.",
+        "tip": "Say a price: “Tre euro al chilo” or “Costa due euro e cinquanta”.",
+        "reply": "Ah, va bene, grazie!",
+        "replyEn": "Ah, OK, thanks!"
+      }
+    },
+    {
+      "title": "Finishing the order",
+      "phrases": [
+        {
+          "es": "Altro?",
+          "en": "Anything else?"
+        },
+        {
+          "es": "Basta così, grazie",
+          "en": "That's all, thank you"
+        },
+        {
+          "es": "Quant'è in tutto?",
+          "en": "How much altogether?"
+        },
+        {
+          "es": "Sì, anche un etto di prosciutto",
+          "en": "Yes, also 100 grams of ham"
+        },
+        {
+          "es": "No, grazie",
+          "en": "No, thank you"
+        },
+        {
+          "es": "Ecco il resto",
+          "en": "Here is your change"
+        }
+      ],
+      "speak": {
+        "es": "Basta così, grazie",
+        "en": "That's all, thank you"
+      },
+      "tip": "Stress the end of “così”: ko-SEE. In “grazie” the z sounds like ts: GRAH-tsyeh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ecco le mele. Altro?",
+        "en": "Here are the apples. Anything else?",
+        "accept": [
+          "basta cosi",
+          "basta",
+          "no grazie",
+          "quant e",
+          "quant e in tutto",
+          "in tutto",
+          "quanto costa",
+          "anche _",
+          "un etto di _",
+          "_ etti di _",
+          "un chilo di _",
+          "vorrei _",
+          "no"
+        ],
+        "hint": "Basta così, grazie. Quant'è in tutto?",
+        "tip": "Finish your order: “Basta così, grazie.” You can also ask the total.",
+        "reply": "Perfetto! Sono otto euro in tutto.",
+        "replyEn": "Perfect! That's eight euros altogether."
+      }
+    },
+    {
+      "title": "Market review",
+      "phrases": [
+        {
+          "es": "Un chilo di mele",
+          "en": "A kilo of apples"
+        },
+        {
+          "es": "Avete le fragole?",
+          "en": "Do you have strawberries?"
+        },
+        {
+          "es": "Basta così, grazie",
+          "en": "That's all, thank you"
+        },
+        {
+          "es": "Due etti di formaggio",
+          "en": "200 grams of cheese"
+        },
+        {
+          "es": "Quanto costa al chilo?",
+          "en": "How much per kilo?"
+        },
+        {
+          "es": "Quant'è in tutto?",
+          "en": "How much altogether?"
+        }
+      ],
+      "speak": {
+        "es": "Un chilo di mele e due etti di formaggio, per favore",
+        "en": "A kilo of apples and 200 grams of cheese, please"
+      },
+      "tip": "Hold the double g in “formaggio”: for-MAD-joh, and the double t in “etti”: ET-tee. Say it all in one smooth breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buongiorno! Che cosa desidera oggi?",
+        "en": "Good morning! What would you like today?",
+        "accept": [
+          "mele",
+          "pane",
+          "formaggio",
+          "prosciutto",
+          "pomodori",
+          "fragole",
+          "pesche",
+          "un chilo di _",
+          "mezzo chilo di _",
+          "un etto di _",
+          "_ etti di _",
+          "vorrei _",
+          "vorrei del _",
+          "avete _",
+          "avete le _"
+        ],
+        "hint": "Un chilo di mele e due etti di formaggio, per favore.",
+        "tip": "Ask for food by amount, or ask what they have: “Avete le…?”",
+        "reply": "Benissimo! Ecco a Lei.",
+        "replyEn": "Very good! Here you are."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Basta così, grazie",
+      "No, grazie"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Che cosa avete oggi?",
+      "words": [
+        "Cosa"
+      ]
+    },
+    {
+      "phrase": "Avete le fragole?",
+      "words": [
+        "delle"
+      ]
+    },
+    {
+      "phrase": "Avete le pesche?",
+      "words": [
+        "delle"
+      ]
+    },
+    {
+      "phrase": "Basta così, grazie",
+      "words": [
+        "mille"
+      ]
+    },
+    {
+      "phrase": "Due euro e cinquanta",
+      "words": [
+        "centesimi"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the market",
+    "who": "the stallholder",
+    "kind": "momo",
+    "prop": "",
+    "scene": "You are at a fruit stall in a market in Bologna. Ask if they have strawberries, ask the price per kilo, buy some, and finish your order.",
+    "headline": "You can buy food at a market",
+    "tasks": [
+      {
+        "id": "have",
+        "label": "Ask what they have",
+        "doneWhen": "You asked about some fruit"
+      },
+      {
+        "id": "price",
+        "label": "Ask the price",
+        "doneWhen": "You asked how much it costs"
+      },
+      {
+        "id": "amount",
+        "label": "Ask for an amount",
+        "doneWhen": "You said how much you would like"
+      },
+      {
+        "id": "finish",
+        "label": "Finish the order",
+        "doneWhen": "You said that's all or asked the total"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Buongiorno! Che cosa desidera?",
+        "en": "Good morning! What would you like?",
+        "you": "Buongiorno. Avete le fragole?",
+        "keys": [
+          "avete",
+          "fragole",
+          "pesche",
+          "che cosa",
+          "cosa"
+        ],
+        "hint": "Avete le fragole?",
+        "note": "",
+        "completes": "have"
+      },
+      {
+        "waiter": "Sì, abbiamo le fragole. Sono molto belle oggi!",
+        "en": "Yes, we have strawberries. They are very nice today!",
+        "you": "Quanto costa al chilo?",
+        "keys": [
+          "quanto",
+          "costa",
+          "quant e"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "price"
+      },
+      {
+        "waiter": "Quattro euro al chilo.",
+        "en": "Four euros a kilo.",
+        "you": "Vorrei mezzo chilo di fragole, per favore.",
+        "keys": [
+          "chilo",
+          "mezzo",
+          "etto",
+          "etti",
+          "vorrei"
+        ],
+        "hint": "Mezzo chilo, per favore.",
+        "note": "Or “Un chilo di fragole” or “Due etti di fragole”.",
+        "completes": "amount"
+      },
+      {
+        "waiter": "Ecco a Lei. Altro?",
+        "en": "Here you are. Anything else?",
+        "you": "Basta così, grazie. Quant'è in tutto?",
+        "keys": [
+          "basta",
+          "quant e",
+          "tutto",
+          "no",
+          "grazie"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "finish"
+      }
+    ],
+    "closing": {
+      "waiter": "Sono due euro in tutto. Grazie e arrivederci!",
+      "en": "That's two euros altogether. Thank you and goodbye!"
+    },
+    "words": [
+      "fragole",
+      "al chilo",
+      "in tutto"
+    ]
+  },
+  "guide": {
+    "intro": "Buying food by amount, asking what they have, understanding prices and finishing your order.",
+    "notes": [
+      {
+        "title": "Un chilo di, un etto di",
+        "text": "To ask for an amount, say the amount, then di (of), then the food: un chilo di mele (a kilo of apples). Un chilo is a kilo. Mezzo chilo is half a kilo. Un etto is 100 grams. It is the usual way to buy cheese and ham in Italy. For more than one, etto becomes etti: due etti (200 grams), tre etti (300 grams). The food after di is often plural: mele, pomodori. Cheese and ham stay singular: formaggio, prosciutto.",
+        "examples": [
+          {
+            "es": "Un chilo di mele",
+            "en": "A kilo of apples"
+          },
+          {
+            "es": "Mezzo chilo di pomodori",
+            "en": "Half a kilo of tomatoes"
+          },
+          {
+            "es": "Due etti di formaggio",
+            "en": "200 grams of cheese"
+          }
+        ]
+      },
+      {
+        "title": "Numbers and prices",
+        "text": "Euro never changes: un euro, dodici euro, venti euro. A cent is un centesimo, and more than one is centesimi. For a price like 2.50, say the euros, then e (and), then the cents: “Due euro e cinquanta”. You can drop the word centesimi. Some big numbers are two numbers joined together: settanta (seventy) + cinque (five) = settantacinque (seventy-five).",
+        "examples": [
+          {
+            "es": "Dodici euro",
+            "en": "Twelve euros"
+          },
+          {
+            "es": "Due euro e cinquanta",
+            "en": "Two euros fifty"
+          },
+          {
+            "es": "Settantacinque centesimi",
+            "en": "Seventy-five cents"
+          }
+        ]
+      },
+      {
+        "title": "Avete and del pane",
+        "text": "At a market you talk to the stall, not to one person, so you say avete (do you have), the “you” for more than one person. The answer is abbiamo (we have). Del pane means “some bread”: use it when you don't give an amount.",
+        "examples": [
+          {
+            "es": "Avete le fragole?",
+            "en": "Do you have strawberries?"
+          },
+          {
+            "es": "Sì, abbiamo le fragole",
+            "en": "Yes, we have strawberries"
+          },
+          {
+            "es": "Vorrei del pane",
+            "en": "I would like some bread"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Chilo",
+        "tip": "ch before i or e is a hard k sound: KEE-loh. The same goes for “pesche”: PES-keh."
+      },
+      {
+        "word": "Centesimi",
+        "tip": "c before e or i sounds like ch in “church”: chen-TEH-zee-mee. The same goes for “cinque”: CHEEN-kweh."
+      },
+      {
+        "word": "Etti",
+        "tip": "Hold a double consonant a little longer: ET-tee, not “eh-tee”. The same goes for “formaggio”: for-MAD-joh."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Twelve euros",
+        "spain": "Dodici euro",
+        "latam": "Dodici franchi",
+        "note": "In Ticino people pay in Swiss francs (franchi). Cents are centesimi in both places."
+      },
+      {
+        "en": "Two fifty (written price)",
+        "spain": "€ 2,50",
+        "latam": "Fr. 2.50",
+        "note": "Italy writes prices with a comma, Switzerland with a dot. You say both the same way: “due e cinquanta”."
+      },
+      {
+        "en": "100 grams",
+        "spain": "Un etto",
+        "latam": "Cento grammi (un etto is understood too)",
+        "note": "Un etto is very common in Italy. Cento grammi works everywhere."
+      }
+    ]
+  }
+}

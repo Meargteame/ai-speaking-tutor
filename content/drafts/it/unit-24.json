@@ -1,0 +1,532 @@
+{
+  "id": 24,
+  "topic": "Opinions and comparisons (level A2)\nGrammar for this unit: secondo me; più/meno … di.\nThe learner should be able to say: I can give my opinion; I can agree and disagree; I can compare.\nCheckpoint role-play (make plans, played by pip): Deciding with a friend which city is better to live in.\nThe guide covers: Secondo me; Più and meno … di.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. What you think: Che ne pensi? (What do you think?); Secondo me è buono (I think it's good); Per me è troppo caro (For me it's too expensive)\n2. Agreeing: Sono d'accordo con te (I agree with you); Hai ragione (You're right); Non credo (I don't think so)\n3. Comparing: Roma è più grande di Firenze (Rome is bigger than Florence); Il treno è più veloce dell'autobus (The train is faster than the bus); È meglio (It's better)\n4. Your town: La mia città è piccola (My town is small); Ci sono molti ristoranti (There are lots of restaurants); È vicino al mare (It's near the sea)\n5. Review: Secondo me è buono (I think it's good); Hai ragione (You're right); È meglio (It's better)",
+  "unit": {
+    "title": "Opinions and comparisons",
+    "goal": "Give your opinion, agree and disagree, and compare places",
+    "example": "Secondo me è buono. Roma è più grande di Firenze.",
+    "canDo": "I can give my opinion, agree and disagree, and compare",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "What you think",
+      "phrases": [
+        {
+          "es": "Che ne pensi?",
+          "en": "What do you think?"
+        },
+        {
+          "es": "Secondo me è buono",
+          "en": "I think it's good"
+        },
+        {
+          "es": "Per me è troppo caro",
+          "en": "For me it's too expensive"
+        },
+        {
+          "es": "Secondo me è bello",
+          "en": "I think it's beautiful"
+        },
+        {
+          "es": "È interessante",
+          "en": "It's interesting"
+        },
+        {
+          "es": "Non mi piace molto",
+          "en": "I don't like it much"
+        }
+      ],
+      "speak": {
+        "es": "Secondo me è buono",
+        "en": "I think it's good"
+      },
+      "tip": "In “secondo” the stress is in the middle, and the c is a hard k: se-KON-do. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Che ne pensi del caffè italiano?",
+        "en": "What do you think of Italian coffee?",
+        "accept": [
+          "secondo me e _",
+          "secondo me _",
+          "per me e _",
+          "per me e troppo _",
+          "e buono",
+          "e buonissimo",
+          "e troppo _",
+          "e _",
+          "mi piace",
+          "mi piace molto",
+          "non mi piace",
+          "non mi piace molto"
+        ],
+        "hint": "Secondo me è buono.",
+        "tip": "Give your opinion: “Secondo me è…” or “Per me è…”.",
+        "reply": "Ah, interessante! Grazie.",
+        "replyEn": "Ah, interesting! Thanks."
+      }
+    },
+    {
+      "title": "Agreeing",
+      "phrases": [
+        {
+          "es": "Sono d'accordo con te",
+          "en": "I agree with you"
+        },
+        {
+          "es": "Hai ragione",
+          "en": "You're right"
+        },
+        {
+          "es": "Non credo",
+          "en": "I don't think so"
+        },
+        {
+          "es": "Non sono d'accordo",
+          "en": "I don't agree"
+        },
+        {
+          "es": "Credo di sì",
+          "en": "I think so"
+        },
+        {
+          "es": "Dipende",
+          "en": "It depends"
+        }
+      ],
+      "speak": {
+        "es": "Sono d'accordo con te",
+        "en": "I agree with you"
+      },
+      "tip": "“D'accordo” has a double c: hold the k sound a moment before you let it go: dak-KOR-do. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Secondo me, l'italiano è bellissimo. Sei d'accordo?",
+        "en": "I think Italian is beautiful. Do you agree?",
+        "accept": [
+          "sono d accordo",
+          "sono d accordo con te",
+          "si sono d accordo",
+          "d accordo",
+          "hai ragione",
+          "si hai ragione",
+          "credo di si",
+          "si",
+          "non sono d accordo",
+          "non credo",
+          "dipende"
+        ],
+        "hint": "Sì, sono d'accordo con te.",
+        "tip": "Agree or disagree: “Sono d'accordo”, “Hai ragione” or “Non credo”.",
+        "reply": "Ah, va bene! Grazie.",
+        "replyEn": "Ah, okay! Thanks."
+      }
+    },
+    {
+      "title": "Comparing",
+      "phrases": [
+        {
+          "es": "Roma è più grande di Firenze",
+          "en": "Rome is bigger than Florence"
+        },
+        {
+          "es": "Il treno è più veloce dell'autobus",
+          "en": "The train is faster than the bus"
+        },
+        {
+          "es": "È meglio",
+          "en": "It's better"
+        },
+        {
+          "es": "È peggio",
+          "en": "It's worse"
+        },
+        {
+          "es": "Il taxi è più caro della metro",
+          "en": "The taxi is more expensive than the metro"
+        },
+        {
+          "es": "Il treno è meno caro del taxi",
+          "en": "The train is cheaper than the taxi"
+        }
+      ],
+      "speak": {
+        "es": "Roma è più grande di Firenze",
+        "en": "Rome is bigger than Florence"
+      },
+      "tip": "“Più” is one quick sound, like “pew”: PYOO. In “Firenze” the z sounds like ts: fee-REN-tse. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Per te è meglio il treno o l'aereo?",
+        "en": "Which is better for you, the train or the plane?",
+        "accept": [
+          "il treno",
+          "l aereo",
+          "treno",
+          "aereo",
+          "il treno e meglio",
+          "l aereo e meglio",
+          "e meglio il treno",
+          "e meglio l aereo",
+          "e piu veloce",
+          "e piu _",
+          "e meno _",
+          "il treno e piu _",
+          "l aereo e piu _",
+          "il treno e meno _",
+          "l aereo e meno _"
+        ],
+        "hint": "Il treno è meglio. È meno caro.",
+        "tip": "Choose one and say why: “Il treno è meglio” or “L'aereo è più veloce”.",
+        "reply": "Capisco! Grazie.",
+        "replyEn": "I see! Thanks."
+      }
+    },
+    {
+      "title": "Your town",
+      "phrases": [
+        {
+          "es": "La mia città è piccola",
+          "en": "My town is small"
+        },
+        {
+          "es": "Ci sono molti ristoranti",
+          "en": "There are lots of restaurants"
+        },
+        {
+          "es": "È vicino al mare",
+          "en": "It's near the sea"
+        },
+        {
+          "es": "C'è un museo",
+          "en": "There's a museum"
+        },
+        {
+          "es": "È più tranquilla di Roma",
+          "en": "It's quieter than Rome"
+        },
+        {
+          "es": "Non c'è molto traffico",
+          "en": "There isn't much traffic"
+        }
+      ],
+      "speak": {
+        "es": "Ci sono molti ristoranti",
+        "en": "There are lots of restaurants"
+      },
+      "tip": "“Ci” sounds like “chee”, and tap the r in “ristoranti” with the tip of your tongue: chee SOH-no ree-sto-RAN-tee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Com'è la tua città?",
+        "en": "What's your town like?",
+        "accept": [
+          "la mia citta e _",
+          "la mia citta e molto _",
+          "e _",
+          "e molto _",
+          "e piccola",
+          "e grande",
+          "e bella",
+          "e tranquilla",
+          "ci sono _",
+          "ci sono molti _",
+          "ci sono tanti _",
+          "c e _",
+          "c e un _",
+          "e vicino al mare",
+          "e piu _ di _",
+          "e meno _ di _",
+          "non c e molto traffico"
+        ],
+        "hint": "La mia città è piccola. Ci sono molti ristoranti.",
+        "tip": "Describe it: “La mia città è piccola”, “Ci sono molti ristoranti”, “È vicino al mare”.",
+        "reply": "Che bello! Grazie.",
+        "replyEn": "How lovely! Thanks."
+      }
+    },
+    {
+      "title": "Opinions review",
+      "phrases": [
+        {
+          "es": "Che ne pensi?",
+          "en": "What do you think?"
+        },
+        {
+          "es": "Secondo me è buono",
+          "en": "I think it's good"
+        },
+        {
+          "es": "Sono d'accordo con te",
+          "en": "I agree with you"
+        },
+        {
+          "es": "Hai ragione",
+          "en": "You're right"
+        },
+        {
+          "es": "È meglio",
+          "en": "It's better"
+        },
+        {
+          "es": "Roma è più grande di Firenze",
+          "en": "Rome is bigger than Florence"
+        }
+      ],
+      "speak": {
+        "es": "Hai ragione, è meglio",
+        "en": "You're right, it's better"
+      },
+      "tip": "In “ragione” the gi is a soft j: ra-JOH-neh. In “meglio” the gli sounds like the lli in “million”: MEL-yo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Secondo me, Roma è più bella di Milano. Che ne pensi?",
+        "en": "I think Rome is more beautiful than Milan. What do you think?",
+        "accept": [
+          "hai ragione",
+          "hai ragione roma e piu bella",
+          "sono d accordo",
+          "sono d accordo con te",
+          "d accordo",
+          "credo di si",
+          "non sono d accordo",
+          "non credo",
+          "dipende",
+          "secondo me _",
+          "per me _",
+          "e meglio",
+          "roma e meglio",
+          "milano e meglio",
+          "roma e piu _",
+          "milano e piu _",
+          "milano e meno _",
+          "si"
+        ],
+        "hint": "Hai ragione, Roma è più bella.",
+        "tip": "Agree or disagree, then give your opinion: “Hai ragione” or “Non credo, secondo me…”.",
+        "reply": "Ah, va bene! Grazie.",
+        "replyEn": "Ah, okay! Thanks."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Secondo me è buono",
+      "words": [
+        "buona"
+      ]
+    },
+    {
+      "phrase": "Secondo me è bello",
+      "words": [
+        "bella"
+      ]
+    },
+    {
+      "phrase": "Per me è troppo caro",
+      "words": [
+        "cara"
+      ]
+    },
+    {
+      "phrase": "Ci sono molti ristoranti",
+      "words": [
+        "tanti"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Which city is better?",
+    "who": "your friend",
+    "kind": "pip",
+    "prop": "",
+    "scene": "You and your friend Pip want to live in Italy for a year. Rome or Milan? Give your opinion, compare the two cities, agree or disagree with Pip, and decide together.",
+    "headline": "You can give your opinion, agree and disagree, and compare",
+    "tasks": [
+      {
+        "id": "opinion",
+        "label": "Give your opinion",
+        "doneWhen": "You said what you think of Rome"
+      },
+      {
+        "id": "compare",
+        "label": "Compare the cities",
+        "doneWhen": "You compared the two cities"
+      },
+      {
+        "id": "agree",
+        "label": "Agree or disagree",
+        "doneWhen": "You said if you agree with Pip"
+      },
+      {
+        "id": "decide",
+        "label": "Choose a city",
+        "doneWhen": "You said which city is better"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Allora, Roma o Milano? Che ne pensi di Roma?",
+        "en": "So, Rome or Milan? What do you think of Rome?",
+        "you": "Secondo me Roma è bella.",
+        "keys": [
+          "secondo",
+          "per",
+          "bella",
+          "interessante",
+          "piace",
+          "grande",
+          "tranquilla"
+        ],
+        "hint": "Secondo me Roma è …",
+        "note": "City names are feminine, so say “bella”, not “bello”.",
+        "completes": "opinion"
+      },
+      {
+        "waiter": "Sì, ma Roma è troppo cara, no? E Milano?",
+        "en": "Yes, but Rome is too expensive, isn't it? And Milan?",
+        "you": "Milano è più grande di Roma.",
+        "keys": [
+          "piu",
+          "meno",
+          "meglio",
+          "peggio",
+          "grande"
+        ],
+        "hint": "Milano è più … di Roma.",
+        "note": "Or “Roma è più bella di Milano”.",
+        "completes": "compare"
+      },
+      {
+        "waiter": "Ah, è vero. E secondo me Roma è più bella di Milano.",
+        "en": "Ah, that's true. And I think Rome is more beautiful than Milan.",
+        "you": "Sono d'accordo con te.",
+        "keys": [
+          "accordo",
+          "ragione",
+          "credo",
+          "dipende"
+        ],
+        "hint": "Sono d'accordo con te.",
+        "note": "Or “Hai ragione”. To disagree, say “Non credo” or “Non sono d'accordo”.",
+        "completes": "agree"
+      },
+      {
+        "waiter": "Allora? Quale città è meglio per noi?",
+        "en": "So? Which city is better for us?",
+        "you": "Roma è meglio.",
+        "keys": [
+          "meglio",
+          "roma",
+          "milano",
+          "piu"
+        ],
+        "hint": "Roma è meglio.",
+        "note": "Or “Milano è meglio”.",
+        "completes": "decide"
+      }
+    ],
+    "closing": {
+      "waiter": "Perfetto! Allora abbiamo deciso!",
+      "en": "Perfect! So we've decided!"
+    },
+    "words": [
+      "secondo me",
+      "d'accordo",
+      "più",
+      "meglio"
+    ]
+  },
+  "guide": {
+    "intro": "Giving your opinion, agreeing and disagreeing, and comparing places.",
+    "notes": [
+      {
+        "title": "Secondo me, per me",
+        "text": "“Secondo me” means “in my opinion”. It is the most natural way to say “I think”: “Secondo me è buono” (I think it's good). “Per me” (for me) works the same way. Put either one at the start, then say what you think. To ask a friend, say “Che ne pensi?” (What do you think?). Remember that describing words match the thing: “Secondo me è buono” for il caffè, “Secondo me è buona” for la pizza.",
+        "examples": [
+          {
+            "es": "Secondo me è buono",
+            "en": "I think it's good"
+          },
+          {
+            "es": "Per me è troppo caro",
+            "en": "For me it's too expensive"
+          },
+          {
+            "es": "Secondo me è bella",
+            "en": "I think it's beautiful (la città)"
+          }
+        ]
+      },
+      {
+        "title": "Più and meno … di",
+        "text": "To compare two things, put “più” (more) or “meno” (less) before the describing word, and “di” (than) before the second thing: “Roma è più grande di Firenze” (Rome is bigger than Florence). English often adds -er (bigger, faster), but Italian usually uses più. Two common exceptions are meglio and peggio (see below). When “di” meets il, l' or la, they join: di + il = del, di + l' = dell', di + la = della. With city names there is no il or la, so you just say “di”.",
+        "examples": [
+          {
+            "es": "Roma è più grande di Firenze",
+            "en": "Rome is bigger than Florence"
+          },
+          {
+            "es": "Il treno è più veloce dell'autobus",
+            "en": "The train is faster than the bus"
+          },
+          {
+            "es": "Il taxi è più caro della metro",
+            "en": "The taxi is more expensive than the metro"
+          },
+          {
+            "es": "Il treno è meno caro del taxi",
+            "en": "The train is cheaper than the taxi"
+          }
+        ]
+      },
+      {
+        "title": "Meglio and peggio",
+        "text": "“Better” and “worse” have their own short words: “meglio” and “peggio”. Use them alone to give a quick opinion: “È meglio” (It's better), “È peggio” (It's worse). Pair them with “Hai ragione” or “Non credo” to answer a friend.",
+        "examples": [
+          {
+            "es": "È meglio",
+            "en": "It's better"
+          },
+          {
+            "es": "È peggio",
+            "en": "It's worse"
+          },
+          {
+            "es": "Hai ragione, è meglio",
+            "en": "You're right, it's better"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Più",
+        "tip": "One quick sound, like the English word “pew”: PYOO. The stress is on the end, so don't split it into two parts."
+      },
+      {
+        "word": "D'accordo",
+        "tip": "The double c is a longer k: hold it a moment before you let it go: dak-KOR-do."
+      },
+      {
+        "word": "Meglio",
+        "tip": "gli sounds like the lli in “million”, and the g is silent: MEL-yo. Peggio is different: the gg is a long soft j: PED-jo."
+      }
+    ],
+    "regional": [
+      {
+        "en": "In my opinion",
+        "spain": "Secondo me",
+        "latam": "Secondo me",
+        "note": "The same everywhere. “Per me” works everywhere too."
+      },
+      {
+        "en": "It costs ten …",
+        "spain": "Costa dieci euro",
+        "latam": "Costa dieci franchi",
+        "note": "Ticino is in Switzerland, so prices are in Swiss francs (franchi), not euros."
+      },
+      {
+        "en": "A cell phone (mobile)",
+        "spain": "Il cellulare",
+        "latam": "Il natel",
+        "note": "In Ticino people often say “il natel”, a Swiss word. Everyone understands “il cellulare” too."
+      }
+    ]
+  }
+}

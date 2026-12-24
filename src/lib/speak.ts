@@ -23,6 +23,8 @@ type Clips = { voice: string | null; clips: Lines; cast?: Partial<Record<BuddyKi
 const sources: Record<CourseId, () => Promise<{ default: unknown }>> = {
   es: () => import("@/lib/audio/clips.json"),
   fr: () => import("@/lib/audio/clips.fr.json"),
+  it: () => import("@/lib/audio/clips.it.json"),
+  de: () => import("@/lib/audio/clips.de.json"),
 };
 const NONE: Clips = { voice: null, clips: {}, units: {} };
 const manifests: Partial<Record<CourseId, Clips>> = {};

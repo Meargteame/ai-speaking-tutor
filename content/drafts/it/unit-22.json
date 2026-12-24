@@ -1,0 +1,517 @@
+{
+  "id": 22,
+  "topic": "Phone calls and errands (level A2)\nGrammar for this unit: phone phrases; Lei requests with la/le.\nThe learner should be able to say: I can make a call and leave a message; I can book an appointment; I can use the post office and bank.\nCheckpoint role-play (pass it on, played by maya): Booking an appointment by phone and leaving a message.\nThe guide covers: Phone phrases; La and le for polite \"you\".\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. On the phone: Pronto? (Hello?); Sono Paolo (It's Paolo); Attenda, per favore (Please hold)\n2. Messages: Posso lasciare un messaggio? (Can I leave a message?); Mi può richiamare? (Can you call me back?); La richiamo più tardi (I'll call you back later)\n3. Appointments: Vorrei prendere un appuntamento (I'd like to make an appointment); Va bene martedì mattina? (Is Tuesday morning OK?); Devo annullare (I need to cancel)\n4. Post office and bank: Vorrei spedire un pacco (I'd like to send a package); Vorrei prelevare dei soldi (I'd like to take out money); La mia carta è bloccata (My card is blocked)\n5. Review: Pronto? (Hello?); Posso lasciare un messaggio? (Can I leave a message?); Vorrei prendere un appuntamento (I'd like to make an appointment)",
+  "unit": {
+    "title": "Phone calls and errands",
+    "goal": "Make a phone call, leave a message, book an appointment, and use the post office and bank",
+    "example": "Pronto? Sono Paolo. Posso lasciare un messaggio?",
+    "canDo": "I can make a call and leave a message, book an appointment, and use the post office and bank",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "On the phone",
+      "phrases": [
+        {
+          "es": "Pronto?",
+          "en": "Hello? (on the phone)"
+        },
+        {
+          "es": "Sono Paolo",
+          "en": "It's Paolo"
+        },
+        {
+          "es": "Chi parla?",
+          "en": "Who's speaking?"
+        },
+        {
+          "es": "C'è Marco?",
+          "en": "Is Marco there?"
+        },
+        {
+          "es": "Vorrei parlare con Marco",
+          "en": "I would like to speak to Marco"
+        },
+        {
+          "es": "Attenda, per favore",
+          "en": "Please hold"
+        }
+      ],
+      "speak": {
+        "es": "Vorrei parlare con Marco",
+        "en": "I would like to speak to Marco"
+      },
+      "tip": "“Vorrei” has a double r: roll it a little longer, vor-RAY. In “parlare” the r is one quick tap, like the tt in “butter” said fast: par-LAH-reh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Pronto? Chi parla?",
+        "en": "Hello? Who's speaking?",
+        "accept": [
+          "sono _",
+          "pronto sono _",
+          "mi chiamo _",
+          "sono _ _"
+        ],
+        "hint": "Pronto, sono …",
+        "tip": "Say who you are: “Sono …” and your name.",
+        "reply": "Ah, ciao! Come stai?",
+        "replyEn": "Oh, hi! How are you?"
+      }
+    },
+    {
+      "title": "Messages",
+      "phrases": [
+        {
+          "es": "Adesso non c'è",
+          "en": "He's / She's not here right now"
+        },
+        {
+          "es": "Posso lasciare un messaggio?",
+          "en": "Can I leave a message?"
+        },
+        {
+          "es": "Mi può richiamare?",
+          "en": "Can you call me back?"
+        },
+        {
+          "es": "La richiamo più tardi",
+          "en": "I'll call you back later"
+        },
+        {
+          "es": "Le lascio il mio numero",
+          "en": "I'll leave you my number"
+        },
+        {
+          "es": "È urgente",
+          "en": "It's urgent"
+        }
+      ],
+      "speak": {
+        "es": "Mi può richiamare?",
+        "en": "Can you call me back?"
+      },
+      "tip": "In “richiamare” the ch is a hard k sound: ree-kya-MAH-reh. Let your voice rise at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Mi dispiace, Marco adesso non c'è.",
+        "en": "Sorry, Marco isn't here right now.",
+        "accept": [
+          "posso lasciare un messaggio",
+          "lasciare un messaggio",
+          "messaggio",
+          "mi puo richiamare",
+          "puo richiamare",
+          "richiamare",
+          "la richiamo piu tardi",
+          "richiamo piu tardi",
+          "piu tardi",
+          "le lascio il mio numero",
+          "il mio numero",
+          "e urgente"
+        ],
+        "hint": "Posso lasciare un messaggio?",
+        "tip": "Ask to leave a message, ask for a call back, or say you will call back later.",
+        "reply": "Va bene, glielo dico.",
+        "replyEn": "OK, I will tell him."
+      }
+    },
+    {
+      "title": "Appointments",
+      "phrases": [
+        {
+          "es": "Vorrei prendere un appuntamento",
+          "en": "I'd like to make an appointment"
+        },
+        {
+          "es": "Va bene martedì mattina?",
+          "en": "Is Tuesday morning OK?"
+        },
+        {
+          "es": "Giovedì pomeriggio",
+          "en": "Thursday afternoon"
+        },
+        {
+          "es": "Alle dieci va bene",
+          "en": "Ten o'clock is fine"
+        },
+        {
+          "es": "Devo annullare",
+          "en": "I need to cancel"
+        },
+        {
+          "es": "Posso spostare l'appuntamento?",
+          "en": "Can I move the appointment?"
+        }
+      ],
+      "speak": {
+        "es": "Vorrei prendere un appuntamento",
+        "en": "I'd like to make an appointment"
+      },
+      "tip": "“Appuntamento” has a double p and a double t: hold each one a moment, ap-poon-ta-MEN-to. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Studio medico, buongiorno. Che giorno preferisce?",
+        "en": "Doctor's office, good morning. Which day do you prefer?",
+        "accept": [
+          "lunedi",
+          "martedi",
+          "mercoledi",
+          "giovedi",
+          "venerdi",
+          "sabato",
+          "domani",
+          "oggi",
+          "_ mattina",
+          "_ pomeriggio",
+          "_ sera",
+          "alle _",
+          "va bene _",
+          "sono libero _",
+          "sono libera _"
+        ],
+        "hint": "Martedì mattina, alle dieci.",
+        "tip": "Say a day and maybe a time: “Giovedì pomeriggio” or “Martedì mattina, alle …”.",
+        "reply": "Va bene, perfetto. Arrivederci!",
+        "replyEn": "OK, perfect. Goodbye!"
+      }
+    },
+    {
+      "title": "Post office and bank",
+      "phrases": [
+        {
+          "es": "Vorrei spedire un pacco",
+          "en": "I'd like to send a package"
+        },
+        {
+          "es": "Un francobollo per il Messico",
+          "en": "A stamp for Mexico"
+        },
+        {
+          "es": "Dov'è il bancomat?",
+          "en": "Where is the ATM?"
+        },
+        {
+          "es": "Vorrei prelevare dei soldi",
+          "en": "I'd like to take out money"
+        },
+        {
+          "es": "Vorrei cambiare dei soldi",
+          "en": "I'd like to change money"
+        },
+        {
+          "es": "La mia carta è bloccata",
+          "en": "My card is blocked"
+        }
+      ],
+      "speak": {
+        "es": "La mia carta è bloccata",
+        "en": "My card is blocked"
+      },
+      "tip": "Hold the double c in “bloccata” for a moment, like the k sounds in “black cat”: blok-KAH-ta. “È” is short and open, like the e in “bed”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Buongiorno. Come La posso aiutare?",
+        "en": "Good morning. How can I help you?",
+        "accept": [
+          "vorrei spedire un pacco",
+          "spedire un pacco",
+          "pacco",
+          "francobollo",
+          "vorrei prelevare dei soldi",
+          "prelevare",
+          "vorrei cambiare dei soldi",
+          "cambiare",
+          "la mia carta e bloccata",
+          "carta e bloccata",
+          "bloccata",
+          "dov e il bancomat",
+          "bancomat",
+          "spedire",
+          "vorrei spedire una lettera"
+        ],
+        "hint": "La mia carta è bloccata.",
+        "tip": "Say what you need: send a package, take out money, or your card is blocked.",
+        "reply": "Va bene, vediamo subito.",
+        "replyEn": "OK, let's see right away."
+      }
+    },
+    {
+      "title": "Phone and errands review",
+      "phrases": [
+        {
+          "es": "Pronto?",
+          "en": "Hello? (on the phone)"
+        },
+        {
+          "es": "Posso lasciare un messaggio?",
+          "en": "Can I leave a message?"
+        },
+        {
+          "es": "Mi può richiamare?",
+          "en": "Can you call me back?"
+        },
+        {
+          "es": "Vorrei prendere un appuntamento",
+          "en": "I'd like to make an appointment"
+        },
+        {
+          "es": "Devo annullare",
+          "en": "I need to cancel"
+        },
+        {
+          "es": "Vorrei spedire un pacco",
+          "en": "I'd like to send a package"
+        }
+      ],
+      "speak": {
+        "es": "Pronto, posso lasciare un messaggio?",
+        "en": "Hello, can I leave a message?"
+      },
+      "tip": "“sci” before a sounds like “sh”: la-SHAH-reh. In “messaggio” hold the double s and the double g: mes-SAJ-jo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Pronto? Studio medico Rossi.",
+        "en": "Hello? Dr. Rossi's office.",
+        "accept": [
+          "vorrei prendere un appuntamento",
+          "prendere un appuntamento",
+          "appuntamento",
+          "devo annullare",
+          "annullare",
+          "posso lasciare un messaggio",
+          "messaggio",
+          "mi puo richiamare",
+          "richiamare",
+          "sono _"
+        ],
+        "hint": "Buongiorno, sono … Vorrei prendere un appuntamento.",
+        "tip": "Say who you are and what you need: an appointment, a message, or a call back.",
+        "reply": "Certo, attenda, per favore.",
+        "replyEn": "Of course, please hold."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Vorrei prendere un appuntamento",
+      "Vorrei un appuntamento"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "La richiamo più tardi",
+      "words": [
+        "Ti"
+      ]
+    },
+    {
+      "phrase": "Le lascio il mio numero",
+      "words": [
+        "Ti"
+      ]
+    },
+    {
+      "phrase": "Mi può richiamare?",
+      "words": [
+        "puoi"
+      ]
+    },
+    {
+      "phrase": "Vorrei parlare con Marco",
+      "words": [
+        "Voglio"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Calling the doctor's office",
+    "who": "the receptionist",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You are calling a doctor's office in Rome. Say who you are, book an appointment, agree on a day and time, and leave a message for the doctor.",
+    "headline": "You can book an appointment by phone and leave a message",
+    "tasks": [
+      {
+        "id": "name",
+        "label": "Say who you are",
+        "doneWhen": "You said your name"
+      },
+      {
+        "id": "book",
+        "label": "Ask for an appointment",
+        "doneWhen": "You asked for an appointment in Italian"
+      },
+      {
+        "id": "time",
+        "label": "Agree on a day and time",
+        "doneWhen": "You said yes or named a day or time"
+      },
+      {
+        "id": "message",
+        "label": "Leave a message",
+        "doneWhen": "You asked to leave a message or asked for a call back"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Studio medico Rossi, buongiorno. Chi parla?",
+        "en": "Dr. Rossi's office, good morning. Who's speaking?",
+        "you": "Buongiorno, sono Anna.",
+        "keys": [
+          "sono",
+          "mi chiamo",
+          "pronto"
+        ],
+        "hint": "Buongiorno, sono …",
+        "note": "",
+        "completes": "name"
+      },
+      {
+        "waiter": "Buongiorno! Come La posso aiutare?",
+        "en": "Good morning! How can I help you?",
+        "you": "Vorrei prendere un appuntamento.",
+        "keys": [
+          "appuntamento"
+        ],
+        "hint": "Vorrei prendere un appuntamento.",
+        "note": "",
+        "completes": "book"
+      },
+      {
+        "waiter": "Certo. Va bene martedì mattina?",
+        "en": "Of course. Is Tuesday morning OK?",
+        "you": "Sì, alle dieci va bene.",
+        "keys": [
+          "va bene",
+          "si",
+          "certo",
+          "alle",
+          "mattina",
+          "pomeriggio",
+          "lunedi",
+          "martedi",
+          "mercoledi",
+          "giovedi",
+          "venerdi",
+          "sabato",
+          "domani",
+          "sera"
+        ],
+        "hint": "Sì, alle dieci va bene.",
+        "note": "Or suggest another day: “Giovedì pomeriggio”.",
+        "completes": "time"
+      },
+      {
+        "waiter": "Perfetto. Il dottor Rossi adesso non c'è.",
+        "en": "Perfect. Dr. Rossi isn't here right now.",
+        "you": "Posso lasciare un messaggio?",
+        "keys": [
+          "messaggio",
+          "richiamare",
+          "numero",
+          "richiamo"
+        ],
+        "hint": "Posso lasciare un messaggio?",
+        "note": "Or “Mi può richiamare?” to ask for a call back.",
+        "completes": "message"
+      }
+    ],
+    "closing": {
+      "waiter": "Certo, nessun problema. Mi dica.",
+      "en": "Of course, no problem. Go ahead."
+    },
+    "words": [
+      "pronto",
+      "appuntamento",
+      "messaggio"
+    ]
+  },
+  "guide": {
+    "intro": "Making phone calls, leaving messages, booking appointments, and getting things done at the post office and the bank.",
+    "notes": [
+      {
+        "title": "Phone phrases",
+        "text": "Italians answer the phone with “Pronto?”, which also means “ready”. To say who you are, use sono: “Sono Paolo” (It's Paolo), not è. To ask for someone, say “C'è Marco?” (Is Marco there?) or, more politely, “Vorrei parlare con Marco”. If the person is out, you'll hear “Adesso non c'è”. “Attenda, per favore” (Please hold) is a polite Lei form. Office staff use it with callers.",
+        "examples": [
+          {
+            "es": "Pronto? Sono Paolo.",
+            "en": "Hello? It's Paolo."
+          },
+          {
+            "es": "C'è Marco?",
+            "en": "Is Marco there?"
+          },
+          {
+            "es": "Adesso non c'è.",
+            "en": "He's / She's not here right now"
+          }
+        ]
+      },
+      {
+        "title": "La and le for polite “you”",
+        "text": "When you speak to someone as Lei, “you” after a verb becomes La or Le, and it goes before the verb. Use La for “you” as the person you call, help or see: “La richiamo più tardi” (I'll call you back later). Use Le for “to you”: “Le lascio il mio numero” (I'll leave you my number, literally to you). Some people write them with a capital L to show respect. To a friend, both become ti: “Ti richiamo più tardi”.",
+        "examples": [
+          {
+            "es": "La richiamo più tardi",
+            "en": "I'll call you back later (polite)"
+          },
+          {
+            "es": "Le lascio il mio numero",
+            "en": "I'll leave you my number (polite)"
+          },
+          {
+            "es": "Ti richiamo più tardi",
+            "en": "I'll call you back later (to a friend)"
+          }
+        ]
+      },
+      {
+        "title": "Vorrei + a verb",
+        "text": "You already know “Vorrei un'acqua” (I would like a water). Put a verb after vorrei to say what you would like to do. The verb stays in its basic form, ending in -are, -ere or -ire: parlare (to speak), prendere (to take), spedire (to send), prelevare (to take out). It's the easy, polite way to ask for things at the bank, the post office or the doctor's office.",
+        "examples": [
+          {
+            "es": "Vorrei prendere un appuntamento",
+            "en": "I'd like to make an appointment"
+          },
+          {
+            "es": "Vorrei spedire un pacco",
+            "en": "I'd like to send a package"
+          },
+          {
+            "es": "Vorrei prelevare dei soldi",
+            "en": "I'd like to take out money"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Richiamare",
+        "tip": "ch before i is a hard k sound, never the ch in “church”: ree-kya-MAH-reh."
+      },
+      {
+        "word": "Lasciare un messaggio",
+        "tip": "sci before a sounds like “sh”, and hold the double s and double g: la-SHAH-reh oon mes-SAJ-jo."
+      },
+      {
+        "word": "Appuntamento",
+        "tip": "Double letters are held a moment longer. Hold the pp and the tt: ap-poon-ta-MEN-to. Same in bloccata: blok-KAH-ta."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A cell phone",
+        "spain": "Il cellulare",
+        "latam": "Il natel (also il cellulare)",
+        "note": "Natel is a Swiss word you'll hear all over Ticino."
+      },
+      {
+        "en": "Money at the ATM",
+        "spain": "Gli euro",
+        "latam": "I franchi",
+        "note": "Ticino uses Swiss francs, not euros. “Vorrei cambiare dei soldi” works in both places."
+      },
+      {
+        "en": "Hello? (answering the phone)",
+        "spain": "Pronto?",
+        "latam": "Pronto? (or your surname)",
+        "note": "In Ticino many people answer the phone by saying their surname. “Pronto?” is understood everywhere."
+      }
+    ]
+  }
+}

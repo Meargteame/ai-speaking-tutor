@@ -1,0 +1,539 @@
+{
+  "unit": 14,
+  "stories": [
+    {
+      "title": "A Blue Dress",
+      "intro": "Anna is in a clothing store and wants to buy a dress.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buongiorno. Cerco un vestito.",
+          "en": "Good morning. I'm looking for a dress."
+        },
+        {
+          "who": "Commessa",
+          "es": "Sì, certo. Di che colore?",
+          "en": "Yes, of course. What color?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ce l'ha in blu?",
+          "en": "Do you have it in blue?"
+        },
+        {
+          "who": "Commessa",
+          "es": "Sì. Che taglia porta?",
+          "en": "Yes. What size do you wear?"
+        },
+        {
+          "who": "Anna",
+          "es": "Porto la quarantadue. Posso provarlo?",
+          "en": "I wear a 42. Can I try it on?"
+        },
+        {
+          "who": "Commessa",
+          "es": "Certo. Il camerino è a destra.",
+          "en": "Of course. The fitting room is on the right."
+        },
+        {
+          "who": "Anna",
+          "es": "È troppo piccolo. Ha una taglia più grande?",
+          "en": "It's too small. Do you have a bigger size?"
+        },
+        {
+          "who": "Commessa",
+          "es": "Sì, ecco a Lei.",
+          "en": "Yes, here you are."
+        },
+        {
+          "who": "Anna",
+          "es": "Questo va bene! Lo prendo. Quanto costa?",
+          "en": "This one is fine! I'll take it. How much is it?"
+        },
+        {
+          "who": "Commessa",
+          "es": "Venti euro. Grazie mille!",
+          "en": "Twenty euros. Thank you very much!"
+        },
+        {
+          "who": "Anna",
+          "es": "Ecco a Lei. Arrivederci!",
+          "en": "Here you are. Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Anna looking for?",
+          "options": [
+            "A dress",
+            "A pair of shoes",
+            "A skirt"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What color does Anna ask for?",
+          "options": [
+            "Black",
+            "Blue",
+            "Red"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the problem with the first dress?",
+          "options": [
+            "It is the wrong color",
+            "It is too big",
+            "It is too small"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much does the dress cost?",
+          "options": [
+            "Twenty euros",
+            "Six euros",
+            "Twelve euros"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Shoes for a Friend",
+      "intro": "Anna goes shopping with her friend Luca, who needs new shoes.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buonasera. Avete delle scarpe?",
+          "en": "Good evening. Do you have any shoes?"
+        },
+        {
+          "who": "Commessa",
+          "es": "Sì, certo. Di che colore?",
+          "en": "Yes, of course. What color?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ce le ha in nero?",
+          "en": "Do you have them in black?"
+        },
+        {
+          "who": "Commessa",
+          "es": "Sì. Che numero porta?",
+          "en": "Yes. What size do you wear?"
+        },
+        {
+          "who": "Anna",
+          "es": "Non sono per me. Sono per il mio amico.",
+          "en": "They're not for me. They're for my friend."
+        },
+        {
+          "who": "Luca",
+          "es": "Porto il quarantadue.",
+          "en": "I wear a 42."
+        },
+        {
+          "who": "Commessa",
+          "es": "Ecco a Lei.",
+          "en": "Here you are."
+        },
+        {
+          "who": "Luca",
+          "es": "Anna, ti piacciono?",
+          "en": "Anna, do you like them?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, molto. E tu?",
+          "en": "Yes, a lot. And you?"
+        },
+        {
+          "who": "Luca",
+          "es": "Anche a me. Quant'è?",
+          "en": "Me too. How much is it?"
+        },
+        {
+          "who": "Commessa",
+          "es": "Sono venti euro.",
+          "en": "That's twenty euros."
+        },
+        {
+          "who": "Luca",
+          "es": "Va bene, le prendo!",
+          "en": "Okay, I'll take them!"
+        },
+        {
+          "who": "Commessa",
+          "es": "Altro? Una gonna, una maglietta?",
+          "en": "Anything else? A skirt, a T-shirt?"
+        },
+        {
+          "who": "Anna",
+          "es": "Oggi no, grazie. Ci penso.",
+          "en": "Not today, thanks. I'll think about it."
+        },
+        {
+          "who": "Luca",
+          "es": "Pago in contanti. Ecco a Lei.",
+          "en": "I'll pay cash. Here you are."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who are the shoes for?",
+          "options": [
+            "Anna",
+            "Anna's friend",
+            "Anna's sister"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What color are the shoes?",
+          "options": [
+            "Black",
+            "Blue",
+            "Red"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much do the shoes cost?",
+          "options": [
+            "Twelve euros",
+            "Six euros",
+            "Twenty euros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Anna say about a skirt?",
+          "options": [
+            "She will think about it",
+            "She buys a blue one",
+            "She tries one on"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Commessa",
+      "gender": "f"
+    },
+    {
+      "name": "Luca",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "buongiorno",
+      "meaning": "good morning, hello"
+    },
+    {
+      "word": "cerco",
+      "meaning": "I'm looking for (from cercare)"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "vestito",
+      "meaning": "dress"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "di",
+      "meaning": "of"
+    },
+    {
+      "word": "che",
+      "meaning": "what, which"
+    },
+    {
+      "word": "colore",
+      "meaning": "color"
+    },
+    {
+      "word": "ce",
+      "meaning": "there (in 'ce l'ha', 'ce le ha': do you have it/them)"
+    },
+    {
+      "word": "l'ha",
+      "meaning": "you have it (formal; lo + ha, from avere)"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "blu",
+      "meaning": "blue"
+    },
+    {
+      "word": "taglia",
+      "meaning": "size (clothes)"
+    },
+    {
+      "word": "porta",
+      "meaning": "you wear (formal, from portare)"
+    },
+    {
+      "word": "porto",
+      "meaning": "I wear (from portare)"
+    },
+    {
+      "word": "la",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "quarantadue",
+      "meaning": "forty-two"
+    },
+    {
+      "word": "posso",
+      "meaning": "can I (from potere)"
+    },
+    {
+      "word": "provarlo",
+      "meaning": "to try it on"
+    },
+    {
+      "word": "il",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "camerino",
+      "meaning": "fitting room"
+    },
+    {
+      "word": "è",
+      "meaning": "is (from essere)"
+    },
+    {
+      "word": "a",
+      "meaning": "to, at, on"
+    },
+    {
+      "word": "destra",
+      "meaning": "right (direction)"
+    },
+    {
+      "word": "troppo",
+      "meaning": "too"
+    },
+    {
+      "word": "piccolo",
+      "meaning": "small"
+    },
+    {
+      "word": "ha",
+      "meaning": "you have (formal, from avere)"
+    },
+    {
+      "word": "una",
+      "meaning": "a, an (feminine)"
+    },
+    {
+      "word": "più",
+      "meaning": "more"
+    },
+    {
+      "word": "grande",
+      "meaning": "big"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here is, here you are"
+    },
+    {
+      "word": "lei",
+      "meaning": "you (formal)"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (in 'va bene': it's fine)"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "lo",
+      "meaning": "it (masculine)"
+    },
+    {
+      "word": "prendo",
+      "meaning": "I take (from prendere)"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "costa",
+      "meaning": "it costs (from costare)"
+    },
+    {
+      "word": "venti",
+      "meaning": "twenty"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro, euros"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand (grazie mille: thanks a lot)"
+    },
+    {
+      "word": "arrivederci",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "buonasera",
+      "meaning": "good evening"
+    },
+    {
+      "word": "avete",
+      "meaning": "you have (plural, from avere)"
+    },
+    {
+      "word": "delle",
+      "meaning": "some"
+    },
+    {
+      "word": "scarpe",
+      "meaning": "shoes"
+    },
+    {
+      "word": "le",
+      "meaning": "them (feminine plural)"
+    },
+    {
+      "word": "nero",
+      "meaning": "black"
+    },
+    {
+      "word": "numero",
+      "meaning": "size (shoes), number"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am, they are; (with prices) it's, that's (from essere)"
+    },
+    {
+      "word": "per",
+      "meaning": "for"
+    },
+    {
+      "word": "me",
+      "meaning": "me"
+    },
+    {
+      "word": "mio",
+      "meaning": "my"
+    },
+    {
+      "word": "amico",
+      "meaning": "friend (male)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "ti",
+      "meaning": "to you (in 'ti piacciono')"
+    },
+    {
+      "word": "piacciono",
+      "meaning": "they are pleasing (ti piacciono: do you like them)"
+    },
+    {
+      "word": "molto",
+      "meaning": "a lot, very"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "anche",
+      "meaning": "also, too"
+    },
+    {
+      "word": "quant'è",
+      "meaning": "how much is it"
+    },
+    {
+      "word": "altro",
+      "meaning": "anything else"
+    },
+    {
+      "word": "gonna",
+      "meaning": "skirt"
+    },
+    {
+      "word": "maglietta",
+      "meaning": "T-shirt"
+    },
+    {
+      "word": "oggi",
+      "meaning": "today"
+    },
+    {
+      "word": "no",
+      "meaning": "no, not"
+    },
+    {
+      "word": "ci",
+      "meaning": "about it (in 'ci penso')"
+    },
+    {
+      "word": "penso",
+      "meaning": "I think (from pensare)"
+    },
+    {
+      "word": "pago",
+      "meaning": "I pay (from pagare)"
+    },
+    {
+      "word": "contanti",
+      "meaning": "cash"
+    },
+    {
+      "word": "questo",
+      "meaning": "this"
+    }
+  ]
+}

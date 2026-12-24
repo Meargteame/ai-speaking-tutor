@@ -1,0 +1,508 @@
+{
+  "id": 1,
+  "topic": "Hello and introductions (level A1)\nGrammar for this unit: mi chiamo, sono di; tu and Lei.\nThe learner should be able to say: I can greet someone; I can say my name and where I am from; I can ask how someone is.\nCheckpoint role-play (meet someone, played by pip): Meeting a traveler at your hostel.\nThe guide covers: Tu or Lei; Double consonants change the word.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Hello and goodbye: Ciao (Hi); Buongiorno (Good morning); Arrivederci (Goodbye)\n2. Your name: Come ti chiami? (What's your name?); Come si chiama? (What is your name? (polite)); Mi chiamo Paolo (My name is Paolo); Piacere (Nice to meet you)\n3. Where you are from: Di dove sei? (Where are you from?); Sono di Londra (I'm from London); Abito a Roma (I live in Rome)\n4. How are you?: Come stai? (How are you?); Bene, grazie (Fine, thanks); E Lei? (And you? (polite))\n5. Review: Ciao (Hi); Mi chiamo Paolo (My name is Paolo); Di dove sei? (Where are you from?)",
+  "unit": {
+    "title": "Hello and introductions",
+    "goal": "Greet people, say your name and where you are from, and ask how someone is",
+    "example": "Ciao! Mi chiamo Paolo. Sono di Londra.",
+    "canDo": "I can greet someone, say my name and where I am from, and ask how someone is",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Hello and goodbye",
+      "phrases": [
+        {
+          "es": "Ciao",
+          "en": "Hi"
+        },
+        {
+          "es": "Buongiorno",
+          "en": "Good morning"
+        },
+        {
+          "es": "Buonasera",
+          "en": "Good evening"
+        },
+        {
+          "es": "Arrivederci",
+          "en": "Goodbye"
+        },
+        {
+          "es": "A presto",
+          "en": "See you soon"
+        },
+        {
+          "es": "Buonanotte",
+          "en": "Good night"
+        }
+      ],
+      "speak": {
+        "es": "Arrivederci",
+        "en": "Goodbye"
+      },
+      "tip": "Roll the double r a little longer, and say “ci” like “chee”: ahr-ree-veh-DEHR-chee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ciao! Buongiorno!",
+        "en": "Hi! Good morning!",
+        "accept": [
+          "ciao",
+          "buongiorno",
+          "buonasera",
+          "salve",
+          "ciao buongiorno",
+          "buongiorno ciao",
+          "ciao buonasera"
+        ],
+        "hint": "Buongiorno!",
+        "tip": "Greet Maya back: “Ciao” or “Buongiorno”.",
+        "reply": "Ciao! Iniziamo!",
+        "replyEn": "Hi! Let's start!"
+      }
+    },
+    {
+      "title": "Your name",
+      "phrases": [
+        {
+          "es": "Come ti chiami?",
+          "en": "What's your name?"
+        },
+        {
+          "es": "Come si chiama?",
+          "en": "What is your name? (polite)"
+        },
+        {
+          "es": "Mi chiamo Paolo",
+          "en": "My name is Paolo"
+        },
+        {
+          "es": "Sono Anna",
+          "en": "I'm Anna"
+        },
+        {
+          "es": "Piacere",
+          "en": "Nice to meet you"
+        },
+        {
+          "es": "Piacere mio",
+          "en": "The pleasure is mine"
+        }
+      ],
+      "speak": {
+        "es": "Mi chiamo Paolo",
+        "en": "My name is Paolo"
+      },
+      "tip": "In Italian, “ch” is always a hard k sound: mee KYAH-mo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ciao, sono Maya. Come ti chiami?",
+        "en": "Hi, I'm Maya. What's your name?",
+        "accept": [
+          "mi chiamo _",
+          "mi chiamo _ _",
+          "sono _",
+          "sono _ _",
+          "_",
+          "_ _",
+          "piacere mi chiamo _",
+          "piacere sono _",
+          "ciao mi chiamo _",
+          "ciao sono _"
+        ],
+        "hint": "Mi chiamo …",
+        "tip": "Say your name: “Mi chiamo…” or “Sono…”.",
+        "reply": "Piacere!",
+        "replyEn": "Nice to meet you!"
+      }
+    },
+    {
+      "title": "Where you are from",
+      "phrases": [
+        {
+          "es": "Di dove sei?",
+          "en": "Where are you from?"
+        },
+        {
+          "es": "Di dov'è?",
+          "en": "Where are you from? (polite)"
+        },
+        {
+          "es": "Sono di Londra",
+          "en": "I'm from London"
+        },
+        {
+          "es": "Abito a Roma",
+          "en": "I live in Rome"
+        },
+        {
+          "es": "Dove abiti?",
+          "en": "Where do you live?"
+        },
+        {
+          "es": "E tu?",
+          "en": "And you?"
+        }
+      ],
+      "speak": {
+        "es": "Sono di Londra",
+        "en": "I'm from London"
+      },
+      "tip": "Keep the o short and pure, with no “ow” at the end, and tap the r: SO-no dee LON-dra. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Di dove sei?",
+        "en": "Where are you from?",
+        "accept": [
+          "sono di _",
+          "sono di _ _",
+          "sono di _ _ _",
+          "di _",
+          "di _ _",
+          "_",
+          "_ _",
+          "abito a _",
+          "abito a _ _",
+          "sono di _ e abito a _",
+          "sono di _ abito a _",
+          "sono di _ e tu",
+          "di _ e tu"
+        ],
+        "hint": "Sono di …",
+        "tip": "Say your city: “Sono di…”.",
+        "reply": "Che bello!",
+        "replyEn": "How lovely!"
+      }
+    },
+    {
+      "title": "How are you?",
+      "phrases": [
+        {
+          "es": "Come stai?",
+          "en": "How are you?"
+        },
+        {
+          "es": "Come sta?",
+          "en": "How are you? (polite)"
+        },
+        {
+          "es": "Bene, grazie",
+          "en": "Fine, thanks"
+        },
+        {
+          "es": "Molto bene",
+          "en": "Very well"
+        },
+        {
+          "es": "Così così",
+          "en": "So-so"
+        },
+        {
+          "es": "E Lei?",
+          "en": "And you? (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Bene, grazie",
+        "en": "Fine, thanks"
+      },
+      "tip": "“Grazie” has two beats, and the z sounds like “ts”: GRAH-tsyeh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ciao! Come stai?",
+        "en": "Hi! How are you?",
+        "accept": [
+          "bene",
+          "bene grazie",
+          "bene grazie e tu",
+          "bene e tu",
+          "molto bene",
+          "molto bene grazie",
+          "molto bene grazie e tu",
+          "molto bene e tu",
+          "cosi cosi",
+          "cosi cosi e tu",
+          "cosi cosi grazie",
+          "benissimo",
+          "non c e male",
+          "male"
+        ],
+        "hint": "Bene, grazie. E tu?",
+        "tip": "Say how you are: “Bene”, “Molto bene” or “Così così”.",
+        "reply": "Bene, grazie!",
+        "replyEn": "Fine, thanks!"
+      }
+    },
+    {
+      "title": "Hello review",
+      "phrases": [
+        {
+          "es": "Ciao",
+          "en": "Hi"
+        },
+        {
+          "es": "Mi chiamo Paolo",
+          "en": "My name is Paolo"
+        },
+        {
+          "es": "Piacere",
+          "en": "Nice to meet you"
+        },
+        {
+          "es": "Di dove sei?",
+          "en": "Where are you from?"
+        },
+        {
+          "es": "Sono di Londra",
+          "en": "I'm from London"
+        },
+        {
+          "es": "Come stai?",
+          "en": "How are you?"
+        }
+      ],
+      "speak": {
+        "es": "Ciao, mi chiamo Paolo e sono di Londra",
+        "en": "Hi, my name is Paolo and I'm from London"
+      },
+      "tip": "Say it in one smooth breath, and keep “chiamo” hard: CHOW, mee KYAH-mo eh SO-no dee LON-dra. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ciao! Come ti chiami e di dove sei?",
+        "en": "Hi! What's your name and where are you from?",
+        "accept": [
+          "mi chiamo _ e sono di _",
+          "mi chiamo _ e sono di _ _",
+          "mi chiamo _ sono di _",
+          "mi chiamo _ sono di _ _",
+          "sono _ e sono di _",
+          "sono _ e sono di _ _",
+          "sono _ sono di _",
+          "ciao mi chiamo _ e sono di _",
+          "ciao sono _ e sono di _",
+          "_ di _",
+          "_ di _ _",
+          "mi chiamo _ e abito a _",
+          "sono _ e abito a _"
+        ],
+        "hint": "Mi chiamo … e sono di …",
+        "tip": "Say your name and your city: “Mi chiamo… e sono di…”.",
+        "reply": "Piacere! Sono Maya e sono di Roma.",
+        "replyEn": "Nice to meet you! I'm Maya and I'm from Rome."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Come ti chiami?",
+      "Come si chiama?"
+    ],
+    [
+      "Di dove sei?",
+      "Di dov'è?"
+    ],
+    [
+      "Come stai?",
+      "Come sta?"
+    ],
+    [
+      "E tu?",
+      "E Lei?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Ciao",
+      "words": [
+        "Salve"
+      ]
+    },
+    {
+      "phrase": "Molto bene",
+      "words": [
+        "Benissimo"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the hostel",
+    "who": "a traveler",
+    "kind": "pip",
+    "prop": "suitcase",
+    "scene": "It is evening at a hostel in Florence. A traveler sits down next to you. Say hello, tell them your name and where you are from, and ask how they are.",
+    "headline": "You can greet someone, say who you are and ask how they are",
+    "tasks": [
+      {
+        "id": "greet",
+        "label": "Say hello",
+        "doneWhen": "You greeted the traveler"
+      },
+      {
+        "id": "name",
+        "label": "Say your name",
+        "doneWhen": "You said your name in Italian"
+      },
+      {
+        "id": "from",
+        "label": "Say where you are from",
+        "doneWhen": "You named your city"
+      },
+      {
+        "id": "how",
+        "label": "Ask how they are",
+        "doneWhen": "You asked “Come stai?”"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Ciao! Buonasera!",
+        "en": "Hi! Good evening!",
+        "you": "Ciao! Buonasera!",
+        "keys": [
+          "ciao",
+          "buonasera",
+          "buongiorno",
+          "salve"
+        ],
+        "hint": "",
+        "note": "A traveler your age says tu, so “Ciao” is perfect.",
+        "completes": "greet"
+      },
+      {
+        "waiter": "Mi chiamo Pip. Come ti chiami?",
+        "en": "My name is Pip. What's your name?",
+        "you": "Mi chiamo Anna. Piacere!",
+        "keys": [
+          "chiamo",
+          "sono",
+          "piacere"
+        ],
+        "hint": "Mi chiamo …",
+        "note": "Or just “Sono…” and your name.",
+        "completes": "name"
+      },
+      {
+        "waiter": "Piacere mio! Di dove sei?",
+        "en": "The pleasure is mine! Where are you from?",
+        "you": "Sono di Londra. E tu?",
+        "keys": [
+          "di",
+          "abito"
+        ],
+        "hint": "Sono di …",
+        "note": "",
+        "completes": "from"
+      },
+      {
+        "waiter": "Sono di Roma e abito a Milano.",
+        "en": "I'm from Rome and I live in Milan.",
+        "you": "Come stai?",
+        "keys": [
+          "come stai",
+          "stai",
+          "come"
+        ],
+        "hint": "Come stai?",
+        "note": "Pip says tu, so ask “Come stai?”, not “Come sta?”.",
+        "completes": "how"
+      }
+    ],
+    "closing": {
+      "waiter": "Molto bene, grazie! A presto!",
+      "en": "Very well, thanks! See you soon!"
+    },
+    "words": [
+      "piacere",
+      "chiamo",
+      "abito"
+    ]
+  },
+  "guide": {
+    "intro": "Greeting people, saying your name and where you are from, and asking how someone is.",
+    "notes": [
+      {
+        "title": "Tu or Lei",
+        "text": "Italian has two ways to say “you”. Use tu with friends, family, children and other young travelers. Use Lei, the polite “you”, with waiters, shop and hotel staff, and strangers older than you. It is often written with a capital L. The question changes a little: “Come ti chiami?” becomes “Come si chiama?”, “Di dove sei?” becomes “Di dov'è?”, and “Come stai?” becomes “Come sta?”. If you are not sure, start with Lei. People will tell you if they prefer tu. “Ciao” is for tu. With Lei, say “Buongiorno” or “Buonasera”.",
+        "examples": [
+          {
+            "es": "Come stai? E tu?",
+            "en": "How are you? And you? (to a friend)"
+          },
+          {
+            "es": "Come sta? E Lei?",
+            "en": "How are you? And you? (polite)"
+          },
+          {
+            "es": "Buongiorno, come si chiama?",
+            "en": "Good morning, what is your name? (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Mi chiamo, sono di, abito a",
+        "text": "“Mi chiamo” means “my name is”. Word for word, it is “I call myself”. You can also just say “Sono” and your name. For your city, say “Sono di” (I'm from) or “Abito a” (I live in). You don't need “io” (I): the verb already shows who is speaking. So say “Sono di Londra”, not “Io sono di Londra”.",
+        "examples": [
+          {
+            "es": "Mi chiamo Paolo",
+            "en": "My name is Paolo"
+          },
+          {
+            "es": "Sono di Londra",
+            "en": "I'm from London"
+          },
+          {
+            "es": "Abito a Roma",
+            "en": "I live in Rome"
+          }
+        ]
+      },
+      {
+        "title": "Double consonants change the word",
+        "text": "When a consonant is written twice, hold it a little longer, with a tiny pause before it. This can change the meaning. “Sono” (I am) has one n, but “sonno” means sleep. “Nono” means ninth, but “nonno” means grandfather. You can hear doubles in this unit too: arrivederci, buonanotte.",
+        "examples": [
+          {
+            "es": "Sono / sonno",
+            "en": "I am / sleep"
+          },
+          {
+            "es": "Nono / nonno",
+            "en": "Ninth / grandfather"
+          },
+          {
+            "es": "Buonanotte",
+            "en": "Good night"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Ciao",
+        "tip": "ci before a vowel sounds like ch in “church”, and the i is silent: CHOW."
+      },
+      {
+        "word": "Chiamo",
+        "tip": "ch in Italian is always a hard k sound, never like “church”: KYAH-mo."
+      },
+      {
+        "word": "Buongiorno",
+        "tip": "gi before a vowel sounds like j in “jump”, and the i is silent: bwon-JOR-no."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Hello / Goodbye (to a friend)",
+        "spain": "Ciao",
+        "latam": "Ciao",
+        "note": "The same in Italy and Ticino. Ciao works for both hello and goodbye."
+      },
+      {
+        "en": "Good morning (polite)",
+        "spain": "Buongiorno",
+        "latam": "Buongiorno",
+        "note": "The same word in both. In Italy many people switch to “Buonasera” from early afternoon."
+      },
+      {
+        "en": "A cell phone (mobile phone)",
+        "spain": "Il cellulare",
+        "latam": "Il natel",
+        "note": "Useful when you swap numbers with a new friend. In Ticino, “natel” is the everyday word."
+      }
+    ]
+  }
+}

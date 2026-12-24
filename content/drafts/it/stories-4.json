@@ -1,0 +1,503 @@
+{
+  "unit": 4,
+  "stories": [
+    {
+      "title": "Peaches, Not Strawberries",
+      "intro": "Anna stops at a fruit stand at the market and asks Marco what he has.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Marco",
+          "es": "Buongiorno!",
+          "en": "Good morning!"
+        },
+        {
+          "who": "Anna",
+          "es": "Buongiorno. Avete le fragole?",
+          "en": "Good morning. Do you have strawberries?"
+        },
+        {
+          "who": "Marco",
+          "es": "No, oggi no.",
+          "en": "No, not today."
+        },
+        {
+          "who": "Anna",
+          "es": "Avete le pesche?",
+          "en": "Do you have peaches?"
+        },
+        {
+          "who": "Marco",
+          "es": "Sì, tre euro al chilo.",
+          "en": "Yes, three euros a kilo."
+        },
+        {
+          "who": "Anna",
+          "es": "Vorrei un chilo di pesche, per favore.",
+          "en": "I would like a kilo of peaches, please."
+        },
+        {
+          "who": "Marco",
+          "es": "Ecco a Lei. Altro?",
+          "en": "Here you are. Anything else?"
+        },
+        {
+          "who": "Anna",
+          "es": "Basta così, grazie. Quant'è?",
+          "en": "That's all, thanks. How much is it?"
+        },
+        {
+          "who": "Marco",
+          "es": "Sono tre euro.",
+          "en": "It's three euros."
+        },
+        {
+          "who": "Anna",
+          "es": "Ecco. Grazie mille, arrivederci!",
+          "en": "Here you go. Thanks a lot, goodbye!"
+        },
+        {
+          "who": "Marco",
+          "es": "Arrivederci!",
+          "en": "Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Marco not have today?",
+          "options": [
+            "Strawberries",
+            "Peaches",
+            "Apples and peaches"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much do the peaches cost per kilo?",
+          "options": [
+            "Two euros",
+            "Three euros",
+            "Twelve euros"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many kilos of peaches does Anna buy?",
+          "options": [
+            "Half a kilo",
+            "Two kilos",
+            "One kilo"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Does Anna buy anything else?",
+          "options": [
+            "Yes, some cheese",
+            "No, that's all",
+            "Yes, some strawberries"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "No Card Today",
+      "intro": "In the evening Anna buys cheese, ham and bread from Lucia at a market stall.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Lucia",
+          "es": "Buonasera!",
+          "en": "Good evening!"
+        },
+        {
+          "who": "Anna",
+          "es": "Buonasera. Che cosa avete oggi?",
+          "en": "Good evening. What do you have today?"
+        },
+        {
+          "who": "Lucia",
+          "es": "Oggi abbiamo prosciutto, formaggio e pane.",
+          "en": "Today we have ham, cheese and bread."
+        },
+        {
+          "who": "Anna",
+          "es": "Questo cos'è?",
+          "en": "What is this?"
+        },
+        {
+          "who": "Lucia",
+          "es": "È un formaggio di Roma.",
+          "en": "It's a cheese from Rome."
+        },
+        {
+          "who": "Anna",
+          "es": "Quanto costa al chilo?",
+          "en": "How much is it per kilo?"
+        },
+        {
+          "who": "Lucia",
+          "es": "Venti euro al chilo.",
+          "en": "Twenty euros a kilo."
+        },
+        {
+          "who": "Anna",
+          "es": "Vorrei due etti di formaggio e del pane.",
+          "en": "I would like two hundred grams of cheese and some bread."
+        },
+        {
+          "who": "Lucia",
+          "es": "Ecco a Lei. Altro?",
+          "en": "Here you are. Anything else?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, anche un etto di prosciutto.",
+          "en": "Yes, also a hundred grams of ham."
+        },
+        {
+          "who": "Lucia",
+          "es": "Ecco. Sono dodici euro in tutto.",
+          "en": "Here you go. It's twelve euros in total."
+        },
+        {
+          "who": "Anna",
+          "es": "Posso pagare con la carta?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "who": "Lucia",
+          "es": "No, oggi no. Scusi.",
+          "en": "No, not today. Sorry."
+        },
+        {
+          "who": "Anna",
+          "es": "Pago in contanti. Ecco venti euro.",
+          "en": "I'll pay cash. Here's twenty euros."
+        },
+        {
+          "who": "Lucia",
+          "es": "Grazie. Ecco il resto e lo scontrino.",
+          "en": "Thank you. Here's your change and the receipt."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Lucia have today?",
+          "options": [
+            "Ham, cheese and bread",
+            "Strawberries and peaches",
+            "Pizza and sandwiches"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much does the cheese cost per kilo?",
+          "options": [
+            "Twelve euros",
+            "Twenty euros",
+            "Three euros"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Anna pay cash?",
+          "options": [
+            "She wants a lot of change",
+            "She forgot her card at home",
+            "Lucia can't take cards today"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Lucia give Anna at the end?",
+          "options": [
+            "The change and the receipt",
+            "A coffee and the bill",
+            "A kilo of apples"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Marco",
+      "gender": "m"
+    },
+    {
+      "name": "Lucia",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "marco",
+      "meaning": "Marco (a name)"
+    },
+    {
+      "word": "lucia",
+      "meaning": "Lucia (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "buongiorno",
+      "meaning": "good morning, hello"
+    },
+    {
+      "word": "buonasera",
+      "meaning": "good evening"
+    },
+    {
+      "word": "avete",
+      "meaning": "you have (from avere, plural or a shop)"
+    },
+    {
+      "word": "le",
+      "meaning": "the (feminine plural)"
+    },
+    {
+      "word": "fragole",
+      "meaning": "strawberries"
+    },
+    {
+      "word": "no",
+      "meaning": "no, not"
+    },
+    {
+      "word": "oggi",
+      "meaning": "today"
+    },
+    {
+      "word": "pesche",
+      "meaning": "peaches"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "tre",
+      "meaning": "three"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro, euros"
+    },
+    {
+      "word": "al",
+      "meaning": "per, a (a + il)"
+    },
+    {
+      "word": "chilo",
+      "meaning": "kilo"
+    },
+    {
+      "word": "vorrei",
+      "meaning": "I would like (from volere)"
+    },
+    {
+      "word": "un",
+      "meaning": "a, one"
+    },
+    {
+      "word": "di",
+      "meaning": "of, from"
+    },
+    {
+      "word": "per",
+      "meaning": "for"
+    },
+    {
+      "word": "favore",
+      "meaning": "favor (per favore: please)"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here is, here you go"
+    },
+    {
+      "word": "a",
+      "meaning": "to"
+    },
+    {
+      "word": "lei",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "altro",
+      "meaning": "anything else, other"
+    },
+    {
+      "word": "basta",
+      "meaning": "that's enough (from bastare)"
+    },
+    {
+      "word": "così",
+      "meaning": "like this, so (basta così: that's all)"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "quant'è",
+      "meaning": "how much is it"
+    },
+    {
+      "word": "sono",
+      "meaning": "they are, it's (for prices, from essere)"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand (grazie mille: thanks a lot)"
+    },
+    {
+      "word": "arrivederci",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "che",
+      "meaning": "what"
+    },
+    {
+      "word": "cosa",
+      "meaning": "thing (che cosa: what)"
+    },
+    {
+      "word": "abbiamo",
+      "meaning": "we have (from avere)"
+    },
+    {
+      "word": "il",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "prosciutto",
+      "meaning": "ham"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "formaggio",
+      "meaning": "cheese"
+    },
+    {
+      "word": "questo",
+      "meaning": "this"
+    },
+    {
+      "word": "cos'è",
+      "meaning": "what is it"
+    },
+    {
+      "word": "è",
+      "meaning": "it is (from essere)"
+    },
+    {
+      "word": "roma",
+      "meaning": "Rome"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "costa",
+      "meaning": "it costs (from costare)"
+    },
+    {
+      "word": "venti",
+      "meaning": "twenty"
+    },
+    {
+      "word": "due",
+      "meaning": "two"
+    },
+    {
+      "word": "etti",
+      "meaning": "hundreds of grams (plural of etto)"
+    },
+    {
+      "word": "del",
+      "meaning": "some (di + il)"
+    },
+    {
+      "word": "pane",
+      "meaning": "bread"
+    },
+    {
+      "word": "anche",
+      "meaning": "also, too"
+    },
+    {
+      "word": "etto",
+      "meaning": "a hundred grams"
+    },
+    {
+      "word": "dodici",
+      "meaning": "twelve"
+    },
+    {
+      "word": "in",
+      "meaning": "in (in tutto: in total)"
+    },
+    {
+      "word": "tutto",
+      "meaning": "all, everything"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from potere)"
+    },
+    {
+      "word": "pagare",
+      "meaning": "to pay"
+    },
+    {
+      "word": "con",
+      "meaning": "with"
+    },
+    {
+      "word": "la",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "carta",
+      "meaning": "card"
+    },
+    {
+      "word": "scusi",
+      "meaning": "sorry, excuse me (polite)"
+    },
+    {
+      "word": "pago",
+      "meaning": "I pay (from pagare)"
+    },
+    {
+      "word": "contanti",
+      "meaning": "cash"
+    },
+    {
+      "word": "resto",
+      "meaning": "change (money back)"
+    },
+    {
+      "word": "lo",
+      "meaning": "the (masculine, before s + consonant)"
+    },
+    {
+      "word": "scontrino",
+      "meaning": "receipt"
+    }
+  ]
+}

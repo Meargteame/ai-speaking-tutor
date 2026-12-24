@@ -95,7 +95,7 @@ export function makeLessons({ defs, asks, rules }: { defs: Record<number, Lesson
       .sort((x, y) => like(y) - like(x));
   }
 
-  /** How alike two neighbouring words are. Both missing means both at the edge of their phrase. */
+  /** How alike two neighboring words are. Both missing means both at the edge of their phrase. */
   const near = (a?: string, b?: string) => (a === b ? (a ? 3 : 1) : a && b && mixUps[a]?.includes(b) ? 2 : 0);
 
   /**

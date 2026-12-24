@@ -1,0 +1,514 @@
+{
+  "unit": 9,
+  "stories": [
+    {
+      "title": "Luca's Sister",
+      "intro": "Anna is at a café with her friend Luca, waiting for his sister.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Luca, com'è tua sorella?",
+          "en": "Luca, what is your sister like?"
+        },
+        {
+          "who": "Luca",
+          "es": "È bassa e ha i capelli lunghi.",
+          "en": "She's short and she has long hair."
+        },
+        {
+          "who": "Anna",
+          "es": "Ha gli occhi azzurri?",
+          "en": "Does she have blue eyes?"
+        },
+        {
+          "who": "Luca",
+          "es": "Sì, e porta gli occhiali.",
+          "en": "Yes, and she wears glasses."
+        },
+        {
+          "who": "Anna",
+          "es": "È simpatica?",
+          "en": "Is she nice?"
+        },
+        {
+          "who": "Luca",
+          "es": "Sì, è molto simpatica. È un po' timida.",
+          "en": "Yes, she's very nice. She's a little shy."
+        },
+        {
+          "who": "Anna",
+          "es": "Chi è lei? Porta gli occhiali.",
+          "en": "Who is she? She wears glasses."
+        },
+        {
+          "who": "Luca",
+          "es": "È Giulia! Ciao Giulia!",
+          "en": "It's Giulia! Hi, Giulia!"
+        },
+        {
+          "who": "Giulia",
+          "es": "Ciao! Piacere, sono Giulia.",
+          "en": "Hi! Nice to meet you, I'm Giulia."
+        },
+        {
+          "who": "Anna",
+          "es": "Piacere mio. Sono Anna.",
+          "en": "Nice to meet you too. I'm Anna."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Giulia look like?",
+          "options": [
+            "Tall, with short hair",
+            "Short, with long hair",
+            "Tall, with long hair"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What color are Giulia's eyes?",
+          "options": [
+            "Blue",
+            "Brown",
+            "Green"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Luca describe his sister's character?",
+          "options": [
+            "Very funny and cheerful",
+            "Nice and a little shy",
+            "Tired and sick"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Anna recognize Giulia?",
+          "options": [
+            "She is very tall",
+            "She has short hair",
+            "She wears glasses"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "A Pizza on Saturday",
+      "intro": "Anna meets her friend Paolo at a café in the evening, and his wife Sara arrives.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buonasera Paolo! Come stai?",
+          "en": "Good evening, Paolo! How are you?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Così così. Sono stanco.",
+          "en": "So-so. I'm tired."
+        },
+        {
+          "who": "Anna",
+          "es": "Lavori molto?",
+          "en": "Do you work a lot?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Sì, lavoro in un ospedale. Comincio alle sette.",
+          "en": "Yes, I work in a hospital. I start at seven."
+        },
+        {
+          "who": "Anna",
+          "es": "E come sta tua moglie?",
+          "en": "And how is your wife?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Sta bene, grazie. Ecco Sara!",
+          "en": "She's fine, thanks. Here's Sara!"
+        },
+        {
+          "who": "Sara",
+          "es": "Ciao Anna! Ciao Paolo!",
+          "en": "Hi, Anna! Hi, Paolo!"
+        },
+        {
+          "who": "Anna",
+          "es": "Ciao Sara! Come stai?",
+          "en": "Hi, Sara! How are you?"
+        },
+        {
+          "who": "Sara",
+          "es": "Bene! Sono contenta, il fine settimana non lavoro.",
+          "en": "Good! I'm happy, I don't work on the weekend."
+        },
+        {
+          "who": "Anna",
+          "es": "Una pizza sabato? Sei libero, Paolo?",
+          "en": "A pizza on Saturday? Are you free, Paolo?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Mi dispiace, sabato lavoro.",
+          "en": "I'm sorry, I work on Saturday."
+        },
+        {
+          "who": "Sara",
+          "es": "Sabato sera?",
+          "en": "Saturday evening?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Sì, certo! Sabato sera sono libero.",
+          "en": "Yes, of course! I'm free on Saturday evening."
+        },
+        {
+          "who": "Anna",
+          "es": "Ci vediamo alle otto e mezza?",
+          "en": "Shall we meet at eight thirty?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Va bene! Ci vediamo sabato sera!",
+          "en": "Okay! See you Saturday evening!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Paolo feel at the start?",
+          "options": [
+            "Tired",
+            "Happy",
+            "Sick"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Paolo work?",
+          "options": [
+            "In an office",
+            "In a hospital",
+            "At a university"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is Sara happy?",
+          "options": [
+            "She has a new job",
+            "She is going to Rome",
+            "She doesn't work on the weekend"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will they meet for pizza?",
+          "options": [
+            "Saturday evening",
+            "Saturday morning",
+            "Tomorrow at one"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Giulia",
+      "gender": "f"
+    },
+    {
+      "name": "Paolo",
+      "gender": "m"
+    },
+    {
+      "name": "Sara",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "luca",
+      "meaning": "Luca (a name)"
+    },
+    {
+      "word": "com'è",
+      "meaning": "what is (he/she) like?, how is"
+    },
+    {
+      "word": "tua",
+      "meaning": "your (feminine, informal)"
+    },
+    {
+      "word": "sorella",
+      "meaning": "sister"
+    },
+    {
+      "word": "è",
+      "meaning": "is, he/she is (from essere)"
+    },
+    {
+      "word": "bassa",
+      "meaning": "short (feminine)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "ha",
+      "meaning": "has, he/she has (from avere)"
+    },
+    {
+      "word": "i",
+      "meaning": "the (masculine plural)"
+    },
+    {
+      "word": "capelli",
+      "meaning": "hair"
+    },
+    {
+      "word": "lunghi",
+      "meaning": "long (masculine plural)"
+    },
+    {
+      "word": "gli",
+      "meaning": "the (masculine plural)"
+    },
+    {
+      "word": "occhi",
+      "meaning": "eyes"
+    },
+    {
+      "word": "azzurri",
+      "meaning": "blue (masculine plural)"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "porta",
+      "meaning": "wears, he/she wears (from portare)"
+    },
+    {
+      "word": "occhiali",
+      "meaning": "glasses"
+    },
+    {
+      "word": "simpatica",
+      "meaning": "nice, friendly (feminine)"
+    },
+    {
+      "word": "molto",
+      "meaning": "very, a lot"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "po'",
+      "meaning": "bit (un po' = a little)"
+    },
+    {
+      "word": "timida",
+      "meaning": "shy (feminine)"
+    },
+    {
+      "word": "chi",
+      "meaning": "who"
+    },
+    {
+      "word": "lei",
+      "meaning": "she, her"
+    },
+    {
+      "word": "giulia",
+      "meaning": "Giulia (a name)"
+    },
+    {
+      "word": "ciao",
+      "meaning": "hi, bye"
+    },
+    {
+      "word": "piacere",
+      "meaning": "nice to meet you"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am (from essere)"
+    },
+    {
+      "word": "mio",
+      "meaning": "my, mine (piacere mio = nice to meet you too)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "buonasera",
+      "meaning": "good evening"
+    },
+    {
+      "word": "paolo",
+      "meaning": "Paolo (a name)"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare, informal; come stai = how are you)"
+    },
+    {
+      "word": "così",
+      "meaning": "so (così così = so-so)"
+    },
+    {
+      "word": "stanco",
+      "meaning": "tired (masculine)"
+    },
+    {
+      "word": "lavori",
+      "meaning": "you work (from lavorare, informal)"
+    },
+    {
+      "word": "lavoro",
+      "meaning": "I work (from lavorare)"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "ospedale",
+      "meaning": "hospital"
+    },
+    {
+      "word": "comincio",
+      "meaning": "I start (from cominciare)"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "sette",
+      "meaning": "seven"
+    },
+    {
+      "word": "sta",
+      "meaning": "is, he/she is (from stare, for health)"
+    },
+    {
+      "word": "moglie",
+      "meaning": "wife"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here is, here's"
+    },
+    {
+      "word": "sara",
+      "meaning": "Sara (a name)"
+    },
+    {
+      "word": "sei",
+      "meaning": "you are (from essere, informal)"
+    },
+    {
+      "word": "contenta",
+      "meaning": "happy (feminine)"
+    },
+    {
+      "word": "il",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "fine",
+      "meaning": "end (fine settimana = weekend)"
+    },
+    {
+      "word": "settimana",
+      "meaning": "week"
+    },
+    {
+      "word": "non",
+      "meaning": "not, don't"
+    },
+    {
+      "word": "una",
+      "meaning": "a, an (feminine)"
+    },
+    {
+      "word": "pizza",
+      "meaning": "pizza"
+    },
+    {
+      "word": "sabato",
+      "meaning": "Saturday, on Saturday"
+    },
+    {
+      "word": "libero",
+      "meaning": "free (masculine)"
+    },
+    {
+      "word": "mi",
+      "meaning": "to me (mi dispiace = I'm sorry)"
+    },
+    {
+      "word": "dispiace",
+      "meaning": "is sorry (mi dispiace = I'm sorry)"
+    },
+    {
+      "word": "sera",
+      "meaning": "evening"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "ci",
+      "meaning": "each other, us (ci vediamo = we meet, see you)"
+    },
+    {
+      "word": "vediamo",
+      "meaning": "we see (from vedere; ci vediamo = we'll see each other, let's meet)"
+    },
+    {
+      "word": "otto",
+      "meaning": "eight"
+    },
+    {
+      "word": "mezza",
+      "meaning": "half (e mezza = thirty, half past)"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (va bene = okay)"
+    }
+  ]
+}

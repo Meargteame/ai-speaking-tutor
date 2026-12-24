@@ -1,0 +1,473 @@
+{
+  "unit": 5,
+  "stories": [
+    {
+      "title": "A Plan for Saturday",
+      "intro": "Anna runs into her friend Paolo and wants to see him on the weekend.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Ciao, Paolo! Come stai?",
+          "en": "Hi, Paolo! How are you?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Molto bene, grazie. E tu?",
+          "en": "Very well, thanks. And you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Bene, grazie. Sei libero sabato?",
+          "en": "Fine, thanks. Are you free on Saturday?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Sabato? Sì, sono libero.",
+          "en": "Saturday? Yes, I'm free."
+        },
+        {
+          "who": "Anna",
+          "es": "Ci vediamo al bar?",
+          "en": "Shall we meet at the café?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Sì, certo! A che ora?",
+          "en": "Yes, of course! At what time?"
+        },
+        {
+          "who": "Anna",
+          "es": "Alle sette?",
+          "en": "At seven?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Mi dispiace, alle sette lavoro.",
+          "en": "I'm sorry, at seven I'm working."
+        },
+        {
+          "who": "Anna",
+          "es": "Alle otto e mezza?",
+          "en": "At eight thirty?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Va bene. A sabato!",
+          "en": "Okay. See you Saturday!"
+        },
+        {
+          "who": "Anna",
+          "es": "A sabato! Ciao!",
+          "en": "See you Saturday! Bye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which day does Anna ask about?",
+          "options": [
+            "Monday",
+            "Saturday",
+            "Tomorrow"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the café",
+            "At the station",
+            "At the museum"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why can't Paolo meet at seven?",
+          "options": [
+            "He is taking the train",
+            "He is tired",
+            "He is working"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "At what time will they meet?",
+          "options": [
+            "At seven",
+            "At eight thirty",
+            "At three"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Tea Before the Train",
+      "intro": "Anna has a quick drink with Paolo at a café before her train leaves.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paolo",
+          "es": "Buonasera, Anna! Un caffè?",
+          "en": "Good evening, Anna! A coffee?"
+        },
+        {
+          "who": "Anna",
+          "es": "No, grazie. Per me, un tè.",
+          "en": "No, thanks. A tea for me."
+        },
+        {
+          "who": "Paolo",
+          "es": "Scusi! Un tè e un caffè, per favore.",
+          "en": "Excuse me! A tea and a coffee, please."
+        },
+        {
+          "who": "Anna",
+          "es": "Paolo, che ore sono?",
+          "en": "Paolo, what time is it?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Sono le sette.",
+          "en": "It's seven o'clock."
+        },
+        {
+          "who": "Anna",
+          "es": "Prendo il treno alle otto e mezza. Vado a piedi.",
+          "en": "I'm taking the train at eight thirty. I'm walking."
+        },
+        {
+          "who": "Paolo",
+          "es": "A piedi? Bene! Ci vediamo domani?",
+          "en": "On foot? Great! Shall we meet tomorrow?"
+        },
+        {
+          "who": "Anna",
+          "es": "Domani lavoro. Ci vediamo lunedì sera?",
+          "en": "Tomorrow I'm working. Shall we meet Monday evening?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Sì, certo! Alle otto, al bar.",
+          "en": "Yes, of course! At eight, at the café."
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene. Il conto, per favore!",
+          "en": "Okay. The check, please!"
+        },
+        {
+          "who": "Cameriera",
+          "es": "Sono tre euro.",
+          "en": "That's three euros."
+        },
+        {
+          "who": "Paolo",
+          "es": "Pago in contanti. Ecco a Lei.",
+          "en": "I'll pay in cash. Here you are."
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie, Paolo! A lunedì!",
+          "en": "Thanks, Paolo! See you Monday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna drink?",
+          "options": [
+            "A coffee",
+            "A tea",
+            "A cappuccino"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When is Anna's train?",
+          "options": [
+            "At eight thirty",
+            "At seven",
+            "At one"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Anna get to the station?",
+          "options": [
+            "By taxi",
+            "By bus",
+            "On foot"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who pays the check?",
+          "options": [
+            "Anna",
+            "Paolo",
+            "Nobody"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Paolo",
+      "gender": "m"
+    },
+    {
+      "name": "Cameriera",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ciao",
+      "meaning": "hi / bye"
+    },
+    {
+      "word": "paolo",
+      "meaning": "Paolo (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare, informal)"
+    },
+    {
+      "word": "molto",
+      "meaning": "very"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "sei",
+      "meaning": "you are (from essere, informal)"
+    },
+    {
+      "word": "libero",
+      "meaning": "free (masculine)"
+    },
+    {
+      "word": "sabato",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am / it is, they are (from essere)"
+    },
+    {
+      "word": "ci",
+      "meaning": "each other, us"
+    },
+    {
+      "word": "vediamo",
+      "meaning": "we see (from vedere); ci vediamo = shall we meet, see you"
+    },
+    {
+      "word": "al",
+      "meaning": "at the"
+    },
+    {
+      "word": "bar",
+      "meaning": "café, coffee bar"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "a",
+      "meaning": "at, to"
+    },
+    {
+      "word": "che",
+      "meaning": "what"
+    },
+    {
+      "word": "ora",
+      "meaning": "hour, time"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "sette",
+      "meaning": "seven"
+    },
+    {
+      "word": "mi",
+      "meaning": "to me"
+    },
+    {
+      "word": "dispiace",
+      "meaning": "is sorry (mi dispiace = I'm sorry)"
+    },
+    {
+      "word": "lavoro",
+      "meaning": "I work (from lavorare)"
+    },
+    {
+      "word": "otto",
+      "meaning": "eight"
+    },
+    {
+      "word": "mezza",
+      "meaning": "half (e mezza = thirty)"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (va bene = okay)"
+    },
+    {
+      "word": "buonasera",
+      "meaning": "good evening"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "caffè",
+      "meaning": "coffee"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "per",
+      "meaning": "for"
+    },
+    {
+      "word": "me",
+      "meaning": "me"
+    },
+    {
+      "word": "tè",
+      "meaning": "tea"
+    },
+    {
+      "word": "scusi",
+      "meaning": "excuse me (polite)"
+    },
+    {
+      "word": "favore",
+      "meaning": "favor (per favore = please)"
+    },
+    {
+      "word": "ore",
+      "meaning": "hours (che ore sono = what time is it)"
+    },
+    {
+      "word": "le",
+      "meaning": "the (feminine plural)"
+    },
+    {
+      "word": "prendo",
+      "meaning": "I take (from prendere)"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "treno",
+      "meaning": "train"
+    },
+    {
+      "word": "è",
+      "meaning": "it is (from essere)"
+    },
+    {
+      "word": "lontano",
+      "meaning": "far"
+    },
+    {
+      "word": "vicino",
+      "meaning": "near, close"
+    },
+    {
+      "word": "vado",
+      "meaning": "I go (from andare)"
+    },
+    {
+      "word": "piedi",
+      "meaning": "feet (a piedi = on foot)"
+    },
+    {
+      "word": "sera",
+      "meaning": "evening"
+    },
+    {
+      "word": "conto",
+      "meaning": "check, bill"
+    },
+    {
+      "word": "tre",
+      "meaning": "three"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro, euros"
+    },
+    {
+      "word": "pago",
+      "meaning": "I pay (from pagare)"
+    },
+    {
+      "word": "contanti",
+      "meaning": "cash"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here is, here are (ecco a Lei = here you are)"
+    },
+    {
+      "word": "lei",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "domani",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "in",
+      "meaning": "in, by"
+    },
+    {
+      "word": "lunedì",
+      "meaning": "Monday"
+    }
+  ]
+}

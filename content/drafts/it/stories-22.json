@@ -1,0 +1,575 @@
+{
+  "unit": 22,
+  "stories": [
+    {
+      "title": "A Message for Marco",
+      "intro": "Anna calls an office because she needs to talk to Marco.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Giulia",
+          "es": "Pronto? Chi parla?",
+          "en": "Hello? Who's speaking?"
+        },
+        {
+          "who": "Anna",
+          "es": "Buongiorno, sono Anna. C'è Marco?",
+          "en": "Good morning, this is Anna. Is Marco there?"
+        },
+        {
+          "who": "Giulia",
+          "es": "Mi dispiace, adesso non c'è.",
+          "en": "I'm sorry, he isn't here right now."
+        },
+        {
+          "who": "Anna",
+          "es": "Posso lasciare un messaggio?",
+          "en": "Can I leave a message?"
+        },
+        {
+          "who": "Giulia",
+          "es": "Sì, certo! Qual è il messaggio?",
+          "en": "Yes, of course! What's the message?"
+        },
+        {
+          "who": "Anna",
+          "es": "È urgente. Marco mi può richiamare?",
+          "en": "It's urgent. Can Marco call me back?"
+        },
+        {
+          "who": "Giulia",
+          "es": "Va bene. Qual è il Suo numero?",
+          "en": "All right. What's your number?"
+        },
+        {
+          "who": "Anna",
+          "es": "Tre, sei, otto, sette, due, sei, tre, otto, due, sette.",
+          "en": "Three, six, eight, seven, two, six, three, eight, two, seven."
+        },
+        {
+          "who": "Giulia",
+          "es": "Può ripetere? Più piano, per favore.",
+          "en": "Can you repeat that? More slowly, please."
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, certo. Tre, sei, otto, sette, due, sei, tre, otto, due, sette.",
+          "en": "Yes, of course. Three, six, eight, seven, two, six, three, eight, two, seven."
+        },
+        {
+          "who": "Giulia",
+          "es": "Grazie mille. Arrivederci, Anna!",
+          "en": "Thanks a lot. Goodbye, Anna!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who does Anna want to talk to?",
+          "options": [
+            "Giulia",
+            "Marco",
+            "Paolo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Anna talk to Marco?",
+          "options": [
+            "He is sick",
+            "He is at the bank",
+            "He isn't there right now"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Anna want Marco to do?",
+          "options": [
+            "Call her back",
+            "Book a table",
+            "Send a package"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Giulia ask Anna to do?",
+          "options": [
+            "Call again tomorrow",
+            "Repeat the number more slowly",
+            "Come to the office at ten"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Package for Mexico",
+      "intro": "Anna is at the post office to send a package to her mother.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buongiorno. Vorrei spedire un pacco.",
+          "en": "Good morning. I would like to send a package."
+        },
+        {
+          "who": "Paolo",
+          "es": "Buongiorno. Va bene. Per dove?",
+          "en": "Good morning. All right. Where to?"
+        },
+        {
+          "who": "Anna",
+          "es": "Per il Messico. È per mia madre.",
+          "en": "To Mexico. It's for my mother."
+        },
+        {
+          "who": "Paolo",
+          "es": "Va bene. Altro?",
+          "en": "All right. Anything else?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, anche un francobollo per il Messico.",
+          "en": "Yes, a stamp for Mexico too."
+        },
+        {
+          "who": "Paolo",
+          "es": "Ecco a Lei. Sono dodici euro in tutto.",
+          "en": "Here you are. That's twelve euros in total."
+        },
+        {
+          "who": "Anna",
+          "es": "Posso pagare con la carta?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Sì, certo. Attenda, per favore.",
+          "en": "Yes, of course. Hold on, please."
+        },
+        {
+          "who": "Paolo",
+          "es": "Mi dispiace, la carta non funziona.",
+          "en": "I'm sorry, the card doesn't work."
+        },
+        {
+          "who": "Anna",
+          "es": "Non funziona? Dov'è il bancomat?",
+          "en": "It doesn't work? Where is the ATM?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Non è lontano. Giri a destra.",
+          "en": "It isn't far. Turn right."
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie. Vado al bancomat e torno.",
+          "en": "Thanks. I'll go to the ATM and come back."
+        },
+        {
+          "who": "Anna",
+          "es": "Ecco, pago in contanti. Venti euro.",
+          "en": "Here, I'm paying in cash. Twenty euros."
+        },
+        {
+          "who": "Paolo",
+          "es": "Grazie. Ecco il resto e lo scontrino.",
+          "en": "Thank you. Here's your change and the receipt."
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie mille, arrivederci!",
+          "en": "Thanks a lot, goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is the package for?",
+          "options": [
+            "Anna's mother",
+            "Anna's sister",
+            "Paolo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What else does Anna buy?",
+          "options": [
+            "A coffee",
+            "A stamp for Mexico",
+            "A train ticket"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the problem?",
+          "options": [
+            "The post office is closed",
+            "The package is too big",
+            "Anna's card doesn't work"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Anna pay in the end?",
+          "options": [
+            "By card",
+            "In cash",
+            "She doesn't pay"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Giulia",
+      "gender": "f"
+    },
+    {
+      "name": "Paolo",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "pronto",
+      "meaning": "hello (on the phone)"
+    },
+    {
+      "word": "chi",
+      "meaning": "who"
+    },
+    {
+      "word": "parla",
+      "meaning": "is speaking (from parlare)"
+    },
+    {
+      "word": "buongiorno",
+      "meaning": "good morning, hello"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am / they are (from essere)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "c'è",
+      "meaning": "is there, is here"
+    },
+    {
+      "word": "marco",
+      "meaning": "Marco (a name)"
+    },
+    {
+      "word": "giulia",
+      "meaning": "Giulia (a name)"
+    },
+    {
+      "word": "paolo",
+      "meaning": "Paolo (a name)"
+    },
+    {
+      "word": "mi",
+      "meaning": "me, to me"
+    },
+    {
+      "word": "dispiace",
+      "meaning": "am sorry (in mi dispiace)"
+    },
+    {
+      "word": "adesso",
+      "meaning": "now, right now"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from potere)"
+    },
+    {
+      "word": "lasciare",
+      "meaning": "to leave"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "messaggio",
+      "meaning": "message"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "attenda",
+      "meaning": "wait, hold on (polite, from attendere)"
+    },
+    {
+      "word": "per",
+      "meaning": "for, to"
+    },
+    {
+      "word": "favore",
+      "meaning": "favor (in per favore, please)"
+    },
+    {
+      "word": "è",
+      "meaning": "is, it is (from essere)"
+    },
+    {
+      "word": "urgente",
+      "meaning": "urgent"
+    },
+    {
+      "word": "può",
+      "meaning": "can (you, polite / he, from potere)"
+    },
+    {
+      "word": "richiamare",
+      "meaning": "to call back"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (in va bene, all right)"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "qual",
+      "meaning": "what, which"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "suo",
+      "meaning": "your (polite)"
+    },
+    {
+      "word": "numero",
+      "meaning": "number"
+    },
+    {
+      "word": "tre",
+      "meaning": "three"
+    },
+    {
+      "word": "sei",
+      "meaning": "six"
+    },
+    {
+      "word": "otto",
+      "meaning": "eight"
+    },
+    {
+      "word": "sette",
+      "meaning": "seven"
+    },
+    {
+      "word": "due",
+      "meaning": "two"
+    },
+    {
+      "word": "ripetere",
+      "meaning": "to repeat"
+    },
+    {
+      "word": "più",
+      "meaning": "more"
+    },
+    {
+      "word": "piano",
+      "meaning": "slowly"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand (in grazie mille, thanks a lot)"
+    },
+    {
+      "word": "arrivederci",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "vorrei",
+      "meaning": "I would like (from volere)"
+    },
+    {
+      "word": "spedire",
+      "meaning": "to send, to mail"
+    },
+    {
+      "word": "pacco",
+      "meaning": "package"
+    },
+    {
+      "word": "dove",
+      "meaning": "where"
+    },
+    {
+      "word": "messico",
+      "meaning": "Mexico"
+    },
+    {
+      "word": "mia",
+      "meaning": "my"
+    },
+    {
+      "word": "madre",
+      "meaning": "mother"
+    },
+    {
+      "word": "altro",
+      "meaning": "anything else"
+    },
+    {
+      "word": "anche",
+      "meaning": "also, too"
+    },
+    {
+      "word": "francobollo",
+      "meaning": "stamp"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here is, here you are"
+    },
+    {
+      "word": "a",
+      "meaning": "to"
+    },
+    {
+      "word": "lei",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "dodici",
+      "meaning": "twelve"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro, euros"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "tutto",
+      "meaning": "all (in in tutto, in total)"
+    },
+    {
+      "word": "pagare",
+      "meaning": "to pay"
+    },
+    {
+      "word": "con",
+      "meaning": "with, by"
+    },
+    {
+      "word": "la",
+      "meaning": "the"
+    },
+    {
+      "word": "carta",
+      "meaning": "card"
+    },
+    {
+      "word": "funziona",
+      "meaning": "works (from funzionare)"
+    },
+    {
+      "word": "che",
+      "meaning": "what (in che peccato)"
+    },
+    {
+      "word": "peccato",
+      "meaning": "shame, pity"
+    },
+    {
+      "word": "dov'è",
+      "meaning": "where is (dove + è)"
+    },
+    {
+      "word": "bancomat",
+      "meaning": "ATM"
+    },
+    {
+      "word": "lontano",
+      "meaning": "far"
+    },
+    {
+      "word": "giri",
+      "meaning": "turn (polite, from girare)"
+    },
+    {
+      "word": "destra",
+      "meaning": "right"
+    },
+    {
+      "word": "vado",
+      "meaning": "I go (from andare)"
+    },
+    {
+      "word": "al",
+      "meaning": "to the"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "torno",
+      "meaning": "I come back (from tornare)"
+    },
+    {
+      "word": "pago",
+      "meaning": "I pay (from pagare)"
+    },
+    {
+      "word": "contanti",
+      "meaning": "cash"
+    },
+    {
+      "word": "resto",
+      "meaning": "change (money)"
+    },
+    {
+      "word": "lo",
+      "meaning": "the"
+    },
+    {
+      "word": "scontrino",
+      "meaning": "receipt"
+    },
+    {
+      "word": "venti",
+      "meaning": "twenty"
+    }
+  ]
+}

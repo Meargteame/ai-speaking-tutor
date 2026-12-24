@@ -1,5 +1,7 @@
 import { spanish } from "@/lib/courses/es";
 import { french } from "@/lib/courses/fr";
+import { italian } from "@/lib/courses/it";
+import { german } from "@/lib/courses/de";
 import { makeLessons } from "./practice";
 import { addDrafts, type DraftUnit } from "./withDrafts";
 import type { Course, CourseData, CourseId, Drill } from "./types";
@@ -26,8 +28,8 @@ function makeCourse(data: CourseData): Course {
   };
 }
 
-const data: Record<CourseId, CourseData> = { es: spanish, fr: french };
-const courses: Record<CourseId, Course> = { es: makeCourse(spanish), fr: makeCourse(french) };
+const data: Record<CourseId, CourseData> = { es: spanish, fr: french, it: italian, de: german };
+const courses: Record<CourseId, Course> = { es: makeCourse(spanish), fr: makeCourse(french), it: makeCourse(italian), de: makeCourse(german) };
 
 /**
  * The courses a learner can pick, in the order they are offered: those with
@@ -61,6 +63,8 @@ export function getCourseWithDrafts(id: CourseId, drafts: DraftUnit[]): Course {
   return drafts.length ? makeCourse(addDrafts(data[id], drafts)) : courses[id];
 }
 export type { DraftUnit };
+export { PLANNED_COURSES, comingSoon } from "./planned";
+export type { PlannedCourse } from "./planned";
 
 /** Every word or pair a sound drill practises. */
 export const wordsOf = (d: Drill) => d.items.flat();

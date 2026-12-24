@@ -1,0 +1,607 @@
+{
+  "unit": 25,
+  "stories": [
+    {
+      "title": "A Thing for Bottles",
+      "intro": "Anna is in a small shop and needs something, but she doesn't know the Italian word.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buongiorno! Scusi, mi può aiutare?",
+          "en": "Good morning! Excuse me, can you help me?"
+        },
+        {
+          "who": "Commesso",
+          "es": "Buongiorno! Sì, certo!",
+          "en": "Good morning! Yes, of course!"
+        },
+        {
+          "who": "Anna",
+          "es": "Cerco la parola. Non so come si dice.",
+          "en": "I'm looking for the word. I don't know how to say it."
+        },
+        {
+          "who": "Commesso",
+          "es": "Va bene. Com'è?",
+          "en": "Okay. What's it like?"
+        },
+        {
+          "who": "Anna",
+          "es": "Allora, è piccolo. È una cosa per aprire le bottiglie.",
+          "en": "Well, it's small. It's a thing for opening bottles."
+        },
+        {
+          "who": "Commesso",
+          "es": "Si usa in cucina?",
+          "en": "Is it used in the kitchen?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, sì! In cucina.",
+          "en": "Yes, yes! In the kitchen."
+        },
+        {
+          "who": "Commesso",
+          "es": "Ho capito! Ecco a Lei.",
+          "en": "I got it! Here you are."
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie mille! Quanto costa?",
+          "en": "Thanks a lot! How much is it?"
+        },
+        {
+          "who": "Commesso",
+          "es": "Costa due euro.",
+          "en": "It costs two euros."
+        },
+        {
+          "who": "Anna",
+          "es": "Pago in contanti. Arrivederci!",
+          "en": "I'll pay in cash. Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna need?",
+          "options": [
+            "A thing for opening bottles",
+            "A chair",
+            "A phone"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the thing used?",
+          "options": [
+            "In the bathroom",
+            "In the kitchen",
+            "In the office"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much does it cost?",
+          "options": [
+            "Six euros",
+            "Twelve euros",
+            "Two euros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Anna pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "She doesn't pay"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Day at the Beach",
+      "intro": "Anna meets her friend Luca, who tells her about his weekend.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Luca",
+          "es": "Ciao Anna! Come stai?",
+          "en": "Hi Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Bene, grazie! E tu? Che c'è di nuovo?",
+          "en": "Fine, thanks! And you? What's new?"
+        },
+        {
+          "who": "Luca",
+          "es": "Sabato scorso sono andato in spiaggia con mia sorella.",
+          "en": "Last Saturday I went to the beach with my sister."
+        },
+        {
+          "who": "Anna",
+          "es": "Più piano, per favore. Non ho capito.",
+          "en": "Slower, please. I didn't understand."
+        },
+        {
+          "who": "Luca",
+          "es": "Sono andato in spiaggia.",
+          "en": "I went to the beach."
+        },
+        {
+          "who": "Anna",
+          "es": "Spiaggia? Che cosa significa?",
+          "en": "Spiaggia? What does it mean?"
+        },
+        {
+          "who": "Luca",
+          "es": "Vediamo. È vicino al mare.",
+          "en": "Let's see. It's by the sea."
+        },
+        {
+          "who": "Anna",
+          "es": "Ho capito! Com'è stato?",
+          "en": "Got it! How was it?"
+        },
+        {
+          "who": "Luca",
+          "es": "È stato bellissimo! Faceva caldo. E tu?",
+          "en": "It was beautiful! It was hot. And you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sono rimasta a casa. Ho studiato italiano.",
+          "en": "I stayed home. I studied Italian."
+        },
+        {
+          "who": "Luca",
+          "es": "Ti piacerebbe venire al mare sabato?",
+          "en": "Would you like to come to the sea on Saturday?"
+        },
+        {
+          "who": "Anna",
+          "es": "Mi piacerebbe molto! A che ora?",
+          "en": "I'd love to! At what time?"
+        },
+        {
+          "who": "Luca",
+          "es": "Alle otto. Prenderò il treno.",
+          "en": "At eight. I'll take the train."
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene. Ci vediamo alla stazione?",
+          "en": "Okay. Shall we meet at the station?"
+        },
+        {
+          "who": "Luca",
+          "es": "Sì, certo! A sabato!",
+          "en": "Yes, of course! See you Saturday!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Luca go last Saturday?",
+          "options": [
+            "To a museum",
+            "To the movies",
+            "To the beach"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who did Luca go with?",
+          "options": [
+            "His sister",
+            "His mother",
+            "Anna"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Anna do last weekend?",
+          "options": [
+            "She went to the sea",
+            "She stayed home and studied Italian",
+            "She worked in an office"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where will Anna and Luca meet?",
+          "options": [
+            "At the bar",
+            "At the station",
+            "At the beach"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Commesso",
+      "gender": "m"
+    },
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Anna",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "buongiorno",
+      "meaning": "good morning, hello"
+    },
+    {
+      "word": "scusi",
+      "meaning": "excuse me (polite)"
+    },
+    {
+      "word": "mi",
+      "meaning": "me, to me"
+    },
+    {
+      "word": "può",
+      "meaning": "can (you, polite; from potere)"
+    },
+    {
+      "word": "aiutare",
+      "meaning": "to help"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "cerco",
+      "meaning": "I'm looking for (from cercare)"
+    },
+    {
+      "word": "la",
+      "meaning": "the"
+    },
+    {
+      "word": "parola",
+      "meaning": "word"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "so",
+      "meaning": "I know (from sapere)"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "si",
+      "meaning": "one, it (in 'si dice', 'si usa')"
+    },
+    {
+      "word": "dice",
+      "meaning": "says (from dire); si dice = you say"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (from andare); va bene = okay"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "com'è",
+      "meaning": "what is it like, how is it"
+    },
+    {
+      "word": "allora",
+      "meaning": "well, so"
+    },
+    {
+      "word": "è",
+      "meaning": "is, it is (from essere)"
+    },
+    {
+      "word": "piccolo",
+      "meaning": "small"
+    },
+    {
+      "word": "una",
+      "meaning": "a, an (feminine)"
+    },
+    {
+      "word": "cosa",
+      "meaning": "thing; che cosa = what"
+    },
+    {
+      "word": "per",
+      "meaning": "for"
+    },
+    {
+      "word": "aprire",
+      "meaning": "to open"
+    },
+    {
+      "word": "le",
+      "meaning": "the (feminine plural)"
+    },
+    {
+      "word": "bottiglie",
+      "meaning": "bottles"
+    },
+    {
+      "word": "usa",
+      "meaning": "uses (from usare); si usa = it's used"
+    },
+    {
+      "word": "in",
+      "meaning": "in, to"
+    },
+    {
+      "word": "cucina",
+      "meaning": "kitchen"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here is, here you are"
+    },
+    {
+      "word": "a",
+      "meaning": "to, at"
+    },
+    {
+      "word": "lei",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand; grazie mille = thanks a lot"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "costa",
+      "meaning": "costs (from costare)"
+    },
+    {
+      "word": "due",
+      "meaning": "two"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro(s)"
+    },
+    {
+      "word": "pago",
+      "meaning": "I pay (from pagare)"
+    },
+    {
+      "word": "contanti",
+      "meaning": "cash"
+    },
+    {
+      "word": "arrivederci",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "ciao",
+      "meaning": "hi, bye"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "luca",
+      "meaning": "Luca (a name)"
+    },
+    {
+      "word": "stai",
+      "meaning": "you are (from stare); come stai = how are you"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "che",
+      "meaning": "what"
+    },
+    {
+      "word": "c'è",
+      "meaning": "there is"
+    },
+    {
+      "word": "di",
+      "meaning": "of; che c'è di nuovo? = what's new?"
+    },
+    {
+      "word": "nuovo",
+      "meaning": "new"
+    },
+    {
+      "word": "sabato",
+      "meaning": "Saturday, on Saturday"
+    },
+    {
+      "word": "scorso",
+      "meaning": "last"
+    },
+    {
+      "word": "sono",
+      "meaning": "I am (from essere); used to form the past"
+    },
+    {
+      "word": "andato",
+      "meaning": "gone (from andare); sono andato = I went"
+    },
+    {
+      "word": "spiaggia",
+      "meaning": "beach"
+    },
+    {
+      "word": "con",
+      "meaning": "with"
+    },
+    {
+      "word": "mia",
+      "meaning": "my (feminine)"
+    },
+    {
+      "word": "sorella",
+      "meaning": "sister"
+    },
+    {
+      "word": "più",
+      "meaning": "more; più piano = slower"
+    },
+    {
+      "word": "piano",
+      "meaning": "slowly"
+    },
+    {
+      "word": "favore",
+      "meaning": "favor; per favore = please"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere); used to form the past"
+    },
+    {
+      "word": "capito",
+      "meaning": "understood (from capire)"
+    },
+    {
+      "word": "significa",
+      "meaning": "means (from significare)"
+    },
+    {
+      "word": "vediamo",
+      "meaning": "let's see (from vedere)"
+    },
+    {
+      "word": "vicino",
+      "meaning": "near; vicino al = next to, by"
+    },
+    {
+      "word": "al",
+      "meaning": "to the, at the"
+    },
+    {
+      "word": "mare",
+      "meaning": "sea"
+    },
+    {
+      "word": "stato",
+      "meaning": "been (from essere); è stato = it was"
+    },
+    {
+      "word": "bellissimo",
+      "meaning": "very beautiful, wonderful"
+    },
+    {
+      "word": "faceva",
+      "meaning": "it was (weather; from fare)"
+    },
+    {
+      "word": "caldo",
+      "meaning": "hot"
+    },
+    {
+      "word": "rimasta",
+      "meaning": "stayed (from rimanere, feminine)"
+    },
+    {
+      "word": "casa",
+      "meaning": "home, house"
+    },
+    {
+      "word": "studiato",
+      "meaning": "studied (from studiare)"
+    },
+    {
+      "word": "italiano",
+      "meaning": "Italian"
+    },
+    {
+      "word": "ti",
+      "meaning": "to you (informal)"
+    },
+    {
+      "word": "piacerebbe",
+      "meaning": "would like (from piacere); ti piacerebbe = would you like"
+    },
+    {
+      "word": "venire",
+      "meaning": "to come"
+    },
+    {
+      "word": "molto",
+      "meaning": "very much, a lot"
+    },
+    {
+      "word": "ora",
+      "meaning": "hour, time; a che ora = at what time"
+    },
+    {
+      "word": "alle",
+      "meaning": "at (with times)"
+    },
+    {
+      "word": "otto",
+      "meaning": "eight"
+    },
+    {
+      "word": "prenderò",
+      "meaning": "I will take (from prendere)"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "treno",
+      "meaning": "train"
+    },
+    {
+      "word": "ci",
+      "meaning": "each other, us; ci vediamo = let's meet"
+    },
+    {
+      "word": "alla",
+      "meaning": "at the, to the (feminine)"
+    },
+    {
+      "word": "stazione",
+      "meaning": "station"
+    }
+  ]
+}

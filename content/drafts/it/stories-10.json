@@ -1,0 +1,487 @@
+{
+  "unit": 10,
+  "stories": [
+    {
+      "title": "Anna's Apartment",
+      "intro": "Anna's friend Luca comes to see her new apartment for the first time.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Ciao, Luca! Ecco il mio appartamento.",
+          "en": "Hi, Luca! Here's my apartment."
+        },
+        {
+          "who": "Luca",
+          "es": "Ciao, Anna! È molto luminoso! È grande?",
+          "en": "Hi, Anna! It's very bright! Is it big?"
+        },
+        {
+          "who": "Anna",
+          "es": "No, è piccolo. Ho due camere.",
+          "en": "No, it's small. I have two bedrooms."
+        },
+        {
+          "who": "Luca",
+          "es": "Dov'è la cucina?",
+          "en": "Where's the kitchen?"
+        },
+        {
+          "who": "Anna",
+          "es": "La cucina è a destra, accanto al soggiorno.",
+          "en": "The kitchen is on the right, next to the living room."
+        },
+        {
+          "who": "Luca",
+          "es": "E il bagno?",
+          "en": "And the bathroom?"
+        },
+        {
+          "who": "Anna",
+          "es": "Il bagno è a sinistra.",
+          "en": "The bathroom is on the left."
+        },
+        {
+          "who": "Luca",
+          "es": "C'è un balcone?",
+          "en": "Is there a balcony?"
+        },
+        {
+          "who": "Anna",
+          "es": "Sì, c'è un balcone. È molto tranquillo.",
+          "en": "Yes, there's a balcony. It's very quiet."
+        },
+        {
+          "who": "Luca",
+          "es": "Ho fame, Anna!",
+          "en": "I'm hungry, Anna!"
+        },
+        {
+          "who": "Anna",
+          "es": "Ecco un caffè e un cornetto!",
+          "en": "Here's a coffee and a croissant!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Anna's apartment like?",
+          "options": [
+            "It's small, with two bedrooms.",
+            "It's very big, with five bedrooms.",
+            "It's dark and noisy."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the kitchen?",
+          "options": [
+            "On the left, next to the bathroom.",
+            "On the right, next to the living room.",
+            "On the balcony."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Anna say about the balcony?",
+          "options": [
+            "There is no balcony.",
+            "The balcony is very big.",
+            "There is one and it's very quiet."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Anna give Luca when he is hungry?",
+          "options": [
+            "A pizza.",
+            "A sandwich and a tea.",
+            "A coffee and a croissant."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "An Apartment on the Second Floor",
+      "intro": "Anna is looking for an apartment to rent and visits one with the owner, Marta.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Anna",
+          "es": "Buongiorno! Cerco un appartamento.",
+          "en": "Good morning! I'm looking for an apartment."
+        },
+        {
+          "who": "Marta",
+          "es": "Buongiorno! L'appartamento è al primo piano.",
+          "en": "Good morning! The apartment is on the second floor."
+        },
+        {
+          "who": "Anna",
+          "es": "C'è l'ascensore?",
+          "en": "Is there an elevator?"
+        },
+        {
+          "who": "Marta",
+          "es": "No, mi dispiace. Non c'è.",
+          "en": "No, I'm sorry. There isn't one."
+        },
+        {
+          "who": "Anna",
+          "es": "Va bene. È arredato?",
+          "en": "Okay. Is it furnished?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sì, c'è un letto e un tavolo.",
+          "en": "Yes, there's a bed and a table."
+        },
+        {
+          "who": "Anna",
+          "es": "Posso vederlo?",
+          "en": "Can I see it?"
+        },
+        {
+          "who": "Marta",
+          "es": "Sì, certo! Il bagno è a sinistra.",
+          "en": "Yes, of course! The bathroom is on the left."
+        },
+        {
+          "who": "Anna",
+          "es": "Scusi, c'è un problema. La doccia non funziona.",
+          "en": "Excuse me, there's a problem. The shower doesn't work."
+        },
+        {
+          "who": "Marta",
+          "es": "Mi dispiace! Domani funziona, va bene?",
+          "en": "I'm sorry! It will work tomorrow, okay?"
+        },
+        {
+          "who": "Anna",
+          "es": "E la cucina? Dov'è?",
+          "en": "And the kitchen? Where is it?"
+        },
+        {
+          "who": "Marta",
+          "es": "La cucina è a destra. C'è un balcone.",
+          "en": "The kitchen is on the right. There's a balcony."
+        },
+        {
+          "who": "Anna",
+          "es": "È molto luminoso e tranquillo! Lo prendo!",
+          "en": "It's very bright and quiet! I'll take it!"
+        },
+        {
+          "who": "Marta",
+          "es": "Ecco la chiave. A domani!",
+          "en": "Here's the key. See you tomorrow!"
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie mille! A domani!",
+          "en": "Thanks a lot! See you tomorrow!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Which floor is the apartment on?",
+          "options": [
+            "The top floor.",
+            "The ground floor.",
+            "The second floor (al primo piano)."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Is there an elevator?",
+          "options": [
+            "No, there isn't.",
+            "Yes, next to the kitchen.",
+            "Yes, but it doesn't work."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What problem does Anna find?",
+          "options": [
+            "There is no table.",
+            "The shower doesn't work.",
+            "The wifi doesn't work."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Marta give Anna at the end?",
+          "options": [
+            "The key.",
+            "A coffee.",
+            "Her phone number."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Luca",
+      "gender": "m"
+    },
+    {
+      "name": "Marta",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ciao",
+      "meaning": "hi, bye"
+    },
+    {
+      "word": "luca",
+      "meaning": "Luca (a name)"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here is, here's"
+    },
+    {
+      "word": "il",
+      "meaning": "the (masculine)"
+    },
+    {
+      "word": "mio",
+      "meaning": "my (masculine)"
+    },
+    {
+      "word": "appartamento",
+      "meaning": "apartment"
+    },
+    {
+      "word": "l'appartamento",
+      "meaning": "the apartment"
+    },
+    {
+      "word": "è",
+      "meaning": "is, it is (from essere)"
+    },
+    {
+      "word": "molto",
+      "meaning": "very"
+    },
+    {
+      "word": "luminoso",
+      "meaning": "bright, full of light"
+    },
+    {
+      "word": "grande",
+      "meaning": "big"
+    },
+    {
+      "word": "no",
+      "meaning": "no"
+    },
+    {
+      "word": "piccolo",
+      "meaning": "small"
+    },
+    {
+      "word": "ho",
+      "meaning": "I have (from avere)"
+    },
+    {
+      "word": "due",
+      "meaning": "two"
+    },
+    {
+      "word": "camere",
+      "meaning": "bedrooms, rooms"
+    },
+    {
+      "word": "dov'è",
+      "meaning": "where is"
+    },
+    {
+      "word": "la",
+      "meaning": "the (feminine)"
+    },
+    {
+      "word": "cucina",
+      "meaning": "kitchen"
+    },
+    {
+      "word": "a",
+      "meaning": "on, to, at"
+    },
+    {
+      "word": "destra",
+      "meaning": "right (direction)"
+    },
+    {
+      "word": "sinistra",
+      "meaning": "left (direction)"
+    },
+    {
+      "word": "accanto",
+      "meaning": "next (to)"
+    },
+    {
+      "word": "al",
+      "meaning": "to the, on the"
+    },
+    {
+      "word": "soggiorno",
+      "meaning": "living room"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "bagno",
+      "meaning": "bathroom"
+    },
+    {
+      "word": "c'è",
+      "meaning": "there is"
+    },
+    {
+      "word": "un",
+      "meaning": "a, an"
+    },
+    {
+      "word": "balcone",
+      "meaning": "balcony"
+    },
+    {
+      "word": "sì",
+      "meaning": "yes"
+    },
+    {
+      "word": "tranquillo",
+      "meaning": "quiet, peaceful"
+    },
+    {
+      "word": "fame",
+      "meaning": "hunger (ho fame = I'm hungry)"
+    },
+    {
+      "word": "caffè",
+      "meaning": "coffee"
+    },
+    {
+      "word": "cornetto",
+      "meaning": "croissant"
+    },
+    {
+      "word": "buongiorno",
+      "meaning": "good morning, hello"
+    },
+    {
+      "word": "cerco",
+      "meaning": "I'm looking for (from cercare)"
+    },
+    {
+      "word": "primo",
+      "meaning": "first"
+    },
+    {
+      "word": "piano",
+      "meaning": "floor"
+    },
+    {
+      "word": "l'ascensore",
+      "meaning": "the elevator"
+    },
+    {
+      "word": "mi",
+      "meaning": "to me (mi dispiace = I'm sorry)"
+    },
+    {
+      "word": "dispiace",
+      "meaning": "is sorry (mi dispiace = I'm sorry)"
+    },
+    {
+      "word": "non",
+      "meaning": "not"
+    },
+    {
+      "word": "va",
+      "meaning": "goes (va bene = okay)"
+    },
+    {
+      "word": "bene",
+      "meaning": "well (va bene = okay)"
+    },
+    {
+      "word": "arredato",
+      "meaning": "furnished"
+    },
+    {
+      "word": "tavolo",
+      "meaning": "table"
+    },
+    {
+      "word": "posso",
+      "meaning": "I can (from potere)"
+    },
+    {
+      "word": "vederlo",
+      "meaning": "to see it"
+    },
+    {
+      "word": "certo",
+      "meaning": "of course"
+    },
+    {
+      "word": "scusi",
+      "meaning": "excuse me (polite)"
+    },
+    {
+      "word": "problema",
+      "meaning": "problem"
+    },
+    {
+      "word": "doccia",
+      "meaning": "shower"
+    },
+    {
+      "word": "funziona",
+      "meaning": "it works (from funzionare)"
+    },
+    {
+      "word": "domani",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "lo",
+      "meaning": "it (him)"
+    },
+    {
+      "word": "prendo",
+      "meaning": "I take (from prendere)"
+    },
+    {
+      "word": "letto",
+      "meaning": "bed"
+    },
+    {
+      "word": "chiave",
+      "meaning": "key"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "mille",
+      "meaning": "thousand (grazie mille = thanks a lot)"
+    }
+  ]
+}

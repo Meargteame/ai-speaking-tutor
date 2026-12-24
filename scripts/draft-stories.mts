@@ -41,8 +41,10 @@ const course: Course = getDraftCourse(courseId);
 const profile = PROFILE[courseId];
 const draftsDir = `content/drafts/${courseId}`;
 const storiesFile = `src/lib/courses/${courseId}/stories.ts`;
-/** The hero who is a man (Ana is the usual hero, a woman). */
-const MALE_HERO = courseId === "es" ? "Pablo" : "Hugo";
+/** The heroes: a woman (the usual one) and a man, named per course in PROFILE. */
+const HERO = profile.hero;
+const FEMALE_HERO = HERO.f;
+const MALE_HERO = HERO.m;
 
 function unitsFrom(spec: string | undefined): number[] {
   const m = /^(\d+)(?:-(\d+))?$/.exec(spec ?? "");
@@ -110,7 +112,7 @@ function check(d: Draft, unit: number): Findings {
     if (speakers.length > 3) problems.push(`${at}: at most 3 speakers (found ${speakers.join(", ")}).`);
     if (speakers.length < 2) problems.push(`${at}: needs at least 2 speakers.`);
     if (!speakers.includes(s.hero)) problems.push(`${at}: the hero “${s.hero}” never speaks.`);
-    if (s.hero !== "Ana" && s.hero !== MALE_HERO) problems.push(`${at}: the hero must be Ana or ${MALE_HERO}.`);
+    if (s.hero !== FEMALE_HERO && s.hero !== MALE_HERO) problems.push(`${at}: the hero must be ${FEMALE_HERO} or ${MALE_HERO}.`);
     const used = new Map<Voice, string>();
     for (const who of speakers) {
       const v = voices[who];
@@ -151,10 +153,10 @@ function check(d: Draft, unit: number): Findings {
   return { problems, untaught, unglossed, warnings };
 }
 
-/** Voice of every speaker the draft uses: Ana is Maya, the male hero Pip, other women Momo, other men Sunny. */
+/** Voice of every speaker the draft uses: the female hero is Maya, the male hero Pip, other women Momo, other men Sunny. */
 function voiceMap(d: Draft): Record<string, Voice> {
   const out: Record<string, Voice> = { ...course.storyVoices };
-  for (const s of d.newSpeakers) out[s.name] ??= s.name === MALE_HERO ? "pip" : s.gender === "f" ? "momo" : "sunny";
+  for (const s of d.newSpeakers) out[s.name] ??= s.name === FEMALE_HERO ? "maya" : s.name === MALE_HERO ? "pip" : s.gender === "f" ? "momo" : "sunny";
   return out;
 }
 
@@ -165,7 +167,7 @@ const SYSTEM = `You write short graded-reader stories for a spoken ${profile.lan
 Write TWO stories for the unit you are given:
 - Story 1, level 1: 8 to 11 lines. Story 2, level 2: 11 to 15 lines, with a little more happening.
 - Two different everyday situations from the unit's topic. A story has a small point: something is asked, found, solved or arranged, and it ends naturally (not just a list of phrases).
-- Each is a conversation between 2 or 3 speakers. The hero is Ana (a woman learning ${profile.language}, like the learner) or, now and then, ${MALE_HERO}. Besides the hero, use at most one other woman and one other man. Prefer the known speakers listed below, with their usual roles; a new role (a waiter, a shop assistant) is fine: list it in newSpeakers with its gender.
+- Each is a conversation between 2 or 3 speakers. The hero is ${FEMALE_HERO} (a woman learning ${profile.language}, like the learner) or, now and then, ${MALE_HERO}. Besides the hero, use at most one other woman and one other man. Prefer the known speakers listed below, with their usual roles; a new role (a waiter, a shop assistant) is fine: list it in newSpeakers with its gender.
 - Characters talk to each other. They never talk to "the learner" or about "the lesson".
 
 Words:

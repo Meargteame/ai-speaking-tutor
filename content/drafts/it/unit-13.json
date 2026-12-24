@@ -1,0 +1,529 @@
+{
+  "id": 13,
+  "topic": "Weather, months and dates (level A1)\nGrammar for this unit: fa caldo; dates; ha fatto, è stato.\nThe learner should be able to say: I can talk about the weather; I can say dates and birthdays.\nCheckpoint role-play (find out, played by sunny): Chatting about the weather, a birthday and last weekend's weather.\nThe guide covers: Fa caldo, piove, c'è il sole; Ha fatto bello.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. The weather: Che tempo fa? (What's the weather like?); Fa bello (The weather is nice); Piove (It's raining)\n2. Seasons and months: In estate fa caldo (In summer it's hot); In inverno (In winter); A marzo (In March)\n3. Dates and birthdays: Quand'è il tuo compleanno? (When is your birthday?); È il dodici marzo (It's March twelfth); Buon compleanno! (Happy birthday!)\n4. Past weather: Ha fatto bello (The weather was nice); Ha piovuto (It rained); È stato bellissimo (It was lovely)\n5. Review: Fa bello (The weather is nice); Quand'è il tuo compleanno? (When is your birthday?); Ha fatto bello (The weather was nice)",
+  "unit": {
+    "title": "Weather, months and dates",
+    "goal": "Talk about the weather, the seasons and months, and say dates and birthdays",
+    "example": "Che tempo fa? Oggi fa bello. Il mio compleanno è il dodici marzo.",
+    "canDo": "I can talk about the weather and say dates and birthdays",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "The weather",
+      "phrases": [
+        {
+          "es": "Che tempo fa?",
+          "en": "What's the weather like?"
+        },
+        {
+          "es": "Fa bello",
+          "en": "The weather is nice"
+        },
+        {
+          "es": "Piove",
+          "en": "It's raining"
+        },
+        {
+          "es": "Fa caldo",
+          "en": "It's hot"
+        },
+        {
+          "es": "Fa freddo",
+          "en": "It's cold"
+        },
+        {
+          "es": "C'è il sole",
+          "en": "It's sunny"
+        }
+      ],
+      "speak": {
+        "es": "Che tempo fa?",
+        "en": "What's the weather like?"
+      },
+      "tip": "“Ch” before e is a hard k sound, so “che” sounds like “kay”: kay TEM-po FA. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ciao! Che tempo fa oggi da te?",
+        "en": "Hi! What's the weather like today where you are?",
+        "accept": [
+          "fa _",
+          "oggi fa _",
+          "piove",
+          "oggi piove",
+          "c e il sole",
+          "oggi c e il sole",
+          "bello",
+          "caldo",
+          "freddo",
+          "sole"
+        ],
+        "hint": "Oggi fa caldo.",
+        "tip": "Describe the weather: “Fa bello”, “Fa caldo”, “Fa freddo”, “Piove” or “C'è il sole”.",
+        "reply": "Ah, capisco! Qui oggi piove.",
+        "replyEn": "Ah, I see! Here it's raining today."
+      }
+    },
+    {
+      "title": "Seasons and months",
+      "phrases": [
+        {
+          "es": "In estate fa caldo",
+          "en": "In summer it's hot"
+        },
+        {
+          "es": "In inverno",
+          "en": "In winter"
+        },
+        {
+          "es": "In primavera",
+          "en": "In spring"
+        },
+        {
+          "es": "In autunno",
+          "en": "In autumn (fall)"
+        },
+        {
+          "es": "A marzo",
+          "en": "In March"
+        },
+        {
+          "es": "A dicembre fa freddo",
+          "en": "In December it's cold"
+        }
+      ],
+      "speak": {
+        "es": "In estate fa caldo",
+        "en": "In summer it's hot"
+      },
+      "tip": "Say every vowel clearly, and stress the middle of “estate”: es-TAH-tay. In “caldo”, the a is open, like in “father”: KAHL-do. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Da te, quando fa caldo?",
+        "en": "Where you are, when is it hot?",
+        "accept": [
+          "in estate",
+          "in inverno",
+          "in primavera",
+          "in autunno",
+          "in _ fa caldo",
+          "a _",
+          "a _ fa caldo",
+          "sempre",
+          "fa sempre caldo",
+          "tutti i giorni",
+          "ad _",
+          "ad _ fa caldo",
+          "in _",
+          "d estate",
+          "d inverno"
+        ],
+        "hint": "In estate fa caldo.",
+        "tip": "Name a season or a month: “In estate”, “A marzo”… or say “Sempre!” if it's always hot.",
+        "reply": "Ah, capisco! Qui in inverno fa freddo.",
+        "replyEn": "Ah, I see! Here it's cold in winter."
+      }
+    },
+    {
+      "title": "Dates and birthdays",
+      "phrases": [
+        {
+          "es": "Quand'è il tuo compleanno?",
+          "en": "When is your birthday?"
+        },
+        {
+          "es": "È il dodici marzo",
+          "en": "It's March twelfth"
+        },
+        {
+          "es": "Il mio compleanno è il tre luglio",
+          "en": "My birthday is July third"
+        },
+        {
+          "es": "Che data è oggi?",
+          "en": "What's the date today?"
+        },
+        {
+          "es": "Oggi è il primo maggio",
+          "en": "Today is May first"
+        },
+        {
+          "es": "Buon compleanno!",
+          "en": "Happy birthday!"
+        }
+      ],
+      "speak": {
+        "es": "È il dodici marzo",
+        "en": "It's March twelfth"
+      },
+      "tip": "In “dodici”, “ci” sounds like “chee”: DOH-dee-chee. In “marzo”, the z sounds like “ts”: MAR-tso. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quand'è il tuo compleanno?",
+        "en": "When is your birthday?",
+        "accept": [
+          "e il _ _",
+          "il _ _",
+          "il mio compleanno e il _ _",
+          "il mio compleanno e a _",
+          "e a _",
+          "a _",
+          "ad _",
+          "e ad _",
+          "il mio compleanno e ad _"
+        ],
+        "hint": "È il … (dodici marzo).",
+        "tip": "Say the day, then the month: “È il dodici marzo”. For the first day, say “il primo”.",
+        "reply": "Ah, bene! Il mio è il tre luglio.",
+        "replyEn": "Ah, good! Mine is July third."
+      }
+    },
+    {
+      "title": "Past weather",
+      "phrases": [
+        {
+          "es": "Ha fatto bello",
+          "en": "The weather was nice"
+        },
+        {
+          "es": "Ha piovuto",
+          "en": "It rained"
+        },
+        {
+          "es": "È stato bellissimo",
+          "en": "It was lovely"
+        },
+        {
+          "es": "Ha fatto caldo",
+          "en": "It was hot"
+        },
+        {
+          "es": "Ieri ha fatto freddo",
+          "en": "Yesterday it was cold"
+        },
+        {
+          "es": "Il fine settimana ha piovuto",
+          "en": "It rained on the weekend"
+        }
+      ],
+      "speak": {
+        "es": "È stato bellissimo",
+        "en": "It was lovely"
+      },
+      "tip": "Hold the double letters a little longer: bel-LEES-see-mo. The double l and double s are longer than a single one. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Che tempo ha fatto il fine settimana?",
+        "en": "What was the weather like on the weekend?",
+        "accept": [
+          "ha fatto _",
+          "ha piovuto",
+          "e stato _",
+          "il fine settimana ha fatto _",
+          "il fine settimana ha piovuto",
+          "bello",
+          "caldo",
+          "freddo",
+          "piovuto"
+        ],
+        "hint": "Ha fatto bello.",
+        "tip": "Talk about the past: “Ha fatto bello”, “Ha fatto caldo”, “Ha fatto freddo” or “Ha piovuto”.",
+        "reply": "Ah, capisco. Qui ha fatto caldo.",
+        "replyEn": "Ah, I see. Here it was hot."
+      }
+    },
+    {
+      "title": "Weather and dates review",
+      "phrases": [
+        {
+          "es": "Fa bello",
+          "en": "The weather is nice"
+        },
+        {
+          "es": "In estate fa caldo",
+          "en": "In summer it's hot"
+        },
+        {
+          "es": "Quand'è il tuo compleanno?",
+          "en": "When is your birthday?"
+        },
+        {
+          "es": "Buon compleanno!",
+          "en": "Happy birthday!"
+        },
+        {
+          "es": "Ha fatto bello",
+          "en": "The weather was nice"
+        },
+        {
+          "es": "Ha piovuto",
+          "en": "It rained"
+        }
+      ],
+      "speak": {
+        "es": "Ieri ha fatto bello, oggi piove",
+        "en": "Yesterday the weather was nice, today it's raining"
+      },
+      "tip": "“Piove” has two syllables: PYO-vay. The “pi” glides quickly into the o. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Che tempo fa oggi? E ieri?",
+        "en": "What's the weather like today? And yesterday?",
+        "accept": [
+          "fa _",
+          "oggi fa _",
+          "piove",
+          "c e il sole",
+          "ha fatto _",
+          "ieri ha fatto _",
+          "ha piovuto",
+          "ieri ha piovuto",
+          "e stato _",
+          "piovuto"
+        ],
+        "hint": "Oggi fa caldo, ieri ha piovuto.",
+        "tip": "Say today's weather with “Fa…” or “Piove”, and yesterday's with “Ha fatto…” or “Ha piovuto”.",
+        "reply": "Perfetto! Parli già del tempo in italiano!",
+        "replyEn": "Perfect! You already talk about the weather in Italian!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Ha fatto bello",
+      "È stato bellissimo"
+    ],
+    [
+      "Fa bello",
+      "C'è il sole"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "A marzo",
+      "words": [
+        "in"
+      ]
+    },
+    {
+      "phrase": "È stato bellissimo",
+      "words": [
+        "bello"
+      ]
+    },
+    {
+      "phrase": "Che data è oggi?",
+      "words": [
+        "giorno"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Chatting about the weather",
+    "who": "your friend",
+    "kind": "sunny",
+    "prop": "",
+    "scene": "Your Italian friend calls you from Rome. Tell your friend what the weather is like today, say when your birthday is, and talk about last weekend's weather.",
+    "headline": "You can talk about the weather and say dates and birthdays",
+    "tasks": [
+      {
+        "id": "weather",
+        "label": "Say today's weather",
+        "doneWhen": "You described the weather today"
+      },
+      {
+        "id": "birthday",
+        "label": "Say your birthday",
+        "doneWhen": "You said a day and a month"
+      },
+      {
+        "id": "wish",
+        "label": "Wish a happy birthday",
+        "doneWhen": "You said “Buon compleanno!”"
+      },
+      {
+        "id": "weekend",
+        "label": "Talk about last weekend",
+        "doneWhen": "You said what the weather was like"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Ciao! Che tempo fa oggi da te?",
+        "en": "Hi! What's the weather like today where you are?",
+        "you": "Ciao! Oggi fa caldo.",
+        "keys": [
+          "fa",
+          "piove",
+          "sole",
+          "caldo",
+          "freddo",
+          "bello"
+        ],
+        "hint": "Oggi fa bello.",
+        "note": "Or “Piove” if it's raining, or “C'è il sole” if it's sunny.",
+        "completes": "weather"
+      },
+      {
+        "waiter": "Ah, capisco! Qui piove. Senti, quand'è il tuo compleanno?",
+        "en": "Ah, I see! Here it's raining. Listen, when is your birthday?",
+        "you": "È il dodici marzo. E tu?",
+        "keys": [
+          "gennaio",
+          "febbraio",
+          "marzo",
+          "aprile",
+          "maggio",
+          "giugno",
+          "luglio",
+          "agosto",
+          "settembre",
+          "ottobre",
+          "novembre",
+          "dicembre"
+        ],
+        "hint": "È il … (dodici marzo).",
+        "note": "For the first day of a month, say “il primo”: “È il primo maggio”.",
+        "completes": "birthday"
+      },
+      {
+        "waiter": "Il mio è oggi!",
+        "en": "Mine is today!",
+        "you": "Buon compleanno!",
+        "keys": [
+          "buon",
+          "compleanno",
+          "auguri"
+        ],
+        "hint": "Buon compleanno!",
+        "note": "",
+        "completes": "wish"
+      },
+      {
+        "waiter": "Grazie! E il fine settimana, che tempo ha fatto da te?",
+        "en": "Thank you! And on the weekend, what was the weather like where you are?",
+        "you": "Ha fatto bello. È stato bellissimo.",
+        "keys": [
+          "fatto",
+          "piovuto",
+          "stato",
+          "bello",
+          "caldo",
+          "freddo"
+        ],
+        "hint": "Ha fatto bello.",
+        "note": "Or “Ha piovuto” if it rained.",
+        "completes": "weekend"
+      }
+    ],
+    "closing": {
+      "waiter": "Ah, capisco! Qui ha piovuto. A presto!",
+      "en": "Ah, I see! Here it rained. See you soon!"
+    },
+    "words": [
+      "tempo",
+      "compleanno",
+      "ha piovuto"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about the weather, the seasons and months, dates and birthdays, and the weather in the past.",
+    "notes": [
+      {
+        "title": "Fa caldo, piove, c'è il sole",
+        "text": "Italian has no word for “it” in weather phrases. For most weather, use fa and a describing word: fa caldo (it's hot), fa freddo (it's cold), fa bello (the weather is nice). Rain is one word: piove means “it's raining” or “it rains”. For sun, say c'è il sole, which means “there is the sun”. To ask about the weather, say “Che tempo fa?”",
+        "examples": [
+          {
+            "es": "Che tempo fa?",
+            "en": "What's the weather like?"
+          },
+          {
+            "es": "Fa freddo",
+            "en": "It's cold"
+          },
+          {
+            "es": "Piove",
+            "en": "It's raining"
+          },
+          {
+            "es": "C'è il sole",
+            "en": "It's sunny"
+          }
+        ]
+      },
+      {
+        "title": "Dates: il dodici marzo",
+        "text": "For a date, say il, then the number, then the month: il dodici marzo (March twelfth). Use normal numbers, not “twelfth”. The only exception is the first day of the month: il primo (the first). Months and seasons start with a small letter. Use a with months (a marzo); before a vowel, a becomes ad (ad aprile, ad agosto, ad ottobre) and in with seasons (in estate). Quand'è is short for quando è (when is). The months are: gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre.",
+        "examples": [
+          {
+            "es": "È il dodici marzo",
+            "en": "It's March twelfth"
+          },
+          {
+            "es": "Oggi è il primo maggio",
+            "en": "Today is May first"
+          },
+          {
+            "es": "Quand'è il tuo compleanno?",
+            "en": "When is your birthday?"
+          },
+          {
+            "es": "In inverno",
+            "en": "In winter"
+          }
+        ]
+      },
+      {
+        "title": "Ha fatto bello",
+        "text": "To talk about past weather, fa becomes ha fatto: fa bello (the weather is nice), ha fatto bello (the weather was nice). Piove becomes ha piovuto (it rained). To say a day or a trip “was” lovely, use è stato: è stato bellissimo. Bellissimo means “very nice” or “lovely”: -issimo makes a word stronger.",
+        "examples": [
+          {
+            "es": "Ha fatto bello",
+            "en": "The weather was nice"
+          },
+          {
+            "es": "Ieri ha fatto freddo",
+            "en": "Yesterday it was cold"
+          },
+          {
+            "es": "Ha piovuto",
+            "en": "It rained"
+          },
+          {
+            "es": "È stato bellissimo",
+            "en": "It was lovely"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Che",
+        "tip": "Ch before e or i is a hard k sound, so “che” sounds like “kay”: kay TEM-po FA."
+      },
+      {
+        "word": "Marzo",
+        "tip": "The z sounds like “ts”: MAR-tso. And in “dodici”, ci sounds like “chee”: DOH-dee-chee."
+      },
+      {
+        "word": "Bellissimo",
+        "tip": "Hold double letters a little longer than single ones: bel-LEES-see-mo."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Happy birthday!",
+        "spain": "Buon compleanno! / Tanti auguri!",
+        "latam": "Buon compleanno! / Tanti auguri!",
+        "note": "Same everywhere. “Tanti auguri!” (best wishes) is also very common, and it's the Italian birthday song."
+      },
+      {
+        "en": "National Day",
+        "spain": "Il due giugno (Festa della Repubblica)",
+        "latam": "Il primo agosto (Festa nazionale svizzera)",
+        "note": "Italy's national holiday is June second; Switzerland's, Ticino included, is August first."
+      },
+      {
+        "en": "A written date",
+        "spain": "12/03/2025",
+        "latam": "12.03.2025",
+        "note": "Both put the day first, then the month. In Switzerland people usually write dots instead of slashes."
+      }
+    ]
+  }
+}

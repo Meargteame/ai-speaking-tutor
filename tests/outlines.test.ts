@@ -82,5 +82,5 @@ test("the drafter is told a unit's grammar and anchor phrases", () => {
 });
 
 test("the drafter stops at a unit with no lesson detail", () => {
-  assert.throws(() => outlineTopic("de", 1), /no lessons/);
+  assert.throws(() => outlineTopic("pt-br", 1), /no lessons/);
 });

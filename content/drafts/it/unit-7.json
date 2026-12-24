@@ -1,0 +1,520 @@
+{
+  "id": 7,
+  "topic": "My family (level A1)\nGrammar for this unit: possessives with and without the article.\nThe learner should be able to say: I can talk about my family; I can say ages; I can introduce friends.\nCheckpoint role-play (meet someone, played by momo): Telling a new friend about your family.\nThe guide covers: Mia madre, but la mia casa; Avere for age.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Your family: Mio padre (My father); Mia madre (My mother); Ho due sorelle (I have two sisters)\n2. How old?: Quanti anni hai? (How old are you?); Ho venticinque anni (I'm twenty-five); Lui ha dieci anni (He is ten)\n3. Partners and children: Mio marito (My husband); Mia moglie (My wife); Non ho figli (I don't have children)\n4. Friends: Questo è il mio amico Luca (This is my friend Luca); Ti presento Anna (This is Anna); Abita a Milano (She lives in Milan)\n5. Review: Ho un fratello (I have a brother); Ho venticinque anni (I'm twenty-five); Ti presento Anna (This is Anna)",
+  "unit": {
+    "title": "My family",
+    "goal": "Talk about your family, say ages, introduce friends",
+    "example": "Ho due sorelle. Ho venticinque anni. Ti presento Anna.",
+    "canDo": "I can talk about my family, say ages and introduce friends",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Your family",
+      "phrases": [
+        {
+          "es": "Mio padre",
+          "en": "My father"
+        },
+        {
+          "es": "Mia madre",
+          "en": "My mother"
+        },
+        {
+          "es": "Ho due sorelle",
+          "en": "I have two sisters"
+        },
+        {
+          "es": "Ho un fratello",
+          "en": "I have a brother"
+        },
+        {
+          "es": "La mia famiglia",
+          "en": "My family"
+        },
+        {
+          "es": "Mia sorella si chiama Giulia",
+          "en": "My sister is called Giulia"
+        }
+      ],
+      "speak": {
+        "es": "Ho due sorelle",
+        "en": "I have two sisters"
+      },
+      "tip": "The h in “Ho” is silent: just say “oh”. In “sorelle”, hold the double l a moment longer: so-REL-leh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hai fratelli o sorelle?",
+        "en": "Do you have brothers or sisters?",
+        "accept": [
+          "ho un fratello",
+          "ho una sorella",
+          "ho _ fratelli",
+          "ho _ sorelle",
+          "un fratello",
+          "una sorella",
+          "_ fratelli",
+          "_ sorelle",
+          "fratello",
+          "fratelli",
+          "sorella",
+          "sorelle",
+          "non ho fratelli",
+          "no"
+        ],
+        "hint": "Ho … sorelle.",
+        "tip": "Say how many: “Ho un fratello” or “Ho due sorelle”.",
+        "reply": "Ah! Io ho un fratello.",
+        "replyEn": "Oh! I have a brother."
+      }
+    },
+    {
+      "title": "How old?",
+      "phrases": [
+        {
+          "es": "Quanti anni hai?",
+          "en": "How old are you?"
+        },
+        {
+          "es": "Quanti anni ha?",
+          "en": "How old are you? (polite)"
+        },
+        {
+          "es": "Ho venticinque anni",
+          "en": "I'm twenty-five"
+        },
+        {
+          "es": "Lui ha dieci anni",
+          "en": "He is ten"
+        },
+        {
+          "es": "Mia sorella ha trent'anni",
+          "en": "My sister is thirty"
+        },
+        {
+          "es": "Mio fratello ha diciotto anni",
+          "en": "My brother is eighteen"
+        }
+      ],
+      "speak": {
+        "es": "Ho venticinque anni",
+        "en": "I'm twenty-five"
+      },
+      "tip": "In “venticinque”, ci sounds like “chee” and qu like “kw”: ven-tee-CHEEN-kweh. Hold the double n in “anni”: AN-nee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Quanti anni hai?",
+        "en": "How old are you?",
+        "accept": [
+          "ho _ anni",
+          "ho _ _ anni",
+          "_ anni",
+          "anni",
+          "ho _"
+        ],
+        "hint": "Ho … anni.",
+        "tip": "Say your age with “Ho … anni”: “Ho venticinque anni”.",
+        "reply": "Ah! Io ho trent'anni.",
+        "replyEn": "Oh! I'm thirty."
+      }
+    },
+    {
+      "title": "Partners and children",
+      "phrases": [
+        {
+          "es": "Mio marito",
+          "en": "My husband"
+        },
+        {
+          "es": "Mia moglie",
+          "en": "My wife"
+        },
+        {
+          "es": "Sono sposato",
+          "en": "I'm married (a woman says: Sono sposata)"
+        },
+        {
+          "es": "Hai figli?",
+          "en": "Do you have children?"
+        },
+        {
+          "es": "Ho due figli",
+          "en": "I have two children"
+        },
+        {
+          "es": "Non ho figli",
+          "en": "I don't have children"
+        }
+      ],
+      "speak": {
+        "es": "Non ho figli",
+        "en": "I don't have children"
+      },
+      "tip": "“gli” sounds like the “lli” in “million”: FEE-lyee. The h in “ho” is silent: non OH FEE-lyee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hai figli?",
+        "en": "Do you have children?",
+        "accept": [
+          "non ho figli",
+          "no non ho figli",
+          "ho _ figli",
+          "ho _ figlie",
+          "ho un figlio",
+          "ho una figlia",
+          "_ figli",
+          "_ figlie",
+          "un figlio",
+          "una figlia",
+          "figli",
+          "no"
+        ],
+        "hint": "Ho … figli.",
+        "tip": "Say “Ho due figli”, or “Non ho figli” if you don't have children.",
+        "reply": "Ah! Io ho una figlia.",
+        "replyEn": "Oh! I have a daughter."
+      }
+    },
+    {
+      "title": "Friends",
+      "phrases": [
+        {
+          "es": "Questo è il mio amico Luca",
+          "en": "This is my friend Luca"
+        },
+        {
+          "es": "Questa è la mia amica Sara",
+          "en": "This is my friend Sara"
+        },
+        {
+          "es": "Ti presento Anna",
+          "en": "This is Anna"
+        },
+        {
+          "es": "Ti presento mio fratello",
+          "en": "This is my brother"
+        },
+        {
+          "es": "Abita a Milano",
+          "en": "She lives in Milan"
+        },
+        {
+          "es": "È di Napoli",
+          "en": "He is from Naples"
+        }
+      ],
+      "speak": {
+        "es": "Questo è il mio amico Luca",
+        "en": "This is my friend Luca"
+      },
+      "tip": "“Questo” starts with a kw sound: KWEH-stoh. Say “mio” in two short beats: MEE-oh. All together: KWEH-stoh EH eel MEE-oh a-MEE-koh LOO-ka. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Dove abita il tuo amico o la tua amica?",
+        "en": "Where does your friend live?",
+        "accept": [
+          "abita a _",
+          "abita a _ _",
+          "vive a _",
+          "e di _",
+          "a _",
+          "il mio amico abita a _",
+          "la mia amica abita a _"
+        ],
+        "hint": "Abita a ….",
+        "tip": "Say where your friend lives: “Abita a Milano”.",
+        "reply": "Che bello!",
+        "replyEn": "How nice!"
+      }
+    },
+    {
+      "title": "Family review",
+      "phrases": [
+        {
+          "es": "Ho un fratello",
+          "en": "I have a brother"
+        },
+        {
+          "es": "Mia madre",
+          "en": "My mother"
+        },
+        {
+          "es": "Ho venticinque anni",
+          "en": "I'm twenty-five"
+        },
+        {
+          "es": "Non ho figli",
+          "en": "I don't have children"
+        },
+        {
+          "es": "Ti presento Anna",
+          "en": "This is Anna"
+        },
+        {
+          "es": "Abita a Milano",
+          "en": "She lives in Milan"
+        }
+      ],
+      "speak": {
+        "es": "Ho un fratello e due sorelle",
+        "en": "I have a brother and two sisters"
+      },
+      "tip": "Tap the r in “fratello” and “sorelle” once with your tongue, and hold each double l: fra-TEL-loh, so-REL-leh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Parlami della tua famiglia!",
+        "en": "Tell me about your family!",
+        "accept": [
+          "ho un fratello",
+          "ho una sorella",
+          "ho _ fratelli",
+          "ho _ sorelle",
+          "ho _ figli",
+          "ho un figlio",
+          "ho una figlia",
+          "non ho figli",
+          "mio padre",
+          "mia madre",
+          "mio marito",
+          "mia moglie",
+          "mio fratello",
+          "mia sorella",
+          "sono sposato",
+          "sono sposata",
+          "fratello",
+          "fratelli",
+          "sorella",
+          "sorelle"
+        ],
+        "hint": "Ho … sorelle.",
+        "tip": "Say who is in your family: “Ho un fratello”, “Mia madre…”, “Non ho figli”.",
+        "reply": "Che bella famiglia!",
+        "replyEn": "What a lovely family!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Quanti anni hai?",
+      "Quanti anni ha?"
+    ],
+    [
+      "Questo è il mio amico Luca",
+      "Questa è la mia amica Sara"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Sono sposato",
+      "words": [
+        "sposata"
+      ]
+    },
+    {
+      "phrase": "Abita a Milano",
+      "words": [
+        "Vive"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "My family",
+    "who": "a new friend",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "You are at a party in Rome. Momo is a new friend and wants to know about you. Talk about your family, say your age, say if you have children, and introduce your friend Anna.",
+    "headline": "You can talk about your family and introduce friends",
+    "tasks": [
+      {
+        "id": "family",
+        "label": "Talk about your family",
+        "doneWhen": "You said who is in your family"
+      },
+      {
+        "id": "age",
+        "label": "Say your age",
+        "doneWhen": "You said how old you are"
+      },
+      {
+        "id": "children",
+        "label": "Say if you have children",
+        "doneWhen": "You said if you have children"
+      },
+      {
+        "id": "friend",
+        "label": "Introduce a friend",
+        "doneWhen": "You introduced Anna"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Ciao! Hai fratelli o sorelle?",
+        "en": "Hi! Do you have brothers or sisters?",
+        "you": "Sì, ho un fratello e due sorelle.",
+        "keys": [
+          "fratello",
+          "fratelli",
+          "sorella",
+          "sorelle",
+          "padre",
+          "madre",
+          "famiglia",
+          "no"
+        ],
+        "hint": "Ho … sorelle.",
+        "note": "Or “Non ho fratelli” if you don't have any.",
+        "completes": "family"
+      },
+      {
+        "waiter": "Che bello! E quanti anni hai?",
+        "en": "How nice! And how old are you?",
+        "you": "Ho venticinque anni.",
+        "keys": [
+          "anni",
+          "ho"
+        ],
+        "hint": "Ho … anni.",
+        "note": "Say your own age.",
+        "completes": "age"
+      },
+      {
+        "waiter": "Io ho trent'anni. Hai figli?",
+        "en": "I'm thirty. Do you have children?",
+        "you": "No, non ho figli.",
+        "keys": [
+          "figli",
+          "figlio",
+          "figlia",
+          "figlie",
+          "no"
+        ],
+        "hint": "Non ho figli.",
+        "note": "Or “Ho due figli” if you have children.",
+        "completes": "children"
+      },
+      {
+        "waiter": "Oh, chi è la ragazza?",
+        "en": "Oh, who is the girl?",
+        "you": "Questa è la mia amica Anna.",
+        "keys": [
+          "presento",
+          "questa",
+          "questo",
+          "amica",
+          "amico",
+          "anna"
+        ],
+        "hint": "Ti presento Anna.",
+        "note": "Or simply “Ti presento Anna”.",
+        "completes": "friend"
+      }
+    ],
+    "closing": {
+      "waiter": "Ciao Anna, piacere!",
+      "en": "Hi Anna, nice to meet you!"
+    },
+    "words": [
+      "fratello",
+      "sorelle",
+      "anni",
+      "figli",
+      "amica"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your family, saying ages and introducing friends.",
+    "notes": [
+      {
+        "title": "Mia madre, but la mia casa",
+        "text": "“My” is mio before a masculine word and mia before a feminine word. Most of the time, Italian also puts the word for “the” in front: la mia casa (my house), il mio amico (my friend), la mia amica (my friend, a woman). One family member is different: say mio padre, mia madre, mio fratello or mia sorella, with no “the”. This works for one family member only (padre, madre, fratello, sorella, marito, moglie…). For more than one person, use “the” again: i miei fratelli (my brothers). Famiglia is not a person, so it keeps “the”: la mia famiglia (my family). The same goes for “your” to a friend: tuo padre, tua madre, but il tuo amico.",
+        "examples": [
+          {
+            "es": "Mia madre",
+            "en": "My mother"
+          },
+          {
+            "es": "Mio marito",
+            "en": "My husband"
+          },
+          {
+            "es": "La mia famiglia",
+            "en": "My family"
+          },
+          {
+            "es": "Questo è il mio amico Luca",
+            "en": "This is my friend Luca"
+          }
+        ]
+      },
+      {
+        "title": "Avere for age",
+        "text": "In Italian you don’t “be” an age, you “have” it. “Ho venticinque anni” means “I have twenty-five years”. Use ho (I have), hai (you have, to a friend) and ha (he or she has, or polite “you have”). Always say anni (years) at the end. Before anni, the tens usually lose their last vowel: vent'anni (twenty), trent'anni (thirty), not “trenta anni”. Other numbers stay the same: dieci anni, venticinque anni. To ask, say “Quanti anni hai?” to a friend and “Quanti anni ha?” to someone you call Lei.",
+        "examples": [
+          {
+            "es": "Ho venticinque anni",
+            "en": "I'm twenty-five"
+          },
+          {
+            "es": "Lui ha dieci anni",
+            "en": "He is ten"
+          },
+          {
+            "es": "Mia sorella ha trent'anni",
+            "en": "My sister is thirty"
+          },
+          {
+            "es": "Quanti anni ha?",
+            "en": "How old are you? (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Introducing people",
+        "text": "To introduce a friend, say “Ti presento…” (literally “I introduce to you…”). It is the tu form, for friends. You can also say “Questo è…” for a man and “Questa è…” for a woman. The other person usually answers “Piacere!”",
+        "examples": [
+          {
+            "es": "Ti presento Anna",
+            "en": "This is Anna"
+          },
+          {
+            "es": "Questa è la mia amica Sara",
+            "en": "This is my friend Sara"
+          },
+          {
+            "es": "Ti presento mio fratello",
+            "en": "This is my brother"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Famiglia",
+        "tip": "gli sounds like the “lli” in “million”. The g is silent: fa-MEE-lya. Figli is FEE-lyee."
+      },
+      {
+        "word": "Venticinque",
+        "tip": "ci sounds like “chee” and qu like “kw”: ven-tee-CHEEN-kweh."
+      },
+      {
+        "word": "Sorelle",
+        "tip": "Tap the r once and hold the double l a little longer: so-REL-leh. Same in fratello: fra-TEL-loh. The h in ho is silent: just “oh”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "My mother",
+        "spain": "Mia madre",
+        "latam": "Mia madre",
+        "note": "Same in both. In everyday talk many people say mamma and papà. These pet words often keep “the”: la mia mamma, il mio papà."
+      },
+      {
+        "en": "My husband / my wife",
+        "spain": "Mio marito / mia moglie",
+        "latam": "Mio marito / mia moglie",
+        "note": "Family words are the same in Italy and in Ticino."
+      },
+      {
+        "en": "Cell phone (to swap numbers with a new friend)",
+        "spain": "Il cellulare",
+        "latam": "Il natel",
+        "note": "Natel is a Swiss word. In Italy people say il cellulare or il telefonino."
+      }
+    ]
+  }
+}

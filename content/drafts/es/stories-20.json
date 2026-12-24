@@ -103,121 +103,116 @@
       ]
     },
     {
-      "title": "A trip that went wrong",
-      "intro": "Sofía asks Pablo about his vacation in Seville.",
-      "hero": "Pablo",
+      "title": "A week at the beach",
+      "intro": "Carlos asks Ana about her beach vacation in Mexico.",
+      "hero": "Ana",
       "level": 2,
       "lines": [
         {
-          "who": "Sofía",
-          "es": "Hola, Pablo. ¿Qué tal las vacaciones?",
-          "en": "Hi, Pablo. How was your vacation?"
+          "who": "Carlos",
+          "es": "Hola, Ana. ¿Qué tal las vacaciones?",
+          "en": "Hi, Ana. How was your vacation?"
         },
         {
-          "who": "Pablo",
-          "es": "Más o menos.",
-          "en": "So-so."
+          "who": "Ana",
+          "es": "Muy bien. Estuve en México.",
+          "en": "Very good. I was in Mexico."
         },
         {
-          "who": "Sofía",
-          "es": "¿Qué te ha pasado?",
-          "en": "What happened to you?"
+          "who": "Carlos",
+          "es": "¿Con quién fuiste?",
+          "en": "Who did you go with?"
         },
         {
-          "who": "Pablo",
-          "es": "El vuelo llegó tarde.",
-          "en": "The flight arrived late."
+          "who": "Ana",
+          "es": "Fui con mi amiga Marta.",
+          "en": "I went with my friend Marta."
         },
         {
-          "who": "Pablo",
-          "es": "Tuve que esperar tres horas.",
-          "en": "I had to wait three hours."
+          "who": "Carlos",
+          "es": "¿Qué hiciste allí?",
+          "en": "What did you do there?"
         },
         {
-          "who": "Sofía",
-          "es": "¡Qué pena! ¿Adónde fuiste?",
-          "en": "What a shame! Where did you go?"
+          "who": "Ana",
+          "es": "Fui a la playa todos los días. Nadé en el mar y descansamos mucho.",
+          "en": "I went to the beach every day. I swam in the sea and we rested a lot."
         },
         {
-          "who": "Pablo",
-          "es": "Fui a Sevilla con mi hermano.",
-          "en": "I went to Seville with my brother."
-        },
-        {
-          "who": "Sofía",
+          "who": "Carlos",
           "es": "¿Qué tiempo hizo?",
           "en": "What was the weather like?"
         },
         {
-          "who": "Pablo",
-          "es": "El primer día llovió mucho.",
-          "en": "On the first day it rained a lot."
+          "who": "Ana",
+          "es": "Hizo mucho calor y no llovió.",
+          "en": "It was very hot and it didn't rain."
         },
         {
-          "who": "Pablo",
-          "es": "Y después perdí el pasaporte.",
-          "en": "And then I lost my passport."
+          "who": "Carlos",
+          "es": "¿Te gustó México?",
+          "en": "Did you like Mexico?"
         },
         {
-          "who": "Sofía",
-          "es": "¡No! ¿Y el pasaporte?",
-          "en": "No! And the passport?"
+          "who": "Ana",
+          "es": "Me gustó mucho. Comí pescado todos los días.",
+          "en": "I liked it a lot. I ate fish every day."
         },
         {
-          "who": "Pablo",
-          "es": "Al final todo salió bien.",
-          "en": "In the end everything turned out fine."
+          "who": "Carlos",
+          "es": "¡Qué bien! ¿Hiciste fotos?",
+          "en": "How nice! Did you take photos?"
         },
         {
-          "who": "Sofía",
-          "es": "¿Te gustó Sevilla?",
-          "en": "Did you like Seville?"
+          "who": "Ana",
+          "es": "Sí, hice muchas fotos del mar.",
+          "en": "Yes, I took lots of photos of the sea."
         },
         {
-          "who": "Pablo",
-          "es": "Sí, conocí a gente muy simpática.",
-          "en": "Yes, I met very nice people."
+          "who": "Carlos",
+          "es": "Quiero ir a México el año que viene.",
+          "en": "I want to go to Mexico next year."
         },
         {
-          "who": "Pablo",
-          "es": "Lo pasé muy bien.",
-          "en": "I had a great time."
+          "who": "Ana",
+          "es": "¡Qué buena idea! Vamos con Marta.",
+          "en": "What a great idea! Let's go with Marta."
         }
       ],
       "questions": [
         {
-          "q": "What happened with the flight?",
+          "q": "Where did Ana go on vacation?",
           "options": [
-            "It was cancelled",
-            "It was very cheap",
-            "It arrived late"
-          ],
-          "answer": 2
-        },
-        {
-          "q": "How long did Pablo have to wait?",
-          "options": [
-            "Three hours",
-            "One hour",
-            "Two days"
-          ],
-          "answer": 0
-        },
-        {
-          "q": "What was the weather like on the first day?",
-          "options": [
-            "It was very hot",
-            "It rained a lot",
-            "It snowed"
+            "To Italy",
+            "To Mexico",
+            "To Peru"
           ],
           "answer": 1
         },
         {
-          "q": "What did Pablo lose?",
+          "q": "What did Ana do every day?",
           "options": [
-            "His keys",
-            "His phone",
-            "His passport"
+            "She went to the beach",
+            "She visited museums",
+            "She worked"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What was the weather like?",
+          "options": [
+            "Cold and rainy",
+            "Very hot, no rain",
+            "Windy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Ana eat every day?",
+          "options": [
+            "Chicken",
+            "Soup",
+            "Fish"
           ],
           "answer": 2
         }
@@ -437,6 +432,18 @@
     {
       "word": "estuve",
       "meaning": "I was (from estar)"
+    },
+    {
+      "word": "todos",
+      "meaning": "all, every (todos los días: every day)"
+    },
+    {
+      "word": "nadé",
+      "meaning": "I swam (from nadar)"
+    },
+    {
+      "word": "descansamos",
+      "meaning": "we rested (from descansar)"
     }
   ]
 }

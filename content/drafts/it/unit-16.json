@@ -1,0 +1,540 @@
+{
+  "id": 16,
+  "topic": "Health (level A2)\nGrammar for this unit: mi fa male; ho mal di; Lei commands as chunks.\nThe learner should be able to say: I can say what hurts; I can get help at a doctor's or pharmacy.\nCheckpoint role-play (pass it on, played by pip): Explaining what is wrong to a pharmacist.\nThe guide covers: Mi fa male or ho mal di; Da: since and for.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Where it hurts: Ho mal di testa (I have a headache); Mi fa male la pancia (My stomach hurts); Mi fa male qui (It hurts here)\n2. How you feel: Sono malato (I'm sick); Ho la febbre (I have a fever); Non mi sento bene (I don't feel well)\n3. At the doctor's: Vorrei un appuntamento (I'd like an appointment); Da quando? (Since when?); Da ieri (Since yesterday)\n4. At the pharmacy: Ha qualcosa per la tosse? (Do you have something for a cough?); Tre volte al giorno (Three times a day); Prenda questo (Take this)\n5. Review: Ho mal di testa (I have a headache); Ho la febbre (I have a fever); Da ieri (Since yesterday)",
+  "unit": {
+    "title": "Health",
+    "goal": "Say what hurts, explain how you feel, and get help at a doctor's or pharmacy",
+    "example": "Ho mal di testa. Ha qualcosa per la tosse?",
+    "canDo": "I can say what hurts and get help at a doctor's or pharmacy",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Where it hurts",
+      "phrases": [
+        {
+          "es": "Ho mal di testa",
+          "en": "I have a headache"
+        },
+        {
+          "es": "Mi fa male la pancia",
+          "en": "My stomach hurts"
+        },
+        {
+          "es": "Mi fa male qui",
+          "en": "It hurts here"
+        },
+        {
+          "es": "Ho mal di gola",
+          "en": "I have a sore throat"
+        },
+        {
+          "es": "Ho mal di denti",
+          "en": "I have a toothache"
+        },
+        {
+          "es": "Mi fa male la schiena",
+          "en": "My back hurts"
+        }
+      ],
+      "speak": {
+        "es": "Mi fa male la pancia",
+        "en": "My stomach hurts"
+      },
+      "tip": "“Male” has two syllables, MA-leh, not like the English word “male”. In “pancia”, “ci” sounds like the ch in “church” and the i is silent: PAN-cha. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Che cosa ti fa male?",
+        "en": "What hurts?",
+        "accept": [
+          "ho mal di _",
+          "mal di _",
+          "mi fa male la _",
+          "mi fa male il _",
+          "mi fa male _",
+          "mi fa male qui",
+          "fa male la _",
+          "fa male il _",
+          "la _",
+          "il _",
+          "qui",
+          "testa",
+          "pancia",
+          "gola",
+          "denti",
+          "schiena",
+          "mi fanno male i _",
+          "mi fanno male le _",
+          "mi fanno male _"
+        ],
+        "hint": "Ho mal di …",
+        "tip": "Say what hurts: “Ho mal di testa” or “Mi fa male la pancia”.",
+        "reply": "Oh, mi dispiace!",
+        "replyEn": "Oh, I'm sorry!"
+      }
+    },
+    {
+      "title": "How you feel",
+      "phrases": [
+        {
+          "es": "Sono malato",
+          "en": "I'm sick (a woman says: Sono malata)"
+        },
+        {
+          "es": "Ho la febbre",
+          "en": "I have a fever"
+        },
+        {
+          "es": "Non mi sento bene",
+          "en": "I don't feel well"
+        },
+        {
+          "es": "Ho il raffreddore",
+          "en": "I have a cold"
+        },
+        {
+          "es": "Ho la tosse",
+          "en": "I have a cough"
+        },
+        {
+          "es": "Mi gira la testa",
+          "en": "I feel dizzy"
+        }
+      ],
+      "speak": {
+        "es": "Non mi sento bene",
+        "en": "I don't feel well"
+      },
+      "tip": "Say it as one smooth line: non-mi-SEN-to-BEH-neh. The final e is always a clear “eh”, never silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Come stai oggi? Non stai bene?",
+        "en": "How are you today? Aren't you well?",
+        "accept": [
+          "non mi sento bene",
+          "non sto bene",
+          "sono malato",
+          "sono malata",
+          "malato",
+          "malata",
+          "ho la febbre",
+          "la febbre",
+          "febbre",
+          "ho il raffreddore",
+          "raffreddore",
+          "ho la tosse",
+          "tosse",
+          "mi gira la testa",
+          "ho mal di _",
+          "mi fa male la _",
+          "mi fa male il _",
+          "sono stanco",
+          "sono stanca",
+          "cosi cosi",
+          "sto male",
+          "mi sento male",
+          "mi fa male _",
+          "mi fanno male _"
+        ],
+        "hint": "Non mi sento bene. Ho la febbre.",
+        "tip": "Say how you feel: “Non mi sento bene”, “Ho la febbre” or “Sono malato / malata”.",
+        "reply": "Mi dispiace! Vai a casa e riposati.",
+        "replyEn": "I'm sorry! Go home and rest."
+      }
+    },
+    {
+      "title": "At the doctor's",
+      "phrases": [
+        {
+          "es": "Vorrei un appuntamento",
+          "en": "I would like an appointment"
+        },
+        {
+          "es": "Ho bisogno di un medico",
+          "en": "I need a doctor"
+        },
+        {
+          "es": "Si sieda, prego",
+          "en": "Sit down, please"
+        },
+        {
+          "es": "Da quando?",
+          "en": "Since when?"
+        },
+        {
+          "es": "Da ieri",
+          "en": "Since yesterday"
+        },
+        {
+          "es": "Da tre giorni",
+          "en": "For three days"
+        }
+      ],
+      "speak": {
+        "es": "Vorrei un appuntamento",
+        "en": "I would like an appointment"
+      },
+      "tip": "Hold the double p a little longer: ap-pun-ta-MEN-to, with a short pause on the pp. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hai la febbre? Da quando?",
+        "en": "You have a fever? Since when?",
+        "accept": [
+          "da _",
+          "da ieri",
+          "da oggi",
+          "da _ giorni",
+          "da un giorno",
+          "ho la febbre da _",
+          "ho la febbre da _ giorni",
+          "ieri",
+          "oggi"
+        ],
+        "hint": "Da …",
+        "tip": "Say since when: “Da ieri” or “Da tre giorni”.",
+        "reply": "Allora vai dal medico!",
+        "replyEn": "Then go to the doctor!"
+      }
+    },
+    {
+      "title": "At the pharmacy",
+      "phrases": [
+        {
+          "es": "Ha qualcosa per la tosse?",
+          "en": "Do you have something for a cough?"
+        },
+        {
+          "es": "Ha qualcosa per il mal di testa?",
+          "en": "Do you have something for a headache?"
+        },
+        {
+          "es": "Serve la ricetta?",
+          "en": "Do I need a prescription?"
+        },
+        {
+          "es": "Prenda questo",
+          "en": "Take this"
+        },
+        {
+          "es": "Tre volte al giorno",
+          "en": "Three times a day"
+        },
+        {
+          "es": "Dopo i pasti",
+          "en": "After meals"
+        }
+      ],
+      "speak": {
+        "es": "Ha qualcosa per la tosse?",
+        "en": "Do you have something for a cough?"
+      },
+      "tip": "The h in “Ha” is silent: just “a”. In “qualcosa”, qu is “kw”: kwal-KO-sa. Hold the double s in “tosse”: TOS-seh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sei in farmacia. Che cosa chiedi?",
+        "en": "You're at the pharmacy. What do you ask?",
+        "accept": [
+          "ha qualcosa per _",
+          "ha qualcosa per la _",
+          "ha qualcosa per il _",
+          "ha qualcosa per il mal di _",
+          "avete qualcosa per _",
+          "avete qualcosa per la _",
+          "avete qualcosa per il _",
+          "avete qualcosa per il mal di _",
+          "qualcosa per _",
+          "qualcosa per la _",
+          "qualcosa per il _",
+          "qualcosa per il mal di _",
+          "serve la ricetta"
+        ],
+        "hint": "Ha qualcosa per la …?",
+        "tip": "Ask for something: “Ha qualcosa per la tosse?” or “Ha qualcosa per il mal di testa?”",
+        "reply": "Sì, prenda questo. Tre volte al giorno.",
+        "replyEn": "Yes, take this. Three times a day."
+      }
+    },
+    {
+      "title": "Health review",
+      "phrases": [
+        {
+          "es": "Ho mal di testa",
+          "en": "I have a headache"
+        },
+        {
+          "es": "Mi fa male la testa",
+          "en": "My head hurts"
+        },
+        {
+          "es": "Ho la febbre",
+          "en": "I have a fever"
+        },
+        {
+          "es": "Da ieri",
+          "en": "Since yesterday"
+        },
+        {
+          "es": "Mi fa male qui",
+          "en": "It hurts here"
+        },
+        {
+          "es": "Ha qualcosa per la tosse?",
+          "en": "Do you have something for a cough?"
+        }
+      ],
+      "speak": {
+        "es": "Ho la febbre da ieri",
+        "en": "I've had a fever since yesterday"
+      },
+      "tip": "Hold the double b in “febbre” a little longer: FEB-breh. Then join the rest: da-YEH-ree. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Che cosa hai? Da quando?",
+        "en": "What's wrong? Since when?",
+        "accept": [
+          "ho mal di _ da _",
+          "ho mal di _ da _ giorni",
+          "ho la febbre da _",
+          "ho la febbre da _ giorni",
+          "ho la tosse da _",
+          "ho la tosse da _ giorni",
+          "ho il raffreddore da _",
+          "mi fa male la _ da _",
+          "mi fa male il _ da _",
+          "mi fa male qui da _",
+          "ho mal di _",
+          "ho la febbre",
+          "ho la tosse",
+          "ho il raffreddore",
+          "mi fa male la _",
+          "mi fa male il _",
+          "non mi sento bene",
+          "sono malato",
+          "sono malata",
+          "da _",
+          "da _ giorni"
+        ],
+        "hint": "Ho mal di … da ieri.",
+        "tip": "Say what is wrong and since when: “Ho la febbre da ieri”.",
+        "reply": "Mi dispiace! Vai in farmacia.",
+        "replyEn": "I'm sorry! Go to the pharmacy."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Ho mal di testa",
+      "Mi fa male la testa"
+    ],
+    [
+      "Sono malato",
+      "Non mi sento bene"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Sono malato",
+      "words": [
+        "malata"
+      ]
+    },
+    {
+      "phrase": "Prenda questo",
+      "words": [
+        "questa"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the pharmacy",
+    "who": "the pharmacist",
+    "kind": "pip",
+    "prop": "heart",
+    "scene": "You are in a pharmacy in Bologna. You don't feel well. Tell the pharmacist what is wrong and since when, ask for something to help, and ask about the medicine.",
+    "headline": "You can explain what is wrong to a pharmacist",
+    "tasks": [
+      {
+        "id": "problem",
+        "label": "Say what is wrong",
+        "doneWhen": "You said what hurts or how you feel"
+      },
+      {
+        "id": "since",
+        "label": "Say since when",
+        "doneWhen": "You said since when, with “da”"
+      },
+      {
+        "id": "ask",
+        "label": "Ask for something",
+        "doneWhen": "You asked for something for your problem"
+      },
+      {
+        "id": "medicine",
+        "label": "Ask about the medicine",
+        "doneWhen": "You asked about a prescription or the price"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Buongiorno! Come sta?",
+        "en": "Good morning! How are you?",
+        "you": "Buongiorno. Non mi sento bene. Ho mal di testa.",
+        "keys": [
+          "mal",
+          "male",
+          "febbre",
+          "tosse",
+          "raffreddore",
+          "malato",
+          "malata",
+          "sento",
+          "sto",
+          "gira",
+          "qui"
+        ],
+        "hint": "Ho mal di …",
+        "note": "Or “Mi fa male la pancia” if your stomach hurts.",
+        "completes": "problem"
+      },
+      {
+        "waiter": "Oh, mi dispiace. Da quando?",
+        "en": "Oh, I'm sorry. Since when?",
+        "you": "Da ieri.",
+        "keys": [
+          "da",
+          "ieri",
+          "oggi",
+          "giorni",
+          "giorno"
+        ],
+        "hint": "Da …",
+        "note": "Or “Da tre giorni” for three days.",
+        "completes": "since"
+      },
+      {
+        "waiter": "Ha anche la febbre?",
+        "en": "Do you have a fever too?",
+        "you": "No. Ha qualcosa per il mal di testa?",
+        "keys": [
+          "qualcosa",
+          "per"
+        ],
+        "hint": "Ha qualcosa per …?",
+        "note": "",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Sì, prenda questo. Tre volte al giorno, dopo i pasti.",
+        "en": "Yes, take this. Three times a day, after meals.",
+        "you": "Grazie. Serve la ricetta?",
+        "keys": [
+          "ricetta",
+          "quanto",
+          "quant e",
+          "costa"
+        ],
+        "hint": "Serve la ricetta?",
+        "note": "Or ask the price: “Quant'è?”",
+        "completes": "medicine"
+      }
+    ],
+    "closing": {
+      "waiter": "Sono otto euro, e non serve la ricetta. Buona guarigione!",
+      "en": "That's eight euros, and you don't need a prescription. Get well soon!"
+    },
+    "words": [
+      "mal di testa",
+      "da ieri",
+      "qualcosa",
+      "ricetta"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what hurts, how you feel and since when, and getting help at the doctor's or the pharmacy.",
+    "notes": [
+      {
+        "title": "Mi fa male or ho mal di?",
+        "text": "There are two ways to say something hurts. “Mi fa male” means “it hurts me”. Use it with the body part and its little word: “Mi fa male la pancia” (my stomach hurts). Point and say “Mi fa male qui” (it hurts here). “Ho mal di” means “I have an ache in”. Use it with no little word: “Ho mal di testa” (I have a headache). Both are fine, and often they mean the same thing: “Ho mal di testa” and “Mi fa male la testa”. For more than one thing, say “Mi fanno male i denti” (my teeth hurt). Say male with two syllables, MA-leh, and drop the final e in mal di.",
+        "examples": [
+          {
+            "es": "Mi fa male la schiena",
+            "en": "My back hurts"
+          },
+          {
+            "es": "Ho mal di gola",
+            "en": "I have a sore throat"
+          },
+          {
+            "es": "Mi fa male la testa",
+            "en": "My head hurts"
+          }
+        ]
+      },
+      {
+        "title": "Da: since and for",
+        "text": "The doctor will ask “Da quando?” (Since when?). Answer with da. Da with a moment in time means “since”: “Da ieri” (since yesterday). Da with an amount of time means “for”: “Da tre giorni” (for three days). Italian keeps the verb in the present, where English says “I have had”. So “Ho la febbre da ieri” is “I've had a fever since yesterday”.",
+        "examples": [
+          {
+            "es": "Da ieri",
+            "en": "Since yesterday"
+          },
+          {
+            "es": "Da tre giorni",
+            "en": "For three days"
+          },
+          {
+            "es": "Ho la tosse da ieri",
+            "en": "I've had a cough since yesterday"
+          }
+        ]
+      },
+      {
+        "title": "Polite instructions: Prenda questo",
+        "text": "Doctors and pharmacists speak to you with Lei, the polite “you”. Their instructions have a special form. You already know one: “Giri a destra” (turn right). For now, learn them as whole phrases: “Prenda questo” (take this), “Si sieda, prego” (sit down, please). A friend would say “Prendi questo” instead.",
+        "examples": [
+          {
+            "es": "Prenda questo",
+            "en": "Take this (polite)"
+          },
+          {
+            "es": "Si sieda, prego",
+            "en": "Sit down, please (polite)"
+          },
+          {
+            "es": "Prendi questo",
+            "en": "Take this (to a friend)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Schiena",
+        "tip": "sch is a hard k sound, never “sh”: SKYEH-na."
+      },
+      {
+        "word": "Pancia",
+        "tip": "ci before a vowel is a ch as in “church”, and the i is silent: PAN-cha."
+      },
+      {
+        "word": "Febbre",
+        "tip": "Hold the double b a little longer, and say the final e clearly: FEB-breh."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Emergency number (ambulance)",
+        "spain": "Il 112 (or 118)",
+        "latam": "Il 144",
+        "note": "In Ticino, 112 also works and connects you to help."
+      },
+      {
+        "en": "Health insurance",
+        "spain": "Il Servizio Sanitario Nazionale",
+        "latam": "La cassa malati",
+        "note": "In Italy, the public health service is for everyone. In Switzerland, everyone has their own health insurance, called “la cassa malati” in Ticino."
+      },
+      {
+        "en": "The pharmacy open at night or on Sunday",
+        "spain": "La farmacia di turno",
+        "latam": "La farmacia di turno",
+        "note": "Same word in both places. Look for the list on the door of any pharmacy."
+      }
+    ]
+  }
+}

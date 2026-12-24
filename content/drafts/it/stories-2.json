@@ -1,0 +1,431 @@
+{
+  "unit": 2,
+  "stories": [
+    {
+      "title": "A Quick Breakfast",
+      "intro": "Anna stops at a café in the morning for a coffee.",
+      "hero": "Anna",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Barista",
+          "es": "Buongiorno! Come sta?",
+          "en": "Good morning! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Bene, grazie. Un caffè, per favore.",
+          "en": "Fine, thanks. A coffee, please."
+        },
+        {
+          "who": "Barista",
+          "es": "Un caffè. E un cornetto?",
+          "en": "A coffee. And a croissant?"
+        },
+        {
+          "who": "Anna",
+          "es": "Quanto costa un cornetto?",
+          "en": "How much is a croissant?"
+        },
+        {
+          "who": "Barista",
+          "es": "È un euro.",
+          "en": "It's one euro."
+        },
+        {
+          "who": "Anna",
+          "es": "Per me, un cornetto. Grazie.",
+          "en": "A croissant for me. Thanks."
+        },
+        {
+          "who": "Barista",
+          "es": "Ecco a Lei.",
+          "en": "Here you are."
+        },
+        {
+          "who": "Anna",
+          "es": "Grazie mille. Quant'è?",
+          "en": "Thanks a lot. How much is it?"
+        },
+        {
+          "who": "Barista",
+          "es": "Sono due euro.",
+          "en": "That's two euros."
+        },
+        {
+          "who": "Anna",
+          "es": "Pago in contanti. Ecco a Lei.",
+          "en": "I'll pay cash. Here you are."
+        },
+        {
+          "who": "Barista",
+          "es": "Grazie! Lo scontrino. Arrivederci!",
+          "en": "Thank you! Your receipt. Goodbye!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna order first?",
+          "options": [
+            "A coffee",
+            "A tea",
+            "A pizza"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is a croissant?",
+          "options": [
+            "Six euros",
+            "One euro",
+            "Two euros"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much does Anna pay in total?",
+          "options": [
+            "One euro",
+            "Six euros",
+            "Two euros"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Anna pay?",
+          "options": [
+            "In cash",
+            "By card",
+            "She doesn't pay"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "An Evening at the Café",
+      "intro": "Anna meets her friend Paolo at a café in the evening.",
+      "hero": "Anna",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Paolo",
+          "es": "Ciao, Anna! Come stai?",
+          "en": "Hi, Anna! How are you?"
+        },
+        {
+          "who": "Anna",
+          "es": "Ciao, Paolo! Bene, grazie. E tu?",
+          "en": "Hi, Paolo! Fine, thanks. And you?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Molto bene, grazie.",
+          "en": "Very well, thanks."
+        },
+        {
+          "who": "Cameriera",
+          "es": "Buonasera, Paolo! Come sta?",
+          "en": "Good evening, Paolo! How are you?"
+        },
+        {
+          "who": "Paolo",
+          "es": "Bene, grazie. E Lei?",
+          "en": "Fine, thank you. And you?"
+        },
+        {
+          "who": "Cameriera",
+          "es": "Bene, grazie!",
+          "en": "Fine, thanks!"
+        },
+        {
+          "who": "Anna",
+          "es": "Buonasera! Vorrei un panino, per favore.",
+          "en": "Good evening! I would like a sandwich, please."
+        },
+        {
+          "who": "Paolo",
+          "es": "Per me, un tè.",
+          "en": "A tea for me."
+        },
+        {
+          "who": "Cameriera",
+          "es": "Un panino e un tè. Ecco!",
+          "en": "A sandwich and a tea. Here you go!"
+        },
+        {
+          "who": "Paolo",
+          "es": "Il conto, per favore.",
+          "en": "The check, please."
+        },
+        {
+          "who": "Cameriera",
+          "es": "Sono sei euro.",
+          "en": "That's six euros."
+        },
+        {
+          "who": "Paolo",
+          "es": "Posso pagare con la carta?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "who": "Anna",
+          "es": "Pago in contanti, Paolo! Ecco.",
+          "en": "I'll pay cash, Paolo! Here you go."
+        },
+        {
+          "who": "Cameriera",
+          "es": "Grazie! Lo scontrino.",
+          "en": "Thank you! Your receipt."
+        },
+        {
+          "who": "Paolo",
+          "es": "Grazie mille, Anna!",
+          "en": "Thanks a lot, Anna!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Anna order?",
+          "options": [
+            "A pizza",
+            "A sandwich",
+            "A yogurt"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Paolo order?",
+          "options": [
+            "A coffee",
+            "A cappuccino",
+            "A tea"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much is the check?",
+          "options": [
+            "Six euros",
+            "Two euros",
+            "One euro"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who pays in the end?",
+          "options": [
+            "Paolo, by card",
+            "Anna, in cash",
+            "Nobody"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Barista",
+      "gender": "m"
+    },
+    {
+      "name": "Paolo",
+      "gender": "m"
+    },
+    {
+      "name": "Cameriera",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "buongiorno",
+      "meaning": "good morning, hello"
+    },
+    {
+      "word": "come",
+      "meaning": "how"
+    },
+    {
+      "word": "sta",
+      "meaning": "are you (polite, from stare)"
+    },
+    {
+      "word": "bene",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "grazie",
+      "meaning": "thank you"
+    },
+    {
+      "word": "un",
+      "meaning": "a, one"
+    },
+    {
+      "word": "caffè",
+      "meaning": "coffee (espresso)"
+    },
+    {
+      "word": "per",
+      "meaning": "for"
+    },
+    {
+      "word": "favore",
+      "meaning": "favor (per favore = please)"
+    },
+    {
+      "word": "e",
+      "meaning": "and"
+    },
+    {
+      "word": "cornetto",
+      "meaning": "croissant"
+    },
+    {
+      "word": "quanto",
+      "meaning": "how much"
+    },
+    {
+      "word": "costa",
+      "meaning": "costs (from costare)"
+    },
+    {
+      "word": "è",
+      "meaning": "it is (from essere)"
+    },
+    {
+      "word": "euro",
+      "meaning": "euro, euros"
+    },
+    {
+      "word": "me",
+      "meaning": "me"
+    },
+    {
+      "word": "ecco",
+      "meaning": "here is, here you are, here you go"
+    },
+    {
+      "word": "a",
+      "meaning": "to"
+    },
+    {
+      "word": "lei",
+      "meaning": "you (polite)"
+    },
+    {
+      "word": "mille",
+      "meaning": "a thousand (grazie mille = thanks a lot)"
+    },
+    {
+      "word": "quant'è",
+      "meaning": "how much is it"
+    },
+    {
+      "word": "sono",
+      "meaning": "they are, it comes to (from essere)"
+    },
+    {
+      "word": "due",
+      "meaning": "two"
+    },
+    {
+      "word": "pago",
+      "meaning": "I pay (from pagare)"
+    },
+    {
+      "word": "in",
+      "meaning": "in"
+    },
+    {
+      "word": "contanti",
+      "meaning": "cash"
+    },
+    {
+      "word": "lo",
+      "meaning": "the"
+    },
+    {
+      "word": "scontrino",
+      "meaning": "receipt"
+    },
+    {
+      "word": "arrivederci",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "anna",
+      "meaning": "Anna (a name)"
+    },
+    {
+      "word": "ciao",
+      "meaning": "hi, bye"
+    },
+    {
+      "word": "paolo",
+      "meaning": "Paolo (a name)"
+    },
+    {
+      "word": "stai",
+      "meaning": "are you (informal, from stare)"
+    },
+    {
+      "word": "tu",
+      "meaning": "you (informal)"
+    },
+    {
+      "word": "molto",
+      "meaning": "very"
+    },
+    {
+      "word": "buonasera",
+      "meaning": "good evening"
+    },
+    {
+      "word": "vorrei",
+      "meaning": "I would like (from volere)"
+    },
+    {
+      "word": "panino",
+      "meaning": "sandwich"
+    },
+    {
+      "word": "tè",
+      "meaning": "tea"
+    },
+    {
+      "word": "il",
+      "meaning": "the"
+    },
+    {
+      "word": "conto",
+      "meaning": "check, bill"
+    },
+    {
+      "word": "sei",
+      "meaning": "six"
+    },
+    {
+      "word": "posso",
+      "meaning": "can I (from potere)"
+    },
+    {
+      "word": "pagare",
+      "meaning": "to pay"
+    },
+    {
+      "word": "con",
+      "meaning": "with, by"
+    },
+    {
+      "word": "la",
+      "meaning": "the"
+    },
+    {
+      "word": "carta",
+      "meaning": "card"
+    }
+  ]
+}

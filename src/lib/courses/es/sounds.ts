@@ -30,7 +30,7 @@ export const drills: Drill[] = [
     steps: ["At the start of a phrase, close your lips fully: a normal b.", "Between vowels, let the lips almost touch and let air slip through.", "Keep your teeth away from your lip every time."],
     mistake: "Biting the lower lip for v, so “vaca” sounds like “vah-ca” with an English v.",
     items: [[{ es: "vaca", en: "cow" }], [{ es: "vino", en: "wine" }], [{ es: "uva", en: "grape" }], [{ es: "barco", en: "boat" }], [{ es: "lavar", en: "to wash" }], [{ es: "abuelo", en: "grandfather" }]],
-    sentences: [{ es: "La vaca bebe agua.", en: "The cow drinks water." }, { es: "Vivo en un barrio bonito.", en: "I live in a nice neighbourhood." }, { es: "Voy a Valencia en autobús.", en: "I’m going to Valencia by bus." }],
+    sentences: [{ es: "La vaca bebe agua.", en: "The cow drinks water." }, { es: "Vivo en un barrio bonito.", en: "I live in a nice neighborhood." }, { es: "Voy a Valencia en autobús.", en: "I’m going to Valencia by bus." }],
   },
   {
     id: "h", title: "Silent H", short: "Written, never said", level: "Essential", check: "word",

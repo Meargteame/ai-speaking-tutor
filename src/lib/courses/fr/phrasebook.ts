@@ -13,7 +13,7 @@ export const phrasebook: Category[] = [
     { es: "Qu'est-ce que vous me conseillez?", en: "What do you recommend?" }, { es: "L'addition, s'il vous plaît", en: "The bill, please" }, { es: "C'était délicieux", en: "It was delicious" },
   ] },
   { id: "around", title: "Getting around", phrases: [
-    { es: "Où est la gare?", en: "Where is the station?" }, { es: "Pour aller au centre-ville?", en: "How do I get to the town centre?" }, { es: "C'est loin?", en: "Is it far?" },
+    { es: "Où est la gare?", en: "Where is the station?" }, { es: "Pour aller au centre-ville?", en: "How do I get to the town center?" }, { es: "C'est loin?", en: "Is it far?" },
     { es: "Un aller-retour", en: "A return (round-trip) ticket" }, { es: "Le train part à quelle heure?", en: "What time does the train leave?" }, { es: "C'est combien, le taxi pour l'aéroport?", en: "How much is a taxi to the airport?" },
     { es: "Vous pouvez vous arrêter ici, s'il vous plaît?", en: "Can you stop here, please?" }, { es: "Je suis perdu", en: "I’m lost", note: "Say perdue if you are a woman. It sounds the same." },
   ] },

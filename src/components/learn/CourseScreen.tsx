@@ -5,11 +5,10 @@ import Link from "next/link";
 import { addTransitionType, startTransition, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 import { buttonClasses } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
-import ES from "country-flag-icons/react/3x2/ES";
-import FR from "country-flag-icons/react/3x2/FR";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { COURSES, type CourseId, type Unit } from "@/lib/course";
+import { COURSES, comingSoon, type Unit } from "@/lib/course";
+import { FlagTile } from "@/components/learn/FlagTile";
 import { setCourse, useActiveCourse } from "@/lib/courseStore";
 import { GUEST_LESSON_LIMIT, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
@@ -293,16 +292,6 @@ function Stops({ u, quiet, tight }: { u: Unit; quiet?: boolean; /** Something si
   );
 }
 
-/** A course's flag, from the country-flag-icons set, with rounded corners and a hairline edge. */
-function FlagTile({ course, w = 48 }: { course: CourseId; w?: number }) {
-  const Flag = course === "fr" ? FR : ES;
-  return (
-    <span aria-hidden="true" className="block shrink-0 overflow-hidden rounded-[4px] ring-1 ring-[#00000026]" style={{ width: w, height: (w * 2) / 3 }}>
-      <Flag className="block size-full" />
-    </span>
-  );
-}
-
 type Key = "lang" | "streak";
 
 function Stat({ k, open, setOpen, label, children }: { k: Key; open: Key | null; setOpen: (k: Key | null) => void; label: string; children: React.ReactNode }) {
@@ -356,10 +345,14 @@ function StatsBar() {
             ))}
           </ul>
           {COURSES.length > 1 && <p className="mt-2 text-[13px] text-ink-muted">Your progress in each course is kept separately.</p>}
-          <p className="mt-2 flex items-center gap-3 rounded-xl p-3 text-ink-muted">
-            <span className="grid size-10 place-items-center rounded-lg border border-control"><Icon name="plus" size={20} /></span>
-            More languages are coming soon
-          </p>
+          <p className="mt-4 text-[13px] uppercase tracking-[0.08em] text-ink-muted">Coming soon</p>
+          <ul className="mt-2 grid gap-2">
+            {comingSoon(COURSES.map((c) => c.meta.id)).map((p) => (
+              <li key={p.id} className="flex items-center gap-3 rounded-xl border-2 border-dashed border-line p-3 text-ink-muted">
+                <FlagTile course={p.id} w={40} /><span>{p.language}</span><span lang={p.htmlLang} className="ml-auto text-[13px] font-bold">{p.ownName}</span>
+              </li>
+            ))}
+          </ul>
         </div>
       )}
 

@@ -3,6 +3,7 @@ import { ChatGoogleGenerativeAI } from "@langchain/google-genai";
 import { JsonOutputParser, StringOutputParser } from "@langchain/core/output_parsers";
 import { toJsonSchema } from "@langchain/core/utils/json_schema";
 import { transformJSONSchema } from "@anthropic-ai/sdk/lib/transform-json-schema";
+import { SystemMessage } from "@langchain/core/messages";
 import type { LLMResult } from "@langchain/core/outputs";
 import type { z } from "zod";
 import { logCall } from "@/lib/aiLog";
@@ -54,18 +55,31 @@ const modelName = (p: Provider) => (p === "claude" ? CLAUDE_MODEL() : GEMINI_MOD
 /** Counts tokens and time for one provider attempt, then writes it to the AI call log. */
 function meter(feature: string, p: Provider, name = modelName(p)) {
   const start = Date.now();
-  const tokens = { in: 0, out: 0 };
+  const tokens = { in: 0, out: 0, cacheRead: 0, cacheWrite: 0 };
   const callbacks = [{
     handleLLMEnd(out: LLMResult) {
       for (const g of out.generations.flat()) {
-        const u = (g as { message?: { usage_metadata?: { input_tokens?: number; output_tokens?: number } } }).message?.usage_metadata;
-        if (u) { tokens.in += u.input_tokens ?? 0; tokens.out += u.output_tokens ?? 0; }
+        const u = (g as { message?: { usage_metadata?: { input_tokens?: number; output_tokens?: number; input_token_details?: { cache_read?: number; cache_creation?: number } } } }).message?.usage_metadata;
+        if (u) {
+          tokens.in += u.input_tokens ?? 0; tokens.out += u.output_tokens ?? 0;
+          tokens.cacheRead += u.input_token_details?.cache_read ?? 0; tokens.cacheWrite += u.input_token_details?.cache_creation ?? 0;
+        }
       }
     },
   }];
   const done = (ok: boolean, error?: AiError) =>
-    logCall({ feature, provider: p, model: name, inputTokens: tokens.in, outputTokens: tokens.out, ms: Date.now() - start, ok, error: error ? `${error.kind}: ${error.message}` : undefined });
+    logCall({ feature, provider: p, model: name, inputTokens: tokens.in, outputTokens: tokens.out, cacheRead: tokens.cacheRead, cacheWrite: tokens.cacheWrite, ms: Date.now() - start, ok, error: error ? `${error.kind}: ${error.message}` : undefined });
   return { callbacks, done };
+}
+
+/**
+ * The system prompt as the provider wants it. Claude is told to cache it: the same
+ * long instructions (a language profile, the taught words, the rules) are sent on
+ * every call of a feature, and a cached read costs a tenth of a normal input token.
+ * Prompts under the model's minimum (about 4,000 tokens on Opus) simply aren't cached, which is harmless.
+ */
+function systemFor(p: Provider, system: string) {
+  return p === "claude" ? new SystemMessage({ content: [{ type: "text", text: system, cache_control: { type: "ephemeral" } }] }) : (["system", system] as ["system", string]);
 }
 
 /** Map any provider error onto the four kinds the routes understand. */
@@ -97,7 +111,7 @@ export async function generate<S extends z.ZodType>(schema: S, system: string, u
     const m = meter(opts.name, p, name);
     try {
       const runnable = model(p, opts.maxTokens ?? 1500, name, opts.fast, opts.effort).withStructuredOutput(schema, { name: opts.name, ...(p === "claude" ? { method: "jsonSchema" as const } : {}) });
-      const out = await runnable.invoke([["system", system], ["user", user]], { callbacks: m.callbacks });
+      const out = await runnable.invoke([systemFor(p, system), ["user", user]], { callbacks: m.callbacks });
       const parsed = schema.safeParse(out);
       if (parsed.success) { m.done(true); return parsed.data as z.infer<S>; }
       throw new AiError("failed", `${p} returned the wrong shape`);
@@ -136,7 +150,7 @@ export async function* streamGenerate<S extends z.ZodType>(schema: S, system: st
         : new ChatGoogleGenerativeAI({ model: GEMINI_MODEL(), apiKey: geminiKey(), maxOutputTokens: Math.max(max, 2000), maxRetries: 1, temperature: 0.6, json: true }).pipe(new StringOutputParser()).pipe(new JsonOutputParser());
       const sys = p === "claude" ? system : `${system}\n\nReply with ONE JSON object only, matching this JSON schema:\n${JSON.stringify(json)}`;
       let last: unknown = null;
-      for await (const chunk of await runnable.stream([["system", sys], ["user", user]], { callbacks: m.callbacks })) {
+      for await (const chunk of await runnable.stream([systemFor(p, sys), ["user", user]], { callbacks: m.callbacks })) {
         last = chunk;
         sent = true;
         yield { partial: chunk as Partial<z.infer<S>> };
