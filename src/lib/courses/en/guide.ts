@@ -676,6 +676,390 @@ export const guides: Record<number, Guide> = {
       },
     ],
   },
+  14: {
+    intro: "Asking for a color and size, trying clothes on, and choosing what to buy.",
+    notes: [
+      {
+        title: "Too: more than you want",
+        text: "Put “too” before a describing word when something is a problem: “It's too small” means it is smaller than you need. You can't wear it. “Very” is different. It only makes the word stronger: “It's very nice” is good news. Careful: “too” at the end of a sentence means “also”, like in “Nice to meet you too”.",
+        examples: [p("It's too small", "It is smaller than you need (a problem)"), p("It's too expensive", "The price is too high for you"), p("It's very nice", "It is really nice (no problem)")],
+      },
+      {
+        title: "Bigger, cheaper, more comfortable",
+        text: "To compare two things, add -er to short words: small → smaller, cheap → cheaper. If a short word ends in one vowel and one consonant, write the consonant twice: big → bigger. Long words don't change. Put “more” before them instead: more comfortable, more expensive. “Good” is special: good → better. Use “than” before the second thing: “It's cheaper than that one.”",
+        examples: [p("Do you have a bigger size?", "Asks for the same thing, but bigger"), p("It's cheaper than that one", "Compares two prices"), p("It's more comfortable", "Says it feels better to wear"), p("This one is better", "Says which one you prefer")],
+      },
+      {
+        title: "Can I try it on? and polite words",
+        text: "“Try on” is one idea in two parts: you put on clothes to see if they fit. A small word like “it” or “this” goes in the middle: “try it on”, never “try on it”. “Can I…?” is friendly and normal in a shop. “Could I…?” is a little more polite. Shop assistants often say “sir” or “ma'am” to customers. Add “please” and “thanks”, and you are always polite.",
+        examples: [p("Can I try it on?", "Asks to put it on in the shop"), p("Could I try this on, please?", "The same question, a little more polite"), p("Can I help you, ma'am?", "The assistant offers help to a woman, politely")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Too / two",
+        tip: "These words sound exactly the same: a long oo with round lips, like “TOO”. Only the meaning is different. “It's too big” and “It's two dollars” start the same way.",
+      },
+      {
+        word: "Bigger, cheaper, smaller",
+        tip: "The -er at the end is a short, weak sound, like the a in “about”. Americans say a soft r, and they don't roll it. Say BIG-er and CHEE-per, never big-AIR. The i in “bigger” is short, like the i in ship.",
+      },
+      {
+        word: "Comfortable / expensive",
+        tip: "“Comfortable” has its stress at the start, and Americans say only three parts: KUMF-ter-bul. Don't say com-for-TA-ble. “Expensive” has its stress in the middle: ik-SPEN-siv, with a short i at the end, like the i in ship.",
+      },
+    ],
+    regional: [
+      { en: "Clothes for your legs", spain: "Pants", latam: "Trousers", note: "In British English “pants” means underwear, so be careful in London!" },
+      { en: "A warm top with long sleeves", spain: "A sweater", latam: "A jumper", note: "Americans never say “jumper” for this." },
+      { en: "Sports shoes", spain: "Sneakers", latam: "Trainers" },
+      { en: "The room where you try clothes on", spain: "The fitting room", latam: "The changing room", note: "Americans also say “dressing room”." },
+      {
+        en: "A place that sells clothes",
+        spain: "A store (a clothing store)",
+        latam: "A shop (a clothes shop)",
+        note: "Americans understand “shop” too, but “store” is the everyday word.",
+      },
+      { en: "I'll take it", spain: "I'll take it", latam: "I'll take it", note: "The same in both. In everyday speech Americans join the words: “all-TAY-kit”." },
+    ],
+  },
+  15: {
+    intro: "Booking a table, ordering a meal, asking for things and paying at a restaurant.",
+    notes: [
+      {
+        title: "Could I have…? and I'll have…",
+        text: "You already know “Can I have…?” from the café. At a restaurant, “Could I have…?” is a little more polite, but both are fine. Use “Could we…?” when you ask for the whole table. When you choose from the menu, Americans often say “I'll have…”: it means “I choose this now”. “For me, the salad” is a short, easy way to order too.",
+        examples: [p("Could I have the soup?", "Politely ordering the soup"), p("Could we have some more bread?", "Asking for extra bread for the table"), p("I'll have the chicken", "Choosing the chicken")],
+      },
+      {
+        title: "Some or any?",
+        text: "Use “some” when you ask for or offer things: “Some water, please”, “Could I have some fries?”. Use “any” in most other questions and in “not” sentences: “Is there any meat in it?”, “Do you have any vegetarian dishes?”. In a question, “some” is fine too when you think the answer is yes: “Do you have some vegetarian dishes?”. You don't need “a” with these words: say “some bread”, not “a bread”.",
+        examples: [p("Some water, please", "Asking for water"), p("Is there any meat in it?", "Asking if a dish has meat"), p("Do you have any vegetarian dishes?", "Asking for food with no meat")],
+      },
+      {
+        title: "Being polite: could, would, please, sir, ma'am",
+        text: "English has only one “you”, so politeness comes from other words. “Could” and “would” make a request softer: the waiter will often ask “What would you like?”. Add “please” at the end, and “Excuse me” to get the waiter's attention. A waiter may call you “sir” (to a man) or “ma'am” (to a woman). You don't have to use them back: a smile and “thanks” are enough.",
+        examples: [p("Excuse me, could we have some water?", "Politely getting the waiter's attention"), p("Could we have the check, please?", "Politely asking for the bill"), p("What would you like?", "The waiter asking for your order")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Could I / Can I",
+        tip: "Join the words into one sound. The l in “could” is silent: “could I” sounds like “ku-DAI”, and “can I” sounds like “kuh-NAI”. Don't stop between the words.",
+      },
+      {
+        word: "Menu / dessert",
+        tip: "Menu has the stress at the start: MEN-yoo. Dessert has the stress at the end: dih-ZURT, with a z sound. Careful: DEZ-urt (stress at the start) is “desert”, the hot, dry place.",
+      },
+      {
+        word: "Ordered",
+        tip: "The -ed is not a new syllable here: say OR-durd (two parts), not “or-de-red”. After d or t, -ed adds a syllable (“wanted”: WAN-tid), but after most other sounds it is just a soft d or t.",
+      },
+    ],
+    regional: [
+      {
+        en: "The paper with the price of the meal",
+        spain: "The check",
+        latam: "The bill",
+        note: "Americans say “Could we get the check?” in everyday speech. A waiter may ask “Can I get you the check?”.",
+      },
+      { en: "Thin fried potatoes", spain: "Fries (French fries)", latam: "Chips", note: "In the US, “chips” are the thin, dry potato snacks from a bag." },
+      {
+        en: "The big dish of the meal",
+        spain: "Entree (main course)",
+        latam: "Main course",
+        note: "In the US an “entree” is the main dish, not a small first dish. A small first dish is an “appetizer” (British: “starter”).",
+      },
+      {
+        en: "Ordering in everyday speech",
+        spain: "Can I get the chicken?",
+        latam: "Could I have the chicken, please?",
+        note: "Both are used in the US and the UK; “Can I get…?” is more typical of the US.",
+      },
+    ],
+  },
+  16: {
+    intro: "Saying what hurts, explaining how you feel, and getting help at a doctor's or a pharmacy.",
+    notes: [
+      {
+        title: "Headache, stomachache: the -ache words",
+        text: "“Ache” means a pain that stays. Put it after a body part to make one word: headache, stomachache. Use “I have a …” with these words: “I have a headache.” For other body parts, use “hurts”: “My back hurts.” “Sore” is for pain when you use or touch something, like your throat: “My throat is sore.” You can't point at a word, so “It hurts here” works for any part of your body.",
+        examples: [p("I have a headache", "My head hurts"), p("I have a stomachache", "My stomach hurts"), p("My back hurts", "I feel pain in my back"), p("My throat is sore", "My throat hurts when I swallow")],
+      },
+      {
+        title: "Should or have to?",
+        text: "Both come before a verb, with no “to” after “should”: “You should rest” (not “should to rest”). “Should” is advice: it's a good idea. “Have to” is a rule: you need to do it. The doctor says “You should rest” and “You have to take this twice a day.” Later you can tell a friend: “I should rest” and “I have to take it twice a day.” To ask for advice, put “should” first: “Should I take it with water?”",
+        examples: [p("You should rest", "Advice: it's a good idea to rest"), p("You have to take this twice a day", "A rule: two times every day"), p("Should I take it with water?", "Asking for advice")],
+      },
+      {
+        title: "Being polite at the doctor's",
+        text: "English has one “you” for everyone. You're polite with small words instead: please, thank you, and “Could you …?” for requests. You can say “doctor” as a name: “Thank you, doctor.” At a pharmacy you can say “sir” to a man or “ma'am” to a woman, but “Excuse me” and “please” are enough. “I've had a cough for three days” uses “for” to say how long: for two days, for a week.",
+        examples: [p("Thank you, doctor", "Saying thanks to the doctor"), p("Could you say that again?", "A polite request"), p("I've had a cough for three days", "The cough started three days ago")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Should",
+        tip: "The l is silent and the vowel is short, like the oo in book: SHUD. In a sentence it gets even weaker, like the a in about: you-shuhd-REST. Put the strong beat on the verb after it, not on “should”.",
+      },
+      {
+        word: "Doctor / medicine",
+        tip: "Stress the first part and keep the rest weak: DOK-ter, MED-ih-sin. Don't stress the end like docTOR or mediCINE. Americans say the r at the end of “doctor”, with the tongue curled back and not touching anything.",
+      },
+      {
+        word: "Headache",
+        tip: "“Ache” sounds like the letter A plus k: HED-ake. The ch is a k sound here, not ch as in cheese. Start “head” with a soft breath, like fogging a window, not silent and not a hard throat sound.",
+      },
+    ],
+    regional: [
+      {
+        en: "A shop that sells medicine",
+        spain: "Pharmacy / drugstore",
+        latam: "Chemist's",
+        note: "Americans often say “the drugstore” or “the pharmacy”, like CVS or Walgreens. A drugstore also sells snacks, cards and shampoo.",
+      },
+      {
+        en: "Having a cold",
+        spain: "I have a cold",
+        latam: "I've got a cold",
+        note: "Americans can say both, but “I have a cold” is the most common. In fast speech: “I've gotta cold.”",
+      },
+      {
+        en: "The place you see your doctor",
+        spain: "The doctor's office",
+        latam: "The surgery",
+        note: "In the US a “surgery” is an operation, not a place. Americans say “I'm at the doctor's” or “I have a doctor's appointment.”",
+      },
+      {
+        en: "A common pill for pain and fever",
+        spain: "Acetaminophen (Tylenol)",
+        latam: "Paracetamol",
+        note: "In a US drugstore, ask for “Tylenol” or “something for a headache”.",
+      },
+      { en: "Hospital emergency room", spain: "The ER", latam: "A&E", note: "Americans say “the E-R”. In an emergency in the US, call 911." },
+    ],
+  },
+  17: {
+    intro: "Saying what you've done today, talking about your experiences and sharing your news.",
+    notes: [
+      {
+        title: "I've, she's, haven't: the present perfect",
+        text: "Use have or has plus a past form of the verb (worked, had, seen) to talk about things up to now, like today or your whole life. Use has with he, she and it. In speech, Americans almost always shorten it: I have = I've, we have = we've, she has = she's, have not = haven't. To ask, put have first: “Have you finished?” The short answers are “Yes, I have” and “No, I haven't”. To be polite, add sir or ma'am: “Have you finished, ma'am?”",
+        examples: [p("I've worked a lot today", "Today I did a lot of work"), p("She's moved to Boston", "She lives in Boston now"), p("Have you finished?", "Asking if someone is done"), p("No, I haven't", "Short no answer")],
+      },
+      {
+        title: "Just, already, yet, ever, never",
+        text: "These small words often go with the present perfect. Just means a moment ago. Already means sooner than you expected. Yet means up to now, and it goes at the end of questions and “not” sentences. Ever asks about your whole life, and never means not at any time. Just, already, ever and never go between have and the verb: “I've just arrived”, “I've never tried sushi”.",
+        examples: [p("I've just arrived", "I arrived a moment ago"), p("I've already seen it", "I saw it before now"), p("Has he arrived yet?", "Asking if he is here now"), p("Have you ever ridden a horse?", "Asking about an experience in your life")],
+      },
+      {
+        title: "Irregular forms: had, been, seen, eaten",
+        text: "Most verbs add -ed: work → worked, play → played, pass → passed. But many common verbs have their own form, and you just learn them. Some are the same as the simple past: have → had, buy → bought. Others are different: be → been, see → seen, eat → eaten, do → done, ride → ridden. Note “been to” for places you've visited: “I've been to Mexico”.",
+        examples: [p("I've had breakfast", "My breakfast is done today"), p("We've bought a car", "We have a new car now"), p("I haven't eaten yet", "I have not eaten up to now"), p("I've already done it", "It's done, before now")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Worked, played, wanted",
+        tip: "The -ed ending has three sounds. After k, p, s, sh, ch it's a t: “workt”, “past” (passed). After most other sounds it's a d: “playd”, “cawld” (called). Only after t or d do you add a syllable: “WAN-tid”. So worked and played are one syllable, never “work-ed”.",
+      },
+      {
+        word: "I've",
+        tip: "Have is weak here: say “I've” as one sound, like “aiv (ai as in Spanish “hay”)”, with a buzzing v (top teeth on your lower lip). Don't drop the v, because “I've had breakfast” and “I had breakfast” must sound different.",
+      },
+      { word: "Been", tip: "Americans say it short, like “bin”, with the i in ship. Don't stretch it to a long “been” like “bean”." },
+    ],
+    regional: [
+      {
+        en: "I arrived a moment ago",
+        spain: "I just arrived",
+        latam: "I've just arrived",
+        note: "Americans often use the simple past with just, already and yet. Both are correct in the US, and “I've just arrived” is understood everywhere.",
+      },
+      {
+        en: "Have you eaten yet?",
+        spain: "Did you eat yet?",
+        latam: "Have you eaten yet?",
+        note: "In everyday American speech you'll hear “Did you eat yet?” a lot, often said fast like “Jeet yet?”.",
+      },
+      {
+        en: "I have a new job (news)",
+        spain: "I got a new job",
+        latam: "I've got a new job",
+        note: "In the US, “I've got” usually just means “I have”, so Americans share this news with “I got a new job” or “I've found a new job”. “I've got news” (I have news) is very natural.",
+      },
+      { en: "I've been on a trip", spain: "I've been on vacation", latam: "I've been on holiday" },
+      {
+        en: "I passed my exam",
+        spain: "I passed my test",
+        latam: "I passed my exam",
+        note: "Americans use exam too, but test is more common in daily talk, for school and for a driving test.",
+      },
+    ],
+  },
+  18: {
+    intro: "Talking about plans, saying when, and saying what you would like to do.",
+    notes: [
+      {
+        title: "Plans with “going to”",
+        text: "Use “be going to” + a verb for something you’ve already planned: I’m going to study, we’re going to visit my aunt. For “no”, add not: I’m not going to go. For a question, put am, is or are before the person: Are you going to come? What are you going to do? Americans often say “going to” fast, so it sounds like “gonna”: I’m gonna study. You can say “gonna” with friends, but write “going to”. When “going” is the only verb, it doesn’t change: I’m going to Chicago, not “I’m gonna Chicago”.",
+        examples: [p("I'm going to study tonight", "My plan for tonight: to study"), p("I'm not going to go", "Saying you have no plan to go"), p("What are you going to do?", "Asking about someone's plans")],
+      },
+      {
+        title: "“I'll”: deciding right now",
+        text: "“I'll” is short for “I will”. Use it when you decide in the moment: to offer help (I’ll book the hotel) or to promise (I’ll call you tomorrow). Use “going to” for a plan you made before. “It’ll” (it will) is for a guess about the future: I think it’ll be fun. In speech, Americans almost always say “I'll” and “it'll”; “I will” sounds strong, like a very firm promise.",
+        examples: [p("I'll book the hotel", "Offering to reserve the hotel"), p("I'll call you tomorrow", "A promise to phone tomorrow"), p("I think it'll be fun", "Guessing the trip will be good")],
+      },
+      {
+        title: "Wishes: “I'd like to”, “I want to”",
+        text: "“I'd like to” is short for “I would like to”. It’s a soft, polite way to say a wish: I’d like to learn to drive. “I’d love to” is a stronger wish. “I want to” is more direct; it’s fine for your own wishes, but in a shop or with a stranger, “I’d like…” and “Could you…?” sound more polite. To ask, say “What would you like to do?” In fast speech, “want to” often sounds like “wanna”: I wanna buy a car. Say it, but don’t write it.",
+        examples: [p("I'd like to live by the sea", "A wish: a home near the sea"), p("What would you like to do?", "Asking about someone's wishes"), p("I want to buy a car", "Saying what you want")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Going to (gonna)",
+        tip: "In fast speech it’s two quick, soft syllables: GUN-uh. Both vowels are like the u in “cup”. Don’t say every letter of “go-ing to”.",
+      },
+      {
+        word: "I'll",
+        tip: "One syllable, like “aisle”: say “eye”, then lift your tongue for a soft l at the end. Don’t add a vowel after the l. “It'll” is “IT-ul”, with a soft t.",
+      },
+      { word: "Want to (wanna)", tip: "The t often disappears: “want to” sounds like WAH-nuh. In “I'd like to”, the t in “to” is soft and quick: I'd LIKE tuh." },
+    ],
+    regional: [
+      {
+        en: "A trip away from work or school",
+        spain: "Vacation",
+        latam: "Holiday",
+        note: "Americans say “I'm going on vacation”; a holiday in the US is a special day, like the Fourth of July.",
+      },
+      {
+        en: "Saturday and Sunday",
+        spain: "On the weekend",
+        latam: "At the weekend",
+        note: "An American says “What are you gonna do on the weekend?” or “this weekend”.",
+      },
+      { en: "To phone someone", spain: "I'll call you", latam: "I'll ring you (or call you)", note: "Americans say “call”: “I'll call you tomorrow.”" },
+      { en: "A film at the cinema", spain: "A movie", latam: "A film", note: "An American says “I'm gonna see a movie tonight.”" },
+    ],
+  },
+  19: {
+    intro: "Saying what you did, where you went and how it was, with the past simple.",
+    notes: [
+      {
+        title: "Did you…? I didn't…",
+        text: "To ask about the past, put did before you: “What did you do?”, “Did you go anywhere?” After did, the verb goes back to its basic form: “Did you go?”, not “Did you went?” The same is true after didn't: “I didn't go out.” For a short answer, just say “Yes, I did” or “No, I didn't.” “How was your weekend?” is a friendly, polite question. Americans ask it at work on Monday morning, and a short answer like “It was great, thanks. And you?” is perfect.",
+        examples: [p("What did you do yesterday?", "Asking about someone's day yesterday"), p("Did you go anywhere?", "Asking if someone went out somewhere"), p("No, I didn't", "A short no to a did question"), p("I didn't go out", "I was at home, not outside")],
+      },
+      {
+        title: "Regular and irregular past",
+        text: "Most verbs add -ed for the past: stay → stayed, watch → watched, visit → visited. Some common verbs are irregular, so learn each one: go → went, meet → met, have → had, see → saw. For be, use was with I, he, she and it, and were with you, we and they. Add not for a no: “It wasn't very good.”",
+        examples: [p("I stayed at home", "I was at home all day"), p("We went to the beach", "Saying where you and others went"), p("I met my friends", "Saying who you saw"), p("We had a great time", "Saying you all enjoyed it a lot"), p("It was great", "Saying it was very good")],
+      },
+      {
+        title: "Saying when",
+        text: "Put the time at the end or the start of the sentence. Use last with night, weekend and week: “last night”, “last weekend”. Don't say “the last weekend.” Use on with days: “on Saturday morning.” Use ago after the time: “two days ago.” Use at with clock times: “at about nine.”",
+        examples: [p("Last night", "Yesterday evening"), p("On Saturday morning", "Saying the day and part of the day"), p("Two days ago", "Saying how long before now"), p("At about nine", "Around nine o'clock")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Watched, stayed, visited",
+        tip: "The -ed has three sounds. After sounds like ch, k or sh, it's a t: watched is one syllable: watch + t. After most other sounds, it's a d: stayed is STAYD, cleaned is KLEEND. Only after t or d do you add a syllable: visited is VIZ-ih-tid. Don't say “watch-ed” or “stay-ed.”",
+      },
+      {
+        word: "Was",
+        tip: "In a sentence, was is weak and fast, like “wuz”: “it-wuz-GREAT.” The stress goes on the opinion word, not on was. Were is weak too, like “wer.” Only “wasn't” keeps its stress: WUZ-nt.",
+      },
+      {
+        word: "Went",
+        tip: "Past verbs carry the stress: “we WENT to the BEACH”, “I STAYED at HOME”, “I MET my FRIENDS.” Say the t at the end of went and met clearly. Start “had” with a real breath, h, like blowing on a cold window. It's not “ad.”",
+      },
+    ],
+    regional: [
+      {
+        en: "A film",
+        spain: "I watched a movie",
+        latam: "I watched a film",
+        note: "Americans say movie in everyday speech. Film sounds a little formal or artistic in the US.",
+      },
+      { en: "At the weekend", spain: "On the weekend", latam: "At the weekend", note: "An American says “What did you do on the weekend?” or just “last weekend.”" },
+      {
+        en: "Staying in",
+        spain: "I stayed home",
+        latam: "I stayed in / I stayed at home",
+        note: "Americans often drop the at: “I stayed home.” “I stayed at home” is fine everywhere.",
+      },
+      { en: "A flat", spain: "I cleaned the apartment", latam: "I cleaned the flat" },
+      {
+        en: "What did you do?",
+        spain: "Whadja do?",
+        latam: "What did you do?",
+        note: "In fast American speech, “What did you do?” often sounds like “whaddya do?” or “whadja do?” You don't have to say it like this, but it helps to recognize it.",
+      },
+    ],
+  },
+  20: {
+    intro: "Telling the story of a trip: where you went, what you did, what went wrong and how it ended.",
+    notes: [
+      {
+        title: "The past simple: -ed and irregular forms",
+        text: "To talk about a finished trip, use the past simple. Many verbs just add -ed: visit becomes visited, stay becomes stayed, travel becomes traveled, rain becomes rained. But many common verbs are irregular, and you learn them one by one: go becomes went, take becomes took, buy becomes bought, lose becomes lost, eat becomes ate, have becomes had. The past form is the same for I, we, she and they: “I went”, “we went”, “she went”.",
+        examples: [p("We visited the old town", "visit, visited"), p("I took a lot of photos", "take, took"), p("I bought some presents", "buy, bought"), p("I lost my bag", "lose, lost")],
+      },
+      {
+        title: "First, then, after that, in the end",
+        text: "These little words put your story in order. Start with “First”. Use “Then” or “After that” for the next steps. They mean the same thing, so mix them and your story won't sound like a list. Finish with “In the end” or “Finally”. “In the end” often means “after all the problems”: the rain, the late train… but it was great. Put these words at the start of the sentence.",
+        examples: [p("First we arrived at the hotel", "The first step"), p("Then we went out", "The next step"), p("After that it started to rain", "Another step"), p("In the end we had a great time", "How it finished")],
+      },
+      {
+        title: "Questions about the past: did",
+        text: "To ask about the past, use “did” and the normal verb, not the past form: “Where did you go?”, not “Where did you went?”. In the answer, use the past form: “I went to Lisbon.” “How long did it take?” asks how long the trip was, and “It took five hours” answers it. To be polite when a friend tells you about a problem, say “Oh no, that's too bad!”.",
+        examples: [p("Where did you go?", "Asking about the place"), p("What did you do there?", "Asking about activities"), p("How long did it take?", "Asking about the time")],
+      },
+    ],
+    sounds: [
+      {
+        word: "We went to Lisbon by plane",
+        tip: "English has a strong beat in stories. Say the important words loud and long, and the small words short and quick: we WENT to LIS-bon by PLANE. “To” is fast and soft, almost “tuh”, and “by” is short and quick. Don't give every word the same weight. Don't give every word the same weight.",
+      },
+      {
+        word: "Stayed, visited",
+        tip: "The -ed ending is usually not an extra syllable: stayed is one sound, STAYD; rained is RAYND; walked is WAWKT, with a t sound. Only after t or d do you add a syllable: VI-zi-tid, STAR-tid.",
+      },
+      {
+        word: "Bought",
+        tip: "The letters gh are silent. Say BAWT, with an open aw sound, like the aw in saw, and a clear t at the end. “Took” has the short oo in book, and “lost” ends with s and t together, with no vowel after.",
+      },
+    ],
+    regional: [
+      {
+        en: "A trip away from work",
+        spain: "Vacation (my last vacation)",
+        latam: "Holiday (my last holiday)",
+        note: "Americans say “vacation”. “Holiday” in the US means a special day, like Thanksgiving.",
+      },
+      {
+        en: "Traveled",
+        spain: "Traveled (one l)",
+        latam: "Travelled (two l's)",
+        note: "Same word, same sound; only the spelling changes. Also: traveling, traveler.",
+      },
+      {
+        en: "We stayed in a hotel",
+        spain: "We stayed at a hotel",
+        latam: "We stayed in a hotel",
+        note: "Both are correct. In everyday speech, Americans often say “at a hotel”.",
+      },
+      {
+        en: "A ticket there and back",
+        spain: "A round-trip ticket",
+        latam: "A return ticket",
+        note: "Americans say “round-trip ticket”; “return ticket” is British. A one-way ticket is the same in both.",
+      },
+    ],
+  },
 };
 
 export const phraseNotes: Record<string, string> = {};

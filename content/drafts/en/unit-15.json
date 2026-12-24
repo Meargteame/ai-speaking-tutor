@@ -1,0 +1,602 @@
+{
+  "id": 15,
+  "topic": "At the restaurant (level A2)\nGrammar for this unit: Could I have…?; some/any.\nThe learner should be able to say: I can book a table; I can order a meal; I can ask for things.\nCheckpoint role-play (get it done, played by sunny): Booking a table and ordering a meal (Sunny, the waiter).\nThe guide covers: Linking \"Could I\" and \"Can I\"; stress in \"menu\", \"dessert\"; \"some\" vs \"any\"; \"-ed\" in \"ordered\"..\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Booking a table: I'd like to book a table for two (a booking); At seven thirty, please (a time); Do you have a table by the window? (a preference); Under the name Lopez (a name)\n2. The menu: What do you recommend? (asking for advice); Is there any meat in it? (asking); I'm allergic to nuts (a health need); Could I see the menu? (asking)\n3. Ordering: Could I have the soup? (ordering); I'll have the chicken (choosing); Some water, please (asking); No onions, please (a request)\n4. During the meal: This is delicious (compliment); Could we have some more bread? (asking for more); Could we have the check, please? (asking to pay); Is service included? (tip)\n5. Review: Could I have a table for two? (book); What do you recommend? (ask); I'll have the fish (order); The check, please (pay)",
+  "unit": {
+    "title": "At the restaurant",
+    "goal": "Book a table, order a meal, ask for things and pay",
+    "example": "I'd like to book a table for two. Could I have the soup?",
+    "canDo": "I can book a table, order a meal and ask for things at a restaurant",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Booking a table",
+      "phrases": [
+        {
+          "es": "I'd like to book a table for two",
+          "en": "Asking to reserve a table for two people"
+        },
+        {
+          "es": "At seven thirty, please",
+          "en": "Giving the time you want"
+        },
+        {
+          "es": "Do you have a table by the window?",
+          "en": "Asking for a seat next to the window"
+        },
+        {
+          "es": "Under the name Lopez",
+          "en": "Giving the name for the booking"
+        },
+        {
+          "es": "For tonight, please",
+          "en": "Saying the booking is for this evening"
+        },
+        {
+          "es": "Is there a table for four?",
+          "en": "Asking if a table for four people is free"
+        }
+      ],
+      "speak": {
+        "es": "I'd like to book a table for two",
+        "en": "Asking to reserve a table for two people"
+      },
+      "tip": "Say “table” as TAY-bul: the second part is short and weak, not “ta-BLE”. Join “book a” into one sound: BOO-ka. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Good evening! A table for how many people?",
+        "en": "Good evening! How many people is the table for?",
+        "accept": [
+          "for _",
+          "for _ please",
+          "_ people",
+          "_ please",
+          "a table for _",
+          "a table for _ please",
+          "table for _",
+          "i d like a table for _",
+          "i would like a table for _",
+          "i d like to book a table for _",
+          "i would like to book a table for _",
+          "one",
+          "two",
+          "three",
+          "four",
+          "five",
+          "six",
+          "just me"
+        ],
+        "hint": "A table for …, please.",
+        "tip": "Say how many people: “A table for two, please.”",
+        "reply": "Perfect. What time would you like?",
+        "replyEn": "Perfect. What time do you want the table?"
+      }
+    },
+    {
+      "title": "The menu",
+      "phrases": [
+        {
+          "es": "Could I see the menu?",
+          "en": "Politely asking for the menu"
+        },
+        {
+          "es": "What do you recommend?",
+          "en": "Asking the waiter for advice"
+        },
+        {
+          "es": "Is there any meat in it?",
+          "en": "Asking if a dish has meat"
+        },
+        {
+          "es": "I'm allergic to nuts",
+          "en": "Saying nuts make you sick"
+        },
+        {
+          "es": "Is it spicy?",
+          "en": "Asking if a dish is hot with chili"
+        },
+        {
+          "es": "Do you have any vegetarian dishes?",
+          "en": "Asking for food with no meat"
+        }
+      ],
+      "speak": {
+        "es": "What do you recommend?",
+        "en": "Asking the waiter for advice"
+      },
+      "tip": "The stress is at the end of “recommend”: rek-uh-MEND. Keep “rek” and “uh” short and soft, then make MEND strong. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Here's the menu. Do you have any allergies?",
+        "en": "Here is the menu. Is there any food that makes you sick?",
+        "accept": [
+          "no",
+          "no i don t",
+          "no i do not",
+          "no thanks",
+          "no thank you",
+          "i m allergic to _",
+          "i am allergic to _",
+          "allergic to _",
+          "yes i m allergic to _",
+          "yes i am allergic to _",
+          "yes nuts",
+          "nuts",
+          "yes _",
+          "i don t",
+          "i do not",
+          "none"
+        ],
+        "hint": "Yes, I'm allergic to ….",
+        "tip": "Say “No, I don't” or “I'm allergic to …”.",
+        "reply": "OK, thanks for letting me know.",
+        "replyEn": "OK, thank you for telling me."
+      }
+    },
+    {
+      "title": "Ordering",
+      "phrases": [
+        {
+          "es": "Could I have the soup?",
+          "en": "Politely ordering the soup"
+        },
+        {
+          "es": "I'll have the chicken",
+          "en": "Choosing the chicken"
+        },
+        {
+          "es": "Some water, please",
+          "en": "Asking for water"
+        },
+        {
+          "es": "No onions, please",
+          "en": "Asking for your food without onions"
+        },
+        {
+          "es": "For me, the salad",
+          "en": "Saying the salad is your order"
+        },
+        {
+          "es": "Could I have some fries?",
+          "en": "Politely asking for fries"
+        }
+      ],
+      "speak": {
+        "es": "Could I have the soup?",
+        "en": "Politely ordering the soup"
+      },
+      "tip": "The l in “could” is silent: say “kud”. Join the d to “I”: ku-DAI have the soup. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Are you ready to order?",
+        "en": "Do you know what you want to eat?",
+        "accept": [
+          "could i have the _",
+          "could i have the _ please",
+          "could i have _",
+          "can i have the _",
+          "can i have the _ please",
+          "i ll have the _",
+          "i ll have the _ please",
+          "i will have the _",
+          "i will have the _ please",
+          "i d like the _",
+          "i would like the _",
+          "yes could i have the _",
+          "yes i ll have the _",
+          "yes i will have the _",
+          "for me the _",
+          "the _",
+          "the _ please",
+          "_ please",
+          "i ll have _",
+          "i will have _",
+          "i d like _",
+          "i would like _",
+          "can i have _",
+          "can i get the _",
+          "can i get _",
+          "could i get the _"
+        ],
+        "hint": "I'll have the …, please.",
+        "tip": "Order a dish: “Could I have the soup?” or “I'll have the chicken.”",
+        "reply": "Great choice. And to drink?",
+        "replyEn": "Good choice. What would you like to drink?"
+      }
+    },
+    {
+      "title": "During the meal",
+      "phrases": [
+        {
+          "es": "This is delicious",
+          "en": "Saying the food is very good"
+        },
+        {
+          "es": "Could we have some more bread?",
+          "en": "Asking for extra bread"
+        },
+        {
+          "es": "Could we have the check, please?",
+          "en": "Asking for the bill to pay"
+        },
+        {
+          "es": "Is service included?",
+          "en": "Asking if the tip is already in the bill"
+        },
+        {
+          "es": "It was delicious",
+          "en": "Saying the meal was very good"
+        },
+        {
+          "es": "Excuse me, could we have some water?",
+          "en": "Getting the waiter's attention to ask for water"
+        }
+      ],
+      "speak": {
+        "es": "Could we have the check, please?",
+        "en": "Asking for the bill to pay"
+      },
+      "tip": "“Check” starts with ch as in “chair”, not sh. The e is short, like in “bed”, and finish with a clear k. Hear it slowly, then try again.",
+      "ask": {
+        "q": "How is everything?",
+        "en": "Do you like the food?",
+        "accept": [
+          "this is delicious",
+          "this is delicious thanks",
+          "it s delicious",
+          "it is delicious",
+          "delicious",
+          "it s great",
+          "it is great",
+          "great",
+          "great thanks",
+          "good",
+          "very good",
+          "it s very good",
+          "it is very good",
+          "everything is great",
+          "fine",
+          "okay",
+          "ok",
+          "nice",
+          "perfect",
+          "excellent"
+        ],
+        "hint": "This is delicious, thanks.",
+        "tip": "Say what you think: “This is delicious.”",
+        "reply": "I'm so happy you like it!",
+        "replyEn": "I am very glad you like it!"
+      }
+    },
+    {
+      "title": "Restaurant review",
+      "phrases": [
+        {
+          "es": "Could I have a table for two?",
+          "en": "Asking for a table for two people"
+        },
+        {
+          "es": "What do you recommend?",
+          "en": "Asking the waiter for advice"
+        },
+        {
+          "es": "I'll have the fish",
+          "en": "Choosing the fish"
+        },
+        {
+          "es": "The check, please",
+          "en": "Asking for the bill"
+        },
+        {
+          "es": "Could I have the soup?",
+          "en": "Politely ordering the soup"
+        },
+        {
+          "es": "This is delicious",
+          "en": "Saying the food is very good"
+        }
+      ],
+      "speak": {
+        "es": "I'll have the fish",
+        "en": "Choosing the fish"
+      },
+      "tip": "Say “I'll” as one sound, like “aisle”. For “the”, put your tongue between your teeth. The i in “fish” is short, like the i in ship. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Good evening! What would you like?",
+        "en": "Good evening! What do you want to order?",
+        "accept": [
+          "i ll have the _",
+          "i ll have the _ please",
+          "i will have the _",
+          "i will have the _ please",
+          "could i have the _",
+          "could i have the _ please",
+          "can i have the _",
+          "can i have the _ please",
+          "i d like the _",
+          "i would like the _",
+          "the _",
+          "the _ please",
+          "_ please",
+          "i ll have _",
+          "i d like _",
+          "can i get the _"
+        ],
+        "hint": "I'll have the …, please.",
+        "tip": "Order a dish: “I'll have the fish, please.”",
+        "reply": "Very good. It's coming right up!",
+        "replyEn": "Very good. Your food will be here soon!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Could we have the check, please?",
+      "The check, please"
+    ],
+    [
+      "I'd like to book a table for two",
+      "Could I have a table for two?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Could I see the menu?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could I have the soup?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could I have some fries?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could we have some more bread?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Could we have the check, please?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Excuse me, could we have some water?",
+      "words": [
+        "can"
+      ]
+    },
+    {
+      "phrase": "Could I have a table for two?",
+      "words": [
+        "Can"
+      ]
+    },
+    {
+      "phrase": "Do you have any vegetarian dishes?",
+      "words": [
+        "some"
+      ]
+    },
+    {
+      "phrase": "This is delicious",
+      "words": [
+        "It",
+        "That"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the restaurant",
+    "who": "the waiter",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You're at a restaurant in New York with a friend. Ask for a table, ask the waiter for advice, order a dish, and ask for the check.",
+    "headline": "You can book a table and order a meal",
+    "tasks": [
+      {
+        "id": "book",
+        "label": "Ask for a table",
+        "doneWhen": "You asked for a table and said how many people"
+      },
+      {
+        "id": "ask",
+        "label": "Ask about the food",
+        "doneWhen": "You asked for advice or asked about a dish"
+      },
+      {
+        "id": "order",
+        "label": "Order a dish",
+        "doneWhen": "You named something to eat"
+      },
+      {
+        "id": "pay",
+        "label": "Ask to pay",
+        "doneWhen": "You asked for the check"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Good evening! Can I help you?",
+        "en": "Good evening! What can I do for you?",
+        "you": "Hi. I'd like to book a table for two, please.",
+        "keys": [
+          "one",
+          "two",
+          "three",
+          "four",
+          "five",
+          "six",
+          "just me"
+        ],
+        "hint": "a table for two",
+        "note": "Or “Could I have a table for two?”",
+        "completes": "book"
+      },
+      {
+        "waiter": "Of course. Here's the menu. Any questions?",
+        "en": "Yes. Here is the menu. Do you want to ask anything?",
+        "you": "Yes. What do you recommend?",
+        "keys": [
+          "recommend",
+          "meat",
+          "spicy",
+          "allergic",
+          "vegetarian",
+          "any"
+        ],
+        "hint": "What do you recommend?",
+        "note": "You can also ask “Is there any meat in it?” or “Is it spicy?”",
+        "completes": "ask"
+      },
+      {
+        "waiter": "The fish is very good tonight. What would you like?",
+        "en": "The fish is very good this evening. What do you want to eat?",
+        "you": "I'll have the fish, please.",
+        "keys": [
+          "have",
+          "like",
+          "the",
+          "fish",
+          "soup",
+          "chicken",
+          "salad",
+          "please"
+        ],
+        "hint": "I'll have the …, please.",
+        "note": "Or “Could I have the soup?”",
+        "completes": "order"
+      },
+      {
+        "waiter": "How was everything?",
+        "en": "Did you like the food?",
+        "you": "It was delicious. Could we have the check, please?",
+        "keys": [
+          "check",
+          "pay",
+          "card",
+          "cash"
+        ],
+        "hint": "The check, please.",
+        "note": "Or just “The check, please.”",
+        "completes": "pay"
+      }
+    ],
+    "closing": {
+      "waiter": "I'm so happy you liked it! Here's your check. Have a nice evening!",
+      "en": "I'm very glad you liked the food! Here is your bill. Have a good evening!"
+    },
+    "words": [
+      "recommend",
+      "check",
+      "delicious",
+      "menu"
+    ]
+  },
+  "guide": {
+    "intro": "Booking a table, ordering a meal, asking for things and paying at a restaurant.",
+    "notes": [
+      {
+        "title": "Could I have…? and I'll have…",
+        "text": "You already know “Can I have…?” from the café. At a restaurant, “Could I have…?” is a little more polite, but both are fine. Use “Could we…?” when you ask for the whole table. When you choose from the menu, Americans often say “I'll have…”: it means “I choose this now”. “For me, the salad” is a short, easy way to order too.",
+        "examples": [
+          {
+            "es": "Could I have the soup?",
+            "en": "Politely ordering the soup"
+          },
+          {
+            "es": "Could we have some more bread?",
+            "en": "Asking for extra bread for the table"
+          },
+          {
+            "es": "I'll have the chicken",
+            "en": "Choosing the chicken"
+          }
+        ]
+      },
+      {
+        "title": "Some or any?",
+        "text": "Use “some” when you ask for or offer things: “Some water, please”, “Could I have some fries?”. Use “any” in most other questions and in “not” sentences: “Is there any meat in it?”, “Do you have any vegetarian dishes?”. In a question, “some” is fine too when you think the answer is yes: “Do you have some vegetarian dishes?”. You don't need “a” with these words: say “some bread”, not “a bread”.",
+        "examples": [
+          {
+            "es": "Some water, please",
+            "en": "Asking for water"
+          },
+          {
+            "es": "Is there any meat in it?",
+            "en": "Asking if a dish has meat"
+          },
+          {
+            "es": "Do you have any vegetarian dishes?",
+            "en": "Asking for food with no meat"
+          }
+        ]
+      },
+      {
+        "title": "Being polite: could, would, please, sir, ma'am",
+        "text": "English has only one “you”, so politeness comes from other words. “Could” and “would” make a request softer: the waiter will often ask “What would you like?”. Add “please” at the end, and “Excuse me” to get the waiter's attention. A waiter may call you “sir” (to a man) or “ma'am” (to a woman). You don't have to use them back: a smile and “thanks” are enough.",
+        "examples": [
+          {
+            "es": "Excuse me, could we have some water?",
+            "en": "Politely getting the waiter's attention"
+          },
+          {
+            "es": "Could we have the check, please?",
+            "en": "Politely asking for the bill"
+          },
+          {
+            "es": "What would you like?",
+            "en": "The waiter asking for your order"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Could I / Can I",
+        "tip": "Join the words into one sound. The l in “could” is silent: “could I” sounds like “ku-DAI”, and “can I” sounds like “kuh-NAI”. Don't stop between the words."
+      },
+      {
+        "word": "Menu / dessert",
+        "tip": "Menu has the stress at the start: MEN-yoo. Dessert has the stress at the end: dih-ZURT, with a z sound. Careful: DEZ-urt (stress at the start) is “desert”, the hot, dry place."
+      },
+      {
+        "word": "Ordered",
+        "tip": "The -ed is not a new syllable here: say OR-durd (two parts), not “or-de-red”. After d or t, -ed adds a syllable (“wanted”: WAN-tid), but after most other sounds it is just a soft d or t."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The paper with the price of the meal",
+        "spain": "The check",
+        "latam": "The bill",
+        "note": "Americans say “Could we get the check?” in everyday speech. A waiter may ask “Can I get you the check?”."
+      },
+      {
+        "en": "Thin fried potatoes",
+        "spain": "Fries (French fries)",
+        "latam": "Chips",
+        "note": "In the US, “chips” are the thin, dry potato snacks from a bag."
+      },
+      {
+        "en": "The big dish of the meal",
+        "spain": "Entree (main course)",
+        "latam": "Main course",
+        "note": "In the US an “entree” is the main dish, not a small first dish. A small first dish is an “appetizer” (British: “starter”)."
+      },
+      {
+        "en": "Ordering in everyday speech",
+        "spain": "Can I get the chicken?",
+        "latam": "Could I have the chicken, please?",
+        "note": "Both are used in the US and the UK; “Can I get…?” is more typical of the US."
+      }
+    ]
+  }
+}

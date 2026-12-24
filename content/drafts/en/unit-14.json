@@ -122,7 +122,6 @@
           "a _",
           "an _",
           "_",
-          "_ _",
           "size _",
           "i m a size _",
           "i am a size _",
@@ -195,8 +194,8 @@
         ],
         "hint": "It fits well.",
         "tip": "Say if it's the right size: “It fits well” or “It's too small”.",
-        "reply": "Great! It looks nice on you.",
-        "replyEn": "Very good! You look nice in it."
+        "reply": "OK! Tell me if you need another size.",
+        "replyEn": "Good! Tell me if you want a different size."
       }
     },
     {
@@ -319,8 +318,8 @@
         ],
         "hint": "Yes, I'll take it.",
         "tip": "Say if you will buy it: “I'll take it” or “It's too expensive”.",
-        "reply": "OK, no problem!",
-        "replyEn": "That is fine!"
+        "reply": "OK, thank you!",
+        "replyEn": "Good, thank you!"
       }
     }
   ],
@@ -371,7 +370,7 @@
     "who": "Maya, the shop assistant",
     "kind": "maya",
     "prop": "",
-    "scene": "You're in a clothes shop in Chicago, and you need a new jacket. Maya works there. Ask for a jacket in your color, say your size, try it on, and buy it.",
+    "scene": "You're in a clothes store in Chicago, and you need a new jacket. Maya works there. Ask for a jacket in your color, say your size, try it on, and buy it.",
     "headline": "You can ask for a color and size, try things on and choose",
     "tasks": [
       {
@@ -418,8 +417,8 @@
         "completes": "ask"
       },
       {
-        "waiter": "Sure, we have it in black. What size are you?",
-        "en": "The assistant says they have your color and asks your size",
+        "waiter": "Sure, we have that. What size are you?",
+        "en": "Maya asks for your size",
         "you": "I'm a medium.",
         "keys": [
           "small",
@@ -432,8 +431,8 @@
         "completes": "size"
       },
       {
-        "waiter": "OK, here's a medium in black.",
-        "en": "The assistant gives you the jacket in your size",
+        "waiter": "OK, here's one in your size. Try it on!",
+        "en": "Maya brings your size",
         "you": "Thanks. Can I try it on?",
         "keys": [
           "try",
@@ -454,7 +453,12 @@
           "card",
           "cash",
           "better",
-          "cheaper"
+          "cheaper",
+          "fit",
+          "great",
+          "good",
+          "perfect",
+          "well"
         ],
         "hint": "It fits well. I'll take it.",
         "note": "Add “Can I pay by card?” if you like.",

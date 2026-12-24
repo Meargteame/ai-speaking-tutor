@@ -1,0 +1,613 @@
+{
+  "id": 16,
+  "topic": "Health (level A2)\nGrammar for this unit: should; have to.\nThe learner should be able to say: I can say what hurts; I can get help at a doctor's or pharmacy.\nCheckpoint role-play (pass it on, played by pip): Telling the doctor (Pip) what is wrong and what you should do.\nThe guide covers: \"-ache\" words (headache); \"should\" with the weak vowel; stress in \"doctor\", \"medicine\"..\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Where it hurts: I have a headache (a pain); My back hurts (a pain); My throat is sore (a pain); It hurts here (pointing)\n2. How you feel: I feel sick (how you feel); I have a fever (a symptom); I've had a cough for three days (how long); I can't sleep (a problem)\n3. At the doctor's: I have an appointment (a booking); You should rest (advice); You have to take this twice a day (a rule); Do you have any allergies? (a question)\n4. At the pharmacy: Do you have something for a cold? (asking for medicine); Take one pill after meals (how to take it); How much is it? (price); Is it safe for children? (asking)\n5. Review: I have a headache (pain); I should rest (advice); I have to take it twice a day (instruction); Thank you, doctor (thanks)",
+  "unit": {
+    "title": "Health",
+    "goal": "Say what hurts, explain how you feel, and get help at a doctor's or pharmacy",
+    "example": "I have a headache. Do you have something for a cold?",
+    "canDo": "I can say what hurts and get help at a doctor's or pharmacy",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Where it hurts",
+      "phrases": [
+        {
+          "es": "I have a headache",
+          "en": "My head hurts (a pain)"
+        },
+        {
+          "es": "My back hurts",
+          "en": "I feel pain in my back"
+        },
+        {
+          "es": "My throat is sore",
+          "en": "My throat hurts when I swallow"
+        },
+        {
+          "es": "It hurts here",
+          "en": "Pointing to where the pain is"
+        },
+        {
+          "es": "I have a stomachache",
+          "en": "I feel pain in my stomach"
+        },
+        {
+          "es": "My head hurts",
+          "en": "I have pain in my head"
+        }
+      ],
+      "speak": {
+        "es": "I have a headache",
+        "en": "My head hurts (a pain)"
+      },
+      "tip": "The h in “have” and “headache” is a soft breath, like fogging a window. Don't drop it, and don't make it hard like a Spanish j. “Ache” sounds like the letter A plus k: HED-ake. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oh no, are you OK? What hurts?",
+        "en": "Oh no, are you OK? What hurts?",
+        "accept": [
+          "i have a headache",
+          "i have a stomachache",
+          "i have a _",
+          "my _ hurts",
+          "my _ hurts a lot",
+          "my _ is sore",
+          "it hurts here",
+          "_ hurts",
+          "my _",
+          "headache",
+          "stomachache",
+          "head",
+          "back",
+          "throat",
+          "stomach",
+          "leg",
+          "here"
+        ],
+        "hint": "My … hurts.",
+        "tip": "Say what hurts: “I have a headache” or “My back hurts”.",
+        "reply": "I'm sorry. Let's find a doctor.",
+        "replyEn": "I'm sorry. Let's look for a doctor."
+      }
+    },
+    {
+      "title": "How you feel",
+      "phrases": [
+        {
+          "es": "I feel sick",
+          "en": "I'm not well"
+        },
+        {
+          "es": "I have a fever",
+          "en": "My body is too hot (a symptom)"
+        },
+        {
+          "es": "I've had a cough for three days",
+          "en": "The cough started three days ago"
+        },
+        {
+          "es": "I can't sleep",
+          "en": "Sleeping is a problem for me"
+        },
+        {
+          "es": "I have a cold",
+          "en": "I'm a little sick: nose and cough"
+        },
+        {
+          "es": "I feel better today",
+          "en": "I'm less sick than before"
+        }
+      ],
+      "speak": {
+        "es": "I've had a cough for three days",
+        "en": "The cough started three days ago"
+      },
+      "tip": "In “cough” the gh sounds like f: KAWF. Keep the v in “I've”, and start “three” with your tongue between your teeth, not t or s. Hear it slowly, then try again.",
+      "ask": {
+        "q": "How do you feel today?",
+        "en": "How do you feel today?",
+        "accept": [
+          "i feel sick",
+          "i feel better",
+          "i feel better today",
+          "i feel _",
+          "i have a fever",
+          "i have a cold",
+          "i have a cough",
+          "i have a _",
+          "i can t sleep",
+          "i cannot sleep",
+          "i ve had a cough for _ days",
+          "i have had a cough for _ days",
+          "i m tired",
+          "i am tired",
+          "i m sick",
+          "i am sick",
+          "i m fine",
+          "i am fine",
+          "i m _",
+          "i am _",
+          "not bad",
+          "not good",
+          "fine",
+          "okay",
+          "ok",
+          "sick",
+          "better",
+          "tired",
+          "good",
+          "don t feel well",
+          "do not feel well",
+          "feel well",
+          "not great",
+          "not well",
+          "i don t feel well"
+        ],
+        "hint": "I have a …",
+        "tip": "Say how you feel: “I feel sick”, “I have a fever” or “I feel better today”.",
+        "reply": "I'm sorry. I hope you feel better soon.",
+        "replyEn": "I'm sorry. I hope you get well quickly."
+      }
+    },
+    {
+      "title": "At the doctor's",
+      "phrases": [
+        {
+          "es": "I have an appointment",
+          "en": "I booked a time to see the doctor"
+        },
+        {
+          "es": "My appointment is at ten",
+          "en": "The time of my booking"
+        },
+        {
+          "es": "What's wrong?",
+          "en": "The doctor asks what the problem is"
+        },
+        {
+          "es": "You should rest",
+          "en": "Advice: stay in bed, don't work"
+        },
+        {
+          "es": "You have to take this twice a day",
+          "en": "A rule: two times every day"
+        },
+        {
+          "es": "Do you have any allergies?",
+          "en": "Is anything bad for your body?"
+        }
+      ],
+      "speak": {
+        "es": "You should rest",
+        "en": "Advice: stay in bed, don't work"
+      },
+      "tip": "In “should” the l is silent, and the vowel is short, like the oo in book: SHUD. Say it quickly and lightly: you-shud-REST. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Do you have any allergies?",
+        "en": "Do you have any allergies?",
+        "accept": [
+          "no",
+          "no i don t",
+          "no i do not",
+          "no allergies",
+          "no i don t have any allergies",
+          "no i do not have any allergies",
+          "yes",
+          "yes i do",
+          "i m allergic to _",
+          "i am allergic to _",
+          "yes i m allergic to _",
+          "yes i am allergic to _",
+          "allergic to _",
+          "nuts",
+          "no thanks"
+        ],
+        "hint": "Yes, I'm allergic to …",
+        "tip": "Say “No, I don't” or “Yes, I'm allergic to …”.",
+        "reply": "OK, thank you. You should rest, and you have to take this twice a day.",
+        "replyEn": "OK, thanks. Stay in bed, and take this two times every day."
+      }
+    },
+    {
+      "title": "At the pharmacy",
+      "phrases": [
+        {
+          "es": "Do you have something for a cold?",
+          "en": "Asking for medicine for a cold"
+        },
+        {
+          "es": "Do you have something for a headache?",
+          "en": "Asking for medicine for head pain"
+        },
+        {
+          "es": "Take one pill after meals",
+          "en": "How to take it: one pill after you eat"
+        },
+        {
+          "es": "How much is it?",
+          "en": "Asking the price"
+        },
+        {
+          "es": "Is it safe for children?",
+          "en": "Can children take it?"
+        },
+        {
+          "es": "Should I take it with water?",
+          "en": "Asking how to take it"
+        }
+      ],
+      "speak": {
+        "es": "Is it safe for children?",
+        "en": "Can children take it?"
+      },
+      "tip": "Start “children” with ch as in cheese, not sh: CHIL-dren, with the stress on CHIL. Let your voice go up at the end, because it's a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hi there. Can I help you?",
+        "en": "Hi there. Can I help you?",
+        "accept": [
+          "do you have something for a _",
+          "do you have something for _",
+          "yes do you have something for a _",
+          "yes please do you have something for a _",
+          "something for a _",
+          "something for my _",
+          "i d like something for a _",
+          "i would like something for a _",
+          "i have a _",
+          "my _ hurts",
+          "a _",
+          "cold",
+          "headache",
+          "fever",
+          "cough"
+        ],
+        "hint": "Do you have something for a …?",
+        "tip": "Ask for medicine: “Do you have something for a cold?”",
+        "reply": "Sure. Here you are. Take one pill after meals.",
+        "replyEn": "Of course. Here it is. Take one pill after you eat."
+      }
+    },
+    {
+      "title": "Health review",
+      "phrases": [
+        {
+          "es": "I have a headache",
+          "en": "My head hurts (a pain)"
+        },
+        {
+          "es": "My throat is sore",
+          "en": "My throat hurts when I swallow"
+        },
+        {
+          "es": "I feel sick",
+          "en": "I'm not well"
+        },
+        {
+          "es": "I should rest",
+          "en": "Advice for me: stay in bed"
+        },
+        {
+          "es": "I have to take it twice a day",
+          "en": "My instructions: two times every day"
+        },
+        {
+          "es": "Thank you, doctor",
+          "en": "Saying thanks to the doctor"
+        }
+      ],
+      "speak": {
+        "es": "I have to take it twice a day",
+        "en": "My instructions: two times every day"
+      },
+      "tip": "In everyday speech “have to” sounds like HAF-ta: the v becomes f. Start “twice” with a quick t plus a round w: TWICE. Hear it slowly, then try again.",
+      "ask": {
+        "q": "So, what should you do now?",
+        "en": "So, what should you do now?",
+        "accept": [
+          "i should rest",
+          "i should _",
+          "i should _ _",
+          "i have to take it twice a day",
+          "i have to take this twice a day",
+          "i have to take it _ a day",
+          "i have to take _",
+          "i have to _",
+          "i should rest and i have to take it twice a day",
+          "take it twice a day",
+          "twice a day",
+          "rest"
+        ],
+        "hint": "I should rest.",
+        "tip": "Say what you should do: “I should rest” or “I have to take it twice a day”.",
+        "reply": "Good idea. Feel better soon!",
+        "replyEn": "That's a good plan. I hope you get well quickly!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "I have a headache",
+      "My head hurts"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "My back hurts",
+      "words": [
+        "head",
+        "leg",
+        "throat",
+        "stomach"
+      ]
+    },
+    {
+      "phrase": "Do you have something for a cold?",
+      "words": [
+        "headache",
+        "fever",
+        "cough"
+      ]
+    },
+    {
+      "phrase": "Do you have something for a headache?",
+      "words": [
+        "cold",
+        "fever",
+        "cough"
+      ]
+    },
+    {
+      "phrase": "My appointment is at ten",
+      "words": [
+        "nine",
+        "eleven",
+        "two",
+        "three"
+      ]
+    },
+    {
+      "phrase": "Take one pill after meals",
+      "words": [
+        "two"
+      ]
+    },
+    {
+      "phrase": "I've had a cough for three days",
+      "words": [
+        "two",
+        "four",
+        "five"
+      ]
+    },
+    {
+      "phrase": "You have to take this twice a day",
+      "words": [
+        "it"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the doctor's",
+    "who": "the doctor",
+    "kind": "pip",
+    "prop": "heart",
+    "scene": "You don't feel well, and you're at the doctor's office in Chicago. Tell Dr. Pip what hurts and how you feel, answer a question about allergies, and say what you should do.",
+    "headline": "You can tell a doctor what's wrong and understand the advice",
+    "tasks": [
+      {
+        "id": "pain",
+        "label": "Say what hurts",
+        "doneWhen": "You said where the pain is"
+      },
+      {
+        "id": "feel",
+        "label": "Say how you feel",
+        "doneWhen": "You described a symptom or said how you feel"
+      },
+      {
+        "id": "allergies",
+        "label": "Answer about allergies",
+        "doneWhen": "You said yes or no, or named an allergy"
+      },
+      {
+        "id": "advice",
+        "label": "Say what you should do",
+        "doneWhen": "You said what you should do or have to do"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hi, I'm Dr. Pip. Come in. What's wrong?",
+        "en": "Hello, I'm the doctor. Come in. What's the problem?",
+        "you": "I have a headache.",
+        "keys": [
+          "headache",
+          "stomachache",
+          "hurts",
+          "hurt",
+          "sore",
+          "here",
+          "head",
+          "back",
+          "throat",
+          "stomach",
+          "pain"
+        ],
+        "hint": "I have a …",
+        "note": "Or point and say “It hurts here.”",
+        "completes": "pain"
+      },
+      {
+        "waiter": "I'm sorry. Do you have a fever?",
+        "en": "I'm sorry. Is your body too hot?",
+        "you": "Yes, I have a fever, and I can't sleep.",
+        "keys": [
+          "yes",
+          "no",
+          "fever",
+          "sick",
+          "cold",
+          "cough",
+          "sleep",
+          "tired",
+          "feel",
+          "days"
+        ],
+        "hint": "Yes, I have a fever.",
+        "note": "Or “I've had a cough for three days.”",
+        "completes": "feel"
+      },
+      {
+        "waiter": "OK. Do you have any allergies?",
+        "en": "OK. Is anything bad for your body?",
+        "you": "No, I don't.",
+        "keys": [
+          "no",
+          "yes",
+          "allergic",
+          "allergies",
+          "don",
+          "nuts"
+        ],
+        "hint": "",
+        "note": "Or “Yes, I'm allergic to nuts.”",
+        "completes": "allergies"
+      },
+      {
+        "waiter": "Good. You should rest, and you have to take this twice a day. So, what should you do?",
+        "en": "Good. Stay in bed, and take this two times every day. So, what's your plan?",
+        "you": "I should rest, and I have to take it twice a day.",
+        "keys": [
+          "should",
+          "rest",
+          "have",
+          "twice",
+          "take"
+        ],
+        "hint": "I should rest.",
+        "note": "",
+        "completes": "advice"
+      }
+    ],
+    "closing": {
+      "waiter": "That's right. Feel better soon!",
+      "en": "Correct. I hope you get well quickly!"
+    },
+    "words": [
+      "headache",
+      "fever",
+      "allergies",
+      "rest",
+      "twice a day"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what hurts, explaining how you feel, and getting help at a doctor's or a pharmacy.",
+    "notes": [
+      {
+        "title": "Headache, stomachache: the -ache words",
+        "text": "“Ache” means a pain that stays. Put it after a body part to make one word: headache, stomachache. Use “I have a …” with these words: “I have a headache.” For other body parts, use “hurts”: “My back hurts.” “Sore” is for pain when you use or touch something, like your throat: “My throat is sore.” You can't point at a word, so “It hurts here” works for any part of your body.",
+        "examples": [
+          {
+            "es": "I have a headache",
+            "en": "My head hurts"
+          },
+          {
+            "es": "I have a stomachache",
+            "en": "My stomach hurts"
+          },
+          {
+            "es": "My back hurts",
+            "en": "I feel pain in my back"
+          },
+          {
+            "es": "My throat is sore",
+            "en": "My throat hurts when I swallow"
+          }
+        ]
+      },
+      {
+        "title": "Should or have to?",
+        "text": "Both come before a verb, with no “to” after “should”: “You should rest” (not “should to rest”). “Should” is advice: it's a good idea. “Have to” is a rule: you need to do it. The doctor says “You should rest” and “You have to take this twice a day.” Later you can tell a friend: “I should rest” and “I have to take it twice a day.” To ask for advice, put “should” first: “Should I take it with water?”",
+        "examples": [
+          {
+            "es": "You should rest",
+            "en": "Advice: it's a good idea to rest"
+          },
+          {
+            "es": "You have to take this twice a day",
+            "en": "A rule: two times every day"
+          },
+          {
+            "es": "Should I take it with water?",
+            "en": "Asking for advice"
+          }
+        ]
+      },
+      {
+        "title": "Being polite at the doctor's",
+        "text": "English has one “you” for everyone. You're polite with small words instead: please, thank you, and “Could you …?” for requests. You can say “doctor” as a name: “Thank you, doctor.” At a pharmacy you can say “sir” to a man or “ma'am” to a woman, but “Excuse me” and “please” are enough. “I've had a cough for three days” uses “for” to say how long: for two days, for a week.",
+        "examples": [
+          {
+            "es": "Thank you, doctor",
+            "en": "Saying thanks to the doctor"
+          },
+          {
+            "es": "Could you say that again?",
+            "en": "A polite request"
+          },
+          {
+            "es": "I've had a cough for three days",
+            "en": "The cough started three days ago"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Should",
+        "tip": "The l is silent and the vowel is short, like the oo in book: SHUD. In a sentence it gets even weaker, like the a in about: you-shuhd-REST. Put the strong beat on the verb after it, not on “should”."
+      },
+      {
+        "word": "Doctor / medicine",
+        "tip": "Stress the first part and keep the rest weak: DOK-ter, MED-ih-sin. Don't stress the end like docTOR or mediCINE. Americans say the r at the end of “doctor”, with the tongue curled back and not touching anything."
+      },
+      {
+        "word": "Headache",
+        "tip": "“Ache” sounds like the letter A plus k: HED-ake. The ch is a k sound here, not ch as in cheese. Start “head” with a soft breath, like fogging a window, not silent and not a hard throat sound."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A shop that sells medicine",
+        "spain": "Pharmacy / drugstore",
+        "latam": "Chemist's",
+        "note": "Americans often say “the drugstore” or “the pharmacy”, like CVS or Walgreens. A drugstore also sells snacks, cards and shampoo."
+      },
+      {
+        "en": "Having a cold",
+        "spain": "I have a cold",
+        "latam": "I've got a cold",
+        "note": "Americans can say both, but “I have a cold” is the most common. In fast speech: “I've gotta cold.”"
+      },
+      {
+        "en": "The place you see your doctor",
+        "spain": "The doctor's office",
+        "latam": "The surgery",
+        "note": "In the US a “surgery” is an operation, not a place. Americans say “I'm at the doctor's” or “I have a doctor's appointment.”"
+      },
+      {
+        "en": "A common pill for pain and fever",
+        "spain": "Acetaminophen (Tylenol)",
+        "latam": "Paracetamol",
+        "note": "In a US drugstore, ask for “Tylenol” or “something for a headache”."
+      },
+      {
+        "en": "Hospital emergency room",
+        "spain": "The ER",
+        "latam": "A&E",
+        "note": "Americans say “the E-R”. In an emergency in the US, call 911."
+      }
+    ]
+  }
+}
