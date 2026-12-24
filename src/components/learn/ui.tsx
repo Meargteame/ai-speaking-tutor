@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useRef, useState, ViewTransition, type CSSProperties, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import { useAccount } from "@/lib/account";
 import { authClient } from "@/lib/auth-client";
@@ -150,6 +150,12 @@ export function Coach({ say, kind = "maya", mood = "talk", tone = "var(--color-s
   );
 }
 
+/** Slides its content over to the next or previous one when `id` changes, in a transition marked "turn-next" or "turn-prev" (see globals.css). Any other change is instant. */
+export function Turn({ id, children }: { id: string | number; children: ReactNode }) {
+  const way = { "turn-next": "turn-next", "turn-prev": "turn-prev", default: "none" };
+  return <ViewTransition key={id} enter={way} exit={way} default="none">{children}</ViewTransition>;
+}
+
 /** A Stage's picture: one under /cast, without its ending ("momo-ready"), or a wide scene of its own. */
 export type StageArt = string | { src: string; w: number; h: number };
 
@@ -160,11 +166,13 @@ export type StageArt = string | { src: string; w: number; h: number };
 export function Stage({ tint, art, top, children }: { /** A --tint-* color, so it follows the theme. */ tint: string; art: StageArt; /** Controls across the top, over the words and the picture. */ top?: ReactNode; children: ReactNode }) {
   const scene = typeof art === "string" ? null : art;
   return (
-    <section className="overflow-hidden px-5 pt-5 md:px-8 lg:sticky lg:top-0 lg:flex lg:h-dvh lg:w-[42%] lg:shrink-0 lg:flex-col lg:px-10 lg:pt-12 short:lg:pt-8" style={{ background: tint, "--color-line": "color-mix(in srgb, var(--color-ink) 20%, transparent)" } as CSSProperties}>
+    <section className="overflow-hidden px-5 pt-5 transition-[background-color] duration-[450ms] md:px-8 lg:sticky lg:top-0 lg:flex lg:h-dvh lg:w-[42%] lg:shrink-0 lg:flex-col lg:px-10 lg:pt-12 short:lg:pt-8" style={{ background: tint, "--color-line": "color-mix(in srgb, var(--color-ink) 20%, transparent)" } as CSSProperties}>
       {top && <div className="mb-4 lg:mb-8 lg:-mt-4 short:lg:mt-0 short:lg:mb-5">{top}</div>}
       <div className="flex items-end gap-3 lg:min-h-0 lg:flex-1 lg:flex-col lg:items-stretch lg:justify-between lg:gap-5">
         <div className="min-w-0 flex-1 self-center pb-5 lg:flex-none lg:self-auto lg:pb-0">{children}</div>
-        <Image key={scene?.src ?? String(art)} src={scene?.src ?? `/cast/${String(art)}.webp`} alt="" aria-hidden="true" width={scene?.w ?? 512} height={scene?.h ?? 512} unoptimized loading="eager" draggable={false} className={cx("h-auto shrink-0 select-none lg:h-auto lg:max-h-[400px] lg:min-h-0 lg:flex-1 lg:object-contain lg:object-bottom", scene ? "w-40 sm:w-56 lg:-mx-6 lg:w-[calc(100%+3rem)]" : "w-28 sm:w-36 lg:w-full")} />
+        <Turn id={scene?.src ?? String(art)}>
+          <Image src={scene?.src ?? `/cast/${String(art)}.webp`} alt="" aria-hidden="true" width={scene?.w ?? 512} height={scene?.h ?? 512} unoptimized loading="eager" draggable={false} className={cx("h-auto shrink-0 select-none lg:h-auto lg:max-h-[400px] lg:min-h-0 lg:flex-1 lg:object-contain lg:object-bottom", scene ? "w-40 sm:w-56 lg:-mx-6 lg:w-[calc(100%+3rem)]" : "w-28 sm:w-36 lg:w-full")} />
+        </Turn>
       </div>
     </section>
   );

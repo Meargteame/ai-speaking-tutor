@@ -359,6 +359,21 @@
   animation: bob 3.2s ease-in-out infinite;
   transform-origin: 50% 100%;
 }
+/* From one unit to the next on the course page: the old one slides out ahead of the new one. See Turn in learn/ui.tsx. */
+@keyframes turn-out { to { opacity: 0; transform: translateX(calc(var(--turn) * -1)); } }
+@keyframes turn-in { from { opacity: 0; transform: translateX(var(--turn)); } }
+::view-transition { pointer-events: none; }
+/* The phone tab bar stays still, and above what slides. */
+::view-transition-group(tab-bar) { z-index: 1; }
+::view-transition-old(tab-bar) { display: none; }
+::view-transition-new(tab-bar) { animation: none; }
+::view-transition-old(.turn-next), ::view-transition-old(.turn-prev) { animation: turn-out 180ms ease-in both; }
+::view-transition-new(.turn-next), ::view-transition-new(.turn-prev) { animation: turn-in 320ms cubic-bezier(0.2, 0.8, 0.2, 1) 120ms both; }
+::view-transition-old(.turn-next), ::view-transition-new(.turn-next) { --turn: 56px; }
+::view-transition-old(.turn-prev), ::view-transition-new(.turn-prev) { --turn: -56px; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
 @utility animate-wave {
   animation: wave var(--duration-loop) var(--ease-standard) infinite;
   transform-box: fill-box;

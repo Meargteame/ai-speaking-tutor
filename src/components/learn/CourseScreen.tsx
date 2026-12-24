@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
+import { addTransitionType, startTransition, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from "react";
 import { buttonClasses } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import ES from "country-flag-icons/react/3x2/ES";
@@ -15,7 +15,7 @@ import { GUEST_LESSON_LIMIT, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
 import { readToday, useStories } from "@/lib/storyStore";
 import { InstallCard } from "./gates";
-import { Stage, StagePage, type StageArt } from "./ui";
+import { Stage, StagePage, Turn, type StageArt } from "./ui";
 
 const WELCOME_KEY = "talkly:welcome-dismissed";
 
@@ -67,6 +67,13 @@ const scenes: StageArt[] = [
   scene("25.webp", 1000, 534),
 ];
 const ownScenes: Partial<Record<CourseId, StageArt[]>> = { es: [scene("1-3d-clean.png", 604, 300), scene("2-3d-clean.png", 433, 300)] };
+const artOf = (course: CourseId, unit: number): StageArt => ownScenes[course]?.[unit - 1] ?? scenes[unit - 1] ?? "maya-happy";
+/** Loads a unit's picture ahead of time, so it slides in whole. */
+function loadArt(art: StageArt) {
+  const img = new window.Image();
+  img.src = typeof art === "string" ? `/cast/${art}.webp` : art.src;
+  return img.decode().catch(() => {}); // the page shows it when it can
+}
 /** The course outline moves from A1 to A2 here. */
 const A2_FROM = 14;
 
@@ -82,51 +89,78 @@ function Course() {
   const [picked, setPicked] = useState<number | null>(null);
   const [map, setMap] = useState(false);
   const title = useRef<HTMLHeadingElement>(null);
+  const toTitle = useRef(false); // move the focus to the title once the picked unit is in
+  const asked = useRef<number | null>(null); // the unit asked for last, which may still be sliding in
   // Next keeps this page alive (hidden) after you leave it: open on the current unit next time.
-  useLayoutEffect(() => () => { setPicked(null); setMap(false); }, []);
+  useLayoutEffect(() => () => { asked.current = null; setPicked(null); setMap(false); }, []);
 
   const here = current ?? units[units.length - 1];
   const u = units.find((x) => x.id === picked) ?? here;
-  const go = (id: number) => { setPicked(id); setMap(false); };
   const at = units.indexOf(u);
+  const go = async (id: number) => {
+    const from = asked.current ?? u.id;
+    asked.current = id;
+    // The neighbors are loaded already; a unit further away gets a moment.
+    await Promise.race([loadArt(artOf(meta.id, id)), new Promise((done) => setTimeout(done, 400))]);
+    if (asked.current !== id) return; // another unit was asked for meanwhile
+    startTransition(() => {
+      addTransitionType(id < from ? "turn-prev" : "turn-next");
+      setPicked(id);
+      setMap(false);
+    });
+  };
+  /** One unit on or back, counted from the one asked for last, so quick presses add up. */
+  const step = (by: 1 | -1) => {
+    const to = units[units.findIndex((x) => x.id === (asked.current ?? u.id)) + by];
+    if (to) void go(to.id);
+  };
+  useEffect(() => {
+    if (toTitle.current) { toTitle.current = false; title.current?.focus(); }
+    for (const id of [u.id - 1, u.id + 1]) if (units.some((x) => x.id === id)) void loadArt(artOf(meta.id, id));
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- only when another unit is shown; the list of units is rebuilt on every render
+  }, [u.id, meta.id]);
   const round = "grid size-12 shrink-0 place-items-center rounded-full bg-surface text-accent-ink transition-colors hover:bg-primary-soft disabled:opacity-45";
 
   return (
     <StagePage current="learn" fill fixed stage={
       <Stage
         tint={`var(--tint-${tints[(u.id - 1) % tints.length]})`}
-        art={ownScenes[meta.id]?.[u.id - 1] ?? scenes[u.id - 1] ?? "maya-happy"}
+        art={artOf(meta.id, u.id)}
         top={
           <nav aria-label="Units" className="flex items-center gap-2.5">
-            <button type="button" aria-label="Previous unit" disabled={at === 0} onClick={() => go(units[at - 1].id)} className={round}><Icon name="back" size={22} /></button>
+            <button type="button" aria-label="Previous unit" disabled={at === 0} onClick={() => step(-1)} className={round}><Icon name="back" size={22} /></button>
             <button type="button" aria-expanded={map} onClick={() => setMap(!map)} className="min-h-12 flex-1 rounded-full bg-surface px-4 font-display font-extrabold text-accent-ink transition-colors hover:bg-primary-soft">{map ? "Close the list" : `All ${units.length} units`}</button>
-            <button type="button" aria-label="Next unit" disabled={at === units.length - 1} onClick={() => go(units[at + 1].id)} className={round}><Icon name="back" size={22} className="rotate-180" /></button>
+            <button type="button" aria-label="Next unit" disabled={at === units.length - 1} onClick={() => step(1)} className={round}><Icon name="back" size={22} className="rotate-180" /></button>
           </nav>
         }
       >
         <div aria-live="polite">
+          <Turn id={u.id}><div>
           <p className="font-bold lg:text-lg">{u.id >= A2_FROM ? "A2" : "A1"} · Unit {u.id}</p>
           <h1 ref={title} tabIndex={-1} className="font-display text-3xl leading-[1.08] text-balance outline-none lg:text-5xl lg:leading-[1.05]">{u.title}</h1>
           <p className="mt-1.5 text-pretty lg:mt-3 lg:text-xl"><span className="hidden lg:inline">By the end: </span><b>{u.canDo}</b></p>
+          </div></Turn>
         </div>
         <Link href={`/guide/${u.id}`} aria-label={`Unit ${u.id} guidebook`} className={cx(buttonClasses("secondary", "md"), "mt-3 lg:mt-5")}>Guidebook</Link>
       </Stage>
     }>
       <div className="flex flex-1 flex-col gap-6 lg:gap-[min(1.5rem,2dvh)]">
         <StatsBar />
+        <Turn id={map ? "list" : u.id}><div className="flex flex-1 flex-col gap-6 lg:gap-[min(1.5rem,2dvh)]">
         {map ? (
-          <UnitList units={units} shown={u.id} onPick={(id) => { go(id); title.current?.focus(); }} />
+          <UnitList units={units} shown={u.id} onPick={(id) => { if (id === u.id) { setMap(false); title.current?.focus(); } else { toTitle.current = true; void go(id); } }} />
         ) : u.id === here.id ? (
           <Today u={u} />
         ) : (
           <>
             <div className="flex flex-wrap items-center justify-between gap-3">
               <p className="text-lg font-bold">{u.status === "done" ? "You finished this unit." : `This unit opens after Unit ${u.id - 1}.`}</p>
-              <button type="button" onClick={() => go(here.id)} className={buttonClasses("primary", "lg")}>Back to Unit {here.id}</button>
+              <button type="button" onClick={() => void go(here.id)} className={buttonClasses("primary", "lg")}>Back to Unit {here.id}</button>
             </div>
             <Stops u={u} />
           </>
         )}
+        </div></Turn>
         <nav aria-label="Footer" className="mt-auto flex flex-wrap gap-x-5 text-sm text-ink-muted">
           {["About", "Help", "Privacy", "Terms"].map((l) => <Link key={l} href={`/${l.toLowerCase()}`} className="inline-flex min-h-11 items-center hover:text-ink hover:underline lg:min-h-8">{l}</Link>)}
         </nav>

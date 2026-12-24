@@ -86,7 +86,7 @@ export function TabBar({ current }: { current?: NavKey }) {
   return (
     <nav
       aria-label={t.nav.label}
-      className="sticky bottom-0 z-20 mt-auto border-t-2 border-line bg-surface pb-[var(--safe-bottom)] lg:hidden"
+      className="sticky bottom-0 z-20 mt-auto border-t-2 border-line bg-surface pb-[var(--safe-bottom)] lg:hidden [view-transition-name:tab-bar]"
     >
       <ul className="mx-auto grid max-w-md grid-cols-4 px-2 py-1.5">
         {navItems.map((item) => {
