@@ -28,7 +28,7 @@ speaker of each language should check them before lessons are generated.**
 | `es` | 25 (13/12) | grammar order only (the lessons are live) |
 | `pt-br` | 25 (13/12) | the same, written by AI, to be read by a Brazilian speaker |
 | `pt-pt` | 25 (13/12) | the same, written by AI, to be read by a speaker from Portugal |
-| `en` | 25 (13/12) | grammar order only |
+| `en` | 25 (13/12) | guide point (a pronunciation problem), checkpoint, lessons with anchor phrases, written by AI, to be read by an English speaker |
 | `ja` | 32 (15/17) | grammar, guide points, checkpoint, lessons with anchor phrases (house romaji; to be read by a Japanese speaker) |
 
 Add a course's lesson detail when it is about to be built. The drafter stops at
@@ -57,7 +57,7 @@ then the app reads them with the browser's voice.
   `src/lib/courses/<id>/`.
 - Japanese: answer matching based on kana (`norm()` in `src/lib/textNorm.ts`
   removes all Japanese text).
-- English: a phrase type with a meaning in each learner language.
+- English: taught in each learner's own language. The base-language setting, data model and drafter option (`--base <code>`) exist; applying translated text to the course is pending. See `base-language.md`.
 
 ### Japanese house romaji
 

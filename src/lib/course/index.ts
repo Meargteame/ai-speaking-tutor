@@ -2,7 +2,10 @@ import { spanish } from "@/lib/courses/es";
 import { french } from "@/lib/courses/fr";
 import { italian } from "@/lib/courses/it";
 import { german } from "@/lib/courses/de";
+import { japanese } from "@/lib/courses/ja";
 import { portugueseBr } from "@/lib/courses/pt-br";
+import { english } from "@/lib/courses/en";
+import { portuguesePt } from "@/lib/courses/pt-pt";
 import { makeLessons } from "./practice";
 import { addDrafts, type DraftUnit } from "./withDrafts";
 import type { Course, CourseData, CourseId, Drill } from "./types";
@@ -29,8 +32,8 @@ function makeCourse(data: CourseData): Course {
   };
 }
 
-const data: Record<CourseId, CourseData> = { es: spanish, fr: french, it: italian, de: german, "pt-br": portugueseBr };
-const courses: Record<CourseId, Course> = { es: makeCourse(spanish), fr: makeCourse(french), it: makeCourse(italian), de: makeCourse(german), "pt-br": makeCourse(portugueseBr) };
+const data: Record<CourseId, CourseData> = { es: spanish, fr: french, it: italian, de: german, "pt-br": portugueseBr, "pt-pt": portuguesePt, en: english, ja: japanese };
+const courses: Record<CourseId, Course> = { es: makeCourse(spanish), fr: makeCourse(french), it: makeCourse(italian), de: makeCourse(german), "pt-br": makeCourse(portugueseBr), "pt-pt": makeCourse(portuguesePt), en: makeCourse(english), ja: makeCourse(japanese) };
 
 /**
  * The courses a learner can pick, in the order they are offered: those with

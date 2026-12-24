@@ -2,6 +2,7 @@ import type { BuddyKind } from "@/components/buddy/Buddy";
 import { clipKey } from "@/lib/audioKey";
 import { getCourse, type CourseId } from "@/lib/course";
 import { activeCourseId, onCourseChange } from "@/lib/courseStore";
+import { spokenText } from "@/lib/textNorm";
 
 /*
  * The characters' voices. Course phrases play from recordings made once with
@@ -25,6 +26,9 @@ const sources: Record<CourseId, () => Promise<{ default: unknown }>> = {
   it: () => import("@/lib/audio/clips.it.json"),
   de: () => import("@/lib/audio/clips.de.json"),
   "pt-br": () => import("@/lib/audio/clips.pt-br.json"),
+  ja: () => import("@/lib/audio/clips.ja.json"),
+  en: () => import("@/lib/audio/clips.en.json"),
+  "pt-pt": () => import("@/lib/audio/clips.pt-pt.json"),
 };
 const NONE: Clips = { voice: null, clips: {}, units: {} };
 const manifests: Partial<Record<CourseId, Clips>> = {};
@@ -116,8 +120,9 @@ export function speakAs(who: BuddyKind, text: string, slow = false, onEnd?: () =
 
 function browserVoice(who: BuddyKind, text: string, slow: boolean, onEnd?: () => void, faster = 1) {
   if (!("speechSynthesis" in window)) { onEnd?.(); return; }
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = getCourse(activeCourseId()).meta.locale;
+  const locale = getCourse(activeCourseId()).meta.locale;
+  const u = new SpeechSynthesisUtterance(spokenText(text, locale)); // Japanese is written in romaji: the voice reads kana
+  u.lang = locale;
   u.rate = (slow ? 0.55 : 0.9) * faster;
   u.pitch = PITCH[who];
   if (onEnd) { u.onend = () => onEnd(); u.onerror = () => onEnd(); }

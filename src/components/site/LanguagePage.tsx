@@ -12,7 +12,7 @@ import { band, bandTitle, Block, card, Cta, PageHero, SectionHead, SiteShell, wr
  */
 
 /** How many units are A1; the rest are A2 (each language's outline sets its own split). */
-const A1_UNITS: Record<CourseId, number> = { es: 13, fr: 13, it: 13, de: 15, "pt-br": 13 };
+const A1_UNITS: Record<CourseId, number> = { es: 13, fr: 13, it: 13, de: 15, "pt-br": 13, "pt-pt": 13, en: 13, ja: 15 };
 
 const unitParts: [ClayIconName, string, string][] = [
   ["book", "Short lessons", "4 or 5 lessons of six phrases each. The last one reviews the unit."],
