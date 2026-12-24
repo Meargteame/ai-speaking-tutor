@@ -80,7 +80,7 @@ export const stories: Story[] = [
   },
   {
     id: "1b", unit: 1, level: 2, minutes: 3, hero: "Ana",
-    title: "A new neighbour",
+    title: "A new neighbor",
     intro: "Ana meets Sofía, who lives nearby.",
     lines: [
       { who: "Ana", es: "Buenas tardes. Me llamo Ana. ¿Y tú?", en: "Good afternoon. My name is Ana. And you?" },

@@ -1,10 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { usePreloadCast } from "@/components/buddy/Cast";
-import { Button, buttonClasses, ledge } from "@/components/ui/Button";
+import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { useAccount } from "@/lib/account";
 import { usePremium } from "@/lib/premium";
@@ -17,7 +16,7 @@ import { speak } from "@/lib/speak";
 import type { Scenario } from "@/lib/course";
 import { activeCourseId, useActiveCourse } from "@/lib/courseStore";
 import { clearSessions, commonFixes, saveSession, useSessions } from "@/lib/talkStore";
-import { AudioButtons, panel, Stage, StagePage, StageTitle, type StageArt } from "./ui";
+import { AudioButtons, panel, PictureButton, spans, Stage, StagePage, StageTitle, type StageArt } from "./ui";
 
 type Fix = { youSaid: string; tryInstead: string; en: string; why: string };
 type Msg = { who: "lucia" | "you"; es: string; en?: string; fix?: Fix | null; live?: boolean };
@@ -29,9 +28,9 @@ const chatScene: StageArt = { src: "/talk/maya-chat.webp", w: 1000, h: 740 };
 
 const topicsWith = (partner: string): { id: string; label: string; blurb: string; picture: string }[] => [
   { id: "Introduce yourself", label: "Introduce yourself", blurb: "Name, where you’re from, what you do", picture: "/illustrations/unit-hello.webp" },
-  { id: "Order food and drinks", label: "Café and food", blurb: "Order, ask for the bill, say what you like", picture: "/illustrations/unit-cafe.webp" },
+  { id: "Order food and drinks", label: "Café and food", blurb: "Order, pay, say what you like", picture: "/illustrations/unit-cafe.webp" },
+  { id: "My day", label: "My day", blurb: "Your routine and work", picture: "/illustrations/unit-11.webp" },
   { id: "Family and friends", label: "Family and friends", blurb: "Talk about the people in your life", picture: "/illustrations/unit-7.webp" },
-  { id: "My day", label: "My day", blurb: "Routines, work, what you did today", picture: "/illustrations/unit-11.webp" },
   { id: "Travel", label: "Travel", blurb: "Directions, hotels, plans for a trip", picture: "/illustrations/unit-20.webp" },
   { id: "Anything you like", label: "Surprise me", blurb: `${partner} picks something easy`, picture: "/illustrations/unit-25.webp" },
 ];
@@ -53,19 +52,6 @@ function Bubble({ m, showEn }: { m: Msg; showEn: boolean }) {
   );
 }
 
-/** One thing to talk about: a picture button, two to a row. */
-function TopicButton({ picture, title, blurb, extra, onClick }: { picture: string; title: string; blurb: string; extra?: string; onClick: () => void }) {
-  return (
-    <button type="button" onClick={onClick} className={cx("flex flex-col items-start rounded-[20px] border-2 border-line bg-surface p-3 text-left [--ledge:var(--color-line)] transition-[translate,box-shadow] duration-fast active:translate-x-[3px] active:translate-y-[3px] active:shadow-none sm:p-4", ledge)}>
-      <span className="flex w-full items-start justify-between gap-2">
-        <Image src={picture} alt="" width={480} height={400} unoptimized draggable={false} className="h-20 w-auto max-w-[75%] object-contain object-left select-none sm:h-24" />
-        {extra && <span className="shrink-0 text-sm font-bold text-ink-muted max-sm:hidden lg:max-xl:hidden">{extra}</span>}
-      </span>
-      <span className="mt-2 block font-display text-lg leading-tight sm:text-xl">{title}</span>
-      <span className="mt-0.5 block leading-snug text-ink-muted max-sm:text-[15px]">{blurb}</span>
-    </button>
-  );
-}
 
 function FixNote({ fix }: { fix: Fix }) {
   const lang = useActiveCourse().meta.htmlLang;
@@ -93,7 +79,7 @@ export function FreeTalkScreen() {
   const [topic, setTopic] = useState<string | null>(null);
   const [scenario, setScenario] = useState<Scenario | null>(null);
   const [goals, setGoals] = useState<string[]>([]);
-  const [mode, setMode] = useState<"scenarios" | "open">("scenarios");
+  const [mode, setMode] = useState<"scenarios" | "open" | "past">("scenarios");
   const [ideas, setIdeas] = useState(false);
   const [confirmClear, setConfirmClear] = useState(false);
   const sessionMinutes = useRef(0);
@@ -199,7 +185,7 @@ export function FreeTalkScreen() {
   usePreloadCast(); // her reaction changes as you talk
 
   const memory = (
-    <section className="mt-8 border-t-2 border-line pt-6" aria-labelledby="mem">
+    <section aria-labelledby="mem">
       <h2 id="mem" className="font-display text-2xl">What {meta.partner} remembers</h2>
       {facts.length === 0 ? <p className="mt-1 text-ink-muted">Nothing yet. Tell her about yourself and she’ll remember the small things.</p> : (
         <ul className="mt-3 flex flex-wrap gap-2">
@@ -237,7 +223,7 @@ export function FreeTalkScreen() {
   );
 
   return (
-    <StagePage current="talk" stage={stage} fill={talking}>
+    <StagePage current="talk" stage={stage} fill={talking || (!locked && gate !== "down" && topic === null)} fixed>
       {locked ? (
         <div>
           <section>
@@ -262,22 +248,25 @@ export function FreeTalkScreen() {
           <p className="mt-1 text-ink-muted">The talk service isn’t switched on. Please try again later.</p>
         </div>
       ) : !topic ? (
-        <div>
-          <section aria-labelledby="pick">
+          <section aria-labelledby="pick" className="flex flex-1 flex-col">
             <div role="tablist" aria-label="Kind of conversation" className="flex flex-wrap gap-2">
-              {([["scenarios", "Role-plays"], ["open", "Open chat"]] as const).map(([v, l]) => <button key={v} role="tab" aria-selected={mode === v} type="button" onClick={() => setMode(v)} className={buttonClasses(mode === v ? "primary" : "secondary", "md")}>{l}</button>)}
+              {([["scenarios", "Role-plays"], ["open", "Open chat"], ["past", "Your talks"]] as const).map(([v, l]) => <button key={v} role="tab" aria-selected={mode === v} type="button" onClick={() => setMode(v)} className={buttonClasses(mode === v ? "primary" : "secondary", "md")}>{l}</button>)}
             </div>
-            <h2 id="pick" className="mt-5 font-display text-3xl">{mode === "scenarios" ? "Pick a situation" : "What shall we talk about?"}</h2>
-            <p className="text-ink-muted">{mode === "scenarios" ? `${meta.partner} plays a role. You have three goals to reach, in ${meta.language}.` : "No goals, just conversation."}</p>
-            <div className="mt-4 grid grid-cols-2 gap-3 sm:gap-4">
-              {mode === "scenarios"
-                ? scenarios.map((x) => <TopicButton key={x.id} picture={`/talk/${x.id}.webp`} title={x.title} blurb={x.blurb} extra={`${x.goals.length} goals`} onClick={() => begin(x.title, x)} />)
-                : topicsWith(meta.partner).map((t) => <TopicButton key={t.id} picture={t.picture} title={t.label} blurb={t.blurb} onClick={() => begin(t.id)} />)}
-            </div>
-            <p className="mt-4 text-sm text-ink-muted">Use the mic or type. You can stop whenever you like and see what to review.</p>
+            <h2 id="pick" className="mt-5 font-display text-3xl lg:mt-4 short:lg:mt-3">{mode === "scenarios" ? "Pick a situation" : mode === "open" ? "What shall we talk about?" : "Your talks"}</h2>
+            <p className="text-ink-muted">{mode === "scenarios" ? `${meta.partner} plays a role. You have three goals to reach, in ${meta.language}.` : mode === "open" ? "No goals, just conversation." : sessions.length > 0 ? "How your conversations went, and what to work on." : "Your conversations show up here after your first one."}</p>
+            {mode !== "past" && (
+              <>
+                <div className="mt-4 grid grid-cols-5 gap-3 sm:gap-4 lg:flex-1 lg:auto-rows-fr short:lg:mt-3 short:lg:gap-3">
+                  {mode === "scenarios"
+                    ? scenarios.map((x, k) => <PictureButton key={x.id} span={spans[k % spans.length]} picture={`/talk/${x.id}.webp`} title={x.title} blurb={x.blurb} onClick={() => begin(x.title, x)} />)
+                    : topicsWith(meta.partner).map((t, k) => <PictureButton key={t.id} span={spans[k % spans.length]} picture={t.picture} title={t.label} blurb={t.blurb} onClick={() => begin(t.id)} />)}
+                </div>
+                <p className="mt-4 text-sm text-ink-muted lg:mt-3 lg:mb-2">Use the mic or type. You can stop whenever you like and see what to review.</p>
+              </>
+            )}
 
-            {sessions.length > 0 && (
-              <div className="mt-8 grid gap-6">
+            {mode === "past" && sessions.length > 0 && (
+              <div className="mt-6 grid gap-6">
                 <section className={panel} aria-labelledby="prog">
                   <h2 id="prog" className="font-display text-2xl">Your conversations</h2>
                   <dl className="mt-3 grid grid-cols-3 gap-2 text-center">
@@ -298,9 +287,8 @@ export function FreeTalkScreen() {
                 <div>{confirmClear ? <span className="flex items-center gap-2"><Button variant="ghost" size="md" onClick={() => setConfirmClear(false)}>Cancel</Button><Button variant="danger" size="md" onClick={() => { clearSessions(); setConfirmClear(false); }}>Yes, clear history</Button></span> : <button type="button" onClick={() => setConfirmClear(true)} className="text-sm font-bold text-ink-muted underline">Clear conversation history</button>}</div>
               </div>
             )}
+            {mode === "past" && <div className="mt-8 border-t-2 border-line py-6">{memory}</div>}
           </section>
-          {memory}
-        </div>
       ) : ended ? (
         <div>
           <section aria-labelledby="sum">
@@ -315,10 +303,10 @@ export function FreeTalkScreen() {
             )}
             <div className="mt-6 flex flex-wrap gap-3">
               <Button size="xl" onClick={() => { setTopic(null); setScenario(null); setGoals([]); setMsgs([]); setEnded(false); }}>Talk about something else</Button>
-              <Link href="/review" className="inline-flex h-14 items-center rounded-2xl border-2 border-line px-6 font-bold">Open review</Link>
+              <Link href="/review" className={buttonClasses("secondary", "xl")}>Open review</Link>
             </div>
           </section>
-          {memory}
+          <div className="mt-8 border-t-2 border-line pt-6">{memory}</div>
         </div>
       ) : (
           <section className="flex flex-1 flex-col" aria-label="Conversation">
@@ -332,7 +320,7 @@ export function FreeTalkScreen() {
             </ol>
             <div ref={end} className="scroll-mb-64" />
             {/* Above the phone's tab bar; at the window's foot on a computer. */}
-            <div className="sticky bottom-[calc(6.1rem+env(safe-area-inset-bottom))] z-10 mt-4 bg-bg pt-2 lg:bottom-0 lg:-mb-8 lg:pb-6">
+            <div className="sticky bottom-[calc(6.1rem+env(safe-area-inset-bottom))] z-10 mt-4 bg-bg pt-2 lg:-bottom-2 lg:-mb-2 lg:pb-5">
             {note && <p role="status" className="mt-3 rounded-xl bg-warning-soft px-4 py-2.5">{note}</p>}
             {scenario && (
               <div className="mt-3">

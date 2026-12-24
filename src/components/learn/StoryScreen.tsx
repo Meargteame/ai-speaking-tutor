@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { addTransitionType, startTransition, useEffect, useRef, useState } from "react";
 import { Cast } from "@/components/buddy/Cast";
-import { Button } from "@/components/ui/Button";
+import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { listenMessage, scoreSpeech, useCanListen, useListen, type Score } from "@/lib/listen";
@@ -12,9 +12,10 @@ import { useOpenPractice } from "@/lib/practiceClock";
 import { addToReview, useCourse } from "@/lib/progressStore";
 import { norm, speak, speakAs, stopSpeaking } from "@/lib/speak";
 import { recordQuiz, recordReadAloud, resetStories, understood, useStories, type StoryStat } from "@/lib/storyStore";
-import { AppPage, Banner, panel } from "./ui";
+import { artOf } from "./scenes";
+import { PictureButton, roundButton, spans, Stage, StagePage, StageTitle, Turn } from "./ui";
 
-const pill = (on: boolean) => cx("h-11 rounded-full border-2 px-5 font-bold transition-colors duration-fast disabled:opacity-50", on ? "border-primary bg-primary text-on-primary" : "border-line bg-surface text-ink-muted hover:bg-surface-2 hover:text-ink");
+const pill = (on: boolean) => buttonClasses(on ? "primary" : "secondary", "md");
 /** Slow plays the slow recordings, Normal the normal ones, Fast the normal ones a fifth quicker. */
 const SPEEDS = [{ slow: true, faster: 1, l: "Slow" }, { slow: false, faster: 1, l: "Normal" }, { slow: false, faster: 1.2, l: "Fast" }] as const;
 const bare = (w: string) => w.replace(/[¿?¡!,.]/g, "").toLowerCase();
@@ -34,6 +35,9 @@ function playLines(lines: { voice: Voice; text: string }[], speed: (typeof SPEED
 }
 
 const stat = (id: string, all: Record<string, StoryStat>) => all[id];
+/** A part of the page under the first one. */
+const part = "border-t-2 border-line pt-6";
+
 const levelName = (l: 1 | 2) => (l === 1 ? "Level 1 · short" : "Level 2 · longer");
 
 /** One line you read out loud, with a score and the words that weren't heard. */
@@ -63,6 +67,7 @@ function ReadLine({ text, onScore }: { text: string; onScore: (pct: number) => v
 
 /** Read a story: tap any word, listen at your speed, read it aloud, then answer questions. */
 function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story; onBack: () => void; onNext: () => void }) {
+  const top = useRef<HTMLDivElement>(null);
   const { glossary, meta, storyVoices } = useActiveCourse();
   const voiceOf = (who: string): Voice => storyVoices[who] ?? "maya";
   const all = useStories();
@@ -105,21 +110,24 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
   const st = stat(story.id, all);
 
   return (
-    <div className="grid gap-6">
-      <button type="button" onClick={() => { stop.current?.(); onBack(); }} className="inline-flex w-fit items-center gap-1.5 font-bold text-accent-ink"><Icon name="back" size={18} /> All stories</button>
-      <section className={panel} aria-labelledby="story-title">
-        <div className="flex flex-wrap items-center gap-3"><h2 id="story-title" className="font-display text-3xl">{story.title}</h2><span className="rounded-full bg-primary-soft px-3 py-1 text-sm font-bold text-accent-ink">{levelName(story.level)}</span><span className="text-sm text-ink-muted">~{story.minutes} min</span></div>
-        <p className="text-ink-muted">{story.intro}</p>
-        <div className="mt-4 flex flex-wrap items-center gap-2">
+    <StagePage current="stories" fill fixed stage={
+      <Stage art={finished ? (pct >= 67 ? "sunny-cheer" : "sunny-think") : playing ? "sunny-listen" : "sunny-read"} top={<BackButton onClick={() => { stop.current?.(); onBack(); }} />}>
+        <p className="mb-1 font-bold lg:mb-2 lg:text-lg">{levelName(story.level)} · ~{story.minutes} min</p>
+        <StageTitle title={story.title} note={story.intro} />
+      </Stage>
+    }>
+    <div ref={top} className="grid gap-8">
+      <section aria-label="The story">
+        <div className="flex flex-wrap items-center gap-2.5">
           {playing
             ? <Button variant="secondary" size="md" onClick={() => stop.current?.()}><Icon name="close" size={16} /> Stop</Button>
             : <>
                 <Button size="md" onClick={() => play(false)}><Icon name="play" size={16} /> Play the story</Button>
                 <Button variant="secondary" size="md" onClick={() => play(true)}><Icon name="speed" size={16} /> Listen without the text</Button>
               </>}
-          <div role="radiogroup" aria-label="Speed" className="flex gap-1">{SPEEDS.map((x, i) => <button key={x.l} type="button" role="radio" aria-checked={speed === i} onClick={() => setSpeed(i)} className={cx(pill(speed === i), "h-10 px-3 text-sm")}>{x.l}</button>)}</div>
-          <button type="button" aria-pressed={english} onClick={() => setEnglish(!english)} className={cx(pill(english), "h-10 text-[15px]")}>English</button>
-          <button type="button" aria-pressed={aloud} onClick={() => setAloud(!aloud)} className={cx(pill(aloud), "h-10 text-[15px]")}>Read aloud</button>
+          <div role="radiogroup" aria-label="Speed" className="flex gap-2">{SPEEDS.map((x, i) => <button key={x.l} type="button" role="radio" aria-checked={speed === i} onClick={() => setSpeed(i)} className={pill(speed === i)}>{x.l}</button>)}</div>
+          <button type="button" aria-pressed={english} onClick={() => setEnglish(!english)} className={pill(english)}>English</button>
+          <button type="button" aria-pressed={aloud} onClick={() => setAloud(!aloud)} className={pill(aloud)}>Read aloud</button>
           {hide && !playing && <button type="button" onClick={() => setHide(false)} className="text-accent-ink underline">Show the text</button>}
         </div>
         {!hide && <p className="mt-3 text-sm text-ink-muted">Tap any word to see what it means.</p>}
@@ -159,7 +167,7 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
         </section>
       )}
 
-      <section className={panel} aria-labelledby="q-title">
+      <section className={part} aria-labelledby="q-title">
         <h2 id="q-title" className="font-display text-2xl">Did you follow it?</h2>
         <p className="text-ink-muted">Answer from what you heard. Score {67}% or more and the story counts as understood.</p>
         <div className="mt-4 grid gap-5">
@@ -189,13 +197,13 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
                 {st && st.best >= 0 && <p className="text-sm text-ink-muted">Best: {st.best}% · {st.tries} {st.tries === 1 ? "try" : "tries"}{st.readAloud > 0 ? ` · Read aloud ${st.readAloud}%` : ""}</p>}</div></div>
             <div className="mt-4 flex flex-wrap gap-3">
               {next && <Button size="lg" onClick={onNext}>Next: {next.title}</Button>}
-              <Button variant="secondary" size="lg" onClick={() => { setPicked({}); logged.current = false; window.scrollTo({ top: 0 }); }}>Answer again</Button>
+              <Button variant="secondary" size="lg" onClick={() => { setPicked({}); logged.current = false; top.current?.scrollIntoView({ block: "start" }); }}>Answer again</Button>
             </div>
           </div>
         )}
       </section>
 
-      <section className={panel} aria-labelledby="w-title">
+      <section className={part} aria-labelledby="w-title">
         <h2 id="w-title" className="font-display text-2xl">Words in this story</h2>
         <p className="text-ink-muted">Tap to hear. Save the ones you want to keep.</p>
         <ul className="mt-3 flex flex-wrap gap-2">
@@ -209,7 +217,12 @@ function StoryView({ story, next, onBack, onNext }: { story: Story; next?: Story
         <div className="mt-4"><Button variant="secondary" size="md" onClick={() => { used.forEach((w) => addToReview({ es: w, en: glossary[w] })); setSaved(used); }}>Save all to review</Button></div>
       </section>
     </div>
+    </StagePage>
   );
+}
+
+function BackButton({ onClick }: { onClick: () => void }) {
+  return <Button variant="secondary" onClick={onClick}><Icon name="back" size={18} /> All stories</Button>;
 }
 
 /** See a picture, say the word. Missed ones come back, and the session ends with what was hard. */
@@ -243,7 +256,7 @@ function PictureRecall({ words }: { words: PictureWord[] }) {
 
   if (done) {
     return (
-      <section className={cx(panel, "text-center")} aria-labelledby="pr-done">
+      <section className="text-center" aria-labelledby="pr-done">
         <h2 id="pr-done" className="font-display text-3xl">{hard.length === 0 ? "You knew every word" : "Words to remember"}</h2>
         {hard.length > 0 && (
           <ul className="mx-auto mt-4 grid max-w-md gap-2 text-left">
@@ -262,7 +275,7 @@ function PictureRecall({ words }: { words: PictureWord[] }) {
   }
 
   return (
-    <section className={cx(panel, "text-center")} aria-labelledby="pr-title">
+    <section className="text-center" aria-labelledby="pr-title">
       <h2 id="pr-title" className="font-display text-2xl">What is it in {meta.language}?</h2>
       <p className="text-sm text-ink-muted">{Math.min(i + 1, queue.length)} of {queue.length}</p>
       <div className="mx-auto mt-4 grid size-40 place-items-center rounded-[28px] bg-surface-2 text-8xl" aria-label={`Picture of ${cur.en}`} role="img">{cur.picture}</div>
@@ -292,18 +305,18 @@ function PictureRecall({ words }: { words: PictureWord[] }) {
 }
 
 
-/** The story library: a reading ladder per unit, with your progress on each story. */
-/** Starts afresh when the learner switches course: what was open may not exist in the other one. */
+/** The story library, one unit at a time, with your progress on each story. Starts afresh when the learner switches course: what was open may not exist in the other one. */
 export function StoryScreen() {
   return <StoryScreenFor key={useCourseId()} />;
 }
 
 function StoryScreenFor() {
-  const { stories, pictureWords } = useActiveCourse();
+  const { stories, pictureWords, storyVoices, meta } = useActiveCourse();
   const { units } = useCourse();
   const all = useStories();
   const open = units.filter((u) => u.status !== "locked");
   const [view, setView] = useState<{ k: "library" } | { k: "story"; id: string } | { k: "pictures"; unit: number }>({ k: "library" });
+  const [asked, setAsked] = useState<number | null>(null);
   const [confirm, setConfirm] = useState(false);
   const unlocked = (unit: number) => open.some((u) => u.id === unit);
 
@@ -313,83 +326,72 @@ function StoryScreenFor() {
   const avg = tried.length ? Math.round(tried.reduce((n, s) => n + all[s.id].best, 0) / tried.length) : 0;
   const nextUp = readable.find((s) => !understood(all[s.id]));
   const idx = (id: string) => stories.findIndex((s) => s.id === id);
+  const back = () => setView({ k: "library" });
 
   if (view.k === "story") {
     const story = stories[idx(view.id)];
     const nextOne = readable.find((s) => s.id !== story.id && !understood(all[s.id]) && idx(s.id) > idx(story.id)) ?? readable.find((s) => s.id !== story.id && !understood(all[s.id]));
-    return (
-      <AppPage current="stories" wide>
-        <Banner title="Stories" kind="sunny" art="/cast/sunny-read.webp" note="Read, listen, tap words you don’t know, read aloud, then check you understood." />
-        <div className="mt-6"><StoryView key={story.id} story={story} next={nextOne} onBack={() => setView({ k: "library" })} onNext={() => { if (nextOne) { setView({ k: "story", id: nextOne.id }); window.scrollTo({ top: 0 }); } }} /></div>
-      </AppPage>
-    );
+    return <StoryView key={story.id} story={story} next={nextOne} onBack={back} onNext={() => { if (nextOne) { setAsked(nextOne.unit); setView({ k: "story", id: nextOne.id }); window.scrollTo({ top: 0 }); } }} />;
   }
   if (view.k === "pictures") {
     const words = pictureWords[view.unit];
     return (
-      <AppPage current="stories" wide>
-        <Banner title="Picture recall" kind="sunny" mood="talk" note="See a picture, say the word. Missed words come back." />
-        <div className="mt-6 grid gap-4"><button type="button" onClick={() => setView({ k: "library" })} className="inline-flex w-fit items-center gap-1.5 font-bold text-accent-ink"><Icon name="back" size={18} /> All stories</button>{words && <PictureRecall key={view.unit} words={words} />}</div>
-      </AppPage>
+      <StagePage current="stories" fixed stage={
+        <Stage art="sunny-talk" top={<BackButton onClick={back} />}>
+          <StageTitle title="Picture recall" note="See a picture, say the word. Missed words come back." />
+        </Stage>
+      }>
+        {words && <PictureRecall key={view.unit} words={words} />}
+      </StagePage>
     );
   }
 
+  // One unit at a time, starting at the next story to read.
+  const shelf = units.filter((u) => pictureWords[u.id] || stories.some((s) => s.unit === u.id));
+  const at = Math.max(0, shelf.findIndex((u) => u.id === (asked ?? nextUp?.unit ?? open.at(-1)?.id)));
+  const unit = shelf[at];
+  const list = stories.filter((s) => s.unit === unit.id);
+  const locked = !unlocked(unit.id);
+  const step = (by: 1 | -1) => startTransition(() => { addTransitionType(by > 0 ? "turn-next" : "turn-prev"); setAsked(shelf[at + by].id); });
+  const boxes = list.length + (pictureWords[unit.id] ? 1 : 0);
+  // Four boxes go two to a row; with fewer, the first ones get a row of their own.
+  const span = (k: number) => (boxes === 4 ? spans[k] : boxes === 3 && k > 0 ? spans[k - 1] : "col-span-5");
+  const scene = artOf(meta.id, unit.id);
+  /** The unit's scene on its first story, then whoever the hero talks to. */
+  const pictureFor = (s: Story, k: number) => (k === 0 && typeof scene !== "string" ? scene.src : `/cast/${storyVoices[s.lines.find((l) => l.who !== s.hero)?.who ?? ""] ?? "maya"}-${k === 1 ? "talk" : "happy"}.webp`);
+
   return (
-    <AppPage current="stories" wide>
-      <Banner title="Stories" kind="sunny" art="/cast/sunny-read.webp" note="Short stories built from the phrases you’ve learned. Read, listen, tap words you don’t know, read aloud, then check you understood." />
-
-      <div className="mt-6 grid gap-4 lg:grid-cols-2">
-        <section className={cx(panel, "flex items-center gap-5")}>
-          <Cast kind="sunny" mood="happy" className="w-20 shrink-0 sm:w-28" />
-          <div className="min-w-0 flex-1">
-            <h2 className="font-display text-2xl">{nextUp ? "Up next" : "All caught up"}</h2>
-            {nextUp ? <><p className="text-ink-muted">{nextUp.title} · {levelName(nextUp.level)}</p><Button size="lg" className="mt-3" onClick={() => setView({ k: "story", id: nextUp.id })}><Icon name="play" size={18} /> Read it</Button></> : <p className="text-ink-muted">You’ve understood every story in your unlocked units. Finish a checkpoint to unlock more.</p>}
+    <StagePage current="stories" fill fixed stage={
+      <Stage art="sunny-read">
+        <StageTitle title="Stories" note="Short stories built from the phrases you’ve learned. Read, listen and tap the words you don’t know." />
+        <p className="mt-3 font-bold lg:mt-5 lg:text-lg">{done} of {readable.length} understood{tried.length > 0 && ` · ${avg}% average`}</p>
+      </Stage>
+    }>
+      <section aria-labelledby="unit" className="flex flex-1 flex-col">
+        <div className="flex items-center gap-2.5">
+          <div className="min-w-0 flex-1" aria-live="polite">
+            <p className="font-bold text-ink-muted">Unit {unit.id}</p>
+            <h2 id="unit" className="font-display text-3xl leading-tight text-balance">{unit.title}</h2>
           </div>
-        </section>
-        <section className={panel} aria-label="Your reading">
-          <div className="grid grid-cols-3 gap-2 text-center">
-            <div className="rounded-xl bg-surface-2 py-3"><p className="font-display text-3xl">{done}<span className="text-lg text-ink-muted">/{readable.length}</span></p><p className="text-sm text-ink-muted">understood</p></div>
-            <div className="rounded-xl bg-surface-2 py-3"><p className="font-display text-3xl">{tried.length ? avg + "%" : "–"}</p><p className="text-sm text-ink-muted">avg score</p></div>
-            <div className="rounded-xl bg-surface-2 py-3"><p className="font-display text-3xl">{Object.values(all).filter((x) => x.readAloud > 0).length}</p><p className="text-sm text-ink-muted">read aloud</p></div>
+          <button type="button" aria-label="Previous unit" disabled={at === 0} onClick={() => step(-1)} className={roundButton}><Icon name="back" size={22} /></button>
+          <button type="button" aria-label="Next unit" disabled={at === shelf.length - 1} onClick={() => step(1)} className={roundButton}><Icon name="back" size={22} className="rotate-180" /></button>
+        </div>
+        <p className="mt-1 text-ink-muted">{locked ? <><Icon name="lock" size={14} className="mr-1 inline" />Finish the earlier units to open these.</> : nextUp ? "Pick a story to read." : "You’ve understood every story so far. Finish a checkpoint to open more."}</p>
+        <Turn id={unit.id}>
+          <div className="mt-4 grid grid-cols-5 gap-3 sm:gap-4 lg:flex-1 lg:auto-rows-fr">
+            {list.map((s, k) => {
+              const x = all[s.id];
+              const tag = understood(x) ? `✓ ${x.best}%` : s.id === nextUp?.id ? "Up next" : x && x.best >= 0 ? `Best ${x.best}%` : undefined;
+              return <PictureButton key={s.id} span={span(k)} picture={pictureFor(s, k)} title={s.title} blurb={s.intro} tag={tag} disabled={locked} onClick={() => { setAsked(s.unit); setView({ k: "story", id: s.id }); }} />;
+            })}
+            {pictureWords[unit.id] && <PictureButton span={span(boxes - 1)} picture="/cast/sunny-think.webp" title="Picture recall" blurb={`See it, say it. ${pictureWords[unit.id].length} words.`} disabled={locked} onClick={() => { setAsked(unit.id); setView({ k: "pictures", unit: unit.id }); }} />}
           </div>
-        </section>
-      </div>
-
-      {units.map((u) => {
-        const list = stories.filter((s) => s.unit === u.id);
-        const locked = !unlocked(u.id);
-        return (
-          <section key={u.id} className="mt-8" aria-labelledby={`u${u.id}`}>
-            <div className="flex items-baseline justify-between gap-3"><h2 id={`u${u.id}`} className="font-display text-2xl">Unit {u.id}: {u.title}</h2>{locked && <span className="flex items-center gap-1 text-sm text-ink-muted"><Icon name="lock" size={14} /> Finish the earlier unit to unlock</span>}</div>
-            <div className="mt-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-              {list.map((s) => {
-                const x = all[s.id];
-                const label = x && x.best >= 0 ? (understood(x) ? `Understood · ${x.best}%` : `Best ${x.best}%`) : "Not read yet";
-                return (
-                  <button key={s.id} type="button" disabled={locked} onClick={() => setView({ k: "story", id: s.id })} className="rounded-[22px] border-2 border-line bg-surface p-4 text-left shadow-[4px_4px_0_var(--color-line)] transition-[translate,box-shadow] enabled:hover:translate-x-[2px] enabled:hover:translate-y-[2px] enabled:hover:shadow-[2px_2px_0_var(--color-line)] enabled:active:translate-x-[3px] enabled:active:translate-y-[3px] enabled:active:shadow-none disabled:opacity-50">
-                    <div className="flex items-center justify-between gap-2"><span className="rounded-full bg-primary-soft px-2.5 py-0.5 text-xs font-bold text-accent-ink">{levelName(s.level)}</span><span className="text-sm text-ink-muted">~{s.minutes} min</span></div>
-                    <p className="mt-2 font-display text-xl">{s.title}</p>
-                    <p className="text-ink-muted">{s.intro}</p>
-                    <p className={cx("mt-3 text-sm font-bold", understood(x) ? "text-success" : "text-ink-muted")}>{understood(x) && "✓ "}{label}{x && x.readAloud > 0 ? ` · Read aloud ${x.readAloud}%` : ""}</p>
-                  </button>
-                );
-              })}
-              {pictureWords[u.id] && (
-                <button type="button" disabled={locked} onClick={() => setView({ k: "pictures", unit: u.id })} className="rounded-[22px] border-2 border-dashed border-line bg-surface p-4 text-left hover:bg-primary-soft disabled:opacity-50">
-                  <span className="rounded-full bg-warning-soft px-2.5 py-0.5 text-xs font-bold text-warning">Game</span>
-                  <p className="mt-2 font-display text-xl">Picture recall</p>
-                  <p className="text-ink-muted">See a picture, say the word. {pictureWords[u.id].length} words.</p>
-                </button>
-              )}
-            </div>
-          </section>
-        );
-      })}
-
-      <div className="mt-8">
-        {confirm ? <span className="flex items-center gap-2"><Button variant="ghost" size="md" onClick={() => setConfirm(false)}>Cancel</Button><Button variant="danger" size="md" onClick={() => { resetStories(); setConfirm(false); }}>Yes, clear reading progress</Button></span>
-          : <button type="button" onClick={() => setConfirm(true)} className="text-sm font-bold text-ink-muted underline">Reset reading progress</button>}
-      </div>
-    </AppPage>
+        </Turn>
+        <div className="mt-4 flex min-h-10 items-center lg:mt-3">
+          {confirm ? <span className="flex items-center gap-2"><Button variant="ghost" size="md" onClick={() => setConfirm(false)}>Cancel</Button><Button variant="danger" size="md" onClick={() => { resetStories(); setConfirm(false); }}>Yes, clear reading progress</Button></span>
+            : <button type="button" onClick={() => setConfirm(true)} className="text-sm font-bold text-ink-muted underline">Reset reading progress</button>}
+        </div>
+      </section>
+    </StagePage>
   );
 }
