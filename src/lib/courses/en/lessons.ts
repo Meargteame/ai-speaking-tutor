@@ -575,6 +575,53 @@ export const asks: Record<number, Ask[]> = {
   replyEn: "Maya says dinner is at seven if you can come.",
 },
   ],
+  13: [
+    {
+  q: "Hi! What's the weather like today?",
+  en: "Hi! How is the weather today?",
+  accept: ["it s _", "it is _", "it s _ today", "it is _ today", "it s _ and _", "it is _ and _", "it s very _", "it is very _", "_ and _", "sunny", "raining", "cold", "hot", "cloudy", "warm", "rainy", "it s raining", "it is raining", "it s raining today", "it is raining today", "beautiful day", "lovely day"],
+  hint: "It's … today.",
+  tip: "Say the weather: “It's sunny”, “It's raining” or “It's cold”.",
+  reply: "Thanks! Here it's sunny and hot.",
+  replyEn: "Thanks! Where I am, the sun is out and it's hot.",
+},
+    {
+  q: "What's your favorite season?",
+  en: "Which season do you like best?",
+  accept: ["my favorite season is _", "my favourite season is _", "my favorite season is the _", "my favorite is _", "my favorite is the _", "i love _", "i like _", "i love the _", "i like the _", "summer", "winter", "spring", "fall", "autumn", "the fall", "it s _", "it is _", "beautiful day", "lovely day"],
+  hint: "My favorite season is …",
+  tip: "Name a season: summer, fall, winter or spring.",
+  reply: "Nice! I love the fall.",
+  replyEn: "Nice! I really like autumn.",
+},
+    {
+  q: "When's your birthday?",
+  en: "What date is your birthday?",
+  accept: ["my birthday is on _ _", "my birthday is _ _", "my birthday is on the _ of _", "my birthday is in _", "it s on _ _", "it is on _ _", "it s _ _", "it is _ _", "it s on the _ of _", "it is on the _ of _", "it s in _", "it is in _", "on _ _", "in _", "the _ of _", "beautiful day", "lovely day"],
+  hint: "My birthday is on …",
+  tip: "Say the month, then the number: “My birthday is on March tenth”.",
+  reply: "Nice! My birthday is in October.",
+  replyEn: "Nice! My birthday is in October.",
+},
+    {
+  q: "It was cold here yesterday. What was the weather like where you are?",
+  en: "Yesterday it was cold here. How was the weather where you live?",
+  accept: ["it was _", "it was _ yesterday", "it was _ and _", "it was very _", "it was really _", "it was a little _", "it was _ too", "it rained", "it rained yesterday", "it snowed", "was _", "sunny", "cold", "hot", "cloudy", "warm", "rainy", "it s _", "it is _", "beautiful day", "lovely day"],
+  hint: "It was … yesterday.",
+  tip: "Use “was” for yesterday: “It was sunny” or “It was cold”.",
+  reply: "Oh! Today it's going to rain here. Take an umbrella!",
+  replyEn: "Oh! Here, rain is coming today. Bring an umbrella!",
+},
+    {
+  q: "What's the date today?",
+  en: "What is today's date?",
+  accept: ["it s _ _", "it is _ _", "today is _ _", "today s _ _", "it s the _ of _", "it is the _ of _", "today is the _ of _", "the _ of _", "beautiful day", "lovely day", "it s _", "it is _", "today is _"],
+  hint: "It's May third",
+  tip: "Say the month, then the number: “It's June fifth”.",
+  reply: "Thanks! And it's sunny today. Beautiful day, isn't it?",
+  replyEn: "Thanks! And the sun is out today. Nice day, right?",
+},
+  ],
 };
 
 export const defs: Record<number, LessonDef[]> = {
@@ -902,6 +949,33 @@ export const defs: Record<number, LessonDef[]> = {
   phrases: [p("I like cooking", "Naming a hobby with -ing"), p("Me too", "Same as you (after a yes)"), p("Me neither", "Same as you (after a no)"), p("Do you want to come?", "Inviting a friend"), p("I'd love to", "Saying yes to an invitation"), p("Sorry, I can't", "Saying no politely")],
 },
   ],
+  13: [
+    {
+  speak: p("What's the weather like?", "Asking how the weather is"),
+  tip: "In “weather”, put your tongue between your teeth and buzz, like a soft z with your tongue out: WEH-thur. Don't say “wezzer” or “wedder”. Hear it slowly, then try again.",
+  phrases: [p("It's sunny", "The sun is out"), p("It's raining", "Rain is falling now"), p("It's cold today", "The temperature is low today"), p("It's hot today", "The temperature is high today"), p("It's cloudy", "There are clouds in the sky"), p("What's the weather like?", "Asking how the weather is")],
+},
+    {
+  speak: p("My favorite season is summer", "Summer is the season I like best"),
+  tip: "Stress the first part of each word: FAYV-rit SEE-zn SUM-er. Americans say “favorite” in two parts, and the end of “season” is a quick, weak “zn”. Hear it slowly, then try again.",
+  phrases: [p("My favorite season is summer", "Summer is the season I like best"), p("I love the fall", "I really like autumn"), p("It's hot in July", "July is a hot month"), p("It snows in January", "There is snow in January"), p("It rains a lot in April", "April has a lot of rain"), p("When is the rainy season?", "Asking which months have a lot of rain")],
+},
+    {
+  speak: p("My birthday is on March tenth", "My birthday is the 10th of March"),
+  tip: "In “tenth”, finish with your tongue between your teeth and push out air, with no voice. Don't stop at “ten” or say “tent”. “Birthday” starts with “bur”, not “beer”: BURTH-day. Hear it slowly, then try again.",
+  phrases: [p("What's the date today?", "Asking today's date"), p("It's June fifth", "Today is the 5th of June"), p("Today is May first", "Today's date is the 1st of May"), p("My birthday is on March tenth", "My birthday is the 10th of March"), p("When's your birthday?", "Asking the date of someone's birthday"), p("Happy birthday!", "Good wishes on someone's birthday")],
+},
+    {
+  speak: p("Beautiful day, isn't it?", "Small talk: the weather is nice today"),
+  tip: "Let your voice go down at the end of “isn't it”, because you expect a yes. Say it fast, like one word: IZ-nit. Hear it slowly, then try again.",
+  phrases: [p("It was cold yesterday", "Yesterday the temperature was low"), p("It was sunny on Saturday", "Saturday had a lot of sun"), p("It's going to rain", "Rain is coming soon"), p("Take an umbrella", "Advice: bring an umbrella with you"), p("Beautiful day, isn't it?", "Small talk: the weather is nice today"), p("Yes, it's beautiful", "Agreeing that the weather is nice")],
+},
+    {
+  speak: p("It's on May third", "The date is the 3rd of May"),
+  tip: "“Third” starts with air pushed through your teeth, with no voice, then an American r: thurd. Not “tird”, “sird” or “fird”. Hear it slowly, then try again.",
+  phrases: [p("It's sunny today", "The sun is out today"), p("What's the weather like?", "Asking how the weather is"), p("It was cold yesterday", "Yesterday the temperature was low"), p("It's going to rain", "Rain is coming soon"), p("When's your birthday?", "Asking the date of someone's birthday"), p("It's on May third", "The date is the 3rd of May")],
+},
+  ],
 };
 
 const twins: [string, string][] = [["Hello", "Hi"], ["My name is Anna", "I'm Anna"], ["I'm fine, thanks", "I'm good, thanks"], ["I'd like a coffee", "I'd like a coffee, please"], ["It's near here", "It's not far"], ["Where's the station?", "How do I get to the station?"], ["How much are these?", "How much are they?"], ["A room for two nights, please", "A double room, please"], ["He is my best friend", "He's my best friend"], ["She's really kind", "She's very nice"], ["Me too", "So do I"], ["Me neither", "Neither do I"], ["Would you like to come?", "Do you want to come?"], ["I'd love to", "Sure, why not?"]];
@@ -981,6 +1055,10 @@ const alsoRight: Record<string, string[]> = {
   "I'd love to": ["like"],
   "Do you want to come?": ["Would"],
   "Sorry, I can't": ["No"],
+  "Beautiful day, isn't it?": ["Nice", "Beautiful", "Great"],
+  "Take an umbrella": ["Bring"],
+  "When's your birthday?": ["When", "is"],
+  "Yes, it's beautiful": ["lovely", "nice", "great"],
 };
 const mixUps: Record<string, string[]> = {};
 const pictures: Record<string, string> = {};

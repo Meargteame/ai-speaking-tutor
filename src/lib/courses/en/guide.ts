@@ -616,6 +616,66 @@ export const guides: Record<number, Guide> = {
       { en: "Time off from work or school", spain: "Vacation", latam: "Holiday", note: "In the US, a “holiday” is a special day, like Thanksgiving." },
     ],
   },
+  13: {
+    intro: "Talking about the weather, months and seasons, and saying dates and birthdays.",
+    notes: [
+      {
+        title: "“It” for the weather",
+        text: "In English, every sentence needs a subject, even for the weather. Nobody is raining, so we use “it”: “It's raining”, “It's cold”, “It snows in January”. Don't drop it. Just “Is raining” is wrong. “It's” is short for “it is”. Use it with a describing word (sunny, cold, hot, cloudy) or with an -ing word for weather happening right now (raining, snowing). For the past, use “was”: “It was cold yesterday”. For later, use “going to”: “It's going to rain”.",
+        examples: [p("It's sunny", "The sun is out"), p("It's raining", "Rain is falling now"), p("It was cold yesterday", "Yesterday the temperature was low"), p("It's going to rain", "Rain is coming soon")],
+      },
+      {
+        title: "Saying dates: March tenth",
+        text: "Americans say the month first, then the number: “March tenth”, “June fifth”. For dates, use “first, second, third” and then add -th to most numbers: fourth, sixth, seventh, tenth. Watch these: five becomes fifth, twelve becomes twelfth, twenty becomes twentieth. Use “on” with a date and “in” with a month or season: “My birthday is on March tenth”, “My birthday is in March”, “It's hot in July”. Months always start with a capital letter. Seasons don't: summer, fall, winter, spring.",
+        examples: [p("It's June fifth", "Today is the 5th of June"), p("My birthday is on March tenth", "My birthday is the 10th of March"), p("It snows in January", "There is snow in January"), p("It's on May third", "The date is the 3rd of May")],
+      },
+      {
+        title: "Weather small talk",
+        text: "Talking about the weather is a friendly, polite way to start a chat with a neighbor, a coworker or someone in line. “Beautiful day, isn't it?” is a short question that expects a yes. The easy answer is “Yes, it's beautiful” or just “Yes!”. With people you don't know, keep it light and add “please” and “thanks”. In a shop, staff may call you “sir” or “ma'am”, which is polite, not formal.",
+        examples: [p("Beautiful day, isn't it?", "Small talk: the weather is nice today"), p("Yes, it's beautiful", "Agreeing that the weather is nice"), p("What's the weather like?", "Asking how the weather is")],
+      },
+    ],
+    sounds: [
+      {
+        word: "Month, Thursday",
+        tip: "This “th” has no voice. Put the tip of your tongue between your teeth and blow air out, like a soft hiss: munth, THURZ-day. Don't say “mont”, “mons” or “Tursday”. The “o” in month sounds like the u in “sun”.",
+      },
+      {
+        word: "Weather, whether",
+        tip: "Here “th” has voice. Put your tongue between your teeth and buzz: WEH-thur. Not “wedder”, “wezzer” or “vezzer”. In American English, “weather” and “whether” (if) sound exactly the same. Start with a round w, not a v.",
+      },
+      {
+        word: "Fifth, sixth, twelfth",
+        tip: "Say every sound at the end. Don't drop the last one. Fifth: fifth, not “fif”. Sixth: siksth, slow at first. Twelfth: twelfth. Finish with your tongue out and air, no voice. Tenth: tenth, not “tent”.",
+      },
+    ],
+    regional: [
+      {
+        en: "The date in speech",
+        spain: "March tenth",
+        latam: "The tenth of March",
+        note: "Americans say the month first. “The tenth of March” is understood everywhere, but it sounds British.",
+      },
+      {
+        en: "The date in writing",
+        spain: "3/10 (March 10)",
+        latam: "10/3 (10 March)",
+        note: "In the US, 3/10 means March tenth, not October third. Check the month first!",
+      },
+      {
+        en: "The season after summer",
+        spain: "Fall",
+        latam: "Autumn",
+        note: "Americans say “fall” in everyday speech, often “the fall”. “Autumn” is also correct, just less common.",
+      },
+      {
+        en: "A nice day",
+        spain: "Nice day, isn't it?",
+        latam: "Lovely day, isn't it?",
+        note: "Americans often say “nice”, “beautiful” or “great”. “Lovely” sounds a little British, but everyone understands it.",
+      },
+    ],
+  },
 };
 
 export const phraseNotes: Record<string, string> = {};

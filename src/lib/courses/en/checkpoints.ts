@@ -656,4 +656,58 @@ const unit12Def: CheckpointDef = {
   tint: "var(--tint-yellow)",
 };
 
-export const checkpoints: Record<number, CheckpointDef> = { 1: unit1Def, 2: unit2Def, 3: unit3Def, 4: unit4Def, 5: unit5Def, 6: unit6Def, 7: unit7Def, 8: unit8Def, 9: unit9Def, 10: unit10Def, 11: unit11Def, 12: unit12Def };
+const unit13Def: CheckpointDef = {
+  title: "Weather and birthdays",
+  who: "your friend Sunny",
+  kind: "sunny",
+  scene: "You're on a video call with your friend Sunny in Chicago. Ask about the weather there, say what the weather was like yesterday, say today's date, and tell Sunny when your birthday is.",
+  headline: "You can talk about the weather and say dates and birthdays",
+  tasks: [
+    { id: "weather", label: "Ask about the weather", doneWhen: "You asked what the weather is like" },
+    { id: "past", label: "Say what the weather was like yesterday", doneWhen: "You used “was” to talk about yesterday" },
+    { id: "date", label: "Say today's date", doneWhen: "You said a month and a number" },
+    { id: "birthday", label: "Say when your birthday is", doneWhen: "You said the date or month of your birthday" },
+  ],
+  turns: [
+    {
+      waiter: "Hi! How are you?",
+      en: "Hello! How are you?",
+      you: "I'm good, thanks. What's the weather like?",
+      keys: ["weather", "like"],
+      hint: "What's the weather like?",
+      completes: "weather",
+    },
+    {
+      waiter: "It's sunny and hot today! Beautiful day, isn't it?",
+      en: "The sun is out and it's hot today! Nice day, right?",
+      you: "Yes, it's beautiful. Here it was cold yesterday.",
+      keys: ["was", "rained", "snowed", "yesterday"],
+      hint: "It was … yesterday.",
+      note: "Use “was” for yesterday: “It was sunny” or “It was cold”.",
+      completes: "past",
+    },
+    {
+      waiter: "Oh, it was cold here too! Hey, what's the date today?",
+      en: "Oh, it was cold here too! Hey, what is today's date?",
+      you: "It's June fifth.",
+      keys: ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"],
+      hint: "It's …",
+      note: "Say the month, then the number: “It's June fifth”.",
+      completes: "date",
+    },
+    {
+      waiter: "June fifth! My birthday is on June tenth. When's your birthday?",
+      en: "The 5th of June! My birthday is the 10th of June. What date is your birthday?",
+      you: "It's on March tenth.",
+      keys: ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december", "birthday"],
+      hint: "My birthday is on …",
+      note: "Or just the month: “It's in March”.",
+      completes: "birthday",
+    },
+  ],
+  closing: { waiter: "March tenth? Great! See you later!", en: "The 10th of March? Great! Talk to you soon!" },
+  words: ["weather", "yesterday", "birthday"],
+  tint: "var(--tint-pink)",
+};
+
+export const checkpoints: Record<number, CheckpointDef> = { 1: unit1Def, 2: unit2Def, 3: unit3Def, 4: unit4Def, 5: unit5Def, 6: unit6Def, 7: unit7Def, 8: unit8Def, 9: unit9Def, 10: unit10Def, 11: unit11Def, 12: unit12Def, 13: unit13Def };
