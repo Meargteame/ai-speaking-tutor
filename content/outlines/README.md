@@ -29,7 +29,7 @@ speaker of each language should check them before lessons are generated.**
 | `pt-br` | 25 (13/12) | the same, written by AI, to be read by a Brazilian speaker |
 | `pt-pt` | 25 (13/12) | the same, written by AI, to be read by a speaker from Portugal |
 | `en` | 25 (13/12) | grammar order only |
-| `ja` | 32 (15/17) | grammar order only |
+| `ja` | 32 (15/17) | grammar, guide points, checkpoint, lessons with anchor phrases (house romaji; to be read by a Japanese speaker) |
 
 Add a course's lesson detail when it is about to be built. The drafter stops at
 a unit that has none.
@@ -58,3 +58,15 @@ then the app reads them with the browser's voice.
 - Japanese: answer matching based on kana (`norm()` in `src/lib/textNorm.ts`
   removes all Japanese text).
 - English: a phrase type with a meaning in each learner language.
+
+### Japanese house romaji
+
+Phrases in `ja` are written in romaji, so every exercise works on words as it
+does for the other courses. The voice is given kana (`romajiToKana` in
+`src/lib/textNorm.ts`), and `norm()` reads kana a learner types or says into
+the same romaji. Rules: modified Hepburn, one space between words (-san, -jin
+may use a hyphen), particles as pronounced (wa, e, o), a long o that is おう is
+ō, every other long vowel is doubled (koohii, okaasan, juu, keeki), ん before a
+vowel or y is n', っ doubles the next consonant (ち gives tch: sandoitchi). No
+ā, ī, ū or ē. Whole-word matching of spoken kana (which has no spaces) is
+approximate: see the comment in `textNorm.ts`.

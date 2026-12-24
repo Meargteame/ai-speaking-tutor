@@ -8,7 +8,7 @@ const COUNTS: Record<string, [a1: number, a2: number]> = {
 };
 /** The slots each language's own units come after. */
 const EXTRAS: Record<string, number[]> = { de: [4, 10, 19, 24], ja: [4, 10, 13, 16, 18, 22, 24] };
-const DETAILED = ["fr", "it"];
+const DETAILED = ["fr", "it", "ja"];
 const spine = loadSpine();
 
 test("the spine has 25 slots, each in one section", () => {
@@ -82,5 +82,5 @@ test("the drafter is told a unit's grammar and anchor phrases", () => {
 });
 
 test("the drafter stops at a unit with no lesson detail", () => {
-  assert.throws(() => outlineTopic("pt-pt", 1), /no lessons/);
+  assert.throws(() => outlineTopic("es", 1), /no lessons/);
 });

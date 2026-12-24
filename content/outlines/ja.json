@@ -2,37 +2,3845 @@
   "course": "ja",
   "language": "Japanese",
   "units": [
-    {"n":1,"slot":1,"level":"A1","title":"Hello and introductions","grammar":"X wa Y desu; no; ka"},
-    {"n":2,"slot":2,"level":"A1","title":"At the café","grammar":"o kudasai; prices; kore/sore/are"},
-    {"n":3,"slot":3,"level":"A1","title":"Getting around","grammar":"wa doko desu ka; no tonari"},
-    {"n":4,"slot":4,"level":"A1","title":"At the market","grammar":"numbers; o onegaishimasu"},
-    {"n":5,"slot":null,"level":"A1","title":"Counting things","grammar":"counters (-tsu, -mai, -hon)"},
-    {"n":6,"slot":5,"level":"A1","title":"Days, times and making plans","grammar":"-masu verbs; ni; -masen ka, -mashō"},
-    {"n":7,"slot":6,"level":"A1","title":"Checking into a hotel","grammar":"arimasu ka; set phrases for problems"},
-    {"n":8,"slot":7,"level":"A1","title":"My family","grammar":"own family and someone else's; counting people"},
-    {"n":9,"slot":8,"level":"A1","title":"Work and studies","grammar":"de hataraite imasu as a set phrase"},
-    {"n":10,"slot":9,"level":"A1","title":"Describing people","grammar":"i- and na-adjectives"},
-    {"n":11,"slot":10,"level":"A1","title":"My home","grammar":"adjectives joined; location words"},
-    {"n":12,"slot":null,"level":"A1","title":"What is where","grammar":"arimasu and imasu with position words"},
-    {"n":13,"slot":11,"level":"A1","title":"My day","grammar":"daily verbs; frequency; first -mashita"},
-    {"n":14,"slot":12,"level":"A1","title":"Free time and likes","grammar":"ga suki desu; watashi mo"},
-    {"n":15,"slot":13,"level":"A1","title":"Weather, months and dates","grammar":"adjective past (-katta); date readings"},
-    {"n":16,"slot":null,"level":"A2","title":"Asking and doing","grammar":"the te-form and requests"},
-    {"n":17,"slot":14,"level":"A2","title":"Shopping for clothes","grammar":"te mo ii desu ka; yori"},
-    {"n":18,"slot":15,"level":"A2","title":"At the restaurant","grammar":"ni shimasu; -tai desu"},
-    {"n":19,"slot":16,"level":"A2","title":"Health","grammar":"n desu; hō ga ii"},
-    {"n":20,"slot":null,"level":"A2","title":"May I?","grammar":"permission and prohibition"},
-    {"n":21,"slot":17,"level":"A2","title":"What have you done?","grammar":"-ta koto ga arimasu; mō, mada"},
-    {"n":22,"slot":18,"level":"A2","title":"Plans and wishes","grammar":"tsumori desu; -tai"},
-    {"n":23,"slot":null,"level":"A2","title":"Talking like friends","grammar":"plain forms"},
-    {"n":24,"slot":19,"level":"A2","title":"Last weekend","grammar":"plain past in casual talk"},
-    {"n":25,"slot":20,"level":"A2","title":"Your last vacation","grammar":"-tari -tari; sequence words"},
-    {"n":26,"slot":21,"level":"A2","title":"When I was little","grammar":"toki; yoku -mashita"},
-    {"n":27,"slot":22,"level":"A2","title":"Phone calls and errands","grammar":"fixed polite phrases (-te itadakemasu ka)"},
-    {"n":28,"slot":null,"level":"A2","title":"Giving and receiving","grammar":"agemasu, moraimasu, kuremasu"},
-    {"n":29,"slot":23,"level":"A2","title":"Instructions and advice","grammar":"-te kudasai; -naide kudasai; -ta hō ga ii"},
-    {"n":30,"slot":24,"level":"A2","title":"Opinions and comparisons","grammar":"to omoimasu; no hō ga"},
-    {"n":31,"slot":null,"level":"A2","title":"Can and because","grammar":"potential forms; kara and node"},
-    {"n":32,"slot":25,"level":"A2","title":"Keep talking","grammar":"mō ichido onegaishimasu; -tte nan desu ka"}
+    {
+      "n": 1,
+      "slot": 1,
+      "level": "A1",
+      "title": "Hello and introductions",
+      "grammar": "X wa Y desu; no; ka",
+      "guidePoints": [
+        "Japanese is written in kana and kanji, but the course shows romaji first; the kana track runs beside the units",
+        "No spaces in real Japanese: the course puts a space between words so you can see them",
+        "X wa Y desu: wa (written は) marks the topic, desu makes it polite; ka at the end makes a question"
+      ],
+      "checkpoint": "Meeting a traveler at your hostel (Pip): greetings, names and where you are from",
+      "lessons": [
+        {
+          "title": "Hello and goodbye",
+          "anchors": [
+            [
+              "Konnichiwa",
+              "Hello"
+            ],
+            [
+              "Ohayō gozaimasu",
+              "Good morning"
+            ],
+            [
+              "Konbanwa",
+              "Good evening"
+            ],
+            [
+              "Sayōnara",
+              "Goodbye"
+            ]
+          ]
+        },
+        {
+          "title": "Your name",
+          "anchors": [
+            [
+              "Hajimemashite",
+              "Nice to meet you"
+            ],
+            [
+              "Watashi wa Yui desu",
+              "I'm Yui"
+            ],
+            [
+              "Onamae wa nan desu ka",
+              "What's your name?"
+            ],
+            [
+              "Yoroshiku onegaishimasu",
+              "Pleased to meet you"
+            ]
+          ]
+        },
+        {
+          "title": "Where you are from",
+          "anchors": [
+            [
+              "Watashi wa Igirisujin desu",
+              "I'm British"
+            ],
+            [
+              "Anata wa Amerikajin desu ka",
+              "Are you American?"
+            ],
+            [
+              "Shusshin wa Rondon desu",
+              "I'm from London"
+            ],
+            [
+              "Hai, sō desu",
+              "Yes, that's right"
+            ]
+          ]
+        },
+        {
+          "title": "How are you?",
+          "anchors": [
+            [
+              "Ogenki desu ka",
+              "How are you?"
+            ],
+            [
+              "Hai, genki desu",
+              "Yes, I'm fine"
+            ],
+            [
+              "Arigatō gozaimasu",
+              "Thank you"
+            ],
+            [
+              "Sumimasen",
+              "Excuse me / sorry"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Konnichiwa",
+              "Hello"
+            ],
+            [
+              "Watashi wa Yui desu",
+              "I'm Yui"
+            ],
+            [
+              "Onamae wa nan desu ka",
+              "What's your name?"
+            ],
+            [
+              "Ogenki desu ka",
+              "How are you?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "slot": 2,
+      "level": "A1",
+      "title": "At the café",
+      "grammar": "o kudasai; prices; kore/sore/are",
+      "guidePoints": [
+        "o kudasai asks for something: Koohii o kudasai",
+        "kore, sore and are point at things near you, near the other person and far from both",
+        "Prices: the number plus en, and desu: Sanbyaku en desu"
+      ],
+      "checkpoint": "Ordering a drink and a snack at a café counter and paying (Sunny, the barista)",
+      "lessons": [
+        {
+          "title": "Ordering a drink",
+          "anchors": [
+            [
+              "Koohii o kudasai",
+              "Coffee, please"
+            ],
+            [
+              "Ocha o kudasai",
+              "Tea, please"
+            ],
+            [
+              "Mizu o kudasai",
+              "Water, please"
+            ],
+            [
+              "Kore o kudasai",
+              "This one, please"
+            ]
+          ]
+        },
+        {
+          "title": "Ordering food",
+          "anchors": [
+            [
+              "Sandoitchi o kudasai",
+              "A sandwich, please"
+            ],
+            [
+              "Keeki o kudasai",
+              "Cake, please"
+            ],
+            [
+              "Sore wa nan desu ka",
+              "What is that?"
+            ],
+            [
+              "Are wa nan desu ka",
+              "What is that over there?"
+            ]
+          ]
+        },
+        {
+          "title": "Asking the price",
+          "anchors": [
+            [
+              "Ikura desu ka",
+              "How much is it?"
+            ],
+            [
+              "Kore wa ikura desu ka",
+              "How much is this?"
+            ],
+            [
+              "Sanbyaku en desu",
+              "It's 300 yen"
+            ],
+            [
+              "Hyakugojuu en desu",
+              "It's 150 yen"
+            ]
+          ]
+        },
+        {
+          "title": "Paying",
+          "anchors": [
+            [
+              "Onegaishimasu",
+              "Please (go ahead)"
+            ],
+            [
+              "Kaado wa tsukaemasu ka",
+              "Can I use a card?"
+            ],
+            [
+              "Genkin de onegaishimasu",
+              "Cash, please"
+            ],
+            [
+              "Arigatō gozaimashita",
+              "Thank you (for what you did)"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Koohii o kudasai",
+              "Coffee, please"
+            ],
+            [
+              "Kore wa ikura desu ka",
+              "How much is this?"
+            ],
+            [
+              "Kaado wa tsukaemasu ka",
+              "Can I use a card?"
+            ],
+            [
+              "Arigatō gozaimasu",
+              "Thank you"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "slot": 3,
+      "level": "A1",
+      "title": "Getting around",
+      "grammar": "wa doko desu ka; no tonari",
+      "guidePoints": [
+        "wa doko desu ka: Eki wa doko desu ka asks where a place is",
+        "Position words follow no: eki no tonari means next to the station",
+        "Koko, soko and asoko mean here, there and over there"
+      ],
+      "checkpoint": "Asking a passer-by (Pip) the way to the station and understanding the answer",
+      "lessons": [
+        {
+          "title": "Places in town",
+          "anchors": [
+            [
+              "Eki",
+              "Station"
+            ],
+            [
+              "Basutei",
+              "Bus stop"
+            ],
+            [
+              "Ginkō",
+              "Bank"
+            ],
+            [
+              "Konbini",
+              "Convenience store"
+            ]
+          ]
+        },
+        {
+          "title": "Left and right",
+          "anchors": [
+            [
+              "Migi",
+              "Right"
+            ],
+            [
+              "Hidari",
+              "Left"
+            ],
+            [
+              "Massugu",
+              "Straight ahead"
+            ],
+            [
+              "Koko desu",
+              "It's here"
+            ]
+          ]
+        },
+        {
+          "title": "Asking the way",
+          "anchors": [
+            [
+              "Sumimasen, eki wa doko desu ka",
+              "Excuse me, where is the station?"
+            ],
+            [
+              "Toire wa doko desu ka",
+              "Where is the toilet?"
+            ],
+            [
+              "Ginkō no tonari desu",
+              "It's next to the bank"
+            ],
+            [
+              "Asoko desu",
+              "It's over there"
+            ]
+          ]
+        },
+        {
+          "title": "Transport",
+          "anchors": [
+            [
+              "Densha",
+              "Train"
+            ],
+            [
+              "Basu",
+              "Bus"
+            ],
+            [
+              "Takushii",
+              "Taxi"
+            ],
+            [
+              "Kono basu wa Shibuya e ikimasu ka",
+              "Does this bus go to Shibuya?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Eki wa doko desu ka",
+              "Where is the station?"
+            ],
+            [
+              "Migi desu",
+              "It's on the right"
+            ],
+            [
+              "Massugu desu",
+              "It's straight ahead"
+            ],
+            [
+              "Konbini no tonari desu",
+              "It's next to the convenience store"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "slot": 4,
+      "level": "A1",
+      "title": "At the market",
+      "grammar": "numbers; o onegaishimasu",
+      "guidePoints": [
+        "Numbers 1 to 10, then 11 to 99 by building them: juu, juuichi, nijuu",
+        "Hundreds and thousands have small sound changes: sanbyaku, rokuhyaku, sanzen",
+        "o onegaishimasu is a polite way to ask for something in a shop"
+      ],
+      "checkpoint": "Buying fruit and vegetables at a market stall and understanding the total (Momo, the stall owner)",
+      "lessons": [
+        {
+          "title": "Buying food",
+          "anchors": [
+            [
+              "Ringo o onegaishimasu",
+              "Apples, please"
+            ],
+            [
+              "Banana o onegaishimasu",
+              "Bananas, please"
+            ],
+            [
+              "Tomato o onegaishimasu",
+              "Tomatoes, please"
+            ],
+            [
+              "Kore o onegaishimasu",
+              "This, please"
+            ]
+          ]
+        },
+        {
+          "title": "Asking what they have",
+          "anchors": [
+            [
+              "Nani ga arimasu ka",
+              "What do you have?"
+            ],
+            [
+              "Mikan wa arimasu ka",
+              "Do you have mandarins?"
+            ],
+            [
+              "Hai, arimasu",
+              "Yes, we do"
+            ],
+            [
+              "Sumimasen, arimasen",
+              "Sorry, we don't"
+            ]
+          ]
+        },
+        {
+          "title": "Prices and numbers",
+          "anchors": [
+            [
+              "Ichi, ni, san",
+              "One, two, three"
+            ],
+            [
+              "Hyaku en desu",
+              "It's 100 yen"
+            ],
+            [
+              "Zenbu de ikura desu ka",
+              "How much is it all together?"
+            ],
+            [
+              "Nisen en desu",
+              "It's 2,000 yen"
+            ]
+          ]
+        },
+        {
+          "title": "Finishing the order",
+          "anchors": [
+            [
+              "Sore dake desu",
+              "That's all"
+            ],
+            [
+              "Ookii fukuro o onegaishimasu",
+              "A big bag, please"
+            ],
+            [
+              "Ii desu",
+              "That's fine / no thank you"
+            ],
+            [
+              "Dōmo arigatō gozaimasu",
+              "Thank you very much"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ringo o onegaishimasu",
+              "Apples, please"
+            ],
+            [
+              "Zenbu de ikura desu ka",
+              "How much is it all together?"
+            ],
+            [
+              "Sore dake desu",
+              "That's all"
+            ],
+            [
+              "Dōmo arigatō gozaimasu",
+              "Thank you very much"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "slot": null,
+      "level": "A1",
+      "title": "Counting things",
+      "grammar": "counters (-tsu, -mai, -hon)",
+      "guidePoints": [
+        "Counters: things are counted with a word that depends on their shape, but hitotsu, futatsu, mittsu works for most things up to ten",
+        "Flat things use -mai, long things -hon, people -nin: sanmai, nihon, yonin",
+        "The number comes after what you are counting: Biiru o nihon kudasai"
+      ],
+      "checkpoint": "Buying tickets and drinks at a station kiosk and saying how many (Momo, the kiosk clerk)",
+      "lessons": [
+        {
+          "title": "Counting with -tsu",
+          "anchors": [
+            [
+              "Hitotsu",
+              "One (thing)"
+            ],
+            [
+              "Futatsu",
+              "Two (things)"
+            ],
+            [
+              "Mittsu",
+              "Three (things)"
+            ],
+            [
+              "Kore o futatsu kudasai",
+              "Two of these, please"
+            ]
+          ]
+        },
+        {
+          "title": "Flat things and long things",
+          "anchors": [
+            [
+              "Kippu o ichimai kudasai",
+              "One ticket, please"
+            ],
+            [
+              "Kami o sanmai kudasai",
+              "Three sheets of paper, please"
+            ],
+            [
+              "Biiru o nihon kudasai",
+              "Two bottles of beer, please"
+            ],
+            [
+              "Pen o ippon kudasai",
+              "One pen, please"
+            ]
+          ]
+        },
+        {
+          "title": "People",
+          "anchors": [
+            [
+              "Futari desu",
+              "There are two of us"
+            ],
+            [
+              "Sannin desu",
+              "Three people"
+            ],
+            [
+              "Nannin desu ka",
+              "How many people?"
+            ],
+            [
+              "Yonin de onegaishimasu",
+              "A table for four, please"
+            ]
+          ]
+        },
+        {
+          "title": "Counting at the shop",
+          "anchors": [
+            [
+              "Ikutsu arimasu ka",
+              "How many are there?"
+            ],
+            [
+              "Itsutsu arimasu",
+              "There are five"
+            ],
+            [
+              "Mō hitotsu kudasai",
+              "One more, please"
+            ],
+            [
+              "Zenbu de muttsu desu",
+              "Six in all"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Kippu o ichimai kudasai",
+              "One ticket, please"
+            ],
+            [
+              "Futari desu",
+              "There are two of us"
+            ],
+            [
+              "Biiru o nihon kudasai",
+              "Two bottles of beer, please"
+            ],
+            [
+              "Mō hitotsu kudasai",
+              "One more, please"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "slot": 5,
+      "level": "A1",
+      "title": "Days, times and making plans",
+      "grammar": "-masu verbs; ni; -masen ka, -mashō",
+      "guidePoints": [
+        "Polite verbs end in -masu: tabemasu (I eat / will eat), ikimasu (I go / will go)",
+        "The particle ni marks a time or a destination: Ku-ji ni ikimasu",
+        "-masen ka invites someone (Ikimasen ka?), -mashō suggests (Ikimashō!)"
+      ],
+      "checkpoint": "Making a plan with a friend (Pip) for the weekend and agreeing on a day and time",
+      "lessons": [
+        {
+          "title": "Days",
+          "anchors": [
+            [
+              "Getsuyōbi",
+              "Monday"
+            ],
+            [
+              "Kayōbi",
+              "Tuesday"
+            ],
+            [
+              "Kyō wa nan'yōbi desu ka",
+              "What day is it today?"
+            ],
+            [
+              "Kyō wa Kin'yōbi desu",
+              "Today is Friday"
+            ]
+          ]
+        },
+        {
+          "title": "Telling the time",
+          "anchors": [
+            [
+              "Ima nanji desu ka",
+              "What time is it now?"
+            ],
+            [
+              "Kuji desu",
+              "It's nine o'clock"
+            ],
+            [
+              "Rokuji han desu",
+              "It's half past six"
+            ],
+            [
+              "Gogo sanji ni ikimasu",
+              "I'll go at three in the afternoon"
+            ]
+          ]
+        },
+        {
+          "title": "Are you free?",
+          "anchors": [
+            [
+              "Doyōbi wa hima desu ka",
+              "Are you free on Saturday?"
+            ],
+            [
+              "Hai, hima desu",
+              "Yes, I'm free"
+            ],
+            [
+              "Sumimasen, isogashii desu",
+              "Sorry, I'm busy"
+            ],
+            [
+              "Nichiyōbi wa dō desu ka",
+              "How about Sunday?"
+            ]
+          ]
+        },
+        {
+          "title": "Making a plan",
+          "anchors": [
+            [
+              "Issho ni ikimasen ka",
+              "Won't you come with me?"
+            ],
+            [
+              "Ii desu ne",
+              "That sounds good"
+            ],
+            [
+              "Eki de aimashō",
+              "Let's meet at the station"
+            ],
+            [
+              "Jaa, mata ashita",
+              "See you tomorrow then"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Kyō wa nan'yōbi desu ka",
+              "What day is it today?"
+            ],
+            [
+              "Doyōbi wa hima desu ka",
+              "Are you free on Saturday?"
+            ],
+            [
+              "Issho ni ikimasen ka",
+              "Won't you come with me?"
+            ],
+            [
+              "Eki de aimashō",
+              "Let's meet at the station"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "slot": 6,
+      "level": "A1",
+      "title": "Checking into a hotel",
+      "grammar": "arimasu ka; set phrases for problems",
+      "guidePoints": [
+        "arimasu ka asks whether something exists or is available: Heya wa arimasu ka",
+        "Hotel talk is set phrases: you learn them whole, not word by word",
+        "Polite hotel Japanese uses honorific words you will hear but not need to say yet"
+      ],
+      "checkpoint": "Checking in at a hotel desk and reporting a problem with the room (Pip, the receptionist)",
+      "lessons": [
+        {
+          "title": "At reception",
+          "anchors": [
+            [
+              "Chekku-in o onegaishimasu",
+              "Check-in, please"
+            ],
+            [
+              "Yoyaku shite imasu",
+              "I have a reservation"
+            ],
+            [
+              "Onamae wa",
+              "May I have your name?"
+            ],
+            [
+              "Pasupooto o misete kudasai",
+              "Please show me your passport"
+            ]
+          ]
+        },
+        {
+          "title": "Choosing a room",
+          "anchors": [
+            [
+              "Shinguru no heya wa arimasu ka",
+              "Do you have a single room?"
+            ],
+            [
+              "Ippaku ikura desu ka",
+              "How much is it per night?"
+            ],
+            [
+              "Asagohan wa tsuite imasu ka",
+              "Is breakfast included?"
+            ],
+            [
+              "Nihaku onegaishimasu",
+              "Two nights, please"
+            ]
+          ]
+        },
+        {
+          "title": "Keys, wifi and elevator",
+          "anchors": [
+            [
+              "Kagi o onegaishimasu",
+              "The key, please"
+            ],
+            [
+              "Wai-fai no pasuwaado wa nan desu ka",
+              "What's the wifi password?"
+            ],
+            [
+              "Erebeetaa wa doko desu ka",
+              "Where is the elevator?"
+            ],
+            [
+              "Chekku-auto wa nanji desu ka",
+              "What time is check-out?"
+            ]
+          ]
+        },
+        {
+          "title": "A problem in the room",
+          "anchors": [
+            [
+              "Sumimasen, kagi ga arimasen",
+              "Sorry, I don't have the key"
+            ],
+            [
+              "Yu ga demasen",
+              "There is no hot water"
+            ],
+            [
+              "Eakon ga kowarete imasu",
+              "The air conditioner is broken"
+            ],
+            [
+              "Chotto kite kudasai",
+              "Please come for a moment"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Yoyaku shite imasu",
+              "I have a reservation"
+            ],
+            [
+              "Wai-fai no pasuwaado wa nan desu ka",
+              "What's the wifi password?"
+            ],
+            [
+              "Chekku-auto wa nanji desu ka",
+              "What time is check-out?"
+            ],
+            [
+              "Chotto kite kudasai",
+              "Please come for a moment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "slot": 7,
+      "level": "A1",
+      "title": "My family",
+      "grammar": "own family and someone else's; counting people",
+      "guidePoints": [
+        "Your own family and someone else's are named differently: haha is my mother, okaasan is yours",
+        "Counting people: hitori, futari, then sannin, yonin",
+        "Age uses -sai: nijuugosai desu"
+      ],
+      "checkpoint": "Showing a photo and talking about your family with a new friend (Momo)",
+      "lessons": [
+        {
+          "title": "Your family",
+          "anchors": [
+            [
+              "Kazoku wa yonin desu",
+              "There are four in my family"
+            ],
+            [
+              "Chichi to haha desu",
+              "My father and mother"
+            ],
+            [
+              "Ane ga hitori imasu",
+              "I have one older sister"
+            ],
+            [
+              "Otōto ga imasu",
+              "I have a younger brother"
+            ]
+          ]
+        },
+        {
+          "title": "How old?",
+          "anchors": [
+            [
+              "Nansai desu ka",
+              "How old are you?"
+            ],
+            [
+              "Nijuugosai desu",
+              "I'm 25"
+            ],
+            [
+              "Imōto wa juunisai desu",
+              "My younger sister is 12"
+            ],
+            [
+              "Okaasan wa ogenki desu ka",
+              "Is your mother well?"
+            ]
+          ]
+        },
+        {
+          "title": "Partners and children",
+          "anchors": [
+            [
+              "Kekkon shite imasu",
+              "I'm married"
+            ],
+            [
+              "Dokushin desu",
+              "I'm single"
+            ],
+            [
+              "Kodomo ga futari imasu",
+              "I have two children"
+            ],
+            [
+              "Otto wa Tarō desu",
+              "My husband is Taro"
+            ]
+          ]
+        },
+        {
+          "title": "Friends",
+          "anchors": [
+            [
+              "Tomodachi desu",
+              "This is my friend"
+            ],
+            [
+              "Kare wa Takeshi-san desu",
+              "He is Takeshi"
+            ],
+            [
+              "Kanojo wa Yui-san desu",
+              "She is Yui"
+            ],
+            [
+              "Nakayoku shite imasu",
+              "We get along well"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Kazoku wa yonin desu",
+              "There are four in my family"
+            ],
+            [
+              "Nansai desu ka",
+              "How old are you?"
+            ],
+            [
+              "Kodomo ga futari imasu",
+              "I have two children"
+            ],
+            [
+              "Tomodachi desu",
+              "This is my friend"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "slot": 8,
+      "level": "A1",
+      "title": "Work and studies",
+      "grammar": "de hataraite imasu as a set phrase",
+      "guidePoints": [
+        "Jobs and studies use desu: Gakusei desu, Kaishain desu",
+        "de hataraite imasu (I work at/for) and de benkyō shite imasu are learned as set phrases",
+        "Contact details: say digits one by one, and the @ is atto"
+      ],
+      "checkpoint": "Talking about your job and exchanging contact details with a new colleague (Maya)",
+      "lessons": [
+        {
+          "title": "Jobs",
+          "anchors": [
+            [
+              "Gakusei desu",
+              "I'm a student"
+            ],
+            [
+              "Kaishain desu",
+              "I'm an office worker"
+            ],
+            [
+              "Sensei desu",
+              "I'm a teacher"
+            ],
+            [
+              "Oshigoto wa nan desu ka",
+              "What do you do?"
+            ]
+          ]
+        },
+        {
+          "title": "Where you work and study",
+          "anchors": [
+            [
+              "Ginkō de hataraite imasu",
+              "I work at a bank"
+            ],
+            [
+              "Daigaku de benkyō shite imasu",
+              "I study at a university"
+            ],
+            [
+              "Kaisha wa Tōkyō ni arimasu",
+              "My company is in Tokyo"
+            ],
+            [
+              "Dochira de hataraite imasu ka",
+              "Where do you work?"
+            ]
+          ]
+        },
+        {
+          "title": "Contact details",
+          "anchors": [
+            [
+              "Meeru adoresu wa nan desu ka",
+              "What is your email address?"
+            ],
+            [
+              "Denwa bangō o oshiete kudasai",
+              "Please tell me your phone number"
+            ],
+            [
+              "Zero kyuu zero no ichi ni san yon",
+              "090-1234"
+            ],
+            [
+              "Meishi o dōzo",
+              "Here is my business card"
+            ]
+          ]
+        },
+        {
+          "title": "Your working day",
+          "anchors": [
+            [
+              "Kyō wa isogashii desu",
+              "I'm busy today"
+            ],
+            [
+              "Ku-ji kara go-ji made desu",
+              "It's from nine to five"
+            ],
+            [
+              "Getsuyōbi kara Kin'yōbi made hataraite imasu",
+              "I work Monday to Friday"
+            ],
+            [
+              "Kyuukei wa juuniji desu",
+              "My break is at twelve"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Oshigoto wa nan desu ka",
+              "What do you do?"
+            ],
+            [
+              "Ginkō de hataraite imasu",
+              "I work at a bank"
+            ],
+            [
+              "Denwa bangō o oshiete kudasai",
+              "Please tell me your phone number"
+            ],
+            [
+              "Kyō wa isogashii desu",
+              "I'm busy today"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "slot": 9,
+      "level": "A1",
+      "title": "Describing people",
+      "grammar": "i- and na-adjectives",
+      "guidePoints": [
+        "Two kinds of adjective: i-adjectives end in -i (takai), na-adjectives take na before a noun (shizuka na hito)",
+        "To say very, add totemo before the adjective: totemo ookii",
+        "Ask about someone with donna hito desu ka (what kind of person)"
+      ],
+      "checkpoint": "Describing a friend to someone who is going to meet them (Sunny)",
+      "lessons": [
+        {
+          "title": "Looks",
+          "anchors": [
+            [
+              "Se ga takai desu",
+              "He or she is tall"
+            ],
+            [
+              "Kami ga nagai desu",
+              "The hair is long"
+            ],
+            [
+              "Kirei na hito desu",
+              "She is a beautiful person"
+            ],
+            [
+              "Megane o kakete imasu",
+              "She wears glasses"
+            ]
+          ]
+        },
+        {
+          "title": "Character",
+          "anchors": [
+            [
+              "Yasashii desu",
+              "Kind"
+            ],
+            [
+              "Omoshiroi hito desu",
+              "A funny person"
+            ],
+            [
+              "Majime na hito desu",
+              "A serious person"
+            ],
+            [
+              "Totemo shinsetsu desu",
+              "Very kind"
+            ]
+          ]
+        },
+        {
+          "title": "How someone feels",
+          "anchors": [
+            [
+              "Genki desu",
+              "Doing well"
+            ],
+            [
+              "Tsukarete imasu",
+              "Tired"
+            ],
+            [
+              "Totemo ureshii desu",
+              "Very happy"
+            ],
+            [
+              "Sabishii desu",
+              "Lonely"
+            ]
+          ]
+        },
+        {
+          "title": "Asking about someone",
+          "anchors": [
+            [
+              "Donna hito desu ka",
+              "What kind of person is he or she?"
+            ],
+            [
+              "Nansai gurai desu ka",
+              "About how old is he or she?"
+            ],
+            [
+              "Kare wa dare desu ka",
+              "Who is he?"
+            ],
+            [
+              "Totemo ii hito desu yo",
+              "He is a very nice person"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Se ga takai desu",
+              "He or she is tall"
+            ],
+            [
+              "Yasashii desu",
+              "Kind"
+            ],
+            [
+              "Totemo ureshii desu",
+              "Very happy"
+            ],
+            [
+              "Donna hito desu ka",
+              "What kind of person is he or she?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "slot": 10,
+      "level": "A1",
+      "title": "My home",
+      "grammar": "adjectives joined; location words",
+      "guidePoints": [
+        "Adjectives before nouns: atarashii heya, shizuka na heya",
+        "Joining adjectives: Heya wa hiroi desu ga, furui desu (the room is big but old)",
+        "Location words: ue, shita, naka, mae, ushiro"
+      ],
+      "checkpoint": "Telling a flatmate (Pip) about the apartment you want to rent",
+      "lessons": [
+        {
+          "title": "Rooms",
+          "anchors": [
+            [
+              "Ribingu",
+              "Living room"
+            ],
+            [
+              "Daidokoro",
+              "Kitchen"
+            ],
+            [
+              "Shinshitsu",
+              "Bedroom"
+            ],
+            [
+              "Basuruumu wa doko desu ka",
+              "Where is the bathroom?"
+            ]
+          ]
+        },
+        {
+          "title": "What it is like",
+          "anchors": [
+            [
+              "Hiroi desu",
+              "It's spacious"
+            ],
+            [
+              "Atarashii desu",
+              "It's new"
+            ],
+            [
+              "Shizuka na heya desu",
+              "It's a quiet room"
+            ],
+            [
+              "Chiisai desu ga, kirei desu",
+              "It's small but clean"
+            ]
+          ]
+        },
+        {
+          "title": "Where things are",
+          "anchors": [
+            [
+              "Beddo wa mado no tonari desu",
+              "The bed is next to the window"
+            ],
+            [
+              "Tsukue wa heya no naka desu",
+              "The desk is in the room"
+            ],
+            [
+              "Terebi wa soko desu",
+              "The TV is there"
+            ],
+            [
+              "Tsukue no ue ni hon ga arimasu",
+              "There's a book on the desk"
+            ]
+          ]
+        },
+        {
+          "title": "Renting",
+          "anchors": [
+            [
+              "Chinryō wa ikura desu ka",
+              "How much is the rent?"
+            ],
+            [
+              "Ichiman gosen en desu",
+              "It's 15,000 yen"
+            ],
+            [
+              "Eki kara tōi desu ka",
+              "Is it far from the station?"
+            ],
+            [
+              "Kono heya o onegaishimasu",
+              "I'll take this room, please"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Hiroi desu",
+              "It's spacious"
+            ],
+            [
+              "Shizuka na heya desu",
+              "It's a quiet room"
+            ],
+            [
+              "Chinryō wa ikura desu ka",
+              "How much is the rent?"
+            ],
+            [
+              "Eki kara tōi desu ka",
+              "Is it far from the station?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "slot": null,
+      "level": "A1",
+      "title": "What is where",
+      "grammar": "arimasu and imasu with position words",
+      "guidePoints": [
+        "arimasu is for things, imasu for people and animals",
+        "Position words follow no: tsukue no ue (on the desk), isu no shita (under the chair)",
+        "The particle ni marks where something is: Heya ni isu ga arimasu"
+      ],
+      "checkpoint": "Helping a friend (Sunny) find things in a room by describing where everything is",
+      "lessons": [
+        {
+          "title": "Things in a room",
+          "anchors": [
+            [
+              "Heya ni isu ga arimasu",
+              "There is a chair in the room"
+            ],
+            [
+              "Tsukue ga arimasu",
+              "There is a desk"
+            ],
+            [
+              "Kagi wa arimasu ka",
+              "Is there a key?"
+            ],
+            [
+              "Kasa wa arimasen",
+              "There is no umbrella"
+            ]
+          ]
+        },
+        {
+          "title": "People and animals",
+          "anchors": [
+            [
+              "Heya ni neko ga imasu",
+              "There is a cat in the room"
+            ],
+            [
+              "Dare ga imasu ka",
+              "Who is there?"
+            ],
+            [
+              "Tomodachi ga imasu",
+              "My friend is there"
+            ],
+            [
+              "Inu wa imasen",
+              "There is no dog"
+            ]
+          ]
+        },
+        {
+          "title": "Position words",
+          "anchors": [
+            [
+              "Tsukue no ue",
+              "On the desk"
+            ],
+            [
+              "Isu no shita",
+              "Under the chair"
+            ],
+            [
+              "Doa no mae",
+              "In front of the door"
+            ],
+            [
+              "Mado no tonari",
+              "Next to the window"
+            ]
+          ]
+        },
+        {
+          "title": "Finding it",
+          "anchors": [
+            [
+              "Saifu wa doko desu ka",
+              "Where is my wallet?"
+            ],
+            [
+              "Tsukue no ue ni arimasu",
+              "It's on the desk"
+            ],
+            [
+              "Baggu no naka ni arimasu",
+              "It's in the bag"
+            ],
+            [
+              "Arimashita",
+              "I found it (it was there)"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Heya ni isu ga arimasu",
+              "There is a chair in the room"
+            ],
+            [
+              "Heya ni neko ga imasu",
+              "There is a cat in the room"
+            ],
+            [
+              "Tsukue no ue",
+              "On the desk"
+            ],
+            [
+              "Saifu wa doko desu ka",
+              "Where is my wallet?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "slot": 11,
+      "level": "A1",
+      "title": "My day",
+      "grammar": "daily verbs; frequency; first -mashita",
+      "guidePoints": [
+        "Daily verbs: okimasu, tabemasu, ikimasu, nemasu; the past is -mashita",
+        "Frequency words: mainichi, tokidoki, amari ... masen",
+        "Sequence: mazu, sorekara, sono ato"
+      ],
+      "checkpoint": "Describing your normal day to a new friend (Maya)",
+      "lessons": [
+        {
+          "title": "Mornings",
+          "anchors": [
+            [
+              "Rokuji ni okimasu",
+              "I get up at six"
+            ],
+            [
+              "Asagohan o tabemasu",
+              "I eat breakfast"
+            ],
+            [
+              "Shichiji ni ie o demasu",
+              "I leave the house at seven"
+            ],
+            [
+              "Mainichi basu de ikimasu",
+              "I go by bus every day"
+            ]
+          ]
+        },
+        {
+          "title": "Afternoons and evenings",
+          "anchors": [
+            [
+              "Gogo wa shigoto o shimasu",
+              "In the afternoon I work"
+            ],
+            [
+              "Yuugohan o tsukurimasu",
+              "I make dinner"
+            ],
+            [
+              "Juuji ni nemasu",
+              "I go to bed at ten"
+            ],
+            [
+              "Yoru wa terebi o mimasu",
+              "In the evening I watch TV"
+            ]
+          ]
+        },
+        {
+          "title": "How often",
+          "anchors": [
+            [
+              "Mainichi",
+              "Every day"
+            ],
+            [
+              "Tokidoki",
+              "Sometimes"
+            ],
+            [
+              "Amari ikimasen",
+              "I don't go much"
+            ],
+            [
+              "Zenzen shimasen",
+              "I never do it"
+            ]
+          ]
+        },
+        {
+          "title": "First, then",
+          "anchors": [
+            [
+              "Mazu, kōhii o nomimasu",
+              "First I drink coffee"
+            ],
+            [
+              "Sorekara, shigoto ni ikimasu",
+              "Then I go to work"
+            ],
+            [
+              "Sono ato, tomodachi ni aimasu",
+              "After that I meet friends"
+            ],
+            [
+              "Kinō wa hayaku nemashita",
+              "I went to bed early yesterday"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Rokuji ni okimasu",
+              "I get up at six"
+            ],
+            [
+              "Mainichi basu de ikimasu",
+              "I go by bus every day"
+            ],
+            [
+              "Tokidoki",
+              "Sometimes"
+            ],
+            [
+              "Kinō wa hayaku nemashita",
+              "I went to bed early yesterday"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "slot": 12,
+      "level": "A1",
+      "title": "Free time and likes",
+      "grammar": "ga suki desu; watashi mo",
+      "guidePoints": [
+        "ga suki desu says you like something: Eiga ga suki desu",
+        "watashi mo means me too; ... wa chotto says politely that you don't like it",
+        "Invitations: Issho ni ikimasen ka, Ii desu ne"
+      ],
+      "checkpoint": "Talking about likes and hobbies and inviting a new friend to something (Momo)",
+      "lessons": [
+        {
+          "title": "What you like",
+          "anchors": [
+            [
+              "Ongaku ga suki desu",
+              "I like music"
+            ],
+            [
+              "Sushi ga daisuki desu",
+              "I love sushi"
+            ],
+            [
+              "Koohii wa chotto",
+              "Coffee isn't really for me"
+            ],
+            [
+              "Nani ga suki desu ka",
+              "What do you like?"
+            ]
+          ]
+        },
+        {
+          "title": "Me too, me neither",
+          "anchors": [
+            [
+              "Watashi mo desu",
+              "Me too"
+            ],
+            [
+              "Watashi wa chigaimasu",
+              "I'm not (I'm different)"
+            ],
+            [
+              "Hontō desu ka",
+              "Really?"
+            ],
+            [
+              "Sō desu ne",
+              "That's right / I see"
+            ]
+          ]
+        },
+        {
+          "title": "Hobbies",
+          "anchors": [
+            [
+              "Shumi wa nan desu ka",
+              "What's your hobby?"
+            ],
+            [
+              "Shumi wa ryōri desu",
+              "My hobby is cooking"
+            ],
+            [
+              "Eiga o mimasu",
+              "I watch films"
+            ],
+            [
+              "Supōtsu o shimasu",
+              "I play sports"
+            ]
+          ]
+        },
+        {
+          "title": "Invitations",
+          "anchors": [
+            [
+              "Issho ni eiga o mimasen ka",
+              "Won't you watch a film with me?"
+            ],
+            [
+              "Ii desu ne",
+              "That sounds good"
+            ],
+            [
+              "Doyōbi wa dō desu ka",
+              "How about Saturday?"
+            ],
+            [
+              "Zannen desu ga, dekimasen",
+              "Sorry, but I can't"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ongaku ga suki desu",
+              "I like music"
+            ],
+            [
+              "Watashi mo desu",
+              "Me too"
+            ],
+            [
+              "Shumi wa nan desu ka",
+              "What's your hobby?"
+            ],
+            [
+              "Issho ni eiga o mimasen ka",
+              "Won't you watch a film with me?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "slot": 13,
+      "level": "A1",
+      "title": "Weather, months and dates",
+      "grammar": "adjective past (-katta); date readings",
+      "guidePoints": [
+        "Past adjectives: i-adjectives drop -i and add -katta (atsukatta, the heat was strong), na-adjectives and nouns use deshita",
+        "Dates: months are number + gatsu, days have irregular readings (tsuitachi, futsuka, mikka)",
+        "Weather questions: Tenki wa dō desu ka"
+      ],
+      "checkpoint": "Chatting about the weather and your birthday with a friend (Sunny)",
+      "lessons": [
+        {
+          "title": "The weather",
+          "anchors": [
+            [
+              "Kyō wa hare desu",
+              "Today it's sunny"
+            ],
+            [
+              "Ame desu",
+              "It's raining"
+            ],
+            [
+              "Kumori desu",
+              "It's cloudy"
+            ],
+            [
+              "Tenki wa dō desu ka",
+              "How's the weather?"
+            ]
+          ]
+        },
+        {
+          "title": "Seasons and months",
+          "anchors": [
+            [
+              "Haru",
+              "Spring"
+            ],
+            [
+              "Natsu wa atsui desu",
+              "Summer is hot"
+            ],
+            [
+              "Ichigatsu",
+              "January"
+            ],
+            [
+              "Juunigatsu wa samui desu",
+              "December is cold"
+            ]
+          ]
+        },
+        {
+          "title": "Dates and birthdays",
+          "anchors": [
+            [
+              "Kyō wa nangatsu nannichi desu ka",
+              "What's today's date?"
+            ],
+            [
+              "Tanjōbi wa itsu desu ka",
+              "When is your birthday?"
+            ],
+            [
+              "Gogatsu mikka desu",
+              "It's May 3rd"
+            ],
+            [
+              "Tsuitachi",
+              "The 1st"
+            ]
+          ]
+        },
+        {
+          "title": "Talking about the weather",
+          "anchors": [
+            [
+              "Kinō wa atsukatta desu",
+              "It was hot yesterday"
+            ],
+            [
+              "Ashita wa ame deshō",
+              "It will probably rain tomorrow"
+            ],
+            [
+              "Kasa o motte ikimasu",
+              "I'll take an umbrella"
+            ],
+            [
+              "Samukatta desu ne",
+              "It was cold, wasn't it?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Kyō wa hare desu",
+              "Today it's sunny"
+            ],
+            [
+              "Tanjōbi wa itsu desu ka",
+              "When is your birthday?"
+            ],
+            [
+              "Kinō wa atsukatta desu",
+              "It was hot yesterday"
+            ],
+            [
+              "Tenki wa dō desu ka",
+              "How's the weather?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "slot": null,
+      "level": "A2",
+      "title": "Asking and doing",
+      "grammar": "the te-form and requests",
+      "guidePoints": [
+        "The te-form joins with kudasai to make a polite request: Mite kudasai, Chotto matte kudasai",
+        "te imasu says what is happening now: Tabete imasu (I'm eating)",
+        "Some verbs change in the te-form: kaku becomes kaite, nomu becomes nonde"
+      ],
+      "checkpoint": "Asking a stranger (Maya) for help with directions and a small favor, then answering what you are doing",
+      "lessons": [
+        {
+          "title": "Please do it",
+          "anchors": [
+            [
+              "Chotto matte kudasai",
+              "Please wait a moment"
+            ],
+            [
+              "Mō ichido itte kudasai",
+              "Please say it again"
+            ],
+            [
+              "Yukkuri hanashite kudasai",
+              "Please speak slowly"
+            ],
+            [
+              "Mite kudasai",
+              "Please look"
+            ]
+          ]
+        },
+        {
+          "title": "Please show me, please tell me",
+          "anchors": [
+            [
+              "Oshiete kudasai",
+              "Please tell me"
+            ],
+            [
+              "Misete kudasai",
+              "Please show me"
+            ],
+            [
+              "Kaite kudasai",
+              "Please write it"
+            ],
+            [
+              "Tetsudatte kudasai",
+              "Please help me"
+            ]
+          ]
+        },
+        {
+          "title": "What are you doing?",
+          "anchors": [
+            [
+              "Nani o shite imasu ka",
+              "What are you doing?"
+            ],
+            [
+              "Tabete imasu",
+              "I'm eating"
+            ],
+            [
+              "Benkyō shite imasu",
+              "I'm studying"
+            ],
+            [
+              "Matte imasu",
+              "I'm waiting"
+            ]
+          ]
+        },
+        {
+          "title": "Asking for help",
+          "anchors": [
+            [
+              "Tasukete kudasai",
+              "Please help"
+            ],
+            [
+              "Onegai ga arimasu",
+              "I have a favor to ask"
+            ],
+            [
+              "Chotto tetsudatte moraemasu ka",
+              "Could you help me a bit?"
+            ],
+            [
+              "Dōzo",
+              "Go ahead"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Chotto matte kudasai",
+              "Please wait a moment"
+            ],
+            [
+              "Oshiete kudasai",
+              "Please tell me"
+            ],
+            [
+              "Nani o shite imasu ka",
+              "What are you doing?"
+            ],
+            [
+              "Tetsudatte kudasai",
+              "Please help me"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "slot": 14,
+      "level": "A2",
+      "title": "Shopping for clothes",
+      "grammar": "te mo ii desu ka; yori",
+      "guidePoints": [
+        "te mo ii desu ka asks permission: Kite mite mo ii desu ka (May I try it on?)",
+        "Compare with yori: Kore wa sore yori yasui desu (This is cheaper than that)",
+        "Sizes use S, M, L and the word saizu"
+      ],
+      "checkpoint": "Choosing and trying on a jacket in a shop with a clerk (Maya)",
+      "lessons": [
+        {
+          "title": "Clothes",
+          "anchors": [
+            [
+              "Shatsu",
+              "Shirt"
+            ],
+            [
+              "Zubon",
+              "Trousers"
+            ],
+            [
+              "Kutsu",
+              "Shoes"
+            ],
+            [
+              "Jaketto",
+              "Jacket"
+            ]
+          ]
+        },
+        {
+          "title": "Colors and sizes",
+          "anchors": [
+            [
+              "Aka",
+              "Red"
+            ],
+            [
+              "Kuro",
+              "Black"
+            ],
+            [
+              "Mō sukoshi ookii saizu wa arimasu ka",
+              "Do you have a slightly bigger size?"
+            ],
+            [
+              "Emu saizu desu",
+              "It's size M"
+            ]
+          ]
+        },
+        {
+          "title": "Trying it on",
+          "anchors": [
+            [
+              "Kite mite mo ii desu ka",
+              "May I try it on?"
+            ],
+            [
+              "Shichakushitsu wa doko desu ka",
+              "Where's the fitting room?"
+            ],
+            [
+              "Chōdo ii desu",
+              "It fits just right"
+            ],
+            [
+              "Chotto chiisai desu",
+              "It's a little small"
+            ]
+          ]
+        },
+        {
+          "title": "Choosing",
+          "anchors": [
+            [
+              "Kore wa sore yori yasui desu",
+              "This is cheaper than that"
+            ],
+            [
+              "Kono aka no hō ga suki desu",
+              "I like the red one better"
+            ],
+            [
+              "Kore ni shimasu",
+              "I'll take this one"
+            ],
+            [
+              "Kaado de onegaishimasu",
+              "By card, please"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Kite mite mo ii desu ka",
+              "May I try it on?"
+            ],
+            [
+              "Mō sukoshi ookii saizu wa arimasu ka",
+              "Do you have a slightly bigger size?"
+            ],
+            [
+              "Kore wa sore yori yasui desu",
+              "This is cheaper than that"
+            ],
+            [
+              "Kore ni shimasu",
+              "I'll take this one"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "slot": 15,
+      "level": "A2",
+      "title": "At the restaurant",
+      "grammar": "ni shimasu; -tai desu",
+      "guidePoints": [
+        "ni shimasu is how you choose: Sore ni shimasu (I'll have that)",
+        "-tai desu says what you want to do: Tabetai desu",
+        "At a restaurant: Nanmei-sama desu ka, Gochuumon wa"
+      ],
+      "checkpoint": "Booking a table and ordering a full meal at a restaurant (Sunny, the waiter)",
+      "lessons": [
+        {
+          "title": "Booking a table",
+          "anchors": [
+            [
+              "Yoyaku o onegaishimasu",
+              "I'd like to make a reservation"
+            ],
+            [
+              "Futari desu",
+              "It's for two people"
+            ],
+            [
+              "Shichiji ni onegaishimasu",
+              "At seven, please"
+            ],
+            [
+              "Kin'en seki wa arimasu ka",
+              "Do you have a non-smoking seat?"
+            ]
+          ]
+        },
+        {
+          "title": "The menu",
+          "anchors": [
+            [
+              "Menyuu o onegaishimasu",
+              "The menu, please"
+            ],
+            [
+              "Osusume wa nan desu ka",
+              "What do you recommend?"
+            ],
+            [
+              "Kore wa nan desu ka",
+              "What is this?"
+            ],
+            [
+              "Bejitarian no ryōri wa arimasu ka",
+              "Do you have vegetarian dishes?"
+            ]
+          ]
+        },
+        {
+          "title": "Ordering",
+          "anchors": [
+            [
+              "Chuumon o onegaishimasu",
+              "I'd like to order"
+            ],
+            [
+              "Sore ni shimasu",
+              "I'll have that"
+            ],
+            [
+              "Ramen ga tabetai desu",
+              "I want to eat ramen"
+            ],
+            [
+              "Nomimono wa biiru o onegaishimasu",
+              "For a drink, a beer, please"
+            ]
+          ]
+        },
+        {
+          "title": "During the meal",
+          "anchors": [
+            [
+              "Itadakimasu",
+              "Thank you for the food (before eating)"
+            ],
+            [
+              "Oishii desu",
+              "It's delicious"
+            ],
+            [
+              "Mizu o onegaishimasu",
+              "Some water, please"
+            ],
+            [
+              "Gochisōsama deshita",
+              "Thank you for the meal (after eating)"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Yoyaku o onegaishimasu",
+              "I'd like to make a reservation"
+            ],
+            [
+              "Osusume wa nan desu ka",
+              "What do you recommend?"
+            ],
+            [
+              "Sore ni shimasu",
+              "I'll have that"
+            ],
+            [
+              "Gochisōsama deshita",
+              "Thank you for the meal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "slot": 16,
+      "level": "A2",
+      "title": "Health",
+      "grammar": "n desu; hō ga ii",
+      "guidePoints": [
+        "n desu softens a question or explains: Dō shimashita ka? Atama ga itai n desu",
+        "hō ga ii desu gives advice: Yasunda hō ga ii desu",
+        "Parts of the body: atama, onaka, te, ashi"
+      ],
+      "checkpoint": "Explaining how you feel to a doctor or pharmacist (Pip)",
+      "lessons": [
+        {
+          "title": "Where it hurts",
+          "anchors": [
+            [
+              "Atama ga itai desu",
+              "I have a headache"
+            ],
+            [
+              "Onaka ga itai desu",
+              "My stomach hurts"
+            ],
+            [
+              "Nodo ga itai desu",
+              "My throat is sore"
+            ],
+            [
+              "Koko ga itai desu",
+              "It hurts here"
+            ]
+          ]
+        },
+        {
+          "title": "How you feel",
+          "anchors": [
+            [
+              "Kibun ga warui desu",
+              "I feel unwell"
+            ],
+            [
+              "Netsu ga arimasu",
+              "I have a fever"
+            ],
+            [
+              "Sukoshi tsukarete imasu",
+              "I'm a little tired"
+            ],
+            [
+              "Kinō kara desu",
+              "Since yesterday"
+            ]
+          ]
+        },
+        {
+          "title": "At the doctor's",
+          "anchors": [
+            [
+              "Dō shimashita ka",
+              "What's the matter?"
+            ],
+            [
+              "Kaze o hikimashita",
+              "I caught a cold"
+            ],
+            [
+              "Arerugii ga arimasu",
+              "I have an allergy"
+            ],
+            [
+              "Yasunda hō ga ii desu yo",
+              "You should rest"
+            ]
+          ]
+        },
+        {
+          "title": "At the pharmacy",
+          "anchors": [
+            [
+              "Kusuri o kudasai",
+              "Some medicine, please"
+            ],
+            [
+              "Ichinichi ni sankai nomimasu",
+              "You take it three times a day"
+            ],
+            [
+              "Shokugo ni nomimasu",
+              "You take it after meals"
+            ],
+            [
+              "Odaiji ni",
+              "Take care of yourself"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Atama ga itai desu",
+              "I have a headache"
+            ],
+            [
+              "Netsu ga arimasu",
+              "I have a fever"
+            ],
+            [
+              "Dō shimashita ka",
+              "What's the matter?"
+            ],
+            [
+              "Yasunda hō ga ii desu yo",
+              "You should rest"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "slot": null,
+      "level": "A2",
+      "title": "May I?",
+      "grammar": "permission and prohibition",
+      "guidePoints": [
+        "te mo ii desu says it is allowed (Haitte mo ii desu), te wa ikemasen says it is not (Suwatte wa ikemasen)",
+        "Signs often use plain nouns and short endings: Kin'en, Tachiiri kinshi",
+        "Asking permission: ... te mo ii desu ka"
+      ],
+      "checkpoint": "Asking if you may do things at a friend's home and a museum (Maya)",
+      "lessons": [
+        {
+          "title": "Asking permission",
+          "anchors": [
+            [
+              "Haitte mo ii desu ka",
+              "May I come in?"
+            ],
+            [
+              "Suwatte mo ii desu ka",
+              "May I sit down?"
+            ],
+            [
+              "Shashin o totte mo ii desu ka",
+              "May I take a photo?"
+            ],
+            [
+              "Kore o tsukatte mo ii desu ka",
+              "May I use this?"
+            ]
+          ]
+        },
+        {
+          "title": "You may",
+          "anchors": [
+            [
+              "Ii desu yo",
+              "Sure, go ahead"
+            ],
+            [
+              "Dōzo haitte kudasai",
+              "Please come in"
+            ],
+            [
+              "Daijōbu desu",
+              "It's all right"
+            ],
+            [
+              "Tabete mo ii desu",
+              "You may eat"
+            ]
+          ]
+        },
+        {
+          "title": "You must not",
+          "anchors": [
+            [
+              "Haitte wa ikemasen",
+              "You must not enter"
+            ],
+            [
+              "Koko de wa tabete wa ikemasen",
+              "You must not eat here"
+            ],
+            [
+              "Shashin wa dame desu",
+              "Photos are not allowed"
+            ],
+            [
+              "Sumimasen, dame desu",
+              "Sorry, it's not allowed"
+            ]
+          ]
+        },
+        {
+          "title": "Rules and signs",
+          "anchors": [
+            [
+              "Tachiiri kinshi",
+              "No entry"
+            ],
+            [
+              "Kin'en",
+              "No smoking"
+            ],
+            [
+              "Kōen de wa yasumemasu",
+              "You can rest in the park"
+            ],
+            [
+              "Kuchi o tojite kudasai",
+              "Please keep quiet"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Haitte mo ii desu ka",
+              "May I come in?"
+            ],
+            [
+              "Shashin o totte mo ii desu ka",
+              "May I take a photo?"
+            ],
+            [
+              "Koko de wa tabete wa ikemasen",
+              "You must not eat here"
+            ],
+            [
+              "Dōzo haitte kudasai",
+              "Please come in"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "slot": 17,
+      "level": "A2",
+      "title": "What have you done?",
+      "grammar": "-ta koto ga arimasu; mō, mada",
+      "guidePoints": [
+        "-ta koto ga arimasu says you have done something before: Nihon ni itta koto ga arimasu",
+        "mō means already and mada means not yet: Mō tabemashita, Mada desu",
+        "The past of -masu verbs is -mashita; the negative past is -masen deshita"
+      ],
+      "checkpoint": "Sharing news and experiences with a friend (Momo) and saying what you have and have not done",
+      "lessons": [
+        {
+          "title": "Today",
+          "anchors": [
+            [
+              "Kyō wa nani o shimashita ka",
+              "What did you do today?"
+            ],
+            [
+              "Kaimono o shimashita",
+              "I went shopping"
+            ],
+            [
+              "Tomodachi ni aimashita",
+              "I met a friend"
+            ],
+            [
+              "Hirugohan o tabemashita",
+              "I ate lunch"
+            ]
+          ]
+        },
+        {
+          "title": "Already, not yet",
+          "anchors": [
+            [
+              "Mō tabemashita",
+              "I've already eaten"
+            ],
+            [
+              "Mada tabete imasen",
+              "I haven't eaten yet"
+            ],
+            [
+              "Mō owarimashita ka",
+              "Is it finished already?"
+            ],
+            [
+              "Mada desu",
+              "Not yet"
+            ]
+          ]
+        },
+        {
+          "title": "Experiences",
+          "anchors": [
+            [
+              "Nihon ni itta koto ga arimasu",
+              "I've been to Japan"
+            ],
+            [
+              "Sushi o tabeta koto ga arimasu ka",
+              "Have you ever eaten sushi?"
+            ],
+            [
+              "Hai, arimasu",
+              "Yes, I have"
+            ],
+            [
+              "Īe, arimasen",
+              "No, I haven't"
+            ]
+          ]
+        },
+        {
+          "title": "News",
+          "anchors": [
+            [
+              "Ii nyuusu ga arimasu",
+              "I have good news"
+            ],
+            [
+              "Atarashii shigoto ga mitsukarimashita",
+              "I found a new job"
+            ],
+            [
+              "Hontō desu ka",
+              "Really?"
+            ],
+            [
+              "Yokatta desu ne",
+              "I'm glad to hear it"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Kyō wa nani o shimashita ka",
+              "What did you do today?"
+            ],
+            [
+              "Mō tabemashita",
+              "I've already eaten"
+            ],
+            [
+              "Nihon ni itta koto ga arimasu",
+              "I've been to Japan"
+            ],
+            [
+              "Yokatta desu ne",
+              "I'm glad to hear it"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "slot": 18,
+      "level": "A2",
+      "title": "Plans and wishes",
+      "grammar": "tsumori desu; -tai",
+      "guidePoints": [
+        "tsumori desu says what you plan to do: Nihon e iku tsumori desu",
+        "-tai desu says what you want to do: Fuji-san ni noboritai desu",
+        "Time words: raishuu, raigetsu, rainen"
+      ],
+      "checkpoint": "Telling a friend (Maya) about your plans and wishes for a trip",
+      "lessons": [
+        {
+          "title": "Going to",
+          "anchors": [
+            [
+              "Raishuu Kyōto e iku tsumori desu",
+              "I plan to go to Kyoto next week"
+            ],
+            [
+              "Ashita wa nani o suru tsumori desu ka",
+              "What are you planning to do tomorrow?"
+            ],
+            [
+              "Mada kimete imasen",
+              "I haven't decided yet"
+            ],
+            [
+              "Tabun ikimasu",
+              "I'll probably go"
+            ]
+          ]
+        },
+        {
+          "title": "When",
+          "anchors": [
+            [
+              "Itsu ikimasu ka",
+              "When will you go?"
+            ],
+            [
+              "Raigetsu desu",
+              "Next month"
+            ],
+            [
+              "Rainen no haru desu",
+              "Next spring"
+            ],
+            [
+              "Natsuyasumi ni ikimasu",
+              "I'll go in the summer holiday"
+            ]
+          ]
+        },
+        {
+          "title": "Wishes",
+          "anchors": [
+            [
+              "Fuji-san ni noboritai desu",
+              "I want to climb Mount Fuji"
+            ],
+            [
+              "Onsen ni hairitai desu",
+              "I want to bathe in a hot spring"
+            ],
+            [
+              "Nani ga shitai desu ka",
+              "What do you want to do?"
+            ],
+            [
+              "Nihongo ga jōzu ni naritai desu",
+              "I want to get good at Japanese"
+            ]
+          ]
+        },
+        {
+          "title": "A trip ahead",
+          "anchors": [
+            [
+              "Hoteru o yoyaku shimashita",
+              "I booked a hotel"
+            ],
+            [
+              "Shinkansen de ikimasu",
+              "I'll go by bullet train"
+            ],
+            [
+              "Tanoshimi desu",
+              "I'm looking forward to it"
+            ],
+            [
+              "Issho ni ikimasen ka",
+              "Would you like to come along?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Raishuu Kyōto e iku tsumori desu",
+              "I plan to go to Kyoto next week"
+            ],
+            [
+              "Itsu ikimasu ka",
+              "When will you go?"
+            ],
+            [
+              "Onsen ni hairitai desu",
+              "I want to bathe in a hot spring"
+            ],
+            [
+              "Tanoshimi desu",
+              "I'm looking forward to it"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "slot": null,
+      "level": "A2",
+      "title": "Talking like friends",
+      "grammar": "plain forms",
+      "guidePoints": [
+        "Plain forms are what friends use: taberu, tabenai, tabeta; the polite forms are tabemasu, tabemasen, tabemashita",
+        "Questions among friends often drop ka and rise in tone: Iku?",
+        "Use plain forms only with friends and family; with others keep desu and masu"
+      ],
+      "checkpoint": "Chatting with a new friend (Pip) who asks you to drop the polite style",
+      "lessons": [
+        {
+          "title": "Plain present",
+          "anchors": [
+            [
+              "Taberu",
+              "I eat / will eat"
+            ],
+            [
+              "Iku",
+              "I go / will go"
+            ],
+            [
+              "Tabenai",
+              "I don't eat"
+            ],
+            [
+              "Ikanai",
+              "I don't go"
+            ]
+          ]
+        },
+        {
+          "title": "Questions with friends",
+          "anchors": [
+            [
+              "Iku?",
+              "Are you going?"
+            ],
+            [
+              "Nani o taberu?",
+              "What are you eating?"
+            ],
+            [
+              "Hima?",
+              "Are you free?"
+            ],
+            [
+              "Dō suru?",
+              "What shall we do?"
+            ]
+          ]
+        },
+        {
+          "title": "Short replies",
+          "anchors": [
+            [
+              "Un, iku",
+              "Yeah, I'm going"
+            ],
+            [
+              "Uun, ikanai",
+              "No, I'm not going"
+            ],
+            [
+              "Sō da ne",
+              "That's right"
+            ],
+            [
+              "Chigau yo",
+              "No, that's wrong"
+            ]
+          ]
+        },
+        {
+          "title": "Friends or polite?",
+          "anchors": [
+            [
+              "Tameguchi de ii yo",
+              "It's fine to speak casually"
+            ],
+            [
+              "Keigo wa tsukaimasen ka",
+              "Don't you use polite speech?"
+            ],
+            [
+              "Sensei ni wa desu masu o tsukaimasu",
+              "With teachers I use desu and masu"
+            ],
+            [
+              "Hajimete no hito ni wa teinei ni hanashimasu",
+              "With people I just met I speak politely"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Taberu",
+              "I eat / will eat"
+            ],
+            [
+              "Iku?",
+              "Are you going?"
+            ],
+            [
+              "Un, iku",
+              "Yeah, I'm going"
+            ],
+            [
+              "Tameguchi de ii yo",
+              "It's fine to speak casually"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "slot": 19,
+      "level": "A2",
+      "title": "Last weekend",
+      "grammar": "plain past in casual talk",
+      "guidePoints": [
+        "Plain past in casual talk: tabeta, itta, yomanakatta",
+        "Friends say Nani shita? and Dō datta? to ask about last weekend",
+        "Link events with soshite, sorekara and demo"
+      ],
+      "checkpoint": "Telling a friend (Sunny) about your weekend in casual speech",
+      "lessons": [
+        {
+          "title": "Yesterday",
+          "anchors": [
+            [
+              "Kinō nani shita?",
+              "What did you do yesterday?"
+            ],
+            [
+              "Ie ni ita",
+              "I was at home"
+            ],
+            [
+              "Terebi o mita",
+              "I watched TV"
+            ],
+            [
+              "Nanimo shinakatta",
+              "I didn't do anything"
+            ]
+          ]
+        },
+        {
+          "title": "Where you went",
+          "anchors": [
+            [
+              "Doko ni itta?",
+              "Where did you go?"
+            ],
+            [
+              "Shibuya ni itta",
+              "I went to Shibuya"
+            ],
+            [
+              "Tomodachi to eiga o mita",
+              "I saw a film with a friend"
+            ],
+            [
+              "Hitori de itta",
+              "I went alone"
+            ]
+          ]
+        },
+        {
+          "title": "How was it?",
+          "anchors": [
+            [
+              "Dō datta?",
+              "How was it?"
+            ],
+            [
+              "Tanoshikatta",
+              "It was fun"
+            ],
+            [
+              "Omoshirokatta yo",
+              "It was interesting"
+            ],
+            [
+              "Tsumaranakatta",
+              "It was boring"
+            ]
+          ]
+        },
+        {
+          "title": "When it happened",
+          "anchors": [
+            [
+              "Doyōbi no asa",
+              "Saturday morning"
+            ],
+            [
+              "Sono ato",
+              "After that"
+            ],
+            [
+              "Sorekara",
+              "And then"
+            ],
+            [
+              "Konaida",
+              "The other day"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Kinō nani shita?",
+              "What did you do yesterday?"
+            ],
+            [
+              "Doko ni itta?",
+              "Where did you go?"
+            ],
+            [
+              "Dō datta?",
+              "How was it?"
+            ],
+            [
+              "Tanoshikatta",
+              "It was fun"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "slot": 20,
+      "level": "A2",
+      "title": "Your last vacation",
+      "grammar": "-tari -tari; sequence words",
+      "guidePoints": [
+        "-tari -tari lists things you did among others: Eiga o mitari, kaimono o shitari shimashita",
+        "Sequence words: mazu, tsugi ni, saigo ni",
+        "The polite past -mashita is used again with people you don't know well"
+      ],
+      "checkpoint": "Telling a friend (Pip) about your last vacation, what went well and what went wrong",
+      "lessons": [
+        {
+          "title": "Where and how",
+          "anchors": [
+            [
+              "Dochira e ikimashita ka",
+              "Where did you go?"
+            ],
+            [
+              "Okinawa e ikimashita",
+              "I went to Okinawa"
+            ],
+            [
+              "Hikōki de ikimashita",
+              "I went by plane"
+            ],
+            [
+              "Ichiyōbi kara itsuka made deshita",
+              "It was from Sunday to Friday"
+            ]
+          ]
+        },
+        {
+          "title": "What you did",
+          "anchors": [
+            [
+              "Umi de oyoidari, kaimono o shitari shimashita",
+              "I swam, went shopping and so on"
+            ],
+            [
+              "Oishii mono o tabemashita",
+              "I ate good food"
+            ],
+            [
+              "Shashin o takusan torimashita",
+              "I took a lot of photos"
+            ],
+            [
+              "Tanoshikatta desu",
+              "It was fun"
+            ]
+          ]
+        },
+        {
+          "title": "Things that went wrong",
+          "anchors": [
+            [
+              "Ame ga furimashita",
+              "It rained"
+            ],
+            [
+              "Densha ni noriokuremashita",
+              "I missed the train"
+            ],
+            [
+              "Saifu o otoshimashita",
+              "I dropped my wallet"
+            ],
+            [
+              "Taihen deshita",
+              "It was tough"
+            ]
+          ]
+        },
+        {
+          "title": "Telling the story",
+          "anchors": [
+            [
+              "Mazu, Naha ni tsukimashita",
+              "First, I arrived in Naha"
+            ],
+            [
+              "Tsugi ni, hoteru ni ikimashita",
+              "Next, I went to the hotel"
+            ],
+            [
+              "Saigo ni, omiyage o kaimashita",
+              "Finally, I bought souvenirs"
+            ],
+            [
+              "Mata ikitai desu",
+              "I want to go again"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Dochira e ikimashita ka",
+              "Where did you go?"
+            ],
+            [
+              "Shashin o takusan torimashita",
+              "I took a lot of photos"
+            ],
+            [
+              "Densha ni noriokuremashita",
+              "I missed the train"
+            ],
+            [
+              "Mazu, Naha ni tsukimashita",
+              "First, I arrived in Naha"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "slot": 21,
+      "level": "A2",
+      "title": "When I was little",
+      "grammar": "toki; yoku -mashita",
+      "guidePoints": [
+        "toki means when: Kodomo no toki, Hima na toki",
+        "yoku -mashita says what you often did: Yoku asobimashita",
+        "Past adjectives: chiisakatta (was small), nigiyaka deshita (was lively)"
+      ],
+      "checkpoint": "Telling a new friend (Momo) about your childhood",
+      "lessons": [
+        {
+          "title": "Childhood",
+          "anchors": [
+            [
+              "Kodomo no toki wa Ōsaka ni sunde imashita",
+              "When I was a child I lived in Osaka"
+            ],
+            [
+              "Chiisai machi deshita",
+              "It was a small town"
+            ],
+            [
+              "Shōgakkō wa tanoshikatta desu",
+              "Primary school was fun"
+            ],
+            [
+              "Tomodachi ga takusan imashita",
+              "I had lots of friends"
+            ]
+          ]
+        },
+        {
+          "title": "Then and now",
+          "anchors": [
+            [
+              "Mukashi wa yoku asobimashita",
+              "I used to play a lot"
+            ],
+            [
+              "Ima wa isogashii desu",
+              "Now I'm busy"
+            ],
+            [
+              "Mae wa se ga hikukatta desu",
+              "I used to be short"
+            ],
+            [
+              "Ima wa chigaimasu",
+              "It's different now"
+            ]
+          ]
+        },
+        {
+          "title": "Describing the past",
+          "anchors": [
+            [
+              "Itsumo atsukatta desu",
+              "It was always hot"
+            ],
+            [
+              "Natsuyasumi ga nagakatta desu",
+              "The summer holiday was long"
+            ],
+            [
+              "Sensei wa kowakatta desu",
+              "The teacher was scary"
+            ],
+            [
+              "Yasashii hito deshita",
+              "He was a kind person"
+            ]
+          ]
+        },
+        {
+          "title": "What you used to do",
+          "anchors": [
+            [
+              "Yoku kōen de asobimashita",
+              "I often played in the park"
+            ],
+            [
+              "Maitoshi umi ni ikimashita",
+              "I went to the sea every year"
+            ],
+            [
+              "Obaasan no ie ni tomarimashita",
+              "I stayed at my grandmother's house"
+            ],
+            [
+              "Natsukashii desu ne",
+              "It brings back memories"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Kodomo no toki wa Ōsaka ni sunde imashita",
+              "When I was a child I lived in Osaka"
+            ],
+            [
+              "Mukashi wa yoku asobimashita",
+              "I used to play a lot"
+            ],
+            [
+              "Sensei wa kowakatta desu",
+              "The teacher was scary"
+            ],
+            [
+              "Natsukashii desu ne",
+              "It brings back memories"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "slot": 22,
+      "level": "A2",
+      "title": "Phone calls and errands",
+      "grammar": "fixed polite phrases (-te itadakemasu ka)",
+      "guidePoints": [
+        "Polite set phrases for the phone and errands: Moshi moshi, Shitsurei shimasu",
+        "-te itadakemasu ka is a very polite request, learned as a whole phrase",
+        "Appointments: ni yoyaku o onegaishimasu"
+      ],
+      "checkpoint": "Phoning to move an appointment and then asking for help at the post office (Maya)",
+      "lessons": [
+        {
+          "title": "On the phone",
+          "anchors": [
+            [
+              "Moshi moshi, Tanaka desu",
+              "Hello, this is Tanaka"
+            ],
+            [
+              "Suzuki-san wa irasshaimasu ka",
+              "Is Mr. Suzuki there?"
+            ],
+            [
+              "Shōshō omachi kudasai",
+              "Please wait a moment"
+            ],
+            [
+              "Shitsurei shimasu",
+              "Goodbye (formal, at the end of a call)"
+            ]
+          ]
+        },
+        {
+          "title": "Messages",
+          "anchors": [
+            [
+              "Dengon o onegai dekimasu ka",
+              "May I leave a message?"
+            ],
+            [
+              "Kakunin shite itadakemasu ka",
+              "Could you check it for me?"
+            ],
+            [
+              "Mata denwa shimasu",
+              "I'll call again"
+            ],
+            [
+              "Mō ichido onegaishimasu",
+              "One more time, please"
+            ]
+          ]
+        },
+        {
+          "title": "Appointments",
+          "anchors": [
+            [
+              "Yoyaku o henkō shitai n desu ga",
+              "I'd like to change my reservation"
+            ],
+            [
+              "Ashita no juuji wa dō desu ka",
+              "How about 10 tomorrow?"
+            ],
+            [
+              "Daijōbu desu",
+              "That's fine"
+            ],
+            [
+              "Yoroshiku onegaishimasu",
+              "Thank you in advance"
+            ]
+          ]
+        },
+        {
+          "title": "Post office and bank",
+          "anchors": [
+            [
+              "Kono nimotsu o okuritai n desu ga",
+              "I'd like to send this parcel"
+            ],
+            [
+              "Kōkuubin de onegaishimasu",
+              "By air mail, please"
+            ],
+            [
+              "Ookii o-kane o kuzushite itadakemasu ka",
+              "Could you break a large bill?"
+            ],
+            [
+              "Kozeni ni kaete kudasai",
+              "Please change it to coins"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Moshi moshi, Tanaka desu",
+              "Hello, this is Tanaka"
+            ],
+            [
+              "Mō ichido onegaishimasu",
+              "One more time, please"
+            ],
+            [
+              "Ashita no juuji wa dō desu ka",
+              "How about 10 tomorrow?"
+            ],
+            [
+              "Kōkuubin de onegaishimasu",
+              "By air mail, please"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "slot": null,
+      "level": "A2",
+      "title": "Giving and receiving",
+      "grammar": "agemasu, moraimasu, kuremasu",
+      "guidePoints": [
+        "Giving and receiving use different verbs: agemasu (I give), moraimasu (I receive), kuremasu (someone gives me)",
+        "The giver or the receiver gets ni or ga depending on the verb",
+        "Thank people for what they did: -te kurete arigatō"
+      ],
+      "checkpoint": "Talking with a friend (Sunny) about gifts and favors at a party",
+      "lessons": [
+        {
+          "title": "Giving",
+          "anchors": [
+            [
+              "Tomodachi ni purezento o agemashita",
+              "I gave my friend a present"
+            ],
+            [
+              "Haha ni hana o agemasu",
+              "I'll give my mother flowers"
+            ],
+            [
+              "Kore o dōzo",
+              "Here, this is for you"
+            ],
+            [
+              "Tanjōbi omedetō",
+              "Happy birthday"
+            ]
+          ]
+        },
+        {
+          "title": "Receiving",
+          "anchors": [
+            [
+              "Tomodachi ni hon o moraimashita",
+              "I received a book from my friend"
+            ],
+            [
+              "Sensei ni jisho o moraimashita",
+              "I received a dictionary from my teacher"
+            ],
+            [
+              "Ureshii desu",
+              "I'm happy"
+            ],
+            [
+              "Arigatō gozaimasu",
+              "Thank you"
+            ]
+          ]
+        },
+        {
+          "title": "Someone gives to me",
+          "anchors": [
+            [
+              "Tomodachi ga kuremashita",
+              "My friend gave it to me"
+            ],
+            [
+              "Haha ga seetaa o kuremashita",
+              "My mother gave me a sweater"
+            ],
+            [
+              "Yasashii hito desu ne",
+              "What a kind person"
+            ],
+            [
+              "Oiwai o kuremashita",
+              "They gave me a gift"
+            ]
+          ]
+        },
+        {
+          "title": "Thanking for a favor",
+          "anchors": [
+            [
+              "Tetsudatte kurete arigatō",
+              "Thanks for helping me"
+            ],
+            [
+              "Oshiete kurete arigatō",
+              "Thanks for telling me"
+            ],
+            [
+              "Taihen osewa ni narimashita",
+              "Thank you for all you've done"
+            ],
+            [
+              "Dō itashimashite",
+              "You're welcome"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Tomodachi ni purezento o agemashita",
+              "I gave my friend a present"
+            ],
+            [
+              "Tomodachi ni hon o moraimashita",
+              "I received a book from my friend"
+            ],
+            [
+              "Haha ga seetaa o kuremashita",
+              "My mother gave me a sweater"
+            ],
+            [
+              "Tetsudatte kurete arigatō",
+              "Thanks for helping me"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "slot": 23,
+      "level": "A2",
+      "title": "Instructions and advice",
+      "grammar": "-te kudasai; -naide kudasai; -ta hō ga ii",
+      "guidePoints": [
+        "te kudasai asks, naide kudasai asks someone not to do something: Tabenaide kudasai",
+        "-ta hō ga ii desu gives friendly advice: Hayaku nete hō ga ii desu",
+        "Instructions to a friend use verb te-forms in a row: Mazu kitte, sorekara itamete"
+      ],
+      "checkpoint": "Giving directions and a recipe to a friend (Sunny) and giving them advice",
+      "lessons": [
+        {
+          "title": "Directions for a friend",
+          "anchors": [
+            [
+              "Mazu massugu itte kudasai",
+              "First, go straight"
+            ],
+            [
+              "Tsugi no kado o migi ni magatte kudasai",
+              "Turn right at the next corner"
+            ],
+            [
+              "Eki no mae de matte kudasai",
+              "Please wait in front of the station"
+            ],
+            [
+              "Sugu ni wakarimasu yo",
+              "You'll see it right away"
+            ]
+          ]
+        },
+        {
+          "title": "Polite instructions",
+          "anchors": [
+            [
+              "Koko ni namae o kaite kudasai",
+              "Please write your name here"
+            ],
+            [
+              "Kutsu o nuide kudasai",
+              "Please take off your shoes"
+            ],
+            [
+              "Isoganaide kudasai",
+              "Please don't hurry"
+            ],
+            [
+              "Sawaranaide kudasai",
+              "Please don't touch"
+            ]
+          ]
+        },
+        {
+          "title": "Advice",
+          "anchors": [
+            [
+              "Hayaku neta hō ga ii desu yo",
+              "You should go to bed early"
+            ],
+            [
+              "Mizu o takusan nonda hō ga ii desu",
+              "You should drink lots of water"
+            ],
+            [
+              "Muri o shinai hō ga ii desu",
+              "You'd better not overdo it"
+            ],
+            [
+              "Ki o tsukete kudasai",
+              "Please be careful"
+            ]
+          ]
+        },
+        {
+          "title": "Cooking",
+          "anchors": [
+            [
+              "Mazu yasai o kirimasu",
+              "First, cut the vegetables"
+            ],
+            [
+              "Tsugi ni, itamemasu",
+              "Next, stir fry them"
+            ],
+            [
+              "Shio o sukoshi irete kudasai",
+              "Please add a little salt"
+            ],
+            [
+              "Dekiagari desu",
+              "It's ready"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Mazu massugu itte kudasai",
+              "First, go straight"
+            ],
+            [
+              "Isoganaide kudasai",
+              "Please don't hurry"
+            ],
+            [
+              "Hayaku neta hō ga ii desu yo",
+              "You should go to bed early"
+            ],
+            [
+              "Shio o sukoshi irete kudasai",
+              "Please add a little salt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "slot": 24,
+      "level": "A2",
+      "title": "Opinions and comparisons",
+      "grammar": "to omoimasu; no hō ga",
+      "guidePoints": [
+        "to omoimasu says what you think: Ii to omoimasu",
+        "no hō ga compares two things: Basu yori densha no hō ga hayai desu",
+        "Agree with Sō omoimasu, disagree gently with Chotto chigau to omoimasu"
+      ],
+      "checkpoint": "Giving your opinion about your town and comparing two options with a friend (Pip)",
+      "lessons": [
+        {
+          "title": "What you think",
+          "anchors": [
+            [
+              "Ii to omoimasu",
+              "I think it's good"
+            ],
+            [
+              "Muzukashii to omoimasu",
+              "I think it's difficult"
+            ],
+            [
+              "Dō omoimasu ka",
+              "What do you think?"
+            ],
+            [
+              "Watashi wa sō omoimasu",
+              "That's what I think"
+            ]
+          ]
+        },
+        {
+          "title": "Agreeing",
+          "anchors": [
+            [
+              "Watashi mo sō omoimasu",
+              "I think so too"
+            ],
+            [
+              "Tashika ni",
+              "Indeed"
+            ],
+            [
+              "Sono tōri desu",
+              "That's right"
+            ],
+            [
+              "Chotto chigau to omoimasu",
+              "I think it's a bit different"
+            ]
+          ]
+        },
+        {
+          "title": "Comparing",
+          "anchors": [
+            [
+              "Basu yori densha no hō ga hayai desu",
+              "The train is faster than the bus"
+            ],
+            [
+              "Dochira no hō ga ii desu ka",
+              "Which is better?"
+            ],
+            [
+              "Kochira no hō ga suki desu",
+              "I like this one better"
+            ],
+            [
+              "Onaji gurai desu",
+              "They are about the same"
+            ]
+          ]
+        },
+        {
+          "title": "Your town",
+          "anchors": [
+            [
+              "Watashi no machi wa shizuka desu",
+              "My town is quiet"
+            ],
+            [
+              "Kōen ga ōi desu",
+              "There are many parks"
+            ],
+            [
+              "Basu ga sukunai desu",
+              "There are few buses"
+            ],
+            [
+              "Sumi yasui machi desu",
+              "It's an easy town to live in"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Dō omoimasu ka",
+              "What do you think?"
+            ],
+            [
+              "Watashi mo sō omoimasu",
+              "I think so too"
+            ],
+            [
+              "Dochira no hō ga ii desu ka",
+              "Which is better?"
+            ],
+            [
+              "Sumi yasui machi desu",
+              "It's an easy town to live in"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "slot": null,
+      "level": "A2",
+      "title": "Can and because",
+      "grammar": "potential forms; kara and node",
+      "guidePoints": [
+        "Potential forms say what you can do: tabemasu becomes taberaremasu, ikimasu becomes ikemasu",
+        "kara and node give reasons: Isogashii kara ikimasen, Ame na node ikimasen",
+        "Ask why with doshite or naze, answer with kara"
+      ],
+      "checkpoint": "Explaining to a friend (Momo) what you can and cannot do and why",
+      "lessons": [
+        {
+          "title": "What you can do",
+          "anchors": [
+            [
+              "Nihongo ga hanasemasu",
+              "I can speak Japanese"
+            ],
+            [
+              "Hashi ga tsukaemasu",
+              "I can use chopsticks"
+            ],
+            [
+              "Oyogemasu",
+              "I can swim"
+            ],
+            [
+              "Kanji wa yomemasen",
+              "I can't read kanji"
+            ]
+          ]
+        },
+        {
+          "title": "Can you?",
+          "anchors": [
+            [
+              "Ashita kimasu ka",
+              "Can you come tomorrow?"
+            ],
+            [
+              "Hai, ikemasu",
+              "Yes, I can go"
+            ],
+            [
+              "Gomen ne, ikemasen",
+              "Sorry, I can't go"
+            ],
+            [
+              "Nanji made dekimasu ka",
+              "Until what time can you do it?"
+            ]
+          ]
+        },
+        {
+          "title": "Because",
+          "anchors": [
+            [
+              "Isogashii kara ikimasen",
+              "I'm busy, so I won't go"
+            ],
+            [
+              "Ame na node ie ni imasu",
+              "It's raining, so I'm staying home"
+            ],
+            [
+              "Dōshite desu ka",
+              "Why?"
+            ],
+            [
+              "Tsukarete iru kara desu",
+              "Because I'm tired"
+            ]
+          ]
+        },
+        {
+          "title": "Reasons and plans",
+          "anchors": [
+            [
+              "Nete inai kara nemui desu",
+              "I'm sleepy because I haven't slept"
+            ],
+            [
+              "Okane ga nai kara kaemasen",
+              "I can't buy it because I have no money"
+            ],
+            [
+              "Jikan ga nai node isogimasu",
+              "I have no time, so I'm in a hurry"
+            ],
+            [
+              "Dakara tasukarimasu",
+              "So that helps"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Nihongo ga hanasemasu",
+              "I can speak Japanese"
+            ],
+            [
+              "Gomen ne, ikemasen",
+              "Sorry, I can't go"
+            ],
+            [
+              "Isogashii kara ikimasen",
+              "I'm busy, so I won't go"
+            ],
+            [
+              "Dōshite desu ka",
+              "Why?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "slot": 25,
+      "level": "A2",
+      "title": "Keep talking",
+      "grammar": "mō ichido onegaishimasu; -tte nan desu ka",
+      "guidePoints": [
+        "Ask again: Mō ichido onegaishimasu, Yukkuri onegaishimasu",
+        "Around the word: -tte nan desu ka asks what a word means",
+        "Buy time with ano, eeto and chotto matte"
+      ],
+      "checkpoint": "Talking with a stranger (Maya) when you are stuck on a word and finding a way around it",
+      "lessons": [
+        {
+          "title": "Ask again",
+          "anchors": [
+            [
+              "Mō ichido onegaishimasu",
+              "One more time, please"
+            ],
+            [
+              "Yukkuri onegaishimasu",
+              "Slowly, please"
+            ],
+            [
+              "Wakarimasen deshita",
+              "I didn't understand"
+            ],
+            [
+              "Nihongo wa mada jōzu ja arimasen",
+              "My Japanese isn't good yet"
+            ]
+          ]
+        },
+        {
+          "title": "Around the word",
+          "anchors": [
+            [
+              "Sore wa nan desu ka",
+              "What is that?"
+            ],
+            [
+              "Ookii mono desu",
+              "It's a big thing"
+            ],
+            [
+              "Tabemono no namae desu ka",
+              "Is it the name of a food?"
+            ],
+            [
+              "Eigo de nan desu ka",
+              "What is it in English?"
+            ]
+          ]
+        },
+        {
+          "title": "Buying time",
+          "anchors": [
+            [
+              "Eeto",
+              "Let me see"
+            ],
+            [
+              "Chotto matte kudasai",
+              "Wait a moment, please"
+            ],
+            [
+              "Nan to iu ka na",
+              "How shall I put it?"
+            ],
+            [
+              "Sō desu ne",
+              "Well, let me think"
+            ]
+          ]
+        },
+        {
+          "title": "Describing what you see",
+          "anchors": [
+            [
+              "Ano akai mono wa nan desu ka",
+              "What is that red thing over there?"
+            ],
+            [
+              "Ano hito wa dare desu ka",
+              "Who is that person?"
+            ],
+            [
+              "-tte nan desu ka",
+              "What does -tte mean?"
+            ],
+            [
+              "Sō iu imi desu ka",
+              "Do you mean that?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Mō ichido onegaishimasu",
+              "One more time, please"
+            ],
+            [
+              "Yukkuri onegaishimasu",
+              "Slowly, please"
+            ],
+            [
+              "Eigo de nan desu ka",
+              "What is it in English?"
+            ],
+            [
+              "Chotto matte kudasai",
+              "Wait a moment, please"
+            ]
+          ]
+        }
+      ]
+    }
   ]
 }
