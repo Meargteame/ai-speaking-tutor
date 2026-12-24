@@ -13,6 +13,7 @@ import { markDiagnosed, mastered, PASS, recordCheck, recordEar, recordSession, r
 import { useOpenPractice } from "@/lib/practiceClock";
 import { useRecorder } from "@/lib/recorder";
 import { norm, speak } from "@/lib/speak";
+import { compactJa, hasKana } from "@/lib/textNorm";
 import { toWav16k } from "@/lib/wav";
 import { AppPage, AudioButtons, Banner, panel } from "./ui";
 
@@ -22,7 +23,8 @@ const tokens = (s: string, accent: boolean) =>
 /** Whether the engine heard `word`. Without accents, a spelling of the same sound counts too (`heardAs`: "vue" for "vu", "2" for "deux"). */
 const heardWord = (alts: string[], word: string, accent: boolean, heardAs: Record<string, string[]>) => {
   const want = accent ? [word.toLowerCase().normalize("NFC")] : [norm(word), ...(heardAs[norm(word)] ?? [])];
-  return alts.some((a) => tokens(a, accent).some((t) => want.includes(t)));
+  // Japanese kana comes as one run with no spaces: look for the word inside it.
+  return alts.some((a) => (hasKana(a) && !accent ? want.some((w) => w && compactJa(norm(a)).includes(compactJa(w))) : tokens(a, accent).some((t) => want.includes(t))));
 };
 
 type Scored = { score: number; words: { word: string; score: number; sounds: { sound: string; score: number }[] }[] };

@@ -29,6 +29,7 @@ const load = (p) => import(pathToFileURL(join(root, p)).href);
 // Run with tsx (npm run audio), which reads the TypeScript course files and their @/ imports.
 const { getDraftCourse, getCourseWithDrafts, isCourseId, DEFAULT_COURSE, speakerOf } = await load("src/lib/course/index.ts");
 const { clipKey } = await load("src/lib/audioKey.ts");
+const { spokenText } = await load("src/lib/textNorm.ts");
 
 const args = process.argv.slice(2);
 const flag = (name) => args.includes(`--${name}`);
@@ -195,7 +196,7 @@ async function tts(key, { who, text, speed }) {
       method: "POST",
       headers: { "x-goog-api-key": key, "Content-Type": "application/json" },
       body: JSON.stringify({
-        contents: [{ parts: [{ text, speech_metadata: { style: styleOf(who, text)[speed] } }] }],
+        contents: [{ parts: [{ text: spokenText(text, meta.locale), speech_metadata: { style: styleOf(who, text)[speed] } }] }],
         generationConfig: {
           responseModalities: ["AUDIO"],
           speechConfig: { languageCode: meta.locale, voiceConfig: { prebuiltVoiceConfig: { voiceName: CAST[who].voice } } },
