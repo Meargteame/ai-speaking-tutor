@@ -134,12 +134,14 @@ function Course() {
       >
         <div aria-live="polite">
           <Turn id={u.id}><div>
-          <p className="font-bold lg:text-lg">{u.id >= A2_FROM ? "A2" : "A1"} · Unit {u.id}</p>
+          <div className="mb-2 flex w-max items-center gap-3 lg:mb-3 lg:gap-4">
+            <p className="font-bold whitespace-nowrap lg:text-lg">{u.id >= A2_FROM ? "A2" : "A1"} · Unit {u.id}</p>
+            <Link href={`/guide/${u.id}`} aria-label={`Unit ${u.id} guidebook`} className={buttonClasses("secondary", "md")}>Guidebook</Link>
+          </div>
           <h1 ref={title} tabIndex={-1} className="font-display text-3xl leading-[1.08] text-balance outline-none lg:text-5xl lg:leading-[1.05]">{u.title}</h1>
           <p className="mt-1.5 text-pretty lg:mt-3 lg:text-xl"><span className="hidden lg:inline">By the end: </span><b>{u.canDo}</b></p>
           </div></Turn>
         </div>
-        <Link href={`/guide/${u.id}`} aria-label={`Unit ${u.id} guidebook`} className={cx(buttonClasses("secondary", "md"), "mt-3 lg:mt-5")}>Guidebook</Link>
       </Stage>
     }>
       <div className="flex flex-1 flex-col gap-6 lg:gap-[min(1.5rem,2dvh)]">
@@ -181,7 +183,6 @@ function Today({ u }: { u: Unit }) {
   const also = [
     ...(due > 0 && lead !== "review" ? [{ href: "/review", t: `Review ${phrases}` }] : []),
     ...(!storyDone && lead !== "story" ? [{ href: "/story", t: "Read a story" }] : []),
-    { href: "/free-talk", t: "Practice speaking" },
   ];
   const setUp = !onboarded && !welcomeHidden && u.status !== "done";
   return (
@@ -203,9 +204,11 @@ function Today({ u }: { u: Unit }) {
       {lead === "review" && <Lead art="momo-cards" title="Nice work!" note="Today’s lesson is done. Next, a short review with Momo." href="/review" go={`Review ${phrases}`} />}
       {lead === "story" && <Lead art="sunny-read" title="Nice work!" note="Today’s lesson is done. Next, a short story with Sunny." href="/story" go="Read a story" />}
       <Stops u={u} quiet={lead !== null} tight={setUp || lead !== null} />
-      <nav aria-label="Also today" className="flex flex-wrap items-center gap-x-5 border-t-2 border-line pt-3 lg:pt-1.5">
+      <nav aria-label="Also today" className={cx("flex flex-wrap items-center gap-x-5 border-t-2 border-line pt-3 lg:pt-1.5", also.length === 0 && "max-lg:hidden xl:hidden")}>
         <span className="font-bold">Also today</span>
         {also.map((a) => <Link key={a.href} href={a.href} className="inline-flex min-h-11 items-center font-bold text-accent-ink underline underline-offset-4">{a.t}</Link>)}
+        {/* The stats row has this as a button, except where the row is too narrow for it. */}
+        <Link href="/free-talk" className="hidden min-h-11 items-center font-bold text-accent-ink underline underline-offset-4 lg:max-xl:inline-flex">Practice speaking</Link>
       </nav>
       {/* On a computer the page is one screen: installing is in the More menu there. */}
       {lessonsFinished >= 1 && <InstallCard className="lg:hidden" />}
@@ -260,8 +263,10 @@ function Stops({ u, quiet, tight }: { u: Unit; quiet?: boolean; /** Something si
   const { meta, lessonContent } = useActiveCourse();
   const names = [...u.lessons, "Checkpoint with Maya"];
   const [face, base] = coins[(u.id - 1) % coins.length];
+  // The path fills the room there is, 10px from what is above and below it (the margins take back the rest of the column's gap).
+  // The lines share the spare height; the lesson to do next takes less of it, as its line is long already.
   return (
-    <ol aria-label={`Unit ${u.id} lessons`} className={cx("my-auto [--coin:78px] [--line:22px] lg:[--coin:min(78px,5.8dvh)] lg:[--line:clamp(10px,9dvh-50px,20px)]", !tight && "xl:[--coin:min(78px,6.6dvh)]")}>
+    <ol aria-label={`Unit ${u.id} lessons`} className={cx("my-[calc(10px-1.5rem)] flex flex-1 flex-col lg:my-[calc(10px-min(1.5rem,2dvh))] [--coin:78px] [--line:22px] lg:[--coin:min(78px,5.8dvh)] lg:[--line:clamp(10px,9dvh-50px,20px)]", !tight && "xl:[--coin:min(78px,6.6dvh)]")}>
       {names.map((name, k) => {
         const check = k === names.length - 1;
         const x = bend[k % bend.length];
@@ -292,7 +297,7 @@ function Stops({ u, quiet, tight }: { u: Unit; quiet?: boolean; /** Something si
           </span>
         );
         return (
-          <li key={name} aria-current={now ? "step" : undefined} className="relative pb-3 lg:pb-[min(0.75rem,0.9dvh)]" style={check ? undefined : { minHeight: `calc(${part(72)} + var(--line))` }}>
+          <li key={name} aria-current={now ? "step" : undefined} className={cx("relative", !check && "pb-3 lg:pb-[min(0.75rem,0.9dvh)]")} style={check ? undefined : { flexGrow: now && !quiet ? 0.5 : 1, minHeight: `calc(${part(72)} + var(--line))` }}>
             {/* The line to the next stop, from the middle of one coin to the middle of the other. At least --line of it shows between them. */}
             {!check && (
               <svg aria-hidden="true" focusable="false" className="pointer-events-none absolute left-0 h-full overflow-visible" style={{ top: part(36), width: part(COIN + 40) }} viewBox={`0 0 ${COIN + 40} 100`} preserveAspectRatio="none">
@@ -346,7 +351,7 @@ function Stat({ k, open, setOpen, label, children }: { k: Key; open: Key | null;
   );
 }
 
-/** The stats row: streak, minutes and the course. Streak and course open a small panel; click outside or press Esc to close. A phone's top bar has the first two already. */
+/** The stats row: streak, minutes, speaking practice and the course. Streak and course open a small panel; click outside or press Esc to close. A phone's top bar has the first two already. */
 function StatsBar() {
   const [open, setOpen] = useState<Key | null>(null);
   const { meta: course } = useActiveCourse();
@@ -365,10 +370,11 @@ function StatsBar() {
 
   return (
     <div ref={ref} className="relative">
-      <div className="flex min-h-11 items-center gap-3 whitespace-nowrap" role="group" aria-label="Your stats">
+      <div className="flex min-h-11 items-center gap-2 whitespace-nowrap" role="group" aria-label="Your stats">
         {today.showStreak && <span className="hidden lg:flex"><Stat open={open} setOpen={setOpen} k="streak" label={`${today.streak} day streak`}><Image src={today.practisedToday ? "/icons/flame-on.svg" : "/icons/flame-off.svg"} alt="" width={30} height={30} /> {today.streak} day{today.streak === 1 ? "" : "s"}</Stat></span>}
         <p className="hidden items-center gap-1.5 text-lg font-extrabold lg:flex"><ClayIcon name="mic" size={30} /> {today.minutes} of {today.goal} min</p>
-        <span className="ml-auto"><Stat open={open} setOpen={setOpen} k="lang" label={`Course: ${course.language}`}><FlagTile course={course.id} w={36} /> <span className="lg:max-xl:hidden">{course.language}</span></Stat></span>
+        <Link href="/free-talk" className={cx(buttonClasses("secondary", "md"), "lg:max-xl:hidden xl:ml-1")}>Practice speaking</Link>
+        <span className="ml-auto"><Stat open={open} setOpen={setOpen} k="lang" label={`Course: ${course.language}`}><FlagTile course={course.id} w={36} /> <span className="lg:max-[1400px]:hidden">{course.language}</span></Stat></span>
       </div>
 
       {open === "lang" && (
