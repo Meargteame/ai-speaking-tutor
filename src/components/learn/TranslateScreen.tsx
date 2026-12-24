@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Lesson } from "@/app/api/translate/route";
+import { usePreloadCast } from "@/components/buddy/Cast";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
@@ -10,7 +10,7 @@ import { useActiveCourse, useCourseId } from "@/lib/courseStore";
 import { addToReview, useSaved } from "@/lib/progressStore";
 import { addEntry, clearHistory, removeEntry, toggleStar, useEntries, type Entry } from "@/lib/translateStore";
 import { isTranslateLang, translateLangs, type TranslateLang } from "@/lib/translateLangs";
-import { AppPage, AudioButtons } from "./ui";
+import { AudioButtons, Stage, StagePage, StageTitle } from "./ui";
 
 /** A translation: `en` is what was typed, `es` what it became. Saved ones are always English into the course's language. */
 type Done = { en: string; es: string; lesson?: Lesson; from?: TranslateLang; to?: TranslateLang };
@@ -20,24 +20,11 @@ const MAX = 300;
 /** The translator is the page; the other two are looked things up in, and lead back to it. */
 type View = "translate" | "phrasebook" | "history";
 const PAGE = 4; // phrases or translations on a page, so a list never outgrows the window
-/* The page is solid purple and flat; only the buttons stand on a chin. A deeper purple marks the picked tag. */
-const chin = "shadow-[3px_3px_0_var(--chin)] transition-[translate,box-shadow] duration-fast enabled:hover:translate-x-[1.5px] enabled:hover:translate-y-[1.5px] enabled:hover:shadow-[1.5px_1.5px_0_var(--chin)] enabled:active:translate-x-[3px] enabled:active:translate-y-[3px] enabled:active:shadow-none";
-const tag = cx("rounded-md font-bold", chin);
-const tagColor = (on: boolean) => (on ? "bg-[#2e1a6b] text-[#ffffff] [--chin:#0f0730]" : "bg-[#6a3fd8] text-[#ffffff] [--chin:#3f2196]");
-/** Makes the audio and save buttons inside solid purple (on white), or solid white (on a purple box). */
-const solid = "[--color-line:#2e1a6b] [&_button]:border-transparent [&_button]:bg-[#6a3fd8] [&_button]:text-[#ffffff]";
-const onFill = "[--color-line:#2e1a6b] [&_button]:border-transparent [&_button]:bg-[#ffffff] [&_button]:text-[#4a24a6]";
-/** A solid purple box, with data-theme="light": white text, white buttons, a deep purple main button. */
-const purpleFill = { background: "#6a3fd8", color: "#ffffff", "--color-ink-muted": "#ffffff", "--color-primary": "#2e1a6b", "--ledge-primary": "#1c0f47", "--color-line": "#3f2196" } as CSSProperties;
-const topLink = cx(tag, tagColor(false), "h-9 px-3 text-[14px]");
-const tryThese = ["How much does this cost?", "A table for two, please", "Can you help me?"];
-
-/** The padding and corners of a purple box. */
-const box = "rounded-md p-5 short:p-4";
-/** A white row or card inside a purple box. */
-const card = "rounded-md bg-surface px-3 py-2 text-ink [--color-ink-muted:#5c5478]";
-/** A card in a chat reply: solid purple, so give it data-theme="light" and purpleFill too. */
-const replyCard = "rounded-md px-3 py-2";
+/** A choice in a row of choices: flat, and filled when picked. */
+const tag = (on: boolean) => cx("h-10 rounded-md px-3.5 text-[15px] font-bold transition-colors duration-fast", on ? "bg-primary text-on-primary" : "bg-primary-soft text-accent-ink hover:bg-line");
+/** A list on the page itself: a thin line between the rows, no boxes. */
+const rows = "divide-y-2 divide-rule";
+const heading = "font-display text-3xl text-balance lg:text-4xl";
 
 /** A language drop-down. Its list opens upwards, as the input sits low on the page. */
 function LangPicker({ label, value, onChange, align }: { label: string; value: TranslateLang; onChange: (l: TranslateLang) => void; align: "left-0" | "right-0" }) {
@@ -58,19 +45,19 @@ function LangPicker({ label, value, onChange, align }: { label: string; value: T
     all[(to + all.length) % all.length].focus();
   };
   return (
-    <div className="relative min-w-0" onKeyDown={keys} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}>
-      <button ref={button} type="button" aria-haspopup="listbox" aria-expanded={open} onClick={() => setOpen(!open)} className={cx(tag, tagColor(false), "flex h-11 w-40 items-center gap-2 pr-3 pl-4 text-left max-sm:w-full")}>
+    <div className="relative min-w-0 flex-1" onKeyDown={keys} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}>
+      <button ref={button} type="button" aria-haspopup="listbox" aria-expanded={open} onClick={() => setOpen(!open)} className="flex h-12 w-full items-center gap-2 rounded-md bg-primary-soft pr-3 pl-4 text-left font-bold text-accent-ink transition-colors duration-fast hover:bg-line">
         <span className="min-w-0 flex-1 leading-none">
-          <span className="block text-[11px] font-medium text-[#e4dbff]">{label}</span>
+          <span className="block text-[11px] font-medium text-ink-muted">{label}</span>
           <span className="block truncate text-[15px] leading-tight">{translateLangs[value].name}</span>
         </span>
         <Icon name="chevron" size={16} className={cx("shrink-0 transition-transform duration-fast", open ? "-rotate-90" : "rotate-90")} />
       </button>
       {open && (
-        <ul ref={list} role="listbox" aria-label={`Translate ${label.toLowerCase()}`} className={cx("absolute bottom-full z-30 mb-2 grid w-[17rem] grid-cols-2 gap-1 rounded-md border-2 border-[#6a3fd8] bg-surface p-2", align)}>
+        <ul ref={list} role="listbox" aria-label={`Translate ${label.toLowerCase()}`} className={cx("absolute bottom-full z-30 mb-2 grid w-[17rem] grid-cols-2 gap-1 rounded-md border-2 border-line bg-surface p-2 shadow-float", align)}>
           {(Object.keys(translateLangs) as TranslateLang[]).map((id) => (
             <li key={id} role="option" aria-selected={id === value} tabIndex={-1} onClick={() => choose(id)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); choose(id); } }}
-              className={cx("flex h-10 cursor-pointer items-center justify-between gap-1 rounded-sm px-3 text-[15px] font-bold", id === value ? "bg-[#6a3fd8] text-[#ffffff]" : "text-ink hover:bg-[#e9e2ff] hover:text-[#2e1a6b] focus:bg-[#e9e2ff] focus:text-[#2e1a6b]")}>
+              className={cx("flex h-10 cursor-pointer items-center justify-between gap-1 rounded-sm px-3 text-[15px] font-bold", id === value ? "bg-primary text-on-primary" : "text-ink hover:bg-primary-soft focus:bg-primary-soft")}>
               {translateLangs[id].name}
               {id === value && <Icon name="check" size={16} strokeWidth={2.75} />}
             </li>
@@ -81,8 +68,8 @@ function LangPicker({ label, value, onChange, align }: { label: string; value: T
   );
 }
 
-/** Something Pip says in the chat. */
-const bubble = "w-fit max-w-full rounded-[20px] rounded-bl-sm bg-[#e9e2ff] px-4 py-2.5 text-[#2e1a6b]";
+/** A side note under a translation. */
+const aside = "rounded-md bg-surface-2 px-4 py-2.5";
 
 /** Back and Next under a list that's split into pages. */
 function Pager({ page, pages, onPage }: { page: number; pages: number; onPage: (n: number) => void }) {
@@ -160,17 +147,18 @@ function TranslateScreenFor() {
   const pages = Math.max(1, Math.ceil(listed / PAGE));
   const at = Math.min(page, pages - 1); // deleting can leave the page past the end
   const slice = <T,>(list: T[]) => list.slice(at * PAGE, (at + 1) * PAGE);
+  usePreloadCast(); // Pip reacts to each translation
   const go = (to: View) => { setView(to); setPage(0); setOpen(null); };
   const reading = view === "history" ? shownEntries.find((x) => x.en === open) : undefined;
 
   const composer = (
     <div className="w-full">
-    <div className="mb-3 flex items-center justify-center gap-3">
+    <div className="mb-3 flex items-center gap-2 sm:gap-3">
       <LangPicker label="From" align="left-0" value={from} onChange={(l) => pick("from", l)} />
-      <button type="button" aria-label="Swap languages" title="Swap languages" onClick={() => setPair(([a, b]) => [b, a])} className="grid size-11 shrink-0 place-items-center rounded-full text-[#6a3fd8] hover:bg-[#e9e2ff]"><Icon name="arrowRight" size={22} /></button>
+      <button type="button" aria-label="Swap languages" title="Swap languages" onClick={() => setPair(([a, b]) => [b, a])} className="grid size-11 shrink-0 place-items-center rounded-full text-accent-ink hover:bg-primary-soft"><Icon name="arrowRight" size={22} /></button>
       <LangPicker label="To" align="right-0" value={to} onChange={(l) => pick("to", l)} />
     </div>
-    <form onSubmit={(e) => { e.preventDefault(); void translate(text); }} className="flex w-full items-end gap-2 rounded-[28px] border-2 border-[#6a3fd8] bg-surface py-2 pr-2 pl-5 focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[#6a3fd8]">
+    <form onSubmit={(e) => { e.preventDefault(); void translate(text); }} className="flex w-full items-end gap-2 rounded-[28px] border-2 border-primary bg-surface py-2 pr-2 pl-5 focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-focus">
       <textarea
         aria-label={translateLangs[from].name}
         lang={from}
@@ -183,58 +171,58 @@ function TranslateScreenFor() {
         className="max-h-32 min-h-11 min-w-0 flex-1 resize-none bg-transparent py-2 text-lg outline-none field-sizing-content placeholder:text-ink-muted"
       />
       {text.length > MAX - 50 && <span className="self-center text-sm text-ink-muted">{text.length}/{MAX}</span>}
-      <button type="submit" aria-label="Translate" disabled={busy || !text.trim()} className={cx(chin, "grid size-11 shrink-0 place-items-center rounded-full bg-[#6a3fd8] text-[#ffffff] [--chin:#3f2196] disabled:bg-[#a68be8] disabled:[--chin:#8266cf]")}><Icon name="arrowRight" size={22} className="-rotate-90" /></button>
+      <button type="submit" aria-label="Translate" disabled={busy || !text.trim()} className={"grid size-11 shrink-0 place-items-center rounded-full bg-primary text-on-primary transition-colors duration-fast enabled:hover:bg-primary-hover disabled:opacity-50"}><Icon name="arrowRight" size={22} className="-rotate-90" /></button>
     </form>
     </div>
   );
-  const fineprint = <p className="mt-1 text-center text-xs text-ink-muted">Translations come from an AI and can be wrong. Check anything important.</p>;
+  const fineprint = <p className="mt-2 text-xs text-ink-muted">Translations come from an AI and can be wrong. Check anything important.</p>;
+
+  const newest = thread.at(-1);
+  const art = view !== "translate" ? "pip-happy" : busy ? "pip-think" : newest?.error ? "pip-sad" : newest ? "pip-happy" : "pip-talk";
+  const titles: Record<View, { title: string; note: string }> = {
+    translate: { title: "Translate", note: "Type it in your words. Pip gives you the phrase, and how to use it." },
+    phrasebook: { title: "Phrasebook", note: `Handy phrases in ${meta.language}, ready to say.` },
+    history: { title: "History", note: "Everything you’ve translated. Star the ones you want to keep." },
+  };
 
   return (
-    <AppPage current="translate" wide fit>
-      {/* Laid out as a chat, at least one window tall: tags on top, the conversation, and the input held at the bottom. */}
-      <div className="mx-auto flex min-h-[70dvh] max-w-[760px] flex-col gap-4 [&_.border-line]:border-transparent lg:min-h-[calc(100dvh-2rem)] lg:short:min-h-[calc(100dvh-1rem)]">
-      <h1 className="sr-only">Translate</h1>
-      <div className="top-0 z-10 flex flex-wrap items-center gap-2 bg-bg py-2 lg:sticky">
-        {view !== "translate" ? (
-          <button type="button" onClick={() => (reading ? setOpen(null) : go("translate"))} className={cx(topLink, "inline-flex items-center gap-1.5")}><Icon name="back" size={16} /> Back</button>
-        ) : (
-          <>
-            {thread.length > 0 && <Button variant="ghost" disabled={busy} className={cx(chin, "bg-[#e9e2ff]! text-[#4a24a6]! [--chin:#a68be8]")} onClick={() => { setThread([]); setText(""); }}><Icon name="plus" size={18} /> New chat</Button>}
-            <div className="ml-auto flex gap-2">
-              <button type="button" onClick={() => go("phrasebook")} className={topLink}>Phrasebook</button>
-              <button type="button" onClick={() => go("history")} className={topLink}>History{entries.length > 0 ? ` (${entries.length})` : ""}</button>
-            </div>
-          </>
-        )}
-      </div>
-
-      {view === "translate" && (thread.length === 0 ? (
-        <div className="flex flex-1 flex-col items-center justify-center gap-5">
-          <Image src="/cast/pip-talk.webp" alt="" aria-hidden="true" width={512} height={512} unoptimized className="h-20 w-auto select-none sm:h-36 sm:short:h-28" />
-          <h2 className="text-center font-display text-3xl text-balance">What do you want to translate?</h2>
-          {composer}
-          {from === "en" && <div className="flex flex-wrap justify-center gap-1.5">{tryThese.map((t) => <button key={t} type="button" onClick={() => { void translate(t); }} className="rounded-[100px] bg-[#e9e2ff] px-3 py-1 text-[13px] font-normal text-[#4a24a6] hover:bg-[#ddd3ff]">{t}</button>)}</div>}
-          {fineprint}
+    <StagePage current="translate" fill={view !== "translate" || thread.length > 0} stage={
+      <Stage tint="var(--tint-green)" art={art}>
+        {/* On a phone, a chat needs the room more than the note does. */}
+        <StageTitle title={titles[view].title} note={<span className={cx(view === "translate" && thread.length > 0 && "hidden lg:inline")}>{titles[view].note}</span>} />
+        <div className="mt-4 flex flex-wrap gap-2.5 lg:mt-6">
+          {view !== "translate" ? (
+            <Button variant="secondary" onClick={() => (reading ? setOpen(null) : go("translate"))}><Icon name="back" size={18} /> Back</Button>
+          ) : (
+            <>
+              {thread.length > 0 && <Button disabled={busy} onClick={() => { setThread([]); setText(""); }}><Icon name="plus" size={18} /> New chat</Button>}
+              <Button variant="secondary" onClick={() => go("phrasebook")}>Phrasebook</Button>
+              <Button variant="secondary" onClick={() => go("history")}>History{entries.length > 0 ? ` (${entries.length})` : ""}</Button>
+            </>
+          )}
         </div>
+      </Stage>
+    }>
+      {view === "translate" && (thread.length === 0 ? (
+        <section>
+          <h2 className="mb-6 font-display text-4xl text-balance lg:text-5xl">What do you want to translate?</h2>
+          {composer}
+          {fineprint}
+        </section>
       ) : (
         <>
-          <ol className="flex flex-1 flex-col gap-8" aria-live="polite">
+          <ol className="flex flex-1 flex-col gap-10" aria-live="polite">
             {thread.map((t, k) => (
-              <li key={t.id} ref={k === thread.length - 1 ? last : undefined} className="grid scroll-mt-20 gap-4">
-                <p className="ml-auto max-w-[80%] rounded-[20px] rounded-br-sm bg-[#6a3fd8] px-4 py-2.5 text-lg break-words whitespace-pre-wrap text-[#ffffff]" lang={t.from}>{t.en}</p>
-                <div className="flex items-start gap-3">
-                  <Image src="/cast/pip-happy.webp" alt="" aria-hidden="true" width={512} height={512} unoptimized className="size-11 shrink-0 object-contain select-none" />
-                  <div className="min-w-0 flex-1">
-                    {t.reply ? <Result r={t.reply} saved={saved.cards} inChat />
-                      : t.error ? <p role="alert" className={bubble}>{t.error}</p>
-                      : <p className={cx(bubble, "animate-pulse")}>Translating…</p>}
-                  </div>
-                </div>
+              <li key={t.id} ref={k === thread.length - 1 ? last : undefined} className="grid scroll-mt-6 gap-4">
+                <p className="ml-auto max-w-[88%] rounded-[22px] rounded-br-md bg-primary px-5 py-3 text-lg font-bold break-words whitespace-pre-wrap text-on-primary" lang={t.from}>{t.en}</p>
+                {t.reply ? <Result r={t.reply} saved={saved.cards} inChat />
+                  : t.error ? <p role="alert" className="rounded-md bg-warning-soft px-4 py-2.5">{t.error}</p>
+                  : <p className="animate-pulse text-ink-muted">Translating…</p>}
               </li>
             ))}
           </ol>
           {/* Above the phone's tab bar; at the window's foot on a computer. */}
-          <div className="sticky bottom-[calc(6.1rem+env(safe-area-inset-bottom))] z-10 bg-bg pt-2 lg:bottom-0 lg:pb-2">
+          <div className="sticky bottom-[calc(6.1rem+env(safe-area-inset-bottom))] z-10 mt-6 bg-bg pt-2 lg:bottom-0 lg:-mb-8 lg:pb-4">
             {composer}
             {fineprint}
           </div>
@@ -242,14 +230,14 @@ function TranslateScreenFor() {
       ))}
 
       {view === "phrasebook" && (
-        <section data-theme="light" className={box} style={purpleFill}>
-          <div role="radiogroup" aria-label="Category" className="flex flex-wrap gap-2">{phrasebook.map((c) => <button key={c.id} type="button" role="radio" aria-checked={cat === c.id} onClick={() => { setCat(c.id); setPage(0); }} className={cx(tag, "h-9 px-3 text-[15px]", cat === c.id ? "bg-[#2e1a6b] text-[#ffffff] [--chin:#0f0730]" : "bg-surface text-ink [--chin:#3f2196]")}>{c.title}</button>)}</div>
-          <div className="mt-3 flex items-center justify-between gap-3"><h2 className="font-display text-xl">{category.title}</h2><Button variant="secondary" onClick={() => category.phrases.forEach((x) => addToReview({ es: x.es, en: x.en }))}>Save all to review</Button></div>
-          <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+        <section aria-labelledby="cat">
+          <div role="radiogroup" aria-label="Category" className="flex flex-wrap gap-2">{phrasebook.map((c) => <button key={c.id} type="button" role="radio" aria-checked={cat === c.id} onClick={() => { setCat(c.id); setPage(0); }} className={tag(cat === c.id)}>{c.title}</button>)}</div>
+          <div className="mt-6 flex flex-wrap items-center justify-between gap-3"><h2 id="cat" className={heading}>{category.title}</h2><Button variant="secondary" onClick={() => category.phrases.forEach((x) => addToReview({ es: x.es, en: x.en }))}>Save all to review</Button></div>
+          <ul className={cx(rows, "mt-3")}>
             {slice(category.phrases).map((x) => (
-              <li key={x.es} className={cx(card, "flex flex-col justify-between gap-2")}>
-                <span><span lang={meta.htmlLang} className="block text-lg font-bold">{x.es}</span><span className="block text-sm text-ink-muted">{x.en}{x.note ? ` · ${x.note}` : ""}</span></span>
-                <span className={cx(solid, "flex flex-wrap items-center gap-2 pb-1")}><AudioButtons text={x.es} /><SaveButton es={x.es} en={x.en} saved={saved.cards} /></span>
+              <li key={x.es} className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 py-3.5">
+                <span className="min-w-[12rem] flex-1"><span lang={meta.htmlLang} className="block text-xl font-bold">{x.es}</span><span className="block text-ink-muted">{x.en}{x.note ? ` · ${x.note}` : ""}</span></span>
+                <span className="flex items-center gap-2.5"><AudioButtons text={x.es} icons /><SaveButton es={x.es} en={x.en} saved={saved.cards} /></span>
               </li>
             ))}
           </ul>
@@ -263,21 +251,21 @@ function TranslateScreenFor() {
           {fineprint}
         </div>
       ) : (
-        <section data-theme="light" className={box} style={purpleFill} aria-labelledby="hist">
+        <section aria-labelledby="hist">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <h2 id="hist" className="font-display text-xl">Your translations</h2>
-            <div className="flex items-center gap-2">
-              <button type="button" aria-pressed={onlyStars} onClick={() => { setOnlyStars(!onlyStars); setPage(0); }} className={cx(tag, "h-9 px-3 text-[15px]", onlyStars ? "bg-[#2e1a6b] text-[#ffffff] [--chin:#0f0730]" : "bg-surface text-ink [--chin:#3f2196]")}>★ Starred ({stars.length})</button>
+            <h2 id="hist" className={heading}>Your translations</h2>
+            <div className="flex items-center gap-3">
+              <button type="button" aria-pressed={onlyStars} onClick={() => { setOnlyStars(!onlyStars); setPage(0); }} className={tag(onlyStars)}>★ Starred ({stars.length})</button>
               {entries.length > stars.length && (confirmClear ? <><Button variant="ghost" size="md" onClick={() => setConfirmClear(false)}>Cancel</Button><Button variant="danger" size="md" onClick={() => { clearHistory(); setConfirmClear(false); }}>Clear unstarred</Button></> : <button type="button" onClick={() => setConfirmClear(true)} className="text-sm font-bold text-ink-muted underline">Clear</button>)}
             </div>
           </div>
-          {shownEntries.length === 0 ? <p className="mt-3 text-ink-muted">{onlyStars ? "Star a translation to keep it here." : "Nothing yet. Translate something and it will be saved here, even after you close the page."}</p> : (
-            <ul className="mt-3 grid gap-2">
+          {shownEntries.length === 0 ? <p className="mt-3 text-lg text-ink-muted">{onlyStars ? "Star a translation to keep it here." : "Nothing yet. Translate something and it will be saved here, even after you close the page."}</p> : (
+            <ul className={cx(rows, "mt-3")}>
               {slice(shownEntries).map((x: Entry) => (
-                <li key={x.en} className={cx(card, "flex flex-wrap items-center justify-between gap-3")}>
-                  <button type="button" onClick={() => setOpen(x.en)} className="min-w-0 flex-1 text-left"><span lang={meta.htmlLang} className="block truncate text-lg font-bold">{x.es}</span><span className="block truncate text-sm text-ink-muted">{x.en}</span></button>
-                  <span className="flex items-center gap-2 pb-1"><AudioButtons text={x.es} icons className={solid} />
-                    <button type="button" aria-label={x.star ? "Remove star" : "Star"} aria-pressed={x.star} onClick={() => toggleStar(x.en)} className={cx("grid size-10 place-items-center rounded-full text-xl", x.star ? "text-[#6a3fd8]" : "text-ink-muted hover:bg-surface-2")}>{x.star ? "★" : "☆"}</button>
+                <li key={x.en} className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2 py-3.5">
+                  <button type="button" onClick={() => setOpen(x.en)} className="min-w-[10rem] flex-1 text-left hover:text-accent-ink"><span lang={meta.htmlLang} className="block truncate text-xl font-bold">{x.es}</span><span className="block truncate text-ink-muted">{x.en}</span></button>
+                  <span className="flex items-center gap-1.5"><AudioButtons text={x.es} icons />
+                    <button type="button" aria-label={x.star ? "Remove star" : "Star"} aria-pressed={x.star} onClick={() => toggleStar(x.en)} className={cx("ml-1 grid size-10 place-items-center rounded-full text-xl hover:bg-surface-2", x.star ? "text-accent-ink" : "text-ink-muted")}>{x.star ? "★" : "☆"}</button>
                     <button type="button" aria-label="Delete" onClick={() => removeEntry(x.en)} className="grid size-10 place-items-center rounded-full text-ink-muted hover:bg-surface-2">✕</button></span>
                 </li>
               ))}
@@ -286,8 +274,7 @@ function TranslateScreenFor() {
           <Pager page={at} pages={pages} onPage={setPage} />
         </section>
       ))}
-      </div>
-    </AppPage>
+    </StagePage>
   );
 }
 
@@ -324,49 +311,49 @@ function Result({ r, saved, inChat }: { r: Done; saved: Cards; /** In the chat t
       <div className="flex flex-wrap items-center justify-between gap-2">
       {!inChat && <p className="text-ink-muted">{r.en}</p>}
       {l?.informal && l.formal && (
-        <div role="radiogroup" aria-label="Who are you talking to?" className="inline-flex gap-1">
+        <div role="radiogroup" aria-label="Who are you talking to?" className="inline-flex flex-wrap gap-2">
           {([["informal", `Friend (${meta.teach.informal})`], ["formal", `Polite (${meta.teach.formal})`]] as const).map(([v, label]) => (
-            <button key={v} type="button" role="radio" aria-checked={form === v} onClick={() => setForm(v)} className={cx(tag, tagColor(form === v), "h-9 px-3 text-[14px]")}>{label}</button>
+            <button key={v} type="button" role="radio" aria-checked={form === v} onClick={() => setForm(v)} className={tag(form === v)}>{label}</button>
           ))}
         </div>
       )}
       </div>
-      <p lang={lang} className="mt-2 font-display text-3xl text-balance">{main}</p>
-      <div className={cx(solid, "mt-3 flex flex-wrap items-center gap-3")}>
+      <p lang={lang} className="mt-3 font-display text-4xl text-balance text-accent-ink">{main}</p>
+      <div className="mt-3 flex flex-wrap items-center gap-3">
         <AudioButtons text={main} locale={locale} />
         {keep && <SaveButton saved={saved} es={main} en={r.en} label="Save to review" />}
       </div>
 
       {parts.length > 0 && l && (
         <>
-          <div role="tablist" aria-label="More about this phrase" className="mt-4 flex flex-wrap gap-2">
-            {parts.map((x) => <button key={x.id} type="button" role="tab" aria-selected={open === x.id} onClick={() => setPart(x.id)} className={cx(tag, tagColor(open === x.id), "h-9 px-3 text-[15px]")}>{x.label}</button>)}
+          <div role="tablist" aria-label="More about this phrase" className="mt-6 flex flex-wrap gap-2">
+            {parts.map((x) => <button key={x.id} type="button" role="tab" aria-selected={open === x.id} onClick={() => setPart(x.id)} className={tag(open === x.id)}>{x.label}</button>)}
           </div>
-          <div role="tabpanel" className="mt-3">
+          <div role="tabpanel" className="mt-1">
             {open === "ways" && (
-              <ul className="grid gap-2">
+              <ul className={rows}>
                 {l.alternatives.map((alt) => (
-                  <li key={alt.es} data-theme="light" style={purpleFill} className={cx(replyCard, "flex flex-wrap items-center justify-between gap-2")}>
+                  <li key={alt.es} className="flex flex-wrap items-center justify-between gap-2 py-3">
                     <span className="min-w-0"><span lang={lang} className="block font-bold">{alt.es}</span>{alt.note && <span className="block text-sm text-ink-muted">{alt.note}</span>}</span>
-                    <span className={cx(onFill, "flex items-center gap-2 pb-1")}><AudioButtons text={alt.es} icons locale={locale} />{keep && <SaveButton saved={saved} es={alt.es} en={r.en} />}</span>
+                    <span className="flex items-center gap-2.5"><AudioButtons text={alt.es} icons locale={locale} />{keep && <SaveButton saved={saved} es={alt.es} en={r.en} />}</span>
                   </li>
                 ))}
               </ul>
             )}
             {open === "words" && (
-              <ul className="grid gap-2 sm:grid-cols-2">
+              <ul className={rows}>
                 {l.words.map((w) => (
-                  <li key={w.es} data-theme="light" style={purpleFill} className={cx(replyCard, "flex items-center justify-between gap-2 py-1")}>
-                    <span className="min-w-0"><span lang={lang} className="font-bold">{w.es}</span> <span className="text-sm text-ink-muted">{w.en}</span></span>
+                  <li key={w.es} className="flex min-h-14 items-center justify-between gap-2 py-1.5">
+                    <span className="min-w-0"><span lang={lang} className="font-bold">{w.es}</span> <span className="text-ink-muted">· {w.en}</span></span>
                     {!keep ? null : saved[w.es]
                       ? <span className="text-success"><Icon name="check" size={18} strokeWidth={2.75} /><span className="sr-only">Saved</span></span>
-                      : <button type="button" aria-label={`Save ${w.es}`} onClick={() => addToReview({ es: w.es, en: `${w.en} · “${r.en}”` })} className={cx(chin, "grid size-9 shrink-0 place-items-center rounded-md bg-[#ffffff] text-[#4a24a6] [--chin:#2e1a6b]")}><Icon name="plus" size={16} /></button>}
+                      : <button type="button" aria-label={`Save ${w.es}`} onClick={() => addToReview({ es: w.es, en: `${w.en} · “${r.en}”` })} className="grid size-11 shrink-0 place-items-center rounded-md bg-primary-soft text-accent-ink hover:bg-line"><Icon name="plus" size={16} /></button>}
                   </li>
                 ))}
               </ul>
             )}
             {open === "verbs" && (
-              <table data-theme="light" style={purpleFill} className={cx(replyCard, "w-full border-separate border-spacing-x-3 text-left text-sm")}>
+              <table className="mt-2 w-full text-left [&_td]:border-t-2 [&_td]:border-rule [&_td]:py-1.5 [&_td]:pr-3 [&_th]:py-1.5 [&_th]:pr-3 [&_tbody_th]:border-t-2 [&_tbody_th]:border-rule">
                 <caption className="sr-only">Present tense</caption>
                 <thead>
                   <tr>
@@ -388,8 +375,8 @@ function Result({ r, saved, inChat }: { r: Done; saved: Cards; /** In the chat t
         </>
       )}
 
-      {l?.latam && <p className={cx(bubble, "mt-3")}>In {meta.teach.otherVariety} you’d say: <b lang={lang}>{l.latam}</b></p>}
-      {l?.tip && <p className={cx(bubble, "mt-3")}><b>Good to know:</b> {l.tip}</p>}
+      {l?.latam && <p className={cx(aside, "mt-4")}>In {meta.teach.otherVariety} you’d say: <b lang={lang}>{l.latam}</b></p>}
+      {l?.tip && <p className={cx(aside, "mt-4")}><b>Good to know:</b> {l.tip}</p>}
     </section>
   );
 }
