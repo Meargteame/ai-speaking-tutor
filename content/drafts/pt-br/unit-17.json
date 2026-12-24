@@ -1,0 +1,531 @@
+{
+  "id": 17,
+  "topic": "What have you done? (level A2)\nGrammar for this unit: pretérito perfeito with já, ainda não, nunca.\nThe learner should be able to say: I can say what I have done; I can share news.\nCheckpoint role-play (tell me about, played by momo): Sharing today's news and experiences with a friend (Momo).\nThe guide covers: Pretérito perfeito (simple past) for what you did: comi, fui, fiz; Já, ainda não, nunca: already, not yet, never; Você já foi...? asks about experience.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Today: Hoje eu acordei cedo (Today I woke up early); Eu tomei café (I had coffee); Eu fui ao trabalho (I went to work)\n2. Already, not yet: Já almocei (I've already had lunch); Ainda não almocei (I haven't had lunch yet); Já fiz isso (I've already done that)\n3. Experiences: Você já foi ao Rio? (Have you ever been to Rio?); Nunca comi sushi (I've never eaten sushi); Já viajei de avião (I've traveled by plane)\n4. News: Tenho uma notícia (I have some news); Consegui um emprego novo (I got a new job); Que ótimo! (That's great!)\n5. Review: Já almocei (I've already had lunch); Nunca fui ao Rio (I've never been to Rio); Tenho uma notícia (I have some news)",
+  "unit": {
+    "title": "What have you done?",
+    "goal": "Say what you did, what you have or haven't done yet, and share news",
+    "example": "Já almocei. Tenho uma notícia: consegui um emprego novo!",
+    "canDo": "I can say what I have done and share my news",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Today",
+      "phrases": [
+        {
+          "es": "Hoje eu acordei cedo",
+          "en": "Today I woke up early"
+        },
+        {
+          "es": "Eu tomei café",
+          "en": "I had coffee"
+        },
+        {
+          "es": "Eu fui ao trabalho",
+          "en": "I went to work"
+        },
+        {
+          "es": "Eu comi um sanduíche",
+          "en": "I ate a sandwich"
+        },
+        {
+          "es": "Eu voltei para casa às seis",
+          "en": "I got home at six"
+        },
+        {
+          "es": "O que você fez hoje?",
+          "en": "What did you do today?"
+        }
+      ],
+      "speak": {
+        "es": "Hoje eu acordei cedo",
+        "en": "Today I woke up early"
+      },
+      "tip": "In “hoje” the j sounds like the s in “measure”, and the final e sounds like “ee”: OH-zhee. “Cedo” is SAY-doo, and “acordei” ends with a stressed “day”: a-kor-DAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oi! O que você fez hoje?",
+        "en": "Hi! What did you do today?",
+        "accept": [
+          "acordei",
+          "tomei",
+          "fui",
+          "comi",
+          "voltei",
+          "trabalhei",
+          "eu acordei _",
+          "eu tomei _",
+          "eu fui _",
+          "eu comi _",
+          "eu voltei _"
+        ],
+        "hint": "Hoje eu acordei às … e fui ao trabalho.",
+        "tip": "Say one or two things you did: “Eu acordei…”, “Eu tomei café”, “Eu fui ao trabalho”.",
+        "reply": "Muito bem! E depois?",
+        "replyEn": "Very good! And then?"
+      }
+    },
+    {
+      "title": "Already, not yet",
+      "phrases": [
+        {
+          "es": "Já almocei",
+          "en": "I've already had lunch"
+        },
+        {
+          "es": "Ainda não almocei",
+          "en": "I haven't had lunch yet"
+        },
+        {
+          "es": "Já fiz isso",
+          "en": "I've already done that"
+        },
+        {
+          "es": "Você já almoçou?",
+          "en": "Have you had lunch yet?"
+        },
+        {
+          "es": "Já tomei café",
+          "en": "I've already had coffee"
+        },
+        {
+          "es": "Ainda não jantei",
+          "en": "I haven't had dinner yet"
+        }
+      ],
+      "speak": {
+        "es": "Ainda não almocei",
+        "en": "I haven't had lunch yet"
+      },
+      "tip": "“Não” is a nasal sound: say “now” and let the air go through your nose. In “almocei”, the l at the end of a syllable sounds like w: ow-moh-SAY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Você já almoçou?",
+        "en": "Have you had lunch yet?",
+        "accept": [
+          "almocei",
+          "ja",
+          "ainda nao",
+          "nao",
+          "sim",
+          "ja almocei",
+          "ainda nao almocei",
+          "sim ja almocei",
+          "nao ainda nao"
+        ],
+        "hint": "Já almocei.",
+        "tip": "Say “Já almocei” (already) or “Ainda não almocei” (not yet).",
+        "reply": "Entendi. Vamos tomar um café?",
+        "replyEn": "Got it. Shall we have a coffee?"
+      }
+    },
+    {
+      "title": "Experiences",
+      "phrases": [
+        {
+          "es": "Você já foi ao Rio?",
+          "en": "Have you ever been to Rio?"
+        },
+        {
+          "es": "Nunca fui ao Rio",
+          "en": "I've never been to Rio"
+        },
+        {
+          "es": "Já fui a Salvador",
+          "en": "I've been to Salvador"
+        },
+        {
+          "es": "Nunca comi sushi",
+          "en": "I've never eaten sushi"
+        },
+        {
+          "es": "Você já comeu feijoada?",
+          "en": "Have you ever eaten feijoada?"
+        },
+        {
+          "es": "Já viajei de avião",
+          "en": "I've traveled by plane"
+        }
+      ],
+      "speak": {
+        "es": "Você já foi ao Rio?",
+        "en": "Have you ever been to Rio?"
+      },
+      "tip": "In Brazil, an r at the start of a word sounds like an English h: “Rio” is HEE-oo. “Ao” sounds like “ow”, and your voice rises at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Você já foi ao Rio?",
+        "en": "Have you ever been to Rio?",
+        "accept": [
+          "ja fui",
+          "nunca fui",
+          "fui",
+          "nunca",
+          "ja",
+          "sim",
+          "nao",
+          "ainda nao",
+          "ja fui ao rio",
+          "nunca fui ao rio",
+          "ainda nao fui"
+        ],
+        "hint": "Nunca fui ao Rio.",
+        "tip": "Say “Já fui ao Rio” (yes) or “Nunca fui ao Rio” (never).",
+        "reply": "O Rio é muito bonito!",
+        "replyEn": "Rio is very beautiful!"
+      }
+    },
+    {
+      "title": "News",
+      "phrases": [
+        {
+          "es": "Tenho uma notícia",
+          "en": "I have some news"
+        },
+        {
+          "es": "Consegui um emprego novo",
+          "en": "I got a new job"
+        },
+        {
+          "es": "Comprei um carro novo",
+          "en": "I bought a new car"
+        },
+        {
+          "es": "Que ótimo!",
+          "en": "That's great!"
+        },
+        {
+          "es": "Que legal!",
+          "en": "That's cool!"
+        },
+        {
+          "es": "Que pena!",
+          "en": "What a shame!"
+        }
+      ],
+      "speak": {
+        "es": "Consegui um emprego novo",
+        "en": "I got a new job"
+      },
+      "tip": "In “consegui”, gu is a hard g and the u is silent: kon-se-GHEE. “Emprego” starts with a nasal sound, like the “eng” in “length”: eng-PRAY-goo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "E aí, alguma novidade?",
+        "en": "So, any news?",
+        "accept": [
+          "noticia",
+          "consegui",
+          "comprei",
+          "fui",
+          "tenho uma noticia",
+          "consegui _",
+          "comprei _",
+          "consegui um emprego novo",
+          "comprei um carro novo"
+        ],
+        "hint": "Tenho uma notícia! Consegui um …",
+        "tip": "Share some news: “Tenho uma notícia! Consegui…” or “Comprei…”.",
+        "reply": "Que ótimo! Parabéns!",
+        "replyEn": "That's great! Congratulations!"
+      }
+    },
+    {
+      "title": "Review: what have you done?",
+      "phrases": [
+        {
+          "es": "Hoje eu acordei cedo",
+          "en": "Today I woke up early"
+        },
+        {
+          "es": "Já almocei",
+          "en": "I've already had lunch"
+        },
+        {
+          "es": "Você já foi ao Rio?",
+          "en": "Have you ever been to Rio?"
+        },
+        {
+          "es": "Nunca fui ao Rio",
+          "en": "I've never been to Rio"
+        },
+        {
+          "es": "Tenho uma notícia",
+          "en": "I have some news"
+        },
+        {
+          "es": "Que ótimo!",
+          "en": "That's great!"
+        }
+      ],
+      "speak": {
+        "es": "Tenho uma notícia",
+        "en": "I have some news"
+      },
+      "tip": "“Nh” sounds like the ny in “canyon”: TEN-yoo. In Brazil, t before an i sounds like ch: no-CHEE-see-a. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oi! Tudo bem? O que você fez hoje?",
+        "en": "Hi! All good? What did you do today?",
+        "accept": [
+          "acordei",
+          "tomei",
+          "fui",
+          "comi",
+          "voltei",
+          "almocei",
+          "consegui",
+          "comprei",
+          "noticia",
+          "tenho uma noticia",
+          "eu acordei _",
+          "eu fui _",
+          "ja almocei"
+        ],
+        "hint": "Hoje eu acordei cedo e fui ao …",
+        "tip": "Say what you did today, or share some news: “Tenho uma notícia!”",
+        "reply": "Que legal!",
+        "replyEn": "That's cool!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Que ótimo!",
+      "Que legal!"
+    ],
+    [
+      "Eu tomei café",
+      "Já tomei café"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Que ótimo!",
+      "words": [
+        "legal"
+      ]
+    },
+    {
+      "phrase": "Que legal!",
+      "words": [
+        "ótimo"
+      ]
+    },
+    {
+      "phrase": "Eu tomei café",
+      "words": [
+        "um"
+      ]
+    },
+    {
+      "phrase": "Hoje eu acordei cedo",
+      "words": [
+        "Eu"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "What have you done?",
+    "who": "your friend Momo",
+    "kind": "momo",
+    "prop": "coffee",
+    "scene": "You meet your friend Momo at a café in São Paulo. Tell Momo what you did today, say if you have had lunch yet, talk about Rio, and share your news.",
+    "headline": "You can say what you have done and share your news",
+    "tasks": [
+      {
+        "id": "today",
+        "label": "Say what you did today",
+        "doneWhen": "You said one thing you did today"
+      },
+      {
+        "id": "lunch",
+        "label": "Say if you have had lunch",
+        "doneWhen": "You said “already” or “not yet”"
+      },
+      {
+        "id": "experience",
+        "label": "Talk about an experience",
+        "doneWhen": "You said if you have ever been to Rio"
+      },
+      {
+        "id": "news",
+        "label": "Share your news",
+        "doneWhen": "You shared some news in Portuguese"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Oi! Tudo bem? O que você fez hoje?",
+        "en": "Hi! All good? What did you do today?",
+        "you": "Tudo bem! Hoje eu acordei cedo e fui ao trabalho.",
+        "keys": [
+          "acordei",
+          "tomei",
+          "fui",
+          "comi",
+          "voltei",
+          "trabalhei"
+        ],
+        "hint": "Hoje eu acordei cedo e fui ao …",
+        "note": "",
+        "completes": "today"
+      },
+      {
+        "waiter": "Legal! Eu ainda não almocei. Você já almoçou?",
+        "en": "Nice! I haven't had lunch yet. Have you had lunch yet?",
+        "you": "Já almocei.",
+        "keys": [
+          "almocei",
+          "ja",
+          "ainda",
+          "nao",
+          "sim"
+        ],
+        "hint": "Já almocei.",
+        "note": "Or “Ainda não almocei” if you haven't eaten yet.",
+        "completes": "lunch"
+      },
+      {
+        "waiter": "Entendi. E você já foi ao Rio?",
+        "en": "Got it. And have you ever been to Rio?",
+        "you": "Nunca fui ao Rio.",
+        "keys": [
+          "fui",
+          "nunca",
+          "ja",
+          "sim",
+          "nao"
+        ],
+        "hint": "Nunca fui ao Rio.",
+        "note": "Or “Já fui ao Rio” if you have been there.",
+        "completes": "experience"
+      },
+      {
+        "waiter": "O Rio é muito bonito! E aí, alguma novidade?",
+        "en": "Rio is very beautiful! So, any news?",
+        "you": "Tenho uma notícia! Consegui um emprego novo.",
+        "keys": [
+          "noticia",
+          "consegui",
+          "comprei",
+          "novo",
+          "nova"
+        ],
+        "hint": "Tenho uma notícia! Consegui um …",
+        "note": "Or “Comprei um carro novo”.",
+        "completes": "news"
+      }
+    ],
+    "closing": {
+      "waiter": "Que ótimo! Parabéns!",
+      "en": "That's great! Congratulations!"
+    },
+    "words": [
+      "almocei",
+      "nunca",
+      "notícia"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you did today, what you have or haven't done yet, what you have ever done, and sharing your news.",
+    "notes": [
+      {
+        "title": "One past tense for “I did” and “I have done”",
+        "text": "Brazilians use one past form, the pretérito perfeito, for both “I did” and “I have done”. “Comi” can mean “I ate” or “I have eaten”. Regular verbs follow a pattern. For -ar verbs, “I” ends in -ei: acordei, tomei, almocei. For -er verbs, “I” ends in -i: comi. Some common verbs are irregular, so learn them as whole words: fui (I went), fiz (I did). For “you” (você), the endings are -ou and -eu: almoçou, comeu. The irregular forms are foi and fez. Small spelling note: almoçar has a ç, but before e it is written c: almocei. The sound doesn't change.",
+        "examples": [
+          {
+            "es": "Eu tomei café",
+            "en": "I had coffee"
+          },
+          {
+            "es": "Eu comi um sanduíche",
+            "en": "I ate a sandwich"
+          },
+          {
+            "es": "Eu fui ao trabalho",
+            "en": "I went to work"
+          },
+          {
+            "es": "O que você fez hoje?",
+            "en": "What did you do today?"
+          }
+        ]
+      },
+      {
+        "title": "Já, ainda não, nunca",
+        "text": "Put these little words before the verb. Já means “already”. Ainda não means “not yet”. Nunca means “never”. With nunca you don't need não: “Nunca comi sushi”. To answer a question quickly, you can just say “Já!” (yes, already) or “Ainda não” (not yet).",
+        "examples": [
+          {
+            "es": "Já almocei",
+            "en": "I've already had lunch"
+          },
+          {
+            "es": "Ainda não almocei",
+            "en": "I haven't had lunch yet"
+          },
+          {
+            "es": "Nunca comi sushi",
+            "en": "I've never eaten sushi"
+          },
+          {
+            "es": "Já fiz isso",
+            "en": "I've already done that"
+          }
+        ]
+      },
+      {
+        "title": "Você já foi…? Asking about experiences",
+        "text": "In a question, já means “ever” or “yet”. “Você já foi ao Rio?” means “Have you ever been to Rio?” Here foi means “been”, like going there. Ao is a + o, because it's “o Rio”. Some cities have no article, so you just say a: “Já fui a Salvador”. Answer with “Já fui” (yes) or “Nunca fui” (never).",
+        "examples": [
+          {
+            "es": "Você já foi ao Rio?",
+            "en": "Have you ever been to Rio?"
+          },
+          {
+            "es": "Já fui a Salvador",
+            "en": "I've been to Salvador"
+          },
+          {
+            "es": "Você já comeu feijoada?",
+            "en": "Have you ever eaten feijoada?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Já",
+        "tip": "j sounds like the s in “measure”, not like an English j: ZHAH."
+      },
+      {
+        "word": "Almocei",
+        "tip": "An l at the end of a syllable sounds like w, and the stress falls on the last part: ow-moh-SAY."
+      },
+      {
+        "word": "Notícia",
+        "tip": "In Brazil, t before an i sounds like ch: no-CHEE-see-a."
+      }
+    ],
+    "regional": [
+      {
+        "en": "What did you do today?",
+        "spain": "O que você fez hoje?",
+        "latam": "O que fizeste hoje?",
+        "note": "Portugal often uses tu with friends, so the verb changes. In Brazil, use você."
+      },
+      {
+        "en": "Have you ever been to Rio?",
+        "spain": "Você já foi ao Rio?",
+        "latam": "Já foste ao Rio?",
+        "note": ""
+      },
+      {
+        "en": "I had breakfast",
+        "spain": "Tomei café da manhã",
+        "latam": "Tomei o pequeno-almoço",
+        "note": "In Brazil, “Tomei café” can mean you had coffee or you had breakfast."
+      },
+      {
+        "en": "That's cool!",
+        "spain": "Que legal!",
+        "latam": "Que fixe!",
+        "note": "“Que ótimo!” works in both countries."
+      }
+    ]
+  }
+}

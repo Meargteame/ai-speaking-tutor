@@ -1,0 +1,503 @@
+{
+  "id": 2,
+  "topic": "At the café (level A1)\nGrammar for this unit: um/uma; queria.\nThe learner should be able to say: I can order a drink and food; I can ask the price; I can pay.\nCheckpoint role-play (get it done, played by sunny): Ordering at a coffee shop counter (Sunny).\nThe guide covers: Um / uma: the article matches the noun (um café, uma água); Queria + noun is the polite way to order; Reais and centavos: Brazil's money.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Ordering a drink: Um café, por favor (A coffee, please); Queria um suco de laranja (I'd like an orange juice); Uma água, por favor (A water, please)\n2. Ordering food: Um pão de queijo (A cheese bread); Queria um sanduíche (I'd like a sandwich); Um pedaço de bolo (A piece of cake)\n3. Asking the price: Quanto custa? (How much is it?); Quanto é? (How much is it (total)?); São doze reais (That's twelve reais)\n4. Paying: A conta, por favor (The check, please); Posso pagar com cartão? (Can I pay by card?); Aqui está (Here you are)\n5. Review: Um café, por favor (A coffee, please); Queria um pão de queijo (I'd like a cheese bread); A conta, por favor (The check, please)",
+  "unit": {
+    "title": "At the café",
+    "goal": "Order food and drink, ask the price, pay",
+    "example": "Um café, por favor. A conta, por favor.",
+    "canDo": "I can order a drink and food, ask the price and pay",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Ordering a drink",
+      "phrases": [
+        {
+          "es": "Um café",
+          "en": "A coffee"
+        },
+        {
+          "es": "Um chá",
+          "en": "A tea"
+        },
+        {
+          "es": "Um suco de laranja",
+          "en": "An orange juice"
+        },
+        {
+          "es": "Um café, por favor",
+          "en": "A coffee, please"
+        },
+        {
+          "es": "Uma água, por favor",
+          "en": "A water, please"
+        },
+        {
+          "es": "Queria um suco de laranja",
+          "en": "I would like an orange juice"
+        }
+      ],
+      "speak": {
+        "es": "Queria um suco de laranja",
+        "en": "I would like an orange juice"
+      },
+      "tip": "“Queria” sounds like keh-REE-ah, with a quick tapped r, like the tt in American “butter”. The j in “laranja” is soft, like the s in “measure”: la-RAN-zha. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oi! O que você vai beber?",
+        "en": "Hi! What are you going to drink?",
+        "accept": [
+          "cafe",
+          "cha",
+          "agua",
+          "suco",
+          "laranja",
+          "suco de laranja"
+        ],
+        "hint": "Um café, por favor.",
+        "tip": "Choose a drink: “Um café”, “Um chá”, “Uma água” or “Um suco de laranja”.",
+        "reply": "Ótimo! É pra já.",
+        "replyEn": "Great! Coming right up."
+      }
+    },
+    {
+      "title": "Ordering food",
+      "phrases": [
+        {
+          "es": "Um pão de queijo",
+          "en": "A cheese bread"
+        },
+        {
+          "es": "Um sanduíche",
+          "en": "A sandwich"
+        },
+        {
+          "es": "Uma salada",
+          "en": "A salad"
+        },
+        {
+          "es": "Um pedaço de bolo",
+          "en": "A piece of cake"
+        },
+        {
+          "es": "Queria um sanduíche",
+          "en": "I would like a sandwich"
+        },
+        {
+          "es": "E para mim, uma salada",
+          "en": "And for me, a salad"
+        }
+      ],
+      "speak": {
+        "es": "Um pão de queijo",
+        "en": "A cheese bread"
+      },
+      "tip": "Say “pão” through your nose, like “town” with a p instead of a t, with a humming end: POWN. “Queijo” is KAY-zhoo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "E para comer?",
+        "en": "And to eat?",
+        "accept": [
+          "pao de queijo",
+          "pao",
+          "queijo",
+          "sanduiche",
+          "salada",
+          "bolo",
+          "pedaco de bolo"
+        ],
+        "hint": "Um pedaço de bolo, por favor.",
+        "tip": "Choose some food: “Um pão de queijo”, “Um sanduíche”, “Uma salada” or “Um pedaço de bolo”.",
+        "reply": "Perfeito!",
+        "replyEn": "Perfect!"
+      }
+    },
+    {
+      "title": "Asking the price",
+      "phrases": [
+        {
+          "es": "Quanto custa?",
+          "en": "How much does it cost?"
+        },
+        {
+          "es": "Quanto é?",
+          "en": "How much is it (total)?"
+        },
+        {
+          "es": "São doze reais",
+          "en": "That's twelve reais"
+        },
+        {
+          "es": "Custa cinco reais",
+          "en": "It costs five reais"
+        },
+        {
+          "es": "É muito caro",
+          "en": "It's very expensive"
+        },
+        {
+          "es": "É barato",
+          "en": "It's cheap"
+        }
+      ],
+      "speak": {
+        "es": "Quanto custa?",
+        "en": "How much does it cost?"
+      },
+      "tip": "The o at the end of “quanto” sounds like oo: KWAN-too KOOS-ta. Let your voice go down at the end, as in English “How much is it?”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Aqui está o seu café. Mais alguma coisa?",
+        "en": "Here is your coffee. Anything else?",
+        "accept": [
+          "quanto e",
+          "quanto custa",
+          "quanto",
+          "quanto e por favor",
+          "quanto custa por favor"
+        ],
+        "hint": "Obrigado. Quanto é?",
+        "tip": "Ask the price: “Quanto é?” or “Quanto custa?”",
+        "reply": "São oito reais.",
+        "replyEn": "That's eight reais."
+      }
+    },
+    {
+      "title": "Paying",
+      "phrases": [
+        {
+          "es": "A conta, por favor",
+          "en": "The check, please"
+        },
+        {
+          "es": "Posso pagar com cartão?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "es": "Posso pagar com Pix?",
+          "en": "Can I pay with Pix?"
+        },
+        {
+          "es": "Com cartão",
+          "en": "By card"
+        },
+        {
+          "es": "Em dinheiro",
+          "en": "In cash"
+        },
+        {
+          "es": "Aqui está",
+          "en": "Here you are"
+        }
+      ],
+      "speak": {
+        "es": "Posso pagar com cartão?",
+        "en": "Can I pay by card?"
+      },
+      "tip": "“Cartão” ends in a nasal sound, like “town” said through your nose: kar-TOWN. Don't fully say the n. Hear it slowly, then try again.",
+      "ask": {
+        "q": "São doze reais. Cartão ou dinheiro?",
+        "en": "That's twelve reais. Card or cash?",
+        "accept": [
+          "cartao",
+          "com cartao",
+          "dinheiro",
+          "em dinheiro",
+          "pix",
+          "com pix"
+        ],
+        "hint": "Com cartão, por favor.",
+        "tip": "Say how you will pay: “Com cartão”, “Em dinheiro” or “Posso pagar com Pix?”",
+        "reply": "Obrigada! Aqui está.",
+        "replyEn": "Thank you! Here you are."
+      }
+    },
+    {
+      "title": "Café review",
+      "phrases": [
+        {
+          "es": "Um café, por favor",
+          "en": "A coffee, please"
+        },
+        {
+          "es": "Queria um pão de queijo",
+          "en": "I would like a cheese bread"
+        },
+        {
+          "es": "Quanto é?",
+          "en": "How much is it (total)?"
+        },
+        {
+          "es": "A conta, por favor",
+          "en": "The check, please"
+        },
+        {
+          "es": "Posso pagar com cartão?",
+          "en": "Can I pay by card?"
+        },
+        {
+          "es": "Muito obrigado",
+          "en": "Thank you very much"
+        }
+      ],
+      "speak": {
+        "es": "Um café e um pão de queijo, por favor",
+        "en": "A coffee and a cheese bread, please"
+      },
+      "tip": "The little word “e” (and) sounds like “ee”. Keep it smooth in one breath: ka-FEH ee oom pown jee KAY-zhoo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Boa tarde! O que vai ser?",
+        "en": "Good afternoon! What will it be?",
+        "accept": [
+          "cafe",
+          "cha",
+          "agua",
+          "suco",
+          "laranja",
+          "pao de queijo",
+          "pao",
+          "queijo",
+          "sanduiche",
+          "salada",
+          "bolo"
+        ],
+        "hint": "Um café e um pão de queijo, por favor.",
+        "tip": "Order something: a drink, some food, or both.",
+        "reply": "Ótimo! É pra já.",
+        "replyEn": "Great! Coming right up."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Quanto custa?",
+      "Quanto é?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Muito obrigado",
+      "words": [
+        "obrigada"
+      ]
+    },
+    {
+      "phrase": "Queria um pão de queijo",
+      "words": [
+        "quero"
+      ]
+    },
+    {
+      "phrase": "Queria um sanduíche",
+      "words": [
+        "quero"
+      ]
+    },
+    {
+      "phrase": "Queria um suco de laranja",
+      "words": [
+        "quero"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the café",
+    "who": "the person at the counter",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You are at a coffee shop counter in São Paulo. Order a drink and something to eat, ask how much it is, and pay.",
+    "headline": "You can order a drink and food, ask the price and pay",
+    "tasks": [
+      {
+        "id": "drink",
+        "label": "Order a drink",
+        "doneWhen": "You named a drink"
+      },
+      {
+        "id": "food",
+        "label": "Order food",
+        "doneWhen": "You named something to eat"
+      },
+      {
+        "id": "price",
+        "label": "Ask the price",
+        "doneWhen": "You asked in Portuguese"
+      },
+      {
+        "id": "pay",
+        "label": "Pay",
+        "doneWhen": "You asked for the check or said how you will pay"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Oi! Tudo bem? O que vai ser?",
+        "en": "Hi! How are you? What will it be?",
+        "you": "Tudo bem! Um café, por favor.",
+        "keys": [
+          "cafe",
+          "cha",
+          "agua",
+          "suco",
+          "laranja"
+        ],
+        "hint": "um café",
+        "note": "",
+        "completes": "drink"
+      },
+      {
+        "waiter": "Ótimo! E para comer?",
+        "en": "Great! And to eat?",
+        "you": "Queria um pão de queijo.",
+        "keys": [
+          "pao",
+          "queijo",
+          "sanduiche",
+          "salada",
+          "bolo",
+          "pedaco"
+        ],
+        "hint": "um pão de queijo",
+        "note": "Or “Quero um pão de queijo”: also right, but “Queria” is more polite.",
+        "completes": "food"
+      },
+      {
+        "waiter": "Perfeito. Um café e um pão de queijo. Mais alguma coisa?",
+        "en": "Perfect. A coffee and a cheese bread. Anything else?",
+        "you": "Obrigado. Quanto é?",
+        "keys": [
+          "quanto",
+          "custa"
+        ],
+        "hint": "quanto é",
+        "note": "A woman says “Obrigada”.",
+        "completes": "price"
+      },
+      {
+        "waiter": "São doze reais.",
+        "en": "That's twelve reais.",
+        "you": "Posso pagar com cartão?",
+        "keys": [
+          "cartao",
+          "dinheiro",
+          "pix",
+          "conta",
+          "pagar",
+          "aqui"
+        ],
+        "hint": "posso pagar com cartão",
+        "note": "Or “Em dinheiro” for cash, or “Posso pagar com Pix?”",
+        "completes": "pay"
+      }
+    ],
+    "closing": {
+      "waiter": "Claro! Obrigada!",
+      "en": "Of course! Thank you!"
+    },
+    "words": [
+      "pão de queijo",
+      "reais",
+      "cartão"
+    ]
+  },
+  "guide": {
+    "intro": "Ordering, asking the price and paying at a Brazilian café.",
+    "notes": [
+      {
+        "title": "Um, uma: a or an",
+        "text": "Every noun in Portuguese is masculine or feminine. The word for “a” or “an” matches it: um for masculine words, uma for feminine words. Most words ending in -o are masculine, and most ending in -a are feminine. Some words give no clue, like o café, o chá and o sanduíche (all masculine). So learn each word with its um or uma. “The” matches too: o for masculine, a for feminine, as in “a conta” (the check).",
+        "examples": [
+          {
+            "es": "Um café",
+            "en": "A coffee"
+          },
+          {
+            "es": "Uma água",
+            "en": "A water"
+          },
+          {
+            "es": "Um pedaço de bolo",
+            "en": "A piece of cake"
+          },
+          {
+            "es": "Uma salada",
+            "en": "A salad"
+          }
+        ]
+      },
+      {
+        "title": "Queria: the polite way to order",
+        "text": "Put queria before what you want: “Queria um sanduíche”. It means “I would like”, and it is the soft, polite way to order. “Quero” means “I want”. It is fine with friends, but at a counter queria sounds nicer. You can also just name the thing and add por favor: “Um café, por favor.”",
+        "examples": [
+          {
+            "es": "Queria um suco de laranja",
+            "en": "I would like an orange juice"
+          },
+          {
+            "es": "Queria um pão de queijo",
+            "en": "I would like a cheese bread"
+          },
+          {
+            "es": "Um café, por favor",
+            "en": "A coffee, please"
+          }
+        ]
+      },
+      {
+        "title": "Reais and centavos: Brazil's money",
+        "text": "Brazil's money is the real. One is “um real”, and two or more are “reais”. Each real has 100 centavos. Prices are written with R$ and a comma, not a dot: R$ 12,50. People often say just the numbers: “doze e cinquenta”. For more than one real, say “São…”: “São doze reais.” To ask the price, say “Quanto custa?” for one thing or “Quanto é?” for the total.",
+        "examples": [
+          {
+            "es": "Quanto é?",
+            "en": "How much is it (total)?"
+          },
+          {
+            "es": "São doze reais",
+            "en": "That's twelve reais"
+          },
+          {
+            "es": "Custa cinco reais",
+            "en": "It costs five reais"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Pão",
+        "tip": "ão is a nasal sound. Say “pown” as in “town”, and let the end hum through your nose without fully saying the n: POWN."
+      },
+      {
+        "word": "Reais",
+        "tip": "An r at the start of a word sounds like an English h in Brazil: hay-ICE. One real is hay-OW, because a final l sounds like w."
+      },
+      {
+        "word": "Pão de queijo",
+        "tip": "In Brazil “de” sounds like “jee”, and the j in “queijo” is like the s in “measure”: pown jee KAY-zhoo."
+      }
+    ],
+    "regional": [
+      {
+        "en": "An orange juice",
+        "spain": "Um suco de laranja",
+        "latam": "Um sumo de laranja",
+        "note": "Suco is the Brazilian word. In Portugal juice is sumo."
+      },
+      {
+        "en": "A small black coffee",
+        "spain": "Um cafezinho",
+        "latam": "Um café (uma bica in Lisbon)",
+        "note": "In Brazil “um café” can be any coffee. A cafezinho is small, strong and often sweet."
+      },
+      {
+        "en": "A sandwich",
+        "spain": "Um sanduíche",
+        "latam": "Uma sandes or uma sanduíche",
+        "note": "In Brazil sanduíche is masculine (um). In Portugal it is usually feminine (uma)."
+      },
+      {
+        "en": "Quick phone payment",
+        "spain": "Pix",
+        "latam": "MB Way",
+        "note": "Pix is Brazil's instant payment by phone. Almost every café takes it."
+      }
+    ]
+  }
+}

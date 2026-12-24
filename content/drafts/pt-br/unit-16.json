@@ -1,0 +1,521 @@
+{
+  "id": 16,
+  "topic": "Health (level A2)\nGrammar for this unit: estou com dor de; dói.\nThe learner should be able to say: I can say what hurts; I can get help at a doctor's or pharmacy.\nCheckpoint role-play (pass it on, played by pip): Telling a doctor and a pharmacist what is wrong (Pip).\nThe guide covers: Estou com dor de...: pain with com and de; Dói: where it hurts (dói aqui, dói a cabeça); Pharmacy: remédio, receita, comprimido.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Where it hurts: Dói aqui (It hurts here); Estou com dor de cabeça (I have a headache); Estou com dor de garganta (I have a sore throat)\n2. How you feel: Não estou me sentindo bem (I'm not feeling well); Estou com febre (I have a fever); Estou com tosse (I have a cough)\n3. At the doctor's: Preciso de um médico (I need a doctor); Estou doente desde ontem (I've been sick since yesterday); Dói a barriga (My stomach hurts)\n4. At the pharmacy: Tem algo para dor de cabeça? (Do you have something for a headache?); Quantas vezes por dia? (How many times a day?); Preciso de receita? (Do I need a prescription?)\n5. Review: Estou com dor de cabeça (I have a headache); Preciso de um médico (I need a doctor); Quantas vezes por dia? (How many times a day?)",
+  "unit": {
+    "title": "Health",
+    "goal": "Say what hurts, say how you feel, and get help at a doctor's or a pharmacy",
+    "example": "Estou com dor de cabeça. Tem algo para dor de cabeça?",
+    "canDo": "I can say what hurts and get help at a doctor's or a pharmacy",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Where it hurts",
+      "phrases": [
+        {
+          "es": "Dói aqui",
+          "en": "It hurts here"
+        },
+        {
+          "es": "Dói muito",
+          "en": "It hurts a lot"
+        },
+        {
+          "es": "Onde dói?",
+          "en": "Where does it hurt?"
+        },
+        {
+          "es": "Estou com dor de cabeça",
+          "en": "I have a headache"
+        },
+        {
+          "es": "Estou com dor de garganta",
+          "en": "I have a sore throat"
+        },
+        {
+          "es": "Estou com dor de dente",
+          "en": "I have a toothache"
+        }
+      ],
+      "speak": {
+        "es": "Estou com dor de cabeça",
+        "en": "I have a headache"
+      },
+      "tip": "In Brazil, “de” sounds like “jee”, and the ç in “cabeça” is an s sound: dor-jee-ka-BAY-sa. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tudo bem? Onde dói?",
+        "en": "Are you okay? Where does it hurt?",
+        "accept": [
+          "estou com dor de _",
+          "com dor de _",
+          "dor de _",
+          "doi aqui",
+          "doi muito",
+          "doi _",
+          "aqui",
+          "cabeca",
+          "garganta",
+          "dente"
+        ],
+        "hint": "Estou com dor de cabeça.",
+        "tip": "Say what hurts: “Estou com dor de cabeça”, “Estou com dor de garganta” or just “Dói aqui”.",
+        "reply": "Que pena! Vamos ver.",
+        "replyEn": "Sorry to hear that! Let's take a look."
+      }
+    },
+    {
+      "title": "How you feel",
+      "phrases": [
+        {
+          "es": "Não estou me sentindo bem",
+          "en": "I'm not feeling well"
+        },
+        {
+          "es": "Como você está se sentindo?",
+          "en": "How are you feeling?"
+        },
+        {
+          "es": "Estou com febre",
+          "en": "I have a fever"
+        },
+        {
+          "es": "Estou com tosse",
+          "en": "I have a cough"
+        },
+        {
+          "es": "Estou gripado",
+          "en": "I have the flu (said by a man)"
+        },
+        {
+          "es": "Estou gripada",
+          "en": "I have the flu (said by a woman)"
+        }
+      ],
+      "speak": {
+        "es": "Não estou me sentindo bem",
+        "en": "I'm not feeling well"
+      },
+      "tip": "In Brazil, “t” before an “i” sound becomes “ch”: sen-CHEEN-doo. Say “não” through your nose, like “now” with a hum. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Como você está se sentindo hoje?",
+        "en": "How are you feeling today?",
+        "accept": [
+          "nao estou me sentindo bem",
+          "nao estou bem",
+          "estou com febre",
+          "estou com tosse",
+          "com febre",
+          "com tosse",
+          "febre",
+          "tosse",
+          "estou gripado",
+          "estou gripada",
+          "gripado",
+          "gripada",
+          "estou com dor de _",
+          "estou cansado",
+          "estou cansada"
+        ],
+        "hint": "Estou com febre.",
+        "tip": "Say how you feel: “Estou com febre”, “Estou com tosse” or “Não estou me sentindo bem”.",
+        "reply": "Ah, que pena! Beba muita água.",
+        "replyEn": "Oh, sorry to hear that! Drink lots of water."
+      }
+    },
+    {
+      "title": "At the doctor's",
+      "phrases": [
+        {
+          "es": "Preciso de um médico",
+          "en": "I need a doctor"
+        },
+        {
+          "es": "Estou doente desde ontem",
+          "en": "I've been sick since yesterday"
+        },
+        {
+          "es": "Desde quando?",
+          "en": "Since when?"
+        },
+        {
+          "es": "Desde hoje de manhã",
+          "en": "Since this morning"
+        },
+        {
+          "es": "Dói a barriga",
+          "en": "My stomach hurts"
+        },
+        {
+          "es": "Dói a perna",
+          "en": "My leg hurts"
+        }
+      ],
+      "speak": {
+        "es": "Estou doente desde ontem",
+        "en": "I've been sick since yesterday"
+      },
+      "tip": "A final “-te” sounds like “chee” and “-de” like “jee”: do-EN-chee DEZ-jee. End “ontem” softly through your nose: ON-teyn. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Desde quando você está doente?",
+        "en": "Since when have you been sick?",
+        "accept": [
+          "estou doente desde _",
+          "estou doente desde hoje de manha",
+          "estou doente desde _ feira",
+          "desde _",
+          "desde hoje de manha",
+          "desde _ feira",
+          "ontem",
+          "hoje",
+          "hoje de manha"
+        ],
+        "hint": "Estou doente desde …",
+        "tip": "Say when it started: “Desde ontem” or “Desde hoje de manhã”.",
+        "reply": "Entendi. O médico já vem.",
+        "replyEn": "I see. The doctor is coming soon."
+      }
+    },
+    {
+      "title": "At the pharmacy",
+      "phrases": [
+        {
+          "es": "Tem algo para dor de cabeça?",
+          "en": "Do you have something for a headache?"
+        },
+        {
+          "es": "Tem um remédio para tosse?",
+          "en": "Do you have medicine for a cough?"
+        },
+        {
+          "es": "Preciso de receita?",
+          "en": "Do I need a prescription?"
+        },
+        {
+          "es": "Não precisa de receita",
+          "en": "You don't need a prescription"
+        },
+        {
+          "es": "Quantas vezes por dia?",
+          "en": "How many times a day?"
+        },
+        {
+          "es": "Um comprimido três vezes por dia",
+          "en": "One tablet three times a day"
+        }
+      ],
+      "speak": {
+        "es": "Tem algo para dor de cabeça?",
+        "en": "Do you have something for a headache?"
+      },
+      "tip": "A final “o” sounds like “oo”, and the l sounds like a w: OW-goo. Say “tem” through your nose, like “teyn”, and let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Boa tarde! Posso ajudar?",
+        "en": "Good afternoon! Can I help you?",
+        "accept": [
+          "tem algo para dor de _",
+          "tem algo para _",
+          "algo para dor de _",
+          "algo para _",
+          "tem um remedio para _",
+          "tem um remedio para dor de _",
+          "um remedio para _",
+          "remedio para _",
+          "preciso de um remedio"
+        ],
+        "hint": "Tem algo para dor de …?",
+        "tip": "Ask for something: “Tem algo para dor de cabeça?” or “Tem um remédio para tosse?”",
+        "reply": "Tem, sim. Um comprimido três vezes por dia.",
+        "replyEn": "Yes, we do. One tablet three times a day."
+      }
+    },
+    {
+      "title": "Health review",
+      "phrases": [
+        {
+          "es": "Estou com dor de cabeça",
+          "en": "I have a headache"
+        },
+        {
+          "es": "Dói aqui",
+          "en": "It hurts here"
+        },
+        {
+          "es": "Estou com febre",
+          "en": "I have a fever"
+        },
+        {
+          "es": "Preciso de um médico",
+          "en": "I need a doctor"
+        },
+        {
+          "es": "Preciso de receita?",
+          "en": "Do I need a prescription?"
+        },
+        {
+          "es": "Quantas vezes por dia?",
+          "en": "How many times a day?"
+        }
+      ],
+      "speak": {
+        "es": "Estou com dor de cabeça e estou com febre",
+        "en": "I have a headache and I have a fever"
+      },
+      "tip": "Keep it smooth, in one breath. “Com” is short and nasal, almost “kong” with a soft ng. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oi! O que você tem?",
+        "en": "Hi! What's wrong?",
+        "accept": [
+          "estou com dor de _",
+          "com dor de _",
+          "dor de _",
+          "estou com febre",
+          "estou com tosse",
+          "com febre",
+          "com tosse",
+          "febre",
+          "tosse",
+          "doi aqui",
+          "doi a _",
+          "doi _",
+          "nao estou me sentindo bem",
+          "nao estou bem",
+          "estou gripado",
+          "estou gripada",
+          "estou doente",
+          "estou doente desde _",
+          "preciso de um medico"
+        ],
+        "hint": "Estou com dor de cabeça.",
+        "tip": "Say what is wrong: “Estou com dor de …”, “Estou com febre” or “Dói aqui”.",
+        "reply": "Que pena! Vamos ao médico.",
+        "replyEn": "Sorry to hear that! Let's go to the doctor."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Estou gripado",
+      "Estou gripada"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Estou com dor de cabeça",
+      "words": [
+        "Eu"
+      ]
+    },
+    {
+      "phrase": "Não estou me sentindo bem",
+      "words": [
+        "Eu"
+      ]
+    },
+    {
+      "phrase": "Preciso de um médico",
+      "words": [
+        "Eu"
+      ]
+    },
+    {
+      "phrase": "Estou doente desde ontem",
+      "words": [
+        "Eu"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the doctor's and the pharmacy",
+    "who": "the doctor, then the pharmacist",
+    "kind": "pip",
+    "prop": "heart",
+    "scene": "You are not feeling well in Salvador. First tell the doctor what is wrong and since when. Then go to the pharmacy, ask for something for it, and ask how often to take it.",
+    "headline": "You can say what hurts and get help at a doctor's or a pharmacy",
+    "tasks": [
+      {
+        "id": "hurts",
+        "label": "Say what is wrong",
+        "doneWhen": "You said what hurts or how you feel"
+      },
+      {
+        "id": "since",
+        "label": "Say since when",
+        "doneWhen": "You said when it started"
+      },
+      {
+        "id": "medicine",
+        "label": "Ask for medicine",
+        "doneWhen": "You asked for something for your problem"
+      },
+      {
+        "id": "dose",
+        "label": "Ask how often",
+        "doneWhen": "You asked how many times a day"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bom dia! O que você tem?",
+        "en": "Good morning! What's wrong?",
+        "you": "Bom dia. Estou com dor de cabeça.",
+        "keys": [
+          "dor",
+          "doi",
+          "febre",
+          "tosse",
+          "gripado",
+          "gripada",
+          "doente",
+          "sentindo",
+          "aqui"
+        ],
+        "hint": "Estou com dor de …",
+        "note": "Or “Estou com febre” or “Dói aqui”.",
+        "completes": "hurts"
+      },
+      {
+        "waiter": "Entendi. Desde quando?",
+        "en": "I see. Since when?",
+        "you": "Desde ontem.",
+        "keys": [
+          "desde",
+          "ontem",
+          "hoje",
+          "manha"
+        ],
+        "hint": "Desde …",
+        "note": "Or “Desde hoje de manhã” for this morning.",
+        "completes": "since"
+      },
+      {
+        "waiter": "Boa tarde! Posso ajudar?",
+        "en": "(At the pharmacy) Good afternoon! Can I help you?",
+        "you": "Boa tarde. Tem algo para dor de cabeça?",
+        "keys": [
+          "algo",
+          "remedio",
+          "tem",
+          "receita"
+        ],
+        "hint": "Tem algo para dor de …?",
+        "note": "",
+        "completes": "medicine"
+      },
+      {
+        "waiter": "Tem, sim. Este comprimido é muito bom. Não precisa de receita.",
+        "en": "Yes, we do. This tablet is very good. You don't need a prescription.",
+        "you": "Muito obrigado. Quantas vezes por dia?",
+        "keys": [
+          "quantas",
+          "vezes",
+          "dia"
+        ],
+        "hint": "Quantas vezes por dia?",
+        "note": "A woman says “Muito obrigada”.",
+        "completes": "dose"
+      }
+    ],
+    "closing": {
+      "waiter": "Um comprimido três vezes por dia. Melhoras!",
+      "en": "One tablet three times a day. Get well soon!"
+    },
+    "words": [
+      "dor",
+      "remédio",
+      "comprimido"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what hurts, saying how you feel, and getting help at a doctor's or a pharmacy.",
+    "notes": [
+      {
+        "title": "Estou com dor de…: I have a … ache",
+        "text": "You already know “Estou com fome” (I'm hungry) and “Estou com sede” (I'm thirsty). Portuguese uses estou com (literally “I am with”) for things you have right now, so it works for feeling sick too: “Estou com febre” (I have a fever), “Estou com tosse” (I have a cough). For pain, say a dor (pain), then de and the body part, with no “the” or “my”: dor de cabeça (headache), dor de garganta (sore throat), dor de dente (toothache).",
+        "examples": [
+          {
+            "es": "Estou com dor de cabeça",
+            "en": "I have a headache"
+          },
+          {
+            "es": "Estou com dor de garganta",
+            "en": "I have a sore throat"
+          },
+          {
+            "es": "Estou com febre",
+            "en": "I have a fever"
+          }
+        ]
+      },
+      {
+        "title": "Dói: it hurts",
+        "text": "Dói means “it hurts”. Point and say “Dói aqui” (It hurts here), or add the body part with its “the”: “Dói a barriga” (My stomach hurts), “Dói a perna” (My leg hurts). Portuguese says “the stomach”, not “my stomach”: it is clear that it is yours. To ask someone, say “Onde dói?” (Where does it hurt?). Add muito for a lot: “Dói muito”.",
+        "examples": [
+          {
+            "es": "Dói aqui",
+            "en": "It hurts here"
+          },
+          {
+            "es": "Dói a barriga",
+            "en": "My stomach hurts"
+          },
+          {
+            "es": "Onde dói?",
+            "en": "Where does it hurt?"
+          }
+        ]
+      },
+      {
+        "title": "At the pharmacy: o remédio, a receita, o comprimido",
+        "text": "Three key words: o remédio (the medicine), a receita (the prescription) and o comprimido (the tablet). Ask for help with “Tem algo para…?” (Do you have something for…?) or “Tem um remédio para…?”. Preciso de means “I need”, and it takes de before a thing: “Preciso de receita?” (Do I need a prescription?). To ask how often, say “Quantas vezes por dia?” (How many times a day?). The answer often sounds like “Um comprimido três vezes por dia”.",
+        "examples": [
+          {
+            "es": "Tem um remédio para tosse?",
+            "en": "Do you have medicine for a cough?"
+          },
+          {
+            "es": "Preciso de receita?",
+            "en": "Do I need a prescription?"
+          },
+          {
+            "es": "Um comprimido três vezes por dia",
+            "en": "One tablet three times a day"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Dói",
+        "tip": "One smooth sound, like the English word “boy” with a d: DOY."
+      },
+      {
+        "word": "Cabeça",
+        "tip": "The ç is always an s sound, and the stress is in the middle: ka-BAY-sa."
+      },
+      {
+        "word": "Remédio",
+        "tip": "An r at the start of a word sounds like an English h in Brazil, and “di” sounds like “jee”: hay-MEH-jee-oo."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I have a headache",
+        "spain": "Estou com dor de cabeça",
+        "latam": "Tenho dor de cabeça / Dói-me a cabeça",
+        "note": "In Portugal people often say “tenho” (I have) or put “me” after dói. “Estou com dor de cabeça” is understood everywhere."
+      },
+      {
+        "en": "I'm not feeling well",
+        "spain": "Não estou me sentindo bem",
+        "latam": "Não me estou a sentir bem",
+        "note": "Brazil uses the -ndo form (sentindo); Portugal uses a + the base form (a sentir)."
+      },
+      {
+        "en": "The medicine",
+        "spain": "O remédio",
+        "latam": "O medicamento",
+        "note": "Remédio is understood in Portugal too, but medicamento is more common at the pharmacy there."
+      }
+    ]
+  }
+}

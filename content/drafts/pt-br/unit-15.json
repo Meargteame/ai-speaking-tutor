@@ -1,0 +1,570 @@
+{
+  "id": 15,
+  "topic": "At the restaurant (level A2)\nGrammar for this unit: queria; pode trazer…?.\nThe learner should be able to say: I can book a table; I can order a meal; I can ask for things.\nCheckpoint role-play (get it done, played by sunny): Booking a table and ordering dinner (Sunny).\nThe guide covers: Queria and pode trazer...?: polite ordering; Pode + infinitive: Pode trazer a conta?; A conta, o cardápio: restaurant words in Brazil.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Booking a table: Queria reservar uma mesa (I'd like to book a table); Uma mesa para dois, por favor (A table for two, please); Para as oito horas (For eight o'clock)\n2. The menu: O cardápio, por favor (The menu, please); O que você recomenda? (What do you recommend?); Tem prato vegetariano? (Do you have a vegetarian dish?)\n3. Ordering: Eu queria o frango com arroz (I'd like the chicken with rice); Pode trazer mais pão? (Can you bring more bread?); Para beber, uma água (To drink, a water)\n4. During the meal: Está uma delícia (It's delicious); Pode trazer a conta? (Can you bring the check?); A conta, por favor (The check, please)\n5. Review: Queria uma mesa para dois (I'd like a table for two); Pode trazer o cardápio? (Can you bring the menu?); Pode trazer a conta? (Can you bring the check?)",
+  "unit": {
+    "title": "At the restaurant",
+    "goal": "Book a table, order a meal and ask for things",
+    "example": "Queria reservar uma mesa. Pode trazer a conta?",
+    "canDo": "I can book a table, order a meal and ask for things",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Booking a table",
+      "phrases": [
+        {
+          "es": "Queria reservar uma mesa",
+          "en": "I'd like to book a table"
+        },
+        {
+          "es": "Uma mesa para dois, por favor",
+          "en": "A table for two, please"
+        },
+        {
+          "es": "Para as oito horas",
+          "en": "For eight o'clock"
+        },
+        {
+          "es": "Para hoje à noite",
+          "en": "For tonight"
+        },
+        {
+          "es": "Uma mesa para quatro",
+          "en": "A table for four"
+        },
+        {
+          "es": "Em nome de Ana Souza",
+          "en": "In the name of Ana Souza"
+        }
+      ],
+      "speak": {
+        "es": "Queria reservar uma mesa",
+        "en": "I'd like to book a table"
+      },
+      "tip": "In Brazil an r at the start of a word sounds like an English h, and the s between two vowels sounds like z: heh-zehr-VAH. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Boa noite! Uma mesa para quantas pessoas?",
+        "en": "Good evening! A table for how many people?",
+        "accept": [
+          "para _",
+          "mesa para _",
+          "_ pessoas",
+          "dois",
+          "duas",
+          "tres",
+          "quatro",
+          "cinco",
+          "seis",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "hint": "Uma mesa para …, por favor.",
+        "tip": "Say how many people: “Para dois”, “Para três” or “Para quatro”.",
+        "reply": "Perfeito! Temos uma mesa para vocês.",
+        "replyEn": "Perfect! We have a table for you."
+      }
+    },
+    {
+      "title": "The menu",
+      "phrases": [
+        {
+          "es": "O cardápio, por favor",
+          "en": "The menu, please"
+        },
+        {
+          "es": "O que você recomenda?",
+          "en": "What do you recommend?"
+        },
+        {
+          "es": "Tem prato vegetariano?",
+          "en": "Do you have a vegetarian dish?"
+        },
+        {
+          "es": "O prato do dia",
+          "en": "The dish of the day"
+        },
+        {
+          "es": "Tem peixe?",
+          "en": "Do you have fish?"
+        },
+        {
+          "es": "Sem carne, por favor",
+          "en": "Without meat, please"
+        }
+      ],
+      "speak": {
+        "es": "O que você recomenda?",
+        "en": "What do you recommend?"
+      },
+      "tip": "Start “recomenda” with an h sound, and say the MEN part strongly: heh-ko-MEN-da. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Aqui está o cardápio. Posso ajudar?",
+        "en": "Here is the menu. Can I help?",
+        "accept": [
+          "o que voce recomenda",
+          "recomenda",
+          "tem prato vegetariano",
+          "vegetariano",
+          "vegetariana",
+          "tem peixe",
+          "peixe",
+          "prato do dia",
+          "sem carne",
+          "tem _"
+        ],
+        "hint": "O que você recomenda?",
+        "tip": "Ask for advice: “O que você recomenda?” or “Tem prato vegetariano?”",
+        "reply": "Temos, sim! E eu recomendo o prato do dia.",
+        "replyEn": "Yes, we do! And I recommend the dish of the day."
+      }
+    },
+    {
+      "title": "Ordering",
+      "phrases": [
+        {
+          "es": "Eu queria o frango com arroz",
+          "en": "I'd like the chicken with rice"
+        },
+        {
+          "es": "Para mim, o peixe",
+          "en": "For me, the fish"
+        },
+        {
+          "es": "Para beber, uma água",
+          "en": "To drink, a water"
+        },
+        {
+          "es": "Uma água com gás",
+          "en": "A sparkling water"
+        },
+        {
+          "es": "Sem gelo, por favor",
+          "en": "No ice, please"
+        },
+        {
+          "es": "Pode trazer mais pão?",
+          "en": "Can you bring more bread?"
+        }
+      ],
+      "speak": {
+        "es": "Eu queria o frango com arroz",
+        "en": "I'd like the chicken with rice"
+      },
+      "tip": "The double rr in “arroz” sounds like an English h, and the z at the end sounds like s: a-HOHS. Hear it slowly, then try again.",
+      "ask": {
+        "q": "O que você vai comer?",
+        "en": "What are you going to eat?",
+        "accept": [
+          "queria _",
+          "eu queria o _",
+          "eu queria a _",
+          "para mim _",
+          "o _ com _",
+          "frango",
+          "peixe",
+          "salada",
+          "arroz",
+          "prato do dia",
+          "prato vegetariano",
+          "sanduiche",
+          "pao de queijo",
+          "bolo",
+          "quero _",
+          "um _ por favor"
+        ],
+        "hint": "Eu queria o …, por favor.",
+        "tip": "Order a dish: “Eu queria o frango com arroz” or “Para mim, o peixe”.",
+        "reply": "Ótimo! E para beber?",
+        "replyEn": "Great! And to drink?"
+      }
+    },
+    {
+      "title": "During the meal",
+      "phrases": [
+        {
+          "es": "Está uma delícia",
+          "en": "It's delicious"
+        },
+        {
+          "es": "Está tudo ótimo",
+          "en": "Everything is great"
+        },
+        {
+          "es": "Pode trazer um garfo?",
+          "en": "Can you bring a fork?"
+        },
+        {
+          "es": "Pode trazer um guardanapo?",
+          "en": "Can you bring a napkin?"
+        },
+        {
+          "es": "Pode trazer a conta?",
+          "en": "Can you bring the check?"
+        },
+        {
+          "es": "A conta, por favor",
+          "en": "The check, please"
+        }
+      ],
+      "speak": {
+        "es": "Pode trazer a conta?",
+        "en": "Can you bring the check?"
+      },
+      "tip": "In Brazil, “de” at the end of “pode” sounds like “jee”: PO-jee tra-ZEHR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tudo bem com a comida?",
+        "en": "Is everything OK with the food?",
+        "accept": [
+          "esta uma delicia",
+          "delicia",
+          "esta tudo otimo",
+          "tudo otimo",
+          "otimo",
+          "otima",
+          "tudo bem",
+          "sim _",
+          "muito bom",
+          "muito boa",
+          "esta bom",
+          "esta boa",
+          "bom",
+          "boa"
+        ],
+        "hint": "Está uma delícia!",
+        "tip": "Say you like it: “Está uma delícia” or “Está tudo ótimo”.",
+        "reply": "Que bom! Obrigada.",
+        "replyEn": "I'm so glad! Thank you."
+      }
+    },
+    {
+      "title": "Restaurant review",
+      "phrases": [
+        {
+          "es": "Queria uma mesa para dois",
+          "en": "I'd like a table for two"
+        },
+        {
+          "es": "Pode trazer o cardápio?",
+          "en": "Can you bring the menu?"
+        },
+        {
+          "es": "O que você recomenda?",
+          "en": "What do you recommend?"
+        },
+        {
+          "es": "Eu queria o frango com arroz",
+          "en": "I'd like the chicken with rice"
+        },
+        {
+          "es": "Está uma delícia",
+          "en": "It's delicious"
+        },
+        {
+          "es": "Pode trazer a conta?",
+          "en": "Can you bring the check?"
+        }
+      ],
+      "speak": {
+        "es": "Queria uma mesa para dois",
+        "en": "I'd like a table for two"
+      },
+      "tip": "The s in “mesa” sounds like z, and “dois” rhymes with “boys”: MAY-za PA-ra DOYS. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Boa noite! Posso ajudar?",
+        "en": "Good evening! Can I help?",
+        "accept": [
+          "queria uma mesa",
+          "queria reservar uma mesa",
+          "mesa para _",
+          "uma mesa para _",
+          "pode trazer o cardapio",
+          "cardapio",
+          "o que voce recomenda",
+          "queria o _",
+          "eu queria o _",
+          "pode trazer _"
+        ],
+        "hint": "Queria uma mesa para …, por favor.",
+        "tip": "Ask for a table, the menu or a dish: “Queria uma mesa para dois”.",
+        "reply": "Claro! Um momento, por favor.",
+        "replyEn": "Of course! One moment, please."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Uma mesa para dois, por favor",
+      "Queria uma mesa para dois"
+    ],
+    [
+      "Pode trazer a conta?",
+      "A conta, por favor"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Uma mesa para dois, por favor",
+      "words": [
+        "duas",
+        "três",
+        "quatro",
+        "cinco"
+      ]
+    },
+    {
+      "phrase": "Queria uma mesa para dois",
+      "words": [
+        "duas",
+        "três",
+        "quatro",
+        "cinco"
+      ]
+    },
+    {
+      "phrase": "Uma mesa para quatro",
+      "words": [
+        "dois",
+        "duas",
+        "três",
+        "cinco"
+      ]
+    },
+    {
+      "phrase": "Para as oito horas",
+      "words": [
+        "sete",
+        "nove",
+        "dez"
+      ]
+    },
+    {
+      "phrase": "Eu queria o frango com arroz",
+      "words": [
+        "peixe"
+      ]
+    },
+    {
+      "phrase": "Pode trazer mais pão?",
+      "words": [
+        "água"
+      ]
+    },
+    {
+      "phrase": "Está tudo ótimo",
+      "words": [
+        "bem"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the restaurant",
+    "who": "the waiter",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You are at a restaurant in Rio de Janeiro in the evening. Get a table for two, order a dish and a drink, then ask for the check.",
+    "headline": "You can book a table, order a meal and ask for things",
+    "tasks": [
+      {
+        "id": "table",
+        "label": "Get a table",
+        "doneWhen": "You asked for a table and said how many people"
+      },
+      {
+        "id": "food",
+        "label": "Order a dish",
+        "doneWhen": "You named something to eat"
+      },
+      {
+        "id": "drink",
+        "label": "Order a drink",
+        "doneWhen": "You named a drink"
+      },
+      {
+        "id": "check",
+        "label": "Ask for the check",
+        "doneWhen": "You asked for the check in Portuguese"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Boa noite! Posso ajudar?",
+        "en": "Good evening! Can I help?",
+        "you": "Boa noite. Queria uma mesa para dois, por favor.",
+        "keys": [
+          "mesa",
+          "reservar",
+          "dois",
+          "duas",
+          "tres",
+          "quatro",
+          "cinco",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "hint": "Queria uma mesa para …, por favor.",
+        "note": "Say how many people: para dois, para três, para quatro.",
+        "completes": "table"
+      },
+      {
+        "waiter": "Claro! Aqui está o cardápio. O que você vai comer?",
+        "en": "Of course! Here is the menu. What are you going to eat?",
+        "you": "Eu queria o frango com arroz.",
+        "keys": [
+          "frango",
+          "peixe",
+          "prato",
+          "salada",
+          "arroz",
+          "queria",
+          "mim",
+          "sanduiche",
+          "pao",
+          "bolo",
+          "quero"
+        ],
+        "hint": "Eu queria o …, por favor.",
+        "note": "Or “Para mim, o peixe”.",
+        "completes": "food"
+      },
+      {
+        "waiter": "Ótimo! E para beber?",
+        "en": "Great! And to drink?",
+        "you": "Para beber, uma água, por favor.",
+        "keys": [
+          "agua",
+          "suco",
+          "cafe",
+          "cha",
+          "gas"
+        ],
+        "hint": "Para beber, uma …",
+        "note": "Or “Um suco de laranja” for orange juice.",
+        "completes": "drink"
+      },
+      {
+        "waiter": "Tudo bem com a comida?",
+        "en": "Is everything OK with the food?",
+        "you": "Está uma delícia! Pode trazer a conta?",
+        "keys": [
+          "conta"
+        ],
+        "hint": "Pode trazer a conta?",
+        "note": "Or simply “A conta, por favor”.",
+        "completes": "check"
+      }
+    ],
+    "closing": {
+      "waiter": "Que bom! Aqui está a conta. Obrigada!",
+      "en": "I'm so glad! Here is the check. Thank you!"
+    },
+    "words": [
+      "mesa",
+      "cardápio",
+      "conta"
+    ]
+  },
+  "guide": {
+    "intro": "Booking a table, ordering a meal and asking for things politely at a restaurant in Brazil.",
+    "notes": [
+      {
+        "title": "Queria and Pode trazer…?: polite ordering",
+        "text": "“Queria” means “I would like”. It is softer and more polite than “Quero” (I want), so it is the best word for booking and ordering. Put a thing or an action after it: “Queria uma mesa”, “Queria reservar uma mesa”. To ask the waiter for something, say “Pode trazer…?” (Can you bring…?). It is friendly and polite. Add “por favor” to be extra kind.",
+        "examples": [
+          {
+            "es": "Queria reservar uma mesa",
+            "en": "I'd like to book a table"
+          },
+          {
+            "es": "Eu queria o frango com arroz",
+            "en": "I'd like the chicken with rice"
+          },
+          {
+            "es": "Pode trazer mais pão?",
+            "en": "Can you bring more bread?"
+          }
+        ]
+      },
+      {
+        "title": "Pode + an action word",
+        "text": "“Pode” means “can you”. After it, use the basic form of the action word, the one that ends in -r: trazer (to bring), repetir (to repeat), escrever (to write). You already know “Pode repetir, por favor?” and “Pode escrever?”. Now just change the action: “Pode trazer a conta?”. Your voice goes up at the end, like any question.",
+        "examples": [
+          {
+            "es": "Pode trazer a conta?",
+            "en": "Can you bring the check?"
+          },
+          {
+            "es": "Pode trazer um garfo?",
+            "en": "Can you bring a fork?"
+          },
+          {
+            "es": "Pode repetir, por favor?",
+            "en": "Can you repeat, please?"
+          }
+        ]
+      },
+      {
+        "title": "A conta, o cardápio: restaurant words",
+        "text": "Learn each restaurant word with its o or a: o cardápio (the menu), a conta (the check), a mesa (the table), o prato (the dish), o garfo (the fork), o guardanapo (the napkin). For a time, say “para as” before the hour: “Para as oito horas”. In fast speech many Brazilians say “pras oito”, but “para as” is always right.",
+        "examples": [
+          {
+            "es": "O cardápio, por favor",
+            "en": "The menu, please"
+          },
+          {
+            "es": "A conta, por favor",
+            "en": "The check, please"
+          },
+          {
+            "es": "Para as oito horas",
+            "en": "For eight o'clock"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Reservar",
+        "tip": "The r at the start sounds like an English h, and the s between vowels sounds like z: heh-zehr-VAH."
+      },
+      {
+        "word": "Pode",
+        "tip": "In Brazil, “de” at the end of a word sounds like “jee”: PO-jee."
+      },
+      {
+        "word": "Arroz",
+        "tip": "The double rr sounds like an English h, and the z at the end sounds like s: a-HOHS."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The menu",
+        "spain": "O cardápio",
+        "latam": "A ementa",
+        "note": "In Portugal “o menu” is also common, and in Brazil “o menu” is heard too."
+      },
+      {
+        "en": "The waiter",
+        "spain": "O garçom",
+        "latam": "O empregado de mesa",
+        "note": "In both countries, a polite “Com licença” gets the waiter's attention."
+      },
+      {
+        "en": "A juice",
+        "spain": "Um suco",
+        "latam": "Um sumo",
+        "note": ""
+      },
+      {
+        "en": "Can you bring the check?",
+        "spain": "Pode trazer a conta?",
+        "latam": "Pode trazer a conta?",
+        "note": "Same words, different sound: Brazilians say PO-jee, people in Portugal say something closer to POD."
+      }
+    ]
+  }
+}

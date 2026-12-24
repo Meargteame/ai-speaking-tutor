@@ -1,0 +1,518 @@
+{
+  "id": 5,
+  "topic": "Days, times and making plans (level A1)\nGrammar for this unit: the time; ir + infinitive.\nThe learner should be able to say: I can say the day and time; I can arrange to meet.\nCheckpoint role-play (make plans, played by pip): Making plans to meet a friend this week (Pip).\nThe guide covers: Que horas são? São três horas; É uma hora (one o'clock is singular); Ir + infinitive: vamos tomar um café, vou trabalhar; A gente: everyday for we (a gente se encontra).\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Days: Segunda-feira (Monday); Hoje é quarta-feira (Today is Wednesday); Amanhã é sábado (Tomorrow is Saturday)\n2. Telling the time: Que horas são? (What time is it?); São três horas (It's three o'clock); É meio-dia (It's noon); Às sete e meia (At seven thirty)\n3. Are you free?: Você está livre amanhã? (Are you free tomorrow?); Vamos tomar um café? (How about a coffee?); Hoje não posso (I can't today)\n4. Making a plan: Vamos nos encontrar às sete (Let's meet at seven); Onde a gente se encontra? (Where do we meet?); Combinado! Até amanhã (Deal! See you tomorrow)\n5. Review: Você está livre amanhã? (Are you free tomorrow?); Vamos tomar um café? (How about a coffee?); Às sete, combinado (At seven, deal)",
+  "unit": {
+    "title": "Days, times and making plans",
+    "goal": "Say the day and the time, and arrange to meet a friend",
+    "example": "Você está livre amanhã? Vamos tomar um café às sete.",
+    "canDo": "I can say the day and time, and I can arrange to meet",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Days",
+      "phrases": [
+        {
+          "es": "Segunda-feira",
+          "en": "Monday"
+        },
+        {
+          "es": "Sexta-feira",
+          "en": "Friday"
+        },
+        {
+          "es": "Que dia é hoje?",
+          "en": "What day is it today?"
+        },
+        {
+          "es": "Hoje é quarta-feira",
+          "en": "Today is Wednesday"
+        },
+        {
+          "es": "Amanhã é sábado",
+          "en": "Tomorrow is Saturday"
+        },
+        {
+          "es": "No domingo",
+          "en": "On Sunday"
+        }
+      ],
+      "speak": {
+        "es": "Hoje é quarta-feira",
+        "en": "Today is Wednesday"
+      },
+      "tip": "In “hoje” the h is silent and the j sounds like the s in “measure”. The last e sounds like “ee”: OH-zhee. Then “feira” is FAY-ra. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Que dia é hoje?",
+        "en": "What day is it today?",
+        "accept": [
+          "hoje e _",
+          "segunda",
+          "terca",
+          "quarta",
+          "quinta",
+          "sexta",
+          "sabado",
+          "domingo"
+        ],
+        "hint": "Hoje é …",
+        "tip": "Say the day: “Hoje é” and the day, like “Hoje é sexta-feira”.",
+        "reply": "Ah, obrigada!",
+        "replyEn": "Oh, thank you!"
+      }
+    },
+    {
+      "title": "Telling the time",
+      "phrases": [
+        {
+          "es": "Que horas são?",
+          "en": "What time is it?"
+        },
+        {
+          "es": "São três horas",
+          "en": "It's three o'clock"
+        },
+        {
+          "es": "São dez horas",
+          "en": "It's ten o'clock"
+        },
+        {
+          "es": "É uma hora",
+          "en": "It's one o'clock"
+        },
+        {
+          "es": "É meio-dia",
+          "en": "It's noon"
+        },
+        {
+          "es": "Às sete e meia",
+          "en": "At seven thirty"
+        }
+      ],
+      "speak": {
+        "es": "Que horas são?",
+        "en": "What time is it?"
+      },
+      "tip": "The h in “horas” is silent, and the r is a quick tap, like the dd in “ladder”: O-ras. “São” is a nasal sound, like “sow” said through your nose. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Que horas são agora?",
+        "en": "What time is it now?",
+        "accept": [
+          "sao _ horas",
+          "sao _",
+          "_ horas",
+          "_ e meia",
+          "e uma hora",
+          "uma hora",
+          "e meio dia",
+          "meio dia"
+        ],
+        "hint": "São … horas.",
+        "tip": "Say the time: “São” and the number, then “horas”. For one o'clock, say “É uma hora”.",
+        "reply": "Ah, obrigada!",
+        "replyEn": "Oh, thank you!"
+      }
+    },
+    {
+      "title": "Are you free?",
+      "phrases": [
+        {
+          "es": "Você está livre amanhã?",
+          "en": "Are you free tomorrow?"
+        },
+        {
+          "es": "Estou livre no sábado",
+          "en": "I'm free on Saturday"
+        },
+        {
+          "es": "Vamos tomar um café?",
+          "en": "How about a coffee?"
+        },
+        {
+          "es": "Vamos, sim!",
+          "en": "Yes, let's!"
+        },
+        {
+          "es": "Hoje não posso",
+          "en": "I can't today"
+        },
+        {
+          "es": "Vou trabalhar",
+          "en": "I'm going to work (I have work)"
+        }
+      ],
+      "speak": {
+        "es": "Vamos tomar um café?",
+        "en": "How about a coffee?"
+      },
+      "tip": "The r at the end of “tomar” is very soft in Brazil, almost silent: to-MAH. “Um” is nasal, like “oong” without the g. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Você está livre amanhã?",
+        "en": "Are you free tomorrow?",
+        "accept": [
+          "estou livre",
+          "livre",
+          "sim",
+          "vamos sim"
+        ],
+        "hint": "Sim, estou livre amanhã.",
+        "tip": "Say yes: “Sim, estou livre” or “Estou livre amanhã”.",
+        "reply": "Que bom! Vamos tomar um café?",
+        "replyEn": "Great! How about a coffee?"
+      }
+    },
+    {
+      "title": "Making a plan",
+      "phrases": [
+        {
+          "es": "Vamos nos encontrar às sete",
+          "en": "Let's meet at seven"
+        },
+        {
+          "es": "Onde a gente se encontra?",
+          "en": "Where do we meet?"
+        },
+        {
+          "es": "A gente se encontra no café",
+          "en": "Let's meet at the café"
+        },
+        {
+          "es": "Na estação",
+          "en": "At the station"
+        },
+        {
+          "es": "Às oito?",
+          "en": "At eight?"
+        },
+        {
+          "es": "Combinado! Até amanhã",
+          "en": "Deal! See you tomorrow"
+        }
+      ],
+      "speak": {
+        "es": "Onde a gente se encontra?",
+        "en": "Where do we meet?"
+      },
+      "tip": "In “gente” the g sounds like the s in “measure”, and the end sounds like “chee”: ZHEN-chee. “Encontra” starts with a nasal sound: een-KON-tra. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Onde a gente se encontra?",
+        "en": "Where do we meet?",
+        "accept": [
+          "no _",
+          "na _",
+          "no cafe",
+          "na estacao",
+          "a gente se encontra no _",
+          "a gente se encontra na _",
+          "em _"
+        ],
+        "hint": "Na estação.",
+        "tip": "Name a place: “No café” or “Na estação”.",
+        "reply": "Combinado! Às sete?",
+        "replyEn": "Deal! At seven?"
+      }
+    },
+    {
+      "title": "Making plans review",
+      "phrases": [
+        {
+          "es": "Você está livre amanhã?",
+          "en": "Are you free tomorrow?"
+        },
+        {
+          "es": "Vamos tomar um café?",
+          "en": "How about a coffee?"
+        },
+        {
+          "es": "Hoje não posso",
+          "en": "I can't today"
+        },
+        {
+          "es": "Onde a gente se encontra?",
+          "en": "Where do we meet?"
+        },
+        {
+          "es": "Às sete, combinado",
+          "en": "At seven, deal"
+        },
+        {
+          "es": "Até amanhã",
+          "en": "See you tomorrow"
+        }
+      ],
+      "speak": {
+        "es": "Às sete, combinado",
+        "en": "At seven, deal"
+      },
+      "tip": "In “sete” the last te sounds like “chee”: SEH-chee. In “combinado” the last o sounds like “oo”: kom-bee-NA-doo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Vamos tomar um café amanhã? A que horas?",
+        "en": "How about a coffee tomorrow? What time?",
+        "accept": [
+          "as _",
+          "as _ horas",
+          "_ horas",
+          "as _ e meia",
+          "_ e meia",
+          "meio dia",
+          "ao meio dia"
+        ],
+        "hint": "Às …, combinado!",
+        "tip": "Say a time with “Às”, like “Às sete” or “Às oito e meia”.",
+        "reply": "Combinado! Até amanhã!",
+        "replyEn": "Deal! See you tomorrow!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Vou trabalhar",
+      "words": [
+        "Eu"
+      ]
+    },
+    {
+      "phrase": "Hoje não posso",
+      "words": [
+        "eu"
+      ]
+    },
+    {
+      "phrase": "Estou livre no sábado",
+      "words": [
+        "Eu"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Making plans",
+    "who": "your friend Pip",
+    "kind": "pip",
+    "prop": "coffee",
+    "scene": "You are in São Paulo, and your friend Pip calls you. Say when you are free, say yes to a coffee, choose where to meet, and pick a time.",
+    "headline": "You can arrange to meet a friend",
+    "tasks": [
+      {
+        "id": "free",
+        "label": "Say when you are free",
+        "doneWhen": "You said you are free, or named a day"
+      },
+      {
+        "id": "yes",
+        "label": "Say yes to a coffee",
+        "doneWhen": "You said yes to the plan"
+      },
+      {
+        "id": "place",
+        "label": "Choose where to meet",
+        "doneWhen": "You named a place"
+      },
+      {
+        "id": "time",
+        "label": "Pick a time",
+        "doneWhen": "You said a time"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Oi! Tudo bem? Você está livre amanhã?",
+        "en": "Hi! How are you? Are you free tomorrow?",
+        "you": "Oi! Tudo bem, e você? Sim, estou livre amanhã.",
+        "keys": [
+          "livre",
+          "sim",
+          "amanha",
+          "segunda",
+          "terca",
+          "quarta",
+          "quinta",
+          "sexta",
+          "sabado",
+          "domingo"
+        ],
+        "hint": "Estou livre amanhã.",
+        "note": "",
+        "completes": "free"
+      },
+      {
+        "waiter": "Que bom! Vamos tomar um café?",
+        "en": "Great! How about a coffee?",
+        "you": "Vamos, sim!",
+        "keys": [
+          "vamos",
+          "sim",
+          "combinado",
+          "cafe"
+        ],
+        "hint": "Vamos, sim!",
+        "note": "",
+        "completes": "yes"
+      },
+      {
+        "waiter": "Legal! Onde a gente se encontra?",
+        "en": "Cool! Where do we meet?",
+        "you": "No café.",
+        "keys": [
+          "cafe",
+          "estacao",
+          "encontra",
+          "museu",
+          "supermercado",
+          "farmacia",
+          "no",
+          "na",
+          "em"
+        ],
+        "hint": "Na estação.",
+        "note": "Or “A gente se encontra no café.”",
+        "completes": "place"
+      },
+      {
+        "waiter": "Ótimo! A que horas?",
+        "en": "Great! What time?",
+        "you": "Às sete, combinado?",
+        "keys": [
+          "as",
+          "horas",
+          "meia",
+          "meio",
+          "uma",
+          "duas",
+          "tres",
+          "quatro",
+          "cinco",
+          "seis",
+          "sete",
+          "oito",
+          "nove",
+          "dez",
+          "onze",
+          "doze",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "hint": "Às sete.",
+        "note": "Or “Às oito e meia” for half past eight.",
+        "completes": "time"
+      }
+    ],
+    "closing": {
+      "waiter": "Combinado! Até lá!",
+      "en": "Deal! See you then!"
+    },
+    "words": [
+      "livre",
+      "combinado",
+      "a gente",
+      "amanhã"
+    ]
+  },
+  "guide": {
+    "intro": "Saying the day and the time, and making a plan to meet a friend.",
+    "notes": [
+      {
+        "title": "Que horas são? São três horas",
+        "text": "To ask the time, say “Que horas são?”. The answer uses são, because hours are plural: “São três horas”, “São dez horas”. One o'clock is only one hour, so it uses é: “É uma hora”. Noon is one thing too: “É meio-dia”. For half past, add “e meia”: “sete e meia” is seven thirty. To say “at” a time, use às: “Às sete” (at seven), “Às sete e meia” (at seven thirty).",
+        "examples": [
+          {
+            "es": "Que horas são?",
+            "en": "What time is it?"
+          },
+          {
+            "es": "São três horas",
+            "en": "It's three o'clock"
+          },
+          {
+            "es": "É uma hora",
+            "en": "It's one o'clock"
+          },
+          {
+            "es": "Às sete e meia",
+            "en": "At seven thirty"
+          }
+        ]
+      },
+      {
+        "title": "Ir + an action: vou trabalhar, vamos tomar um café",
+        "text": "To talk about plans, use a form of ir (to go) and then the action word, just like “going to” in English. Vou means “I'm going to”: “Vou trabalhar” (I'm going to work (I have work)). Vamos means “we're going to” or “let's”. As a question, “Vamos tomar um café?” means “How about a coffee?”. To say yes, answer “Vamos, sim!”.",
+        "examples": [
+          {
+            "es": "Vou trabalhar",
+            "en": "I'm going to work (I have work)"
+          },
+          {
+            "es": "Vamos tomar um café?",
+            "en": "How about a coffee?"
+          },
+          {
+            "es": "Vamos, sim!",
+            "en": "Yes, let's!"
+          }
+        ]
+      },
+      {
+        "title": "A gente: the everyday “we”",
+        "text": "In everyday Brazilian Portuguese, people say a gente for “we”. It sounds friendly and relaxed. The verb after it uses the same form as for “he” or “she”: “a gente se encontra” (we meet). With friends, a gente is the most natural choice. In “Vamos nos encontrar”, nos is the little word for “each other”: let's meet each other.",
+        "examples": [
+          {
+            "es": "Onde a gente se encontra?",
+            "en": "Where do we meet?"
+          },
+          {
+            "es": "A gente se encontra no café",
+            "en": "Let's meet at the café"
+          },
+          {
+            "es": "Vamos nos encontrar às sete",
+            "en": "Let's meet at seven"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Hoje",
+        "tip": "The h is silent, the j sounds like the s in “measure”, and the last e sounds like “ee”: OH-zhee."
+      },
+      {
+        "word": "Sete",
+        "tip": "In Brazil, te at the end of a word sounds like “chee”: SEH-chee. Gente works the same way: ZHEN-chee."
+      },
+      {
+        "word": "Amanhã",
+        "tip": "The nh sounds like the ny in “canyon”, and the last a is nasal, said through your nose: a-ma-NYAH."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Are you free tomorrow?",
+        "spain": "Você está livre amanhã?",
+        "latam": "Estás livre amanhã?",
+        "note": "In Portugal friends use tu for “you”. In Brazil, você works with everyone."
+      },
+      {
+        "en": "Let's meet at the café",
+        "spain": "A gente se encontra no café",
+        "latam": "Encontramo-nos no café",
+        "note": "Portugal uses nós more, with the little word after the verb. In Brazil, a gente is the everyday choice."
+      },
+      {
+        "en": "A coffee",
+        "spain": "Um café",
+        "latam": "Um café (uma bica in Lisbon)",
+        "note": "In Portugal, um café is a small strong espresso."
+      }
+    ]
+  }
+}

@@ -1,0 +1,535 @@
+{
+  "id": 23,
+  "topic": "Instructions and advice (level A2)\nGrammar for this unit: commands as spoken with você; deveria.\nThe learner should be able to say: I can give and follow directions; I can give advice.\nCheckpoint role-play (find out, played by sunny): Giving a friend directions and advice (Sunny).\nThe guide covers: Commands as Brazilians say them with você: vire, pegue, espere; Deveria + infinitive: you should; Cooking words: corte, misture, coloque.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Directions for a friend: Siga em frente e vire à esquerda (Go straight ahead and turn left); Atravesse a rua (Cross the street); Pegue a segunda rua (Take the second street)\n2. Polite instructions: Espere um momento (Wait a moment); Sente-se, por favor (Please sit down); Fale mais devagar, por favor (Speak more slowly, please)\n3. Advice: Você deveria dormir mais (You should sleep more); Beba mais água (Drink more water); Tome um chá (Have some tea)\n4. Cooking: Corte a cebola (Cut the onion); Misture os ovos (Mix the eggs); Coloque no forno por vinte minutos (Put it in the oven for twenty minutes)\n5. Review: Vire à esquerda (Turn left); Você deveria dormir mais (You should sleep more); Misture os ovos (Mix the eggs)",
+  "unit": {
+    "title": "Instructions and advice",
+    "goal": "Give directions, polite instructions, advice and cooking steps",
+    "example": "Vire à esquerda. Você deveria dormir mais.",
+    "canDo": "I can give and follow directions, and I can give advice",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Directions for a friend",
+      "phrases": [
+        {
+          "es": "Siga em frente e vire à esquerda",
+          "en": "Go straight ahead and turn left"
+        },
+        {
+          "es": "Atravesse a rua",
+          "en": "Cross the street"
+        },
+        {
+          "es": "Pegue a segunda rua",
+          "en": "Take the second street"
+        },
+        {
+          "es": "Vire à direita na esquina",
+          "en": "Turn right at the corner"
+        },
+        {
+          "es": "Pegue a primeira rua à direita",
+          "en": "Take the first street on the right"
+        },
+        {
+          "es": "Fica na esquina",
+          "en": "It's on the corner"
+        }
+      ],
+      "speak": {
+        "es": "Siga em frente e vire à esquerda",
+        "en": "Go straight ahead and turn left"
+      },
+      "tip": "In “vire” the r is one quick tap, like the tt in American “better”, and the final e sounds like “ee”: VEE-ree. Then “esquerda” is es-KEHR-da. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Estou no café. Como eu vou para a estação?",
+        "en": "I'm at the café. How do I get to the station?",
+        "accept": [
+          "va em frente",
+          "siga em frente",
+          "em frente",
+          "vire a esquerda",
+          "vire a direita",
+          "a esquerda",
+          "a direita",
+          "atravesse a rua",
+          "pegue a _ rua",
+          "pegue a _ rua a _",
+          "fica na esquina",
+          "va em frente e vire a esquerda",
+          "va em frente e vire a direita"
+        ],
+        "hint": "Siga em frente e vire à esquerda.",
+        "tip": "Give directions: “Siga em frente”, “Vire à esquerda” or “Pegue a segunda rua”.",
+        "reply": "Perfeito, muito obrigada!",
+        "replyEn": "Perfect, thank you very much!"
+      }
+    },
+    {
+      "title": "Polite instructions",
+      "phrases": [
+        {
+          "es": "Espere um momento",
+          "en": "Wait a moment"
+        },
+        {
+          "es": "Sente-se, por favor",
+          "en": "Please sit down"
+        },
+        {
+          "es": "Fale mais devagar, por favor",
+          "en": "Speak more slowly, please"
+        },
+        {
+          "es": "Entre, por favor",
+          "en": "Come in, please"
+        },
+        {
+          "es": "Repita, por favor",
+          "en": "Say it again, please"
+        },
+        {
+          "es": "Fique à vontade",
+          "en": "Make yourself at home"
+        }
+      ],
+      "speak": {
+        "es": "Fale mais devagar, por favor",
+        "en": "Speak more slowly, please"
+      },
+      "tip": "Stress the end of “devagar”: de-va-GAH. In much of Brazil the final r is soft, like an English h. “Fale” is FAH-lee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oi! Eu falo muito rápido, né? Tudo bem?",
+        "en": "Hi! I talk really fast, right? Is that okay?",
+        "accept": [
+          "fale mais devagar",
+          "mais devagar",
+          "devagar",
+          "repita",
+          "repita por favor",
+          "pode repetir",
+          "pode falar mais devagar",
+          "espere um momento",
+          "fale mais devagar por favor"
+        ],
+        "hint": "Fale mais devagar, por favor.",
+        "tip": "Ask Maya to slow down: “Fale mais devagar, por favor.”",
+        "reply": "Claro! Desculpe. Vou falar mais devagar.",
+        "replyEn": "Of course! Sorry. I'll speak more slowly."
+      }
+    },
+    {
+      "title": "Advice",
+      "phrases": [
+        {
+          "es": "Você deveria dormir mais",
+          "en": "You should sleep more"
+        },
+        {
+          "es": "Beba mais água",
+          "en": "Drink more water"
+        },
+        {
+          "es": "Tome um chá",
+          "en": "Have some tea"
+        },
+        {
+          "es": "Você deveria ir ao médico",
+          "en": "You should go to the doctor"
+        },
+        {
+          "es": "Descanse um pouco",
+          "en": "Rest a little"
+        },
+        {
+          "es": "Você não deveria trabalhar tanto",
+          "en": "You shouldn't work so much"
+        }
+      ],
+      "speak": {
+        "es": "Você deveria dormir mais",
+        "en": "You should sleep more"
+      },
+      "tip": "Stress the “ri” in “deveria”, with a quick tapped r: de-ve-REE-a. “Dormir” ends softly, with almost no r: dor-MEE (dor as in “dork” but shorter). Hear it slowly, then try again.",
+      "ask": {
+        "q": "Estou muito cansada e com dor de cabeça. O que eu faço?",
+        "en": "I'm very tired and I have a headache. What should I do?",
+        "accept": [
+          "voce deveria _",
+          "voce deveria _ mais",
+          "voce deveria _ _",
+          "deveria _",
+          "deveria _ mais",
+          "voce deveria dormir mais",
+          "voce deveria ir ao medico",
+          "beba mais agua",
+          "beba agua",
+          "tome um cha",
+          "tome um remedio",
+          "descanse",
+          "descanse um pouco",
+          "dormir mais",
+          "va ao medico"
+        ],
+        "hint": "Você deveria dormir mais.",
+        "tip": "Give advice: “Você deveria…”, “Beba mais água” or “Tome um chá”.",
+        "reply": "Boa ideia! Vou descansar.",
+        "replyEn": "Good idea! I'll rest."
+      }
+    },
+    {
+      "title": "Cooking",
+      "phrases": [
+        {
+          "es": "Corte a cebola",
+          "en": "Cut the onion"
+        },
+        {
+          "es": "Misture os ovos",
+          "en": "Mix the eggs"
+        },
+        {
+          "es": "Coloque no forno por vinte minutos",
+          "en": "Put it in the oven for twenty minutes"
+        },
+        {
+          "es": "Coloque o sal",
+          "en": "Add the salt"
+        },
+        {
+          "es": "Lave os tomates",
+          "en": "Wash the tomatoes"
+        },
+        {
+          "es": "Espere dez minutos",
+          "en": "Wait ten minutes"
+        }
+      ],
+      "speak": {
+        "es": "Coloque no forno por vinte minutos",
+        "en": "Put it in the oven for twenty minutes"
+      },
+      "tip": "In Brazil, t before an “ee” sound turns into “ch”: “vinte” is VEEN-chee. “Coloque” is ko-LOH-kee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Vamos fazer uma omelete! O que eu faço primeiro?",
+        "en": "Let's make an omelette! What do I do first?",
+        "accept": [
+          "misture os ovos",
+          "misture _",
+          "misture _ _",
+          "corte _",
+          "corte a _",
+          "coloque _",
+          "coloque o _",
+          "lave _",
+          "lave os _",
+          "primeiro misture os ovos",
+          "primeiro _ _ _",
+          "os ovos"
+        ],
+        "hint": "Primeiro, misture os ovos.",
+        "tip": "Give a cooking step: “Misture os ovos” or “Coloque o sal”.",
+        "reply": "Pronto! Agora vou colocar o sal.",
+        "replyEn": "Done! Now I'll add the salt."
+      }
+    },
+    {
+      "title": "Instructions review",
+      "phrases": [
+        {
+          "es": "Vire à esquerda",
+          "en": "Turn left"
+        },
+        {
+          "es": "Atravesse a rua",
+          "en": "Cross the street"
+        },
+        {
+          "es": "Fale mais devagar, por favor",
+          "en": "Speak more slowly, please"
+        },
+        {
+          "es": "Você deveria dormir mais",
+          "en": "You should sleep more"
+        },
+        {
+          "es": "Beba mais água",
+          "en": "Drink more water"
+        },
+        {
+          "es": "Misture os ovos",
+          "en": "Mix the eggs"
+        }
+      ],
+      "speak": {
+        "es": "Atravesse a rua e vire à esquerda",
+        "en": "Cross the street and turn left"
+      },
+      "tip": "An r at the start of a word sounds like an English h: “rua” is HOO-a. “Atravesse” is a-tra-VEH-see. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Meu amigo está muito cansado e com sede. Que conselho você dá?",
+        "en": "My friend is very tired and thirsty. What advice do you give?",
+        "accept": [
+          "ele deveria _",
+          "ele deveria _ mais",
+          "ele deveria _ _",
+          "voce deveria _",
+          "voce deveria _ mais",
+          "deveria _",
+          "deveria _ mais",
+          "beba mais agua",
+          "beba agua",
+          "tome um cha",
+          "descanse",
+          "descanse um pouco",
+          "dormir mais",
+          "va ao medico",
+          "tome um remedio"
+        ],
+        "hint": "Ele deveria dormir mais.",
+        "tip": "Give advice: “Ele deveria…” or “Beba mais água”.",
+        "reply": "Boa ideia! Vou falar com ele.",
+        "replyEn": "Good idea! I'll talk to him."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Tome um chá",
+      "words": [
+        "Beba"
+      ]
+    },
+    {
+      "phrase": "Siga em frente e vire à esquerda",
+      "words": [
+        "Vá"
+      ]
+    },
+    {
+      "phrase": "Coloque o sal",
+      "words": [
+        "Ponha"
+      ]
+    },
+    {
+      "phrase": "Coloque no forno por vinte minutos",
+      "words": [
+        "Ponha"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Directions and advice",
+    "who": "your friend Sunny",
+    "kind": "sunny",
+    "prop": "",
+    "scene": "Your friend Sunny is visiting you in São Paulo and calls you from the station. Tell Sunny how to get to the café, ask Sunny to speak more slowly, and give some friendly advice.",
+    "headline": "You can give a friend directions and advice",
+    "tasks": [
+      {
+        "id": "directions",
+        "label": "Give directions to the café",
+        "doneWhen": "You told Sunny which way to go"
+      },
+      {
+        "id": "slow",
+        "label": "Ask Sunny to slow down",
+        "doneWhen": "You asked Sunny to speak more slowly or to say it again"
+      },
+      {
+        "id": "rest",
+        "label": "Give advice about being tired",
+        "doneWhen": "You told Sunny what to do"
+      },
+      {
+        "id": "water",
+        "label": "Give advice about a headache and thirst",
+        "doneWhen": "You told Sunny what to drink or do"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Oi! Estou na estação. Como eu vou para o café?",
+        "en": "Hi! I'm at the station. How do I get to the café?",
+        "you": "Siga em frente e vire à esquerda.",
+        "keys": [
+          "frente",
+          "vire",
+          "esquerda",
+          "direita",
+          "pegue",
+          "atravesse",
+          "esquina",
+          "rua"
+        ],
+        "hint": "Siga em frente e vire à esquerda.",
+        "note": "You can also say “Pegue a segunda rua” or “Atravesse a rua”.",
+        "completes": "directions"
+      },
+      {
+        "waiter": "Legal! Olha, eu cheguei hoje de manhã, o voo atrasou, eu peguei o metrô e…",
+        "en": "Cool! Listen, I arrived this morning, the flight was late, I took the metro and…",
+        "you": "Fale mais devagar, por favor.",
+        "keys": [
+          "devagar",
+          "repita",
+          "repetir",
+          "espere"
+        ],
+        "hint": "Fale mais devagar, por favor.",
+        "note": "Or “Repita, por favor” to hear it again.",
+        "completes": "slow"
+      },
+      {
+        "waiter": "Desculpe! Olha, estou muito cansado. Ontem eu me deitei às três.",
+        "en": "Sorry! Listen, I'm very tired. Yesterday I went to bed at three.",
+        "you": "Você deveria dormir mais.",
+        "keys": [
+          "deveria",
+          "dormir",
+          "descanse",
+          "durma"
+        ],
+        "hint": "Você deveria dormir mais.",
+        "note": "",
+        "completes": "rest"
+      },
+      {
+        "waiter": "Você tem razão. E estou com dor de cabeça e com sede.",
+        "en": "You're right. And I have a headache and I'm thirsty.",
+        "you": "Beba mais água.",
+        "keys": [
+          "beba",
+          "agua",
+          "tome",
+          "cha",
+          "deveria",
+          "descanse",
+          "medico"
+        ],
+        "hint": "Beba mais água.",
+        "note": "Or “Tome um chá”.",
+        "completes": "water"
+      }
+    ],
+    "closing": {
+      "waiter": "Boa ideia! Vou fazer isso. Muito obrigado, tchau!",
+      "en": "Good idea! I'll do that. Thanks a lot, bye!"
+    },
+    "words": [
+      "esquina",
+      "devagar",
+      "deveria"
+    ]
+  },
+  "guide": {
+    "intro": "Giving directions, polite instructions, advice and cooking steps.",
+    "notes": [
+      {
+        "title": "Commands with você: vire, pegue, espere",
+        "text": "To tell someone what to do, Brazilians use a special verb form that goes with você. For verbs ending in -ar, the end changes to -e: virar → vire (turn), esperar → espere (wait), falar → fale (speak). For verbs ending in -er or -ir, the end changes to -a: beber → beba (drink). Some verbs change their spelling to keep the same sound: pegar → pegue (take), colocar → coloque (put), ficar → fique (stay). One is irregular: ir → vá (go). With friends, many Brazilians also say “vira”, “espera” or “senta” in casual talk. Both are fine.",
+        "examples": [
+          {
+            "es": "Vire à direita na esquina",
+            "en": "Turn right at the corner"
+          },
+          {
+            "es": "Pegue a segunda rua",
+            "en": "Take the second street"
+          },
+          {
+            "es": "Espere um momento",
+            "en": "Wait a moment"
+          },
+          {
+            "es": "Vá ao médico",
+            "en": "Go to the doctor"
+          }
+        ]
+      },
+      {
+        "title": "Deveria + infinitive: you should",
+        "text": "To give advice gently, say “Você deveria” and then the basic form of a verb (the infinitive, ending in -ar, -er or -ir). It means “you should”. Put não before deveria for “you shouldn't”. The same word works for him or her: “Ele deveria…”, “Ela deveria…”. A command like “Beba mais água” is more direct, but between friends it still sounds warm.",
+        "examples": [
+          {
+            "es": "Você deveria dormir mais",
+            "en": "You should sleep more"
+          },
+          {
+            "es": "Você não deveria trabalhar tanto",
+            "en": "You shouldn't work so much"
+          },
+          {
+            "es": "Ele deveria ir ao médico",
+            "en": "He should go to the doctor"
+          },
+          {
+            "es": "Beba mais água",
+            "en": "Drink more water"
+          }
+        ]
+      },
+      {
+        "title": "Cooking words: corte, misture, coloque",
+        "text": "Recipes use the same command forms: cortar → corte (cut), misturar → misture (mix), colocar → coloque (put, add), lavar → lave (wash). Learn each food with its article: a cebola (the onion), o sal (the salt), os ovos (the eggs), os tomates (the tomatoes). “In the oven” is no forno, because em + o = no.",
+        "examples": [
+          {
+            "es": "Corte a cebola",
+            "en": "Cut the onion"
+          },
+          {
+            "es": "Misture os ovos",
+            "en": "Mix the eggs"
+          },
+          {
+            "es": "Coloque no forno por vinte minutos",
+            "en": "Put it in the oven for twenty minutes"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Pegue",
+        "tip": "The u is silent. It is only there to keep the g hard, like in “go”. The final e sounds like “ee”: PEH-gee."
+      },
+      {
+        "word": "Vinte",
+        "tip": "In Brazil, t before an “ee” sound becomes “ch”, and the n makes the vowel nasal: VEEN-chee."
+      },
+      {
+        "word": "Rua",
+        "tip": "An r at the start of a word sounds like an English h: HOO-a."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Turn left (to a friend)",
+        "spain": "Vire à esquerda (or casual: Vira à esquerda)",
+        "latam": "Vira à esquerda",
+        "note": "In Portugal, friends use tu, so they say “vira”. In Brazil, “vire” goes with você, and many people say “vira” casually too."
+      },
+      {
+        "en": "Take the second street",
+        "spain": "Pegue a segunda rua",
+        "latam": "Vire na segunda rua",
+        "note": "Pegar (to take) is everywhere in Brazil. In Portugal, people don't use pegar for streets. They say “Vire na segunda rua”, and they use apanhar for buses and trains."
+      },
+      {
+        "en": "You should sleep more",
+        "spain": "Você deveria dormir mais",
+        "latam": "Devias dormir mais",
+        "note": "In Portugal, people often say “devia” or “devias” instead of “deveria”."
+      },
+      {
+        "en": "Put it in the oven",
+        "spain": "Coloque no forno",
+        "latam": "Ponha no forno",
+        "note": "Brazilians say “ponha” too, but “coloque” is more common."
+      }
+    ]
+  }
+}

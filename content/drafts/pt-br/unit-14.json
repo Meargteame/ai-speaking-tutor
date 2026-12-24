@@ -1,0 +1,612 @@
+{
+  "id": 14,
+  "topic": "Shopping for clothes (level A2)\nGrammar for this unit: esse/essa; mais … que.\nThe learner should be able to say: I can ask for a color and size; I can try things on; I can choose.\nCheckpoint role-play (get it done, played by maya): Buying a jacket in a clothes shop (Maya).\nThe guide covers: Esse / essa / isso: pointing at things (esse vestido, essa camiseta); Mais ... que / do que: comparing (mais barato que); Tamanho, cor and tem em...?: asking in a shop.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Clothes: A camiseta (The T-shirt); A calça (The pants); O vestido (The dress); O sapato (The shoe)\n2. Colors and sizes: Tem em azul? (Do you have it in blue?); Qual é o seu tamanho? (What's your size?); Tem um tamanho maior? (Do you have a bigger size?)\n3. Trying it on: Posso experimentar? (Can I try it on?); Onde fica o provador? (Where is the fitting room?); Ficou bom (It fits well)\n4. Choosing: Eu gosto dessa (I like this one); Esta é mais barata que aquela (This one is cheaper than that one); Vou levar esta (I'll take this one)\n5. Review: Quanto custa essa camiseta? (How much is this T-shirt?); Tem em azul? (Do you have it in blue?); Vou levar esta (I'll take this one)",
+  "unit": {
+    "title": "Shopping for clothes",
+    "goal": "Ask for a color and size, try clothes on, and choose what to buy",
+    "example": "Tem em azul? Posso experimentar? Vou levar esta.",
+    "canDo": "I can ask for a color and size, try things on, and choose",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Clothes",
+      "phrases": [
+        {
+          "es": "A camiseta",
+          "en": "The T-shirt"
+        },
+        {
+          "es": "A calça",
+          "en": "The pants"
+        },
+        {
+          "es": "O vestido",
+          "en": "The dress"
+        },
+        {
+          "es": "O sapato",
+          "en": "The shoe"
+        },
+        {
+          "es": "A jaqueta",
+          "en": "The jacket"
+        },
+        {
+          "es": "Queria uma jaqueta",
+          "en": "I would like a jacket"
+        }
+      ],
+      "speak": {
+        "es": "Queria uma jaqueta",
+        "en": "I would like a jacket"
+      },
+      "tip": "The “j” in “jaqueta” is soft, like the “s” in “measure”, and “qu” is a hard k: zha-KAY-ta. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oi! Posso ajudar? O que você procura?",
+        "en": "Hi! Can I help? What are you looking for?",
+        "accept": [
+          "camiseta",
+          "calca",
+          "vestido",
+          "sapato",
+          "sapatos",
+          "jaqueta",
+          "queria _",
+          "queria uma _",
+          "queria um _"
+        ],
+        "hint": "Queria uma camiseta, por favor.",
+        "tip": "Name something to wear: “uma camiseta”, “uma calça”, “um vestido”, “um sapato” or “uma jaqueta”.",
+        "reply": "Claro! Venha comigo.",
+        "replyEn": "Of course! Come with me."
+      }
+    },
+    {
+      "title": "Colors and sizes",
+      "phrases": [
+        {
+          "es": "Tem em azul?",
+          "en": "Do you have it in blue?"
+        },
+        {
+          "es": "Tem em preto?",
+          "en": "Do you have it in black?"
+        },
+        {
+          "es": "Qual é o seu tamanho?",
+          "en": "What's your size?"
+        },
+        {
+          "es": "Meu tamanho é M",
+          "en": "My size is M (medium)"
+        },
+        {
+          "es": "Tem um tamanho maior?",
+          "en": "Do you have a bigger size?"
+        },
+        {
+          "es": "Tem um tamanho menor?",
+          "en": "Do you have a smaller size?"
+        }
+      ],
+      "speak": {
+        "es": "Tem um tamanho maior?",
+        "en": "Do you have a bigger size?"
+      },
+      "tip": "“nh” in “tamanho” sounds like the “ny” in “canyon”: ta-MUN-yoo (the “un” is said through the nose). “Maior” sounds like “my-OR”. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Temos essa camiseta em vários tamanhos. Qual é o seu tamanho?",
+        "en": "This T-shirt comes in many sizes. What's your size?",
+        "accept": [
+          "meu tamanho e _",
+          "tamanho _",
+          "e _",
+          "p",
+          "m",
+          "g",
+          "gg",
+          "pp",
+          "pe",
+          "eme",
+          "ge",
+          "pequeno",
+          "medio",
+          "grande",
+          "tem um tamanho maior",
+          "tem um tamanho menor"
+        ],
+        "hint": "Meu tamanho é …",
+        "tip": "Say your size: “Meu tamanho é M” (say it “EH-mee”), or just the letter.",
+        "reply": "Ótimo! Tem em azul e em preto.",
+        "replyEn": "Great! It comes in blue and in black."
+      }
+    },
+    {
+      "title": "Trying it on",
+      "phrases": [
+        {
+          "es": "Posso experimentar?",
+          "en": "Can I try it on?"
+        },
+        {
+          "es": "Posso experimentar esse vestido?",
+          "en": "Can I try on this dress?"
+        },
+        {
+          "es": "Onde fica o provador?",
+          "en": "Where is the fitting room?"
+        },
+        {
+          "es": "O provador fica à direita",
+          "en": "The fitting room is on the right"
+        },
+        {
+          "es": "Ficou bom",
+          "en": "It fits well"
+        },
+        {
+          "es": "Ficou pequeno",
+          "en": "It's too small"
+        }
+      ],
+      "speak": {
+        "es": "Posso experimentar esse vestido?",
+        "en": "Can I try on this dress?"
+      },
+      "tip": "Say “experimentar” as es-peh-ree-men-TAR: the x sounds like “s”, and the last r is a soft breath, almost an h. Hear it slowly, then try again.",
+      "ask": {
+        "q": "E aí, como ficou?",
+        "en": "So, how does it fit?",
+        "accept": [
+          "ficou _",
+          "ficou bom",
+          "ficou boa",
+          "ficou otimo",
+          "ficou otima",
+          "ficou pequeno",
+          "ficou pequena",
+          "ficou grande",
+          "bom",
+          "boa",
+          "otimo",
+          "otima",
+          "pequeno",
+          "pequena",
+          "grande",
+          "tem um tamanho maior",
+          "tem um tamanho menor"
+        ],
+        "hint": "Ficou bom!",
+        "tip": "Say how it fits: “Ficou bom”, “Ficou pequeno” or “Ficou grande”.",
+        "reply": "Que bom! Temos outras cores também.",
+        "replyEn": "Great! We have other colors too."
+      }
+    },
+    {
+      "title": "Choosing",
+      "phrases": [
+        {
+          "es": "Eu gosto dessa",
+          "en": "I like this one"
+        },
+        {
+          "es": "Eu gosto desse",
+          "en": "I like this one"
+        },
+        {
+          "es": "Esta é mais barata que aquela",
+          "en": "This one is cheaper than that one"
+        },
+        {
+          "es": "Este é mais bonito que aquele",
+          "en": "This one is nicer than that one"
+        },
+        {
+          "es": "Vou levar esta",
+          "en": "I'll take this one"
+        },
+        {
+          "es": "Vou levar este",
+          "en": "I'll take this one"
+        }
+      ],
+      "speak": {
+        "es": "Esta é mais barata que aquela",
+        "en": "This one is cheaper than that one"
+      },
+      "tip": "“Mais” sounds like “mice”, and in “aquela” the “qu” is a hard k: ah-KEH-la. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tem a azul e a preta. Qual você vai levar?",
+        "en": "There's the blue one and the black one. Which one will you take?",
+        "accept": [
+          "vou levar _",
+          "vou levar a _",
+          "vou levar o _",
+          "esta",
+          "este",
+          "essa",
+          "esse",
+          "aquela",
+          "aquele",
+          "a azul",
+          "a preta",
+          "o azul",
+          "o preto",
+          "azul",
+          "preta",
+          "preto",
+          "eu gosto dessa",
+          "eu gosto desse"
+        ],
+        "hint": "Vou levar esta.",
+        "tip": "Choose one: “Vou levar esta” or “Vou levar a azul”.",
+        "reply": "Ótima escolha!",
+        "replyEn": "Great choice!"
+      }
+    },
+    {
+      "title": "Clothes shop review",
+      "phrases": [
+        {
+          "es": "Quanto custa essa camiseta?",
+          "en": "How much is this T-shirt?"
+        },
+        {
+          "es": "Tem em azul?",
+          "en": "Do you have it in blue?"
+        },
+        {
+          "es": "Posso experimentar?",
+          "en": "Can I try it on?"
+        },
+        {
+          "es": "Ficou bom",
+          "en": "It fits well"
+        },
+        {
+          "es": "Vou levar esta",
+          "en": "I'll take this one"
+        },
+        {
+          "es": "Posso pagar com cartão?",
+          "en": "Can I pay by card?"
+        }
+      ],
+      "speak": {
+        "es": "Quanto custa essa camiseta?",
+        "en": "How much is this T-shirt?"
+      },
+      "tip": "Open the e in “essa” like in “bed”: EH-sa. Then KWAN-too KOOS-ta, voice rising at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Essa camiseta custa cinquenta reais. Vai levar?",
+        "en": "This T-shirt costs fifty reais. Will you take it?",
+        "accept": [
+          "vou levar",
+          "vou levar _",
+          "sim",
+          "tem mais barato",
+          "tem mais barata",
+          "posso pagar com cartao",
+          "posso pagar com pix"
+        ],
+        "hint": "Sim, vou levar esta.",
+        "tip": "Say you will take it: “Vou levar” or “Sim, vou levar esta”.",
+        "reply": "Ótimo! Com cartão ou em dinheiro?",
+        "replyEn": "Great! By card or in cash?"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Eu gosto dessa",
+      "Eu gosto desse"
+    ],
+    [
+      "Vou levar esta",
+      "Vou levar este"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Vou levar esta",
+      "words": [
+        "este",
+        "essa",
+        "esse"
+      ]
+    },
+    {
+      "phrase": "Vou levar este",
+      "words": [
+        "esta",
+        "essa",
+        "esse"
+      ]
+    },
+    {
+      "phrase": "Eu gosto dessa",
+      "words": [
+        "desta",
+        "desse",
+        "deste"
+      ]
+    },
+    {
+      "phrase": "Eu gosto desse",
+      "words": [
+        "deste",
+        "dessa",
+        "desta"
+      ]
+    },
+    {
+      "phrase": "Quanto custa essa camiseta?",
+      "words": [
+        "esta"
+      ]
+    },
+    {
+      "phrase": "Posso experimentar esse vestido?",
+      "words": [
+        "este"
+      ]
+    },
+    {
+      "phrase": "Esta é mais barata que aquela",
+      "words": [
+        "essa"
+      ]
+    },
+    {
+      "phrase": "Este é mais bonito que aquele",
+      "words": [
+        "esse"
+      ]
+    },
+    {
+      "phrase": "Tem em azul?",
+      "words": [
+        "preto",
+        "branco"
+      ]
+    },
+    {
+      "phrase": "Tem em preto?",
+      "words": [
+        "azul",
+        "branco"
+      ]
+    },
+    {
+      "phrase": "Ficou bom",
+      "words": [
+        "ótimo"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Buying a jacket",
+    "who": "Maya, the shop assistant",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You are in a clothes shop in São Paulo, and you want a new jacket. Maya works in the shop. Ask for a color, say your size, try the jacket on, and choose one to buy.",
+    "headline": "You can ask for a color and size, try things on, and choose",
+    "tasks": [
+      {
+        "id": "color",
+        "label": "Ask for a color",
+        "doneWhen": "You asked for the jacket in a color"
+      },
+      {
+        "id": "size",
+        "label": "Say your size",
+        "doneWhen": "You said your size or asked for a bigger or smaller one"
+      },
+      {
+        "id": "try",
+        "label": "Try it on",
+        "doneWhen": "You asked to try it on or asked for the fitting room"
+      },
+      {
+        "id": "choose",
+        "label": "Choose",
+        "doneWhen": "You said which one you will take"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Oi! Posso ajudar? Temos essa jaqueta em várias cores.",
+        "en": "Hi! Can I help? We have this jacket in several colors.",
+        "you": "Oi! Tem em azul?",
+        "keys": [
+          "azul",
+          "preto",
+          "preta",
+          "branco",
+          "branca",
+          "cor"
+        ],
+        "hint": "Tem em azul?",
+        "note": "Or “Tem em preto?” for black.",
+        "completes": "color"
+      },
+      {
+        "waiter": "Tem, sim! Qual é o seu tamanho?",
+        "en": "Yes, we do! What's your size?",
+        "you": "Meu tamanho é M.",
+        "keys": [
+          "tamanho",
+          "p",
+          "m",
+          "g",
+          "gg",
+          "pp",
+          "pe",
+          "eme",
+          "ge",
+          "pequeno",
+          "medio",
+          "grande",
+          "maior",
+          "menor"
+        ],
+        "hint": "Meu tamanho é …",
+        "note": "Just the letter is fine too: “M”.",
+        "completes": "size"
+      },
+      {
+        "waiter": "Aqui está a jaqueta azul, tamanho M.",
+        "en": "Here is the blue jacket, size M.",
+        "you": "Obrigada! Posso experimentar?",
+        "keys": [
+          "experimentar",
+          "provador"
+        ],
+        "hint": "Posso experimentar?",
+        "note": "Or ask “Onde fica o provador?”",
+        "completes": "try"
+      },
+      {
+        "waiter": "Claro! O provador fica à direita. … E aí, como ficou? Tem também a preta, que é mais barata.",
+        "en": "Of course! The fitting room is on the right. … So, how does it fit? There's also the black one, which is cheaper.",
+        "you": "Ficou bom! Vou levar esta.",
+        "keys": [
+          "levar",
+          "esta",
+          "este",
+          "essa",
+          "esse",
+          "gosto",
+          "dessa",
+          "desse",
+          "azul",
+          "preta",
+          "preto"
+        ],
+        "hint": "Ficou bom! Vou levar esta.",
+        "note": "Or “Vou levar a preta” for the cheaper one.",
+        "completes": "choose"
+      }
+    ],
+    "closing": {
+      "waiter": "Ótima escolha! Com cartão ou em dinheiro?",
+      "en": "Great choice! By card or in cash?"
+    },
+    "words": [
+      "a jaqueta",
+      "o tamanho",
+      "o provador",
+      "mais barata"
+    ]
+  },
+  "guide": {
+    "intro": "Pointing at clothes, comparing them, and asking for a color and size.",
+    "notes": [
+      {
+        "title": "Esse, essa, isso: pointing at things",
+        "text": "To say “this” or “that” about a thing, use esse before a masculine word and essa before a feminine word: esse vestido (this dress), essa camiseta (this T-shirt). You can also drop the noun and just say “this one”: Eu gosto dessa (I like this one). Dessa is de + essa joined together, and desse is de + esse. In everyday Brazilian speech, este/esta and esse/essa mean the same thing, so Vou levar esta and Vou levar essa are both fine. For something farther away, say aquele or aquela (that one over there). Isso means “this” or “that” when you don’t name the thing, as in Só isso (Just this).",
+        "examples": [
+          {
+            "es": "Posso experimentar esse vestido?",
+            "en": "Can I try on this dress?"
+          },
+          {
+            "es": "Quanto custa essa camiseta?",
+            "en": "How much is this T-shirt?"
+          },
+          {
+            "es": "Eu gosto dessa",
+            "en": "I like this one"
+          },
+          {
+            "es": "Vou levar aquela",
+            "en": "I'll take that one"
+          }
+        ]
+      },
+      {
+        "title": "Mais … que: comparing",
+        "text": "To compare two things, put mais (more) before the describing word and que (than) after it: mais barata que (cheaper than). You will also hear do que, with the same meaning: mais barato do que. The describing word matches the thing: a camiseta is barata, o sapato is barato. Two words are special. For “bigger”, say maior, not “mais grande”. For “smaller”, say menor. That is why you ask Tem um tamanho maior?",
+        "examples": [
+          {
+            "es": "Esta é mais barata que aquela",
+            "en": "This one is cheaper than that one"
+          },
+          {
+            "es": "Este é mais bonito do que aquele",
+            "en": "This one is nicer than that one"
+          },
+          {
+            "es": "Tem um tamanho maior?",
+            "en": "Do you have a bigger size?"
+          }
+        ]
+      },
+      {
+        "title": "Tamanho, cor and Tem em…?",
+        "text": "In a shop, Tem em … ? asks if they have something in a color: Tem em azul? (Do you have it in blue?). The color comes right after em. Clothes sizes in Brazil are letters: P (small), M (medium), G (large), GG (extra large). Say them “pay”, “EH-mee”, “zhay”, “zhay-zhay”. After you try something on, say how it fits with ficou: Ficou bom (It fits well), Ficou pequeno (It's too small), Ficou grande (It's too big). For a feminine thing, say pequena: A jaqueta ficou pequena. Ficou bom is fine for anything.",
+        "examples": [
+          {
+            "es": "Tem em preto?",
+            "en": "Do you have it in black?"
+          },
+          {
+            "es": "Meu tamanho é M",
+            "en": "My size is M (medium)"
+          },
+          {
+            "es": "Ficou pequeno",
+            "en": "It's too small"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Tamanho",
+        "tip": "nh sounds like the “ny” in “canyon”: ta-MUN-yoo (the “un” is said through the nose)."
+      },
+      {
+        "word": "Jaqueta",
+        "tip": "j is soft, like the “s” in “measure”, and qu is a hard k: zha-KAY-ta."
+      },
+      {
+        "word": "Experimentar",
+        "tip": "The x sounds like “s”, and the final r is a light breath, almost an h: es-peh-ree-men-TAR."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The T-shirt",
+        "spain": "A camiseta",
+        "latam": "A t-shirt",
+        "note": "In Portugal, “camisola” is a sweater, so it is easy to mix them up."
+      },
+      {
+        "en": "The jacket",
+        "spain": "A jaqueta",
+        "latam": "O casaco (or o blusão)",
+        "note": ""
+      },
+      {
+        "en": "The pants",
+        "spain": "A calça",
+        "latam": "As calças",
+        "note": "Brazilians often use the singular for one pair; in Portugal it is usually plural."
+      },
+      {
+        "en": "The sneakers",
+        "spain": "O tênis",
+        "latam": "As sapatilhas",
+        "note": ""
+      },
+      {
+        "en": "This one",
+        "spain": "Esse / essa (or este / esta)",
+        "latam": "Este / esta (near me), esse / essa (near you)",
+        "note": "In Brazil the two are used the same way in speech; in Portugal people keep them apart."
+      }
+    ]
+  }
+}

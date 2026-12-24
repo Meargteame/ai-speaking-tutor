@@ -1,0 +1,578 @@
+{
+  "id": 9,
+  "topic": "Describing people (level A1)\nGrammar for this unit: ser and estar; agreement.\nThe learner should be able to say: I can say what someone looks like and is like; I can say how someone feels.\nCheckpoint role-play (tell me about, played by sunny): Describing a friend to someone who will meet them (Sunny).\nThe guide covers: Ser for what someone is like, estar for how they are now; Adjectives agree: alto, alta; cansado, cansada; Ter and estar com for feelings: estou com fome.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Looks: Ela é alta (She's tall); Ele tem cabelo curto (He has short hair); Ela tem olhos castanhos (She has brown eyes)\n2. Character: Ele é muito simpático (He's very nice); Ela é engraçada (She's funny); Meu irmão é tímido (My brother is shy)\n3. How someone feels: Eu estou cansado (I'm tired); Ela está feliz (She's happy); Estou com fome (I'm hungry)\n4. Asking about someone: Como ele é? (What's he like?); Como ela está? (How is she?); Como é a sua amiga? (What's your friend like?)\n5. Review: Ela é alta e simpática (She's tall and nice); Ele está cansado (He's tired); Como ele é? (What's he like?)",
+  "unit": {
+    "title": "Describing people",
+    "goal": "Say what someone looks like, what they are like, and how they feel",
+    "example": "Ela é alta e simpática. Ele está cansado.",
+    "canDo": "I can say what someone looks like and is like, and how someone feels",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Looks",
+      "phrases": [
+        {
+          "es": "Ela é alta",
+          "en": "She's tall"
+        },
+        {
+          "es": "Ele é baixo",
+          "en": "He's short"
+        },
+        {
+          "es": "Ele tem cabelo curto",
+          "en": "He has short hair"
+        },
+        {
+          "es": "Ela tem cabelo comprido",
+          "en": "She has long hair"
+        },
+        {
+          "es": "Ela tem olhos castanhos",
+          "en": "She has brown eyes"
+        },
+        {
+          "es": "Ele tem olhos azuis",
+          "en": "He has blue eyes"
+        }
+      ],
+      "speak": {
+        "es": "Ela tem olhos castanhos",
+        "en": "She has brown eyes"
+      },
+      "tip": "“nh” sounds like the “ny” in “canyon”, and the final “os” sounds like “oos”: kas-TAN-yoos. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Você tem cabelo curto ou comprido?",
+        "en": "Do you have short hair or long hair?",
+        "accept": [
+          "eu tenho cabelo _",
+          "tenho cabelo _",
+          "cabelo _",
+          "curto",
+          "comprido",
+          "longo"
+        ],
+        "hint": "Eu tenho cabelo …",
+        "tip": "Say your hair: “Eu tenho cabelo curto” or “Eu tenho cabelo comprido”.",
+        "reply": "Legal! Obrigada.",
+        "replyEn": "Cool! Thanks."
+      }
+    },
+    {
+      "title": "Character",
+      "phrases": [
+        {
+          "es": "Ele é muito simpático",
+          "en": "He's very nice"
+        },
+        {
+          "es": "Ela é muito simpática",
+          "en": "She's very nice"
+        },
+        {
+          "es": "Ela é engraçada",
+          "en": "She's funny"
+        },
+        {
+          "es": "Ele é engraçado",
+          "en": "He's funny"
+        },
+        {
+          "es": "Meu irmão é tímido",
+          "en": "My brother is shy"
+        },
+        {
+          "es": "Minha irmã é tímida",
+          "en": "My sister is shy"
+        }
+      ],
+      "speak": {
+        "es": "Ele é muito simpático",
+        "en": "He's very nice"
+      },
+      "tip": "“muito” has a nasal sound, with an “ee” glide before the t: MWEEN-too. And “ti” sounds like “chee”: seem-PA-chee-koo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "E o seu amigo? Ele é simpático?",
+        "en": "And your friend? Is he nice?",
+        "accept": [
+          "ele e _",
+          "ela e _",
+          "ele e muito _",
+          "ela e muito _",
+          "muito _",
+          "simpatico",
+          "simpatica",
+          "engracado",
+          "engracada",
+          "timido",
+          "timida",
+          "sim",
+          "nao"
+        ],
+        "hint": "Ele é muito …",
+        "tip": "Describe a friend: “Ele é muito simpático”, “Ela é engraçada”.",
+        "reply": "Que bom!",
+        "replyEn": "That's great!"
+      }
+    },
+    {
+      "title": "How someone feels",
+      "phrases": [
+        {
+          "es": "Eu estou cansado",
+          "en": "I'm tired"
+        },
+        {
+          "es": "Eu estou cansada",
+          "en": "I'm tired"
+        },
+        {
+          "es": "Ela está feliz",
+          "en": "She's happy"
+        },
+        {
+          "es": "Ele está triste",
+          "en": "He's sad"
+        },
+        {
+          "es": "Estou com fome",
+          "en": "I'm hungry"
+        },
+        {
+          "es": "Estou com sede",
+          "en": "I'm thirsty"
+        }
+      ],
+      "speak": {
+        "es": "Estou com fome",
+        "en": "I'm hungry"
+      },
+      "tip": "“com” is nasal: say “koh” through your nose, without closing your lips. The final “e” in “fome” sounds like “ee”: es-TOH kohng FOH-mee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oi! Tudo bem? Como você está hoje?",
+        "en": "Hi! All good? How are you today?",
+        "accept": [
+          "estou _",
+          "eu estou _",
+          "estou com _",
+          "eu estou com _",
+          "estou muito _",
+          "cansado",
+          "cansada",
+          "feliz",
+          "triste",
+          "com fome",
+          "com sede",
+          "bem"
+        ],
+        "hint": "Estou …",
+        "tip": "Say how you feel: “Estou cansado”, “Estou cansada”, “Estou feliz” or “Estou com fome”.",
+        "reply": "Ah, entendi!",
+        "replyEn": "Ah, I see!"
+      }
+    },
+    {
+      "title": "Asking about someone",
+      "phrases": [
+        {
+          "es": "Como ele é?",
+          "en": "What's he like?"
+        },
+        {
+          "es": "Como ela está?",
+          "en": "How is she?"
+        },
+        {
+          "es": "Como é a sua amiga?",
+          "en": "What's your friend like?"
+        },
+        {
+          "es": "Como é o seu amigo?",
+          "en": "What's your friend like?"
+        },
+        {
+          "es": "Como está o seu irmão?",
+          "en": "How is your brother?"
+        },
+        {
+          "es": "Ela está bem",
+          "en": "She's well"
+        }
+      ],
+      "speak": {
+        "es": "Como é a sua amiga?",
+        "en": "What's your friend like?"
+      },
+      "tip": "Run “é a” together, and let the final “o” in “como” sound like “oo”: KOH-moo EH a SOO-a a-MEE-ga. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Como é o seu amigo ou a sua amiga?",
+        "en": "What's your friend like?",
+        "accept": [
+          "ele e _",
+          "ela e _",
+          "ele tem _",
+          "ela tem _",
+          "tem cabelo _",
+          "tem olhos _",
+          "alto",
+          "alta",
+          "baixo",
+          "baixa",
+          "simpatico",
+          "simpatica",
+          "engracado",
+          "engracada",
+          "timido",
+          "timida"
+        ],
+        "hint": "Ela é alta e …",
+        "tip": "Say what they look like or are like: “Ele é alto”, “Ela é engraçada”, “Ele tem cabelo curto”.",
+        "reply": "Que legal! Quero conhecer.",
+        "replyEn": "How nice! I want to meet them."
+      }
+    },
+    {
+      "title": "Describing people review",
+      "phrases": [
+        {
+          "es": "Ela é alta e simpática",
+          "en": "She's tall and nice"
+        },
+        {
+          "es": "Ele tem cabelo curto",
+          "en": "He has short hair"
+        },
+        {
+          "es": "Ela é engraçada",
+          "en": "She's funny"
+        },
+        {
+          "es": "Ele está cansado",
+          "en": "He's tired"
+        },
+        {
+          "es": "Estou com fome",
+          "en": "I'm hungry"
+        },
+        {
+          "es": "Como ele é?",
+          "en": "What's he like?"
+        }
+      ],
+      "speak": {
+        "es": "Ela é alta e simpática",
+        "en": "She's tall and nice"
+      },
+      "tip": "The little word “e” (and) sounds like “ee”, and “ti” sounds like “chee”: AL-ta ee seem-PA-chee-ka. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Como é o seu amigo? E como ele está hoje?",
+        "en": "What's your friend like? And how is he today?",
+        "accept": [
+          "ele e _",
+          "ela e _",
+          "ele esta _",
+          "ela esta _",
+          "ele tem _",
+          "ela tem _",
+          "esta _",
+          "alto",
+          "alta",
+          "baixo",
+          "baixa",
+          "simpatico",
+          "simpatica",
+          "engracado",
+          "engracada",
+          "timido",
+          "timida",
+          "cansado",
+          "cansada",
+          "feliz",
+          "triste",
+          "bem"
+        ],
+        "hint": "Ele é simpático. Hoje ele está …",
+        "tip": "Say what your friend is like with “é”, and how he feels today with “está”.",
+        "reply": "Entendi! Obrigada.",
+        "replyEn": "Got it! Thank you."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Eu estou cansado",
+      "Eu estou cansada"
+    ],
+    [
+      "Como é a sua amiga?",
+      "Como é o seu amigo?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Eu estou cansado",
+      "words": [
+        "cansada"
+      ]
+    },
+    {
+      "phrase": "Eu estou cansada",
+      "words": [
+        "cansado"
+      ]
+    },
+    {
+      "phrase": "Como é a sua amiga?",
+      "words": [
+        "o",
+        "seu",
+        "amigo"
+      ]
+    },
+    {
+      "phrase": "Como é o seu amigo?",
+      "words": [
+        "a",
+        "sua",
+        "amiga"
+      ]
+    },
+    {
+      "phrase": "Ela tem cabelo comprido",
+      "words": [
+        "longo"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Describing a friend",
+    "who": "Sunny",
+    "kind": "sunny",
+    "prop": "heart",
+    "scene": "You are at a café in São Paulo. Your friend Sunny will meet your friend today. Say who your friend is, what they look like, what they are like, and how they are today.",
+    "headline": "You can describe a friend to someone who will meet them",
+    "tasks": [
+      {
+        "id": "who",
+        "label": "Say who your friend is",
+        "doneWhen": "You said your friend's name or said they are your friend"
+      },
+      {
+        "id": "looks",
+        "label": "Say what your friend looks like",
+        "doneWhen": "You described their height, hair or eyes"
+      },
+      {
+        "id": "character",
+        "label": "Say what your friend is like",
+        "doneWhen": "You described their character with é"
+      },
+      {
+        "id": "feeling",
+        "label": "Say how your friend is today",
+        "doneWhen": "You said how they feel with está or está com"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Oi! Hoje eu vou conhecer a sua amiga. Qual é o nome dela?",
+        "en": "Hi! Today I'm going to meet your friend. What's her name?",
+        "you": "O nome dela é Júlia.",
+        "keys": [
+          "nome",
+          "dela",
+          "chama",
+          "julia",
+          "amiga"
+        ],
+        "hint": "O nome dela é …",
+        "note": "You can also say just the name: “Júlia.”",
+        "completes": "who"
+      },
+      {
+        "waiter": "Legal! E como ela é? Ela é alta?",
+        "en": "Cool! And what's she like? Is she tall?",
+        "you": "Ela é alta. Ela tem cabelo comprido.",
+        "keys": [
+          "alta",
+          "alto",
+          "baixa",
+          "baixo",
+          "cabelo",
+          "olhos",
+          "curto",
+          "comprido",
+          "longo",
+          "castanhos",
+          "azuis",
+          "tem",
+          "sim"
+        ],
+        "hint": "Ela é … Ela tem cabelo …",
+        "note": "",
+        "completes": "looks"
+      },
+      {
+        "waiter": "Ótimo! E ela é simpática?",
+        "en": "Great! And is she nice?",
+        "you": "Ela é muito simpática e engraçada.",
+        "keys": [
+          "simpatica",
+          "simpatico",
+          "engracada",
+          "engracado",
+          "timida",
+          "timido",
+          "muito",
+          "sim"
+        ],
+        "hint": "Ela é muito …",
+        "note": "Use “é” for what someone is like.",
+        "completes": "character"
+      },
+      {
+        "waiter": "Que bom! E como ela está hoje?",
+        "en": "That's great! And how is she today?",
+        "you": "Ela está cansada e com fome.",
+        "keys": [
+          "esta",
+          "cansada",
+          "cansado",
+          "feliz",
+          "triste",
+          "bem",
+          "fome",
+          "sede"
+        ],
+        "hint": "Ela está …",
+        "note": "Use “está” for how someone is now.",
+        "completes": "feeling"
+      }
+    ],
+    "closing": {
+      "waiter": "Então vamos tomar um café com ela! Até mais!",
+      "en": "So let's have a coffee with her! See you later!"
+    },
+    "words": [
+      "alta",
+      "simpática",
+      "cansada"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what someone looks like, what they are like, and how they feel right now.",
+    "notes": [
+      {
+        "title": "É or está?",
+        "text": "Portuguese has two words for “is”. Use “é” (from ser) for what someone is like: looks and character that don’t change from day to day. Use “está” (from estar) for how someone is right now: tired, happy, sad. So “Ele é simpático” means he is a nice person, and “Ele está cansado” means he is tired today. To ask what someone is like, say “Como ele é?”. To ask how someone is now, say “Como ele está?”.",
+        "examples": [
+          {
+            "es": "Ela é alta",
+            "en": "She's tall"
+          },
+          {
+            "es": "Ela está feliz",
+            "en": "She's happy"
+          },
+          {
+            "es": "Como ele é?",
+            "en": "What's he like?"
+          },
+          {
+            "es": "Como ela está?",
+            "en": "How is she?"
+          }
+        ]
+      },
+      {
+        "title": "Alto, alta: words that match",
+        "text": "Describing words change to match the person. For a man or boy, many end in -o: alto, cansado, simpático. For a woman or girl, they end in -a: alta, cansada, simpática. Say “cansado” or “cansada” to match yourself. Some words, like “feliz” and “triste”, are the same for everyone. For more than one thing, add -s: “olhos castanhos” (brown eyes).",
+        "examples": [
+          {
+            "es": "Ele é alto",
+            "en": "He's tall"
+          },
+          {
+            "es": "Ela é alta",
+            "en": "She's tall"
+          },
+          {
+            "es": "Eu estou cansado",
+            "en": "I'm tired (said by a man)"
+          },
+          {
+            "es": "Eu estou cansada",
+            "en": "I'm tired (said by a woman)"
+          },
+          {
+            "es": "Ele está triste",
+            "en": "He's sad"
+          }
+        ]
+      },
+      {
+        "title": "Tem cabelo curto, estou com fome",
+        "text": "Use “tem” (has) for hair and eyes, just like English: “Ele tem cabelo curto”. For hunger and thirst, Brazilians say “estou com”, which means “I am with”: “Estou com fome” (I'm hungry), “Estou com sede” (I'm thirsty). Fome and sede don't change, so men and women say them the same way.",
+        "examples": [
+          {
+            "es": "Ele tem cabelo curto",
+            "en": "He has short hair"
+          },
+          {
+            "es": "Ela tem olhos castanhos",
+            "en": "She has brown eyes"
+          },
+          {
+            "es": "Estou com fome",
+            "en": "I'm hungry"
+          },
+          {
+            "es": "Estou com sede",
+            "en": "I'm thirsty"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Simpático",
+        "tip": "In Brazil “ti” sounds like “chee”, and the final o sounds like “oo”: seem-PA-chee-koo."
+      },
+      {
+        "word": "Castanhos",
+        "tip": "“nh” is like the “ny” in “canyon”, and the final “os” sounds like “oos”: kas-TAN-yoos."
+      },
+      {
+        "word": "Muito",
+        "tip": "It is nasal and has an “ee” glide before the t: MWEEN-too."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I'm hungry",
+        "spain": "Estou com fome",
+        "latam": "Tenho fome (also: Estou com fome)",
+        "note": "In Brazil “Estou com fome” is the everyday way to say it."
+      },
+      {
+        "en": "What's your friend like?",
+        "spain": "Como é a sua amiga?",
+        "latam": "Como é a tua amiga?",
+        "note": "In Portugal people use “tu” and “tua” with friends. In Brazil, “você” and “sua” work with everyone."
+      },
+      {
+        "en": "Nice (friendly)",
+        "spain": "Simpático (seem-PA-chee-koo)",
+        "latam": "Simpático (seem-PA-tee-koo)",
+        "note": "Same word, but in Portugal “ti” keeps a t sound."
+      },
+      {
+        "en": "Cool!",
+        "spain": "Legal!",
+        "latam": "Fixe!",
+        "note": ""
+      }
+    ]
+  }
+}

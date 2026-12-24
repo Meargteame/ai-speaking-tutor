@@ -1,0 +1,586 @@
+{
+  "id": 10,
+  "topic": "My home (level A1)\nGrammar for this unit: tem and fica; place expressions.\nThe learner should be able to say: I can describe my home; I can say where things are; I can ask about a rental.\nCheckpoint role-play (find out, played by pip): Asking about an apartment to rent (Pip).\nThe guide covers: Tem for what a place has, fica for where it is; Em cima de, ao lado de, embaixo de: place expressions; Aluguel, condomínio: renting words in Brazil.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Rooms: A sala (The living room); O quarto (The bedroom); A cozinha (The kitchen); O banheiro (The bathroom)\n2. What it is like: A casa é grande (The house is big); Tem dois quartos (It has two bedrooms); O apartamento é bem claro (The apartment is very bright)\n3. Where things are: O sofá fica na sala (The sofa is in the living room); O livro está em cima da mesa (The book is on the table); Ao lado da janela (Next to the window)\n4. Renting: Quanto é o aluguel? (How much is the rent?); Tem varanda? (Does it have a balcony?); O condomínio está incluído? (Are the building fees included?)\n5. Review: Tem dois quartos (It has two bedrooms); A cozinha fica ao lado da sala (The kitchen is next to the living room); Quanto é o aluguel? (How much is the rent?)",
+  "unit": {
+    "title": "My home",
+    "goal": "Describe your home, say where things are, ask about a rental",
+    "example": "Tem dois quartos. Quanto é o aluguel?",
+    "canDo": "I can describe my home, say where things are and ask about a rental",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "Rooms",
+      "phrases": [
+        {
+          "es": "A sala",
+          "en": "The living room"
+        },
+        {
+          "es": "O quarto",
+          "en": "The bedroom"
+        },
+        {
+          "es": "A cozinha",
+          "en": "The kitchen"
+        },
+        {
+          "es": "O banheiro",
+          "en": "The bathroom"
+        },
+        {
+          "es": "Eu moro numa casa",
+          "en": "I live in a house"
+        },
+        {
+          "es": "Eu moro num apartamento",
+          "en": "I live in an apartment"
+        }
+      ],
+      "speak": {
+        "es": "Eu moro num apartamento",
+        "en": "I live in an apartment"
+      },
+      "tip": "“Num” is a nasal sound: let the air go through your nose and don't fully close your lips, like “noong”. The last o of “apartamento” sounds like “oo”: noong a-par-ta-MEN-too. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Você mora numa casa ou num apartamento?",
+        "en": "Do you live in a house or an apartment?",
+        "accept": [
+          "eu moro numa casa",
+          "eu moro num apartamento",
+          "eu moro em uma casa",
+          "eu moro em um apartamento",
+          "moro numa casa",
+          "moro num apartamento",
+          "numa casa",
+          "num apartamento",
+          "uma casa",
+          "um apartamento",
+          "casa",
+          "apartamento"
+        ],
+        "hint": "Eu moro num apartamento.",
+        "tip": "Say where you live: “Eu moro numa casa” or “Eu moro num apartamento”.",
+        "reply": "Que bom! Eu moro num apartamento.",
+        "replyEn": "Nice! I live in an apartment."
+      }
+    },
+    {
+      "title": "What it is like",
+      "phrases": [
+        {
+          "es": "A casa é grande",
+          "en": "The house is big"
+        },
+        {
+          "es": "Tem dois quartos",
+          "en": "It has two bedrooms"
+        },
+        {
+          "es": "O apartamento é bem claro",
+          "en": "The apartment is very bright"
+        },
+        {
+          "es": "A cozinha é pequena",
+          "en": "The kitchen is small"
+        },
+        {
+          "es": "Tem um banheiro",
+          "en": "It has one bathroom"
+        },
+        {
+          "es": "O apartamento é novo",
+          "en": "The apartment is new"
+        }
+      ],
+      "speak": {
+        "es": "Tem dois quartos",
+        "en": "It has two bedrooms"
+      },
+      "tip": "“Tem” ends in a soft nasal sound, like “tayng” without a hard g. “Dois” rhymes with “boys”: tayng DOYS KWAR-toos. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Como é a sua casa?",
+        "en": "What is your home like?",
+        "accept": [
+          "a casa e grande",
+          "a casa e pequena",
+          "o apartamento e grande",
+          "o apartamento e pequeno",
+          "o apartamento e bem claro",
+          "o apartamento e novo",
+          "a casa e nova",
+          "a casa e bem clara",
+          "e grande",
+          "e pequena",
+          "e pequeno",
+          "e bem claro",
+          "e bem clara",
+          "e claro",
+          "e clara",
+          "e novo",
+          "e nova",
+          "tem _ quartos",
+          "tem um quarto",
+          "tem _ quarto",
+          "tem _ banheiros",
+          "tem um banheiro",
+          "tem _ banheiro",
+          "grande",
+          "pequena",
+          "pequeno"
+        ],
+        "hint": "É grande. Tem … quartos.",
+        "tip": "Say what it is like: “É grande”, “É pequena”, or how many rooms: “Tem dois quartos”.",
+        "reply": "Que legal! Parece ótima.",
+        "replyEn": "How nice! It sounds great."
+      }
+    },
+    {
+      "title": "Where things are",
+      "phrases": [
+        {
+          "es": "O sofá fica na sala",
+          "en": "The sofa is in the living room"
+        },
+        {
+          "es": "O livro está em cima da mesa",
+          "en": "The book is on the table"
+        },
+        {
+          "es": "Ao lado da janela",
+          "en": "Next to the window"
+        },
+        {
+          "es": "Embaixo da cama",
+          "en": "Under the bed"
+        },
+        {
+          "es": "A cama fica no quarto",
+          "en": "The bed is in the bedroom"
+        },
+        {
+          "es": "Onde está a chave?",
+          "en": "Where is the key?"
+        }
+      ],
+      "speak": {
+        "es": "O livro está em cima da mesa",
+        "en": "The book is on the table"
+      },
+      "tip": "Run “em cima” together as one word: ayn-SEE-ma. The s in “mesa” sounds like a z: oo LEE-vroo is-TA ayn-SEE-ma da MAY-za. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Onde está a chave?",
+        "en": "Where is the key?",
+        "accept": [
+          "em cima da _",
+          "em cima do _",
+          "ao lado da _",
+          "ao lado do _",
+          "embaixo da _",
+          "embaixo do _",
+          "esta em cima da _",
+          "esta em cima do _",
+          "esta ao lado da _",
+          "esta ao lado do _",
+          "esta embaixo da _",
+          "esta embaixo do _",
+          "esta na _",
+          "esta no _",
+          "a chave esta em cima da _",
+          "a chave esta em cima do _",
+          "a chave esta ao lado da _",
+          "a chave esta ao lado do _",
+          "a chave esta embaixo da _",
+          "a chave esta embaixo do _",
+          "a chave esta na _",
+          "a chave esta no _",
+          "na _",
+          "no _"
+        ],
+        "hint": "Está em cima da mesa.",
+        "tip": "Say where it is: “em cima da mesa”, “ao lado da janela” or “embaixo da cama”.",
+        "reply": "Ah, está aqui! Obrigada!",
+        "replyEn": "Oh, here it is! Thank you!"
+      }
+    },
+    {
+      "title": "Renting",
+      "phrases": [
+        {
+          "es": "Quero alugar um apartamento",
+          "en": "I want to rent an apartment"
+        },
+        {
+          "es": "Quanto é o aluguel?",
+          "en": "How much is the rent?"
+        },
+        {
+          "es": "Tem varanda?",
+          "en": "Does it have a balcony?"
+        },
+        {
+          "es": "Tem garagem?",
+          "en": "Does it have a garage?"
+        },
+        {
+          "es": "O condomínio está incluído?",
+          "en": "Are the building fees included?"
+        },
+        {
+          "es": "Posso ver o apartamento?",
+          "en": "Can I see the apartment?"
+        }
+      ],
+      "speak": {
+        "es": "Quanto é o aluguel?",
+        "en": "How much is the rent?"
+      },
+      "tip": "The final l in “aluguel” sounds like a w, so the end sounds like “eh-oo” said fast. The “gu” is a hard g, as in “get”: KWAN-too EH oo a-loo-GEH-oo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oi! Este é o apartamento. O que você quer saber?",
+        "en": "Hi! This is the apartment. What do you want to know?",
+        "accept": [
+          "quanto e o aluguel",
+          "quanto custa o aluguel",
+          "quanto e",
+          "quanto custa",
+          "tem varanda",
+          "tem garagem",
+          "tem wi fi",
+          "tem wifi",
+          "o condominio esta incluido",
+          "condominio esta incluido",
+          "o condominio",
+          "posso ver o apartamento",
+          "posso ver",
+          "tem _ quartos",
+          "tem _ banheiros",
+          "quantos quartos",
+          "quantos banheiros"
+        ],
+        "hint": "Quanto é o aluguel?",
+        "tip": "Ask a question: “Quanto é o aluguel?”, “Tem varanda?” or “O condomínio está incluído?”",
+        "reply": "Claro! O aluguel é dois mil reais, e tem varanda.",
+        "replyEn": "Of course! The rent is two thousand reais, and it has a balcony."
+      }
+    },
+    {
+      "title": "Home review",
+      "phrases": [
+        {
+          "es": "Tem dois quartos",
+          "en": "It has two bedrooms"
+        },
+        {
+          "es": "A cozinha fica ao lado da sala",
+          "en": "The kitchen is next to the living room"
+        },
+        {
+          "es": "Quanto é o aluguel?",
+          "en": "How much is the rent?"
+        },
+        {
+          "es": "O apartamento é bem claro",
+          "en": "The apartment is very bright"
+        },
+        {
+          "es": "O sofá fica na sala",
+          "en": "The sofa is in the living room"
+        },
+        {
+          "es": "Tem varanda?",
+          "en": "Does it have a balcony?"
+        }
+      ],
+      "speak": {
+        "es": "A cozinha fica ao lado da sala",
+        "en": "The kitchen is next to the living room"
+      },
+      "tip": "“Nh” sounds like the ny in “canyon”: koo-ZEE-nya. “Ao” sounds like “ow” in “now”: koo-ZEE-nya FEE-ka ow LA-doo da SA-la. Hear it slowly, then try again.",
+      "ask": {
+        "q": "E a sua casa? Como é?",
+        "en": "And your home? What is it like?",
+        "accept": [
+          "a casa e grande",
+          "a casa e pequena",
+          "o apartamento e grande",
+          "o apartamento e pequeno",
+          "o apartamento e bem claro",
+          "e grande",
+          "e pequena",
+          "e pequeno",
+          "e bem claro",
+          "e bem clara",
+          "e novo",
+          "e nova",
+          "tem _ quartos",
+          "tem um quarto",
+          "tem _ quarto",
+          "tem _ banheiros",
+          "tem um banheiro",
+          "tem varanda",
+          "a cozinha fica ao lado da sala",
+          "a cozinha e pequena",
+          "a cozinha e grande",
+          "fica ao lado da _",
+          "grande",
+          "pequena",
+          "pequeno",
+          "fica ao lado do _",
+          "fica na _",
+          "fica no _"
+        ],
+        "hint": "Tem … quartos. A cozinha fica ao lado da sala.",
+        "tip": "Describe your home: how many rooms it has, if it is big or small, and where a room is.",
+        "reply": "Que legal! Parece ótima.",
+        "replyEn": "How nice! It sounds great."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "O livro está em cima da mesa",
+      "words": [
+        "fica"
+      ]
+    },
+    {
+      "phrase": "O sofá fica na sala",
+      "words": [
+        "está"
+      ]
+    },
+    {
+      "phrase": "A cama fica no quarto",
+      "words": [
+        "está"
+      ]
+    },
+    {
+      "phrase": "A cozinha fica ao lado da sala",
+      "words": [
+        "está"
+      ]
+    },
+    {
+      "phrase": "Onde está a chave?",
+      "words": [
+        "fica"
+      ]
+    },
+    {
+      "phrase": "Quanto é o aluguel?",
+      "words": [
+        "custa"
+      ]
+    },
+    {
+      "phrase": "O apartamento é bem claro",
+      "words": [
+        "muito"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Renting an apartment",
+    "who": "the landlord",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You are looking for an apartment to rent in São Paulo. Pip shows you one. Say you want to rent and ask to see it. Then ask what it has, how much the rent is, and if the building fees are included.",
+    "headline": "You can ask about an apartment to rent",
+    "tasks": [
+      {
+        "id": "rent",
+        "label": "Say you want to rent",
+        "doneWhen": "You said you want to rent or asked to see the apartment"
+      },
+      {
+        "id": "has",
+        "label": "Ask what it has",
+        "doneWhen": "You asked about a balcony, a garage or the rooms"
+      },
+      {
+        "id": "price",
+        "label": "Ask the rent",
+        "doneWhen": "You asked how much the rent is"
+      },
+      {
+        "id": "fees",
+        "label": "Ask about the building fees",
+        "doneWhen": "You asked if the condomínio is included"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Oi! Tudo bem? Eu me chamo Pip. Você quer alugar um apartamento?",
+        "en": "Hi! How are you? My name is Pip. Do you want to rent an apartment?",
+        "you": "Oi! Tudo bem. Quero alugar um apartamento. Posso ver?",
+        "keys": [
+          "alugar",
+          "ver",
+          "quero",
+          "sim"
+        ],
+        "hint": "Quero alugar um apartamento.",
+        "note": "",
+        "completes": "rent"
+      },
+      {
+        "waiter": "Claro! Este é o apartamento. É bem claro, não é?",
+        "en": "Of course! This is the apartment. It is very bright, isn't it?",
+        "you": "É bem claro! Tem varanda?",
+        "keys": [
+          "varanda",
+          "garagem",
+          "quartos",
+          "quarto",
+          "banheiro"
+        ],
+        "hint": "Tem varanda?",
+        "note": "Or ask “Tem garagem?” for a garage.",
+        "completes": "has"
+      },
+      {
+        "waiter": "Tem, sim. Tem varanda e dois quartos.",
+        "en": "Yes, it does. It has a balcony and two bedrooms.",
+        "you": "Que bom! Quanto é o aluguel?",
+        "keys": [
+          "quanto",
+          "aluguel"
+        ],
+        "hint": "Quanto é o aluguel?",
+        "note": "",
+        "completes": "price"
+      },
+      {
+        "waiter": "O aluguel é dois mil reais.",
+        "en": "The rent is two thousand reais.",
+        "you": "O condomínio está incluído?",
+        "keys": [
+          "condominio",
+          "incluido"
+        ],
+        "hint": "O condomínio está incluído?",
+        "note": "In Brazil, the condomínio is a monthly fee for the building.",
+        "completes": "fees"
+      }
+    ],
+    "closing": {
+      "waiter": "Está incluído, sim! A cozinha fica ao lado da sala. Vamos ver?",
+      "en": "Yes, it is included! The kitchen is next to the living room. Want to see it?"
+    },
+    "words": [
+      "aluguel",
+      "condomínio",
+      "varanda"
+    ]
+  },
+  "guide": {
+    "intro": "Describing your home, saying where things are, and asking about a place to rent.",
+    "notes": [
+      {
+        "title": "Tem and fica",
+        "text": "Use tem to say what a place has. It means “it has” or “there is”: “Tem dois quartos” (It has two bedrooms). Ask with the same word and a rising voice: “Tem varanda?” (Does it have a balcony?). Use fica to say where something is. It works best for things that don't move, like rooms, buildings and big furniture: “A cozinha fica ao lado da sala”. For small things you move around, like a book or a key, Brazilians often say está: “O livro está em cima da mesa”.",
+        "examples": [
+          {
+            "es": "Tem dois quartos",
+            "en": "It has two bedrooms"
+          },
+          {
+            "es": "Tem varanda?",
+            "en": "Does it have a balcony?"
+          },
+          {
+            "es": "A cozinha fica ao lado da sala",
+            "en": "The kitchen is next to the living room"
+          },
+          {
+            "es": "O livro está em cima da mesa",
+            "en": "The book is on the table"
+          }
+        ]
+      },
+      {
+        "title": "Em cima de, ao lado de, embaixo de",
+        "text": "These place words all end in de, and de joins the next little word: de + a = da, de + o = do. So for a feminine word you say “em cima da mesa” (on the table), and for a masculine word “ao lado do sofá” (next to the sofa). To say “in” a room, em joins the word too: em + a = na, em + o = no. “Na sala” (in the living room), “no quarto” (in the bedroom). This is why learning o or a with each noun helps.",
+        "examples": [
+          {
+            "es": "Em cima da mesa",
+            "en": "On the table"
+          },
+          {
+            "es": "Ao lado do sofá",
+            "en": "Next to the sofa"
+          },
+          {
+            "es": "Embaixo da cama",
+            "en": "Under the bed"
+          },
+          {
+            "es": "O sofá fica na sala",
+            "en": "The sofa is in the living room"
+          }
+        ]
+      },
+      {
+        "title": "Aluguel and condomínio: renting in Brazil",
+        "text": "The rent is o aluguel, and to rent is alugar. Many apartments in Brazil are in buildings that charge a monthly fee called o condomínio. It pays for things like cleaning, the elevator and the doorman. Sometimes it is part of the rent, sometimes you pay it on top, so it's smart to ask: “O condomínio está incluído?”",
+        "examples": [
+          {
+            "es": "Quero alugar um apartamento",
+            "en": "I want to rent an apartment"
+          },
+          {
+            "es": "Quanto é o aluguel?",
+            "en": "How much is the rent?"
+          },
+          {
+            "es": "O condomínio está incluído?",
+            "en": "Are the building fees included?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Cozinha",
+        "tip": "nh sounds like the ny in “canyon”: koo-ZEE-nya."
+      },
+      {
+        "word": "Aluguel",
+        "tip": "The final l sounds like a w, so the end sounds like “eh-oo” said fast, and gu is a hard g as in “get”: a-loo-GEH-oo."
+      },
+      {
+        "word": "Embaixo",
+        "tip": "The first syllable is nasal, and x sounds like sh: ayn-BYE-shoo."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The rent",
+        "spain": "O aluguel",
+        "latam": "A renda",
+        "note": "In Brazil, “renda” means income, not rent."
+      },
+      {
+        "en": "The bathroom",
+        "spain": "O banheiro",
+        "latam": "A casa de banho",
+        "note": ""
+      },
+      {
+        "en": "A two-bedroom apartment",
+        "spain": "Um apartamento de dois quartos",
+        "latam": "Um T2",
+        "note": "In Portugal, ads count bedrooms with a T: T1, T2, T3."
+      },
+      {
+        "en": "Under the bed",
+        "spain": "Embaixo da cama",
+        "latam": "Debaixo da cama",
+        "note": "Brazilians say debaixo too, but embaixo is more common."
+      }
+    ]
+  }
+}

@@ -1,0 +1,651 @@
+{
+  "id": 21,
+  "topic": "When I was little (level A2)\nGrammar for this unit: imperfeito.\nThe learner should be able to say: I can describe my childhood; I can compare then and now.\nCheckpoint role-play (meet someone, played by momo): Telling a new friend about your childhood (Momo).\nThe guide covers: Imperfeito for how things used to be: eu era, eu tinha, eu morava; Imperfeito of -ar verbs: brincava, jogava; A gente: we, in everyday speech (a gente visitava a minha avó).\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Childhood: Quando eu era pequena (When I was little); Eu morava numa cidade pequena (I lived in a small town); Eu tinha um cachorro (I had a dog)\n2. Then and now: Antes eu era tímida (I used to be shy); Hoje eu sou mais aberta (Today I'm more outgoing); Agora eu moro em São Paulo (Now I live in São Paulo)\n3. Describing the past: A casa era grande (The house was big); Era muito divertido (It was a lot of fun); Fazia calor (It was hot)\n4. What you used to do: Eu brincava na rua (I used to play in the street); Todo domingo a gente visitava a minha avó (Every Sunday we used to visit grandma); Eu jogava futebol com meus primos (I used to play soccer with my cousins)\n5. Review: Quando eu era pequena, eu morava numa cidade pequena (When I was little, I lived in a small town); Eu brincava na rua (I used to play in the street); Antes eu era tímida (I used to be shy)",
+  "unit": {
+    "title": "When I was little",
+    "goal": "Describe your childhood and compare then and now",
+    "example": "Quando eu era pequena, eu morava numa cidade pequena. Agora eu moro em São Paulo.",
+    "canDo": "I can describe my childhood and compare then and now",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Childhood",
+      "phrases": [
+        {
+          "es": "Quando eu era pequena",
+          "en": "When I was little (said by a woman)"
+        },
+        {
+          "es": "Quando eu era pequeno",
+          "en": "When I was little (said by a man)"
+        },
+        {
+          "es": "Eu morava numa cidade pequena",
+          "en": "I lived in a small town"
+        },
+        {
+          "es": "Eu tinha um cachorro",
+          "en": "I had a dog"
+        },
+        {
+          "es": "Eu tinha um gato",
+          "en": "I had a cat"
+        },
+        {
+          "es": "Onde você morava?",
+          "en": "Where did you live?"
+        }
+      ],
+      "speak": {
+        "es": "Eu morava numa cidade pequena",
+        "en": "I lived in a small town"
+      },
+      "tip": "In Brazil, the “de” at the end of “cidade” sounds like “jee”: see-DAH-jee. And “numa” is NOO-ma. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Onde você morava quando era criança?",
+        "en": "Where did you live as a child?",
+        "accept": [
+          "eu morava em _",
+          "eu morava em _ _",
+          "morava em _",
+          "morava em _ _",
+          "eu morava no _",
+          "eu morava na _",
+          "morava no _",
+          "morava na _",
+          "eu morava num _",
+          "eu morava numa _",
+          "eu morava numa cidade _",
+          "morava numa cidade _",
+          "eu morava numa cidade pequena",
+          "numa cidade pequena",
+          "numa cidade _",
+          "em _",
+          "em _ _",
+          "no _",
+          "na _",
+          "quando eu era pequena eu morava em _",
+          "quando eu era pequeno eu morava em _"
+        ],
+        "hint": "Eu morava em …",
+        "tip": "Say where you lived: “Eu morava em …” or “Eu morava numa cidade pequena”.",
+        "reply": "Que legal! Eu morava no Rio.",
+        "replyEn": "That's nice! I lived in Rio."
+      }
+    },
+    {
+      "title": "Then and now",
+      "phrases": [
+        {
+          "es": "Antes eu era tímida",
+          "en": "I used to be shy (said by a woman)"
+        },
+        {
+          "es": "Antes eu era tímido",
+          "en": "I used to be shy (said by a man)"
+        },
+        {
+          "es": "Hoje eu sou mais aberta",
+          "en": "Today I'm more outgoing (said by a woman)"
+        },
+        {
+          "es": "Hoje eu sou mais aberto",
+          "en": "Today I'm more outgoing (said by a man)"
+        },
+        {
+          "es": "Agora eu moro em São Paulo",
+          "en": "Now I live in São Paulo"
+        },
+        {
+          "es": "Antes eu morava em Londres",
+          "en": "Before, I lived in London"
+        }
+      ],
+      "speak": {
+        "es": "Antes eu era tímida",
+        "en": "I used to be shy"
+      },
+      "tip": "In Brazil, “ti” sounds like “chee”, and the stress is on the first syllable: CHEE-mee-da. Men say CHEE-mee-doo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "E agora, onde você mora?",
+        "en": "And now, where do you live?",
+        "accept": [
+          "eu moro em _",
+          "eu moro em _ _",
+          "moro em _",
+          "moro em _ _",
+          "agora eu moro em _",
+          "agora eu moro em _ _",
+          "agora moro em _",
+          "agora moro em _ _",
+          "eu moro no _",
+          "eu moro na _",
+          "moro no _",
+          "moro na _",
+          "agora eu moro no _",
+          "agora eu moro na _",
+          "eu moro numa _",
+          "eu moro num _",
+          "em _",
+          "em _ _",
+          "no _",
+          "na _"
+        ],
+        "hint": "Agora eu moro em …",
+        "tip": "Say where you live now: “Agora eu moro em …”.",
+        "reply": "Que legal! Eu moro em São Paulo.",
+        "replyEn": "That's nice! I live in São Paulo."
+      }
+    },
+    {
+      "title": "Describing the past",
+      "phrases": [
+        {
+          "es": "A casa era grande",
+          "en": "The house was big"
+        },
+        {
+          "es": "A casa era pequena",
+          "en": "The house was small"
+        },
+        {
+          "es": "Era muito divertido",
+          "en": "It was a lot of fun"
+        },
+        {
+          "es": "Era chato",
+          "en": "It was boring"
+        },
+        {
+          "es": "Fazia calor",
+          "en": "It was hot"
+        },
+        {
+          "es": "Fazia frio",
+          "en": "It was cold"
+        }
+      ],
+      "speak": {
+        "es": "Era muito divertido",
+        "en": "It was a lot of fun"
+      },
+      "tip": "In “divertido”, “di” sounds like “jee” and “ti” like “chee”, and the last o is an “oo”: jee-vehr-CHEE-doo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Como era a sua casa?",
+        "en": "What was your house like?",
+        "accept": [
+          "era grande",
+          "era pequena",
+          "a casa era grande",
+          "a casa era pequena",
+          "minha casa era _",
+          "a minha casa era _",
+          "a casa era _",
+          "a casa era muito _",
+          "era muito _",
+          "era _",
+          "era _ e _",
+          "a casa era _ e _",
+          "grande",
+          "pequena",
+          "muito _"
+        ],
+        "hint": "A casa era grande.",
+        "tip": "Describe it: “A casa era grande” or “A casa era pequena”.",
+        "reply": "Que legal! A minha casa era pequena.",
+        "replyEn": "That's nice! My house was small."
+      }
+    },
+    {
+      "title": "What you used to do",
+      "phrases": [
+        {
+          "es": "Eu brincava na rua",
+          "en": "I used to play in the street"
+        },
+        {
+          "es": "Eu jogava futebol com meus primos",
+          "en": "I used to play soccer with my cousins"
+        },
+        {
+          "es": "Todo domingo a gente visitava a minha avó",
+          "en": "Every Sunday we used to visit grandma"
+        },
+        {
+          "es": "Eu andava de bicicleta",
+          "en": "I used to ride a bike"
+        },
+        {
+          "es": "A gente brincava muito",
+          "en": "We used to play a lot"
+        },
+        {
+          "es": "O que você fazia?",
+          "en": "What did you use to do?"
+        }
+      ],
+      "speak": {
+        "es": "Eu brincava na rua",
+        "en": "I used to play in the street"
+      },
+      "tip": "The r at the start of “rua” sounds like an English h: HOO-a. The “brin” is nasal, a little through the nose: brin-KAH-va. Hear it slowly, then try again.",
+      "ask": {
+        "q": "O que você fazia quando era criança?",
+        "en": "What did you use to do as a child?",
+        "accept": [
+          "eu brincava _",
+          "eu brincava _ _",
+          "eu brincava na rua",
+          "brincava na rua",
+          "eu brincava",
+          "brincava _",
+          "eu brincava na rua com _ _",
+          "eu jogava _",
+          "jogava _",
+          "eu jogava futebol",
+          "jogava futebol",
+          "eu jogava futebol com _ _",
+          "eu jogava _ com _ _",
+          "eu andava de bicicleta",
+          "andava de bicicleta",
+          "a gente brincava muito",
+          "a gente brincava _",
+          "a gente jogava _",
+          "a gente visitava a avo",
+          "todo domingo a gente visitava a avo",
+          "eu visitava a avo",
+          "visitava _",
+          "visitava _ _",
+          "visitava a minha avo",
+          "tocava _",
+          "eu tocava violao",
+          "dancava",
+          "cozinhava",
+          "a gente visitava _",
+          "todo domingo a gente visitava a minha avo"
+        ],
+        "hint": "Eu jogava …",
+        "tip": "Say what you used to do: “Eu brincava na rua” or “Eu jogava …”.",
+        "reply": "Que divertido! Eu também brincava na rua.",
+        "replyEn": "What fun! I used to play in the street too."
+      }
+    },
+    {
+      "title": "Childhood review",
+      "phrases": [
+        {
+          "es": "Quando eu era pequena, eu morava numa cidade pequena",
+          "en": "When I was little, I lived in a small town"
+        },
+        {
+          "es": "Eu brincava na rua",
+          "en": "I used to play in the street"
+        },
+        {
+          "es": "Antes eu era tímida",
+          "en": "I used to be shy (said by a woman)"
+        },
+        {
+          "es": "Hoje eu sou mais aberta",
+          "en": "Today I'm more outgoing (said by a woman)"
+        },
+        {
+          "es": "Era muito divertido",
+          "en": "It was a lot of fun"
+        },
+        {
+          "es": "Eu tinha um cachorro",
+          "en": "I had a dog"
+        }
+      ],
+      "speak": {
+        "es": "Quando eu era pequena, eu morava numa cidade pequena",
+        "en": "When I was little, I lived in a small town"
+      },
+      "tip": "The r in “era” is one quick tap, like the tt in American “better”: EH-ra. Say “pequena” as pee-KAY-na both times. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Como você era quando era criança?",
+        "en": "What were you like as a child?",
+        "accept": [
+          "eu era _",
+          "era _",
+          "eu era muito _",
+          "era muito _",
+          "eu era _ e _",
+          "antes eu era _",
+          "antes eu era muito _",
+          "quando eu era pequena eu era _",
+          "quando eu era pequeno eu era _",
+          "timido",
+          "timida",
+          "eu era timido",
+          "eu era timida",
+          "muito timido",
+          "muito timida",
+          "engracado",
+          "engracada",
+          "eu era engracado",
+          "eu era engracada",
+          "simpatico",
+          "simpatica",
+          "muito simpatico",
+          "muito simpatica"
+        ],
+        "hint": "Eu era …",
+        "tip": "Describe yourself: “Eu era tímida”, “Eu era tímido” or “Eu era engraçado”.",
+        "reply": "Que legal! Eu era tímida. Hoje eu sou mais aberta.",
+        "replyEn": "That's cool! I used to be shy. Today I'm more outgoing."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Quando eu era pequena",
+      "Quando eu era pequeno"
+    ],
+    [
+      "Antes eu era tímida",
+      "Antes eu era tímido"
+    ],
+    [
+      "Hoje eu sou mais aberta",
+      "Hoje eu sou mais aberto"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Quando eu era pequena",
+      "words": [
+        "pequeno"
+      ]
+    },
+    {
+      "phrase": "Quando eu era pequeno",
+      "words": [
+        "pequena"
+      ]
+    },
+    {
+      "phrase": "Antes eu era tímida",
+      "words": [
+        "tímido"
+      ]
+    },
+    {
+      "phrase": "Antes eu era tímido",
+      "words": [
+        "tímida"
+      ]
+    },
+    {
+      "phrase": "Hoje eu sou mais aberta",
+      "words": [
+        "aberto"
+      ]
+    },
+    {
+      "phrase": "Hoje eu sou mais aberto",
+      "words": [
+        "aberta"
+      ]
+    },
+    {
+      "phrase": "Eu tinha um cachorro",
+      "words": [
+        "gato"
+      ]
+    },
+    {
+      "phrase": "Eu tinha um gato",
+      "words": [
+        "cachorro"
+      ]
+    },
+    {
+      "phrase": "Eu morava numa cidade pequena",
+      "words": [
+        "grande"
+      ]
+    },
+    {
+      "phrase": "A casa era grande",
+      "words": [
+        "pequena"
+      ]
+    },
+    {
+      "phrase": "A casa era pequena",
+      "words": [
+        "grande"
+      ]
+    },
+    {
+      "phrase": "Fazia calor",
+      "words": [
+        "frio"
+      ]
+    },
+    {
+      "phrase": "Fazia frio",
+      "words": [
+        "calor"
+      ]
+    },
+    {
+      "phrase": "Todo domingo a gente visitava a minha avó",
+      "words": [
+        "sábado"
+      ]
+    },
+    {
+      "phrase": "Quando eu era pequena, eu morava numa cidade pequena",
+      "words": [
+        "pequeno",
+        "grande"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "When I was little",
+    "who": "Momo, a new friend",
+    "kind": "momo",
+    "prop": "",
+    "scene": "You are having a coffee with Momo, a new friend in São Paulo. Momo wants to know about your childhood. Say where you lived, what you used to do, what you were like, and how you are now.",
+    "headline": "You can describe your childhood and compare then and now",
+    "tasks": [
+      {
+        "id": "lived",
+        "label": "Say where you lived",
+        "doneWhen": "You said where you lived as a child"
+      },
+      {
+        "id": "did",
+        "label": "Say what you used to do",
+        "doneWhen": "You said something you used to do"
+      },
+      {
+        "id": "like",
+        "label": "Say what you were like",
+        "doneWhen": "You described yourself as a child"
+      },
+      {
+        "id": "now",
+        "label": "Compare with now",
+        "doneWhen": "You said how you are or where you live today"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Oi! Então, onde você morava quando era criança?",
+        "en": "Hi! So, where did you live as a child?",
+        "you": "Eu morava numa cidade pequena.",
+        "keys": [
+          "morava",
+          "cidade",
+          "em",
+          "no",
+          "na",
+          "numa",
+          "num"
+        ],
+        "hint": "Eu morava em …",
+        "note": "",
+        "completes": "lived"
+      },
+      {
+        "waiter": "Que legal! E o que você fazia?",
+        "en": "That's nice! And what did you use to do?",
+        "you": "Eu brincava na rua.",
+        "keys": [
+          "brincava",
+          "jogava",
+          "andava",
+          "visitava",
+          "futebol",
+          "rua",
+          "bicicleta",
+          "tocava",
+          "violao",
+          "dancava",
+          "cozinhava"
+        ],
+        "hint": "Eu jogava futebol.",
+        "note": "",
+        "completes": "did"
+      },
+      {
+        "waiter": "Que divertido! E como você era?",
+        "en": "How fun! And what were you like?",
+        "you": "Antes eu era tímida.",
+        "keys": [
+          "era",
+          "timida",
+          "timido",
+          "engracada",
+          "engracado",
+          "simpatica",
+          "simpatico"
+        ],
+        "hint": "",
+        "note": "A man says “Antes eu era tímido”.",
+        "completes": "like"
+      },
+      {
+        "waiter": "Ah, é? E hoje?",
+        "en": "Oh, really? And today?",
+        "you": "Hoje eu sou mais aberta.",
+        "keys": [
+          "sou",
+          "aberta",
+          "aberto",
+          "moro",
+          "hoje",
+          "agora"
+        ],
+        "hint": "",
+        "note": "A man says “Hoje eu sou mais aberto”. You can also say “Agora eu moro em …”.",
+        "completes": "now"
+      }
+    ],
+    "closing": {
+      "waiter": "Que ótimo! Eu era tímida quando era pequena, e hoje sou mais aberta.",
+      "en": "Great! I was shy when I was little, and today I'm more outgoing."
+    },
+    "words": [
+      "morava",
+      "brincava",
+      "tímida",
+      "aberta"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your childhood: how things used to be, what you used to do, and how life is different now.",
+    "notes": [
+      {
+        "title": "Eu era, eu tinha, eu morava",
+        "text": "To describe how things used to be, Portuguese uses a past form called the imperfeito. It paints the background: where you lived, what you had, what you were like. In Units 19 and 20 you used “fui” and “visitei” for one finished event, like a trip. Use “era”, “tinha” and “morava” for life back then. “Era” comes from ser, “tinha” from ter, and “morava” from morar. The same form works for eu, você, ele, ela and a gente, so “a casa era grande” uses “era” too. For weather back then, say “fazia”: “Fazia calor”.",
+        "examples": [
+          {
+            "es": "Quando eu era pequena",
+            "en": "When I was little"
+          },
+          {
+            "es": "Eu tinha um cachorro",
+            "en": "I had a dog"
+          },
+          {
+            "es": "Eu morava numa cidade pequena",
+            "en": "I lived in a small town"
+          }
+        ]
+      },
+      {
+        "title": "-ar verbs: brincava, jogava",
+        "text": "For verbs ending in -ar, take off -ar and add -ava: brincar becomes brincava, jogar becomes jogava, morar becomes morava. It often means “used to”. Compare now and then: “Eu moro em São Paulo” (I live in São Paulo), “Eu morava em Londres” (I used to live in London). Two verbs mean “play”: brincar is how children play, and jogar is for a game or sport, like soccer.",
+        "examples": [
+          {
+            "es": "Eu brincava na rua",
+            "en": "I used to play in the street"
+          },
+          {
+            "es": "Eu jogava futebol com meus primos",
+            "en": "I used to play soccer with my cousins"
+          },
+          {
+            "es": "Eu andava de bicicleta",
+            "en": "I used to ride a bike"
+          }
+        ]
+      },
+      {
+        "title": "A gente: “we” in everyday speech",
+        "text": "In Brazil, people usually say “a gente” for “we” when they talk. You already know it from “A gente se encontra no café”. It takes the same verb form as ele and ela, so there is nothing new to learn: “a gente visitava”, “a gente brincava”.",
+        "examples": [
+          {
+            "es": "Todo domingo a gente visitava a minha avó",
+            "en": "Every Sunday we used to visit grandma"
+          },
+          {
+            "es": "A gente brincava muito",
+            "en": "We used to play a lot"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Tinha",
+        "tip": "In Brazil, “ti” sounds like “chee”, and nh is like the ny in “canyon”: CHEE-nya."
+      },
+      {
+        "word": "Cachorro",
+        "tip": "ch is a soft “sh”, and the double rr sounds like an English h. The final o is an “oo”: ka-SHOH-hoo."
+      },
+      {
+        "word": "Era",
+        "tip": "A single r between vowels is one quick tap, like the tt in American “better”: EH-ra."
+      }
+    ],
+    "regional": [
+      {
+        "en": "A dog",
+        "spain": "Um cachorro",
+        "latam": "Um cão",
+        "note": "In Portugal, “cachorro” usually means a puppy."
+      },
+      {
+        "en": "We used to visit grandma",
+        "spain": "A gente visitava a minha avó",
+        "latam": "Nós visitávamos a avó",
+        "note": "Portugal uses “a gente” too, but “nós” is much more common there. Many Brazilians also say “a vó” for grandma."
+      },
+      {
+        "en": "I lived in a small town",
+        "spain": "Eu morava numa cidade pequena",
+        "latam": "Eu vivia numa cidade pequena",
+        "note": "Both verbs work in both countries. “Morar” is the everyday choice in Brazil."
+      }
+    ]
+  }
+}

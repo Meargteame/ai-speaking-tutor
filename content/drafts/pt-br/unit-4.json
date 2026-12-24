@@ -1,0 +1,504 @@
+{
+  "id": 4,
+  "topic": "At the market (level A1)\nGrammar for this unit: um quilo de; numbers; tem…?.\nThe learner should be able to say: I can ask for food by amount; I can understand a price; I can finish an order.\nCheckpoint role-play (get it done, played by momo): Buying fruit and cheese at a market stall (Momo).\nThe guide covers: Um quilo de, meio quilo de: amounts with de; Tem...? asks if they have something; Numbers up to 100 and prices in reais.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Buying food: Um quilo de maçãs (A kilo of apples); Meio quilo de queijo (Half a kilo of cheese); Duas laranjas, por favor (Two oranges, please)\n2. Asking what they have: Tem tomate? (Do you have tomatoes?); Tem abacate? (Do you have avocados?); Tem mais barato? (Do you have anything cheaper?)\n3. Prices and numbers: Quanto custa o quilo? (How much is a kilo?); Cinco reais (Five reais); Dez reais o quilo (Ten reais a kilo)\n4. Finishing the order: Só isso, obrigada (That's all, thanks); Mais alguma coisa? (Anything else?); Pode colocar numa sacola? (Can you put it in a bag?)\n5. Review: Um quilo de maçãs, por favor (A kilo of apples, please); Quanto custa? (How much is it?); Só isso, obrigada (That's all, thanks)",
+  "unit": {
+    "title": "At the market",
+    "goal": "Buy food by amount, ask what they have, understand prices, finish an order",
+    "example": "Um quilo de maçãs, por favor. Só isso, obrigada.",
+    "canDo": "I can ask for food by amount, understand a price and finish an order",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Buying food",
+      "phrases": [
+        {
+          "es": "Um quilo de maçãs",
+          "en": "A kilo of apples"
+        },
+        {
+          "es": "Meio quilo de queijo",
+          "en": "Half a kilo of cheese"
+        },
+        {
+          "es": "Duas laranjas, por favor",
+          "en": "Two oranges, please"
+        },
+        {
+          "es": "Uma maçã",
+          "en": "An apple"
+        },
+        {
+          "es": "Um quilo de bananas",
+          "en": "A kilo of bananas"
+        },
+        {
+          "es": "Queria meio quilo de queijo",
+          "en": "I would like half a kilo of cheese"
+        }
+      ],
+      "speak": {
+        "es": "Meio quilo de queijo",
+        "en": "Half a kilo of cheese"
+      },
+      "tip": "In Brazil, “de” sounds like “jee”, and the “j” in “queijo” is soft, like the “s” in “measure”: MAY-oo KEE-loo jee KAY-zhoo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bom dia! O que vai querer?",
+        "en": "Good morning! What will you have?",
+        "accept": [
+          "quilo de _",
+          "meio quilo de _",
+          "um quilo de _",
+          "macas",
+          "maca",
+          "queijo",
+          "laranjas",
+          "laranja",
+          "bananas",
+          "banana",
+          "duas laranjas",
+          "uma maca",
+          "queria _ quilo de _"
+        ],
+        "hint": "Um quilo de maçãs, por favor.",
+        "tip": "Say an amount and a food: “Um quilo de maçãs” or “Duas laranjas”.",
+        "reply": "Muito bem! Aqui está.",
+        "replyEn": "Very good! Here you are."
+      }
+    },
+    {
+      "title": "Asking what they have",
+      "phrases": [
+        {
+          "es": "Tem tomate?",
+          "en": "Do you have tomatoes?"
+        },
+        {
+          "es": "Tem abacate?",
+          "en": "Do you have avocados?"
+        },
+        {
+          "es": "Tem mais barato?",
+          "en": "Do you have anything cheaper?"
+        },
+        {
+          "es": "Tem, sim",
+          "en": "Yes, we have some"
+        },
+        {
+          "es": "Não tem",
+          "en": "We don't have any"
+        },
+        {
+          "es": "Um abacate, por favor",
+          "en": "An avocado, please"
+        }
+      ],
+      "speak": {
+        "es": "Tem abacate?",
+        "en": "Do you have avocados?"
+      },
+      "tip": "“Tem” ends through the nose: say “tayn” and stop before the n is fully there. In “abacate”, the last “te” sounds like “chee”: tayn a-ba-KA-chee? Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oi! Posso ajudar?",
+        "en": "Hi! Can I help you?",
+        "accept": [
+          "tem _",
+          "tem _ _",
+          "tem mais barato",
+          "tomate",
+          "abacate",
+          "queijo",
+          "macas",
+          "laranjas",
+          "bananas",
+          "um abacate",
+          "um quilo de _"
+        ],
+        "hint": "Tem abacate?",
+        "tip": "Ask if they have something: “Tem tomate?” or “Tem abacate?”",
+        "reply": "Tem, sim! Olha aqui.",
+        "replyEn": "Yes, we do! Look here."
+      }
+    },
+    {
+      "title": "Prices and numbers",
+      "phrases": [
+        {
+          "es": "Quanto custa o quilo?",
+          "en": "How much is a kilo?"
+        },
+        {
+          "es": "Quanto custa a maçã?",
+          "en": "How much are the apples?"
+        },
+        {
+          "es": "Um real",
+          "en": "One real"
+        },
+        {
+          "es": "Cinco reais",
+          "en": "Five reais"
+        },
+        {
+          "es": "Dez reais o quilo",
+          "en": "Ten reais a kilo"
+        },
+        {
+          "es": "Vinte reais",
+          "en": "Twenty reais"
+        }
+      ],
+      "speak": {
+        "es": "Quanto custa o quilo?",
+        "en": "How much is a kilo?"
+      },
+      "tip": "“Quanto” has a nasal “an”, and a final “o” sounds like “oo”: KWAN-too KOOS-ta oo KEE-loo? Hear it slowly, then try again.",
+      "ask": {
+        "q": "O abacate custa dez reais o quilo. Quanto custa o quilo?",
+        "en": "The avocado costs ten reais a kilo. How much is a kilo?",
+        "accept": [
+          "dez",
+          "10",
+          "dez reais",
+          "10 reais",
+          "dez reais o quilo",
+          "10 reais o quilo",
+          "custa dez reais",
+          "custa 10 reais"
+        ],
+        "hint": "Dez reais o quilo.",
+        "tip": "Listen for the number and say the price: “Dez reais”.",
+        "reply": "Isso! Dez reais o quilo.",
+        "replyEn": "That's right! Ten reais a kilo."
+      }
+    },
+    {
+      "title": "Finishing the order",
+      "phrases": [
+        {
+          "es": "Só isso, obrigada",
+          "en": "That's all, thanks (said by a woman)"
+        },
+        {
+          "es": "Só isso, obrigado",
+          "en": "That's all, thanks (said by a man)"
+        },
+        {
+          "es": "Mais alguma coisa?",
+          "en": "Anything else?"
+        },
+        {
+          "es": "Pode colocar numa sacola?",
+          "en": "Can you put it in a bag?"
+        },
+        {
+          "es": "Uma sacola, por favor",
+          "en": "A bag, please"
+        },
+        {
+          "es": "Não, só isso",
+          "en": "No, that's all"
+        }
+      ],
+      "speak": {
+        "es": "Pode colocar numa sacola?",
+        "en": "Can you put it in a bag?"
+      },
+      "tip": "“Pode” ends with a “jee” sound, and “numa” is one quick word: POH-jee ko-lo-KAR NOO-ma sa-KO-la? Hear it slowly, then try again.",
+      "ask": {
+        "q": "Aqui está. Mais alguma coisa?",
+        "en": "Here you are. Anything else?",
+        "accept": [
+          "so isso",
+          "nao",
+          "nao so isso",
+          "so isso obrigada",
+          "so isso obrigado",
+          "nao obrigada",
+          "nao obrigado",
+          "sacola",
+          "uma sacola",
+          "pode colocar numa sacola"
+        ],
+        "hint": "Só isso, obrigada.",
+        "tip": "Say that's all: “Só isso, obrigada” (or “obrigado” if you're a man), or ask for a bag.",
+        "reply": "Muito bem! São vinte reais.",
+        "replyEn": "Very good! That's twenty reais."
+      }
+    },
+    {
+      "title": "Market review",
+      "phrases": [
+        {
+          "es": "Um quilo de maçãs, por favor",
+          "en": "A kilo of apples, please"
+        },
+        {
+          "es": "Meio quilo de queijo",
+          "en": "Half a kilo of cheese"
+        },
+        {
+          "es": "Tem abacate?",
+          "en": "Do you have avocados?"
+        },
+        {
+          "es": "Quanto custa?",
+          "en": "How much is it?"
+        },
+        {
+          "es": "Quanto custa o quilo?",
+          "en": "How much is a kilo?"
+        },
+        {
+          "es": "Só isso, obrigada",
+          "en": "That's all, thanks (said by a woman)"
+        }
+      ],
+      "speak": {
+        "es": "Um quilo de maçãs, por favor",
+        "en": "A kilo of apples, please"
+      },
+      "tip": "The “ç” is an s sound, and “ãs” goes through the nose: oong KEE-loo jee ma-SAHNS, poor fa-VOR. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Boa tarde! O que vai querer hoje?",
+        "en": "Good afternoon! What will you have today?",
+        "accept": [
+          "quilo de _",
+          "meio quilo de _",
+          "um quilo de _",
+          "macas",
+          "queijo",
+          "laranjas",
+          "bananas",
+          "tomate",
+          "abacate",
+          "duas laranjas",
+          "queria _ quilo de _",
+          "maca",
+          "laranja",
+          "banana"
+        ],
+        "hint": "Um quilo de maçãs, por favor.",
+        "tip": "Order some food by amount.",
+        "reply": "Muito bem! Mais alguma coisa?",
+        "replyEn": "Very good! Anything else?"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Só isso, obrigada",
+      "Só isso, obrigado"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Só isso, obrigada",
+      "words": [
+        "obrigado"
+      ]
+    },
+    {
+      "phrase": "Só isso, obrigado",
+      "words": [
+        "obrigada"
+      ]
+    },
+    {
+      "phrase": "Queria meio quilo de queijo",
+      "words": [
+        "quero"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the market",
+    "who": "Momo, the stall owner",
+    "kind": "momo",
+    "prop": "",
+    "scene": "You are at a market stall in São Paulo. Momo sells fruit and cheese. Buy some fruit and some cheese by amount, ask how much it is, and finish your order.",
+    "headline": "You can buy food at a market",
+    "tasks": [
+      {
+        "id": "fruit",
+        "label": "Buy some fruit",
+        "doneWhen": "You asked for fruit by amount"
+      },
+      {
+        "id": "cheese",
+        "label": "Buy some cheese",
+        "doneWhen": "You asked for cheese"
+      },
+      {
+        "id": "price",
+        "label": "Ask the price",
+        "doneWhen": "You asked how much it is in Portuguese"
+      },
+      {
+        "id": "finish",
+        "label": "Finish the order",
+        "doneWhen": "You said that's all or asked for a bag"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Bom dia! O que vai querer?",
+        "en": "Good morning! What will you have?",
+        "you": "Bom dia. Um quilo de maçãs, por favor.",
+        "keys": [
+          "macas",
+          "maca",
+          "laranjas",
+          "laranja",
+          "bananas",
+          "banana",
+          "abacate"
+        ],
+        "hint": "Um quilo de maçãs",
+        "note": "",
+        "completes": "fruit"
+      },
+      {
+        "waiter": "Muito bem. Mais alguma coisa?",
+        "en": "Very good. Anything else?",
+        "you": "Meio quilo de queijo, por favor.",
+        "keys": [
+          "queijo"
+        ],
+        "hint": "Meio quilo de queijo",
+        "note": "You can also ask first: “Tem queijo?”",
+        "completes": "cheese"
+      },
+      {
+        "waiter": "Aqui está o queijo.",
+        "en": "Here is the cheese.",
+        "you": "Quanto é?",
+        "keys": [
+          "quanto"
+        ],
+        "hint": "Quanto é?",
+        "note": "Or “Quanto custa?”",
+        "completes": "price"
+      },
+      {
+        "waiter": "São vinte reais. Mais alguma coisa?",
+        "en": "That's twenty reais. Anything else?",
+        "you": "Não, só isso, obrigada.",
+        "keys": [
+          "isso",
+          "nao",
+          "sacola",
+          "obrigada",
+          "obrigado"
+        ],
+        "hint": "Só isso, obrigada",
+        "note": "Say “obrigado” if you're a man. Or ask for a bag: “Pode colocar numa sacola?”",
+        "completes": "finish"
+      }
+    ],
+    "closing": {
+      "waiter": "Perfeito! Aqui está. Obrigado e tchau!",
+      "en": "Perfect! Here you are. Thank you and bye!"
+    },
+    "words": [
+      "quilo",
+      "meio",
+      "queijo",
+      "isso"
+    ]
+  },
+  "guide": {
+    "intro": "Buying food by amount, asking what they have, understanding prices and finishing your order.",
+    "notes": [
+      {
+        "title": "Um quilo de, meio quilo de: amounts with de",
+        "text": "To ask for an amount, say the amount, then de, then the food: um quilo de maçãs (a kilo of apples). Half is meio: meio quilo de queijo (half a kilo of cheese). Quilo is masculine, so half a kilo is always meio quilo. You can also just count: uma maçã (an apple), duas laranjas (two oranges). The numbers one and two match the word. Laranja is feminine, so you say uma laranja, duas laranjas. Quilo is masculine, so you say um quilo, dois quilos.",
+        "examples": [
+          {
+            "es": "Um quilo de bananas",
+            "en": "A kilo of bananas"
+          },
+          {
+            "es": "Meio quilo de queijo",
+            "en": "Half a kilo of cheese"
+          },
+          {
+            "es": "Duas laranjas, por favor",
+            "en": "Two oranges, please"
+          }
+        ]
+      },
+      {
+        "title": "Tem...? asks if they have something",
+        "text": "Tem means “have” or “there is”. Say it with a rising voice to ask: “Tem tomate?” (Do you have tomatoes?). In Brazil people often use the singular for a food in general, so “Tem tomate?” means any tomatoes. To answer, Brazilians repeat the verb instead of only saying yes or no: “Tem, sim” (Yes, we have some) or “Não tem” (We don't have any). Add mais barato to ask for something cheaper: “Tem mais barato?”",
+        "examples": [
+          {
+            "es": "Tem abacate?",
+            "en": "Do you have avocados?"
+          },
+          {
+            "es": "Tem, sim",
+            "en": "Yes, we have some"
+          },
+          {
+            "es": "Não tem",
+            "en": "We don't have any"
+          }
+        ]
+      },
+      {
+        "title": "Numbers and prices in reais",
+        "text": "Brazil's money is the real. Say um real for one, and reais for more than one: cinco reais, dez reais. Some useful numbers: um, dois, três, cinco, dez, doze, vinte, cinquenta, cem (100). At a market, prices are often for a kilo: “Dez reais o quilo” (Ten reais a kilo). Ask with “Quanto custa o quilo?” (How much is a kilo?) or just “Quanto custa?” (How much is it?).",
+        "examples": [
+          {
+            "es": "Um real",
+            "en": "One real"
+          },
+          {
+            "es": "Vinte reais",
+            "en": "Twenty reais"
+          },
+          {
+            "es": "Dez reais o quilo",
+            "en": "Ten reais a kilo"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Queijo",
+        "tip": "The j is soft, like the s in “measure”, and ei sounds like “ay”: KAY-zhoo."
+      },
+      {
+        "word": "Reais",
+        "tip": "In Brazil an r at the start of a word sounds like an English h: hay-ICE. One real is hay-OW."
+      },
+      {
+        "word": "Tem",
+        "tip": "The ending goes through the nose. Say “tayn” and stop before the n is fully there."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Can you put it in a bag?",
+        "spain": "Pode colocar numa sacola?",
+        "latam": "Pode pôr num saco?",
+        "note": "In Brazil a shopping bag is a sacola; in Portugal it is usually um saco."
+      },
+      {
+        "en": "Ten reais / ten euros a kilo",
+        "spain": "Dez reais o quilo",
+        "latam": "Dez euros o quilo",
+        "note": "Brazil pays in reais; Portugal pays in euros."
+      },
+      {
+        "en": "Half a kilo of cheese",
+        "spain": "Meio quilo de queijo",
+        "latam": "Meio quilo de queijo",
+        "note": "Same words, different sound: in Brazil de sounds like “jee”, in Portugal it is a quick “d”."
+      }
+    ]
+  }
+}

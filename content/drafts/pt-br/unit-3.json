@@ -1,0 +1,511 @@
+{
+  "id": 3,
+  "topic": "Getting around (level A1)\nGrammar for this unit: onde fica?; à direita, em frente.\nThe learner should be able to say: I can ask where a place is; I can follow simple directions.\nCheckpoint role-play (find out, played by pip): Asking a passer-by the way to the station (Pip).\nThe guide covers: Onde fica...? asks where a place is; À direita, à esquerda, em frente: the three direction phrases; Com licença gets a stranger's attention.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Places in town: A estação (The station); A farmácia (The pharmacy); Onde fica o banheiro? (Where is the restroom?)\n2. Left and right: À esquerda (On the left); À direita (On the right); Siga em frente (Go straight ahead)\n3. Asking the way: Com licença (Excuse me); Onde fica o museu? (Where is the museum?); Fica longe? (Is it far?)\n4. Transport: Eu pego o ônibus (I take the bus); A pé (On foot); Eu vou para a estação (I'm going to the station)\n5. Review: Com licença, onde fica a estação? (Excuse me, where is the station?); Fica longe? (Is it far?); Siga em frente (Go straight ahead)",
+  "unit": {
+    "title": "Getting around",
+    "goal": "Ask where a place is, follow simple directions, and say how you travel",
+    "example": "Com licença, onde fica a estação? Siga em frente.",
+    "canDo": "I can ask where a place is and follow simple directions",
+    "icon": "plane"
+  },
+  "lessons": [
+    {
+      "title": "Places in town",
+      "phrases": [
+        {
+          "es": "A estação",
+          "en": "The station"
+        },
+        {
+          "es": "A farmácia",
+          "en": "The pharmacy"
+        },
+        {
+          "es": "O banheiro",
+          "en": "The restroom"
+        },
+        {
+          "es": "O supermercado",
+          "en": "The supermarket"
+        },
+        {
+          "es": "Onde fica a farmácia?",
+          "en": "Where is the pharmacy?"
+        },
+        {
+          "es": "Onde fica o banheiro?",
+          "en": "Where is the restroom?"
+        }
+      ],
+      "speak": {
+        "es": "Onde fica o banheiro?",
+        "en": "Where is the restroom?"
+      },
+      "tip": "In “banheiro”, nh sounds like the ny in “canyon”, and the final o sounds like “oo”: ba-NYAY-roo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oi! O que você procura?",
+        "en": "Hi! What are you looking for?",
+        "accept": [
+          "onde fica o _",
+          "onde fica a _",
+          "onde e o _",
+          "onde e a _",
+          "estacao",
+          "farmacia",
+          "banheiro",
+          "supermercado",
+          "a estacao",
+          "a farmacia",
+          "o banheiro",
+          "o supermercado"
+        ],
+        "hint": "Onde fica a farmácia?",
+        "tip": "Ask where a place is: “Onde fica a farmácia?” or “Onde fica o banheiro?”",
+        "reply": "Fica aqui perto.",
+        "replyEn": "It's near here."
+      }
+    },
+    {
+      "title": "Left and right",
+      "phrases": [
+        {
+          "es": "À esquerda",
+          "en": "On the left"
+        },
+        {
+          "es": "À direita",
+          "en": "On the right"
+        },
+        {
+          "es": "Siga em frente",
+          "en": "Go straight ahead"
+        },
+        {
+          "es": "Vire à esquerda",
+          "en": "Turn left"
+        },
+        {
+          "es": "Vire à direita",
+          "en": "Turn right"
+        },
+        {
+          "es": "Fica à direita",
+          "en": "It's on the right"
+        }
+      ],
+      "speak": {
+        "es": "Fica à direita",
+        "en": "It's on the right"
+      },
+      "tip": "In “direita”, the d before i sounds like the j in “jeep”, and the r is a quick tap of the tongue: jee-RAY-ta. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Onde fica a farmácia? Aqui, no mapa.",
+        "en": "Where is the pharmacy? Here, on the map.",
+        "accept": [
+          "a direita",
+          "a esquerda",
+          "fica a direita",
+          "fica a esquerda",
+          "em frente",
+          "siga em frente",
+          "fica em frente",
+          "vire a direita",
+          "vire a esquerda",
+          "direita",
+          "esquerda"
+        ],
+        "hint": "Fica à direita.",
+        "tip": "Point the way: “À direita”, “À esquerda” or “Em frente”.",
+        "reply": "Ah, sim! Obrigada!",
+        "replyEn": "Oh, yes! Thank you!"
+      }
+    },
+    {
+      "title": "Asking the way",
+      "phrases": [
+        {
+          "es": "Com licença",
+          "en": "Excuse me"
+        },
+        {
+          "es": "Onde fica o museu?",
+          "en": "Where is the museum?"
+        },
+        {
+          "es": "Fica longe?",
+          "en": "Is it far?"
+        },
+        {
+          "es": "Fica perto",
+          "en": "It's near"
+        },
+        {
+          "es": "Fica muito longe",
+          "en": "It's very far"
+        },
+        {
+          "es": "Com licença, onde fica o museu?",
+          "en": "Excuse me, where is the museum?"
+        }
+      ],
+      "speak": {
+        "es": "Com licença, onde fica o museu?",
+        "en": "Excuse me, where is the museum?"
+      },
+      "tip": "In “licença”, ç sounds like s and the en is said through the nose: lee-SEN-sa. Then “museu” is moo-ZAY-oo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "O museu? Siga em frente e vire à direita.",
+        "en": "The museum? Go straight ahead and turn right.",
+        "accept": [
+          "fica longe",
+          "e longe",
+          "longe",
+          "fica perto",
+          "e perto",
+          "perto",
+          "muito longe"
+        ],
+        "hint": "Obrigado. Fica longe?",
+        "tip": "Ask if it's far: “Fica longe?”",
+        "reply": "Não, fica perto. Cinco minutos.",
+        "replyEn": "No, it's near. Five minutes."
+      }
+    },
+    {
+      "title": "Transport",
+      "phrases": [
+        {
+          "es": "Eu pego o ônibus",
+          "en": "I take the bus"
+        },
+        {
+          "es": "Eu pego o metrô",
+          "en": "I take the subway"
+        },
+        {
+          "es": "A pé",
+          "en": "On foot"
+        },
+        {
+          "es": "Eu vou a pé",
+          "en": "I go on foot"
+        },
+        {
+          "es": "Eu vou para a estação",
+          "en": "I'm going to the station"
+        },
+        {
+          "es": "Eu vou para o museu",
+          "en": "I'm going to the museum"
+        }
+      ],
+      "speak": {
+        "es": "Eu pego o ônibus",
+        "en": "I take the bus"
+      },
+      "tip": "Stress the first syllable of “ônibus”, with a closed “oh”: OH-nee-boos. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Como você vai para a estação?",
+        "en": "How do you get to the station?",
+        "accept": [
+          "a pe",
+          "eu vou a pe",
+          "vou a pe",
+          "eu pego o onibus",
+          "pego o onibus",
+          "eu pego o metro",
+          "pego o metro",
+          "o onibus",
+          "o metro",
+          "onibus",
+          "metro",
+          "de onibus",
+          "de metro"
+        ],
+        "hint": "Eu pego o ônibus.",
+        "tip": "Say how you travel: “Eu pego o ônibus”, “Eu pego o metrô” or “Eu vou a pé”.",
+        "reply": "Boa ideia!",
+        "replyEn": "Good idea!"
+      }
+    },
+    {
+      "title": "Getting around review",
+      "phrases": [
+        {
+          "es": "Com licença, onde fica a estação?",
+          "en": "Excuse me, where is the station?"
+        },
+        {
+          "es": "Fica longe?",
+          "en": "Is it far?"
+        },
+        {
+          "es": "Siga em frente",
+          "en": "Go straight ahead"
+        },
+        {
+          "es": "Vire à direita",
+          "en": "Turn right"
+        },
+        {
+          "es": "Eu pego o ônibus",
+          "en": "I take the bus"
+        },
+        {
+          "es": "Muito obrigado",
+          "en": "Thank you very much"
+        }
+      ],
+      "speak": {
+        "es": "Com licença, onde fica a estação?",
+        "en": "Excuse me, where is the station?"
+      },
+      "tip": "End “estação” through your nose, like “ow” with a hum: es-ta-SOWN. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oi! Tudo bem? Posso ajudar?",
+        "en": "Hi! All good? Can I help?",
+        "accept": [
+          "com licenca onde fica a _",
+          "com licenca onde fica o _",
+          "onde fica a _",
+          "onde fica o _",
+          "onde e a _",
+          "onde e o _",
+          "estacao",
+          "farmacia",
+          "banheiro",
+          "museu",
+          "supermercado",
+          "a estacao",
+          "o museu"
+        ],
+        "hint": "Com licença, onde fica a estação?",
+        "tip": "Ask the way: “Com licença, onde fica a estação?”",
+        "reply": "Siga em frente e vire à direita.",
+        "replyEn": "Go straight ahead and turn right."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Onde fica o banheiro?",
+      "words": [
+        "é"
+      ]
+    },
+    {
+      "phrase": "Onde fica a farmácia?",
+      "words": [
+        "é"
+      ]
+    },
+    {
+      "phrase": "Onde fica o museu?",
+      "words": [
+        "é"
+      ]
+    },
+    {
+      "phrase": "Fica longe?",
+      "words": [
+        "é"
+      ]
+    },
+    {
+      "phrase": "Muito obrigado",
+      "words": [
+        "obrigada"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Finding the station",
+    "who": "a passer-by",
+    "kind": "pip",
+    "prop": "suitcase",
+    "scene": "You are on a busy street in Rio de Janeiro with your suitcase. Stop a passer-by, ask the way to the station, find out if it's far, and say how you will get there.",
+    "headline": "You can ask where a place is and follow simple directions",
+    "tasks": [
+      {
+        "id": "ask",
+        "label": "Ask where the station is",
+        "doneWhen": "You asked where the station is in Portuguese"
+      },
+      {
+        "id": "far",
+        "label": "Ask if it's far",
+        "doneWhen": "You asked if it's far or near"
+      },
+      {
+        "id": "travel",
+        "label": "Say how you will go",
+        "doneWhen": "You said bus, subway or on foot"
+      },
+      {
+        "id": "thanks",
+        "label": "Say thank you",
+        "doneWhen": "You thanked the passer-by"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Oi! Tudo bem? Posso ajudar?",
+        "en": "Hi! All good? Can I help?",
+        "you": "Com licença, onde fica a estação?",
+        "keys": [
+          "onde",
+          "estacao"
+        ],
+        "hint": "Com licença, onde fica a estação?",
+        "note": "",
+        "completes": "ask"
+      },
+      {
+        "waiter": "A estação? Siga em frente e vire à direita.",
+        "en": "The station? Go straight ahead and turn right.",
+        "you": "À direita? Fica longe?",
+        "keys": [
+          "longe",
+          "perto"
+        ],
+        "hint": "Fica longe?",
+        "note": "",
+        "completes": "far"
+      },
+      {
+        "waiter": "Sim, fica muito longe.",
+        "en": "Yes, it's very far.",
+        "you": "Eu pego o ônibus.",
+        "keys": [
+          "onibus",
+          "metro",
+          "pego"
+        ],
+        "hint": "Eu pego o ônibus.",
+        "note": "Or “Eu pego o metrô” for the subway.",
+        "completes": "travel"
+      },
+      {
+        "waiter": "Boa ideia! O ponto de ônibus fica ali, à esquerda.",
+        "en": "Good idea! The bus stop is over there, on the left.",
+        "you": "Muito obrigado!",
+        "keys": [
+          "obrigado",
+          "obrigada"
+        ],
+        "hint": "",
+        "note": "A woman says “Muito obrigada”.",
+        "completes": "thanks"
+      }
+    ],
+    "closing": {
+      "waiter": "De nada! Tchau!",
+      "en": "You're welcome! Bye!"
+    },
+    "words": [
+      "estação",
+      "longe",
+      "direita"
+    ]
+  },
+  "guide": {
+    "intro": "Asking where a place is, following simple directions, and saying how you travel.",
+    "notes": [
+      {
+        "title": "Onde fica...? asks where a place is",
+        "text": "“Onde fica...?” means “Where is...?”. Use it for places, like a station or a museum. Put o or a before the place, just as you learned it: “Onde fica o museu?”, “Onde fica a estação?”. The answer often starts with fica too: “Fica perto” (It's near), “Fica à direita” (It's on the right). You may also hear “Onde é...?”. It means the same thing.",
+        "examples": [
+          {
+            "es": "Onde fica o banheiro?",
+            "en": "Where is the restroom?"
+          },
+          {
+            "es": "Onde fica a farmácia?",
+            "en": "Where is the pharmacy?"
+          },
+          {
+            "es": "Fica perto",
+            "en": "It's near"
+          }
+        ]
+      },
+      {
+        "title": "À direita, à esquerda, em frente",
+        "text": "These are the three direction phrases. “À direita” is on the right, “à esquerda” is on the left, and “em frente” is straight ahead. The à with the little mark is a + a joined together, so always write the mark. Add vire (turn) or siga (go) in front: “Vire à esquerda” (Turn left), “Siga em frente” (Go straight ahead). Em frente never takes à.",
+        "examples": [
+          {
+            "es": "Vire à direita",
+            "en": "Turn right"
+          },
+          {
+            "es": "Fica à esquerda",
+            "en": "It's on the left"
+          },
+          {
+            "es": "Siga em frente",
+            "en": "Go straight ahead"
+          }
+        ]
+      },
+      {
+        "title": "Com licença gets a stranger's attention",
+        "text": "Say “Com licença” (Excuse me) before you ask a stranger for help. It's polite and friendly. Brazilians also say it when they need to pass someone. When you get your answer, say thank you: “Muito obrigado” if you are a man, “Muito obrigada” if you are a woman.",
+        "examples": [
+          {
+            "es": "Com licença, onde fica a estação?",
+            "en": "Excuse me, where is the station?"
+          },
+          {
+            "es": "Fica longe?",
+            "en": "Is it far?"
+          },
+          {
+            "es": "Muito obrigada",
+            "en": "Thank you very much (said by a woman)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Direita",
+        "tip": "In Brazil, d before an i sound is like the j in “jeep”, and the r is a quick tap of the tongue: jee-RAY-ta."
+      },
+      {
+        "word": "Banheiro",
+        "tip": "nh sounds like the ny in “canyon”, and the final o sounds like “oo”: ba-NYAY-roo."
+      },
+      {
+        "word": "Estação",
+        "tip": "ç sounds like s, and ão is said through the nose, like “ow” with a hum: es-ta-SOWN."
+      }
+    ],
+    "regional": [
+      {
+        "en": "The restroom",
+        "spain": "O banheiro",
+        "latam": "A casa de banho",
+        "note": "In Brazil, “a casa de banho” sounds very foreign."
+      },
+      {
+        "en": "I take the bus",
+        "spain": "Eu pego o ônibus",
+        "latam": "Eu apanho o autocarro",
+        "note": "Both the verb and the word for bus change."
+      },
+      {
+        "en": "The subway",
+        "spain": "O metrô",
+        "latam": "O metro",
+        "note": "Same word, but in Brazil the stress falls on the end: meh-TROH."
+      },
+      {
+        "en": "Excuse me",
+        "spain": "Com licença",
+        "latam": "Com licença / Desculpe",
+        "note": "“Com licença” works in both countries."
+      }
+    ]
+  }
+}

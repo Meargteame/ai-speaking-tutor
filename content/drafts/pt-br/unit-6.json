@@ -1,0 +1,587 @@
+{
+  "id": 6,
+  "topic": "Checking into a hotel (level A1)\nGrammar for this unit: tem, preciso; não.\nThe learner should be able to say: I can check in; I can choose a room; I can report a problem.\nCheckpoint role-play (get it done, played by pip): Checking in at a hotel and reporting a problem (Pip).\nThe guide covers: Tenho uma reserva: tem and preciso are the key verbs; Não goes before the verb: não funciona, não tem; Hotel words: quarto, chave, café da manhã, wi-fi.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. At reception: Tenho uma reserva (I have a reservation); Meu nome é Ana Souza (My name is Ana Souza); Preciso de um quarto (I need a room)\n2. Choosing a room: Tem um quarto para duas pessoas? (Do you have a room for two?); Quanto custa por noite? (How much is it per night?); O café da manhã está incluído? (Is breakfast included?)\n3. Keys, wifi and elevator: Qual é a senha do wi-fi? (What's the wi-fi password?); Onde fica o elevador? (Where is the elevator?); A chave do quarto, por favor (The room key, please)\n4. A problem in the room: O chuveiro não funciona (The shower doesn't work); Não tem toalha (There's no towel); Pode me ajudar? (Can you help me?)\n5. Review: Tenho uma reserva (I have a reservation); Preciso de uma toalha (I need a towel); O wi-fi não funciona (The wi-fi doesn't work)",
+  "unit": {
+    "title": "Checking into a hotel",
+    "goal": "Check in, choose a room, ask for the key and the wi-fi, and report a problem",
+    "example": "Tenho uma reserva. O chuveiro não funciona.",
+    "canDo": "I can check in, choose a room and report a problem",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "At reception",
+      "phrases": [
+        {
+          "es": "Tenho uma reserva",
+          "en": "I have a reservation"
+        },
+        {
+          "es": "Meu nome é Ana Souza",
+          "en": "My name is Ana Souza"
+        },
+        {
+          "es": "Preciso de um quarto",
+          "en": "I need a room"
+        },
+        {
+          "es": "Não tenho reserva",
+          "en": "I don't have a reservation"
+        },
+        {
+          "es": "Para uma noite",
+          "en": "For one night"
+        },
+        {
+          "es": "Para duas noites",
+          "en": "For two nights"
+        }
+      ],
+      "speak": {
+        "es": "Tenho uma reserva",
+        "en": "I have a reservation"
+      },
+      "tip": "In “reserva” the first r sounds like an English h, and the s between vowels sounds like z: heh-ZEHR-va. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Boa noite! Você tem reserva?",
+        "en": "Good evening! Do you have a reservation?",
+        "accept": [
+          "tenho uma reserva",
+          "tenho reserva",
+          "tenho",
+          "sim",
+          "sim tenho",
+          "tenho sim",
+          "tenho uma reserva meu nome e _",
+          "tenho uma reserva meu nome e _ _",
+          "meu nome e _",
+          "meu nome e _ _",
+          "nao tenho reserva",
+          "nao tenho",
+          "nao",
+          "nao tenho reserva preciso de um quarto",
+          "preciso de um quarto",
+          "para uma noite",
+          "para duas noites",
+          "me chamo _",
+          "me chamo _ _",
+          "tenho uma reserva me chamo _",
+          "boa noite me chamo _"
+        ],
+        "hint": "Tenho uma reserva. Meu nome é …",
+        "tip": "Say you have a reservation and give your name: “Tenho uma reserva. Meu nome é …”",
+        "reply": "Muito bem, obrigada! Um momento.",
+        "replyEn": "Very good, thank you! One moment."
+      }
+    },
+    {
+      "title": "Choosing a room",
+      "phrases": [
+        {
+          "es": "Tem um quarto para duas pessoas?",
+          "en": "Do you have a room for two?"
+        },
+        {
+          "es": "Um quarto para uma pessoa",
+          "en": "A room for one person"
+        },
+        {
+          "es": "Quanto custa por noite?",
+          "en": "How much is it per night?"
+        },
+        {
+          "es": "Cem reais por noite",
+          "en": "A hundred reais a night"
+        },
+        {
+          "es": "Tem um quarto mais barato?",
+          "en": "Do you have a cheaper room?"
+        },
+        {
+          "es": "O café da manhã está incluído?",
+          "en": "Is breakfast included?"
+        }
+      ],
+      "speak": {
+        "es": "O café da manhã está incluído?",
+        "en": "Is breakfast included?"
+      },
+      "tip": "Say every vowel in “incluído”, and the final o sounds like oo: een-kloo-EE-doo. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Bom dia! Um quarto para quantas pessoas?",
+        "en": "Good morning! A room for how many people?",
+        "accept": [
+          "para uma pessoa",
+          "para duas pessoas",
+          "para _ pessoas",
+          "para 1 pessoa",
+          "para 2 pessoas",
+          "uma pessoa",
+          "duas pessoas",
+          "_ pessoas",
+          "1 pessoa",
+          "2 pessoas",
+          "uma",
+          "duas",
+          "1",
+          "2",
+          "um quarto para uma pessoa",
+          "um quarto para duas pessoas",
+          "um quarto para uma pessoa por favor",
+          "um quarto para duas pessoas por favor",
+          "para uma pessoa por favor",
+          "para duas pessoas por favor",
+          "tem um quarto para uma pessoa",
+          "tem um quarto para duas pessoas"
+        ],
+        "hint": "Um quarto para duas pessoas, por favor.",
+        "tip": "Say how many people: “Para uma pessoa” or “Para duas pessoas”.",
+        "reply": "Tem, sim. São cem reais por noite.",
+        "replyEn": "Yes, we do. It's a hundred reais a night."
+      }
+    },
+    {
+      "title": "Keys, wi-fi and elevator",
+      "phrases": [
+        {
+          "es": "Tem wi-fi?",
+          "en": "Is there wi-fi?"
+        },
+        {
+          "es": "Qual é a senha do wi-fi?",
+          "en": "What's the wi-fi password?"
+        },
+        {
+          "es": "A chave do quarto, por favor",
+          "en": "The room key, please"
+        },
+        {
+          "es": "Onde fica o elevador?",
+          "en": "Where is the elevator?"
+        },
+        {
+          "es": "O elevador fica à direita",
+          "en": "The elevator is on the right"
+        },
+        {
+          "es": "A que horas é o café da manhã?",
+          "en": "What time is breakfast?"
+        }
+      ],
+      "speak": {
+        "es": "Qual é a senha do wi-fi?",
+        "en": "What's the wi-fi password?"
+      },
+      "tip": "In “senha”, nh sounds like the ny in “canyon”: SEN-ya. Brazilians say wi-fi like “wai-FAI”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Aqui está a chave. Mais alguma coisa?",
+        "en": "Here is the key. Anything else?",
+        "accept": [
+          "qual e a senha do wi fi",
+          "qual e a senha do wifi",
+          "qual e a senha",
+          "a senha",
+          "senha",
+          "tem wi fi",
+          "tem wifi",
+          "onde fica o elevador",
+          "o elevador",
+          "elevador",
+          "a que horas e o cafe da manha",
+          "nao so isso",
+          "so isso obrigado",
+          "so isso obrigada",
+          "nao obrigado",
+          "nao obrigada",
+          "nao",
+          "muito obrigado",
+          "muito obrigada"
+        ],
+        "hint": "Qual é a senha do wi-fi?",
+        "tip": "Ask about the wi-fi, the elevator or breakfast: “Qual é a senha do wi-fi?”",
+        "reply": "Claro! Um momento.",
+        "replyEn": "Of course! One moment."
+      }
+    },
+    {
+      "title": "A problem in the room",
+      "phrases": [
+        {
+          "es": "O chuveiro não funciona",
+          "en": "The shower doesn't work"
+        },
+        {
+          "es": "O ar-condicionado não funciona",
+          "en": "The air conditioning doesn't work"
+        },
+        {
+          "es": "Não tem toalha",
+          "en": "There's no towel"
+        },
+        {
+          "es": "Não tem água quente",
+          "en": "There's no hot water"
+        },
+        {
+          "es": "Pode me ajudar?",
+          "en": "Can you help me?"
+        },
+        {
+          "es": "Desculpe, tenho um problema",
+          "en": "Sorry, I have a problem"
+        }
+      ],
+      "speak": {
+        "es": "O chuveiro não funciona",
+        "en": "The shower doesn't work"
+      },
+      "tip": "In “não” the sound goes through your nose, like “now” with a hum at the end: nowng. And ch is sh: shoo-VAY-roo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oi, aqui é a recepção. Tudo bem no quarto?",
+        "en": "Hi, this is reception. Is everything OK in the room?",
+        "accept": [
+          "o _ nao funciona",
+          "a _ nao funciona",
+          "_ nao funciona",
+          "o chuveiro nao funciona",
+          "o ar condicionado nao funciona",
+          "nao funciona",
+          "nao tem toalha",
+          "nao tem agua quente",
+          "nao tem _",
+          "nao tem _ _",
+          "tenho um problema",
+          "desculpe tenho um problema",
+          "pode me ajudar",
+          "nao o _ nao funciona",
+          "nao nao tem toalha"
+        ],
+        "hint": "O … não funciona.",
+        "tip": "Say what is wrong: “O chuveiro não funciona” or “Não tem toalha”.",
+        "reply": "Desculpe! Vamos ajudar agora mesmo.",
+        "replyEn": "Sorry! We'll help right away."
+      }
+    },
+    {
+      "title": "Hotel review",
+      "phrases": [
+        {
+          "es": "Tenho uma reserva",
+          "en": "I have a reservation"
+        },
+        {
+          "es": "Quanto custa por noite?",
+          "en": "How much is it per night?"
+        },
+        {
+          "es": "A chave do quarto, por favor",
+          "en": "The room key, please"
+        },
+        {
+          "es": "Preciso de uma toalha",
+          "en": "I need a towel"
+        },
+        {
+          "es": "O wi-fi não funciona",
+          "en": "The wi-fi doesn't work"
+        },
+        {
+          "es": "Pode me ajudar?",
+          "en": "Can you help me?"
+        }
+      ],
+      "speak": {
+        "es": "Preciso de uma toalha",
+        "en": "I need a towel"
+      },
+      "tip": "In Brazil “de” sounds like “jee”, and lh in “toalha” is like the lli in “million”: pre-SEE-zoo jee OO-ma too-AL-ya. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Boa noite! Posso ajudar?",
+        "en": "Good evening! Can I help?",
+        "accept": [
+          "tenho uma reserva",
+          "preciso de um quarto",
+          "preciso de uma toalha",
+          "preciso de uma toalha por favor",
+          "preciso de _",
+          "preciso de um _",
+          "preciso de uma _",
+          "o wi fi nao funciona",
+          "o wifi nao funciona",
+          "o _ nao funciona",
+          "_ nao funciona",
+          "nao tem _",
+          "nao tem _ _",
+          "a chave do quarto por favor",
+          "a chave",
+          "qual e a senha do wi fi",
+          "qual e a senha do wifi",
+          "quanto custa por noite",
+          "tem um quarto para duas pessoas",
+          "tem um quarto para uma pessoa",
+          "pode me ajudar",
+          "tenho um problema",
+          "desculpe tenho um problema"
+        ],
+        "hint": "Preciso de uma toalha, por favor.",
+        "tip": "Ask for something or say what is wrong: “Preciso de …” or “O … não funciona”.",
+        "reply": "Claro! Um momento.",
+        "replyEn": "Of course! One moment."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Tenho uma reserva",
+      "words": [
+        "Eu"
+      ]
+    },
+    {
+      "phrase": "Preciso de um quarto",
+      "words": [
+        "Eu"
+      ]
+    },
+    {
+      "phrase": "Preciso de uma toalha",
+      "words": [
+        "Eu"
+      ]
+    },
+    {
+      "phrase": "Desculpe, tenho um problema",
+      "words": [
+        "Eu"
+      ]
+    },
+    {
+      "phrase": "Pode me ajudar?",
+      "words": [
+        "Você"
+      ]
+    },
+    {
+      "phrase": "Meu nome é Ana Souza",
+      "words": [
+        "O"
+      ]
+    },
+    {
+      "phrase": "Qual é a senha do wi-fi?",
+      "words": [
+        "wifi"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Checking into a hotel",
+    "who": "the receptionist",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You arrive at a small hotel in Salvador in the evening. Check in, choose a room, ask for the key, and later tell reception about a problem in your room.",
+    "headline": "You can check in at a hotel and report a problem",
+    "tasks": [
+      {
+        "id": "checkin",
+        "label": "Check in",
+        "doneWhen": "You said you have a reservation or gave your name"
+      },
+      {
+        "id": "room",
+        "label": "Choose a room",
+        "doneWhen": "You said how many people the room is for"
+      },
+      {
+        "id": "key",
+        "label": "Ask for the key or the wi-fi",
+        "doneWhen": "You asked for the key, the wi-fi password or the elevator"
+      },
+      {
+        "id": "problem",
+        "label": "Report a problem",
+        "doneWhen": "You said what doesn't work or what is missing"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Boa noite! Posso ajudar?",
+        "en": "Good evening! Can I help?",
+        "you": "Boa noite. Tenho uma reserva. Meu nome é Ana Souza.",
+        "keys": [
+          "reserva",
+          "tenho",
+          "nome",
+          "chamo",
+          "preciso",
+          "quarto"
+        ],
+        "hint": "Tenho uma reserva. Meu nome é …",
+        "note": "No reservation? Say “Não tenho reserva. Preciso de um quarto.”",
+        "completes": "checkin"
+      },
+      {
+        "waiter": "Muito bem. A reserva é para quantas pessoas?",
+        "en": "Very good. The reservation is for how many people?",
+        "you": "Para duas pessoas, por favor.",
+        "keys": [
+          "pessoa",
+          "pessoas",
+          "uma",
+          "duas",
+          "1",
+          "2"
+        ],
+        "hint": "Para uma pessoa, por favor.",
+        "note": "Or “Para uma pessoa” if you are alone.",
+        "completes": "room"
+      },
+      {
+        "waiter": "Tem, sim. São cem reais por noite, com café da manhã. Mais alguma coisa?",
+        "en": "Yes, we do. It's a hundred reais a night, with breakfast. Anything else?",
+        "you": "A chave do quarto, por favor.",
+        "keys": [
+          "chave",
+          "senha",
+          "wifi",
+          "wi",
+          "elevador"
+        ],
+        "hint": "Qual é a senha do wi-fi?",
+        "note": "You can also ask “Onde fica o elevador?”",
+        "completes": "key"
+      },
+      {
+        "waiter": "(Later, on the phone) Oi, aqui é a recepção. Tudo bem no quarto?",
+        "en": "(Later, on the phone) Hi, this is reception. Is everything OK in the room?",
+        "you": "Não. O chuveiro não funciona. Pode me ajudar?",
+        "keys": [
+          "nao",
+          "funciona",
+          "tem",
+          "ajudar",
+          "problema",
+          "preciso"
+        ],
+        "hint": "Desculpe, tenho um problema. Não tem toalha.",
+        "note": "Or “Não tem água quente” or “Preciso de uma toalha”.",
+        "completes": "problem"
+      }
+    ],
+    "closing": {
+      "waiter": "Desculpe! Vamos ajudar agora mesmo.",
+      "en": "Sorry! We'll help right away."
+    },
+    "words": [
+      "reserva",
+      "quarto",
+      "chave",
+      "chuveiro",
+      "toalha"
+    ]
+  },
+  "guide": {
+    "intro": "Checking in, choosing a room, asking for the key and the wi-fi, and saying when something is wrong.",
+    "notes": [
+      {
+        "title": "Tenho uma reserva: tem and preciso",
+        "text": "Two verbs do most of the work in a hotel. Tenho means “I have”: “Tenho uma reserva”. Tem asks “Do you have…?” or “Is there…?”: “Tem wi-fi?” You know tem from the market (“Tem abacate?”). Preciso means “I need”. Put de after it before a thing: “Preciso de um quarto”, “Preciso de uma toalha”. You can add eu (“Eu tenho uma reserva”), but Brazilians often leave it out.",
+        "examples": [
+          {
+            "es": "Tenho uma reserva",
+            "en": "I have a reservation"
+          },
+          {
+            "es": "Tem um quarto para duas pessoas?",
+            "en": "Do you have a room for two?"
+          },
+          {
+            "es": "Preciso de uma toalha",
+            "en": "I need a towel"
+          }
+        ]
+      },
+      {
+        "title": "Não goes before the verb",
+        "text": "To say “not”, put não just before the verb. Funciona means “it works”, so não funciona is “it doesn't work”. Tem means “there is”, so não tem is “there's no”. That's all: no extra word like “don't” or “doesn't”.",
+        "examples": [
+          {
+            "es": "O chuveiro não funciona",
+            "en": "The shower doesn't work"
+          },
+          {
+            "es": "Não tem água quente",
+            "en": "There's no hot water"
+          },
+          {
+            "es": "Não tenho reserva",
+            "en": "I don't have a reservation"
+          }
+        ]
+      },
+      {
+        "title": "Hotel words",
+        "text": "Learn each word with o or a, so you know if it's masculine or feminine. O quarto is the room (not a quarter!). A chave is the key, and “a chave do quarto” is the room key: do is de + o. O café da manhã is breakfast: literally “the coffee of the morning”. O wi-fi is the same word as in English.",
+        "examples": [
+          {
+            "es": "O quarto",
+            "en": "The room"
+          },
+          {
+            "es": "A chave do quarto",
+            "en": "The room key"
+          },
+          {
+            "es": "O café da manhã",
+            "en": "Breakfast"
+          },
+          {
+            "es": "A toalha",
+            "en": "The towel"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Reserva",
+        "tip": "The r at the start of a word sounds like an English h, and s between vowels sounds like z: heh-ZEHR-va."
+      },
+      {
+        "word": "Não",
+        "tip": "The sound goes through your nose. Say “now” and let it end in a hum: nowng."
+      },
+      {
+        "word": "Toalha",
+        "tip": "lh sounds like the lli in “million”: too-AL-ya. In “chuveiro”, ch is sh: shoo-VAY-roo."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Breakfast",
+        "spain": "O café da manhã",
+        "latam": "O pequeno-almoço",
+        "note": "In Portugal, breakfast is literally “the small lunch”."
+      },
+      {
+        "en": "There's no towel",
+        "spain": "Não tem toalha",
+        "latam": "Não há toalha",
+        "note": "Brazilians use tem for “there is”; in Portugal you'll hear há."
+      },
+      {
+        "en": "Can you help me?",
+        "spain": "Pode me ajudar?",
+        "latam": "Pode ajudar-me?",
+        "note": "In Brazil me goes before the verb; in Portugal it often goes after."
+      },
+      {
+        "en": "The shower",
+        "spain": "O chuveiro",
+        "latam": "O duche",
+        "note": "In Portugal o chuveiro is also used, but tomar um duche is “to take a shower”."
+      }
+    ]
+  }
+}

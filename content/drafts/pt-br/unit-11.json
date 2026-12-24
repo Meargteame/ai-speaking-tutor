@@ -1,0 +1,616 @@
+{
+  "id": 11,
+  "topic": "My day (level A1)\nGrammar for this unit: reflexives with the pronoun before the verb.\nThe learner should be able to say: I can talk about my daily routine; I can say how often.\nCheckpoint role-play (tell me about, played by maya): Telling a friend about your daily routine (Maya).\nThe guide covers: Reflexive verbs: the pronoun comes before the verb (eu me levanto); Frequency words: sempre, às vezes, nunca, todos os dias; Primeiro, depois, mais tarde: putting a day in order.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Mornings: Eu acordo às sete (I wake up at seven); Eu me levanto (I get up); Eu tomo banho (I take a shower); Eu tomo café da manhã (I have breakfast)\n2. Afternoons and evenings: Eu volto para casa às seis (I get home at six); À noite eu janto (In the evening I have dinner); Eu me deito às onze (I go to bed at eleven)\n3. How often: Sempre (Always); Às vezes (Sometimes); Nunca (Never); Todos os dias (Every day)\n4. First, then: Primeiro eu tomo café (First I have coffee); Depois eu vou trabalhar (Then I go to work); Mais tarde eu vou à academia (Later I go to the gym)\n5. Review: Eu me levanto às sete (I get up at seven); Às vezes eu vou à academia (Sometimes I go to the gym); Eu me deito às onze (I go to bed at eleven)",
+  "unit": {
+    "title": "My day",
+    "goal": "Talk about your daily routine and say how often",
+    "example": "Eu me levanto às sete. Às vezes eu vou à academia.",
+    "canDo": "I can talk about my daily routine and say how often",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Mornings",
+      "phrases": [
+        {
+          "es": "Eu acordo às sete",
+          "en": "I wake up at seven"
+        },
+        {
+          "es": "Eu me levanto",
+          "en": "I get up"
+        },
+        {
+          "es": "Eu tomo banho",
+          "en": "I take a shower"
+        },
+        {
+          "es": "Eu me visto",
+          "en": "I get dressed"
+        },
+        {
+          "es": "Eu tomo café da manhã",
+          "en": "I have breakfast"
+        },
+        {
+          "es": "A que horas você acorda?",
+          "en": "What time do you wake up?"
+        }
+      ],
+      "speak": {
+        "es": "Eu tomo café da manhã",
+        "en": "I have breakfast"
+      },
+      "tip": "“Manhã” ends in a nasal sound: say ma-NYAH and let the air go out through your nose. “Café” is stressed at the end: ka-FEH. Hear it slowly, then try again.",
+      "ask": {
+        "q": "A que horas você acorda?",
+        "en": "What time do you wake up?",
+        "accept": [
+          "eu acordo as _",
+          "acordo as _",
+          "as _",
+          "eu acordo as _ e meia",
+          "acordo as _ e meia",
+          "as _ e meia",
+          "eu acordo as _ horas",
+          "as _ horas",
+          "eu me levanto as _",
+          "me levanto as _",
+          "eu me levanto as _ e meia",
+          "cinco",
+          "seis",
+          "sete",
+          "oito",
+          "nove",
+          "dez",
+          "onze",
+          "doze",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "hint": "Eu acordo às …",
+        "tip": "Say the time with “às”: “Eu acordo às sete”.",
+        "reply": "Legal! Eu acordo às oito.",
+        "replyEn": "Nice! I wake up at eight."
+      }
+    },
+    {
+      "title": "Afternoons and evenings",
+      "phrases": [
+        {
+          "es": "À tarde eu trabalho",
+          "en": "In the afternoon I work"
+        },
+        {
+          "es": "Eu volto para casa às seis",
+          "en": "I go back home at six"
+        },
+        {
+          "es": "À noite eu janto",
+          "en": "In the evening I have dinner"
+        },
+        {
+          "es": "Eu janto em casa",
+          "en": "I have dinner at home"
+        },
+        {
+          "es": "Eu me deito às onze",
+          "en": "I go to bed at eleven"
+        },
+        {
+          "es": "A que horas você se deita?",
+          "en": "What time do you go to bed?"
+        }
+      ],
+      "speak": {
+        "es": "Eu me deito às onze",
+        "en": "I go to bed at eleven"
+      },
+      "tip": "In Brazil a final “e” sounds like “ee” and a final “o” like “oo”: DAY-too, OHN-zee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "A que horas você se deita?",
+        "en": "What time do you go to bed?",
+        "accept": [
+          "eu me deito as _",
+          "me deito as _",
+          "as _",
+          "eu me deito as _ e meia",
+          "me deito as _ e meia",
+          "as _ e meia",
+          "eu me deito as _ horas",
+          "as _ horas",
+          "a meia noite",
+          "meia noite",
+          "cinco",
+          "seis",
+          "sete",
+          "oito",
+          "nove",
+          "dez",
+          "onze",
+          "doze",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "hint": "Eu me deito às …",
+        "tip": "Say the time with “às”: “Eu me deito às onze”.",
+        "reply": "Entendi. Eu me deito às dez.",
+        "replyEn": "I see. I go to bed at ten."
+      }
+    },
+    {
+      "title": "How often",
+      "phrases": [
+        {
+          "es": "Sempre",
+          "en": "Always"
+        },
+        {
+          "es": "Às vezes",
+          "en": "Sometimes"
+        },
+        {
+          "es": "Nunca",
+          "en": "Never"
+        },
+        {
+          "es": "Todos os dias",
+          "en": "Every day"
+        },
+        {
+          "es": "Eu sempre tomo café da manhã",
+          "en": "I always have breakfast"
+        },
+        {
+          "es": "Eu tomo banho todos os dias",
+          "en": "I take a shower every day"
+        }
+      ],
+      "speak": {
+        "es": "Eu sempre tomo café da manhã",
+        "en": "I always have breakfast"
+      },
+      "tip": "“Sempre” has a nasal “em” and ends in an “ee” sound: SEM-pree. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Você toma café da manhã todos os dias?",
+        "en": "Do you have breakfast every day?",
+        "accept": [
+          "sempre",
+          "as vezes",
+          "nunca",
+          "todos os dias",
+          "sim",
+          "nao",
+          "sim todos os dias",
+          "sim sempre",
+          "sim as vezes",
+          "nao nunca",
+          "eu sempre tomo cafe da manha",
+          "sempre tomo cafe da manha",
+          "as vezes eu tomo cafe da manha",
+          "eu nunca tomo cafe da manha",
+          "nunca tomo cafe da manha",
+          "eu tomo cafe da manha todos os dias",
+          "tomo cafe da manha todos os dias",
+          "tomo",
+          "eu tomo cafe da manha",
+          "tomo cafe da manha"
+        ],
+        "hint": "Sim, todos os dias.",
+        "tip": "Answer with “sempre”, “às vezes”, “nunca” or “todos os dias”.",
+        "reply": "Entendi!",
+        "replyEn": "I see!"
+      }
+    },
+    {
+      "title": "First, then",
+      "phrases": [
+        {
+          "es": "Primeiro eu tomo café",
+          "en": "First I have coffee"
+        },
+        {
+          "es": "Depois eu tomo banho",
+          "en": "Then I take a shower"
+        },
+        {
+          "es": "Depois eu vou trabalhar",
+          "en": "Then I go to work"
+        },
+        {
+          "es": "Mais tarde eu vou à academia",
+          "en": "Later I go to the gym"
+        },
+        {
+          "es": "Mais tarde eu volto para casa",
+          "en": "Later I go back home"
+        },
+        {
+          "es": "E depois?",
+          "en": "And then?"
+        }
+      ],
+      "speak": {
+        "es": "Mais tarde eu vou à academia",
+        "en": "Later I go to the gym"
+      },
+      "tip": "In Brazil “de” at the end of a word sounds like “jee”: TAR-jee. Stress “academia” on MEE: a-ka-deh-MEE-a. Hear it slowly, then try again.",
+      "ask": {
+        "q": "O que você faz de manhã?",
+        "en": "What do you do in the morning?",
+        "accept": [
+          "primeiro eu _",
+          "primeiro eu _ _",
+          "primeiro eu _ _ _",
+          "primeiro eu _ _ depois eu _",
+          "primeiro eu _ _ depois eu _ _",
+          "primeiro eu _ _ depois eu _ _ _",
+          "primeiro _ _",
+          "depois eu _ _",
+          "eu tomo cafe",
+          "tomo cafe",
+          "eu tomo banho",
+          "tomo banho",
+          "eu vou trabalhar",
+          "vou trabalhar",
+          "eu vou a academia",
+          "vou a academia",
+          "eu acordo",
+          "eu me levanto",
+          "eu me visto",
+          "me visto",
+          "me levanto",
+          "acordo",
+          "eu trabalho",
+          "trabalho"
+        ],
+        "hint": "Primeiro eu tomo café. Depois eu …",
+        "tip": "Put your morning in order: “Primeiro eu…”, then “Depois eu…”.",
+        "reply": "Muito bem! Que rotina boa.",
+        "replyEn": "Very good! What a nice routine."
+      }
+    },
+    {
+      "title": "My day review",
+      "phrases": [
+        {
+          "es": "Eu me levanto às sete",
+          "en": "I get up at seven"
+        },
+        {
+          "es": "Eu tomo café da manhã",
+          "en": "I have breakfast"
+        },
+        {
+          "es": "Depois eu vou trabalhar",
+          "en": "Then I go to work"
+        },
+        {
+          "es": "Às vezes eu vou à academia",
+          "en": "Sometimes I go to the gym"
+        },
+        {
+          "es": "Eu sempre janto em casa",
+          "en": "I always have dinner at home"
+        },
+        {
+          "es": "Eu me deito às onze",
+          "en": "I go to bed at eleven"
+        }
+      ],
+      "speak": {
+        "es": "Às vezes eu vou à academia",
+        "en": "Sometimes I go to the gym"
+      },
+      "tip": "“Às” sounds like “ahz” here because a “v” comes next, and the z in “vezes” is a z sound. The final e is “ee”: ahz VEH-zees. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Me conta: como é o seu dia?",
+        "en": "Tell me: what is your day like?",
+        "accept": [
+          "eu me levanto as _",
+          "me levanto as _",
+          "eu acordo as _",
+          "acordo as _",
+          "primeiro eu _",
+          "primeiro eu _ _",
+          "primeiro eu _ _ _",
+          "eu tomo cafe da manha",
+          "eu tomo banho",
+          "eu vou trabalhar",
+          "depois eu vou trabalhar",
+          "eu vou a academia",
+          "as vezes eu vou a academia",
+          "eu volto para casa as _",
+          "a noite eu janto",
+          "eu sempre janto em casa",
+          "eu me deito as _",
+          "me deito as _",
+          "eu trabalho",
+          "trabalho",
+          "eu janto",
+          "janto em casa",
+          "eu tomo cafe",
+          "tomo cafe",
+          "vou trabalhar",
+          "eu volto para casa",
+          "as vezes",
+          "eu sempre _",
+          "eu nunca _",
+          "depois eu _",
+          "eu tomo banho",
+          "me levanto",
+          "acordo"
+        ],
+        "hint": "Eu me levanto às … Depois eu vou trabalhar.",
+        "tip": "Say two or three things you do, with a time or “sempre”, “às vezes”, “nunca”.",
+        "reply": "Que legal! Obrigada por contar.",
+        "replyEn": "How nice! Thanks for telling me."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Eu acordo às sete",
+      "Eu me levanto às sete"
+    ],
+    [
+      "Depois eu vou trabalhar",
+      "Mais tarde eu vou à academia"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Mais tarde eu vou à academia",
+      "words": [
+        "depois"
+      ]
+    },
+    {
+      "phrase": "Mais tarde eu volto para casa",
+      "words": [
+        "depois"
+      ]
+    },
+    {
+      "phrase": "Depois eu tomo banho",
+      "words": [
+        "primeiro"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "My day",
+    "who": "your friend Maya",
+    "kind": "maya",
+    "prop": "coffee",
+    "scene": "You are having a coffee with your friend Maya in São Paulo. She wants to know about your day. Tell her when you wake up, what you do in the morning, how often you go to the gym, and when you go to bed.",
+    "headline": "You can talk about your daily routine",
+    "tasks": [
+      {
+        "id": "wake",
+        "label": "Say when you wake up",
+        "doneWhen": "You said a time with “às”"
+      },
+      {
+        "id": "order",
+        "label": "Put your morning in order",
+        "doneWhen": "You said what you do first or then"
+      },
+      {
+        "id": "often",
+        "label": "Say how often",
+        "doneWhen": "You used sempre, às vezes, nunca or todos os dias"
+      },
+      {
+        "id": "night",
+        "label": "Talk about your evening",
+        "doneWhen": "You said when you go to bed or what you do at night"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Oi! Me conta: a que horas você acorda?",
+        "en": "Hi! Tell me: what time do you wake up?",
+        "you": "Eu acordo às sete.",
+        "keys": [
+          "acordo",
+          "levanto",
+          "as",
+          "sete",
+          "7",
+          "oito",
+          "8",
+          "seis",
+          "6"
+        ],
+        "hint": "Eu acordo às …",
+        "note": "Or “Eu me levanto às sete” for I get up at seven.",
+        "completes": "wake"
+      },
+      {
+        "waiter": "Legal! E depois?",
+        "en": "Nice! And then?",
+        "you": "Primeiro eu tomo café. Depois eu vou trabalhar.",
+        "keys": [
+          "primeiro",
+          "depois",
+          "tomo",
+          "vou",
+          "banho",
+          "cafe",
+          "trabalhar",
+          "visto",
+          "trabalho",
+          "academia"
+        ],
+        "hint": "Primeiro eu tomo café. Depois eu …",
+        "note": "",
+        "completes": "order"
+      },
+      {
+        "waiter": "Muito bem! Você vai à academia todos os dias?",
+        "en": "Very good! Do you go to the gym every day?",
+        "you": "Às vezes.",
+        "keys": [
+          "sempre",
+          "vezes",
+          "nunca",
+          "todos",
+          "sim",
+          "nao"
+        ],
+        "hint": "",
+        "note": "Or “Sim, todos os dias” or “Não, nunca”.",
+        "completes": "often"
+      },
+      {
+        "waiter": "Entendi. E à noite? A que horas você se deita?",
+        "en": "I see. And in the evening? What time do you go to bed?",
+        "you": "À noite eu janto em casa. Eu me deito às onze.",
+        "keys": [
+          "deito",
+          "janto",
+          "as",
+          "onze",
+          "11",
+          "dez",
+          "10",
+          "meia"
+        ],
+        "hint": "Eu me deito às …",
+        "note": "",
+        "completes": "night"
+      }
+    ],
+    "closing": {
+      "waiter": "Que legal! Obrigada por contar. Até amanhã!",
+      "en": "How nice! Thanks for telling me. See you tomorrow!"
+    },
+    "words": [
+      "acordo",
+      "me levanto",
+      "academia",
+      "às vezes",
+      "me deito"
+    ]
+  },
+  "guide": {
+    "intro": "Your daily routine: what you do in the morning and evening, in what order, and how often.",
+    "notes": [
+      {
+        "title": "Eu me levanto: the little word before the verb",
+        "text": "Some verbs come with a small extra word that points back to you. In English you just say “I get up”. In Portuguese you say “eu me levanto”, which is literally “I get myself up”. You already know one: “eu me chamo” (my name is). Use me with eu and se with você. In Brazil this little word goes before the verb. Not every routine verb needs it: “eu acordo” (I wake up) and “eu tomo banho” (I take a shower) have none.",
+        "examples": [
+          {
+            "es": "Eu me levanto às sete",
+            "en": "I get up at seven"
+          },
+          {
+            "es": "Eu me deito às onze",
+            "en": "I go to bed at eleven"
+          },
+          {
+            "es": "A que horas você se deita?",
+            "en": "What time do you go to bed?"
+          }
+        ]
+      },
+      {
+        "title": "How often: sempre, às vezes, nunca, todos os dias",
+        "text": "Put sempre (always) and nunca (never) just before the verb: “eu sempre tomo”, “eu nunca tomo”. With nunca you don’t need não. Às vezes (sometimes) usually goes at the start, and todos os dias (every day) usually goes at the end. You can also answer a question with just the word: “Sempre!”",
+        "examples": [
+          {
+            "es": "Eu sempre tomo café da manhã",
+            "en": "I always have breakfast"
+          },
+          {
+            "es": "Eu nunca janto em casa",
+            "en": "I never have dinner at home"
+          },
+          {
+            "es": "Às vezes eu vou à academia",
+            "en": "Sometimes I go to the gym"
+          },
+          {
+            "es": "Eu tomo banho todos os dias",
+            "en": "I take a shower every day"
+          }
+        ]
+      },
+      {
+        "title": "Primeiro, depois, mais tarde: your day in order",
+        "text": "Start each sentence with an order word: primeiro (first), depois (then, after that), mais tarde (later). To say when, use de manhã (in the morning), à tarde (in the afternoon) and à noite (in the evening, at night). The à is a + a. In “às sete” (at seven) it is a + as.",
+        "examples": [
+          {
+            "es": "Primeiro eu tomo café",
+            "en": "First I have coffee"
+          },
+          {
+            "es": "Depois eu vou trabalhar",
+            "en": "Then I go to work"
+          },
+          {
+            "es": "Mais tarde eu volto para casa",
+            "en": "Later I go back home"
+          },
+          {
+            "es": "À noite eu janto",
+            "en": "In the evening I have dinner"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Levanto",
+        "tip": "The “an” is nasal: let the air go through your nose, and the final o sounds like “oo”: leh-VAHN-too."
+      },
+      {
+        "word": "Todos os dias",
+        "tip": "The s before a vowel sounds like z, and “di” sounds like “jee”: TOH-dooz ooz JEE-ahs."
+      },
+      {
+        "word": "Às vezes",
+        "tip": "The s of “às” sounds like z before the v, the z in “vezes” is a z sound, and the final e is “ee”: ahz VEH-zees."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I get up",
+        "spain": "Eu me levanto",
+        "latam": "Eu levanto-me",
+        "note": "In Portugal the little word usually comes after the verb, joined with a dash. In Brazil it goes before."
+      },
+      {
+        "en": "Breakfast",
+        "spain": "O café da manhã",
+        "latam": "O pequeno-almoço",
+        "note": ""
+      },
+      {
+        "en": "I take a shower",
+        "spain": "Eu tomo banho",
+        "latam": "Eu tomo um duche (or eu tomo banho)",
+        "note": "In Brazil “tomar banho” is the everyday word for a shower."
+      },
+      {
+        "en": "The gym",
+        "spain": "A academia",
+        "latam": "O ginásio",
+        "note": "In Brazil “ginásio” is a sports hall, not a gym."
+      }
+    ]
+  }
+}
