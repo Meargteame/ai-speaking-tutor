@@ -155,8 +155,8 @@
         },
         {
           "who": "Anna",
-          "es": "I'm going to cook sushi on Saturday.",
-          "en": "Anna says she will make sushi on Saturday."
+          "es": "I'm going to eat sushi on Saturday.",
+          "en": "Anna says she will eat sushi on Saturday."
         },
         {
           "who": "Tom",
@@ -203,7 +203,7 @@
           "answer": 0
         },
         {
-          "q": "What is Anna going to cook on Saturday?",
+          "q": "What is Anna going to eat on Saturday?",
           "options": [
             "Pizza",
             "Soup",
@@ -504,6 +504,10 @@
     {
       "word": "want",
       "meaning": "wish for"
+    },
+    {
+      "word": "eat",
+      "meaning": "to take food into your mouth"
     }
   ]
 }
