@@ -180,16 +180,17 @@ export function StageTitle({ title, note }: { title: string; note?: ReactNode })
   );
 }
 
-/** A page built around one task: a Stage, and the task beside it. `fill` stretches the task to the window's height. */
-export function StagePage({ current, stage, children, fill }: { current: NavKey; stage: ReactNode; children: ReactNode; fill?: boolean }) {
+/** A page built around one task: a Stage, and the task beside it. `fill` stretches the task to the window's height. `fixed` keeps the
+ * page exactly as tall as the window on a computer: a task that doesn't fit scrolls in its own column. */
+export function StagePage({ current, stage, children, fill, fixed }: { current: NavKey; stage: ReactNode; children: ReactNode; fill?: boolean; fixed?: boolean }) {
   return (
-    <div className="min-h-dvh lg:flex">
+    <div className={cx("min-h-dvh lg:flex", fixed && "lg:h-dvh lg:overflow-hidden")}>
       <Sidebar current={current} />
-      <div className="flex min-h-dvh min-w-0 flex-1 flex-col">
+      <div className={cx("flex min-h-dvh min-w-0 flex-1 flex-col", fixed && "lg:h-dvh")}>
         <div className="pb-3 lg:hidden"><PhoneTop /></div>
-        <main className="flex flex-1 flex-col lg:flex-row">
+        <main className={cx("flex flex-1 flex-col lg:flex-row", fixed && "lg:min-h-0")}>
           {stage}
-          <div className="flex min-w-0 flex-1 flex-col px-5 py-6 md:px-8 lg:px-10 lg:py-8 xl:px-12">
+          <div className={cx("flex min-w-0 flex-1 flex-col px-5 py-6 md:px-8 lg:px-10 xl:px-12", fixed ? "lg:overflow-y-auto lg:pt-5 lg:pb-2" : "lg:py-8")}>
             <div className={cx("mx-auto w-full max-w-[640px]", fill ? "flex flex-1 flex-col" : "my-auto")}>{children}</div>
           </div>
         </main>
