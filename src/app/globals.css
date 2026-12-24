@@ -224,6 +224,14 @@
   0% { transform: translateY(14px) scale(0.92); opacity: 0; }
   100% { transform: translateY(0) scale(1); opacity: 1; }
 }
+/* A character standing just below its panel's edge, which hides the soles of its feet. Clipped on the picture itself, so the
+   cut also holds while it slides in a view transition. */
+@utility cut-feet {
+  --cut: 6px;
+  margin-bottom: calc(var(--cut) * -1);
+  clip-path: inset(0 0 var(--cut) 0);
+  @variant lg { --cut: 14px; }
+}
 @utility animate-rise { animation: rise 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
 @keyframes pop {
   0% { transform: scale(0.4); opacity: 0; }

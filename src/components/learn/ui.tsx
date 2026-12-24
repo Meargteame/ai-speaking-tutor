@@ -171,7 +171,7 @@ export function Stage({ art, top, children }: { art: StageArt; /** Controls acro
       <div className="flex items-end gap-3 lg:min-h-0 lg:flex-1 lg:flex-col lg:items-stretch lg:justify-between lg:gap-5">
         <div className="min-w-0 flex-1 self-center pb-5 lg:flex-none lg:self-auto lg:pb-0">{children}</div>
         <Turn id={scene?.src ?? String(art)}>
-          <Image src={scene?.src ?? `/cast/${String(art)}.webp`} alt="" aria-hidden="true" width={scene?.w ?? 512} height={scene?.h ?? 512} unoptimized loading="eager" draggable={false} className={cx("h-auto shrink-0 select-none lg:h-auto lg:max-h-[400px] lg:min-h-0 lg:flex-1 lg:object-contain lg:object-bottom", scene ? "w-40 sm:w-56 lg:-mx-6 lg:w-[calc(100%+3rem)]" : "w-28 sm:w-36 lg:w-full")} />
+          <Image src={scene?.src ?? `/cast/${String(art)}.webp`} alt="" aria-hidden="true" width={scene?.w ?? 512} height={scene?.h ?? 512} unoptimized loading="eager" draggable={false} className={cx("cut-feet h-auto shrink-0 select-none lg:h-auto lg:max-h-[400px] lg:min-h-0 lg:flex-1 lg:object-contain lg:object-bottom", scene ? "w-40 sm:w-56 lg:-mx-6 lg:w-[calc(100%+3rem)]" : "w-28 sm:w-36 lg:w-full")} />
         </Turn>
       </div>
     </section>

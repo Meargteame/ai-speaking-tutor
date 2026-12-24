@@ -81,7 +81,7 @@ export function OnboardingFlow() {
           <Icon name="close" size={20} />
         </Link>
         <div className="min-w-0 flex-1 self-center pb-4 lg:flex-none lg:self-auto lg:pb-0" aria-live="polite"><StageTitle title={st.title} note={st.say} /></div>
-        <Cast key={step} kind="maya" mood={st.mood} className="animate-rise w-24 shrink-0 sm:w-32 lg:max-h-[460px] lg:min-h-0 lg:w-full lg:flex-1 lg:object-contain lg:object-bottom" />
+        <Cast key={step} kind="maya" mood={st.mood} className="cut-feet animate-rise w-24 shrink-0 sm:w-32 lg:max-h-[460px] lg:min-h-0 lg:w-full lg:flex-1 lg:object-contain lg:object-bottom" />
       </aside>
 
       <div className="flex min-h-0 min-w-0 flex-1 flex-col">
