@@ -39,4 +39,5 @@ export const meta: CourseMeta = {
 };
 
 export const units: Unit[] = [
+  { id: 1, title: "Hello and introductions", goal: "Greet someone, say your name and where you're from, ask how someone is", example: "Hi, I'm Sam. I'm from Brazil. Nice to meet you!", canDo: "I can greet someone, say my name and where I'm from, and ask how someone is", status: "current", lessons: ["Hello and goodbye","Your name","Where you are from","How are you?","Introductions review"], lessonsDone: 0, icon: "chat" },
 ];

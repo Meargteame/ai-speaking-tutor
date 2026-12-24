@@ -5,9 +5,5 @@
  * live/leave), or saying one would count as the other.
  */
 export const heardAs: Record<string, string[]> = {
-  two: ["2"],
   three: ["3"],
-  five: ["5"],
-  thirteen: ["13"],
-  thirty: ["30"],
 };
