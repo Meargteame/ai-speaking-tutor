@@ -1,0 +1,435 @@
+{
+  "unit": 4,
+  "stories": [
+    {
+      "title": "Strawberries, Please",
+      "intro": "Yui stops at a fruit stand at the market and looks for mandarins.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tanaka",
+          "es": "Konnichiwa.",
+          "en": "Hello."
+        },
+        {
+          "who": "Yui",
+          "es": "Konnichiwa. Mikan wa arimasu ka?",
+          "en": "Hello. Do you have mandarins?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Sumimasen, arimasen.",
+          "en": "Sorry, we don't."
+        },
+        {
+          "who": "Yui",
+          "es": "Ichigo wa arimasu ka?",
+          "en": "Do you have strawberries?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai, arimasu. Kore desu.",
+          "en": "Yes, we do. Here they are."
+        },
+        {
+          "who": "Yui",
+          "es": "Sore wa ikura desu ka?",
+          "en": "How much is that?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Gohyaku en desu.",
+          "en": "It's five hundred yen."
+        },
+        {
+          "who": "Yui",
+          "es": "Sore o onegaishimasu. Sore dake desu.",
+          "en": "That one, please. That's all."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Chiisai fukuro desu ka?",
+          "en": "A small bag?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, chiisai fukuro o onegaishimasu. Genkin de onegaishimasu.",
+          "en": "Yes, a small bag, please. I'll pay in cash."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Arigatō gozaimashita.",
+          "en": "Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Yui ask for first?",
+          "options": [
+            "Mandarins",
+            "Bananas",
+            "Tomatoes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much are the strawberries?",
+          "options": [
+            "Three thousand yen",
+            "One hundred yen",
+            "Five hundred yen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What size bag does Yui take?",
+          "options": [
+            "A big bag",
+            "A small bag",
+            "No bag"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Yui pay?",
+          "options": [
+            "In cash",
+            "By card",
+            "She doesn't pay"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Too Expensive!",
+      "intro": "Yui and Haru shop for fruit and vegetables at a market stall.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Mori",
+          "es": "Konnichiwa.",
+          "en": "Hello."
+        },
+        {
+          "who": "Yui",
+          "es": "Konnichiwa. Nani ga arimasu ka?",
+          "en": "Hello. What do you have?"
+        },
+        {
+          "who": "Mori",
+          "es": "Ringo to banana to tomato ga arimasu.",
+          "en": "We have apples, bananas and tomatoes."
+        },
+        {
+          "who": "Haru",
+          "es": "Are wa nan desu ka?",
+          "en": "What's that over there?"
+        },
+        {
+          "who": "Mori",
+          "es": "Are wa ichigo desu.",
+          "en": "Those are strawberries."
+        },
+        {
+          "who": "Haru",
+          "es": "Ichigo wa ikura desu ka?",
+          "en": "How much are the strawberries?"
+        },
+        {
+          "who": "Mori",
+          "es": "Sanzen en desu.",
+          "en": "Three thousand yen."
+        },
+        {
+          "who": "Yui",
+          "es": "Sanzen en desu ka? Ichigo wa ii desu.",
+          "en": "Three thousand yen? No strawberries, thanks."
+        },
+        {
+          "who": "Haru",
+          "es": "Hai, sō desu. Ringo to banana o onegaishimasu.",
+          "en": "Yes. Apples and bananas, please."
+        },
+        {
+          "who": "Yui",
+          "es": "Tomato mo onegaishimasu.",
+          "en": "Tomatoes too, please."
+        },
+        {
+          "who": "Mori",
+          "es": "Hai. Zenbu de nisen en desu.",
+          "en": "Sure. That's two thousand yen in total."
+        },
+        {
+          "who": "Yui",
+          "es": "Kaado wa tsukaemasu ka?",
+          "en": "Can I use a card?"
+        },
+        {
+          "who": "Mori",
+          "es": "Hai, tsukaemasu.",
+          "en": "Yes, you can."
+        },
+        {
+          "who": "Yui",
+          "es": "Kaado de onegaishimasu. Ookii fukuro o onegaishimasu.",
+          "en": "By card, please. And a big bag, please."
+        },
+        {
+          "who": "Mori",
+          "es": "Hai, dōzo. Arigatō gozaimashita.",
+          "en": "Here you go. Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Haru ask about?",
+          "options": [
+            "The bags",
+            "The strawberries",
+            "The bananas"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why don't they buy the strawberries?",
+          "options": [
+            "The stall has none",
+            "Haru doesn't like them",
+            "They cost three thousand yen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much do they pay in total?",
+          "options": [
+            "Two thousand yen",
+            "Five hundred yen",
+            "Three hundred yen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Yui ask for at the end?",
+          "options": [
+            "A small bag",
+            "A big bag",
+            "Some water"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Tanaka",
+      "gender": "m"
+    },
+    {
+      "name": "Mori",
+      "gender": "f"
+    },
+    {
+      "name": "Haru",
+      "gender": "m"
+    },
+    {
+      "name": "Yui",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "konnichiwa",
+      "meaning": "hello, good afternoon"
+    },
+    {
+      "word": "mikan",
+      "meaning": "mandarin orange"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for)"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is / we have (polite, for things)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "sorry / excuse me"
+    },
+    {
+      "word": "arimasen",
+      "meaning": "there isn't / we don't have (polite)"
+    },
+    {
+      "word": "ichigo",
+      "meaning": "strawberry, strawberries"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes / sure"
+    },
+    {
+      "word": "kore",
+      "meaning": "this, this one"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, are (polite)"
+    },
+    {
+      "word": "ikura",
+      "meaning": "how much"
+    },
+    {
+      "word": "gohyaku",
+      "meaning": "five hundred"
+    },
+    {
+      "word": "en",
+      "meaning": "yen"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please (when asking for something)"
+    },
+    {
+      "word": "sore",
+      "meaning": "that"
+    },
+    {
+      "word": "dake",
+      "meaning": "only, just"
+    },
+    {
+      "word": "chiisai",
+      "meaning": "small"
+    },
+    {
+      "word": "fukuro",
+      "meaning": "bag"
+    },
+    {
+      "word": "genkin",
+      "meaning": "cash"
+    },
+    {
+      "word": "de",
+      "meaning": "by, with (means); in (total)"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimashita",
+      "meaning": "polite ending (past), in thank you very much"
+    },
+    {
+      "word": "nani",
+      "meaning": "what"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "ringo",
+      "meaning": "apple, apples"
+    },
+    {
+      "word": "to",
+      "meaning": "and (between nouns)"
+    },
+    {
+      "word": "banana",
+      "meaning": "banana, bananas"
+    },
+    {
+      "word": "tomato",
+      "meaning": "tomato, tomatoes"
+    },
+    {
+      "word": "are",
+      "meaning": "that over there"
+    },
+    {
+      "word": "nan",
+      "meaning": "what (before desu)"
+    },
+    {
+      "word": "sanzen",
+      "meaning": "three thousand"
+    },
+    {
+      "word": "ii",
+      "meaning": "good; with desu: no thanks, I'm fine"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way (sō desu: that's right)"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "zenbu",
+      "meaning": "all, everything (zenbu de: in total)"
+    },
+    {
+      "word": "nisen",
+      "meaning": "two thousand"
+    },
+    {
+      "word": "kaado",
+      "meaning": "card (credit card)"
+    },
+    {
+      "word": "tsukaemasu",
+      "meaning": "can use (polite, from tsukau)"
+    },
+    {
+      "word": "ookii",
+      "meaning": "big"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "here you go, please (offering)"
+    },
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "tanaka",
+      "meaning": "Tanaka (a name)"
+    },
+    {
+      "word": "mori",
+      "meaning": "Mori (a name)"
+    },
+    {
+      "word": "haru",
+      "meaning": "Haru (a name)"
+    },
+    {
+      "word": "ne",
+      "meaning": "right? isn't it (seeking agreement)"
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "unit": 25,
+  "stories": [
+    {
+      "title": "A Trip to Okinawa",
+      "intro": "Takeshi runs into Yui and asks about her vacation.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Konnichiwa, Yui-san. Ogenki desu ka?",
+          "en": "Hello, Yui. How are you?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, genki desu.",
+          "en": "I'm fine."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Yasumi wa dochira e ikimashita ka?",
+          "en": "Where did you go on your vacation?"
+        },
+        {
+          "who": "Yui",
+          "es": "Okinawa e ikimashita. Hikōki de ikimashita.",
+          "en": "I went to Okinawa. I went by plane."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Dare to ikimashita ka?",
+          "en": "Who did you go with?"
+        },
+        {
+          "who": "Yui",
+          "es": "Kazoku to ikimashita.",
+          "en": "I went with my family."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Nani o shimashita ka?",
+          "en": "What did you do?"
+        },
+        {
+          "who": "Yui",
+          "es": "Umi de oyoidari, kaimono o shitari shimashita.",
+          "en": "I swam in the ocean, went shopping, and so on."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Tenki wa dō deshita ka?",
+          "en": "How was the weather?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ame ga furimashita. Demo, daijōbu deshita.",
+          "en": "It rained. But it was OK."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Yokatta desu ne.",
+          "en": "That's good."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Yui go?",
+          "options": [
+            "Okinawa",
+            "Kyoto",
+            "London"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who did Yui go with?",
+          "options": [
+            "Takeshi",
+            "Her family",
+            "Alone"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How did Yui travel?",
+          "options": [
+            "By train",
+            "By bus",
+            "By plane"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What was the weather like?",
+          "options": [
+            "It snowed",
+            "It rained",
+            "It was very cold"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "A Difficult Trip",
+      "intro": "Back from her trip, Yui tells Tanaka and Takeshi what went wrong.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tanaka",
+          "es": "Yui-san, ryokō wa dō deshita ka?",
+          "en": "Yui, how was your trip?"
+        },
+        {
+          "who": "Yui",
+          "es": "Taihen deshita.",
+          "en": "It was rough."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Hontō desu ka? Nani ga arimashita ka?",
+          "en": "Really? What happened?"
+        },
+        {
+          "who": "Yui",
+          "es": "Mazu, densha ni noriokuremashita.",
+          "en": "First, I missed the train."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Sorekara?",
+          "en": "And then?"
+        },
+        {
+          "who": "Yui",
+          "es": "Tsugi ni, sumaho o nakushimashita.",
+          "en": "Next, I lost my phone."
+        },
+        {
+          "who": "Takeshi",
+          "es": "E! Daijōbu deshita ka?",
+          "en": "What! Was it OK?"
+        },
+        {
+          "who": "Yui",
+          "es": "Baggu no naka ni arimashita.",
+          "en": "It was in my bag."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Yokatta desu ne.",
+          "en": "Oh, good."
+        },
+        {
+          "who": "Yui",
+          "es": "Demo, saigo ni, saifu o otoshimashita.",
+          "en": "But at the end, I dropped my wallet."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Taihen deshita ne. Saifu wa?",
+          "en": "That's awful. And the wallet?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hoteru ni arimashita. Hoteru no hito wa totemo shinsetsu deshita.",
+          "en": "It was at the hotel. The hotel staff were very kind."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Jaa, daijōbu deshita ne.",
+          "en": "So it turned out OK."
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, daijōbu deshita. Mata ikitai desu.",
+          "en": "Yes, it was OK. I want to go again."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What went wrong first?",
+          "options": [
+            "Yui missed the train",
+            "Yui lost her wallet",
+            "It rained"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where was Yui's phone?",
+          "options": [
+            "At the station",
+            "On the train",
+            "In her bag"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where was the wallet?",
+          "options": [
+            "In her bag",
+            "At the hotel",
+            "At the bank"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Yui say at the end?",
+          "options": [
+            "She never wants to travel again",
+            "She wants to go again",
+            "She wants to buy a new phone"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "konnichiwa",
+      "meaning": "hello"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) with polite -san"
+    },
+    {
+      "word": "ogenki",
+      "meaning": "well, healthy (polite, asking about someone)"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "genki",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "dochira",
+      "meaning": "where (polite)"
+    },
+    {
+      "word": "e",
+      "meaning": "to (direction particle)"
+    },
+    {
+      "word": "ikimashita",
+      "meaning": "went (polite past of iku)"
+    },
+    {
+      "word": "okinawa",
+      "meaning": "Okinawa (a place)"
+    },
+    {
+      "word": "hikōki",
+      "meaning": "plane"
+    },
+    {
+      "word": "de",
+      "meaning": "by, with; at (place of action)"
+    },
+    {
+      "word": "dare",
+      "meaning": "who"
+    },
+    {
+      "word": "to",
+      "meaning": "with; and"
+    },
+    {
+      "word": "kazoku",
+      "meaning": "family"
+    },
+    {
+      "word": "nani",
+      "meaning": "what"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "shimashita",
+      "meaning": "did (polite past of suru)"
+    },
+    {
+      "word": "umi",
+      "meaning": "sea, ocean"
+    },
+    {
+      "word": "oyoidari",
+      "meaning": "swimming and so on (from oyogu, with -tari)"
+    },
+    {
+      "word": "kaimono",
+      "meaning": "shopping"
+    },
+    {
+      "word": "shitari",
+      "meaning": "doing and so on (from suru, with -tari)"
+    },
+    {
+      "word": "tenki",
+      "meaning": "weather"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "dō",
+      "meaning": "how"
+    },
+    {
+      "word": "deshita",
+      "meaning": "was (polite past of desu)"
+    },
+    {
+      "word": "ame",
+      "meaning": "rain"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "furimashita",
+      "meaning": "fell, came down (polite past of furu, for rain)"
+    },
+    {
+      "word": "demo",
+      "meaning": "but"
+    },
+    {
+      "word": "daijōbu",
+      "meaning": "OK, all right"
+    },
+    {
+      "word": "yokatta",
+      "meaning": "good, glad (past of ii)"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it, right (softener)"
+    },
+    {
+      "word": "ryokō",
+      "meaning": "trip"
+    },
+    {
+      "word": "taihen",
+      "meaning": "hard, awful, rough"
+    },
+    {
+      "word": "hontō",
+      "meaning": "true, real"
+    },
+    {
+      "word": "arimashita",
+      "meaning": "there was, happened; was found (polite past of aru)"
+    },
+    {
+      "word": "mazu",
+      "meaning": "first"
+    },
+    {
+      "word": "densha",
+      "meaning": "train"
+    },
+    {
+      "word": "ni",
+      "meaning": "at, in, to (particle)"
+    },
+    {
+      "word": "noriokuremashita",
+      "meaning": "missed (a train) (polite past of noriokureru)"
+    },
+    {
+      "word": "sorekara",
+      "meaning": "and then, after that"
+    },
+    {
+      "word": "tsugi",
+      "meaning": "next"
+    },
+    {
+      "word": "sumaho",
+      "meaning": "smartphone"
+    },
+    {
+      "word": "nakushimashita",
+      "meaning": "lost (polite past of nakusu)"
+    },
+    {
+      "word": "doko",
+      "meaning": "where"
+    },
+    {
+      "word": "baggu",
+      "meaning": "bag"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (particle)"
+    },
+    {
+      "word": "naka",
+      "meaning": "inside"
+    },
+    {
+      "word": "saigo",
+      "meaning": "last, the end"
+    },
+    {
+      "word": "saifu",
+      "meaning": "wallet"
+    },
+    {
+      "word": "otoshimashita",
+      "meaning": "dropped (polite past of otosu)"
+    },
+    {
+      "word": "hoteru",
+      "meaning": "hotel"
+    },
+    {
+      "word": "hito",
+      "meaning": "person, people"
+    },
+    {
+      "word": "totemo",
+      "meaning": "very"
+    },
+    {
+      "word": "shinsetsu",
+      "meaning": "kind"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well then, so"
+    },
+    {
+      "word": "mata",
+      "meaning": "again"
+    },
+    {
+      "word": "ikitai",
+      "meaning": "want to go (from iku)"
+    },
+    {
+      "word": "yasumi",
+      "meaning": "vacation, day off"
+    }
+  ]
+}

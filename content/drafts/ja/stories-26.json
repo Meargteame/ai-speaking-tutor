@@ -1,0 +1,503 @@
+{
+  "unit": 26,
+  "stories": [
+    {
+      "title": "Where Did You Grow Up?",
+      "intro": "Yui and Takeshi talk about where they lived as children.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Yui-san, kodomo no toki, doko ni sunde imashita ka?",
+          "en": "Yui, where did you live when you were a child?"
+        },
+        {
+          "who": "Yui",
+          "es": "Rondon ni sunde imashita.",
+          "en": "I lived in London."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kodomo no toki wa Oosaka ni sunde imashita.",
+          "en": "When I was a child, I lived in Osaka."
+        },
+        {
+          "who": "Yui",
+          "es": "Hontō desu ka? Dō deshita ka?",
+          "en": "Really? What was it like?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Nigiyaka na machi deshita. Tomodachi ga takusan imashita.",
+          "en": "It was a lively town. I had lots of friends."
+        },
+        {
+          "who": "Yui",
+          "es": "Yoku doko de asobimashita ka?",
+          "en": "Where did you usually play?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Yoku kōen de asobimashita.",
+          "en": "I often played in the park."
+        },
+        {
+          "who": "Yui",
+          "es": "Watashi mo desu. Maitoshi umi ni mo ikimashita.",
+          "en": "Me too. I also went to the ocean every year."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Natsukashii desu ne. Ima wa?",
+          "en": "That brings back memories. And now?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ima wa isogashii desu.",
+          "en": "Now I'm busy."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Watashi mo desu.",
+          "en": "Me too."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Yui live as a child?",
+          "options": [
+            "In London",
+            "In Osaka",
+            "In Tokyo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What was Takeshi's town like?",
+          "options": [
+            "Quiet and small",
+            "Lively",
+            "Cold and empty"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where did Takeshi often play?",
+          "options": [
+            "At school",
+            "At the ocean",
+            "In the park"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What are Yui and Takeshi like now?",
+          "options": [
+            "Busy",
+            "Bored",
+            "Sick"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "The Old Family Photo",
+      "intro": "Haru shows Yui a family photo from when he was little.",
+      "hero": "Haru",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Haru",
+          "es": "Yui-san, kore wa kazoku no shashin desu.",
+          "en": "Yui, this is a family photo."
+        },
+        {
+          "who": "Yui",
+          "es": "Kare wa dare desu ka?",
+          "en": "Who is he?"
+        },
+        {
+          "who": "Haru",
+          "es": "Watashi desu. Mae wa se ga hikukatta desu.",
+          "en": "It's me. I used to be short."
+        },
+        {
+          "who": "Yui",
+          "es": "Hontō desu ka? Ima wa se ga takai desu ne.",
+          "en": "Really? You're tall now."
+        },
+        {
+          "who": "Haru",
+          "es": "Kore wa obaasan no ie desu.",
+          "en": "This is my grandmother's house."
+        },
+        {
+          "who": "Yui",
+          "es": "Ookii desu ne.",
+          "en": "It's big, isn't it?"
+        },
+        {
+          "who": "Haru",
+          "es": "Iie, ie wa chiisakatta desu. Maitoshi tomarimashita.",
+          "en": "No, the house was small. I stayed there every year."
+        },
+        {
+          "who": "Yui",
+          "es": "Nani o shimashita ka?",
+          "en": "What did you do?"
+        },
+        {
+          "who": "Haru",
+          "es": "Natsuyasumi wa yoku oyogimashita.",
+          "en": "In summer vacation I swam a lot."
+        },
+        {
+          "who": "Yui",
+          "es": "Shōgakkō wa dō deshita ka?",
+          "en": "How was elementary school?"
+        },
+        {
+          "who": "Haru",
+          "es": "Tanoshikatta desu. Demo, sensei wa kowakatta desu.",
+          "en": "It was fun. But the teacher was scary."
+        },
+        {
+          "who": "Yui",
+          "es": "Haru-san wa ima sensei desu ne.",
+          "en": "Haru, you're a teacher now, right?"
+        },
+        {
+          "who": "Haru",
+          "es": "Hai, sō desu. Yasashii sensei desu yo.",
+          "en": "Yes, that's right. I'm a kind teacher!"
+        },
+        {
+          "who": "Yui",
+          "es": "Hontō desu ka?",
+          "en": "Really?"
+        },
+        {
+          "who": "Haru",
+          "es": "Hontō desu! Natsukashii desu ne.",
+          "en": "Really! This brings back memories."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is the boy in the photo?",
+          "options": [
+            "Haru's brother",
+            "Haru",
+            "Yui's friend"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was the grandmother's house like?",
+          "options": [
+            "Big",
+            "New",
+            "Small"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Haru do a lot in summer vacation?",
+          "options": [
+            "Swim",
+            "Read books",
+            "Watch TV"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Haru's job now?",
+          "options": [
+            "Doctor",
+            "Teacher",
+            "Bank worker"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Haru",
+      "gender": "m"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) + polite -san"
+    },
+    {
+      "word": "haru-san",
+      "meaning": "Haru (a name) + polite -san"
+    },
+    {
+      "word": "kodomo",
+      "meaning": "child"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (particle)"
+    },
+    {
+      "word": "toki",
+      "meaning": "time, when"
+    },
+    {
+      "word": "doko",
+      "meaning": "where"
+    },
+    {
+      "word": "ni",
+      "meaning": "in, at, to (particle)"
+    },
+    {
+      "word": "sunde",
+      "meaning": "living (from sumu, to live)"
+    },
+    {
+      "word": "imashita",
+      "meaning": "was, were (past of imasu); with sunde: lived"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "rondon",
+      "meaning": "London"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "oosaka",
+      "meaning": "Osaka"
+    },
+    {
+      "word": "hontō",
+      "meaning": "true, real"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "dō",
+      "meaning": "how"
+    },
+    {
+      "word": "deshita",
+      "meaning": "was (past of desu)"
+    },
+    {
+      "word": "nigiyaka",
+      "meaning": "lively, busy"
+    },
+    {
+      "word": "na",
+      "meaning": "links a na-adjective to a noun"
+    },
+    {
+      "word": "machi",
+      "meaning": "town"
+    },
+    {
+      "word": "tomodachi",
+      "meaning": "friend"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "takusan",
+      "meaning": "a lot, many"
+    },
+    {
+      "word": "yoku",
+      "meaning": "often"
+    },
+    {
+      "word": "de",
+      "meaning": "at, in (place of an action)"
+    },
+    {
+      "word": "asobimashita",
+      "meaning": "played (past of asobimasu)"
+    },
+    {
+      "word": "kōen",
+      "meaning": "park"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "mo",
+      "meaning": "also, too"
+    },
+    {
+      "word": "maitoshi",
+      "meaning": "every year"
+    },
+    {
+      "word": "umi",
+      "meaning": "ocean, sea"
+    },
+    {
+      "word": "ikimashita",
+      "meaning": "went (past of ikimasu)"
+    },
+    {
+      "word": "natsukashii",
+      "meaning": "nostalgic, brings back memories"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it, right (particle)"
+    },
+    {
+      "word": "ima",
+      "meaning": "now"
+    },
+    {
+      "word": "isogashii",
+      "meaning": "busy"
+    },
+    {
+      "word": "kore",
+      "meaning": "this"
+    },
+    {
+      "word": "kazoku",
+      "meaning": "family"
+    },
+    {
+      "word": "shashin",
+      "meaning": "photo"
+    },
+    {
+      "word": "kare",
+      "meaning": "he"
+    },
+    {
+      "word": "dare",
+      "meaning": "who"
+    },
+    {
+      "word": "mae",
+      "meaning": "before, in the past"
+    },
+    {
+      "word": "se",
+      "meaning": "height (se ga takai: tall)"
+    },
+    {
+      "word": "hikukatta",
+      "meaning": "was short, low (past of hikui)"
+    },
+    {
+      "word": "takai",
+      "meaning": "tall, high"
+    },
+    {
+      "word": "obaasan",
+      "meaning": "grandmother"
+    },
+    {
+      "word": "ie",
+      "meaning": "house"
+    },
+    {
+      "word": "ookii",
+      "meaning": "big"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "chiisakatta",
+      "meaning": "was small (past of chiisai)"
+    },
+    {
+      "word": "tomarimashita",
+      "meaning": "stayed (past of tomarimasu)"
+    },
+    {
+      "word": "nani",
+      "meaning": "what"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "shimashita",
+      "meaning": "did (past of shimasu)"
+    },
+    {
+      "word": "natsuyasumi",
+      "meaning": "summer vacation"
+    },
+    {
+      "word": "oyogimashita",
+      "meaning": "swam (past of oyogimasu)"
+    },
+    {
+      "word": "shōgakkō",
+      "meaning": "elementary school"
+    },
+    {
+      "word": "tanoshikatta",
+      "meaning": "was fun (past of tanoshii)"
+    },
+    {
+      "word": "demo",
+      "meaning": "but"
+    },
+    {
+      "word": "sensei",
+      "meaning": "teacher"
+    },
+    {
+      "word": "kowakatta",
+      "meaning": "was scary (past of kowai)"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way"
+    },
+    {
+      "word": "yasashii",
+      "meaning": "kind, gentle"
+    },
+    {
+      "word": "yo",
+      "meaning": "I tell you (emphasis particle)"
+    }
+  ]
+}

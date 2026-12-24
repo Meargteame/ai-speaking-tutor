@@ -1,0 +1,461 @@
+{
+  "unit": 7,
+  "stories": [
+    {
+      "title": "Yui Checks In",
+      "intro": "Yui arrives at a hotel in the evening and goes to the front desk.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Receptionist",
+          "es": "Konbanwa.",
+          "en": "Good evening."
+        },
+        {
+          "who": "Yui",
+          "es": "Konbanwa. Chekku-in o onegaishimasu.",
+          "en": "Good evening. I'd like to check in, please."
+        },
+        {
+          "who": "Receptionist",
+          "es": "Onamae wa?",
+          "en": "Your name, please?"
+        },
+        {
+          "who": "Yui",
+          "es": "Yui desu. Yoyaku shite imasu.",
+          "en": "I'm Yui. I have a reservation."
+        },
+        {
+          "who": "Receptionist",
+          "es": "Pasupooto o misete kudasai.",
+          "en": "Please show me your passport."
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, dōzo.",
+          "en": "Sure, here you go."
+        },
+        {
+          "who": "Receptionist",
+          "es": "Koko ni onamae o kaite kudasai.",
+          "en": "Please write your name here."
+        },
+        {
+          "who": "Yui",
+          "es": "Hai. Wai-fai no pasuwaado wa nan desu ka?",
+          "en": "Okay. What's the wifi password?"
+        },
+        {
+          "who": "Receptionist",
+          "es": "Ichi, ni, san desu.",
+          "en": "It's one, two, three."
+        },
+        {
+          "who": "Yui",
+          "es": "Erebeetaa wa doko desu ka?",
+          "en": "Where is the elevator?"
+        },
+        {
+          "who": "Receptionist",
+          "es": "Erebeetaa wa asoko desu.",
+          "en": "The elevator is over there."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Yui want to do?",
+          "options": [
+            "Check in",
+            "Buy a train ticket",
+            "Order coffee"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does the receptionist ask to see?",
+          "options": [
+            "Her ticket",
+            "Her passport",
+            "Her credit card"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the wifi password?",
+          "options": [
+            "Three, two, one",
+            "Nine, nine",
+            "One, two, three"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is the elevator?",
+          "options": [
+            "Over there",
+            "Next to the bank",
+            "There is no elevator"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Room and a Problem",
+      "intro": "Haru looks for a room at a hotel without a reservation, and later something in the room is not working.",
+      "hero": "Haru",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Clerk",
+          "es": "Konnichiwa.",
+          "en": "Hello."
+        },
+        {
+          "who": "Haru",
+          "es": "Konnichiwa. Shinguru no heya wa arimasu ka?",
+          "en": "Hello. Do you have a single room?"
+        },
+        {
+          "who": "Clerk",
+          "es": "Sumimasen, arimasen. Daburu no heya wa arimasu.",
+          "en": "I'm sorry, we don't. We do have a double room."
+        },
+        {
+          "who": "Haru",
+          "es": "Ippaku ikura desu ka?",
+          "en": "How much is it per night?"
+        },
+        {
+          "who": "Clerk",
+          "es": "Sanzen en desu.",
+          "en": "It's three thousand yen."
+        },
+        {
+          "who": "Haru",
+          "es": "Asagohan wa tsuite imasu ka?",
+          "en": "Is breakfast included?"
+        },
+        {
+          "who": "Clerk",
+          "es": "Hai, tsuite imasu.",
+          "en": "Yes, it is."
+        },
+        {
+          "who": "Haru",
+          "es": "Ii desu ne. Nihaku onegaishimasu.",
+          "en": "That's great. Two nights, please."
+        },
+        {
+          "who": "Clerk",
+          "es": "Arigatō gozaimasu. Chekku-auto wa juuji desu.",
+          "en": "Thank you. Checkout is at ten."
+        },
+        {
+          "who": "Haru",
+          "es": "Kagi o onegaishimasu.",
+          "en": "The key, please."
+        },
+        {
+          "who": "Clerk",
+          "es": "Hai, dōzo.",
+          "en": "Here you go."
+        },
+        {
+          "who": "Haru",
+          "es": "Sumimasen. Eakon ga kowarete imasu.",
+          "en": "Excuse me. The air conditioner is broken."
+        },
+        {
+          "who": "Clerk",
+          "es": "Sumimasen. Ima ikimasu.",
+          "en": "I'm sorry. I'll come right now."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What kind of room does the hotel have?",
+          "options": [
+            "A single room",
+            "A double room",
+            "No rooms at all"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is the room per night?",
+          "options": [
+            "Three thousand yen",
+            "Five hundred yen",
+            "Two thousand yen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How many nights does Haru stay?",
+          "options": [
+            "One night",
+            "Three nights",
+            "Two nights"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is wrong in the room?",
+          "options": [
+            "The TV is broken",
+            "The air conditioner is broken",
+            "There is no key"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Haru",
+      "gender": "m"
+    },
+    {
+      "name": "Receptionist",
+      "gender": "m"
+    },
+    {
+      "name": "Clerk",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "konbanwa",
+      "meaning": "good evening"
+    },
+    {
+      "word": "chekku-in",
+      "meaning": "check-in"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please (when asking for something)"
+    },
+    {
+      "word": "onamae",
+      "meaning": "(your) name, polite"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "desu",
+      "meaning": "am, is, are (polite)"
+    },
+    {
+      "word": "yoyaku",
+      "meaning": "reservation"
+    },
+    {
+      "word": "shite",
+      "meaning": "doing (from suru, to do)"
+    },
+    {
+      "word": "imasu",
+      "meaning": "am/is (doing), in shite imasu: have done"
+    },
+    {
+      "word": "pasupooto",
+      "meaning": "passport"
+    },
+    {
+      "word": "misete",
+      "meaning": "show (from miseru, to show)"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please (do)"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes, okay"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "here you go, please"
+    },
+    {
+      "word": "koko",
+      "meaning": "here"
+    },
+    {
+      "word": "ni",
+      "meaning": "at, in, on (particle); two (in ichi, ni, san)"
+    },
+    {
+      "word": "kaite",
+      "meaning": "write (from kaku, to write)"
+    },
+    {
+      "word": "wai-fai",
+      "meaning": "wifi"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (particle)"
+    },
+    {
+      "word": "pasuwaado",
+      "meaning": "password"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "ichi",
+      "meaning": "one"
+    },
+    {
+      "word": "san",
+      "meaning": "three"
+    },
+    {
+      "word": "erebeetaa",
+      "meaning": "elevator"
+    },
+    {
+      "word": "doko",
+      "meaning": "where"
+    },
+    {
+      "word": "asoko",
+      "meaning": "over there"
+    },
+    {
+      "word": "konnichiwa",
+      "meaning": "hello"
+    },
+    {
+      "word": "haru",
+      "meaning": "Haru (a name)"
+    },
+    {
+      "word": "shinguru",
+      "meaning": "single (room)"
+    },
+    {
+      "word": "heya",
+      "meaning": "room"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is, have (from aru)"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me, I'm sorry"
+    },
+    {
+      "word": "arimasen",
+      "meaning": "there isn't, don't have (from aru)"
+    },
+    {
+      "word": "daburu",
+      "meaning": "double (room)"
+    },
+    {
+      "word": "ippaku",
+      "meaning": "one night (stay)"
+    },
+    {
+      "word": "ikura",
+      "meaning": "how much"
+    },
+    {
+      "word": "sanzen",
+      "meaning": "three thousand"
+    },
+    {
+      "word": "en",
+      "meaning": "yen"
+    },
+    {
+      "word": "asagohan",
+      "meaning": "breakfast"
+    },
+    {
+      "word": "tsuite",
+      "meaning": "included (from tsuku, to come with)"
+    },
+    {
+      "word": "ii",
+      "meaning": "good"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it, right (particle)"
+    },
+    {
+      "word": "nihaku",
+      "meaning": "two nights (stay)"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending in arigatō gozaimasu"
+    },
+    {
+      "word": "chekku-auto",
+      "meaning": "checkout"
+    },
+    {
+      "word": "juuji",
+      "meaning": "ten o'clock"
+    },
+    {
+      "word": "kagi",
+      "meaning": "key"
+    },
+    {
+      "word": "eakon",
+      "meaning": "air conditioner"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "kowarete",
+      "meaning": "broken (from kowareru, to break)"
+    },
+    {
+      "word": "ima",
+      "meaning": "now"
+    },
+    {
+      "word": "ikimasu",
+      "meaning": "I go / I will come (from iku)"
+    }
+  ]
+}

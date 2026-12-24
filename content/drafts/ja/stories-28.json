@@ -1,0 +1,503 @@
+{
+  "unit": 28,
+  "stories": [
+    {
+      "title": "A Gift for Takeshi",
+      "intro": "It is Takeshi's birthday, and Yui has a present for him.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Takeshi-san, tanjōbi omedetō.",
+          "en": "Takeshi, happy birthday."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Arigatō gozaimasu, Yui-san.",
+          "en": "Thank you, Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Kore o dōzo.",
+          "en": "This is for you."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kore wa nan desu ka?",
+          "en": "What is this?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hon desu. Ryōri no hon desu.",
+          "en": "It's a book. A cookbook."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Totemo ureshii desu! Shumi wa ryōri desu.",
+          "en": "I'm so happy! Cooking is my hobby."
+        },
+        {
+          "who": "Yui",
+          "es": "Nani o moraimashita ka?",
+          "en": "What did you get?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Haha ni tokei o moraimashita.",
+          "en": "I got a watch from my mother."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ani ga seetaa o kuremashita.",
+          "en": "My older brother gave me a sweater."
+        },
+        {
+          "who": "Yui",
+          "es": "Yasashii kazoku desu ne.",
+          "en": "You have a kind family."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Hai. Dōmo arigatō gozaimasu.",
+          "en": "Yes. Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Yui give Takeshi?",
+          "options": [
+            "A watch",
+            "A cookbook",
+            "A sweater"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Takeshi's hobby?",
+          "options": [
+            "Cooking",
+            "Reading",
+            "Music"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who gave Takeshi a watch?",
+          "options": [
+            "Yui",
+            "His older brother",
+            "His mother"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Takeshi's older brother give him?",
+          "options": [
+            "A sweater",
+            "A book",
+            "Flowers"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Good News for the Teacher",
+      "intro": "Yui visits her Japanese teacher with some good news, and Takeshi joins them.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Sensei, ii nyuusu ga arimasu.",
+          "en": "Teacher, I have some good news."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Nani ga arimashita ka?",
+          "en": "What happened?"
+        },
+        {
+          "who": "Yui",
+          "es": "Atarashii shigoto ga mitsukarimashita.",
+          "en": "I found a new job."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Omedetō gozaimasu! Yokatta desu ne.",
+          "en": "Congratulations! That's great."
+        },
+        {
+          "who": "Yui",
+          "es": "Sensei ga Nihongo o oshiete kuremashita.",
+          "en": "You taught me Japanese."
+        },
+        {
+          "who": "Yui",
+          "es": "Taihen osewa ni narimashita.",
+          "en": "Thank you so much for all your help."
+        },
+        {
+          "who": "Yui",
+          "es": "Kore o dōzo. Hana desu.",
+          "en": "This is for you. They're flowers."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Kirei desu ne. Dōmo arigatō gozaimasu.",
+          "en": "They're beautiful. Thank you very much."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Yui-san, omedetō gozaimasu. Kore o dōzo.",
+          "en": "Yui, congratulations. This is for you."
+        },
+        {
+          "who": "Yui",
+          "es": "Kore wa nan desu ka?",
+          "en": "What is this?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Jisho desu. Atarashii shigoto de tsukatte kudasai.",
+          "en": "It's a dictionary. Please use it at your new job."
+        },
+        {
+          "who": "Yui",
+          "es": "Ureshii desu! Takeshi-san wa yasashii hito desu ne.",
+          "en": "I'm so happy! You're a kind person, Takeshi."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Oiwai ni, issho ni sushi o tabemasen ka?",
+          "en": "Why don't we have sushi together to celebrate?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne! Doyōbi ni ikimashō.",
+          "en": "Sounds good! Let's go on Saturday."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Watashi mo ikitai desu.",
+          "en": "I want to go too."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Yui's good news?",
+          "options": [
+            "She found a new job",
+            "She got a new apartment",
+            "She is going to Kyoto"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Yui give her teacher?",
+          "options": [
+            "A dictionary",
+            "A watch",
+            "Flowers"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Takeshi give Yui?",
+          "options": [
+            "A sweater",
+            "A dictionary",
+            "A cake"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When will they go to eat sushi?",
+          "options": [
+            "On Sunday",
+            "Tomorrow",
+            "On Saturday"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "takeshi-san",
+      "meaning": "Takeshi (a name) + polite title"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) + polite title"
+    },
+    {
+      "word": "tanjōbi",
+      "meaning": "birthday"
+    },
+    {
+      "word": "omedetō",
+      "meaning": "congratulations, happy (birthday)"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending added to thanks and greetings"
+    },
+    {
+      "word": "kore",
+      "meaning": "this"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "here you are, please take it"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "hon",
+      "meaning": "book"
+    },
+    {
+      "word": "ryōri",
+      "meaning": "cooking"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (links two nouns)"
+    },
+    {
+      "word": "totemo",
+      "meaning": "very"
+    },
+    {
+      "word": "ureshii",
+      "meaning": "happy, glad"
+    },
+    {
+      "word": "shumi",
+      "meaning": "hobby"
+    },
+    {
+      "word": "nani",
+      "meaning": "what"
+    },
+    {
+      "word": "moraimashita",
+      "meaning": "received, got (from morau, polite past)"
+    },
+    {
+      "word": "haha",
+      "meaning": "my mother"
+    },
+    {
+      "word": "ni",
+      "meaning": "from (with morau); to, at, on"
+    },
+    {
+      "word": "tokei",
+      "meaning": "watch, clock"
+    },
+    {
+      "word": "ani",
+      "meaning": "my older brother"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "seetaa",
+      "meaning": "sweater"
+    },
+    {
+      "word": "kuremashita",
+      "meaning": "gave (to me) (from kureru, polite past)"
+    },
+    {
+      "word": "yasashii",
+      "meaning": "kind, gentle"
+    },
+    {
+      "word": "kazoku",
+      "meaning": "family"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it, right (seeking agreement)"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "dōmo",
+      "meaning": "very much (with thanks)"
+    },
+    {
+      "word": "sensei",
+      "meaning": "teacher"
+    },
+    {
+      "word": "ii",
+      "meaning": "good"
+    },
+    {
+      "word": "nyuusu",
+      "meaning": "news"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is, I have (polite)"
+    },
+    {
+      "word": "arimashita",
+      "meaning": "there was, happened (from aru, polite past)"
+    },
+    {
+      "word": "atarashii",
+      "meaning": "new"
+    },
+    {
+      "word": "shigoto",
+      "meaning": "job, work"
+    },
+    {
+      "word": "mitsukarimashita",
+      "meaning": "was found (from mitsukaru, polite past)"
+    },
+    {
+      "word": "yokatta",
+      "meaning": "was good, that's great (from ii)"
+    },
+    {
+      "word": "nihongo",
+      "meaning": "Japanese (language)"
+    },
+    {
+      "word": "oshiete",
+      "meaning": "teaching (te-form of oshieru)"
+    },
+    {
+      "word": "taihen",
+      "meaning": "very much, greatly"
+    },
+    {
+      "word": "osewa",
+      "meaning": "help, care"
+    },
+    {
+      "word": "narimashita",
+      "meaning": "became (from naru, polite past); in osewa ni narimashita: thank you for your help"
+    },
+    {
+      "word": "hana",
+      "meaning": "flowers"
+    },
+    {
+      "word": "kirei",
+      "meaning": "beautiful, pretty"
+    },
+    {
+      "word": "jisho",
+      "meaning": "dictionary"
+    },
+    {
+      "word": "de",
+      "meaning": "at, in (place of an action)"
+    },
+    {
+      "word": "tsukatte",
+      "meaning": "using (te-form of tsukau)"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please (do)"
+    },
+    {
+      "word": "hito",
+      "meaning": "person"
+    },
+    {
+      "word": "oiwai",
+      "meaning": "celebration"
+    },
+    {
+      "word": "sushi",
+      "meaning": "sushi"
+    },
+    {
+      "word": "tabetai",
+      "meaning": "want to eat (from taberu)"
+    },
+    {
+      "word": "doyōbi",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "ikimashō",
+      "meaning": "let's go (from iku)"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "ikitai",
+      "meaning": "want to go (from iku)"
+    },
+    {
+      "word": "hoka",
+      "meaning": "other, else"
+    },
+    {
+      "word": "issho",
+      "meaning": "together"
+    },
+    {
+      "word": "tabemasen",
+      "meaning": "don't eat (in -masen ka: won't you eat?)"
+    }
+  ]
+}

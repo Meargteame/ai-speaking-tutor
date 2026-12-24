@@ -1,0 +1,547 @@
+{
+  "unit": 29,
+  "stories": [
+    {
+      "title": "The Way to the Station",
+      "intro": "Yui is lost on a street in Tokyo and asks a man for directions to the station.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Sumimasen, eki wa doko desu ka?",
+          "en": "Excuse me, where is the station?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Eki desu ka? Mazu massugu itte kudasai.",
+          "en": "The station? First, please go straight."
+        },
+        {
+          "who": "Yui",
+          "es": "Massugu desu ne.",
+          "en": "Straight, right."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Tsugi no kado o migi ni magatte kudasai.",
+          "en": "Please turn right at the next corner."
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, yukkuri hanashite kudasai.",
+          "en": "Sorry, please speak slowly."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai. Tsugi no kado o migi ni magatte kudasai.",
+          "en": "Sure. Please turn right at the next corner."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Sorekara, shingō o hidari ni magatte kudasai.",
+          "en": "After that, please turn left at the traffic light."
+        },
+        {
+          "who": "Yui",
+          "es": "Tooi desu ka?",
+          "en": "Is it far?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Iie, chikai desu. Aruite gofun desu.",
+          "en": "No, it's close. It's a five-minute walk."
+        },
+        {
+          "who": "Yui",
+          "es": "Arigatō gozaimasu.",
+          "en": "Thank you very much."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Sugu ni wakarimasu yo. Ki o tsukete kudasai.",
+          "en": "You'll find it right away. Take care."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Yui want to go?",
+          "options": [
+            "To the station",
+            "To the bank",
+            "To a hotel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What should Yui do first?",
+          "options": [
+            "Turn left",
+            "Go straight",
+            "Take a bus"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Yui ask the man to do?",
+          "options": [
+            "Write it down",
+            "Come with her",
+            "Speak slowly"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How far is the station?",
+          "options": [
+            "A five-minute walk",
+            "A long way by train",
+            "Thirty minutes by bus"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Cooking Dinner at Haru's",
+      "intro": "Yui visits Haru in the evening and helps him make dinner.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Haru",
+          "es": "Konbanwa, Yui-san. Dōzo haitte kudasai.",
+          "en": "Good evening, Yui. Please come in."
+        },
+        {
+          "who": "Haru",
+          "es": "Kutsu o nuide kudasai.",
+          "en": "Please take off your shoes."
+        },
+        {
+          "who": "Yui",
+          "es": "Hai. Onaka ga suite imasu.",
+          "en": "Okay. I'm hungry."
+        },
+        {
+          "who": "Haru",
+          "es": "Jaa, yuugohan o tsukurimasu.",
+          "en": "Well then, I'll make dinner."
+        },
+        {
+          "who": "Yui",
+          "es": "Tetsudatte mo ii desu ka?",
+          "en": "May I help?"
+        },
+        {
+          "who": "Haru",
+          "es": "Ii desu yo. Mazu yasai o kirimasu.",
+          "en": "Sure. First, we cut the vegetables."
+        },
+        {
+          "who": "Yui",
+          "es": "Kore o tsukatte mo ii desu ka?",
+          "en": "May I use this?"
+        },
+        {
+          "who": "Haru",
+          "es": "Hai, dōzo. Isoganaide kudasai. Ki o tsukete kudasai.",
+          "en": "Yes, go ahead. Don't rush. Be careful."
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, mō owarimashita.",
+          "en": "Okay, I'm already done."
+        },
+        {
+          "who": "Haru",
+          "es": "Tsugi ni, itamemasu. Shio o sukoshi irete kudasai.",
+          "en": "Next, we stir-fry them. Please add a little salt."
+        },
+        {
+          "who": "Yui",
+          "es": "Tamago wa arimasu ka?",
+          "en": "Do you have any eggs?"
+        },
+        {
+          "who": "Haru",
+          "es": "Hai, arimasu. Saigo ni, tamago o irete kudasai.",
+          "en": "Yes, I do. Finally, please add the eggs."
+        },
+        {
+          "who": "Haru",
+          "es": "Dekiagari desu.",
+          "en": "It's ready!"
+        },
+        {
+          "who": "Yui",
+          "es": "Itadakimasu. Oishii desu! Haru-san wa ryōri ga jōzu desu ne.",
+          "en": "Let's eat. It's delicious! You're good at cooking, Haru."
+        },
+        {
+          "who": "Haru",
+          "es": "Arigatō gozaimasu. Shumi wa ryōri desu.",
+          "en": "Thank you. Cooking is my hobby."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Haru ask Yui to take off?",
+          "options": [
+            "Her jacket",
+            "Her shoes",
+            "Her bag"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What do they cut first?",
+          "options": [
+            "Eggs",
+            "Bread",
+            "Vegetables"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Yui add a little of?",
+          "options": [
+            "Salt",
+            "Water",
+            "Sugar"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Haru's hobby?",
+          "options": [
+            "Tennis",
+            "Movies",
+            "Cooking"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "m"
+    },
+    {
+      "name": "Haru",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me / sorry"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "doko",
+      "meaning": "where"
+    },
+    {
+      "word": "desu",
+      "meaning": "is / am / are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "mazu",
+      "meaning": "first"
+    },
+    {
+      "word": "massugu",
+      "meaning": "straight ahead"
+    },
+    {
+      "word": "itte",
+      "meaning": "go (te-form of ikimasu)"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please (do)"
+    },
+    {
+      "word": "ne",
+      "meaning": "right? (checking particle)"
+    },
+    {
+      "word": "tsugi",
+      "meaning": "next"
+    },
+    {
+      "word": "no",
+      "meaning": "of ('s), linking particle"
+    },
+    {
+      "word": "kado",
+      "meaning": "corner"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle; also 'at/through' a place you pass"
+    },
+    {
+      "word": "migi",
+      "meaning": "right"
+    },
+    {
+      "word": "ni",
+      "meaning": "to / in (particle)"
+    },
+    {
+      "word": "magatte",
+      "meaning": "turn (te-form of magarimasu)"
+    },
+    {
+      "word": "yukkuri",
+      "meaning": "slowly"
+    },
+    {
+      "word": "hanashite",
+      "meaning": "speak (te-form of hanashimasu)"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes / okay"
+    },
+    {
+      "word": "sorekara",
+      "meaning": "after that, then"
+    },
+    {
+      "word": "shingō",
+      "meaning": "traffic light"
+    },
+    {
+      "word": "hidari",
+      "meaning": "left"
+    },
+    {
+      "word": "tooi",
+      "meaning": "far"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "chikai",
+      "meaning": "close, near"
+    },
+    {
+      "word": "aruite",
+      "meaning": "on foot (te-form of arukimasu, walk)"
+    },
+    {
+      "word": "gofun",
+      "meaning": "five minutes"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending in thank-you phrases"
+    },
+    {
+      "word": "sugu",
+      "meaning": "right away, soon"
+    },
+    {
+      "word": "wakarimasu",
+      "meaning": "understand / find out (polite)"
+    },
+    {
+      "word": "yo",
+      "meaning": "sentence ending for telling someone something"
+    },
+    {
+      "word": "ki",
+      "meaning": "attention, care (in ki o tsukete)"
+    },
+    {
+      "word": "tsukete",
+      "meaning": "attach (te-form of tsukemasu); ki o tsukete = be careful"
+    },
+    {
+      "word": "konbanwa",
+      "meaning": "good evening"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) + polite title"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "please, go ahead"
+    },
+    {
+      "word": "haitte",
+      "meaning": "come in, enter (te-form of hairimasu)"
+    },
+    {
+      "word": "kutsu",
+      "meaning": "shoes"
+    },
+    {
+      "word": "nuide",
+      "meaning": "take off (te-form of nugimasu)"
+    },
+    {
+      "word": "onaka",
+      "meaning": "stomach"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "suite",
+      "meaning": "empty (from sukimasu); onaka ga suite imasu = I'm hungry"
+    },
+    {
+      "word": "imasu",
+      "meaning": "is ...ing (after te-form)"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well then"
+    },
+    {
+      "word": "yuugohan",
+      "meaning": "dinner"
+    },
+    {
+      "word": "tsukurimasu",
+      "meaning": "make (polite)"
+    },
+    {
+      "word": "tetsudatte",
+      "meaning": "help (te-form of tetsudaimasu)"
+    },
+    {
+      "word": "mo",
+      "meaning": "even, also; te-form + mo ii = may I"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, okay"
+    },
+    {
+      "word": "yasai",
+      "meaning": "vegetables"
+    },
+    {
+      "word": "kirimasu",
+      "meaning": "cut (polite)"
+    },
+    {
+      "word": "kore",
+      "meaning": "this"
+    },
+    {
+      "word": "tsukatte",
+      "meaning": "use (te-form of tsukaimasu)"
+    },
+    {
+      "word": "isoganaide",
+      "meaning": "don't hurry (from isogimasu)"
+    },
+    {
+      "word": "mō",
+      "meaning": "already"
+    },
+    {
+      "word": "owarimashita",
+      "meaning": "finished (past of owarimasu)"
+    },
+    {
+      "word": "itamemasu",
+      "meaning": "stir-fry (polite)"
+    },
+    {
+      "word": "shio",
+      "meaning": "salt"
+    },
+    {
+      "word": "sukoshi",
+      "meaning": "a little"
+    },
+    {
+      "word": "irete",
+      "meaning": "put in, add (te-form of iremasu)"
+    },
+    {
+      "word": "tamago",
+      "meaning": "egg(s)"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is / have (polite)"
+    },
+    {
+      "word": "saigo",
+      "meaning": "last; saigo ni = finally"
+    },
+    {
+      "word": "dekiagari",
+      "meaning": "done, ready (of food)"
+    },
+    {
+      "word": "itadakimasu",
+      "meaning": "said before eating: let's eat"
+    },
+    {
+      "word": "oishii",
+      "meaning": "delicious"
+    },
+    {
+      "word": "haru-san",
+      "meaning": "Haru (a name) + polite title"
+    },
+    {
+      "word": "ryōri",
+      "meaning": "cooking"
+    },
+    {
+      "word": "jōzu",
+      "meaning": "good at, skillful"
+    },
+    {
+      "word": "shumi",
+      "meaning": "hobby"
+    },
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "tanaka",
+      "meaning": "Tanaka (a name)"
+    },
+    {
+      "word": "haru",
+      "meaning": "Haru (a name)"
+    }
+  ]
+}

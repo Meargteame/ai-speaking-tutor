@@ -1,0 +1,446 @@
+{
+  "unit": 23,
+  "stories": [
+    {
+      "title": "Sushi Tomorrow",
+      "intro": "Takeshi asks his friend Yui about her plans for tomorrow.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Yui, ashita hima?",
+          "en": "Yui, are you free tomorrow?"
+        },
+        {
+          "who": "Yui",
+          "es": "Un, hima. Dō suru?",
+          "en": "Yeah, I'm free. What do you want to do?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Issho ni sushi o taberu?",
+          "en": "Want to have sushi together?"
+        },
+        {
+          "who": "Yui",
+          "es": "Un, ii yo! Sushi ga daisuki.",
+          "en": "Yeah, sure! I love sushi."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Nanji ni iku?",
+          "en": "What time should we go?"
+        },
+        {
+          "who": "Yui",
+          "es": "Juuniji wa dō?",
+          "en": "How about twelve?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ii yo. Eki de au?",
+          "en": "Sounds good. Meet at the station?"
+        },
+        {
+          "who": "Yui",
+          "es": "Un. Tanaka-san mo iku?",
+          "en": "Yeah. Is Tanaka-san coming too?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Uun, ikanai. Isogashii.",
+          "en": "No, she's not coming. She's busy."
+        },
+        {
+          "who": "Yui",
+          "es": "Sō. Jaa, mata ashita.",
+          "en": "I see. Well, see you tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Takeshi ask Yui first?",
+          "options": [
+            "If she is free tomorrow",
+            "If she likes movies",
+            "Where the station is"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What will they eat?",
+          "options": [
+            "Ramen",
+            "Sushi",
+            "Cake"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At a hotel",
+            "At a convenience store",
+            "At the station"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why isn't Tanaka-san coming?",
+          "options": [
+            "She is sick",
+            "She is busy",
+            "She doesn't like sushi"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Polite or Casual?",
+      "intro": "At lunchtime at school, Yui is still speaking politely to her friend Takeshi when their teacher walks by.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Yui, hirugohan, dō suru?",
+          "en": "Yui, what are you doing for lunch?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ramen ga tabetai desu. Takeshi-san wa?",
+          "en": "I'd like to have ramen. How about you, Takeshi-san?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Takeshi-san? Tameguchi de ii yo.",
+          "en": "Takeshi-san? You can talk casually with me."
+        },
+        {
+          "who": "Yui",
+          "es": "Hontō desu ka? Tameguchi de hanashite mo ii desu ka?",
+          "en": "Really? Is it okay to talk casually?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Un, ii yo. Tomodachi da yo.",
+          "en": "Yeah, of course. We're friends."
+        },
+        {
+          "who": "Yui",
+          "es": "Jaa, Takeshi mo ramen o taberu?",
+          "en": "Okay, then are you having ramen too, Takeshi?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Uun, ramen wa tabenai. Sandoitchi ni suru.",
+          "en": "No, I'm not having ramen. I'll get a sandwich."
+        },
+        {
+          "who": "Sensei",
+          "es": "Yui-san, Takeshi-san, konnichiwa.",
+          "en": "Hello, Yui-san, Takeshi-san."
+        },
+        {
+          "who": "Yui",
+          "es": "Sensei, konnichiwa.",
+          "en": "Hello, Professor."
+        },
+        {
+          "who": "Sensei",
+          "es": "Hirugohan desu ka?",
+          "en": "Are you off to lunch?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, ramen o tabemasu.",
+          "en": "Yes, I'm going to have ramen."
+        },
+        {
+          "who": "Sensei",
+          "es": "Ii desu ne. Dewa, mata.",
+          "en": "That sounds nice. See you later."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ii ne. Sensei ni wa desu masu.",
+          "en": "Nice. With the teacher, you use desu and masu."
+        },
+        {
+          "who": "Yui",
+          "es": "Un. Tomodachi ni wa tameguchi! Jaa, iku?",
+          "en": "Yeah. And with friends, casual speech! So, shall we go?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Un, iku!",
+          "en": "Yeah, let's go!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Yui want for lunch?",
+          "options": [
+            "A sandwich",
+            "Sushi",
+            "Ramen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Takeshi tell Yui?",
+          "options": [
+            "She can talk casually with him",
+            "She must always be polite",
+            "He is too busy for lunch"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What will Takeshi eat?",
+          "options": [
+            "Ramen",
+            "A sandwich",
+            "Cake"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Yui talk to the teacher?",
+          "options": [
+            "Casually, like a friend",
+            "She doesn't talk to her",
+            "Politely, with desu and masu"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Sensei",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "ashita",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "hima",
+      "meaning": "free (not busy); plain question 'free?'"
+    },
+    {
+      "word": "un",
+      "meaning": "yeah (casual yes)"
+    },
+    {
+      "word": "dō",
+      "meaning": "how, what"
+    },
+    {
+      "word": "suru",
+      "meaning": "do (plain form of shimasu)"
+    },
+    {
+      "word": "issho",
+      "meaning": "together (in issho ni)"
+    },
+    {
+      "word": "ni",
+      "meaning": "particle: to, at, with (a person or time)"
+    },
+    {
+      "word": "sushi",
+      "meaning": "sushi"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "taberu",
+      "meaning": "eat (plain form of tabemasu)"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, fine, okay"
+    },
+    {
+      "word": "yo",
+      "meaning": "sentence ending: I tell you, you know"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "daisuki",
+      "meaning": "love, like a lot"
+    },
+    {
+      "word": "nanji",
+      "meaning": "what time"
+    },
+    {
+      "word": "iku",
+      "meaning": "go (plain form of ikimasu)"
+    },
+    {
+      "word": "juuniji",
+      "meaning": "twelve o'clock"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle: as for, how about"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "de",
+      "meaning": "particle: at (place of action), in (a way)"
+    },
+    {
+      "word": "au",
+      "meaning": "meet (plain form of aimasu)"
+    },
+    {
+      "word": "tanaka-san",
+      "meaning": "Tanaka-san (a name)"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "uun",
+      "meaning": "no, nope (casual)"
+    },
+    {
+      "word": "ikanai",
+      "meaning": "not go (plain negative of iku)"
+    },
+    {
+      "word": "isogashii",
+      "meaning": "busy"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, I see"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well, then"
+    },
+    {
+      "word": "mata",
+      "meaning": "again (see you)"
+    },
+    {
+      "word": "hirugohan",
+      "meaning": "lunch"
+    },
+    {
+      "word": "ramen",
+      "meaning": "ramen"
+    },
+    {
+      "word": "tabetai",
+      "meaning": "want to eat (from taberu)"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "takeshi-san",
+      "meaning": "Takeshi-san (a name)"
+    },
+    {
+      "word": "takeshi",
+      "meaning": "Takeshi (a name)"
+    },
+    {
+      "word": "tameguchi",
+      "meaning": "casual speech (plain forms)"
+    },
+    {
+      "word": "hontō",
+      "meaning": "true, real"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "hanashite",
+      "meaning": "speak (te-form of hanashimasu)"
+    },
+    {
+      "word": "tomodachi",
+      "meaning": "friend, friends"
+    },
+    {
+      "word": "da",
+      "meaning": "is (plain form of desu)"
+    },
+    {
+      "word": "tabenai",
+      "meaning": "not eat (plain negative of taberu)"
+    },
+    {
+      "word": "sandoitchi",
+      "meaning": "sandwich"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui-san (a name)"
+    },
+    {
+      "word": "konnichiwa",
+      "meaning": "hello"
+    },
+    {
+      "word": "sensei",
+      "meaning": "teacher, professor"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "tabemasu",
+      "meaning": "I eat / I will eat (polite)"
+    },
+    {
+      "word": "ne",
+      "meaning": "sentence ending: isn't it, right"
+    },
+    {
+      "word": "dewa",
+      "meaning": "well then"
+    },
+    {
+      "word": "masu",
+      "meaning": "masu (the polite verb ending)"
+    }
+  ]
+}

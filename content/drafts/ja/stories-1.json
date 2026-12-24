@@ -1,0 +1,391 @@
+{
+  "unit": 1,
+  "stories": [
+    {
+      "title": "Meeting Mr. Tanaka",
+      "intro": "One morning, Yui looks for Mr. Tanaka, a man she has never met before.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Sumimasen. Tanaka-san desu ka?",
+          "en": "Excuse me. Are you Mr. Tanaka?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai, sō desu.",
+          "en": "Yes, that's right."
+        },
+        {
+          "who": "Yui",
+          "es": "Ohayō gozaimasu. Hajimemashite.",
+          "en": "Good morning. Nice to meet you."
+        },
+        {
+          "who": "Yui",
+          "es": "Watashi wa Yui desu. Yoroshiku onegaishimasu.",
+          "en": "I'm Yui. I look forward to working with you."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hajimemashite. Yoroshiku onegaishimasu.",
+          "en": "Nice to meet you. Likewise."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Yui-san wa Amerikajin desu ka?",
+          "en": "Yui, are you American?"
+        },
+        {
+          "who": "Yui",
+          "es": "Iie, chigaimasu. Watashi wa Igirisujin desu.",
+          "en": "No, I'm not. I'm British."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Shusshin wa doko desu ka?",
+          "en": "Where are you from?"
+        },
+        {
+          "who": "Yui",
+          "es": "Shusshin wa Rondon desu.",
+          "en": "I'm from London."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Arigatō gozaimasu. Dewa, mata.",
+          "en": "Thank you. See you later."
+        },
+        {
+          "who": "Yui",
+          "es": "Dewa, mata.",
+          "en": "See you later."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time of day is it?",
+          "options": [
+            "Morning",
+            "Evening",
+            "Night"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who is Yui looking for?",
+          "options": [
+            "Mr. Kimura",
+            "Mr. Tanaka",
+            "Her teacher"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What nationality is Yui?",
+          "options": [
+            "American",
+            "Japanese",
+            "British"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where is Yui from?",
+          "options": [
+            "London",
+            "Tokyo",
+            "New York"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Surprise in the Evening",
+      "intro": "In the evening, Yui says hello to Mr. Tanaka, and then a woman comes up to her.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Konbanwa, Tanaka-san.",
+          "en": "Good evening, Mr. Tanaka."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Konbanwa. Ogenki desu ka?",
+          "en": "Good evening. How are you?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, genki desu. Tanaka-san wa?",
+          "en": "I'm fine. And you, Mr. Tanaka?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Maa maa desu.",
+          "en": "So-so."
+        },
+        {
+          "who": "Kimura",
+          "es": "Sumimasen. Amerikajin desu ka?",
+          "en": "Excuse me. Are you American?"
+        },
+        {
+          "who": "Yui",
+          "es": "Iie, chigaimasu. Igirisujin desu.",
+          "en": "No, I'm not. I'm British."
+        },
+        {
+          "who": "Kimura",
+          "es": "Shusshin wa doko desu ka?",
+          "en": "Where are you from?"
+        },
+        {
+          "who": "Yui",
+          "es": "Shusshin wa Rondon desu.",
+          "en": "I'm from London."
+        },
+        {
+          "who": "Kimura",
+          "es": "Rondon desu ka? Watashi no shusshin wa Rondon desu!",
+          "en": "London? I'm from London too!"
+        },
+        {
+          "who": "Yui",
+          "es": "Sō desu ka? Onamae wa nan desu ka?",
+          "en": "Really? What's your name?"
+        },
+        {
+          "who": "Kimura",
+          "es": "Watashi no namae wa Kimura desu. Hajimemashite.",
+          "en": "My name is Kimura. Nice to meet you."
+        },
+        {
+          "who": "Yui",
+          "es": "Watashi wa Yui desu. Yoroshiku onegaishimasu.",
+          "en": "I'm Yui. Nice to meet you."
+        },
+        {
+          "who": "Kimura",
+          "es": "Yoroshiku onegaishimasu.",
+          "en": "Nice to meet you too."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Oyasumi nasai. Dewa, mata.",
+          "en": "Good night. See you later."
+        },
+        {
+          "who": "Yui",
+          "es": "Oyasumi nasai, Tanaka-san.",
+          "en": "Good night, Mr. Tanaka."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How is Mr. Tanaka feeling?",
+          "options": [
+            "Very well",
+            "So-so",
+            "Sick"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does the woman first ask Yui?",
+          "options": [
+            "If she is American",
+            "Her name",
+            "If she is Mr. Tanaka"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What surprises Yui?",
+          "options": [
+            "The woman is American",
+            "The woman knows Mr. Tanaka",
+            "The woman is also from London"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the woman's name?",
+          "options": [
+            "Tanaka",
+            "Yui",
+            "Kimura"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "m"
+    },
+    {
+      "name": "Kimura",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me"
+    },
+    {
+      "word": "tanaka-san",
+      "meaning": "Mr. Tanaka (a name)"
+    },
+    {
+      "word": "desu",
+      "meaning": "am, is, are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way"
+    },
+    {
+      "word": "ohayō",
+      "meaning": "good morning (with gozaimasu)"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending in set phrases"
+    },
+    {
+      "word": "hajimemashite",
+      "meaning": "nice to meet you"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for)"
+    },
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui, politely (a name)"
+    },
+    {
+      "word": "yoroshiku",
+      "meaning": "please treat me well (with onegaishimasu)"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please (polite request)"
+    },
+    {
+      "word": "amerikajin",
+      "meaning": "American (person)"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "chigaimasu",
+      "meaning": "that's not right (polite, from chigau)"
+    },
+    {
+      "word": "igirisujin",
+      "meaning": "British (person)"
+    },
+    {
+      "word": "shusshin",
+      "meaning": "hometown, where you are from"
+    },
+    {
+      "word": "doko",
+      "meaning": "where"
+    },
+    {
+      "word": "rondon",
+      "meaning": "London"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "dewa",
+      "meaning": "well then"
+    },
+    {
+      "word": "mata",
+      "meaning": "again (see you later)"
+    },
+    {
+      "word": "konbanwa",
+      "meaning": "good evening"
+    },
+    {
+      "word": "ogenki",
+      "meaning": "well, healthy (polite, about someone else)"
+    },
+    {
+      "word": "genki",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "maa",
+      "meaning": "so-so (in maa maa)"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (possessive particle)"
+    },
+    {
+      "word": "namae",
+      "meaning": "name"
+    },
+    {
+      "word": "kimura",
+      "meaning": "Kimura (a name)"
+    },
+    {
+      "word": "onamae",
+      "meaning": "name (polite, someone else's)"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "oyasumi",
+      "meaning": "good night (with nasai)"
+    },
+    {
+      "word": "nasai",
+      "meaning": "polite ending in oyasumi nasai"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also (replaces wa)"
+    }
+  ]
+}

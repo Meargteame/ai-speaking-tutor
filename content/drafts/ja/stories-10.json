@@ -1,0 +1,507 @@
+{
+  "unit": 10,
+  "stories": [
+    {
+      "title": "The Family Photo",
+      "intro": "Yui shows Takeshi a photo of her family and tells him about her sister and brother.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Takeshi-san, kore wa kazoku no shashin desu.",
+          "en": "Takeshi, this is a photo of my family."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kanojo wa dare desu ka?",
+          "en": "Who is she?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ane desu. Kami ga nagai desu.",
+          "en": "That's my older sister. She has long hair."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kirei na hito desu ne.",
+          "en": "She's beautiful, isn't she?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Donna hito desu ka?",
+          "en": "What is she like?"
+        },
+        {
+          "who": "Yui",
+          "es": "Akarui hito desu. Totemo shinsetsu desu.",
+          "en": "She's a cheerful person. She's very kind."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kare wa dare desu ka?",
+          "en": "Who is he?"
+        },
+        {
+          "who": "Yui",
+          "es": "Otōto desu. Megane o kakete imasu.",
+          "en": "That's my younger brother. He wears glasses."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Nansai desu ka?",
+          "en": "How old is he?"
+        },
+        {
+          "who": "Yui",
+          "es": "Nijuugosai desu. Shizuka na hito desu.",
+          "en": "He's twenty-five. He's a quiet person."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ii kazoku desu ne.",
+          "en": "What a nice family."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Yui show Takeshi?",
+          "options": [
+            "A hotel key",
+            "A photo of her family",
+            "A train ticket"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Yui's older sister like?",
+          "options": [
+            "Cheerful and very kind",
+            "Quiet and tired",
+            "Sad and lonely"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How old is Yui's younger brother?",
+          "options": [
+            "Twelve",
+            "Sixty",
+            "Twenty-five"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Yui's brother wear?",
+          "options": [
+            "A hat",
+            "Glasses",
+            "Nothing special"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Waiting for Tanaka-san",
+      "intro": "Yui and Takeshi wait at the station for Takeshi's friend, Tanaka-san, whom Yui has never met.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Tanaka-san wa daigaku no tomodachi desu.",
+          "en": "Tanaka-san is a friend from college."
+        },
+        {
+          "who": "Yui",
+          "es": "Donna hito desu ka?",
+          "en": "What is she like?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Se ga takai desu. Kami ga mijikai desu.",
+          "en": "She's tall. She has short hair."
+        },
+        {
+          "who": "Yui",
+          "es": "Megane o kakete imasu ka?",
+          "en": "Does she wear glasses?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Hai, sō desu. Omoshiroi hito desu yo.",
+          "en": "Yes, she does. She's a fun person, you know."
+        },
+        {
+          "who": "Yui",
+          "es": "Asoko no hito wa Tanaka-san desu ka?",
+          "en": "Is the person over there Tanaka-san?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Iie, chigaimasu. Kami ga nagai desu.",
+          "en": "No, it isn't. That woman has long hair."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Takeshi-san, konnichiwa!",
+          "en": "Hi, Takeshi!"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Tanaka-san! Kochira wa Yui-san desu.",
+          "en": "Tanaka-san! This is Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Hajimemashite. Yui desu. Yoroshiku onegaishimasu.",
+          "en": "Nice to meet you. I'm Yui. Pleased to meet you."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Tanaka desu. Yoroshiku onegaishimasu.",
+          "en": "I'm Tanaka. Pleased to meet you."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ogenki desu ka?",
+          "en": "How are you?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Tsukarete imasu. Onaka ga suite imasu.",
+          "en": "I'm tired. And I'm hungry."
+        },
+        {
+          "who": "Yui",
+          "es": "Watashi mo onaka ga suite imasu.",
+          "en": "I'm hungry too."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Jaa, issho ni konbini e ikimashō.",
+          "en": "Then let's go to the convenience store together."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Tanaka-san to Takeshi?",
+          "options": [
+            "A friend from college",
+            "His older sister",
+            "His teacher"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does Takeshi describe Tanaka-san?",
+          "options": [
+            "Short with long hair",
+            "Tall with short hair and glasses",
+            "Quiet and sad"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is the first woman Yui sees not Tanaka-san?",
+          "options": [
+            "She is too old",
+            "She is a man",
+            "She has long hair"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where do they decide to go?",
+          "options": [
+            "To the convenience store",
+            "To the bank",
+            "To a hotel"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "takeshi-san",
+      "meaning": "Takeshi (a name) + polite title"
+    },
+    {
+      "word": "kore",
+      "meaning": "this"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for)"
+    },
+    {
+      "word": "kazoku",
+      "meaning": "family"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (linking particle)"
+    },
+    {
+      "word": "shashin",
+      "meaning": "photo"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "kanojo",
+      "meaning": "she"
+    },
+    {
+      "word": "dare",
+      "meaning": "who"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "ane",
+      "meaning": "my older sister"
+    },
+    {
+      "word": "kami",
+      "meaning": "hair"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "nagai",
+      "meaning": "long"
+    },
+    {
+      "word": "kirei",
+      "meaning": "beautiful, pretty"
+    },
+    {
+      "word": "na",
+      "meaning": "links a na-adjective to a noun"
+    },
+    {
+      "word": "hito",
+      "meaning": "person"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it? (seeking agreement)"
+    },
+    {
+      "word": "donna",
+      "meaning": "what kind of"
+    },
+    {
+      "word": "akarui",
+      "meaning": "cheerful, bright"
+    },
+    {
+      "word": "totemo",
+      "meaning": "very"
+    },
+    {
+      "word": "shinsetsu",
+      "meaning": "kind"
+    },
+    {
+      "word": "kare",
+      "meaning": "he"
+    },
+    {
+      "word": "otōto",
+      "meaning": "my younger brother"
+    },
+    {
+      "word": "megane",
+      "meaning": "glasses"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "kakete",
+      "meaning": "wearing (glasses) (from kakeru)"
+    },
+    {
+      "word": "imasu",
+      "meaning": "is (doing) (polite, from iru)"
+    },
+    {
+      "word": "nansai",
+      "meaning": "how old"
+    },
+    {
+      "word": "nijuugosai",
+      "meaning": "twenty-five years old"
+    },
+    {
+      "word": "shizuka",
+      "meaning": "quiet"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, nice"
+    },
+    {
+      "word": "tanaka-san",
+      "meaning": "Tanaka (a name) + polite title"
+    },
+    {
+      "word": "daigaku",
+      "meaning": "university, college"
+    },
+    {
+      "word": "tomodachi",
+      "meaning": "friend"
+    },
+    {
+      "word": "se",
+      "meaning": "height (se ga takai: tall)"
+    },
+    {
+      "word": "takai",
+      "meaning": "tall, high"
+    },
+    {
+      "word": "mijikai",
+      "meaning": "short"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way"
+    },
+    {
+      "word": "omoshiroi",
+      "meaning": "fun, interesting"
+    },
+    {
+      "word": "yo",
+      "meaning": "you know (emphasis)"
+    },
+    {
+      "word": "asoko",
+      "meaning": "over there"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "chigaimasu",
+      "meaning": "that's not right (polite, from chigau)"
+    },
+    {
+      "word": "konnichiwa",
+      "meaning": "hello"
+    },
+    {
+      "word": "kochira",
+      "meaning": "this person (polite)"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) + polite title"
+    },
+    {
+      "word": "hajimemashite",
+      "meaning": "nice to meet you"
+    },
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "yoroshiku",
+      "meaning": "pleased to meet you (with onegaishimasu)"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please (polite request)"
+    },
+    {
+      "word": "tanaka",
+      "meaning": "Tanaka (a name)"
+    },
+    {
+      "word": "ogenki",
+      "meaning": "well, healthy (polite)"
+    },
+    {
+      "word": "tsukarete",
+      "meaning": "tired (from tsukareru)"
+    },
+    {
+      "word": "onaka",
+      "meaning": "stomach (onaka ga suite imasu: I'm hungry)"
+    },
+    {
+      "word": "suite",
+      "meaning": "empty (from suku)"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well then"
+    },
+    {
+      "word": "issho",
+      "meaning": "together (issho ni)"
+    },
+    {
+      "word": "ni",
+      "meaning": "particle (issho ni: together)"
+    },
+    {
+      "word": "konbini",
+      "meaning": "convenience store"
+    },
+    {
+      "word": "e",
+      "meaning": "to (direction particle)"
+    },
+    {
+      "word": "ikimashō",
+      "meaning": "let's go (from iku)"
+    },
+    {
+      "word": "ano",
+      "meaning": "that (over there)"
+    }
+  ]
+}

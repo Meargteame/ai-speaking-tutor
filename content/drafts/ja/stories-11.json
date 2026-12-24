@@ -1,0 +1,487 @@
+{
+  "unit": 11,
+  "stories": [
+    {
+      "title": "Where Is My Bag?",
+      "intro": "Takeshi comes to Yui's small apartment to pick up the bag he forgot there yesterday.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Konnichiwa, Yui-san.",
+          "en": "Hello, Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Konnichiwa. Hai, dōzo.",
+          "en": "Hello. Come on in."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Akarui heya desu ne.",
+          "en": "It's a bright room, isn't it?"
+        },
+        {
+          "who": "Yui",
+          "es": "Chiisai desu ga, kirei desu.",
+          "en": "It's small, but it's clean."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Sumimasen, watashi no kaban wa doko desu ka?",
+          "en": "Excuse me, where is my bag?"
+        },
+        {
+          "who": "Yui",
+          "es": "Isu no ue desu ka?",
+          "en": "Is it on the chair?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Iie, arimasen.",
+          "en": "No, it isn't there."
+        },
+        {
+          "who": "Yui",
+          "es": "Kaban wa beddo no shita desu.",
+          "en": "The bag is under the bed."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Arigatō gozaimasu. Onaka ga suite imasu.",
+          "en": "Thank you. I'm hungry."
+        },
+        {
+          "who": "Yui",
+          "es": "Daidokoro ni keeki ga arimasu.",
+          "en": "There's some cake in the kitchen."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ii desu ne. Keeki o kudasai.",
+          "en": "Sounds good. Some cake, please."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Takeshi say about the room?",
+          "options": [
+            "It's bright.",
+            "It's dark.",
+            "It's very big."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where was the bag?",
+          "options": [
+            "On the chair",
+            "Under the bed",
+            "In the kitchen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How does Yui describe her room?",
+          "options": [
+            "Big and new",
+            "Old and dirty",
+            "Small but clean"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is in the kitchen?",
+          "options": [
+            "Sandwiches",
+            "Cake",
+            "Bananas"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "An Apartment Near the Station",
+      "intro": "Yui is looking for an apartment and asks Mr. Tanaka about one for rent.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Sumimasen, heya wa arimasu ka?",
+          "en": "Excuse me, do you have an apartment?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai, arimasu. Kono heya wa dō desu ka?",
+          "en": "Yes, we do. How about this one?"
+        },
+        {
+          "who": "Yui",
+          "es": "Heya wa ikutsu arimasu ka?",
+          "en": "How many rooms are there?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Heya ga mittsu arimasu. Hiroi desu.",
+          "en": "There are three rooms. It's spacious."
+        },
+        {
+          "who": "Yui",
+          "es": "Atarashii desu ka?",
+          "en": "Is it new?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Iie, furui desu ga, kirei desu.",
+          "en": "No, it's old, but it's clean."
+        },
+        {
+          "who": "Yui",
+          "es": "Chinryō wa ikura desu ka?",
+          "en": "How much is the rent?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Ichiman gosen en desu.",
+          "en": "It's fifteen thousand yen."
+        },
+        {
+          "who": "Yui",
+          "es": "Chotto takai desu. Eki kara tooi desu ka?",
+          "en": "That's a little expensive. Is it far from the station?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Iie, chikai desu. Eki no tonari desu.",
+          "en": "No, it's close. It's right next to the station."
+        },
+        {
+          "who": "Yui",
+          "es": "Shizuka na heya desu ka?",
+          "en": "Is it a quiet apartment?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai, shizuka desu. Akarui heya desu yo.",
+          "en": "Yes, it's quiet. And it's bright, too."
+        },
+        {
+          "who": "Yui",
+          "es": "Basuruumu wa doko desu ka?",
+          "en": "Where is the bathroom?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Asoko desu. Daidokoro no tonari desu.",
+          "en": "It's over there. Next to the kitchen."
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne. Kono heya o onegaishimasu.",
+          "en": "Nice. I'll take this apartment, please."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many rooms does the apartment have?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much is the rent?",
+          "options": [
+            "15,000 yen",
+            "5,000 yen",
+            "3,000 yen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is the apartment far from the station?",
+          "options": [
+            "Yes, very far.",
+            "No, it's next to the station.",
+            "It's next to the bank."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Yui decide at the end?",
+          "options": [
+            "She takes the apartment.",
+            "She wants a new apartment.",
+            "She goes to the station."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "konnichiwa",
+      "meaning": "hello, good afternoon"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) with polite -san"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "please, go ahead, come in"
+    },
+    {
+      "word": "akarui",
+      "meaning": "bright"
+    },
+    {
+      "word": "heya",
+      "meaning": "room, apartment"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it? right? (sentence ending)"
+    },
+    {
+      "word": "chiisai",
+      "meaning": "small"
+    },
+    {
+      "word": "ga",
+      "meaning": "but (between sentences); subject particle"
+    },
+    {
+      "word": "kirei",
+      "meaning": "clean, pretty"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me, sorry"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (possession or position)"
+    },
+    {
+      "word": "kaban",
+      "meaning": "bag"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for)"
+    },
+    {
+      "word": "doko",
+      "meaning": "where"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "isu",
+      "meaning": "chair"
+    },
+    {
+      "word": "ue",
+      "meaning": "top, on"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "arimasen",
+      "meaning": "there isn't, it's not there (from aru, polite negative)"
+    },
+    {
+      "word": "beddo",
+      "meaning": "bed"
+    },
+    {
+      "word": "shita",
+      "meaning": "under, below"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite word in arigatō gozaimasu"
+    },
+    {
+      "word": "onaka",
+      "meaning": "stomach"
+    },
+    {
+      "word": "suite",
+      "meaning": "empty (from suku, in onaka ga suite imasu: I'm hungry)"
+    },
+    {
+      "word": "imasu",
+      "meaning": "am, is (here helps form a state: suite imasu)"
+    },
+    {
+      "word": "daidokoro",
+      "meaning": "kitchen"
+    },
+    {
+      "word": "ni",
+      "meaning": "in, at (place where something is)"
+    },
+    {
+      "word": "keeki",
+      "meaning": "cake"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is, we have (from aru, polite)"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, nice"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please give me"
+    },
+    {
+      "word": "kono",
+      "meaning": "this (before a noun)"
+    },
+    {
+      "word": "dō",
+      "meaning": "how"
+    },
+    {
+      "word": "ikutsu",
+      "meaning": "how many"
+    },
+    {
+      "word": "mittsu",
+      "meaning": "three (things)"
+    },
+    {
+      "word": "hiroi",
+      "meaning": "spacious, wide"
+    },
+    {
+      "word": "atarashii",
+      "meaning": "new"
+    },
+    {
+      "word": "furui",
+      "meaning": "old (things)"
+    },
+    {
+      "word": "chinryō",
+      "meaning": "rent"
+    },
+    {
+      "word": "ikura",
+      "meaning": "how much"
+    },
+    {
+      "word": "ichiman",
+      "meaning": "ten thousand"
+    },
+    {
+      "word": "gosen",
+      "meaning": "five thousand"
+    },
+    {
+      "word": "en",
+      "meaning": "yen"
+    },
+    {
+      "word": "chotto",
+      "meaning": "a little"
+    },
+    {
+      "word": "takai",
+      "meaning": "expensive"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "kara",
+      "meaning": "from"
+    },
+    {
+      "word": "tooi",
+      "meaning": "far"
+    },
+    {
+      "word": "chikai",
+      "meaning": "close, near"
+    },
+    {
+      "word": "tonari",
+      "meaning": "next to"
+    },
+    {
+      "word": "shizuka",
+      "meaning": "quiet"
+    },
+    {
+      "word": "na",
+      "meaning": "links a na-adjective to a noun (shizuka na heya)"
+    },
+    {
+      "word": "yo",
+      "meaning": "you know, I tell you (sentence ending)"
+    },
+    {
+      "word": "basuruumu",
+      "meaning": "bathroom"
+    },
+    {
+      "word": "asoko",
+      "meaning": "over there"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please, I'd like (polite request)"
+    }
+  ]
+}

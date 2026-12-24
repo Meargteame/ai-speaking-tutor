@@ -1,0 +1,459 @@
+{
+  "unit": 13,
+  "stories": [
+    {
+      "title": "A Tired Morning",
+      "intro": "Yui meets her friend Takeshi in the morning, and he looks very tired.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Ohayō gozaimasu, Yui-san.",
+          "en": "Good morning, Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Ohayō gozaimasu. Ogenki desu ka?",
+          "en": "Good morning. How are you?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Iie, tsukarete imasu.",
+          "en": "Not good. I'm tired."
+        },
+        {
+          "who": "Yui",
+          "es": "Nanji ni okimasu ka?",
+          "en": "What time do you get up?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Rokuji ni okimasu.",
+          "en": "I get up at six."
+        },
+        {
+          "who": "Yui",
+          "es": "Nanji ni nemasu ka?",
+          "en": "What time do you go to bed?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Yoru wa terebi o mimasu.",
+          "en": "At night I watch TV."
+        },
+        {
+          "who": "Yui",
+          "es": "Mainichi desu ka?",
+          "en": "Every day?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Hai, mainichi.",
+          "en": "Yes, every day."
+        },
+        {
+          "who": "Yui",
+          "es": "Watashi wa juuji ni nemasu.",
+          "en": "I go to bed at ten."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ii desu ne. Kyō wa hayaku nemasu.",
+          "en": "That's nice. Today I'll go to bed early."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Takeshi feel?",
+          "options": [
+            "Tired",
+            "Hungry",
+            "Very happy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time does Takeshi get up?",
+          "options": [
+            "At nine",
+            "At six",
+            "At ten"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Takeshi do at night?",
+          "options": [
+            "He cooks dinner",
+            "He takes a shower",
+            "He watches TV"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What will Takeshi do today?",
+          "options": [
+            "Watch TV",
+            "Go to bed early",
+            "Meet a friend"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Dinner on Saturday",
+      "intro": "Yui and Tanaka-san talk about what Yui does on her day off.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tanaka",
+          "es": "Konnichiwa, Yui-san.",
+          "en": "Hello, Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Konnichiwa, Tanaka-san. Kyō wa isogashii desu.",
+          "en": "Hello, Tanaka-san. I'm busy today."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Doyōbi wa nani o shimasu ka?",
+          "en": "What do you do on Saturday?"
+        },
+        {
+          "who": "Yui",
+          "es": "Doyōbi wa yasumi desu. Mazu, koohii o nomimasu.",
+          "en": "Saturday is my day off. First, I drink coffee."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Sorekara?",
+          "en": "And then?"
+        },
+        {
+          "who": "Yui",
+          "es": "Sono ato, tomodachi ni aimasu.",
+          "en": "After that, I meet a friend."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Yuugohan o tsukurimasu ka?",
+          "en": "Do you make dinner?"
+        },
+        {
+          "who": "Yui",
+          "es": "Iie, zenzen shimasen.",
+          "en": "No, never."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Watashi wa mainichi tsukurimasu yo.",
+          "en": "I make it every day."
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne.",
+          "en": "That's great."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Doyōbi, issho ni yuugohan o tsukurimasu ka?",
+          "en": "Do you want to make dinner together on Saturday?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai! Nanji ni aimashō ka?",
+          "en": "Yes! What time shall we meet?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Gogo rokuji ni aimashō.",
+          "en": "Let's meet at six p.m."
+        },
+        {
+          "who": "Yui",
+          "es": "Eki de aimashō.",
+          "en": "Let's meet at the station."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai. Dewa, mata.",
+          "en": "Okay. See you then."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Yui do first on Saturday?",
+          "options": [
+            "She meets Tanaka-san",
+            "She drinks coffee",
+            "She goes to work"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How often does Yui make dinner?",
+          "options": [
+            "Never",
+            "Every day",
+            "Sometimes"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Tanaka-san suggest?",
+          "options": [
+            "Watching TV",
+            "Going to the bank",
+            "Making dinner together"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the hotel",
+            "At the station",
+            "At the convenience store"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ohayō",
+      "meaning": "good morning"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite word added to greetings"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) with polite -san"
+    },
+    {
+      "word": "ogenki",
+      "meaning": "well, healthy (polite)"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "tsukarete",
+      "meaning": "tired (from tsukareru, to get tired)"
+    },
+    {
+      "word": "imasu",
+      "meaning": "am, is (here: tsukarete imasu, I am tired)"
+    },
+    {
+      "word": "nanji",
+      "meaning": "what time"
+    },
+    {
+      "word": "ni",
+      "meaning": "at (a time); to (a person)"
+    },
+    {
+      "word": "okimasu",
+      "meaning": "I get up (from okiru)"
+    },
+    {
+      "word": "rokuji",
+      "meaning": "six o'clock"
+    },
+    {
+      "word": "nemasu",
+      "meaning": "I go to bed, I sleep (from neru)"
+    },
+    {
+      "word": "yoru",
+      "meaning": "night, at night"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "terebi",
+      "meaning": "TV"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "mimasu",
+      "meaning": "I watch (from miru)"
+    },
+    {
+      "word": "mainichi",
+      "meaning": "every day"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes; okay"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I"
+    },
+    {
+      "word": "juuji",
+      "meaning": "ten o'clock"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, nice"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it, right (friendly ending)"
+    },
+    {
+      "word": "kyō",
+      "meaning": "today"
+    },
+    {
+      "word": "hayaku",
+      "meaning": "early"
+    },
+    {
+      "word": "konnichiwa",
+      "meaning": "hello"
+    },
+    {
+      "word": "tanaka-san",
+      "meaning": "Tanaka (a name) with polite -san"
+    },
+    {
+      "word": "isogashii",
+      "meaning": "busy"
+    },
+    {
+      "word": "doyōbi",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "nani",
+      "meaning": "what"
+    },
+    {
+      "word": "shimasu",
+      "meaning": "I do (from suru)"
+    },
+    {
+      "word": "yasumi",
+      "meaning": "day off"
+    },
+    {
+      "word": "mazu",
+      "meaning": "first"
+    },
+    {
+      "word": "koohii",
+      "meaning": "coffee"
+    },
+    {
+      "word": "nomimasu",
+      "meaning": "I drink (from nomu)"
+    },
+    {
+      "word": "sorekara",
+      "meaning": "and then"
+    },
+    {
+      "word": "sono",
+      "meaning": "that"
+    },
+    {
+      "word": "ato",
+      "meaning": "after (sono ato, after that)"
+    },
+    {
+      "word": "tomodachi",
+      "meaning": "friend"
+    },
+    {
+      "word": "aimasu",
+      "meaning": "I meet (from au)"
+    },
+    {
+      "word": "yuugohan",
+      "meaning": "dinner"
+    },
+    {
+      "word": "tsukurimasu",
+      "meaning": "I make, I cook (from tsukuru)"
+    },
+    {
+      "word": "zenzen",
+      "meaning": "not at all, never (with a negative verb)"
+    },
+    {
+      "word": "shimasen",
+      "meaning": "I don't do (from suru)"
+    },
+    {
+      "word": "yo",
+      "meaning": "I tell you (ending that stresses a point)"
+    },
+    {
+      "word": "issho",
+      "meaning": "together (issho ni)"
+    },
+    {
+      "word": "aimashō",
+      "meaning": "let's meet (from au)"
+    },
+    {
+      "word": "gogo",
+      "meaning": "p.m., afternoon"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "de",
+      "meaning": "at (place of an action)"
+    },
+    {
+      "word": "dewa",
+      "meaning": "well then"
+    },
+    {
+      "word": "mata",
+      "meaning": "again (dewa, mata, see you)"
+    }
+  ]
+}

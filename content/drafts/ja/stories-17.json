@@ -1,0 +1,463 @@
+{
+  "unit": 17,
+  "stories": [
+    {
+      "title": "A Black Jacket",
+      "intro": "Yui is in a clothing store, looking for a new jacket.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Sumimasen, kuro no jaketto wa arimasu ka?",
+          "en": "Excuse me, do you have a black jacket?"
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Hai, arimasu. Saizu wa nan desu ka?",
+          "en": "Yes, we do. What size are you?"
+        },
+        {
+          "who": "Yui",
+          "es": "Emu saizu desu.",
+          "en": "I'm a medium."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Kore wa dō desu ka?",
+          "en": "How about this one?"
+        },
+        {
+          "who": "Yui",
+          "es": "Kite mite mo ii desu ka?",
+          "en": "May I try it on?"
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Hai, dōzo. Shichakushitsu wa asoko desu.",
+          "en": "Yes, go ahead. The fitting room is over there."
+        },
+        {
+          "who": "Yui",
+          "es": "Chōdo ii desu. Kore ni shimasu.",
+          "en": "It fits just right. I'll take this one."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Arigatō gozaimasu. Sanzen en desu.",
+          "en": "Thank you very much. That's three thousand yen."
+        },
+        {
+          "who": "Yui",
+          "es": "Kaado wa tsukaemasu ka?",
+          "en": "Can I use a card?"
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Hai, tsukaemasu. Dōzo.",
+          "en": "Yes, you can. Go ahead."
+        },
+        {
+          "who": "Yui",
+          "es": "Kaado de onegaishimasu.",
+          "en": "By card, please."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What color jacket does Yui ask for?",
+          "options": [
+            "Red",
+            "Black",
+            "White"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What size is Yui?",
+          "options": [
+            "Medium",
+            "Small",
+            "Large"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is the jacket?",
+          "options": [
+            "Five thousand yen",
+            "Three hundred yen",
+            "Three thousand yen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Yui pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "She doesn't buy it"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Red or Black?",
+      "intro": "Yui and her friend Takeshi are looking at shirts in a store.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Takeshi-san, kore o mite kudasai.",
+          "en": "Takeshi, look at this."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Shatsu desu ne. Aka to kuro ga arimasu ne.",
+          "en": "It's a shirt. They have red and black, huh."
+        },
+        {
+          "who": "Yui",
+          "es": "Dochira ga ii desu ka?",
+          "en": "Which one is better?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kuro no hō ga ii desu.",
+          "en": "The black one is better."
+        },
+        {
+          "who": "Yui",
+          "es": "Watashi wa aka no hō ga suki desu.",
+          "en": "I like the red one better."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Hontō desu ka? Jaa, kite mite kudasai.",
+          "en": "Really? Then try it on."
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, kite mite mo ii desu ka?",
+          "en": "Excuse me, may I try this on?"
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Hai, dōzo. Shichakushitsu wa asoko desu.",
+          "en": "Yes, go ahead. The fitting room is over there."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Dō desu ka?",
+          "en": "How is it?"
+        },
+        {
+          "who": "Yui",
+          "es": "Chotto chiisai desu. Mō sukoshi ookii saizu wa arimasu ka?",
+          "en": "It's a little small. Do you have a slightly bigger size?"
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Sumimasen, aka wa arimasen. Kuro wa arimasu.",
+          "en": "I'm sorry, we don't have it in red. We have it in black."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kuro no hō ga ii desu yo!",
+          "en": "The black one is better, you know!"
+        },
+        {
+          "who": "Yui",
+          "es": "Sō desu ne. Kuro o misete kudasai.",
+          "en": "You're right. Please show me the black one."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Hai, dōzo.",
+          "en": "Here you are."
+        },
+        {
+          "who": "Yui",
+          "es": "Chōdo ii desu! Kore ni shimasu.",
+          "en": "It fits just right! I'll take this one."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What are Yui and Takeshi looking at?",
+          "options": [
+            "Shoes",
+            "Shirts",
+            "Jackets"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which color does Takeshi like better?",
+          "options": [
+            "Black",
+            "Red",
+            "Blue"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the problem with the red shirt?",
+          "options": [
+            "It's too big",
+            "It's too expensive",
+            "It's a little small"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Yui choose in the end?",
+          "options": [
+            "The red shirt in a bigger size",
+            "The black shirt",
+            "Nothing"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Shop assistant",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me / I'm sorry"
+    },
+    {
+      "word": "kuro",
+      "meaning": "black"
+    },
+    {
+      "word": "no",
+      "meaning": "particle linking words (kuro no jaketto: black jacket; kuro no hō: the black one)"
+    },
+    {
+      "word": "jaketto",
+      "meaning": "jacket"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is / (we) have (polite, from aru)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "saizu",
+      "meaning": "size"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "desu",
+      "meaning": "is / am / are (polite)"
+    },
+    {
+      "word": "emu",
+      "meaning": "M (letter, for size medium)"
+    },
+    {
+      "word": "kore",
+      "meaning": "this, this one"
+    },
+    {
+      "word": "dō",
+      "meaning": "how"
+    },
+    {
+      "word": "kite",
+      "meaning": "wearing, putting on (te-form of kiru, to wear)"
+    },
+    {
+      "word": "mite",
+      "meaning": "try (doing) / look (te-form of miru)"
+    },
+    {
+      "word": "mo",
+      "meaning": "even, also (in kite mite mo ii: may I try on)"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, fine, OK"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "go ahead / here you are"
+    },
+    {
+      "word": "shichakushitsu",
+      "meaning": "fitting room"
+    },
+    {
+      "word": "asoko",
+      "meaning": "over there"
+    },
+    {
+      "word": "chōdo",
+      "meaning": "just, exactly"
+    },
+    {
+      "word": "ni",
+      "meaning": "particle (kore ni shimasu: I'll go with this)"
+    },
+    {
+      "word": "shimasu",
+      "meaning": "do / decide on (polite, from suru)"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (in arigatō gozaimasu)"
+    },
+    {
+      "word": "sanzen",
+      "meaning": "three thousand"
+    },
+    {
+      "word": "en",
+      "meaning": "yen"
+    },
+    {
+      "word": "kaado",
+      "meaning": "card (credit card)"
+    },
+    {
+      "word": "tsukaemasu",
+      "meaning": "can use (polite, from tsukaeru)"
+    },
+    {
+      "word": "de",
+      "meaning": "by, with (means of paying)"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please (when asking for something)"
+    },
+    {
+      "word": "takeshi-san",
+      "meaning": "Takeshi (a name) with -san"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please (do), after a te-form"
+    },
+    {
+      "word": "shatsu",
+      "meaning": "shirt"
+    },
+    {
+      "word": "ne",
+      "meaning": "right? / huh (sentence ending)"
+    },
+    {
+      "word": "aka",
+      "meaning": "red"
+    },
+    {
+      "word": "to",
+      "meaning": "and"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "dochira",
+      "meaning": "which (of two)"
+    },
+    {
+      "word": "hō",
+      "meaning": "side, one (used to compare: kuro no hō, the black one)"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "suki",
+      "meaning": "liked (suki desu: I like)"
+    },
+    {
+      "word": "hontō",
+      "meaning": "true, real (hontō desu ka: really?)"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well then"
+    },
+    {
+      "word": "chotto",
+      "meaning": "a little"
+    },
+    {
+      "word": "chiisai",
+      "meaning": "small"
+    },
+    {
+      "word": "mō",
+      "meaning": "more (mō sukoshi: a little more)"
+    },
+    {
+      "word": "sukoshi",
+      "meaning": "a little"
+    },
+    {
+      "word": "ookii",
+      "meaning": "big"
+    },
+    {
+      "word": "arimasen",
+      "meaning": "there isn't / (we) don't have (polite, from aru)"
+    },
+    {
+      "word": "yo",
+      "meaning": "you know (sentence ending for emphasis)"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way (sō desu ne: you're right)"
+    },
+    {
+      "word": "misete",
+      "meaning": "show (te-form of miseru)"
+    }
+  ]
+}

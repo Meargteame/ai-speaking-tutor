@@ -1,0 +1,435 @@
+{
+  "unit": 6,
+  "stories": [
+    {
+      "title": "A Plan for Sunday",
+      "intro": "Yui runs into her friend Tanaka-san, and he has an idea for the weekend.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tanaka",
+          "es": "Konnichiwa, Yui-san.",
+          "en": "Hello, Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Konnichiwa, Tanaka-san. Ogenki desu ka?",
+          "en": "Hello, Tanaka-san. How are you?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai, genki desu. Ashita wa hima desu ka?",
+          "en": "I'm fine. Are you free tomorrow?"
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, ashita wa isogashii desu.",
+          "en": "Sorry, I'm busy tomorrow."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Nichiyōbi wa dō desu ka?",
+          "en": "How about Sunday?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, hima desu.",
+          "en": "Yes, I'm free."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Issho ni Shibuya e ikimasen ka?",
+          "en": "Would you like to go to Shibuya together?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne. Nanji ni aimashō ka?",
+          "en": "Sounds good. What time shall we meet?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Gogo sanji ni aimashō.",
+          "en": "Let's meet at 3 p.m."
+        },
+        {
+          "who": "Yui",
+          "es": "Hai. Eki de aimashō.",
+          "en": "OK. Let's meet at the station."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Ii desu ne. Jaa, mata.",
+          "en": "Great. See you then."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Is Yui free tomorrow?",
+          "options": [
+            "No, she is busy.",
+            "Yes, she is free all day.",
+            "She doesn't know."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which day are they going out?",
+          "options": [
+            "Saturday",
+            "Sunday",
+            "Friday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time will they meet?",
+          "options": [
+            "9 a.m.",
+            "6:30",
+            "3 p.m."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the bank",
+            "At the station",
+            "At the hotel"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Saturday in Shibuya",
+      "intro": "On a Friday morning, Yui chats with her friend Emi about the weekend.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Emi",
+          "es": "Ohayō gozaimasu, Yui-san.",
+          "en": "Good morning, Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Ohayō gozaimasu, Emi-san. Kyō wa nan'yōbi desu ka?",
+          "en": "Good morning, Emi. What day is it today?"
+        },
+        {
+          "who": "Emi",
+          "es": "Kyō wa Kin'yōbi desu. Doyōbi wa hima desu ka?",
+          "en": "Today is Friday. Are you free on Saturday?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, hima desu. Emi-san wa?",
+          "en": "Yes, I'm free. And you, Emi?"
+        },
+        {
+          "who": "Emi",
+          "es": "Watashi mo hima desu. Issho ni Shibuya e ikimasen ka?",
+          "en": "I'm free too. Want to go to Shibuya together?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne! Nanji ni ikimasu ka?",
+          "en": "Sounds great! What time are we going?"
+        },
+        {
+          "who": "Emi",
+          "es": "Gozen kuji ni ikimasu.",
+          "en": "We'll go at 9 a.m."
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, gozen wa isogashii desu.",
+          "en": "Sorry, I'm busy in the morning."
+        },
+        {
+          "who": "Emi",
+          "es": "Jaa, gogo sanji ni aimashō.",
+          "en": "Then let's meet at 3 p.m."
+        },
+        {
+          "who": "Yui",
+          "es": "Hai. Doko de aimashō ka?",
+          "en": "OK. Where shall we meet?"
+        },
+        {
+          "who": "Emi",
+          "es": "Basutei de aimashō. Basu de ikimashō.",
+          "en": "Let's meet at the bus stop. Let's go by bus."
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne. Ima nanji desu ka?",
+          "en": "Good idea. What time is it now?"
+        },
+        {
+          "who": "Emi",
+          "es": "Kuji desu.",
+          "en": "It's nine o'clock."
+        },
+        {
+          "who": "Yui",
+          "es": "Kuji desu ka? Sumimasen, dewa, mata!",
+          "en": "Nine o'clock? Sorry, I have to go. See you!"
+        },
+        {
+          "who": "Emi",
+          "es": "Jaa, mata ashita.",
+          "en": "OK, see you tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What day is it today?",
+          "options": [
+            "Monday",
+            "Friday",
+            "Sunday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why can't Yui go at 9 a.m.?",
+          "options": [
+            "She has no money.",
+            "She doesn't like Shibuya.",
+            "She is busy in the morning."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the bus stop",
+            "At the convenience store",
+            "At the station"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How will they go to Shibuya?",
+          "options": [
+            "By taxi",
+            "By bus",
+            "By train"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "m"
+    },
+    {
+      "name": "Emi",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "konnichiwa",
+      "meaning": "hello, good afternoon"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) with -san, a polite title"
+    },
+    {
+      "word": "tanaka-san",
+      "meaning": "Mr. Tanaka (a name) with -san, a polite title"
+    },
+    {
+      "word": "emi-san",
+      "meaning": "Emi (a name) with -san, a polite title"
+    },
+    {
+      "word": "ogenki",
+      "meaning": "well, in good health (polite)"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes, OK"
+    },
+    {
+      "word": "genki",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "ashita",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for)"
+    },
+    {
+      "word": "hima",
+      "meaning": "free, not busy"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "sorry, excuse me"
+    },
+    {
+      "word": "isogashii",
+      "meaning": "busy"
+    },
+    {
+      "word": "nichiyōbi",
+      "meaning": "Sunday"
+    },
+    {
+      "word": "dō",
+      "meaning": "how"
+    },
+    {
+      "word": "issho",
+      "meaning": "together (issho ni)"
+    },
+    {
+      "word": "ni",
+      "meaning": "particle: at (a time)"
+    },
+    {
+      "word": "shibuya",
+      "meaning": "Shibuya (a place in Tokyo)"
+    },
+    {
+      "word": "e",
+      "meaning": "particle: to (a place)"
+    },
+    {
+      "word": "ikimasen",
+      "meaning": "don't go (from iku); ikimasen ka: won't you go?"
+    },
+    {
+      "word": "ii",
+      "meaning": "good"
+    },
+    {
+      "word": "ne",
+      "meaning": "particle: isn't it, right"
+    },
+    {
+      "word": "nanji",
+      "meaning": "what time"
+    },
+    {
+      "word": "aimashō",
+      "meaning": "let's meet (from au)"
+    },
+    {
+      "word": "gogo",
+      "meaning": "p.m., afternoon"
+    },
+    {
+      "word": "sanji",
+      "meaning": "three o'clock"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "de",
+      "meaning": "particle: at (a place); by (a means)"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well then, OK"
+    },
+    {
+      "word": "mata",
+      "meaning": "again (see you)"
+    },
+    {
+      "word": "ohayō",
+      "meaning": "good morning (ohayō gozaimasu)"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending in greetings"
+    },
+    {
+      "word": "kyō",
+      "meaning": "today"
+    },
+    {
+      "word": "nan'yōbi",
+      "meaning": "what day of the week"
+    },
+    {
+      "word": "kin'yōbi",
+      "meaning": "Friday"
+    },
+    {
+      "word": "doyōbi",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "ikimasu",
+      "meaning": "go, will go (from iku, polite)"
+    },
+    {
+      "word": "gozen",
+      "meaning": "a.m., morning"
+    },
+    {
+      "word": "kuji",
+      "meaning": "nine o'clock"
+    },
+    {
+      "word": "doko",
+      "meaning": "where"
+    },
+    {
+      "word": "basutei",
+      "meaning": "bus stop"
+    },
+    {
+      "word": "basu",
+      "meaning": "bus"
+    },
+    {
+      "word": "ikimashō",
+      "meaning": "let's go (from iku)"
+    },
+    {
+      "word": "ima",
+      "meaning": "now"
+    },
+    {
+      "word": "dewa",
+      "meaning": "well then"
+    }
+  ]
+}

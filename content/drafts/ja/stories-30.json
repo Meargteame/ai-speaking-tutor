@@ -1,0 +1,502 @@
+{
+  "unit": 30,
+  "stories": [
+    {
+      "title": "Bus or Train?",
+      "intro": "Yui wants to go to Shibuya and asks her friend Takeshi for advice.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Yui-san, Shibuya e ikimasu ka?",
+          "en": "Yui, are you going to Shibuya?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, ikimasu. Basu to densha, dochira no hō ga ii desu ka?",
+          "en": "Yes, I am. The bus or the train, which is better?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Basu yori densha no hō ga hayai desu.",
+          "en": "The train is faster than the bus."
+        },
+        {
+          "who": "Yui",
+          "es": "Takushii wa dō desu ka?",
+          "en": "What about a taxi?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Takushii wa chotto takai to omoimasu.",
+          "en": "I think a taxi is a bit expensive."
+        },
+        {
+          "who": "Yui",
+          "es": "Sō desu ne. Takushii yori basu no hō ga yasui desu.",
+          "en": "That's true. The bus is cheaper than a taxi."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Demo, basu ga sukunai desu.",
+          "en": "But there aren't many buses."
+        },
+        {
+          "who": "Yui",
+          "es": "Tashika ni. Densha no hō ga ii to omoimasu.",
+          "en": "Good point. I think the train is better."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Watashi mo sō omoimasu. Eki wa aruite gofun desu.",
+          "en": "I think so too. The station is a five-minute walk."
+        },
+        {
+          "who": "Yui",
+          "es": "Arigatō gozaimasu. Jaa, densha de ikimasu.",
+          "en": "Thank you. Then I'll go by train."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Yui going?",
+          "options": [
+            "To Shibuya",
+            "To Kyoto",
+            "To the bank"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Takeshi say about a taxi?",
+          "options": [
+            "It is cheap",
+            "It is a bit expensive",
+            "It is slow"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the problem with the bus?",
+          "options": [
+            "It is too expensive",
+            "It is broken",
+            "There aren't many buses"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How will Yui go?",
+          "options": [
+            "By bus",
+            "By train",
+            "By taxi"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Red or Black?",
+      "intro": "Yui is shopping for a jacket with Haru and can't decide on the color.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Ten'in",
+          "es": "Konnichiwa.",
+          "en": "Hello."
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, jaketto wa arimasu ka?",
+          "en": "Excuse me, do you have jackets?"
+        },
+        {
+          "who": "Ten'in",
+          "es": "Hai, arimasu. Aka to kuro desu.",
+          "en": "Yes, we do. Red and black."
+        },
+        {
+          "who": "Yui",
+          "es": "Haru-san, dochira no hō ga ii desu ka?",
+          "en": "Haru, which one is better?"
+        },
+        {
+          "who": "Haru",
+          "es": "Kuro no hō ga ii to omoimasu.",
+          "en": "I think the black one is better."
+        },
+        {
+          "who": "Yui",
+          "es": "Sō wa omoimasen. Aka no hō ga suki desu.",
+          "en": "I don't think so. I like the red one better."
+        },
+        {
+          "who": "Haru",
+          "es": "Hontō desu ka? Aka wa chotto takai to omoimasu.",
+          "en": "Really? I think the red one is a bit expensive."
+        },
+        {
+          "who": "Yui",
+          "es": "Kore wa ikura desu ka?",
+          "en": "How much is this?"
+        },
+        {
+          "who": "Ten'in",
+          "es": "Aka wa sanzen en desu. Kuro mo sanzen en desu.",
+          "en": "The red one is 3,000 yen. The black one is 3,000 yen too."
+        },
+        {
+          "who": "Haru",
+          "es": "Onaji desu ne. Jaa, aka ni shimasu ka?",
+          "en": "They're the same. So, will you take the red one?"
+        },
+        {
+          "who": "Yui",
+          "es": "Kite mite mo ii desu ka?",
+          "en": "May I try it on?"
+        },
+        {
+          "who": "Ten'in",
+          "es": "Hai, dōzo. Shichakushitsu wa asoko desu.",
+          "en": "Yes, go ahead. The fitting room is over there."
+        },
+        {
+          "who": "Yui",
+          "es": "Chōdo ii desu. Haru-san, dō omoimasu ka?",
+          "en": "It fits just right. Haru, what do you think?"
+        },
+        {
+          "who": "Haru",
+          "es": "Ii to omoimasu. Totemo kirei desu.",
+          "en": "I think it's good. It's very pretty."
+        },
+        {
+          "who": "Yui",
+          "es": "Kore ni shimasu. Kaado de onegaishimasu.",
+          "en": "I'll take this one. By card, please."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Yui want to buy?",
+          "options": [
+            "A jacket",
+            "Shoes",
+            "A shirt"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which color does Haru like better at first?",
+          "options": [
+            "Red",
+            "Black",
+            "Both the same"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is the red jacket?",
+          "options": [
+            "2,000 yen",
+            "300 yen",
+            "3,000 yen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Yui pay?",
+          "options": [
+            "In cash",
+            "By card",
+            "She doesn't buy it"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Haru",
+      "gender": "m"
+    },
+    {
+      "name": "Ten'in",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) + polite title"
+    },
+    {
+      "word": "haru-san",
+      "meaning": "Haru (a name) + polite title"
+    },
+    {
+      "word": "shibuya",
+      "meaning": "Shibuya (a place in Tokyo)"
+    },
+    {
+      "word": "e",
+      "meaning": "to (direction particle)"
+    },
+    {
+      "word": "ikimasu",
+      "meaning": "go / will go (polite, from iku)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "basu",
+      "meaning": "bus"
+    },
+    {
+      "word": "to",
+      "meaning": "and"
+    },
+    {
+      "word": "densha",
+      "meaning": "train"
+    },
+    {
+      "word": "dochira",
+      "meaning": "which (of two)"
+    },
+    {
+      "word": "no",
+      "meaning": "of / 's (particle)"
+    },
+    {
+      "word": "hō",
+      "meaning": "side, the one (in comparisons)"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "ii",
+      "meaning": "good"
+    },
+    {
+      "word": "desu",
+      "meaning": "is / am / are (polite)"
+    },
+    {
+      "word": "yori",
+      "meaning": "than"
+    },
+    {
+      "word": "hayai",
+      "meaning": "fast"
+    },
+    {
+      "word": "takushii",
+      "meaning": "taxi"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "dō",
+      "meaning": "how, what about"
+    },
+    {
+      "word": "chotto",
+      "meaning": "a little, a bit"
+    },
+    {
+      "word": "takai",
+      "meaning": "expensive"
+    },
+    {
+      "word": "omoimasu",
+      "meaning": "think (polite, from omou)"
+    },
+    {
+      "word": "omoimasen",
+      "meaning": "don't think (polite negative, from omou)"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it, right (particle)"
+    },
+    {
+      "word": "yasui",
+      "meaning": "cheap"
+    },
+    {
+      "word": "demo",
+      "meaning": "but"
+    },
+    {
+      "word": "sukunai",
+      "meaning": "few, not many"
+    },
+    {
+      "word": "tashika",
+      "meaning": "certain; tashika ni = true, good point"
+    },
+    {
+      "word": "ni",
+      "meaning": "particle (as in tashika ni, ni shimasu)"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "aruite",
+      "meaning": "on foot, walking (from aruku)"
+    },
+    {
+      "word": "gofun",
+      "meaning": "five minutes"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending in set phrases"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well then"
+    },
+    {
+      "word": "de",
+      "meaning": "by, with (means)"
+    },
+    {
+      "word": "konnichiwa",
+      "meaning": "hello"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me"
+    },
+    {
+      "word": "jaketto",
+      "meaning": "jacket"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is / have (polite, from aru)"
+    },
+    {
+      "word": "aka",
+      "meaning": "red"
+    },
+    {
+      "word": "kuro",
+      "meaning": "black"
+    },
+    {
+      "word": "suki",
+      "meaning": "liked; suki desu = I like"
+    },
+    {
+      "word": "hontō",
+      "meaning": "truth; hontō desu ka = really?"
+    },
+    {
+      "word": "kore",
+      "meaning": "this one"
+    },
+    {
+      "word": "ikura",
+      "meaning": "how much"
+    },
+    {
+      "word": "sanzen",
+      "meaning": "three thousand"
+    },
+    {
+      "word": "en",
+      "meaning": "yen"
+    },
+    {
+      "word": "shimasu",
+      "meaning": "do / decide on (polite, from suru)"
+    },
+    {
+      "word": "kite",
+      "meaning": "wearing, putting on (from kiru)"
+    },
+    {
+      "word": "mite",
+      "meaning": "try, see (from miru)"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "please, go ahead"
+    },
+    {
+      "word": "shichakushitsu",
+      "meaning": "fitting room"
+    },
+    {
+      "word": "asoko",
+      "meaning": "over there"
+    },
+    {
+      "word": "chōdo",
+      "meaning": "exactly, just"
+    },
+    {
+      "word": "totemo",
+      "meaning": "very"
+    },
+    {
+      "word": "kirei",
+      "meaning": "pretty, beautiful"
+    },
+    {
+      "word": "kaado",
+      "meaning": "card"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please (polite request)"
+    },
+    {
+      "word": "onaji",
+      "meaning": "the same"
+    }
+  ]
+}

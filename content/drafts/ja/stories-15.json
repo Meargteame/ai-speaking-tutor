@@ -1,0 +1,453 @@
+{
+  "unit": 15,
+  "stories": [
+    {
+      "title": "An Umbrella for Tomorrow",
+      "intro": "On a cold morning, Yui meets her friend Takeshi and they talk about the weather.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Ohayō gozaimasu, Yui-san.",
+          "en": "Good morning, Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Ohayō gozaimasu. Samui desu ne.",
+          "en": "Good morning. It's cold, isn't it?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Sō desu ne. Kinō wa yuki deshita.",
+          "en": "It sure is. It snowed yesterday."
+        },
+        {
+          "who": "Yui",
+          "es": "Kyō wa hare desu. Ii tenki desu ne.",
+          "en": "Today it's sunny. Nice weather, isn't it?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ashita wa ame deshō.",
+          "en": "It will probably rain tomorrow."
+        },
+        {
+          "who": "Yui",
+          "es": "Hontō desu ka?",
+          "en": "Really?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Hai. Kasa wa arimasu ka?",
+          "en": "Yes. Do you have an umbrella?"
+        },
+        {
+          "who": "Yui",
+          "es": "Iie, kasa wa arimasen.",
+          "en": "No, I don't have an umbrella."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Watashi no kasa o dōzo.",
+          "en": "Here, take my umbrella."
+        },
+        {
+          "who": "Yui",
+          "es": "Arigatō gozaimasu. Ashita, kasa o motte ikimasu.",
+          "en": "Thank you. I'll take the umbrella with me tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What was the weather like yesterday?",
+          "options": [
+            "It snowed",
+            "It was hot",
+            "It was sunny"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is the weather like today?",
+          "options": [
+            "Rainy",
+            "Sunny",
+            "Snowy"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What will the weather probably be tomorrow?",
+          "options": [
+            "Snow",
+            "Sunny",
+            "Rain"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Takeshi give Yui?",
+          "options": [
+            "His umbrella",
+            "A coffee",
+            "A bag"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Birthday Tomorrow",
+      "intro": "Tanaka-san asks Yui about her birthday, and Takeshi makes a plan.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tanaka",
+          "es": "Yui-san, tanjōbi wa itsu desu ka?",
+          "en": "Yui, when is your birthday?"
+        },
+        {
+          "who": "Yui",
+          "es": "Gogatsu mikka desu.",
+          "en": "It's May third."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hontō desu ka? Kyō wa Gogatsu futsuka desu yo!",
+          "en": "Really? Today is May second!"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, sō desu. Ashita wa tanjōbi desu.",
+          "en": "Yes, that's right. Tomorrow is my birthday."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Takeshi-san, ashita wa Yui-san no tanjōbi desu.",
+          "en": "Takeshi, tomorrow is Yui's birthday."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ii desu ne! Ashita wa hima desu ka?",
+          "en": "That's great! Are you free tomorrow?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, hima desu.",
+          "en": "Yes, I'm free."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Issho ni eiga o mimasen ka?",
+          "en": "Would you like to watch a movie together?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne. Nanji ni aimashō ka?",
+          "en": "Sounds good. What time shall we meet?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Watashi mo ikimasu!",
+          "en": "I'll go too!"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Gogo sanji ni eki de aimashō.",
+          "en": "Let's meet at the station at 3 p.m."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Ashita wa ame deshō. Kasa o motte ikimasu.",
+          "en": "It will probably rain tomorrow. I'll bring an umbrella."
+        },
+        {
+          "who": "Yui",
+          "es": "Totemo ureshii desu. Arigatō gozaimasu.",
+          "en": "I'm so happy. Thank you."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Jaa, mata ashita.",
+          "en": "Well then, see you tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is Yui's birthday?",
+          "options": [
+            "May second",
+            "May third",
+            "August tenth"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the date today?",
+          "options": [
+            "May second",
+            "January first",
+            "December third"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Takeshi suggest?",
+          "options": [
+            "Playing tennis",
+            "Cooking dinner",
+            "Watching a movie together"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where and when will they meet?",
+          "options": [
+            "At the hotel at 9 a.m.",
+            "At the station at 3 p.m.",
+            "At the bank at noon"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ohayō",
+      "meaning": "good morning"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (in ohayō gozaimasu, arigatō gozaimasu)"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) + polite title"
+    },
+    {
+      "word": "takeshi-san",
+      "meaning": "Takeshi (a name) + polite title"
+    },
+    {
+      "word": "samui",
+      "meaning": "cold (weather)"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it? right? (seeking agreement)"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way (sō desu: that's right)"
+    },
+    {
+      "word": "kinō",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for...)"
+    },
+    {
+      "word": "yuki",
+      "meaning": "snow"
+    },
+    {
+      "word": "deshita",
+      "meaning": "was (past of desu)"
+    },
+    {
+      "word": "kyō",
+      "meaning": "today"
+    },
+    {
+      "word": "hare",
+      "meaning": "sunny weather"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, nice"
+    },
+    {
+      "word": "tenki",
+      "meaning": "weather"
+    },
+    {
+      "word": "ashita",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "ame",
+      "meaning": "rain"
+    },
+    {
+      "word": "deshō",
+      "meaning": "probably is, will probably be"
+    },
+    {
+      "word": "hontō",
+      "meaning": "true (hontō desu ka: really?)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "kasa",
+      "meaning": "umbrella"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is, have (things; polite)"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "arimasen",
+      "meaning": "there isn't, don't have (from arimasu)"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "no",
+      "meaning": "possessive particle ('s, of)"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "here you are, please go ahead"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "motte",
+      "meaning": "holding (motte ikimasu: take along)"
+    },
+    {
+      "word": "ikimasu",
+      "meaning": "I go / will go (polite)"
+    },
+    {
+      "word": "tanjōbi",
+      "meaning": "birthday"
+    },
+    {
+      "word": "itsu",
+      "meaning": "when"
+    },
+    {
+      "word": "gogatsu",
+      "meaning": "May"
+    },
+    {
+      "word": "mikka",
+      "meaning": "the third (of the month)"
+    },
+    {
+      "word": "futsuka",
+      "meaning": "the second (of the month)"
+    },
+    {
+      "word": "yo",
+      "meaning": "you know! (adds emphasis)"
+    },
+    {
+      "word": "hima",
+      "meaning": "free, not busy"
+    },
+    {
+      "word": "issho",
+      "meaning": "together (issho ni)"
+    },
+    {
+      "word": "ni",
+      "meaning": "particle: at (a time), in issho ni"
+    },
+    {
+      "word": "eiga",
+      "meaning": "movie"
+    },
+    {
+      "word": "mimasen",
+      "meaning": "don't watch (mimasen ka: would you like to watch?)"
+    },
+    {
+      "word": "nanji",
+      "meaning": "what time"
+    },
+    {
+      "word": "aimashō",
+      "meaning": "let's meet (from aimasu)"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "gogo",
+      "meaning": "p.m., afternoon"
+    },
+    {
+      "word": "sanji",
+      "meaning": "three o'clock"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "de",
+      "meaning": "at (place of an action)"
+    },
+    {
+      "word": "totemo",
+      "meaning": "very"
+    },
+    {
+      "word": "ureshii",
+      "meaning": "happy, glad"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well then"
+    },
+    {
+      "word": "mata",
+      "meaning": "again (mata ashita: see you tomorrow)"
+    }
+  ]
+}

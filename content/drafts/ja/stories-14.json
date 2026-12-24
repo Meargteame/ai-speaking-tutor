@@ -1,0 +1,434 @@
+{
+  "unit": 14,
+  "stories": [
+    {
+      "title": "Movies on Saturday",
+      "intro": "Yui and her friend Takeshi are chatting about the things they like.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Yui-san, nani ga suki desu ka?",
+          "en": "Yui, what do you like?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ongaku ga suki desu. Takeshi-san wa?",
+          "en": "I like music. What about you, Takeshi?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Watashi mo ongaku ga suki desu.",
+          "en": "I like music too."
+        },
+        {
+          "who": "Yui",
+          "es": "Shumi wa nan desu ka?",
+          "en": "What are your hobbies?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Eiga o mimasu. Eiga ga suki desu.",
+          "en": "I watch movies. I like movies."
+        },
+        {
+          "who": "Yui",
+          "es": "Hontō desu ka? Watashi mo eiga ga suki desu.",
+          "en": "Really? I like movies too."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Doyōbi wa hima desu ka?",
+          "en": "Are you free on Saturday?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, hima desu.",
+          "en": "Yes, I'm free."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Issho ni eiga o mimasen ka?",
+          "en": "Would you like to watch a movie together?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne. Nanji ni aimashō ka?",
+          "en": "Sounds good. What time shall we meet?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Gogo sanji ni aimashō. Eki de aimashō.",
+          "en": "Let's meet at 3 PM. Let's meet at the station."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Yui like?",
+          "options": [
+            "Music",
+            "Sushi",
+            "Tennis"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is Takeshi's hobby?",
+          "options": [
+            "Cooking",
+            "Watching movies",
+            "Sports"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When are they going to meet?",
+          "options": [
+            "Sunday at 9 AM",
+            "Friday at 6 PM",
+            "Saturday at 3 PM"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the hotel",
+            "At the station",
+            "At the bank"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Tennis on Sunday",
+      "intro": "Tanaka-san, Takeshi and Yui are talking about hobbies, and Takeshi has an idea.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tanaka",
+          "es": "Takeshi-san, shumi wa nan desu ka?",
+          "en": "Takeshi, what are your hobbies?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Supootsu o shimasu. Tokidoki tenisu o shimasu.",
+          "en": "I play sports. Sometimes I play tennis."
+        },
+        {
+          "who": "Yui",
+          "es": "Hontō desu ka? Watashi mo tenisu ga suki desu.",
+          "en": "Really? I like tennis too."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Watashi wa chigaimasu. Shumi wa ryōri desu.",
+          "en": "Not me. My hobby is cooking."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Issho ni supootsu o shimasen ka?",
+          "en": "Would you like to play some sports together?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Doyōbi wa dō desu ka?",
+          "en": "How about Saturday?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne!",
+          "en": "Sounds good!"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Zannen desu ga, dekimasen. Doyōbi wa isogashii desu.",
+          "en": "Sorry, but I can't. I'm busy on Saturday."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Nichiyōbi wa dō desu ka?",
+          "en": "How about Sunday?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Nichiyōbi wa hima desu.",
+          "en": "I'm free on Sunday."
+        },
+        {
+          "who": "Yui",
+          "es": "Watashi mo Nichiyōbi wa hima desu.",
+          "en": "I'm free on Sunday too."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Jaa, Nichiyōbi ni ikimashō. Gozen kuji ni aimashō.",
+          "en": "Then let's go on Sunday. Let's meet at 9 AM."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Ii desu ne. Doko de aimashō ka?",
+          "en": "Sounds good. Where shall we meet?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Eki de aimashō.",
+          "en": "Let's meet at the station."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Takeshi sometimes play?",
+          "options": [
+            "Soccer",
+            "Tennis",
+            "Music"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Tanaka-san's hobby?",
+          "options": [
+            "Cooking",
+            "Tennis",
+            "Movies"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why can't Tanaka-san go on Saturday?",
+          "options": [
+            "She doesn't like sports",
+            "She is tired",
+            "She is busy"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When and where will they meet?",
+          "options": [
+            "Saturday at 3 PM at the hotel",
+            "Sunday at 9 AM at the station",
+            "Sunday at 9 PM at the bank"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) with the polite -san"
+    },
+    {
+      "word": "takeshi-san",
+      "meaning": "Takeshi (a name) with the polite -san"
+    },
+    {
+      "word": "tanaka-san",
+      "meaning": "Tanaka (a name) with the polite -san"
+    },
+    {
+      "word": "nani",
+      "meaning": "what"
+    },
+    {
+      "word": "ga",
+      "meaning": "particle marking the thing liked or the subject"
+    },
+    {
+      "word": "suki",
+      "meaning": "liked, (to) like"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "ongaku",
+      "meaning": "music"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for...)"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "shumi",
+      "meaning": "hobby, hobbies"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "eiga",
+      "meaning": "movie, movies"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "mimasu",
+      "meaning": "I watch, I will watch (from miru, polite)"
+    },
+    {
+      "word": "mimasen",
+      "meaning": "don't watch (from miru); in mimasen ka: won't you watch...?"
+    },
+    {
+      "word": "hontō",
+      "meaning": "true, real; hontō desu ka: really?"
+    },
+    {
+      "word": "doyōbi",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "nichiyōbi",
+      "meaning": "Sunday"
+    },
+    {
+      "word": "hima",
+      "meaning": "free, not busy"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "issho",
+      "meaning": "together (issho ni)"
+    },
+    {
+      "word": "ni",
+      "meaning": "particle: at (a time), on (a day)"
+    },
+    {
+      "word": "ii",
+      "meaning": "good"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it, right (seeking agreement)"
+    },
+    {
+      "word": "nanji",
+      "meaning": "what time"
+    },
+    {
+      "word": "aimashō",
+      "meaning": "let's meet (from au, polite)"
+    },
+    {
+      "word": "gogo",
+      "meaning": "PM, in the afternoon"
+    },
+    {
+      "word": "gozen",
+      "meaning": "AM, in the morning"
+    },
+    {
+      "word": "sanji",
+      "meaning": "three o'clock"
+    },
+    {
+      "word": "kuji",
+      "meaning": "nine o'clock"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "de",
+      "meaning": "particle: at (the place of an action)"
+    },
+    {
+      "word": "supootsu",
+      "meaning": "sports"
+    },
+    {
+      "word": "shimasu",
+      "meaning": "I do, I play (from suru, polite)"
+    },
+    {
+      "word": "shimasen",
+      "meaning": "don't do (from suru); in shimasen ka: won't you do...?"
+    },
+    {
+      "word": "tokidoki",
+      "meaning": "sometimes"
+    },
+    {
+      "word": "tenisu",
+      "meaning": "tennis"
+    },
+    {
+      "word": "chigaimasu",
+      "meaning": "is different, not so (from chigau, polite)"
+    },
+    {
+      "word": "ryōri",
+      "meaning": "cooking"
+    },
+    {
+      "word": "dō",
+      "meaning": "how; dō desu ka: how about...?"
+    },
+    {
+      "word": "zannen",
+      "meaning": "a pity; zannen desu ga: sorry, but..."
+    },
+    {
+      "word": "dekimasen",
+      "meaning": "I can't (from dekiru, polite)"
+    },
+    {
+      "word": "isogashii",
+      "meaning": "busy"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well then"
+    },
+    {
+      "word": "ikimashō",
+      "meaning": "let's go (from iku, polite)"
+    },
+    {
+      "word": "doko",
+      "meaning": "where"
+    }
+  ]
+}

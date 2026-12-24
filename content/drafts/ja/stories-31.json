@@ -1,0 +1,494 @@
+{
+  "unit": 31,
+  "stories": [
+    {
+      "title": "A Movie on Saturday",
+      "intro": "Takeshi wants to see a movie with Yui, but they need to find a day that works.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Yui-san, issho ni eiga o mimasen ka?",
+          "en": "Yui, would you like to see a movie together?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne. Itsu desu ka?",
+          "en": "Sounds good. When?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kin'yōbi wa dō desu ka?",
+          "en": "How about Friday?"
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, Kin'yōbi wa ikemasen.",
+          "en": "Sorry, I can't go on Friday."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Dōshite desu ka?",
+          "en": "Why not?"
+        },
+        {
+          "who": "Yui",
+          "es": "Shigoto ga isogashii kara desu.",
+          "en": "Because I'm busy with work."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Jaa, Doyōbi wa dō desu ka?",
+          "en": "Then how about Saturday?"
+        },
+        {
+          "who": "Yui",
+          "es": "Doyōbi wa ikemasu.",
+          "en": "I can go on Saturday."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Nanji ni aimashō ka?",
+          "en": "What time shall we meet?"
+        },
+        {
+          "who": "Yui",
+          "es": "Gogo sanji ni aimashō.",
+          "en": "Let's meet at 3 p.m."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ii desu ne. Eki de aimashō.",
+          "en": "Great. Let's meet at the station."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Takeshi invite Yui to do?",
+          "options": [
+            "See a movie",
+            "Play tennis",
+            "Eat sushi"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why can't Yui go on Friday?",
+          "options": [
+            "She is sick",
+            "She is busy with work",
+            "She has no money"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time will they meet?",
+          "options": [
+            "9 a.m.",
+            "6:30 p.m.",
+            "3 p.m."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the station",
+            "At the bank",
+            "At the hotel"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "No Natto, Please",
+      "intro": "Yui and Tanaka are at a restaurant, and Yui has trouble with the menu.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Waiter",
+          "es": "Menyuu o dōzo.",
+          "en": "Here is the menu."
+        },
+        {
+          "who": "Yui",
+          "es": "Arigatō gozaimasu. Eigo no menyuu wa arimasu ka?",
+          "en": "Thank you. Do you have an English menu?"
+        },
+        {
+          "who": "Waiter",
+          "es": "Sumimasen, arimasen.",
+          "en": "I'm sorry, we don't."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Yui-san, kanji wa daijōbu desu ka?",
+          "en": "Yui, are you okay with kanji?"
+        },
+        {
+          "who": "Yui",
+          "es": "Iie, kanji wa yomemasen.",
+          "en": "No, I can't read kanji."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Daijōbu desu. Tetsudaemasu yo.",
+          "en": "That's okay. I can help you."
+        },
+        {
+          "who": "Yui",
+          "es": "Arigatō, Tanaka-san. Osusume wa nan desu ka?",
+          "en": "Thanks, Tanaka. What do you recommend?"
+        },
+        {
+          "who": "Waiter",
+          "es": "Nattō teishoku desu. Oishii desu yo.",
+          "en": "The natto set meal. It's delicious."
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, nattō wa taberaremasen.",
+          "en": "Sorry, I can't eat natto."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hontō desu ka? Watashi mo desu.",
+          "en": "Really? Me neither."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Tenpura teishoku wa dō desu ka?",
+          "en": "How about the tempura set meal?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne. Tenpura teishoku ni shimasu.",
+          "en": "Sounds good. I'll have the tempura set meal."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Sumimasen, tenpura teishoku o futatsu kudasai.",
+          "en": "Excuse me, two tempura set meals, please."
+        },
+        {
+          "who": "Waiter",
+          "es": "Hai. Shōshō omachi kudasai.",
+          "en": "Certainly. One moment, please."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Does the restaurant have an English menu?",
+          "options": [
+            "Yes",
+            "No",
+            "Only for drinks"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Can Yui read kanji?",
+          "options": [
+            "No",
+            "Yes, very well",
+            "Yes, a little"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does the waiter recommend?",
+          "options": [
+            "The tempura set meal",
+            "Ramen",
+            "The natto set meal"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they order?",
+          "options": [
+            "Two tempura set meals",
+            "One natto and one tempura set meal",
+            "Two ramen"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "f"
+    },
+    {
+      "name": "Waiter",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) with the polite -san"
+    },
+    {
+      "word": "issho",
+      "meaning": "together (issho ni)"
+    },
+    {
+      "word": "ni",
+      "meaning": "particle: at, on, to (time or target)"
+    },
+    {
+      "word": "eiga",
+      "meaning": "movie"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "mimasen",
+      "meaning": "don't watch (from miru); mimasen ka: won't you watch?"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "ii",
+      "meaning": "good"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it, right (soft ending)"
+    },
+    {
+      "word": "itsu",
+      "meaning": "when"
+    },
+    {
+      "word": "kin'yōbi",
+      "meaning": "Friday"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "dō",
+      "meaning": "how"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "sorry, excuse me"
+    },
+    {
+      "word": "ikemasen",
+      "meaning": "can't go (from iku)"
+    },
+    {
+      "word": "dōshite",
+      "meaning": "why"
+    },
+    {
+      "word": "shigoto",
+      "meaning": "work, job"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "isogashii",
+      "meaning": "busy"
+    },
+    {
+      "word": "kara",
+      "meaning": "because"
+    },
+    {
+      "word": "jaa",
+      "meaning": "then, well"
+    },
+    {
+      "word": "doyōbi",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "ikemasu",
+      "meaning": "can go (from iku)"
+    },
+    {
+      "word": "nanji",
+      "meaning": "what time"
+    },
+    {
+      "word": "aimashō",
+      "meaning": "let's meet (from au)"
+    },
+    {
+      "word": "gogo",
+      "meaning": "p.m., afternoon"
+    },
+    {
+      "word": "sanji",
+      "meaning": "three o'clock"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "de",
+      "meaning": "at (place of an action)"
+    },
+    {
+      "word": "menyuu",
+      "meaning": "menu"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "here you are, please"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (arigatō gozaimasu: thank you very much)"
+    },
+    {
+      "word": "eigo",
+      "meaning": "English (language)"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (links nouns)"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is, have (from aru)"
+    },
+    {
+      "word": "arimasen",
+      "meaning": "there isn't, don't have (from aru)"
+    },
+    {
+      "word": "tanaka-san",
+      "meaning": "Tanaka (a name) with the polite -san"
+    },
+    {
+      "word": "kanji",
+      "meaning": "kanji, Chinese characters"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "yomemasen",
+      "meaning": "can't read (from yomu)"
+    },
+    {
+      "word": "daijōbu",
+      "meaning": "okay, all right"
+    },
+    {
+      "word": "tetsudaemasu",
+      "meaning": "can help (from tetsudau)"
+    },
+    {
+      "word": "yo",
+      "meaning": "you know (ending that tells something)"
+    },
+    {
+      "word": "osusume",
+      "meaning": "recommendation"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "nattō",
+      "meaning": "natto, fermented soybeans"
+    },
+    {
+      "word": "teishoku",
+      "meaning": "set meal"
+    },
+    {
+      "word": "oishii",
+      "meaning": "delicious"
+    },
+    {
+      "word": "taberaremasen",
+      "meaning": "can't eat (from taberu)"
+    },
+    {
+      "word": "hontō",
+      "meaning": "true, real (hontō desu ka: really?)"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "tenpura",
+      "meaning": "tempura"
+    },
+    {
+      "word": "shimasu",
+      "meaning": "do, decide on (from suru); ni shimasu: I'll have"
+    },
+    {
+      "word": "futatsu",
+      "meaning": "two (things)"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please give me"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes, certainly"
+    },
+    {
+      "word": "chotto",
+      "meaning": "a little, a moment"
+    },
+    {
+      "word": "matte",
+      "meaning": "wait (from matsu); matte kudasai: please wait"
+    },
+    {
+      "word": "shōshō",
+      "meaning": "a little, a moment"
+    },
+    {
+      "word": "omachi",
+      "meaning": "waiting (polite)"
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "unit": 24,
+  "stories": [
+    {
+      "title": "A Quiet Saturday",
+      "intro": "On Monday morning, Takeshi asks Yui about her weekend.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Ohayō, Yui.",
+          "en": "Morning, Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Ohayō, Takeshi. Doyōbi wa nani shita?",
+          "en": "Morning, Takeshi. What did you do on Saturday?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Tomodachi to eiga o mita.",
+          "en": "I saw a movie with a friend."
+        },
+        {
+          "who": "Yui",
+          "es": "Dō datta?",
+          "en": "How was it?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Tsumaranakatta. Yui wa?",
+          "en": "It was boring. And you, Yui?"
+        },
+        {
+          "who": "Yui",
+          "es": "Doyōbi no asa, kōen ni itta.",
+          "en": "On Saturday morning, I went to the park."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Hitori de itta?",
+          "en": "Did you go alone?"
+        },
+        {
+          "who": "Yui",
+          "es": "Un, hitori de itta.",
+          "en": "Yeah, I went alone."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kōen wa dō datta?",
+          "en": "How was the park?"
+        },
+        {
+          "who": "Yui",
+          "es": "Totemo yokatta. Demo, tsukareta. Sono ato, hayaku neta.",
+          "en": "It was really good. But I got tired. After that, I went to bed early."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ii ne.",
+          "en": "Sounds nice."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did Takeshi do on Saturday?",
+          "options": [
+            "He saw a movie with a friend.",
+            "He went to the park.",
+            "He went to bed early."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Takeshi think of the movie?",
+          "options": [
+            "It was great.",
+            "It was boring.",
+            "It was tiring."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who did Yui go to the park with?",
+          "options": [
+            "With Takeshi.",
+            "With a friend.",
+            "Nobody, she went alone."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Yui do after the park?",
+          "options": [
+            "She went to bed early.",
+            "She saw a movie.",
+            "She ate sushi."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Sunday in Shibuya",
+      "intro": "Haru meets Yui and asks where she went on Sunday.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Haru",
+          "es": "Yui, konnichiwa.",
+          "en": "Hi, Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Konnichiwa, Haru. Genki?",
+          "en": "Hi, Haru. How are you?"
+        },
+        {
+          "who": "Haru",
+          "es": "Un, genki. Nichiyōbi, doko ni itta?",
+          "en": "Yeah, good. Where did you go on Sunday?"
+        },
+        {
+          "who": "Yui",
+          "es": "Shibuya ni itta.",
+          "en": "I went to Shibuya."
+        },
+        {
+          "who": "Haru",
+          "es": "Hontō? Dare to itta?",
+          "en": "Really? Who did you go with?"
+        },
+        {
+          "who": "Yui",
+          "es": "Daigaku no tomodachi to itta.",
+          "en": "I went with a friend from college."
+        },
+        {
+          "who": "Haru",
+          "es": "Nani o shita?",
+          "en": "What did you do?"
+        },
+        {
+          "who": "Yui",
+          "es": "Mazu, kaimono o shita.",
+          "en": "First, we went shopping."
+        },
+        {
+          "who": "Yui",
+          "es": "Sono ato, tomodachi to eiga o mita.",
+          "en": "After that, my friend and I saw a movie."
+        },
+        {
+          "who": "Haru",
+          "es": "Eiga wa dō datta?",
+          "en": "How was the movie?"
+        },
+        {
+          "who": "Yui",
+          "es": "Omoshirokatta yo. Soshite, sushi o tabeta.",
+          "en": "It was fun. And then we had sushi."
+        },
+        {
+          "who": "Haru",
+          "es": "Sushi, ii ne! Oishikatta?",
+          "en": "Sushi, nice! Was it good?"
+        },
+        {
+          "who": "Yui",
+          "es": "Un, totemo oishikatta.",
+          "en": "Yeah, it was really delicious."
+        },
+        {
+          "who": "Haru",
+          "es": "Raishuu, issho ni Shibuya ni iku?",
+          "en": "Want to go to Shibuya together next week?"
+        },
+        {
+          "who": "Yui",
+          "es": "Un, ii yo.",
+          "en": "Yeah, sure."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Yui go on Sunday?",
+          "options": [
+            "To the park.",
+            "To Shibuya.",
+            "To Haru's home."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who did Yui go with?",
+          "options": [
+            "A friend from college.",
+            "Haru.",
+            "Nobody, she went alone."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Yui do first?",
+          "options": [
+            "She ate sushi.",
+            "She saw a movie.",
+            "She went shopping."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Haru suggest at the end?",
+          "options": [
+            "Eating sushi tonight.",
+            "Going to Shibuya together next week.",
+            "Seeing a movie on Saturday."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Haru",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ohayō",
+      "meaning": "good morning (casual)"
+    },
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "takeshi",
+      "meaning": "Takeshi (a name)"
+    },
+    {
+      "word": "haru",
+      "meaning": "Haru (a name)"
+    },
+    {
+      "word": "doyōbi",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "nichiyōbi",
+      "meaning": "Sunday"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for)"
+    },
+    {
+      "word": "nani",
+      "meaning": "what"
+    },
+    {
+      "word": "shita",
+      "meaning": "did (plain past of suru, to do)"
+    },
+    {
+      "word": "tomodachi",
+      "meaning": "friend"
+    },
+    {
+      "word": "to",
+      "meaning": "with"
+    },
+    {
+      "word": "eiga",
+      "meaning": "movie"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "mita",
+      "meaning": "saw, watched (plain past of miru)"
+    },
+    {
+      "word": "dō",
+      "meaning": "how"
+    },
+    {
+      "word": "datta",
+      "meaning": "was (plain past of da)"
+    },
+    {
+      "word": "tsumaranakatta",
+      "meaning": "was boring (past of tsumaranai)"
+    },
+    {
+      "word": "no",
+      "meaning": "of, from ('s)"
+    },
+    {
+      "word": "asa",
+      "meaning": "morning"
+    },
+    {
+      "word": "kōen",
+      "meaning": "park"
+    },
+    {
+      "word": "ni",
+      "meaning": "to (direction particle)"
+    },
+    {
+      "word": "itta",
+      "meaning": "went (plain past of iku)"
+    },
+    {
+      "word": "hitori",
+      "meaning": "one person, alone"
+    },
+    {
+      "word": "de",
+      "meaning": "by, in (hitori de: alone)"
+    },
+    {
+      "word": "un",
+      "meaning": "yeah (casual yes)"
+    },
+    {
+      "word": "demo",
+      "meaning": "but"
+    },
+    {
+      "word": "tsukareta",
+      "meaning": "got tired (plain past of tsukareru)"
+    },
+    {
+      "word": "totemo",
+      "meaning": "very, really"
+    },
+    {
+      "word": "yokatta",
+      "meaning": "was good (past of ii)"
+    },
+    {
+      "word": "sono",
+      "meaning": "that"
+    },
+    {
+      "word": "ato",
+      "meaning": "after (sono ato: after that)"
+    },
+    {
+      "word": "hayaku",
+      "meaning": "early"
+    },
+    {
+      "word": "neta",
+      "meaning": "went to bed, slept (plain past of neru)"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, nice"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it, right (sentence ending)"
+    },
+    {
+      "word": "konnichiwa",
+      "meaning": "hello"
+    },
+    {
+      "word": "genki",
+      "meaning": "well, fine (Genki?: how are you?)"
+    },
+    {
+      "word": "doko",
+      "meaning": "where"
+    },
+    {
+      "word": "shibuya",
+      "meaning": "Shibuya (an area of Tokyo)"
+    },
+    {
+      "word": "hontō",
+      "meaning": "really, true"
+    },
+    {
+      "word": "dare",
+      "meaning": "who"
+    },
+    {
+      "word": "daigaku",
+      "meaning": "college, university"
+    },
+    {
+      "word": "mazu",
+      "meaning": "first"
+    },
+    {
+      "word": "kaimono",
+      "meaning": "shopping"
+    },
+    {
+      "word": "omoshirokatta",
+      "meaning": "was fun, was interesting (past of omoshiroi)"
+    },
+    {
+      "word": "yo",
+      "meaning": "you know (sentence ending for emphasis)"
+    },
+    {
+      "word": "soshite",
+      "meaning": "and then"
+    },
+    {
+      "word": "sushi",
+      "meaning": "sushi"
+    },
+    {
+      "word": "tabeta",
+      "meaning": "ate (plain past of taberu)"
+    },
+    {
+      "word": "oishikatta",
+      "meaning": "was delicious (past of oishii)"
+    },
+    {
+      "word": "raishuu",
+      "meaning": "next week"
+    },
+    {
+      "word": "issho",
+      "meaning": "together (issho ni)"
+    },
+    {
+      "word": "iku",
+      "meaning": "go, will go (plain form of ikimasu)"
+    }
+  ]
+}

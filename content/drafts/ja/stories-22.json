@@ -1,0 +1,462 @@
+{
+  "unit": 22,
+  "stories": [
+    {
+      "title": "A Plan for Tomorrow",
+      "intro": "Yui runs into her friend Takeshi, and he asks about her plans for tomorrow.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Konnichiwa, Yui-san.",
+          "en": "Hello, Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Konnichiwa, Takeshi-san.",
+          "en": "Hello, Takeshi."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ashita wa nani o suru tsumori desu ka?",
+          "en": "What are you planning to do tomorrow?"
+        },
+        {
+          "who": "Yui",
+          "es": "Kaimono o suru tsumori desu.",
+          "en": "I'm planning to go shopping."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Sō desu ka. Gogo wa hima desu ka?",
+          "en": "I see. Are you free in the afternoon?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, hima desu.",
+          "en": "Yes, I'm free."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Issho ni eiga o mimasen ka?",
+          "en": "Would you like to see a movie together?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne. Nanji ni aimashō ka?",
+          "en": "Sounds good. What time shall we meet?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Gogo sanji ni aimashō.",
+          "en": "Let's meet at three in the afternoon."
+        },
+        {
+          "who": "Yui",
+          "es": "Eki de aimashō.",
+          "en": "Let's meet at the station."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Jaa, mata ashita.",
+          "en": "Okay, see you tomorrow."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Yui planning to do tomorrow?",
+          "options": [
+            "Go shopping",
+            "Work at a bank",
+            "Go to Kyoto"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Takeshi invite Yui to do?",
+          "options": [
+            "Play tennis",
+            "See a movie",
+            "Eat sushi"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time will they meet?",
+          "options": [
+            "9 a.m.",
+            "6:30",
+            "3 p.m."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At the station",
+            "At a hotel",
+            "At the bank"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Trip to Kyoto",
+      "intro": "Tanaka has some good news for Yui about a trip next week.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tanaka",
+          "es": "Yui-san, ii nyuusu ga arimasu.",
+          "en": "Yui, I have some good news."
+        },
+        {
+          "who": "Yui",
+          "es": "Nani ga arimashita ka?",
+          "en": "What happened?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Raishuu Kyōto e iku tsumori desu.",
+          "en": "I'm planning to go to Kyoto next week."
+        },
+        {
+          "who": "Yui",
+          "es": "Hontō desu ka? Itsu ikimasu ka?",
+          "en": "Really? When are you going?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Doyōbi ni ikimasu. Shinkansen de ikimasu.",
+          "en": "I'm going on Saturday. I'm going by shinkansen."
+        },
+        {
+          "who": "Yui",
+          "es": "Nani ga shitai desu ka?",
+          "en": "What do you want to do?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Onsen ni hairitai desu.",
+          "en": "I want to go into a hot spring."
+        },
+        {
+          "who": "Yui",
+          "es": "Hoteru wa yoyaku shimashita ka?",
+          "en": "Did you book a hotel?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai, hoteru o yoyaku shimashita. Kippu mo kaimashita.",
+          "en": "Yes, I booked a hotel. I bought the tickets too."
+        },
+        {
+          "who": "Yui",
+          "es": "Watashi mo Kyōto e ikitai desu.",
+          "en": "I want to go to Kyoto too."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Issho ni ikimasen ka?",
+          "en": "Why don't we go together?"
+        },
+        {
+          "who": "Yui",
+          "es": "Doyōbi wa hima desu. Zehi ikitai desu!",
+          "en": "I'm free on Saturday. I'd love to go!"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Ii desu ne. Tanoshimi desu.",
+          "en": "Great. I'm looking forward to it."
+        },
+        {
+          "who": "Yui",
+          "es": "Watashi mo tanoshimi desu.",
+          "en": "I'm looking forward to it too."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Tanaka going next week?",
+          "options": [
+            "Tokyo",
+            "Kyoto",
+            "London"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How is Tanaka going to travel?",
+          "options": [
+            "By bus",
+            "By taxi",
+            "By shinkansen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Tanaka want to do there?",
+          "options": [
+            "Go into a hot spring",
+            "Climb Mount Fuji",
+            "Buy a jacket"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What happens at the end?",
+          "options": [
+            "Yui says she is busy",
+            "Yui decides to go too",
+            "Tanaka cancels the trip"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "konnichiwa",
+      "meaning": "hello"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) with the polite -san"
+    },
+    {
+      "word": "takeshi-san",
+      "meaning": "Takeshi (a name) with the polite -san"
+    },
+    {
+      "word": "ashita",
+      "meaning": "tomorrow"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for)"
+    },
+    {
+      "word": "nani",
+      "meaning": "what"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "suru",
+      "meaning": "to do (plain form of shimasu)"
+    },
+    {
+      "word": "tsumori",
+      "meaning": "plan, intention (suru tsumori desu: I plan to do)"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "kaimono",
+      "meaning": "shopping"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way (sō desu ka: I see)"
+    },
+    {
+      "word": "gogo",
+      "meaning": "afternoon, p.m."
+    },
+    {
+      "word": "hima",
+      "meaning": "free, not busy"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "issho",
+      "meaning": "together (issho ni)"
+    },
+    {
+      "word": "ni",
+      "meaning": "particle: at (a time), to, into"
+    },
+    {
+      "word": "eiga",
+      "meaning": "movie"
+    },
+    {
+      "word": "mimasen",
+      "meaning": "don't watch (from mimasu); mimasen ka: won't you watch"
+    },
+    {
+      "word": "ii",
+      "meaning": "good"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it, right (softener)"
+    },
+    {
+      "word": "nanji",
+      "meaning": "what time"
+    },
+    {
+      "word": "aimashō",
+      "meaning": "let's meet (from aimasu)"
+    },
+    {
+      "word": "sanji",
+      "meaning": "three o'clock"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "de",
+      "meaning": "at (place of action); by (means)"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well then, okay"
+    },
+    {
+      "word": "mata",
+      "meaning": "again (mata ashita: see you tomorrow)"
+    },
+    {
+      "word": "nyuusu",
+      "meaning": "news"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is, I have (polite)"
+    },
+    {
+      "word": "arimashita",
+      "meaning": "there was, happened (from arimasu)"
+    },
+    {
+      "word": "raishuu",
+      "meaning": "next week"
+    },
+    {
+      "word": "kyōto",
+      "meaning": "Kyoto (a city)"
+    },
+    {
+      "word": "e",
+      "meaning": "to (direction)"
+    },
+    {
+      "word": "iku",
+      "meaning": "to go (plain form of ikimasu)"
+    },
+    {
+      "word": "hontō",
+      "meaning": "true (hontō desu ka: really?)"
+    },
+    {
+      "word": "itsu",
+      "meaning": "when"
+    },
+    {
+      "word": "ikimasu",
+      "meaning": "I go, I will go (polite)"
+    },
+    {
+      "word": "doyōbi",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "shinkansen",
+      "meaning": "bullet train"
+    },
+    {
+      "word": "shitai",
+      "meaning": "want to do (from shimasu)"
+    },
+    {
+      "word": "onsen",
+      "meaning": "hot spring"
+    },
+    {
+      "word": "hairitai",
+      "meaning": "want to go into (from hairimasu)"
+    },
+    {
+      "word": "hoteru",
+      "meaning": "hotel"
+    },
+    {
+      "word": "yoyaku",
+      "meaning": "reservation, booking"
+    },
+    {
+      "word": "shimashita",
+      "meaning": "did (from shimasu); yoyaku shimashita: booked"
+    },
+    {
+      "word": "kippu",
+      "meaning": "ticket"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "kaimashita",
+      "meaning": "bought (from kaimasu)"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "ikitai",
+      "meaning": "want to go (from ikimasu)"
+    },
+    {
+      "word": "ikimasen",
+      "meaning": "don't go (from ikimasu); ikimasen ka: won't you go"
+    },
+    {
+      "word": "zehi",
+      "meaning": "by all means, definitely"
+    },
+    {
+      "word": "tanoshimi",
+      "meaning": "something to look forward to"
+    }
+  ]
+}

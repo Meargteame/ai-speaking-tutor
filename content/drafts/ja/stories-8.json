@@ -1,0 +1,463 @@
+{
+  "unit": 8,
+  "stories": [
+    {
+      "title": "The Family Photo",
+      "intro": "Yui is holding a small photo, and her friend Takeshi asks about it.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Yui-san, sore wa nan desu ka?",
+          "en": "Yui, what is that?"
+        },
+        {
+          "who": "Yui",
+          "es": "Kore wa kazoku no shashin desu.",
+          "en": "This is a photo of my family."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kazoku wa nannin desu ka?",
+          "en": "How many people are in your family?"
+        },
+        {
+          "who": "Yui",
+          "es": "Kazoku wa yonin desu. Chichi to haha to otōto desu.",
+          "en": "There are four of us. My father, my mother and my younger brother."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kore wa otōto-san desu ka?",
+          "en": "Is this your younger brother?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, sō desu. Juunisai desu.",
+          "en": "Yes, that's right. He's twelve."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Okaasan wa ogenki desu ka?",
+          "en": "Is your mother doing well?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, haha wa genki desu.",
+          "en": "Yes, my mother is fine."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Ii shashin desu ne.",
+          "en": "It's a nice photo."
+        },
+        {
+          "who": "Yui",
+          "es": "Arigatō gozaimasu. Takeshi-san wa?",
+          "en": "Thank you. What about you, Takeshi?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Watashi wa hitorikko desu.",
+          "en": "I'm an only child."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Yui showing Takeshi?",
+          "options": [
+            "A photo of her family",
+            "A train ticket",
+            "A hotel key"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How many people are in Yui's family?",
+          "options": [
+            "Two",
+            "Four",
+            "Six"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Yui's younger brother?",
+          "options": [
+            "Twenty-five",
+            "Sixty",
+            "Twelve"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Takeshi say about his own family?",
+          "options": [
+            "He is an only child",
+            "He has two older brothers",
+            "He has two children"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Meet My Friend",
+      "intro": "Yui runs into Tanaka-san and introduces her friend Takeshi.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tanaka",
+          "es": "Konnichiwa, Yui-san.",
+          "en": "Hello, Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Konnichiwa. Kochira wa Takeshi-san desu. Daigaku no tomodachi desu.",
+          "en": "Hello. This is Takeshi. He's a friend from college."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Hajimemashite. Takeshi desu. Yoroshiku onegaishimasu.",
+          "en": "Nice to meet you. I'm Takeshi. Pleased to meet you."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hajimemashite. Tanaka desu. Yoroshiku onegaishimasu.",
+          "en": "Nice to meet you. I'm Tanaka. Pleased to meet you."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Sore wa nan desu ka?",
+          "en": "What is that?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Kore wa kazoku no shashin desu. Otto wa Tarō desu.",
+          "en": "This is a photo of my family. My husband is Tarō."
+        },
+        {
+          "who": "Yui",
+          "es": "Kodomo wa?",
+          "en": "And children?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Kodomo ga futari imasu. Kore to kore desu.",
+          "en": "I have two children. This one and this one."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Nansai desu ka?",
+          "en": "How old are they?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Nijuugosai to juunisai desu.",
+          "en": "Twenty-five and twelve."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Takeshi-san wa kekkon shite imasu ka?",
+          "en": "Takeshi, are you married?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Iie, dokushin desu.",
+          "en": "No, I'm single."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Yui-san mo dokushin desu ne.",
+          "en": "Yui is single too, isn't she?"
+        },
+        {
+          "who": "Yui",
+          "es": "Tanaka-san, tomodachi desu!",
+          "en": "Tanaka-san, we're just friends!"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Hai, tomodachi desu. Nakayoku shite imasu.",
+          "en": "Yes, we're friends. We get along well."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Takeshi to Yui?",
+          "options": [
+            "Her husband",
+            "A friend from college",
+            "Her younger brother"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the name of Tanaka-san's husband?",
+          "options": [
+            "Tarō",
+            "Takeshi",
+            "Smith"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How old are Tanaka-san's children?",
+          "options": [
+            "Sixty and twenty-five",
+            "Twenty-five and twelve",
+            "Both twelve"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Takeshi say when Tanaka-san asks if he is married?",
+          "options": [
+            "He is married with children",
+            "He is married with no children",
+            "He is single"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) with the polite -san"
+    },
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "sore",
+      "meaning": "that (near the listener)"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for...)"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "kore",
+      "meaning": "this"
+    },
+    {
+      "word": "kazoku",
+      "meaning": "family"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (links two nouns)"
+    },
+    {
+      "word": "shashin",
+      "meaning": "photo"
+    },
+    {
+      "word": "nannin",
+      "meaning": "how many people"
+    },
+    {
+      "word": "yonin",
+      "meaning": "four people"
+    },
+    {
+      "word": "chichi",
+      "meaning": "my father"
+    },
+    {
+      "word": "to",
+      "meaning": "and (between nouns)"
+    },
+    {
+      "word": "haha",
+      "meaning": "my mother"
+    },
+    {
+      "word": "otōto",
+      "meaning": "my younger brother"
+    },
+    {
+      "word": "otōto-san",
+      "meaning": "(your/someone's) younger brother, polite"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way (sō desu: that's right)"
+    },
+    {
+      "word": "juunisai",
+      "meaning": "twelve years old"
+    },
+    {
+      "word": "okaasan",
+      "meaning": "(your/someone's) mother, polite"
+    },
+    {
+      "word": "ogenki",
+      "meaning": "well, healthy (polite, about others)"
+    },
+    {
+      "word": "genki",
+      "meaning": "well, healthy, fine"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, nice"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it? right? (sentence ending)"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (arigatō gozaimasu: thank you very much)"
+    },
+    {
+      "word": "takeshi-san",
+      "meaning": "Takeshi (a name) with the polite -san"
+    },
+    {
+      "word": "takeshi",
+      "meaning": "Takeshi (a name)"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "hitorikko",
+      "meaning": "only child"
+    },
+    {
+      "word": "konnichiwa",
+      "meaning": "hello, good afternoon"
+    },
+    {
+      "word": "tanaka-san",
+      "meaning": "Tanaka (a name) with the polite -san"
+    },
+    {
+      "word": "tanaka",
+      "meaning": "Tanaka (a name)"
+    },
+    {
+      "word": "kochira",
+      "meaning": "this person (polite, when introducing)"
+    },
+    {
+      "word": "daigaku",
+      "meaning": "university, college"
+    },
+    {
+      "word": "tomodachi",
+      "meaning": "friend"
+    },
+    {
+      "word": "hajimemashite",
+      "meaning": "nice to meet you (first meeting)"
+    },
+    {
+      "word": "yoroshiku",
+      "meaning": "kindly, please (yoroshiku onegaishimasu: pleased to meet you)"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please (polite request)"
+    },
+    {
+      "word": "otto",
+      "meaning": "my husband"
+    },
+    {
+      "word": "tarō",
+      "meaning": "Tarō (a name)"
+    },
+    {
+      "word": "kodomo",
+      "meaning": "child, children"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "futari",
+      "meaning": "two people"
+    },
+    {
+      "word": "imasu",
+      "meaning": "there is, I have (people; from iru)"
+    },
+    {
+      "word": "nansai",
+      "meaning": "how old"
+    },
+    {
+      "word": "nijuugosai",
+      "meaning": "twenty-five years old"
+    },
+    {
+      "word": "kekkon",
+      "meaning": "marriage (kekkon shite imasu: is married)"
+    },
+    {
+      "word": "shite",
+      "meaning": "doing (from suru; shite imasu: is in a state of)"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "dokushin",
+      "meaning": "single, unmarried"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "nakayoku",
+      "meaning": "on good terms (nakayoku shite imasu: get along well)"
+    }
+  ]
+}

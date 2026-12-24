@@ -1,0 +1,518 @@
+{
+  "unit": 27,
+  "stories": [
+    {
+      "title": "Mr. Suzuki Is Out",
+      "intro": "Yui calls an office to speak with Mr. Suzuki, and Mr. Tanaka answers the phone.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Tanaka",
+          "es": "Moshi moshi, Tanaka desu.",
+          "en": "Hello, this is Tanaka."
+        },
+        {
+          "who": "Yui",
+          "es": "Konnichiwa. Yui desu. Suzuki-san wa irasshaimasu ka?",
+          "en": "Hello. This is Yui. Is Mr. Suzuki there?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Shōshō omachi kudasai.",
+          "en": "One moment, please."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Sumimasen, Suzuki wa ima rusu desu.",
+          "en": "I'm sorry, Suzuki is out right now."
+        },
+        {
+          "who": "Yui",
+          "es": "Jaa, dengon o onegai dekimasu ka?",
+          "en": "Then, could I leave a message?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai, dōzo.",
+          "en": "Yes, go ahead."
+        },
+        {
+          "who": "Yui",
+          "es": "Orikaeshi denwa shite itadakemasu ka?",
+          "en": "Could he call me back, please?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai. Denwa bangō o oshiete kudasai.",
+          "en": "Sure. Please tell me your phone number."
+        },
+        {
+          "who": "Yui",
+          "es": "Zero kyuu zero no ichi ni san yon.",
+          "en": "Zero nine zero, one two three four."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Zero kyuu zero no ichi ni san yon desu ka?",
+          "en": "Zero nine zero, one two three four?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, sō desu. Arigatō gozaimasu. Shitsurei shimasu.",
+          "en": "Yes, that's right. Thank you. Goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who did Yui want to talk to?",
+          "options": [
+            "Mr. Tanaka",
+            "Mr. Suzuki",
+            "Her mother"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Mr. Tanaka say about Mr. Suzuki?",
+          "options": [
+            "He is out right now",
+            "He is sick",
+            "He is busy on Friday"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Yui ask for?",
+          "options": [
+            "A hotel room",
+            "A call back",
+            "A taxi"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Mr. Tanaka ask Yui for?",
+          "options": [
+            "Her email address",
+            "Her passport",
+            "Her phone number"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "A Package for London",
+      "intro": "Yui goes to the post office to send a package to her mother.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Clerk",
+          "es": "Konnichiwa.",
+          "en": "Hello."
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen. Kono nimotsu o okuritai n desu ga.",
+          "en": "Excuse me. I'd like to send this package."
+        },
+        {
+          "who": "Clerk",
+          "es": "Hai. Dochira made desu ka?",
+          "en": "Sure. Where to?"
+        },
+        {
+          "who": "Yui",
+          "es": "Rondon desu. Haha no tanjōbi wa raishuu desu.",
+          "en": "To London. My mother's birthday is next week."
+        },
+        {
+          "who": "Clerk",
+          "es": "Kōkuubin desu ka? Funabin desu ka?",
+          "en": "Airmail? Or surface mail?"
+        },
+        {
+          "who": "Yui",
+          "es": "Kōkuubin wa ikura desu ka?",
+          "en": "How much is airmail?"
+        },
+        {
+          "who": "Clerk",
+          "es": "Sanzen en desu. Funabin wa nisen en desu.",
+          "en": "It's 3,000 yen. Surface mail is 2,000 yen."
+        },
+        {
+          "who": "Yui",
+          "es": "Kōkuubin de onegaishimasu.",
+          "en": "Airmail, please."
+        },
+        {
+          "who": "Yui",
+          "es": "Sorekara, kitte o sanmai kudasai.",
+          "en": "And three stamps, please."
+        },
+        {
+          "who": "Clerk",
+          "es": "Zenbu de sanzen sanbyaku en desu.",
+          "en": "That's 3,300 yen altogether."
+        },
+        {
+          "who": "Yui",
+          "es": "Kaado wa tsukaemasu ka?",
+          "en": "Can I use a card?"
+        },
+        {
+          "who": "Clerk",
+          "es": "Sumimasen, genkin de onegaishimasu.",
+          "en": "I'm sorry, cash, please."
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, dōzo.",
+          "en": "Okay, here you are."
+        },
+        {
+          "who": "Clerk",
+          "es": "Arigatō gozaimashita.",
+          "en": "Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Yui sending the package?",
+          "options": [
+            "To Kyoto",
+            "To London",
+            "To Osaka"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is Yui sending the package?",
+          "options": [
+            "Her mother's birthday is next week",
+            "Her brother is getting married",
+            "She is moving to a new apartment"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is airmail?",
+          "options": [
+            "300 yen",
+            "2,000 yen",
+            "3,000 yen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Yui pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "She doesn't pay"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "m"
+    },
+    {
+      "name": "Clerk",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "moshi",
+      "meaning": "hello (in moshi moshi, on the phone)"
+    },
+    {
+      "word": "tanaka",
+      "meaning": "Tanaka (a name)"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "konnichiwa",
+      "meaning": "hello, good afternoon"
+    },
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "suzuki-san",
+      "meaning": "Mr. Suzuki (a name + polite title)"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for)"
+    },
+    {
+      "word": "irasshaimasu",
+      "meaning": "is there (very polite, from irassharu)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "shōshō",
+      "meaning": "a little, a moment (formal)"
+    },
+    {
+      "word": "omachi",
+      "meaning": "wait (polite, in omachi kudasai)"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please (give me, please do)"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me, I'm sorry"
+    },
+    {
+      "word": "suzuki",
+      "meaning": "Suzuki (a name)"
+    },
+    {
+      "word": "ima",
+      "meaning": "now"
+    },
+    {
+      "word": "rusu",
+      "meaning": "out, not in"
+    },
+    {
+      "word": "jaa",
+      "meaning": "then, well"
+    },
+    {
+      "word": "dengon",
+      "meaning": "message"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "onegai",
+      "meaning": "request (in onegai dekimasu, could I ask)"
+    },
+    {
+      "word": "dekimasu",
+      "meaning": "can, is possible (from dekiru)"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes, sure"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "go ahead, here you are"
+    },
+    {
+      "word": "orikaeshi",
+      "meaning": "in return (orikaeshi denwa: a call back)"
+    },
+    {
+      "word": "denwa",
+      "meaning": "phone, phone call"
+    },
+    {
+      "word": "shite",
+      "meaning": "doing (te-form of suru)"
+    },
+    {
+      "word": "itadakemasu",
+      "meaning": "could I have you (do), polite request (from itadaku)"
+    },
+    {
+      "word": "bangō",
+      "meaning": "number"
+    },
+    {
+      "word": "oshiete",
+      "meaning": "tell, teach (te-form of oshieru)"
+    },
+    {
+      "word": "zero",
+      "meaning": "zero"
+    },
+    {
+      "word": "kyuu",
+      "meaning": "nine"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (here: a dash in a phone number)"
+    },
+    {
+      "word": "ichi",
+      "meaning": "one"
+    },
+    {
+      "word": "ni",
+      "meaning": "two"
+    },
+    {
+      "word": "san",
+      "meaning": "three"
+    },
+    {
+      "word": "yon",
+      "meaning": "four"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way (sō desu: that's right)"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (in arigatō gozaimasu)"
+    },
+    {
+      "word": "shitsurei",
+      "meaning": "rudeness (shitsurei shimasu: goodbye, on the phone)"
+    },
+    {
+      "word": "shimasu",
+      "meaning": "do (polite, from suru)"
+    },
+    {
+      "word": "kono",
+      "meaning": "this"
+    },
+    {
+      "word": "nimotsu",
+      "meaning": "package, luggage"
+    },
+    {
+      "word": "okuritai",
+      "meaning": "want to send (from okuru)"
+    },
+    {
+      "word": "n",
+      "meaning": "explanatory n (in n desu ga, I'd like to...)"
+    },
+    {
+      "word": "ga",
+      "meaning": "but (softens the request)"
+    },
+    {
+      "word": "dochira",
+      "meaning": "where, which way (polite)"
+    },
+    {
+      "word": "e",
+      "meaning": "to (direction particle)"
+    },
+    {
+      "word": "rondon",
+      "meaning": "London"
+    },
+    {
+      "word": "haha",
+      "meaning": "my mother"
+    },
+    {
+      "word": "tanjōbi",
+      "meaning": "birthday"
+    },
+    {
+      "word": "raishuu",
+      "meaning": "next week"
+    },
+    {
+      "word": "kōkuubin",
+      "meaning": "airmail"
+    },
+    {
+      "word": "funabin",
+      "meaning": "surface mail, sea mail"
+    },
+    {
+      "word": "ikura",
+      "meaning": "how much"
+    },
+    {
+      "word": "sanzen",
+      "meaning": "three thousand"
+    },
+    {
+      "word": "en",
+      "meaning": "yen"
+    },
+    {
+      "word": "nisen",
+      "meaning": "two thousand"
+    },
+    {
+      "word": "de",
+      "meaning": "by, with (means)"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please"
+    },
+    {
+      "word": "sorekara",
+      "meaning": "and then, also"
+    },
+    {
+      "word": "kitte",
+      "meaning": "stamp"
+    },
+    {
+      "word": "sanmai",
+      "meaning": "three (flat things)"
+    },
+    {
+      "word": "zenbu",
+      "meaning": "all (zenbu de: altogether)"
+    },
+    {
+      "word": "sanbyaku",
+      "meaning": "three hundred"
+    },
+    {
+      "word": "kaado",
+      "meaning": "card"
+    },
+    {
+      "word": "tsukaemasu",
+      "meaning": "can use (from tsukaeru)"
+    },
+    {
+      "word": "genkin",
+      "meaning": "cash"
+    },
+    {
+      "word": "gozaimashita",
+      "meaning": "polite past ending (in arigatō gozaimashita)"
+    },
+    {
+      "word": "made",
+      "meaning": "to, up to"
+    }
+  ]
+}

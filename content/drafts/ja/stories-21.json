@@ -1,0 +1,518 @@
+{
+  "unit": 21,
+  "stories": [
+    {
+      "title": "Lunch Yet?",
+      "intro": "Yui runs into her friend Takeshi around lunchtime.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Konnichiwa, Yui-san. Ogenki desu ka?",
+          "en": "Hello, Yui. How are you?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, genki desu. Takeshi-san wa?",
+          "en": "I'm fine. And you, Takeshi?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Maa maa desu. Onaka ga suite imasu.",
+          "en": "So-so. I'm hungry."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Mō hirugohan o tabemashita ka?",
+          "en": "Have you had lunch yet?"
+        },
+        {
+          "who": "Yui",
+          "es": "Iie, mada tabete imasen.",
+          "en": "No, I haven't eaten yet."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Issho ni ikimasen ka?",
+          "en": "Would you like to go together?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne. Ramen ga tabetai desu.",
+          "en": "Sounds good. I want to eat ramen."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Watashi mo desu.",
+          "en": "Me too."
+        },
+        {
+          "who": "Yui",
+          "es": "Kyō wa nani o shimashita ka?",
+          "en": "What did you do today?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kaimono o shimashita. Tsukarete imasu.",
+          "en": "I went shopping. I'm tired."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How is Takeshi?",
+          "options": [
+            "So-so and hungry",
+            "Very happy",
+            "Sick with a cold"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Has Yui had lunch?",
+          "options": [
+            "Yes, she has",
+            "No, not yet",
+            "She doesn't eat lunch"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Yui want to eat?",
+          "options": [
+            "Sushi",
+            "Cake",
+            "Ramen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did Takeshi do today?",
+          "options": [
+            "He watched a movie",
+            "He went shopping",
+            "He played tennis"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Good News",
+      "intro": "Yui meets Mr. Tanaka and tells him some good news.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Tanaka-san, konnichiwa! Ii nyuusu ga arimasu.",
+          "en": "Hello, Mr. Tanaka! I have good news."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hontō desu ka? Nani ga arimashita ka?",
+          "en": "Really? What happened?"
+        },
+        {
+          "who": "Yui",
+          "es": "Atarashii shigoto ga mitsukarimashita.",
+          "en": "I found a new job."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Yokatta desu ne! Omedetō gozaimasu.",
+          "en": "That's great! Congratulations."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Oshigoto wa nan desu ka?",
+          "en": "What's the job?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hoteru no shigoto desu. Tōkyō ni arimasu.",
+          "en": "It's a hotel job. It's in Tokyo."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Tōkyō ni itta koto ga arimasu ka?",
+          "en": "Have you ever been to Tokyo?"
+        },
+        {
+          "who": "Yui",
+          "es": "Iie, arimasen. Tanaka-san wa?",
+          "en": "No, I haven't. What about you?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai, arimasu. Totemo ii desu yo.",
+          "en": "Yes, I have. It's really nice."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Fujisan o mita koto ga arimasu.",
+          "en": "I've seen Mount Fuji."
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne! Totemo ureshii desu.",
+          "en": "How nice! I'm so happy."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Doyōbi wa hima desu ka?",
+          "en": "Are you free on Saturday?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, hima desu.",
+          "en": "Yes, I'm free."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Jaa, gogo sanji ni eki de aimashō.",
+          "en": "Then let's meet at the station at 3 p.m."
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne. Dewa, mata.",
+          "en": "Sounds good. See you then."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Yui's news?",
+          "options": [
+            "She found a new job",
+            "She got married",
+            "She bought a new apartment"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the new job?",
+          "options": [
+            "At a bank in London",
+            "At a hotel in Tokyo",
+            "At a convenience store"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Has Yui been to Tokyo?",
+          "options": [
+            "Yes, many times",
+            "Yes, once",
+            "No, she hasn't"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When and where will they meet?",
+          "options": [
+            "Sunday morning at a hotel",
+            "Saturday at 3 p.m. at the station",
+            "Friday at 9 a.m. at the bank"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "konnichiwa",
+      "meaning": "hello, good afternoon"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) with polite -san"
+    },
+    {
+      "word": "ogenki",
+      "meaning": "well, healthy (polite, about someone else)"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "genki",
+      "meaning": "well, fine"
+    },
+    {
+      "word": "takeshi-san",
+      "meaning": "Takeshi (a name) with polite -san"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle; and what about...?"
+    },
+    {
+      "word": "maa",
+      "meaning": "well (maa maa: so-so)"
+    },
+    {
+      "word": "onaka",
+      "meaning": "stomach (onaka ga suite imasu: I'm hungry)"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "suite",
+      "meaning": "being empty (from suku)"
+    },
+    {
+      "word": "imasu",
+      "meaning": "is, am (here: ongoing state)"
+    },
+    {
+      "word": "imasen",
+      "meaning": "is not, am not (polite negative of iru; tabete imasen: haven't eaten)"
+    },
+    {
+      "word": "mō",
+      "meaning": "already, yet"
+    },
+    {
+      "word": "hirugohan",
+      "meaning": "lunch"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "tabemashita",
+      "meaning": "ate (from taberu, polite past)"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "mada",
+      "meaning": "not yet, still"
+    },
+    {
+      "word": "tabete",
+      "meaning": "eating (from taberu; tabete imasen: haven't eaten)"
+    },
+    {
+      "word": "issho",
+      "meaning": "together (issho ni)"
+    },
+    {
+      "word": "ni",
+      "meaning": "particle: to, at, in"
+    },
+    {
+      "word": "ikimasen",
+      "meaning": "don't go (from iku; ikimasen ka: won't you go?)"
+    },
+    {
+      "word": "ii",
+      "meaning": "good"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it, right (friendly ending)"
+    },
+    {
+      "word": "ramen",
+      "meaning": "ramen noodles"
+    },
+    {
+      "word": "tabetai",
+      "meaning": "want to eat (from taberu)"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "kyō",
+      "meaning": "today"
+    },
+    {
+      "word": "nani",
+      "meaning": "what"
+    },
+    {
+      "word": "shimashita",
+      "meaning": "did (from suru, polite past)"
+    },
+    {
+      "word": "kaimono",
+      "meaning": "shopping"
+    },
+    {
+      "word": "tsukarete",
+      "meaning": "tired (from tsukareru; tsukarete imasu: I'm tired)"
+    },
+    {
+      "word": "tanaka-san",
+      "meaning": "Mr. Tanaka (a name) with polite -san"
+    },
+    {
+      "word": "nyuusu",
+      "meaning": "news"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is, have (polite)"
+    },
+    {
+      "word": "hontō",
+      "meaning": "true, real (hontō desu ka: really?)"
+    },
+    {
+      "word": "arimashita",
+      "meaning": "there was, happened (from aru, polite past)"
+    },
+    {
+      "word": "atarashii",
+      "meaning": "new"
+    },
+    {
+      "word": "shigoto",
+      "meaning": "job, work"
+    },
+    {
+      "word": "mitsukarimashita",
+      "meaning": "was found (from mitsukaru, polite past)"
+    },
+    {
+      "word": "yokatta",
+      "meaning": "was good (yokatta desu ne: that's great)"
+    },
+    {
+      "word": "omedetō",
+      "meaning": "congratulations"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (omedetō gozaimasu)"
+    },
+    {
+      "word": "oshigoto",
+      "meaning": "job, work (polite, someone else's)"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "hoteru",
+      "meaning": "hotel"
+    },
+    {
+      "word": "no",
+      "meaning": "particle: of, 's"
+    },
+    {
+      "word": "tōkyō",
+      "meaning": "Tokyo"
+    },
+    {
+      "word": "itta",
+      "meaning": "went (from iku; itta koto ga arimasu: have been)"
+    },
+    {
+      "word": "koto",
+      "meaning": "thing, experience (... koto ga arimasu: have done)"
+    },
+    {
+      "word": "arimasen",
+      "meaning": "there isn't, haven't (polite)"
+    },
+    {
+      "word": "totemo",
+      "meaning": "very"
+    },
+    {
+      "word": "yo",
+      "meaning": "you know (emphasis ending)"
+    },
+    {
+      "word": "fujisan",
+      "meaning": "Mount Fuji"
+    },
+    {
+      "word": "mita",
+      "meaning": "saw (from miru; mita koto ga arimasu: have seen)"
+    },
+    {
+      "word": "ureshii",
+      "meaning": "happy, glad"
+    },
+    {
+      "word": "doyōbi",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "hima",
+      "meaning": "free, not busy"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well then"
+    },
+    {
+      "word": "gogo",
+      "meaning": "p.m., afternoon"
+    },
+    {
+      "word": "sanji",
+      "meaning": "three o'clock"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "de",
+      "meaning": "particle: at (place of an action)"
+    },
+    {
+      "word": "aimashō",
+      "meaning": "let's meet (from au)"
+    },
+    {
+      "word": "dewa",
+      "meaning": "well then (dewa, mata: see you)"
+    },
+    {
+      "word": "mata",
+      "meaning": "again (dewa, mata: see you)"
+    }
+  ]
+}

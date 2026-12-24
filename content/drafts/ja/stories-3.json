@@ -1,0 +1,401 @@
+{
+  "unit": 3,
+  "stories": [
+    {
+      "title": "Where Is the Station?",
+      "intro": "Yui is walking in town and asks a man on the street how to get to the station.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Sumimasen. Konnichiwa.",
+          "en": "Excuse me. Hello."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Konnichiwa. Hai, dōzo.",
+          "en": "Hello. Yes, go ahead."
+        },
+        {
+          "who": "Yui",
+          "es": "Eki wa doko desu ka?",
+          "en": "Where is the station?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Eki desu ka? Massugu desu.",
+          "en": "The station? It's straight ahead."
+        },
+        {
+          "who": "Yui",
+          "es": "Massugu desu ka?",
+          "en": "Straight ahead?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai. Ginkō no tonari desu.",
+          "en": "Yes. It's next to the bank."
+        },
+        {
+          "who": "Yui",
+          "es": "Ginkō wa doko desu ka?",
+          "en": "Where is the bank?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Asoko desu. Hidari desu.",
+          "en": "It's over there. On the left."
+        },
+        {
+          "who": "Yui",
+          "es": "Asoko desu ka? Arigatō gozaimasu.",
+          "en": "Over there? Thank you very much."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai, sō desu. Sayōnara.",
+          "en": "Yes, that's right. Goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Yui looking for?",
+          "options": [
+            "The bank",
+            "The station",
+            "A hotel"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the station?",
+          "options": [
+            "Next to the bank",
+            "Next to the convenience store",
+            "Next to the hotel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the bank?",
+          "options": [
+            "On the right",
+            "Behind Yui",
+            "Over there on the left"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Tanaka say at the end?",
+          "options": [
+            "Good night",
+            "Goodbye",
+            "Good morning"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "The Bus to Shibuya",
+      "intro": "Yui wants to go to Shibuya and asks a woman at a bus stop, then stops at a convenience store.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Sumimasen, kono basu wa Shibuya e ikimasu ka?",
+          "en": "Excuse me, does this bus go to Shibuya?"
+        },
+        {
+          "who": "Mika",
+          "es": "Iie, ikimasen. Sumimasen.",
+          "en": "No, it doesn't. Sorry."
+        },
+        {
+          "who": "Yui",
+          "es": "Sō desu ka. Densha wa Shibuya e ikimasu ka?",
+          "en": "I see. Does the train go to Shibuya?"
+        },
+        {
+          "who": "Mika",
+          "es": "Hai, ikimasu. Eki wa asoko desu.",
+          "en": "Yes, it does. The station is over there."
+        },
+        {
+          "who": "Yui",
+          "es": "Asoko desu ka? Hoteru no tonari desu ka?",
+          "en": "Over there? Next to the hotel?"
+        },
+        {
+          "who": "Mika",
+          "es": "Iie, chigaimasu. Konbini no tonari desu.",
+          "en": "No, it isn't. It's next to the convenience store."
+        },
+        {
+          "who": "Yui",
+          "es": "Arigatō gozaimasu.",
+          "en": "Thank you very much."
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, mizu o kudasai.",
+          "en": "Excuse me, water, please."
+        },
+        {
+          "who": "Clerk",
+          "es": "Hai, hyakugojuu en desu.",
+          "en": "Sure, that's 150 yen."
+        },
+        {
+          "who": "Yui",
+          "es": "Kaado wa tsukaemasu ka?",
+          "en": "Can I use a card?"
+        },
+        {
+          "who": "Clerk",
+          "es": "Hai, dōzo.",
+          "en": "Yes, go ahead."
+        },
+        {
+          "who": "Yui",
+          "es": "Kaado de onegaishimasu. Eki wa doko desu ka?",
+          "en": "By card, please. Where is the station?"
+        },
+        {
+          "who": "Clerk",
+          "es": "Soko desu. Hidari desu.",
+          "en": "It's right there. On the left."
+        },
+        {
+          "who": "Yui",
+          "es": "Arigatō gozaimashita.",
+          "en": "Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Does the bus go to Shibuya?",
+          "options": [
+            "Yes, it does",
+            "No, it doesn't",
+            "Mika doesn't know"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the station?",
+          "options": [
+            "Next to the convenience store",
+            "Next to the hotel",
+            "Next to the bank"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is the water?",
+          "options": [
+            "300 yen",
+            "500 yen",
+            "150 yen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Yui pay?",
+          "options": [
+            "In cash",
+            "By card",
+            "She doesn't pay"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "m"
+    },
+    {
+      "name": "Mika",
+      "gender": "f"
+    },
+    {
+      "name": "Clerk",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me / sorry"
+    },
+    {
+      "word": "konnichiwa",
+      "meaning": "hello"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "go ahead, please"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for)"
+    },
+    {
+      "word": "doko",
+      "meaning": "where"
+    },
+    {
+      "word": "desu",
+      "meaning": "is / am / are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "massugu",
+      "meaning": "straight ahead"
+    },
+    {
+      "word": "ginkō",
+      "meaning": "bank"
+    },
+    {
+      "word": "no",
+      "meaning": "of ('s), linking particle"
+    },
+    {
+      "word": "tonari",
+      "meaning": "next to"
+    },
+    {
+      "word": "asoko",
+      "meaning": "over there"
+    },
+    {
+      "word": "hidari",
+      "meaning": "left"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (arigatō gozaimasu: thank you very much)"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way (sō desu: that's right; sō desu ka: I see)"
+    },
+    {
+      "word": "sayōnara",
+      "meaning": "goodbye"
+    },
+    {
+      "word": "kono",
+      "meaning": "this (before a noun)"
+    },
+    {
+      "word": "basu",
+      "meaning": "bus"
+    },
+    {
+      "word": "shibuya",
+      "meaning": "Shibuya (a place in Tokyo)"
+    },
+    {
+      "word": "e",
+      "meaning": "to (direction particle)"
+    },
+    {
+      "word": "ikimasu",
+      "meaning": "goes / will go (polite, from iku)"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "ikimasen",
+      "meaning": "doesn't go (polite negative, from iku)"
+    },
+    {
+      "word": "densha",
+      "meaning": "train"
+    },
+    {
+      "word": "hoteru",
+      "meaning": "hotel"
+    },
+    {
+      "word": "chigaimasu",
+      "meaning": "that's not right (polite, from chigau)"
+    },
+    {
+      "word": "konbini",
+      "meaning": "convenience store"
+    },
+    {
+      "word": "mizu",
+      "meaning": "water"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please give me"
+    },
+    {
+      "word": "hyakugojuu",
+      "meaning": "one hundred fifty"
+    },
+    {
+      "word": "en",
+      "meaning": "yen"
+    },
+    {
+      "word": "kaado",
+      "meaning": "card (credit card)"
+    },
+    {
+      "word": "tsukaemasu",
+      "meaning": "can use (polite, from tsukaeru)"
+    },
+    {
+      "word": "de",
+      "meaning": "by, with (means particle)"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please (polite request)"
+    },
+    {
+      "word": "gozaimashita",
+      "meaning": "polite past ending (arigatō gozaimashita: thank you very much)"
+    },
+    {
+      "word": "soko",
+      "meaning": "there (near you)"
+    }
+  ]
+}

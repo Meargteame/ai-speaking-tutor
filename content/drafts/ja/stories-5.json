@@ -1,0 +1,455 @@
+{
+  "unit": 5,
+  "stories": [
+    {
+      "title": "One More Cake",
+      "intro": "Yui and Haru go into a café and order something sweet.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Waitress",
+          "es": "Konnichiwa. Nannin desu ka?",
+          "en": "Hello. How many people?"
+        },
+        {
+          "who": "Yui",
+          "es": "Futari desu.",
+          "en": "Two people."
+        },
+        {
+          "who": "Waitress",
+          "es": "Hai, dōzo.",
+          "en": "Okay, come in."
+        },
+        {
+          "who": "Haru",
+          "es": "Yui-san, are wa nan desu ka?",
+          "en": "Yui, what is that over there?"
+        },
+        {
+          "who": "Yui",
+          "es": "Are wa keeki desu.",
+          "en": "That's cake."
+        },
+        {
+          "who": "Haru",
+          "es": "Sumimasen, keeki o futatsu kudasai.",
+          "en": "Excuse me, two pieces of cake, please."
+        },
+        {
+          "who": "Yui",
+          "es": "Koohii to mizu o kudasai.",
+          "en": "And a coffee and water, please."
+        },
+        {
+          "who": "Waitress",
+          "es": "Hai. Keeki wa futatsu desu ka?",
+          "en": "Sure. Two pieces of cake?"
+        },
+        {
+          "who": "Haru",
+          "es": "Iie, mō hitotsu kudasai.",
+          "en": "No, one more, please."
+        },
+        {
+          "who": "Yui",
+          "es": "Mittsu desu ka? Haru-san!",
+          "en": "Three? Haru!"
+        },
+        {
+          "who": "Haru",
+          "es": "Hai! Keeki o mittsu kudasai.",
+          "en": "Yes! Three pieces of cake, please."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many people come into the café?",
+          "options": [
+            "Two",
+            "Four",
+            "One"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Haru ask about?",
+          "options": [
+            "A coffee",
+            "Something over there, which is cake",
+            "A bus"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Yui order to drink?",
+          "options": [
+            "Beer",
+            "Tea",
+            "Coffee and water"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How many pieces of cake does Haru order in the end?",
+          "options": [
+            "One",
+            "Three",
+            "Two"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Three Bus Tickets",
+      "intro": "Yui and Haru buy bus tickets to Shibuya at a ticket counter.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Clerk",
+          "es": "Konnichiwa.",
+          "en": "Hello."
+        },
+        {
+          "who": "Yui",
+          "es": "Konnichiwa. Kono basu wa Shibuya e ikimasu ka?",
+          "en": "Hello. Does this bus go to Shibuya?"
+        },
+        {
+          "who": "Clerk",
+          "es": "Hai, ikimasu.",
+          "en": "Yes, it does."
+        },
+        {
+          "who": "Yui",
+          "es": "Kippu o ichimai kudasai.",
+          "en": "One ticket, please."
+        },
+        {
+          "who": "Haru",
+          "es": "Iie, Yui-san. Sannin desu. Tanaka-san mo.",
+          "en": "No, Yui. There are three of us. Tanaka too."
+        },
+        {
+          "who": "Yui",
+          "es": "Sō desu. Sumimasen, kippu o sanmai kudasai.",
+          "en": "That's right. Excuse me, three tickets, please."
+        },
+        {
+          "who": "Clerk",
+          "es": "Hai.",
+          "en": "Sure."
+        },
+        {
+          "who": "Yui",
+          "es": "Zenbu de ikura desu ka?",
+          "en": "How much is it in total?"
+        },
+        {
+          "who": "Clerk",
+          "es": "Sanzen en desu.",
+          "en": "It's three thousand yen."
+        },
+        {
+          "who": "Yui",
+          "es": "Kaado wa tsukaemasu ka?",
+          "en": "Can I use a card?"
+        },
+        {
+          "who": "Clerk",
+          "es": "Iie. Genkin de onegaishimasu.",
+          "en": "No. Cash, please."
+        },
+        {
+          "who": "Haru",
+          "es": "Hai, dōzo. Sanzen en desu.",
+          "en": "Here you go. Three thousand yen."
+        },
+        {
+          "who": "Clerk",
+          "es": "Arigatō gozaimasu. Hai, kippu desu.",
+          "en": "Thank you. Here are the tickets."
+        },
+        {
+          "who": "Haru",
+          "es": "Ichi, ni, san. Hai, sanmai arimasu.",
+          "en": "One, two, three. Yes, there are three."
+        },
+        {
+          "who": "Yui",
+          "es": "Dōmo arigatō gozaimasu.",
+          "en": "Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does the bus go?",
+          "options": [
+            "To the bank",
+            "To Shibuya",
+            "To the hotel"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Yui change her order to three tickets?",
+          "options": [
+            "Tanaka is coming too",
+            "The tickets are cheap",
+            "The clerk asks her to"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How do they pay?",
+          "options": [
+            "By card",
+            "They don't pay",
+            "In cash"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who pays the three thousand yen?",
+          "options": [
+            "Haru",
+            "Tanaka",
+            "The clerk"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Haru",
+      "gender": "m"
+    },
+    {
+      "name": "Waitress",
+      "gender": "f"
+    },
+    {
+      "name": "Clerk",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "konnichiwa",
+      "meaning": "hello, good afternoon"
+    },
+    {
+      "word": "nannin",
+      "meaning": "how many people"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "futari",
+      "meaning": "two people"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes, okay"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "please, go ahead, here you are"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) with polite -san"
+    },
+    {
+      "word": "are",
+      "meaning": "that (over there)"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "keeki",
+      "meaning": "cake"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me, sorry"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "futatsu",
+      "meaning": "two (things)"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please give me"
+    },
+    {
+      "word": "koohii",
+      "meaning": "coffee"
+    },
+    {
+      "word": "to",
+      "meaning": "and (between nouns)"
+    },
+    {
+      "word": "mizu",
+      "meaning": "water"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "mō",
+      "meaning": "more, another"
+    },
+    {
+      "word": "hitotsu",
+      "meaning": "one (thing)"
+    },
+    {
+      "word": "mittsu",
+      "meaning": "three (things)"
+    },
+    {
+      "word": "haru-san",
+      "meaning": "Haru (a name) with polite -san"
+    },
+    {
+      "word": "kono",
+      "meaning": "this (before a noun)"
+    },
+    {
+      "word": "basu",
+      "meaning": "bus"
+    },
+    {
+      "word": "shibuya",
+      "meaning": "Shibuya (a place in Tokyo)"
+    },
+    {
+      "word": "e",
+      "meaning": "to (direction particle)"
+    },
+    {
+      "word": "ikimasu",
+      "meaning": "goes, go (polite, from iku)"
+    },
+    {
+      "word": "kippu",
+      "meaning": "ticket"
+    },
+    {
+      "word": "ichimai",
+      "meaning": "one (flat thing, like a ticket)"
+    },
+    {
+      "word": "sannin",
+      "meaning": "three people"
+    },
+    {
+      "word": "tanaka-san",
+      "meaning": "Tanaka (a name) with polite -san"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way (sō desu: that's right)"
+    },
+    {
+      "word": "sanmai",
+      "meaning": "three (flat things, like tickets)"
+    },
+    {
+      "word": "zenbu",
+      "meaning": "all, everything"
+    },
+    {
+      "word": "de",
+      "meaning": "in, by, with (zenbu de: in total)"
+    },
+    {
+      "word": "ikura",
+      "meaning": "how much"
+    },
+    {
+      "word": "sanzen",
+      "meaning": "three thousand"
+    },
+    {
+      "word": "en",
+      "meaning": "yen"
+    },
+    {
+      "word": "kaado",
+      "meaning": "card"
+    },
+    {
+      "word": "tsukaemasu",
+      "meaning": "can use (polite, from tsukau)"
+    },
+    {
+      "word": "genkin",
+      "meaning": "cash"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (arigatō gozaimasu: thank you)"
+    },
+    {
+      "word": "ichi",
+      "meaning": "one"
+    },
+    {
+      "word": "ni",
+      "meaning": "two"
+    },
+    {
+      "word": "san",
+      "meaning": "three"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is, there are (polite, from aru)"
+    },
+    {
+      "word": "dōmo",
+      "meaning": "very much (dōmo arigatō: thank you very much)"
+    }
+  ]
+}

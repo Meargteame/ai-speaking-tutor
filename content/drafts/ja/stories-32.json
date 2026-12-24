@@ -1,0 +1,523 @@
+{
+  "unit": 32,
+  "stories": [
+    {
+      "title": "The Word for It",
+      "intro": "It is raining, and Yui goes into a shop to buy something, but she can't remember its name.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Ano, sumimasen.",
+          "en": "Um, excuse me."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Hai, dōzo.",
+          "en": "Yes, go ahead."
+        },
+        {
+          "who": "Yui",
+          "es": "Eeto, nan to iu ka na.",
+          "en": "Um, how do I say it?"
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Tabemono no namae desu ka?",
+          "en": "Is it the name of a food?"
+        },
+        {
+          "who": "Yui",
+          "es": "Iie, chigaimasu. Kyō wa ame desu ne.",
+          "en": "No, it isn't. It's raining today, right?"
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Sō desu ne.",
+          "en": "Yes, it is."
+        },
+        {
+          "who": "Yui",
+          "es": "Ame no hi ni tsukaimasu.",
+          "en": "You use it on rainy days."
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Kasa desu ka?",
+          "en": "An umbrella?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, sō desu! Kasa wa arimasu ka?",
+          "en": "Yes, that's it! Do you have umbrellas?"
+        },
+        {
+          "who": "Shop assistant",
+          "es": "Hai, arimasu. Gohyaku en desu.",
+          "en": "Yes, we do. It's five hundred yen."
+        },
+        {
+          "who": "Yui",
+          "es": "Jaa, kore o kudasai.",
+          "en": "Then I'll take this one, please."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What can't Yui remember?",
+          "options": [
+            "The name of a food",
+            "The word for umbrella",
+            "The price"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the weather like today?",
+          "options": [
+            "Rainy",
+            "Sunny",
+            "Snowy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is the umbrella?",
+          "options": [
+            "150 yen",
+            "3,000 yen",
+            "500 yen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Yui describe the thing she wants?",
+          "options": [
+            "It is red",
+            "You use it on rainy days",
+            "It is a food"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "Something Small and Red",
+      "intro": "Kenji asks Yui about her weekend, and she has to describe a food she can't name.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Kenji",
+          "es": "Yui-san, konaida no Doyōbi wa nani o shimashita ka?",
+          "en": "Yui, what did you do last Saturday?"
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, mō ichido yukkuri onegaishimasu.",
+          "en": "Sorry, once more slowly, please."
+        },
+        {
+          "who": "Kenji",
+          "es": "Doyōbi wa, nani o, shimashita ka?",
+          "en": "On Saturday, what, did you do?"
+        },
+        {
+          "who": "Yui",
+          "es": "Tomodachi to Kyōto e ikimashita.",
+          "en": "I went to Kyoto with a friend."
+        },
+        {
+          "who": "Kenji",
+          "es": "Ii desu ne! Dō deshita?",
+          "en": "Nice! How was it?"
+        },
+        {
+          "who": "Yui",
+          "es": "Tanoshikatta desu. Oishii mono o tabemashita.",
+          "en": "It was fun. I ate something delicious."
+        },
+        {
+          "who": "Kenji",
+          "es": "Nani o tabemashita ka?",
+          "en": "What did you eat?"
+        },
+        {
+          "who": "Yui",
+          "es": "Eeto, nan to iu ka na. Chiisai mono desu.",
+          "en": "Um, how do I say it? It's a small thing."
+        },
+        {
+          "who": "Kenji",
+          "es": "Donna mono desu ka?",
+          "en": "What kind of thing?"
+        },
+        {
+          "who": "Yui",
+          "es": "Akai desu. Tomato yori chiisai desu.",
+          "en": "It's red. It's smaller than a tomato."
+        },
+        {
+          "who": "Kenji",
+          "es": "Ichigo desu ka?",
+          "en": "A strawberry?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, sō desu! Ichigo no keeki o tabemashita.",
+          "en": "Yes, that's it! I ate strawberry cake."
+        },
+        {
+          "who": "Kenji",
+          "es": "Ii desu ne. Watashi mo ichigo ga daisuki desu.",
+          "en": "Sounds good. I love strawberries too."
+        },
+        {
+          "who": "Yui",
+          "es": "Jaa, raishuu issho ni Kyōto e ikimasen ka?",
+          "en": "Then why don't we go to Kyoto together next week?"
+        },
+        {
+          "who": "Kenji",
+          "es": "Ii desu ne! Zehi ikitai desu.",
+          "en": "Great! I'd really like to go."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Yui ask Kenji at first?",
+          "options": [
+            "To say it again slowly",
+            "To help her carry something",
+            "To take a photo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where did Yui go on Saturday?",
+          "options": [
+            "Okinawa",
+            "Kyoto",
+            "Shibuya"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Yui eat?",
+          "options": [
+            "Ramen",
+            "Sushi",
+            "Strawberry cake"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What do they plan at the end?",
+          "options": [
+            "To watch a movie on Sunday",
+            "To go to Kyoto together next week",
+            "To eat at home"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Shop assistant",
+      "gender": "f"
+    },
+    {
+      "name": "Kenji",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "ano",
+      "meaning": "um, excuse me (to get attention)"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me, sorry"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "go ahead, please"
+    },
+    {
+      "word": "eeto",
+      "meaning": "um, let me see"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "to",
+      "meaning": "(quoting particle) / with, and"
+    },
+    {
+      "word": "iu",
+      "meaning": "to say (plain form)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "na",
+      "meaning": "I wonder (with ka)"
+    },
+    {
+      "word": "tabemono",
+      "meaning": "food"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (linking particle)"
+    },
+    {
+      "word": "namae",
+      "meaning": "name"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "chigaimasu",
+      "meaning": "that's not right (polite, from chigau)"
+    },
+    {
+      "word": "kyō",
+      "meaning": "today"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "ame",
+      "meaning": "rain"
+    },
+    {
+      "word": "ne",
+      "meaning": "right?, isn't it (seeking agreement)"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way"
+    },
+    {
+      "word": "hi",
+      "meaning": "day"
+    },
+    {
+      "word": "ni",
+      "meaning": "on, at, to (particle)"
+    },
+    {
+      "word": "tsukaimasu",
+      "meaning": "use (polite, from tsukau)"
+    },
+    {
+      "word": "kasa",
+      "meaning": "umbrella"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is, have (polite, from aru)"
+    },
+    {
+      "word": "gohyaku",
+      "meaning": "five hundred"
+    },
+    {
+      "word": "en",
+      "meaning": "yen"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well then"
+    },
+    {
+      "word": "kore",
+      "meaning": "this"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please give me"
+    },
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) with -san (Ms.)"
+    },
+    {
+      "word": "kenji",
+      "meaning": "Kenji (a name)"
+    },
+    {
+      "word": "konaida",
+      "meaning": "the other day, recently"
+    },
+    {
+      "word": "doyōbi",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "nani",
+      "meaning": "what"
+    },
+    {
+      "word": "shimashita",
+      "meaning": "did (polite past, from suru)"
+    },
+    {
+      "word": "mō",
+      "meaning": "more, again (with ichido)"
+    },
+    {
+      "word": "ichido",
+      "meaning": "one time, once"
+    },
+    {
+      "word": "yukkuri",
+      "meaning": "slowly"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please"
+    },
+    {
+      "word": "tomodachi",
+      "meaning": "friend"
+    },
+    {
+      "word": "kyōto",
+      "meaning": "Kyoto (a city)"
+    },
+    {
+      "word": "e",
+      "meaning": "to (direction particle)"
+    },
+    {
+      "word": "ikimashita",
+      "meaning": "went (polite past, from iku)"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, nice"
+    },
+    {
+      "word": "dō",
+      "meaning": "how"
+    },
+    {
+      "word": "deshita",
+      "meaning": "was (polite past of desu)"
+    },
+    {
+      "word": "tanoshikatta",
+      "meaning": "was fun (past, from tanoshii)"
+    },
+    {
+      "word": "oishii",
+      "meaning": "delicious"
+    },
+    {
+      "word": "mono",
+      "meaning": "thing"
+    },
+    {
+      "word": "tabemashita",
+      "meaning": "ate (polite past, from taberu)"
+    },
+    {
+      "word": "chiisai",
+      "meaning": "small"
+    },
+    {
+      "word": "donna",
+      "meaning": "what kind of"
+    },
+    {
+      "word": "akai",
+      "meaning": "red"
+    },
+    {
+      "word": "tomato",
+      "meaning": "tomato"
+    },
+    {
+      "word": "yori",
+      "meaning": "than"
+    },
+    {
+      "word": "ichigo",
+      "meaning": "strawberry"
+    },
+    {
+      "word": "keeki",
+      "meaning": "cake"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "daisuki",
+      "meaning": "love, really like"
+    },
+    {
+      "word": "raishuu",
+      "meaning": "next week"
+    },
+    {
+      "word": "issho",
+      "meaning": "together (issho ni)"
+    },
+    {
+      "word": "ikimasen",
+      "meaning": "don't go; with ka: why don't we go? (polite, from iku)"
+    },
+    {
+      "word": "zehi",
+      "meaning": "by all means, really"
+    },
+    {
+      "word": "ikitai",
+      "meaning": "want to go (from iku)"
+    }
+  ]
+}

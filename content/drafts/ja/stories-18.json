@@ -1,0 +1,487 @@
+{
+  "unit": 18,
+  "stories": [
+    {
+      "title": "A Table for Tonight",
+      "intro": "Yui calls a restaurant to book a table for this evening.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Staff",
+          "es": "Konnichiwa.",
+          "en": "Hello."
+        },
+        {
+          "who": "Yui",
+          "es": "Konnichiwa. Konban yoyaku shitai desu.",
+          "en": "Hello. I'd like to make a reservation for tonight."
+        },
+        {
+          "who": "Staff",
+          "es": "Hai, arigatō gozaimasu. Nannin desu ka?",
+          "en": "Yes, thank you. How many people?"
+        },
+        {
+          "who": "Yui",
+          "es": "Futari desu. Shichiji ni onegaishimasu.",
+          "en": "Two people. Seven o'clock, please."
+        },
+        {
+          "who": "Staff",
+          "es": "Hai, shichiji desu ne. Onamae wa?",
+          "en": "Okay, seven o'clock. And your name?"
+        },
+        {
+          "who": "Yui",
+          "es": "Yui desu. Madogawa no seki wa arimasu ka?",
+          "en": "It's Yui. Do you have a window seat?"
+        },
+        {
+          "who": "Staff",
+          "es": "Sumimasen, arimasen.",
+          "en": "I'm sorry, we don't."
+        },
+        {
+          "who": "Yui",
+          "es": "Jaa, kin'en seki wa arimasu ka?",
+          "en": "Then do you have a non-smoking seat?"
+        },
+        {
+          "who": "Staff",
+          "es": "Hai, arimasu.",
+          "en": "Yes, we do."
+        },
+        {
+          "who": "Yui",
+          "es": "Jaa, sore o onegaishimasu.",
+          "en": "Then that one, please."
+        },
+        {
+          "who": "Staff",
+          "es": "Arigatō gozaimasu. Dewa, mata konban.",
+          "en": "Thank you. See you tonight, then."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many people is the reservation for?",
+          "options": [
+            "Two",
+            "Four",
+            "Seven"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time does Yui want the table?",
+          "options": [
+            "At nine",
+            "At seven",
+            "At three"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Can Yui get a window seat?",
+          "options": [
+            "Yes, there is one",
+            "She doesn't ask",
+            "No, there isn't one"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What kind of seat does Yui book in the end?",
+          "options": [
+            "A window seat",
+            "A non-smoking seat",
+            "A seat at the bar"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "The Tempura Set",
+      "intro": "Haru and Yui arrive at the restaurant and order dinner.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Waitress",
+          "es": "Konbanwa. Nannin desu ka?",
+          "en": "Good evening. How many people?"
+        },
+        {
+          "who": "Haru",
+          "es": "Futari desu. Yoyaku shite imasu.",
+          "en": "Two. We have a reservation."
+        },
+        {
+          "who": "Waitress",
+          "es": "Onamae wa?",
+          "en": "Your name?"
+        },
+        {
+          "who": "Haru",
+          "es": "Haru desu.",
+          "en": "It's Haru."
+        },
+        {
+          "who": "Waitress",
+          "es": "Hai, dōzo.",
+          "en": "Yes, this way, please."
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, eigo no menyuu wa arimasu ka?",
+          "en": "Excuse me, do you have an English menu?"
+        },
+        {
+          "who": "Waitress",
+          "es": "Sumimasen, arimasen.",
+          "en": "I'm sorry, we don't."
+        },
+        {
+          "who": "Yui",
+          "es": "Osusume wa nan desu ka?",
+          "en": "What do you recommend?"
+        },
+        {
+          "who": "Waitress",
+          "es": "Tenpura teishoku desu. Oishii desu yo.",
+          "en": "The tempura set meal. It's delicious."
+        },
+        {
+          "who": "Haru",
+          "es": "Jaa, tenpura teishoku ni shimasu. Nomimono wa biiru o onegaishimasu.",
+          "en": "Then I'll have the tempura set. And a beer to drink, please."
+        },
+        {
+          "who": "Yui",
+          "es": "Watashi wa ramen ga tabetai desu. Niku wa haitte imasu ka?",
+          "en": "I'd like ramen. Does it have meat in it?"
+        },
+        {
+          "who": "Waitress",
+          "es": "Hai, haitte imasu.",
+          "en": "Yes, it does."
+        },
+        {
+          "who": "Yui",
+          "es": "Jaa, watashi mo tenpura teishoku ni shimasu. Mizu o onegaishimasu.",
+          "en": "Then I'll have the tempura set too. Water, please."
+        },
+        {
+          "who": "Haru",
+          "es": "Gochisōsama deshita. Okaikei o onegaishimasu.",
+          "en": "Thank you for the meal. The check, please."
+        },
+        {
+          "who": "Waitress",
+          "es": "Hai, chotto matte kudasai.",
+          "en": "Yes, just a moment, please."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Does the restaurant have an English menu?",
+          "options": [
+            "No, it doesn't",
+            "Yes, it does",
+            "Only for drinks"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does the waitress recommend?",
+          "options": [
+            "Ramen",
+            "Sushi",
+            "The tempura set meal"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Haru order to drink?",
+          "options": [
+            "Water",
+            "Beer",
+            "Tea"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why doesn't Yui order the ramen?",
+          "options": [
+            "It is too expensive",
+            "There is no ramen today",
+            "It has meat in it"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Haru",
+      "gender": "m"
+    },
+    {
+      "name": "Staff",
+      "gender": "f"
+    },
+    {
+      "name": "Waitress",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "konnichiwa",
+      "meaning": "hello"
+    },
+    {
+      "word": "konban",
+      "meaning": "tonight, this evening"
+    },
+    {
+      "word": "yoyaku",
+      "meaning": "reservation"
+    },
+    {
+      "word": "shitai",
+      "meaning": "want to do (from suru, to do)"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes, okay"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (in arigatō gozaimasu)"
+    },
+    {
+      "word": "nannin",
+      "meaning": "how many people"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "futari",
+      "meaning": "two people"
+    },
+    {
+      "word": "shichiji",
+      "meaning": "seven o'clock"
+    },
+    {
+      "word": "ni",
+      "meaning": "at (a time)"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please (when asking for something)"
+    },
+    {
+      "word": "ne",
+      "meaning": "right?, I see (checking particle)"
+    },
+    {
+      "word": "onamae",
+      "meaning": "(your) name, polite"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for...)"
+    },
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "madogawa",
+      "meaning": "window side"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (links two nouns)"
+    },
+    {
+      "word": "seki",
+      "meaning": "seat, table"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is, we have (polite)"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me, I'm sorry"
+    },
+    {
+      "word": "arimasen",
+      "meaning": "there isn't, we don't have (polite)"
+    },
+    {
+      "word": "jaa",
+      "meaning": "then, well"
+    },
+    {
+      "word": "kin'en",
+      "meaning": "non-smoking"
+    },
+    {
+      "word": "sore",
+      "meaning": "that, that one"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "dewa",
+      "meaning": "well then"
+    },
+    {
+      "word": "mata",
+      "meaning": "again (see you)"
+    },
+    {
+      "word": "konbanwa",
+      "meaning": "good evening"
+    },
+    {
+      "word": "shite",
+      "meaning": "doing (from suru, to do)"
+    },
+    {
+      "word": "imasu",
+      "meaning": "am/are (doing); in shite imasu: we have made"
+    },
+    {
+      "word": "haru",
+      "meaning": "Haru (a name)"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "please, go ahead, this way"
+    },
+    {
+      "word": "eigo",
+      "meaning": "English (language)"
+    },
+    {
+      "word": "menyuu",
+      "meaning": "menu"
+    },
+    {
+      "word": "osusume",
+      "meaning": "recommendation"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "tenpura",
+      "meaning": "tempura (fried food)"
+    },
+    {
+      "word": "teishoku",
+      "meaning": "set meal"
+    },
+    {
+      "word": "oishii",
+      "meaning": "delicious"
+    },
+    {
+      "word": "yo",
+      "meaning": "you know (adds emphasis)"
+    },
+    {
+      "word": "shimasu",
+      "meaning": "do; with ni: I'll have (from suru)"
+    },
+    {
+      "word": "nomimono",
+      "meaning": "drink"
+    },
+    {
+      "word": "biiru",
+      "meaning": "beer"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "ramen",
+      "meaning": "ramen noodles"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "tabetai",
+      "meaning": "want to eat (from taberu)"
+    },
+    {
+      "word": "niku",
+      "meaning": "meat"
+    },
+    {
+      "word": "haitte",
+      "meaning": "be inside, contain (from hairu); haitte imasu: is in it"
+    },
+    {
+      "word": "mo",
+      "meaning": "too, also"
+    },
+    {
+      "word": "mizu",
+      "meaning": "water"
+    },
+    {
+      "word": "gochisōsama",
+      "meaning": "thank you for the meal (said after eating)"
+    },
+    {
+      "word": "deshita",
+      "meaning": "was (polite past of desu)"
+    },
+    {
+      "word": "okaikei",
+      "meaning": "the check, the bill (polite)"
+    },
+    {
+      "word": "chotto",
+      "meaning": "a little, a moment"
+    },
+    {
+      "word": "matte",
+      "meaning": "wait (from matsu)"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please (do)"
+    }
+  ]
+}

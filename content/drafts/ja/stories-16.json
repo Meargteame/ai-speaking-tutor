@@ -1,0 +1,473 @@
+{
+  "unit": 16,
+  "stories": [
+    {
+      "title": "Where Is the Wallet?",
+      "intro": "Yui is studying at home when her friend Takeshi needs some help.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Yui-san, nani o shite imasu ka?",
+          "en": "Yui, what are you doing?"
+        },
+        {
+          "who": "Yui",
+          "es": "Nihongo o benkyō shite imasu.",
+          "en": "I'm studying Japanese."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Sumimasen. Chotto tetsudatte moraemasu ka?",
+          "en": "Sorry. Could you help me a little?"
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu yo.",
+          "en": "Sure, no problem."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Saifu wa doko desu ka?",
+          "en": "Where is my wallet?"
+        },
+        {
+          "who": "Yui",
+          "es": "Tsukue no ue desu ka?",
+          "en": "Is it on the desk?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Iie, tsukue no ue ni arimasen.",
+          "en": "No, it's not on the desk."
+        },
+        {
+          "who": "Yui",
+          "es": "Chotto matte kudasai. Mite kudasai. Baggu no naka ni arimasu.",
+          "en": "Wait a moment. Look. It's in the bag."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Arimashita! Dōmo arigatō gozaimasu.",
+          "en": "There it is! Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Yui doing at the start?",
+          "options": [
+            "Watching TV",
+            "Studying Japanese",
+            "Eating lunch"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Takeshi looking for?",
+          "options": [
+            "His wallet",
+            "His key",
+            "His umbrella"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is it in the end?",
+          "options": [
+            "Under the bed",
+            "On the desk",
+            "In the bag"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who finds it?",
+          "options": [
+            "Yui",
+            "Takeshi",
+            "Nobody"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "A Photo and the Way",
+      "intro": "Yui and Takeshi are out in the city and ask a woman for help.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Sumimasen. Onegai ga arimasu.",
+          "en": "Excuse me. I have a favor to ask."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai, nan desu ka?",
+          "en": "Yes, what is it?"
+        },
+        {
+          "who": "Yui",
+          "es": "Shashin o totte moraemasu ka?",
+          "en": "Could you take a photo for us?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Ii desu yo. Futari desu ka?",
+          "en": "Sure. The two of you?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, tomodachi to futari desu.",
+          "en": "Yes, me and my friend."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Ichi, ni, san. Hai, dōzo.",
+          "en": "One, two, three. Here you go."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Arigatō gozaimasu.",
+          "en": "Thank you."
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, eki wa doko desu ka?",
+          "en": "Excuse me, where is the station?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Massugu, sorekara migi desu. Ginkō no tonari desu.",
+          "en": "Straight ahead, then right. It's next to the bank."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Sumimasen, yukkuri hanashite kudasai.",
+          "en": "Sorry, please speak slowly."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Massugu desu. Sorekara, migi desu.",
+          "en": "Go straight. Then, turn right."
+        },
+        {
+          "who": "Yui",
+          "es": "Ginkō no tonari desu ka?",
+          "en": "Next to the bank?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Hai, sō desu.",
+          "en": "Yes, that's right."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Dōmo arigatō gozaimasu.",
+          "en": "Thank you very much."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Ii desu yo. Sayōnara.",
+          "en": "No problem. Goodbye."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Yui first ask the woman to do?",
+          "options": [
+            "Sell her a ticket",
+            "Take a photo",
+            "Call a taxi"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many people are in the photo?",
+          "options": [
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where do Yui and Takeshi want to go?",
+          "options": [
+            "To the bank",
+            "To a hotel",
+            "To the station"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why does Takeshi say yukkuri hanashite kudasai?",
+          "options": [
+            "He wants another photo",
+            "He wants her to speak slowly",
+            "He wants to go by bus"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "takeshi",
+      "meaning": "Takeshi (a name)"
+    },
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (name + polite -san)"
+    },
+    {
+      "word": "tanaka",
+      "meaning": "Tanaka (a name)"
+    },
+    {
+      "word": "nani",
+      "meaning": "what"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "shite",
+      "meaning": "doing (te form of shimasu)"
+    },
+    {
+      "word": "imasu",
+      "meaning": "am/is (doing); with te form for actions now"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "nihongo",
+      "meaning": "Japanese (language)"
+    },
+    {
+      "word": "benkyō",
+      "meaning": "study"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me, sorry"
+    },
+    {
+      "word": "chotto",
+      "meaning": "a little, a moment"
+    },
+    {
+      "word": "tetsudatte",
+      "meaning": "help (te form of tetsudaimasu)"
+    },
+    {
+      "word": "moraemasu",
+      "meaning": "can receive; with te form: could you (do it for me)"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, fine"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "yo",
+      "meaning": "you know (sentence ending for emphasis)"
+    },
+    {
+      "word": "saifu",
+      "meaning": "wallet"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "doko",
+      "meaning": "where"
+    },
+    {
+      "word": "tsukue",
+      "meaning": "desk"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's (particle)"
+    },
+    {
+      "word": "ue",
+      "meaning": "top, on"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "ni",
+      "meaning": "in, at (particle); also two"
+    },
+    {
+      "word": "arimasen",
+      "meaning": "there isn't (polite, from arimasu)"
+    },
+    {
+      "word": "matte",
+      "meaning": "wait (te form of machimasu)"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please (do)"
+    },
+    {
+      "word": "mite",
+      "meaning": "look (te form of mimasu)"
+    },
+    {
+      "word": "baggu",
+      "meaning": "bag"
+    },
+    {
+      "word": "naka",
+      "meaning": "inside"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is, have (polite)"
+    },
+    {
+      "word": "arimashita",
+      "meaning": "there it is, found it (past of arimasu)"
+    },
+    {
+      "word": "dōmo",
+      "meaning": "very much, thanks"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending in thanks"
+    },
+    {
+      "word": "gozaimashita",
+      "meaning": "polite past ending in thanks"
+    },
+    {
+      "word": "onegai",
+      "meaning": "a favor, request"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes; here you are"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "shashin",
+      "meaning": "photo"
+    },
+    {
+      "word": "totte",
+      "meaning": "take (te form of torimasu)"
+    },
+    {
+      "word": "futari",
+      "meaning": "two people"
+    },
+    {
+      "word": "tomodachi",
+      "meaning": "friend"
+    },
+    {
+      "word": "to",
+      "meaning": "and, with"
+    },
+    {
+      "word": "ichi",
+      "meaning": "one"
+    },
+    {
+      "word": "san",
+      "meaning": "three"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "here you go, please"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "massugu",
+      "meaning": "straight ahead"
+    },
+    {
+      "word": "sorekara",
+      "meaning": "and then"
+    },
+    {
+      "word": "migi",
+      "meaning": "right"
+    },
+    {
+      "word": "ginkō",
+      "meaning": "bank"
+    },
+    {
+      "word": "tonari",
+      "meaning": "next to"
+    },
+    {
+      "word": "yukkuri",
+      "meaning": "slowly"
+    },
+    {
+      "word": "hanashite",
+      "meaning": "speak (te form of hanashimasu)"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way"
+    },
+    {
+      "word": "sayōnara",
+      "meaning": "goodbye"
+    }
+  ]
+}

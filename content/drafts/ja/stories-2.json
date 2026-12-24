@@ -1,0 +1,399 @@
+{
+  "unit": 2,
+  "stories": [
+    {
+      "title": "Coffee and Cake",
+      "intro": "Yui goes into a small café and orders a drink.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Waiter",
+          "es": "Konnichiwa.",
+          "en": "Hello."
+        },
+        {
+          "who": "Yui",
+          "es": "Konnichiwa. Koohii o kudasai.",
+          "en": "Hello. A coffee, please."
+        },
+        {
+          "who": "Waiter",
+          "es": "Hai. Koohii wa hyakugojuu en desu.",
+          "en": "Sure. The coffee is 150 yen."
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, kore wa nan desu ka?",
+          "en": "Excuse me, what is this?"
+        },
+        {
+          "who": "Waiter",
+          "es": "Sore wa keeki desu.",
+          "en": "That's cake."
+        },
+        {
+          "who": "Yui",
+          "es": "Kore o kudasai. Zenbu de ikura desu ka?",
+          "en": "I'll have that, please. How much is it all together?"
+        },
+        {
+          "who": "Waiter",
+          "es": "Sanbyaku en desu.",
+          "en": "It's 300 yen."
+        },
+        {
+          "who": "Yui",
+          "es": "Kaado wa tsukaemasu ka?",
+          "en": "Can I use a card?"
+        },
+        {
+          "who": "Waiter",
+          "es": "Hai, dōzo.",
+          "en": "Yes, go ahead."
+        },
+        {
+          "who": "Yui",
+          "es": "Arigatō gozaimasu.",
+          "en": "Thank you."
+        },
+        {
+          "who": "Waiter",
+          "es": "Arigatō gozaimashita.",
+          "en": "Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Yui order first?",
+          "options": [
+            "Coffee",
+            "Tea",
+            "Water"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Yui ask about with \"kore wa nan desu ka\"?",
+          "options": [
+            "A sandwich",
+            "A cake",
+            "A card"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is it all together?",
+          "options": [
+            "150 yen",
+            "100 yen",
+            "300 yen"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does Yui pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "She doesn't pay"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "No Cards Today",
+      "intro": "Yui meets Tanaka at a café in the morning.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Tanaka",
+          "es": "Yui-san, ohayō gozaimasu.",
+          "en": "Good morning, Yui."
+        },
+        {
+          "who": "Yui",
+          "es": "Ohayō gozaimasu. Ogenki desu ka?",
+          "en": "Good morning. How are you?"
+        },
+        {
+          "who": "Tanaka",
+          "es": "Maa maa desu. Yui-san wa?",
+          "en": "So-so. And you, Yui?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, genki desu.",
+          "en": "I'm fine."
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen! Koohii to mizu o kudasai.",
+          "en": "Excuse me! A coffee and a water, please."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Ocha o kudasai.",
+          "en": "Tea, please."
+        },
+        {
+          "who": "Yui",
+          "es": "Sumimasen, are wa nan desu ka?",
+          "en": "Excuse me, what is that over there?"
+        },
+        {
+          "who": "Waitress",
+          "es": "Are wa sandoitchi desu.",
+          "en": "That's a sandwich."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Sandoitchi o kudasai.",
+          "en": "A sandwich, please."
+        },
+        {
+          "who": "Yui",
+          "es": "Zenbu de ikura desu ka?",
+          "en": "How much is it all together?"
+        },
+        {
+          "who": "Waitress",
+          "es": "Sanbyaku en desu.",
+          "en": "It's 300 yen."
+        },
+        {
+          "who": "Yui",
+          "es": "Kaado wa tsukaemasu ka?",
+          "en": "Can I use a card?"
+        },
+        {
+          "who": "Waitress",
+          "es": "Iie, sumimasen.",
+          "en": "No, I'm sorry."
+        },
+        {
+          "who": "Tanaka",
+          "es": "Genkin de onegaishimasu. Hai, dōzo.",
+          "en": "Cash, please. Here you are."
+        },
+        {
+          "who": "Waitress",
+          "es": "Arigatō gozaimashita.",
+          "en": "Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How is Tanaka feeling?",
+          "options": [
+            "Very tired",
+            "So-so",
+            "Sick"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Tanaka order to drink?",
+          "options": [
+            "Coffee",
+            "Water",
+            "Tea"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is the thing over there?",
+          "options": [
+            "A sandwich",
+            "A cake",
+            "A coffee"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why does Tanaka pay in cash?",
+          "options": [
+            "Yui has no money",
+            "The café doesn't take cards",
+            "Cash is cheaper"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Waiter",
+      "gender": "m"
+    },
+    {
+      "name": "Tanaka",
+      "gender": "m"
+    },
+    {
+      "name": "Waitress",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "konnichiwa",
+      "meaning": "hello, good afternoon"
+    },
+    {
+      "word": "koohii",
+      "meaning": "coffee"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle (marks what you order)"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please (give me)"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes, sure"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for...)"
+    },
+    {
+      "word": "hyakugojuu",
+      "meaning": "one hundred fifty"
+    },
+    {
+      "word": "en",
+      "meaning": "yen"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me, I'm sorry"
+    },
+    {
+      "word": "kore",
+      "meaning": "this (near me)"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "sore",
+      "meaning": "that (near you)"
+    },
+    {
+      "word": "keeki",
+      "meaning": "cake"
+    },
+    {
+      "word": "zenbu",
+      "meaning": "all, everything"
+    },
+    {
+      "word": "de",
+      "meaning": "in, by, with (zenbu de: all together, kaado de: by card)"
+    },
+    {
+      "word": "ikura",
+      "meaning": "how much"
+    },
+    {
+      "word": "sanbyaku",
+      "meaning": "three hundred"
+    },
+    {
+      "word": "kaado",
+      "meaning": "card (credit card)"
+    },
+    {
+      "word": "tsukaemasu",
+      "meaning": "can use (polite, from tsukau)"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "please go ahead, here you are"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (arigatō gozaimasu, ohayō gozaimasu)"
+    },
+    {
+      "word": "gozaimashita",
+      "meaning": "polite past ending (arigatō gozaimashita: thank you for what you did)"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) with polite -san"
+    },
+    {
+      "word": "ohayō",
+      "meaning": "good morning (ohayō gozaimasu)"
+    },
+    {
+      "word": "ogenki",
+      "meaning": "(your) health, well-being (polite)"
+    },
+    {
+      "word": "maa",
+      "meaning": "well (maa maa: so-so)"
+    },
+    {
+      "word": "genki",
+      "meaning": "well, fine, healthy"
+    },
+    {
+      "word": "to",
+      "meaning": "and (between things)"
+    },
+    {
+      "word": "mizu",
+      "meaning": "water"
+    },
+    {
+      "word": "ocha",
+      "meaning": "green tea"
+    },
+    {
+      "word": "are",
+      "meaning": "that (over there)"
+    },
+    {
+      "word": "sandoitchi",
+      "meaning": "sandwich"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "genkin",
+      "meaning": "cash"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please (polite request)"
+    }
+  ]
+}

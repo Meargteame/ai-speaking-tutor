@@ -1,0 +1,495 @@
+{
+  "unit": 19,
+  "stories": [
+    {
+      "title": "A Cold and a Sore Throat",
+      "intro": "Yui goes to a pharmacy because she is not feeling well.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Pharmacist",
+          "es": "Konnichiwa. Dō shimashita ka?",
+          "en": "Hello. What's the matter?"
+        },
+        {
+          "who": "Yui",
+          "es": "Kaze o hikimashita. Nodo ga itai desu.",
+          "en": "I caught a cold. My throat hurts."
+        },
+        {
+          "who": "Pharmacist",
+          "es": "Itsu kara desu ka?",
+          "en": "Since when?"
+        },
+        {
+          "who": "Yui",
+          "es": "Kinō kara desu. Seki ga demasu.",
+          "en": "Since yesterday. I have a cough."
+        },
+        {
+          "who": "Pharmacist",
+          "es": "Netsu ga arimasu ka?",
+          "en": "Do you have a fever?"
+        },
+        {
+          "who": "Yui",
+          "es": "Iie, netsu wa arimasen.",
+          "en": "No, I don't have a fever."
+        },
+        {
+          "who": "Pharmacist",
+          "es": "Jaa, kore o dōzo. Kazegusuri desu.",
+          "en": "Then here you are. It's cold medicine."
+        },
+        {
+          "who": "Yui",
+          "es": "Arigatō gozaimasu. Ikura desu ka?",
+          "en": "Thank you. How much is it?"
+        },
+        {
+          "who": "Pharmacist",
+          "es": "Nisen en desu. Ichinichi ni sankai nomimasu.",
+          "en": "It's two thousand yen. You take it three times a day."
+        },
+        {
+          "who": "Yui",
+          "es": "Shokugo ni nomimasu ka?",
+          "en": "Do I take it after meals?"
+        },
+        {
+          "who": "Pharmacist",
+          "es": "Hai, sō desu. Odaiji ni.",
+          "en": "Yes, that's right. Take care of yourself."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with Yui?",
+          "options": [
+            "She has a cold and a sore throat.",
+            "Her leg hurts.",
+            "She is hungry."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Since when has she been sick?",
+          "options": [
+            "Since this morning.",
+            "Since yesterday.",
+            "Since last Saturday."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is the medicine?",
+          "options": [
+            "150 yen.",
+            "3,000 yen.",
+            "2,000 yen."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When should Yui take the medicine?",
+          "options": [
+            "Three times a day, after meals.",
+            "Once a day, at night.",
+            "Only before breakfast."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Haru Goes to the Hospital",
+      "intro": "Haru feels sick, so Yui takes him to see a doctor.",
+      "hero": "Haru",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Haru-san, dō shimashita ka?",
+          "en": "Haru, what's the matter?"
+        },
+        {
+          "who": "Haru",
+          "es": "Kibun ga warui desu. Atama ga itai n desu.",
+          "en": "I feel sick. I have a headache."
+        },
+        {
+          "who": "Yui",
+          "es": "Netsu ga arimasu ka?",
+          "en": "Do you have a fever?"
+        },
+        {
+          "who": "Haru",
+          "es": "Hai, netsu ga arimasu. Onaka mo itai desu.",
+          "en": "Yes, I have a fever. My stomach hurts too."
+        },
+        {
+          "who": "Yui",
+          "es": "Byōin e ikimashō.",
+          "en": "Let's go to the hospital."
+        },
+        {
+          "who": "Haru",
+          "es": "Byōin wa doko desu ka?",
+          "en": "Where is the hospital?"
+        },
+        {
+          "who": "Yui",
+          "es": "Eki no tonari desu. Takushii de ikimashō.",
+          "en": "It's next to the station. Let's go by taxi."
+        },
+        {
+          "who": "Doctor",
+          "es": "Konnichiwa. Doko ga itai desu ka?",
+          "en": "Hello. Where does it hurt?"
+        },
+        {
+          "who": "Haru",
+          "es": "Atama to onaka ga itai desu.",
+          "en": "My head and my stomach hurt."
+        },
+        {
+          "who": "Doctor",
+          "es": "Itsu kara desu ka?",
+          "en": "Since when?"
+        },
+        {
+          "who": "Haru",
+          "es": "Kinō no yoru kara desu.",
+          "en": "Since last night."
+        },
+        {
+          "who": "Doctor",
+          "es": "Arerugii wa arimasu ka?",
+          "en": "Do you have any allergies?"
+        },
+        {
+          "who": "Haru",
+          "es": "Iie, arerugii wa arimasen.",
+          "en": "No, I don't have any allergies."
+        },
+        {
+          "who": "Doctor",
+          "es": "Kaze desu ne. Yasunda hō ga ii desu yo.",
+          "en": "It's a cold. You should rest."
+        },
+        {
+          "who": "Haru",
+          "es": "Hai, arigatō gozaimasu.",
+          "en": "Okay, thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "How does Haru feel at the start?",
+          "options": [
+            "He feels sick and has a headache.",
+            "He feels very happy.",
+            "He is only tired."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the hospital?",
+          "options": [
+            "Next to the bank.",
+            "Next to the station.",
+            "Next to the hotel."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How do they go to the hospital?",
+          "options": [
+            "By bus.",
+            "By train.",
+            "By taxi."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does the doctor say?",
+          "options": [
+            "Haru has an allergy.",
+            "It's a cold and Haru should rest.",
+            "Haru should go to work."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Haru",
+      "gender": "m"
+    },
+    {
+      "name": "Pharmacist",
+      "gender": "f"
+    },
+    {
+      "name": "Doctor",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "konnichiwa",
+      "meaning": "hello, good afternoon"
+    },
+    {
+      "word": "dō",
+      "meaning": "how, what"
+    },
+    {
+      "word": "shimashita",
+      "meaning": "did (past of shimasu); dō shimashita ka = what's the matter?"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "kaze",
+      "meaning": "a cold"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "hikimashita",
+      "meaning": "caught (a cold) (past of hikimasu)"
+    },
+    {
+      "word": "nodo",
+      "meaning": "throat"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "itai",
+      "meaning": "painful, hurts"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "itsu",
+      "meaning": "when"
+    },
+    {
+      "word": "kara",
+      "meaning": "from, since"
+    },
+    {
+      "word": "kinō",
+      "meaning": "yesterday"
+    },
+    {
+      "word": "seki",
+      "meaning": "a cough"
+    },
+    {
+      "word": "demasu",
+      "meaning": "comes out (seki ga demasu = I have a cough)"
+    },
+    {
+      "word": "netsu",
+      "meaning": "fever"
+    },
+    {
+      "word": "arimasu",
+      "meaning": "there is, have (polite)"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "arimasen",
+      "meaning": "there isn't, don't have (polite negative of arimasu)"
+    },
+    {
+      "word": "jaa",
+      "meaning": "well then"
+    },
+    {
+      "word": "kore",
+      "meaning": "this"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "here you are, please"
+    },
+    {
+      "word": "kazegusuri",
+      "meaning": "cold medicine"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (arigatō gozaimasu = thank you very much)"
+    },
+    {
+      "word": "ikura",
+      "meaning": "how much"
+    },
+    {
+      "word": "nisen",
+      "meaning": "two thousand"
+    },
+    {
+      "word": "en",
+      "meaning": "yen"
+    },
+    {
+      "word": "ichinichi",
+      "meaning": "one day, a day"
+    },
+    {
+      "word": "ni",
+      "meaning": "particle: in, at, per"
+    },
+    {
+      "word": "sankai",
+      "meaning": "three times"
+    },
+    {
+      "word": "nomimasu",
+      "meaning": "take (medicine), drink (polite)"
+    },
+    {
+      "word": "shokugo",
+      "meaning": "after meals"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way (sō desu = that's right)"
+    },
+    {
+      "word": "odaiji",
+      "meaning": "odaiji ni = take care of yourself (to a sick person)"
+    },
+    {
+      "word": "haru-san",
+      "meaning": "Haru (a name) with polite -san"
+    },
+    {
+      "word": "kibun",
+      "meaning": "feeling (kibun ga warui = feel sick)"
+    },
+    {
+      "word": "warui",
+      "meaning": "bad"
+    },
+    {
+      "word": "atama",
+      "meaning": "head"
+    },
+    {
+      "word": "n",
+      "meaning": "explanatory particle (itai n desu = it's that it hurts)"
+    },
+    {
+      "word": "onaka",
+      "meaning": "stomach"
+    },
+    {
+      "word": "mo",
+      "meaning": "also, too"
+    },
+    {
+      "word": "byōin",
+      "meaning": "hospital"
+    },
+    {
+      "word": "e",
+      "meaning": "to (direction particle)"
+    },
+    {
+      "word": "ikimashō",
+      "meaning": "let's go (from ikimasu)"
+    },
+    {
+      "word": "doko",
+      "meaning": "where"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "no",
+      "meaning": "particle linking nouns (of, 's)"
+    },
+    {
+      "word": "tonari",
+      "meaning": "next to"
+    },
+    {
+      "word": "takushii",
+      "meaning": "taxi"
+    },
+    {
+      "word": "de",
+      "meaning": "by (means), at"
+    },
+    {
+      "word": "to",
+      "meaning": "and"
+    },
+    {
+      "word": "yoru",
+      "meaning": "night"
+    },
+    {
+      "word": "arerugii",
+      "meaning": "allergy"
+    },
+    {
+      "word": "ne",
+      "meaning": "sentence ending: isn't it, right"
+    },
+    {
+      "word": "yasunda",
+      "meaning": "rested (plain past of yasumimasu); yasunda hō ga ii = you should rest"
+    },
+    {
+      "word": "hō",
+      "meaning": "side, way (hō ga ii = it's better to)"
+    },
+    {
+      "word": "ii",
+      "meaning": "good"
+    },
+    {
+      "word": "yo",
+      "meaning": "sentence ending for emphasis"
+    }
+  ]
+}

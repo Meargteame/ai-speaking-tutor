@@ -1,0 +1,478 @@
+{
+  "unit": 20,
+  "stories": [
+    {
+      "title": "No Photos, Please",
+      "intro": "Yui visits a quiet gallery and asks a guard what she may do inside.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Sumimasen. Haitte mo ii desu ka?",
+          "en": "Excuse me. May I go in?"
+        },
+        {
+          "who": "Guard",
+          "es": "Hai, dōzo haitte kudasai.",
+          "en": "Yes, please come in."
+        },
+        {
+          "who": "Yui",
+          "es": "Shashin o totte mo ii desu ka?",
+          "en": "May I take pictures?"
+        },
+        {
+          "who": "Guard",
+          "es": "Sumimasen, dame desu. Satsuei kinshi desu.",
+          "en": "Sorry, you can't. No photography."
+        },
+        {
+          "who": "Yui",
+          "es": "Sō desu ka. Koko de tabete mo ii desu ka?",
+          "en": "I see. May I eat here?"
+        },
+        {
+          "who": "Guard",
+          "es": "Iie, koko de wa tabete wa ikemasen. Inshoku kinshi desu.",
+          "en": "No, you may not eat here. No food or drink."
+        },
+        {
+          "who": "Yui",
+          "es": "Suwatte mo ii desu ka? Ashi ga itai desu.",
+          "en": "May I sit down? My feet hurt."
+        },
+        {
+          "who": "Guard",
+          "es": "Hai, daijōbu desu. Dōzo suwatte kudasai.",
+          "en": "Yes, that's fine. Please have a seat."
+        },
+        {
+          "who": "Guard",
+          "es": "Shizuka ni shite kudasai ne.",
+          "en": "Please keep quiet, okay?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai. Arigatō gozaimasu.",
+          "en": "Okay. Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Can Yui take pictures inside?",
+          "options": [
+            "Yes, any time",
+            "No, photography is not allowed",
+            "Yes, but only of the guard"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Yui want to sit down?",
+          "options": [
+            "Her feet hurt",
+            "She wants to eat",
+            "She is waiting for a friend"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Can Yui eat there?",
+          "options": [
+            "Yes, anything",
+            "Only cake",
+            "No, food and drink are not allowed"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does the guard ask at the end?",
+          "options": [
+            "To show her passport",
+            "To keep quiet",
+            "To come back tomorrow"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "The Room with a Sign",
+      "intro": "Yui visits her friend Takeshi at his apartment and notices a sign on a door.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Yui",
+          "es": "Konnichiwa, Takeshi-san. Haitte mo ii desu ka?",
+          "en": "Hi, Takeshi. May I come in?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Konnichiwa, Yui-san. Dōzo haitte kudasai.",
+          "en": "Hi, Yui. Please come in."
+        },
+        {
+          "who": "Yui",
+          "es": "Arigatō gozaimasu. Suwatte mo ii desu ka?",
+          "en": "Thank you. May I sit down?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Hai, dōzo suwatte kudasai. Ocha wa dō desu ka?",
+          "en": "Yes, please sit. How about some tea?"
+        },
+        {
+          "who": "Yui",
+          "es": "Hai, onegaishimasu. Are wa nan desu ka?",
+          "en": "Yes, please. What's that over there?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Tachiiri kinshi. Shinshitsu desu.",
+          "en": "Keep out. It's the bedroom."
+        },
+        {
+          "who": "Yui",
+          "es": "Hontō desu ka? Dare ga imasu ka?",
+          "en": "Really? Who's in there?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Neko ga imasu. Neko wa beddo no shita ni imasu.",
+          "en": "My cat. The cat is under the bed."
+        },
+        {
+          "who": "Yui",
+          "es": "Neko ga daisuki desu! Sawatte mo ii desu ka?",
+          "en": "I love cats! May I pet it?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Sumimasen, dame desu. Shizuka na neko desu.",
+          "en": "Sorry, you can't. It's a quiet cat."
+        },
+        {
+          "who": "Yui",
+          "es": "Sō desu ka. Zannen desu.",
+          "en": "I see. That's too bad."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kore o mite kudasai. Neko no shashin desu.",
+          "en": "Look at this. It's a picture of the cat."
+        },
+        {
+          "who": "Yui",
+          "es": "Kirei na neko desu ne!",
+          "en": "What a pretty cat!"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Arigatō. Hai, ocha o dōzo.",
+          "en": "Thanks. Here's your tea."
+        },
+        {
+          "who": "Yui",
+          "es": "Itadakimasu. Oishii desu.",
+          "en": "Thank you for the tea. It's delicious."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Takeshi offer Yui to drink?",
+          "options": [
+            "Coffee",
+            "Tea",
+            "Beer"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Which room has the keep-out sign?",
+          "options": [
+            "The bedroom",
+            "The kitchen",
+            "The bathroom"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the cat?",
+          "options": [
+            "On the desk",
+            "By the door",
+            "Under the bed"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Takeshi show Yui?",
+          "options": [
+            "A map",
+            "A picture of the cat",
+            "His business card"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Guard",
+      "gender": "m"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me / sorry"
+    },
+    {
+      "word": "haitte",
+      "meaning": "enter, go in (te-form of hairu)"
+    },
+    {
+      "word": "mo",
+      "meaning": "even (in te mo ii: may I)"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, okay"
+    },
+    {
+      "word": "desu",
+      "meaning": "is, am, are (polite)"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes / here you are"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "please, go ahead / here you go"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please (do)"
+    },
+    {
+      "word": "shashin",
+      "meaning": "photo, picture"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "totte",
+      "meaning": "take (te-form of toru)"
+    },
+    {
+      "word": "dame",
+      "meaning": "not allowed, no good"
+    },
+    {
+      "word": "satsuei",
+      "meaning": "photography"
+    },
+    {
+      "word": "kinshi",
+      "meaning": "prohibited, no (on signs)"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way (sō desu ka: I see)"
+    },
+    {
+      "word": "koko",
+      "meaning": "here"
+    },
+    {
+      "word": "de",
+      "meaning": "at, in (place of an action)"
+    },
+    {
+      "word": "tabete",
+      "meaning": "eat (te-form of taberu)"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle"
+    },
+    {
+      "word": "ikemasen",
+      "meaning": "must not (in te wa ikemasen)"
+    },
+    {
+      "word": "inshoku",
+      "meaning": "eating and drinking"
+    },
+    {
+      "word": "suwatte",
+      "meaning": "sit (te-form of suwaru)"
+    },
+    {
+      "word": "ashi",
+      "meaning": "foot, leg"
+    },
+    {
+      "word": "ga",
+      "meaning": "subject particle"
+    },
+    {
+      "word": "itai",
+      "meaning": "hurts, painful"
+    },
+    {
+      "word": "daijōbu",
+      "meaning": "fine, all right"
+    },
+    {
+      "word": "shizuka",
+      "meaning": "quiet"
+    },
+    {
+      "word": "ni",
+      "meaning": "in, at (shizuka ni: quietly; place of existence)"
+    },
+    {
+      "word": "shite",
+      "meaning": "do (te-form of suru)"
+    },
+    {
+      "word": "ne",
+      "meaning": "okay?, isn't it (soft ending)"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (arigatō gozaimasu: thank you very much)"
+    },
+    {
+      "word": "konnichiwa",
+      "meaning": "hello"
+    },
+    {
+      "word": "takeshi-san",
+      "meaning": "Takeshi (a name) + polite -san"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name) + polite -san"
+    },
+    {
+      "word": "ocha",
+      "meaning": "green tea"
+    },
+    {
+      "word": "dō",
+      "meaning": "how"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please (when accepting or asking)"
+    },
+    {
+      "word": "are",
+      "meaning": "that (over there)"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "tachiiri",
+      "meaning": "entering (tachiiri kinshi: keep out)"
+    },
+    {
+      "word": "shinshitsu",
+      "meaning": "bedroom"
+    },
+    {
+      "word": "hontō",
+      "meaning": "true, real (hontō desu ka: really?)"
+    },
+    {
+      "word": "dare",
+      "meaning": "who"
+    },
+    {
+      "word": "imasu",
+      "meaning": "there is, is (for people and animals)"
+    },
+    {
+      "word": "neko",
+      "meaning": "cat"
+    },
+    {
+      "word": "beddo",
+      "meaning": "bed"
+    },
+    {
+      "word": "no",
+      "meaning": "of, 's"
+    },
+    {
+      "word": "shita",
+      "meaning": "under, below"
+    },
+    {
+      "word": "daisuki",
+      "meaning": "love, really like"
+    },
+    {
+      "word": "sawatte",
+      "meaning": "touch (te-form of sawaru)"
+    },
+    {
+      "word": "na",
+      "meaning": "links a na-adjective to a noun"
+    },
+    {
+      "word": "zannen",
+      "meaning": "too bad, a pity"
+    },
+    {
+      "word": "kore",
+      "meaning": "this"
+    },
+    {
+      "word": "mite",
+      "meaning": "look (te-form of miru)"
+    },
+    {
+      "word": "kirei",
+      "meaning": "pretty, clean"
+    },
+    {
+      "word": "itadakimasu",
+      "meaning": "said before eating or drinking"
+    },
+    {
+      "word": "oishii",
+      "meaning": "delicious"
+    }
+  ]
+}

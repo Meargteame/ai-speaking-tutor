@@ -1,0 +1,543 @@
+{
+  "unit": 9,
+  "stories": [
+    {
+      "title": "Nice to Meet You",
+      "intro": "At a party, Yui meets Takeshi and they talk about their work.",
+      "hero": "Yui",
+      "level": 1,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Hajimemashite. Takeshi desu.",
+          "en": "Nice to meet you. I'm Takeshi."
+        },
+        {
+          "who": "Yui",
+          "es": "Hajimemashite. Yui desu. Yoroshiku onegaishimasu.",
+          "en": "Nice to meet you. I'm Yui. Pleased to meet you."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Yoroshiku onegaishimasu. Oshigoto wa nan desu ka?",
+          "en": "Pleased to meet you. What do you do?"
+        },
+        {
+          "who": "Yui",
+          "es": "Gakusei desu. Nihongo o benkyō shite imasu.",
+          "en": "I'm a student. I'm studying Japanese."
+        },
+        {
+          "who": "Yui",
+          "es": "Takeshi-san wa? Kaishain desu ka?",
+          "en": "And you, Takeshi? Are you an office worker?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Hai, sō desu. Ginkō de hataraite imasu.",
+          "en": "Yes, that's right. I work at a bank."
+        },
+        {
+          "who": "Yui",
+          "es": "Oshigoto wa nanji kara nanji made desu ka?",
+          "en": "What are your work hours?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Kuji kara goji made desu. Doyōbi wa yasumi desu.",
+          "en": "From nine to five. Saturday is my day off."
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne.",
+          "en": "That's nice."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Meishi o dōzo.",
+          "en": "Here's my business card."
+        },
+        {
+          "who": "Yui",
+          "es": "Dōmo arigatō gozaimasu.",
+          "en": "Thank you very much."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does Yui do?",
+          "options": [
+            "She is a student of Japanese",
+            "She works at a bank",
+            "She is a doctor"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Takeshi work?",
+          "options": [
+            "At a hotel",
+            "At a bank",
+            "At a convenience store"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What are Takeshi's work hours?",
+          "options": [
+            "From ten to three",
+            "From noon to six",
+            "From nine to five"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Takeshi give Yui?",
+          "options": [
+            "His business card",
+            "A train ticket",
+            "A coffee"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "Swapping Details",
+      "intro": "Takeshi introduces Yui to his friend Mika, and they make plans for the weekend.",
+      "hero": "Yui",
+      "level": 2,
+      "lines": [
+        {
+          "who": "Takeshi",
+          "es": "Yui-san, kochira wa Mika-san desu. Daigaku no tomodachi desu.",
+          "en": "Yui, this is Mika. She's a friend from college."
+        },
+        {
+          "who": "Mika",
+          "es": "Hajimemashite. Mika desu. Yoroshiku onegaishimasu.",
+          "en": "Nice to meet you. I'm Mika. Pleased to meet you."
+        },
+        {
+          "who": "Yui",
+          "es": "Yui desu. Yoroshiku onegaishimasu. Mika-san wa gakusei desu ka?",
+          "en": "I'm Yui. Pleased to meet you. Are you a student, Mika?"
+        },
+        {
+          "who": "Mika",
+          "es": "Iie, chigaimasu. Nihongo no sensei desu.",
+          "en": "No, I'm not. I'm a Japanese teacher."
+        },
+        {
+          "who": "Yui",
+          "es": "Watashi wa Nihongo o benkyō shite imasu.",
+          "en": "I'm studying Japanese."
+        },
+        {
+          "who": "Mika",
+          "es": "Ii desu ne. Meeru adoresu wa nan desu ka?",
+          "en": "That's great. What's your email address?"
+        },
+        {
+          "who": "Yui",
+          "es": "Yui atto meeru dotto komu desu.",
+          "en": "It's yui at mail dot com."
+        },
+        {
+          "who": "Mika",
+          "es": "Sumimasen, mō ichido onegaishimasu.",
+          "en": "Sorry, once more, please."
+        },
+        {
+          "who": "Yui",
+          "es": "Yui atto meeru dotto komu desu.",
+          "en": "It's yui at mail dot com."
+        },
+        {
+          "who": "Mika",
+          "es": "Arigatō gozaimasu. Denwa bangō o oshiete kudasai.",
+          "en": "Thank you. Please tell me your phone number."
+        },
+        {
+          "who": "Yui",
+          "es": "Zero kyuu zero no ichi ni san yon.",
+          "en": "It's 090-1234."
+        },
+        {
+          "who": "Takeshi",
+          "es": "Doyōbi wa hima desu ka? Issho ni ikimasen ka?",
+          "en": "Are you free on Saturday? Why don't we go out together?"
+        },
+        {
+          "who": "Mika",
+          "es": "Hai, hima desu. Nanji ni aimashō ka?",
+          "en": "Yes, I'm free. What time shall we meet?"
+        },
+        {
+          "who": "Takeshi",
+          "es": "Gogo sanji ni aimashō. Eki de aimashō.",
+          "en": "Let's meet at 3 p.m. Let's meet at the station."
+        },
+        {
+          "who": "Yui",
+          "es": "Ii desu ne. Dewa, mata Doyōbi.",
+          "en": "Sounds good. See you on Saturday, then."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Mika's job?",
+          "options": [
+            "She is a student",
+            "She is a Japanese teacher",
+            "She is a doctor"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does Mika say 'mō ichido onegaishimasu'?",
+          "options": [
+            "She wants another coffee",
+            "She wants Yui to come with her",
+            "She wants to hear the email address again"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When will they meet?",
+          "options": [
+            "Saturday at 3 p.m.",
+            "Friday at 9 a.m.",
+            "Sunday at noon"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where will they meet?",
+          "options": [
+            "At a hotel",
+            "At the station",
+            "At a bank"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ],
+  "newSpeakers": [
+    {
+      "name": "Yui",
+      "gender": "f"
+    },
+    {
+      "name": "Takeshi",
+      "gender": "m"
+    },
+    {
+      "name": "Mika",
+      "gender": "f"
+    }
+  ],
+  "glossary": [
+    {
+      "word": "hajimemashite",
+      "meaning": "nice to meet you"
+    },
+    {
+      "word": "takeshi",
+      "meaning": "Takeshi (a name)"
+    },
+    {
+      "word": "desu",
+      "meaning": "am, is, are (polite)"
+    },
+    {
+      "word": "yui",
+      "meaning": "Yui (a name)"
+    },
+    {
+      "word": "yoroshiku",
+      "meaning": "pleased to meet you (with onegaishimasu)"
+    },
+    {
+      "word": "onegaishimasu",
+      "meaning": "please (polite request)"
+    },
+    {
+      "word": "oshigoto",
+      "meaning": "(your) job, work (polite)"
+    },
+    {
+      "word": "wa",
+      "meaning": "topic particle (as for...)"
+    },
+    {
+      "word": "nan",
+      "meaning": "what"
+    },
+    {
+      "word": "ka",
+      "meaning": "question particle"
+    },
+    {
+      "word": "gakusei",
+      "meaning": "student"
+    },
+    {
+      "word": "nihongo",
+      "meaning": "Japanese (language)"
+    },
+    {
+      "word": "o",
+      "meaning": "object particle"
+    },
+    {
+      "word": "benkyō",
+      "meaning": "study"
+    },
+    {
+      "word": "shite",
+      "meaning": "doing (from suru, with imasu: am doing)"
+    },
+    {
+      "word": "imasu",
+      "meaning": "am, is (with shite / hataraite: am ...ing)"
+    },
+    {
+      "word": "takeshi-san",
+      "meaning": "Takeshi (a name, with -san: Mr.)"
+    },
+    {
+      "word": "kaishain",
+      "meaning": "office worker"
+    },
+    {
+      "word": "hai",
+      "meaning": "yes"
+    },
+    {
+      "word": "sō",
+      "meaning": "so, that way (sō desu: that's right)"
+    },
+    {
+      "word": "ginkō",
+      "meaning": "bank"
+    },
+    {
+      "word": "de",
+      "meaning": "at, in (place of an action)"
+    },
+    {
+      "word": "hataraite",
+      "meaning": "working (from hataraku, with imasu: I work)"
+    },
+    {
+      "word": "nanji",
+      "meaning": "what time"
+    },
+    {
+      "word": "kara",
+      "meaning": "from"
+    },
+    {
+      "word": "made",
+      "meaning": "until, to"
+    },
+    {
+      "word": "kuji",
+      "meaning": "nine o'clock"
+    },
+    {
+      "word": "goji",
+      "meaning": "five o'clock"
+    },
+    {
+      "word": "doyōbi",
+      "meaning": "Saturday"
+    },
+    {
+      "word": "yasumi",
+      "meaning": "day off, holiday"
+    },
+    {
+      "word": "ii",
+      "meaning": "good, nice"
+    },
+    {
+      "word": "ne",
+      "meaning": "isn't it, right (seeking agreement)"
+    },
+    {
+      "word": "meishi",
+      "meaning": "business card"
+    },
+    {
+      "word": "dōzo",
+      "meaning": "here you are"
+    },
+    {
+      "word": "dōmo",
+      "meaning": "very much (with arigatō)"
+    },
+    {
+      "word": "arigatō",
+      "meaning": "thank you"
+    },
+    {
+      "word": "gozaimasu",
+      "meaning": "polite ending (arigatō gozaimasu: thank you)"
+    },
+    {
+      "word": "yui-san",
+      "meaning": "Yui (a name, with -san: Ms.)"
+    },
+    {
+      "word": "kochira",
+      "meaning": "this person (polite, in introductions)"
+    },
+    {
+      "word": "mika-san",
+      "meaning": "Mika (a name, with -san: Ms.)"
+    },
+    {
+      "word": "daigaku",
+      "meaning": "university, college"
+    },
+    {
+      "word": "no",
+      "meaning": "of, from ('s)"
+    },
+    {
+      "word": "tomodachi",
+      "meaning": "friend"
+    },
+    {
+      "word": "mika",
+      "meaning": "Mika (a name)"
+    },
+    {
+      "word": "iie",
+      "meaning": "no"
+    },
+    {
+      "word": "chigaimasu",
+      "meaning": "that's not right (from chigau)"
+    },
+    {
+      "word": "sensei",
+      "meaning": "teacher"
+    },
+    {
+      "word": "watashi",
+      "meaning": "I, me"
+    },
+    {
+      "word": "meeru",
+      "meaning": "email, mail"
+    },
+    {
+      "word": "adoresu",
+      "meaning": "address"
+    },
+    {
+      "word": "atto",
+      "meaning": "at (@)"
+    },
+    {
+      "word": "dotto",
+      "meaning": "dot"
+    },
+    {
+      "word": "komu",
+      "meaning": "com"
+    },
+    {
+      "word": "sumimasen",
+      "meaning": "excuse me, sorry"
+    },
+    {
+      "word": "mō",
+      "meaning": "more, again"
+    },
+    {
+      "word": "ichido",
+      "meaning": "one time (mō ichido: once more)"
+    },
+    {
+      "word": "denwa",
+      "meaning": "telephone"
+    },
+    {
+      "word": "bangō",
+      "meaning": "number"
+    },
+    {
+      "word": "oshiete",
+      "meaning": "tell (from oshieru, with kudasai: please tell)"
+    },
+    {
+      "word": "kudasai",
+      "meaning": "please (give / do)"
+    },
+    {
+      "word": "zero",
+      "meaning": "zero"
+    },
+    {
+      "word": "kyuu",
+      "meaning": "nine"
+    },
+    {
+      "word": "ichi",
+      "meaning": "one"
+    },
+    {
+      "word": "ni",
+      "meaning": "two; also the particle at (a time)"
+    },
+    {
+      "word": "san",
+      "meaning": "three"
+    },
+    {
+      "word": "yon",
+      "meaning": "four"
+    },
+    {
+      "word": "issho",
+      "meaning": "together (issho ni)"
+    },
+    {
+      "word": "ikimasen",
+      "meaning": "won't go (from iku; ikimasen ka: why don't we go?)"
+    },
+    {
+      "word": "hima",
+      "meaning": "free, not busy"
+    },
+    {
+      "word": "aimashō",
+      "meaning": "let's meet (from au)"
+    },
+    {
+      "word": "gogo",
+      "meaning": "p.m., afternoon"
+    },
+    {
+      "word": "sanji",
+      "meaning": "three o'clock"
+    },
+    {
+      "word": "eki",
+      "meaning": "station"
+    },
+    {
+      "word": "dewa",
+      "meaning": "well then"
+    },
+    {
+      "word": "mata",
+      "meaning": "again (mata Doyōbi: see you Saturday)"
+    }
+  ]
+}
