@@ -1,0 +1,524 @@
+{
+  "id": 18,
+  "topic": "At the restaurant (level A2)\nGrammar for this unit: ni shimasu; -tai desu.\nThe learner should be able to say: I can book a table; I can order a meal; I can ask for things.\nCheckpoint role-play (get it done, played by sunny): Booking a table and ordering a full meal at a restaurant (Sunny, the waiter).\nThe guide covers: ni shimasu is how you choose: Sore ni shimasu (I'll have that); -tai desu says what you want to do: Tabetai desu; At a restaurant: Nanmei-sama desu ka, Gochuumon wa.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Booking a table: Yoyaku o onegaishimasu (I'd like to make a reservation); Futari desu (It's for two people); Shichiji ni onegaishimasu (At seven, please); Kin'en seki wa arimasu ka (Do you have a non-smoking seat?)\n2. The menu: Menyuu o onegaishimasu (The menu, please); Osusume wa nan desu ka (What do you recommend?); Kore wa nan desu ka (What is this?); Bejitarian no ryōri wa arimasu ka (Do you have vegetarian dishes?)\n3. Ordering: Chuumon o onegaishimasu (I'd like to order); Sore ni shimasu (I'll have that); Ramen ga tabetai desu (I want to eat ramen); Nomimono wa biiru o onegaishimasu (For a drink, a beer, please)\n4. During the meal: Itadakimasu (Thank you for the food (before eating)); Oishii desu (It's delicious); Mizu o onegaishimasu (Some water, please); Gochisōsama deshita (Thank you for the meal (after eating))\n5. Review: Yoyaku o onegaishimasu (I'd like to make a reservation); Osusume wa nan desu ka (What do you recommend?); Sore ni shimasu (I'll have that); Gochisōsama deshita (Thank you for the meal)",
+  "unit": {
+    "title": "At the restaurant",
+    "goal": "Book a table, order a meal and ask for things",
+    "example": "Yoyaku o onegaishimasu. Sore ni shimasu.",
+    "canDo": "I can book a table, order a meal and ask for things",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Booking a table",
+      "phrases": [
+        {
+          "es": "Yoyaku o onegaishimasu.",
+          "en": "I'd like to make a reservation."
+        },
+        {
+          "es": "Futari desu.",
+          "en": "It's for two people."
+        },
+        {
+          "es": "Shichiji ni onegaishimasu.",
+          "en": "At seven, please."
+        },
+        {
+          "es": "Kin'en seki wa arimasu ka?",
+          "en": "Do you have a non-smoking seat?"
+        },
+        {
+          "es": "Konban yoyaku shitai desu.",
+          "en": "I'd like to book for tonight."
+        },
+        {
+          "es": "Madogawa no seki wa arimasu ka?",
+          "en": "Do you have a seat by the window?"
+        }
+      ],
+      "speak": {
+        "es": "Yoyaku o onegaishimasu.",
+        "en": "I'd like to make a reservation."
+      },
+      "tip": "Japanese has no stress, so keep every syllable even: yoh-yah-koo oh oh-neh-guy-shee-mahs. The u at the end of masu is almost silent, so it sounds like mahs. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hai. Nanmei-sama desu ka?",
+        "en": "Certainly. How many people?",
+        "accept": [
+          "hitori",
+          "futari",
+          "sannin",
+          "yonin",
+          "gonin"
+        ],
+        "hint": "Futari desu.",
+        "tip": "Say how many people: “Hitori desu” (one), “Futari desu” (two), “Sannin desu” (three).",
+        "reply": "Hai, wakarimashita. Nanji desu ka?",
+        "replyEn": "All right. What time?"
+      }
+    },
+    {
+      "title": "The menu",
+      "phrases": [
+        {
+          "es": "Menyuu o onegaishimasu.",
+          "en": "The menu, please."
+        },
+        {
+          "es": "Osusume wa nan desu ka?",
+          "en": "What do you recommend?"
+        },
+        {
+          "es": "Kore wa nan desu ka?",
+          "en": "What is this?"
+        },
+        {
+          "es": "Bejitarian no ryōri wa arimasu ka?",
+          "en": "Do you have vegetarian dishes?"
+        },
+        {
+          "es": "Niku wa haitte imasu ka?",
+          "en": "Does it have meat in it?"
+        },
+        {
+          "es": "Eigo no menyuu wa arimasu ka?",
+          "en": "Do you have an English menu?"
+        }
+      ],
+      "speak": {
+        "es": "Osusume wa nan desu ka?",
+        "en": "What do you recommend?"
+      },
+      "tip": "Say each syllable evenly: oh-soo-soo-meh wah nahn dess kah. The u in desu is almost silent, so desu sounds like dess. Let your voice rise a little on ka. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Dōzo, menyuu desu. Shitsumon wa arimasu ka?",
+        "en": "Here's the menu. Do you have any questions?",
+        "accept": [
+          "osusume",
+          "nan desu ka",
+          "bejitarian",
+          "niku",
+          "eigo no menyuu",
+          "arimasu ka"
+        ],
+        "hint": "Osusume wa nan desu ka?",
+        "tip": "Ask a question: “Osusume wa nan desu ka?” or “Kore wa nan desu ka?”",
+        "reply": "Ii shitsumon desu ne. Chotto matte kudasai.",
+        "replyEn": "Good question. Just a moment, please."
+      }
+    },
+    {
+      "title": "Ordering",
+      "phrases": [
+        {
+          "es": "Chuumon o onegaishimasu.",
+          "en": "I'd like to order."
+        },
+        {
+          "es": "Sore ni shimasu.",
+          "en": "I'll have that."
+        },
+        {
+          "es": "Ramen ga tabetai desu.",
+          "en": "I want to eat ramen."
+        },
+        {
+          "es": "Nomimono wa biiru o onegaishimasu.",
+          "en": "For a drink, a beer, please."
+        },
+        {
+          "es": "Tenpura teishoku ni shimasu.",
+          "en": "I'll have the tempura set meal."
+        },
+        {
+          "es": "Osake ga nomitai desu.",
+          "en": "I want to drink sake."
+        }
+      ],
+      "speak": {
+        "es": "Sore ni shimasu.",
+        "en": "I'll have that."
+      },
+      "tip": "The r in sore is a quick tap of the tongue, like the tt in American “butter”: soh-reh nee shee-mahs. Keep the syllables even, and let the last u be almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Gochuumon wa?",
+        "en": "What would you like to order?",
+        "accept": [
+          "ni shimasu",
+          "tabetai",
+          "nomitai",
+          "onegaishimasu",
+          "kudasai",
+          "ramen",
+          "sushi",
+          "tenpura",
+          "teishoku"
+        ],
+        "hint": "… ni shimasu.",
+        "tip": "Choose a dish: “Ramen ni shimasu” or “Sushi ga tabetai desu”.",
+        "reply": "Hai, wakarimashita. Chotto matte kudasai.",
+        "replyEn": "All right. Just a moment, please."
+      }
+    },
+    {
+      "title": "During the meal",
+      "phrases": [
+        {
+          "es": "Itadakimasu.",
+          "en": "Thank you for the food (before eating)."
+        },
+        {
+          "es": "Oishii desu.",
+          "en": "It's delicious."
+        },
+        {
+          "es": "Mizu o onegaishimasu.",
+          "en": "Some water, please."
+        },
+        {
+          "es": "Gochisōsama deshita.",
+          "en": "Thank you for the meal (after eating)."
+        },
+        {
+          "es": "Biiru o mō ippon onegaishimasu.",
+          "en": "Another bottle of beer, please."
+        },
+        {
+          "es": "Okaikei o onegaishimasu.",
+          "en": "The check (bill), please."
+        }
+      ],
+      "speak": {
+        "es": "Gochisōsama deshita.",
+        "en": "Thank you for the meal."
+      },
+      "tip": "Hold the long ō for two beats: goh-chee-soh-oh-sah-mah. In deshita the i is almost silent, so it sounds like desh-tah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ryōri wa dō desu ka?",
+        "en": "How is the food?",
+        "accept": [
+          "oishii",
+          "totemo oishii",
+          "maa maa",
+          "ii desu"
+        ],
+        "hint": "Totemo oishii desu.",
+        "tip": "Say what you think: “Oishii desu” or “Totemo oishii desu”.",
+        "reply": "Yokatta desu!",
+        "replyEn": "I'm glad!"
+      }
+    },
+    {
+      "title": "Restaurant review",
+      "phrases": [
+        {
+          "es": "Yoyaku o onegaishimasu.",
+          "en": "I'd like to make a reservation."
+        },
+        {
+          "es": "Osusume wa nan desu ka?",
+          "en": "What do you recommend?"
+        },
+        {
+          "es": "Sore ni shimasu.",
+          "en": "I'll have that."
+        },
+        {
+          "es": "Ramen ga tabetai desu.",
+          "en": "I want to eat ramen."
+        },
+        {
+          "es": "Okaikei o onegaishimasu.",
+          "en": "The check (bill), please."
+        },
+        {
+          "es": "Gochisōsama deshita.",
+          "en": "Thank you for the meal (after eating)."
+        }
+      ],
+      "speak": {
+        "es": "Ramen ga tabetai desu.",
+        "en": "I want to eat ramen."
+      },
+      "tip": "Tap the r lightly and keep every beat even: rah-men gah tah-beh-tah-ee dess. Give the ta and the i their own beat each. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konbanwa. Gochuumon wa?",
+        "en": "Good evening. What would you like to order?",
+        "accept": [
+          "ni shimasu",
+          "tabetai",
+          "nomitai",
+          "onegaishimasu",
+          "kudasai",
+          "ramen",
+          "sushi",
+          "tenpura",
+          "teishoku"
+        ],
+        "hint": "… ga tabetai desu.",
+        "tip": "Order something: “… ni shimasu” or “… ga tabetai desu”.",
+        "reply": "Hai, wakarimashita. Chotto matte kudasai.",
+        "replyEn": "All right. Just a moment, please."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Mizu o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    },
+    {
+      "phrase": "Menyuu o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    },
+    {
+      "phrase": "Okaikei o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    },
+    {
+      "phrase": "Sore ni shimasu.",
+      "words": [
+        "Kore",
+        "Are"
+      ]
+    },
+    {
+      "phrase": "Futari desu.",
+      "words": [
+        "Hitori",
+        "Sannin",
+        "Yonin"
+      ]
+    },
+    {
+      "phrase": "Shichiji ni onegaishimasu.",
+      "words": [
+        "Rokuji",
+        "Kuji"
+      ]
+    },
+    {
+      "phrase": "Ramen ga tabetai desu.",
+      "words": [
+        "Sushi",
+        "o"
+      ]
+    },
+    {
+      "phrase": "Nomimono wa biiru o onegaishimasu.",
+      "words": [
+        "mizu",
+        "ocha",
+        "koohii",
+        "kudasai"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the restaurant",
+    "who": "the waiter",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You phone a restaurant in Tokyo to book a table for tonight. Then you go there for dinner. Book the table, order a dish and a drink, and finish your meal.",
+    "headline": "You can book a table and order a meal",
+    "tasks": [
+      {
+        "id": "book",
+        "label": "Book a table",
+        "doneWhen": "You asked for a reservation or said how many people"
+      },
+      {
+        "id": "food",
+        "label": "Order a dish",
+        "doneWhen": "You chose something to eat"
+      },
+      {
+        "id": "drink",
+        "label": "Order a drink",
+        "doneWhen": "You named a drink"
+      },
+      {
+        "id": "check",
+        "label": "Finish your meal",
+        "doneWhen": "You said how the food is or asked for the check"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hai, Sakura desu.",
+        "en": "Hello, Sakura Restaurant.",
+        "you": "Yoyaku o onegaishimasu. Futari desu.",
+        "keys": [
+          "yoyaku",
+          "hitori",
+          "futari",
+          "sannin",
+          "yonin"
+        ],
+        "hint": "Yoyaku o onegaishimasu.",
+        "note": "You can add the time: “Shichiji ni onegaishimasu.”",
+        "completes": "book"
+      },
+      {
+        "waiter": "Konbanwa. Dōzo, menyuu desu. Gochuumon wa?",
+        "en": "Good evening. Here's the menu. What would you like to order?",
+        "you": "Ramen ni shimasu.",
+        "keys": [
+          "ni shimasu",
+          "tabetai",
+          "ramen",
+          "sushi",
+          "tenpura",
+          "teishoku",
+          "kore",
+          "sore"
+        ],
+        "hint": "… ni shimasu.",
+        "note": "Or “Ramen ga tabetai desu” (I want to eat ramen).",
+        "completes": "food"
+      },
+      {
+        "waiter": "Hai, wakarimashita. Nomimono wa?",
+        "en": "All right. And to drink?",
+        "you": "Biiru o onegaishimasu.",
+        "keys": [
+          "biiru",
+          "mizu",
+          "ocha",
+          "koohii",
+          "osake",
+          "nomitai",
+          "sake"
+        ],
+        "hint": "… o onegaishimasu.",
+        "note": "",
+        "completes": "drink"
+      },
+      {
+        "waiter": "Ryōri wa dō desu ka?",
+        "en": "How is the food?",
+        "you": "Totemo oishii desu. Okaikei o onegaishimasu.",
+        "keys": [
+          "oishii",
+          "okaikei",
+          "gochisousama",
+          "maa maa",
+          "ii desu"
+        ],
+        "hint": "Oishii desu.",
+        "note": "When you leave, say “Gochisōsama deshita.”",
+        "completes": "check"
+      }
+    ],
+    "closing": {
+      "waiter": "Yokatta desu! Hai, okaikei desu. Arigatō gozaimashita.",
+      "en": "I'm glad! Here's your check. Thank you very much."
+    },
+    "words": [
+      "yoyaku",
+      "teishoku",
+      "okaikei"
+    ]
+  },
+  "guide": {
+    "intro": "Booking a table, choosing from the menu, saying what you want, and the polite words for before and after a meal.",
+    "notes": [
+      {
+        "title": "Ni shimasu: how you choose",
+        "text": "When you decide on something, say the thing + ni shimasu. It means “I'll have …” or “I'll go with …”. You already used it in the clothes shop: Kore ni shimasu. At a restaurant it works for any dish or drink. Point and say Sore ni shimasu, or name the dish.",
+        "examples": [
+          {
+            "es": "Sore ni shimasu.",
+            "en": "I'll have that."
+          },
+          {
+            "es": "Kore ni shimasu.",
+            "en": "I'll have this one."
+          },
+          {
+            "es": "Tenpura teishoku ni shimasu.",
+            "en": "I'll have the tempura set meal."
+          }
+        ]
+      },
+      {
+        "title": "-tai desu: what you want to do",
+        "text": "To say what you want to do, take a masu word, drop masu and add tai desu. Tabemasu (I eat) becomes tabetai desu (I want to eat). Nomimasu (I drink) becomes nomitai desu (I want to drink). Yoyaku shimasu (I book) becomes yoyaku shitai desu (I want to book). The food or drink usually takes ga: Ramen ga tabetai desu. You will also hear o, and both are fine. Use -tai desu for your own wishes. When you order, ni shimasu and onegaishimasu sound a little softer.",
+        "examples": [
+          {
+            "es": "Ramen ga tabetai desu.",
+            "en": "I want to eat ramen."
+          },
+          {
+            "es": "Osake ga nomitai desu.",
+            "en": "I want to drink sake."
+          },
+          {
+            "es": "Konban yoyaku shitai desu.",
+            "en": "I'd like to book for tonight."
+          }
+        ]
+      },
+      {
+        "title": "What the staff will ask you",
+        "text": "Restaurant staff use extra-polite words. Nanmei-sama desu ka? means “How many people?”. It is the polite version of Nannin desu ka?, and you answer the same way: Futari desu. Gochuumon wa? means “Your order?”. Answer with a dish + ni shimasu or + o onegaishimasu. You don't need to use these polite forms yourself. Just understand them.",
+        "examples": [
+          {
+            "es": "Nanmei-sama desu ka?",
+            "en": "How many people? (staff, very polite)"
+          },
+          {
+            "es": "Futari desu.",
+            "en": "Two people."
+          },
+          {
+            "es": "Gochuumon wa?",
+            "en": "What would you like to order?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Kin'en seki",
+        "tip": "The n' is a full beat of its own, so say kin-en, not ki-nen: keen-en seh-kee. Keep all the beats even."
+      },
+      {
+        "word": "Chuumon",
+        "tip": "Hold the long uu for two beats: choo-oo-mohn. If you make it short, it sounds like a different word."
+      },
+      {
+        "word": "Gochisōsama deshita",
+        "tip": "Hold the long ō for two beats: goh-chee-soh-oh-sah-mah. The i in deshita is almost silent: desh-tah."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "In Osaka you may hear older shop and restaurant staff say Ookini. Arigatō gozaimasu works everywhere, so use it yourself."
+      },
+      {
+        "en": "How much is it?",
+        "spain": "Ikura desu ka?",
+        "latam": "Nanbo desu ka?",
+        "note": "Nanbo is friendly, casual Osaka talk, often heard at markets. Ikura desu ka? is polite and understood all over Japan."
+      },
+      {
+        "en": "Really?",
+        "spain": "Hontō desu ka?",
+        "latam": "Honma?",
+        "note": "Honma is very common among friends in Osaka. With staff and strangers, Hontō desu ka? is the safe choice anywhere."
+      }
+    ]
+  }
+}

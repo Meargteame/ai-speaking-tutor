@@ -1,0 +1,498 @@
+{
+  "id": 21,
+  "topic": "What have you done? (level A2)\nGrammar for this unit: -ta koto ga arimasu; mō, mada.\nThe learner should be able to say: I can say what I have done; I can share news.\nCheckpoint role-play (tell me about, played by momo): Sharing news and experiences with a friend (Momo) and saying what you have and have not done.\nThe guide covers: -ta koto ga arimasu says you have done something before: Nihon ni itta koto ga arimasu; mō means already and mada means not yet: Mō tabemashita, Mada desu; The past of -masu verbs is -mashita; the negative past is -masen deshita.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Today: Kyō wa nani o shimashita ka (What did you do today?); Kaimono o shimashita (I went shopping); Tomodachi ni aimashita (I met a friend); Hirugohan o tabemashita (I ate lunch)\n2. Already, not yet: Mō tabemashita (I've already eaten); Mada tabete imasen (I haven't eaten yet); Mō owarimashita ka (Is it finished already?); Mada desu (Not yet)\n3. Experiences: Nihon ni itta koto ga arimasu (I've been to Japan); Sushi o tabeta koto ga arimasu ka (Have you ever eaten sushi?); Hai, arimasu (Yes, I have); Īe, arimasen (No, I haven't)\n4. News: Ii nyuusu ga arimasu (I have good news); Atarashii shigoto ga mitsukarimashita (I found a new job); Hontō desu ka (Really?); Yokatta desu ne (I'm glad to hear it)\n5. Review: Kyō wa nani o shimashita ka (What did you do today?); Mō tabemashita (I've already eaten); Nihon ni itta koto ga arimasu (I've been to Japan); Yokatta desu ne (I'm glad to hear it)",
+  "unit": {
+    "title": "What have you done?",
+    "goal": "Say what you did, what you have and haven't done yet, and share news",
+    "example": "Mō tabemashita. Nihon ni itta koto ga arimasu.",
+    "canDo": "I can say what I have done and share news",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Today",
+      "phrases": [
+        {
+          "es": "Kyō wa nani o shimashita ka?",
+          "en": "What did you do today?"
+        },
+        {
+          "es": "Kaimono o shimashita.",
+          "en": "I went shopping."
+        },
+        {
+          "es": "Tomodachi ni aimashita.",
+          "en": "I met a friend."
+        },
+        {
+          "es": "Hirugohan o tabemashita.",
+          "en": "I ate lunch."
+        },
+        {
+          "es": "Eiga o mimashita.",
+          "en": "I watched a movie."
+        },
+        {
+          "es": "Terebi wa mimasen deshita.",
+          "en": "I didn't watch TV."
+        }
+      ],
+      "speak": {
+        "es": "Tomodachi ni aimashita.",
+        "en": "I met a friend."
+      },
+      "tip": "Keep every syllable even: toh-moh-dah-chee nee ah-ee-mahsh-tah. The i in shi is almost silent, so mashita sounds close to mahsh-tah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kyō wa nani o shimashita ka?",
+        "en": "What did you do today?",
+        "accept": [
+          "_ o shimashita",
+          "_ o tabemashita",
+          "_ o mimashita",
+          "_ ni aimashita",
+          "_ to aimashita",
+          "_ o benkyou shimashita",
+          "kaimono",
+          "eiga",
+          "tomodachi",
+          "hirugohan",
+          "shimashita",
+          "tabemashita",
+          "mimashita",
+          "aimashita"
+        ],
+        "hint": "… o tabemashita.",
+        "tip": "Say one thing you did today, like “Kaimono o shimashita” or “Tomodachi ni aimashita”.",
+        "reply": "Ii desu ne!",
+        "replyEn": "That sounds nice!"
+      }
+    },
+    {
+      "title": "Already, not yet",
+      "phrases": [
+        {
+          "es": "Mō tabemashita.",
+          "en": "I've already eaten."
+        },
+        {
+          "es": "Mada tabete imasen.",
+          "en": "I haven't eaten yet."
+        },
+        {
+          "es": "Mō owarimashita ka?",
+          "en": "Is it finished already?"
+        },
+        {
+          "es": "Mada desu.",
+          "en": "Not yet."
+        },
+        {
+          "es": "Hai, mō owarimashita.",
+          "en": "Yes, it's already finished."
+        },
+        {
+          "es": "Mō hirugohan o tabemashita ka?",
+          "en": "Have you had lunch yet?"
+        }
+      ],
+      "speak": {
+        "es": "Mada tabete imasen.",
+        "en": "I haven't eaten yet."
+      },
+      "tip": "Give each syllable the same weight: mah-dah tah-beh-teh ee-mah-sen. Don't stretch any vowel, and give the final n its own short beat. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Mō hirugohan o tabemashita ka?",
+        "en": "Have you had lunch yet?",
+        "accept": [
+          "mou tabemashita",
+          "tabemashita",
+          "mada desu",
+          "mada tabete imasen",
+          "mada",
+          "hai",
+          "iie"
+        ],
+        "hint": "Mada desu.",
+        "tip": "Say if you have eaten: “Mō tabemashita” or “Mada desu”.",
+        "reply": "Sō desu ka.",
+        "replyEn": "I see."
+      }
+    },
+    {
+      "title": "Experiences",
+      "phrases": [
+        {
+          "es": "Nihon ni itta koto ga arimasu.",
+          "en": "I've been to Japan."
+        },
+        {
+          "es": "Sushi o tabeta koto ga arimasu ka?",
+          "en": "Have you ever eaten sushi?"
+        },
+        {
+          "es": "Hai, arimasu.",
+          "en": "Yes, I have."
+        },
+        {
+          "es": "Iie, arimasen.",
+          "en": "No, I haven't."
+        },
+        {
+          "es": "Fujisan o mita koto ga arimasu.",
+          "en": "I've seen Mount Fuji."
+        },
+        {
+          "es": "Tōkyō ni itta koto ga arimasu ka?",
+          "en": "Have you ever been to Tokyo?"
+        }
+      ],
+      "speak": {
+        "es": "Nihon ni itta koto ga arimasu.",
+        "en": "I've been to Japan."
+      },
+      "tip": "Itta has a small っ: say ee, stop for one short silent beat, then tah: eet-tah. Koto has two short o's: koh-toh. The u at the end of arimasu is almost silent: nee-hon nee eet-tah koh-toh gah ah-ree-mahs. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sushi o tabeta koto ga arimasu ka?",
+        "en": "Have you ever eaten sushi?",
+        "accept": [
+          "hai arimasu",
+          "iie arimasen",
+          "arimasu",
+          "arimasen",
+          "tabeta koto ga arimasu",
+          "mada desu",
+          "hai",
+          "iie"
+        ],
+        "hint": "Hai, arimasu.",
+        "tip": "Answer with “Hai, arimasu” or “Iie, arimasen”.",
+        "reply": "Sushi wa oishii desu yo.",
+        "replyEn": "Sushi is delicious, you know."
+      }
+    },
+    {
+      "title": "News",
+      "phrases": [
+        {
+          "es": "Ii nyuusu ga arimasu.",
+          "en": "I have good news."
+        },
+        {
+          "es": "Atarashii shigoto ga mitsukarimashita.",
+          "en": "I found a new job."
+        },
+        {
+          "es": "Hontō desu ka?",
+          "en": "Really?"
+        },
+        {
+          "es": "Yokatta desu ne.",
+          "en": "I'm glad to hear it."
+        },
+        {
+          "es": "Omedetō gozaimasu.",
+          "en": "Congratulations."
+        },
+        {
+          "es": "Nani ga arimashita ka?",
+          "en": "What happened?"
+        }
+      ],
+      "speak": {
+        "es": "Atarashii shigoto ga mitsukarimashita.",
+        "en": "I found a new job."
+      },
+      "tip": "Hold the long ii in atarashii for two beats: ah-tah-rah-shee-ee. In mitsukarimashita the u after ts is very light: mee-tsoo-kah-ree-mahsh-tah. Keep all the other syllables even. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ii nyuusu ga arimasu! Atarashii shigoto ga mitsukarimashita.",
+        "en": "I have good news! I found a new job.",
+        "accept": [
+          "yokatta desu ne",
+          "yokatta",
+          "hontou desu ka",
+          "hontou",
+          "omedetou gozaimasu",
+          "omedetou"
+        ],
+        "hint": "Hontō desu ka? Yokatta desu ne.",
+        "tip": "React to the news: “Hontō desu ka?”, “Yokatta desu ne” or “Omedetō gozaimasu”.",
+        "reply": "Arigatō gozaimasu. Totemo ureshii desu.",
+        "replyEn": "Thank you. I'm very happy."
+      }
+    },
+    {
+      "title": "Review: what have you done?",
+      "phrases": [
+        {
+          "es": "Kyō wa nani o shimashita ka?",
+          "en": "What did you do today?"
+        },
+        {
+          "es": "Mō tabemashita.",
+          "en": "I've already eaten."
+        },
+        {
+          "es": "Mada desu.",
+          "en": "Not yet."
+        },
+        {
+          "es": "Nihon ni itta koto ga arimasu.",
+          "en": "I've been to Japan."
+        },
+        {
+          "es": "Ii nyuusu ga arimasu.",
+          "en": "I have good news."
+        },
+        {
+          "es": "Yokatta desu ne.",
+          "en": "I'm glad to hear it."
+        }
+      ],
+      "speak": {
+        "es": "Ii nyuusu ga arimasu.",
+        "en": "I have good news."
+      },
+      "tip": "Ii is two beats: ee-ee. Nyuu is one smooth sound held for two beats: nyoo-oo. The final u of arimasu is almost silent: ee-ee nyoo-oo-soo gah ah-ree-mahs. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Nihon ni itta koto ga arimasu ka?",
+        "en": "Have you ever been to Japan?",
+        "accept": [
+          "hai arimasu",
+          "iie arimasen",
+          "arimasu",
+          "arimasen",
+          "itta koto ga arimasu",
+          "mada desu",
+          "hai",
+          "iie"
+        ],
+        "hint": "Iie, arimasen.",
+        "tip": "Answer with “Hai, arimasu” or “Iie, arimasen”.",
+        "reply": "Sō desu ka. Nihon wa ii desu yo.",
+        "replyEn": "I see. Japan is great, you know."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Tomodachi ni aimashita.",
+      "words": [
+        "to"
+      ]
+    },
+    {
+      "phrase": "Nihon ni itta koto ga arimasu.",
+      "words": [
+        "e"
+      ]
+    },
+    {
+      "phrase": "Hirugohan o tabemashita.",
+      "words": [
+        "asagohan",
+        "yuugohan"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "What have you done?",
+    "who": "your friend Momo",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "You meet your friend Momo in the early afternoon. Tell her what you did today, say if you have eaten lunch yet, answer her question about Japan, and react to her big news.",
+    "headline": "You can say what you have done and share news",
+    "tasks": [
+      {
+        "id": "today",
+        "label": "Say what you did today",
+        "doneWhen": "You named one thing you did"
+      },
+      {
+        "id": "yet",
+        "label": "Say if you have eaten yet",
+        "doneWhen": "You answered with mō or mada"
+      },
+      {
+        "id": "ever",
+        "label": "Talk about an experience",
+        "doneWhen": "You said if you have been to Japan"
+      },
+      {
+        "id": "news",
+        "label": "React to news",
+        "doneWhen": "You reacted to Momo's news in Japanese"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konnichiwa! Kyō wa nani o shimashita ka?",
+        "en": "Hi! What did you do today?",
+        "you": "Kaimono o shimashita.",
+        "keys": [
+          "shimashita",
+          "tabemashita",
+          "mimashita",
+          "aimashita",
+          "kaimono",
+          "eiga",
+          "tomodachi",
+          "hirugohan"
+        ],
+        "hint": "… o shimashita.",
+        "note": "Or “Tomodachi ni aimashita” if you met a friend.",
+        "completes": "today"
+      },
+      {
+        "waiter": "Ii desu ne. Mō hirugohan o tabemashita ka?",
+        "en": "Sounds nice. Have you had lunch yet?",
+        "you": "Mada desu.",
+        "keys": [
+          "mada",
+          "mou",
+          "tabemashita",
+          "imasen"
+        ],
+        "hint": "",
+        "note": "Or “Mō tabemashita” if you have already eaten.",
+        "completes": "yet"
+      },
+      {
+        "waiter": "Sō desu ka. Nihon ni itta koto ga arimasu ka?",
+        "en": "I see. Have you ever been to Japan?",
+        "you": "Iie, arimasen.",
+        "keys": [
+          "arimasu",
+          "arimasen",
+          "koto",
+          "hai",
+          "iie"
+        ],
+        "hint": "",
+        "note": "Or “Hai, arimasu” if you have been.",
+        "completes": "ever"
+      },
+      {
+        "waiter": "Ii nyuusu ga arimasu! Atarashii shigoto ga mitsukarimashita.",
+        "en": "I have good news! I found a new job.",
+        "you": "Hontō desu ka? Yokatta desu ne.",
+        "keys": [
+          "yokatta",
+          "hontou",
+          "omedetou"
+        ],
+        "hint": "",
+        "note": "“Omedetō gozaimasu” (Congratulations) works too.",
+        "completes": "news"
+      }
+    ],
+    "closing": {
+      "waiter": "Arigatō gozaimasu. Totemo ureshii desu.",
+      "en": "Thank you. I'm very happy."
+    },
+    "words": [
+      "mō",
+      "mada",
+      "nyuusu"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you did, what you have done already or not yet, what you have done before, and sharing news.",
+    "notes": [
+      {
+        "title": "Did and didn't: -mashita and -masen deshita",
+        "text": "To talk about the past, change -masu to -mashita: tabemasu (I eat) becomes tabemashita (I ate). For “didn't”, change -masu to -masen deshita: mimasu (I watch) becomes mimasen deshita (I didn't watch). Shimasu (I do) works the same way: shimashita (I did). These are all polite forms, good with anyone.",
+        "examples": [
+          {
+            "es": "Hirugohan o tabemashita.",
+            "en": "I ate lunch."
+          },
+          {
+            "es": "Kaimono o shimashita.",
+            "en": "I went shopping."
+          },
+          {
+            "es": "Terebi wa mimasen deshita.",
+            "en": "I didn't watch TV."
+          }
+        ]
+      },
+      {
+        "title": "Mō (already) and mada (not yet)",
+        "text": "Put mō before a past verb to say something is already done: Mō tabemashita (I've already eaten). Mō ... ka? asks if it is done yet. To say “not yet”, the short answer is Mada desu. For the full sentence, use mada with -te imasen: Mada tabete imasen (I haven't eaten yet). Don't use -masen deshita here: Tabemasen deshita means “I didn't eat”, as if the chance is over.",
+        "examples": [
+          {
+            "es": "Mō tabemashita.",
+            "en": "I've already eaten."
+          },
+          {
+            "es": "Mada desu.",
+            "en": "Not yet."
+          },
+          {
+            "es": "Mada tabete imasen.",
+            "en": "I haven't eaten yet."
+          }
+        ]
+      },
+      {
+        "title": "Have you ever? -ta koto ga arimasu",
+        "text": "To say you have done something at least once in your life, use the -ta form of the verb + koto ga arimasu. The -ta form is easy if you know the -te form: just change the last e to a. Itte (go) becomes itta, tabete (eat) becomes tabeta, mite (see) becomes mita. Add ka to ask. To answer, you only need Hai, arimasu (Yes, I have) or Iie, arimasen (No, I haven't).",
+        "examples": [
+          {
+            "es": "Nihon ni itta koto ga arimasu.",
+            "en": "I've been to Japan."
+          },
+          {
+            "es": "Sushi o tabeta koto ga arimasu ka?",
+            "en": "Have you ever eaten sushi?"
+          },
+          {
+            "es": "Iie, arimasen.",
+            "en": "No, I haven't."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Tabemashita",
+        "tip": "The i in shi is almost silent, so mashita sounds close to mahsh-tah. Keep the other syllables even: tah-beh-mahsh-tah."
+      },
+      {
+        "word": "Itta koto",
+        "tip": "The small っ in itta is a short silent beat: say ee, pause for one beat, then tah: eet-tah. Koto has two short, even o's: koh-toh."
+      },
+      {
+        "word": "Nyuusu",
+        "tip": "Nyu is one smooth sound, like the start of “new”, held for two beats: nyoo-oo-soo. Ii in ii nyuusu is two beats too: ee-ee."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Really?",
+        "spain": "Hontō desu ka?",
+        "latam": "Honma?",
+        "note": "Honma is the famous Kansai word for “really”. It is casual: use it with friends in Osaka, not with staff or teachers."
+      },
+      {
+        "en": "Not yet",
+        "spain": "Mada desu.",
+        "latam": "Mada ya.",
+        "note": "In casual Kansai talk, ya takes the place of da. With strangers, people in Osaka say Mada desu too."
+      },
+      {
+        "en": "I'm glad to hear it",
+        "spain": "Yokatta desu ne.",
+        "latam": "Yokatta na.",
+        "note": "Kansai friends often end with na instead of ne. Yokatta desu ne is polite and works everywhere."
+      },
+      {
+        "en": "I didn't watch TV",
+        "spain": "Terebi wa mimasen deshita.",
+        "latam": "Terebi wa mihenkatta.",
+        "note": "Kansai makes casual “didn't” with -henkatta. You will hear it among friends in Osaka; for this course, use the polite standard form."
+      }
+    ]
+  }
+}

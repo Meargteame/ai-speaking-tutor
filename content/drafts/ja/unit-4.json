@@ -1,0 +1,513 @@
+{
+  "id": 4,
+  "topic": "At the market (level A1)\nGrammar for this unit: numbers; o onegaishimasu.\nThe learner should be able to say: I can ask for food by amount; I can understand a price; I can finish an order.\nCheckpoint role-play (get it done, played by momo): Buying fruit and vegetables at a market stall and understanding the total (Momo, the stall owner).\nThe guide covers: Numbers 1 to 10, then 11 to 99 by building them: juu, juuichi, nijuu; Hundreds and thousands have small sound changes: sanbyaku, rokuhyaku, sanzen; o onegaishimasu is a polite way to ask for something in a shop.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Buying food: Ringo o onegaishimasu (Apples, please); Banana o onegaishimasu (Bananas, please); Tomato o onegaishimasu (Tomatoes, please); Kore o onegaishimasu (This, please)\n2. Asking what they have: Nani ga arimasu ka (What do you have?); Mikan wa arimasu ka (Do you have mandarins?); Hai, arimasu (Yes, we do); Sumimasen, arimasen (Sorry, we don't)\n3. Prices and numbers: Ichi, ni, san (One, two, three); Hyaku en desu (It's 100 yen); Zenbu de ikura desu ka (How much is it all together?); Nisen en desu (It's 2,000 yen)\n4. Finishing the order: Sore dake desu (That's all); Ookii fukuro o onegaishimasu (A big bag, please); Ii desu (That's fine / no thank you); Dōmo arigatō gozaimasu (Thank you very much)\n5. Review: Ringo o onegaishimasu (Apples, please); Zenbu de ikura desu ka (How much is it all together?); Sore dake desu (That's all); Dōmo arigatō gozaimasu (Thank you very much)",
+  "unit": {
+    "title": "At the market",
+    "goal": "Buy fruit and vegetables, understand prices, and finish an order",
+    "example": "Ringo o onegaishimasu. Zenbu de ikura desu ka?",
+    "canDo": "I can ask for food at a market stall, understand a price and finish an order",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Buying food",
+      "phrases": [
+        {
+          "es": "Ringo o onegaishimasu.",
+          "en": "Apples, please"
+        },
+        {
+          "es": "Banana o onegaishimasu.",
+          "en": "Bananas, please"
+        },
+        {
+          "es": "Tomato o onegaishimasu.",
+          "en": "Tomatoes, please"
+        },
+        {
+          "es": "Kore o onegaishimasu.",
+          "en": "This, please"
+        },
+        {
+          "es": "Sore o onegaishimasu.",
+          "en": "That one, please"
+        },
+        {
+          "es": "Ringo to banana o onegaishimasu.",
+          "en": "Apples and bananas, please"
+        }
+      ],
+      "speak": {
+        "es": "Ringo o onegaishimasu.",
+        "en": "Apples, please"
+      },
+      "tip": "The Japanese r is a quick tap of the tongue, close to the dd in “ladder”: rin-go, with no strong stress. The u at the end of onegaishimasu is almost silent: oh-neh-guy-shee-mas. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konnichiwa! Ringo desu ka, banana desu ka?",
+        "en": "Hello! Apples or bananas?",
+        "accept": [
+          "ringo",
+          "banana",
+          "tomato",
+          "kore",
+          "sore"
+        ],
+        "hint": "Ringo o onegaishimasu.",
+        "tip": "Choose some fruit: “Ringo o onegaishimasu” or “Banana o onegaishimasu”.",
+        "reply": "Hai, dōzo.",
+        "replyEn": "Here you are."
+      }
+    },
+    {
+      "title": "Asking what they have",
+      "phrases": [
+        {
+          "es": "Nani ga arimasu ka?",
+          "en": "What do you have?"
+        },
+        {
+          "es": "Mikan wa arimasu ka?",
+          "en": "Do you have mandarins?"
+        },
+        {
+          "es": "Ichigo wa arimasu ka?",
+          "en": "Do you have strawberries?"
+        },
+        {
+          "es": "Hai, arimasu.",
+          "en": "Yes, we do"
+        },
+        {
+          "es": "Sumimasen, arimasen.",
+          "en": "Sorry, we don't"
+        },
+        {
+          "es": "Mikan mo onegaishimasu.",
+          "en": "Mandarins too, please"
+        }
+      ],
+      "speak": {
+        "es": "Mikan wa arimasu ka?",
+        "en": "Do you have mandarins?"
+      },
+      "tip": "Say every syllable evenly, with no strong stress: mee-kan wa ah-ree-mas ka. The u in arimasu is almost silent, and your voice rises a little on ka. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sumimasen, ringo wa arimasen. Ichigo desu ka, mikan desu ka?",
+        "en": "Sorry, we don't have apples. Strawberries or mandarins?",
+        "accept": [
+          "ichigo",
+          "mikan",
+          "nani ga arimasu ka",
+          "_ wa arimasu ka"
+        ],
+        "hint": "Mikan o onegaishimasu.",
+        "tip": "Choose one: “Ichigo o onegaishimasu” or “Mikan o onegaishimasu”.",
+        "reply": "Hai, dōzo.",
+        "replyEn": "Here you are."
+      }
+    },
+    {
+      "title": "Prices and numbers",
+      "phrases": [
+        {
+          "es": "Ichi, ni, san.",
+          "en": "One, two, three"
+        },
+        {
+          "es": "Hyaku en desu.",
+          "en": "It's 100 yen"
+        },
+        {
+          "es": "Gohyaku en desu.",
+          "en": "It's 500 yen"
+        },
+        {
+          "es": "Zenbu de ikura desu ka?",
+          "en": "How much is it all together?"
+        },
+        {
+          "es": "Nisen en desu.",
+          "en": "It's 2,000 yen"
+        },
+        {
+          "es": "Sanzen en desu.",
+          "en": "It's 3,000 yen"
+        }
+      ],
+      "speak": {
+        "es": "Zenbu de ikura desu ka?",
+        "en": "How much is it all together?"
+      },
+      "tip": "The n in zenbu turns into an m before the b: zem-boo. Keep ikura flat and even: ee-koo-ra, with a light tapped r. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ringo wa hyaku en, banana wa nihyaku en desu. Zenbu de ikura desu ka?",
+        "en": "The apples are 100 yen and the bananas are 200 yen. How much is it all together?",
+        "accept": [
+          "sanbyaku",
+          "sanbyaku en",
+          "300",
+          "300 en"
+        ],
+        "hint": "Sanbyaku en desu.",
+        "tip": "Add the two prices and say the total: “… en desu”.",
+        "reply": "Sō desu! Sanbyaku en desu.",
+        "replyEn": "That's right! It's 300 yen."
+      }
+    },
+    {
+      "title": "Finishing the order",
+      "phrases": [
+        {
+          "es": "Sore dake desu.",
+          "en": "That's all"
+        },
+        {
+          "es": "Ookii fukuro o onegaishimasu.",
+          "en": "A big bag, please"
+        },
+        {
+          "es": "Chiisai fukuro o onegaishimasu.",
+          "en": "A small bag, please"
+        },
+        {
+          "es": "Ii desu.",
+          "en": "That's fine / No, thank you"
+        },
+        {
+          "es": "Fukuro wa ii desu.",
+          "en": "I don't need a bag"
+        },
+        {
+          "es": "Dōmo arigatō gozaimasu.",
+          "en": "Thank you very much"
+        }
+      ],
+      "speak": {
+        "es": "Ookii fukuro o onegaishimasu.",
+        "en": "A big bag, please"
+      },
+      "tip": "Both vowels in ookii are long. Hold each for two beats: oh-oh-kee-ee. The fu in fukuro is soft, between an f and an h, with your lips barely closing: foo-koo-ro. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hai, mikan to ichigo. Fukuro wa?",
+        "en": "OK, mandarins and strawberries. And a bag?",
+        "accept": [
+          "ookii fukuro",
+          "chiisai fukuro",
+          "fukuro o onegaishimasu",
+          "fukuro wa ii desu",
+          "ii desu",
+          "onegaishimasu"
+        ],
+        "hint": "Ookii fukuro o onegaishimasu.",
+        "tip": "Ask for a bag, “Ookii fukuro o onegaishimasu”, or say no: “Fukuro wa ii desu”.",
+        "reply": "Hai. Arigatō gozaimasu.",
+        "replyEn": "OK. Thank you."
+      }
+    },
+    {
+      "title": "Market review",
+      "phrases": [
+        {
+          "es": "Ringo o onegaishimasu.",
+          "en": "Apples, please"
+        },
+        {
+          "es": "Mikan wa arimasu ka?",
+          "en": "Do you have mandarins?"
+        },
+        {
+          "es": "Zenbu de ikura desu ka?",
+          "en": "How much is it all together?"
+        },
+        {
+          "es": "Sore dake desu.",
+          "en": "That's all"
+        },
+        {
+          "es": "Ookii fukuro o onegaishimasu.",
+          "en": "A big bag, please"
+        },
+        {
+          "es": "Dōmo arigatō gozaimasu.",
+          "en": "Thank you very much"
+        }
+      ],
+      "speak": {
+        "es": "Ringo to tomato o onegaishimasu.",
+        "en": "Apples and tomatoes, please"
+      },
+      "tip": "Keep it smooth and even, in one breath: rin-go to to-ma-to o oh-neh-guy-shee-mas. Each to is short and crisp. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ringo to mikan desu. Sore dake desu ka?",
+        "en": "Apples and mandarins. Is that all?",
+        "accept": [
+          "sore dake desu",
+          "sore dake",
+          "hai",
+          "_ o onegaishimasu",
+          "_ mo onegaishimasu",
+          "zenbu de ikura desu ka",
+          "ikura desu ka"
+        ],
+        "hint": "Hai, sore dake desu. Zenbu de ikura desu ka?",
+        "tip": "Say that's all, “Sore dake desu”, or ask for one more thing.",
+        "reply": "Zenbu de sanbyaku en desu.",
+        "replyEn": "It's 300 yen all together."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Kore o onegaishimasu.",
+      "Sore o onegaishimasu."
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Ringo o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    },
+    {
+      "phrase": "Banana o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    },
+    {
+      "phrase": "Tomato o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    },
+    {
+      "phrase": "Kore o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    },
+    {
+      "phrase": "Sore o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    },
+    {
+      "phrase": "Ookii fukuro o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    },
+    {
+      "phrase": "Chiisai fukuro o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    },
+    {
+      "phrase": "Mikan wa arimasu ka?",
+      "words": [
+        "ga"
+      ]
+    },
+    {
+      "phrase": "Ichigo wa arimasu ka?",
+      "words": [
+        "ga"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the market",
+    "who": "Momo, the stall owner",
+    "kind": "momo",
+    "prop": "",
+    "scene": "You are at a fruit and vegetable stall at a market in Tokyo. Ask for some fruit and some vegetables, say that's all, ask the total, and finish your order.",
+    "headline": "You can buy fruit and vegetables at a market",
+    "tasks": [
+      {
+        "id": "fruit",
+        "label": "Ask for some fruit",
+        "doneWhen": "You named a fruit or pointed with kore or sore"
+      },
+      {
+        "id": "veg",
+        "label": "Ask for some vegetables",
+        "doneWhen": "You asked for tomatoes"
+      },
+      {
+        "id": "total",
+        "label": "Say that's all and ask the total",
+        "doneWhen": "You said that's all or asked how much it is"
+      },
+      {
+        "id": "finish",
+        "label": "Finish the order",
+        "doneWhen": "You asked for a bag, said no to one, or said thank you"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konnichiwa! Ringo to banana to mikan ga arimasu.",
+        "en": "Hello! We have apples, bananas and mandarins.",
+        "you": "Ringo o onegaishimasu.",
+        "keys": [
+          "ringo",
+          "banana",
+          "mikan",
+          "ichigo",
+          "kore",
+          "sore"
+        ],
+        "hint": "Ringo o onegaishimasu.",
+        "note": "You can also point and say “Kore o onegaishimasu”.",
+        "completes": "fruit"
+      },
+      {
+        "waiter": "Hai, ringo. Tomato mo arimasu.",
+        "en": "OK, apples. We have tomatoes too.",
+        "you": "Tomato mo onegaishimasu.",
+        "keys": [
+          "tomato",
+          "kore",
+          "sore"
+        ],
+        "hint": "Tomato mo onegaishimasu.",
+        "note": "Mo means “too”: Tomato mo, tomatoes too.",
+        "completes": "veg"
+      },
+      {
+        "waiter": "Ringo to tomato. Sore dake desu ka?",
+        "en": "Apples and tomatoes. Is that all?",
+        "you": "Hai, sore dake desu. Zenbu de ikura desu ka?",
+        "keys": [
+          "dake",
+          "ikura",
+          "hai"
+        ],
+        "hint": "Sore dake desu.",
+        "note": "",
+        "completes": "total"
+      },
+      {
+        "waiter": "Zenbu de nisen en desu. Fukuro wa?",
+        "en": "It's 2,000 yen all together. And a bag?",
+        "you": "Ookii fukuro o onegaishimasu.",
+        "keys": [
+          "fukuro",
+          "ii",
+          "onegaishimasu",
+          "kudasai",
+          "arigatou"
+        ],
+        "hint": "Ookii fukuro o onegaishimasu.",
+        "note": "Nisen en is 2,000 yen. No bag? Say “Fukuro wa ii desu”.",
+        "completes": "finish"
+      }
+    ],
+    "closing": {
+      "waiter": "Hai, dōzo. Dōmo arigatō gozaimasu!",
+      "en": "Here you are. Thank you very much!"
+    },
+    "words": [
+      "ringo",
+      "tomato",
+      "nisen",
+      "fukuro"
+    ]
+  },
+  "guide": {
+    "intro": "Asking for food, counting, understanding prices, and finishing an order at a market stall.",
+    "notes": [
+      {
+        "title": "Numbers 1 to 99",
+        "text": "Learn 1 to 10 first: ichi, ni, san, yon, go, roku, nana, hachi, kyuu, juu. (You may also hear shi for 4 and shichi for 7.) Then build the rest like blocks. 11 is ten + one: juuichi. 20 is two tens: nijuu. 25 is two tens + five: nijuugo. 99 is kyuujuukyuu. Once you know 1 to 10, you can say every number up to 99.",
+        "examples": [
+          {
+            "es": "Juuichi",
+            "en": "11"
+          },
+          {
+            "es": "Nijuu",
+            "en": "20"
+          },
+          {
+            "es": "Nijuugo",
+            "en": "25"
+          }
+        ]
+      },
+      {
+        "title": "Hundreds and thousands",
+        "text": "100 is hyaku and 1,000 is sen. Put a number in front for more: nihyaku (200), gohyaku (500), nisen (2,000). A few change their sound to be easier to say: sanbyaku (300), roppyaku (600), happyaku (800), sanzen (3,000), hassen (8,000). For prices, add en (yen) and desu: Sanbyaku en desu.",
+        "examples": [
+          {
+            "es": "Sanbyaku en desu.",
+            "en": "It's 300 yen"
+          },
+          {
+            "es": "Roppyaku en desu.",
+            "en": "It's 600 yen"
+          },
+          {
+            "es": "Sanzen en desu.",
+            "en": "It's 3,000 yen"
+          }
+        ]
+      },
+      {
+        "title": "… o onegaishimasu",
+        "text": "Say the thing you want, then o, then onegaishimasu: Ringo o onegaishimasu (Apples, please). It is polite and works with any shop staff, just like … o kudasai from the café. Use to for “and” (Ringo to banana o onegaishimasu) and mo for “too” (Mikan mo onegaishimasu). Japanese has no plurals, so ringo can mean one apple or some apples.",
+        "examples": [
+          {
+            "es": "Tomato o onegaishimasu.",
+            "en": "Tomatoes, please"
+          },
+          {
+            "es": "Ringo to banana o onegaishimasu.",
+            "en": "Apples and bananas, please"
+          },
+          {
+            "es": "Mikan mo onegaishimasu.",
+            "en": "Mandarins too, please"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Onegaishimasu",
+        "tip": "The u at the end is almost silent, and every syllable gets the same weight: oh-neh-guy-shee-mas."
+      },
+      {
+        "word": "Zenbu",
+        "tip": "The n turns into an m before the b, so your lips close: zem-boo."
+      },
+      {
+        "word": "Ookii",
+        "tip": "Both vowels are long. Hold each one for two beats: oh-oh-kee-ee, not “oh-key”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "How much is it?",
+        "spain": "Ikura desu ka?",
+        "latam": "Nanbo desu ka?",
+        "note": "Nanbo is a friendly Osaka word you may hear at markets. Ikura is understood everywhere."
+      },
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "Ookini is the warm Kansai thank you, often from shopkeepers (Maido ookini). As a visitor, arigatō gozaimasu is always right."
+      },
+      {
+        "en": "That's fine / No, thank you",
+        "spain": "Ii desu.",
+        "latam": "Ee desu.",
+        "note": "In Kansai, ii often sounds like ee. Learn standard Japanese to speak; just be ready to hear the Kansai way in Osaka."
+      }
+    ]
+  }
+}

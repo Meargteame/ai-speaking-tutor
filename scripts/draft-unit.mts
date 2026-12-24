@@ -197,7 +197,8 @@ You are a careful native speaker and language teacher. Check every line of the u
 6. The checkpoint: each model answer must reply naturally to the line before it, and the closing line must fit the last answer.
 7. Consistency: the same phrase translated differently; a tip or note that contradicts the course.
 8. Pronunciation tips and respellings that would mislead ${audience}.
-Report only real problems, each with an exact fix. No praise. An empty list is fine.`;
+Report only real problems, each with an exact fix. No praise. An empty list is fine.${courseId === "ja" ? `
+JAPANESE NOTES: phrases are written in house romaji on purpose (the voice and the learner's kana are made from it). The grader reads a long o written ō as "ou" (norm("arigatō") is "arigatou"), so patterns and keys must be written with ou, never as plain o: "arigatou", "ohayou gozaimasu", "sayounara" are CORRECT; do not report them. Other long vowels are doubled (koohii, okaasan, juu). Capital-letter stress marks in English respellings (GEN-kee) are wrong because Japanese has no stress accent; keep the syllables even. Do not ask for kanji or kana.` : ""}`;
   const user = `Phrases already taught before this unit: ${known.join(" | ")}\n\nUnit ${id} to review:\n${JSON.stringify(d)}`;
   console.log(`Reviewing Unit ${id} with Claude…`);
   return generate(Review, system, user, { name: "content_review", maxTokens: 12000, claude: "claude-opus-5-5", effort: "medium" });

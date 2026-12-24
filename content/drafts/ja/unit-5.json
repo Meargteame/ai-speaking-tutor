@@ -1,0 +1,486 @@
+{
+  "id": 5,
+  "topic": "Counting things (level A1)\nGrammar for this unit: counters (-tsu, -mai, -hon).\nCheckpoint role-play: Buying tickets and drinks at a station kiosk and saying how many (Momo, the kiosk clerk).\nThe guide covers: Counters: things are counted with a word that depends on their shape, but hitotsu, futatsu, mittsu works for most things up to ten; Flat things use -mai, long things -hon, people -nin: sanmai, nihon, yonin; The number comes after what you are counting: Biiru o nihon kudasai.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Counting with -tsu: Hitotsu (One (thing)); Futatsu (Two (things)); Mittsu (Three (things)); Kore o futatsu kudasai (Two of these, please)\n2. Flat things and long things: Kippu o ichimai kudasai (One ticket, please); Kami o sanmai kudasai (Three sheets of paper, please); Biiru o nihon kudasai (Two bottles of beer, please); Pen o ippon kudasai (One pen, please)\n3. People: Futari desu (There are two of us); Sannin desu (Three people); Nannin desu ka (How many people?); Yonin de onegaishimasu (A table for four, please)\n4. Counting at the shop: Ikutsu arimasu ka (How many are there?); Itsutsu arimasu (There are five); Mō hitotsu kudasai (One more, please); Zenbu de muttsu desu (Six in all)\n5. Review: Kippu o ichimai kudasai (One ticket, please); Futari desu (There are two of us); Biiru o nihon kudasai (Two bottles of beer, please); Mō hitotsu kudasai (One more, please)",
+  "unit": {
+    "title": "Counting things",
+    "goal": "Say how many things or people you want",
+    "example": "Kippu o ichimai kudasai. Biiru o nihon kudasai.",
+    "canDo": "I can say how many things or people I need",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Counting with -tsu",
+      "phrases": [
+        {
+          "es": "Hitotsu.",
+          "en": "One (thing)"
+        },
+        {
+          "es": "Futatsu.",
+          "en": "Two (things)"
+        },
+        {
+          "es": "Mittsu.",
+          "en": "Three (things)"
+        },
+        {
+          "es": "Kore o futatsu kudasai.",
+          "en": "Two of these, please"
+        },
+        {
+          "es": "Sore o hitotsu kudasai.",
+          "en": "One of those, please"
+        },
+        {
+          "es": "Keeki o mittsu kudasai.",
+          "en": "Three pieces of cake, please"
+        }
+      ],
+      "speak": {
+        "es": "Kore o futatsu kudasai.",
+        "en": "Two of these, please"
+      },
+      "tip": "“Tsu” starts like the end of the English word “cats”, and the u is very soft: fu-TAH-tsu. Keep every beat short and even: koh-reh oh fu-TAH-tsu ku-DAH-sai. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Keeki wa ikutsu desu ka?",
+        "en": "How many pieces of cake?",
+        "accept": [
+          "hitotsu",
+          "futatsu",
+          "mittsu"
+        ],
+        "hint": "Futatsu kudasai.",
+        "tip": "Say a number: “Hitotsu”, “Futatsu” or “Mittsu”.",
+        "reply": "Hai, dōzo.",
+        "replyEn": "Here you are."
+      }
+    },
+    {
+      "title": "Flat things and long things",
+      "phrases": [
+        {
+          "es": "Kippu o ichimai kudasai.",
+          "en": "One ticket, please"
+        },
+        {
+          "es": "Kippu o sanmai kudasai.",
+          "en": "Three tickets, please"
+        },
+        {
+          "es": "Kami o sanmai kudasai.",
+          "en": "Three sheets of paper, please"
+        },
+        {
+          "es": "Biiru o nihon kudasai.",
+          "en": "Two bottles of beer, please"
+        },
+        {
+          "es": "Mizu o nihon kudasai.",
+          "en": "Two bottles of water, please"
+        },
+        {
+          "es": "Pen o ippon kudasai.",
+          "en": "One pen, please"
+        }
+      ],
+      "speak": {
+        "es": "Pen o ippon kudasai.",
+        "en": "One pen, please"
+      },
+      "tip": "“Ippon” has a tiny stop in the middle: say “ip”, hold for one beat, then “pon”: ip-PON. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kippu wa nanmai desu ka?",
+        "en": "How many tickets?",
+        "accept": [
+          "ichimai",
+          "sanmai"
+        ],
+        "hint": "Ichimai kudasai.",
+        "tip": "Say how many tickets: “Ichimai” or “Sanmai”.",
+        "reply": "Hai, dōzo.",
+        "replyEn": "Here you are."
+      }
+    },
+    {
+      "title": "People",
+      "phrases": [
+        {
+          "es": "Futari desu.",
+          "en": "There are two of us"
+        },
+        {
+          "es": "Sannin desu.",
+          "en": "Three people"
+        },
+        {
+          "es": "Nannin desu ka?",
+          "en": "How many people?"
+        },
+        {
+          "es": "Yonin de onegaishimasu.",
+          "en": "A table for four, please"
+        },
+        {
+          "es": "Futari de onegaishimasu.",
+          "en": "A table for two, please"
+        },
+        {
+          "es": "Sannin de onegaishimasu.",
+          "en": "A table for three, please"
+        }
+      ],
+      "speak": {
+        "es": "Yonin de onegaishimasu.",
+        "en": "A table for four, please"
+      },
+      "tip": "“Yonin” has three short beats, and the n is a beat of its own: yo-ni-n. At the end, the u almost disappears: oh-neh-guy-shee-MAHS. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konbanwa. Nannin desu ka?",
+        "en": "Good evening. How many people?",
+        "accept": [
+          "futari",
+          "sannin",
+          "yonin"
+        ],
+        "hint": "Futari desu.",
+        "tip": "Say how many people: “Futari”, “Sannin” or “Yonin”.",
+        "reply": "Hai, dōzo.",
+        "replyEn": "Right this way."
+      }
+    },
+    {
+      "title": "Counting at the shop",
+      "phrases": [
+        {
+          "es": "Ikutsu arimasu ka?",
+          "en": "How many are there?"
+        },
+        {
+          "es": "Itsutsu arimasu.",
+          "en": "There are five"
+        },
+        {
+          "es": "Mittsu arimasu.",
+          "en": "There are three"
+        },
+        {
+          "es": "Mō hitotsu kudasai.",
+          "en": "One more, please"
+        },
+        {
+          "es": "Mō futatsu kudasai.",
+          "en": "Two more, please"
+        },
+        {
+          "es": "Zenbu de muttsu desu.",
+          "en": "Six in all"
+        }
+      ],
+      "speak": {
+        "es": "Mō hitotsu kudasai.",
+        "en": "One more, please"
+      },
+      "tip": "Hold the o in “mō” twice as long as a normal o: moh-oh. The i in “hitotsu” is soft, almost whispered: h'TOH-tsu. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ringo wa ikutsu desu ka?",
+        "en": "How many apples?",
+        "accept": [
+          "hitotsu",
+          "futatsu",
+          "mittsu",
+          "itsutsu",
+          "muttsu"
+        ],
+        "hint": "Mittsu kudasai.",
+        "tip": "Say a number with -tsu: “Hitotsu”, “Mittsu”, “Itsutsu”…",
+        "reply": "Hai, dōzo. Arigatō gozaimasu.",
+        "replyEn": "Here you are. Thank you."
+      }
+    },
+    {
+      "title": "Counting review",
+      "phrases": [
+        {
+          "es": "Kippu o ichimai kudasai.",
+          "en": "One ticket, please"
+        },
+        {
+          "es": "Futari desu.",
+          "en": "There are two of us"
+        },
+        {
+          "es": "Biiru o nihon kudasai.",
+          "en": "Two bottles of beer, please"
+        },
+        {
+          "es": "Mō hitotsu kudasai.",
+          "en": "One more, please"
+        },
+        {
+          "es": "Kore o futatsu kudasai.",
+          "en": "Two of these, please"
+        },
+        {
+          "es": "Nannin desu ka?",
+          "en": "How many people?"
+        }
+      ],
+      "speak": {
+        "es": "Kippu o ichimai kudasai.",
+        "en": "One ticket, please"
+      },
+      "tip": "In “kippu”, stop for one beat before the p: kip-POO. Then “ichimai” is four light beats: ee-chee-MY. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konnichiwa. Nannin desu ka?",
+        "en": "Hello. How many people?",
+        "accept": [
+          "futari",
+          "sannin",
+          "yonin"
+        ],
+        "hint": "Sannin desu.",
+        "tip": "Say how many people: “Futari”, “Sannin” or “Yonin”.",
+        "reply": "Hai, wakarimashita.",
+        "replyEn": "OK, got it."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Futari desu.",
+      "Futari de onegaishimasu."
+    ],
+    [
+      "Sannin desu.",
+      "Sannin de onegaishimasu."
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Kore o futatsu kudasai.",
+      "words": [
+        "onegaishimasu"
+      ]
+    },
+    {
+      "phrase": "Kippu o ichimai kudasai.",
+      "words": [
+        "onegaishimasu"
+      ]
+    },
+    {
+      "phrase": "Biiru o nihon kudasai.",
+      "words": [
+        "onegaishimasu"
+      ]
+    },
+    {
+      "phrase": "Mō hitotsu kudasai.",
+      "words": [
+        "onegaishimasu"
+      ]
+    },
+    {
+      "phrase": "Pen o ippon kudasai.",
+      "words": [
+        "onegaishimasu"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the station kiosk",
+    "who": "Momo, the kiosk clerk",
+    "kind": "momo",
+    "prop": "suitcase",
+    "scene": "You are at a kiosk in a busy Tokyo station with two friends. Say how many people you are, buy tickets, order drinks, and ask for one more.",
+    "headline": "You can say how many things or people you need",
+    "tasks": [
+      {
+        "id": "people",
+        "label": "Say how many people",
+        "doneWhen": "You said how many people with -ri or -nin"
+      },
+      {
+        "id": "tickets",
+        "label": "Buy tickets",
+        "doneWhen": "You said how many tickets with -mai"
+      },
+      {
+        "id": "drinks",
+        "label": "Order drinks",
+        "doneWhen": "You named a drink and how many"
+      },
+      {
+        "id": "more",
+        "label": "Ask for one more",
+        "doneWhen": "You asked for one more with mō"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konnichiwa. Nannin desu ka?",
+        "en": "Hello. How many people?",
+        "you": "Sannin desu.",
+        "keys": [
+          "futari",
+          "sannin",
+          "yonin"
+        ],
+        "hint": "Sannin desu.",
+        "note": "",
+        "completes": "people"
+      },
+      {
+        "waiter": "Hai. Kippu wa nanmai desu ka?",
+        "en": "OK. How many tickets?",
+        "you": "Kippu o sanmai kudasai.",
+        "keys": [
+          "sanmai",
+          "ichimai",
+          "kippu"
+        ],
+        "hint": "Sanmai kudasai.",
+        "note": "Tickets are flat, so they use -mai: ichimai, sanmai.",
+        "completes": "tickets"
+      },
+      {
+        "waiter": "Hai, dōzo. Biiru to mizu ga arimasu.",
+        "en": "Here you are. We have beer and water.",
+        "you": "Biiru o nihon kudasai.",
+        "keys": [
+          "biiru",
+          "mizu",
+          "nihon",
+          "ippon"
+        ],
+        "hint": "Biiru o nihon kudasai.",
+        "note": "Bottles are long, so they use -hon: ippon, nihon.",
+        "completes": "drinks"
+      },
+      {
+        "waiter": "Hai, biiru o nihon. Dōzo.",
+        "en": "OK, two bottles of beer. Here you are.",
+        "you": "Sumimasen, mō hitotsu kudasai.",
+        "keys": [
+          "mou",
+          "hitotsu",
+          "ippon",
+          "mo"
+        ],
+        "hint": "Mō hitotsu kudasai.",
+        "note": "Hitotsu works for most things, even bottles.",
+        "completes": "more"
+      }
+    ],
+    "closing": {
+      "waiter": "Hai, dōzo. Arigatō gozaimasu.",
+      "en": "Here you are. Thank you."
+    },
+    "words": [
+      "kippu",
+      "nanmai",
+      "biiru",
+      "sannin"
+    ]
+  },
+  "guide": {
+    "intro": "Saying how many things or people you want, with counters.",
+    "notes": [
+      {
+        "title": "Hitotsu, futatsu, mittsu",
+        "text": "In Japanese, you don't just say a number. You add a small counting word, and which one you use depends on the shape of the thing. The good news: the -tsu numbers work for most things, so use them when you are not sure. So far you know hitotsu (1), futatsu (2), mittsu (3), itsutsu (5) and muttsu (6). The set goes on up to ten.",
+        "examples": [
+          {
+            "es": "Hitotsu.",
+            "en": "One (thing)"
+          },
+          {
+            "es": "Futatsu.",
+            "en": "Two (things)"
+          },
+          {
+            "es": "Zenbu de muttsu desu.",
+            "en": "Six in all"
+          }
+        ]
+      },
+      {
+        "title": "-mai, -hon, -nin",
+        "text": "Flat things like tickets and paper use -mai: ichimai, sanmai. Long things like bottles and pens use -hon, which can change its sound: ippon (1), nihon (2). People use -nin: sannin, yonin. Two people has its own word: futari. Add de onegaishimasu to ask for a table: Futari de onegaishimasu.",
+        "examples": [
+          {
+            "es": "Kippu o sanmai kudasai.",
+            "en": "Three tickets, please"
+          },
+          {
+            "es": "Pen o ippon kudasai.",
+            "en": "One pen, please"
+          },
+          {
+            "es": "Yonin de onegaishimasu.",
+            "en": "A table for four, please"
+          }
+        ]
+      },
+      {
+        "title": "The number comes after the thing",
+        "text": "In English the number comes first: two beers. In Japanese, first say the thing with o, then the number, then kudasai: Biiru o nihon kudasai. If the thing is clear, drop it and just say the number: Nihon kudasai. To ask for more, put mō before the number.",
+        "examples": [
+          {
+            "es": "Biiru o nihon kudasai.",
+            "en": "Two bottles of beer, please"
+          },
+          {
+            "es": "Kore o futatsu kudasai.",
+            "en": "Two of these, please"
+          },
+          {
+            "es": "Mō hitotsu kudasai.",
+            "en": "One more, please"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Mittsu",
+        "tip": "The double t is a short pause: say “mit”, stop for one beat, then “tsu”: mit-TSU. Without the pause, it sounds like a different word."
+      },
+      {
+        "word": "Ippon",
+        "tip": "Same idea with the double p: “ip”, a tiny stop, then “pon”: ip-PON. Kippu works the same way: kip-POO."
+      },
+      {
+        "word": "Futari",
+        "tip": "The r is a quick tap of the tongue, between an English r, l and d: foo-TAH-ree. The u in “fu” is very light."
+      }
+    ],
+    "regional": [
+      {
+        "en": "How much is it?",
+        "spain": "Ikura desu ka?",
+        "latam": "Nanbo desu ka?",
+        "note": "In Osaka markets you will often hear just “Nanbo?”. Ikura desu ka works everywhere."
+      },
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "Shop staff in Osaka may say ookini. Use arigatō gozaimasu yourself; it is always right."
+      },
+      {
+        "en": "There aren't any",
+        "spain": "Arimasen.",
+        "latam": "Arimahen.",
+        "note": "A Kansai shop clerk may say arimahen. It means the same thing."
+      },
+      {
+        "en": "Two, five",
+        "spain": "Ni, go",
+        "latam": "Nii, goo",
+        "note": "In Kansai, short one-beat numbers are often stretched, for example in prices or phone numbers. Standard Japanese is used on TV and in announcements all over Japan."
+      }
+    ]
+  }
+}

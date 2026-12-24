@@ -1,0 +1,485 @@
+{
+  "id": 16,
+  "topic": "Asking and doing (level A2)\nGrammar for this unit: the te-form and requests.\nCheckpoint role-play: Asking a stranger (Maya) for help with directions and a small favor, then answering what you are doing.\nThe guide covers: The te-form joins with kudasai to make a polite request: Mite kudasai, Chotto matte kudasai; te imasu says what is happening now: Tabete imasu (I'm eating); Some verbs change in the te-form: kaku becomes kaite, nomu becomes nonde.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Please do it: Chotto matte kudasai (Please wait a moment); Mō ichido itte kudasai (Please say it again); Yukkuri hanashite kudasai (Please speak slowly); Mite kudasai (Please look)\n2. Please show me, please tell me: Oshiete kudasai (Please tell me); Misete kudasai (Please show me); Kaite kudasai (Please write it); Tetsudatte kudasai (Please help me)\n3. What are you doing?: Nani o shite imasu ka (What are you doing?); Tabete imasu (I'm eating); Benkyō shite imasu (I'm studying); Matte imasu (I'm waiting)\n4. Asking for help: Tasukete kudasai (Please help); Onegai ga arimasu (I have a favor to ask); Chotto tetsudatte moraemasu ka (Could you help me a bit?); Dōzo (Go ahead)\n5. Review: Chotto matte kudasai (Please wait a moment); Oshiete kudasai (Please tell me); Nani o shite imasu ka (What are you doing?); Tetsudatte kudasai (Please help me)",
+  "unit": {
+    "title": "Asking and doing",
+    "goal": "Ask people to do things, ask for help, and say what you are doing now",
+    "example": "Chotto matte kudasai. Nani o shite imasu ka?",
+    "canDo": "I can ask someone for help and say what I am doing",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Please do it",
+      "phrases": [
+        {
+          "es": "Chotto matte kudasai.",
+          "en": "Please wait a moment."
+        },
+        {
+          "es": "Mō ichido itte kudasai.",
+          "en": "Please say it again."
+        },
+        {
+          "es": "Yukkuri hanashite kudasai.",
+          "en": "Please speak slowly."
+        },
+        {
+          "es": "Mite kudasai.",
+          "en": "Please look."
+        },
+        {
+          "es": "Kore o mite kudasai.",
+          "en": "Please look at this."
+        },
+        {
+          "es": "Kiite kudasai.",
+          "en": "Please listen."
+        }
+      ],
+      "speak": {
+        "es": "Yukkuri hanashite kudasai.",
+        "en": "Please speak slowly."
+      },
+      "tip": "Yukkuri has a small tsu: say yoo, then a short silent beat, then koo-ree. In hanashite the i is almost silent: hah-nahsh-teh. Keep every syllable even: yoo (beat) koo-ree hah-nahsh-teh koo-dah-sigh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ashita no gogo sanji ni eki de aimashō ka?",
+        "en": "(said very fast) Shall we meet at the station tomorrow at 3 pm?",
+        "accept": [
+          "yukkuri",
+          "mou ichido",
+          "chotto matte"
+        ],
+        "hint": "Sumimasen, yukkuri hanashite kudasai.",
+        "tip": "Maya talks too fast. Ask her to speak slowly or say it again: “Yukkuri hanashite kudasai” or “Mō ichido itte kudasai”.",
+        "reply": "Hai. Ashita, gogo sanji ni, eki de aimashō.",
+        "replyEn": "OK. Tomorrow, at 3 pm, let's meet at the station."
+      }
+    },
+    {
+      "title": "Please show me, please tell me",
+      "phrases": [
+        {
+          "es": "Oshiete kudasai.",
+          "en": "Please tell me. / Please teach me."
+        },
+        {
+          "es": "Misete kudasai.",
+          "en": "Please show me."
+        },
+        {
+          "es": "Kaite kudasai.",
+          "en": "Please write it."
+        },
+        {
+          "es": "Tetsudatte kudasai.",
+          "en": "Please help me."
+        },
+        {
+          "es": "Michi o oshiete kudasai.",
+          "en": "Please tell me the way."
+        },
+        {
+          "es": "Koko ni kaite kudasai.",
+          "en": "Please write it here."
+        }
+      ],
+      "speak": {
+        "es": "Tetsudatte kudasai.",
+        "en": "Please help me."
+      },
+      "tip": "Tetsudatte has a small tsu before the last te: teh-tsoo-dah, a short silent beat, then teh. Start tsu like the end of “cats”. Keep the beats even: teh-tsoo-dah (beat) teh koo-dah-sigh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Wai-fai no pasuwaado desu ka? Ii desu yo.",
+        "en": "The wifi password? Sure, no problem.",
+        "accept": [
+          "kaite kudasai",
+          "oshiete kudasai",
+          "misete kudasai",
+          "onegaishimasu"
+        ],
+        "hint": "Koko ni kaite kudasai.",
+        "tip": "Ask Maya to write it, tell you or show you: “Kaite kudasai”, “Oshiete kudasai” or “Misete kudasai”.",
+        "reply": "Hai, dōzo.",
+        "replyEn": "Here you are."
+      }
+    },
+    {
+      "title": "What are you doing?",
+      "phrases": [
+        {
+          "es": "Nani o shite imasu ka?",
+          "en": "What are you doing?"
+        },
+        {
+          "es": "Tabete imasu.",
+          "en": "I'm eating."
+        },
+        {
+          "es": "Benkyō shite imasu.",
+          "en": "I'm studying."
+        },
+        {
+          "es": "Matte imasu.",
+          "en": "I'm waiting."
+        },
+        {
+          "es": "Koohii o nonde imasu.",
+          "en": "I'm drinking coffee."
+        },
+        {
+          "es": "Terebi o mite imasu.",
+          "en": "I'm watching TV."
+        }
+      ],
+      "speak": {
+        "es": "Koohii o nonde imasu.",
+        "en": "I'm drinking coffee."
+      },
+      "tip": "Hold both long vowels in koohii for two beats each: koh-oh-hee-ee. The u at the end of imasu is almost silent: ee-mahs. Keep the syllables even: koh-oh-hee-ee oh nohn-deh ee-mahs. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Moshi moshi! Ima nani o shite imasu ka?",
+        "en": "Hello (on the phone)! What are you doing now?",
+        "accept": [
+          "tabete imasu",
+          "shite imasu",
+          "matte imasu",
+          "nonde imasu",
+          "mite imasu",
+          "kiite imasu",
+          "hataraite imasu",
+          "tabete",
+          "benkyou",
+          "matte",
+          "nonde"
+        ],
+        "hint": "… o nonde imasu.",
+        "tip": "Say what you are doing now: “Tabete imasu”, “Benkyō shite imasu” or “Koohii o nonde imasu”.",
+        "reply": "Sō desu ka. Watashi wa koohii o nonde imasu.",
+        "replyEn": "I see. I'm drinking coffee."
+      }
+    },
+    {
+      "title": "Asking for help",
+      "phrases": [
+        {
+          "es": "Tasukete kudasai!",
+          "en": "Help! / Please help!"
+        },
+        {
+          "es": "Onegai ga arimasu.",
+          "en": "I have a favor to ask."
+        },
+        {
+          "es": "Chotto tetsudatte moraemasu ka?",
+          "en": "Could you help me a bit? (polite)"
+        },
+        {
+          "es": "Dōzo.",
+          "en": "Go ahead."
+        },
+        {
+          "es": "Ii desu yo.",
+          "en": "Sure, that's fine."
+        },
+        {
+          "es": "Shashin o totte moraemasu ka?",
+          "en": "Could you take a photo for me? (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Onegai ga arimasu.",
+        "en": "I have a favor to ask."
+      },
+      "tip": "Say every vowel in onegai on its own, with even beats: oh-neh-gah-ee. The g is hard, as in “go”. The r in arimasu is a light tap, like the tt in American “butter”, and the last u is almost silent: ah-ree-mahs. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sumimasen, onegai ga arimasu. Chotto tetsudatte moraemasu ka?",
+        "en": "Excuse me, I have a favor to ask. Could you help me a bit?",
+        "accept": [
+          "ii desu",
+          "douzo",
+          "hai"
+        ],
+        "hint": "Hai, ii desu yo.",
+        "tip": "Say yes: “Ii desu yo” or “Hai, ii desu yo”.",
+        "reply": "Arigatō gozaimasu! Shashin o totte moraemasu ka?",
+        "replyEn": "Thank you! Could you take a photo for me?"
+      }
+    },
+    {
+      "title": "Asking and doing review",
+      "phrases": [
+        {
+          "es": "Chotto matte kudasai.",
+          "en": "Please wait a moment."
+        },
+        {
+          "es": "Oshiete kudasai.",
+          "en": "Please tell me. / Please teach me."
+        },
+        {
+          "es": "Nani o shite imasu ka?",
+          "en": "What are you doing?"
+        },
+        {
+          "es": "Tetsudatte kudasai.",
+          "en": "Please help me."
+        },
+        {
+          "es": "Onegai ga arimasu.",
+          "en": "I have a favor to ask."
+        },
+        {
+          "es": "Tomodachi o matte imasu.",
+          "en": "I'm waiting for a friend."
+        }
+      ],
+      "speak": {
+        "es": "Sumimasen, michi o oshiete kudasai.",
+        "en": "Excuse me, please tell me the way."
+      },
+      "tip": "In oshiete, say four even beats: oh-shee-eh-teh. In kudasai the first u is almost silent: k-dah-sigh. Make a small pause after sumimasen, like a comma. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konnichiwa! Koko de nani o shite imasu ka?",
+        "en": "Hello! What are you doing here?",
+        "accept": [
+          "matte imasu",
+          "tabete imasu",
+          "shite imasu",
+          "nonde imasu",
+          "mite imasu",
+          "matte",
+          "benkyou",
+          "tabete"
+        ],
+        "hint": "… o matte imasu.",
+        "tip": "Say what you are doing: “Tomodachi o matte imasu” or “Benkyō shite imasu”.",
+        "reply": "Sō desu ka. Ii tenki desu ne!",
+        "replyEn": "I see. Nice weather, isn't it!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Tetsudatte kudasai.",
+      "Tasukete kudasai!"
+    ],
+    [
+      "Tetsudatte kudasai.",
+      "Chotto tetsudatte moraemasu ka?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Tetsudatte kudasai.",
+      "words": [
+        "Tasukete"
+      ]
+    },
+    {
+      "phrase": "Tasukete kudasai!",
+      "words": [
+        "Tetsudatte"
+      ]
+    },
+    {
+      "phrase": "Mō ichido itte kudasai.",
+      "words": [
+        "onegaishimasu"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Asking for help",
+    "who": "Maya, a stranger",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You are on a street in Tokyo and you can't find the station. Ask Maya, a stranger, for help. Ask the way, ask her to speak slowly, then tell her what you are doing here.",
+    "headline": "You can ask someone for help and say what you are doing",
+    "tasks": [
+      {
+        "id": "help",
+        "label": "Ask for a favor",
+        "doneWhen": "You said you have a favor to ask or asked for help"
+      },
+      {
+        "id": "way",
+        "label": "Ask the way",
+        "doneWhen": "You asked where the station is or asked her to tell you the way"
+      },
+      {
+        "id": "slow",
+        "label": "Ask her to slow down",
+        "doneWhen": "You asked her to speak slowly, say it again or write it"
+      },
+      {
+        "id": "doing",
+        "label": "Say what you are doing",
+        "doneWhen": "You said what you are doing now with te imasu"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hai? Nan desu ka?",
+        "en": "Yes? What is it?",
+        "you": "Sumimasen, onegai ga arimasu.",
+        "keys": [
+          "onegai",
+          "tetsudatte",
+          "tasukete",
+          "moraemasu"
+        ],
+        "hint": "Sumimasen, onegai ga arimasu.",
+        "note": "Or “Chotto tetsudatte moraemasu ka?”",
+        "completes": "help"
+      },
+      {
+        "waiter": "Ii desu yo. Dōzo.",
+        "en": "Sure. Go ahead.",
+        "you": "Eki wa doko desu ka? Michi o oshiete kudasai.",
+        "keys": [
+          "michi",
+          "oshiete",
+          "doko",
+          "eki"
+        ],
+        "hint": "Michi o oshiete kudasai.",
+        "note": "",
+        "completes": "way"
+      },
+      {
+        "waiter": "Eki wa massugu desu. Ginkō no tonari desu. Asoko desu.",
+        "en": "(very fast) The station is straight ahead. It's next to the bank. Over there.",
+        "you": "Sumimasen, yukkuri hanashite kudasai.",
+        "keys": [
+          "yukkuri",
+          "mou ichido",
+          "kaite",
+          "chotto matte"
+        ],
+        "hint": "Yukkuri hanashite kudasai.",
+        "note": "Or “Mō ichido itte kudasai.”",
+        "completes": "slow"
+      },
+      {
+        "waiter": "Hai. Massugu desu. Ginkō no tonari desu. Nihon de nani o shite imasu ka?",
+        "en": "OK. It's straight ahead. Next to the bank. What are you doing in Japan?",
+        "you": "Nihongo o benkyō shite imasu.",
+        "keys": [
+          "imasu",
+          "matte",
+          "tabete",
+          "benkyou",
+          "nonde",
+          "mite"
+        ],
+        "hint": "Nihongo o benkyō shite imasu.",
+        "note": "Or “Hoteru de hataraite imasu.”",
+        "completes": "doing"
+      }
+    ],
+    "closing": {
+      "waiter": "Sō desu ka. Ii tenki desu ne. Dewa, mata!",
+      "en": "I see. Nice weather, isn't it? See you!"
+    },
+    "words": [
+      "onegai",
+      "michi",
+      "yukkuri",
+      "matte"
+    ]
+  },
+  "guide": {
+    "intro": "Asking people to do things, asking for help, and saying what you are doing right now.",
+    "notes": [
+      {
+        "title": "Te-form + kudasai: a polite request",
+        "text": "To ask someone to do something, use the te-form of a verb (it usually ends in -te or -de) and add kudasai. Mite kudasai means “Please look.” Put the thing before o, as usual: Kore o mite kudasai (Please look at this). Add chotto (a little) to sound softer: Chotto matte kudasai. For a small favor from a stranger, Chotto tetsudatte moraemasu ka? (Could you help me a bit?) is even more polite. Tasukete kudasai! is for real trouble, like an emergency. For everyday help, say Tetsudatte kudasai.",
+        "examples": [
+          {
+            "es": "Chotto matte kudasai.",
+            "en": "Please wait a moment."
+          },
+          {
+            "es": "Kore o mite kudasai.",
+            "en": "Please look at this."
+          },
+          {
+            "es": "Michi o oshiete kudasai.",
+            "en": "Please tell me the way."
+          }
+        ]
+      },
+      {
+        "title": "Te imasu: what is happening now",
+        "text": "The te-form + imasu says what someone is doing right now: Tabete imasu (I'm eating). Nani o shite imasu ka? asks “What are you doing?” You already know this pattern from earlier units. There it was for something that goes on over time, like Ginkō de hataraite imasu (I work at a bank). Verbs with shimasu become shite: Benkyō shimasu → Benkyō shite imasu.",
+        "examples": [
+          {
+            "es": "Nani o shite imasu ka?",
+            "en": "What are you doing?"
+          },
+          {
+            "es": "Tabete imasu.",
+            "en": "I'm eating."
+          },
+          {
+            "es": "Tomodachi o matte imasu.",
+            "en": "I'm waiting for a friend."
+          }
+        ]
+      },
+      {
+        "title": "How verbs change in the te-form",
+        "text": "Some verbs are easy: drop masu and add te. Tabemasu → tabete, mimasu → mite, misemasu → misete. Many others change a little. Kakimasu (write) → kaite, kikimasu (listen) → kiite, nomimasu (drink) → nonde, machimasu (wait) → matte, iimasu (say) → itte, hanashimasu (speak) → hanashite, shimasu (do) → shite. Don't try to learn rules yet. Learn each te-form inside a phrase, like Kaite kudasai or Koohii o nonde imasu.",
+        "examples": [
+          {
+            "es": "Koko ni kaite kudasai.",
+            "en": "Please write it here."
+          },
+          {
+            "es": "Koohii o nonde imasu.",
+            "en": "I'm drinking coffee."
+          },
+          {
+            "es": "Mō ichido itte kudasai.",
+            "en": "Please say it again."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Matte",
+        "tip": "The small tsu is a short silent beat. Say mah, stop for one beat, then teh: mah (beat) teh. Itte, kitte and tetsudatte work the same way. If you skip the beat, the word sounds wrong."
+      },
+      {
+        "word": "Kudasai",
+        "tip": "The first u is almost silent, so it sounds like k-dah-sigh. Keep the beats even and don't push any syllable harder than the others."
+      },
+      {
+        "word": "Nonde imasu",
+        "tip": "The n in nonde is a full beat of its own: noh-n-deh. The u at the end of imasu is almost silent: ee-mahs. Keep every beat the same length: noh-n-deh ee-mahs."
+      }
+    ],
+    "regional": [
+      {
+        "en": "What are you doing?",
+        "spain": "Nani o shite imasu ka?",
+        "latam": "Nani shiten no?",
+        "note": "Friends in Osaka say Nani shiten no? With strangers, staff and teachers, people in Osaka use the standard polite form too."
+      },
+      {
+        "en": "I'm eating.",
+        "spain": "Tabete imasu.",
+        "latam": "Tabetoru.",
+        "note": "In casual Kansai talk, te imasu often becomes -toru or -teru. Use the polite standard form when you speak to people you don't know."
+      },
+      {
+        "en": "Wait a moment.",
+        "spain": "Chotto matte kudasai.",
+        "latam": "Chotto matte na.",
+        "note": "Chotto matte na is a friendly Kansai way to say it. Chotto matte kudasai is polite and works everywhere in Japan."
+      }
+    ]
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "id": 27,
+  "topic": "Phone calls and errands (level A2)\nGrammar for this unit: fixed polite phrases (-te itadakemasu ka).\nThe learner should be able to say: I can make a call and leave a message; I can book an appointment; I can use the post office and bank.\nCheckpoint role-play (pass it on, played by maya): Phoning to move an appointment and then asking for help at the post office (Maya).\nThe guide covers: Polite set phrases for the phone and errands: Moshi moshi, Shitsurei shimasu; -te itadakemasu ka is a very polite request, learned as a whole phrase; Appointments: ni yoyaku o onegaishimasu.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. On the phone: Moshi moshi, Tanaka desu (Hello, this is Tanaka); Suzuki-san wa irasshaimasu ka (Is Mr. Suzuki there?); Shōshō omachi kudasai (Please wait a moment); Shitsurei shimasu (Goodbye (formal, at the end of a call))\n2. Messages: Dengon o onegai dekimasu ka (May I leave a message?); Kakunin shite itadakemasu ka (Could you check it for me?); Mata denwa shimasu (I'll call again); Mō ichido onegaishimasu (One more time, please)\n3. Appointments: Yoyaku o henkō shitai n desu ga (I'd like to change my reservation); Ashita no juuji wa dō desu ka (How about 10 tomorrow?); Daijōbu desu (That's fine); Yoroshiku onegaishimasu (Thank you in advance)\n4. Post office and bank: Kono nimotsu o okuritai n desu ga (I'd like to send this parcel); Kōkuubin de onegaishimasu (By air mail, please); Ookii o-kane o kuzushite itadakemasu ka (Could you break a large bill?); Kozeni ni kaete kudasai (Please change it to coins)\n5. Review: Moshi moshi, Tanaka desu (Hello, this is Tanaka); Mō ichido onegaishimasu (One more time, please); Ashita no juuji wa dō desu ka (How about 10 tomorrow?); Kōkuubin de onegaishimasu (By air mail, please)",
+  "unit": {
+    "title": "Phone calls and errands",
+    "goal": "Make a phone call, leave a message, book or move an appointment, and get help at the post office and the bank",
+    "example": "Moshi moshi, Tanaka desu. Kōkuubin de onegaishimasu.",
+    "canDo": "I can make a call and leave a message, book an appointment, and use the post office and bank",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "On the phone",
+      "phrases": [
+        {
+          "es": "Moshi moshi, Tanaka desu.",
+          "en": "Hello, this is Tanaka."
+        },
+        {
+          "es": "Suzuki-san wa irasshaimasu ka?",
+          "en": "Is Mr. Suzuki there? (very polite)"
+        },
+        {
+          "es": "Shōshō omachi kudasai.",
+          "en": "Please wait a moment. (polite)"
+        },
+        {
+          "es": "Suzuki wa ima rusu desu.",
+          "en": "Suzuki is out right now."
+        },
+        {
+          "es": "Ima, chotto ii desu ka?",
+          "en": "Do you have a minute now?"
+        },
+        {
+          "es": "Shitsurei shimasu.",
+          "en": "Goodbye (formal, at the end of a call)"
+        }
+      ],
+      "speak": {
+        "es": "Moshi moshi, Tanaka desu.",
+        "en": "Hello, this is Tanaka."
+      },
+      "tip": "Keep every syllable the same length: moh-shee moh-shee, tah-nah-kah dess. Japanese has no strong beat, so don't push on any one syllable. The u at the end of desu is almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Moshi moshi. Onamae wa?",
+        "en": "Hello. Your name, please?",
+        "accept": [
+          "moshi moshi _ desu",
+          "_ desu",
+          "watashi wa _ desu",
+          "_ san desu",
+          "moshi moshi _"
+        ],
+        "hint": "Moshi moshi, … desu.",
+        "tip": "Say hello and your name: “Moshi moshi, … desu.”",
+        "reply": "Hai. Shōshō omachi kudasai.",
+        "replyEn": "Yes. Please wait a moment."
+      }
+    },
+    {
+      "title": "Messages",
+      "phrases": [
+        {
+          "es": "Dengon o onegai dekimasu ka?",
+          "en": "May I leave a message?"
+        },
+        {
+          "es": "Kakunin shite itadakemasu ka?",
+          "en": "Could you check it for me? (very polite)"
+        },
+        {
+          "es": "Orikaeshi denwa shite itadakemasu ka?",
+          "en": "Could you call me back? (very polite)"
+        },
+        {
+          "es": "Yukkuri hanashite itadakemasu ka?",
+          "en": "Could you speak slowly? (very polite)"
+        },
+        {
+          "es": "Mata denwa shimasu.",
+          "en": "I'll call again."
+        },
+        {
+          "es": "Mō ichido onegaishimasu.",
+          "en": "One more time, please."
+        }
+      ],
+      "speak": {
+        "es": "Dengon o onegai dekimasu ka?",
+        "en": "May I leave a message?"
+      },
+      "tip": "Say it in even beats: den-gon oh oh-neh-gah-ee deh-kee-mahs kah. The n in dengon flows straight into the g, through the nose. The su in dekimasu is almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Suzuki wa ima rusu desu. Dengon wa arimasu ka?",
+        "en": "Suzuki is out right now. Is there a message?",
+        "accept": [
+          "mata denwa shimasu",
+          "denwa shimasu",
+          "mata denwa",
+          "orikaeshi denwa",
+          "dengon o onegai",
+          "dengon onegai",
+          "dengon o onegaishimasu",
+          "kakunin shite itadakemasu ka"
+        ],
+        "hint": "Iie, mata denwa shimasu.",
+        "tip": "Say you will call again, ask for a call back, or ask to leave a message.",
+        "reply": "Hai, wakarimashita. Arigatō gozaimasu.",
+        "replyEn": "Yes, I understand. Thank you."
+      }
+    },
+    {
+      "title": "Appointments",
+      "phrases": [
+        {
+          "es": "Kin'yōbi ni yoyaku o onegaishimasu.",
+          "en": "I'd like to book for Friday, please."
+        },
+        {
+          "es": "Yoyaku o henkō shitai n desu ga.",
+          "en": "I'd like to change my reservation."
+        },
+        {
+          "es": "Sono hi wa tsugō ga warui desu.",
+          "en": "That day doesn't work for me."
+        },
+        {
+          "es": "Ashita no juuji wa dō desu ka?",
+          "en": "How about 10 tomorrow?"
+        },
+        {
+          "es": "Daijōbu desu.",
+          "en": "That's fine."
+        },
+        {
+          "es": "Yoroshiku onegaishimasu.",
+          "en": "Thank you in advance. (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Yoyaku o henkō shitai n desu ga.",
+        "en": "I'd like to change my reservation."
+      },
+      "tip": "Keep yoyaku even: yoh-yah-koo. In henkō, hold the last oh for two beats: hen-koh-oh. The i in shitai is almost a whisper, and n desu ga runs together: n-dess-gah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hai. Itsu ga ii desu ka?",
+        "en": "Sure. When is good for you?",
+        "accept": [
+          "_ wa dou desu ka",
+          "_ no _ wa dou desu ka",
+          "_ ni yoyaku o onegaishimasu",
+          "_ ni onegaishimasu",
+          "_ desu",
+          "ashita",
+          "getsuyoubi",
+          "kayoubi",
+          "suiyoubi",
+          "mokuyoubi",
+          "kin youbi",
+          "doyoubi",
+          "nichiyoubi"
+        ],
+        "hint": "Ashita no … wa dō desu ka?",
+        "tip": "Suggest a day or time: “Ashita no juuji wa dō desu ka?”",
+        "reply": "Hai, daijōbu desu. Yoroshiku onegaishimasu.",
+        "replyEn": "Yes, that's fine. Thank you in advance."
+      }
+    },
+    {
+      "title": "Post office and bank",
+      "phrases": [
+        {
+          "es": "Kono nimotsu o okuritai n desu ga.",
+          "en": "I'd like to send this parcel."
+        },
+        {
+          "es": "Kōkuubin de onegaishimasu.",
+          "en": "By air mail, please."
+        },
+        {
+          "es": "Funabin de onegaishimasu.",
+          "en": "By sea mail, please."
+        },
+        {
+          "es": "Kitte o sanmai kudasai.",
+          "en": "Three stamps, please."
+        },
+        {
+          "es": "Ichiman en o kuzushite itadakemasu ka?",
+          "en": "Could you break a 10,000 yen bill? (very polite)"
+        },
+        {
+          "es": "Kozeni ni kaete kudasai.",
+          "en": "Please change it to coins."
+        }
+      ],
+      "speak": {
+        "es": "Kono nimotsu o okuritai n desu ga.",
+        "en": "I'd like to send this parcel."
+      },
+      "tip": "Give each syllable one even beat: koh-noh nee-moh-tsoo oh oh-koo-ree-tah-ee n-dess-gah. The tsu is like the end of “cats”. The r is a light tap, like the tt in American “butter”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kōkuubin desu ka, funabin desu ka?",
+        "en": "Air mail or sea mail?",
+        "accept": [
+          "koukuubin",
+          "funabin",
+          "koukuubin de onegaishimasu",
+          "funabin de onegaishimasu"
+        ],
+        "hint": "Kōkuubin de onegaishimasu.",
+        "tip": "Choose: “Kōkuubin de onegaishimasu” or “Funabin de onegaishimasu”.",
+        "reply": "Hai. Nisen en desu.",
+        "replyEn": "OK. That's 2,000 yen."
+      }
+    },
+    {
+      "title": "Phone and errands review",
+      "phrases": [
+        {
+          "es": "Moshi moshi, Tanaka desu.",
+          "en": "Hello, this is Tanaka."
+        },
+        {
+          "es": "Mō ichido onegaishimasu.",
+          "en": "One more time, please."
+        },
+        {
+          "es": "Ashita no juuji wa dō desu ka?",
+          "en": "How about 10 tomorrow?"
+        },
+        {
+          "es": "Kōkuubin de onegaishimasu.",
+          "en": "By air mail, please."
+        },
+        {
+          "es": "Kakunin shite itadakemasu ka?",
+          "en": "Could you check it for me? (very polite)"
+        },
+        {
+          "es": "Shitsurei shimasu.",
+          "en": "Goodbye (formal, at the end of a call)"
+        }
+      ],
+      "speak": {
+        "es": "Ashita no juuji wa dō desu ka?",
+        "en": "How about 10 tomorrow?"
+      },
+      "tip": "Hold the long vowels for two beats: joo-oo-jee and doh-oh. Keep the rest even: ah-shee-tah noh. Let ka lift a little at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Moshi moshi. Dō shimashita ka?",
+        "en": "Hello. How can I help?",
+        "accept": [
+          "yoyaku o henkou",
+          "henkou shitai",
+          "yoyaku o henkou shitai n desu ga",
+          "_ ni yoyaku o onegaishimasu",
+          "yoyaku o onegaishimasu",
+          "yoyaku",
+          "dengon o onegai"
+        ],
+        "hint": "Moshi moshi, … desu. Yoyaku o henkō shitai n desu ga.",
+        "tip": "Say your name, then say you want to book or change an appointment.",
+        "reply": "Hai. Ashita no juuji wa dō desu ka?",
+        "replyEn": "Sure. How about 10 tomorrow?"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Ichiman en o kuzushite itadakemasu ka?",
+      "Kozeni ni kaete kudasai."
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Kitte o sanmai kudasai.",
+      "words": [
+        "onegaishimasu"
+      ]
+    },
+    {
+      "phrase": "Shōshō omachi kudasai.",
+      "words": [
+        "Chotto"
+      ]
+    },
+    {
+      "phrase": "Mata denwa shimasu.",
+      "words": [
+        "Ashita"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Phone calls and errands",
+    "who": "Maya",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You are in Tokyo. First you phone Yamada Hospital to move your appointment. Then you go to the post office to send a parcel home. Maya plays the hospital receptionist and the post office clerk.",
+    "headline": "You can make a call, move an appointment and send a parcel",
+    "tasks": [
+      {
+        "id": "call",
+        "label": "Start the call",
+        "doneWhen": "You said hello and your name"
+      },
+      {
+        "id": "change",
+        "label": "Ask to move your appointment",
+        "doneWhen": "You said you want to change your reservation"
+      },
+      {
+        "id": "time",
+        "label": "Agree on a new time",
+        "doneWhen": "You accepted the time or suggested another one"
+      },
+      {
+        "id": "send",
+        "label": "Send your parcel",
+        "doneWhen": "You chose air mail or sea mail"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Moshi moshi. Yamada byōin desu.",
+        "en": "Hello. This is Yamada Hospital.",
+        "you": "Moshi moshi, Tanaka desu.",
+        "keys": [
+          "moshi",
+          "desu"
+        ],
+        "hint": "Moshi moshi, … desu.",
+        "note": "",
+        "completes": "call"
+      },
+      {
+        "waiter": "Tanaka-san, konnichiwa. Dō shimashita ka?",
+        "en": "Hello, Tanaka-san. How can I help?",
+        "you": "Yoyaku o henkō shitai n desu ga.",
+        "keys": [
+          "henkou",
+          "yoyaku"
+        ],
+        "hint": "Yoyaku o henkō shitai n desu ga.",
+        "note": "",
+        "completes": "change"
+      },
+      {
+        "waiter": "Hai. Ashita no juuji wa dō desu ka?",
+        "en": "Sure. How about 10 tomorrow?",
+        "you": "Daijōbu desu. Yoroshiku onegaishimasu.",
+        "keys": [
+          "daijoubu",
+          "yoroshiku",
+          "dou",
+          "onegaishimasu",
+          "ii desu"
+        ],
+        "hint": "Daijōbu desu.",
+        "note": "Or suggest another time: “Ashita no … wa dō desu ka?”",
+        "completes": "time"
+      },
+      {
+        "waiter": "Konnichiwa. Kono nimotsu desu ne. Kōkuubin desu ka, funabin desu ka?",
+        "en": "Later, at the post office: Hello. This parcel, right? Air mail or sea mail?",
+        "you": "Kōkuubin de onegaishimasu.",
+        "keys": [
+          "koukuubin",
+          "funabin"
+        ],
+        "hint": "Kōkuubin de onegaishimasu.",
+        "note": "Or “Funabin de onegaishimasu” for sea mail.",
+        "completes": "send"
+      }
+    ],
+    "closing": {
+      "waiter": "Hai. Nisen en desu. Arigatō gozaimasu.",
+      "en": "OK. That is 2,000 yen. Thank you."
+    },
+    "words": [
+      "yoyaku",
+      "henkō",
+      "kōkuubin"
+    ]
+  },
+  "guide": {
+    "intro": "Polite set phrases for phone calls, appointments, the post office and the bank.",
+    "notes": [
+      {
+        "title": "Phone phrases: Moshi moshi and Shitsurei shimasu",
+        "text": "Moshi moshi means “hello”, but only on the phone, never face to face. After it, say your name with no -san: “Moshi moshi, Tanaka desu.” Never put -san on your own name. To end a call politely, say “Shitsurei shimasu”. It means “excuse me for leaving”, and you also say it when you leave an office. Staff often say “Shōshō omachi kudasai”, a polite “please wait a moment”. “Irasshaimasu ka” is a very polite fixed phrase for “is he there?”. When staff talk about someone from their own company, they drop -san: “Suzuki wa ima rusu desu.”",
+        "examples": [
+          {
+            "es": "Moshi moshi, Tanaka desu.",
+            "en": "Hello, this is Tanaka."
+          },
+          {
+            "es": "Suzuki-san wa irasshaimasu ka?",
+            "en": "Is Mr. Suzuki there? (very polite)"
+          },
+          {
+            "es": "Shitsurei shimasu.",
+            "en": "Goodbye (formal, at the end of a call)"
+          }
+        ]
+      },
+      {
+        "title": "-te itadakemasu ka: a very polite request",
+        "text": "You already know -te kudasai (please do). “-te itadakemasu ka” is softer and more polite, a bit like “could you possibly…?”. It is good on the phone and with staff at the bank or the post office. Learn it as a whole phrase: take a te form you know (shite, hanashite, kuzushite) and add itadakemasu ka.",
+        "examples": [
+          {
+            "es": "Kakunin shite itadakemasu ka?",
+            "en": "Could you check it for me? (very polite)"
+          },
+          {
+            "es": "Yukkuri hanashite itadakemasu ka?",
+            "en": "Could you speak slowly? (very polite)"
+          },
+          {
+            "es": "Ichiman en o kuzushite itadakemasu ka?",
+            "en": "Could you break a 10,000 yen bill? (very polite)"
+          }
+        ]
+      },
+      {
+        "title": "Booking: ni yoyaku o onegaishimasu",
+        "text": "To book, say the day or time, then “ni yoyaku o onegaishimasu”. Ni marks the time. To move a booking, say “Yoyaku o henkō shitai n desu ga.” The ga at the end is like a soft “but…”: you stop there and let the other person help. “Kono nimotsu o okuritai n desu ga” works the same way. To suggest a time, use “… wa dō desu ka?”",
+        "examples": [
+          {
+            "es": "Kin'yōbi ni yoyaku o onegaishimasu.",
+            "en": "I'd like to book for Friday, please."
+          },
+          {
+            "es": "Yoyaku o henkō shitai n desu ga.",
+            "en": "I'd like to change my reservation."
+          },
+          {
+            "es": "Ashita no juuji wa dō desu ka?",
+            "en": "How about 10 tomorrow?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Kōkuubin",
+        "tip": "Two long vowels in a row. Hold each for two beats: koh-oh-koo-oo-been. If you cut them short, the word sounds wrong."
+      },
+      {
+        "word": "Shitsurei shimasu",
+        "tip": "Keep the syllables even: shee-tsoo-ray shee-mahs. The i in shi is almost a whisper, and the u at the end of shimasu is almost silent."
+      },
+      {
+        "word": "Kitte",
+        "tip": "The double t is a short silent beat: kee, pause, teh. Stop for a moment before the t, as in “hot tea”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "You hear ookini in Osaka shops and markets. Arigatō gozaimasu works everywhere."
+      },
+      {
+        "en": "How much is it?",
+        "spain": "Ikura desu ka?",
+        "latam": "Nanbo desu ka?",
+        "note": "Nanbo is friendly Kansai talk. At the post office or bank, staff use standard Japanese."
+      },
+      {
+        "en": "That's no good / You can't",
+        "spain": "Dame desu.",
+        "latam": "Akan.",
+        "note": "Akan is casual, used with friends in Osaka. With staff and on formal calls, people in Kansai switch to standard polite Japanese."
+      }
+    ]
+  }
+}

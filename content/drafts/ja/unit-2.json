@@ -1,0 +1,476 @@
+{
+  "id": 2,
+  "topic": "At the café (level A1)\nGrammar for this unit: o kudasai; prices; kore/sore/are.\nThe learner should be able to say: I can order a drink and food; I can ask the price; I can pay.\nCheckpoint role-play (get it done, played by sunny): Ordering a drink and a snack at a café counter and paying (Sunny, the barista).\nThe guide covers: o kudasai asks for something: Koohii o kudasai; kore, sore and are point at things near you, near the other person and far from both; Prices: the number plus en, and desu: Sanbyaku en desu.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Ordering a drink: Koohii o kudasai (Coffee, please); Ocha o kudasai (Tea, please); Mizu o kudasai (Water, please); Kore o kudasai (This one, please)\n2. Ordering food: Sandoitchi o kudasai (A sandwich, please); Keeki o kudasai (Cake, please); Sore wa nan desu ka (What is that?); Are wa nan desu ka (What is that over there?)\n3. Asking the price: Ikura desu ka (How much is it?); Kore wa ikura desu ka (How much is this?); Sanbyaku en desu (It's 300 yen); Hyakugojuu en desu (It's 150 yen)\n4. Paying: Onegaishimasu (Please (go ahead)); Kaado wa tsukaemasu ka (Can I use a card?); Genkin de onegaishimasu (Cash, please); Arigatō gozaimashita (Thank you (for what you did))\n5. Review: Koohii o kudasai (Coffee, please); Kore wa ikura desu ka (How much is this?); Kaado wa tsukaemasu ka (Can I use a card?); Arigatō gozaimasu (Thank you)",
+  "unit": {
+    "title": "At the café",
+    "goal": "Order a drink and food, ask the price, pay",
+    "example": "Koohii o kudasai. Kore wa ikura desu ka?",
+    "canDo": "I can order a drink and food, ask the price and pay",
+    "icon": "coffee"
+  },
+  "lessons": [
+    {
+      "title": "Ordering a drink",
+      "phrases": [
+        {
+          "es": "Koohii o kudasai.",
+          "en": "Coffee, please."
+        },
+        {
+          "es": "Ocha o kudasai.",
+          "en": "Tea, please."
+        },
+        {
+          "es": "Mizu o kudasai.",
+          "en": "Water, please."
+        },
+        {
+          "es": "Kore o kudasai.",
+          "en": "This one, please."
+        },
+        {
+          "es": "Sore o kudasai.",
+          "en": "That one, please."
+        },
+        {
+          "es": "Koohii to mizu o kudasai.",
+          "en": "Coffee and water, please."
+        }
+      ],
+      "speak": {
+        "es": "Koohii o kudasai.",
+        "en": "Coffee, please."
+      },
+      "tip": "Koohii has two long sounds. Hold the oo and the ii for two beats each: koh-oh-hee-ee. Kudasai is koo-da-sigh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konnichiwa! Nani o nomimasu ka?",
+        "en": "Hello! What will you drink?",
+        "accept": [
+          "koohii",
+          "ocha",
+          "mizu",
+          "kore",
+          "sore"
+        ],
+        "hint": "Koohii o kudasai.",
+        "tip": "Name a drink and add “o kudasai”: “Koohii o kudasai”, “Ocha o kudasai” or “Mizu o kudasai”.",
+        "reply": "Hai, wakarimashita.",
+        "replyEn": "Okay, got it."
+      }
+    },
+    {
+      "title": "Ordering food",
+      "phrases": [
+        {
+          "es": "Sandoitchi o kudasai.",
+          "en": "A sandwich, please."
+        },
+        {
+          "es": "Keeki o kudasai.",
+          "en": "Cake, please."
+        },
+        {
+          "es": "Kore wa nan desu ka?",
+          "en": "What is this?"
+        },
+        {
+          "es": "Sore wa nan desu ka?",
+          "en": "What is that?"
+        },
+        {
+          "es": "Are wa nan desu ka?",
+          "en": "What is that over there?"
+        },
+        {
+          "es": "Sore wa keeki desu.",
+          "en": "That is cake."
+        }
+      ],
+      "speak": {
+        "es": "Sandoitchi o kudasai.",
+        "en": "A sandwich, please."
+      },
+      "tip": "Say sandoitchi as san-doh-eet-chee. The double t is a tiny stop just before the ch. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tabemono wa dō desu ka?",
+        "en": "How about something to eat?",
+        "accept": [
+          "sandoitchi",
+          "keeki",
+          "kore",
+          "sore",
+          "are"
+        ],
+        "hint": "Keeki o kudasai.",
+        "tip": "Name some food and add “o kudasai”: “Sandoitchi o kudasai” or “Keeki o kudasai”.",
+        "reply": "Ii desu ne!",
+        "replyEn": "Nice choice!"
+      }
+    },
+    {
+      "title": "Asking the price",
+      "phrases": [
+        {
+          "es": "Ikura desu ka?",
+          "en": "How much is it?"
+        },
+        {
+          "es": "Kore wa ikura desu ka?",
+          "en": "How much is this?"
+        },
+        {
+          "es": "Sore wa ikura desu ka?",
+          "en": "How much is that?"
+        },
+        {
+          "es": "Zenbu de ikura desu ka?",
+          "en": "How much is it all together?"
+        },
+        {
+          "es": "Sanbyaku en desu.",
+          "en": "It's 300 yen."
+        },
+        {
+          "es": "Hyakugojuu en desu.",
+          "en": "It's 150 yen."
+        }
+      ],
+      "speak": {
+        "es": "Kore wa ikura desu ka?",
+        "en": "How much is this?"
+      },
+      "tip": "In desu ka the u almost disappears: dess-ka. Ikura is ee-koo-ra, with a light, quick r like the tt in American “butter”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hai, koohii desu. Dōzo.",
+        "en": "Here's your coffee.",
+        "accept": [
+          "ikura"
+        ],
+        "hint": "Arigatō gozaimasu. Ikura desu ka?",
+        "tip": "Ask the price: “Ikura desu ka?”",
+        "reply": "Sanbyaku en desu.",
+        "replyEn": "It's 300 yen."
+      }
+    },
+    {
+      "title": "Paying",
+      "phrases": [
+        {
+          "es": "Onegaishimasu.",
+          "en": "Please. / Please go ahead."
+        },
+        {
+          "es": "Kaado wa tsukaemasu ka?",
+          "en": "Can I use a card?"
+        },
+        {
+          "es": "Kaado de onegaishimasu.",
+          "en": "By card, please."
+        },
+        {
+          "es": "Genkin de onegaishimasu.",
+          "en": "Cash, please."
+        },
+        {
+          "es": "Hai, dōzo.",
+          "en": "Here you go."
+        },
+        {
+          "es": "Arigatō gozaimashita.",
+          "en": "Thank you (for what you did)."
+        }
+      ],
+      "speak": {
+        "es": "Kaado wa tsukaemasu ka?",
+        "en": "Can I use a card?"
+      },
+      "tip": "Tsu starts like the end of “cats”, and here its u is very soft: ts-kah-eh-mass. Kaado has a long a: kah-ah-doh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sanbyaku en desu. Kaado desu ka, genkin desu ka?",
+        "en": "It's 300 yen. Card or cash?",
+        "accept": [
+          "kaado",
+          "genkin"
+        ],
+        "hint": "Genkin de onegaishimasu.",
+        "tip": "Say how you will pay: “Kaado de onegaishimasu” or “Genkin de onegaishimasu”.",
+        "reply": "Hai. Arigatō gozaimashita.",
+        "replyEn": "Okay. Thank you."
+      }
+    },
+    {
+      "title": "Café review",
+      "phrases": [
+        {
+          "es": "Koohii o kudasai.",
+          "en": "Coffee, please."
+        },
+        {
+          "es": "Keeki o kudasai.",
+          "en": "Cake, please."
+        },
+        {
+          "es": "Kore wa ikura desu ka?",
+          "en": "How much is this?"
+        },
+        {
+          "es": "Kaado wa tsukaemasu ka?",
+          "en": "Can I use a card?"
+        },
+        {
+          "es": "Genkin de onegaishimasu.",
+          "en": "Cash, please."
+        },
+        {
+          "es": "Arigatō gozaimasu.",
+          "en": "Thank you."
+        }
+      ],
+      "speak": {
+        "es": "Koohii to keeki o kudasai.",
+        "en": "Coffee and cake, please."
+      },
+      "tip": "Keeki has a long e: keh-eh-kee. Say to short, like “toe”, and keep the whole order in one breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konnichiwa. Nani ni shimasu ka?",
+        "en": "Hello. What would you like?",
+        "accept": [
+          "koohii",
+          "ocha",
+          "mizu",
+          "sandoitchi",
+          "keeki",
+          "kore",
+          "sore",
+          "are"
+        ],
+        "hint": "Koohii to keeki o kudasai.",
+        "tip": "Order something: a drink, some food, or both, with “o kudasai”.",
+        "reply": "Hai, wakarimashita!",
+        "replyEn": "Okay, coming right up!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Sore wa nan desu ka?",
+      "Are wa nan desu ka?"
+    ],
+    [
+      "Arigatō gozaimasu.",
+      "Arigatō gozaimashita."
+    ],
+    [
+      "Ikura desu ka?",
+      "Zenbu de ikura desu ka?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Sore wa nan desu ka?",
+      "words": [
+        "Are"
+      ]
+    },
+    {
+      "phrase": "Arigatō gozaimashita.",
+      "words": [
+        "gozaimasu"
+      ]
+    },
+    {
+      "phrase": "Arigatō gozaimasu.",
+      "words": [
+        "gozaimashita"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the café",
+    "who": "Sunny, the barista",
+    "kind": "sunny",
+    "prop": "coffee",
+    "scene": "You are at a café counter in Tokyo. Order a drink and a snack, ask how much it all costs, and pay.",
+    "headline": "You can order a drink and food, ask the price and pay",
+    "tasks": [
+      {
+        "id": "drink",
+        "label": "Order a drink",
+        "doneWhen": "You named a drink"
+      },
+      {
+        "id": "food",
+        "label": "Order food",
+        "doneWhen": "You named something to eat"
+      },
+      {
+        "id": "price",
+        "label": "Ask the price",
+        "doneWhen": "You asked in Japanese"
+      },
+      {
+        "id": "pay",
+        "label": "Pay",
+        "doneWhen": "You said how you will pay"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konnichiwa! Nani o nomimasu ka?",
+        "en": "Hello! What will you drink?",
+        "you": "Koohii o kudasai.",
+        "keys": [
+          "koohii",
+          "ocha",
+          "mizu",
+          "kore",
+          "sore"
+        ],
+        "hint": "koohii o kudasai",
+        "note": "",
+        "completes": "drink"
+      },
+      {
+        "waiter": "Hai. Tabemono wa dō desu ka?",
+        "en": "Okay. How about something to eat?",
+        "you": "Keeki o kudasai.",
+        "keys": [
+          "sandoitchi",
+          "keeki",
+          "kore",
+          "sore",
+          "are"
+        ],
+        "hint": "keeki o kudasai",
+        "note": "",
+        "completes": "food"
+      },
+      {
+        "waiter": "Hai, koohii to keeki desu ne.",
+        "en": "Okay, a coffee and cake.",
+        "you": "Zenbu de ikura desu ka?",
+        "keys": [
+          "ikura"
+        ],
+        "hint": "ikura desu ka",
+        "note": "",
+        "completes": "price"
+      },
+      {
+        "waiter": "Zenbu de sanbyaku en desu. Kaado desu ka, genkin desu ka?",
+        "en": "It's 300 yen all together. Card or cash?",
+        "you": "Genkin de onegaishimasu.",
+        "keys": [
+          "genkin",
+          "kaado",
+          "tsukaemasu"
+        ],
+        "hint": "genkin de onegaishimasu",
+        "note": "Or “Kaado de onegaishimasu” to pay by card.",
+        "completes": "pay"
+      }
+    ],
+    "closing": {
+      "waiter": "Hai, dōzo. Arigatō gozaimashita!",
+      "en": "Here you go. Thank you!"
+    },
+    "words": [
+      "kudasai",
+      "ikura",
+      "genkin"
+    ]
+  },
+  "guide": {
+    "intro": "Ordering, pointing at things, asking the price and paying.",
+    "notes": [
+      {
+        "title": "o kudasai: asking for something",
+        "text": "To ask for something, say the thing, then o kudasai: Koohii o kudasai (Coffee, please). The little word o marks the thing you want. Japanese has no a or the, and no plurals, so Keeki o kudasai can mean “a cake” or “some cake”. To ask for two things, join them with to (and): Koohii to mizu o kudasai. When someone offers something or you want them to go ahead, Onegaishimasu (Please) works on its own.",
+        "examples": [
+          {
+            "es": "Koohii o kudasai.",
+            "en": "Coffee, please."
+          },
+          {
+            "es": "Koohii to mizu o kudasai.",
+            "en": "Coffee and water, please."
+          },
+          {
+            "es": "Genkin de onegaishimasu.",
+            "en": "Cash, please."
+          }
+        ]
+      },
+      {
+        "title": "Kore, sore, are: this and that",
+        "text": "Japanese has three words for pointing. Kore is a thing near you: this. Sore is a thing near the person you are talking to: that. Are is a thing far from both of you: that over there. Use them with the phrases you know: Kore o kudasai (This one, please), Sore wa nan desu ka? (What is that?). On a menu or in a display case, just point and say Kore o kudasai.",
+        "examples": [
+          {
+            "es": "Kore o kudasai.",
+            "en": "This one, please."
+          },
+          {
+            "es": "Sore wa nan desu ka?",
+            "en": "What is that?"
+          },
+          {
+            "es": "Are wa nan desu ka?",
+            "en": "What is that over there?"
+          }
+        ]
+      },
+      {
+        "title": "Prices: number + en + desu",
+        "text": "To ask the price, say Ikura desu ka? (How much is it?), or point first: Kore wa ikura desu ka? (How much is this?). For the total, say Zenbu de ikura desu ka? The answer is the number, then en (yen), then desu: Sanbyaku en desu (It's 300 yen). The same word works for one yen or a thousand, because Japanese has no plurals.",
+        "examples": [
+          {
+            "es": "Kore wa ikura desu ka?",
+            "en": "How much is this?"
+          },
+          {
+            "es": "Sanbyaku en desu.",
+            "en": "It's 300 yen."
+          },
+          {
+            "es": "Hyakugojuu en desu.",
+            "en": "It's 150 yen."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Koohii",
+        "tip": "Two long sounds. Hold the oo and the ii for two beats each: koh-oh-hee-ee. A short ko-hi sounds like a different word."
+      },
+      {
+        "word": "En",
+        "tip": "Japanese says en, like the start of “end”, not “yen”: sahn-byah-koo en dess."
+      },
+      {
+        "word": "Tsukaemasu",
+        "tip": "Tsu starts like the end of “cats”, and the u is almost silent. The final u in masu and desu nearly disappears too: ts-kah-eh-mass."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "You'll hear ookini from shop and café staff in Osaka. Arigatō gozaimasu is understood and polite everywhere."
+      },
+      {
+        "en": "How much is it?",
+        "spain": "Ikura desu ka?",
+        "latam": "Nanbo desu ka?",
+        "note": "Nanbo is the Osaka way to ask a price, common at markets. Use Ikura desu ka? anywhere in Japan."
+      },
+      {
+        "en": "Iced coffee",
+        "spain": "Aisu koohii",
+        "latam": "Reikoo",
+        "note": "Reikoo is an old Osaka café word you may still see on menus. Aisu koohii works everywhere, including Osaka."
+      }
+    ]
+  }
+}

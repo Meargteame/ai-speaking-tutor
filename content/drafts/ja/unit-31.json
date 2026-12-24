@@ -1,0 +1,523 @@
+{
+  "id": 31,
+  "topic": "Can and because (level A2)\nGrammar for this unit: potential forms; kara and node.\nCheckpoint role-play: Explaining to a friend (Momo) what you can and cannot do and why.\nThe guide covers: Potential forms say what you can do: tabemasu becomes taberaremasu, ikimasu becomes ikemasu; kara and node give reasons: Isogashii kara ikimasen, Ame na node ikimasen; Ask why with doshite or naze, answer with kara.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. What you can do: Nihongo ga hanasemasu (I can speak Japanese); Hashi ga tsukaemasu (I can use chopsticks); Oyogemasu (I can swim); Kanji wa yomemasen (I can't read kanji)\n2. Can you?: Ashita kimasu ka (Can you come tomorrow?); Hai, ikemasu (Yes, I can go); Gomen ne, ikemasen (Sorry, I can't go); Nanji made dekimasu ka (Until what time can you do it?)\n3. Because: Isogashii kara ikimasen (I'm busy, so I won't go); Ame na node ie ni imasu (It's raining, so I'm staying home); Dōshite desu ka (Why?); Tsukarete iru kara desu (Because I'm tired)\n4. Reasons and plans: Nete inai kara nemui desu (I'm sleepy because I haven't slept); Okane ga nai kara kaemasen (I can't buy it because I have no money); Jikan ga nai node isogimasu (I have no time, so I'm in a hurry); Dakara tasukarimasu (So that helps)\n5. Review: Nihongo ga hanasemasu (I can speak Japanese); Gomen ne, ikemasen (Sorry, I can't go); Isogashii kara ikimasen (I'm busy, so I won't go); Dōshite desu ka (Why?)",
+  "unit": {
+    "title": "Can and because",
+    "goal": "Say what you can and can't do, and give reasons",
+    "example": "Nihongo ga hanasemasu. Isogashii kara ikimasen.",
+    "canDo": "I can say what I can and can't do, and explain why",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "What you can do",
+      "phrases": [
+        {
+          "es": "Nihongo ga hanasemasu.",
+          "en": "I can speak Japanese."
+        },
+        {
+          "es": "Hashi ga tsukaemasu.",
+          "en": "I can use chopsticks."
+        },
+        {
+          "es": "Oyogemasu.",
+          "en": "I can swim."
+        },
+        {
+          "es": "Kanji wa yomemasen.",
+          "en": "I can't read kanji."
+        },
+        {
+          "es": "Nattō wa taberaremasen.",
+          "en": "I can't eat natto."
+        },
+        {
+          "es": "Unten ga dekimasu.",
+          "en": "I can drive."
+        }
+      ],
+      "speak": {
+        "es": "Nihongo ga hanasemasu.",
+        "en": "I can speak Japanese."
+      },
+      "tip": "Keep every syllable the same length: nee-hohn-goh gah hah-nah-seh-mahs. The g in ga is hard, like in go. The u at the end of masu is almost silent, so it sounds like mahs. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Nani ga dekimasu ka?",
+        "en": "What can you do?",
+        "accept": [
+          "_ ga dekimasu",
+          "_ ga hanasemasu",
+          "_ ga tsukaemasu",
+          "_ ga yomemasu",
+          "_ ga taberaremasu",
+          "oyogemasu",
+          "dekimasu",
+          "hanasemasu",
+          "tsukaemasu",
+          "yomemasu",
+          "taberaremasu"
+        ],
+        "hint": "… ga dekimasu.",
+        "tip": "Say one thing you can do: “Nihongo ga hanasemasu”, “Hashi ga tsukaemasu” or “Oyogemasu”.",
+        "reply": "Ii desu ne! Watashi wa oyogemasu.",
+        "replyEn": "That's great! I can swim."
+      }
+    },
+    {
+      "title": "Can you?",
+      "phrases": [
+        {
+          "es": "Ashita koraremasu ka?",
+          "en": "Can you come tomorrow?"
+        },
+        {
+          "es": "Hai, ikemasu.",
+          "en": "Yes, I can go."
+        },
+        {
+          "es": "Gomen ne, ikemasen.",
+          "en": "Sorry, I can't go."
+        },
+        {
+          "es": "Nanji made dekimasu ka?",
+          "en": "Until what time can you do it?"
+        },
+        {
+          "es": "Rokuji made dekimasu.",
+          "en": "I can until six."
+        },
+        {
+          "es": "Doyōbi wa ikemasu.",
+          "en": "On Saturday I can go."
+        }
+      ],
+      "speak": {
+        "es": "Gomen ne, ikemasen.",
+        "en": "Sorry, I can't go."
+      },
+      "tip": "Make a small pause after ne, then say each syllable evenly: goh-mehn neh, ee-keh-mah-sehn. Hum the final n softly through your nose. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ashita koraremasu ka?",
+        "en": "Can you come tomorrow?",
+        "accept": [
+          "ikemasu",
+          "ikemasen",
+          "hai ikemasu",
+          "iie ikemasen",
+          "gomen ne ikemasen",
+          "koraremasu",
+          "koraremasen",
+          "hai koraremasu",
+          "_ wa ikemasu",
+          "_ made dekimasu"
+        ],
+        "hint": "Hai, ikemasu.",
+        "tip": "Say yes with “Hai, ikemasu” or no with “Gomen ne, ikemasen”.",
+        "reply": "Sō desu ka. Arigatō.",
+        "replyEn": "I see. Thanks."
+      }
+    },
+    {
+      "title": "Because",
+      "phrases": [
+        {
+          "es": "Isogashii kara ikimasen.",
+          "en": "I'm busy, so I won't go."
+        },
+        {
+          "es": "Ame na node ie ni imasu.",
+          "en": "It's raining, so I'm staying home."
+        },
+        {
+          "es": "Dōshite desu ka?",
+          "en": "Why?"
+        },
+        {
+          "es": "Tsukarete iru kara desu.",
+          "en": "Because I'm tired."
+        },
+        {
+          "es": "Naze desu ka?",
+          "en": "Why? (a little more formal)"
+        },
+        {
+          "es": "Atama ga itai kara desu.",
+          "en": "Because I have a headache."
+        }
+      ],
+      "speak": {
+        "es": "Tsukarete iru kara desu.",
+        "en": "Because I'm tired."
+      },
+      "tip": "Tsu is like the ts at the end of cats, with a short u: tsoo-kah-reh-teh ee-roo kah-rah dehs. Keep the syllables even, and the u in desu is almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kyō wa ikimasen ne. Dōshite desu ka?",
+        "en": "You're not going today? Why?",
+        "accept": [
+          "_ kara desu",
+          "_ kara",
+          "_ node",
+          "_ na node",
+          "_ kara ikimasen"
+        ],
+        "hint": "… kara desu.",
+        "tip": "Give a reason and end with kara desu: “Isogashii kara desu” or “Tsukarete iru kara desu”.",
+        "reply": "Sō desu ka. Zannen desu.",
+        "replyEn": "I see. That's a shame."
+      }
+    },
+    {
+      "title": "Reasons and plans",
+      "phrases": [
+        {
+          "es": "Nete inai kara nemui desu.",
+          "en": "I'm sleepy because I haven't slept."
+        },
+        {
+          "es": "Okane ga nai kara kaemasen.",
+          "en": "I can't buy it because I have no money."
+        },
+        {
+          "es": "Jikan ga nai node isogimasu.",
+          "en": "I have no time, so I'm in a hurry."
+        },
+        {
+          "es": "Dakara, ikemasen.",
+          "en": "So I can't go."
+        },
+        {
+          "es": "Hima na node tetsudaemasu.",
+          "en": "I'm free, so I can help."
+        },
+        {
+          "es": "Chikai kara, aruite ikemasu.",
+          "en": "It's close, so I can walk there."
+        }
+      ],
+      "speak": {
+        "es": "Okane ga nai kara kaemasen.",
+        "en": "I can't buy it because I have no money."
+      },
+      "tip": "In kaemasen, say ka and e as two separate beats: kah-eh-mah-sehn, not kay. Keep it even: oh-kah-neh gah nah-ee kah-rah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kyō wa dō desu ka? Isogashii desu ka?",
+        "en": "How is today? Are you busy?",
+        "accept": [
+          "isogashii",
+          "hima",
+          "jikan ga nai",
+          "_ kara",
+          "_ node",
+          "isogimasu",
+          "tetsudaemasu",
+          "nemui"
+        ],
+        "hint": "Jikan ga nai node isogimasu.",
+        "tip": "Say if you are busy or free, and why: “Jikan ga nai node isogimasu” or “Hima na node tetsudaemasu”.",
+        "reply": "Sō desu ka. Wakarimashita.",
+        "replyEn": "I see. Got it."
+      }
+    },
+    {
+      "title": "Can and because review",
+      "phrases": [
+        {
+          "es": "Nihongo ga hanasemasu.",
+          "en": "I can speak Japanese."
+        },
+        {
+          "es": "Gomen ne, ikemasen.",
+          "en": "Sorry, I can't go."
+        },
+        {
+          "es": "Isogashii kara ikimasen.",
+          "en": "I'm busy, so I won't go."
+        },
+        {
+          "es": "Dōshite desu ka?",
+          "en": "Why?"
+        },
+        {
+          "es": "Nanji made dekimasu ka?",
+          "en": "Until what time can you do it?"
+        },
+        {
+          "es": "Tsukarete iru kara desu.",
+          "en": "Because I'm tired."
+        }
+      ],
+      "speak": {
+        "es": "Gomen ne, isogashii kara ikemasen.",
+        "en": "Sorry, I'm busy, so I can't go."
+      },
+      "tip": "Say it in three even parts: goh-mehn neh, ee-soh-gah-shee-ee kah-rah, ee-keh-mah-sehn. Hold the long ii in isogashii for two beats. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Doyōbi, issho ni eiga o mimasen ka?",
+        "en": "Shall we watch a movie together on Saturday?",
+        "accept": [
+          "ikemasu",
+          "ikemasen",
+          "hai ikemasu",
+          "gomen ne",
+          "ii desu ne",
+          "_ kara",
+          "_ node",
+          "dekimasu",
+          "dekimasen",
+          "ikimasu",
+          "ikimashou",
+          "zehi"
+        ],
+        "hint": "Gomen ne, … kara ikemasen.",
+        "tip": "Say yes with “Ii desu ne” or “Hai, ikemasu”, or say no and give a reason with kara.",
+        "reply": "Wakarimashita. Jaa, mata.",
+        "replyEn": "Got it. See you, then."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Dōshite desu ka?",
+      "Naze desu ka?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Isogashii kara ikimasen.",
+      "words": [
+        "node"
+      ]
+    },
+    {
+      "phrase": "Okane ga nai kara kaemasen.",
+      "words": [
+        "node"
+      ]
+    },
+    {
+      "phrase": "Jikan ga nai node isogimasu.",
+      "words": [
+        "kara"
+      ]
+    },
+    {
+      "phrase": "Dōshite desu ka?",
+      "words": [
+        "Naze"
+      ]
+    },
+    {
+      "phrase": "Naze desu ka?",
+      "words": [
+        "Dōshite"
+      ]
+    },
+    {
+      "phrase": "Gomen ne, ikemasen.",
+      "words": [
+        "Sumimasen"
+      ]
+    },
+    {
+      "phrase": "Kanji wa yomemasen.",
+      "words": [
+        "ga"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Can and because",
+    "who": "Momo, your friend",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "Your friend Momo wants to go to the beach this weekend. Say you can't go on Saturday and explain why. Then say when you can go and what you can do.",
+    "headline": "You can say what you can and can't do, and explain why",
+    "tasks": [
+      {
+        "id": "decline",
+        "label": "Say you can't go",
+        "doneWhen": "You said you can't go"
+      },
+      {
+        "id": "reason",
+        "label": "Give a reason",
+        "doneWhen": "You gave a reason with kara or node"
+      },
+      {
+        "id": "when",
+        "label": "Say when you can go",
+        "doneWhen": "You said you can go on another day"
+      },
+      {
+        "id": "cando",
+        "label": "Say what you can do",
+        "doneWhen": "You said if you can swim"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Doyōbi, issho ni umi ni ikimasen ka?",
+        "en": "Shall we go to the beach together on Saturday?",
+        "you": "Gomen ne, ikemasen.",
+        "keys": [
+          "ikemasen",
+          "gomen",
+          "sumimasen",
+          "dekimasen"
+        ],
+        "hint": "Gomen ne, ikemasen.",
+        "note": "",
+        "completes": "decline"
+      },
+      {
+        "waiter": "Sō desu ka. Dōshite desu ka?",
+        "en": "I see. Why?",
+        "you": "Isogashii kara desu.",
+        "keys": [
+          "kara",
+          "node"
+        ],
+        "hint": "… kara desu.",
+        "note": "Any reason works: “Tsukarete iru kara desu” or “Jikan ga nai node”.",
+        "completes": "reason"
+      },
+      {
+        "waiter": "Zannen desu. Nichiyōbi wa ikemasu ka?",
+        "en": "That's a shame. Can you go on Sunday?",
+        "you": "Hai, Nichiyōbi wa ikemasu.",
+        "keys": [
+          "ikemasu",
+          "dekimasu",
+          "daijoubu"
+        ],
+        "hint": "Hai, ikemasu.",
+        "note": "",
+        "completes": "when"
+      },
+      {
+        "waiter": "Ii desu ne! Umi de oyogimashō. Oyogemasu ka?",
+        "en": "Great! Let's swim in the sea. Can you swim?",
+        "you": "Hai, oyogemasu.",
+        "keys": [
+          "oyogemasu",
+          "oyogemasen",
+          "hai",
+          "iie"
+        ],
+        "hint": "",
+        "note": "If you can't swim, say “Iie, oyogemasen.”",
+        "completes": "cando"
+      }
+    ],
+    "closing": {
+      "waiter": "Jaa, Nichiyōbi ni aimashō. Tanoshimi desu!",
+      "en": "Then let's meet on Sunday. I'm looking forward to it!"
+    },
+    "words": [
+      "kara",
+      "node",
+      "ikemasen",
+      "oyogemasu"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you can and can't do, and giving reasons with kara and node.",
+    "notes": [
+      {
+        "title": "Can: the potential form",
+        "text": "To say you can do something, change the masu verb a little. Many verbs change their i sound to e: ikimasu (I go) becomes ikemasu (I can go), hanashimasu becomes hanasemasu, tsukaimasu becomes tsukaemasu, oyogimasu becomes oyogemasu. Verbs like tabemasu add rare: taberaremasu (I can eat). Two verbs are special: kimasu becomes koraremasu, and shimasu becomes dekimasu. The thing you can do usually takes ga, not o: Nihongo ga hanasemasu. To say you can't, end with masen. Use wa to contrast: Kanji wa yomemasen (Kanji, I can't read).",
+        "examples": [
+          {
+            "es": "Hashi ga tsukaemasu.",
+            "en": "I can use chopsticks."
+          },
+          {
+            "es": "Nattō wa taberaremasen.",
+            "en": "I can't eat natto."
+          },
+          {
+            "es": "Unten ga dekimasu.",
+            "en": "I can drive."
+          }
+        ]
+      },
+      {
+        "title": "Because: kara and node",
+        "text": "In Japanese the reason comes first, then what happens. Put kara or node right after the reason: Isogashii kara ikimasen (I'm busy, so I won't go). Kara is direct and very common. Node sounds softer and a little more polite, so it is nice when you explain or say no to someone. After a noun or a na word like hima, say na before node: Ame na node, Hima na node. Before kara and node, verbs use the short form you met in the friends units: nai, iru.",
+        "examples": [
+          {
+            "es": "Ame na node ie ni imasu.",
+            "en": "It's raining, so I'm staying home."
+          },
+          {
+            "es": "Okane ga nai kara kaemasen.",
+            "en": "I can't buy it because I have no money."
+          },
+          {
+            "es": "Jikan ga nai node isogimasu.",
+            "en": "I have no time, so I'm in a hurry."
+          }
+        ]
+      },
+      {
+        "title": "Asking why, answering with kara desu",
+        "text": "Ask why with Dōshite desu ka? Naze desu ka? means the same and sounds a little more formal. To answer, give only the reason and end with kara desu (it's because…). You don't need to repeat the whole sentence.",
+        "examples": [
+          {
+            "es": "Dōshite desu ka?",
+            "en": "Why?"
+          },
+          {
+            "es": "Tsukarete iru kara desu.",
+            "en": "Because I'm tired."
+          },
+          {
+            "es": "Atama ga itai kara desu.",
+            "en": "Because I have a headache."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Taberaremasu",
+        "tip": "The Japanese r is a light tap of the tongue, between an English r, l and d. Keep all six syllables even: tah-beh-rah-reh-mahs, with the final u almost silent."
+      },
+      {
+        "word": "Isogashii",
+        "tip": "Hold the long ii for two beats: ee-soh-gah-shee-ee. If you cut it short, it sounds wrong."
+      },
+      {
+        "word": "Tsukarete",
+        "tip": "Tsu sounds like the ts at the end of cats, plus a short u: tsoo-kah-reh-teh. Keep every beat the same length."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Because I'm busy (to a friend)",
+        "spain": "Isogashii kara",
+        "latam": "Isogashii sakai",
+        "note": "Sakai is old Kansai and mostly heard from older people; young people in Osaka often say kara too. Use kara everywhere."
+      },
+      {
+        "en": "I can't go (to a friend)",
+        "spain": "Ikenai",
+        "latam": "Ikehen",
+        "note": "Kansai changes the nai ending to hen among friends. With strangers and staff, Osaka people use Ikemasen like everyone else."
+      },
+      {
+        "en": "That's no good / You can't",
+        "spain": "Dame",
+        "latam": "Akan",
+        "note": "Akan is very typical of Osaka casual speech. Dame is understood everywhere."
+      },
+      {
+        "en": "Why? (to a friend)",
+        "spain": "Dōshite?",
+        "latam": "Nande?",
+        "note": "Nande is casual in Tokyo too, but you hear it all the time in Osaka. Polite Dōshite desu ka? works everywhere."
+      }
+    ]
+  }
+}

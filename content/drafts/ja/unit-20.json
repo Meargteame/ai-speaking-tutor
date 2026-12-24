@@ -1,0 +1,499 @@
+{
+  "id": 20,
+  "topic": "May I? (level A2)\nGrammar for this unit: permission and prohibition.\nCheckpoint role-play: Asking if you may do things at a friend's home and a museum (Maya).\nThe guide covers: te mo ii desu says it is allowed (Haitte mo ii desu), te wa ikemasen says it is not (Suwatte wa ikemasen); Signs often use plain nouns and short endings: Kin'en, Tachiiri kinshi; Asking permission: ... te mo ii desu ka.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Asking permission: Haitte mo ii desu ka (May I come in?); Suwatte mo ii desu ka (May I sit down?); Shashin o totte mo ii desu ka (May I take a photo?); Kore o tsukatte mo ii desu ka (May I use this?)\n2. You may: Ii desu yo (Sure, go ahead); Dōzo haitte kudasai (Please come in); Daijōbu desu (It's all right); Tabete mo ii desu (You may eat)\n3. You must not: Haitte wa ikemasen (You must not enter); Koko de wa tabete wa ikemasen (You must not eat here); Shashin wa dame desu (Photos are not allowed); Sumimasen, dame desu (Sorry, it's not allowed)\n4. Rules and signs: Tachiiri kinshi (No entry); Kin'en (No smoking); Kōen de wa yasumemasu (You can rest in the park); Kuchi o tojite kudasai (Please keep quiet)\n5. Review: Haitte mo ii desu ka (May I come in?); Shashin o totte mo ii desu ka (May I take a photo?); Koko de wa tabete wa ikemasen (You must not eat here); Dōzo haitte kudasai (Please come in)",
+  "unit": {
+    "title": "May I?",
+    "goal": "Ask if you may do something, say yes or no, and read simple signs",
+    "example": "Haitte mo ii desu ka? Dōzo haitte kudasai.",
+    "canDo": "I can ask if I may do something and understand yes or no",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "Asking permission",
+      "phrases": [
+        {
+          "es": "Haitte mo ii desu ka?",
+          "en": "May I come in?"
+        },
+        {
+          "es": "Suwatte mo ii desu ka?",
+          "en": "May I sit down?"
+        },
+        {
+          "es": "Shashin o totte mo ii desu ka?",
+          "en": "May I take a photo?"
+        },
+        {
+          "es": "Kore o tsukatte mo ii desu ka?",
+          "en": "May I use this?"
+        },
+        {
+          "es": "Toire o tsukatte mo ii desu ka?",
+          "en": "May I use the bathroom?"
+        },
+        {
+          "es": "Koko de tabete mo ii desu ka?",
+          "en": "May I eat here?"
+        }
+      ],
+      "speak": {
+        "es": "Shashin o totte mo ii desu ka?",
+        "en": "May I take a photo?"
+      },
+      "tip": "In “totte” the small っ is a short silent beat: toh, a tiny pause, then teh. Hold “ii” for two beats: ee-ee. The u in “desu” is almost silent: dess. Keep every syllable even: shah-sheen oh toh-(pause)-teh moh ee-ee dess kah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konnichiwa! Kyō wa nani o shitai desu ka?",
+        "en": "Hello! What would you like to do today?",
+        "accept": [
+          "mo ii desu ka",
+          "mo ii desu",
+          "mo ii",
+          "_ mo ii desu ka",
+          "totte mo ii",
+          "tsukatte mo ii",
+          "suwatte mo ii",
+          "haitte mo ii",
+          "tabete mo ii",
+          "shashin"
+        ],
+        "hint": "Shashin o totte mo ii desu ka?",
+        "tip": "Ask if you may do something: “… o totte mo ii desu ka?”, “Kore o tsukatte mo ii desu ka?” or “Koko de tabete mo ii desu ka?”",
+        "reply": "Hai, ii desu yo. Dōzo.",
+        "replyEn": "Yes, sure. Go ahead."
+      }
+    },
+    {
+      "title": "You may",
+      "phrases": [
+        {
+          "es": "Ii desu yo.",
+          "en": "Sure, go ahead."
+        },
+        {
+          "es": "Dōzo haitte kudasai.",
+          "en": "Please come in."
+        },
+        {
+          "es": "Daijōbu desu.",
+          "en": "It's all right."
+        },
+        {
+          "es": "Tabete mo ii desu.",
+          "en": "You may eat."
+        },
+        {
+          "es": "Dōzo suwatte kudasai.",
+          "en": "Please have a seat."
+        },
+        {
+          "es": "Tsukatte mo ii desu yo.",
+          "en": "You may use it."
+        }
+      ],
+      "speak": {
+        "es": "Dōzo haitte kudasai.",
+        "en": "Please come in."
+      },
+      "tip": "Hold the “dō” for two beats: doh-oh. In “haitte” the small っ is a short silent beat: high, a tiny pause, then teh. Keep the syllables even: doh-oh-zoh high-(pause)-teh koo-dah-sigh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ojama shimasu. Suwatte mo ii desu ka?",
+        "en": "Sorry to bother you. May I sit down?",
+        "accept": [
+          "ii desu yo",
+          "ii desu",
+          "dozo",
+          "hai dozo",
+          "daijoubu",
+          "daijoubu desu",
+          "suwatte kudasai",
+          "hai",
+          "douzo",
+          "hai douzo"
+        ],
+        "hint": "Hai, dōzo suwatte kudasai.",
+        "tip": "Say yes: “Ii desu yo”, “Daijōbu desu” or “Dōzo suwatte kudasai”.",
+        "reply": "Arigatō gozaimasu.",
+        "replyEn": "Thank you very much."
+      }
+    },
+    {
+      "title": "You must not",
+      "phrases": [
+        {
+          "es": "Haitte wa ikemasen.",
+          "en": "You must not enter."
+        },
+        {
+          "es": "Koko de wa tabete wa ikemasen.",
+          "en": "You must not eat here."
+        },
+        {
+          "es": "Shashin wa dame desu.",
+          "en": "Photos are not allowed."
+        },
+        {
+          "es": "Sumimasen, dame desu.",
+          "en": "Sorry, it's not allowed."
+        },
+        {
+          "es": "Tabako o sutte wa ikemasen.",
+          "en": "You must not smoke."
+        },
+        {
+          "es": "Sawatte wa ikemasen.",
+          "en": "Please don't touch."
+        }
+      ],
+      "speak": {
+        "es": "Koko de wa tabete wa ikemasen.",
+        "en": "You must not eat here."
+      },
+      "tip": "Keep the syllables even and flat: koh-koh deh wah tah-beh-teh wah ee-keh-mah-sen. The final n is a full beat of its own, like a short hum. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Koko de shashin o totte mo ii desu ka?",
+        "en": "May I take a photo here?",
+        "accept": [
+          "dame desu",
+          "dame",
+          "sumimasen dame desu",
+          "ikemasen",
+          "totte wa ikemasen",
+          "shashin wa dame desu",
+          "iie"
+        ],
+        "hint": "Sumimasen, dame desu.",
+        "tip": "Say no politely: “Sumimasen, dame desu” or “Shashin wa dame desu”.",
+        "reply": "Sō desu ka. Arigatō gozaimasu.",
+        "replyEn": "I see. Thank you."
+      }
+    },
+    {
+      "title": "Rules and signs",
+      "phrases": [
+        {
+          "es": "Tachiiri kinshi.",
+          "en": "No entry."
+        },
+        {
+          "es": "Kin'en.",
+          "en": "No smoking."
+        },
+        {
+          "es": "Kōen de wa yasunde mo ii desu.",
+          "en": "You may rest in the park."
+        },
+        {
+          "es": "Inshoku kinshi.",
+          "en": "No eating or drinking."
+        },
+        {
+          "es": "Satsuei kinshi.",
+          "en": "No photography."
+        },
+        {
+          "es": "Shizuka ni shite kudasai.",
+          "en": "Please be quiet."
+        }
+      ],
+      "speak": {
+        "es": "Tachiiri kinshi.",
+        "en": "No entry."
+      },
+      "tip": "In “tachiiri” the “ii” is held for two beats: tah-chee-ee-ree. Then “kinshi”: keen-shee, with the n as its own short beat. Keep every syllable even. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kōen de nani o shite mo ii desu ka?",
+        "en": "What may you do in the park?",
+        "accept": [
+          "yasunde mo ii",
+          "mo ii desu",
+          "mo ii",
+          "tabete mo ii",
+          "totte mo ii",
+          "yasunde mo ii",
+          "shashin",
+          "tabete"
+        ],
+        "hint": "Kōen de wa yasunde mo ii desu.",
+        "tip": "Say what is allowed: “Kōen de wa yasunde mo ii desu” or “… o totte mo ii desu”.",
+        "reply": "Sō desu ne. Kōen wa ii desu ne.",
+        "replyEn": "That's right. Parks are nice, aren't they?"
+      }
+    },
+    {
+      "title": "May I? review",
+      "phrases": [
+        {
+          "es": "Haitte mo ii desu ka?",
+          "en": "May I come in?"
+        },
+        {
+          "es": "Shashin o totte mo ii desu ka?",
+          "en": "May I take a photo?"
+        },
+        {
+          "es": "Koko de wa tabete wa ikemasen.",
+          "en": "You must not eat here."
+        },
+        {
+          "es": "Dōzo haitte kudasai.",
+          "en": "Please come in."
+        },
+        {
+          "es": "Ii desu yo.",
+          "en": "Sure, go ahead."
+        },
+        {
+          "es": "Shashin wa dame desu.",
+          "en": "Photos are not allowed."
+        }
+      ],
+      "speak": {
+        "es": "Haitte mo ii desu ka?",
+        "en": "May I come in?"
+      },
+      "tip": "The small っ in “haitte” is a short silent beat: high, a tiny pause, then teh. Hold “ii” for two beats, and let your voice rise a little on “ka”: high-(pause)-teh moh ee-ee dess kah? Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konnichiwa! Koko wa hakubutsukan desu. Shitsumon wa arimasu ka?",
+        "en": "Hello! This is the museum. Do you have any questions?",
+        "accept": [
+          "mo ii desu ka",
+          "mo ii desu",
+          "mo ii",
+          "_ mo ii desu ka",
+          "totte mo ii",
+          "tabete mo ii",
+          "haitte mo ii",
+          "tsukatte mo ii",
+          "suwatte mo ii"
+        ],
+        "hint": "Koko de tabete mo ii desu ka?",
+        "tip": "Ask if you may do something: “… o totte mo ii desu ka?” or “Koko de tabete mo ii desu ka?”",
+        "reply": "Ii shitsumon desu ne. Shashin wa ii desu yo. Demo, koko de wa tabete wa ikemasen.",
+        "replyEn": "Good question. Photos are fine. But you must not eat here."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Ii desu yo.",
+      "Daijōbu desu."
+    ],
+    [
+      "Haitte wa ikemasen.",
+      "Tachiiri kinshi."
+    ],
+    [
+      "Shashin wa dame desu.",
+      "Satsuei kinshi."
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Kore o tsukatte mo ii desu ka?",
+      "words": [
+        "Sore"
+      ]
+    },
+    {
+      "phrase": "Ii desu yo.",
+      "words": [
+        "Daijōbu"
+      ]
+    },
+    {
+      "phrase": "Tsukatte mo ii desu yo.",
+      "words": [
+        "Tabete"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "May I?",
+    "who": "Maya",
+    "kind": "maya",
+    "prop": "key",
+    "scene": "You visit your friend Maya at her home in Tokyo, then go to a museum with her. Ask if you may come in and sit down. Then, at the museum, ask if you may take a photo and eat there.",
+    "headline": "You can ask if you may do something and understand yes or no",
+    "tasks": [
+      {
+        "id": "enter",
+        "label": "Ask to come in",
+        "doneWhen": "You asked if you may come in"
+      },
+      {
+        "id": "sit",
+        "label": "Ask to sit down",
+        "doneWhen": "You asked if you may sit down"
+      },
+      {
+        "id": "photo",
+        "label": "Ask about photos",
+        "doneWhen": "You asked if you may take a photo"
+      },
+      {
+        "id": "eat",
+        "label": "Ask about eating",
+        "doneWhen": "You asked if you may eat here"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "A, konnichiwa! Ogenki desu ka?",
+        "en": "Oh, hello! How are you?",
+        "you": "Hai, genki desu. Haitte mo ii desu ka?",
+        "keys": [
+          "haitte"
+        ],
+        "hint": "Haitte mo ii desu ka?",
+        "note": "",
+        "completes": "enter"
+      },
+      {
+        "waiter": "Hai, dōzo haitte kudasai.",
+        "en": "Yes, please come in.",
+        "you": "Arigatō gozaimasu. Suwatte mo ii desu ka?",
+        "keys": [
+          "suwatte"
+        ],
+        "hint": "Suwatte mo ii desu ka?",
+        "note": "",
+        "completes": "sit"
+      },
+      {
+        "waiter": "Koko wa hakubutsukan desu. Shitsumon wa arimasu ka?",
+        "en": "(Later, at the museum) This is the museum. Do you have any questions?",
+        "you": "Shashin o totte mo ii desu ka?",
+        "keys": [
+          "shashin",
+          "totte"
+        ],
+        "hint": "Shashin o totte mo ii desu ka?",
+        "note": "",
+        "completes": "photo"
+      },
+      {
+        "waiter": "Hai, shashin wa ii desu yo. Dōzo.",
+        "en": "Yes, photos are fine. Go ahead.",
+        "you": "Arigatō gozaimasu. Koko de tabete mo ii desu ka?",
+        "keys": [
+          "tabete"
+        ],
+        "hint": "Koko de tabete mo ii desu ka?",
+        "note": "",
+        "completes": "eat"
+      }
+    ],
+    "closing": {
+      "waiter": "Sumimasen, dame desu. Koko de wa tabete wa ikemasen.",
+      "en": "Sorry, it's not allowed. You must not eat here."
+    },
+    "words": [
+      "haitte",
+      "suwatte",
+      "totte",
+      "ikemasen"
+    ]
+  },
+  "guide": {
+    "intro": "Asking if you may do something, saying yes or no, and reading short signs.",
+    "notes": [
+      {
+        "title": "Allowed or not: te mo ii desu, te wa ikemasen",
+        "text": "You already know the te form from asking people to do things: haitte kudasai (please come in). Take that same te form and add mo ii desu, and it means “it's fine if you do it”: you may. Add yo at the end to sound warm and encouraging. To say something is not allowed, add wa ikemasen instead: you must not. Ikemasen is firm, like a rule. In everyday talk people often say dame desu (it's not allowed), and sumimasen in front makes it softer.",
+        "examples": [
+          {
+            "es": "Haitte mo ii desu.",
+            "en": "You may come in."
+          },
+          {
+            "es": "Tsukatte mo ii desu yo.",
+            "en": "You may use it. (friendly)"
+          },
+          {
+            "es": "Suwatte wa ikemasen.",
+            "en": "You must not sit down."
+          },
+          {
+            "es": "Sumimasen, dame desu.",
+            "en": "Sorry, it's not allowed."
+          }
+        ]
+      },
+      {
+        "title": "Asking permission: … te mo ii desu ka?",
+        "text": "To ask “May I…?”, put ka at the end: … te mo ii desu ka? You don't need watashi. It is clear that you mean yourself. Use o for the thing (Shashin o totte…) and de for the place (Koko de tabete…). To say yes, answer Ii desu yo, Daijōbu desu or just Dōzo. To say no, answer Sumimasen, dame desu.",
+        "examples": [
+          {
+            "es": "Shashin o totte mo ii desu ka?",
+            "en": "May I take a photo?"
+          },
+          {
+            "es": "Koko de tabete mo ii desu ka?",
+            "en": "May I eat here?"
+          },
+          {
+            "es": "Hai, dōzo.",
+            "en": "Yes, go ahead."
+          }
+        ]
+      },
+      {
+        "title": "Signs: short and to the point",
+        "text": "Signs skip desu and full sentences. They use short words, often ending in kinshi, which means “not allowed”. Kin'en alone means no smoking. When you see kinshi, read it as “No …”. Shizuka ni shite kudasai (please be quiet) is the usual polite way to ask for quiet, and it is what you will see in museums and libraries.",
+        "examples": [
+          {
+            "es": "Tachiiri kinshi.",
+            "en": "No entry."
+          },
+          {
+            "es": "Satsuei kinshi.",
+            "en": "No photography."
+          },
+          {
+            "es": "Kin'en.",
+            "en": "No smoking."
+          },
+          {
+            "es": "Shizuka ni shite kudasai.",
+            "en": "Please be quiet."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Haitte",
+        "tip": "The small っ is a short silent beat, like the pause in the middle of “hot tea”: high-(pause)-teh. Keep the four beats even: hah-ee-(pause)-teh."
+      },
+      {
+        "word": "Ii",
+        "tip": "Hold the long vowel for two beats: ee-ee. A short “i” sounds like a different word, so don't rush it: moh ee-ee dess."
+      },
+      {
+        "word": "Kin'en",
+        "tip": "The n is a full beat of its own, a short hum, before the e: keen-(hum)-en. Don't join it into “ki-nen”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Sure, go ahead.",
+        "spain": "Ii desu yo.",
+        "latam": "Ee yo.",
+        "note": "In Osaka, ii often becomes ee. Use Ii desu yo with staff and strangers anywhere in Japan."
+      },
+      {
+        "en": "It's not allowed.",
+        "spain": "Dame desu.",
+        "latam": "Akan.",
+        "note": "Akan is the everyday Kansai word for “no good”. You will hear it from friends and locals. Dame desu is always fine."
+      },
+      {
+        "en": "You must not go in.",
+        "spain": "Haitte wa ikemasen.",
+        "latam": "Haittara akan.",
+        "note": "Kansai speech is relaxed and friendly and is used mostly among friends. Signs and staff use standard Japanese, even in Osaka."
+      }
+    ]
+  }
+}

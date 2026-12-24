@@ -1,0 +1,519 @@
+{
+  "id": 11,
+  "topic": "My home (level A1)\nGrammar for this unit: adjectives joined; location words.\nThe learner should be able to say: I can describe my home; I can say where things are; I can ask about a rental.\nCheckpoint role-play (find out, played by pip): Telling a flatmate (Pip) about the apartment you want to rent.\nThe guide covers: Adjectives before nouns: atarashii heya, shizuka na heya; Joining adjectives: Heya wa hiroi desu ga, furui desu (the room is big but old); Location words: ue, shita, naka, mae, ushiro.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Rooms: Ribingu (Living room); Daidokoro (Kitchen); Shinshitsu (Bedroom); Basuruumu wa doko desu ka (Where is the bathroom?)\n2. What it is like: Hiroi desu (It's spacious); Atarashii desu (It's new); Shizuka na heya desu (It's a quiet room); Chiisai desu ga, kirei desu (It's small but clean)\n3. Where things are: Beddo wa mado no tonari desu (The bed is next to the window); Tsukue wa heya no naka desu (The desk is in the room); Terebi wa soko desu (The TV is there); Tsukue no ue ni hon ga arimasu (There's a book on the desk)\n4. Renting: Chinryō wa ikura desu ka (How much is the rent?); Ichiman gosen en desu (It's 15,000 yen); Eki kara tōi desu ka (Is it far from the station?); Kono heya o onegaishimasu (I'll take this room, please)\n5. Review: Hiroi desu (It's spacious); Shizuka na heya desu (It's a quiet room); Chinryō wa ikura desu ka (How much is the rent?); Eki kara tōi desu ka (Is it far from the station?)",
+  "unit": {
+    "title": "My home",
+    "goal": "Describe your home, say where things are, ask about a rental",
+    "example": "Hiroi desu. Chinryō wa ikura desu ka?",
+    "canDo": "I can describe my home, say where things are and ask about a rental",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "Rooms",
+      "phrases": [
+        {
+          "es": "Ribingu",
+          "en": "Living room"
+        },
+        {
+          "es": "Daidokoro",
+          "en": "Kitchen"
+        },
+        {
+          "es": "Shinshitsu",
+          "en": "Bedroom"
+        },
+        {
+          "es": "Basuruumu wa doko desu ka?",
+          "en": "Where is the bathroom?"
+        },
+        {
+          "es": "Shinshitsu wa asoko desu.",
+          "en": "The bedroom is over there."
+        },
+        {
+          "es": "Heya ga mittsu arimasu.",
+          "en": "There are three rooms."
+        }
+      ],
+      "speak": {
+        "es": "Basuruumu wa doko desu ka?",
+        "en": "Where is the bathroom?"
+      },
+      "tip": "Keep every syllable even: ba-su-ruu-mu wa do-ko de-su ka. Hold the uu in ruu for two beats, and the u in su is almost silent: bahs-roo-oo-moo. The Japanese r is a light tap, close to the d in “ladder”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Heya wa ikutsu arimasu ka?",
+        "en": "How many rooms are there (in your home)?",
+        "accept": [
+          "_ arimasu",
+          "heya ga _ arimasu",
+          "_ desu",
+          "hitotsu",
+          "futatsu",
+          "mittsu",
+          "yottsu",
+          "itsutsu",
+          "muttsu"
+        ],
+        "hint": "Heya ga … arimasu.",
+        "tip": "Say how many rooms: “Heya ga futatsu arimasu” or just “Mittsu”.",
+        "reply": "Ii desu ne!",
+        "replyEn": "That's nice!"
+      }
+    },
+    {
+      "title": "What it is like",
+      "phrases": [
+        {
+          "es": "Hiroi desu.",
+          "en": "It's spacious."
+        },
+        {
+          "es": "Atarashii desu.",
+          "en": "It's new."
+        },
+        {
+          "es": "Furui desu.",
+          "en": "It's old."
+        },
+        {
+          "es": "Shizuka na heya desu.",
+          "en": "It's a quiet room."
+        },
+        {
+          "es": "Akarui heya desu.",
+          "en": "It's a bright room."
+        },
+        {
+          "es": "Chiisai desu ga, kirei desu.",
+          "en": "It's small but clean."
+        }
+      ],
+      "speak": {
+        "es": "Chiisai desu ga, kirei desu.",
+        "en": "It's small but clean."
+      },
+      "tip": "Hold the long ii in chiisai for two beats: chee-ee-sah-ee. Say kirei as kee-ray, with a light tapped r. Make a tiny pause after ga, and keep all the syllables even. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Heya wa donna heya desu ka?",
+        "en": "What is your room like?",
+        "accept": [
+          "hiroi",
+          "atarashii",
+          "furui",
+          "shizuka",
+          "akarui",
+          "chiisai",
+          "kirei",
+          "ookii",
+          "semai",
+          "_ desu",
+          "_ na heya desu",
+          "_ heya desu",
+          "_ desu ga _ desu"
+        ],
+        "hint": "Chiisai desu ga, … desu.",
+        "tip": "Describe your room: “Hiroi desu”, “Shizuka na heya desu” or “Chiisai desu ga, kirei desu”.",
+        "reply": "Ii desu ne!",
+        "replyEn": "That's nice!"
+      }
+    },
+    {
+      "title": "Where things are",
+      "phrases": [
+        {
+          "es": "Beddo wa mado no tonari desu.",
+          "en": "The bed is next to the window."
+        },
+        {
+          "es": "Tsukue wa heya no naka desu.",
+          "en": "The desk is in the room."
+        },
+        {
+          "es": "Terebi wa soko desu.",
+          "en": "The TV is there."
+        },
+        {
+          "es": "Tsukue no ue ni hon ga arimasu.",
+          "en": "There's a book on the desk."
+        },
+        {
+          "es": "Isu wa tsukue no mae desu.",
+          "en": "The chair is in front of the desk."
+        },
+        {
+          "es": "Kaban wa beddo no shita desu.",
+          "en": "The bag is under the bed."
+        }
+      ],
+      "speak": {
+        "es": "Tsukue no ue ni hon ga arimasu.",
+        "en": "There's a book on the desk."
+      },
+      "tip": "Start tsukue with the “ts” sound at the end of “cats”: tsoo-koo-eh, with the first u almost silent. Say ue as two short beats: oo-eh. The su at the end of arimasu is almost silent: ah-ree-mahs. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Terebi wa doko desu ka?",
+        "en": "Where is the TV?",
+        "accept": [
+          "_ no tonari desu",
+          "_ no ue desu",
+          "_ no naka desu",
+          "_ no mae desu",
+          "_ no shita desu",
+          "_ no ushiro desu",
+          "_ no tonari",
+          "_ no mae",
+          "_ ni arimasu",
+          "ribingu desu",
+          "ribingu",
+          "koko desu",
+          "soko desu",
+          "asoko desu"
+        ],
+        "hint": "… no tonari desu.",
+        "tip": "Say where it is: “Mado no tonari desu” or “Ribingu desu”.",
+        "reply": "Sō desu ka. Arigatō.",
+        "replyEn": "I see. Thanks."
+      }
+    },
+    {
+      "title": "Renting",
+      "phrases": [
+        {
+          "es": "Chinryō wa ikura desu ka?",
+          "en": "How much is the rent?"
+        },
+        {
+          "es": "Ichiman gosen en desu.",
+          "en": "It's 15,000 yen."
+        },
+        {
+          "es": "Chotto takai desu.",
+          "en": "It's a bit expensive."
+        },
+        {
+          "es": "Eki kara tooi desu ka?",
+          "en": "Is it far from the station?"
+        },
+        {
+          "es": "Iie, chikai desu.",
+          "en": "No, it's close."
+        },
+        {
+          "es": "Kono heya o onegaishimasu.",
+          "en": "I'll take this room, please."
+        }
+      ],
+      "speak": {
+        "es": "Eki kara tooi desu ka?",
+        "en": "Is it far from the station?"
+      },
+      "tip": "Hold the long oo in tooi for two beats: toh-oh-ee. Keep eki short and even: eh-kee. Let your voice rise a little on ka, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kono heya wa dō desu ka?",
+        "en": "How about this room?",
+        "accept": [
+          "chinryou wa ikura desu ka",
+          "ikura desu ka",
+          "ikura",
+          "eki kara tooi desu ka",
+          "tooi desu ka",
+          "kono heya o onegaishimasu",
+          "onegaishimasu",
+          "chotto takai desu",
+          "takai desu",
+          "ii desu ne",
+          "hiroi desu",
+          "kirei desu",
+          "_ desu"
+        ],
+        "hint": "Chinryō wa ikura desu ka?",
+        "tip": "Ask about the rent or the station, or say what you think: “Chinryō wa ikura desu ka?”",
+        "reply": "Ichiman gosen en desu.",
+        "replyEn": "It's 15,000 yen."
+      }
+    },
+    {
+      "title": "My home review",
+      "phrases": [
+        {
+          "es": "Hiroi desu.",
+          "en": "It's spacious."
+        },
+        {
+          "es": "Shizuka na heya desu.",
+          "en": "It's a quiet room."
+        },
+        {
+          "es": "Basuruumu wa doko desu ka?",
+          "en": "Where is the bathroom?"
+        },
+        {
+          "es": "Chinryō wa ikura desu ka?",
+          "en": "How much is the rent?"
+        },
+        {
+          "es": "Eki kara tooi desu ka?",
+          "en": "Is it far from the station?"
+        },
+        {
+          "es": "Kono heya o onegaishimasu.",
+          "en": "I'll take this room, please."
+        }
+      ],
+      "speak": {
+        "es": "Hiroi desu ga, chotto takai desu.",
+        "en": "It's spacious but a bit expensive."
+      },
+      "tip": "Make the small っ in chotto a short silent beat: cho, a tiny stop, then toh. Keep hiroi even: hee-roh-ee. Say it in one smooth breath with a tiny pause after ga. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Donna heya desu ka?",
+        "en": "What is your place like?",
+        "accept": [
+          "hiroi",
+          "atarashii",
+          "furui",
+          "shizuka",
+          "akarui",
+          "chiisai",
+          "kirei",
+          "ookii",
+          "tooi",
+          "chikai",
+          "takai",
+          "_ desu",
+          "_ na heya desu",
+          "_ heya desu",
+          "_ desu ga _ desu"
+        ],
+        "hint": "Hiroi desu ga, … desu.",
+        "tip": "Describe it with two words joined by ga: “Hiroi desu ga, furui desu”.",
+        "reply": "Sō desu ka. Ii desu ne!",
+        "replyEn": "I see. That's nice!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Basuruumu wa doko desu ka?",
+      "Toire wa doko desu ka?"
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Hiroi desu.",
+      "words": [
+        "Ookii"
+      ]
+    },
+    {
+      "phrase": "Terebi wa soko desu.",
+      "words": [
+        "asoko"
+      ]
+    },
+    {
+      "phrase": "Kono heya o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "My home",
+    "who": "Pip, your roommate",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You found an apartment you want to rent in Tokyo. Your roommate Pip wants to know all about it. Say how many rooms it has, what it is like, how far it is from the station, and how much the rent is.",
+    "headline": "You can describe a home and talk about a rental",
+    "tasks": [
+      {
+        "id": "rooms",
+        "label": "Say how many rooms",
+        "doneWhen": "You said how many rooms there are"
+      },
+      {
+        "id": "describe",
+        "label": "Describe the apartment",
+        "doneWhen": "You used a word like hiroi, shizuka or kirei"
+      },
+      {
+        "id": "station",
+        "label": "Say how far the station is",
+        "doneWhen": "You said it is close or far"
+      },
+      {
+        "id": "rent",
+        "label": "Say the rent",
+        "doneWhen": "You gave a price in yen"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konnichiwa! Heya wa ikutsu arimasu ka?",
+        "en": "Hi! How many rooms are there?",
+        "you": "Heya ga futatsu arimasu.",
+        "keys": [
+          "hitotsu",
+          "futatsu",
+          "mittsu",
+          "yottsu",
+          "itsutsu",
+          "muttsu",
+          "arimasu"
+        ],
+        "hint": "Heya ga … arimasu.",
+        "note": "Or just the number: “Futatsu desu.”",
+        "completes": "rooms"
+      },
+      {
+        "waiter": "Ii desu ne. Donna heya desu ka?",
+        "en": "Nice. What are the rooms like?",
+        "you": "Hiroi desu ga, chotto furui desu.",
+        "keys": [
+          "hiroi",
+          "atarashii",
+          "furui",
+          "shizuka",
+          "akarui",
+          "chiisai",
+          "kirei",
+          "ookii"
+        ],
+        "hint": "… desu ga, … desu.",
+        "note": "Join two words with ga: “Chiisai desu ga, kirei desu.”",
+        "completes": "describe"
+      },
+      {
+        "waiter": "Sō desu ka. Eki kara tooi desu ka?",
+        "en": "I see. Is it far from the station?",
+        "you": "Iie, chikai desu.",
+        "keys": [
+          "chikai",
+          "tooi"
+        ],
+        "hint": "Iie, chikai desu.",
+        "note": "If it is far: “Hai, tooi desu.”",
+        "completes": "station"
+      },
+      {
+        "waiter": "Ii desu ne! Chinryō wa ikura desu ka?",
+        "en": "Great! How much is the rent?",
+        "you": "Ichiman gosen en desu.",
+        "keys": [
+          "en",
+          "man",
+          "sen",
+          "ichiman"
+        ],
+        "hint": "… en desu.",
+        "note": "",
+        "completes": "rent"
+      }
+    ],
+    "closing": {
+      "waiter": "Ii desu ne! Totemo ii heya desu yo.",
+      "en": "That's great! It's a really good place."
+    },
+    "words": [
+      "heya",
+      "chinryō",
+      "chikai",
+      "tooi"
+    ]
+  },
+  "guide": {
+    "intro": "Describing your home, saying where things are, and asking about a room to rent.",
+    "notes": [
+      {
+        "title": "Adjectives before nouns: atarashii heya, shizuka na heya",
+        "text": "A describing word goes before the noun, just like in English. Most of them end in i, and they go straight in front of the noun: atarashii heya (a new room), hiroi heya (a spacious room). A second group adds na before the noun: shizuka na heya (a quiet room), kirei na heya (a clean room). You saw this with people in Unit 10: Kirei na hito desu. At the end of a sentence, before desu, there is no na: Heya wa shizuka desu (The room is quiet). Kirei ends in i, but it takes na, so learn it with its na.",
+        "examples": [
+          {
+            "es": "Akarui heya desu.",
+            "en": "It's a bright room."
+          },
+          {
+            "es": "Shizuka na heya desu.",
+            "en": "It's a quiet room."
+          },
+          {
+            "es": "Heya wa shizuka desu.",
+            "en": "The room is quiet."
+          }
+        ]
+      },
+      {
+        "title": "Joining two ideas with ga (but)",
+        "text": "To say two things about one place, make two short sentences and join them with ga, which here means “but”: Heya wa hiroi desu ga, furui desu (The room is big but old). Keep desu in the first part, then add ga. Use it when the two ideas pull in different directions: one good, one not so good. This ga is not the same as the ga in “hon ga arimasu”; there it marks what exists.",
+        "examples": [
+          {
+            "es": "Heya wa hiroi desu ga, furui desu.",
+            "en": "The room is big but old."
+          },
+          {
+            "es": "Chiisai desu ga, kirei desu.",
+            "en": "It's small but clean."
+          },
+          {
+            "es": "Hiroi desu ga, chotto takai desu.",
+            "en": "It's spacious but a bit expensive."
+          }
+        ]
+      },
+      {
+        "title": "Location words: ue, shita, naka, mae, ushiro",
+        "text": "To say where something is, use place + no + location word: tsukue no ue (on the desk), beddo no shita (under the bed), heya no naka (in the room), tsukue no mae (in front of the desk), isu no ushiro (behind the chair), mado no tonari (next to the window). There are two patterns. Thing wa place desu tells where a thing is: Kaban wa beddo no shita desu. Place ni thing ga arimasu says what is there: Tsukue no ue ni hon ga arimasu.",
+        "examples": [
+          {
+            "es": "Kaban wa beddo no shita desu.",
+            "en": "The bag is under the bed."
+          },
+          {
+            "es": "Kaban wa isu no ushiro desu.",
+            "en": "The bag is behind the chair."
+          },
+          {
+            "es": "Tsukue no ue ni hon ga arimasu.",
+            "en": "There's a book on the desk."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Chiisai",
+        "tip": "Hold the long ii for two full beats: chee-ee-sah-ee. If you make it short, it sounds wrong, so keep every syllable even."
+      },
+      {
+        "word": "Tsukue",
+        "tip": "Start with the ts at the end of “cats”, and make the first u almost silent: tsoo-koo-eh. Say ue as two short, even beats: oo-eh."
+      },
+      {
+        "word": "Chotto",
+        "tip": "The small っ is a short silent beat: say cho, stop for a moment, then toh. It's like the pause in “hot tea” said slowly."
+      }
+    ],
+    "regional": [
+      {
+        "en": "How much is the rent?",
+        "spain": "Chinryō wa ikura desu ka?",
+        "latam": "Chinryō wa nanbo desu ka?",
+        "note": "Nanbo is the Kansai word for “how much”. You'll hear it in Osaka shops and markets; ikura is understood everywhere."
+      },
+      {
+        "en": "It's very expensive.",
+        "spain": "Totemo takai desu.",
+        "latam": "Metcha takai desu.",
+        "note": "Metcha (very) comes from Kansai and is now used by young people all over Japan, but only in casual talk."
+      },
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "Ookini is a warm, old Osaka thank you, heard from shopkeepers. Standard Japanese is used with landlords, staff and on TV everywhere; Kansai talk is for friends and locals in Osaka. Stick to standard Japanese, and enjoy hearing Kansai."
+      }
+    ]
+  }
+}

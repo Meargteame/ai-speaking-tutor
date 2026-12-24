@@ -1,0 +1,501 @@
+{
+  "id": 14,
+  "topic": "Free time and likes (level A1)\nGrammar for this unit: ga suki desu; watashi mo.\nThe learner should be able to say: I can say what I like; I can agree; I can invite someone.\nCheckpoint role-play (make plans, played by momo): Talking about likes and hobbies and inviting a new friend to something (Momo).\nThe guide covers: ga suki desu says you like something: Eiga ga suki desu; watashi mo means me too; ... wa chotto says politely that you don't like it; Invitations: Issho ni ikimasen ka, Ii desu ne.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. What you like: Ongaku ga suki desu (I like music); Sushi ga daisuki desu (I love sushi); Koohii wa chotto (Coffee isn't really for me); Nani ga suki desu ka (What do you like?)\n2. Me too, me neither: Watashi mo desu (Me too); Watashi wa chigaimasu (I'm not (I'm different)); Hontō desu ka (Really?); Sō desu ne (That's right / Yes, I agree)\n3. Hobbies: Shumi wa nan desu ka (What's your hobby?); Shumi wa ryōri desu (My hobby is cooking); Eiga o mimasu (I watch films); Supōtsu o shimasu (I play sports)\n4. Invitations: Issho ni eiga o mimasen ka (Won't you watch a film with me?); Ii desu ne (That sounds good); Doyōbi wa dō desu ka (How about Saturday?); Zannen desu ga, dekimasen (Sorry, but I can't)\n5. Review: Ongaku ga suki desu (I like music); Watashi mo desu (Me too); Shumi wa nan desu ka (What's your hobby?); Issho ni eiga o mimasen ka (Won't you watch a film with me?)",
+  "unit": {
+    "title": "Free time and likes",
+    "goal": "Say what you like, agree, talk about hobbies and invite someone",
+    "example": "Ongaku ga suki desu. Issho ni eiga o mimasen ka?",
+    "canDo": "I can say what I like, agree with someone and invite them to do something",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "What you like",
+      "phrases": [
+        {
+          "es": "Ongaku ga suki desu.",
+          "en": "I like music"
+        },
+        {
+          "es": "Sushi ga daisuki desu.",
+          "en": "I love sushi"
+        },
+        {
+          "es": "Koohii wa chotto.",
+          "en": "Coffee isn't really for me"
+        },
+        {
+          "es": "Nani ga suki desu ka?",
+          "en": "What do you like?"
+        },
+        {
+          "es": "Eiga ga suki desu.",
+          "en": "I like films (movies)"
+        },
+        {
+          "es": "Ocha ga suki desu ka?",
+          "en": "Do you like tea?"
+        }
+      ],
+      "speak": {
+        "es": "Ongaku ga suki desu.",
+        "en": "I like music"
+      },
+      "tip": "Keep every syllable even: oh-n-gah-koo gah skee dess. The n is its own short beat. The u in su is almost silent, so suki sounds like skee, and desu ends almost silent, like dess. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Nani ga suki desu ka?",
+        "en": "What do you like?",
+        "accept": [
+          "_ ga suki desu",
+          "_ ga daisuki desu",
+          "_ ga suki",
+          "_ ga daisuki",
+          "ongaku",
+          "eiga",
+          "sushi",
+          "ocha"
+        ],
+        "hint": "… ga suki desu.",
+        "tip": "Name something you like with “… ga suki desu”, or “… ga daisuki desu” if you love it.",
+        "reply": "Ii desu ne! Watashi wa ongaku ga suki desu.",
+        "replyEn": "That's nice! I like music."
+      }
+    },
+    {
+      "title": "Me too, me neither",
+      "phrases": [
+        {
+          "es": "Watashi mo desu.",
+          "en": "Me too"
+        },
+        {
+          "es": "Watashi wa chigaimasu.",
+          "en": "I'm not (I'm different)"
+        },
+        {
+          "es": "Hontō desu ka?",
+          "en": "Really?"
+        },
+        {
+          "es": "Sō desu ne.",
+          "en": "That's right / Yes, I agree"
+        },
+        {
+          "es": "Watashi mo eiga ga suki desu.",
+          "en": "I like films (movies) too"
+        },
+        {
+          "es": "Watashi wa ocha ga suki desu.",
+          "en": "I like tea (as for me)"
+        }
+      ],
+      "speak": {
+        "es": "Watashi mo desu.",
+        "en": "Me too"
+      },
+      "tip": "Say it in even beats: wah-tah-shee moh dess. Shi sounds like the English word she, and desu ends almost silent, like dess. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Watashi wa sushi ga daisuki desu. Sushi wa dō desu ka?",
+        "en": "I love sushi. How about you and sushi?",
+        "accept": [
+          "watashi mo",
+          "watashi wa chigaimasu",
+          "chigaimasu",
+          "_ wa chotto",
+          "_ ga suki desu",
+          "_ ga daisuki desu",
+          "suki desu",
+          "daisuki desu"
+        ],
+        "hint": "Watashi mo desu.",
+        "tip": "Agree with “Watashi mo desu”, or say “Sushi wa chotto” if it isn't for you.",
+        "reply": "Hontō desu ka? Ii desu ne!",
+        "replyEn": "Really? That's great!"
+      }
+    },
+    {
+      "title": "Hobbies",
+      "phrases": [
+        {
+          "es": "Shumi wa nan desu ka?",
+          "en": "What's your hobby?"
+        },
+        {
+          "es": "Shumi wa ryōri desu.",
+          "en": "My hobby is cooking"
+        },
+        {
+          "es": "Eiga o mimasu.",
+          "en": "I watch films (movies)"
+        },
+        {
+          "es": "Supootsu o shimasu.",
+          "en": "I play sports"
+        },
+        {
+          "es": "Ongaku o kikimasu.",
+          "en": "I listen to music"
+        },
+        {
+          "es": "Tokidoki tenisu o shimasu.",
+          "en": "I sometimes play tennis"
+        }
+      ],
+      "speak": {
+        "es": "Shumi wa ryōri desu.",
+        "en": "My hobby is cooking"
+      },
+      "tip": "Ryo starts with one sound, not ree-oh. The r is a light tap, like the dd in ladder, and the ō is held for two beats: shoo-mee wah ryoh-oh-ree dess. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Shumi wa nan desu ka?",
+        "en": "What's your hobby?",
+        "accept": [
+          "shumi wa _ desu",
+          "_ desu",
+          "_ o shimasu",
+          "_ o mimasu",
+          "_ o kikimasu",
+          "ryouri",
+          "supootsu",
+          "eiga",
+          "ongaku",
+          "tenisu"
+        ],
+        "hint": "Shumi wa … desu.",
+        "tip": "Say your hobby with “Shumi wa … desu”, or say what you do: “Eiga o mimasu”.",
+        "reply": "Ii desu ne! Watashi no shumi wa eiga desu.",
+        "replyEn": "That's nice! My hobby is films (movies)."
+      }
+    },
+    {
+      "title": "Invitations",
+      "phrases": [
+        {
+          "es": "Issho ni eiga o mimasen ka?",
+          "en": "Won't you watch a film with me?"
+        },
+        {
+          "es": "Ii desu ne.",
+          "en": "That sounds good"
+        },
+        {
+          "es": "Doyōbi wa dō desu ka?",
+          "en": "How about Saturday?"
+        },
+        {
+          "es": "Zannen desu ga, dekimasen.",
+          "en": "Sorry, but I can't"
+        },
+        {
+          "es": "Issho ni supootsu o shimasen ka?",
+          "en": "Won't you play sports with me?"
+        },
+        {
+          "es": "Nichiyōbi wa hima desu.",
+          "en": "I'm free on Sunday"
+        }
+      ],
+      "speak": {
+        "es": "Issho ni eiga o mimasen ka?",
+        "en": "Won't you watch a film with me?"
+      },
+      "tip": "The double s in issho is a short silent beat: ee, pause, shoh. Keep the rest even and let your voice rise a little on ka: ee-(pause)-shoh nee ay-gah oh mee-mah-sen kah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Issho ni eiga o mimasen ka?",
+        "en": "Won't you watch a film with me?",
+        "accept": [
+          "ii desu ne",
+          "ii desu",
+          "zannen desu ga dekimasen",
+          "zannen desu",
+          "dekimasen",
+          "_ wa dou desu ka",
+          "_ wa hima desu",
+          "hai"
+        ],
+        "hint": "Ii desu ne. Doyōbi wa dō desu ka?",
+        "tip": "Say yes with “Ii desu ne”, or no with “Zannen desu ga, dekimasen”.",
+        "reply": "Doyōbi, ii desu ne! Eki de aimashō.",
+        "replyEn": "Saturday sounds good! Let's meet at the station."
+      }
+    },
+    {
+      "title": "Free time review",
+      "phrases": [
+        {
+          "es": "Ongaku ga suki desu.",
+          "en": "I like music"
+        },
+        {
+          "es": "Watashi mo desu.",
+          "en": "Me too"
+        },
+        {
+          "es": "Shumi wa nan desu ka?",
+          "en": "What's your hobby?"
+        },
+        {
+          "es": "Issho ni eiga o mimasen ka?",
+          "en": "Won't you watch a film with me?"
+        },
+        {
+          "es": "Ii desu ne.",
+          "en": "That sounds good"
+        },
+        {
+          "es": "Watashi mo ongaku ga suki desu.",
+          "en": "I like music too"
+        }
+      ],
+      "speak": {
+        "es": "Watashi mo ongaku ga suki desu.",
+        "en": "I like music too"
+      },
+      "tip": "Say it in one smooth breath with even beats: wah-tah-shee moh oh-n-gah-koo gah skee dess. Keep the o of mo and the o of ongaku as two separate beats. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Watashi wa eiga ga daisuki desu. Issho ni mimasen ka?",
+        "en": "I love films (movies). Won't you watch one with me?",
+        "accept": [
+          "watashi mo",
+          "ii desu ne",
+          "ii desu",
+          "zannen desu ga dekimasen",
+          "zannen desu",
+          "dekimasen",
+          "_ wa dou desu ka",
+          "_ wa hima desu",
+          "_ wa chotto"
+        ],
+        "hint": "Watashi mo desu. Ii desu ne.",
+        "tip": "Agree with “Watashi mo desu” and accept with “Ii desu ne”, or politely say no.",
+        "reply": "Jaa, Doyōbi ni ikimashō!",
+        "replyEn": "Then let's go on Saturday!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Zannen desu ga, dekimasen.",
+      "words": [
+        "Sumimasen"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Making plans with Momo",
+    "who": "Momo, a new friend",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "You are at a café in Tokyo with Momo, a new friend. Tell her what you like, agree with her, talk about your hobby and invite her to do something together.",
+    "headline": "You can say what you like, agree with a friend and invite them to do something",
+    "tasks": [
+      {
+        "id": "like",
+        "label": "Say what you like",
+        "doneWhen": "You named something you like with suki or daisuki"
+      },
+      {
+        "id": "agree",
+        "label": "Agree with Momo",
+        "doneWhen": "You said “me too” or said how you feel"
+      },
+      {
+        "id": "hobby",
+        "label": "Say your hobby",
+        "doneWhen": "You named a hobby or something you do"
+      },
+      {
+        "id": "invite",
+        "label": "Invite Momo",
+        "doneWhen": "You invited her with Issho ni … masen ka?"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Nani ga suki desu ka?",
+        "en": "What do you like?",
+        "you": "Ongaku ga suki desu.",
+        "keys": [
+          "suki",
+          "daisuki",
+          "ongaku",
+          "eiga",
+          "sushi",
+          "ocha",
+          "koohii",
+          "ryouri",
+          "supootsu",
+          "tenisu"
+        ],
+        "hint": "… ga suki desu.",
+        "note": "Say “… ga daisuki desu” if you love it.",
+        "completes": "like"
+      },
+      {
+        "waiter": "Ii desu ne! Watashi wa eiga ga daisuki desu.",
+        "en": "That's nice! I love films (movies).",
+        "you": "Watashi mo desu.",
+        "keys": [
+          "mo",
+          "chigaimasu",
+          "chotto",
+          "suki",
+          "daisuki",
+          "hontou",
+          "sou desu ne"
+        ],
+        "hint": "Watashi mo desu.",
+        "note": "If films aren't for you, say “Eiga wa chotto”.",
+        "completes": "agree"
+      },
+      {
+        "waiter": "Hontō desu ka? Shumi wa nan desu ka?",
+        "en": "Really? What's your hobby?",
+        "you": "Shumi wa ryōri desu.",
+        "keys": [
+          "shumi",
+          "ryouri",
+          "supootsu",
+          "tenisu",
+          "eiga",
+          "ongaku",
+          "shimasu",
+          "mimasu",
+          "kikimasu"
+        ],
+        "hint": "Shumi wa … desu.",
+        "note": "You can also say what you do: “Supootsu o shimasu”.",
+        "completes": "hobby"
+      },
+      {
+        "waiter": "Ii desu ne! Doyōbi wa hima desu.",
+        "en": "That is nice! I am free on Saturday.",
+        "you": "Issho ni eiga o mimasen ka?",
+        "keys": [
+          "issho",
+          "mimasen",
+          "shimasen",
+          "ikimasen"
+        ],
+        "hint": "Issho ni … masen ka?",
+        "note": "Or invite her to play sports: “Issho ni supootsu o shimasen ka?”",
+        "completes": "invite"
+      }
+    ],
+    "closing": {
+      "waiter": "Ii desu ne! Doyōbi ni eki de aimashō.",
+      "en": "That sounds good! Let's meet at the station on Saturday."
+    },
+    "words": [
+      "suki",
+      "daisuki",
+      "shumi",
+      "issho ni",
+      "hima"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you like, agreeing with someone, talking about hobbies and inviting a new friend.",
+    "notes": [
+      {
+        "title": "Ga suki desu: I like it",
+        "text": "To say you like something, put the thing first, then ga suki desu: “Eiga ga suki desu” (I like films (movies)). Daisuki desu means you love it. You don’t need to say watashi (I); it is clear who likes it. To ask, add ka: “Nani ga suki desu ka?” (What do you like?). To say politely that you don't like something, use wa instead of ga, then chotto (a little), and stop there: “Koohii wa chotto.” Leaving the sentence unfinished is the kind, soft way to say no.",
+        "examples": [
+          {
+            "es": "Eiga ga suki desu.",
+            "en": "I like films (movies)"
+          },
+          {
+            "es": "Sushi ga daisuki desu.",
+            "en": "I love sushi"
+          },
+          {
+            "es": "Koohii wa chotto.",
+            "en": "Coffee isn't really for me"
+          }
+        ]
+      },
+      {
+        "title": "Watashi mo: me too",
+        "text": "Mo means “too” or “also”. It takes the place of wa: watashi wa (as for me) becomes watashi mo (me too). “Watashi mo desu” is a quick “Me too”. You can also say the whole thing: “Watashi mo eiga ga suki desu.” If you don't agree, say “Watashi wa chigaimasu” (I'm different). Here watashi wa is useful, because it shows the contrast between you and the other person.",
+        "examples": [
+          {
+            "es": "Watashi mo desu.",
+            "en": "Me too"
+          },
+          {
+            "es": "Watashi mo eiga ga suki desu.",
+            "en": "I like films (movies) too"
+          },
+          {
+            "es": "Watashi wa chigaimasu.",
+            "en": "I'm not (I'm different)"
+          }
+        ]
+      },
+      {
+        "title": "Won't you…? Inviting someone",
+        "text": "To invite someone, use the -masen form (won't…) and add ka: “Issho ni ikimasen ka?” means “Won't you go with me?” It sounds friendly and gentle, because it leaves room to say no. Issho ni means “together”. To say yes, use “Ii desu ne” (That sounds good). To say no politely, use “Zannen desu ga, dekimasen” (Sorry, but I can't).",
+        "examples": [
+          {
+            "es": "Issho ni ikimasen ka?",
+            "en": "Won't you go with me?"
+          },
+          {
+            "es": "Ii desu ne.",
+            "en": "That sounds good"
+          },
+          {
+            "es": "Doyōbi wa dō desu ka?",
+            "en": "How about Saturday?"
+          },
+          {
+            "es": "Zannen desu ga, dekimasen.",
+            "en": "Sorry, but I can't"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Suki",
+        "tip": "The u is almost silent, so suki sounds like skee. Keep the two beats even: s(u)-kee."
+      },
+      {
+        "word": "Ryōri",
+        "tip": "Ryo starts with one sound, not ree-oh. The r is a light tap, like the dd in ladder, and the ō is held for two beats: ryoh-oh-ree."
+      },
+      {
+        "word": "Issho",
+        "tip": "The double s is a short silent beat. Stop for a moment before sho: ee-(pause)-shoh."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I like it",
+        "spain": "Suki desu.",
+        "latam": "Suki ya nen.",
+        "note": "In Osaka people say this with friends. With staff and strangers, Kansai speakers also use the polite Suki desu."
+      },
+      {
+        "en": "Really?",
+        "spain": "Hontō desu ka?",
+        "latam": "Honma?",
+        "note": "Honma is very common in Osaka, but it is casual. Hontō desu ka? works everywhere."
+      },
+      {
+        "en": "No, that's not it",
+        "spain": "Chigaimasu.",
+        "latam": "Chau.",
+        "note": "Chau is the friendly Kansai way between friends. Use Chigaimasu with people you don't know."
+      },
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "You may hear Ookini in Osaka shops and restaurants. Arigatō gozaimasu is always right."
+      }
+    ]
+  }
+}

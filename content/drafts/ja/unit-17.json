@@ -1,0 +1,462 @@
+{
+  "id": 17,
+  "topic": "Shopping for clothes (level A2)\nGrammar for this unit: te mo ii desu ka; yori.\nThe learner should be able to say: I can ask for a color and size; I can try things on; I can choose.\nCheckpoint role-play (get it done, played by maya): Choosing and trying on a jacket in a shop with a clerk (Maya).\nThe guide covers: te mo ii desu ka asks permission: Kite mite mo ii desu ka (May I try it on?); Compare with yori: Kore wa sore yori yasui desu (This is cheaper than that); Sizes use S, M, L and the word saizu.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Clothes: Shatsu (Shirt); Zubon (Trousers); Kutsu (Shoes); Jaketto (Jacket)\n2. Colors and sizes: Aka (Red); Kuro (Black); Mō sukoshi ookii saizu wa arimasu ka (Do you have a slightly bigger size?); Emu saizu desu (It's size M)\n3. Trying it on: Kite mite mo ii desu ka (May I try it on?); Shichakushitsu wa doko desu ka (Where's the fitting room?); Chōdo ii desu (It fits just right); Chotto chiisai desu (It's a little small)\n4. Choosing: Kore wa sore yori yasui desu (This is cheaper than that); Aka no hō ga suki desu (I like the red one better); Kore ni shimasu (I'll take this one); Kaado de onegaishimasu (By card, please)\n5. Review: Kite mite mo ii desu ka (May I try it on?); Mō sukoshi ookii saizu wa arimasu ka (Do you have a slightly bigger size?); Kore wa sore yori yasui desu (This is cheaper than that); Kore ni shimasu (I'll take this one)",
+  "unit": {
+    "title": "Shopping for clothes",
+    "goal": "Ask for a color and size, try clothes on, choose and pay",
+    "example": "Kite mite mo ii desu ka? Kore ni shimasu.",
+    "canDo": "I can ask for a color and size, try things on and choose",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Clothes",
+      "phrases": [
+        {
+          "es": "Shatsu",
+          "en": "Shirt"
+        },
+        {
+          "es": "Zubon",
+          "en": "Pants (trousers)"
+        },
+        {
+          "es": "Kutsu",
+          "en": "Shoes"
+        },
+        {
+          "es": "Jaketto",
+          "en": "Jacket"
+        },
+        {
+          "es": "Jaketto wa arimasu ka?",
+          "en": "Do you have jackets?"
+        },
+        {
+          "es": "Shatsu o misete kudasai.",
+          "en": "Please show me the shirt."
+        }
+      ],
+      "speak": {
+        "es": "Jaketto wa arimasu ka?",
+        "en": "Do you have jackets?"
+      },
+      "tip": "In jaketto, the small っ is a short silent beat before the t: jah-keht (pause) toh. Keep every syllable even, and the u in masu is almost silent: jah-keht-toh wah ah-ree-mahs kah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konnichiwa. Nani o sagashite imasu ka?",
+        "en": "Hello. What are you looking for?",
+        "accept": [
+          "shatsu",
+          "zubon",
+          "kutsu",
+          "jaketto"
+        ],
+        "hint": "Jaketto wa arimasu ka?",
+        "tip": "Name what you want: “Shatsu”, “Zubon”, “Kutsu” or “Jaketto”. Add “wa arimasu ka?” to ask if they have it.",
+        "reply": "Hai, arimasu. Kochira desu.",
+        "replyEn": "Yes, we do. This way."
+      }
+    },
+    {
+      "title": "Colors and sizes",
+      "phrases": [
+        {
+          "es": "Aka",
+          "en": "Red"
+        },
+        {
+          "es": "Kuro",
+          "en": "Black"
+        },
+        {
+          "es": "Kuro no jaketto wa arimasu ka?",
+          "en": "Do you have a black jacket?"
+        },
+        {
+          "es": "Saizu wa nan desu ka?",
+          "en": "What size are you?"
+        },
+        {
+          "es": "Emu saizu desu.",
+          "en": "It's size M."
+        },
+        {
+          "es": "Mō sukoshi ookii saizu wa arimasu ka?",
+          "en": "Do you have a slightly bigger size?"
+        }
+      ],
+      "speak": {
+        "es": "Mō sukoshi ookii saizu wa arimasu ka?",
+        "en": "Do you have a slightly bigger size?"
+      },
+      "tip": "Hold the long vowels for two beats: moh-oh, then oh-oh-kee-ee. The u in sukoshi is almost silent: skoh-shee. Keep the rest even: moh-oh skoh-shee oh-oh-kee-ee sah-ee-zoo wah ah-ree-mahs kah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Saizu wa nan desu ka?",
+        "en": "What size are you?",
+        "accept": [
+          "esu",
+          "emu",
+          "eru",
+          "_ saizu",
+          "_ saizu desu"
+        ],
+        "hint": "Emu saizu desu.",
+        "tip": "Say your size: “Esu saizu desu” (S), “Emu saizu desu” (M) or “Eru saizu desu” (L).",
+        "reply": "Hai, wakarimashita. Dōzo.",
+        "replyEn": "OK, got it. Here you are."
+      }
+    },
+    {
+      "title": "Trying it on",
+      "phrases": [
+        {
+          "es": "Kite mite mo ii desu ka?",
+          "en": "May I try it on?"
+        },
+        {
+          "es": "Kutsu o haite mite mo ii desu ka?",
+          "en": "May I try on the shoes?"
+        },
+        {
+          "es": "Shichakushitsu wa doko desu ka?",
+          "en": "Where's the fitting room?"
+        },
+        {
+          "es": "Chōdo ii desu.",
+          "en": "It fits just right."
+        },
+        {
+          "es": "Chotto chiisai desu.",
+          "en": "It's a little small."
+        },
+        {
+          "es": "Chotto ookii desu.",
+          "en": "It's a little big."
+        }
+      ],
+      "speak": {
+        "es": "Kite mite mo ii desu ka?",
+        "en": "May I try it on?"
+      },
+      "tip": "Hold ii for two beats: ee-ee. The u in desu is almost silent. Keep all the syllables even, with no strong beat: kee-teh mee-teh moh ee-ee dehs kah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Dō desu ka?",
+        "en": "How is it?",
+        "accept": [
+          "choudo ii",
+          "choudo ii desu",
+          "chiisai",
+          "ookii",
+          "chotto chiisai desu",
+          "chotto ookii desu"
+        ],
+        "hint": "Chotto chiisai desu.",
+        "tip": "Say how it fits: “Chōdo ii desu”, “Chotto chiisai desu” or “Chotto ookii desu”.",
+        "reply": "Sō desu ka. Wakarimashita.",
+        "replyEn": "I see. OK."
+      }
+    },
+    {
+      "title": "Choosing",
+      "phrases": [
+        {
+          "es": "Dochira ga ii desu ka?",
+          "en": "Which one is better?"
+        },
+        {
+          "es": "Kore wa sore yori yasui desu.",
+          "en": "This is cheaper than that."
+        },
+        {
+          "es": "Aka no hō ga suki desu.",
+          "en": "I like the red one better."
+        },
+        {
+          "es": "Kuro no hō ga ii desu.",
+          "en": "I prefer the black one."
+        },
+        {
+          "es": "Kore ni shimasu.",
+          "en": "I'll take this one."
+        },
+        {
+          "es": "Kaado de onegaishimasu.",
+          "en": "By card, please."
+        }
+      ],
+      "speak": {
+        "es": "Kore wa sore yori yasui desu.",
+        "en": "This is cheaper than that."
+      },
+      "tip": "The r in kore, sore and yori is a quick light tap, like the d in “ladder”: koh-deh, yoh-dee. Keep it even and let desu end almost silent: koh-reh wah soh-reh yoh-ree yah-soo-ee dehs. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Aka to kuro, dochira ga ii desu ka?",
+        "en": "Red or black, which one do you like?",
+        "accept": [
+          "aka",
+          "kuro",
+          "aka no hou",
+          "kuro no hou",
+          "kore ni shimasu"
+        ],
+        "hint": "Kuro no hō ga ii desu.",
+        "tip": "Choose a color: “Aka no hō ga ii desu” or “Kuro no hō ga ii desu”.",
+        "reply": "Ii desu ne!",
+        "replyEn": "Nice choice!"
+      }
+    },
+    {
+      "title": "Shopping review",
+      "phrases": [
+        {
+          "es": "Kite mite mo ii desu ka?",
+          "en": "May I try it on?"
+        },
+        {
+          "es": "Shichakushitsu wa doko desu ka?",
+          "en": "Where's the fitting room?"
+        },
+        {
+          "es": "Mō sukoshi ookii saizu wa arimasu ka?",
+          "en": "Do you have a slightly bigger size?"
+        },
+        {
+          "es": "Chōdo ii desu.",
+          "en": "It fits just right."
+        },
+        {
+          "es": "Kore wa sore yori yasui desu.",
+          "en": "This is cheaper than that."
+        },
+        {
+          "es": "Kore ni shimasu.",
+          "en": "I'll take this one."
+        }
+      ],
+      "speak": {
+        "es": "Kore ni shimasu.",
+        "en": "I'll take this one."
+      },
+      "tip": "Say it smoothly and evenly, with a light tap for the r. The u at the end of shimasu is almost silent: koh-reh nee shee-mahs. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kono jaketto, dō desu ka?",
+        "en": "How's this jacket?",
+        "accept": [
+          "choudo ii",
+          "kore ni shimasu",
+          "_ ni shimasu"
+        ],
+        "hint": "Chōdo ii desu. Kore ni shimasu.",
+        "tip": "Say it fits or choose it: “Chōdo ii desu” or “Kore ni shimasu”.",
+        "reply": "Arigatō gozaimasu. Ii desu ne.",
+        "replyEn": "Thank you. Nice choice."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Kore ni shimasu.",
+      "words": [
+        "Sore"
+      ]
+    },
+    {
+      "phrase": "Kaado de onegaishimasu.",
+      "words": [
+        "Genkin"
+      ]
+    },
+    {
+      "phrase": "Emu saizu desu.",
+      "words": [
+        "Esu",
+        "Eru"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Shopping for clothes",
+    "who": "the clerk (Maya)",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You are in a clothes shop in Tokyo. Ask for a jacket in the color you like, give your size, try it on, and choose it.",
+    "headline": "You can ask for a color and size, try things on and choose",
+    "tasks": [
+      {
+        "id": "color",
+        "label": "Ask for a jacket in a color",
+        "doneWhen": "You named a color"
+      },
+      {
+        "id": "size",
+        "label": "Give your size",
+        "doneWhen": "You said S, M or L"
+      },
+      {
+        "id": "try",
+        "label": "Ask to try it on",
+        "doneWhen": "You asked in Japanese if you may try it on"
+      },
+      {
+        "id": "choose",
+        "label": "Choose it",
+        "doneWhen": "You said it fits or that you'll take it"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konnichiwa. Nani o sagashite imasu ka?",
+        "en": "Hello. What are you looking for?",
+        "you": "Kuro no jaketto wa arimasu ka?",
+        "keys": [
+          "aka",
+          "kuro"
+        ],
+        "hint": "Kuro no jaketto",
+        "note": "",
+        "completes": "color"
+      },
+      {
+        "waiter": "Hai, arimasu. Saizu wa nan desu ka?",
+        "en": "Yes, we do. What size are you?",
+        "you": "Emu saizu desu.",
+        "keys": [
+          "esu",
+          "emu",
+          "eru",
+          "saizu"
+        ],
+        "hint": "Emu saizu desu.",
+        "note": "Or “Esu saizu desu” (S) or “Eru saizu desu” (L).",
+        "completes": "size"
+      },
+      {
+        "waiter": "Hai, dōzo. Kochira desu.",
+        "en": "Here you are. This one.",
+        "you": "Kite mite mo ii desu ka?",
+        "keys": [
+          "kite",
+          "mite"
+        ],
+        "hint": "Kite mite mo ii desu ka?",
+        "note": "",
+        "completes": "try"
+      },
+      {
+        "waiter": "Hai, dōzo. Shichakushitsu wa asoko desu. … Dō desu ka?",
+        "en": "Sure, go ahead. The fitting room is over there. … How is it?",
+        "you": "Chōdo ii desu. Kore ni shimasu.",
+        "keys": [
+          "choudo",
+          "shimasu"
+        ],
+        "hint": "",
+        "note": "Or just “Kore ni shimasu.”",
+        "completes": "choose"
+      }
+    ],
+    "closing": {
+      "waiter": "Arigatō gozaimasu. Ii desu ne!",
+      "en": "Thank you. Nice choice!"
+    },
+    "words": [
+      "jaketto",
+      "saizu",
+      "shichakushitsu"
+    ]
+  },
+  "guide": {
+    "intro": "Asking for a color and size, trying clothes on, and choosing what to buy.",
+    "notes": [
+      {
+        "title": "May I…? with te mo ii desu ka",
+        "text": "To ask permission, take the te form of a verb (like mite and kaite in “Mite kudasai” and “Kaite kudasai”) and add mo ii desu ka. It means “Is it OK if I…?” Kite mite mo ii desu ka? is “May I try it on?”: kite is “wearing” and mite is “try”. Use kite for clothes on your top half, like a shirt or a jacket. For shoes and pants, say haite instead. The clerk will usually answer “Hai, dōzo” (Yes, go ahead). Careful: kite in “Chotto kite kudasai” (Please come here) sounds the same but comes from a different verb.",
+        "examples": [
+          {
+            "es": "Kite mite mo ii desu ka?",
+            "en": "May I try it on?"
+          },
+          {
+            "es": "Kutsu o haite mite mo ii desu ka?",
+            "en": "May I try on the shoes?"
+          },
+          {
+            "es": "Hai, dōzo.",
+            "en": "Yes, go ahead."
+          }
+        ]
+      },
+      {
+        "title": "Comparing with yori and no hō ga",
+        "text": "To compare two things, say A wa B yori, then the describing word: “Kore wa sore yori yasui desu” means “This is cheaper than that.” The thing before yori is the one you compare against. To say which one you like better, use no hō ga: “Kuro no hō ga ii desu” (I prefer the black one). To ask which is better, say “Dochira ga ii desu ka?”",
+        "examples": [
+          {
+            "es": "Kore wa sore yori yasui desu.",
+            "en": "This is cheaper than that."
+          },
+          {
+            "es": "Kore wa sore yori ookii desu.",
+            "en": "This is bigger than that."
+          },
+          {
+            "es": "Aka no hō ga suki desu.",
+            "en": "I like the red one better."
+          }
+        ]
+      },
+      {
+        "title": "Sizes: esu, emu, eru",
+        "text": "Shops in Japan use S, M and L, said the Japanese way: esu, emu, eru. Add the word saizu (size): “Emu saizu desu” (It's size M). To ask for another size, use mō sukoshi (a little more): “Mō sukoshi ookii saizu wa arimasu ka?” For a smaller one, swap ookii for chiisai. Japanese sizes often run small, so asking for a bigger size is very common.",
+        "examples": [
+          {
+            "es": "Emu saizu desu.",
+            "en": "It's size M."
+          },
+          {
+            "es": "Mō sukoshi ookii saizu wa arimasu ka?",
+            "en": "Do you have a slightly bigger size?"
+          },
+          {
+            "es": "Mō sukoshi chiisai saizu wa arimasu ka?",
+            "en": "Do you have a slightly smaller size?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Shichakushitsu",
+        "tip": "It looks long, but keep every syllable even: shee-chah-koo-shee-tsoo. The u in ku is almost silent, so it can sound like shee-chahk-shee-tsoo."
+      },
+      {
+        "word": "Chōdo",
+        "tip": "Hold the first o for two beats: choh-oh-doh. A short cho-do sounds like a different word."
+      },
+      {
+        "word": "Eru",
+        "tip": "The r is a quick light tap, like the d in “ladder”: eh-roo. Don't roll it, and don't say an English l."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "You will hear ookini from shopkeepers in Osaka and Kyoto. Arigatō gozaimasu is understood and polite everywhere, so use it."
+      },
+      {
+        "en": "How much is it?",
+        "spain": "Ikura desu ka?",
+        "latam": "Nanbo desu ka?",
+        "note": "Nanbo is friendly Osaka talk, often heard at markets. Ikura desu ka is the standard, polite way."
+      },
+      {
+        "en": "That's right",
+        "spain": "Sō desu.",
+        "latam": "Sō ya.",
+        "note": "Kansai people use ya where Tokyo uses da in casual talk. With clerks and strangers, use standard sō desu."
+      }
+    ]
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "id": 12,
+  "topic": "What is where (level A1)\nGrammar for this unit: arimasu and imasu with position words.\nCheckpoint role-play: Helping a friend (Sunny) find things in a room by describing where everything is.\nThe guide covers: arimasu is for things, imasu for people and animals; Position words follow no: tsukue no ue (on the desk), isu no shita (under the chair); The particle ni marks where something is: Heya ni isu ga arimasu.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Things in a room: Heya ni isu ga arimasu (There is a chair in the room); Tsukue ga arimasu (There is a desk); Kagi wa arimasu ka (Is there a key?); Kasa wa arimasen (There is no umbrella)\n2. People and animals: Heya ni neko ga imasu (There is a cat in the room); Dare ga imasu ka (Who is there?); Tomodachi ga imasu (My friend is there); Inu wa imasen (There is no dog)\n3. Position words: Tsukue no ue (On the desk); Isu no shita (Under the chair); Doa no mae (In front of the door); Mado no tonari (Next to the window)\n4. Finding it: Saifu wa doko desu ka (Where is my wallet?); Tsukue no ue ni arimasu (It's on the desk); Baggu no naka ni arimasu (It's in the bag); Arimashita (I found it (it was there))\n5. Review: Heya ni isu ga arimasu (There is a chair in the room); Heya ni neko ga imasu (There is a cat in the room); Tsukue no ue (On the desk); Saifu wa doko desu ka (Where is my wallet?)",
+  "unit": {
+    "title": "What is where",
+    "goal": "Say what is in a room and where things are",
+    "example": "Heya ni neko ga imasu. Saifu wa tsukue no ue ni arimasu.",
+    "canDo": "I can say what is in a room and where things are",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "Things in a room",
+      "phrases": [
+        {
+          "es": "Heya ni isu ga arimasu.",
+          "en": "There is a chair in the room"
+        },
+        {
+          "es": "Tsukue ga arimasu.",
+          "en": "There is a desk"
+        },
+        {
+          "es": "Kagi wa arimasu ka?",
+          "en": "Is there a key?"
+        },
+        {
+          "es": "Kasa wa arimasen.",
+          "en": "There is no umbrella"
+        },
+        {
+          "es": "Heya ni terebi ga arimasu.",
+          "en": "There is a TV in the room"
+        },
+        {
+          "es": "Hon ga arimasu.",
+          "en": "There are some books"
+        }
+      ],
+      "speak": {
+        "es": "Heya ni isu ga arimasu.",
+        "en": "There is a chair in the room"
+      },
+      "tip": "Keep every syllable the same length: heh-yah nee ee-soo gah ah-ree-mahs. The u at the end of arimasu is almost silent, just a soft breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Heya ni nani ga arimasu ka?",
+        "en": "What is there in your room?",
+        "accept": [
+          "_ ga arimasu",
+          "_ to _ ga arimasu",
+          "heya ni _ ga arimasu",
+          "isu",
+          "tsukue",
+          "terebi",
+          "hon",
+          "beddo",
+          "kagi",
+          "kasa"
+        ],
+        "hint": "Tsukue to … ga arimasu.",
+        "tip": "Name something in your room, then add “ga arimasu”: “Beddo ga arimasu”.",
+        "reply": "Ii desu ne.",
+        "replyEn": "That's nice."
+      }
+    },
+    {
+      "title": "People and animals",
+      "phrases": [
+        {
+          "es": "Heya ni neko ga imasu.",
+          "en": "There is a cat in the room"
+        },
+        {
+          "es": "Dare ga imasu ka?",
+          "en": "Who is there?"
+        },
+        {
+          "es": "Tomodachi ga imasu.",
+          "en": "My friend is there"
+        },
+        {
+          "es": "Inu wa imasen.",
+          "en": "There is no dog"
+        },
+        {
+          "es": "Inu ga imasu.",
+          "en": "There is a dog"
+        },
+        {
+          "es": "Neko wa imasu ka?",
+          "en": "Is there a cat?"
+        }
+      ],
+      "speak": {
+        "es": "Heya ni neko ga imasu.",
+        "en": "There is a cat in the room"
+      },
+      "tip": "Say it evenly: heh-yah nee neh-koh gah ee-mahs. The u at the end of imasu is almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Inu wa imasu ka?",
+        "en": "Do you have a dog? (Is there a dog at your place?)",
+        "accept": [
+          "hai imasu",
+          "iie imasen",
+          "inu ga imasu",
+          "inu wa imasen",
+          "neko ga imasu",
+          "neko wa imasen",
+          "imasu",
+          "imasen",
+          "inu",
+          "neko"
+        ],
+        "hint": "Iie, imasen. Neko ga imasu.",
+        "tip": "Answer “Hai, imasu” (yes) or “Iie, imasen” (no). You can add a cat: “Neko ga imasu”.",
+        "reply": "Sō desu ka. Ii desu ne.",
+        "replyEn": "I see. That's nice."
+      }
+    },
+    {
+      "title": "Position words",
+      "phrases": [
+        {
+          "es": "Tsukue no ue.",
+          "en": "On the desk"
+        },
+        {
+          "es": "Isu no shita.",
+          "en": "Under the chair"
+        },
+        {
+          "es": "Doa no mae.",
+          "en": "In front of the door"
+        },
+        {
+          "es": "Mado no tonari.",
+          "en": "Next to the window"
+        },
+        {
+          "es": "Beddo no ushiro.",
+          "en": "Behind the bed"
+        },
+        {
+          "es": "Neko wa isu no shita desu.",
+          "en": "The cat is under the chair"
+        }
+      ],
+      "speak": {
+        "es": "Neko wa isu no shita desu.",
+        "en": "The cat is under the chair"
+      },
+      "tip": "In shita the i is almost silent, so it sounds like sh-tah. Keep the rest even: neh-koh wah ee-soo noh sh-tah dess. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Neko wa doko desu ka?",
+        "en": "Where is the cat?",
+        "accept": [
+          "_ no ue",
+          "_ no shita",
+          "_ no mae",
+          "_ no tonari",
+          "_ no ushiro",
+          "_ no naka"
+        ],
+        "hint": "Isu no shita desu.",
+        "tip": "Say a place and a position word: “Isu no shita desu” or “Mado no tonari desu”.",
+        "reply": "Arigatō gozaimasu.",
+        "replyEn": "Thank you."
+      }
+    },
+    {
+      "title": "Finding it",
+      "phrases": [
+        {
+          "es": "Saifu wa doko desu ka?",
+          "en": "Where is my wallet?"
+        },
+        {
+          "es": "Tsukue no ue ni arimasu.",
+          "en": "It's on the desk"
+        },
+        {
+          "es": "Baggu no naka ni arimasu.",
+          "en": "It's in the bag"
+        },
+        {
+          "es": "Arimashita.",
+          "en": "I found it (it was there)"
+        },
+        {
+          "es": "Sumaho wa doko ni arimasu ka?",
+          "en": "Where is my phone?"
+        },
+        {
+          "es": "Neko wa beddo no shita ni imasu.",
+          "en": "The cat is under the bed"
+        }
+      ],
+      "speak": {
+        "es": "Tsukue no ue ni arimasu.",
+        "en": "It's on the desk"
+      },
+      "tip": "Start tsukue with ts, like the end of cats: tsoo-koo-eh. In ue say both vowels, one beat each: oo-eh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sumaho wa doko ni arimasu ka?",
+        "en": "Where is your phone right now?",
+        "accept": [
+          "_ no ue",
+          "_ no shita",
+          "_ no naka",
+          "_ no mae",
+          "_ no tonari",
+          "_ no ushiro",
+          "_ ni arimasu",
+          "arimasen"
+        ],
+        "hint": "Baggu no naka ni arimasu.",
+        "tip": "Say where it is, then “ni arimasu”: “Tsukue no ue ni arimasu”.",
+        "reply": "Yokatta desu.",
+        "replyEn": "Good."
+      }
+    },
+    {
+      "title": "What is where review",
+      "phrases": [
+        {
+          "es": "Heya ni isu ga arimasu.",
+          "en": "There is a chair in the room"
+        },
+        {
+          "es": "Heya ni neko ga imasu.",
+          "en": "There is a cat in the room"
+        },
+        {
+          "es": "Tsukue no ue.",
+          "en": "On the desk"
+        },
+        {
+          "es": "Saifu wa doko desu ka?",
+          "en": "Where is my wallet?"
+        },
+        {
+          "es": "Baggu no naka ni arimasu.",
+          "en": "It's in the bag"
+        },
+        {
+          "es": "Arimashita.",
+          "en": "I found it (it was there)"
+        }
+      ],
+      "speak": {
+        "es": "Saifu wa doko desu ka?",
+        "en": "Where is my wallet?"
+      },
+      "tip": "Saifu has three even beats: sah-ee-foo. Desu ka sounds like dess-kah, with the u almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sumimasen, saifu wa doko desu ka?",
+        "en": "Excuse me, where is my wallet?",
+        "accept": [
+          "_ no ue",
+          "_ no shita",
+          "_ no naka",
+          "_ no mae",
+          "_ no tonari",
+          "_ no ushiro",
+          "_ ni arimasu"
+        ],
+        "hint": "Tsukue no ue ni arimasu.",
+        "tip": "Tell Maya where it is: “Baggu no naka ni arimasu”.",
+        "reply": "Arimashita! Arigatō.",
+        "replyEn": "Found it! Thanks."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Kagi wa arimasu ka?",
+      "words": [
+        "ga"
+      ]
+    },
+    {
+      "phrase": "Kasa wa arimasen.",
+      "words": [
+        "ga"
+      ]
+    },
+    {
+      "phrase": "Inu wa imasen.",
+      "words": [
+        "ga"
+      ]
+    },
+    {
+      "phrase": "Neko wa imasu ka?",
+      "words": [
+        "ga"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "What is where",
+    "who": "Sunny, your friend",
+    "kind": "sunny",
+    "prop": "key",
+    "scene": "Your friend Sunny is staying in your room in Tokyo and can't find a wallet or a key. Say what is in the room and who is there, then tell Sunny where the wallet and the key are.",
+    "headline": "You can say what is in a room and where things are",
+    "tasks": [
+      {
+        "id": "things",
+        "label": "Say what is in the room",
+        "doneWhen": "You named something in the room"
+      },
+      {
+        "id": "who",
+        "label": "Say who is there",
+        "doneWhen": "You said a person or animal is there, with imasu"
+      },
+      {
+        "id": "wallet",
+        "label": "Say where the wallet is",
+        "doneWhen": "You used a position word like ue, shita or naka"
+      },
+      {
+        "id": "key",
+        "label": "Say where the key is",
+        "doneWhen": "You used a position word like ue, shita or naka"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Heya ni nani ga arimasu ka?",
+        "en": "What is there in the room?",
+        "you": "Tsukue to isu ga arimasu.",
+        "keys": [
+          "arimasu",
+          "tsukue",
+          "isu",
+          "beddo",
+          "terebi",
+          "hon",
+          "kasa"
+        ],
+        "hint": "Tsukue ga arimasu.",
+        "note": "Things use arimasu: “Beddo ga arimasu”.",
+        "completes": "things"
+      },
+      {
+        "waiter": "Ii desu ne. Dare ga imasu ka?",
+        "en": "Nice. Who is there?",
+        "you": "Neko ga imasu.",
+        "keys": [
+          "imasu",
+          "imasen",
+          "neko",
+          "inu",
+          "tomodachi"
+        ],
+        "hint": "Neko ga imasu.",
+        "note": "People and animals use imasu, not arimasu.",
+        "completes": "who"
+      },
+      {
+        "waiter": "Sō desu ka. Saifu wa doko desu ka?",
+        "en": "I see. Where is my wallet?",
+        "you": "Tsukue no ue ni arimasu.",
+        "keys": [
+          "ue",
+          "shita",
+          "naka",
+          "mae",
+          "tonari",
+          "ushiro"
+        ],
+        "hint": "Tsukue no ue ni arimasu.",
+        "note": "Or just “Tsukue no ue”.",
+        "completes": "wallet"
+      },
+      {
+        "waiter": "Arimashita! Kagi wa doko desu ka?",
+        "en": "Found it! Where is my key?",
+        "you": "Baggu no naka ni arimasu.",
+        "keys": [
+          "ue",
+          "shita",
+          "naka",
+          "mae",
+          "tonari",
+          "ushiro"
+        ],
+        "hint": "Baggu no naka ni arimasu.",
+        "note": "Or “Isu no shita ni arimasu” if it's under the chair.",
+        "completes": "key"
+      }
+    ],
+    "closing": {
+      "waiter": "Arimashita! Dōmo arigatō gozaimasu.",
+      "en": "Found it! Thank you very much."
+    },
+    "words": [
+      "saifu",
+      "kagi",
+      "tsukue no ue",
+      "baggu no naka"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what is in a room, who is there, and where things are.",
+    "notes": [
+      {
+        "title": "Arimasu or imasu?",
+        "text": "Japanese has two words for “there is”. Use arimasu for things that don’t move by themselves: chairs, keys, books, a phone. Use imasu for people and animals: a friend, a cat, a dog. For “there isn’t”, change the end to -masen: arimasen, imasen. Arimashita means “it was there”, so you say it when you find something.",
+        "examples": [
+          {
+            "es": "Tsukue ga arimasu.",
+            "en": "There is a desk"
+          },
+          {
+            "es": "Heya ni neko ga imasu.",
+            "en": "There is a cat in the room"
+          },
+          {
+            "es": "Inu wa imasen.",
+            "en": "There is no dog"
+          },
+          {
+            "es": "Arimashita.",
+            "en": "I found it (it was there)"
+          }
+        ]
+      },
+      {
+        "title": "Position words come after no",
+        "text": "To say “on”, “under” or “next to”, name the thing first, then no, then the position word: tsukue no ue is “the desk’s top”, so “on the desk”. The order is the opposite of English. Learn these five: ue (on, above), shita (under), mae (in front of), tonari (next to), ushiro (behind), plus naka (in, inside).",
+        "examples": [
+          {
+            "es": "Tsukue no ue.",
+            "en": "On the desk"
+          },
+          {
+            "es": "Isu no shita.",
+            "en": "Under the chair"
+          },
+          {
+            "es": "Baggu no naka.",
+            "en": "In the bag"
+          }
+        ]
+      },
+      {
+        "title": "Ni marks where it is",
+        "text": "Put ni after the place: Heya ni (in the room), tsukue no ue ni (on the desk). Then say what is there with ga and end with arimasu or imasu. To answer “where is it?”, you can also simply say the place + desu: “Isu no shita desu”. Use ga for something new (“There is a chair”), and wa when you ask about one thing you have in mind (“Kagi wa arimasu ka?”).",
+        "examples": [
+          {
+            "es": "Heya ni isu ga arimasu.",
+            "en": "There is a chair in the room"
+          },
+          {
+            "es": "Tsukue no ue ni arimasu.",
+            "en": "It's on the desk"
+          },
+          {
+            "es": "Neko wa isu no shita desu.",
+            "en": "The cat is under the chair"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Arimasu",
+        "tip": "Four even beats: ah-ree-mahs. The final u is almost silent, just a soft breath. The r is a light tap of the tongue, close to the d in “ladder”."
+      },
+      {
+        "word": "Shita",
+        "tip": "The i is almost silent, so it sounds like sh-tah. Keep both beats short and even."
+      },
+      {
+        "word": "Tsukue",
+        "tip": "Start with ts, like the end of “cats”: tsoo-koo-eh. Say the u and e of ue as two separate beats: oo-eh."
+      }
+    ],
+    "regional": [
+      {
+        "en": "There is a dog",
+        "spain": "Inu ga imasu.",
+        "latam": "Inu ga oru. (casual)",
+        "note": "In Kansai, friends often say oru instead of iru for people and animals. With staff and strangers, imasu is used everywhere."
+      },
+      {
+        "en": "There is no umbrella",
+        "spain": "Kasa wa arimasen.",
+        "latam": "Kasa arahen. (casual)",
+        "note": "Arahen is everyday Osaka talk among friends and family. Use arimasen when you speak politely."
+      },
+      {
+        "en": "Where is it?",
+        "spain": "Doko desu ka?",
+        "latam": "Doko ya? (casual)",
+        "note": "In Kansai, ya replaces desu in casual talk. Standard Japanese is understood everywhere, so use it with people you don’t know."
+      }
+    ]
+  }
+}

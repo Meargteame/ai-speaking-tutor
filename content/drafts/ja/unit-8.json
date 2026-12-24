@@ -1,0 +1,524 @@
+{
+  "id": 8,
+  "topic": "My family (level A1)\nGrammar for this unit: own family and someone else's; counting people.\nThe learner should be able to say: I can talk about my family; I can say ages; I can introduce friends.\nCheckpoint role-play (meet someone, played by momo): Showing a photo and talking about your family with a new friend (Momo).\nThe guide covers: Your own family and someone else's are named differently: haha is my mother, okaasan is yours; Counting people: hitori, futari, then sannin, yonin; Age uses -sai: nijuugosai desu.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Your family: Kazoku wa yonin desu (There are four in my family); Chichi to haha desu (My father and mother); Ane ga hitori imasu (I have one older sister); Otōto ga imasu (I have a younger brother)\n2. How old?: Nansai desu ka (How old are you?); Nijuugosai desu (I'm 25); Imōto wa juunisai desu (My younger sister is 12); Okaasan wa ogenki desu ka (Is your mother well?)\n3. Partners and children: Kekkon shite imasu (I'm married); Dokushin desu (I'm single); Kodomo ga futari imasu (I have two children); Otto wa Tarō desu (My husband is Taro)\n4. Friends: Tomodachi desu (This is my friend); Kare wa Takeshi-san desu (He is Takeshi); Kanojo wa Yui-san desu (She is Yui); Nakayoku shite imasu (We get along well)\n5. Review: Kazoku wa yonin desu (There are four in my family); Nansai desu ka (How old are you?); Kodomo ga futari imasu (I have two children); Tomodachi desu (This is my friend)",
+  "unit": {
+    "title": "My family",
+    "goal": "Talk about your family, say ages and introduce friends",
+    "example": "Kazoku wa yonin desu. Nijuugosai desu.",
+    "canDo": "I can talk about my family, say ages and introduce friends",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Your family",
+      "phrases": [
+        {
+          "es": "Kazoku wa yonin desu.",
+          "en": "There are four in my family."
+        },
+        {
+          "es": "Chichi to haha desu.",
+          "en": "My father and mother."
+        },
+        {
+          "es": "Ane ga hitori imasu.",
+          "en": "I have one older sister."
+        },
+        {
+          "es": "Otōto ga imasu.",
+          "en": "I have a younger brother."
+        },
+        {
+          "es": "Ani ga futari imasu.",
+          "en": "I have two older brothers."
+        },
+        {
+          "es": "Hitorikko desu.",
+          "en": "I'm an only child."
+        }
+      ],
+      "speak": {
+        "es": "Kazoku wa yonin desu.",
+        "en": "There are four in my family."
+      },
+      "tip": "Keep every syllable even, with no strong beat: kah-zoh-koo wah yoh-neen dess. The u at the end of desu is almost silent. Say yo-nin, not yon-in. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kazoku wa nannin desu ka?",
+        "en": "How many people are in your family?",
+        "accept": [
+          "kazoku wa _ desu",
+          "hitori",
+          "futari",
+          "sannin",
+          "yonin",
+          "gonin",
+          "hitorikko desu",
+          "hitorikko"
+        ],
+        "hint": "Kazoku wa … desu.",
+        "tip": "Say how many people: hitori (1), futari (2), sannin (3) or yonin (4).",
+        "reply": "Sō desu ka. Ii desu ne!",
+        "replyEn": "I see. That's nice!"
+      }
+    },
+    {
+      "title": "How old?",
+      "phrases": [
+        {
+          "es": "Nansai desu ka?",
+          "en": "How old are you?"
+        },
+        {
+          "es": "Nijuugosai desu.",
+          "en": "I'm 25."
+        },
+        {
+          "es": "Imōto wa juunisai desu.",
+          "en": "My younger sister is 12."
+        },
+        {
+          "es": "Chichi wa rokujuusai desu.",
+          "en": "My father is 60."
+        },
+        {
+          "es": "Okaasan wa ogenki desu ka?",
+          "en": "Is your mother well? (polite)"
+        },
+        {
+          "es": "Haha wa genki desu.",
+          "en": "My mother is well."
+        }
+      ],
+      "speak": {
+        "es": "Nijuugosai desu.",
+        "en": "I'm 25."
+      },
+      "tip": "Hold the long uu in juu for two beats, and keep all the beats even: nee-joo-oo-goh-sigh dess. Sai sounds like the English word sigh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Nansai desu ka?",
+        "en": "How old are you?",
+        "accept": [
+          "_ desu",
+          "watashi wa _ desu"
+        ],
+        "hint": "…sai desu.",
+        "tip": "Say your age with -sai: Nijuugosai desu (I'm 25).",
+        "reply": "Sō desu ka. Wakai desu ne!",
+        "replyEn": "I see. You're young!"
+      }
+    },
+    {
+      "title": "Partners and children",
+      "phrases": [
+        {
+          "es": "Kekkon shite imasu.",
+          "en": "I'm married."
+        },
+        {
+          "es": "Dokushin desu.",
+          "en": "I'm single."
+        },
+        {
+          "es": "Kodomo ga futari imasu.",
+          "en": "I have two children."
+        },
+        {
+          "es": "Otto wa Tarō desu.",
+          "en": "My husband is Taro."
+        },
+        {
+          "es": "Tsuma wa Yui desu.",
+          "en": "My wife is Yui."
+        },
+        {
+          "es": "Kodomo wa imasen.",
+          "en": "I don't have children."
+        }
+      ],
+      "speak": {
+        "es": "Kekkon shite imasu.",
+        "en": "I'm married."
+      },
+      "tip": "The small っ in kekkon is a short silent beat: keh (pause) kohn, like the gap in bookcase. The i in shite is almost silent: shteh. The su of imasu is almost silent too: ee-mahss. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kekkon shite imasu ka?",
+        "en": "Are you married?",
+        "accept": [
+          "kekkon shite imasu",
+          "kekkon shite imasen",
+          "dokushin desu",
+          "dokushin",
+          "kodomo ga _ imasu",
+          "kodomo wa imasen",
+          "hai",
+          "iie"
+        ],
+        "hint": "Iie, dokushin desu.",
+        "tip": "Say kekkon shite imasu (I'm married) or dokushin desu (I'm single).",
+        "reply": "Sō desu ka. Arigatō gozaimasu.",
+        "replyEn": "I see. Thank you."
+      }
+    },
+    {
+      "title": "Friends",
+      "phrases": [
+        {
+          "es": "Tomodachi desu.",
+          "en": "This is my friend."
+        },
+        {
+          "es": "Kare wa Takeshi-san desu.",
+          "en": "He is Takeshi."
+        },
+        {
+          "es": "Kanojo wa Yui-san desu.",
+          "en": "She is Yui."
+        },
+        {
+          "es": "Nakayoku shite imasu.",
+          "en": "We get along well."
+        },
+        {
+          "es": "Kochira wa Takeshi-san desu.",
+          "en": "This is Takeshi."
+        },
+        {
+          "es": "Daigaku no tomodachi desu.",
+          "en": "A friend from university."
+        }
+      ],
+      "speak": {
+        "es": "Kochira wa Takeshi-san desu.",
+        "en": "This is Takeshi."
+      },
+      "tip": "The r in kochira is a light tap of the tongue, between r, l and d: koh-chee-rah. Keep the syllables even, and say san like sahn: tah-keh-shee sahn dess. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tomodachi no onamae wa?",
+        "en": "What's your friend's name?",
+        "accept": [
+          "_ san desu",
+          "kochira wa _ san desu",
+          "kare wa _ san desu",
+          "kanojo wa _ san desu",
+          "_ san",
+          "_ desu"
+        ],
+        "hint": "Kochira wa …-san desu.",
+        "tip": "Introduce your friend: Kochira wa Takeshi-san desu (This is Takeshi).",
+        "reply": "Hajimemashite! Yoroshiku onegaishimasu.",
+        "replyEn": "Nice to meet you!"
+      }
+    },
+    {
+      "title": "Family review",
+      "phrases": [
+        {
+          "es": "Kore wa kazoku no shashin desu.",
+          "en": "This is a photo of my family."
+        },
+        {
+          "es": "Kazoku wa yonin desu.",
+          "en": "There are four in my family."
+        },
+        {
+          "es": "Chichi to haha desu.",
+          "en": "My father and mother."
+        },
+        {
+          "es": "Nansai desu ka?",
+          "en": "How old are you?"
+        },
+        {
+          "es": "Kodomo ga futari imasu.",
+          "en": "I have two children."
+        },
+        {
+          "es": "Tomodachi desu.",
+          "en": "This is my friend."
+        }
+      ],
+      "speak": {
+        "es": "Kore wa kazoku no shashin desu.",
+        "en": "This is a photo of my family."
+      },
+      "tip": "Shashin has two even beats: shah-sheen. Keep the whole sentence flat and even: koh-reh wah kah-zoh-koo noh shah-sheen dess. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kazoku no koto o oshiete kudasai.",
+        "en": "Tell me about your family.",
+        "accept": [
+          "kazoku wa _ desu",
+          "_ ga imasu",
+          "_ ga _ imasu",
+          "chichi to haha desu",
+          "kodomo ga _ imasu",
+          "kekkon shite imasu",
+          "dokushin desu",
+          "hitorikko desu",
+          "hitori",
+          "futari",
+          "sannin",
+          "yonin"
+        ],
+        "hint": "Kazoku wa … desu. Ane ga imasu.",
+        "tip": "Say how many are in your family, then who: Chichi to haha desu, Ane ga imasu.",
+        "reply": "Ii kazoku desu ne!",
+        "replyEn": "What a nice family!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Kare wa Takeshi-san desu.",
+      "Kochira wa Takeshi-san desu."
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Kare wa Takeshi-san desu.",
+      "words": [
+        "Kochira"
+      ]
+    },
+    {
+      "phrase": "Kanojo wa Yui-san desu.",
+      "words": [
+        "Kochira"
+      ]
+    },
+    {
+      "phrase": "Kochira wa Takeshi-san desu.",
+      "words": [
+        "Kare"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "My family",
+    "who": "Momo, a new friend",
+    "kind": "momo",
+    "prop": "heart",
+    "scene": "You are having tea in Tokyo with Momo, a new friend. You show her a photo on your phone. Say how many people are in your family and who they are. Then say your age, and introduce the friend in the photo.",
+    "headline": "You can talk about your family, say ages and introduce friends",
+    "tasks": [
+      {
+        "id": "size",
+        "label": "Say how many are in your family",
+        "doneWhen": "You said the photo shows your family or said how many people"
+      },
+      {
+        "id": "who",
+        "label": "Say who is in your family",
+        "doneWhen": "You named family members"
+      },
+      {
+        "id": "age",
+        "label": "Say your age",
+        "doneWhen": "You said your age with -sai"
+      },
+      {
+        "id": "friend",
+        "label": "Introduce your friend",
+        "doneWhen": "You said this is your friend or gave their name"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Sore wa nan desu ka?",
+        "en": "What's that?",
+        "you": "Kazoku no shashin desu. Kazoku wa yonin desu.",
+        "keys": [
+          "kazoku",
+          "shashin",
+          "hitori",
+          "futari",
+          "sannin",
+          "yonin",
+          "gonin",
+          "hitorikko"
+        ],
+        "hint": "Kazoku wa … desu.",
+        "note": "Count people with hitori, futari, sannin, yonin, gonin.",
+        "completes": "size"
+      },
+      {
+        "waiter": "Ii desu ne! Dare desu ka?",
+        "en": "Nice! Who is everyone?",
+        "you": "Chichi to haha desu. Ane ga hitori imasu.",
+        "keys": [
+          "chichi",
+          "haha",
+          "ane",
+          "ani",
+          "otouto",
+          "imouto",
+          "otto",
+          "tsuma",
+          "kodomo",
+          "imasu"
+        ],
+        "hint": "Chichi to haha desu.",
+        "note": "For your own family, say chichi (my father) and haha (my mother).",
+        "completes": "who"
+      },
+      {
+        "waiter": "Ii kazoku desu ne. Nansai desu ka?",
+        "en": "What a nice family. How old are you?",
+        "you": "Nijuugosai desu.",
+        "keys": [
+          "juuhassai",
+          "juukyuusai",
+          "hatachi",
+          "nijussai",
+          "nijuusai",
+          "nijuuissai",
+          "nijuunisai",
+          "nijuusansai",
+          "nijuuyonsai",
+          "nijuugosai",
+          "nijuurokusai",
+          "nijuunanasai",
+          "nijuuhassai",
+          "nijuukyuusai",
+          "sanjussai",
+          "sanjuusai",
+          "sanjuuissai",
+          "sanjuunisai",
+          "sanjuusansai",
+          "sanjuuyonsai",
+          "sanjuugosai",
+          "yonjussai",
+          "yonjuusai",
+          "gojussai",
+          "gojuusai",
+          "sai"
+        ],
+        "hint": "…sai desu.",
+        "note": "Add -sai to the number: nijuugosai (25).",
+        "completes": "age"
+      },
+      {
+        "waiter": "Wakai desu ne! Kono hito wa?",
+        "en": "You're young! And this person?",
+        "you": "Tomodachi desu. Kochira wa Takeshi-san desu.",
+        "keys": [
+          "tomodachi",
+          "kochira",
+          "kare",
+          "kanojo",
+          "san"
+        ],
+        "hint": "Kochira wa …-san desu.",
+        "note": "Or Kanojo wa Yui-san desu for a woman.",
+        "completes": "friend"
+      }
+    ],
+    "closing": {
+      "waiter": "Sō desu ka. Ii shashin desu ne! Arigatō gozaimasu.",
+      "en": "I see. It's a lovely photo! Thank you."
+    },
+    "words": [
+      "kazoku",
+      "shashin",
+      "tomodachi"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your family, saying ages and introducing friends.",
+    "notes": [
+      {
+        "title": "My family, your family",
+        "text": "Japanese uses different words for your own family and for someone else's. For your own family, use the short, humble words: haha (my mother), chichi (my father), ane (my older sister), ani (my older brother), imōto (my younger sister), otōto (my younger brother), otto (my husband), tsuma (my wife). For the family of the person you are talking to, use the polite words: okaasan (your mother), otōsan (your father), oneesan, oniisan, imōtosan, otōtosan. So you say Haha wa genki desu about your own mother, but Okaasan wa ogenki desu ka? about someone else's. The o- in ogenki adds politeness, too.",
+        "examples": [
+          {
+            "es": "Haha wa genki desu.",
+            "en": "My mother is well."
+          },
+          {
+            "es": "Okaasan wa ogenki desu ka?",
+            "en": "Is your mother well? (polite)"
+          },
+          {
+            "es": "Chichi to haha desu.",
+            "en": "My father and mother."
+          }
+        ]
+      },
+      {
+        "title": "Counting people",
+        "text": "One and two people have their own words: hitori (1 person) and futari (2 people). From three, add -nin to the number: sannin (3), yonin (4), gonin (5). Say yonin, not yonnin. Ask how many with nannin. To say someone is in your family, use imasu (there is, for people and animals), not arimasu (for things): Ane ga hitori imasu. Hitorikko means an only child.",
+        "examples": [
+          {
+            "es": "Ane ga hitori imasu.",
+            "en": "I have one older sister."
+          },
+          {
+            "es": "Kodomo ga futari imasu.",
+            "en": "I have two children."
+          },
+          {
+            "es": "Kazoku wa yonin desu.",
+            "en": "There are four in my family."
+          }
+        ]
+      },
+      {
+        "title": "Saying ages with -sai",
+        "text": "Add -sai (years old) to the number, then desu: nijuugo (25) becomes nijuugosai desu. Ask with Nansai desu ka? (How old are you?). A few numbers change a little before -sai: 1 is issai, 8 is hassai, 10 is jussai. Twenty is often said hatachi. You don't need watashi wa: just Nijuugosai desu.",
+        "examples": [
+          {
+            "es": "Nansai desu ka?",
+            "en": "How old are you?"
+          },
+          {
+            "es": "Nijuugosai desu.",
+            "en": "I'm 25."
+          },
+          {
+            "es": "Imōto wa juunisai desu.",
+            "en": "My younger sister is 12."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Otōto",
+        "tip": "Hold the long o in the middle for two beats: oh-toh-oh-toh. If you make it short, it sounds like a different word."
+      },
+      {
+        "word": "Juunisai",
+        "tip": "Hold the uu for two beats and keep every beat even, with no strong syllable: joo-oo-nee-sigh."
+      },
+      {
+        "word": "Kekkon",
+        "tip": "The small っ is a short silent beat before the second k: keh (pause) kohn, like the gap in bookcase."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "Ookini is the warm Osaka thank you, heard in shops and between friends. Arigatō gozaimasu is right everywhere."
+      },
+      {
+        "en": "My mom (casual)",
+        "spain": "Haha (polite), okaasan (casual)",
+        "latam": "Okan",
+        "note": "Okan and oton are casual Kansai words for your own mom and dad, used with friends. With strangers, say haha and chichi."
+      },
+      {
+        "en": "My dad (casual)",
+        "spain": "Chichi (polite), otōsan (casual)",
+        "latam": "Oton",
+        "note": ""
+      },
+      {
+        "en": "Really?",
+        "spain": "Hontō desu ka?",
+        "latam": "Honma?",
+        "note": "Honma is everyday Osaka talk with friends. In polite talk, use standard Japanese anywhere in Japan."
+      }
+    ]
+  }
+}

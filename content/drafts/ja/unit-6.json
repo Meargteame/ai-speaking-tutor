@@ -1,0 +1,497 @@
+{
+  "id": 6,
+  "topic": "Days, times and making plans (level A1)\nGrammar for this unit: -masu verbs; ni; -masen ka, -mashō.\nThe learner should be able to say: I can say the day and time; I can arrange to meet.\nCheckpoint role-play (make plans, played by pip): Making a plan with a friend (Pip) for the weekend and agreeing on a day and time.\nThe guide covers: Polite verbs end in -masu: tabemasu (I eat / will eat), ikimasu (I go / will go); The particle ni marks a time or a destination: Ku-ji ni ikimasu; -masen ka invites someone (Ikimasen ka?), -mashō suggests (Ikimashō!).\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Days: Getsuyōbi (Monday); Kayōbi (Tuesday); Kyō wa nan'yōbi desu ka (What day is it today?); Kyō wa Kin'yōbi desu (Today is Friday)\n2. Telling the time: Ima nanji desu ka (What time is it now?); Kuji desu (It's nine o'clock); Rokuji han desu (It's half past six); Gogo sanji ni ikimasu (I'll go at three in the afternoon)\n3. Are you free?: Doyōbi wa hima desu ka (Are you free on Saturday?); Hai, hima desu (Yes, I'm free); Sumimasen, isogashii desu (Sorry, I'm busy); Nichiyōbi wa dō desu ka (How about Sunday?)\n4. Making a plan: Issho ni ikimasen ka (Won't you come with me?); Ii desu ne (That sounds good); Eki de aimashō (Let's meet at the station); Jaa, mata ashita (See you tomorrow then)\n5. Review: Kyō wa nan'yōbi desu ka (What day is it today?); Doyōbi wa hima desu ka (Are you free on Saturday?); Issho ni ikimasen ka (Won't you come with me?); Eki de aimashō (Let's meet at the station)",
+  "unit": {
+    "title": "Days, times and making plans",
+    "goal": "Say the day and the time, ask if someone is free, and arrange to meet",
+    "example": "Kyō wa Kin'yōbi desu. Eki de aimashō.",
+    "canDo": "I can say the day and time, and I can arrange to meet",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Days",
+      "phrases": [
+        {
+          "es": "Getsuyōbi.",
+          "en": "Monday"
+        },
+        {
+          "es": "Kayōbi.",
+          "en": "Tuesday"
+        },
+        {
+          "es": "Suiyōbi.",
+          "en": "Wednesday"
+        },
+        {
+          "es": "Kyō wa nan'yōbi desu ka?",
+          "en": "What day is it today?"
+        },
+        {
+          "es": "Kyō wa Kin'yōbi desu.",
+          "en": "Today is Friday"
+        },
+        {
+          "es": "Ashita wa Doyōbi desu.",
+          "en": "Tomorrow is Saturday"
+        }
+      ],
+      "speak": {
+        "es": "Kyō wa Kin'yōbi desu.",
+        "en": "Today is Friday"
+      },
+      "tip": "Kyō is one syllable with a long o, so hold it for two beats: kyoh-oh. In Kin'yōbi the n is a full beat of its own, then comes a long o: keen-n-yoh-oh-bee. Keep every syllable even, and make the u in desu almost silent: dess. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kyō wa nan'yōbi desu ka?",
+        "en": "What day is it today?",
+        "accept": [
+          "kyou wa _ desu",
+          "getsuyoubi",
+          "kayoubi",
+          "suiyoubi",
+          "mokuyoubi",
+          "kin youbi",
+          "doyoubi",
+          "nichiyoubi",
+          "kinyoubi"
+        ],
+        "hint": "Kyō wa … desu.",
+        "tip": "Say the day: “Kyō wa … desu”, like “Kyō wa Kin'yōbi desu”.",
+        "reply": "Sō desu ka. Arigatō.",
+        "replyEn": "I see. Thanks."
+      }
+    },
+    {
+      "title": "Telling the time",
+      "phrases": [
+        {
+          "es": "Ima nanji desu ka?",
+          "en": "What time is it now?"
+        },
+        {
+          "es": "Kuji desu.",
+          "en": "It's nine o'clock"
+        },
+        {
+          "es": "Rokuji han desu.",
+          "en": "It's half past six"
+        },
+        {
+          "es": "Gogo sanji ni ikimasu.",
+          "en": "I'll go at three in the afternoon (polite)"
+        },
+        {
+          "es": "Gozen kuji ni ikimasu.",
+          "en": "I'll go at nine in the morning (polite)"
+        },
+        {
+          "es": "Nanji ni ikimasu ka?",
+          "en": "What time will you go?"
+        }
+      ],
+      "speak": {
+        "es": "Gogo sanji ni ikimasu.",
+        "en": "I'll go at three in the afternoon"
+      },
+      "tip": "Both o's in gogo are short and even: goh-goh. In sanji the n is a full beat of its own: sah-n-jee. Ikimasu ends almost silently: ee-kee-mahs. Keep every syllable the same length. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ima nanji desu ka?",
+        "en": "What time is it now?",
+        "accept": [
+          "ima _ desu",
+          "ichiji",
+          "niji",
+          "sanji",
+          "yoji",
+          "goji",
+          "rokuji",
+          "shichiji",
+          "hachiji",
+          "kuji",
+          "juuji",
+          "juuichiji",
+          "juuniji",
+          "han"
+        ],
+        "hint": "Ima … desu.",
+        "tip": "Say the time: “Kuji desu” or “Rokuji han desu”.",
+        "reply": "Sō desu ka. Arigatō gozaimasu.",
+        "replyEn": "I see. Thank you."
+      }
+    },
+    {
+      "title": "Are you free?",
+      "phrases": [
+        {
+          "es": "Doyōbi wa hima desu ka?",
+          "en": "Are you free on Saturday?"
+        },
+        {
+          "es": "Hai, hima desu.",
+          "en": "Yes, I'm free"
+        },
+        {
+          "es": "Sumimasen, isogashii desu.",
+          "en": "Sorry, I'm busy"
+        },
+        {
+          "es": "Nichiyōbi wa dō desu ka?",
+          "en": "How about Sunday?"
+        },
+        {
+          "es": "Ashita wa hima desu ka?",
+          "en": "Are you free tomorrow?"
+        },
+        {
+          "es": "Kin'yōbi wa isogashii desu.",
+          "en": "I'm busy on Friday"
+        }
+      ],
+      "speak": {
+        "es": "Sumimasen, isogashii desu.",
+        "en": "Sorry, I'm busy"
+      },
+      "tip": "Isogashii ends with a long ii, so hold it for two beats: ee-soh-gah-shee-ee. Keep the u's in sumimasen light and short: soo-mee-mah-sen. Every syllable gets the same time. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Doyōbi wa hima desu ka?",
+        "en": "Are you free on Saturday?",
+        "accept": [
+          "hima",
+          "isogashii",
+          "hai",
+          "iie",
+          "sumimasen"
+        ],
+        "hint": "Hai, hima desu.",
+        "tip": "Say if you are free: “Hai, hima desu” or “Sumimasen, isogashii desu”.",
+        "reply": "Sō desu ka. Arigatō.",
+        "replyEn": "I see. Thanks."
+      }
+    },
+    {
+      "title": "Making a plan",
+      "phrases": [
+        {
+          "es": "Issho ni ikimasen ka?",
+          "en": "Won't you come with me? (polite invitation)"
+        },
+        {
+          "es": "Ii desu ne.",
+          "en": "That sounds good"
+        },
+        {
+          "es": "Eki de aimashō.",
+          "en": "Let's meet at the station"
+        },
+        {
+          "es": "Jaa, mata ashita.",
+          "en": "See you tomorrow then"
+        },
+        {
+          "es": "Nanji ni aimashō ka?",
+          "en": "What time shall we meet?"
+        },
+        {
+          "es": "Doyōbi ni ikimashō.",
+          "en": "Let's go on Saturday"
+        }
+      ],
+      "speak": {
+        "es": "Issho ni ikimasen ka?",
+        "en": "Won't you come with me?"
+      },
+      "tip": "The double s in issho is a small っ: make a short silent beat before sho, like ee-(pause)-shoh. Keep the rest even: ee-kee-mah-sen kah, and let your voice rise a little on ka. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Nichiyōbi, issho ni Shibuya e ikimasen ka?",
+        "en": "Won't you come to Shibuya with me on Sunday?",
+        "accept": [
+          "ii desu ne",
+          "ii desu",
+          "ikimashou",
+          "hai"
+        ],
+        "hint": "Ii desu ne. Ikimashō.",
+        "tip": "Say yes with “Ii desu ne” or “Ii desu ne. Ikimashō.”",
+        "reply": "Jaa, eki de aimashō!",
+        "replyEn": "Then let's meet at the station!"
+      }
+    },
+    {
+      "title": "Plans review",
+      "phrases": [
+        {
+          "es": "Kyō wa nan'yōbi desu ka?",
+          "en": "What day is it today?"
+        },
+        {
+          "es": "Doyōbi wa hima desu ka?",
+          "en": "Are you free on Saturday?"
+        },
+        {
+          "es": "Issho ni ikimasen ka?",
+          "en": "Won't you come with me?"
+        },
+        {
+          "es": "Eki de aimashō.",
+          "en": "Let's meet at the station"
+        },
+        {
+          "es": "Ii desu ne.",
+          "en": "That sounds good"
+        },
+        {
+          "es": "Gogo sanji ni aimashō.",
+          "en": "Let's meet at three in the afternoon"
+        }
+      ],
+      "speak": {
+        "es": "Doyōbi wa hima desu ka?",
+        "en": "Are you free on Saturday?"
+      },
+      "tip": "Doyōbi has a long o in the middle, so hold it for two beats: doh-yoh-oh-bee. Hima is short and even: hee-mah. Say desu ka as dess kah, with the u almost silent and your voice rising a little at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Nanji ni aimashō ka?",
+        "en": "What time shall we meet?",
+        "accept": [
+          "_ ni aimashou",
+          "gogo _",
+          "gozen _",
+          "ichiji",
+          "niji",
+          "sanji",
+          "yoji",
+          "goji",
+          "rokuji",
+          "shichiji",
+          "hachiji",
+          "kuji",
+          "juuji",
+          "juuichiji",
+          "juuniji",
+          "han"
+        ],
+        "hint": "Gogo … ni aimashō.",
+        "tip": "Say a time: “Gogo sanji ni aimashō” or just “Kuji”.",
+        "reply": "Ii desu ne! Jaa, mata ashita.",
+        "replyEn": "Sounds good! See you tomorrow then."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Jaa, mata ashita.",
+      "words": [
+        "Dewa"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Making plans",
+    "who": "your friend Pip",
+    "kind": "pip",
+    "prop": "",
+    "scene": "It is Friday in Tokyo. Your friend Pip wants to go to Shibuya this weekend. Say you are free on Saturday, say yes to the plan, choose a time, and agree where to meet.",
+    "headline": "You can say the day and time, and arrange to meet",
+    "tasks": [
+      {
+        "id": "free",
+        "label": "Say you are free",
+        "doneWhen": "You said you are free on Saturday"
+      },
+      {
+        "id": "accept",
+        "label": "Say yes to the plan",
+        "doneWhen": "You accepted Pip's invitation"
+      },
+      {
+        "id": "time",
+        "label": "Choose a time",
+        "doneWhen": "You said a time in Japanese"
+      },
+      {
+        "id": "place",
+        "label": "Agree where to meet",
+        "doneWhen": "You named a place to meet"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konnichiwa! Doyōbi wa hima desu ka?",
+        "en": "Hi! Are you free on Saturday?",
+        "you": "Hai, hima desu.",
+        "keys": [
+          "hima",
+          "hai"
+        ],
+        "hint": "Hai, hima desu.",
+        "note": "",
+        "completes": "free"
+      },
+      {
+        "waiter": "Jaa, Doyōbi, issho ni Shibuya e ikimasen ka?",
+        "en": "Then won't you come to Shibuya with me on Saturday?",
+        "you": "Ii desu ne. Ikimashō.",
+        "keys": [
+          "ii desu",
+          "ikimashou",
+          "ii",
+          "hai"
+        ],
+        "hint": "Ii desu ne.",
+        "note": "",
+        "completes": "accept"
+      },
+      {
+        "waiter": "Nanji ni aimashō ka?",
+        "en": "What time shall we meet?",
+        "you": "Gogo sanji ni aimashō.",
+        "keys": [
+          "gogo",
+          "gozen",
+          "ichiji",
+          "niji",
+          "sanji",
+          "yoji",
+          "goji",
+          "rokuji",
+          "shichiji",
+          "hachiji",
+          "kuji",
+          "juuji",
+          "juuichiji",
+          "juuniji",
+          "han"
+        ],
+        "hint": "Gogo … ni aimashō.",
+        "note": "Or just say a time, like “Kuji”.",
+        "completes": "time"
+      },
+      {
+        "waiter": "Ii desu ne. Doko de aimashō ka?",
+        "en": "Sounds good. Where shall we meet?",
+        "you": "Eki de aimashō.",
+        "keys": [
+          "eki",
+          "basutei",
+          "konbini",
+          "hoteru",
+          "ginkou",
+          "aimashou"
+        ],
+        "hint": "Eki de aimashō.",
+        "note": "Or “Konbini no tonari de aimashō” (next to the convenience store).",
+        "completes": "place"
+      }
+    ],
+    "closing": {
+      "waiter": "Ii desu ne! Jaa, mata ashita.",
+      "en": "Sounds good! See you tomorrow then."
+    },
+    "words": [
+      "hima",
+      "issho ni",
+      "aimashō"
+    ]
+  },
+  "guide": {
+    "intro": "Saying the day and the time, asking if someone is free, and making a plan to meet.",
+    "notes": [
+      {
+        "title": "Polite verbs end in -masu",
+        "text": "Polite action words end in -masu: tabemasu (I eat / I will eat), ikimasu (I go / I will go), aimasu (I meet / I will meet). The same form works for now and for later, so ikimasu can mean “I go” or “I'll go”. You don't need a word for “I” or “you”; it is clear from the situation. To say “not”, change -masu to -masen: ikimasen (I don't go / I won't go). Use these polite forms with people you don't know well, staff and teachers.",
+        "examples": [
+          {
+            "es": "Gogo sanji ni ikimasu.",
+            "en": "I'll go at three in the afternoon (polite)"
+          },
+          {
+            "es": "Hai, ikimasu.",
+            "en": "Yes, it goes / Yes, I'll go"
+          },
+          {
+            "es": "Iie, ikimasen.",
+            "en": "No, it doesn't go / No, I won't go"
+          }
+        ]
+      },
+      {
+        "title": "Ni: at a time, to a place",
+        "text": "The little word ni comes after a time to say when something happens: Kuji ni (at nine), Doyōbi ni (on Saturday). It can also mark where you are going: Eki ni ikimasu (I'll go to the station), just like e in “Shibuya e ikimasu”. Words like kyō (today) and ashita (tomorrow) don't need ni. And remember: the place where you do something takes de, as in Eki de aimashō (Let's meet at the station).",
+        "examples": [
+          {
+            "es": "Kuji ni ikimasu.",
+            "en": "I'll go at nine"
+          },
+          {
+            "es": "Doyōbi ni ikimashō.",
+            "en": "Let's go on Saturday"
+          },
+          {
+            "es": "Eki de aimashō.",
+            "en": "Let's meet at the station"
+          }
+        ]
+      },
+      {
+        "title": "-masen ka invites, -mashō suggests",
+        "text": "To invite someone kindly, ask with -masen ka: Ikimasen ka? means “Won't you go?” or “Would you like to go?”. It sounds softer than a plain question, so it's the usual way to invite. To suggest doing something together, use -mashō: Ikimashō! (Let's go!). Add ka to ask “Shall we…?”: Nanji ni aimashō ka? (What time shall we meet?). A friendly yes is Ii desu ne (That sounds good).",
+        "examples": [
+          {
+            "es": "Issho ni ikimasen ka?",
+            "en": "Won't you come with me? (polite invitation)"
+          },
+          {
+            "es": "Ikimashō!",
+            "en": "Let's go!"
+          },
+          {
+            "es": "Nanji ni aimashō ka?",
+            "en": "What time shall we meet?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Nan'yōbi",
+        "tip": "The n is a full beat of its own, then comes yoh with a long o held for two beats: nah-n-yoh-oh-bee. Don't blend it into “nyo”. Keep the syllables even."
+      },
+      {
+        "word": "Issho ni",
+        "tip": "The double s is a small っ: make a short silent beat before sho, as if you pause for a moment: ee-(pause)-shoh nee."
+      },
+      {
+        "word": "Ikimashō",
+        "tip": "It ends with a long o, so hold it for two beats: ee-kee-mah-shoh-oh. Keep every syllable the same length and don't push any of them harder."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Won't you go? / Shall we go?",
+        "spain": "Ikimasen ka?",
+        "latam": "Ikahen?",
+        "note": "Ikahen is casual Kansai talk between friends in Osaka. With strangers and staff, use the standard polite Ikimasen ka? everywhere in Japan."
+      },
+      {
+        "en": "That sounds good",
+        "spain": "Ii desu ne.",
+        "latam": "Ee na.",
+        "note": "Ee na is the relaxed Osaka way among friends. Ii desu ne is polite and understood everywhere."
+      },
+      {
+        "en": "See you tomorrow then",
+        "spain": "Jaa, mata ashita.",
+        "latam": "Hona, mata ashita.",
+        "note": "Hona (well then) is very typical of Osaka friends saying goodbye."
+      },
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "You'll hear Ookini from shopkeepers and older people in Osaka and Kyoto. Standard Japanese is used on TV, at work and with strangers; Kansai talk is for friends and local chat, so learn to recognize it first."
+      }
+    ]
+  }
+}

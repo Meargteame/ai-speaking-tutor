@@ -1,0 +1,514 @@
+{
+  "id": 23,
+  "topic": "Talking like friends (level A2)\nGrammar for this unit: plain forms.\nCheckpoint role-play: Chatting with a new friend (Pip) who asks you to drop the polite style.\nThe guide covers: Plain forms are what friends use: taberu, tabenai, tabeta; the polite forms are tabemasu, tabemasen, tabemashita; Questions among friends often drop ka and rise in tone: Iku?; Use plain forms only with friends and family; with others keep desu and masu.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Plain present: Taberu (I eat / will eat); Iku (I go / will go); Tabenai (I don't eat); Ikanai (I don't go)\n2. Questions with friends: Iku? (Are you going?); Nani o taberu? (What are you eating?); Hima? (Are you free?); Dō suru? (What shall we do?)\n3. Short replies: Un, iku (Yeah, I'm going); Uun, ikanai (No, I'm not going); Sō da ne (That's right); Chigau yo (No, that's wrong)\n4. Friends or polite?: Tameguchi de ii yo (It's fine to speak casually); Keigo wa tsukaimasen ka (Don't you use polite speech?); Sensei ni wa desu masu o tsukaimasu (With teachers I use desu and masu); Hajimete no hito ni wa teinei ni hanashimasu (With people I just met I speak politely)\n5. Review: Taberu (I eat / will eat); Iku? (Are you going?); Un, iku (Yeah, I'm going); Tameguchi de ii yo (It's fine to speak casually)",
+  "unit": {
+    "title": "Talking like friends",
+    "goal": "Chat with friends in plain forms, and know when to stay polite",
+    "example": "Iku? Un, iku. Tameguchi de ii yo.",
+    "canDo": "I can chat casually with a friend and know when to stay polite",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Plain present",
+      "phrases": [
+        {
+          "es": "Taberu.",
+          "en": "I eat / I'll eat (casual)"
+        },
+        {
+          "es": "Iku.",
+          "en": "I go / I'll go (casual)"
+        },
+        {
+          "es": "Tabenai.",
+          "en": "I don't eat / I won't eat (casual)"
+        },
+        {
+          "es": "Ikanai.",
+          "en": "I don't go / I won't go (casual)"
+        },
+        {
+          "es": "Koohii o nomu.",
+          "en": "I drink coffee / I'll have coffee (casual)"
+        },
+        {
+          "es": "Niku wa tabenai.",
+          "en": "I don't eat meat (casual)"
+        }
+      ],
+      "speak": {
+        "es": "Niku wa tabenai.",
+        "en": "I don't eat meat (casual)"
+      },
+      "tip": "Keep every syllable even: nee-koo wah tah-beh-nah-ee. The ai at the end is two quick sounds, nah-ee, not one sound like 'nigh'. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Niku wa taberu?",
+        "en": "Do you eat meat? (casual)",
+        "accept": [
+          "taberu",
+          "tabenai",
+          "tabemasu",
+          "tabemasen"
+        ],
+        "hint": "Niku wa tabenai.",
+        "tip": "Answer in the plain form: “Taberu” (I eat) or “Tabenai” (I don't eat).",
+        "reply": "Sō ka.",
+        "replyEn": "Oh, I see."
+      }
+    },
+    {
+      "title": "Questions with friends",
+      "phrases": [
+        {
+          "es": "Iku?",
+          "en": "Are you going? (casual)"
+        },
+        {
+          "es": "Nani o taberu?",
+          "en": "What are you eating? / What will you eat? (casual)"
+        },
+        {
+          "es": "Hima?",
+          "en": "Are you free? (casual)"
+        },
+        {
+          "es": "Dō suru?",
+          "en": "What shall we do? (casual)"
+        },
+        {
+          "es": "Ashita hima?",
+          "en": "Are you free tomorrow? (casual)"
+        },
+        {
+          "es": "Issho ni iku?",
+          "en": "Want to go together? (casual)"
+        }
+      ],
+      "speak": {
+        "es": "Ashita hima?",
+        "en": "Are you free tomorrow? (casual)"
+      },
+      "tip": "The i in ashita is almost silent: ah-shtah. Keep hee-mah even, and let your voice rise at the very end, like an English question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ashita eiga ni iku. Issho ni iku?",
+        "en": "I'm going to a movie tomorrow. Want to come along? (casual)",
+        "accept": [
+          "iku",
+          "ikanai",
+          "ikitai",
+          "hima",
+          "isogashii",
+          "ii ne",
+          "ii yo"
+        ],
+        "hint": "Iku! Ashita hima.",
+        "tip": "Say yes with “Iku” or no with “Ikanai”. You can add “Hima” (I'm free) or “Isogashii” (I'm busy).",
+        "reply": "Sō ka. Jaa, mata ashita.",
+        "replyEn": "Okay. See you tomorrow, then."
+      }
+    },
+    {
+      "title": "Short replies",
+      "phrases": [
+        {
+          "es": "Un, iku.",
+          "en": "Yeah, I'm going (casual)"
+        },
+        {
+          "es": "Uun, ikanai.",
+          "en": "No, I'm not going (casual)"
+        },
+        {
+          "es": "Sō da ne.",
+          "en": "That's right / True (casual)"
+        },
+        {
+          "es": "Chigau yo.",
+          "en": "No, that's wrong (casual)"
+        },
+        {
+          "es": "Un, ii yo.",
+          "en": "Yeah, sure (casual)"
+        },
+        {
+          "es": "Uun, tabenai.",
+          "en": "No, I won't eat (casual)"
+        }
+      ],
+      "speak": {
+        "es": "Uun, ikanai.",
+        "en": "No, I'm not going (casual)"
+      },
+      "tip": "Hold the uu in uun for two beats, oo-oon, and let your voice dip a little in the middle. Then say ee-kah-nah-ee with even syllables. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kyō, ramen o taberu?",
+        "en": "Are you having ramen today? (casual)",
+        "accept": [
+          "un",
+          "uun",
+          "ee",
+          "taberu",
+          "tabenai",
+          "ii yo",
+          "ii ne"
+        ],
+        "hint": "Un, taberu.",
+        "tip": "Start with “Un” (yeah) or “Uun” (no), then the verb: “Un, taberu” or “Uun, tabenai”.",
+        "reply": "Jaa, mata ashita ne.",
+        "replyEn": "See you tomorrow, then."
+      }
+    },
+    {
+      "title": "Friends or polite?",
+      "phrases": [
+        {
+          "es": "Tameguchi de ii yo.",
+          "en": "It's fine to speak casually (casual)"
+        },
+        {
+          "es": "Keigo wa tsukaimasen ka?",
+          "en": "Don't you use polite speech? (polite)"
+        },
+        {
+          "es": "Sensei ni wa desu masu o tsukaimasu.",
+          "en": "With teachers I use desu and masu (polite)"
+        },
+        {
+          "es": "Hajimete no hito ni wa teinei ni hanashimasu.",
+          "en": "With people I just met, I speak politely (polite)"
+        },
+        {
+          "es": "Tomodachi ni wa tameguchi de hanashimasu.",
+          "en": "With friends I speak casually (polite)"
+        },
+        {
+          "es": "Tameguchi de hanashite mo ii desu ka?",
+          "en": "May I speak casually? (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Tameguchi de ii yo.",
+        "en": "It's fine to speak casually (casual)"
+      },
+      "tip": "Say it evenly: tah-meh-goo-chee deh ee-ee yoh. Hold ii for two beats, and make ch soft, like in 'cheese'. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sensei ni wa tameguchi de hanashimasu ka?",
+        "en": "Do you speak casually with teachers? (polite)",
+        "accept": [
+          "desu masu",
+          "teinei",
+          "keigo",
+          "iie",
+          "tsukaimasu",
+          "tameguchi"
+        ],
+        "hint": "Iie, sensei ni wa desu masu o tsukaimasu.",
+        "tip": "Say what you use with teachers: “Sensei ni wa desu masu o tsukaimasu.”",
+        "reply": "Sō desu ne. Sore ga ii desu.",
+        "replyEn": "That's right. That's best."
+      }
+    },
+    {
+      "title": "Friends review",
+      "phrases": [
+        {
+          "es": "Taberu.",
+          "en": "I eat / I'll eat (casual)"
+        },
+        {
+          "es": "Iku?",
+          "en": "Are you going? (casual)"
+        },
+        {
+          "es": "Un, iku.",
+          "en": "Yeah, I'm going (casual)"
+        },
+        {
+          "es": "Tameguchi de ii yo.",
+          "en": "It's fine to speak casually (casual)"
+        },
+        {
+          "es": "Hima?",
+          "en": "Are you free? (casual)"
+        },
+        {
+          "es": "Nani o taberu?",
+          "en": "What are you eating? / What will you eat? (casual)"
+        }
+      ],
+      "speak": {
+        "es": "Nani o taberu?",
+        "en": "What will you eat? (casual)"
+      },
+      "tip": "Keep it even: nah-nee oh tah-beh-roo. The r is a quick tap of the tongue, close to the d in 'ladder'. Let your voice rise at the end. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kyō hima? Issho ni ramen o taberu?",
+        "en": "Are you free today? Want to have ramen together? (casual)",
+        "accept": [
+          "un",
+          "uun",
+          "ee",
+          "iku",
+          "ikanai",
+          "taberu",
+          "tabenai",
+          "hima",
+          "isogashii",
+          "ii yo",
+          "ii ne"
+        ],
+        "hint": "Un, taberu! Hima.",
+        "tip": "Answer like a friend: “Un, taberu” or “Uun, isogashii”.",
+        "reply": "Ii ne! Jaa, eki de.",
+        "replyEn": "Great! See you at the station, then."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Iku.",
+      "Un, iku."
+    ],
+    [
+      "Ikanai.",
+      "Uun, ikanai."
+    ],
+    [
+      "Tabenai.",
+      "Uun, tabenai."
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Un, iku.",
+      "words": [
+        "Ee"
+      ]
+    },
+    {
+      "phrase": "Un, ii yo.",
+      "words": [
+        "Ee"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Chatting with a new friend",
+    "who": "Pip, your new friend",
+    "kind": "pip",
+    "prop": "heart",
+    "scene": "You meet Pip, a new friend from your Japanese class, at a café in Tokyo. Pip asks you to drop the polite style. Agree to talk casually, say whether you're free, answer an invitation, and say what you'll eat, all in plain forms.",
+    "headline": "You can chat casually with a friend",
+    "tasks": [
+      {
+        "id": "casual",
+        "label": "Agree to speak casually",
+        "doneWhen": "You said yes in a casual way"
+      },
+      {
+        "id": "free",
+        "label": "Say if you're free",
+        "doneWhen": "You said you're free or busy"
+      },
+      {
+        "id": "go",
+        "label": "Answer the invitation",
+        "doneWhen": "You said you'll go or won't go, in the plain form"
+      },
+      {
+        "id": "eat",
+        "label": "Say what you'll eat",
+        "doneWhen": "You named some food or used taberu"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hajimemashite, Pip desu. Tameguchi de ii yo.",
+        "en": "Nice to meet you, I'm Pip. It's fine to speak casually.",
+        "you": "Un, ii yo.",
+        "keys": [
+          "un",
+          "ee",
+          "ii yo",
+          "tameguchi",
+          "sou da ne"
+        ],
+        "hint": "Un, ii yo.",
+        "note": "Pip asked you to drop desu and masu, so answer like a friend.",
+        "completes": "casual"
+      },
+      {
+        "waiter": "Ashita hima?",
+        "en": "Are you free tomorrow?",
+        "you": "Un, hima.",
+        "keys": [
+          "hima",
+          "isogashii"
+        ],
+        "hint": "Un, hima.",
+        "note": "Busy? Say “Uun, isogashii.”",
+        "completes": "free"
+      },
+      {
+        "waiter": "Ashita Shibuya e iku. Issho ni iku?",
+        "en": "I'm going to Shibuya tomorrow. Want to come along?",
+        "you": "Un, iku.",
+        "keys": [
+          "iku",
+          "ikanai",
+          "ikitai",
+          "ii yo",
+          "ii ne"
+        ],
+        "hint": "Un, iku.",
+        "note": "Or “Uun, ikanai.” to say no.",
+        "completes": "go"
+      },
+      {
+        "waiter": "Ii ne! Nani o taberu?",
+        "en": "Great! What will you eat?",
+        "you": "Ramen o taberu.",
+        "keys": [
+          "taberu",
+          "ramen",
+          "sushi",
+          "tenpura",
+          "keeki",
+          "sandoitchi"
+        ],
+        "hint": "… o taberu.",
+        "note": "",
+        "completes": "eat"
+      }
+    ],
+    "closing": {
+      "waiter": "Watashi mo! Jaa, mata ashita.",
+      "en": "Me too! See you tomorrow, then."
+    },
+    "words": [
+      "tameguchi",
+      "hima",
+      "taberu"
+    ]
+  },
+  "guide": {
+    "intro": "Chatting like friends in plain forms, and knowing when to stay polite.",
+    "notes": [
+      {
+        "title": "Plain forms: what friends use",
+        "text": "Every verb has a polite form and a plain form. You know the polite ones: tabemasu, tabemasen, tabemashita. Friends and family use the plain ones: taberu (I eat), tabenai (I don't eat), tabeta (I ate). The meaning is the same; only the feeling changes. Polite sounds kind but a little distant; plain sounds close and relaxed. For iku (go): ikimasu becomes iku, and ikimasen becomes ikanai. With hima (free), just drop desu: Hima desu becomes Hima.",
+        "examples": [
+          {
+            "es": "Taberu.",
+            "en": "I eat / I'll eat (casual)"
+          },
+          {
+            "es": "Tabemasu.",
+            "en": "I eat / I'll eat (polite)"
+          },
+          {
+            "es": "Tabenai.",
+            "en": "I don't eat (casual)"
+          },
+          {
+            "es": "Tabemasen.",
+            "en": "I don't eat (polite)"
+          },
+          {
+            "es": "Tabeta.",
+            "en": "I ate (casual)"
+          },
+          {
+            "es": "Tabemashita.",
+            "en": "I ate (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Questions without ka",
+        "text": "Among friends, you usually drop ka. Your voice does the work: let it rise at the end, just like an English question. The same word can be a statement or a question. Iku. with a flat voice means 'I'm going'. Iku? with a rising voice means 'Are you going?'. To answer, say un (yeah) or uun (no) instead of hai and iie.",
+        "examples": [
+          {
+            "es": "Iku?",
+            "en": "Are you going? (casual)"
+          },
+          {
+            "es": "Ikimasu ka?",
+            "en": "Are you going? (polite)"
+          },
+          {
+            "es": "Hima?",
+            "en": "Are you free? (casual)"
+          },
+          {
+            "es": "Hima desu ka?",
+            "en": "Are you free? (polite)"
+          },
+          {
+            "es": "Un, iku.",
+            "en": "Yeah, I'm going (casual)"
+          }
+        ]
+      },
+      {
+        "title": "Who gets plain forms?",
+        "text": "Use plain forms only with friends, family and people your age who have become close. With teachers, staff, people you just met and anyone older at work, keep desu and masu. If you are not sure, stay polite: it is never rude. Often a friend will invite you to switch by saying Tameguchi de ii yo (It's fine to speak casually). Tameguchi means casual talk; keigo means polite speech.",
+        "examples": [
+          {
+            "es": "Tameguchi de ii yo.",
+            "en": "It's fine to speak casually (casual)"
+          },
+          {
+            "es": "Sensei ni wa desu masu o tsukaimasu.",
+            "en": "With teachers I use desu and masu (polite)"
+          },
+          {
+            "es": "Tameguchi de hanashite mo ii desu ka?",
+            "en": "May I speak casually? (polite)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Uun",
+        "tip": "Hold the uu for two beats, then add n: oo-oon. Let your voice dip a little in the middle. A short un (oon) means yeah, so the long sound matters."
+      },
+      {
+        "word": "Ikanai",
+        "tip": "Keep the syllables even: ee-kah-nah-ee. The ai at the end is two quick sounds, nah-ee, not one sound like 'nigh'."
+      },
+      {
+        "word": "Taberu",
+        "tip": "The r is a quick tap of the tongue, close to the d in 'ladder': tah-beh-roo. Keep every beat the same length."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I'm not going (casual)",
+        "spain": "Ikanai.",
+        "latam": "Ikahen.",
+        "note": "In Kansai, plain negatives often end in hen instead of nai: Tabehen (I don't eat). Some people say Ikehen."
+      },
+      {
+        "en": "That's right / True (casual)",
+        "spain": "Sō da ne.",
+        "latam": "Sō ya na.",
+        "note": "Kansai uses ya where Tokyo uses da, and na where Tokyo often uses ne."
+      },
+      {
+        "en": "No, that's wrong (casual)",
+        "spain": "Chigau yo.",
+        "latam": "Chau yo.",
+        "note": "Chau is short and very common in Osaka."
+      },
+      {
+        "en": "Yeah, sure (casual)",
+        "spain": "Un, ii yo.",
+        "latam": "Un, ee yo.",
+        "note": "Kansai speech is used among friends and family in Osaka, Kyoto and nearby. Standard Japanese is used on TV, at work and with strangers everywhere, and everyone understands it, so learn the standard forms first."
+      }
+    ]
+  }
+}

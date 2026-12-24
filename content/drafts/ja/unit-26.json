@@ -1,0 +1,507 @@
+{
+  "id": 26,
+  "topic": "When I was little (level A2)\nGrammar for this unit: toki; yoku -mashita.\nThe learner should be able to say: I can describe my childhood; I can compare then and now.\nCheckpoint role-play (meet someone, played by momo): Telling a new friend (Momo) about your childhood.\nThe guide covers: toki means when: Kodomo no toki, Hima na toki; yoku -mashita says what you often did: Yoku asobimashita; Past adjectives: chiisakatta (was small), nigiyaka deshita (was lively).\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Childhood: Kodomo no toki wa Ōsaka ni sunde imashita (When I was a child I lived in Osaka); Chiisai machi deshita (It was a small town); Shōgakkō wa tanoshikatta desu (Primary school was fun); Tomodachi ga takusan imashita (I had lots of friends)\n2. Then and now: Mukashi wa yoku asobimashita (I used to play a lot); Ima wa isogashii desu (Now I'm busy); Mae wa se ga hikukatta desu (I used to be short); Ima wa chigaimasu (It's different now)\n3. Describing the past: Itsumo atsukatta desu (It was always hot); Natsuyasumi ga nagakatta desu (The summer holiday was long); Sensei wa kowakatta desu (The teacher was scary); Yasashii hito deshita (He was a kind person)\n4. What you used to do: Yoku kōen de asobimashita (I often played in the park); Maitoshi umi ni ikimashita (I went to the sea every year); Obaasan no ie ni tomarimashita (I stayed at my grandmother's house); Natsukashii desu ne (It brings back memories)\n5. Review: Kodomo no toki wa Ōsaka ni sunde imashita (When I was a child I lived in Osaka); Mukashi wa yoku asobimashita (I used to play a lot); Sensei wa kowakatta desu (The teacher was scary); Natsukashii desu ne (It brings back memories)",
+  "unit": {
+    "title": "When I was little",
+    "goal": "Describe your childhood and compare then and now",
+    "example": "Kodomo no toki wa Oosaka ni sunde imashita. Mukashi wa yoku asobimashita.",
+    "canDo": "I can describe my childhood and compare then and now",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Childhood",
+      "phrases": [
+        {
+          "es": "Kodomo no toki wa Oosaka ni sunde imashita.",
+          "en": "When I was a child, I lived in Osaka."
+        },
+        {
+          "es": "Chiisai machi deshita.",
+          "en": "It was a small town."
+        },
+        {
+          "es": "Shōgakkō wa tanoshikatta desu.",
+          "en": "Elementary (primary) school was fun."
+        },
+        {
+          "es": "Tomodachi ga takusan imashita.",
+          "en": "I had lots of friends."
+        },
+        {
+          "es": "Nigiyaka na machi deshita.",
+          "en": "It was a lively town."
+        },
+        {
+          "es": "Kodomo no toki, doko ni sunde imashita ka?",
+          "en": "Where did you live when you were a child?"
+        }
+      ],
+      "speak": {
+        "es": "Kodomo no toki wa Oosaka ni sunde imashita.",
+        "en": "When I was a child, I lived in Osaka."
+      },
+      "tip": "Say it in even beats: ko-do-mo no to-ki wa oh-oh-sa-ka ni soon-deh ee-ma-shta. Hold the oo in Oosaka for two beats, and let the i in shita be almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kodomo no toki, doko ni sunde imashita ka?",
+        "en": "Where did you live when you were a child?",
+        "accept": [
+          "ni sunde imashita",
+          "sunde imashita",
+          "ni sunde",
+          "_ ni imashita",
+          "_ deshita",
+          "_ desu"
+        ],
+        "hint": "Kodomo no toki wa … ni sunde imashita.",
+        "tip": "Say the town or city: “… ni sunde imashita”.",
+        "reply": "Sō desu ka. Ii desu ne.",
+        "replyEn": "I see. That's nice."
+      }
+    },
+    {
+      "title": "Then and now",
+      "phrases": [
+        {
+          "es": "Mukashi wa yoku asobimashita.",
+          "en": "I used to play a lot."
+        },
+        {
+          "es": "Ima wa isogashii desu.",
+          "en": "Now I'm busy."
+        },
+        {
+          "es": "Mae wa se ga hikukatta desu.",
+          "en": "I used to be short."
+        },
+        {
+          "es": "Ima wa chigaimasu.",
+          "en": "It's different now."
+        },
+        {
+          "es": "Ima wa se ga takai desu.",
+          "en": "Now I'm tall."
+        },
+        {
+          "es": "Hima na toki wa yoku hon o yomimashita.",
+          "en": "When I had free time, I often read books."
+        }
+      ],
+      "speak": {
+        "es": "Mae wa se ga hikukatta desu.",
+        "en": "I used to be short."
+      },
+      "tip": "In hikukatta the small tsu makes a short silent beat before ta: hee-koo-kat (pause) ta. Keep the other syllables even, and say desu like dess, with the u almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Mukashi wa nani o yoku shimashita ka?",
+        "en": "What did you often do in the past?",
+        "accept": [
+          "yoku _",
+          "asobimashita",
+          "_ o shimashita",
+          "_ o mimashita",
+          "_ o yomimashita",
+          "_ o kikimashita",
+          "_ ni ikimashita",
+          "_ de asobimashita",
+          "oyogimashita",
+          "_ de oyogimashita"
+        ],
+        "hint": "Mukashi wa yoku … o shimashita.",
+        "tip": "Say what you often did: “Yoku … o shimashita” or “Yoku asobimashita”.",
+        "reply": "Ii desu ne!",
+        "replyEn": "That's nice!"
+      }
+    },
+    {
+      "title": "Describing the past",
+      "phrases": [
+        {
+          "es": "Itsumo atsukatta desu.",
+          "en": "It was always hot."
+        },
+        {
+          "es": "Natsuyasumi ga nagakatta desu.",
+          "en": "The summer vacation was long."
+        },
+        {
+          "es": "Sensei wa kowakatta desu.",
+          "en": "The teacher was scary."
+        },
+        {
+          "es": "Yasashii hito deshita.",
+          "en": "He was a kind person. / She was a kind person."
+        },
+        {
+          "es": "Ie wa chiisakatta desu.",
+          "en": "The house was small."
+        },
+        {
+          "es": "Fuyu wa samukatta desu.",
+          "en": "Winter was cold."
+        }
+      ],
+      "speak": {
+        "es": "Natsuyasumi ga nagakatta desu.",
+        "en": "The summer vacation was long."
+      },
+      "tip": "Say natsuyasumi in five even beats: na-tsu-ya-su-mi. In nagakatta, stop for one short silent beat before ta: na-ga-kat (pause) ta. Keep every syllable the same length. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kodomo no toki, sensei wa donna hito deshita ka?",
+        "en": "When you were a child, what was your teacher like?",
+        "accept": [
+          "yasashii",
+          "yasashikatta",
+          "kowakatta",
+          "omoshirokatta",
+          "omoshiroi",
+          "majime",
+          "shinsetsu",
+          "_ hito deshita",
+          "_ deshita"
+        ],
+        "hint": "Yasashii hito deshita.",
+        "tip": "Describe your teacher: “Yasashii hito deshita” or “Kowakatta desu”.",
+        "reply": "Sō desu ka. Watashi no sensei wa kowakatta desu yo.",
+        "replyEn": "I see. My teacher was scary!"
+      }
+    },
+    {
+      "title": "What you used to do",
+      "phrases": [
+        {
+          "es": "Yoku kōen de asobimashita.",
+          "en": "I often played in the park."
+        },
+        {
+          "es": "Maitoshi umi ni ikimashita.",
+          "en": "I went to the sea every year."
+        },
+        {
+          "es": "Obaasan no ie ni tomarimashita.",
+          "en": "I stayed at my grandmother's house."
+        },
+        {
+          "es": "Natsukashii desu ne.",
+          "en": "It brings back memories."
+        },
+        {
+          "es": "Natsuyasumi wa yoku oyogimashita.",
+          "en": "In the summer vacation I often swam."
+        },
+        {
+          "es": "Yoku doko de asobimashita ka?",
+          "en": "Where did you often play?"
+        }
+      ],
+      "speak": {
+        "es": "Obaasan no ie ni tomarimashita.",
+        "en": "I stayed at my grandmother's house."
+      },
+      "tip": "Hold the aa in obaasan for two beats: oh-baa-san. A short a makes obasan, “aunt”. Say ie as two clear vowels, ee-eh, and keep to-ma-ree-ma-shta even. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kodomo no toki, yoku doko de asobimashita ka?",
+        "en": "When you were a child, where did you often play?",
+        "accept": [
+          "_ de asobimashita",
+          "de asobimashita",
+          "_ de yoku asobimashita",
+          "kouen",
+          "kouen de",
+          "_ de",
+          "ie",
+          "uchi"
+        ],
+        "hint": "Yoku … de asobimashita.",
+        "tip": "Say the place: “Kōen de asobimashita”.",
+        "reply": "Natsukashii desu ne.",
+        "replyEn": "That brings back memories."
+      }
+    },
+    {
+      "title": "Childhood review",
+      "phrases": [
+        {
+          "es": "Kodomo no toki wa Oosaka ni sunde imashita.",
+          "en": "When I was a child, I lived in Osaka."
+        },
+        {
+          "es": "Mukashi wa yoku asobimashita.",
+          "en": "I used to play a lot."
+        },
+        {
+          "es": "Sensei wa kowakatta desu.",
+          "en": "The teacher was scary."
+        },
+        {
+          "es": "Natsukashii desu ne.",
+          "en": "It brings back memories."
+        },
+        {
+          "es": "Tomodachi ga takusan imashita.",
+          "en": "I had lots of friends."
+        },
+        {
+          "es": "Ima wa chigaimasu.",
+          "en": "It's different now."
+        }
+      ],
+      "speak": {
+        "es": "Mukashi wa yoku asobimashita.",
+        "en": "I used to play a lot."
+      },
+      "tip": "Keep all syllables even: moo-ka-shee wa yo-koo ah-so-bee-ma-shta. Only the i in the last shi is almost silent, so it sounds like shta. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kodomo no toki wa dō deshita ka?",
+        "en": "What was your childhood like?",
+        "accept": [
+          "tanoshikatta",
+          "yoku _",
+          "asobimashita",
+          "takusan imashita",
+          "ni sunde imashita",
+          "nigiyaka",
+          "chiisai machi",
+          "_ deshita"
+        ],
+        "hint": "Tanoshikatta desu. Yoku … de asobimashita.",
+        "tip": "Say how it was and what you often did: “Tanoshikatta desu” or “Yoku asobimashita”.",
+        "reply": "Natsukashii desu ne.",
+        "replyEn": "That brings back memories."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Mukashi wa yoku asobimashita.",
+      "words": [
+        "Mae"
+      ]
+    },
+    {
+      "phrase": "Mae wa se ga hikukatta desu.",
+      "words": [
+        "Mukashi"
+      ]
+    },
+    {
+      "phrase": "Maitoshi umi ni ikimashita.",
+      "words": [
+        "e",
+        "yoku"
+      ]
+    },
+    {
+      "phrase": "Yoku kōen de asobimashita.",
+      "words": [
+        "Itsumo"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "When I was little",
+    "who": "Momo, a new friend",
+    "kind": "momo",
+    "prop": "",
+    "scene": "You are having coffee with Momo, a new friend in Tokyo. Tell her where you lived as a child and what the town was like. Then say what you often did, and how things are different now.",
+    "headline": "You can describe your childhood and compare then and now",
+    "tasks": [
+      {
+        "id": "place",
+        "label": "Say where you lived as a child",
+        "doneWhen": "You named a town or city"
+      },
+      {
+        "id": "town",
+        "label": "Describe the town",
+        "doneWhen": "You said what the town was like"
+      },
+      {
+        "id": "often",
+        "label": "Say what you often did",
+        "doneWhen": "You said what you often did, with yoku"
+      },
+      {
+        "id": "now",
+        "label": "Compare then and now",
+        "doneWhen": "You said how things are now"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hajimemashite, Momo desu. Kodomo no toki, doko ni sunde imashita ka?",
+        "en": "Nice to meet you, I'm Momo. Where did you live when you were a child?",
+        "you": "Kodomo no toki wa Oosaka ni sunde imashita.",
+        "keys": [
+          "sunde",
+          "imashita",
+          "deshita",
+          "desu"
+        ],
+        "hint": "Kodomo no toki wa … ni sunde imashita.",
+        "note": "Name your own town or city. A short answer like “Oosaka desu” is fine too.",
+        "completes": "place"
+      },
+      {
+        "waiter": "Sō desu ka. Donna machi deshita ka?",
+        "en": "I see. What kind of town was it?",
+        "you": "Nigiyaka na machi deshita.",
+        "keys": [
+          "chiisai",
+          "nigiyaka",
+          "ookii",
+          "shizuka",
+          "machi",
+          "chiisakatta",
+          "atsukatta",
+          "samukatta",
+          "tanoshikatta"
+        ],
+        "hint": "Chiisai machi deshita.",
+        "note": "Or “Chiisai machi deshita” for a small town.",
+        "completes": "town"
+      },
+      {
+        "waiter": "Ii desu ne. Kodomo no toki, yoku nani o shimashita ka?",
+        "en": "That's nice. When you were a child, what did you often do?",
+        "you": "Yoku kōen de asobimashita.",
+        "keys": [
+          "yoku",
+          "asobimashita",
+          "shimashita",
+          "ikimashita",
+          "oyogimashita",
+          "yomimashita",
+          "mimashita",
+          "tomarimashita"
+        ],
+        "hint": "Yoku … de asobimashita.",
+        "note": "Or “Maitoshi umi ni ikimashita” if you went to the sea every year.",
+        "completes": "often"
+      },
+      {
+        "waiter": "Natsukashii desu ne. Ima mo yoku asobimasu ka?",
+        "en": "That brings back memories. Do you still play a lot now?",
+        "you": "Iie, ima wa isogashii desu.",
+        "keys": [
+          "ima",
+          "isogashii",
+          "chigaimasu"
+        ],
+        "hint": "Ima wa isogashii desu.",
+        "note": "Or “Ima wa chigaimasu.” (It's different now.)",
+        "completes": "now"
+      }
+    ],
+    "closing": {
+      "waiter": "Watashi mo desu. Mukashi wa tanoshikatta desu ne.",
+      "en": "Me too. The old days were fun, weren't they?"
+    },
+    "words": [
+      "toki",
+      "yoku",
+      "mukashi",
+      "natsukashii"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your childhood, saying what you often did, and comparing then and now.",
+    "notes": [
+      {
+        "title": "Toki: when",
+        "text": "Toki means “time” or “when”. Put it after a noun with no: kodomo no toki (when I was a child). After a na word like hima (free), use na: hima na toki (when I had free time). Add wa to make it the topic of your sentence: “Kodomo no toki wa…” (As for when I was a child…). The verb at the end tells you if it is past or present.",
+        "examples": [
+          {
+            "es": "Kodomo no toki wa Oosaka ni sunde imashita.",
+            "en": "When I was a child, I lived in Osaka."
+          },
+          {
+            "es": "Hima na toki wa yoku hon o yomimashita.",
+            "en": "When I had free time, I often read books."
+          },
+          {
+            "es": "Kodomo no toki, doko ni sunde imashita ka?",
+            "en": "Where did you live when you were a child?"
+          }
+        ]
+      },
+      {
+        "title": "Yoku -mashita: what you often did",
+        "text": "Yoku means “often” or “a lot”. Put it before a past verb ending in -mashita to say what you often did, like English “used to”. To compare then and now, start with mukashi wa (in the past) or mae wa (before), then ima wa (now). The wa shows the contrast: then it was one way, now it is another.",
+        "examples": [
+          {
+            "es": "Mukashi wa yoku asobimashita.",
+            "en": "I used to play a lot."
+          },
+          {
+            "es": "Yoku kōen de asobimashita.",
+            "en": "I often played in the park."
+          },
+          {
+            "es": "Ima wa isogashii desu.",
+            "en": "Now I'm busy."
+          }
+        ]
+      },
+      {
+        "title": "Was small, was lively",
+        "text": "For words that end in -i, like chiisai (small) or atsui (hot), drop the last i and add -katta desu: chiisakatta desu (it was small). You already know one: ii (good) becomes yokatta desu. For na words like nigiyaka (lively) and for nouns, just change desu to deshita: nigiyaka deshita (it was lively), chiisai machi deshita (it was a small town).",
+        "examples": [
+          {
+            "es": "Ie wa chiisakatta desu.",
+            "en": "The house was small."
+          },
+          {
+            "es": "Nigiyaka na machi deshita.",
+            "en": "It was a lively town."
+          },
+          {
+            "es": "Mae wa se ga hikukatta desu.",
+            "en": "I used to be short."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Oosaka",
+        "tip": "Hold the long oo for two beats, then keep the rest even: oh-oh-sa-ka. A short o sounds wrong to Japanese ears."
+      },
+      {
+        "word": "Hikukatta",
+        "tip": "The small tsu is a short silent beat before ta: hee-koo-kat (pause) ta. The same beat comes in every -katta word: chiisakatta, nagakatta, tanoshikatta."
+      },
+      {
+        "word": "Obaasan",
+        "tip": "Hold the aa for two beats: oh-baa-san means “grandmother”. With a short a, oh-ba-san means “aunt”."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Thank you",
+        "spain": "Arigatō.",
+        "latam": "Ookini.",
+        "note": "You still hear ookini in Osaka shops and from older people."
+      },
+      {
+        "en": "It's different / No",
+        "spain": "Chigaimasu. / Chigau.",
+        "latam": "Chau.",
+        "note": "Chau is very common in casual Kansai talk."
+      },
+      {
+        "en": "Really?",
+        "spain": "Hontō desu ka?",
+        "latam": "Honma?",
+        "note": ""
+      },
+      {
+        "en": "Very, really (casual)",
+        "spain": "Totemo",
+        "latam": "Metcha",
+        "note": "Metcha has spread to young people all over Japan. Use standard Japanese with strangers, teachers and at work; Kansai speech is for relaxed talk with friends from the Osaka area."
+      }
+    ]
+  }
+}

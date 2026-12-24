@@ -1,0 +1,477 @@
+{
+  "id": 3,
+  "topic": "Getting around (level A1)\nGrammar for this unit: wa doko desu ka; no tonari.\nThe learner should be able to say: I can ask where a place is; I can follow simple directions.\nCheckpoint role-play (find out, played by pip): Asking a passer-by (Pip) the way to the station and understanding the answer.\nThe guide covers: wa doko desu ka: Eki wa doko desu ka asks where a place is; Position words follow no: eki no tonari means next to the station; Koko, soko and asoko mean here, there and over there.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Places in town: Eki (Station); Basutei (Bus stop); Ginkō (Bank); Konbini (Convenience store)\n2. Left and right: Migi (Right); Hidari (Left); Massugu (Straight ahead); Koko desu (It's here)\n3. Asking the way: Sumimasen, eki wa doko desu ka (Excuse me, where is the station?); Toire wa doko desu ka (Where is the toilet?); Ginkō no tonari desu (It's next to the bank); Asoko desu (It's over there)\n4. Transport: Densha (Train); Basu (Bus); Takushii (Taxi); Kono basu wa Shibuya e ikimasu ka (Does this bus go to Shibuya?)\n5. Review: Eki wa doko desu ka (Where is the station?); Migi desu (It's on the right); Massugu desu (It's straight ahead); Konbini no tonari desu (It's next to the convenience store)",
+  "unit": {
+    "title": "Getting around",
+    "goal": "Ask where a place is and follow simple directions",
+    "example": "Sumimasen, eki wa doko desu ka? Ginkō no tonari desu.",
+    "canDo": "I can ask where a place is and follow simple directions",
+    "icon": "plane"
+  },
+  "lessons": [
+    {
+      "title": "Places in town",
+      "phrases": [
+        {
+          "es": "Eki",
+          "en": "Station"
+        },
+        {
+          "es": "Basutei",
+          "en": "Bus stop"
+        },
+        {
+          "es": "Ginkō",
+          "en": "Bank"
+        },
+        {
+          "es": "Konbini",
+          "en": "Convenience store"
+        },
+        {
+          "es": "Hoteru",
+          "en": "Hotel"
+        },
+        {
+          "es": "Ginkō desu ka?",
+          "en": "Is it the bank?"
+        }
+      ],
+      "speak": {
+        "es": "Ginkō desu ka?",
+        "en": "Is it the bank?"
+      },
+      "tip": "The ō in ginkō is a long o. Hold it for two beats: geen-koh-oh. The u in desu almost disappears: dess-ka. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kore wa nan desu ka?",
+        "en": "(Maya shows you a photo of a street.) What is this?",
+        "accept": [
+          "eki",
+          "basutei",
+          "ginkou",
+          "konbini",
+          "hoteru"
+        ],
+        "hint": "Konbini desu.",
+        "tip": "Name the place: “Eki”, “Basutei”, “Ginkō”, “Konbini” or “Hoteru”.",
+        "reply": "Hai, sō desu!",
+        "replyEn": "Yes, that's right!"
+      }
+    },
+    {
+      "title": "Left and right",
+      "phrases": [
+        {
+          "es": "Migi",
+          "en": "Right"
+        },
+        {
+          "es": "Hidari",
+          "en": "Left"
+        },
+        {
+          "es": "Massugu",
+          "en": "Straight ahead"
+        },
+        {
+          "es": "Koko desu.",
+          "en": "It's here."
+        },
+        {
+          "es": "Migi desu.",
+          "en": "It's on the right."
+        },
+        {
+          "es": "Hidari desu.",
+          "en": "It's on the left."
+        }
+      ],
+      "speak": {
+        "es": "Hidari desu.",
+        "en": "It's on the left."
+      },
+      "tip": "Keep every beat even, with no strong stress: hee-da-ree. The r is a light tap, almost like the d in “ladder”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konbini wa migi desu ka?",
+        "en": "Is the convenience store on the right?",
+        "accept": [
+          "migi",
+          "hidari",
+          "massugu",
+          "koko",
+          "hai sou desu",
+          "iie chigaimasu"
+        ],
+        "hint": "Iie, hidari desu.",
+        "tip": "Look at the map and answer: “Migi desu”, “Hidari desu” or “Massugu desu”.",
+        "reply": "Arigatō gozaimasu.",
+        "replyEn": "Thank you."
+      }
+    },
+    {
+      "title": "Asking the way",
+      "phrases": [
+        {
+          "es": "Sumimasen, eki wa doko desu ka?",
+          "en": "Excuse me, where is the station?"
+        },
+        {
+          "es": "Toire wa doko desu ka?",
+          "en": "Where is the toilet (restroom)?"
+        },
+        {
+          "es": "Ginkō wa doko desu ka?",
+          "en": "Where is the bank?"
+        },
+        {
+          "es": "Ginkō no tonari desu.",
+          "en": "It's next to the bank."
+        },
+        {
+          "es": "Asoko desu.",
+          "en": "It's over there."
+        },
+        {
+          "es": "Soko desu.",
+          "en": "It's there (near you)."
+        }
+      ],
+      "speak": {
+        "es": "Sumimasen, eki wa doko desu ka?",
+        "en": "Excuse me, where is the station?"
+      },
+      "tip": "The first u in sumimasen is almost silent: s'mee-ma-sen. Eki is two short beats: eh-kee. Let your voice rise a little on the final ka. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sumimasen, toire wa doko desu ka?",
+        "en": "Excuse me, where is the toilet (restroom)?",
+        "accept": [
+          "asoko",
+          "soko",
+          "koko",
+          "_ no tonari",
+          "migi",
+          "hidari",
+          "massugu"
+        ],
+        "hint": "… no tonari desu.",
+        "tip": "Tell Maya where it is: “Asoko desu”, “Migi desu” or “Konbini no tonari desu”.",
+        "reply": "Arigatō gozaimasu!",
+        "replyEn": "Thank you!"
+      }
+    },
+    {
+      "title": "Transport",
+      "phrases": [
+        {
+          "es": "Densha",
+          "en": "Train"
+        },
+        {
+          "es": "Basu",
+          "en": "Bus"
+        },
+        {
+          "es": "Takushii",
+          "en": "Taxi"
+        },
+        {
+          "es": "Kono basu wa Shibuya e ikimasu ka?",
+          "en": "Does this bus go to Shibuya?"
+        },
+        {
+          "es": "Hai, ikimasu.",
+          "en": "Yes, it does."
+        },
+        {
+          "es": "Iie, ikimasen.",
+          "en": "No, it doesn't."
+        }
+      ],
+      "speak": {
+        "es": "Kono basu wa Shibuya e ikimasu ka?",
+        "en": "Does this bus go to Shibuya?"
+      },
+      "tip": "The particle e sounds like “eh”. The u in ikimasu almost disappears: ee-kee-mass-ka. Say Shibuya as shee-boo-ya, with even beats. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Shibuya e ikimasu. Densha desu ka, basu desu ka, takushii desu ka?",
+        "en": "I'm going to Shibuya. Train, bus or taxi?",
+        "accept": [
+          "densha",
+          "basu",
+          "takushii"
+        ],
+        "hint": "Densha desu.",
+        "tip": "Choose: “Densha desu”, “Basu desu” or “Takushii desu”.",
+        "reply": "Ii desu ne!",
+        "replyEn": "Good idea!"
+      }
+    },
+    {
+      "title": "Getting around review",
+      "phrases": [
+        {
+          "es": "Eki wa doko desu ka?",
+          "en": "Where is the station?"
+        },
+        {
+          "es": "Migi desu.",
+          "en": "It's on the right."
+        },
+        {
+          "es": "Massugu desu.",
+          "en": "It's straight ahead."
+        },
+        {
+          "es": "Konbini no tonari desu.",
+          "en": "It's next to the convenience store."
+        },
+        {
+          "es": "Asoko desu.",
+          "en": "It's over there."
+        },
+        {
+          "es": "Arigatō gozaimasu.",
+          "en": "Thank you."
+        }
+      ],
+      "speak": {
+        "es": "Konbini no tonari desu.",
+        "en": "It's next to the convenience store."
+      },
+      "tip": "The n in konbini sounds like m before the b: kom-bee-nee. The double s in massugu is a tiny pause: mass-soo-goo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sumimasen, ginkō wa doko desu ka?",
+        "en": "Excuse me, where is the bank?",
+        "accept": [
+          "asoko",
+          "soko",
+          "koko",
+          "_ no tonari",
+          "migi",
+          "hidari",
+          "massugu"
+        ],
+        "hint": "… no tonari desu.",
+        "tip": "Give directions: “Massugu desu”, “Migi desu” or “Konbini no tonari desu”.",
+        "reply": "Arigatō gozaimasu!",
+        "replyEn": "Thank you!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Soko desu.",
+      "Asoko desu."
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Kono basu wa Shibuya e ikimasu ka?",
+      "words": [
+        "ni"
+      ]
+    },
+    {
+      "phrase": "Soko desu.",
+      "words": [
+        "Asoko"
+      ]
+    },
+    {
+      "phrase": "Asoko desu.",
+      "words": [
+        "Soko"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Finding the station",
+    "who": "a passer-by",
+    "kind": "pip",
+    "prop": "suitcase",
+    "scene": "You are on a busy street in Tokyo with your suitcase, and you can't find the station. Stop a passer-by (Pip), ask where the station is, check that you understood the directions, and say thank you.",
+    "headline": "You can ask where a place is and follow simple directions",
+    "tasks": [
+      {
+        "id": "attention",
+        "label": "Get Pip's attention",
+        "doneWhen": "You greeted Pip or said “Sumimasen”"
+      },
+      {
+        "id": "ask",
+        "label": "Ask where the station is",
+        "doneWhen": "You asked where the station is in Japanese"
+      },
+      {
+        "id": "check",
+        "label": "Check the directions",
+        "doneWhen": "You repeated where the station is to check"
+      },
+      {
+        "id": "thanks",
+        "label": "Say thank you",
+        "doneWhen": "You thanked Pip"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konnichiwa.",
+        "en": "Hello.",
+        "you": "Konnichiwa. Sumimasen.",
+        "keys": [
+          "sumimasen",
+          "konnichiwa"
+        ],
+        "hint": "Sumimasen.",
+        "note": "“Sumimasen” is the polite way to stop someone in the street.",
+        "completes": "attention"
+      },
+      {
+        "waiter": "Hai?",
+        "en": "Yes?",
+        "you": "Eki wa doko desu ka?",
+        "keys": [
+          "eki",
+          "doko"
+        ],
+        "hint": "Eki wa doko desu ka?",
+        "note": "",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Eki desu ka? Massugu desu. Ginkō no tonari desu.",
+        "en": "The station? It's straight ahead. It's next to the bank.",
+        "you": "Ginkō no tonari desu ka?",
+        "keys": [
+          "ginkou",
+          "tonari",
+          "massugu"
+        ],
+        "hint": "Ginkō no tonari desu ka?",
+        "note": "Repeat the key words with “desu ka?” to check you understood.",
+        "completes": "check"
+      },
+      {
+        "waiter": "Hai, sō desu. Asoko desu.",
+        "en": "Yes, that's right. It's over there.",
+        "you": "Arigatō gozaimasu.",
+        "keys": [
+          "arigatou"
+        ],
+        "hint": "",
+        "note": "",
+        "completes": "thanks"
+      }
+    ],
+    "closing": {
+      "waiter": "Iie, iie. Ki o tsukete!",
+      "en": "Not at all. Take care!"
+    },
+    "words": [
+      "eki",
+      "massugu",
+      "ginkō",
+      "tonari",
+      "asoko"
+    ]
+  },
+  "guide": {
+    "intro": "Asking where a place is, and understanding the answer.",
+    "notes": [
+      {
+        "title": "Wa doko desu ka: where is it?",
+        "text": "To ask where a place is, say the place, then wa doko desu ka. Doko means “where”. You already know this pattern from Shusshin wa doko desu ka? (Where are you from?). Start with Sumimasen (Excuse me) to stop a stranger politely. The answer is usually short: just the place and desu, like Asoko desu (It's over there) or Migi desu (It's on the right).",
+        "examples": [
+          {
+            "es": "Sumimasen, eki wa doko desu ka?",
+            "en": "Excuse me, where is the station?"
+          },
+          {
+            "es": "Toire wa doko desu ka?",
+            "en": "Where is the toilet (restroom)?"
+          },
+          {
+            "es": "Migi desu.",
+            "en": "It's on the right."
+          }
+        ]
+      },
+      {
+        "title": "Eki no tonari: next to the station",
+        "text": "Tonari means “next to”. In Japanese, the place comes first, then no, then tonari: Ginkō no tonari is “next to the bank”. It is the same no as in Watashi no namae (my name). Think of it as “the bank's next-door”. Add desu to make a full answer.",
+        "examples": [
+          {
+            "es": "Ginkō no tonari desu.",
+            "en": "It's next to the bank."
+          },
+          {
+            "es": "Konbini no tonari desu.",
+            "en": "It's next to the convenience store."
+          },
+          {
+            "es": "Eki no tonari desu.",
+            "en": "It's next to the station."
+          }
+        ]
+      },
+      {
+        "title": "Koko, soko, asoko",
+        "text": "These work just like kore, sore and are from Unit 2, but for places. Koko is “here”, near the speaker. Soko is “there”, near the person you are talking to. Asoko is “over there”, far from both of you. Doko, “where”, belongs to the same family. People often point while they say them, so watch their hand.",
+        "examples": [
+          {
+            "es": "Koko desu.",
+            "en": "It's here."
+          },
+          {
+            "es": "Soko desu.",
+            "en": "It's there (near you)."
+          },
+          {
+            "es": "Asoko desu.",
+            "en": "It's over there."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Massugu",
+        "tip": "The double s is a tiny pause before the s, like in “bus stop”: mass-soo-goo."
+      },
+      {
+        "word": "Konbini",
+        "tip": "The n turns into an m before the b, because your lips close anyway: kom-bee-nee."
+      },
+      {
+        "word": "Sumimasen",
+        "tip": "The first u almost disappears: s'mee-ma-sen. Keep every beat even, with no strong stress."
+      }
+    ],
+    "regional": [
+      {
+        "en": "It's here.",
+        "spain": "Koko desu.",
+        "latam": "Koko ya.",
+        "note": "Kansai uses ya where Tokyo uses da or desu, in relaxed talk."
+      },
+      {
+        "en": "Excuse me",
+        "spain": "Sumimasen.",
+        "latam": "Sunmasen.",
+        "note": "You will hear sunmasen in Osaka streets and shops; sumimasen is understood everywhere."
+      },
+      {
+        "en": "No, that's not right.",
+        "spain": "Iie, chigaimasu.",
+        "latam": "Chaimasu.",
+        "note": "Kansai people say chau with friends and chaimasu to be a bit more polite."
+      },
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "Ookini is warm and old-fashioned, often heard from shop staff. Standard Japanese is used on TV, in stations and at work everywhere; Kansai speech is for everyday chat in and around Osaka. As a learner, use the standard forms."
+      }
+    ]
+  }
+}

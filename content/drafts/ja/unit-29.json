@@ -1,0 +1,483 @@
+{
+  "id": 29,
+  "topic": "Instructions and advice (level A2)\nGrammar for this unit: -te kudasai; -naide kudasai; -ta hō ga ii.\nThe learner should be able to say: I can give and follow directions; I can give advice.\nCheckpoint role-play (find out, played by sunny): Giving directions and a recipe to a friend (Sunny) and giving them advice.\nThe guide covers: te kudasai asks, naide kudasai asks someone not to do something: Tabenaide kudasai; -ta hō ga ii desu gives friendly advice: Hayaku nete hō ga ii desu; Instructions to a friend use verb te-forms in a row: Mazu kitte, sorekara itamete.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Directions for a friend: Mazu massugu itte kudasai (First, go straight); Tsugi no kado o migi ni magatte kudasai (Turn right at the next corner); Eki no mae de matte kudasai (Please wait in front of the station); Sugu ni wakarimasu yo (You'll see it right away)\n2. Polite instructions: Koko ni namae o kaite kudasai (Please write your name here); Kutsu o nuide kudasai (Please take off your shoes); Isoganaide kudasai (Please don't hurry); Sawaranaide kudasai (Please don't touch)\n3. Advice: Hayaku neta hō ga ii desu yo (You should go to bed early); Mizu o takusan nonda hō ga ii desu (You should drink lots of water); Muri o shinai hō ga ii desu (You'd better not overdo it); Ki o tsukete kudasai (Please be careful)\n4. Cooking: Mazu yasai o kirimasu (First, cut the vegetables); Tsugi ni, itamemasu (Next, stir fry them); Shio o sukoshi irete kudasai (Please add a little salt); Dekiagari desu (It's ready)\n5. Review: Mazu massugu itte kudasai (First, go straight); Isoganaide kudasai (Please don't hurry); Hayaku neta hō ga ii desu yo (You should go to bed early); Shio o sukoshi irete kudasai (Please add a little salt)",
+  "unit": {
+    "title": "Instructions and advice",
+    "goal": "Give directions, explain a recipe, ask people to do or not do things, and give friendly advice",
+    "example": "Mazu massugu itte kudasai. Hayaku neta hō ga ii desu yo.",
+    "canDo": "I can give and follow directions, and I can give advice",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Directions for a friend",
+      "phrases": [
+        {
+          "es": "Mazu massugu itte kudasai.",
+          "en": "First, go straight."
+        },
+        {
+          "es": "Tsugi no kado o migi ni magatte kudasai.",
+          "en": "Turn right at the next corner."
+        },
+        {
+          "es": "Shingō o hidari ni magatte kudasai.",
+          "en": "Turn left at the traffic light."
+        },
+        {
+          "es": "Eki no mae de matte kudasai.",
+          "en": "Please wait in front of the station."
+        },
+        {
+          "es": "Aruite gofun desu.",
+          "en": "It's a five-minute walk."
+        },
+        {
+          "es": "Sugu ni wakarimasu yo.",
+          "en": "You'll see it right away."
+        }
+      ],
+      "speak": {
+        "es": "Tsugi no kado o migi ni magatte kudasai.",
+        "en": "Turn right at the next corner."
+      },
+      "tip": "Magatte has a small tsu: stop for one short silent beat before the tt, like mah-gaht-teh. Keep every syllable even, with no strong beat: tsoo-gee no kah-doh oh mee-gee nee. The u in kudasai is light and quick: koo-dah-sai. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Sumimasen, eki wa doko desu ka?",
+        "en": "Excuse me, where is the station?",
+        "accept": [
+          "massugu",
+          "migi",
+          "hidari",
+          "magatte",
+          "itte kudasai",
+          "kado",
+          "eki no mae",
+          "sugu ni wakarimasu"
+        ],
+        "hint": "Mazu massugu itte kudasai. Tsugi no kado o … ni magatte kudasai.",
+        "tip": "Give directions: “Mazu massugu itte kudasai”, then “migi” (right) or “hidari” (left).",
+        "reply": "Wakarimashita. Arigatō gozaimasu!",
+        "replyEn": "Got it. Thank you very much!"
+      }
+    },
+    {
+      "title": "Polite instructions",
+      "phrases": [
+        {
+          "es": "Koko ni namae o kaite kudasai.",
+          "en": "Please write your name here."
+        },
+        {
+          "es": "Kutsu o nuide kudasai.",
+          "en": "Please take off your shoes."
+        },
+        {
+          "es": "Koko de matte kudasai.",
+          "en": "Please wait here."
+        },
+        {
+          "es": "Isoganaide kudasai.",
+          "en": "Please don't hurry."
+        },
+        {
+          "es": "Sawaranaide kudasai.",
+          "en": "Please don't touch."
+        },
+        {
+          "es": "Shashin o toranaide kudasai.",
+          "en": "Please don't take photos."
+        }
+      ],
+      "speak": {
+        "es": "Kutsu o nuide kudasai.",
+        "en": "Please take off your shoes."
+      },
+      "tip": "In nuide, say both vowels clearly and evenly: noo-ee-deh, three short beats. The u in kutsu is very light, almost just koots. Keep the rhythm flat and smooth: koots oh noo-ee-deh koo-dah-sai. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konnichiwa! Haitte mo ii desu ka?",
+        "en": "Hello! May I come in?",
+        "accept": [
+          "nuide",
+          "kutsu",
+          "douzo",
+          "haitte kudasai",
+          "isoganaide",
+          "matte kudasai",
+          "ii desu yo",
+          "daijoubu"
+        ],
+        "hint": "Dōzo. Kutsu o nuide kudasai.",
+        "tip": "Welcome them in with “Dōzo” and ask them to take off their shoes: “Kutsu o nuide kudasai”.",
+        "reply": "Hai, wakarimashita. Ojama shimasu.",
+        "replyEn": "Okay, got it. Sorry to bother you (said when entering a home)."
+      }
+    },
+    {
+      "title": "Advice",
+      "phrases": [
+        {
+          "es": "Hayaku neta hō ga ii desu yo.",
+          "en": "You should go to bed early."
+        },
+        {
+          "es": "Mizu o takusan nonda hō ga ii desu.",
+          "en": "You should drink lots of water."
+        },
+        {
+          "es": "Kusuri o nonda hō ga ii desu.",
+          "en": "You should take some medicine."
+        },
+        {
+          "es": "Byōin ni itta hō ga ii desu yo.",
+          "en": "You should go to the doctor."
+        },
+        {
+          "es": "Muri o shinai hō ga ii desu.",
+          "en": "You'd better not overdo it."
+        },
+        {
+          "es": "Ki o tsukete kudasai.",
+          "en": "Please be careful."
+        }
+      ],
+      "speak": {
+        "es": "Hayaku neta hō ga ii desu yo.",
+        "en": "You should go to bed early."
+      },
+      "tip": "Hō is a long o: hold it for two beats, hoh-oh. Ii is a long i: ee-ee, also two beats. Neta stays short and even: neh-tah. The u in desu is almost silent: dess. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Atama ga itai desu. Netsu mo arimasu.",
+        "en": "I have a headache. I have a fever too.",
+        "accept": [
+          "hou ga ii",
+          "ki o tsukete",
+          "odaiji ni",
+          "yasunde kudasai",
+          "kusuri",
+          "byouin"
+        ],
+        "hint": "Kusuri o nonda hō ga ii desu. Odaiji ni.",
+        "tip": "Give advice with “… hō ga ii desu”: sleep early, drink water, take medicine or see a doctor.",
+        "reply": "Sō desu ne. Arigatō.",
+        "replyEn": "You're right. Thanks."
+      }
+    },
+    {
+      "title": "Cooking",
+      "phrases": [
+        {
+          "es": "Mazu yasai o kirimasu.",
+          "en": "First, cut the vegetables."
+        },
+        {
+          "es": "Tsugi ni, itamemasu.",
+          "en": "Next, stir-fry them."
+        },
+        {
+          "es": "Yasai o kitte, sorekara itamete kudasai.",
+          "en": "Cut the vegetables, then stir-fry them."
+        },
+        {
+          "es": "Shio o sukoshi irete kudasai.",
+          "en": "Please add a little salt."
+        },
+        {
+          "es": "Saigo ni, tamago o irete kudasai.",
+          "en": "Finally, add the egg."
+        },
+        {
+          "es": "Dekiagari desu.",
+          "en": "It's ready."
+        }
+      ],
+      "speak": {
+        "es": "Shio o sukoshi irete kudasai.",
+        "en": "Please add a little salt."
+      },
+      "tip": "In sukoshi the u is almost silent, so it sounds close to skoh-shee. Shio is two even beats: shee-oh. Irete is three even beats, ee-reh-teh, and the r is a quick tap of the tongue, close to a soft d. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Issho ni yasai itame o tsukurimashō! Mazu nani o shimasu ka?",
+        "en": "Let's make stir-fried vegetables together! What do we do first?",
+        "accept": [
+          "kirimasu",
+          "kitte",
+          "yasai o kirimasu",
+          "yasai o kitte",
+          "mazu yasai"
+        ],
+        "hint": "Mazu yasai o kirimasu.",
+        "tip": "Say the first step: “Mazu yasai o kirimasu”.",
+        "reply": "Hai! Tsugi ni, itamemasu ne.",
+        "replyEn": "Yes! Next, we stir-fry them."
+      }
+    },
+    {
+      "title": "Instructions and advice review",
+      "phrases": [
+        {
+          "es": "Mazu massugu itte kudasai.",
+          "en": "First, go straight."
+        },
+        {
+          "es": "Isoganaide kudasai.",
+          "en": "Please don't hurry."
+        },
+        {
+          "es": "Hayaku neta hō ga ii desu yo.",
+          "en": "You should go to bed early."
+        },
+        {
+          "es": "Shio o sukoshi irete kudasai.",
+          "en": "Please add a little salt."
+        },
+        {
+          "es": "Kutsu o nuide kudasai.",
+          "en": "Please take off your shoes."
+        },
+        {
+          "es": "Ki o tsukete kudasai.",
+          "en": "Please be careful."
+        }
+      ],
+      "speak": {
+        "es": "Mazu massugu itte kudasai.",
+        "en": "First, go straight."
+      },
+      "tip": "Massugu and itte each have a small tsu: make a short silent beat before the double sound, mahs-soo-goo and eet-teh. Keep the u in mazu and massugu short and light, and keep all syllables even. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ashita, Kyōto e ikimasu. Rokuji ni okimasu.",
+        "en": "Tomorrow I'm going to Kyoto. I'm getting up at six.",
+        "accept": [
+          "hou ga ii",
+          "ki o tsukete",
+          "isoganaide",
+          "ii desu ne",
+          "hayaku neta"
+        ],
+        "hint": "Ii desu ne! Hayaku neta hō ga ii desu yo.",
+        "tip": "Give friendly advice: “Hayaku neta hō ga ii desu yo” or “Ki o tsukete kudasai”.",
+        "reply": "Sō desu ne. Konban wa hayaku nemasu. Arigatō!",
+        "replyEn": "You're right. I'll go to bed early tonight. Thanks!"
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Koko ni namae o kaite kudasai.",
+      "words": [
+        "onamae"
+      ]
+    },
+    {
+      "phrase": "Tsugi ni, itamemasu.",
+      "words": [
+        "Sorekara"
+      ]
+    },
+    {
+      "phrase": "Sugu ni wakarimasu yo.",
+      "words": [
+        "Sugu"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Instructions and advice",
+    "who": "your friend Sunny",
+    "kind": "sunny",
+    "prop": "",
+    "scene": "Your friend Sunny is coming to your home in Tokyo to cook dinner with you. Tell Sunny the way from the station, ask Sunny not to hurry, explain the first steps of the recipe, and give some friendly advice.",
+    "headline": "You can give directions, explain a recipe and give advice",
+    "tasks": [
+      {
+        "id": "directions",
+        "label": "Give directions",
+        "doneWhen": "You told Sunny which way to go"
+      },
+      {
+        "id": "slow",
+        "label": "Ask Sunny not to hurry",
+        "doneWhen": "You asked Sunny not to do something, or to be careful"
+      },
+      {
+        "id": "recipe",
+        "label": "Explain the recipe",
+        "doneWhen": "You said a cooking step"
+      },
+      {
+        "id": "advice",
+        "label": "Give advice",
+        "doneWhen": "You gave advice with “hō ga ii desu”"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Moshi moshi, Sunny desu. Ima eki ni imasu. Ie wa doko desu ka?",
+        "en": "Hello, it's Sunny. I'm at the station now. Where is your home?",
+        "you": "Mazu massugu itte kudasai. Tsugi no kado o migi ni magatte kudasai.",
+        "keys": [
+          "massugu",
+          "migi",
+          "hidari",
+          "magatte",
+          "itte",
+          "kado",
+          "shingou"
+        ],
+        "hint": "Mazu massugu itte kudasai.",
+        "note": "Use “hidari” for left, and “Sugu ni wakarimasu yo” to say it's easy to find.",
+        "completes": "directions"
+      },
+      {
+        "waiter": "Wakarimashita! Isogimasu ne.",
+        "en": "Got it! I'll hurry.",
+        "you": "Isoganaide kudasai. Ki o tsukete kudasai.",
+        "keys": [
+          "isoganaide",
+          "tsukete",
+          "matte"
+        ],
+        "hint": "Isoganaide kudasai.",
+        "note": "",
+        "completes": "slow"
+      },
+      {
+        "waiter": "Tsukimashita! Issho ni yasai itame o tsukurimashō. Mazu nani o shimasu ka?",
+        "en": "I'm here! Let's make stir-fried vegetables together. What do we do first?",
+        "you": "Mazu yasai o kirimasu. Sorekara itamete, shio o sukoshi irete kudasai.",
+        "keys": [
+          "kirimasu",
+          "kitte",
+          "yasai",
+          "itamete",
+          "itamemasu",
+          "shio",
+          "irete"
+        ],
+        "hint": "Mazu yasai o kirimasu.",
+        "note": "",
+        "completes": "recipe"
+      },
+      {
+        "waiter": "Oishii desu! Demo, chotto tsukarete imasu. Ashita wa rokuji ni okimasu.",
+        "en": "It's delicious! But I'm a little tired. I'm getting up at six tomorrow.",
+        "you": "Hayaku neta hō ga ii desu yo.",
+        "keys": [
+          "hou",
+          "neta",
+          "yasunda",
+          "muri",
+          "shinai"
+        ],
+        "hint": "Hayaku neta hō ga ii desu yo.",
+        "note": "Or “Muri o shinai hō ga ii desu” (You'd better not overdo it).",
+        "completes": "advice"
+      }
+    ],
+    "closing": {
+      "waiter": "Sō desu ne. Konban wa hayaku nemasu. Arigatō!",
+      "en": "You're right. I'll go to bed early tonight. Thanks!"
+    },
+    "words": [
+      "magatte",
+      "isoganaide",
+      "kirimasu",
+      "hō ga ii"
+    ]
+  },
+  "guide": {
+    "intro": "Asking people to do or not do things, giving directions and a recipe, and giving friendly advice.",
+    "notes": [
+      {
+        "title": "-te kudasai and -naide kudasai",
+        "text": "You already know -te kudasai from “Chotto matte kudasai”. It politely asks someone to do something: itte kudasai (please go), kaite kudasai (please write), irete kudasai (please put in). To ask someone not to do something, start from the nai form you learned with friends (taberu, tabenai), add -de, then kudasai: tabenaide kudasai (please don't eat). Isogu becomes isoganaide, sawaru becomes sawaranaide, toru becomes toranaide. You see these on signs and hear them from staff all the time.",
+        "examples": [
+          {
+            "es": "Eki no mae de matte kudasai.",
+            "en": "Please wait in front of the station."
+          },
+          {
+            "es": "Tabenaide kudasai.",
+            "en": "Please don't eat (it)."
+          },
+          {
+            "es": "Sawaranaide kudasai.",
+            "en": "Please don't touch."
+          }
+        ]
+      },
+      {
+        "title": "-ta hō ga ii desu: friendly advice",
+        "text": "To say “you should”, take the plain past form of the verb (neta, nonda, itta) and add hō ga ii desu. Word for word it means “the side of having slept is good”. You met it in the health unit: “Yasunda hō ga ii desu yo.” For “you'd better not”, use the nai form instead: shinai hō ga ii desu. Adding yo at the end makes it sound warm and caring, like “you know”. Use this with people you know; with a teacher or a stranger, keep advice gentle or skip it.",
+        "examples": [
+          {
+            "es": "Hayaku neta hō ga ii desu yo.",
+            "en": "You should go to bed early."
+          },
+          {
+            "es": "Mizu o takusan nonda hō ga ii desu.",
+            "en": "You should drink lots of water."
+          },
+          {
+            "es": "Muri o shinai hō ga ii desu.",
+            "en": "You'd better not overdo it."
+          }
+        ]
+      },
+      {
+        "title": "Steps in a row",
+        "text": "For several steps, put the verbs in the te form one after another. Only the last verb needs kudasai: “Yasai o kitte, sorekara itamete kudasai.” With a friend you can drop kudasai completely, just like the plain forms in the friends unit: “Mazu kitte, sorekara itamete.” Order words help the listener follow: mazu (first), tsugi ni (next), sorekara (then), saigo ni (finally). In recipes, people also describe each step with the masu form: “Mazu yasai o kirimasu.”",
+        "examples": [
+          {
+            "es": "Mazu kitte, sorekara itamete.",
+            "en": "First cut them, then stir-fry them. (to a friend)"
+          },
+          {
+            "es": "Yasai o kitte, sorekara itamete kudasai.",
+            "en": "Cut the vegetables, then stir-fry them."
+          },
+          {
+            "es": "Saigo ni, tamago o irete kudasai.",
+            "en": "Finally, add the egg."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Itte, magatte, kitte",
+        "tip": "The small tsu is a short silent beat. Stop for a moment before the double t: eet-teh, mah-gaht-teh, keet-teh. Without the pause, itte (go) sounds like ite (be)."
+      },
+      {
+        "word": "Hō ga ii desu",
+        "tip": "Hold both long vowels for two beats: hoh-oh gah ee-ee dess. Keep every syllable even, with no strong beat. The u in desu is almost silent."
+      },
+      {
+        "word": "Irete",
+        "tip": "The Japanese r is one quick tap of the tongue behind the top teeth, close to a soft d: ee-reh-teh. Three short, even beats."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Please don't hurry (to a friend)",
+        "spain": "Isoganaide.",
+        "latam": "Isogantoite.",
+        "note": "In Osaka, friends often say -ntoite for “don't”: sawarantoite (don't touch)."
+      },
+      {
+        "en": "You should go to bed early (to a friend)",
+        "spain": "Hayaku neta hō ga ii yo.",
+        "latam": "Hayō neta hō ga ee de.",
+        "note": "Kansai says ee for ii and de for yo. It sounds friendly and lively."
+      },
+      {
+        "en": "Wait for me, okay? (to a friend)",
+        "spain": "Matte ne.",
+        "latam": "Matte na.",
+        "note": "Use standard Japanese everywhere, and always with staff, teachers and strangers. In polite speech, -te kudasai is the same in Osaka. Kansai forms are for chatting with friends in the Osaka area."
+      }
+    ]
+  }
+}

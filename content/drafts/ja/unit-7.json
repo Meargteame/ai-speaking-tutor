@@ -1,0 +1,486 @@
+{
+  "id": 7,
+  "topic": "Checking into a hotel (level A1)\nGrammar for this unit: arimasu ka; set phrases for problems.\nThe learner should be able to say: I can check in; I can choose a room; I can report a problem.\nCheckpoint role-play (get it done, played by pip): Checking in at a hotel desk and reporting a problem with the room (Pip, the receptionist).\nThe guide covers: arimasu ka asks whether something exists or is available: Heya wa arimasu ka; Hotel talk is set phrases: you learn them whole, not word by word; Polite hotel Japanese uses honorific words you will hear but not need to say yet.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. At reception: Chekku-in o onegaishimasu (Check-in, please); Yoyaku shite imasu (I have a reservation); Onamae wa (May I have your name?); Pasupooto o misete kudasai (Please show me your passport)\n2. Choosing a room: Shinguru no heya wa arimasu ka (Do you have a single room?); Ippaku ikura desu ka (How much is it per night?); Asagohan wa tsuite imasu ka (Is breakfast included?); Nihaku onegaishimasu (Two nights, please)\n3. Keys, wifi and elevator: Kagi o onegaishimasu (The key, please); Wai-fai no pasuwaado wa nan desu ka (What's the wifi password?); Erebeetaa wa doko desu ka (Where is the elevator?); Chekku-auto wa nanji desu ka (What time is check-out?)\n4. A problem in the room: Sumimasen, kagi ga arimasen (Sorry, I don't have the key); Yu ga demasen (There is no hot water); Eakon ga kowarete imasu (The air conditioner is broken); Chotto kite kudasai (Please come for a moment)\n5. Review: Yoyaku shite imasu (I have a reservation); Wai-fai no pasuwaado wa nan desu ka (What's the wifi password?); Chekku-auto wa nanji desu ka (What time is check-out?); Chotto kite kudasai (Please come for a moment)",
+  "unit": {
+    "title": "Checking into a hotel",
+    "goal": "Check in, choose a room, ask about the key and wifi, and report a problem",
+    "example": "Chekku-in o onegaishimasu. Yoyaku shite imasu.",
+    "canDo": "I can check in, choose a room and report a problem at a hotel",
+    "icon": "key"
+  },
+  "lessons": [
+    {
+      "title": "At reception",
+      "phrases": [
+        {
+          "es": "Chekku-in o onegaishimasu.",
+          "en": "Check-in, please."
+        },
+        {
+          "es": "Yoyaku shite imasu.",
+          "en": "I have a reservation."
+        },
+        {
+          "es": "Onamae wa?",
+          "en": "May I have your name?"
+        },
+        {
+          "es": "Sumisu desu.",
+          "en": "It's Smith. / I'm Smith."
+        },
+        {
+          "es": "Pasupooto o misete kudasai.",
+          "en": "Please show me your passport."
+        },
+        {
+          "es": "Koko ni onamae o kaite kudasai.",
+          "en": "Please write your name here."
+        }
+      ],
+      "speak": {
+        "es": "Yoyaku shite imasu.",
+        "en": "I have a reservation."
+      },
+      "tip": "Say it in even beats: yoh-yah-koo sh-teh ee-mahs. The i in shite and the u at the end of imasu are almost silent, just a soft breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konbanwa. Onamae wa?",
+        "en": "Good evening. May I have your name?",
+        "accept": [
+          "_ desu",
+          "watashi wa _ desu",
+          "watashi no namae wa _ desu",
+          "yoyaku shite imasu",
+          "yoyaku shite imasu _ desu"
+        ],
+        "hint": "… desu. Yoyaku shite imasu.",
+        "tip": "Say your name with “desu”, and add “Yoyaku shite imasu”.",
+        "reply": "Arigatō gozaimasu. Pasupooto o misete kudasai.",
+        "replyEn": "Thank you. Please show me your passport."
+      }
+    },
+    {
+      "title": "Choosing a room",
+      "phrases": [
+        {
+          "es": "Shinguru no heya wa arimasu ka?",
+          "en": "Do you have a single room?"
+        },
+        {
+          "es": "Daburu no heya wa arimasu ka?",
+          "en": "Do you have a double room?"
+        },
+        {
+          "es": "Ippaku ikura desu ka?",
+          "en": "How much is it per night?"
+        },
+        {
+          "es": "Asagohan wa tsuite imasu ka?",
+          "en": "Is breakfast included?"
+        },
+        {
+          "es": "Hai, tsuite imasu.",
+          "en": "Yes, it's included."
+        },
+        {
+          "es": "Nihaku onegaishimasu.",
+          "en": "Two nights, please."
+        }
+      ],
+      "speak": {
+        "es": "Ippaku ikura desu ka?",
+        "en": "How much is it per night?"
+      },
+      "tip": "The double p in ippaku is a short silent beat: ee (pause) pah-koo. Keep every syllable even: ee-koo-rah deh-s kah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Nanpaku desu ka?",
+        "en": "How many nights?",
+        "accept": [
+          "ippaku",
+          "nihaku",
+          "sanpaku",
+          "yonhaku",
+          "ippaku onegaishimasu",
+          "nihaku onegaishimasu",
+          "yonpaku"
+        ],
+        "hint": "Nihaku onegaishimasu.",
+        "tip": "Say how many nights: “Ippaku” (one night) or “Nihaku” (two nights).",
+        "reply": "Hai, wakarimashita. Arigatō gozaimasu.",
+        "replyEn": "Yes, understood. Thank you."
+      }
+    },
+    {
+      "title": "Keys, wifi and elevator",
+      "phrases": [
+        {
+          "es": "Kagi o onegaishimasu.",
+          "en": "The key, please."
+        },
+        {
+          "es": "Wai-fai no pasuwaado wa nan desu ka?",
+          "en": "What's the wifi password?"
+        },
+        {
+          "es": "Erebeetaa wa doko desu ka?",
+          "en": "Where is the elevator?"
+        },
+        {
+          "es": "Erebeetaa wa asoko desu.",
+          "en": "The elevator is over there."
+        },
+        {
+          "es": "Chekku-auto wa nanji desu ka?",
+          "en": "What time is check-out?"
+        },
+        {
+          "es": "Chekku-auto wa juuji desu.",
+          "en": "Check-out is at ten."
+        }
+      ],
+      "speak": {
+        "es": "Wai-fai no pasuwaado wa nan desu ka?",
+        "en": "What's the wifi password?"
+      },
+      "tip": "Hold the long aa in pasuwaado for two beats: pah-soo-wah-ah-doh. Keep the other syllables short and even. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kagi desu. Dōzo. Shitsumon wa arimasu ka?",
+        "en": "Here is your key. Do you have any questions?",
+        "accept": [
+          "pasuwaado",
+          "wai fai",
+          "erebeetaa",
+          "chekku auto",
+          "nanji",
+          "doko"
+        ],
+        "hint": "Chekku-auto wa nanji desu ka?",
+        "tip": "Ask about the wifi password, the elevator or check-out time.",
+        "reply": "Hai. Kono kami ni zenbu arimasu.",
+        "replyEn": "Yes. Everything is on this paper."
+      }
+    },
+    {
+      "title": "A problem in the room",
+      "phrases": [
+        {
+          "es": "Sumimasen, kagi ga arimasen.",
+          "en": "Sorry, I don't have the key."
+        },
+        {
+          "es": "Yu ga demasen.",
+          "en": "There is no hot water."
+        },
+        {
+          "es": "Eakon ga kowarete imasu.",
+          "en": "The air conditioner is broken."
+        },
+        {
+          "es": "Terebi ga kowarete imasu.",
+          "en": "The TV is broken."
+        },
+        {
+          "es": "Taoru ga arimasen.",
+          "en": "There are no towels."
+        },
+        {
+          "es": "Chotto kite kudasai.",
+          "en": "Please come for a moment."
+        }
+      ],
+      "speak": {
+        "es": "Eakon ga kowarete imasu.",
+        "en": "The air conditioner is broken."
+      },
+      "tip": "Say each vowel in eakon on its own: eh-ah-kohn, and give the final n a full beat. The r in kowarete is a light tap, close to a quick d: koh-wah-reh-teh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Dō shimashita ka?",
+        "en": "What's the matter?",
+        "accept": [
+          "kagi ga arimasen",
+          "yu ga demasen",
+          "_ ga kowarete imasu",
+          "_ ga arimasen",
+          "kowarete imasu",
+          "demasen",
+          "arimasen"
+        ],
+        "hint": "… ga kowarete imasu.",
+        "tip": "Say what is wrong: “Yu ga demasen”, “Eakon ga kowarete imasu” or “Taoru ga arimasen”.",
+        "reply": "Sumimasen. Ima ikimasu.",
+        "replyEn": "I'm sorry. I'll come now."
+      }
+    },
+    {
+      "title": "Hotel review",
+      "phrases": [
+        {
+          "es": "Yoyaku shite imasu.",
+          "en": "I have a reservation."
+        },
+        {
+          "es": "Shinguru no heya wa arimasu ka?",
+          "en": "Do you have a single room?"
+        },
+        {
+          "es": "Wai-fai no pasuwaado wa nan desu ka?",
+          "en": "What's the wifi password?"
+        },
+        {
+          "es": "Chekku-auto wa nanji desu ka?",
+          "en": "What time is check-out?"
+        },
+        {
+          "es": "Yu ga demasen.",
+          "en": "There is no hot water."
+        },
+        {
+          "es": "Chotto kite kudasai.",
+          "en": "Please come for a moment."
+        }
+      ],
+      "speak": {
+        "es": "Chotto kite kudasai.",
+        "en": "Please come for a moment."
+      },
+      "tip": "The double t in chotto is a short silent beat: choh (pause) toh. The i in kite is almost whispered: kee-teh koo-dah-sah-ee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konbanwa. Chekku-in desu ka?",
+        "en": "Good evening. Are you checking in?",
+        "accept": [
+          "yoyaku shite imasu",
+          "hai",
+          "hai sou desu",
+          "chekku in",
+          "_ desu"
+        ],
+        "hint": "Hai. … desu. Yoyaku shite imasu.",
+        "tip": "Say yes, give your name and say you have a reservation.",
+        "reply": "Arigatō gozaimasu. Pasupooto o misete kudasai.",
+        "replyEn": "Thank you. Please show me your passport."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Kagi o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    },
+    {
+      "phrase": "Chekku-in o onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    },
+    {
+      "phrase": "Nihaku onegaishimasu.",
+      "words": [
+        "kudasai"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Checking into a hotel",
+    "who": "Pip, the receptionist",
+    "kind": "pip",
+    "prop": "key",
+    "scene": "You arrive at a hotel in Tokyo in the evening. Check in, say how many nights you are staying, ask about the wifi or check-out, and later call the desk about a problem in your room.",
+    "headline": "You can check in, choose a room and report a problem at a hotel",
+    "tasks": [
+      {
+        "id": "checkin",
+        "label": "Check in",
+        "doneWhen": "You said you have a reservation or asked to check in"
+      },
+      {
+        "id": "nights",
+        "label": "Say how many nights",
+        "doneWhen": "You said how many nights you are staying"
+      },
+      {
+        "id": "ask",
+        "label": "Ask a question",
+        "doneWhen": "You asked about the wifi, the elevator, check-out or breakfast"
+      },
+      {
+        "id": "problem",
+        "label": "Report a problem",
+        "doneWhen": "You said what is wrong in your room"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konbanwa. Chekku-in desu ka?",
+        "en": "Good evening. Are you checking in?",
+        "you": "Hai. Yoyaku shite imasu.",
+        "keys": [
+          "yoyaku",
+          "chekku",
+          "imasu"
+        ],
+        "hint": "Hai. … desu. Yoyaku shite imasu.",
+        "note": "You can also say “Chekku-in o onegaishimasu.”",
+        "completes": "checkin"
+      },
+      {
+        "waiter": "Arigatō gozaimasu. Nanpaku desu ka?",
+        "en": "Thank you. How many nights?",
+        "you": "Nihaku onegaishimasu.",
+        "keys": [
+          "ippaku",
+          "nihaku",
+          "sanpaku",
+          "yonhaku",
+          "yonpaku"
+        ],
+        "hint": "Nihaku onegaishimasu.",
+        "note": "Ippaku is one night, nihaku is two nights.",
+        "completes": "nights"
+      },
+      {
+        "waiter": "Hai. Kagi desu. Dōzo.",
+        "en": "Okay. Here is your key.",
+        "you": "Wai-fai no pasuwaado wa nan desu ka?",
+        "keys": [
+          "pasuwaado",
+          "wai",
+          "erebeetaa",
+          "nanji",
+          "doko",
+          "asagohan"
+        ],
+        "hint": "Chekku-auto wa nanji desu ka?",
+        "note": "Or ask “Erebeetaa wa doko desu ka?”",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Hai, furonto desu. Dō shimashita ka?",
+        "en": "(Later, you call the desk from your room.) Front desk. What's the matter?",
+        "you": "Yu ga demasen. Chotto kite kudasai.",
+        "keys": [
+          "demasen",
+          "kowarete",
+          "arimasen",
+          "kite"
+        ],
+        "hint": "… ga kowarete imasu.",
+        "note": "Or “Eakon ga kowarete imasu” or “Taoru ga arimasen”.",
+        "completes": "problem"
+      }
+    ],
+    "closing": {
+      "waiter": "Sumimasen. Ima ikimasu.",
+      "en": "I'm sorry. I'll come now."
+    },
+    "words": [
+      "yoyaku",
+      "nihaku",
+      "pasuwaado",
+      "yu",
+      "demasen"
+    ]
+  },
+  "guide": {
+    "intro": "Checking in, choosing a room, asking about the key and wifi, and reporting a problem.",
+    "notes": [
+      {
+        "title": "Arimasu ka: is there…? do you have…?",
+        "text": "Arimasu means “there is” or “we have” for things. Add ka and it becomes a question: “Is there…?” or “Do you have…?” Put the thing first with wa: “Heya wa arimasu ka?” (Do you have a room?). The answer is “Hai, arimasu” (Yes, we do) or “Sumimasen, arimasen” (Sorry, we don't). You already used this at the market: “Mikan wa arimasu ka?” When you report that something is missing, use ga instead of wa: “Taoru ga arimasen” (There are no towels).",
+        "examples": [
+          {
+            "es": "Heya wa arimasu ka?",
+            "en": "Do you have a room?"
+          },
+          {
+            "es": "Shinguru no heya wa arimasu ka?",
+            "en": "Do you have a single room?"
+          },
+          {
+            "es": "Hai, arimasu.",
+            "en": "Yes, we do."
+          },
+          {
+            "es": "Taoru ga arimasen.",
+            "en": "There are no towels."
+          }
+        ]
+      },
+      {
+        "title": "Hotel talk is set phrases",
+        "text": "Phrases like “Yoyaku shite imasu” and “Eakon ga kowarete imasu” have grammar you will meet later. For now, learn them whole, like one long word. The good news: many work like a frame. Change the thing before ga and the rest stays the same: “Terebi ga kowarete imasu” (The TV is broken). Nights are counted with their own words: ippaku (one night), nihaku (two nights).",
+        "examples": [
+          {
+            "es": "Yoyaku shite imasu.",
+            "en": "I have a reservation."
+          },
+          {
+            "es": "Eakon ga kowarete imasu.",
+            "en": "The air conditioner is broken."
+          },
+          {
+            "es": "Terebi ga kowarete imasu.",
+            "en": "The TV is broken."
+          },
+          {
+            "es": "Nihaku onegaishimasu.",
+            "en": "Two nights, please."
+          }
+        ]
+      },
+      {
+        "title": "Extra-polite words you will hear",
+        "text": "Hotel staff speak very politely, with special honorific words. You don't need to say them yet: just recognize them. “Irasshaimase” means “Welcome”. “Shōshō omachi kudasai” means “Please wait a moment”. The o in “onamae” is a polite touch added to namae (name). Answer with your normal desu and masu phrases: that is perfectly polite.",
+        "examples": [
+          {
+            "es": "Irasshaimase.",
+            "en": "Welcome. (you hear this)"
+          },
+          {
+            "es": "Shōshō omachi kudasai.",
+            "en": "Please wait a moment. (you hear this)"
+          },
+          {
+            "es": "Onamae wa?",
+            "en": "May I have your name?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Chekku-in",
+        "tip": "The double k is a short silent beat: cheh (pause) koo-een. Keep the syllables even, and give the final n its own beat."
+      },
+      {
+        "word": "Erebeetaa",
+        "tip": "Hold both long vowels for two beats: eh-reh-beh-eh-tah-ah. The r is a light tap, close to a quick d."
+      },
+      {
+        "word": "Kowarete imasu",
+        "tip": "Keep every syllable even: koh-wah-reh-teh ee-mahs. The u at the end of imasu is almost silent, just a soft breath."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "Hotel staff in Osaka say Arigatō gozaimasu to guests; you hear Ookini from local shopkeepers and friends."
+      },
+      {
+        "en": "How much is it?",
+        "spain": "Ikura desu ka?",
+        "latam": "Nanbo desu ka?",
+        "note": "Nanbo is friendly Osaka talk, often heard at markets. Ikura desu ka? is understood everywhere."
+      },
+      {
+        "en": "There isn't any",
+        "spain": "Arimasen.",
+        "latam": "Arahen.",
+        "note": "Arahen is casual Kansai speech between friends. At a hotel desk, in Osaka or Tokyo, use Arimasen."
+      }
+    ]
+  }
+}

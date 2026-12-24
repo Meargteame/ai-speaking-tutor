@@ -1,0 +1,478 @@
+{
+  "id": 32,
+  "topic": "Keep talking (level A2)\nGrammar for this unit: mō ichido onegaishimasu; -tte nan desu ka.\nThe learner should be able to say: I can ask for help when stuck; I can describe what I cannot name; I can keep a conversation going.\nCheckpoint role-play (meet someone, played by maya): Talking with a stranger (Maya) when you are stuck on a word and finding a way around it.\nThe guide covers: Ask again: Mō ichido onegaishimasu, Yukkuri onegaishimasu; Around the word: -tte nan desu ka asks what a word means; Buy time with ano, eeto and chotto matte.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Ask again: Mō ichido onegaishimasu (One more time, please); Yukkuri onegaishimasu (Slowly, please); Wakarimasen deshita (I didn't understand); Nihongo wa mada jōzu ja arimasen (My Japanese isn't good yet)\n2. Around the word: Sore wa nan desu ka (What is that?); Ookii mono desu (It's a big thing); Tabemono no namae desu ka (Is it the name of a food?); Eigo de nan desu ka (What is it in English?)\n3. Buying time: Eeto (Let me see); Chotto matte kudasai (Wait a moment, please); Nan to iu ka na (How shall I put it?); Sō desu ne (Well, let me think)\n4. Describing what you see: Ano akai mono wa nan desu ka (What is that red thing over there?); Ano hito wa dare desu ka (Who is that person?); -tte nan desu ka (What does -tte mean?); Sō iu imi desu ka (Do you mean that?)\n5. Review: Mō ichido onegaishimasu (One more time, please); Yukkuri onegaishimasu (Slowly, please); Eigo de nan desu ka (What is it in English?); Chotto matte kudasai (Wait a moment, please)",
+  "unit": {
+    "title": "Keep talking",
+    "goal": "Ask for help when you are stuck, talk around a word you don't know, and keep a conversation going",
+    "example": "Mō ichido onegaishimasu. Eigo de nan desu ka?",
+    "canDo": "I can ask for help when stuck, describe what I cannot name and keep a conversation going",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Ask again",
+      "phrases": [
+        {
+          "es": "Mō ichido onegaishimasu.",
+          "en": "One more time, please."
+        },
+        {
+          "es": "Yukkuri onegaishimasu.",
+          "en": "Slowly, please."
+        },
+        {
+          "es": "Mō sukoshi yukkuri onegaishimasu.",
+          "en": "A little more slowly, please."
+        },
+        {
+          "es": "Wakarimasen deshita.",
+          "en": "I didn't understand."
+        },
+        {
+          "es": "Nihongo wa mada jōzu ja arimasen.",
+          "en": "My Japanese isn't good yet."
+        },
+        {
+          "es": "Eigo wa hanasemasu ka?",
+          "en": "Can you speak English? (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Mō ichido onegaishimasu.",
+        "en": "One more time, please."
+      },
+      "tip": "Hold the long ō in mō for two beats: moh-oh. Then keep every syllable even, with no strong beat: ee-chee-doh oh-neh-gah-ee-shee-mahs. The u at the end of masu is almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Nihongo wa jōzu desu ka?",
+        "en": "Is your Japanese good?",
+        "accept": [
+          "mada jouzu ja arimasen",
+          "jouzu ja arimasen",
+          "mada desu",
+          "mada",
+          "maa maa desu",
+          "sukoshi",
+          "jouzu desu",
+          "iie"
+        ],
+        "hint": "Iie, mada jōzu ja arimasen.",
+        "tip": "Be modest, the Japanese way: “Iie, mada jōzu ja arimasen.” Or say “Maa maa desu.”",
+        "reply": "Daijōbu desu. Yukkuri hanashimashō.",
+        "replyEn": "That's fine. Let's speak slowly."
+      }
+    },
+    {
+      "title": "Around the word",
+      "phrases": [
+        {
+          "es": "Sore wa nan desu ka?",
+          "en": "What is that?"
+        },
+        {
+          "es": "Ookii mono desu.",
+          "en": "It's a big thing."
+        },
+        {
+          "es": "Chiisai mono desu.",
+          "en": "It's a small thing."
+        },
+        {
+          "es": "Tabemono no namae desu ka?",
+          "en": "Is it the name of a food?"
+        },
+        {
+          "es": "Eigo de nan desu ka?",
+          "en": "What is it in English?"
+        },
+        {
+          "es": "Nihongo de nan desu ka?",
+          "en": "What is it in Japanese?"
+        }
+      ],
+      "speak": {
+        "es": "Eigo de nan desu ka?",
+        "en": "What is it in English?"
+      },
+      "tip": "Say ei like the ay in say: ay-goh. The n at the end of nan gets its own short beat: nah-n. Keep the syllables even, and let the u in desu be almost silent: dehs-kah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tsukue no ue ni hasami ga arimasu.",
+        "en": "There's a hasami on the desk.",
+        "accept": [
+          "eigo de nan desu ka",
+          "nan desu ka",
+          "tabemono desu ka",
+          "tabemono no namae desu ka",
+          "ookii mono desu ka",
+          "chiisai mono desu ka",
+          "mou ichido onegaishimasu"
+        ],
+        "hint": "Hasami wa eigo de nan desu ka?",
+        "tip": "You don't know hasami. Ask: “Eigo de nan desu ka?” or guess: “Chiisai mono desu ka?”",
+        "reply": "Eigo de “scissors” desu. Chiisai mono desu. Kami o kirimasu yo.",
+        "replyEn": "In English it's “scissors”. It's a small thing. You cut paper with it."
+      }
+    },
+    {
+      "title": "Buying time",
+      "phrases": [
+        {
+          "es": "Eeto.",
+          "en": "Let me see."
+        },
+        {
+          "es": "Ano, sumimasen.",
+          "en": "Um, excuse me."
+        },
+        {
+          "es": "Chotto matte kudasai.",
+          "en": "Wait a moment, please."
+        },
+        {
+          "es": "Nan to iu ka na.",
+          "en": "How shall I put it?"
+        },
+        {
+          "es": "Sō desu ne.",
+          "en": "Well, let me think."
+        },
+        {
+          "es": "Chotto muzukashii desu.",
+          "en": "It's a bit difficult."
+        }
+      ],
+      "speak": {
+        "es": "Chotto matte kudasai.",
+        "en": "Wait a moment, please."
+      },
+      "tip": "Chotto and matte each have a small っ: stop for one short silent beat before the t. choht-toh maht-teh. Then keep the rest even: koo-dah-sah-ee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Shumi wa nan desu ka?",
+        "en": "What are your hobbies?",
+        "accept": [
+          "shumi wa _ desu",
+          "_ desu",
+          "_ ga suki desu",
+          "_ o shimasu",
+          "_ o mimasu",
+          "sou desu ne",
+          "eeto"
+        ],
+        "hint": "Sō desu ne… shumi wa … desu.",
+        "tip": "Buy a moment with “Sō desu ne…” or “Eeto…”, then name a hobby: “Shumi wa … desu.”",
+        "reply": "Ii desu ne! Watashi mo suki desu.",
+        "replyEn": "Nice! I like that too."
+      }
+    },
+    {
+      "title": "Describing what you see",
+      "phrases": [
+        {
+          "es": "Ano akai mono wa nan desu ka?",
+          "en": "What is that red thing over there?"
+        },
+        {
+          "es": "Ano chiisai mono wa nan desu ka?",
+          "en": "What is that small thing over there?"
+        },
+        {
+          "es": "Ano hito wa dare desu ka?",
+          "en": "Who is that person over there?"
+        },
+        {
+          "es": "Nattō tte nan desu ka?",
+          "en": "What does nattō mean?"
+        },
+        {
+          "es": "Dō iu imi desu ka?",
+          "en": "What does it mean?"
+        },
+        {
+          "es": "Sō iu imi desu ka?",
+          "en": "Do you mean that?"
+        }
+      ],
+      "speak": {
+        "es": "Nattō tte nan desu ka?",
+        "en": "What does nattō mean?"
+      },
+      "tip": "Nattō has a small っ, so stop for a short silent beat after na, then hold the long ō for two beats: naht-toh-oh. Tte starts with another short silent beat: (pause) teh nahn dehs-kah. Keep the syllables even. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kinō, izakaya ni ikimashita.",
+        "en": "Yesterday I went to an izakaya.",
+        "accept": [
+          "tte nan desu ka",
+          "dou iu imi desu ka",
+          "nan desu ka",
+          "eigo de nan desu ka",
+          "tabemono desu ka",
+          "mou ichido onegaishimasu"
+        ],
+        "hint": "Izakaya tte nan desu ka?",
+        "tip": "Ask what the new word means: “Izakaya tte nan desu ka?”",
+        "reply": "Nihon no resutoran desu. Biiru ga oishii desu yo.",
+        "replyEn": "It's a Japanese kind of restaurant. The beer is good!"
+      }
+    },
+    {
+      "title": "Keep talking review",
+      "phrases": [
+        {
+          "es": "Mō ichido onegaishimasu.",
+          "en": "One more time, please."
+        },
+        {
+          "es": "Yukkuri onegaishimasu.",
+          "en": "Slowly, please."
+        },
+        {
+          "es": "Eigo de nan desu ka?",
+          "en": "What is it in English?"
+        },
+        {
+          "es": "Chotto matte kudasai.",
+          "en": "Wait a moment, please."
+        },
+        {
+          "es": "Nattō tte nan desu ka?",
+          "en": "What does nattō mean?"
+        },
+        {
+          "es": "Sumimasen, mō ichido yukkuri onegaishimasu.",
+          "en": "Sorry, one more time slowly, please."
+        }
+      ],
+      "speak": {
+        "es": "Sumimasen, mō ichido yukkuri onegaishimasu.",
+        "en": "Sorry, one more time slowly, please."
+      },
+      "tip": "Hold mō for two beats: moh-oh. Yukkuri has a small っ: stop for a short silent beat before the k: yook-koo-ree. Keep every syllable even, and let the final u of masu be almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ashita, issho ni onsen ni ikimasen ka?",
+        "en": "Would you like to go to a hot spring together tomorrow?",
+        "accept": [
+          "ii desu ne",
+          "zehi ikitai desu",
+          "ikitai desu",
+          "ikemasu"
+        ],
+        "hint": "Eeto… ii desu ne.",
+        "tip": "Buy time with “Eeto…” or “Sō desu ne…”, then answer: “Ii desu ne.”",
+        "reply": "Yokatta! Eki de aimashō.",
+        "replyEn": "Great! Let's meet at the station."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Eeto.",
+      "Sō desu ne."
+    ],
+    [
+      "Sō desu ne.",
+      "Nan to iu ka na."
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Chotto matte kudasai.",
+      "words": [
+        "Sukoshi"
+      ]
+    },
+    {
+      "phrase": "Eeto.",
+      "words": [
+        "Ano"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Stuck on a word",
+    "who": "Maya",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You meet Maya, a friendly stranger, on a bench in a park in Tokyo. She speaks fast and uses words you don't know. Ask her to say it again, ask what a word means, guess what a new word is, and buy a moment before you answer.",
+    "headline": "You can keep a conversation going when you are stuck on a word",
+    "tasks": [
+      {
+        "id": "again",
+        "label": "Ask her to say it again",
+        "doneWhen": "You asked for one more time or for slower speech"
+      },
+      {
+        "id": "meaning",
+        "label": "Ask what a word means",
+        "doneWhen": "You asked what the new word means"
+      },
+      {
+        "id": "guess",
+        "label": "Find a way around the word",
+        "doneWhen": "You guessed what kind of thing it is or asked for it in English"
+      },
+      {
+        "id": "time",
+        "label": "Buy time, then answer",
+        "doneWhen": "You used eeto, sō desu ne or chotto matte before answering"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konnichiwa! Kyō wa ii tenki desu ne. Doyōbi, kōen de hanami o shimasen ka?",
+        "en": "Hello! Nice weather today, isn't it? Would you like to do hanami in the park on Saturday?",
+        "you": "Sumimasen, mō ichido onegaishimasu.",
+        "keys": [
+          "mou ichido",
+          "yukkuri",
+          "wakarimasen"
+        ],
+        "hint": "Mō ichido onegaishimasu.",
+        "note": "Or “Yukkuri onegaishimasu” to ask her to speak slowly.",
+        "completes": "again"
+      },
+      {
+        "waiter": "Hai. Doyōbi… kōen de… hanami o… shimasen ka?",
+        "en": "Sure. On Saturday… in the park… would you like to do… hanami?",
+        "you": "Hanami tte nan desu ka?",
+        "keys": [
+          "nan desu ka",
+          "dou iu imi"
+        ],
+        "hint": "Hanami tte nan desu ka?",
+        "note": "Or “Dō iu imi desu ka?” to ask what it means.",
+        "completes": "meaning"
+      },
+      {
+        "waiter": "Kōen de sakura o mimasu. Oishii mono mo tabemasu yo.",
+        "en": "You look at the sakura in the park. You eat tasty things too!",
+        "you": "Sakura wa tabemono no namae desu ka?",
+        "keys": [
+          "tabemono",
+          "eigo de",
+          "mono desu ka",
+          "nan desu ka",
+          "hana"
+        ],
+        "hint": "Sakura wa eigo de nan desu ka?",
+        "note": "Guess, or ask: “Sakura wa eigo de nan desu ka?”",
+        "completes": "guess"
+      },
+      {
+        "waiter": "Iie, hana no namae desu. Haru no kirei na hana desu yo. Issho ni ikimasen ka?",
+        "en": "No, it's the name of a flower. It's a pretty spring flower. Would you like to go together?",
+        "you": "Eeto… ii desu ne.",
+        "keys": [
+          "eeto",
+          "sou desu ne",
+          "chotto matte",
+          "ano",
+          "nan to iu ka na"
+        ],
+        "hint": "Sō desu ne… ii desu ne.",
+        "note": "Buy a moment first, then answer: “Eeto… ii desu ne.”",
+        "completes": "time"
+      }
+    ],
+    "closing": {
+      "waiter": "Yokatta! Jaa, Doyōbi ni eki de aimashō.",
+      "en": "Great! Then let's meet at the station on Saturday."
+    },
+    "words": [
+      "hanami",
+      "sakura",
+      "hana"
+    ]
+  },
+  "guide": {
+    "intro": "How to keep a conversation going in Japanese when you get stuck: ask again, ask what a word means, talk around a word you don't know, and buy a little time to think.",
+    "notes": [
+      {
+        "title": "Ask again: Mō ichido onegaishimasu",
+        "text": "Put onegaishimasu after a word to make a short, polite request. Mō ichido means one more time, and yukkuri means slowly. This is shorter than “Mō ichido itte kudasai”, which you already know, and just as polite. Say “Sumimasen” first to sound softer. If you still don't follow, say “Wakarimasen deshita” (I didn't understand). People are happy to help when you add “Nihongo wa mada jōzu ja arimasen” (My Japanese isn't good yet).",
+        "examples": [
+          {
+            "es": "Mō ichido onegaishimasu.",
+            "en": "One more time, please."
+          },
+          {
+            "es": "Yukkuri onegaishimasu.",
+            "en": "Slowly, please."
+          },
+          {
+            "es": "Sumimasen, mō sukoshi yukkuri onegaishimasu.",
+            "en": "Sorry, a little more slowly, please."
+          }
+        ]
+      },
+      {
+        "title": "Around the word: tte nan desu ka",
+        "text": "When you hear a new word, say it back and add tte nan desu ka: “Nattō tte nan desu ka?” (What does nattō mean?). Tte points to the word you just heard. “Eigo de nan desu ka?” asks for the English word. Here de means “in”. If you don't know the name of something, describe it with mono (thing): ookii mono (a big thing), chiisai mono (a small thing), ano akai mono (that red thing over there). Then check with “Sō iu imi desu ka?” (Do you mean that?).",
+        "examples": [
+          {
+            "es": "Nattō tte nan desu ka?",
+            "en": "What does nattō mean?"
+          },
+          {
+            "es": "Eigo de nan desu ka?",
+            "en": "What is it in English?"
+          },
+          {
+            "es": "Ano akai mono wa nan desu ka?",
+            "en": "What is that red thing over there?"
+          }
+        ]
+      },
+      {
+        "title": "Buy time with ano, eeto and chotto matte",
+        "text": "Japanese speakers use small words to show they are still thinking. “Eeto…” and “Sō desu ne…” both mean something like “let me see”. “Ano…” is a soft “um”, often before “sumimasen”. Before a word, ano means “that over there” (ano hito: that person). Alone, it is just “um”. “Nan to iu ka na” (How shall I put it?) is something you say half to yourself, so it's fine even in polite talk. If you need longer, ask politely: “Chotto matte kudasai.”",
+        "examples": [
+          {
+            "es": "Eeto…",
+            "en": "Let me see…"
+          },
+          {
+            "es": "Ano, sumimasen.",
+            "en": "Um, excuse me."
+          },
+          {
+            "es": "Chotto matte kudasai.",
+            "en": "Wait a moment, please."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Mō ichido",
+        "tip": "Hold the long ō for two beats: moh-oh. Then keep every syllable even, with no strong beat: moh-oh ee-chee-doh."
+      },
+      {
+        "word": "Yukkuri",
+        "tip": "The small っ is a short silent beat. Stop for a moment before the k: yook (pause) koo-ree. The r is a light tap, close to the d in “ladder”."
+      },
+      {
+        "word": "Eeto",
+        "tip": "Hold the first ee for two beats, like eh-eh, then add toh: eh-eh-toh. You can stretch it longer while you think."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I don't understand.",
+        "spain": "Wakarimasen.",
+        "latam": "Wakarahen.",
+        "note": "In Osaka, people use Kansai forms with friends and family. With staff, customers and strangers, most people switch to standard polite Japanese. Use the standard form."
+      },
+      {
+        "en": "Really?",
+        "spain": "Hontō desu ka?",
+        "latam": "Honma?",
+        "note": "Honma (or honma ni) is very common in Osaka in casual talk. You will hear it often, but it is only for friends."
+      },
+      {
+        "en": "That's right, isn't it.",
+        "spain": "Sō desu ne.",
+        "latam": "Sō ya na.",
+        "note": "Kansai uses ya where standard casual Japanese uses da. With people you don't know, Kansai speakers usually say “Sō desu ne” too."
+      }
+    ]
+  }
+}

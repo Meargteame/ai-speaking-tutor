@@ -1,0 +1,552 @@
+{
+  "id": 13,
+  "topic": "My day (level A1)\nGrammar for this unit: daily verbs; frequency; first -mashita.\nThe learner should be able to say: I can talk about my daily routine; I can say how often.\nCheckpoint role-play (tell me about, played by maya): Describing your normal day to a new friend (Maya).\nThe guide covers: Daily verbs: okimasu, tabemasu, ikimasu, nemasu; the past is -mashita; Frequency words: mainichi, tokidoki, amari ... masen; Sequence: mazu, sorekara, sono ato.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Mornings: Rokuji ni okimasu (I get up at six); Asagohan o tabemasu (I eat breakfast); Shichiji ni ie o demasu (I leave the house at seven); Mainichi basu de ikimasu (I go by bus every day)\n2. Afternoons and evenings: Gogo wa shigoto o shimasu (In the afternoon I work); Yuugohan o tsukurimasu (I make dinner); Juuji ni nemasu (I go to bed at ten); Yoru wa terebi o mimasu (In the evening I watch TV)\n3. How often: Mainichi (Every day); Tokidoki (Sometimes); Amari ikimasen (I don't go much); Zenzen shimasen (I never do it)\n4. First, then: Mazu, kōhii o nomimasu (First I drink coffee); Sorekara, shigoto ni ikimasu (Then I go to work); Sono ato, tomodachi ni aimasu (After that I meet friends); Kinō wa hayaku nemashita (I went to bed early yesterday)\n5. Review: Rokuji ni okimasu (I get up at six); Mainichi basu de ikimasu (I go by bus every day); Tokidoki (Sometimes); Kinō wa hayaku nemashita (I went to bed early yesterday)",
+  "unit": {
+    "title": "My day",
+    "goal": "Talk about your daily routine and say how often you do things",
+    "example": "Rokuji ni okimasu. Tokidoki terebi o mimasu.",
+    "canDo": "I can talk about my daily routine and say how often I do things",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Mornings",
+      "phrases": [
+        {
+          "es": "Rokuji ni okimasu.",
+          "en": "I get up at six."
+        },
+        {
+          "es": "Asagohan o tabemasu.",
+          "en": "I eat breakfast."
+        },
+        {
+          "es": "Shichiji ni ie o demasu.",
+          "en": "I leave the house at seven."
+        },
+        {
+          "es": "Mainichi basu de ikimasu.",
+          "en": "I go by bus every day."
+        },
+        {
+          "es": "Shawaa o abimasu.",
+          "en": "I take a shower."
+        },
+        {
+          "es": "Nanji ni okimasu ka?",
+          "en": "What time do you get up?"
+        }
+      ],
+      "speak": {
+        "es": "Rokuji ni okimasu.",
+        "en": "I get up at six."
+      },
+      "tip": "Keep every syllable even: roh-koo-jee nee oh-kee-mahs. The r is a light tap of the tongue, like the tt in American “butter”. The u at the end of masu is almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Nanji ni okimasu ka?",
+        "en": "What time do you get up?",
+        "accept": [
+          "_ ni okimasu",
+          "okimasu",
+          "ichiji",
+          "niji",
+          "sanji",
+          "yoji",
+          "goji",
+          "rokuji",
+          "shichiji",
+          "hachiji",
+          "kuji",
+          "juuji",
+          "juuichiji",
+          "juuniji",
+          "_ desu"
+        ],
+        "hint": "… ni okimasu.",
+        "tip": "Say a time with ni and okimasu: “Shichiji ni okimasu.”",
+        "reply": "Sō desu ka. Watashi wa shichiji ni okimasu.",
+        "replyEn": "I see. I get up at seven."
+      }
+    },
+    {
+      "title": "Afternoons and evenings",
+      "phrases": [
+        {
+          "es": "Gogo wa shigoto o shimasu.",
+          "en": "In the afternoon I work."
+        },
+        {
+          "es": "Yuugohan o tsukurimasu.",
+          "en": "I make dinner."
+        },
+        {
+          "es": "Juuji ni nemasu.",
+          "en": "I go to bed at ten."
+        },
+        {
+          "es": "Yoru wa terebi o mimasu.",
+          "en": "In the evening I watch TV."
+        },
+        {
+          "es": "Hirugohan o tabemasu.",
+          "en": "I eat lunch."
+        },
+        {
+          "es": "Rokuji ni kaerimasu.",
+          "en": "I go home at six."
+        }
+      ],
+      "speak": {
+        "es": "Yoru wa terebi o mimasu.",
+        "en": "In the evening I watch TV."
+      },
+      "tip": "Say it in small, even beats: yoh-roo wah teh-reh-bee oh mee-mahs. Both r sounds are a light tap of the tongue, and the u at the end of masu is almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Yoru wa nani o shimasu ka?",
+        "en": "What do you do in the evening?",
+        "accept": [
+          "_ o mimasu",
+          "_ o tsukurimasu",
+          "_ o tabemasu",
+          "_ o shimasu",
+          "terebi",
+          "yuugohan",
+          "mimasu",
+          "tsukurimasu",
+          "tabemasu",
+          "nemasu",
+          "benkyou",
+          "shigoto",
+          "kaerimasu"
+        ],
+        "hint": "… o mimasu.",
+        "tip": "Say one thing you do: “Terebi o mimasu.” or “Yuugohan o tsukurimasu.”",
+        "reply": "Ii desu ne!",
+        "replyEn": "Sounds nice!"
+      }
+    },
+    {
+      "title": "How often",
+      "phrases": [
+        {
+          "es": "Mainichi.",
+          "en": "Every day."
+        },
+        {
+          "es": "Tokidoki.",
+          "en": "Sometimes."
+        },
+        {
+          "es": "Amari ikimasen.",
+          "en": "I don't go much."
+        },
+        {
+          "es": "Zenzen shimasen.",
+          "en": "I never do it."
+        },
+        {
+          "es": "Yoku ikimasu.",
+          "en": "I go often."
+        },
+        {
+          "es": "Tokidoki terebi o mimasu.",
+          "en": "Sometimes I watch TV."
+        }
+      ],
+      "speak": {
+        "es": "Amari ikimasen.",
+        "en": "I don't go much."
+      },
+      "tip": "Keep all the beats even: ah-mah-ree ee-kee-mah-sen. The r is a light tap, and the n at the end is a soft hum, not a full English n. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Yoku terebi o mimasu ka?",
+        "en": "Do you often watch TV?",
+        "accept": [
+          "mainichi",
+          "tokidoki",
+          "amari",
+          "zenzen",
+          "yoku",
+          "hai",
+          "iie",
+          "mimasu",
+          "mimasen"
+        ],
+        "hint": "Tokidoki mimasu.",
+        "tip": "Say how often: “Mainichi”, “Tokidoki”, “Amari mimasen” or “Zenzen mimasen”.",
+        "reply": "Sō desu ka.",
+        "replyEn": "I see."
+      }
+    },
+    {
+      "title": "First, then",
+      "phrases": [
+        {
+          "es": "Mazu, koohii o nomimasu.",
+          "en": "First I drink coffee."
+        },
+        {
+          "es": "Sorekara, shigoto ni ikimasu.",
+          "en": "Then I go to work."
+        },
+        {
+          "es": "Sono ato, tomodachi ni aimasu.",
+          "en": "After that I meet friends."
+        },
+        {
+          "es": "Kinō wa hayaku nemashita.",
+          "en": "I went to bed early yesterday."
+        },
+        {
+          "es": "Kinō wa terebi o mimashita.",
+          "en": "Yesterday I watched TV."
+        },
+        {
+          "es": "Kinō wa nani o shimashita ka?",
+          "en": "What did you do yesterday?"
+        }
+      ],
+      "speak": {
+        "es": "Kinō wa hayaku nemashita.",
+        "en": "I went to bed early yesterday."
+      },
+      "tip": "Hold the long o in kinō for two beats: kee-noh-oh. In nemashita the shi is almost silent: neh-mahsh-tah. Keep all the other beats even. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kinō wa nani o shimashita ka?",
+        "en": "What did you do yesterday?",
+        "accept": [
+          "_ o mimashita",
+          "_ o shimashita",
+          "_ o tabemashita",
+          "_ o nomimashita",
+          "_ o tsukurimashita",
+          "mimashita",
+          "shimashita",
+          "tabemashita",
+          "nomimashita",
+          "tsukurimashita",
+          "nemashita",
+          "ikimashita",
+          "aimashita",
+          "okimashita",
+          "kaerimashita"
+        ],
+        "hint": "… o mimashita.",
+        "tip": "Change -masu to -mashita: mimasu becomes mimashita, tabemasu becomes tabemashita.",
+        "reply": "Ii desu ne! Watashi wa hayaku nemashita.",
+        "replyEn": "Nice! I went to bed early."
+      }
+    },
+    {
+      "title": "My day review",
+      "phrases": [
+        {
+          "es": "Rokuji ni okimasu.",
+          "en": "I get up at six."
+        },
+        {
+          "es": "Mainichi basu de ikimasu.",
+          "en": "I go by bus every day."
+        },
+        {
+          "es": "Tokidoki.",
+          "en": "Sometimes."
+        },
+        {
+          "es": "Kinō wa hayaku nemashita.",
+          "en": "I went to bed early yesterday."
+        },
+        {
+          "es": "Mazu, koohii o nomimasu.",
+          "en": "First I drink coffee."
+        },
+        {
+          "es": "Juuji ni nemasu.",
+          "en": "I go to bed at ten."
+        }
+      ],
+      "speak": {
+        "es": "Mainichi rokuji ni okimasu.",
+        "en": "I get up at six every day."
+      },
+      "tip": "Give mainichi four even beats: mah-ee-nee-chee, then roh-koo-jee nee oh-kee-mahs, with the u of masu almost silent. Say it all in one smooth breath. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Asa wa nani o shimasu ka?",
+        "en": "What do you do in the morning?",
+        "accept": [
+          "okimasu",
+          "tabemasu",
+          "nomimasu",
+          "demasu",
+          "ikimasu",
+          "abimasu",
+          "mazu",
+          "sorekara",
+          "asagohan",
+          "koohii"
+        ],
+        "hint": "… ni okimasu. Sorekara, asagohan o tabemasu.",
+        "tip": "Say two things in order, with “Mazu” and “Sorekara”.",
+        "reply": "Ii desu ne! Watashi mo mainichi asagohan o tabemasu.",
+        "replyEn": "Nice! I eat breakfast every day too."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Shichiji ni ie o demasu.",
+      "words": [
+        "uchi"
+      ]
+    },
+    {
+      "phrase": "Yoru wa terebi o mimasu.",
+      "words": [
+        "ban"
+      ]
+    },
+    {
+      "phrase": "Yuugohan o tsukurimasu.",
+      "words": [
+        "bangohan"
+      ]
+    },
+    {
+      "phrase": "Sono ato, tomodachi ni aimasu.",
+      "words": [
+        "sorekara"
+      ]
+    },
+    {
+      "phrase": "Sorekara, shigoto ni ikimasu.",
+      "words": [
+        "sono",
+        "ato"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "My day",
+    "who": "Maya",
+    "kind": "maya",
+    "prop": "coffee",
+    "scene": "You meet Maya, a new friend, at a café in Tokyo. Tell her about your normal day: when you get up, what you do in the morning, how often you watch TV, and what you did yesterday.",
+    "headline": "You can talk about your daily routine and say how often",
+    "tasks": [
+      {
+        "id": "wake",
+        "label": "Say when you get up",
+        "doneWhen": "You said a time or okimasu"
+      },
+      {
+        "id": "morning",
+        "label": "Say what you do in the morning",
+        "doneWhen": "You named something you do, like eating breakfast or going to work"
+      },
+      {
+        "id": "often",
+        "label": "Say how often",
+        "doneWhen": "You used a word like mainichi, tokidoki, amari or zenzen"
+      },
+      {
+        "id": "yesterday",
+        "label": "Say what you did yesterday",
+        "doneWhen": "You used a -mashita verb"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Nanji ni okimasu ka?",
+        "en": "What time do you get up?",
+        "you": "Rokuji ni okimasu.",
+        "keys": [
+          "okimasu",
+          "ichiji",
+          "niji",
+          "sanji",
+          "yoji",
+          "goji",
+          "rokuji",
+          "shichiji",
+          "hachiji",
+          "kuji",
+          "juuji",
+          "juuichiji",
+          "juuniji"
+        ],
+        "hint": "… ni okimasu.",
+        "note": "",
+        "completes": "wake"
+      },
+      {
+        "waiter": "Sō desu ka. Sorekara, nani o shimasu ka?",
+        "en": "I see. And then what do you do?",
+        "you": "Mazu, koohii o nomimasu. Sorekara, shigoto ni ikimasu.",
+        "keys": [
+          "mazu",
+          "sorekara",
+          "tabemasu",
+          "nomimasu",
+          "ikimasu",
+          "demasu",
+          "abimasu",
+          "asagohan",
+          "koohii",
+          "shawaa",
+          "shigoto"
+        ],
+        "hint": "Mazu, … o tabemasu.",
+        "note": "Use “Mazu” for the first thing and “Sorekara” for the next.",
+        "completes": "morning"
+      },
+      {
+        "waiter": "Ii desu ne. Yoku terebi o mimasu ka?",
+        "en": "Nice. Do you often watch TV?",
+        "you": "Tokidoki mimasu.",
+        "keys": [
+          "mainichi",
+          "tokidoki",
+          "amari",
+          "zenzen",
+          "yoku",
+          "mimasu",
+          "mimasen"
+        ],
+        "hint": "",
+        "note": "Or “Amari mimasen” if you don't watch much, or “Zenzen mimasen” if you never do.",
+        "completes": "often"
+      },
+      {
+        "waiter": "Sō desu ka. Kinō wa nani o shimashita ka?",
+        "en": "I see. What did you do yesterday?",
+        "you": "Kinō wa hayaku nemashita.",
+        "keys": [
+          "nemashita",
+          "mimashita",
+          "shimashita",
+          "tabemashita",
+          "nomimashita",
+          "ikimashita",
+          "aimashita",
+          "tsukurimashita",
+          "okimashita",
+          "kaerimashita"
+        ],
+        "hint": "Kinō wa … o mimashita.",
+        "note": "Change -masu to -mashita for the past: nemasu becomes nemashita.",
+        "completes": "yesterday"
+      }
+    ],
+    "closing": {
+      "waiter": "Ii desu ne! Watashi mo kinō wa hayaku nemashita.",
+      "en": "Nice! I went to bed early yesterday too."
+    },
+    "words": [
+      "okimasu",
+      "tokidoki",
+      "nemashita"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about your day: daily verbs, how often you do things, putting things in order, and your first past tense with -mashita.",
+    "notes": [
+      {
+        "title": "Daily verbs and the past with -mashita",
+        "text": "Japanese verbs don't change for I, you or she. Okimasu can mean I get up, you get up or she gets up, so you usually drop watashi. The -masu form is polite, and it covers what you do every day and what you will do: okimasu (get up), tabemasu (eat), ikimasu (go), nemasu (go to bed). For the past, change -masu to -mashita: nemasu (I go to bed) becomes nemashita (I went to bed). A time takes ni (Rokuji ni), a food or thing takes o (Asagohan o), and how you travel takes de (basu de).",
+        "examples": [
+          {
+            "es": "Rokuji ni okimasu.",
+            "en": "I get up at six."
+          },
+          {
+            "es": "Asagohan o tabemasu.",
+            "en": "I eat breakfast."
+          },
+          {
+            "es": "Kinō wa hayaku nemashita.",
+            "en": "I went to bed early yesterday."
+          },
+          {
+            "es": "Kinō wa terebi o mimashita.",
+            "en": "Yesterday I watched TV."
+          }
+        ]
+      },
+      {
+        "title": "How often: mainichi, tokidoki, amari ... masen",
+        "text": "Put the frequency word before the verb. Mainichi (every day), yoku (often) and tokidoki (sometimes) go with a normal -masu verb. Amari (not much) and zenzen (never, not at all) need the negative -masen at the end. On their own, Mainichi or Tokidoki make a perfect short answer.",
+        "examples": [
+          {
+            "es": "Mainichi basu de ikimasu.",
+            "en": "I go by bus every day."
+          },
+          {
+            "es": "Tokidoki terebi o mimasu.",
+            "en": "Sometimes I watch TV."
+          },
+          {
+            "es": "Amari ikimasen.",
+            "en": "I don't go much."
+          },
+          {
+            "es": "Zenzen shimasen.",
+            "en": "I never do it."
+          }
+        ]
+      },
+      {
+        "title": "First, then, after that",
+        "text": "To tell your day in order, start each sentence with mazu (first), sorekara (then) or sono ato (after that). Make a small pause after the word, like a comma. Sorekara and sono ato mean almost the same, so you can use either one.",
+        "examples": [
+          {
+            "es": "Mazu, koohii o nomimasu.",
+            "en": "First I drink coffee."
+          },
+          {
+            "es": "Sorekara, shigoto ni ikimasu.",
+            "en": "Then I go to work."
+          },
+          {
+            "es": "Sono ato, tomodachi ni aimasu.",
+            "en": "After that I meet friends."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Okimasu",
+        "tip": "Give each syllable the same length: oh-kee-mahs. The u at the end is almost silent, a tiny breath after the s."
+      },
+      {
+        "word": "Kinō",
+        "tip": "Hold the long o for two beats: kee-noh-oh. If you cut it short, it sounds like a different word."
+      },
+      {
+        "word": "Nemashita",
+        "tip": "The i in shi is almost silent: neh-mahsh-tah. Keep the other beats even and don't push on any of them."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I don't go",
+        "spain": "Ikimasen.",
+        "latam": "Ikimahen.",
+        "note": "-mahen is a traditional Osaka polite ending, heard mostly from older people. Ikimasen is understood and used everywhere."
+      },
+      {
+        "en": "Not much",
+        "spain": "Amari ikimasen.",
+        "latam": "Anmari ikimasen.",
+        "note": "Anmari is the casual form you hear all over Japan, in Osaka and Tokyo too. Amari is the safe form in class and with strangers."
+      },
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "Ookini is a warm Kansai thank-you, heard in Osaka shops and among locals. Arigatō gozaimasu works everywhere."
+      }
+    ]
+  }
+}

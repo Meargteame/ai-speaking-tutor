@@ -1,0 +1,467 @@
+{
+  "id": 19,
+  "topic": "Health (level A2)\nGrammar for this unit: n desu; hō ga ii.\nThe learner should be able to say: I can say what hurts; I can get help at a doctor's or pharmacy.\nCheckpoint role-play (pass it on, played by pip): Explaining how you feel to a doctor or pharmacist (Pip).\nThe guide covers: n desu softens a question or explains: Dō shimashita ka? Atama ga itai n desu; hō ga ii desu gives advice: Yasunda hō ga ii desu; Parts of the body: atama, onaka, te, ashi.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Where it hurts: Atama ga itai desu (I have a headache); Onaka ga itai desu (My stomach hurts); Nodo ga itai desu (My throat is sore); Koko ga itai desu (It hurts here)\n2. How you feel: Kibun ga warui desu (I feel unwell); Netsu ga arimasu (I have a fever); Sukoshi tsukarete imasu (I'm a little tired); Kinō kara desu (Since yesterday)\n3. At the doctor's: Dō shimashita ka (What's the matter?); Kaze o hikimashita (I caught a cold); Arerugii ga arimasu (I have an allergy); Yasunda hō ga ii desu yo (You should rest)\n4. At the pharmacy: Kusuri o kudasai (Some medicine, please); Ichinichi ni sankai nomimasu (You take it three times a day); Shokugo ni nomimasu (You take it after meals); Odaiji ni (Take care of yourself)\n5. Review: Atama ga itai desu (I have a headache); Netsu ga arimasu (I have a fever); Dō shimashita ka (What's the matter?); Yasunda hō ga ii desu yo (You should rest)",
+  "unit": {
+    "title": "Health",
+    "goal": "Say what hurts and how you feel, and get help at a doctor's or pharmacy",
+    "example": "Atama ga itai n desu. Kusuri o kudasai.",
+    "canDo": "I can say what hurts and get help at a doctor's or pharmacy",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Where it hurts",
+      "phrases": [
+        {
+          "es": "Atama ga itai desu.",
+          "en": "I have a headache."
+        },
+        {
+          "es": "Onaka ga itai desu.",
+          "en": "My stomach hurts."
+        },
+        {
+          "es": "Nodo ga itai desu.",
+          "en": "My throat is sore."
+        },
+        {
+          "es": "Koko ga itai desu.",
+          "en": "It hurts here."
+        },
+        {
+          "es": "Ashi ga itai desu.",
+          "en": "My leg hurts. / My foot hurts."
+        },
+        {
+          "es": "Doko ga itai desu ka?",
+          "en": "Where does it hurt?"
+        }
+      ],
+      "speak": {
+        "es": "Atama ga itai desu.",
+        "en": "I have a headache."
+      },
+      "tip": "Keep every syllable even: ah-tah-mah gah ee-tah-ee dess. Itai has three short beats, i-ta-i, so don't squeeze it into one sound. The u at the end of desu is almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Doko ga itai desu ka?",
+        "en": "Where does it hurt?",
+        "accept": [
+          "_ ga itai",
+          "atama",
+          "onaka",
+          "nodo",
+          "ashi",
+          "te",
+          "koko"
+        ],
+        "hint": "Atama ga itai desu.",
+        "tip": "Say what hurts: “Atama ga itai desu”, “Onaka ga itai desu” or point and say “Koko ga itai desu”.",
+        "reply": "Sō desu ka. Chotto matte kudasai.",
+        "replyEn": "I see. Please wait a moment."
+      }
+    },
+    {
+      "title": "How you feel",
+      "phrases": [
+        {
+          "es": "Kibun ga warui desu.",
+          "en": "I feel unwell."
+        },
+        {
+          "es": "Netsu ga arimasu.",
+          "en": "I have a fever."
+        },
+        {
+          "es": "Sukoshi tsukarete imasu.",
+          "en": "I'm a little tired."
+        },
+        {
+          "es": "Seki ga demasu.",
+          "en": "I have a cough."
+        },
+        {
+          "es": "Kinō kara desu.",
+          "en": "Since yesterday."
+        },
+        {
+          "es": "Itsu kara desu ka?",
+          "en": "Since when?"
+        }
+      ],
+      "speak": {
+        "es": "Netsu ga arimasu.",
+        "en": "I have a fever."
+      },
+      "tip": "Tsu sounds like the ts at the end of “cats” with a soft u: neh-tsoo. Keep the beats of arimasu even, ah-ree-mah-s, and let the final u be almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Itsu kara desu ka?",
+        "en": "Since when?",
+        "accept": [
+          "_ kara",
+          "kinou",
+          "kyou"
+        ],
+        "hint": "Kinō kara desu.",
+        "tip": "Say when it started: “Kinō kara desu” (since yesterday) or “Kyō kara desu” (since today).",
+        "reply": "Sō desu ka. Netsu wa arimasu ka?",
+        "replyEn": "I see. Do you have a fever?"
+      }
+    },
+    {
+      "title": "At the doctor's",
+      "phrases": [
+        {
+          "es": "Dō shimashita ka?",
+          "en": "What's the matter?"
+        },
+        {
+          "es": "Atama ga itai n desu.",
+          "en": "I have a headache, you see."
+        },
+        {
+          "es": "Kaze o hikimashita.",
+          "en": "I caught a cold."
+        },
+        {
+          "es": "Arerugii ga arimasu.",
+          "en": "I have an allergy."
+        },
+        {
+          "es": "Yasunda hō ga ii desu yo.",
+          "en": "You should rest."
+        },
+        {
+          "es": "Byōin wa doko desu ka?",
+          "en": "Where is the hospital?"
+        }
+      ],
+      "speak": {
+        "es": "Yasunda hō ga ii desu yo.",
+        "en": "You should rest."
+      },
+      "tip": "Two long vowels here: hold hō for two beats (hoh-oh) and ii for two beats (ee-ee). All together: yah-soon-dah hoh-oh gah ee-ee dess yoh, with every beat the same length. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Dō shimashita ka?",
+        "en": "What's the matter?",
+        "accept": [
+          "_ ga itai",
+          "kaze",
+          "netsu",
+          "kibun ga warui",
+          "tsukarete imasu",
+          "arerugii",
+          "seki ga demasu"
+        ],
+        "hint": "Kaze o hikimashita.",
+        "tip": "Tell the doctor what's wrong: “Kaze o hikimashita”, “Netsu ga arimasu” or “… ga itai n desu”.",
+        "reply": "Sō desu ka. Yasunda hō ga ii desu yo.",
+        "replyEn": "I see. You should rest."
+      }
+    },
+    {
+      "title": "At the pharmacy",
+      "phrases": [
+        {
+          "es": "Kusuri o kudasai.",
+          "en": "Some medicine, please."
+        },
+        {
+          "es": "Kazegusuri wa arimasu ka?",
+          "en": "Do you have cold medicine?"
+        },
+        {
+          "es": "Ichinichi ni sankai nomimasu.",
+          "en": "You take it three times a day."
+        },
+        {
+          "es": "Shokugo ni nomimasu.",
+          "en": "You take it after meals."
+        },
+        {
+          "es": "Yakkyoku wa doko desu ka?",
+          "en": "Where is the pharmacy?"
+        },
+        {
+          "es": "Odaiji ni.",
+          "en": "Take care of yourself."
+        }
+      ],
+      "speak": {
+        "es": "Ichinichi ni sankai nomimasu.",
+        "en": "You take it three times a day."
+      },
+      "tip": "Keep the syllables even: ee-chee-nee-chee nee sahn-kah-ee noh-mee-mahs. The n in sankai is a full beat of its own, and the final u of nomimasu is almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konnichiwa. Dō shimashita ka?",
+        "en": "Hello. What's the matter?",
+        "accept": [
+          "kusuri",
+          "kazegusuri",
+          "_ ga itai",
+          "kaze",
+          "netsu",
+          "seki ga demasu"
+        ],
+        "hint": "Kaze o hikimashita. Kazegusuri wa arimasu ka?",
+        "tip": "Say what's wrong and ask for medicine: “Kusuri o kudasai” or “Kazegusuri wa arimasu ka?”",
+        "reply": "Hai, arimasu. Shokugo ni nomimasu. Odaiji ni.",
+        "replyEn": "Yes, we do. You take it after meals. Take care of yourself."
+      }
+    },
+    {
+      "title": "Health review",
+      "phrases": [
+        {
+          "es": "Atama ga itai desu.",
+          "en": "I have a headache."
+        },
+        {
+          "es": "Te ga itai desu.",
+          "en": "My hand hurts."
+        },
+        {
+          "es": "Netsu ga arimasu.",
+          "en": "I have a fever."
+        },
+        {
+          "es": "Dō shimashita ka?",
+          "en": "What's the matter?"
+        },
+        {
+          "es": "Yasunda hō ga ii desu yo.",
+          "en": "You should rest."
+        },
+        {
+          "es": "Kusuri o kudasai.",
+          "en": "Some medicine, please."
+        }
+      ],
+      "speak": {
+        "es": "Dō shimashita ka?",
+        "en": "What's the matter?"
+      },
+      "tip": "Hold dō for two beats (doh-oh). The i in shi is almost silent, so it sounds like doh-oh shee-mahsh-tah kah. Keep the beats even and let your voice rise a little on ka. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Dō shimashita ka? Itsu kara desu ka?",
+        "en": "What's the matter? Since when?",
+        "accept": [
+          "_ ga itai",
+          "kaze",
+          "netsu",
+          "kibun ga warui",
+          "tsukarete imasu",
+          "seki ga demasu",
+          "_ kara"
+        ],
+        "hint": "Atama ga itai n desu. Kinō kara desu.",
+        "tip": "Say what's wrong and since when: “… ga itai n desu. Kinō kara desu.”",
+        "reply": "Sō desu ka. Kusuri o dōzo. Yasunda hō ga ii desu yo.",
+        "replyEn": "I see. Here's some medicine. You should rest."
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Atama ga itai desu.",
+      "Atama ga itai n desu."
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Kusuri o kudasai.",
+      "words": [
+        "onegaishimasu"
+      ]
+    },
+    {
+      "phrase": "Sukoshi tsukarete imasu.",
+      "words": [
+        "chotto"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Feeling unwell",
+    "who": "the pharmacist",
+    "kind": "pip",
+    "prop": "heart",
+    "scene": "You feel ill and walk into a pharmacy in Tokyo. Tell the pharmacist what hurts, say since when, answer about a fever, and ask for some medicine.",
+    "headline": "You can say what hurts and get help at a pharmacy",
+    "tasks": [
+      {
+        "id": "hurt",
+        "label": "Say what hurts",
+        "doneWhen": "You said what hurts in Japanese"
+      },
+      {
+        "id": "since",
+        "label": "Say since when",
+        "doneWhen": "You said when it started"
+      },
+      {
+        "id": "fever",
+        "label": "Answer about a fever",
+        "doneWhen": "You said if you have a fever or how you feel"
+      },
+      {
+        "id": "medicine",
+        "label": "Ask for medicine",
+        "doneWhen": "You asked for medicine"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konnichiwa. Dō shimashita ka?",
+        "en": "Hello. What's the matter?",
+        "you": "Atama ga itai n desu.",
+        "keys": [
+          "itai"
+        ],
+        "hint": "atama ga itai",
+        "note": "Or point and say “Koko ga itai desu”.",
+        "completes": "hurt"
+      },
+      {
+        "waiter": "Sō desu ka. Itsu kara desu ka?",
+        "en": "I see. Since when?",
+        "you": "Kinō kara desu.",
+        "keys": [
+          "kara",
+          "kinou",
+          "kyou"
+        ],
+        "hint": "kinō kara",
+        "note": "",
+        "completes": "since"
+      },
+      {
+        "waiter": "Netsu wa arimasu ka?",
+        "en": "Do you have a fever?",
+        "you": "Hai, netsu ga arimasu.",
+        "keys": [
+          "netsu",
+          "arimasu",
+          "arimasen",
+          "hai",
+          "iie",
+          "kibun",
+          "tsukarete",
+          "seki"
+        ],
+        "hint": "",
+        "note": "Or “Iie, arimasen” if you have no fever.",
+        "completes": "fever"
+      },
+      {
+        "waiter": "Kaze desu ne. Yasunda hō ga ii desu yo.",
+        "en": "It's a cold. You should rest.",
+        "you": "Hai. Kusuri o kudasai.",
+        "keys": [
+          "kusuri",
+          "kazegusuri"
+        ],
+        "hint": "kusuri o kudasai",
+        "note": "“Kusuri o onegaishimasu” is also polite.",
+        "completes": "medicine"
+      }
+    ],
+    "closing": {
+      "waiter": "Hai, dōzo. Ichinichi ni sankai, shokugo ni nomimasu. Odaiji ni.",
+      "en": "Here you are. You take it three times a day, after meals. Take care of yourself."
+    },
+    "words": [
+      "itai",
+      "netsu",
+      "kusuri"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what hurts and how you feel, and getting help at a doctor's or pharmacy.",
+    "notes": [
+      {
+        "title": "N desu: explaining how you feel",
+        "text": "When a doctor asks “Dō shimashita ka?” (What's the matter?), you can answer with a plain fact: “Atama ga itai desu.” Add n before desu and it becomes an explanation: “Atama ga itai n desu” (I have a headache, you see). It sounds softer and more natural, because you are giving the reason you came. For now, use it after itai.",
+        "examples": [
+          {
+            "es": "Dō shimashita ka?",
+            "en": "What's the matter?"
+          },
+          {
+            "es": "Atama ga itai n desu.",
+            "en": "I have a headache, you see."
+          },
+          {
+            "es": "Onaka ga itai n desu.",
+            "en": "My stomach hurts, you see."
+          }
+        ]
+      },
+      {
+        "title": "Hō ga ii desu: giving advice",
+        "text": "Yasunda comes from yasumimasu (to rest). Put hō ga ii desu after it and you get advice: “Yasunda hō ga ii desu” (It's better to rest, you should rest). Doctors and pharmacists often add yo at the end. Yo makes it warm and sure: “I'm telling you, rest.” You will mostly hear this, but you can ask it too, with ka at the end.",
+        "examples": [
+          {
+            "es": "Yasunda hō ga ii desu yo.",
+            "en": "You should rest."
+          },
+          {
+            "es": "Yasunda hō ga ii desu ka?",
+            "en": "Should I rest?"
+          }
+        ]
+      },
+      {
+        "title": "Parts of the body + ga itai desu",
+        "text": "To say what hurts, name the body part, then ga itai desu. Ga marks the thing that hurts. Atama is head, onaka is stomach, nodo is throat, te is hand (and often the arm), ashi is leg or foot. Don't know the word? Point and say “Koko ga itai desu” (It hurts here).",
+        "examples": [
+          {
+            "es": "Te ga itai desu.",
+            "en": "My hand hurts."
+          },
+          {
+            "es": "Ashi ga itai desu.",
+            "en": "My leg hurts. / My foot hurts."
+          },
+          {
+            "es": "Koko ga itai desu.",
+            "en": "It hurts here."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Itai",
+        "tip": "Three short, even beats: ee-tah-ee. Don't blend the end into one sound like English “tie”; say the a and the i separately."
+      },
+      {
+        "word": "Hō ga ii",
+        "tip": "Two long vowels. Hold hō for two beats (hoh-oh) and ii for two beats (ee-ee): hoh-oh gah ee-ee. If you cut them short, the words change."
+      },
+      {
+        "word": "Kusuri",
+        "tip": "The first u is almost silent, so it sounds like k-soo-ree. Keep the beats even and don't stress any of them."
+      }
+    ],
+    "regional": [
+      {
+        "en": "I have a headache, you see.",
+        "spain": "Atama ga itai n desu.",
+        "latam": "Atama ga itai nen.",
+        "note": "Nen is the Kansai way to explain, used with friends and family in Osaka. At a clinic or pharmacy, use the standard polite form."
+      },
+      {
+        "en": "I'm tired. / I feel rough.",
+        "spain": "Tsukarete imasu.",
+        "latam": "Shindoi.",
+        "note": "Shindoi comes from Kansai and is now heard all over Japan between friends. With a doctor, say “Sukoshi tsukarete imasu.”"
+      },
+      {
+        "en": "You should rest.",
+        "spain": "Yasunda hō ga ii desu yo.",
+        "latam": "Yasunda hō ga ee de.",
+        "note": "In Kansai, ii often becomes ee and yo becomes de. This is friendly talk; doctors and pharmacists in Osaka usually speak standard Japanese to customers."
+      }
+    ]
+  }
+}

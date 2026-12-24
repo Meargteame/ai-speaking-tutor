@@ -1,0 +1,463 @@
+{
+  "id": 15,
+  "topic": "Weather, months and dates (level A1)\nGrammar for this unit: adjective past (-katta); date readings.\nThe learner should be able to say: I can talk about the weather; I can say dates and birthdays.\nCheckpoint role-play (find out, played by sunny): Chatting about the weather and your birthday with a friend (Sunny).\nThe guide covers: Past adjectives: i-adjectives drop -i and add -katta (atsukatta, the heat was strong), na-adjectives and nouns use deshita; Dates: months are number + gatsu, days have irregular readings (tsuitachi, futsuka, mikka); Weather questions: Tenki wa dō desu ka.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. The weather: Kyō wa hare desu (Today it's sunny); Ame desu (It's raining); Kumori desu (It's cloudy); Tenki wa dō desu ka (How's the weather?)\n2. Seasons and months: Haru (Spring); Natsu wa atsui desu (Summer is hot); Ichigatsu (January); Juunigatsu wa samui desu (December is cold)\n3. Dates and birthdays: Kyō wa nangatsu nannichi desu ka (What's today's date?); Tanjōbi wa itsu desu ka (When is your birthday?); Gogatsu mikka desu (It's May 3rd); Tsuitachi (The 1st)\n4. Talking about the weather: Kinō wa atsukatta desu (It was hot yesterday); Ashita wa ame deshō (It will probably rain tomorrow); Kasa o motte ikimasu (I'll take an umbrella); Samukatta desu ne (It was cold, wasn't it?)\n5. Review: Kyō wa hare desu (Today it's sunny); Tanjōbi wa itsu desu ka (When is your birthday?); Kinō wa atsukatta desu (It was hot yesterday); Tenki wa dō desu ka (How's the weather?)",
+  "unit": {
+    "title": "Weather, months and dates",
+    "goal": "Talk about the weather, the seasons, dates and birthdays",
+    "example": "Kyō wa hare desu. Tanjōbi wa itsu desu ka?",
+    "canDo": "I can talk about the weather and say dates and birthdays",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "The weather",
+      "phrases": [
+        {
+          "es": "Kyō wa hare desu.",
+          "en": "Today it's sunny"
+        },
+        {
+          "es": "Ame desu.",
+          "en": "It's raining"
+        },
+        {
+          "es": "Kumori desu.",
+          "en": "It's cloudy"
+        },
+        {
+          "es": "Tenki wa dō desu ka?",
+          "en": "How's the weather?"
+        },
+        {
+          "es": "Yuki desu.",
+          "en": "It's snowing"
+        },
+        {
+          "es": "Ii tenki desu ne.",
+          "en": "It's nice weather, isn't it?"
+        }
+      ],
+      "speak": {
+        "es": "Tenki wa dō desu ka?",
+        "en": "How's the weather?"
+      },
+      "tip": "Hold the long o in dō for two beats: doh-oh. The u in desu is almost silent: dess. Keep every syllable even: ten-kee wah doh-oh dess kah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kyō, tenki wa dō desu ka?",
+        "en": "How's the weather today?",
+        "accept": [
+          "hare",
+          "ame",
+          "kumori",
+          "yuki",
+          "ii tenki"
+        ],
+        "hint": "Kyō wa hare desu.",
+        "tip": "Say the weather: “Hare desu”, “Ame desu”, “Kumori desu” or “Yuki desu”.",
+        "reply": "Ii desu ne. Koko wa ame desu.",
+        "replyEn": "Nice. Here it's raining."
+      }
+    },
+    {
+      "title": "Seasons and months",
+      "phrases": [
+        {
+          "es": "Haru",
+          "en": "Spring"
+        },
+        {
+          "es": "Natsu wa atsui desu.",
+          "en": "Summer is hot"
+        },
+        {
+          "es": "Aki ga suki desu.",
+          "en": "I like autumn (fall)"
+        },
+        {
+          "es": "Ichigatsu",
+          "en": "January"
+        },
+        {
+          "es": "Juunigatsu wa samui desu.",
+          "en": "December is cold"
+        },
+        {
+          "es": "Shigatsu wa atatakai desu.",
+          "en": "April is warm"
+        }
+      ],
+      "speak": {
+        "es": "Juunigatsu wa samui desu.",
+        "en": "December is cold"
+      },
+      "tip": "Hold the long u in juu for two beats: joo-oo-nee-gah-tsoo. Samui is three even beats: sah-moo-ee. The u in desu is almost silent: dess. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Haru ga suki desu ka? Aki ga suki desu ka?",
+        "en": "Do you like spring? Do you like autumn (fall)?",
+        "accept": [
+          "haru",
+          "natsu",
+          "aki",
+          "fuyu"
+        ],
+        "hint": "Aki ga suki desu.",
+        "tip": "Name a season you like: “Haru ga suki desu”, “Natsu ga suki desu” or “Aki ga suki desu”.",
+        "reply": "Ii desu ne. Watashi wa haru ga suki desu.",
+        "replyEn": "Nice. I like spring."
+      }
+    },
+    {
+      "title": "Dates and birthdays",
+      "phrases": [
+        {
+          "es": "Kyō wa nangatsu nannichi desu ka?",
+          "en": "What's today's date?"
+        },
+        {
+          "es": "Tanjōbi wa itsu desu ka?",
+          "en": "When is your birthday?"
+        },
+        {
+          "es": "Gogatsu mikka desu.",
+          "en": "It's May 3rd"
+        },
+        {
+          "es": "Tsuitachi",
+          "en": "The 1st"
+        },
+        {
+          "es": "Futsuka",
+          "en": "The 2nd"
+        },
+        {
+          "es": "Tanjōbi wa Hachigatsu tooka desu.",
+          "en": "My birthday is August 10th"
+        }
+      ],
+      "speak": {
+        "es": "Gogatsu mikka desu.",
+        "en": "It's May 3rd"
+      },
+      "tip": "Mikka has a small っ: stop for one short silent beat before the k: mee-(pause)-kah. Keep gogatsu even: goh-gah-tsoo. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Tanjōbi wa itsu desu ka?",
+        "en": "When is your birthday?",
+        "accept": [
+          "ichigatsu",
+          "nigatsu",
+          "sangatsu",
+          "shigatsu",
+          "gogatsu",
+          "rokugatsu",
+          "shichigatsu",
+          "hachigatsu",
+          "kugatsu",
+          "juugatsu",
+          "juuichigatsu",
+          "juunigatsu"
+        ],
+        "hint": "Tanjōbi wa Gogatsu … desu.",
+        "tip": "Say the month and the day: “Gogatsu mikka desu.”",
+        "reply": "Hontō desu ka? Ii desu ne.",
+        "replyEn": "Really? Nice."
+      }
+    },
+    {
+      "title": "Talking about the weather",
+      "phrases": [
+        {
+          "es": "Kinō wa atsukatta desu.",
+          "en": "It was hot yesterday"
+        },
+        {
+          "es": "Ashita wa ame deshō.",
+          "en": "It will probably rain tomorrow"
+        },
+        {
+          "es": "Kasa o motte ikimasu.",
+          "en": "I'll take an umbrella (polite)"
+        },
+        {
+          "es": "Samukatta desu ne.",
+          "en": "It was cold, wasn't it?"
+        },
+        {
+          "es": "Kinō wa ame deshita.",
+          "en": "It rained yesterday"
+        },
+        {
+          "es": "Kumori deshita.",
+          "en": "It was cloudy"
+        }
+      ],
+      "speak": {
+        "es": "Kinō wa atsukatta desu.",
+        "en": "It was hot yesterday"
+      },
+      "tip": "Atsukatta has a small っ: make a short silent beat before the last ta: ah-tsoo-kah-(pause)-tah. Kinō ends in a long o, two beats: kee-noh-oh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kinō wa dō deshita ka? Atsukatta desu ka?",
+        "en": "How was yesterday? Was it hot?",
+        "accept": [
+          "atsukatta",
+          "samukatta",
+          "ame",
+          "hare",
+          "kumori",
+          "yuki",
+          "ii tenki"
+        ],
+        "hint": "Kinō wa samukatta desu.",
+        "tip": "Say how it was: “Atsukatta desu”, “Samukatta desu” or “Ame deshita”.",
+        "reply": "Sō desu ka. Koko wa atsukatta desu yo.",
+        "replyEn": "I see. Here it was hot."
+      }
+    },
+    {
+      "title": "Weather and dates review",
+      "phrases": [
+        {
+          "es": "Kyō wa hare desu.",
+          "en": "Today it's sunny"
+        },
+        {
+          "es": "Tanjōbi wa itsu desu ka?",
+          "en": "When is your birthday?"
+        },
+        {
+          "es": "Kinō wa atsukatta desu.",
+          "en": "It was hot yesterday"
+        },
+        {
+          "es": "Tenki wa dō desu ka?",
+          "en": "How's the weather?"
+        },
+        {
+          "es": "Ashita wa ame deshō.",
+          "en": "It will probably rain tomorrow"
+        },
+        {
+          "es": "Gogatsu mikka desu.",
+          "en": "It's May 3rd"
+        }
+      ],
+      "speak": {
+        "es": "Tanjōbi wa itsu desu ka?",
+        "en": "When is your birthday?"
+      },
+      "tip": "Hold the long o in tanjōbi for two beats: tahn-joh-oh-bee. In itsu the u is almost silent: ee-tsoo. Keep the syllables even and let ka lift a little. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ashita wa ame deshō. Kasa wa arimasu ka?",
+        "en": "It will probably rain tomorrow. Do you have an umbrella?",
+        "accept": [
+          "arimasu",
+          "arimasen",
+          "motte ikimasu",
+          "kasa o motte ikimasu"
+        ],
+        "hint": "Hai, kasa o motte ikimasu.",
+        "tip": "Answer “Hai, arimasu”, “Iie, arimasen” or “Kasa o motte ikimasu”.",
+        "reply": "Ii desu ne. Dewa, mata.",
+        "replyEn": "Good. See you then."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [],
+  "checkpoint": {
+    "title": "Weather and birthdays",
+    "who": "your friend Sunny",
+    "kind": "sunny",
+    "prop": "",
+    "scene": "You are chatting with your friend Sunny on a video call. Today is May 2nd. Talk about the weather today and yesterday, say when your birthday is, and ask about Sunny's.",
+    "headline": "You can talk about the weather and say dates and birthdays",
+    "tasks": [
+      {
+        "id": "today",
+        "label": "Say today's weather",
+        "doneWhen": "You said what the weather is like"
+      },
+      {
+        "id": "yesterday",
+        "label": "Say how yesterday was",
+        "doneWhen": "You described yesterday's weather"
+      },
+      {
+        "id": "birthday",
+        "label": "Say your birthday",
+        "doneWhen": "You said a month"
+      },
+      {
+        "id": "ask",
+        "label": "Ask Sunny's birthday",
+        "doneWhen": "You asked when Sunny's birthday is"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konnichiwa! Kyō, tenki wa dō desu ka?",
+        "en": "Hello! How's the weather today?",
+        "you": "Kyō wa hare desu.",
+        "keys": [
+          "hare",
+          "ame",
+          "kumori",
+          "yuki",
+          "ii tenki"
+        ],
+        "hint": "",
+        "note": "Or “Ame desu”, “Kumori desu” or “Yuki desu”.",
+        "completes": "today"
+      },
+      {
+        "waiter": "Ii desu ne. Kinō wa dō deshita ka?",
+        "en": "Nice. How was yesterday?",
+        "you": "Kinō wa atsukatta desu.",
+        "keys": [
+          "atsukatta",
+          "samukatta",
+          "deshita"
+        ],
+        "hint": "Kinō wa samukatta desu.",
+        "note": "Or “Ame deshita” or “Kumori deshita”.",
+        "completes": "yesterday"
+      },
+      {
+        "waiter": "Sō desu ka. Kyō wa Gogatsu futsuka desu ne. Tanjōbi wa itsu desu ka?",
+        "en": "I see. Today is May 2nd, right? When is your birthday?",
+        "you": "Tanjōbi wa Hachigatsu tooka desu.",
+        "keys": [
+          "ichigatsu",
+          "nigatsu",
+          "sangatsu",
+          "shigatsu",
+          "gogatsu",
+          "rokugatsu",
+          "shichigatsu",
+          "hachigatsu",
+          "kugatsu",
+          "juugatsu",
+          "juuichigatsu",
+          "juunigatsu"
+        ],
+        "hint": "Tanjōbi wa … desu.",
+        "note": "Say your own month and day.",
+        "completes": "birthday"
+      },
+      {
+        "waiter": "Ii desu ne!",
+        "en": "Nice!",
+        "you": "Sanii-san wa? Tanjōbi wa itsu desu ka?",
+        "keys": [
+          "itsu",
+          "san wa"
+        ],
+        "hint": "Sanii-san wa?",
+        "note": "",
+        "completes": "ask"
+      }
+    ],
+    "closing": {
+      "waiter": "Gogatsu mikka desu. Ashita desu yo!",
+      "en": "It's May 3rd. That's tomorrow!"
+    },
+    "words": [
+      "tenki",
+      "atsukatta",
+      "tanjōbi"
+    ]
+  },
+  "guide": {
+    "intro": "Talking about the weather, the seasons, dates and birthdays. You also learn to say how the weather was yesterday.",
+    "notes": [
+      {
+        "title": "How it was: -katta and deshita",
+        "text": "To talk about the past, the ending changes. Words like atsui (hot) and samui (cold) end in -i. Drop the -i and add -katta, then keep desu for politeness: atsui becomes atsukatta desu (it was hot). Nouns like ame (rain) and kumori (clouds) just change desu to deshita: Ame desu (it's raining) becomes Ame deshita (it rained). Words like hima (free) and shizuka (quiet) work the same way: Hima deshita (I was free). One word is different: ii (good) becomes yokatta desu (it was good).",
+        "examples": [
+          {
+            "es": "Kinō wa atsukatta desu.",
+            "en": "It was hot yesterday"
+          },
+          {
+            "es": "Samukatta desu ne.",
+            "en": "It was cold, wasn't it?"
+          },
+          {
+            "es": "Kinō wa ame deshita.",
+            "en": "It rained yesterday"
+          }
+        ]
+      },
+      {
+        "title": "Months and dates",
+        "text": "Months are easy: a number plus gatsu. Ichigatsu is January, Gogatsu is May, Juunigatsu is December. Watch three of them: April is Shigatsu, July is Shichigatsu and September is Kugatsu. Days are harder. The first days of the month have their own names: tsuitachi (the 1st), futsuka (the 2nd), mikka (the 3rd) and tooka (the 10th). Say the month first, then the day: Gogatsu mikka (May 3rd). To ask the date, say Nangatsu nannichi desu ka? (What month, what day?).",
+        "examples": [
+          {
+            "es": "Kyō wa nangatsu nannichi desu ka?",
+            "en": "What's today's date?"
+          },
+          {
+            "es": "Gogatsu mikka desu.",
+            "en": "It's May 3rd"
+          },
+          {
+            "es": "Tanjōbi wa Hachigatsu tooka desu.",
+            "en": "My birthday is August 10th"
+          }
+        ]
+      },
+      {
+        "title": "Asking and chatting about the weather",
+        "text": "Tenki wa dō desu ka? means “How's the weather?”. For yesterday, change desu to deshita: Kinō wa dō deshita ka? (How was yesterday?). Deshō means “probably”, and it's how weather forecasts talk: Ashita wa ame deshō (It will probably rain tomorrow). Add ne at the end to invite the other person to agree. It's the friendly way to start small talk.",
+        "examples": [
+          {
+            "es": "Tenki wa dō desu ka?",
+            "en": "How's the weather?"
+          },
+          {
+            "es": "Ashita wa ame deshō.",
+            "en": "It will probably rain tomorrow"
+          },
+          {
+            "es": "Ii tenki desu ne.",
+            "en": "It's nice weather, isn't it?"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Natsu",
+        "tip": "tsu is one quick sound, like the ts at the end of “cats”, with a very light u: nah-tsoo. You hear it again in gatsu and tsuitachi: tsoo-ee-tah-chee. Keep the syllables even."
+      },
+      {
+        "word": "Atsukatta",
+        "tip": "The small っ is a short silent beat. Stop for a moment before the last ta: ah-tsoo-kah-(pause)-tah. Mikka works the same way: mee-(pause)-kah."
+      },
+      {
+        "word": "Tanjōbi",
+        "tip": "Hold long vowels for two beats: tahn-joh-oh-bee. Kyō is kyoh-oh, and juu in Juunigatsu is joo-oo. If you cut them short, the word can change or sound wrong."
+      }
+    ],
+    "regional": [
+      {
+        "en": "It's nice weather, isn't it?",
+        "spain": "Ii tenki desu ne.",
+        "latam": "Ee tenki ya naa.",
+        "note": "In Osaka, ya often replaces da or desu between friends. With strangers and staff, use the standard polite form."
+      },
+      {
+        "en": "It will probably rain",
+        "spain": "Ame deshō.",
+        "latam": "Ame yaro.",
+        "note": "Yaro is the Kansai way to say “probably” among friends. Weather forecasts on TV always use deshō."
+      },
+      {
+        "en": "Really?",
+        "spain": "Hontō desu ka?",
+        "latam": "Honma ni?",
+        "note": "You'll hear honma all over Osaka in casual talk. Hontō desu ka? is polite and works everywhere in Japan."
+      }
+    ]
+  }
+}

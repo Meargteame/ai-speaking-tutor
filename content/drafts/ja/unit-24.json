@@ -1,0 +1,563 @@
+{
+  "id": 24,
+  "topic": "Last weekend (level A2)\nGrammar for this unit: plain past in casual talk.\nThe learner should be able to say: I can say what I did; I can say how it was.\nCheckpoint role-play (tell me about, played by sunny): Telling a friend (Sunny) about your weekend in casual speech.\nThe guide covers: Plain past in casual talk: tabeta, itta, yomanakatta; Friends say Nani shita? and Dō datta? to ask about last weekend; Link events with soshite, sorekara and demo.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Yesterday: Kinō nani shita? (What did you do yesterday?); Ie ni ita (I was at home); Terebi o mita (I watched TV); Nanimo shinakatta (I didn't do anything)\n2. Where you went: Doko ni itta? (Where did you go?); Shibuya ni itta (I went to Shibuya); Tomodachi to eiga o mita (I saw a film with a friend); Hitori de itta (I went alone)\n3. How was it?: Dō datta? (How was it?); Tanoshikatta (It was fun); Omoshirokatta yo (It was interesting); Tsumaranakatta (It was boring)\n4. When it happened: Doyōbi no asa (Saturday morning); Sono ato (After that); Sorekara (And then); Konaida (The other day)\n5. Review: Kinō nani shita? (What did you do yesterday?); Doko ni itta? (Where did you go?); Dō datta? (How was it?); Tanoshikatta (It was fun)",
+  "unit": {
+    "title": "Last weekend",
+    "goal": "Tell a friend what you did and how it was, in casual speech",
+    "example": "Kinō nani shita? Shibuya ni itta. Tanoshikatta!",
+    "canDo": "I can say what I did and how it was",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Yesterday",
+      "phrases": [
+        {
+          "es": "Kinō nani shita?",
+          "en": "What did you do yesterday? (casual)"
+        },
+        {
+          "es": "Ie ni ita.",
+          "en": "I was at home. (casual)"
+        },
+        {
+          "es": "Terebi o mita.",
+          "en": "I watched TV. (casual)"
+        },
+        {
+          "es": "Nanimo shinakatta.",
+          "en": "I didn't do anything. (casual)"
+        },
+        {
+          "es": "Hon o yonda.",
+          "en": "I read a book. (casual)"
+        },
+        {
+          "es": "Hayaku neta.",
+          "en": "I went to bed early. (casual)"
+        }
+      ],
+      "speak": {
+        "es": "Kinō nani shita?",
+        "en": "What did you do yesterday?"
+      },
+      "tip": "Keep every syllable even, with no strong beat. Hold the long ō in kinō for two beats: kee-noh-oh. The i in shita is almost silent, so it sounds like sh-tah. Let your voice rise a little at the end, like a question. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kinō nani shita?",
+        "en": "What did you do yesterday?",
+        "accept": [
+          "_ o mita",
+          "_ o yonda",
+          "_ o tabeta",
+          "_ o shita",
+          "_ ni itta",
+          "ie ni ita",
+          "nanimo shinakatta",
+          "hayaku neta",
+          "mita",
+          "yonda",
+          "tabeta",
+          "shita",
+          "itta",
+          "ita",
+          "neta",
+          "shinakatta",
+          "atta",
+          "_ ni atta",
+          "ikanakatta",
+          "doko ni mo ikanakatta"
+        ],
+        "hint": "… o mita.",
+        "tip": "Say what you did: “Terebi o mita”, “Hon o yonda”, “Ie ni ita” or “Nanimo shinakatta”.",
+        "reply": "Ii ne. Watashi mo terebi o mita.",
+        "replyEn": "Nice. I watched TV too."
+      }
+    },
+    {
+      "title": "Where you went",
+      "phrases": [
+        {
+          "es": "Doko ni itta?",
+          "en": "Where did you go? (casual)"
+        },
+        {
+          "es": "Shibuya ni itta.",
+          "en": "I went to Shibuya. (casual)"
+        },
+        {
+          "es": "Tomodachi to eiga o mita.",
+          "en": "I saw a film with a friend. (casual)"
+        },
+        {
+          "es": "Hitori de itta.",
+          "en": "I went alone. (casual)"
+        },
+        {
+          "es": "Dare to itta?",
+          "en": "Who did you go with? (casual)"
+        },
+        {
+          "es": "Doko ni mo ikanakatta.",
+          "en": "I didn't go anywhere. (casual)"
+        }
+      ],
+      "speak": {
+        "es": "Tomodachi to eiga o mita.",
+        "en": "I saw a film with a friend."
+      },
+      "tip": "Keep the syllables even: toh-moh-dah-chee toh eh-eh-gah oh mee-tah. The ei in eiga sounds like a long eh, held for two beats. The little word o sounds like oh. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kinō doko ni itta?",
+        "en": "Where did you go yesterday?",
+        "accept": [
+          "_ ni itta",
+          "_ e itta",
+          "itta",
+          "ikanakatta",
+          "doko ni mo ikanakatta",
+          "ie ni ita",
+          "hitori de itta",
+          "tomodachi to itta",
+          "_ ni",
+          "_ e"
+        ],
+        "hint": "… ni itta.",
+        "tip": "Say a place: “Shibuya ni itta”. Or say “Doko ni mo ikanakatta”.",
+        "reply": "Ii ne! Watashi mo ikitai.",
+        "replyEn": "Nice! I want to go too."
+      }
+    },
+    {
+      "title": "How was it?",
+      "phrases": [
+        {
+          "es": "Dō datta?",
+          "en": "How was it? (casual)"
+        },
+        {
+          "es": "Tanoshikatta.",
+          "en": "It was fun. (casual)"
+        },
+        {
+          "es": "Omoshirokatta yo.",
+          "en": "It was interesting. (casual)"
+        },
+        {
+          "es": "Tsumaranakatta.",
+          "en": "It was boring. (casual)"
+        },
+        {
+          "es": "Totemo yokatta.",
+          "en": "It was really good. (casual)"
+        },
+        {
+          "es": "Oishikatta.",
+          "en": "It was delicious. (casual)"
+        }
+      ],
+      "speak": {
+        "es": "Omoshirokatta yo.",
+        "en": "It was interesting, you know."
+      },
+      "tip": "Say it evenly: oh-moh-shee-roh-kaht-tah yoh. The r is a light tap, like the tt in American “butter”. Before tta, make a short silent beat, as if you stop for a moment. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Eiga wa dō datta?",
+        "en": "How was the film?",
+        "accept": [
+          "tanoshikatta",
+          "omoshirokatta",
+          "tsumaranakatta",
+          "yokatta",
+          "totemo yokatta",
+          "oishikatta",
+          "maa maa",
+          "omoshirokunakatta",
+          "yokunakatta"
+        ],
+        "hint": "Omoshirokatta yo.",
+        "tip": "Say how it was: “Tanoshikatta”, “Omoshirokatta” or “Tsumaranakatta”.",
+        "reply": "Hontō? Watashi mo mitai.",
+        "replyEn": "Really? I want to see it too."
+      }
+    },
+    {
+      "title": "When it happened",
+      "phrases": [
+        {
+          "es": "Doyōbi no asa",
+          "en": "Saturday morning"
+        },
+        {
+          "es": "Sono ato",
+          "en": "After that"
+        },
+        {
+          "es": "Sorekara",
+          "en": "And then"
+        },
+        {
+          "es": "Konaida",
+          "en": "The other day"
+        },
+        {
+          "es": "Doyōbi no asa, kōen ni itta.",
+          "en": "On Saturday morning, I went to the park. (casual)"
+        },
+        {
+          "es": "Demo, tsukareta.",
+          "en": "But I got tired. (casual)"
+        }
+      ],
+      "speak": {
+        "es": "Doyōbi no asa, kōen ni itta.",
+        "en": "On Saturday morning, I went to the park."
+      },
+      "tip": "Hold each long ō for two beats: doh-yoh-oh-bee, koh-oh-en. In itta, make a short silent beat before tah: ee, pause, tah. Keep all the other syllables even. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Doyōbi no asa, nani shita?",
+        "en": "What did you do on Saturday morning?",
+        "accept": [
+          "_ ni itta",
+          "_ e itta",
+          "_ o mita",
+          "_ o shita",
+          "_ o tabeta",
+          "_ o yonda",
+          "ie ni ita",
+          "nanimo shinakatta",
+          "itta",
+          "mita",
+          "shita",
+          "tabeta",
+          "yonda",
+          "neta",
+          "ita",
+          "atta",
+          "_ ni atta",
+          "ikanakatta",
+          "doko ni mo ikanakatta",
+          "tsukareta"
+        ],
+        "hint": "Doyōbi no asa, … ni itta.",
+        "tip": "Say what you did: “Kōen ni itta” or “Terebi o mita”. You can add “Sorekara” and one more thing.",
+        "reply": "Sorekara?",
+        "replyEn": "And then?"
+      }
+    },
+    {
+      "title": "Weekend review",
+      "phrases": [
+        {
+          "es": "Kinō nani shita?",
+          "en": "What did you do yesterday? (casual)"
+        },
+        {
+          "es": "Doko ni itta?",
+          "en": "Where did you go? (casual)"
+        },
+        {
+          "es": "Dō datta?",
+          "en": "How was it? (casual)"
+        },
+        {
+          "es": "Tanoshikatta.",
+          "en": "It was fun. (casual)"
+        },
+        {
+          "es": "Sono ato, tomodachi ni atta.",
+          "en": "After that, I met a friend. (casual)"
+        },
+        {
+          "es": "Soshite, sushi o tabeta.",
+          "en": "And I ate sushi. (casual)"
+        }
+      ],
+      "speak": {
+        "es": "Sono ato, tomodachi ni atta.",
+        "en": "After that, I met a friend."
+      },
+      "tip": "Keep it even: soh-noh ah-toh, toh-moh-dah-chee nee aht-tah. In ato, the t is short and soft. In atta, make a short silent beat before tah. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Kinō wa dō datta?",
+        "en": "How was yesterday?",
+        "accept": [
+          "tanoshikatta",
+          "omoshirokatta",
+          "tsumaranakatta",
+          "yokatta",
+          "totemo yokatta",
+          "maa maa",
+          "_ ni itta",
+          "_ o mita",
+          "_ o tabeta",
+          "nanimo shinakatta",
+          "ie ni ita",
+          "_ e itta",
+          "itta",
+          "atta",
+          "_ ni atta",
+          "_ o shita",
+          "shita",
+          "_ o yonda",
+          "oishikatta"
+        ],
+        "hint": "Tanoshikatta yo. … ni itta.",
+        "tip": "Say how it was, then what you did: “Tanoshikatta. Shibuya ni itta.”",
+        "reply": "Hontō? Ii ne!",
+        "replyEn": "Really? Nice!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Sorekara",
+      "Sono ato"
+    ],
+    [
+      "Tanoshikatta.",
+      "Omoshirokatta yo."
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Doko ni itta?",
+      "words": [
+        "e"
+      ]
+    },
+    {
+      "phrase": "Shibuya ni itta.",
+      "words": [
+        "e"
+      ]
+    },
+    {
+      "phrase": "Doyōbi no asa, kōen ni itta.",
+      "words": [
+        "e"
+      ]
+    },
+    {
+      "phrase": "Soshite, sushi o tabeta.",
+      "words": [
+        "Sorekara"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "Last weekend",
+    "who": "your friend Sunny",
+    "kind": "sunny",
+    "prop": "",
+    "scene": "It's Monday. Your friend Sunny wants to hear about your weekend. Talk like friends, in casual speech: say what you did, who you went with, how it was, and what you did after that.",
+    "headline": "You can say what you did and how it was",
+    "tasks": [
+      {
+        "id": "did",
+        "label": "Say what you did",
+        "doneWhen": "You said what you did on Saturday"
+      },
+      {
+        "id": "who",
+        "label": "Say who you went with",
+        "doneWhen": "You said who you went with, or that you went alone"
+      },
+      {
+        "id": "how",
+        "label": "Say how it was",
+        "doneWhen": "You said how it was"
+      },
+      {
+        "id": "then",
+        "label": "Say what you did next",
+        "doneWhen": "You said one more thing you did"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Doyōbi wa nani shita?",
+        "en": "What did you do on Saturday?",
+        "you": "Shibuya ni itta.",
+        "keys": [
+          "itta",
+          "mita",
+          "yonda",
+          "tabeta",
+          "shita",
+          "ita",
+          "neta",
+          "atta",
+          "shinakatta",
+          "ikanakatta"
+        ],
+        "hint": "… ni itta.",
+        "note": "Or another place: “Kōen ni itta.”",
+        "completes": "did"
+      },
+      {
+        "waiter": "Ii ne! Dare to itta?",
+        "en": "Nice! Who did you go with?",
+        "you": "Tomodachi to itta.",
+        "keys": [
+          "tomodachi",
+          "hitori",
+          "to",
+          "de"
+        ],
+        "hint": "Tomodachi to itta.",
+        "note": "Or “Hitori de itta” if you went alone.",
+        "completes": "who"
+      },
+      {
+        "waiter": "Dō datta?",
+        "en": "How was it?",
+        "you": "Tanoshikatta yo.",
+        "keys": [
+          "tanoshikatta",
+          "omoshirokatta",
+          "tsumaranakatta",
+          "yokatta",
+          "oishikatta",
+          "maa"
+        ],
+        "hint": "",
+        "note": "Or “Tsumaranakatta” if it was boring.",
+        "completes": "how"
+      },
+      {
+        "waiter": "Hontō? Sorekara?",
+        "en": "Really? And then?",
+        "you": "Sono ato, sushi o tabeta.",
+        "keys": [
+          "tabeta",
+          "mita",
+          "itta",
+          "atta",
+          "neta",
+          "yonda",
+          "shita",
+          "sorekara",
+          "ato",
+          "soshite",
+          "demo"
+        ],
+        "hint": "Sono ato, … o tabeta.",
+        "note": "You can start with “Sorekara” or “Sono ato”.",
+        "completes": "then"
+      }
+    ],
+    "closing": {
+      "waiter": "Ii shuumatsu datta ne! Jaa, mata ne.",
+      "en": "Sounds like a great weekend! See you."
+    },
+    "words": [
+      "itta",
+      "datta",
+      "tanoshikatta",
+      "sono ato"
+    ]
+  },
+  "guide": {
+    "intro": "Telling a friend what you did last weekend and how it was, in casual speech.",
+    "notes": [
+      {
+        "title": "Plain past: mita, itta, yonda",
+        "text": "With friends, you drop the polite -mashita. To make the plain past, take the te form you already know and change the final e to a: mite becomes mita, itte becomes itta, nonde becomes nonda. So tabemashita becomes tabeta, shimashita becomes shita, and imashita becomes ita. To say you didn't do something, start from the plain 'not' form, like tabenai or ikanai, and change -nai to -nakatta: tabenakatta, ikanakatta, yomanakatta. For i-adjectives, change the last i to -katta: tanoshii becomes tanoshikatta, and ii becomes yokatta. Keep -mashita with teachers, staff and people you have just met.",
+        "examples": [
+          {
+            "es": "Sushi o tabeta.",
+            "en": "I ate sushi. (casual)"
+          },
+          {
+            "es": "Shibuya ni itta.",
+            "en": "I went to Shibuya. (casual)"
+          },
+          {
+            "es": "Hon wa yomanakatta.",
+            "en": "I didn't read the book. (casual)"
+          },
+          {
+            "es": "Tanoshikatta.",
+            "en": "It was fun. (casual)"
+          }
+        ]
+      },
+      {
+        "title": "Nani shita? and Dō datta?",
+        "text": "The polite question is “Nani o shimashita ka?” Friends say “Nani shita?”: they drop o and ka, and the voice just rises at the end. “Dō datta?” is the casual way to say “Dō deshita ka?” (How was it?). Datta is the plain past of desu. Answer with a short plain past, and add yo when you want to share something new with your friend.",
+        "examples": [
+          {
+            "es": "Kinō nani shita?",
+            "en": "What did you do yesterday? (casual)"
+          },
+          {
+            "es": "Dō datta?",
+            "en": "How was it? (casual)"
+          },
+          {
+            "es": "Omoshirokatta yo.",
+            "en": "It was interesting, you know. (casual)"
+          }
+        ]
+      },
+      {
+        "title": "Soshite, sorekara, demo",
+        "text": "To tell a story, say one short sentence, then link the next one with a joining word at the start. Soshite means 'and'. Sorekara and sono ato mean 'and then' or 'after that', so they put events in order. Demo means 'but', and you use it for a change or a surprise.",
+        "examples": [
+          {
+            "es": "Kōen ni itta. Sorekara, eiga o mita.",
+            "en": "I went to the park. And then I saw a film. (casual)"
+          },
+          {
+            "es": "Soshite, sushi o tabeta.",
+            "en": "And I ate sushi. (casual)"
+          },
+          {
+            "es": "Tanoshikatta. Demo, tsukareta.",
+            "en": "It was fun. But I got tired. (casual)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Itta",
+        "tip": "The double t is a small silent beat. Stop for a moment before tah: ee, pause, tah. Keep the pause as long as one syllable. The same goes for mita versus itta: mita has no pause."
+      },
+      {
+        "word": "Dō datta?",
+        "tip": "Hold the long ō for two beats: doh-oh. Then say daht-tah with a short silent beat before tah. Keep every syllable even, and let your voice rise a little at the end."
+      },
+      {
+        "word": "Shita",
+        "tip": "The i is almost silent, so it sounds close to sh-tah. You hear the same light i in shimashita: shee-mahsh-tah."
+      }
+    ],
+    "regional": [
+      {
+        "en": "What did you do?",
+        "spain": "Nani shita?",
+        "latam": "Nani shitan?",
+        "note": "In Osaka, friends often add a soft n at the end of questions. Standard Japanese is fine everywhere."
+      },
+      {
+        "en": "It was interesting, you know.",
+        "spain": "Omoshirokatta yo.",
+        "latam": "Omorokatta de.",
+        "note": "Kansai speakers shorten omoshiroi to omoro and use de where Tokyo uses yo."
+      },
+      {
+        "en": "I didn't do anything.",
+        "spain": "Nanimo shinakatta.",
+        "latam": "Nanimo sehenkatta.",
+        "note": "Kansai has its own 'not' ending, -hen. You will hear it from friends in Osaka, but you don't need to use it."
+      },
+      {
+        "en": "Really?",
+        "spain": "Hontō?",
+        "latam": "Honma?",
+        "note": "Honma is the classic Osaka word. Use the standard forms in this course. Kansai speech is casual talk between friends from the region."
+      }
+    ]
+  }
+}

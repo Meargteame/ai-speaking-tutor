@@ -1,0 +1,494 @@
+{
+  "id": 9,
+  "topic": "Work and studies (level A1)\nGrammar for this unit: de hataraite imasu as a set phrase.\nThe learner should be able to say: I can say what I do and where; I can give contact details.\nCheckpoint role-play (pass it on, played by maya): Talking about your job and exchanging contact details with a new colleague (Maya).\nThe guide covers: Jobs and studies use desu: Gakusei desu, Kaishain desu; de hataraite imasu (I work at/for) and de benkyō shite imasu are learned as set phrases; Contact details: say digits one by one, and the @ is atto.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Jobs: Gakusei desu (I'm a student); Kaishain desu (I'm an office worker); Sensei desu (I'm a teacher); Oshigoto wa nan desu ka (What do you do?)\n2. Where you work and study: Ginkō de hataraite imasu (I work at a bank); Daigaku de benkyō shite imasu (I study at a university); Kaisha wa Tōkyō ni arimasu (My company is in Tokyo); Dochira de hataraite imasu ka (Where do you work?)\n3. Contact details: Meeru adoresu wa nan desu ka (What is your email address?); Denwa bangō o oshiete kudasai (Please tell me your phone number); Zero kyuu zero no ichi ni san yon (090-1234); Meishi o dōzo (Here is my business card)\n4. Your working day: Kyō wa isogashii desu (I'm busy today); Ku-ji kara go-ji made desu (It's from nine to five); Getsuyōbi kara Kin'yōbi made hataraite imasu (I work Monday to Friday); Kyuukei wa juuniji desu (My break is at twelve)\n5. Review: Oshigoto wa nan desu ka (What do you do?); Ginkō de hataraite imasu (I work at a bank); Denwa bangō o oshiete kudasai (Please tell me your phone number); Kyō wa isogashii desu (I'm busy today)",
+  "unit": {
+    "title": "Work and studies",
+    "goal": "Say what you do and where, and swap contact details",
+    "example": "Kaishain desu. Ginkō de hataraite imasu.",
+    "canDo": "I can say what I do and where, and give my contact details",
+    "icon": "chat"
+  },
+  "lessons": [
+    {
+      "title": "Jobs",
+      "phrases": [
+        {
+          "es": "Gakusei desu.",
+          "en": "I'm a student."
+        },
+        {
+          "es": "Kaishain desu.",
+          "en": "I'm an office worker."
+        },
+        {
+          "es": "Sensei desu.",
+          "en": "I'm a teacher."
+        },
+        {
+          "es": "Isha desu.",
+          "en": "I'm a doctor."
+        },
+        {
+          "es": "Ten'in desu.",
+          "en": "I'm a shop clerk."
+        },
+        {
+          "es": "Oshigoto wa nan desu ka?",
+          "en": "What do you do? (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Kaishain desu.",
+        "en": "I'm an office worker."
+      },
+      "tip": "Say kaishain in five even beats: kah-ee-shah-ee-n, with no strong syllable. The u in desu is almost silent, so it sounds like dess. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hajimemashite. Oshigoto wa nan desu ka?",
+        "en": "Nice to meet you. What do you do?",
+        "accept": [
+          "gakusei",
+          "kaishain",
+          "sensei",
+          "isha",
+          "ten in",
+          "_ desu",
+          "watashi wa _ desu"
+        ],
+        "hint": "Gakusei desu.",
+        "tip": "Say your job and add desu: “Gakusei desu”, “Kaishain desu” or “Sensei desu”.",
+        "reply": "Ii desu ne!",
+        "replyEn": "That's nice!"
+      }
+    },
+    {
+      "title": "Where you work and study",
+      "phrases": [
+        {
+          "es": "Ginkō de hataraite imasu.",
+          "en": "I work at a bank."
+        },
+        {
+          "es": "Hoteru de hataraite imasu.",
+          "en": "I work at a hotel."
+        },
+        {
+          "es": "Daigaku de benkyō shite imasu.",
+          "en": "I study at a university."
+        },
+        {
+          "es": "Nihongo o benkyō shite imasu.",
+          "en": "I'm studying Japanese."
+        },
+        {
+          "es": "Kaisha wa Tōkyō ni arimasu.",
+          "en": "My company is in Tokyo."
+        },
+        {
+          "es": "Dochira de hataraite imasu ka?",
+          "en": "Where do you work? (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Ginkō de hataraite imasu.",
+        "en": "I work at a bank."
+      },
+      "tip": "Hold the ō in ginkō for two beats: geen-koh-oh. Then keep every beat even: hah-tah-rah-ee-teh ee-mahs, with the final u almost silent. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Dochira de hataraite imasu ka?",
+        "en": "Where do you work?",
+        "accept": [
+          "_ de hataraite imasu",
+          "_ _ de hataraite imasu",
+          "_ de hataraite",
+          "_ de benkyou shite imasu",
+          "_ de",
+          "ginkou",
+          "kaisha",
+          "hoteru",
+          "konbini",
+          "daigaku"
+        ],
+        "hint": "… de hataraite imasu.",
+        "tip": "Name the place and add “de hataraite imasu”. A student can say “Daigaku de benkyō shite imasu”.",
+        "reply": "Sō desu ka. Ii desu ne.",
+        "replyEn": "I see. That's nice."
+      }
+    },
+    {
+      "title": "Contact details",
+      "phrases": [
+        {
+          "es": "Meeru adoresu wa nan desu ka?",
+          "en": "What is your email address?"
+        },
+        {
+          "es": "Yui atto meeru dotto komu desu.",
+          "en": "It's yui@meeru.com."
+        },
+        {
+          "es": "Denwa bangō o oshiete kudasai.",
+          "en": "Please tell me your phone number."
+        },
+        {
+          "es": "Zero kyuu zero no ichi ni san yon.",
+          "en": "090-1234."
+        },
+        {
+          "es": "Mō ichido onegaishimasu.",
+          "en": "One more time, please."
+        },
+        {
+          "es": "Meishi o dōzo.",
+          "en": "Here is my business card."
+        }
+      ],
+      "speak": {
+        "es": "Denwa bangō o oshiete kudasai.",
+        "en": "Please tell me your phone number."
+      },
+      "tip": "Hold the ō in bangō for two beats: bahn-goh-oh. Say oshiete in four even beats, oh-shee-eh-teh, and kudasai as koo-dah-sah-ee. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Denwa bangō wa nan desu ka?",
+        "en": "What's your phone number?",
+        "accept": [
+          "zero",
+          "rei",
+          "ichi",
+          "ni",
+          "san",
+          "yon",
+          "go",
+          "roku",
+          "nana",
+          "hachi",
+          "kyuu"
+        ],
+        "hint": "Zero kyuu zero no … desu.",
+        "tip": "Say your number one digit at a time: “zero kyuu zero no ichi ni san yon”.",
+        "reply": "Arigatō gozaimasu.",
+        "replyEn": "Thank you."
+      }
+    },
+    {
+      "title": "Your working day",
+      "phrases": [
+        {
+          "es": "Kyō wa isogashii desu.",
+          "en": "I'm busy today."
+        },
+        {
+          "es": "Kuji kara goji made desu.",
+          "en": "It's from nine to five."
+        },
+        {
+          "es": "Getsuyōbi kara Kin'yōbi made hataraite imasu.",
+          "en": "I work Monday to Friday."
+        },
+        {
+          "es": "Doyōbi wa yasumi desu.",
+          "en": "Saturday is my day off."
+        },
+        {
+          "es": "Kyuukei wa juuniji desu.",
+          "en": "My break is at twelve."
+        },
+        {
+          "es": "Oshigoto wa nanji kara nanji made desu ka?",
+          "en": "What time do you work from and until?"
+        }
+      ],
+      "speak": {
+        "es": "Kuji kara goji made desu.",
+        "en": "It's from nine to five."
+      },
+      "tip": "The r in kara is a light tap, like the dd in ladder: kah-dah, but softer. Keep it even: koo-jee kah-rah goh-jee mah-deh dess. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Oshigoto wa nanji kara nanji made desu ka?",
+        "en": "What time do you work from and until?",
+        "accept": [
+          "_ kara _ made desu",
+          "_ kara _ made",
+          "_ _ kara _ _ made",
+          "_ _ kara _ _ made desu",
+          "_ kara",
+          "_ made"
+        ],
+        "hint": "… kara … made desu.",
+        "tip": "Use kara (from) and made (until): “Kuji kara goji made desu”.",
+        "reply": "Sō desu ka. Isogashii desu ne.",
+        "replyEn": "I see. You're busy, aren't you."
+      }
+    },
+    {
+      "title": "Work review",
+      "phrases": [
+        {
+          "es": "Oshigoto wa nan desu ka?",
+          "en": "What do you do? (polite)"
+        },
+        {
+          "es": "Kaishain desu.",
+          "en": "I'm an office worker."
+        },
+        {
+          "es": "Ginkō de hataraite imasu.",
+          "en": "I work at a bank."
+        },
+        {
+          "es": "Denwa bangō o oshiete kudasai.",
+          "en": "Please tell me your phone number."
+        },
+        {
+          "es": "Meishi o dōzo.",
+          "en": "Here is my business card."
+        },
+        {
+          "es": "Kyō wa isogashii desu.",
+          "en": "I'm busy today."
+        }
+      ],
+      "speak": {
+        "es": "Kaisha wa Tōkyō ni arimasu.",
+        "en": "My company is in Tokyo."
+      },
+      "tip": "Tōkyō has two long ō sounds: toh-oh-kyoh-oh. Kyo is one quick beat, not kee-oh. Hold each ō for two beats. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hajimemashite. Oshigoto wa nan desu ka?",
+        "en": "Nice to meet you. What do you do?",
+        "accept": [
+          "gakusei",
+          "kaishain",
+          "sensei",
+          "isha",
+          "ten in",
+          "_ desu",
+          "_ de hataraite imasu",
+          "_ _ de hataraite imasu",
+          "_ de benkyou shite imasu",
+          "_ de"
+        ],
+        "hint": "Kaishain desu. … de hataraite imasu.",
+        "tip": "Say your job, where you work or study, or both.",
+        "reply": "Ii desu ne. Yoroshiku onegaishimasu.",
+        "replyEn": "That's nice. Pleased to meet you."
+      }
+    }
+  ],
+  "twins": [],
+  "alsoRight": [
+    {
+      "phrase": "Oshigoto wa nan desu ka?",
+      "words": [
+        "Shigoto"
+      ]
+    },
+    {
+      "phrase": "Dochira de hataraite imasu ka?",
+      "words": [
+        "Doko"
+      ]
+    },
+    {
+      "phrase": "Zero kyuu zero no ichi ni san yon.",
+      "words": [
+        "rei"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "A new colleague",
+    "who": "Maya, your new colleague",
+    "kind": "maya",
+    "prop": "",
+    "scene": "You meet Maya, a new colleague, at a work event in Tokyo. Tell her what you do and where you work, ask for her phone number, then give her your email address or your business card.",
+    "headline": "You can say what you do and where, and swap contact details",
+    "tasks": [
+      {
+        "id": "job",
+        "label": "Say what you do",
+        "doneWhen": "You named your job with desu"
+      },
+      {
+        "id": "place",
+        "label": "Say where you work or study",
+        "doneWhen": "You named a place with de hataraite imasu or de benkyō shite imasu"
+      },
+      {
+        "id": "ask",
+        "label": "Ask for her phone number",
+        "doneWhen": "You asked for her phone number or email in Japanese"
+      },
+      {
+        "id": "give",
+        "label": "Give your contact details",
+        "doneWhen": "You said your email address or offered your business card"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Hajimemashite. Watashi wa Maya desu. Oshigoto wa nan desu ka?",
+        "en": "Nice to meet you. I'm Maya. What do you do?",
+        "you": "Hajimemashite. Kaishain desu.",
+        "keys": [
+          "gakusei",
+          "kaishain",
+          "sensei",
+          "isha",
+          "ten in",
+          "tenin"
+        ],
+        "hint": "Kaishain desu.",
+        "note": "Or say your own job: “Gakusei desu”, “Sensei desu”.",
+        "completes": "job"
+      },
+      {
+        "waiter": "Sō desu ka. Dochira de hataraite imasu ka?",
+        "en": "I see. Where do you work?",
+        "you": "Ginkō de hataraite imasu.",
+        "keys": [
+          "hataraite",
+          "benkyou",
+          "ginkou",
+          "hoteru",
+          "kaisha",
+          "daigaku",
+          "konbini"
+        ],
+        "hint": "… de hataraite imasu.",
+        "note": "A student can say “Daigaku de benkyō shite imasu”.",
+        "completes": "place"
+      },
+      {
+        "waiter": "Ii desu ne. Watashi wa Tōkyō no kaisha de hataraite imasu.",
+        "en": "That's nice. I work at a company in Tokyo.",
+        "you": "Denwa bangō o oshiete kudasai.",
+        "keys": [
+          "denwa",
+          "bangou",
+          "meeru",
+          "adoresu",
+          "oshiete"
+        ],
+        "hint": "Denwa bangō o oshiete kudasai.",
+        "note": "You can also ask “Meeru adoresu wa nan desu ka?”",
+        "completes": "ask"
+      },
+      {
+        "waiter": "Hai. Zero kyuu zero no ichi ni san yon desu. Meeru adoresu wa nan desu ka?",
+        "en": "Sure. It's 090-1234. What's your email address?",
+        "you": "Yui atto meeru dotto komu desu.",
+        "keys": [
+          "atto",
+          "dotto",
+          "meishi"
+        ],
+        "hint": "… atto … dotto komu desu.",
+        "note": "Or hand over your card: “Meishi o dōzo.”",
+        "completes": "give"
+      }
+    ],
+    "closing": {
+      "waiter": "Arigatō gozaimasu. Yoroshiku onegaishimasu.",
+      "en": "Thank you. I look forward to working with you."
+    },
+    "words": [
+      "kaishain",
+      "hataraite imasu",
+      "denwa bangō",
+      "meishi"
+    ]
+  },
+  "guide": {
+    "intro": "Saying what you do and where you do it, swapping phone numbers and email addresses, and talking about your working day.",
+    "notes": [
+      {
+        "title": "Jobs use desu",
+        "text": "To say your job, put the job word before desu: “Gakusei desu” (I'm a student), “Kaishain desu” (I'm an office worker). You don't need watashi wa, because it's clear you are talking about yourself. To ask someone else, say “Oshigoto wa nan desu ka?” The o- at the start of oshigoto makes it polite, because it is their job. For your own job, say shigoto with no o-: “Shigoto wa kuji kara goji made desu.”",
+        "examples": [
+          {
+            "es": "Gakusei desu.",
+            "en": "I'm a student."
+          },
+          {
+            "es": "Sensei desu.",
+            "en": "I'm a teacher."
+          },
+          {
+            "es": "Oshigoto wa nan desu ka?",
+            "en": "What do you do? (polite)"
+          }
+        ]
+      },
+      {
+        "title": "Where you work: de hataraite imasu",
+        "text": "Learn “de hataraite imasu” (I work at) and “de benkyō shite imasu” (I study at) as whole set phrases. Put the place in front, and de marks the place where you do it: “Ginkō de hataraite imasu.” To say where something is, to say where something is, use ni and arimasu: “Kaisha wa Tōkyō ni arimasu.” “Dochira” is a polite way to say “where”, so “Dochira de hataraite imasu ka?” is a good question for a new colleague.",
+        "examples": [
+          {
+            "es": "Ginkō de hataraite imasu.",
+            "en": "I work at a bank."
+          },
+          {
+            "es": "Daigaku de benkyō shite imasu.",
+            "en": "I study at a university."
+          },
+          {
+            "es": "Kaisha wa Tōkyō ni arimasu.",
+            "en": "My company is in Tokyo."
+          }
+        ]
+      },
+      {
+        "title": "Numbers and email addresses",
+        "text": "Say phone numbers one digit at a time. Zero is zero or rei. Use yon for 4, nana for 7 and kyuu for 9, so they are easy to hear. Between groups of digits, say no, where English has a dash. In an email address, @ is atto and the dot is dotto. If you miss something, say “Mō ichido onegaishimasu” (One more time, please).",
+        "examples": [
+          {
+            "es": "Zero kyuu zero no ichi ni san yon.",
+            "en": "090-1234."
+          },
+          {
+            "es": "Yui atto meeru dotto komu desu.",
+            "en": "It's yui@meeru.com."
+          },
+          {
+            "es": "Mō ichido onegaishimasu.",
+            "en": "One more time, please."
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Kaishain",
+        "tip": "Five even beats with no strong syllable: kah-ee-shah-ee-n. The final n is a full beat of its own."
+      },
+      {
+        "word": "Hataraite imasu",
+        "tip": "The r is a light tap, like the dd in ladder. Keep every beat even: hah-tah-rah-ee-teh ee-mah-s. The u at the end of imasu is almost silent."
+      },
+      {
+        "word": "Bangō",
+        "tip": "Hold the ō for two beats: bahn-goh-oh. Tōkyō has two long ō sounds: toh-oh-kyoh-oh, and kyo is one quick beat."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "You will hear ookini (oh-oh-kee-nee) in Osaka shops and among friends. Arigatō gozaimasu works everywhere."
+      },
+      {
+        "en": "I'm busy today.",
+        "spain": "Kyō wa isogashii desu.",
+        "latam": "Kyō wa isogashii nen.",
+        "note": "Nen is a friendly Kansai ending used with friends and family. At work and with strangers, use desu."
+      },
+      {
+        "en": "That's right.",
+        "spain": "Hai, sō desu.",
+        "latam": "Sō ya.",
+        "note": "Kansai uses ya where casual Tokyo speech uses da. Many people in Osaka speak standard polite Japanese at work, so the desu forms in this unit are always safe."
+      }
+    ]
+  }
+}
