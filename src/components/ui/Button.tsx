@@ -17,7 +17,7 @@ const base =
  * The ledge's color sits in --ledge. Hover sinks a button halfway into its ledge and keeps its color; a press
  * sinks it all the way. A disabled button doesn't move.
  */
-const ledge =
+export const ledge =
   "shadow-[4px_4px_0_var(--ledge)] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--ledge)] " +
   "disabled:hover:translate-x-0 disabled:hover:translate-y-0 disabled:hover:shadow-[4px_4px_0_var(--ledge)]";
 

@@ -1,10 +1,10 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { usePreloadCast } from "@/components/buddy/Cast";
-import { Button } from "@/components/ui/Button";
-import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
+import { Button, buttonClasses, ledge } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { useAccount } from "@/lib/account";
 import { usePremium } from "@/lib/premium";
@@ -17,20 +17,23 @@ import { speak } from "@/lib/speak";
 import type { Scenario } from "@/lib/course";
 import { activeCourseId, useActiveCourse } from "@/lib/courseStore";
 import { clearSessions, commonFixes, saveSession, useSessions } from "@/lib/talkStore";
-import { AudioButtons, panel, Stage, StagePage, StageTitle } from "./ui";
+import { AudioButtons, panel, Stage, StagePage, StageTitle, type StageArt } from "./ui";
 
 type Fix = { youSaid: string; tryInstead: string; en: string; why: string };
 type Msg = { who: "lucia" | "you"; es: string; en?: string; fix?: Fix | null; live?: boolean };
 type Done = { reply: { es: string; en: string }; correction?: Fix | null; facts?: string[]; goalsMet?: string[] };
 type Gate = "ok" | "sign-in" | "premium" | "down";
 
-const topicsWith = (partner: string): { id: string; label: string; blurb: string; icon: ClayIconName }[] => [
-  { id: "Introduce yourself", label: "Introduce yourself", blurb: "Name, where you’re from, what you do", icon: "smalltalk" },
-  { id: "Order food and drinks", label: "Café and food", blurb: "Order, ask for the bill, say what you like", icon: "coffee" },
-  { id: "Family and friends", label: "Family and friends", blurb: "Talk about the people in your life", icon: "chat" },
-  { id: "My day", label: "My day", blurb: "Routines, work, what you did today", icon: "target" },
-  { id: "Travel", label: "Travel", blurb: "Directions, hotels, plans for a trip", icon: "plane" },
-  { id: "Anything you like", label: "Surprise me", blurb: `${partner} picks something easy`, icon: "mic" },
+/* Before a talk: Maya at a microphone, with a few of the situations in speech bubbles. During it she reacts instead. */
+const chatScene: StageArt = { src: "/talk/maya-chat.webp", w: 1000, h: 740 };
+
+const topicsWith = (partner: string): { id: string; label: string; blurb: string; picture: string }[] => [
+  { id: "Introduce yourself", label: "Introduce yourself", blurb: "Name, where you’re from, what you do", picture: "/illustrations/unit-hello.webp" },
+  { id: "Order food and drinks", label: "Café and food", blurb: "Order, ask for the bill, say what you like", picture: "/illustrations/unit-cafe.webp" },
+  { id: "Family and friends", label: "Family and friends", blurb: "Talk about the people in your life", picture: "/illustrations/unit-7.webp" },
+  { id: "My day", label: "My day", blurb: "Routines, work, what you did today", picture: "/illustrations/unit-11.webp" },
+  { id: "Travel", label: "Travel", blurb: "Directions, hotels, plans for a trip", picture: "/illustrations/unit-20.webp" },
+  { id: "Anything you like", label: "Surprise me", blurb: `${partner} picks something easy`, picture: "/illustrations/unit-25.webp" },
 ];
 
 
@@ -50,14 +53,16 @@ function Bubble({ m, showEn }: { m: Msg; showEn: boolean }) {
   );
 }
 
-/** One thing to talk about: a plain row. */
-function TopicRow({ icon, title, blurb, extra, onClick }: { icon: ClayIconName; title: string; blurb: string; extra?: string; onClick: () => void }) {
+/** One thing to talk about: a picture button, two to a row. */
+function TopicButton({ picture, title, blurb, extra, onClick }: { picture: string; title: string; blurb: string; extra?: string; onClick: () => void }) {
   return (
-    <button type="button" onClick={onClick} className="group flex w-full items-center gap-4 rounded-xl px-3 py-2.5 text-left transition-colors duration-fast hover:bg-primary-soft">
-      <ClayIcon name={icon} size={48} />
-      <span className="min-w-0 flex-1"><span className="block font-display text-xl leading-tight">{title}</span><span className="block leading-snug text-ink-muted">{blurb}</span></span>
-      {extra && <span className="shrink-0 text-sm font-bold text-ink-muted">{extra}</span>}
-      <Icon name="back" size={20} className="shrink-0 rotate-180 text-ink-muted" />
+    <button type="button" onClick={onClick} className={cx("flex flex-col items-start rounded-[20px] border-2 border-line bg-surface p-3 text-left [--ledge:var(--color-line)] transition-[translate,box-shadow] duration-fast active:translate-x-[3px] active:translate-y-[3px] active:shadow-none sm:p-4", ledge)}>
+      <span className="flex w-full items-start justify-between gap-2">
+        <Image src={picture} alt="" width={480} height={400} unoptimized draggable={false} className="h-20 w-auto max-w-[75%] object-contain object-left select-none sm:h-24" />
+        {extra && <span className="shrink-0 text-sm font-bold text-ink-muted max-sm:hidden lg:max-xl:hidden">{extra}</span>}
+      </span>
+      <span className="mt-2 block font-display text-lg leading-tight sm:text-xl">{title}</span>
+      <span className="mt-0.5 block leading-snug text-ink-muted max-sm:text-[15px]">{blurb}</span>
     </button>
   );
 }
@@ -210,7 +215,7 @@ export function FreeTalkScreen() {
 
   const talking = !locked && gate !== "down" && topic !== null && !ended;
   const stage = (
-    <Stage art={`maya-${gate === "down" ? "sad" : !talking ? (ended ? "cheer" : "talk") : listening ? "listen" : busy ? "think" : "happy"}`}>
+    <Stage art={!talking && !ended && gate !== "down" ? chatScene : `maya-${gate === "down" ? "sad" : ended ? "cheer" : listening ? "listen" : busy ? "think" : "happy"}`}>
       {premium && !talking && <p className="mb-2"><span className="inline-flex items-center gap-1 rounded-full bg-warning-soft px-3 py-1 text-sm font-bold text-warning">★ Premium</span></p>}
       {talking ? (
         <>
@@ -242,7 +247,7 @@ export function FreeTalkScreen() {
                 <li key={t} className="flex gap-2"><Icon name="check" size={20} strokeWidth={2.75} className="mt-0.5 shrink-0 text-success" />{t}</li>
               ))}
             </ul>
-            <Link href={!signedIn || gate === "sign-in" ? "/sign-in" : "/paywall"} className="mt-6 inline-flex h-12 items-center rounded-2xl bg-primary px-6 font-bold text-on-primary shadow-[4px_4px_0_#4a24a6]">
+            <Link href={!signedIn || gate === "sign-in" ? "/sign-in" : "/paywall"} className={cx(buttonClasses("primary", "lg"), "mt-6")}>
               {!signedIn || gate === "sign-in" ? "Sign in" : "See Premium"}
             </Link>
           </section>
@@ -260,14 +265,14 @@ export function FreeTalkScreen() {
         <div>
           <section aria-labelledby="pick">
             <div role="tablist" aria-label="Kind of conversation" className="flex flex-wrap gap-2">
-              {([["scenarios", "Role-plays"], ["open", "Open chat"]] as const).map(([v, l]) => <button key={v} role="tab" aria-selected={mode === v} type="button" onClick={() => setMode(v)} className={cx("h-11 rounded-full border-2 px-5 font-bold", mode === v ? "border-primary bg-primary text-on-primary" : "border-line bg-surface hover:bg-primary-soft")}>{l}</button>)}
+              {([["scenarios", "Role-plays"], ["open", "Open chat"]] as const).map(([v, l]) => <button key={v} role="tab" aria-selected={mode === v} type="button" onClick={() => setMode(v)} className={buttonClasses(mode === v ? "primary" : "secondary", "md")}>{l}</button>)}
             </div>
             <h2 id="pick" className="mt-5 font-display text-3xl">{mode === "scenarios" ? "Pick a situation" : "What shall we talk about?"}</h2>
             <p className="text-ink-muted">{mode === "scenarios" ? `${meta.partner} plays a role. You have three goals to reach, in ${meta.language}.` : "No goals, just conversation."}</p>
-            <div className="mt-3 -mx-3 grid gap-1">
+            <div className="mt-4 grid grid-cols-2 gap-3 sm:gap-4">
               {mode === "scenarios"
-                ? scenarios.map((x) => <TopicRow key={x.id} icon={x.icon} title={x.title} blurb={x.blurb} extra={`${x.goals.length} goals`} onClick={() => begin(x.title, x)} />)
-                : topicsWith(meta.partner).map((t) => <TopicRow key={t.id} icon={t.icon} title={t.label} blurb={t.blurb} onClick={() => begin(t.id)} />)}
+                ? scenarios.map((x) => <TopicButton key={x.id} picture={`/talk/${x.id}.webp`} title={x.title} blurb={x.blurb} extra={`${x.goals.length} goals`} onClick={() => begin(x.title, x)} />)
+                : topicsWith(meta.partner).map((t) => <TopicButton key={t.id} picture={t.picture} title={t.label} blurb={t.blurb} onClick={() => begin(t.id)} />)}
             </div>
             <p className="mt-4 text-sm text-ink-muted">Use the mic or type. You can stop whenever you like and see what to review.</p>
 

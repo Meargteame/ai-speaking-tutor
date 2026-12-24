@@ -84,6 +84,7 @@ for (const course of COURSES) {
 
   test(`${c}: free talk, phrasebook and sound clinic are there`, () => {
     assert.ok(course.scenarios.length > 0, `${c} has no free-talk scenarios`);
+    for (const s of course.scenarios) assert.ok(existsSync(`public/talk/${s.id}.webp`), `${c}: the free-talk scenario "${s.id}" has no picture in public/talk`);
     assert.ok(course.phrasebook.length > 0, `${c} has no phrasebook`);
     assert.ok(course.drills.length > 0, `${c} has no sound drills`);
   });
