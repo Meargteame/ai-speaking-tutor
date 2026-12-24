@@ -24,6 +24,7 @@ const sources: Record<CourseId, () => Promise<{ default: unknown }>> = {
   fr: () => import("@/lib/audio/clips.fr.json"),
   it: () => import("@/lib/audio/clips.it.json"),
   de: () => import("@/lib/audio/clips.de.json"),
+  "pt-br": () => import("@/lib/audio/clips.pt-br.json"),
 };
 const NONE: Clips = { voice: null, clips: {}, units: {} };
 const manifests: Partial<Record<CourseId, Clips>> = {};

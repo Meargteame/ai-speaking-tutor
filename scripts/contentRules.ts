@@ -34,6 +34,15 @@ export const PROFILE: Record<CourseId, { language: string; /** The two heroes of
     // Words of Austrian or Swiss German a draft for Germany shouldn't use.
     avoid: { servus: "Hallo or Tschüss", grüezi: "Guten Tag", jänner: "Januar", paradeiser: "Tomate", erdäpfel: "Kartoffeln", sackerl: "Tüte" },
   },
+  "pt-br": {
+    language: "Portuguese (Brazil)",
+    hero: { f: "Ana", m: "Pedro" },
+    variety: "the Portuguese of Brazil",
+    regional: "where Brazil and Portugal differ; put Brazil in `spain` and Portugal in `latam`",
+    extra: "- Write Brazilian spellings and words: ônibus (not autocarro), café da manhã (not pequeno-almoço), banheiro, celular, trem, geladeira, suco, açougue, sorvete. Accents always (você, está, não, é, ônibus, avó).\n- Say você to everyone in everyday speech, and o senhor / a senhora to elders and staff when the outline says so. Do not teach tu or vós. Use a gente for we in casual talk and nós only where the outline teaches it.\n- Keep the pronoun before the verb, as Brazilians say it (me chamo, me levanto), and avoid object pronouns after the verb (vi-o, disse-lhe): say Eu vi ele only if the unit needs it, otherwise avoid them.\n- The gerund is used for the continuous (estou comendo), not a + infinitive (estou a comer is Portugal).\n- Contractions are always written: em + o = no, em + a = na, em + um = num, de + o = do, de + a = da, de + um = dum, a + a = à. Teach them inside whole phrases (moro no Rio, sou da Inglaterra).\n- Teach each noun with its article (o livro, a casa, um café, uma água) so gender is learned with the word.\n- In `accept` patterns and checkpoint `keys`, accents and the cedilla are matched without their marks (ã is a, ç is c, é is e, ô is o): write \"voce\", \"nao\", \"cafe\", \"acucar\", never the marked letter, and keep the words whole.\n- A speech recognizer writes numbers as digits, so accept both for numbers when it matters.\n- Translate what the Portuguese says: “Queria…” is “I would like…”, “Quero…” is “I want…”.\n",
+    // Words of Portugal a draft for Brazil shouldn't use.
+    avoid: { autocarro: "ônibus", telemóvel: "celular", telemovel: "celular", comboio: "trem", frigorífico: "geladeira", frigorifico: "geladeira", miúdo: "criança", miudo: "criança", rapariga: "moça", sumo: "suco", talho: "açougue", gelado: "sorvete", ecrã: "tela", ecra: "tela", tu: "você" },
+  },
   fr: {
     language: "French",
     hero: { f: "Ana", m: "Hugo" },

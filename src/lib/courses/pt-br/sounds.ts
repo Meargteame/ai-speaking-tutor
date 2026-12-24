@@ -1,0 +1,95 @@
+/** The sound clinic: Brazilian Portuguese sounds that English speakers tend to get wrong (nasal vowels, lh and nh, the r sounds, s and z, open and closed e and o, ão and ões). */
+
+import type { Drill } from "@/lib/course/types";
+
+export const drills: Drill[] = [
+  {
+    id: "nasal", title: "Nasal vowels", short: "pão, mãe, bom: the vowel goes through the nose", level: "Essential", check: "accent",
+    tip: "Portuguese vowels with a tilde (ã, õ) or followed by m or n at the end of a syllable are nasal: part of the sound comes out through your nose. Do not add a hard “n” or “m” at the end: “bom” is not “bomb” and “sim” is not “seem”. The tilde matters: “lã” (wool) and “lá” (there) are different words.",
+    steps: ["Say “uh” and let the air flow through your nose as well, as if you had a cold: that is “ã”.", "Say “bom” as “bõ”: the lips close only lightly, or not at all, at the end.", "Compare “lã” (nasal) and “lá” (not nasal) until you feel the difference."],
+    mistake: "Saying a full “n” or “m” after the vowel (“pão” as “pan”, “bom” as “bomb”), or leaving the nasal vowel out so “lã” sounds like “lá”.",
+    items: [
+      [{ es: "lã", en: "wool" }, { es: "lá", en: "there" }],
+      [{ es: "pão", en: "bread" }],
+      [{ es: "mãe", en: "mother" }],
+      [{ es: "bom", en: "good" }],
+      [{ es: "sim", en: "yes" }],
+      [{ es: "manhã", en: "morning" }],
+    ],
+    sentences: [{ es: "O pão está bom.", en: "The bread is good." }, { es: "Minha mãe mora lá.", en: "My mother lives there." }, { es: "Sim, de manhã eu tomo café.", en: "Yes, in the morning I have coffee." }],
+  },
+  {
+    id: "lh-nh", title: "LH and NH", short: "filho, minha: two sounds spelled with two letters", level: "Essential", check: "word",
+    tip: "Brazilian Portuguese has two sounds English spells differently. NH is like the “ny” in “canyon”: “banho” is “BAH-nyoo”. LH is like the “lli” in “million”: “filho” is “FEE-lyoo”. In both, the tongue touches the roof of your mouth once, with no separate “n” or “l” before the “y”.",
+    steps: ["Say “canyon” slowly and keep the “ny” in the middle: “minha”.", "Say “million” and keep the “lli”: “filho”.", "Say the pair “fio” and “filho”: only the “lh” differs."],
+    mistake: "Reading nh as “n-h” (“minha” as “min-ha”) and lh as “l-h” (“filho” as “fil-ho”), or dropping the y sound so “filho” becomes “filo”.",
+    items: [
+      [{ es: "filho", en: "son" }, { es: "fio", en: "thread" }],
+      [{ es: "minha", en: "my (feminine)" }],
+      [{ es: "banho", en: "bath" }],
+      [{ es: "olho", en: "eye" }],
+      [{ es: "trabalho", en: "work" }],
+      [{ es: "companhia", en: "company" }],
+    ],
+    sentences: [{ es: "Minha filha toma banho.", en: "My daughter takes a bath." }, { es: "Eu tenho um filho e um trabalho novo.", en: "I have a son and a new job." }, { es: "Ela tem os olhos castanhos.", en: "She has brown eyes." }],
+  },
+  {
+    id: "r", title: "The R sounds", short: "rua, caro, carro, falar: the r changes", level: "Essential", check: "word",
+    tip: "The Brazilian R has two main faces. At the start of a word and for rr, it is a breathy sound from the back of the mouth, a bit like an English “h” (“rua” is “HOO-ah”, “carro” is “KAH-ho”). Between vowels, a single r is a quick tap of the tongue, like the “tt” in the American “butter” (“caro”). At the end of a word, many Brazilians soften it to an “h” sound or say it lightly (“falar”, “mulher”). The pair “caro” and “carro” are different words.",
+    steps: ["For the start of a word, breathe out like “h” with a little roughness: “rua”, “Rio”.", "For a single r between vowels, tap the tongue once, as in “butter”: “caro”, “hora”.", "For the end of a word, say it softly or as a light “h”: “falar”, “mulher”."],
+    mistake: "Using the English r (curled tongue, lips rounded) everywhere, so “rua” sounds like “roo-a”, and saying “caro” and “carro” the same.",
+    items: [
+      [{ es: "caro", en: "expensive" }, { es: "carro", en: "car" }],
+      [{ es: "rua", en: "street" }],
+      [{ es: "Rio", en: "Rio" }],
+      [{ es: "hora", en: "hour" }],
+      [{ es: "falar", en: "to speak" }],
+      [{ es: "mulher", en: "woman" }],
+    ],
+    sentences: [{ es: "O carro é caro.", en: "The car is expensive." }, { es: "A rua é perto do Rio.", en: "The street is near Rio." }, { es: "Eu quero falar com a mulher.", en: "I want to talk to the woman." }],
+  },
+  {
+    id: "s-z", title: "S, Z and final S", short: "casa, caça, dois: s can sound like z", level: "Next", check: "word",
+    tip: "A single s between two vowels sounds like “z”: “casa” is “KAH-zah”. Double ss and ç are always a hissing “s”: “passa”, “caça”. At the end of a word, s is “s” (and in Rio or Recife a soft “sh”): “dois”, “mais”. Before a voiced sound like b, d or m it can sound like “z”: “mesmo”. The pairs “casa” and “caça”, “asa” and “assa”, are different words.",
+    steps: ["Say “zoo” for the s in “casa”, “mesa” and “rosa”.", "Say a clear “s” for ss and ç: “assa”, “caça”.", "At the end of a word, hiss it softly: “dois”, “mais”, “três”."],
+    mistake: "Saying every s as a hiss, so “casa” sounds like “cassa” and gets mixed up with “caça”.",
+    items: [
+      [{ es: "casa", en: "house" }, { es: "caça", en: "hunt" }],
+      [{ es: "asa", en: "wing" }, { es: "assa", en: "bakes" }],
+      [{ es: "mesa", en: "table" }],
+      [{ es: "rosa", en: "pink" }],
+      [{ es: "dois", en: "two" }],
+      [{ es: "mais", en: "more" }],
+    ],
+    sentences: [{ es: "A casa tem uma mesa rosa.", en: "The house has a pink table." }, { es: "Eu quero mais dois pães.", en: "I want two more breads." }, { es: "A mulher assa o pão.", en: "The woman bakes the bread." }],
+  },
+  {
+    id: "open-closed", title: "Open and closed E and O", short: "avó, avô, pode, pôde: an accent changes the vowel", level: "Next", check: "accent",
+    tip: "E and O each have an open and a closed sound. An acute accent (é, ó) means open: “é” is like the “e” in “bed”, “avó” has the “o” of “off”. A circumflex (ê, ô) means closed: “você” has an “ay” without the glide, “avô” an “oh” without the glide. Without an accent, learn the vowel with the word. The accent changes the word: “avó” is grandmother, “avô” grandfather.",
+    steps: ["For open é, say “eh” as in “bed”, with the mouth wide: “café”.", "For closed ê, say “ay” with the lips spread but no glide: “você”.", "Compare “avó” (open) and “avô” (closed), then “pode” and “pôde”."],
+    mistake: "Saying every e and o the same, so “avó” and “avô” sound alike, or turning the closed ê into an English “ay-ee”.",
+    items: [
+      [{ es: "avó", en: "grandmother" }, { es: "avô", en: "grandfather" }],
+      [{ es: "pode", en: "can (present)" }, { es: "pôde", en: "could (past)" }],
+      [{ es: "pôr", en: "to put" }, { es: "por", en: "for, by" }],
+      [{ es: "café", en: "coffee" }],
+      [{ es: "você", en: "you" }],
+      [{ es: "hotel", en: "hotel" }],
+    ],
+    sentences: [{ es: "Minha avó faz café.", en: "My grandmother makes coffee." }, { es: "Meu avô mora no hotel.", en: "My grandfather lives in the hotel." }, { es: "Você pode pôr o café aqui.", en: "You can put the coffee here." }],
+  },
+  {
+    id: "ao-oes", title: "ão and ões", short: "pão, pães, avião, aviões: nasal endings", level: "Next", check: "accent",
+    tip: "The ending ão is a nasal “ow”, like “ow” in “now” said through the nose: “pão”. Its plural is usually ões (aviões) or ães (pães) or just ãos (mãos). The ending is spelled the same for words like “limão” and “coração”, and the stress is on the last syllable.",
+    steps: ["Say “ow” as in “now”, then let the air also go through your nose: “ão”.", "For the plural ões, say a nasal “oy” through the nose: “aviões”.", "Say the singular and the plural together: “avião, aviões”."],
+    mistake: "Saying ão as a plain “ow” with no nose, or ending it with an “n” (“pão” as “pown”).",
+    items: [
+      [{ es: "pão", en: "bread" }, { es: "pães", en: "breads" }],
+      [{ es: "mão", en: "hand" }, { es: "mãos", en: "hands" }],
+      [{ es: "avião", en: "airplane" }, { es: "aviões", en: "airplanes" }],
+      [{ es: "limão", en: "lemon" }, { es: "limões", en: "lemons" }],
+      [{ es: "coração", en: "heart" }],
+    ],
+    sentences: [{ es: "O avião tem dois pilotos.", en: "The airplane has two pilots." }, { es: "Eu quero pão e limão.", en: "I want bread and lemon." }, { es: "Ela lava as mãos.", en: "She washes her hands." }],
+  },
+];

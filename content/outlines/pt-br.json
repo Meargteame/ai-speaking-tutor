@@ -2,30 +2,2545 @@
   "course": "pt-br",
   "language": "Portuguese (Brazil)",
   "units": [
-    {"n":1,"slot":1,"level":"A1","title":"Hello and introductions","grammar":"eu me chamo, sou de; você and o senhor"},
-    {"n":2,"slot":2,"level":"A1","title":"At the café","grammar":"um/uma; queria"},
-    {"n":3,"slot":3,"level":"A1","title":"Getting around","grammar":"onde fica?; à direita, em frente"},
-    {"n":4,"slot":4,"level":"A1","title":"At the market","grammar":"um quilo de; numbers; tem…?"},
-    {"n":5,"slot":5,"level":"A1","title":"Days, times and making plans","grammar":"the time; ir + infinitive"},
-    {"n":6,"slot":6,"level":"A1","title":"Checking into a hotel","grammar":"tem, preciso; não"},
-    {"n":7,"slot":7,"level":"A1","title":"My family","grammar":"meu/minha; ter for age"},
-    {"n":8,"slot":8,"level":"A1","title":"Work and studies","grammar":"no article with jobs; -ar verbs"},
-    {"n":9,"slot":9,"level":"A1","title":"Describing people","grammar":"ser and estar; agreement"},
-    {"n":10,"slot":10,"level":"A1","title":"My home","grammar":"tem and fica; place expressions"},
-    {"n":11,"slot":11,"level":"A1","title":"My day","grammar":"reflexives with the pronoun before the verb"},
-    {"n":12,"slot":12,"level":"A1","title":"Free time and likes","grammar":"gostar de; eu também, eu também não"},
-    {"n":13,"slot":13,"level":"A1","title":"Weather, months and dates","grammar":"fazer for weather; dates"},
-    {"n":14,"slot":14,"level":"A2","title":"Shopping for clothes","grammar":"esse/essa; mais … que"},
-    {"n":15,"slot":15,"level":"A2","title":"At the restaurant","grammar":"queria; pode trazer…?"},
-    {"n":16,"slot":16,"level":"A2","title":"Health","grammar":"estou com dor de; dói"},
-    {"n":17,"slot":17,"level":"A2","title":"What have you done?","grammar":"pretérito perfeito with já, ainda não, nunca"},
-    {"n":18,"slot":18,"level":"A2","title":"Plans and wishes","grammar":"ir + infinitive in depth; gostaria"},
-    {"n":19,"slot":19,"level":"A2","title":"Last weekend","grammar":"pretérito perfeito (fui, fiz)"},
-    {"n":20,"slot":20,"level":"A2","title":"Your last vacation","grammar":"storytelling in the pretérito perfeito"},
-    {"n":21,"slot":21,"level":"A2","title":"When I was little","grammar":"imperfeito"},
-    {"n":22,"slot":22,"level":"A2","title":"Phone calls and errands","grammar":"o senhor/a senhora requests"},
-    {"n":23,"slot":23,"level":"A2","title":"Instructions and advice","grammar":"commands as spoken with você; deveria"},
-    {"n":24,"slot":24,"level":"A2","title":"Opinions and comparisons","grammar":"acho que; melhor, pior"},
-    {"n":25,"slot":25,"level":"A2","title":"Keep talking","grammar":"asking to repeat; circumlocution; estar + -ndo"}
+    {
+      "n": 1,
+      "slot": 1,
+      "level": "A1",
+      "title": "Hello and introductions",
+      "grammar": "eu me chamo, sou de; você and o senhor",
+      "guidePoints": [
+        "Você (informal, everyday) or o senhor / a senhora (polite, to elders and staff)",
+        "Eu me chamo and Eu sou de: both give your name and origin",
+        "Sou da + country (da Inglaterra): de + a join into da"
+      ],
+      "checkpoint": "Meeting a traveler at your hostel (Pip): greeting, names and where you are from",
+      "lessons": [
+        {
+          "title": "Hello and goodbye",
+          "anchors": [
+            [
+              "Oi",
+              "Hi"
+            ],
+            [
+              "Bom dia",
+              "Good morning"
+            ],
+            [
+              "Boa tarde",
+              "Good afternoon"
+            ],
+            [
+              "Tchau",
+              "Bye"
+            ]
+          ]
+        },
+        {
+          "title": "Your name",
+          "anchors": [
+            [
+              "Qual é o seu nome?",
+              "What's your name?"
+            ],
+            [
+              "Como o senhor se chama?",
+              "What's your name? (polite)"
+            ],
+            [
+              "Eu me chamo Ana",
+              "My name is Ana"
+            ],
+            [
+              "Prazer",
+              "Nice to meet you"
+            ]
+          ]
+        },
+        {
+          "title": "Where you are from",
+          "anchors": [
+            [
+              "De onde você é?",
+              "Where are you from?"
+            ],
+            [
+              "Eu sou da Inglaterra",
+              "I'm from England"
+            ],
+            [
+              "Eu moro em São Paulo",
+              "I live in São Paulo"
+            ]
+          ]
+        },
+        {
+          "title": "How are you?",
+          "anchors": [
+            [
+              "Tudo bem?",
+              "How are you?"
+            ],
+            [
+              "Tudo bem, e você?",
+              "Fine, and you?"
+            ],
+            [
+              "Como vai o senhor?",
+              "How are you? (polite)"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Oi, eu me chamo Ana",
+              "Hi, my name is Ana"
+            ],
+            [
+              "De onde você é?",
+              "Where are you from?"
+            ],
+            [
+              "Tudo bem, e você?",
+              "Fine, and you?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "slot": 2,
+      "level": "A1",
+      "title": "At the café",
+      "grammar": "um/uma; queria",
+      "guidePoints": [
+        "Um / uma: the article matches the noun (um café, uma água)",
+        "Queria + noun is the polite way to order",
+        "Reais and centavos: Brazil's money"
+      ],
+      "checkpoint": "Ordering at a coffee shop counter (Sunny)",
+      "lessons": [
+        {
+          "title": "Ordering a drink",
+          "anchors": [
+            [
+              "Um café, por favor",
+              "A coffee, please"
+            ],
+            [
+              "Queria um suco de laranja",
+              "I'd like an orange juice"
+            ],
+            [
+              "Uma água, por favor",
+              "A water, please"
+            ]
+          ]
+        },
+        {
+          "title": "Ordering food",
+          "anchors": [
+            [
+              "Um pão de queijo",
+              "A cheese bread"
+            ],
+            [
+              "Queria um sanduíche",
+              "I'd like a sandwich"
+            ],
+            [
+              "Um pedaço de bolo",
+              "A piece of cake"
+            ]
+          ]
+        },
+        {
+          "title": "Asking the price",
+          "anchors": [
+            [
+              "Quanto custa?",
+              "How much is it?"
+            ],
+            [
+              "Quanto é?",
+              "How much is it (total)?"
+            ],
+            [
+              "São doze reais",
+              "That's twelve reais"
+            ]
+          ]
+        },
+        {
+          "title": "Paying",
+          "anchors": [
+            [
+              "A conta, por favor",
+              "The check, please"
+            ],
+            [
+              "Posso pagar com cartão?",
+              "Can I pay by card?"
+            ],
+            [
+              "Aqui está",
+              "Here you are"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Um café, por favor",
+              "A coffee, please"
+            ],
+            [
+              "Queria um pão de queijo",
+              "I'd like a cheese bread"
+            ],
+            [
+              "A conta, por favor",
+              "The check, please"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "slot": 3,
+      "level": "A1",
+      "title": "Getting around",
+      "grammar": "onde fica?; à direita, em frente",
+      "guidePoints": [
+        "Onde fica...? asks where a place is",
+        "À direita, à esquerda, em frente: the three direction phrases",
+        "Com licença gets a stranger's attention"
+      ],
+      "checkpoint": "Asking a passer-by the way to the station (Pip)",
+      "lessons": [
+        {
+          "title": "Places in town",
+          "anchors": [
+            [
+              "A estação",
+              "The station"
+            ],
+            [
+              "A farmácia",
+              "The pharmacy"
+            ],
+            [
+              "Onde fica o banheiro?",
+              "Where is the restroom?"
+            ]
+          ]
+        },
+        {
+          "title": "Left and right",
+          "anchors": [
+            [
+              "À esquerda",
+              "On the left"
+            ],
+            [
+              "À direita",
+              "On the right"
+            ],
+            [
+              "Siga em frente",
+              "Go straight ahead"
+            ]
+          ]
+        },
+        {
+          "title": "Asking the way",
+          "anchors": [
+            [
+              "Com licença",
+              "Excuse me"
+            ],
+            [
+              "Onde fica o museu?",
+              "Where is the museum?"
+            ],
+            [
+              "Fica longe?",
+              "Is it far?"
+            ]
+          ]
+        },
+        {
+          "title": "Transport",
+          "anchors": [
+            [
+              "Eu pego o ônibus",
+              "I take the bus"
+            ],
+            [
+              "A pé",
+              "On foot"
+            ],
+            [
+              "Eu vou para a estação",
+              "I'm going to the station"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Com licença, onde fica a estação?",
+              "Excuse me, where is the station?"
+            ],
+            [
+              "Fica longe?",
+              "Is it far?"
+            ],
+            [
+              "Siga em frente",
+              "Go straight ahead"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "slot": 4,
+      "level": "A1",
+      "title": "At the market",
+      "grammar": "um quilo de; numbers; tem…?",
+      "guidePoints": [
+        "Um quilo de, meio quilo de: amounts with de",
+        "Tem...? asks if they have something",
+        "Numbers up to 100 and prices in reais"
+      ],
+      "checkpoint": "Buying fruit and cheese at a market stall (Momo)",
+      "lessons": [
+        {
+          "title": "Buying food",
+          "anchors": [
+            [
+              "Um quilo de maçãs",
+              "A kilo of apples"
+            ],
+            [
+              "Meio quilo de queijo",
+              "Half a kilo of cheese"
+            ],
+            [
+              "Duas laranjas, por favor",
+              "Two oranges, please"
+            ]
+          ]
+        },
+        {
+          "title": "Asking what they have",
+          "anchors": [
+            [
+              "Tem tomate?",
+              "Do you have tomatoes?"
+            ],
+            [
+              "Tem abacate?",
+              "Do you have avocados?"
+            ],
+            [
+              "Tem mais barato?",
+              "Do you have anything cheaper?"
+            ]
+          ]
+        },
+        {
+          "title": "Prices and numbers",
+          "anchors": [
+            [
+              "Quanto custa o quilo?",
+              "How much is a kilo?"
+            ],
+            [
+              "Cinco reais",
+              "Five reais"
+            ],
+            [
+              "Dez reais o quilo",
+              "Ten reais a kilo"
+            ]
+          ]
+        },
+        {
+          "title": "Finishing the order",
+          "anchors": [
+            [
+              "Só isso, obrigada",
+              "That's all, thanks"
+            ],
+            [
+              "Mais alguma coisa?",
+              "Anything else?"
+            ],
+            [
+              "Pode colocar numa sacola?",
+              "Can you put it in a bag?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Um quilo de maçãs, por favor",
+              "A kilo of apples, please"
+            ],
+            [
+              "Quanto custa?",
+              "How much is it?"
+            ],
+            [
+              "Só isso, obrigada",
+              "That's all, thanks"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "slot": 5,
+      "level": "A1",
+      "title": "Days, times and making plans",
+      "grammar": "the time; ir + infinitive",
+      "guidePoints": [
+        "Que horas são? São três horas; É uma hora (one o'clock is singular)",
+        "Ir + infinitive: vamos tomar um café, vou trabalhar",
+        "A gente: everyday for we (a gente se encontra)"
+      ],
+      "checkpoint": "Making plans to meet a friend this week (Pip)",
+      "lessons": [
+        {
+          "title": "Days",
+          "anchors": [
+            [
+              "Segunda-feira",
+              "Monday"
+            ],
+            [
+              "Hoje é quarta-feira",
+              "Today is Wednesday"
+            ],
+            [
+              "Amanhã é sábado",
+              "Tomorrow is Saturday"
+            ]
+          ]
+        },
+        {
+          "title": "Telling the time",
+          "anchors": [
+            [
+              "Que horas são?",
+              "What time is it?"
+            ],
+            [
+              "São três horas",
+              "It's three o'clock"
+            ],
+            [
+              "É meio-dia",
+              "It's noon"
+            ],
+            [
+              "Às sete e meia",
+              "At seven thirty"
+            ]
+          ]
+        },
+        {
+          "title": "Are you free?",
+          "anchors": [
+            [
+              "Você está livre amanhã?",
+              "Are you free tomorrow?"
+            ],
+            [
+              "Vamos tomar um café?",
+              "Shall we have a coffee?"
+            ],
+            [
+              "Hoje não posso",
+              "I can't today"
+            ]
+          ]
+        },
+        {
+          "title": "Making a plan",
+          "anchors": [
+            [
+              "Vamos nos encontrar às sete",
+              "Let's meet at seven"
+            ],
+            [
+              "Onde a gente se encontra?",
+              "Where shall we meet?"
+            ],
+            [
+              "Combinado! Até amanhã",
+              "Deal! See you tomorrow"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Você está livre amanhã?",
+              "Are you free tomorrow?"
+            ],
+            [
+              "Vamos tomar um café?",
+              "Shall we have a coffee?"
+            ],
+            [
+              "Às sete, combinado",
+              "At seven, deal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "slot": 6,
+      "level": "A1",
+      "title": "Checking into a hotel",
+      "grammar": "tem, preciso; não",
+      "guidePoints": [
+        "Tenho uma reserva: tem and preciso are the key verbs",
+        "Não goes before the verb: não funciona, não tem",
+        "Hotel words: quarto, chave, café da manhã, wi-fi"
+      ],
+      "checkpoint": "Checking in at a hotel and reporting a problem (Pip)",
+      "lessons": [
+        {
+          "title": "At reception",
+          "anchors": [
+            [
+              "Tenho uma reserva",
+              "I have a reservation"
+            ],
+            [
+              "Meu nome é Ana Souza",
+              "My name is Ana Souza"
+            ],
+            [
+              "Preciso de um quarto",
+              "I need a room"
+            ]
+          ]
+        },
+        {
+          "title": "Choosing a room",
+          "anchors": [
+            [
+              "Tem um quarto para duas pessoas?",
+              "Do you have a room for two?"
+            ],
+            [
+              "Quanto custa por noite?",
+              "How much is it per night?"
+            ],
+            [
+              "O café da manhã está incluído?",
+              "Is breakfast included?"
+            ]
+          ]
+        },
+        {
+          "title": "Keys, wifi and elevator",
+          "anchors": [
+            [
+              "Qual é a senha do wi-fi?",
+              "What's the wi-fi password?"
+            ],
+            [
+              "Onde fica o elevador?",
+              "Where is the elevator?"
+            ],
+            [
+              "A chave do quarto, por favor",
+              "The room key, please"
+            ]
+          ]
+        },
+        {
+          "title": "A problem in the room",
+          "anchors": [
+            [
+              "O chuveiro não funciona",
+              "The shower doesn't work"
+            ],
+            [
+              "Não tem toalha",
+              "There's no towel"
+            ],
+            [
+              "Pode me ajudar?",
+              "Can you help me?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Tenho uma reserva",
+              "I have a reservation"
+            ],
+            [
+              "Preciso de uma toalha",
+              "I need a towel"
+            ],
+            [
+              "O wi-fi não funciona",
+              "The wi-fi doesn't work"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "slot": 7,
+      "level": "A1",
+      "title": "My family",
+      "grammar": "meu/minha; ter for age",
+      "guidePoints": [
+        "Meu / minha: the word matches the noun (meu irmão, minha irmã)",
+        "Ter for age: eu tenho trinta anos",
+        "Esse é... / Esta é...: introducing people"
+      ],
+      "checkpoint": "Talking about your family with a new friend (Momo)",
+      "lessons": [
+        {
+          "title": "Your family",
+          "anchors": [
+            [
+              "Esta é a minha mãe",
+              "This is my mother"
+            ],
+            [
+              "Este é o meu irmão",
+              "This is my brother"
+            ],
+            [
+              "Eu tenho uma irmã",
+              "I have a sister"
+            ]
+          ]
+        },
+        {
+          "title": "How old?",
+          "anchors": [
+            [
+              "Quantos anos você tem?",
+              "How old are you?"
+            ],
+            [
+              "Eu tenho trinta anos",
+              "I'm thirty years old"
+            ],
+            [
+              "Meu pai tem sessenta anos",
+              "My father is sixty"
+            ]
+          ]
+        },
+        {
+          "title": "Partners and children",
+          "anchors": [
+            [
+              "Esse é o meu marido",
+              "This is my husband"
+            ],
+            [
+              "Eu tenho dois filhos",
+              "I have two children"
+            ],
+            [
+              "Você tem filhos?",
+              "Do you have children?"
+            ]
+          ]
+        },
+        {
+          "title": "Friends",
+          "anchors": [
+            [
+              "Esta é a minha amiga Júlia",
+              "This is my friend Júlia"
+            ],
+            [
+              "Ele é meu amigo",
+              "He's my friend"
+            ],
+            [
+              "Muito prazer",
+              "Very nice to meet you"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Eu tenho um irmão",
+              "I have a brother"
+            ],
+            [
+              "Ele tem vinte e cinco anos",
+              "He's twenty-five"
+            ],
+            [
+              "Esta é a minha amiga",
+              "This is my friend"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "slot": 8,
+      "level": "A1",
+      "title": "Work and studies",
+      "grammar": "no article with jobs; -ar verbs",
+      "guidePoints": [
+        "No article with jobs: eu sou professora, not eu sou uma professora",
+        "Regular -ar verbs: trabalho, trabalha, estudo",
+        "Em + o = no, em + um = num: trabalho no escritório"
+      ],
+      "checkpoint": "Telling a new colleague about your work and your contact details (Maya)",
+      "lessons": [
+        {
+          "title": "Jobs",
+          "anchors": [
+            [
+              "Eu sou professora",
+              "I'm a teacher"
+            ],
+            [
+              "Ele é engenheiro",
+              "He's an engineer"
+            ],
+            [
+              "O que você faz?",
+              "What do you do?"
+            ]
+          ]
+        },
+        {
+          "title": "Where you work and study",
+          "anchors": [
+            [
+              "Eu trabalho num escritório",
+              "I work in an office"
+            ],
+            [
+              "Eu estudo na universidade",
+              "I study at the university"
+            ],
+            [
+              "Onde você trabalha?",
+              "Where do you work?"
+            ]
+          ]
+        },
+        {
+          "title": "Contact details",
+          "anchors": [
+            [
+              "Qual é o seu e-mail?",
+              "What's your email?"
+            ],
+            [
+              "Meu telefone é...",
+              "My phone number is..."
+            ],
+            [
+              "Pode escrever?",
+              "Can you write it down?"
+            ]
+          ]
+        },
+        {
+          "title": "Your working day",
+          "anchors": [
+            [
+              "Eu começo às oito",
+              "I start at eight"
+            ],
+            [
+              "Eu trabalho de segunda a sexta",
+              "I work Monday to Friday"
+            ],
+            [
+              "Eu almoço ao meio-dia",
+              "I have lunch at noon"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Eu sou professora",
+              "I'm a teacher"
+            ],
+            [
+              "Eu trabalho numa escola",
+              "I work at a school"
+            ],
+            [
+              "Qual é o seu e-mail?",
+              "What's your email?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "slot": 9,
+      "level": "A1",
+      "title": "Describing people",
+      "grammar": "ser and estar; agreement",
+      "guidePoints": [
+        "Ser for what someone is like, estar for how they are now",
+        "Adjectives agree: alto, alta; cansado, cansada",
+        "Ter and estar com for feelings: estou com fome"
+      ],
+      "checkpoint": "Describing a friend to someone who will meet them (Sunny)",
+      "lessons": [
+        {
+          "title": "Looks",
+          "anchors": [
+            [
+              "Ela é alta",
+              "She's tall"
+            ],
+            [
+              "Ele tem cabelo curto",
+              "He has short hair"
+            ],
+            [
+              "Ela tem olhos castanhos",
+              "She has brown eyes"
+            ]
+          ]
+        },
+        {
+          "title": "Character",
+          "anchors": [
+            [
+              "Ele é muito simpático",
+              "He's very nice"
+            ],
+            [
+              "Ela é engraçada",
+              "She's funny"
+            ],
+            [
+              "Meu irmão é tímido",
+              "My brother is shy"
+            ]
+          ]
+        },
+        {
+          "title": "How someone feels",
+          "anchors": [
+            [
+              "Eu estou cansado",
+              "I'm tired"
+            ],
+            [
+              "Ela está feliz",
+              "She's happy"
+            ],
+            [
+              "Estou com fome",
+              "I'm hungry"
+            ]
+          ]
+        },
+        {
+          "title": "Asking about someone",
+          "anchors": [
+            [
+              "Como ele é?",
+              "What's he like?"
+            ],
+            [
+              "Como ela está?",
+              "How is she?"
+            ],
+            [
+              "Como é a sua amiga?",
+              "What's your friend like?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Ela é alta e simpática",
+              "She's tall and nice"
+            ],
+            [
+              "Ele está cansado",
+              "He's tired"
+            ],
+            [
+              "Como ele é?",
+              "What's he like?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "slot": 10,
+      "level": "A1",
+      "title": "My home",
+      "grammar": "tem and fica; place expressions",
+      "guidePoints": [
+        "Tem for what a place has, fica for where it is",
+        "Em cima de, ao lado de, embaixo de: place expressions",
+        "Aluguel, condomínio: renting words in Brazil"
+      ],
+      "checkpoint": "Asking about an apartment to rent (Pip)",
+      "lessons": [
+        {
+          "title": "Rooms",
+          "anchors": [
+            [
+              "A sala",
+              "The living room"
+            ],
+            [
+              "O quarto",
+              "The bedroom"
+            ],
+            [
+              "A cozinha",
+              "The kitchen"
+            ],
+            [
+              "O banheiro",
+              "The bathroom"
+            ]
+          ]
+        },
+        {
+          "title": "What it is like",
+          "anchors": [
+            [
+              "A casa é grande",
+              "The house is big"
+            ],
+            [
+              "Tem dois quartos",
+              "It has two bedrooms"
+            ],
+            [
+              "O apartamento é bem claro",
+              "The apartment is nice and bright"
+            ]
+          ]
+        },
+        {
+          "title": "Where things are",
+          "anchors": [
+            [
+              "O sofá fica na sala",
+              "The sofa is in the living room"
+            ],
+            [
+              "O livro está em cima da mesa",
+              "The book is on the table"
+            ],
+            [
+              "Ao lado da janela",
+              "Next to the window"
+            ]
+          ]
+        },
+        {
+          "title": "Renting",
+          "anchors": [
+            [
+              "Quanto é o aluguel?",
+              "How much is the rent?"
+            ],
+            [
+              "Tem varanda?",
+              "Does it have a balcony?"
+            ],
+            [
+              "O condomínio está incluído?",
+              "Are the building fees included?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Tem dois quartos",
+              "It has two bedrooms"
+            ],
+            [
+              "A cozinha fica ao lado da sala",
+              "The kitchen is next to the living room"
+            ],
+            [
+              "Quanto é o aluguel?",
+              "How much is the rent?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "slot": 11,
+      "level": "A1",
+      "title": "My day",
+      "grammar": "reflexives with the pronoun before the verb",
+      "guidePoints": [
+        "Reflexive verbs: the pronoun comes before the verb (eu me levanto)",
+        "Frequency words: sempre, às vezes, nunca, todos os dias",
+        "Primeiro, depois, mais tarde: putting a day in order"
+      ],
+      "checkpoint": "Telling a friend about your daily routine (Maya)",
+      "lessons": [
+        {
+          "title": "Mornings",
+          "anchors": [
+            [
+              "Eu acordo às sete",
+              "I wake up at seven"
+            ],
+            [
+              "Eu me levanto",
+              "I get up"
+            ],
+            [
+              "Eu tomo banho",
+              "I take a shower"
+            ],
+            [
+              "Eu tomo café da manhã",
+              "I have breakfast"
+            ]
+          ]
+        },
+        {
+          "title": "Afternoons and evenings",
+          "anchors": [
+            [
+              "Eu volto para casa às seis",
+              "I get home at six"
+            ],
+            [
+              "À noite eu janto",
+              "In the evening I have dinner"
+            ],
+            [
+              "Eu me deito às onze",
+              "I go to bed at eleven"
+            ]
+          ]
+        },
+        {
+          "title": "How often",
+          "anchors": [
+            [
+              "Sempre",
+              "Always"
+            ],
+            [
+              "Às vezes",
+              "Sometimes"
+            ],
+            [
+              "Nunca",
+              "Never"
+            ],
+            [
+              "Todos os dias",
+              "Every day"
+            ]
+          ]
+        },
+        {
+          "title": "First, then",
+          "anchors": [
+            [
+              "Primeiro eu tomo café",
+              "First I have coffee"
+            ],
+            [
+              "Depois eu vou trabalhar",
+              "Then I go to work"
+            ],
+            [
+              "Mais tarde eu vou à academia",
+              "Later I go to the gym"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Eu me levanto às sete",
+              "I get up at seven"
+            ],
+            [
+              "Às vezes eu vou à academia",
+              "Sometimes I go to the gym"
+            ],
+            [
+              "Eu me deito às onze",
+              "I go to bed at eleven"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "slot": 12,
+      "level": "A1",
+      "title": "Free time and likes",
+      "grammar": "gostar de; eu também, eu também não",
+      "guidePoints": [
+        "Gostar de + noun or verb: eu gosto de música, eu gosto de cozinhar",
+        "Eu também / eu também não: agreeing",
+        "Quer...? and vamos...? to invite someone"
+      ],
+      "checkpoint": "Finding out what a new friend likes and inviting them out (Momo)",
+      "lessons": [
+        {
+          "title": "What you like",
+          "anchors": [
+            [
+              "Eu gosto de música",
+              "I like music"
+            ],
+            [
+              "Eu gosto de cozinhar",
+              "I like cooking"
+            ],
+            [
+              "Eu não gosto de esperar",
+              "I don't like waiting"
+            ]
+          ]
+        },
+        {
+          "title": "Me too, me neither",
+          "anchors": [
+            [
+              "Eu também",
+              "Me too"
+            ],
+            [
+              "Eu também não",
+              "Me neither"
+            ],
+            [
+              "Eu não",
+              "Not me"
+            ]
+          ]
+        },
+        {
+          "title": "Hobbies",
+          "anchors": [
+            [
+              "Eu jogo futebol",
+              "I play soccer"
+            ],
+            [
+              "Eu leio muito",
+              "I read a lot"
+            ],
+            [
+              "Eu gosto de ir à praia",
+              "I like going to the beach"
+            ]
+          ]
+        },
+        {
+          "title": "Invitations",
+          "anchors": [
+            [
+              "Quer ir ao cinema?",
+              "Do you want to go to the movies?"
+            ],
+            [
+              "Vamos?",
+              "Shall we?"
+            ],
+            [
+              "Boa ideia",
+              "Good idea"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Eu gosto de música",
+              "I like music"
+            ],
+            [
+              "Eu também",
+              "Me too"
+            ],
+            [
+              "Quer ir ao cinema?",
+              "Do you want to go to the movies?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "slot": 13,
+      "level": "A1",
+      "title": "Weather, months and dates",
+      "grammar": "fazer for weather; dates",
+      "guidePoints": [
+        "Faz calor, faz frio: fazer for the weather",
+        "Months are not capitalized in Portuguese: janeiro, junho",
+        "Dates: dia três de junho; the first is o primeiro"
+      ],
+      "checkpoint": "Asking about the weather and a birthday before a trip (Sunny)",
+      "lessons": [
+        {
+          "title": "The weather",
+          "anchors": [
+            [
+              "Faz calor",
+              "It's hot"
+            ],
+            [
+              "Faz frio",
+              "It's cold"
+            ],
+            [
+              "Está chovendo",
+              "It's raining"
+            ],
+            [
+              "Está sol",
+              "It's sunny"
+            ]
+          ]
+        },
+        {
+          "title": "Seasons and months",
+          "anchors": [
+            [
+              "Janeiro",
+              "January"
+            ],
+            [
+              "O verão",
+              "Summer"
+            ],
+            [
+              "Em dezembro faz calor",
+              "In December it's hot"
+            ]
+          ]
+        },
+        {
+          "title": "Dates and birthdays",
+          "anchors": [
+            [
+              "Que dia é hoje?",
+              "What's the date today?"
+            ],
+            [
+              "Hoje é dia três de junho",
+              "Today is June third"
+            ],
+            [
+              "Meu aniversário é em março",
+              "My birthday is in March"
+            ],
+            [
+              "Parabéns!",
+              "Happy birthday! / Congratulations!"
+            ]
+          ]
+        },
+        {
+          "title": "Talking about the weather",
+          "anchors": [
+            [
+              "Como está o tempo?",
+              "What's the weather like?"
+            ],
+            [
+              "Hoje está bem quente",
+              "Today is quite hot"
+            ],
+            [
+              "Vai chover amanhã",
+              "It's going to rain tomorrow"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Faz frio em julho",
+              "It's cold in July"
+            ],
+            [
+              "Meu aniversário é em março",
+              "My birthday is in March"
+            ],
+            [
+              "Como está o tempo?",
+              "What's the weather like?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "slot": 14,
+      "level": "A2",
+      "title": "Shopping for clothes",
+      "grammar": "esse/essa; mais … que",
+      "guidePoints": [
+        "Esse / essa / isso: pointing at things (esse vestido, essa camiseta)",
+        "Mais ... que / do que: comparing (mais barato que)",
+        "Tamanho, cor and tem em...?: asking in a shop"
+      ],
+      "checkpoint": "Buying a jacket in a clothes shop (Maya)",
+      "lessons": [
+        {
+          "title": "Clothes",
+          "anchors": [
+            [
+              "A camiseta",
+              "The T-shirt"
+            ],
+            [
+              "A calça",
+              "The pants"
+            ],
+            [
+              "O vestido",
+              "The dress"
+            ],
+            [
+              "O sapato",
+              "The shoe"
+            ]
+          ]
+        },
+        {
+          "title": "Colors and sizes",
+          "anchors": [
+            [
+              "Tem em azul?",
+              "Do you have it in blue?"
+            ],
+            [
+              "Qual é o seu tamanho?",
+              "What's your size?"
+            ],
+            [
+              "Tem um tamanho maior?",
+              "Do you have a bigger size?"
+            ]
+          ]
+        },
+        {
+          "title": "Trying it on",
+          "anchors": [
+            [
+              "Posso experimentar?",
+              "Can I try it on?"
+            ],
+            [
+              "Onde fica o provador?",
+              "Where is the fitting room?"
+            ],
+            [
+              "Ficou bom",
+              "It fits well"
+            ]
+          ]
+        },
+        {
+          "title": "Choosing",
+          "anchors": [
+            [
+              "Eu gosto dessa",
+              "I like this one"
+            ],
+            [
+              "Esta é mais barata que aquela",
+              "This one is cheaper than that one"
+            ],
+            [
+              "Vou levar esta",
+              "I'll take this one"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Quanto custa essa camiseta?",
+              "How much is this T-shirt?"
+            ],
+            [
+              "Tem em azul?",
+              "Do you have it in blue?"
+            ],
+            [
+              "Vou levar esta",
+              "I'll take this one"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "slot": 15,
+      "level": "A2",
+      "title": "At the restaurant",
+      "grammar": "queria; pode trazer…?",
+      "guidePoints": [
+        "Queria and pode trazer...?: polite ordering",
+        "Pode + infinitive: Pode trazer a conta?",
+        "A conta, o cardápio: restaurant words in Brazil"
+      ],
+      "checkpoint": "Booking a table and ordering dinner (Sunny)",
+      "lessons": [
+        {
+          "title": "Booking a table",
+          "anchors": [
+            [
+              "Queria reservar uma mesa",
+              "I'd like to book a table"
+            ],
+            [
+              "Uma mesa para dois, por favor",
+              "A table for two, please"
+            ],
+            [
+              "Para as oito horas",
+              "For eight o'clock"
+            ]
+          ]
+        },
+        {
+          "title": "The menu",
+          "anchors": [
+            [
+              "O cardápio, por favor",
+              "The menu, please"
+            ],
+            [
+              "O que você recomenda?",
+              "What do you recommend?"
+            ],
+            [
+              "Tem prato vegetariano?",
+              "Do you have a vegetarian dish?"
+            ]
+          ]
+        },
+        {
+          "title": "Ordering",
+          "anchors": [
+            [
+              "Eu queria o frango com arroz",
+              "I'd like the chicken with rice"
+            ],
+            [
+              "Pode trazer mais pão?",
+              "Can you bring more bread?"
+            ],
+            [
+              "Para beber, uma água",
+              "To drink, a water"
+            ]
+          ]
+        },
+        {
+          "title": "During the meal",
+          "anchors": [
+            [
+              "Está uma delícia",
+              "It's delicious"
+            ],
+            [
+              "Pode trazer a conta?",
+              "Can you bring the check?"
+            ],
+            [
+              "A conta, por favor",
+              "The check, please"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Queria uma mesa para dois",
+              "I'd like a table for two"
+            ],
+            [
+              "Pode trazer o cardápio?",
+              "Can you bring the menu?"
+            ],
+            [
+              "Pode trazer a conta?",
+              "Can you bring the check?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "slot": 16,
+      "level": "A2",
+      "title": "Health",
+      "grammar": "estou com dor de; dói",
+      "guidePoints": [
+        "Estou com dor de...: pain with com and de",
+        "Dói: where it hurts (dói aqui, dói a cabeça)",
+        "Pharmacy: remédio, receita, comprimido"
+      ],
+      "checkpoint": "Telling a doctor and a pharmacist what is wrong (Pip)",
+      "lessons": [
+        {
+          "title": "Where it hurts",
+          "anchors": [
+            [
+              "Dói aqui",
+              "It hurts here"
+            ],
+            [
+              "Estou com dor de cabeça",
+              "I have a headache"
+            ],
+            [
+              "Estou com dor de garganta",
+              "I have a sore throat"
+            ]
+          ]
+        },
+        {
+          "title": "How you feel",
+          "anchors": [
+            [
+              "Não estou me sentindo bem",
+              "I'm not feeling well"
+            ],
+            [
+              "Estou com febre",
+              "I have a fever"
+            ],
+            [
+              "Estou com tosse",
+              "I have a cough"
+            ]
+          ]
+        },
+        {
+          "title": "At the doctor's",
+          "anchors": [
+            [
+              "Preciso de um médico",
+              "I need a doctor"
+            ],
+            [
+              "Estou doente desde ontem",
+              "I've been sick since yesterday"
+            ],
+            [
+              "Dói a barriga",
+              "My stomach hurts"
+            ]
+          ]
+        },
+        {
+          "title": "At the pharmacy",
+          "anchors": [
+            [
+              "Tem algo para dor de cabeça?",
+              "Do you have something for a headache?"
+            ],
+            [
+              "Quantas vezes por dia?",
+              "How many times a day?"
+            ],
+            [
+              "Preciso de receita?",
+              "Do I need a prescription?"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Estou com dor de cabeça",
+              "I have a headache"
+            ],
+            [
+              "Preciso de um médico",
+              "I need a doctor"
+            ],
+            [
+              "Quantas vezes por dia?",
+              "How many times a day?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "slot": 17,
+      "level": "A2",
+      "title": "What have you done?",
+      "grammar": "pretérito perfeito with já, ainda não, nunca",
+      "guidePoints": [
+        "Pretérito perfeito (simple past) for what you did: comi, fui, fiz",
+        "Já, ainda não, nunca: already, not yet, never",
+        "Você já foi...? asks about experience"
+      ],
+      "checkpoint": "Sharing today's news and experiences with a friend (Momo)",
+      "lessons": [
+        {
+          "title": "Today",
+          "anchors": [
+            [
+              "Hoje eu acordei cedo",
+              "Today I woke up early"
+            ],
+            [
+              "Eu tomei café",
+              "I had coffee"
+            ],
+            [
+              "Eu fui ao trabalho",
+              "I went to work"
+            ]
+          ]
+        },
+        {
+          "title": "Already, not yet",
+          "anchors": [
+            [
+              "Já almocei",
+              "I've already had lunch"
+            ],
+            [
+              "Ainda não almocei",
+              "I haven't had lunch yet"
+            ],
+            [
+              "Já fiz isso",
+              "I've already done that"
+            ]
+          ]
+        },
+        {
+          "title": "Experiences",
+          "anchors": [
+            [
+              "Você já foi ao Rio?",
+              "Have you ever been to Rio?"
+            ],
+            [
+              "Nunca comi sushi",
+              "I've never eaten sushi"
+            ],
+            [
+              "Já viajei de avião",
+              "I've traveled by plane"
+            ]
+          ]
+        },
+        {
+          "title": "News",
+          "anchors": [
+            [
+              "Tenho uma notícia",
+              "I have some news"
+            ],
+            [
+              "Consegui um emprego novo",
+              "I got a new job"
+            ],
+            [
+              "Que ótimo!",
+              "How great!"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Já almocei",
+              "I've already had lunch"
+            ],
+            [
+              "Nunca fui ao Rio",
+              "I've never been to Rio"
+            ],
+            [
+              "Tenho uma notícia",
+              "I have some news"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "slot": 18,
+      "level": "A2",
+      "title": "Plans and wishes",
+      "grammar": "ir + infinitive in depth; gostaria",
+      "guidePoints": [
+        "Ir + infinitive for plans: vou viajar, vamos ficar",
+        "Gostaria de / queria + infinitive for wishes",
+        "Na semana que vem, no próximo mês: when"
+      ],
+      "checkpoint": "Talking about plans for a trip with a friend (Maya)",
+      "lessons": [
+        {
+          "title": "Going to",
+          "anchors": [
+            [
+              "Eu vou viajar",
+              "I'm going to travel"
+            ],
+            [
+              "Vou visitar minha avó",
+              "I'm going to visit my grandmother"
+            ],
+            [
+              "Amanhã eu vou trabalhar",
+              "Tomorrow I'm going to work"
+            ]
+          ]
+        },
+        {
+          "title": "When",
+          "anchors": [
+            [
+              "Na semana que vem",
+              "Next week"
+            ],
+            [
+              "No próximo mês",
+              "Next month"
+            ],
+            [
+              "Em julho",
+              "In July"
+            ]
+          ]
+        },
+        {
+          "title": "Wishes",
+          "anchors": [
+            [
+              "Eu gostaria de aprender a dançar",
+              "I'd like to learn to dance"
+            ],
+            [
+              "Queria morar na praia",
+              "I'd like to live at the beach"
+            ],
+            [
+              "Quero viajar mais",
+              "I want to travel more"
+            ]
+          ]
+        },
+        {
+          "title": "A trip ahead",
+          "anchors": [
+            [
+              "Vou para Salvador",
+              "I'm going to Salvador"
+            ],
+            [
+              "Vou de avião",
+              "I'm going by plane"
+            ],
+            [
+              "Vou ficar uma semana",
+              "I'm going to stay a week"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Vou viajar em julho",
+              "I'm going to travel in July"
+            ],
+            [
+              "Eu gostaria de ir à praia",
+              "I'd like to go to the beach"
+            ],
+            [
+              "Vou ficar uma semana",
+              "I'm going to stay a week"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "slot": 19,
+      "level": "A2",
+      "title": "Last weekend",
+      "grammar": "pretérito perfeito (fui, fiz)",
+      "guidePoints": [
+        "Pretérito perfeito of ir and fazer: fui, fiz",
+        "Ontem, no sábado, no domingo: when it happened",
+        "Foi + adjective: how it was"
+      ],
+      "checkpoint": "Telling a friend about your weekend (Sunny)",
+      "lessons": [
+        {
+          "title": "Yesterday",
+          "anchors": [
+            [
+              "Ontem eu fiquei em casa",
+              "Yesterday I stayed home"
+            ],
+            [
+              "Eu assisti a um filme",
+              "I watched a movie"
+            ],
+            [
+              "Eu cozinhei",
+              "I cooked"
+            ]
+          ]
+        },
+        {
+          "title": "Where you went",
+          "anchors": [
+            [
+              "Eu fui à praia",
+              "I went to the beach"
+            ],
+            [
+              "Fui ao cinema com amigos",
+              "I went to the movies with friends"
+            ],
+            [
+              "Fomos a um restaurante",
+              "We went to a restaurant"
+            ]
+          ]
+        },
+        {
+          "title": "How was it?",
+          "anchors": [
+            [
+              "Foi ótimo",
+              "It was great"
+            ],
+            [
+              "Foi divertido",
+              "It was fun"
+            ],
+            [
+              "Não foi muito bom",
+              "It wasn't very good"
+            ]
+          ]
+        },
+        {
+          "title": "When it happened",
+          "anchors": [
+            [
+              "No sábado",
+              "On Saturday"
+            ],
+            [
+              "Na sexta à noite",
+              "On Friday night"
+            ],
+            [
+              "No domingo de manhã",
+              "On Sunday morning"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "No sábado eu fui à praia",
+              "On Saturday I went to the beach"
+            ],
+            [
+              "Foi ótimo",
+              "It was great"
+            ],
+            [
+              "Eu assisti a um filme",
+              "I watched a movie"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "slot": 20,
+      "level": "A2",
+      "title": "Your last vacation",
+      "grammar": "storytelling in the pretérito perfeito",
+      "guidePoints": [
+        "Telling a story in order: primeiro, depois, no final",
+        "Pretérito perfeito of regular verbs: viajei, visitamos, comeu",
+        "Things that went wrong: perdi, atrasou, choveu"
+      ],
+      "checkpoint": "Telling a friend the story of your last vacation (Pip)",
+      "lessons": [
+        {
+          "title": "Where and how",
+          "anchors": [
+            [
+              "Eu viajei para Portugal",
+              "I traveled to Portugal"
+            ],
+            [
+              "Fui de avião",
+              "I went by plane"
+            ],
+            [
+              "Viajamos com amigos",
+              "We traveled with friends"
+            ]
+          ]
+        },
+        {
+          "title": "What you did",
+          "anchors": [
+            [
+              "Visitamos museus",
+              "We visited museums"
+            ],
+            [
+              "Comi muito",
+              "I ate a lot"
+            ],
+            [
+              "Tiramos muitas fotos",
+              "We took a lot of photos"
+            ]
+          ]
+        },
+        {
+          "title": "Things that went wrong",
+          "anchors": [
+            [
+              "Perdi a mala",
+              "I lost my suitcase"
+            ],
+            [
+              "O voo atrasou",
+              "The flight was delayed"
+            ],
+            [
+              "Choveu o tempo todo",
+              "It rained the whole time"
+            ]
+          ]
+        },
+        {
+          "title": "Telling the story",
+          "anchors": [
+            [
+              "Primeiro fomos a Lisboa",
+              "First we went to Lisbon"
+            ],
+            [
+              "Depois visitamos o Porto",
+              "Then we visited Porto"
+            ],
+            [
+              "Foi uma viagem inesquecível",
+              "It was an unforgettable trip"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Eu viajei para Portugal",
+              "I traveled to Portugal"
+            ],
+            [
+              "Perdi a mala",
+              "I lost my suitcase"
+            ],
+            [
+              "Foi uma viagem inesquecível",
+              "It was an unforgettable trip"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "slot": 21,
+      "level": "A2",
+      "title": "When I was little",
+      "grammar": "imperfeito",
+      "guidePoints": [
+        "Imperfeito for how things used to be: eu era, eu tinha, eu morava",
+        "Imperfeito of -ar verbs: brincava, jogava",
+        "A gente: we, in everyday speech (a gente visitava a avó)"
+      ],
+      "checkpoint": "Telling a new friend about your childhood (Momo)",
+      "lessons": [
+        {
+          "title": "Childhood",
+          "anchors": [
+            [
+              "Quando eu era pequena",
+              "When I was little"
+            ],
+            [
+              "Eu morava numa cidade pequena",
+              "I lived in a small town"
+            ],
+            [
+              "Eu tinha um cachorro",
+              "I had a dog"
+            ]
+          ]
+        },
+        {
+          "title": "Then and now",
+          "anchors": [
+            [
+              "Antes eu era tímida",
+              "I used to be shy"
+            ],
+            [
+              "Hoje eu sou mais aberta",
+              "Today I'm more outgoing"
+            ],
+            [
+              "Agora eu moro em São Paulo",
+              "Now I live in São Paulo"
+            ]
+          ]
+        },
+        {
+          "title": "Describing the past",
+          "anchors": [
+            [
+              "A casa era grande",
+              "The house was big"
+            ],
+            [
+              "Era muito divertido",
+              "It was a lot of fun"
+            ],
+            [
+              "Fazia calor",
+              "It was hot"
+            ]
+          ]
+        },
+        {
+          "title": "What you used to do",
+          "anchors": [
+            [
+              "Eu brincava na rua",
+              "I used to play in the street"
+            ],
+            [
+              "Todo domingo a gente visitava a avó",
+              "Every Sunday we used to visit grandma"
+            ],
+            [
+              "Eu jogava futebol com meus primos",
+              "I used to play soccer with my cousins"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Quando eu era pequena, eu morava numa cidade pequena",
+              "When I was little, I lived in a small town"
+            ],
+            [
+              "Eu brincava na rua",
+              "I used to play in the street"
+            ],
+            [
+              "Antes eu era tímida",
+              "I used to be shy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "slot": 22,
+      "level": "A2",
+      "title": "Phone calls and errands",
+      "grammar": "o senhor/a senhora requests",
+      "guidePoints": [
+        "O senhor / a senhora: the polite way to ask older people and staff",
+        "Posso falar com...? and Pode...? for calls and requests",
+        "Marcar uma consulta: booking an appointment"
+      ],
+      "checkpoint": "Making a phone call, leaving a message and booking an appointment (Maya)",
+      "lessons": [
+        {
+          "title": "On the phone",
+          "anchors": [
+            [
+              "Alô, aqui é a Ana Souza",
+              "Hello, this is Ana Souza"
+            ],
+            [
+              "Posso falar com a dona Marta?",
+              "Can I speak to Ms. Marta?"
+            ],
+            [
+              "Um momento, vou transferir",
+              "One moment, I'll transfer you"
+            ]
+          ]
+        },
+        {
+          "title": "Messages",
+          "anchors": [
+            [
+              "A senhora pode dar um recado?",
+              "Can you give a message?"
+            ],
+            [
+              "Peça para ela me ligar",
+              "Ask her to call me"
+            ],
+            [
+              "Meu número é...",
+              "My number is..."
+            ],
+            [
+              "Eu ligo mais tarde",
+              "I'll call back later"
+            ]
+          ]
+        },
+        {
+          "title": "Appointments",
+          "anchors": [
+            [
+              "Queria marcar uma consulta",
+              "I'd like to book an appointment"
+            ],
+            [
+              "O senhor tem horário na segunda?",
+              "Do you have a slot on Monday?"
+            ],
+            [
+              "Às dez horas está bom",
+              "Ten o'clock is fine"
+            ]
+          ]
+        },
+        {
+          "title": "Post office and bank",
+          "anchors": [
+            [
+              "Queria enviar este pacote para a Espanha",
+              "I'd like to send this package to Spain"
+            ],
+            [
+              "Um selo, por favor",
+              "A stamp, please"
+            ],
+            [
+              "Queria abrir uma conta",
+              "I'd like to open an account"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Posso falar com a dona Marta?",
+              "Can I speak to Ms. Marta?"
+            ],
+            [
+              "Queria marcar uma consulta",
+              "I'd like to book an appointment"
+            ],
+            [
+              "Peça para ela me ligar",
+              "Ask her to call me"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "slot": 23,
+      "level": "A2",
+      "title": "Instructions and advice",
+      "grammar": "commands as spoken with você; deveria",
+      "guidePoints": [
+        "Commands as Brazilians say them with você: vire, pegue, espere",
+        "Deveria + infinitive: you should",
+        "Cooking words: corte, misture, coloque"
+      ],
+      "checkpoint": "Giving a friend directions and advice (Sunny)",
+      "lessons": [
+        {
+          "title": "Directions for a friend",
+          "anchors": [
+            [
+              "Vá em frente e vire à esquerda",
+              "Go straight and turn left"
+            ],
+            [
+              "Atravesse a rua",
+              "Cross the street"
+            ],
+            [
+              "Pegue a segunda rua",
+              "Take the second street"
+            ]
+          ]
+        },
+        {
+          "title": "Polite instructions",
+          "anchors": [
+            [
+              "Espere um momento",
+              "Wait a moment"
+            ],
+            [
+              "Sente-se, por favor",
+              "Please sit down"
+            ],
+            [
+              "Fale mais devagar, por favor",
+              "Speak more slowly, please"
+            ]
+          ]
+        },
+        {
+          "title": "Advice",
+          "anchors": [
+            [
+              "Você deveria dormir mais",
+              "You should sleep more"
+            ],
+            [
+              "Beba mais água",
+              "Drink more water"
+            ],
+            [
+              "Tome um chá",
+              "Have some tea"
+            ]
+          ]
+        },
+        {
+          "title": "Cooking",
+          "anchors": [
+            [
+              "Corte a cebola",
+              "Cut the onion"
+            ],
+            [
+              "Misture os ovos",
+              "Mix the eggs"
+            ],
+            [
+              "Coloque no forno por vinte minutos",
+              "Put it in the oven for twenty minutes"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Vire à esquerda",
+              "Turn left"
+            ],
+            [
+              "Você deveria dormir mais",
+              "You should sleep more"
+            ],
+            [
+              "Misture os ovos",
+              "Mix the eggs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "slot": 24,
+      "level": "A2",
+      "title": "Opinions and comparisons",
+      "grammar": "acho que; melhor, pior",
+      "guidePoints": [
+        "Acho que + opinion: eu acho que é uma boa ideia",
+        "Melhor and pior: better and worse (never mais bom)",
+        "Concordo, não concordo: agreeing and disagreeing"
+      ],
+      "checkpoint": "Sharing opinions and making a plan for the weekend (Pip)",
+      "lessons": [
+        {
+          "title": "What you think",
+          "anchors": [
+            [
+              "Eu acho que é uma boa ideia",
+              "I think it's a good idea"
+            ],
+            [
+              "O que você acha?",
+              "What do you think?"
+            ],
+            [
+              "Eu gostei muito do filme",
+              "I liked the movie a lot"
+            ]
+          ]
+        },
+        {
+          "title": "Agreeing",
+          "anchors": [
+            [
+              "Concordo",
+              "I agree"
+            ],
+            [
+              "Também acho",
+              "I think so too"
+            ],
+            [
+              "Não concordo",
+              "I don't agree"
+            ]
+          ]
+        },
+        {
+          "title": "Comparing",
+          "anchors": [
+            [
+              "Este é melhor que aquele",
+              "This one is better than that one"
+            ],
+            [
+              "O ônibus é mais lento que o metrô",
+              "The bus is slower than the subway"
+            ],
+            [
+              "Este é pior",
+              "This one is worse"
+            ]
+          ]
+        },
+        {
+          "title": "Your town",
+          "anchors": [
+            [
+              "Eu acho que minha cidade é bonita",
+              "I think my town is pretty"
+            ],
+            [
+              "Tem muitos parques",
+              "It has a lot of parks"
+            ],
+            [
+              "É mais tranquila que São Paulo",
+              "It's quieter than São Paulo"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "O que você acha?",
+              "What do you think?"
+            ],
+            [
+              "Concordo, é melhor",
+              "I agree, it's better"
+            ],
+            [
+              "Eu acho que é uma boa ideia",
+              "I think it's a good idea"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "slot": 25,
+      "level": "A2",
+      "title": "Keep talking",
+      "grammar": "asking to repeat; circumlocution; estar + -ndo",
+      "guidePoints": [
+        "Pode repetir, por favor? and Não entendi: asking someone to repeat",
+        "Circumlocution: é uma coisa para...; Como se diz...?",
+        "Estar + -ndo: what is happening now (ele está correndo)"
+      ],
+      "checkpoint": "Getting through a conversation when you do not know a word (Maya)",
+      "lessons": [
+        {
+          "title": "Ask again",
+          "anchors": [
+            [
+              "Pode repetir, por favor?",
+              "Can you repeat that, please?"
+            ],
+            [
+              "Fale mais devagar, por favor",
+              "Speak more slowly, please"
+            ],
+            [
+              "Não entendi",
+              "I didn't understand"
+            ]
+          ]
+        },
+        {
+          "title": "Around the word",
+          "anchors": [
+            [
+              "É uma coisa para abrir garrafas",
+              "It's a thing for opening bottles"
+            ],
+            [
+              "Como se diz isso em português?",
+              "How do you say this in Portuguese?"
+            ],
+            [
+              "Não sei a palavra",
+              "I don't know the word"
+            ]
+          ]
+        },
+        {
+          "title": "Buying time",
+          "anchors": [
+            [
+              "Deixa eu pensar",
+              "Let me think"
+            ],
+            [
+              "Um momento",
+              "One moment"
+            ],
+            [
+              "Como posso dizer?",
+              "How can I say it?"
+            ]
+          ]
+        },
+        {
+          "title": "Describing what you see",
+          "anchors": [
+            [
+              "Estou vendo uma mulher",
+              "I see a woman"
+            ],
+            [
+              "Ele está correndo",
+              "He's running"
+            ],
+            [
+              "Elas estão conversando",
+              "They're talking"
+            ]
+          ]
+        },
+        {
+          "title": "Review",
+          "anchors": [
+            [
+              "Pode repetir, por favor?",
+              "Can you repeat that, please?"
+            ],
+            [
+              "Não sei a palavra",
+              "I don't know the word"
+            ],
+            [
+              "Ele está correndo",
+              "He's running"
+            ]
+          ]
+        }
+      ]
+    }
   ]
 }
