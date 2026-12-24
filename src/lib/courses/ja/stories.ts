@@ -8,7 +8,7 @@ import type { PictureWord, Story, Voice } from "@/lib/course/types";
 export const stories: Story[] = [];
 
 /** Which recorded voice each story character speaks in. */
-export const storyVoices: Record<string, Voice> = { Yui: "maya" };
+export const storyVoices: Record<string, Voice> = {};
 
 export const pictureWords: Record<number, PictureWord[]> = {};
 

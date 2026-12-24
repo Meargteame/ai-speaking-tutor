@@ -37,4 +37,6 @@ export const meta: CourseMeta = {
   },
 };
 
-export const units: Unit[] = [];
+export const units: Unit[] = [
+  { id: 1, title: "Hello and introductions", goal: "Greet people, say your name and where you are from, and ask how someone is", example: "Konnichiwa. Watashi wa Yui desu.", canDo: "I can greet someone, say my name and where I am from, and ask how someone is", status: "current", lessons: ["Hello and goodbye","Your name","Where you are from","How are you?","Introductions review"], lessonsDone: 0, icon: "smalltalk" },
+];

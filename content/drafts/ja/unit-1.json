@@ -1,0 +1,477 @@
+{
+  "id": 1,
+  "topic": "Hello and introductions (level A1)\nGrammar for this unit: X wa Y desu; no; ka.\nThe learner should be able to say: I can greet someone; I can say my name and where I am from; I can ask how someone is.\nCheckpoint role-play (meet someone, played by pip): Meeting a traveler at your hostel (Pip): greetings, names and where you are from.\nThe guide covers: Japanese is written in kana and kanji, but the course shows romaji first; the kana track runs beside the units; No spaces in real Japanese: the course puts a space between words so you can see them; X wa Y desu: wa (written は) marks the topic, desu makes it polite; ka at the end makes a question.\nUse these lessons, in this order, and include each lesson's anchor phrases among its 6:\n1. Hello and goodbye: Konnichiwa (Hello); Ohayō gozaimasu (Good morning); Konbanwa (Good evening); Sayōnara (Goodbye)\n2. Your name: Hajimemashite (Nice to meet you); Watashi wa Yui desu (I'm Yui); Onamae wa nan desu ka (What's your name?); Yoroshiku onegaishimasu (Pleased to meet you)\n3. Where you are from: Watashi wa Igirisujin desu (I'm British); Anata wa Amerikajin desu ka (Are you American?); Shusshin wa Rondon desu (I'm from London); Hai, sō desu (Yes, that's right)\n4. How are you?: Ogenki desu ka (How are you?); Hai, genki desu (Yes, I'm fine); Arigatō gozaimasu (Thank you); Sumimasen (Excuse me / sorry)\n5. Review: Konnichiwa (Hello); Watashi wa Yui desu (I'm Yui); Onamae wa nan desu ka (What's your name?); Ogenki desu ka (How are you?)",
+  "unit": {
+    "title": "Hello and introductions",
+    "goal": "Greet people, say your name and where you are from, and ask how someone is",
+    "example": "Konnichiwa. Watashi wa Yui desu.",
+    "canDo": "I can greet someone, say my name and where I am from, and ask how someone is",
+    "icon": "smalltalk"
+  },
+  "lessons": [
+    {
+      "title": "Hello and goodbye",
+      "phrases": [
+        {
+          "es": "Konnichiwa.",
+          "en": "Hello"
+        },
+        {
+          "es": "Ohayō gozaimasu.",
+          "en": "Good morning (polite)"
+        },
+        {
+          "es": "Konbanwa.",
+          "en": "Good evening"
+        },
+        {
+          "es": "Sayōnara.",
+          "en": "Goodbye"
+        },
+        {
+          "es": "Oyasumi nasai.",
+          "en": "Good night"
+        },
+        {
+          "es": "Dewa, mata.",
+          "en": "See you later"
+        }
+      ],
+      "speak": {
+        "es": "Ohayō gozaimasu.",
+        "en": "Good morning (polite)"
+      },
+      "tip": "Hold the long o in the middle: oh-hah-yoh-oh, then go-zai-mass. Keep every syllable even. The last u in “masu” is almost silent, so it sounds like “mass”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konnichiwa!",
+        "en": "Hello!",
+        "accept": [
+          "konnichiwa",
+          "konnichiha",
+          "ohayou gozaimasu",
+          "ohayou",
+          "konbanwa",
+          "konbanha"
+        ],
+        "hint": "Konnichiwa.",
+        "tip": "Greet Maya back: “Konnichiwa”, or “Ohayō gozaimasu” in the morning.",
+        "reply": "Konnichiwa!",
+        "replyEn": "Hello!"
+      }
+    },
+    {
+      "title": "Your name",
+      "phrases": [
+        {
+          "es": "Hajimemashite.",
+          "en": "Nice to meet you (said when you first meet)"
+        },
+        {
+          "es": "Watashi wa Yui desu.",
+          "en": "I'm Yui"
+        },
+        {
+          "es": "Watashi no namae wa Yui desu.",
+          "en": "My name is Yui"
+        },
+        {
+          "es": "Onamae wa nan desu ka?",
+          "en": "What's your name? (polite)"
+        },
+        {
+          "es": "Tanaka-san desu ka?",
+          "en": "Are you Mr. Tanaka? / Are you Ms. Tanaka?"
+        },
+        {
+          "es": "Yoroshiku onegaishimasu.",
+          "en": "Pleased to meet you (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Yoroshiku onegaishimasu.",
+        "en": "Pleased to meet you (polite)"
+      },
+      "tip": "The Japanese r is a quick tap of the tongue, like the tt in “butter” said fast: yoh-roh-shee-koo oh-neh-gai-shee-mass. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Hajimemashite. Maya desu. Onamae wa nan desu ka?",
+        "en": "Nice to meet you. I'm Maya. What's your name?",
+        "accept": [
+          "watashi wa _ desu",
+          "watashi no namae wa _ desu",
+          "namae wa _ desu",
+          "_ desu",
+          "hajimemashite _ desu"
+        ],
+        "hint": "Hajimemashite. Watashi wa … desu.",
+        "tip": "Say your name: “Watashi wa … desu” or just “… desu”.",
+        "reply": "Yoroshiku onegaishimasu!",
+        "replyEn": "Pleased to meet you!"
+      }
+    },
+    {
+      "title": "Where you are from",
+      "phrases": [
+        {
+          "es": "Watashi wa Igirisujin desu.",
+          "en": "I'm British"
+        },
+        {
+          "es": "Anata wa Amerikajin desu ka?",
+          "en": "Are you American?"
+        },
+        {
+          "es": "Shusshin wa doko desu ka?",
+          "en": "Where are you from?"
+        },
+        {
+          "es": "Shusshin wa Rondon desu.",
+          "en": "I'm from London"
+        },
+        {
+          "es": "Hai, sō desu.",
+          "en": "Yes, that's right"
+        },
+        {
+          "es": "Iie, chigaimasu.",
+          "en": "No, that's not right"
+        }
+      ],
+      "speak": {
+        "es": "Shusshin wa Rondon desu.",
+        "en": "I'm from London"
+      },
+      "tip": "The double s in “shusshin” is held for a short beat: shoos-sheen. And “desu” sounds like “dess”. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Shusshin wa doko desu ka?",
+        "en": "Where are you from?",
+        "accept": [
+          "shusshin wa _ desu",
+          "watashi wa _ desu",
+          "_ desu",
+          "_ jin desu"
+        ],
+        "hint": "Shusshin wa … desu.",
+        "tip": "Say your city or country: “Shusshin wa … desu”. For example Burajiru (Brazil), Mekishiko (Mexico), Indoneshia (Indonesia) or Betonamu (Vietnam).",
+        "reply": "Sō desu ka!",
+        "replyEn": "Oh, really!"
+      }
+    },
+    {
+      "title": "How are you?",
+      "phrases": [
+        {
+          "es": "Ogenki desu ka?",
+          "en": "How are you? (polite)"
+        },
+        {
+          "es": "Hai, genki desu.",
+          "en": "Yes, I'm fine"
+        },
+        {
+          "es": "Maa maa desu.",
+          "en": "I'm so-so"
+        },
+        {
+          "es": "Tanaka-san wa?",
+          "en": "And you, Mr. Tanaka? / And you, Ms. Tanaka?"
+        },
+        {
+          "es": "Arigatō gozaimasu.",
+          "en": "Thank you (polite)"
+        },
+        {
+          "es": "Sumimasen.",
+          "en": "Excuse me / Sorry"
+        }
+      ],
+      "speak": {
+        "es": "Hai, genki desu.",
+        "en": "Yes, I'm fine"
+      },
+      "tip": "Say “hai” like the English “hi”, and “genki” with a hard g, as in “get”: hai, gen-kee dess. Keep the syllables even. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Ogenki desu ka?",
+        "en": "How are you?",
+        "accept": [
+          "genki desu",
+          "hai genki desu",
+          "genki",
+          "maa maa desu",
+          "maa maa"
+        ],
+        "hint": "Hai, genki desu.",
+        "tip": "Say how you are: “Hai, genki desu” or “Maa maa desu”.",
+        "reply": "Sō desu ka.",
+        "replyEn": "I see."
+      }
+    },
+    {
+      "title": "Introductions review",
+      "phrases": [
+        {
+          "es": "Konnichiwa.",
+          "en": "Hello"
+        },
+        {
+          "es": "Watashi wa Yui desu.",
+          "en": "I'm Yui"
+        },
+        {
+          "es": "Onamae wa nan desu ka?",
+          "en": "What's your name? (polite)"
+        },
+        {
+          "es": "Shusshin wa Rondon desu.",
+          "en": "I'm from London"
+        },
+        {
+          "es": "Ogenki desu ka?",
+          "en": "How are you? (polite)"
+        },
+        {
+          "es": "Yoroshiku onegaishimasu.",
+          "en": "Pleased to meet you (polite)"
+        }
+      ],
+      "speak": {
+        "es": "Watashi wa Yui desu.",
+        "en": "I'm Yui"
+      },
+      "tip": "Keep every syllable short and even: wah-tah-shee wah yoo-ee dess. Do not push one syllable harder than the others. Hear it slowly, then try again.",
+      "ask": {
+        "q": "Konnichiwa! Onamae wa nan desu ka?",
+        "en": "Hello! What's your name?",
+        "accept": [
+          "watashi wa _ desu",
+          "watashi no namae wa _ desu",
+          "namae wa _ desu",
+          "_ desu",
+          "konnichiwa _ desu"
+        ],
+        "hint": "Konnichiwa. Watashi wa … desu.",
+        "tip": "Greet Maya and say your name: “Watashi wa … desu”.",
+        "reply": "Hajimemashite. Yoroshiku onegaishimasu!",
+        "replyEn": "Nice to meet you. Pleased to meet you!"
+      }
+    }
+  ],
+  "twins": [
+    [
+      "Hajimemashite.",
+      "Yoroshiku onegaishimasu."
+    ],
+    [
+      "Sayōnara.",
+      "Dewa, mata."
+    ]
+  ],
+  "alsoRight": [
+    {
+      "phrase": "Hai, sō desu.",
+      "words": [
+        "Ee"
+      ]
+    },
+    {
+      "phrase": "Hai, genki desu.",
+      "words": [
+        "Ee"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "title": "At the hostel",
+    "who": "Pip, a traveler",
+    "kind": "pip",
+    "prop": "suitcase",
+    "scene": "It is evening at a hostel in Tokyo. A traveler named Pip sits down next to you. Greet Pip, say your name and where you are from, then say good night.",
+    "headline": "You can greet someone and introduce yourself",
+    "tasks": [
+      {
+        "id": "greet",
+        "label": "Greet Pip",
+        "doneWhen": "You said hello or good evening in Japanese"
+      },
+      {
+        "id": "name",
+        "label": "Say your name",
+        "doneWhen": "You said your name with desu"
+      },
+      {
+        "id": "from",
+        "label": "Say where you are from",
+        "doneWhen": "You named your city or country"
+      },
+      {
+        "id": "bye",
+        "label": "Say good night",
+        "doneWhen": "You said good night or goodbye in Japanese"
+      }
+    ],
+    "turns": [
+      {
+        "waiter": "Konbanwa!",
+        "en": "Good evening!",
+        "you": "Konbanwa.",
+        "keys": [
+          "konbanwa",
+          "konbanha",
+          "konnichiwa",
+          "konnichiha",
+          "hajimemashite"
+        ],
+        "hint": "Konbanwa.",
+        "note": "It is evening, so “Konbanwa” fits best. “Konnichiwa” is fine too.",
+        "completes": "greet"
+      },
+      {
+        "waiter": "Hajimemashite. Pippu desu. Onamae wa nan desu ka?",
+        "en": "Nice to meet you. I'm Pip. What's your name?",
+        "you": "Hajimemashite. Watashi wa Yui desu.",
+        "keys": [
+          "desu",
+          "namae"
+        ],
+        "hint": "Hajimemashite. Watashi wa … desu.",
+        "note": "Use your own name. Just “… desu” is fine too.",
+        "completes": "name"
+      },
+      {
+        "waiter": "Yoroshiku onegaishimasu. Shusshin wa doko desu ka?",
+        "en": "Pleased to meet you. Where are you from?",
+        "you": "Shusshin wa Burajiru desu.",
+        "keys": [
+          "shusshin",
+          "desu",
+          "jin",
+          "burajiru",
+          "mekishiko",
+          "indoneshia",
+          "betonamu",
+          "kara"
+        ],
+        "hint": "Shusshin wa … desu.",
+        "note": "Say your own city or country: Burajiru, Mekishiko, Indoneshia, Betonamu…",
+        "completes": "from"
+      },
+      {
+        "waiter": "Sō desu ka! Shusshin wa Rondon desu. Dewa, oyasumi nasai!",
+        "en": "Oh, really! I'm from London. Well, good night!",
+        "you": "Oyasumi nasai.",
+        "keys": [
+          "oyasumi",
+          "oyasuminasai",
+          "mata",
+          "sayounara"
+        ],
+        "hint": "Oyasumi nasai.",
+        "note": "Or “Dewa, mata.” (See you later).",
+        "completes": "bye"
+      }
+    ],
+    "closing": {
+      "waiter": "Dewa, mata!",
+      "en": "See you later!"
+    },
+    "words": [
+      "shusshin",
+      "hajimemashite",
+      "oyasumi nasai"
+    ]
+  },
+  "guide": {
+    "intro": "Greeting people, saying your name and where you are from, and asking how someone is.",
+    "notes": [
+      {
+        "title": "Romaji, kana and spaces",
+        "text": "Japanese is written in kana (two sound alphabets) and kanji (characters that carry meaning). This course shows romaji first, which is Japanese written in our letters, so you can start speaking right away. The kana track runs beside the units, so you can learn to read at your own pace. Real Japanese is written with no spaces between words. Here we put a space between words so you can see where each one starts and ends.",
+        "examples": [
+          {
+            "es": "Watashi wa Yui desu.",
+            "en": "I'm Yui"
+          },
+          {
+            "es": "Konnichiwa.",
+            "en": "Hello"
+          }
+        ]
+      },
+      {
+        "title": "X wa Y desu",
+        "text": "This is your first sentence pattern. Wa marks the topic, the thing you are talking about. It is written with the kana は, which is usually read “ha”, but here it is always said “wa”. Desu comes at the end. It works like “am”, “is” or “are”, and it makes the sentence polite. No joins two words like “of” or the English ’s: watashi no namae is “my name”. You don't need to say watashi every time: “Yui desu” is enough when it's clear who you mean.",
+        "examples": [
+          {
+            "es": "Watashi wa Yui desu.",
+            "en": "I'm Yui"
+          },
+          {
+            "es": "Shusshin wa Rondon desu.",
+            "en": "I'm from London"
+          },
+          {
+            "es": "Watashi no namae wa Yui desu.",
+            "en": "My name is Yui"
+          }
+        ]
+      },
+      {
+        "title": "Ka makes a question",
+        "text": "To ask a question, add ka to the end of a sentence. Nothing else changes, and the word order stays the same. “Genki desu” means “I'm fine”, so “Ogenki desu ka?” asks “Are you well?” To speak to someone, use their name and -san (Tanaka-san) instead of “you”. Japanese speakers rarely say anata to a person whose name they know.",
+        "examples": [
+          {
+            "es": "Tanaka-san desu ka?",
+            "en": "Are you Mr. Tanaka? / Are you Ms. Tanaka?"
+          },
+          {
+            "es": "Ogenki desu ka?",
+            "en": "How are you? (polite)"
+          },
+          {
+            "es": "Onamae wa nan desu ka?",
+            "en": "What's your name? (polite)"
+          }
+        ]
+      }
+    ],
+    "sounds": [
+      {
+        "word": "Desu",
+        "tip": "The u at the end is almost silent, so it sounds like “dess”. The same goes for “-masu”, which sounds like “mass”."
+      },
+      {
+        "word": "Konnichiwa",
+        "tip": "Hold the double n for an extra beat, and keep every syllable even: kon-nee-chee-wah."
+      },
+      {
+        "word": "Sayōnara",
+        "tip": "The ō is a long o. Hold it twice as long as a short one: sah-yoh-oh-nah-rah. If you make it short, the word sounds wrong."
+      }
+    ],
+    "regional": [
+      {
+        "en": "Thank you",
+        "spain": "Arigatō gozaimasu.",
+        "latam": "Ookini.",
+        "note": "Ookini is the warm Osaka thank-you. You hear it most from older people and in shops. Arigatō gozaimasu works everywhere."
+      },
+      {
+        "en": "No, that's not right",
+        "spain": "Iie, chigaimasu.",
+        "latam": "Iie, chaimasu.",
+        "note": "Chaimasu is the Kansai way to say chigaimasu. It is friendly and casual."
+      },
+      {
+        "en": "That's right",
+        "spain": "Sō desu.",
+        "latam": "Sō ya.",
+        "note": "Sō ya is relaxed, for friends only. With strangers and staff, Kansai people also say Sō desu."
+      },
+      {
+        "en": "How's it going?",
+        "spain": "Ogenki desu ka?",
+        "latam": "Mōkarimakka?",
+        "note": "Mōkarimakka (Making money?) is the famous old Osaka shopkeeper greeting. The answer is Bochi bochi denna (So-so). Today people mostly say it as a joke. Standard Japanese is used in class, on TV and with people you don't know, so learn that first. In Osaka you will hear Kansai speech among friends and locals."
+      }
+    ]
+  }
+}
