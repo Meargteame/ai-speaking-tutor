@@ -39,3 +39,5 @@ export function useAttempts(): Store {
 
 /** For syncing with the account, one per course (see learnerSync). */
 export const syncables = doc.syncables;
+/** Every course's attempts, for trophies. */
+export const allAttempts = (): Attempt[] => doc.all().flatMap((s) => Object.values(s).flat());

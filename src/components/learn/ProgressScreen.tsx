@@ -71,6 +71,11 @@ export function ProgressScreen() {
           ))}
         </dl>
 
+        <Link href="/achievements" className="flex min-h-11 items-center justify-between gap-3 rounded-[20px] border-2 border-line bg-surface px-5 py-4 font-bold shadow-[3px_3px_0_var(--color-line)] hover:bg-surface-2">
+          <span>My trophies<span className="block text-sm font-normal text-ink-muted">What you have earned by speaking.</span></span>
+          <span aria-hidden="true" className="text-accent-ink">View</span>
+        </Link>
+
         <section aria-labelledby="cando">
           <h2 id="cando" className="font-display text-2xl lg:text-3xl">Things I can now do</h2>
           <ul className={rows}>

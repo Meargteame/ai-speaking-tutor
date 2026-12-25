@@ -56,6 +56,7 @@ export function ProfileScreen() {
             {next.map((u) => <li key={u.id} className="flex items-center gap-3 py-3"><Tick /><span>Next: {u.canDo}</span></li>)}
           </ul>
           <Link href="/progress" className="mt-1 inline-flex min-h-11 items-center font-bold text-accent-ink underline underline-offset-4">See all progress</Link>
+          <Link href="/achievements" className="mt-1 ml-5 inline-flex min-h-11 items-center font-bold text-accent-ink underline underline-offset-4">My trophies</Link>
         </section>
 
         <section className="flex flex-wrap items-center gap-x-5 gap-y-3" aria-labelledby="mem">

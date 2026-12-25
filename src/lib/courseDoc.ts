@@ -54,5 +54,8 @@ export function courseDoc<T>(key: string, area: string, fresh: () => T, parse: (
     },
   }));
 
-  return { read, write, subscribe, syncables };
+  /** The document of every course (for trophies, which count across courses). */
+  const all = (): T[] => COURSES.map(({ meta: { id } }) => read(id));
+
+  return { read, write, subscribe, syncables, all };
 }

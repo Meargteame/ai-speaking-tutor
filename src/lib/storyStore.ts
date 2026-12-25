@@ -26,3 +26,5 @@ export const understood = (s?: StoryStat) => !!s && s.best >= 67;
 
 /** For syncing with the account, one per course (see learnerSync). */
 export const syncables = doc.syncables;
+/** Every course's story results, for trophies. */
+export const allStories = (): StoryStat[] => doc.all().flatMap((s) => Object.values(s));

@@ -24,3 +24,5 @@ export function commonFixes(list: Session[]) {
 
 /** For syncing with the account, one per course (see learnerSync). */
 export const syncables = doc.syncables;
+/** Every course's sessions, for trophies. */
+export const allSessions = (): Session[] => doc.all().flat();

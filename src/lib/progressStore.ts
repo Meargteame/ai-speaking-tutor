@@ -62,6 +62,8 @@ export type Saved = {
   /* review engine: phrases it has suggested (never re-added once removed), and how many it added today */
   autoSeen: string[];
   autoAdded: { day: string; n: number };
+  /** Trophies earned (see achievements.ts): key -> the day first earned. Only grows; kept through a reset, synced with the rest of this document. */
+  earned: Record<string, string>;
 };
 
 export const MAX_FREEZES = 2;
@@ -91,7 +93,18 @@ export const initialSaved: Saved = {
   showStreak: true,
   autoSeen: [],
   autoAdded: { day: "", n: 0 },
+  earned: {},
 };
+
+/** Two earned records together: every trophy in either, with its earlier date. */
+export function mergeEarned(a: Record<string, string> | undefined, b: Record<string, string> | undefined): Record<string, string> {
+  const out: Record<string, string> = { ...(a ?? {}) };
+  for (const [k, d] of Object.entries(b ?? {})) if (!out[k] || d < out[k]) out[k] = d;
+  return out;
+}
+
+/** Add one to today's count in a per-day history, keeping the earlier days. */
+export const bumpDay = (history: Record<string, number> | undefined, today: string): Record<string, number> => ({ ...(history ?? {}), [today]: (history?.[today] ?? 0) + 1 });
 
 /* ---------- dates ---------- */
 
@@ -217,7 +230,12 @@ function subscribe(cb: () => void) {
 
 /** For ProgressSync: the main document (learner and default course), and a way to replace it with the account's copy. */
 export const getSaved = () => (typeof window === "undefined" ? initialSaved : readMain());
-export function replaceSaved(next: Saved) { writeMain({ ...initialSaved, ...next }); listeners.forEach((l) => l()); }
+export function replaceSaved(next: Saved) {
+  // Trophies are never lost: keep any earned here that the account's copy doesn't have yet, and the earlier date of both.
+  const earned = mergeEarned(readMain().earned, next.earned);
+  writeMain({ ...initialSaved, ...next, earned });
+  listeners.forEach((l) => l());
+}
 export const onSavedChange = (cb: () => void) => { mainListeners.add(cb); return () => { mainListeners.delete(cb); }; };
 
 /** For learner sync: each other course's part of the progress (see learnerAreas). */
@@ -297,7 +315,7 @@ export function completeLesson(unitId: number, idx: number, phrases: Phrase[], m
   const today = todayStr();
   write(practise({
     ...s,
-    lessonsOn: { [today]: (s.lessonsOn[today] ?? 0) + 1 },
+    lessonsOn: bumpDay(s.lessonsOn, today),
     lessonsDone: isNext ? { ...s.lessonsDone, [unitId]: idx + 1 } : s.lessonsDone,
     cards: schedule(s.cards, phrases, new Set(missed)),
   }, minutes));
@@ -317,7 +335,7 @@ export function passCheckpoint(unitId: number, minutes: number) {
   write(practise({
     ...s,
     unitsDone: [...s.unitsDone, unitId],
-    checkpointsOn: { [today]: (s.checkpointsOn[today] ?? 0) + 1 },
+    checkpointsOn: bumpDay(s.checkpointsOn, today),
   }, minutes));
 }
 
@@ -352,6 +370,20 @@ export function addSuggested(list: Suggestion[]) {
   for (const x of list) if (!cards[x.es]) cards[x.es] = { es: x.es, en: x.en, stage: 0, due: addDays(today, intervalDays[0]), misses: 0, source: x.source, why: x.why };
   const n = (s.autoAdded?.day === today ? s.autoAdded.n : 0) + list.length;
   write({ ...s, cards, autoSeen: [...(s.autoSeen ?? []), ...list.map((x) => norm(x.es))].slice(-500), autoAdded: { day: today, n } });
+}
+
+/** Remember newly earned trophies (key -> day). Earlier dates win; nothing is ever removed. */
+export function recordEarned(entries: Record<string, string>) {
+  const s = read();
+  const earned = mergeEarned(s.earned, entries);
+  if (Object.keys(earned).length === Object.keys(s.earned ?? {}).length) return;
+  write({ ...s, earned });
+}
+
+/** The progress of every course, each with the learner's own part (for trophies, which count across courses). */
+export function allCourseSaved(): { id: CourseId; saved: Saved }[] {
+  if (typeof window === "undefined") return [];
+  return COURSES.map((c) => ({ id: c.meta.id, saved: c.meta.id === activeCourseId() ? read() : { ...readMain(), ...(c.meta.id === DEFAULT_COURSE ? {} : readPart(c.meta.id)) } }));
 }
 
 /** Take a card out of review for good. */
@@ -398,7 +430,7 @@ export function setPaused(on: boolean) {
 
 export function resetProgress() {
   const s = read();
-  write({ ...initialSaved, onboarded: s.onboarded, restDay: s.restDay, showStreak: s.showStreak });
+  write({ ...initialSaved, onboarded: s.onboarded, restDay: s.restDay, showStreak: s.showStreak, earned: s.earned });
 }
 
 /** Clear everything on this device (used on sign-out). */

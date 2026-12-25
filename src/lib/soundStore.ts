@@ -49,3 +49,5 @@ export function useSounds(): Store {
 
 /** For syncing with the account, one per course (see learnerSync). */
 export const syncables = doc.syncables;
+/** Best score of every sound check passed, in every course (for trophies). */
+export const allPassedScores = (): number[] => doc.all().flatMap((s) => Object.values(s.passed));
