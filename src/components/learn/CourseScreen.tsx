@@ -389,7 +389,7 @@ function StreakPanel({ className }: { className: string }) {
               : today.freezeCovers > 0 ? `You missed ${today.freezeCovers} day${today.freezeCovers === 1 ? "" : "s"}. A freeze keeps your streak safe once you practice.`
               : "If you miss a day, a freeze is used for you. Every 7 days in a row earns another."}
           </span>
-          <span className="block text-sm text-ink-muted">{today.restDay >= 0 ? `Rest day: ${["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"][today.restDay]}.` : "No rest day set."} <Link href="/settings#learning" className="text-accent-ink underline">Change</Link></span>
+          <span className="block text-sm text-ink-muted">{today.restDay >= 0 ? `Rest day: ${["Sundays", "Mondays", "Tuesdays", "Wednesdays", "Thursdays", "Fridays", "Saturdays"][today.restDay]}.` : "No rest day set."} <Link href="/settings/learning" className="text-accent-ink underline">Change</Link></span>
         </p>
       </div>
       <div className="mt-3 flex items-center gap-3 rounded-2xl border border-line p-4">

@@ -16,7 +16,7 @@ export default function Page() {
           <li>We keep what you need to learn: your account, your progress and your practice.</li>
           <li>To check your speaking and to talk with you, your voice and words are sent to AI services. They are not stored by Voquilo.</li>
           <li>We don’t sell your data or show ads.</li>
-          <li>You can download everything we have about you, or delete your account, at any time in <Link href="/settings#account" className="underline">Settings</Link>.</li>
+          <li>You can download everything we have about you, or delete your account, at any time in <Link href="/settings/account" className="underline">Settings</Link>.</li>
         </ul>
       </section>
 

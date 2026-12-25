@@ -43,7 +43,7 @@ const topics: { id: string; title: string; items: QA[] }[] = [
     title: "Your account and privacy",
     items: [
       ["Do you keep my recordings?", <>No. Your voice is sent to AI services to check what you said, and Voquilo doesn’t store it. The <Link href="/privacy">privacy policy</Link> has the details.</>],
-      ["How do I download or delete my data?", <>Anytime in <Link href="/settings#account">Settings</Link>: you can download everything we have about you, or delete your account.</>],
+      ["How do I download or delete my data?", <>Anytime in <Link href="/settings/account">Settings</Link>: you can download everything we have about you, or delete your account.</>],
       ["Maya remembers things I said. Can I remove them?", "Yes. Go to Settings, then What Maya remembers, and delete any fact."],
     ],
   },
