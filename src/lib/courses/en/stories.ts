@@ -1217,7 +1217,7 @@ export const stories: Story[] = [
       { who: "Tom", es: "Let's eat at the hotel. It's very quiet.", en: "Tom suggests the hotel because it's quiet." },
       { who: "Anna", es: "The hotel is too expensive.", en: "Anna says the hotel costs too much." },
       { who: "Tom", es: "What do you think, Emma?", en: "Tom asks for Emma's opinion." },
-      { who: "Emma", es: "I agree with Anna. The restaurant is cheaper, and the food is more interesting there.", en: "Emma agrees with Anna: the restaurant costs less and has more interesting food." },
+      { who: "Emma", es: "I agree with Anna. It's cheaper, and the food is more interesting.", en: "Emma agrees with Anna: the restaurant costs less and has more interesting food." },
       { who: "Tom", es: "Do they have any vegetarian dishes?", en: "Tom asks if there is food without meat." },
       { who: "Anna", es: "Yes, they do. The salad is delicious.", en: "Anna says yes, and the salad is very good." },
       { who: "Tom", es: "OK, you're right. Let's go there.", en: "Tom agrees to go to the restaurant." },

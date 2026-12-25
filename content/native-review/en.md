@@ -103,7 +103,7 @@ English has only one “you”, for friends and for strangers. To be polite, add
 - [ ] Sam: Not bad. I'm tired.  —  _Sam is okay, but tired._
 - [ ] Anna: Hi, how are you?  —  _A woman says hi and asks how Emma is._
 - [ ] Emma: Fine, thanks. What's your name?  —  _Emma is fine and asks the woman's name._
-- [ ] Anna: My name is Anna. What's your name?  —  _She is Anna and asks Emma's name._
+- [ ] Anna: My name is Anna. And you?  —  _She is Anna and asks Emma's name._
 - [ ] Emma: I'm Emma. Nice to meet you, Anna.  —  _Emma gives her name and is happy to meet Anna._
 - [ ] Anna: Nice to meet you too.  —  _Anna is happy to meet Emma too._
 - [ ] Sam: Where are you from, Anna?  —  _Sam asks Anna what country she is from._
@@ -339,7 +339,7 @@ English has one “you” for everyone. To be polite, use friendly words: start 
 - [ ] Emma: One ticket to the museum, please. How much is it?  —  _I'd like one ticket to the museum. What's the price?_
 - [ ] Sam: It's two dollars.  —  _The price is two dollars._
 - [ ] Emma: Can I pay by card?  —  _Is it okay to pay with a card?_
-- [ ] Sam: Not on the bus. Cash, please.  —  _You can't use a card here. Please pay with money._
+- [ ] Sam: Not on the bus. Cash, please.  —  _You can't use a card here. Please pay in cash._
 - [ ] Emma: That's fine. Here you are. Is it far?  —  _Okay. Take this. Is it a long way?_
 - [ ] Sam: It's not far. The museum is the next stop.  —  _It's close. You get off at the next stop._
 - [ ] Emma: Thank you.  —  _Thanks._
@@ -450,7 +450,7 @@ English has only one “you”, so you show politeness with other words. Add ple
 - [ ] Anna: This one is thirteen dollars a kilo.  —  _These tomatoes cost thirteen dollars a kilo._
 - [ ] Emma: Thirteen or thirty?  —  _She checks the number._
 - [ ] Anna: Thirteen. That one is three fifty a kilo.  —  _It's thirteen, and the other tomatoes are cheaper._
-- [ ] Sam: Thirteen? That's expensive. Are these fresh?  —  _He thinks it costs a lot and asks about the cheap ones._
+- [ ] Sam: Thirteen? That's expensive. Is that one fresh?  —  _He thinks it costs a lot and asks about the cheap ones._
 - [ ] Anna: Yes, they're fresh.  —  _Yes, the cheap tomatoes are good and new._
 - [ ] Emma: Good. That one, please. Two kilos.  —  _She chooses the cheap tomatoes._
 - [ ] Anna: Here you are. Anything else?  —  _She gives them and asks if they want more._
@@ -662,7 +662,7 @@ English has only one “you”, so politeness comes from other words. “Could y
 
 ### Story: A Room with a View
 - [ ] Receptionist: Good evening. Do you have a reservation?  —  _Hello (in the evening). Have you booked a room?_
-- [ ] Emma: Yes, I have a reservation. It's under Garcia.  —  _Yes, I booked. The booking is in the name Garcia._
+- [ ] Emma: Yes, I have a reservation. It's under Garcia.  —  _Yes, I made a booking. It's in the name of Garcia._
 - [ ] Receptionist: Can I have your passport, please?  —  _Please give me your passport._
 - [ ] Emma: Here you are. Is there a view?  —  _Here it is. Can I see something nice from the room?_
 - [ ] Receptionist: Yes, there's a view of the park.  —  _Yes, you can see the park._
@@ -905,7 +905,7 @@ English has only one “you”, for friends and for your boss. To be polite, Ame
 
 ### Story: Numbers and a Plan
 - [ ] Anna: Hello, I'm Anna. Are you a student?  —  _Anna says hello and asks if Emma studies._
-- [ ] Emma: Yes, I study English at the university.  —  _Emma says she studies English at university._
+- [ ] Emma: Yes. I'm a nurse, and I study English at the university.  —  _Emma says she is a nurse and also studies English at the university._
 - [ ] Anna: I'm a teacher. I work in a school.  —  _Anna says her job and where she works._
 - [ ] Emma: Where's the school?  —  _Emma asks where the school is._
 - [ ] Anna: It's on Main Street, near the bank.  —  _Anna says the school is on Main Street by the bank._
@@ -1028,7 +1028,7 @@ In English, the describing word comes before the noun: “blue eyes”, not “e
 - [ ] Emma: What's she like?  —  _Emma asks about his sister's personality._
 - [ ] Tom: She's really kind. She's a little shy.  —  _Tom says his sister is kind and a bit shy._
 - [ ] Emma: Is that her? With the blue bag?  —  _Emma points to a woman with a blue bag._
-- [ ] Tom: No, she has short hair.  —  _Tom says no, that woman has short hair._
+- [ ] Tom: No, that one has short hair.  —  _Tom says that woman has short hair, so it is not his sister._
 - [ ] Emma: And that one, near the bus stop?  —  _Emma points to another woman by the bus stop._
 - [ ] Tom: Yes! Ana! Hello!  —  _Tom sees his sister Ana and calls to her._
 - [ ] Ana: Hi, Tom! Sorry, I'm tired today.  —  _Ana greets Tom and says she is tired._
@@ -1248,11 +1248,11 @@ Use “at” with a clock time: at seven, at eight thirty. Use “in the” with
 - [ ] Tom: What time do you get up?  —  _Tom asks when Emma gets out of bed._
 - [ ] Emma: I get up at six. I start at seven.  —  _She gets up at 6 and starts work at 7._
 - [ ] Tom: What time do you go to bed?  —  _Tom asks when she goes to sleep._
-- [ ] Emma: I usually watch TV until one.  —  _She often watches TV until 1 a.m._
+- [ ] Emma: I usually watch TV until one.  —  _She usually watches TV until 1 a.m._
 - [ ] Tom: Until one? That's not good, Emma.  —  _Tom thinks 1 a.m. is a bad idea._
 - [ ] Emma: What time do you go to bed?  —  _Emma asks Tom the same question._
 - [ ] Tom: I go to bed at ten. I never watch TV.  —  _Tom sleeps at 10 and doesn't watch TV._
-- [ ] Emma: OK. Today I go to bed at ten too.  —  _Emma decides to sleep at 10 today._
+- [ ] Emma: OK. I go to bed at ten too.  —  _Emma decides to sleep at 10 today._
 - [ ] Tom: Sounds good! See you tomorrow.  —  _Tom likes the plan and says goodbye._
 
 ### Story: Thursday at the Gym
@@ -1497,9 +1497,9 @@ Talking about the weather is a friendly, polite way to start a chat with a neigh
 - [ ] Leo: Thank you! And you?  —  _Leo thanks her and asks about her birthday._
 - [ ] Emma: My birthday is on March tenth.  —  _Emma's birthday is the tenth of March._
 - [ ] Leo: I love June. My favorite season is summer.  —  _Leo loves June. He likes summer best._
-- [ ] Emma: Me too. It's hot and sunny.  —  _Emma agrees. Summer is warm and bright._
+- [ ] Leo: This is my friend Maria.  —  _Leo introduces his friend Maria._
 - [ ] Maria: Happy birthday, Leo! Emma, do you want to come to dinner?  —  _Maria wishes Leo a happy birthday and invites Emma to dinner._
-- [ ] Leo: We have pizza at seven, at my apartment.  —  _Leo says there's pizza at his apartment at seven._
+- [ ] Leo: There's pizza at seven, at my apartment.  —  _Leo says there's pizza at his apartment at seven._
 - [ ] Emma: I'd love to! Is it far?  —  _Emma happily says yes and asks if it's far._
 - [ ] Leo: No, it's next to the park.  —  _Leo says it's close, beside the park._
 - [ ] Maria: It's going to rain. Take an umbrella.  —  _Maria warns that rain is coming and says to bring an umbrella._
@@ -1839,8 +1839,8 @@ English has one “you” for everyone. You're polite with small words instead: 
 ### Story: At the Pharmacy
 - [ ] Emma: Hi, Jack. Are you OK?  —  _Emma asks Jack if he is all right._
 - [ ] Jack: No, I feel sick. My head hurts.  —  _Jack says he is ill and has a headache._
-- [ ] Emma: Is there a pharmacy near here?  —  _Emma asks where they can buy medicine nearby._
-- [ ] Jack: Yes, it's on Main Street. It's not far.  —  _Jack says the pharmacy is close, on Main Street._
+- [ ] Jack: Is there a pharmacy near here?  —  _Jack asks if there is a pharmacy nearby._
+- [ ] Emma: Yes, it's on Main Street. It's not far.  —  _Emma says the pharmacy is close, on Main Street._
 - [ ] Pharmacist: Good evening. Can I help you?  —  _The pharmacist greets them and offers help._
 - [ ] Jack: Do you have something for a headache?  —  _Jack asks for medicine for his head._
 - [ ] Pharmacist: Yes. Do you have any allergies?  —  _The pharmacist asks if he is allergic to anything._
@@ -1965,7 +1965,7 @@ Most verbs add -ed: work → worked, play → played, pass → passed. But many 
 - [ ] Tom: I've been to Japan. It's beautiful.  —  _Tom says he visited Japan and liked it._
 - [ ] Anna: Emma, have you ever tried sushi?  —  _Anna asks if Emma has eaten sushi._
 - [ ] Emma: No, I haven't. I've never tried sushi.  —  _Emma says she has never eaten sushi._
-- [ ] Anna: I'm going to cook sushi on Saturday.  —  _Anna says she will make sushi on Saturday._
+- [ ] Anna: I'm going to eat sushi on Saturday.  —  _Anna says she will eat sushi on Saturday._
 - [ ] Tom: I love sushi!  —  _Tom says he really likes sushi._
 - [ ] Anna: Do you want to come?  —  _Anna invites them both._
 - [ ] Emma: I'd love to! See you on Saturday!  —  _Emma says yes and goodbye until Saturday._
@@ -2304,7 +2304,7 @@ To ask about the past, use “did” and the normal verb, not the past form: “
 - [ ] Tom: That's great news!  —  _He is happy for her._
 
 ### Story: A Rainy Saturday
-- [ ] Anna: Good morning, Emma! Where did you go last weekend?  —  _Anna asks about Emma's weekend trip._
+- [ ] Anna: Good morning, Emma! What did you do last weekend?  —  _Anna asks about Emma's weekend trip._
 - [ ] Emma: I traveled with my sister. We went by car.  —  _She went with her sister in a car._
 - [ ] Leo: How long did it take?  —  _He asks how long the trip was._
 - [ ] Emma: It took five hours. We stayed in a small hotel.  —  _Five hours, and they slept in a small hotel._
@@ -2526,7 +2526,7 @@ Use “at” for a clock time and “on” for a day: “at ten o’clock”, �
 - [ ] Receptionist: Are you free on Tuesday?  —  _She asks if Tuesday is possible._
 - [ ] Emma: Sorry, I'm busy on Tuesday. How about Thursday?  —  _Emma can't come on Tuesday and suggests Thursday._
 - [ ] Receptionist: Yes. Is three o'clock OK?  —  _She offers a time on Thursday._
-- [ ] Emma: Sorry, I'm free after five.  —  _Emma can only come later, after five._
+- [ ] Emma: Sorry, I'm busy at three. I'm free after five.  —  _Emma can only come later, after five._
 - [ ] Receptionist: Is five thirty OK?  —  _She offers half past five._
 - [ ] Emma: Yes, five thirty is fine.  —  _Emma accepts the time._
 - [ ] Receptionist: What's your phone number?  —  _She asks for Emma's number._
@@ -2546,6 +2546,7 @@ Use “at” for a clock time and “on” for a day: “at ten o’clock”, �
 - [ ] Emma: That's expensive, but I'll take it.  —  _Emma thinks it costs a lot but chooses it._
 - [ ] Clerk: Anything else?  —  _He asks if she needs something more._
 - [ ] Emma: Yes, can I have some stamps, please?  —  _Emma asks for stamps._
+- [ ] Clerk: Sure. Here you are.  —  _He gives her the stamps._
 - [ ] Emma: Can I pay by card?  —  _Emma asks if she can pay with a card._
 - [ ] Clerk: Yes, that's fine. Here's your receipt.  —  _He says yes and gives her the receipt._
 
@@ -2639,7 +2640,7 @@ An instruction is strong advice: “Go to bed.” “You should…” is softer 
 
 ### Story: The Way to the Station
 - [ ] Emma: Excuse me, how do I get to the station?  —  _Politely asks for directions to the station_
-- [ ] Sam: Go straight and turn left.  —  _Says to walk ahead, then go left_
+- [ ] Sam: Go straight and turn left at the bank.  —  _Says to walk ahead, then go left at the bank_
 - [ ] Emma: Is it far?  —  _Asks if the station is a long way_
 - [ ] Sam: No, it's five minutes on foot.  —  _Says it is a short walk_
 - [ ] Emma: Turn left at the bank?  —  _Checks where to go left_
@@ -2763,7 +2764,7 @@ To compare two things, add -er to short words and use “than”: cheap, cheaper
 - [ ] Emma: Yes! My town is quiet and small.  —  _Emma says her town is small and quiet._
 - [ ] Tom: What's the best thing in Chicago?  —  _Tom asks what she likes most in Chicago._
 - [ ] Emma: The best thing is the food.  —  _Emma says the food is the best part._
-- [ ] Tom: I agree. And the worst thing?  —  _Tom agrees and asks what is the worst part._
+- [ ] Tom: I agree. And the worst thing?  —  _Tom agrees and asks what the worst part is._
 - [ ] Emma: The worst thing is the traffic.  —  _Emma says the traffic is the worst part._
 - [ ] Tom: That's true. Would you like to visit the museum?  —  _Tom agrees and invites her to the museum._
 - [ ] Emma: I'd love to! Let's go together.  —  _Emma happily accepts and suggests going together._
@@ -2776,9 +2777,8 @@ To compare two things, add -er to short words and use “than”: cheap, cheaper
 - [ ] Anna: Really? I think it's the best restaurant.  —  _Anna disagrees and says it's the best one._
 - [ ] Tom: Let's eat at the hotel. It's very quiet.  —  _Tom suggests the hotel because it's quiet._
 - [ ] Anna: The hotel is too expensive.  —  _Anna says the hotel costs too much._
-- [ ] Emma: That's true. The restaurant is cheaper.  —  _Emma agrees that the restaurant costs less._
 - [ ] Tom: What do you think, Emma?  —  _Tom asks for Emma's opinion._
-- [ ] Emma: I think the food is more interesting there.  —  _Emma prefers the food at the restaurant._
+- [ ] Emma: I agree with Anna. It's cheaper, and the food is more interesting.  —  _Emma agrees with Anna: the restaurant costs less and has more interesting food._
 - [ ] Tom: Do they have any vegetarian dishes?  —  _Tom asks if there is food without meat._
 - [ ] Anna: Yes, they do. The salad is delicious.  —  _Anna says yes, and the salad is very good._
 - [ ] Tom: OK, you're right. Let's go there.  —  _Tom agrees to go to the restaurant._
@@ -2897,8 +2897,8 @@ Americans don't stay silent when they think. They say “um”, “well” or �
 - [ ] Tom: Add some salt. Don't forget the pepper.  —  _Tells her to put in salt and pepper._
 - [ ] Emma: Pepper? Sorry, what does that mean?  —  _Asks the meaning of a word._
 - [ ] Tom: It's something you eat. It's small and black.  —  _Explains the word._
-- [ ] Emma: Oh, this one? Here you are.  —  _Finds it and gives it to him._
-- [ ] Tom: Thanks. Now cook it for ten minutes.  —  _Says how long to cook it._
+- [ ] Emma: Oh, this one? OK, I'll add it.  —  _Finds it and puts it in._
+- [ ] Tom: Great. Now we cook it for ten minutes.  —  _Says how long to cook it._
 - [ ] Emma: Can I try it now?  —  _Asks to taste the food._
 - [ ] Tom: Sure, but if it's too hot, wait!  —  _Says yes, but be careful._
 
