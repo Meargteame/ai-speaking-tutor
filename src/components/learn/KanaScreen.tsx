@@ -29,8 +29,8 @@ export function KanaScreen() {
                 <h2 className="font-bold">{s.title} <span className="ml-2 text-sm font-normal text-ink-muted">with Unit {s.slot === 1 ? "1" : `slot ${s.slot}`}</span></h2>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {s.kana.map((k) => (
-                    <button key={k} type="button" onClick={() => speak(k)} className="flex w-16 flex-col items-center rounded-xl border-2 border-line bg-surface-2 py-2">
-                      <span lang="ja" className="text-3xl">{k}</span>
+                    <button key={k} type="button" onClick={() => speak(k)} className="flex min-w-16 flex-col items-center px-2 rounded-xl border-2 border-line bg-surface-2 py-2">
+                      <span lang="ja" className="text-3xl whitespace-nowrap">{k}</span>
                       <span className="text-sm text-ink-muted">{readingOf(k)}</span>
                     </button>
                   ))}

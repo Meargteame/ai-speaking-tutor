@@ -24,8 +24,8 @@ export function LearningSection() {
               <li key={c.id}>
                 <button type="button" role="radio" aria-checked={on} onClick={() => setCourse(c.id)} className={cx("flex w-full items-center gap-3 rounded-xl p-3 text-left ring-1 transition-colors", on ? "bg-primary-soft ring-2 ring-primary" : "ring-line hover:bg-surface-2")}>
                   <FlagTile course={c.id} w={40} />
-                  <span className={on ? "text-accent-ink" : undefined}>{c.language}</span>
-                  {on ? <Icon name="check" size={18} className="ml-auto text-accent-ink" strokeWidth={2.75} /> : <span lang={c.htmlLang} className="ml-auto text-[13px] font-bold text-ink-muted">{c.ownName}</span>}
+                  <span className="min-w-0"><span className={cx("block", on && "text-accent-ink")}>{c.language}</span><span lang={c.htmlLang} className="block text-[13px] font-bold text-ink-muted">{c.ownName}</span></span>
+                  {on && <Icon name="check" size={18} className="ml-auto text-accent-ink" strokeWidth={2.75} />}
                 </button>
               </li>
             );

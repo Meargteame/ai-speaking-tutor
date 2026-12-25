@@ -336,10 +336,10 @@ function StatsBar() {
             {COURSES.map(({ meta: c }) => (
               <li key={c.id}>
                 {c.id === course.id ? (
-                  <p className="flex items-center gap-3 rounded-xl bg-primary-soft p-3 ring-1 ring-primary"><FlagTile course={c.id} w={40} /><span className="text-accent-ink">{c.language}</span><Icon name="check" size={18} className="ml-auto text-accent-ink" strokeWidth={2.75} /><span className="sr-only">(current course)</span></p>
+                  <p className="flex items-center gap-3 rounded-xl bg-primary-soft p-3 ring-1 ring-primary"><FlagTile course={c.id} w={40} /><span className="min-w-0"><span className="block text-accent-ink">{c.language}</span><span lang={c.htmlLang} className="block text-[13px] font-bold text-ink-muted">{c.ownName}</span></span><Icon name="check" size={18} className="ml-auto text-accent-ink" strokeWidth={2.75} /><span className="sr-only">(current course)</span></p>
                 ) : (
                   <button type="button" onClick={() => { setCourse(c.id); setOpen(null); }} className="flex w-full items-center gap-3 rounded-xl p-3 text-left ring-1 ring-line transition-colors hover:bg-surface-2">
-                    <FlagTile course={c.id} w={40} /><span>{c.language}</span><span lang={c.htmlLang} className="ml-auto text-[13px] font-bold text-ink-muted">{c.ownName}</span>
+                    <FlagTile course={c.id} w={40} /><span className="min-w-0"><span className="block">{c.language}</span><span lang={c.htmlLang} className="block text-[13px] font-bold text-ink-muted">{c.ownName}</span></span>
                   </button>
                 )}
               </li>
