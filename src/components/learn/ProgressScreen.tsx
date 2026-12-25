@@ -1,7 +1,7 @@
 "use client";
 
-import { useState } from "react";
-import { ClayIcon } from "@/components/ui/ClayIcon";
+import Link from "next/link";
+import { buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { Ring } from "@/components/ui/Ring";
 import { cx } from "@/lib/cx";
@@ -10,7 +10,15 @@ import { setPrefs, useCourse, useSaved, wholeMinutes } from "@/lib/progressStore
 import { speak } from "@/lib/speak";
 import { levelOf } from "@/lib/level";
 import { ShareCard } from "./ShareCard";
-import { AppPage, Banner, Chip, panel } from "./ui";
+import { Stage, StagePage, Tick } from "./ui";
+
+/** A list: a thin line between the rows. */
+const rows = "mt-2 divide-y-2 divide-line";
+
+/** Something you can't do yet. */
+function Ahead({ id, canDo }: { id: number; canDo: string }) {
+  return <li className="flex items-center gap-3 py-3 text-ink-muted"><Tick /><span><span className="block">{canDo}</span><span className="block text-sm">Unit {id}</span></span></li>;
+}
 
 export function ProgressScreen() {
   const { progress, today, units, lessonsFinished } = useCourse();
@@ -21,6 +29,7 @@ export function ProgressScreen() {
   const saved = useSaved();
   const max = Math.max(today.goal, ...p.minutesByDay.map((d) => d.m));
   const done = units.filter((u) => u.status === "done");
+  const ahead = units.filter((u) => u.status !== "done");
   const sp = p.speaking.slice(-10);
   const x = (k: number) => (sp.length > 1 ? 10 + (k * 280) / (sp.length - 1) : 150);
   const y = (v: number) => 130 - (v / 100) * 110;
@@ -29,75 +38,63 @@ export function ProgressScreen() {
   const activeDays = p.minutesByDay.filter((d) => d.m > 0).length;
   const bestSaid = sp.length ? Math.max(...sp) : null;
   const weak = Object.values(saved.cards).filter((c) => c.misses > 0).sort((a, b) => b.misses - a.misses || a.stage - b.stage).slice(0, 5);
+  const left = p.checkpointsTotal - p.checkpointsPassed;
+  const soFar = [
+    { n: p.minutesSpoken, l: "minutes in all" },
+    { n: p.phrasesLearned, l: `phrases, ${p.phrasesMastered} well known` },
+    { n: `${p.checkpointsPassed} of ${p.checkpointsTotal}`, l: "checkpoints" },
+  ];
+  const praise = streakOn && p.streak > 1 ? `${p.streak} days in a row. ` : today.practisedToday ? "You practiced today. " : "";
   return (
-    <AppPage current="progress" wide>
-      <Banner
-        kind="maya" mood="grin" pose="cheer"
-        title={p.streak > 1 ? `${p.streak} days in a row!` : p.streak === 1 ? "You practised today!" : "Your progress"}
-        note={done.length ? `You can now do ${done.length} thing${done.length > 1 ? "s" : ""} in ${meta.language}. Keep going, every minute counts.` : `${p.phrasesLearned} phrases learned so far. Every minute counts.`}
-      />
+    <StagePage current="progress" stage={
+      <Stage art={p.streak > 0 ? "sunny-cheer" : "sunny-progress"}>
+        <h1 className="font-display">
+          <span className="block text-6xl leading-[0.95] tracking-[-0.03em] lg:text-[7.5rem] short:lg:text-8xl">{weekMinutes}</span>{" "}
+          <span className="block text-2xl leading-tight lg:text-4xl">minute{weekMinutes === 1 ? "" : "s"} this week</span>
+        </h1>
+        <p className="mt-2 text-pretty lg:text-xl">{praise}{done.length ? `You can now do ${done.length} thing${done.length > 1 ? "s" : ""} in ${meta.language}.` : "Every minute counts."}</p>
+        <ul aria-label="Minutes each day" className="mt-4 flex h-28 items-end gap-1.5 sm:gap-3 lg:mt-6 lg:h-36 short:lg:mt-4 short:lg:h-28">
+          {p.minutesByDay.map((d) => (
+            <li key={d.d} className="flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-1">
+              <span className="text-sm font-bold">{wholeMinutes(d.m)}</span>
+              <span className="min-h-1.5 w-full rounded-lg" style={{ height: `${(d.m / max) * 60}%`, background: d.m === 0 ? "color-mix(in srgb, #c2481b 22%, transparent)" : wholeMinutes(d.m) >= today.goal ? "#c2481b" : "color-mix(in srgb, #c2481b 55%, transparent)" }} />
+              <span className="text-xs sm:text-sm">{d.d}</span>
+            </li>
+          ))}
+        </ul>
+      </Stage>
+    }>
+      <div className="grid gap-10">
+        <dl className="grid grid-cols-3 gap-x-4 sm:gap-x-5">
+          {soFar.map((x) => (
+            <div key={x.l} className="flex flex-col-reverse justify-end"><dt className="leading-tight text-ink-muted">{x.l}</dt><dd className="font-display text-2xl leading-tight whitespace-nowrap sm:text-4xl">{x.n}</dd></div>
+          ))}
+        </dl>
 
-      <div className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-        {[
-          { icon: "mic" as const, n: `${p.minutesSpoken} min`, l: "practised so far" },
-          { icon: "book" as const, n: `${p.phrasesLearned}`, l: `phrases learned · ${p.phrasesMastered} well known` },
-          { icon: "target" as const, n: `${p.checkpointsPassed} of ${p.checkpointsTotal}`, l: "checkpoints passed" },
-          ...(streakOn ? [{ icon: "flame" as const, n: `${p.streak} days`, l: `streak · best ${p.longest}` }] : [{ icon: "check" as const, n: `${today.minutes}/${today.goal} min`, l: "today’s goal" }]),
-        ].map((s, n) => (
-          <section key={s.l} className={cx(panel, "flex items-center gap-4 p-5")}>
-            <ClayIcon name={s.icon} size={52} />
-            <div><p className="font-display text-3xl leading-none">{s.n}</p><p className="mt-1 text-ink-muted">{s.l}</p></div>
-          </section>
-        ))}
-      </div>
-
-      <section className={cx(panel, "mt-6")} aria-labelledby="recap">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 id="recap" className="font-display text-2xl">Your practice week</h2>
-          <Chip tone="blue">{level.label}</Chip>
-        </div>
-        <div className="mt-4 grid gap-6 md:grid-cols-2">
-          <div>
-            <p className="font-display text-6xl leading-none text-accent-ink">{weekMinutes}<span className="ml-2 text-2xl text-ink-muted">min</span></p>
-            <p className="mt-2 text-ink-muted">{activeDays === 0 ? "No practice yet this week. One lesson is a good start." : `practised over ${activeDays} day${activeDays === 1 ? "" : "s"} this week${bestSaid !== null ? `. Best speaking result: ${bestSaid}%.` : "."}`}</p>
-            <p className="mt-4 text-ink-muted">{level.note}</p>
-          </div>
-          {weekMinutes > 0 && (
-            <ShareCard data={{
-              eyebrow: "My week",
-              title: `${weekMinutes} minutes practising ${meta.language}`,
-              lines: [`${activeDays} day${activeDays === 1 ? "" : "s"} practised`, `${p.phrasesLearned} phrases learned`, level.label],
-            }} />
-          )}
-        </div>
-      </section>
-
-      <div className="mt-4 grid gap-4 lg:grid-cols-12">
-        <section className={cx(panel, "lg:col-span-7")} aria-labelledby="min-title">
-          <h2 id="min-title" className="font-display text-2xl">Minutes this week</h2>
-          <p className="text-ink-muted">Daily goal {today.goal} minutes.</p>
-          <ul className="mt-6 flex h-44 items-end gap-3">
-            {p.minutesByDay.map((d) => (
-              <li key={d.d} className="flex h-full flex-1 flex-col items-center justify-end gap-2">
-                <span className="text-sm">{wholeMinutes(d.m)}</span>
-                <span className={cx("w-full rounded-t-lg", d.m === 0 ? "bg-surface-2" : wholeMinutes(d.m) >= today.goal ? "bg-primary" : "bg-[#b9a4ff]")} style={{ height: Math.max(6, (d.m / max) * 110) }} />
-                <span className="text-sm text-ink-muted">{d.d}</span>
+        <section aria-labelledby="cando">
+          <h2 id="cando" className="font-display text-2xl lg:text-3xl">Things I can now do</h2>
+          <ul className={rows}>
+            {done.map((u) => (
+              <li key={u.id} className="grid gap-3 py-3">
+                <span className="flex items-center gap-3"><Tick ok /><span><span className="block font-bold">{u.canDo}</span><span className="block text-sm text-ink-muted">Unit {u.id} · {u.title}</span></span></span>
+                <details>
+                  <summary className="w-fit cursor-pointer text-sm font-bold text-accent-ink">Share this</summary>
+                  <div className="mt-3"><ShareCard data={{ eyebrow: `Unit ${u.id} complete`, title: u.canDo, lines: [u.title, `${u.lessons.length} lessons`, level.label] }} /></div>
+                </details>
               </li>
             ))}
+            {ahead.slice(0, 3).map((u) => <Ahead key={u.id} id={u.id} canDo={u.canDo} />)}
           </ul>
-          <label className="mt-6 flex items-center justify-between gap-4 border-t border-line pt-4">
-            <span>
-              <span className="block">Show my streak</span>
-              <span className="block text-sm text-ink-muted">Turn it off if streaks add pressure. Your daily goal stays.</span>
-            </span>
-            <button type="button" role="switch" aria-checked={streakOn} onClick={() => setStreakOn(!streakOn)} className={cx("relative shrink-0 rounded-full transition-colors", streakOn ? "bg-primary" : "bg-control")} style={{ width: 56, height: 32 }}>
-              <span className="absolute top-1 size-6 rounded-full bg-surface transition-[left]" style={{ left: streakOn ? 32 : 4 }} />
-            </button>
-          </label>
+          {ahead.length > 3 && (
+            <details className="border-t-2 border-line pt-3">
+              <summary className="w-fit cursor-pointer font-bold text-accent-ink">{ahead.length - 3} more to come</summary>
+              <ul className={rows}>{ahead.slice(3).map((u) => <Ahead key={u.id} id={u.id} canDo={u.canDo} />)}</ul>
+            </details>
+          )}
         </section>
 
-        <section className={cx(panel, "lg:col-span-5")} aria-labelledby="pron-title">
-          <h2 id="pron-title" className="font-display text-2xl">Speaking results</h2>
+        <section aria-labelledby="pron-title">
+          <h2 id="pron-title" className="font-display text-2xl lg:text-3xl">Speaking results</h2>
           {sp.length === 0 ? (
             <p className="mt-2 text-ink-muted">After each lesson you say a phrase out loud. Your results show up here.</p>
           ) : (
@@ -111,49 +108,60 @@ export function ProgressScreen() {
             </>
           )}
         </section>
-      </div>
 
-      <div className="mt-4 grid gap-4 lg:grid-cols-12">
-        <section className={cx(panel, "lg:col-span-6")} aria-labelledby="cando">
-          <h2 id="cando" className="font-display text-2xl">Things I can now do</h2>
-          <ul className="mt-4 grid gap-2">
-            {done.map((u) => (
-              <li key={u.id} className="grid gap-3">
-                <span className="flex items-center gap-3 rounded-xl bg-success-soft px-4 py-3 text-success"><Icon name="check" size={18} strokeWidth={2.75} />“{u.canDo}”</span>
-                <ShareCard data={{ eyebrow: `Unit ${u.id} complete`, title: u.canDo, lines: [u.title, `${u.lessons.length} lessons`, level.label] }} />
-              </li>
-            ))}
-            {units.filter((u) => u.status !== "done").map((u) => (
-              <li key={u.id} className="flex items-center gap-3 rounded-xl bg-surface-2 px-4 py-3 text-ink-muted"><Icon name="lock" size={16} />“{u.canDo}”</li>
-            ))}
-          </ul>
-        </section>
-
-        <section className={cx(panel, "lg:col-span-6")} aria-labelledby="weak">
-          <h2 id="weak" className="font-display text-2xl">Phrases to work on</h2>
+        <section aria-labelledby="weak">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h2 id="weak" className="font-display text-2xl lg:text-3xl">Phrases to work on</h2>
+            {weak.length > 0 && <Link href="/review" className={buttonClasses("primary", "xl")}>Practice these</Link>}
+          </div>
           {weak.length === 0 ? (
             <p className="mt-2 text-ink-muted">Phrases you miss in lessons or reviews show up here.</p>
           ) : (
-            <ul className="mt-4 grid gap-2">
+            <ul className={rows}>
               {weak.map((c) => (
-                <li key={c.es} className="flex items-center justify-between gap-3 rounded-xl bg-surface-2 px-4 py-3">
-                  <span><span lang={meta.htmlLang} className="block text-accent-ink">{c.es}</span><span className="block text-sm text-ink-muted">{c.en}</span></span>
-                  <button type="button" onClick={() => speak(c.es)} aria-label={`Hear ${c.es}`} className="grid size-10 shrink-0 place-items-center rounded-full bg-surface ring-1 ring-line hover:bg-primary-soft"><Icon name="play" size={16} /></button>
+                <li key={c.es} className="flex items-center justify-between gap-3 py-3">
+                  <span><span lang={meta.htmlLang} className="block font-bold">{c.es}</span><span className="block text-sm text-ink-muted">{c.en} · missed {c.misses === 1 ? "once" : `${c.misses} times`}</span></span>
+                  <button type="button" onClick={() => speak(c.es)} aria-label={`Hear ${c.es}`} className="grid size-11 shrink-0 place-items-center rounded-lg border-2 border-line bg-surface text-accent-ink hover:bg-primary-soft"><Icon name="play" size={18} /></button>
                 </li>
               ))}
             </ul>
           )}
         </section>
-      </div>
 
-      <div className="mt-4 grid gap-4">
-        <section className={cx(panel, "flex flex-col items-center text-center ")} aria-labelledby="cert">
-          <Ring value={level.fraction} size={120} stroke={12} fill="#6a3fd8"><span className="font-display text-2xl">{Math.round(level.fraction * 100)}%</span></Ring>
-          <h2 id="cert" className="mt-4 font-display text-2xl">Your level: {level.label}</h2>
-          <p className="mt-1 max-w-md text-ink-muted">{level.note}</p>
-          <Chip>{p.checkpointsTotal - p.checkpointsPassed === 0 ? "All checkpoints passed" : `${p.checkpointsTotal - p.checkpointsPassed} checkpoint${p.checkpointsTotal - p.checkpointsPassed === 1 ? "" : "s"} to go`}</Chip>
+        <section className="flex flex-wrap items-center gap-5" aria-labelledby="level">
+          <Ring value={level.fraction} size={104} stroke={12} fill="#6a3fd8"><span className="font-display text-xl">{Math.round(level.fraction * 100)}%</span></Ring>
+          <div className="min-w-[12rem] flex-1">
+            <h2 id="level" className="font-display text-2xl lg:text-3xl">Your level: {level.label}</h2>
+            <p className="text-ink-muted">{level.note} {left === 0 ? "All checkpoints passed." : `${left} checkpoint${left === 1 ? "" : "s"} to go.`}</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="week">
+          <h2 id="week" className="font-display text-2xl lg:text-3xl">My week</h2>
+          <p className="text-ink-muted">{activeDays === 0 ? "No practice yet this week. One lesson is a good start." : `Practiced on ${activeDays} day${activeDays === 1 ? "" : "s"}${bestSaid !== null ? `. Best speaking result: ${bestSaid}%.` : "."}`}{streakOn && p.longest > 0 ? ` Longest streak: ${p.longest} day${p.longest === 1 ? "" : "s"}.` : ""} Goal: {today.goal} minutes a day.</p>
+          {weekMinutes > 0 && (
+            <details className="mt-2">
+              <summary className="w-fit cursor-pointer py-2 font-bold text-accent-ink">Share my week</summary>
+              <div className="mt-2">
+                <ShareCard data={{
+                  eyebrow: "My week",
+                  title: `${weekMinutes} minutes practicing ${meta.language}`,
+                  lines: [`${activeDays} day${activeDays === 1 ? "" : "s"} practiced`, `${p.phrasesLearned} phrases learned`, level.label],
+                }} />
+              </div>
+            </details>
+          )}
+          <label className="mt-3 flex items-center justify-between gap-4 border-t-2 border-line pt-4">
+            <span>
+              <span className="block font-bold">Show my streak</span>
+              <span className="block text-sm text-ink-muted">Turn it off if streaks add pressure. Your daily goal stays.</span>
+            </span>
+            <button type="button" role="switch" aria-checked={streakOn} onClick={() => setStreakOn(!streakOn)} className={cx("relative shrink-0 rounded-full transition-colors", streakOn ? "bg-primary" : "bg-control")} style={{ width: 56, height: 32 }}>
+              <span className="absolute top-1 size-6 rounded-full bg-surface transition-[left]" style={{ left: streakOn ? 28 : 4 }} />
+            </button>
+          </label>
         </section>
       </div>
-    </AppPage>
+    </StagePage>
   );
 }

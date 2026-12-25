@@ -1,6 +1,6 @@
 /*
  * Browser errors go to the error log (admin console → Errors). Only errors from
- * Talkly's own scripts, at most 5 per page load, each different one once.
+ * Voquilo's own scripts, at most 5 per page load, each different one once.
  * Never sends query strings, form contents or anything the learner typed.
  */
 const sent = new Set<string>();

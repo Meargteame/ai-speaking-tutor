@@ -19,6 +19,8 @@ export function recordQuiz(id: string, pct: number) { const s = read(), c = base
 export function recordReadAloud(id: string, pct: number) { const s = read(), c = base(s[id]); write({ ...s, [id]: { ...c, readAloud: Math.max(c.readAloud, pct), last: today() } }); }
 export const resetStories = () => write({});
 export function useStories(): Store { return useSyncExternalStore(doc.subscribe, () => doc.read(), () => EMPTY); }
+/** Whether a story was answered or read aloud today (the daily goal). */
+export const readToday = (all: Store) => Object.values(all).some((s) => s.last === today());
 /** Understood = most of the questions right. */
 export const understood = (s?: StoryStat) => !!s && s.best >= 67;
 

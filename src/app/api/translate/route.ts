@@ -1,12 +1,14 @@
 import { AiError, generate } from "@/lib/ai";
-import { translate } from "@/lib/aiPrompts";
-import { schemasFor } from "@/lib/aiSchemas";
+import { translate, translateBetween } from "@/lib/aiPrompts";
+import { PlainTranslation, schemasFor } from "@/lib/aiSchemas";
 import { getCourse } from "@/lib/course";
+import { isTranslateLang, translateLangs, type TranslateLang } from "@/lib/translateLangs";
 import { aiGate } from "@/lib/usage";
 
 /*
- * English → the course's language for the translator screen, as a small lesson.
- * The body names the course ({ text, course }); without one it's Spanish.
+ * The translator screen. English into the course's language comes back as a small lesson; any other pair of
+ * the offered languages as a plain translation. The body is { text, course, from, to }; without a course it's
+ * Spanish, and without from and to it's English into the course's language.
  * Goes through the shared AI layer (Claude, with Gemini as backup).
  */
 
@@ -52,22 +54,38 @@ function toLesson(j: Record<string, unknown>): Lesson | null {
   };
 }
 
+/** The same shape as a lesson, so the screen shows both alike. */
+function toPlain(j: Record<string, unknown>): Lesson | null {
+  return toLesson({
+    spanish: j.translation,
+    alternatives: (Array.isArray(j.alternatives) ? j.alternatives : []).map((a: { text?: unknown; note?: unknown }) => ({ es: a?.text, note: a?.note })),
+    words: (Array.isArray(j.words) ? j.words : []).map((w: { word?: unknown; meaning?: unknown }) => ({ es: w?.word, en: w?.meaning })),
+    tip: j.tip,
+  });
+}
+
 export async function POST(request: Request) {
-  let text = "", courseId: string | null = null;
+  let text = "", courseId: string | null = null, from: unknown, to: unknown;
   try {
-    const body = (await request.json()) as { text?: unknown; course?: unknown };
+    const body = (await request.json()) as { text?: unknown; course?: unknown; from?: unknown; to?: unknown };
+    ({ from, to } = body);
     text = typeof body.text === "string" ? body.text.trim() : "";
     courseId = typeof body.course === "string" ? body.course : null;
   } catch { /* handled below */ }
   const { meta } = getCourse(courseId);
-  if (!text) return Response.json({ error: "Type something in English first." }, { status: 400 });
+  const source: unknown = from ?? "en", target: unknown = to ?? meta.htmlLang;
+  if (!isTranslateLang(source) || !isTranslateLang(target) || source === target) return Response.json({ error: "Pick two different languages." }, { status: 400 });
+  const teach = source === "en" && target === (meta.htmlLang as TranslateLang);
+  if (!text) return Response.json({ error: "Type something first." }, { status: 400 });
   if (text.length > MAX_CHARS) return Response.json({ error: `Keep it under ${MAX_CHARS} characters.` }, { status: 400 });
 
   const gate = await aiGate();
   if (!gate.ok) return gate.response;
   try {
-    const out = await generate(schemasFor(meta).TranslationLesson, translate(meta), `<text>${text}</text>`, { name: "translation", maxTokens: 6000 });
-    const lesson = toLesson(out as unknown as Record<string, unknown>);
+    const said = `<text>${text}</text>`, opts = { name: "translation", maxTokens: 6000 };
+    const lesson = teach
+      ? toLesson((await generate(schemasFor(meta).TranslationLesson, translate(meta), said, opts)) as unknown as Record<string, unknown>)
+      : toPlain((await generate(PlainTranslation, translateBetween(translateLangs[source].name, translateLangs[target].name), said, opts)) as unknown as Record<string, unknown>);
     if (!lesson) return Response.json({ error: "No translation came back. Try again." }, { status: 502 });
     return Response.json({ spanish: lesson.spanish, lesson });
   } catch (error) {

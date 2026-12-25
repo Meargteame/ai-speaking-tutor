@@ -3,7 +3,7 @@ import { PricingPage } from "@/components/site/PricingPage";
 
 export const metadata: Metadata = {
   title: "Pricing",
-  description: "Start free with the whole Spanish course, or go Premium for free talk with Lucía and much more AI practice each day.",
+  description: "Start free with the whole Spanish course, or go Premium for free talk with Maya and much more AI practice each day.",
 };
 
 export default function Page() {

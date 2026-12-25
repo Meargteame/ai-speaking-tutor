@@ -7,7 +7,7 @@ import { cx } from "@/lib/cx";
  */
 export type ClayIconName =
   | "briefcase" | "chat" | "coffee" | "smalltalk" | "plane" | "key"
-  | "mic" | "headphones" | "chart" | "speed" | "flame" | "check" | "target" | "book" | "profile" | "more" | "settings" | "install" | "logout";
+  | "mic" | "headphones" | "chart" | "speed" | "flame" | "check" | "target" | "book" | "stories" | "profile" | "more" | "settings" | "install" | "logout";
 
 type Tone = { base: string; light: string };
 const tones = {
@@ -22,7 +22,7 @@ const tones = {
 } satisfies Record<string, Tone>;
 
 export const clayTone: Record<ClayIconName, keyof typeof tones> = {
-  mic: "purple", headphones: "blue", chat: "green", book: "red", flame: "orange", target: "pink", chart: "teal",
+  mic: "purple", headphones: "blue", chat: "green", book: "red", stories: "yellow", flame: "orange", target: "pink", chart: "teal",
   check: "green", speed: "yellow", plane: "blue", coffee: "orange", briefcase: "purple", key: "yellow", profile: "pink",
   settings: "teal", smalltalk: "teal", more: "purple", install: "blue", logout: "red",
 };
@@ -76,6 +76,14 @@ const glyph: Record<ClayIconName, React.ReactNode> = {
       <path d="M54 36c-10-6-22-6-30-4v54c10-2 22 0 30 6Z" fill={W} />
       <path d="M66 36c10-6 22-6 30-4v54c-10-2-22 0-30 6Z" fill={W} />
       <path d="M31 46h16M31 58h16M31 70h12M73 46h16M73 58h16M73 70h12" stroke={L} strokeWidth="5" strokeLinecap="round" />
+    </>
+  ),
+  stories: (
+    <>
+      <rect x="22" y="10" width="76" height="100" rx="14" fill={B} />
+      <rect x="32" y="82" width="66" height="18" rx="6" fill={W} />
+      <path d="M62 10h20v46L72 47l-10 9Z" fill={L} />
+      <rect x="31" y="20" width="8" height="48" rx="4" {...shine} />
     </>
   ),
   flame: (
@@ -185,8 +193,8 @@ const glyph: Record<ClayIconName, React.ReactNode> = {
   ),
 };
 
-export function ClayIcon({ name, size = 60, className }: { name: ClayIconName; size?: number; className?: string }) {
-  const t = tones[clayTone[name]];
+export function ClayIcon({ name, size = 60, tone, className }: { name: ClayIconName; size?: number; tone?: keyof typeof tones; className?: string }) {
+  const t = tones[tone ?? clayTone[name]];
   return (
     <svg viewBox="0 0 120 120" width={size} height={size} aria-hidden="true" focusable="false" className={cx("shrink-0 overflow-visible", className)} style={{ color: t.base, "--clay-light": t.light } as React.CSSProperties}>
       {glyph[name]}

@@ -1,0 +1,30 @@
+# The speech server, and Caddy in front of it for HTTPS. Setup: README.md.
+services:
+  speech:
+    build: .
+    restart: unless-stopped
+    environment:
+      SPEECH_KEY: ${SPEECH_KEY:?set SPEECH_KEY in .env}
+      WARM: ${WARM:-es-ES,fr-FR}
+      THREADS: ${THREADS:-}
+    # It only needs to read its models and answer Caddy.
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 3g
+    logging: &small
+      options: { max-size: 10m, max-file: "3" }
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    # Gets and renews the HTTPS certificate for DOMAIN by itself.
+    command: caddy reverse-proxy --from ${DOMAIN:?set DOMAIN in .env} --to speech:8000
+    ports: ["80:80", "443:443"]
+    volumes: ["caddy:/data"]
+    depends_on: [speech]
+    logging: *small
+
+volumes:
+  caddy:

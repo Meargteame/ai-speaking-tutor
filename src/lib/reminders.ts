@@ -12,7 +12,7 @@ import { activityOf } from "@/lib/reminderRules";
  * reminderRules.ts; the server side is /api/reminders). Guests can have it.
  *
  * Push works in Chrome, Edge, Firefox and Safari on a Mac. On iPhone and iPad
- * it works only once Talkly is on the Home Screen: Safari tabs have no push.
+ * it works only once Voquilo is on the Home Screen: Safari tabs have no push.
  * The service worker (public/sw.js) shows the notification.
  */
 
@@ -26,7 +26,7 @@ type Local = { hour: number; endpoint: string };
 export type ReminderState =
   | { status: "on"; hour: number }
   | { status: "off" }
-  /** iPhone or iPad in a browser tab: Talkly has to be on the Home Screen first. */
+  /** iPhone or iPad in a browser tab: Voquilo has to be on the Home Screen first. */
   | { status: "install" }
   /** Notifications are blocked for this site. */
   | { status: "blocked" }

@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, useRef, useState } from "react";
-import { Buddy } from "@/components/buddy/Buddy";
+import { Cast } from "@/components/buddy/Cast";
 import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { useNow } from "@/lib/clock";
@@ -238,7 +238,7 @@ function CheckStage({ drill, best }: { drill: Drill; best?: number }) {
     const pct = Math.round((ok.filter(Boolean).length / steps.length) * 100);
     return (
       <section className={cx(panel, "text-center")}>
-        <Buddy kind="pip" mood={pct >= PASS ? "grin" : "calm"} pose={pct >= PASS ? "cheer" : "rest"} className="mx-auto w-24" />
+        <Cast kind="pip" mood={pct >= PASS ? "cheer" : "think"} className="mx-auto w-32" />
         <h3 className="mt-2 font-display text-3xl">{pct}%{pct >= PASS ? " · Passed" : ""}</h3>
         <p className="mt-1 text-ink-muted">{pct >= PASS ? "This sound is in good shape. Try the next one." : "Not yet. Go back to Hear it and Say it, then try the check again."}</p>
         <Button size="lg" className="mt-4" onClick={begin}>Try again</Button>
@@ -323,7 +323,7 @@ function Session({ items, diagnostic, onExit }: { items: Item[]; diagnostic?: bo
     const right = items.filter((x) => got[x.word.es]).length;
     return (
       <section className={cx(panel, "mt-6 text-center")}>
-        <Buddy kind="pip" mood="grin" pose="cheer" className="mx-auto w-28" />
+        <Cast kind="pip" mood="cheer" className="mx-auto w-40" />
         <h2 className="mt-2 font-display text-3xl">{right} of {items.length} sounded right</h2>
         <p className="mt-1 text-ink-muted">{diagnostic ? "That gives us your starting point. Your plan is ready." : right === items.length ? "Clean sweep. Come back tomorrow to keep it fresh." : "The ones you missed come back first next time."}</p>
         <ul className="mt-4 flex flex-wrap justify-center gap-2">{items.map((x) => <li key={x.word.es} lang={lang} className={cx("rounded-full px-3 py-1 font-bold", got[x.word.es] ? "bg-success/15 text-success" : "bg-warning-soft text-warning")}>{x.word.es}</li>)}</ul>
@@ -401,7 +401,7 @@ function SoundClinicScreenFor() {
     const d = drills[idx];
     return (
       <AppPage current="settings" wide>
-        <Banner title="Sound clinic" kind="pip" mood="listen" pose="wave" note="Learn it, hear it, say it, use it, then check yourself." />
+        <Banner title="Sound clinic" kind="pip" mood="listen" note="Learn it, hear it, say it, use it, then check yourself." />
         <LogTime value={practice.log}><Drilled key={d.id} drill={d} best={st.passed[d.id]} onBack={() => setView({ k: "home" })} onNext={idx < drills.length - 1 ? () => { setView({ k: "drill", id: drills[idx + 1].id }); window.scrollTo({ top: 0 }); } : undefined} /></LogTime>
       </AppPage>
     );
@@ -409,7 +409,7 @@ function SoundClinicScreenFor() {
   if (view.k === "session") {
     return (
       <AppPage current="settings" wide>
-        <Banner title={view.diagnostic ? "Find my sounds" : "Quick session"} kind="pip" mood="listen" pose="wave" note={view.diagnostic ? "One word from each sound. It tells us where to start. Don’t worry about getting them wrong." : `${SESSION} words, about 3 minutes. Missed words come first.`} />
+        <Banner title={view.diagnostic ? "Find my sounds" : "Quick session"} kind="pip" mood="listen" note={view.diagnostic ? "One word from each sound. It tells us where to start. Don’t worry about getting them wrong." : `${SESSION} words, about 3 minutes. Missed words come first.`} />
         <LogTime value={practice.log}><Session items={view.items} diagnostic={view.diagnostic} onExit={() => setView({ k: "home" })} /></LogTime>
       </AppPage>
     );
@@ -417,12 +417,12 @@ function SoundClinicScreenFor() {
 
   return (
     <AppPage current="settings" wide>
-      <Banner title="Sound clinic" kind="pip" mood="listen" pose="wave" note="Find your weak sounds, train your ear, practise with feedback, and prove it with a check." />
+      <Banner title="Sound clinic" kind="pip" mood="listen" note="Find your weak sounds, train your ear, practise with feedback, and prove it with a check." />
 
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
         {!st.diagnosed ? (
           <section className={cx(panel, "flex items-center gap-5 lg:col-span-2")}>
-            <Buddy kind="pip" mood="think" pose="wave" className="w-24 shrink-0" />
+            <Cast kind="pip" mood="think" className="w-20 shrink-0 sm:w-28" />
             <div className="min-w-0 flex-1">
               <h2 className="font-display text-2xl">Start here: find my sounds</h2>
               <p className="text-ink-muted">Say one word from each of 9 sounds, about 2 minutes. We’ll build your plan from it.</p>

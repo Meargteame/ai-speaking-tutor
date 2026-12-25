@@ -1,16 +1,15 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
-import { Buddy } from "@/components/buddy/Buddy";
 import { buttonClasses } from "@/components/ui/Button";
-import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import { useActiveCourse } from "@/lib/courseStore";
 import { useAccount } from "@/lib/account";
 import { usePremium } from "@/lib/premium";
 import { useCourse } from "@/lib/progressStore";
-import { AppPage, Avatar, Chip, panel } from "./ui";
+import { Stage, StagePage, Tick } from "./ui";
 
 /** The learner's page: who they are, what they have done, what they are working on. */
 export function ProfileScreen() {
@@ -18,63 +17,56 @@ export function ProfileScreen() {
   const { meta: course } = useActiveCourse();
   const { name, signedIn } = useAccount();
   const premium = usePremium();
-  const done = units.filter((u) => u.status === "done");
+  // The latest two done and the next one. Progress lists them all.
+  const done = units.filter((u) => u.status === "done").slice(-2);
+  const next = units.filter((u) => u.status !== "done").slice(0, 1);
+  const goalName = goal === "abroad" ? "Moving abroad" : goal === "exam" ? "An exam" : goal.charAt(0).toUpperCase() + goal.slice(1);
   const stats = [
-    { icon: "flame" as const, n: `${progress.streak}`, l: "day streak" },
-    { icon: "mic" as const, n: `${progress.minutesSpoken}`, l: "minutes practised" },
-    { icon: "book" as const, n: `${progress.phrasesLearned}`, l: "phrases learned" },
-    { icon: "target" as const, n: `${progress.checkpointsPassed}`, l: "checkpoints passed" },
+    { n: progress.streak, l: "day streak" },
+    { n: progress.minutesSpoken, l: "minutes practiced" },
+    { n: progress.phrasesLearned, l: "phrases learned" },
+    { n: progress.checkpointsPassed, l: progress.checkpointsPassed === 1 ? "checkpoint passed" : "checkpoints passed" },
   ];
   return (
-    <AppPage current="profile" wide>
-      <section className={cx(panel, "relative overflow-hidden")} aria-labelledby="who">
-        <span aria-hidden="true" className="halftone-corner" />
-        <div className="relative flex flex-wrap items-center gap-6">
-          <Avatar size={104} />
-          <div className="min-w-[15rem] flex-1">
-            <h1 id="who" className="font-display text-4xl tracking-[-0.02em]">{name ?? "Guest"}</h1>
-            {premium && <p className="mt-1"><span className="inline-flex items-center gap-1 rounded-full bg-warning-soft px-3 py-1 text-sm font-bold text-warning">★ Premium</span></p>}
-            <p className="mt-1 text-ink-muted">Learning {course.language} · {course.level} beginner{signedIn ? "" : " · progress saved on this device only"}</p>
-            <div className="mt-3 flex flex-wrap gap-2">
-              <Chip tone="blue">Goal: {goal === "abroad" ? "Moving abroad" : goal === "exam" ? "An exam" : goal.charAt(0).toUpperCase() + goal.slice(1)}</Chip>
-              <Chip>{today.goal} minutes a day</Chip>
-              <Chip>Speaks {course.forSpeakers}</Chip>
+    <StagePage current="profile" stage={
+      <Stage art="maya-happy">
+        <h1 className={cx("font-display leading-[0.95] tracking-[-0.03em] break-words", (name ?? "").length > 9 ? "text-3xl lg:text-5xl" : "text-5xl lg:text-8xl short:lg:text-7xl")}>{name ?? "Guest"}</h1>
+        <p className="mt-2 lg:mt-4 lg:text-xl">Learning {course.language}, {course.level} beginner</p>
+        <p className="lg:text-xl">Goal: {goalName}, {today.goal} minutes a day</p>
+        <p className="hidden lg:block lg:text-xl">Speaks {course.forSpeakers}</p>
+        {premium && <p className="font-bold lg:text-xl">★ Premium</p>}
+        {!signedIn && <p className="mt-1 text-[15px]">Saved on this device only</p>}
+        <Link href="/settings" className={cx(buttonClasses("secondary", "lg"), "mt-3 lg:mt-5")}><Icon name="settings" size={20} /> Edit profile</Link>
+      </Stage>
+    }>
+      <div className="grid gap-9">
+        <dl className="grid grid-cols-2 gap-x-5 gap-y-6">
+          {stats.map((s) => (
+            <div key={s.l} className="flex flex-col-reverse justify-end">
+              <dt className="text-ink-muted sm:text-lg">{s.l}</dt>
+              <dd className="font-display text-5xl leading-none lg:text-6xl">{s.n}</dd>
             </div>
-          </div>
-          <Link href="/settings" className={buttonClasses("secondary", "xl")}><Icon name="settings" size={20} /> Edit profile</Link>
-        </div>
-      </section>
+          ))}
+        </dl>
 
-      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {stats.map((s) => (
-          <section key={s.l} className={cx(panel, "flex items-center gap-4 p-5")}>
-            <ClayIcon name={s.icon} size={52} />
-            <div><p className="font-display text-3xl leading-none">{s.n}</p><p className="mt-1 text-ink-muted">{s.l}</p></div>
-          </section>
-        ))}
-      </div>
-
-      <div className="mt-4 grid gap-4 lg:grid-cols-12">
-        <section className={cx(panel, "lg:col-span-7")} aria-labelledby="cando">
-          <h2 id="cando" className="font-display text-2xl">Things I can do in {course.language}</h2>
-          <ul className="mt-4 grid gap-2">
-            {done.map((u) => (
-              <li key={u.id} className="flex items-center gap-3 rounded-xl bg-success-soft px-4 py-3 text-success"><Icon name="check" size={18} strokeWidth={2.75} />“{u.canDo}”</li>
-            ))}
-            {units.filter((u) => u.status !== "done").slice(0, 2).map((u) => (
-              <li key={u.id} className="flex items-center gap-3 rounded-xl bg-surface-2 px-4 py-3 text-ink-muted"><Icon name="lock" size={16} />Next: “{u.canDo}”</li>
-            ))}
+        <section aria-labelledby="cando">
+          <h2 id="cando" className="font-display text-2xl lg:text-3xl">Things I can do in {course.language}</h2>
+          <ul className="mt-1 divide-y-2 divide-line">
+            {done.map((u) => <li key={u.id} className="flex items-center gap-3 py-3 font-bold"><Tick ok />{u.canDo}</li>)}
+            {next.map((u) => <li key={u.id} className="flex items-center gap-3 py-3"><Tick /><span>Next: {u.canDo}</span></li>)}
           </ul>
-          <Link href="/progress" className={cx(buttonClasses("secondary", "lg"), "mt-5")}>See all progress</Link>
+          <Link href="/progress" className="mt-1 inline-flex min-h-11 items-center font-bold text-accent-ink underline underline-offset-4">See all progress</Link>
         </section>
 
-        <section className={cx(panel, "relative overflow-hidden lg:col-span-5")} aria-labelledby="mem" style={{ background: "var(--color-primary-soft)" }}>
-          <h2 id="mem" className="font-display text-2xl">Your review</h2>
-          <p className="mt-1 max-w-[70%] text-ink">{today.dueReview ? `${today.dueReview} phrase${today.dueReview > 1 ? "s are" : " is"} due today.` : progress.phrasesLearned ? "Nothing due today. Phrases come back just before you’d forget them." : "Finish a lesson and its phrases arrive here."}</p>
-          <Link href="/review" className={cx(buttonClasses("primary", "lg"), "mt-4")}>Open review</Link>
-          <div style={{ position: "absolute", right: 8, bottom: 0, width: 96 }}><Buddy kind="maya" mood="smile" pose="wave" /></div>
+        <section className="flex flex-wrap items-center gap-x-5 gap-y-3" aria-labelledby="mem">
+          <Image src="/cast/momo-ready.webp" alt="" aria-hidden="true" width={512} height={512} unoptimized loading="eager" className="h-auto w-24 shrink-0 select-none sm:w-28" />
+          <div className="min-w-[10rem] flex-1">
+            <h2 id="mem" className="font-display text-2xl lg:text-3xl">{today.dueReview ? `${today.dueReview} phrase${today.dueReview > 1 ? "s" : ""} due` : "Your review"}</h2>
+            <p className="text-ink-muted">{today.dueReview ? "Say them out loud with Momo." : progress.phrasesLearned ? "Nothing due today." : "Finish a lesson and its phrases arrive here."}</p>
+          </div>
+          <Link href="/review" className={buttonClasses("primary", "xl")}>Open review</Link>
         </section>
       </div>
-    </AppPage>
+    </StagePage>
   );
 }

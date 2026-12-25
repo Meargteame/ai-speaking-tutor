@@ -2,7 +2,7 @@
 // locale must provide (TypeScript enforces this via `Dictionary`).
 export const en = {
   app: {
-    name: "Talkly",
+    name: "Voquilo",
     tagline: "UI playground: mock data only",
   },
   index: {
@@ -181,8 +181,8 @@ export const en = {
     backHome: "Back to home",
   },
   paywall: {
-    title: "Talk freely with Lucía",
-    intro: "With a free account the course stays free, always. Premium adds free talk with Lucía and much more AI practice each day.",
+    title: "Talk freely with Maya",
+    intro: "With a free account the course stays free, always. Premium adds free talk with Maya and much more AI practice each day.",
     plansLabel: "Choose a plan",
     monthly: "Monthly",
     yearly: "Yearly",
@@ -196,7 +196,7 @@ export const en = {
     rowPractice: "AI practice a day",
     practiceFree: "Standard",
     practicePremium: "Much more",
-    rowScenarios: "Role-plays with Lucía",
+    rowScenarios: "Role-plays with Maya",
     rowReports: "Recap after free talk",
     scenariosFree: "—",
     scenariosAll: "All 6",

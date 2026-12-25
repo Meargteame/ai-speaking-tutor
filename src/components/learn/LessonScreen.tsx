@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
 import type { BuddyKind } from "@/components/buddy/Buddy";
-import { Cast, usePreloadCast, type CastMood } from "@/components/buddy/Cast";
+import { castRoles, Cast, usePreloadCast, type CastMood } from "@/components/buddy/Cast";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
@@ -141,10 +141,11 @@ function WarmUp({ c, onProgress, onDone }: { c: LessonContent; onProgress: (n: n
   const go = () => { const n = i + 1; setShow(false); if (n >= warmUp.length) onDone(); else { setI(n); onProgress(n / warmUp.length); } };
   return (
     <LessonStep
-      left={show && <Button variant="secondary" size="xl" onClick={go}>Not yet</Button>}
+      // Skip leaves out the whole warm-up, not just this phrase.
+      left={show ? <Button variant="secondary" size="xl" onClick={go}>Not yet</Button> : <Button variant="secondary" size="xl" onClick={onDone}><span>Skip <span className="whitespace-nowrap">warm-up</span></span></Button>}
       action={show ? <Button size="xl" className="min-w-40" onClick={go}>I knew it</Button> : <Button size="xl" className="min-w-40" onClick={() => setShow(true)}>Show meaning</Button>}
     >
-      <Coach say="Quick memory check! Do you remember this?" kind="maya" mood="think" />
+      <Coach say="Quick memory check! Do you remember this?" kind="momo" mood="think" />
       <h1 className="mt-6 font-display text-3xl">Say it out loud if you can</h1>
       <div className="mt-10 text-center">
         <p lang={lang} className="font-display text-4xl text-accent-ink">{p.es}</p>
@@ -220,7 +221,8 @@ function Practise({ c, unitId, idx, onProgress, onMissed, onDone }: { c: LessonC
             Almost there!<br />Let’s fix the {n === 1 ? "one" : n} you missed.
             <span aria-hidden="true" className="absolute -bottom-3 left-1/2 size-5 -translate-x-1/2 rotate-45 border-r-4 border-b-4 border-line bg-surface" />
           </h2>
-          <Cast kind="maya" mood="talk" className="mt-8 w-40 sm:w-52" />
+          <Cast kind="sunny" mood="talk" className="mt-8 w-40 sm:w-52" />
+          <p className="mt-2 text-sm font-bold text-ink-muted">{castRoles.sunny}</p>
         </div>
       </LessonStep>
     );
@@ -534,8 +536,9 @@ function WrapUp({ c, missed, unitId, idx, title, then, takeMinutes }: { c: Lesso
         <div className="mx-auto flex min-h-full w-full max-w-[560px] flex-col justify-center">
           <div className="animate-rise relative mx-auto w-28 sm:w-52">
             <span aria-hidden="true" className="absolute -bottom-2 left-1/2 h-5 w-[70%] -translate-x-1/2 rounded-[50%] bg-ink/10 blur-[2px]" />
-            <Cast kind="maya" mood="cheer" className="relative w-full" />
+            <Cast kind="sunny" mood="cheer" className="relative w-full" />
           </div>
+          <p className="mt-3 text-sm font-bold text-ink-muted">{castRoles.sunny}</p>
           <h1 className="mt-4 font-display text-4xl text-accent-ink sm:mt-6 sm:text-5xl">Lesson complete!</h1>
           <p className="mt-2 text-ink-muted">
             {guestDone

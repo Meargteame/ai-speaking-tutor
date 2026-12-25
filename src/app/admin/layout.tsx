@@ -4,7 +4,7 @@ import { AdminNav } from "@/components/admin/AdminNav";
 import { requireAdmin } from "@/lib/admin/access";
 import { openAlertCount } from "@/lib/admin/alerts";
 
-export const metadata: Metadata = { title: { template: "%s · Talkly admin", default: "Talkly admin" }, robots: { index: false } };
+export const metadata: Metadata = { title: { template: "%s · Voquilo admin", default: "Voquilo admin" }, robots: { index: false } };
 
 /* The internal console. Everything, sidebar included, renders only after the admin check. */
 export default function AdminLayout({ children }: { children: React.ReactNode }) {

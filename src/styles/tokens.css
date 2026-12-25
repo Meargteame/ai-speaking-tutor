@@ -1,5 +1,5 @@
 /*
- * DESIGN TOKENS: Talkly Play (2026-12-10). A learning app, not a dashboard:
+ * DESIGN TOKENS: Voquilo Play (2026-12-10). A learning app, not a dashboard:
  * big rounded type (Baloo 2 throughout), a warm cream page, navy ink, one bright
  * blue for actions, chunky 2px outlines with a "ledge" under every card and
  * button, and bold colour for each unit.
@@ -43,6 +43,7 @@
 
   --color-accent-ink: #5230d2;
   --color-nav-on: #2f6fe4;        /* sidebar selected item: border */
+  --color-on-nav-on: #ffffff;     /* sidebar selected item: text on the solid fill */
   --color-nav-on-soft: #e3edff;   /* sidebar selected item: fill */
   --color-nav-on-ink: #1b4fb8;    /* sidebar selected item: text */
   --color-bubble-learner: #efe9ff;
@@ -171,6 +172,7 @@
   --color-accent-soft: #352a66;
   --color-accent-ink: #c9b9ff;
   --color-nav-on: #5b9bff;
+  --color-on-nav-on: #0b1a38;
   --color-nav-on-soft: #1c2f57;
   --color-nav-on-ink: #b8d2ff;
   --color-focus: #c9b9ff;

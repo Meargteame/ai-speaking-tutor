@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 // Vietnamese
 export const vi: Dictionary = {
   app: {
-    name: "Talkly",
+    name: "Voquilo",
     tagline: "Sân chơi giao diện: chỉ dùng dữ liệu mẫu",
   },
   index: {
@@ -180,8 +180,8 @@ export const vi: Dictionary = {
     backHome: "Về trang chủ",
   },
   paywall: {
-    title: "Trò chuyện thoải mái với Lucía",
-    intro: "Với tài khoản miễn phí, khóa học luôn miễn phí. Premium thêm trò chuyện tự do với Lucía và nhiều lượt luyện tập AI hơn hẳn mỗi ngày.",
+    title: "Trò chuyện thoải mái với Maya",
+    intro: "Với tài khoản miễn phí, khóa học luôn miễn phí. Premium thêm trò chuyện tự do với Maya và nhiều lượt luyện tập AI hơn hẳn mỗi ngày.",
     plansLabel: "Chọn gói",
     monthly: "Hằng tháng",
     yearly: "Hằng năm",
@@ -195,7 +195,7 @@ export const vi: Dictionary = {
     rowPractice: "Luyện tập AI mỗi ngày",
     practiceFree: "Tiêu chuẩn",
     practicePremium: "Nhiều hơn hẳn",
-    rowScenarios: "Nhập vai với Lucía",
+    rowScenarios: "Nhập vai với Maya",
     rowReports: "Tóm tắt buổi trò chuyện",
     scenariosFree: "—",
     scenariosAll: "Cả 6",

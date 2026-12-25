@@ -1,8 +1,8 @@
 import { fitsPattern, scoreSpeech } from "@/lib/speechMatch";
 
 /*
- * Speaking check orchestration (pure parts). After Gemini has turned the
- * learner's voice into text:
+ * Speaking check orchestration (pure parts). After the learner's voice has
+ * been turned into text:
  *   1. Instant rules decide the clear cases with no AI call: nothing heard, or
  *      a "say it back" phrase heard word for word.
  *   2. Everything else goes to the judge model (Claude Haiku), which checks

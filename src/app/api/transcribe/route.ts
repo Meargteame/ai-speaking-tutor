@@ -1,20 +1,23 @@
 import { clientAddress, rateLimiter } from "@/lib/rateLimit";
 import { logCall } from "@/lib/aiLog";
+import { askSpeechServer, hasSpeechServer, SPEECH_LANGS } from "@/lib/speechServer";
 import { aiGate } from "@/lib/usage";
 
 /*
  * Speech to text, for when the browser can't recognise speech itself (the
  * installed iPhone app, browsers without a recogniser). The app records the
  * learner's answer and sends it here, as a short 16 kHz WAV or, if the browser
- * couldn't convert it, in the browser's own format. Gemini's transcription
- * model writes down exactly what was said, mistakes included (its default
- * "verbatim" mode), so the app can check it the same way as the browser's own
- * recogniser. Needs GEMINI_API_KEY (or GOOGLE_API_KEY) on the server.
+ * couldn't convert it, in the browser's own format. Two models can write down
+ * what was said, both word for word, mistakes included ("verbatim"), so the app
+ * can check it the same way as the browser's own recogniser:
+ *   1. our own speech server, if we have one. It costs nothing per answer, so
+ *      learners can speak as much as they like: no daily allowance;
+ *   2. Gemini, without a speech server or while it's busy or down. Needs
+ *      GEMINI_API_KEY (or GOOGLE_API_KEY) and counts towards the allowance.
  */
 
 const ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/interactions";
 const MODEL = "gemini-transcribe-1";
-const LANGS = new Set(["es-ES", "fr-FR"]); // the courses' locales (src/lib/courses/*/units.ts)
 const MAX_BYTES = 1024 * 1024; // ~30 s of 16 kHz mono WAV; the app stops recording at 15 s
 
 /** Formats we accept: how to recognise the file, and the type Gemini knows it by. */
@@ -24,7 +27,10 @@ const FORMATS: Record<string, { looksRight: (b: Buffer) => boolean; gemini: stri
   "audio/ogg": { looksRight: (b) => b.toString("ascii", 0, 4) === "OggS", gemini: "audio/ogg" },
   "audio/mp4": { looksRight: (b) => b.toString("ascii", 4, 8) === "ftyp", gemini: "audio/m4a" }, // Safari's recordings
 };
-const allowed = rateLimiter(300); // burst guard per server instance; the real cap is the daily speech allowance (aiGate)
+// Burst guards per server instance. Gemini's real cap is the daily speech allowance (aiGate).
+const allowed = rateLimiter(1500);
+const allowedGemini = rateLimiter(300);
+const tooMany = () => Response.json({ error: "Too many answers in a short time. Try again later." }, { status: 429 });
 
 type Interaction = {
   status?: string;
@@ -42,22 +48,29 @@ function transcriptOf(data: Interaction): string {
 }
 
 export async function POST(request: Request) {
-  // Google's SDKs read either name; accept both.
-  const key = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
-  if (!key) {
-    console.error("transcribe: neither GEMINI_API_KEY nor GOOGLE_API_KEY is set");
-    return Response.json({ error: "Speech checking isn’t set up yet." }, { status: 503 });
-  }
-  if (!allowed(clientAddress(request))) return Response.json({ error: "Too many answers in a short time. Try again later." }, { status: 429 });
+  if (!allowed(clientAddress(request))) return tooMany();
 
   const lang = new URL(request.url).searchParams.get("lang") ?? "es-ES";
-  if (!LANGS.has(lang)) return Response.json({ error: "That language isn’t supported." }, { status: 400 });
-  const format = FORMATS[request.headers.get("content-type")?.split(";")[0].trim() ?? ""];
+  if (!SPEECH_LANGS.has(lang)) return Response.json({ error: "That language isn’t supported." }, { status: 400 });
+  const type = request.headers.get("content-type")?.split(";")[0].trim() ?? "";
+  const format = FORMATS[type];
   if (!format) return Response.json({ error: "Send the answer as WAV, WebM, Ogg or MP4 audio." }, { status: 415 });
 
   const audio = Buffer.from(await request.arrayBuffer());
   if (audio.length > MAX_BYTES) return Response.json({ error: "That answer is too long." }, { status: 413 });
   if (audio.length < 44 || !format.looksRight(audio)) return Response.json({ error: "That isn’t an audio recording." }, { status: 400 });
+
+  const ours = await askSpeechServer("transcribe", `?lang=${lang}`, type, audio);
+  if (ours.ok) return Response.json({ text: (JSON.parse(Buffer.from(ours.body).toString("utf8")) as { text: string }).text });
+  if (ours.why === "unusable") return Response.json({ error: "Couldn’t hear that recording. Try again." }, { status: 422 });
+
+  // Google's SDKs read either name; accept both.
+  const key = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
+  if (!key) {
+    if (!hasSpeechServer()) console.error("transcribe: no speech server, and neither GEMINI_API_KEY nor GOOGLE_API_KEY is set");
+    return Response.json({ error: "Speech checking isn’t available right now." }, { status: 503 });
+  }
+  if (!allowedGemini(clientAddress(request))) return tooMany();
   const gate = await aiGate("speech"); // daily speaking allowance, counted in the database
   if (!gate.ok) return gate.response;
 

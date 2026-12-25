@@ -17,7 +17,7 @@ export const meta: CourseMeta = {
   locale: "fr-FR",
   htmlLang: "fr",
   variety: "France",
-  partner: "Camille",
+  partner: "Maya",
   partnerAbout: "31, from Lyon. She is a nurse and lives with her dog, Biscotte. She loves the Sunday market, cycling by the river, baking bread and music. Her sister lives in Paris",
   teach: {
     otherVariety: "Canada (Québec)",

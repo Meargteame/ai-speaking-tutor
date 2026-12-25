@@ -5,7 +5,7 @@ import { deleteAccountData, exportAccount, exportFilename } from "@/lib/accountD
 
 /*
  * The signed-in learner's own account.
- *   GET    -> everything Talkly stores about them, as a JSON download
+ *   GET    -> everything Voquilo stores about them, as a JSON download
  *   DELETE { confirm: "<their email>" } -> deletes the account and all its data
  * The deletion is logged without the email, and the email is removed from any
  * older admin log entries about them.

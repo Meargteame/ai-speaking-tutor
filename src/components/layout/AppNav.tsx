@@ -10,7 +10,7 @@ import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { format } from "@/lib/i18n/format";
 import { learner, minutesToday } from "@/lib/mock/data";
 
-export type NavKey = "learn" | "review" | "talk" | "translate" | "progress" | "profile" | "settings";
+export type NavKey = "learn" | "stories" | "review" | "talk" | "translate" | "progress" | "profile" | "settings";
 
 const navItems: { key: NavKey; href: string; icon: IconName; label: string }[] = [
   { key: "learn", href: "/course", icon: "home", label: "Learn" },
@@ -86,7 +86,7 @@ export function TabBar({ current }: { current?: NavKey }) {
   return (
     <nav
       aria-label={t.nav.label}
-      className="sticky bottom-0 z-20 mt-auto border-t-2 border-line bg-surface pb-[var(--safe-bottom)] lg:hidden"
+      className="sticky bottom-0 z-20 mt-auto border-t-2 border-line bg-surface pb-[var(--safe-bottom)] lg:hidden [view-transition-name:tab-bar]"
     >
       <ul className="mx-auto grid max-w-md grid-cols-4 px-2 py-1.5">
         {navItems.map((item) => {

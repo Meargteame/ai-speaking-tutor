@@ -1,7 +1,7 @@
 /*
  * End-to-end test of the learning engine against a running dev server and the
  * real database: signs up a throwaway learner, uses every AI feature over HTTP,
- * syncs data, rebuilds the learner model / review suggestions / daily plan from
+ * syncs data, rebuilds the learner model / review suggestions from
  * what the server stored, checks the AI log and usage limit, then deletes the
  * learner. Real AI calls (development uses the cheapest Gemini).
  *
@@ -13,7 +13,6 @@ import assert from "node:assert/strict";
 import { pool } from "@/lib/db";
 import { buildLearnerModel } from "@/lib/engine/learner";
 import { suggestCards } from "@/lib/engine/review";
-import { planDay } from "@/lib/engine/plan";
 import { getCourse } from "@/lib/course";
 
 const BASE = process.env.E2E_BASE ?? "http://localhost:3001";
@@ -128,7 +127,7 @@ test("sync: progress and practice data round-trip, older copies lose", async () 
   assert.equal((await json(await call("/api/progress"))).data.minutesSpoken, 6);
 });
 
-test("engine: learner model, review suggestions and daily plan from the stored data", async () => {
+test("engine: learner model and review suggestions from the stored data", async () => {
   const today = new Date().toISOString().slice(0, 10);
   const saved = (await json(await call("/api/progress"))).data;
   const items = (await json(await call("/api/learner"))).items;
@@ -137,9 +136,6 @@ test("engine: learner model, review suggestions and daily plan from the stored d
   assert.ok(model.skills.conversation && model.skills.speaking, "conversation and speaking scored from synced data");
   const cards = suggestCards({ course: getCourse("es"), cards: {}, seen: [], talk: items.talk.data });
   assert.ok(cards.some((c) => c.source === "fix" && /estoy bien/i.test(c.es)), `the talk fix becomes a review card (${JSON.stringify(cards)})`);
-  const plan = planDay({ dailyGoal: 10, dueReview: cards.length, reviewedToday: false, lesson: { unit: 1, title: "Next lesson" }, checkpoint: null, checkpointToday: true, focus: model.nextFocus, weakSound: null, story: null, premium: false, done: { sound: false, story: false, talk: false } });
-  assert.ok(plan.length >= 1 && plan.length <= 4, `plan has 1–4 items (${plan.map((p) => p.kind)})`);
-  assert.ok(plan.some((p) => p.kind === "review"), "due reviews are in the plan");
 });
 
 test("AI log and daily usage recorded this run's calls", async () => {

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Buddy } from "@/components/buddy/Buddy";
+import { castRoles } from "@/components/buddy/Cast";
 import { pageClass } from "@/components/layout/AppNav";
 import { Button, buttonClasses } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
@@ -383,6 +384,7 @@ function Result({ cp: checkpoint, uid, mode, hints, skips, ai, done, msgs, evide
       {kind === "all" && <Confetti count={70} />}
       <section className={cx(panel, "text-center")}>
         <Buddy kind="maya" mood={head.mood} pose={kind === "all" ? "cheer" : "wave"} prop={kind === "all" ? "medal" : undefined} className="mx-auto w-32" />
+        <p className="text-sm font-bold text-ink-muted">{castRoles.maya}</p>
         <p className="mt-2 text-ink-muted">{n} of {total} tasks done</p>
         <h1 className="mt-1 font-display text-4xl text-balance">{head.t}</h1>
         <p className="mx-auto mt-2 max-w-[34rem] text-ink-muted">{head.d}</p>

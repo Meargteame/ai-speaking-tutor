@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
-import { Buddy } from "@/components/buddy/Buddy";
+import { Cast } from "@/components/buddy/Cast";
 import { Button } from "@/components/ui/Button";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { useAccount } from "@/lib/account";
@@ -81,7 +81,7 @@ export function FriendsScreen() {
   const clearNudges = async () => { await fetch("/api/friends", { method: "PATCH" }); void load(); };
   const remove = async (id: string) => { await fetch(`/api/friends?id=${encodeURIComponent(id)}`, { method: "DELETE" }); void load(); };
 
-  const invite = `Learn ${meta.language} with me on Talkly. Add my friend code: ${data?.code ?? ""}`;
+  const invite = `Learn ${meta.language} with me on Voquilo. Add my friend code: ${data?.code ?? ""}`;
   const share = async () => {
     try {
       if (navigator.share) { await navigator.share({ text: invite }); return; }
@@ -128,11 +128,11 @@ export function FriendsScreen() {
 
   return (
     <AppPage current="progress" wide>
-      <Banner title="Friends" kind="sunny" mood="smile" pose="cheer" note="Streaks are easier together. Add a friend and see who has practised today." />
+      <Banner title="Friends" kind="maya" mood="cheer" note="Streaks are easier together. Add a friend and see who has practised today." />
       {pending ? null : !signedIn ? (
         <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_20rem]">
           <section className={cx(panel, "text-center")}>
-            <Buddy kind="sunny" mood="smile" pose="wave" className="mx-auto w-28" />
+            <Cast kind="maya" mood="talk" className="mx-auto w-40" />
             <h2 className="mt-2 font-display text-2xl">Sign in to add friends</h2>
             <p className="mt-2 text-ink-muted">Friends are tied to your account so your streak follows you to any device.</p>
             <Link href="/sign-in" className="mt-4 inline-flex h-12 items-center rounded-2xl bg-primary px-6 font-bold text-on-primary shadow-[4px_4px_0_#4a24a6]">Sign in</Link>
@@ -143,7 +143,7 @@ export function FriendsScreen() {
         <>
           {data && data.nudges.length > 0 && (
             <div role="status" className="mt-6 flex flex-wrap items-center gap-3 rounded-2xl border-2 border-primary bg-primary-soft px-5 py-4">
-              <Buddy kind="sunny" mood="smile" pose="wave" className="w-14 shrink-0" />
+              <Cast kind="maya" mood="cheer" className="w-20 shrink-0" />
               <p className="min-w-0 flex-1 text-lg"><strong>{data.nudges.map((n) => n.name).join(", ")}</strong> {data.nudges.length === 1 ? "is" : "are"} cheering you on. Do a few minutes today.</p>
               <Link href="/course" className="inline-flex h-11 items-center rounded-2xl bg-primary px-5 font-bold text-on-primary">Practise now</Link>
               <button type="button" onClick={() => { void clearNudges(); }} className="text-sm font-bold text-accent-ink underline">Dismiss</button>
@@ -192,7 +192,7 @@ export function FriendsScreen() {
                 )}
                 {state === "ok" && rows.length === 1 && (
                   <div className="mt-4 flex items-center gap-4 rounded-2xl border-2 border-dashed border-line px-5 py-4">
-                    <Buddy kind="pip" mood="smile" pose="wave" className="w-20 shrink-0" />
+                    <Cast kind="pip" mood="happy" className="w-24 shrink-0" />
                     <p className="text-ink-muted"><strong className="text-ink">It’s just you so far.</strong> Share your code and your first friend will appear here with their streak.</p>
                   </div>
                 )}

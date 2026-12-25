@@ -5,7 +5,7 @@ export type ButtonVariant = "primary" | "secondary" | "soft" | "ghost" | "danger
 export type ButtonSize = "md" | "lg" | "xl";
 
 /*
- * Talkly Play buttons: chunky keys. A solid ledge sits under every button and
+ * Voquilo Play buttons: chunky keys. A solid ledge sits under every button and
  * it sinks when pressed. One primary per area.
  */
 const base =
@@ -17,12 +17,12 @@ const base =
  * The ledge's color sits in --ledge. Hover sinks a button halfway into its ledge and keeps its color; a press
  * sinks it all the way. A disabled button doesn't move.
  */
-const ledge =
+export const ledge =
   "shadow-[4px_4px_0_var(--ledge)] hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--ledge)] " +
   "disabled:hover:translate-x-0 disabled:hover:translate-y-0 disabled:hover:shadow-[4px_4px_0_var(--ledge)]";
 
 const variants: Record<ButtonVariant, string> = {
-  primary: cx("bg-primary text-on-primary [--ledge:#4a24a6]", ledge),
+  primary: cx("bg-primary text-on-primary [--ledge:var(--ledge-primary,#4a24a6)]", ledge),
   secondary: cx("border-2 border-line bg-surface text-ink [--ledge:var(--color-line)]", ledge),
   soft: cx("border-2 border-line bg-primary-soft text-accent-ink [--ledge:var(--color-line)]", ledge),
   ghost: "bg-transparent text-ink-muted hover:bg-surface-2 hover:text-ink",

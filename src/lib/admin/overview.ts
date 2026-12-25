@@ -50,7 +50,7 @@ export async function getOverview(days: number): Promise<Overview> {
         count(*) filter (where "at" >= current_date - ${n - 1} and not "ok")::int fail_cur,
         count(*) filter (where "at" >= current_date - ${2 * n - 1} and "at" < current_date - ${n - 1})::int calls_prev,
         count(*) filter (where "at" >= current_date - ${2 * n - 1} and "at" < current_date - ${n - 1} and not "ok")::int fail_prev
-      from "aiCall"`),
+      from "aiCall" where "provider" <> 'speech'`), // our own speech server isn't AI spend, and has its own alert
     q<{ active: number; cur: number; prev: number }>(`select
         count(*) filter (where "until" is null or "until" > now())::int active,
         count(*) filter (where "createdAt" >= current_date - ${n - 1})::int cur,

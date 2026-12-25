@@ -3,7 +3,7 @@ import type { Dictionary } from "./en";
 // Latin American Spanish (Mexico)
 export const es: Dictionary = {
   app: {
-    name: "Talkly",
+    name: "Voquilo",
     tagline: "Playground de interfaz: solo datos de prueba",
   },
   index: {
@@ -180,8 +180,8 @@ export const es: Dictionary = {
     backHome: "Volver al inicio",
   },
   paywall: {
-    title: "Habla libremente con Lucía",
-    intro: "Con una cuenta gratis, el curso sigue siendo gratis, siempre. Premium agrega conversación libre con Lucía y mucha más práctica con IA cada día.",
+    title: "Habla libremente con Maya",
+    intro: "Con una cuenta gratis, el curso sigue siendo gratis, siempre. Premium agrega conversación libre con Maya y mucha más práctica con IA cada día.",
     plansLabel: "Elige un plan",
     monthly: "Mensual",
     yearly: "Anual",
@@ -195,7 +195,7 @@ export const es: Dictionary = {
     rowPractice: "Práctica con IA al día",
     practiceFree: "Normal",
     practicePremium: "Mucha más",
-    rowScenarios: "Juegos de rol con Lucía",
+    rowScenarios: "Juegos de rol con Maya",
     rowReports: "Resumen de la conversación libre",
     scenariosFree: "—",
     scenariosAll: "Los 6",

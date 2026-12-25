@@ -1,5 +1,7 @@
 "use client";
 
+import { clearMicLevel, reportMicLevel } from "@/lib/micLevel";
+
 /*
  * Record one spoken answer from the microphone. Used when the browser can't
  * recognise speech itself (see listen.ts): the recording goes to our server
@@ -90,6 +92,7 @@ export function startRecording(): Recorder {
       const now = performance.now();
       const elapsed = now - t0;
       if (rms > 0) live = true;
+      if (live) reportMicLevel(rms);
       if (!live && elapsed > 1000) {
         // Can't measure loudness here: record a fixed time, or until the learner taps stop.
         if (elapsed > DEAF_MS) requestStop();
@@ -108,6 +111,7 @@ export function startRecording(): Recorder {
 
     requestStop = () => {
       clearInterval(tick);
+      clearMicLevel();
       if (rec.state !== "inactive") rec.stop();
     };
     rec.start();

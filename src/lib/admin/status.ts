@@ -1,6 +1,7 @@
 import { pool } from "@/lib/db";
 import { loadSettings, settings } from "@/lib/settings";
 import { aiPlan } from "@/lib/ai";
+import { hasSpeechServer, speechServerHealth } from "@/lib/speechServer";
 
 /*
  * Read-only health of everything the console depends on: the database and its
@@ -39,6 +40,7 @@ export async function getStatus(): Promise<{ database: Check[]; services: Check[
     { label: "Claude", ok: claude, detail: !claude ? "No key: Claude is skipped" : plan.order.includes("claude") ? `Key set · model ${plan.claudeModel}` : "Key set, but not used in development" },
     { label: "Gemini", ok: gemini, detail: gemini ? `Key set · model ${plan.geminiModel}` : "No key: Gemini is skipped" },
     { label: "AI order", ok: plan.order.length > 0, detail: orderText },
+    { label: "Speech server", ...(hasSpeechServer() ? await speechServerHealth() : { ok: null, detail: "Not set: Gemini listens and the browser’s voice speaks (see speech-server/README.md)" }) },
     { label: "Pronunciation scores (Azure)", ok: process.env.AZURE_SPEECH_KEY ? true : null, detail: process.env.AZURE_SPEECH_KEY ? "Key set" : "Not set: the free speech check is used" },
   ];
 

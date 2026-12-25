@@ -6,8 +6,8 @@ import { pwaColors } from "@/styles/pwaColors";
 // On iPhone and iPad, push reminders and the badge work only once it's installed.
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Talkly",
-    short_name: "Tutor",
+    name: "Voquilo",
+    short_name: "Voquilo",
     description: "Practise speaking out loud with an AI tutor.",
     start_url: "/home",
     scope: "/",

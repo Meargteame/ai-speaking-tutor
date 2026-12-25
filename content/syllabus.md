@@ -1,4 +1,4 @@
-# Talkly Spanish: the course plan
+# Voquilo Spanish: the course plan
 
 The lesson-by-lesson plan for the Spanish of Spain, from the first "Hola" to the
 end of A2. The order shared by every language, and each language's grammar

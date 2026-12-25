@@ -1,5 +1,5 @@
 /*
- * Talkly's service worker: keeps the app and the course recordings on the
+ * Voquilo's service worker: keeps the app and the course recordings on the
  * device, so lessons, review and the guidebooks work offline.
  *
  * - Pages: from the network if it answers within a few seconds, otherwise
@@ -86,7 +86,7 @@ self.addEventListener("notificationclick", (event) => {
   event.notification.close();
   const target = new URL((event.notification.data && event.notification.data.url) || "/course", self.location.origin).href;
   event.waitUntil((async () => {
-    // If Talkly is already open, bring it forward as it is (it may be mid-lesson); otherwise open the page the reminder is about.
+    // If Voquilo is already open, bring it forward as it is (it may be mid-lesson); otherwise open the page the reminder is about.
     const open = (await self.clients.matchAll({ type: "window", includeUncontrolled: true }))
       .find((client) => new URL(client.url).origin === self.location.origin);
     if (open) await open.focus();
@@ -146,7 +146,7 @@ async function page(req, url) {
 }
 
 function offlinePage() {
-  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Offline · Talkly</title>
+  const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Offline · Voquilo</title>
 <style>body{margin:0;min-height:100dvh;display:grid;place-items:center;font:18px/1.5 system-ui,sans-serif;background:#fff;color:#1f1d2b;padding:24px}main{max-width:26rem;text-align:center}a{display:inline-block;margin-top:16px;padding:12px 20px;border-radius:14px;background:#6a3fd8;color:#fff;font-weight:700;text-decoration:none}@media(prefers-color-scheme:dark){body{background:#17151f;color:#f2f0f8}}</style></head>
 <body><main><h1>You’re offline</h1><p>This page isn’t saved on this device yet. Your lessons, review and guidebooks are.</p><a href="/course">Go to my lessons</a></main></body></html>`;
   return new Response(html, { status: 200, headers: { "Content-Type": "text/html; charset=utf-8" } });

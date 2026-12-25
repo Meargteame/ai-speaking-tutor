@@ -33,7 +33,7 @@ async function drawCard(d: ShareData, language: string): Promise<Blob | null> {
   g.fillStyle = "#ffffff";
   g.textBaseline = "top";
   g.font = `700 40px ${font}`;
-  g.fillText("TALKLY", 90, 90);
+  g.fillText("VOQUILO", 90, 90);
 
   const wrap = (text: string, x: number, y: number, max: number, lh: number, f: string) => {
     g.font = f;
@@ -55,7 +55,7 @@ async function drawCard(d: ShareData, language: string): Promise<Blob | null> {
   for (const l of d.lines.slice(0, 3)) y = wrap(l, 90, y, size - 180, 58, `600 44px ${font}`) + 8;
   g.fillStyle = "rgba(255,255,255,0.8)";
   g.font = `600 34px ${font}`;
-  g.fillText(`Learning ${language} out loud with Talkly`, 90, size - 120);
+  g.fillText(`Learning ${language} out loud with Voquilo`, 90, size - 120);
   return new Promise((r) => c.toBlob((b) => r(b), "image/png"));
 }
 
@@ -68,7 +68,7 @@ export function ShareCard({ data, className }: { data: ShareData; className?: st
     setState("busy");
     const blob = await drawCard(data, meta.language);
     if (!blob) { setState("idle"); return; }
-    const file = new File([blob], "talkly.png", { type: "image/png" });
+    const file = new File([blob], "voquilo.png", { type: "image/png" });
     const text = `${data.title}. ${data.lines.join(" · ")}`;
     try {
       if (navigator.canShare?.({ files: [file] })) {
@@ -79,7 +79,7 @@ export function ShareCard({ data, className }: { data: ShareData; className?: st
     } catch { /* cancelled: fall through to saving */ return setState("idle"); }
     const a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = "talkly.png";
+    a.download = "voquilo.png";
     a.click();
     URL.revokeObjectURL(a.href);
     setState("saved");

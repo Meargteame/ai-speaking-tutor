@@ -1,6 +1,9 @@
 @import "tailwindcss";
 @import "../styles/tokens.css";
 
+/* A short window (a small laptop), for pages that should fit it without scrolling. */
+@custom-variant short (@media (max-height: 760px));
+
 /*
  * Tailwind ↔ token mapping.
  *
@@ -47,6 +50,7 @@
   --color-nav-on: var(--color-nav-on);
   --color-nav-on-soft: var(--color-nav-on-soft);
   --color-nav-on-ink: var(--color-nav-on-ink);
+  --color-on-nav-on: var(--color-on-nav-on);
   --color-bubble-learner: var(--color-bubble-learner);
   --color-meter: var(--color-meter);
   --color-glow: var(--color-glow);
@@ -220,6 +224,14 @@
   0% { transform: translateY(14px) scale(0.92); opacity: 0; }
   100% { transform: translateY(0) scale(1); opacity: 1; }
 }
+/* A character standing just below its panel's edge, which hides the soles of its feet. Clipped on the picture itself, so the
+   cut also holds while it slides in a view transition. */
+@utility cut-feet {
+  --cut: 6px;
+  margin-bottom: calc(var(--cut) * -1);
+  clip-path: inset(0 0 var(--cut) 0);
+  @variant lg { --cut: 14px; }
+}
 @utility animate-rise { animation: rise 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
 @keyframes pop {
   0% { transform: scale(0.4); opacity: 0; }
@@ -355,21 +367,20 @@
   animation: bob 3.2s ease-in-out infinite;
   transform-origin: 50% 100%;
 }
-/* The ring round the lesson to do next, on the course path. */
-@keyframes ring-fade {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.15; }
-}
-@utility animate-ring {
-  animation: ring-fade 2s ease-in-out infinite;
-}
-/* The course path's "We are here" sign: a small push toward the lesson; --nudge says which way and how far. */
-@keyframes nudge {
-  0%, 100% { transform: translateX(0); }
-  50% { transform: translateX(var(--nudge, 4px)); }
-}
-@utility animate-nudge {
-  animation: nudge 1.4s ease-in-out infinite;
+/* From one unit to the next on the course page: the old one slides out ahead of the new one. See Turn in learn/ui.tsx. */
+@keyframes turn-out { to { opacity: 0; transform: translateX(calc(var(--turn) * -1)); } }
+@keyframes turn-in { from { opacity: 0; transform: translateX(var(--turn)); } }
+::view-transition { pointer-events: none; }
+/* The phone tab bar stays still, and above what slides. */
+::view-transition-group(tab-bar) { z-index: 1; }
+::view-transition-old(tab-bar) { display: none; }
+::view-transition-new(tab-bar) { animation: none; }
+::view-transition-old(.turn-next), ::view-transition-old(.turn-prev) { animation: turn-out 180ms ease-in both; }
+::view-transition-new(.turn-next), ::view-transition-new(.turn-prev) { animation: turn-in 320ms cubic-bezier(0.2, 0.8, 0.2, 1) 120ms both; }
+::view-transition-old(.turn-next), ::view-transition-new(.turn-next) { --turn: 56px; }
+::view-transition-old(.turn-prev), ::view-transition-new(.turn-prev) { --turn: -56px; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
 @utility animate-wave {
   animation: wave var(--duration-loop) var(--ease-standard) infinite;

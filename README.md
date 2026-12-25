@@ -1,6 +1,6 @@
-# speaking-tutor-ui
+# Voquilo
 
-Talkly, an AI speaking tutor. **V1** teaches Spanish to English speakers,
+Voquilo, an AI speaking tutor. **V1** teaches Spanish to English speakers,
 level A1: three units of 4–5 lessons, each unit ending in a spoken
 checkpoint. Mobile-first, responsive on desktop, installable as a PWA.
 
@@ -49,6 +49,13 @@ Speech recognition works best in Chrome and Edge, and needs an internet
 connection there. Where the browser can't listen (Firefox), lessons let you
 skip the speaking step and checkpoints let you type answers.
 
+**Our own speech server (optional):** [`speech-server/`](speech-server/README.md)
+runs open speech models on a small VPS, so learners can speak as much as they
+like for a fixed monthly price. With it, recorded answers are written down
+there (Gemini is the backup), and lines without a recording are spoken there
+(the browser's voice is the backup). Set `SPEECH_SERVER_URL` and
+`SPEECH_SERVER_KEY`, then run `npm run speech:check`.
+
 Other scripts:
 
 ```bash
@@ -65,9 +72,9 @@ allow Node through the firewall the first time it asks.
 to any URL, e.g. `/course?theme=dark&lang=pt`. It applies to that
 visit only and doesn't change your saved choice.
 
-## The app: Talkly
+## The app: Voquilo
 
-The working name is **Talkly** (a one-word placeholder). The design system is
+The app is called **Voquilo**. The design system is
 **ENQOR**: Instrument Sans (400 and 500 only), a warm off-white page, one blue
 for actions, 1px borders instead of shadows, pill buttons with a glassy top
 edge, and a halftone dot texture. Mascots (Maya, Pip, Sunny, Momo) and the icon

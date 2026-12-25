@@ -7,11 +7,11 @@ import { band, bandTitle, Block, card, Cta, PageHero, SectionHead, SiteShell, wr
 import { cx } from "@/lib/cx";
 
 /*
- * About: why Talkly exists, the cast, and how AI is used. No team names or numbers yet: add them when they're real.
+ * About: why Voquilo exists, the cast, and how AI is used. No team names or numbers yet: add them when they're real.
  * The AI section must stay in step with the privacy policy.
  */
 const beliefs: [string, string][] = [
-  ["Speaking first", "Most apps get you reading and tapping. Talkly gets you saying things out loud from your first lesson."],
+  ["Speaking first", "Most apps get you reading and tapping. Voquilo gets you saying things out loud from your first lesson."],
   ["Kind feedback", "You see what we heard before any correction, then one clear fix at a time. Mistakes are part of it."],
   ["Your pace", "Tell us how you feel today. Nervous? We slow down and wait longer for you."],
 ];
@@ -28,7 +28,7 @@ export function AboutPage() {
   return (
     <SiteShell>
       <PageHero title="Made for people" accent="who are nervous to speak." kind="pip" mood="happy"
-        text="Talkly is a calm place to practice a new language out loud. Speak at your own pace, see what we heard, and get one kind fix at a time." />
+        text="Voquilo is a calm place to practice a new language out loud. Speak at your own pace, see what we heard, and get one kind fix at a time." />
 
       <Block>
         <section aria-labelledby="beliefs-title" className={wrap}>
@@ -74,8 +74,8 @@ export function AboutPage() {
             <ul className="grid gap-3 text-[17px] leading-[26px]">
               <li className={card}><strong>It listens.</strong> When you speak, AI writes down what you said and checks how it sounded.</li>
               <li className={card}><strong>It gives feedback.</strong> It shows what we heard, then suggests a better way to say it.</li>
-              <li className={card}><strong>It talks back.</strong> In Premium free talk, AI plays Lucía, a patient conversation partner.</li>
-              <li className={card}><strong>It doesn’t keep your voice.</strong> Talkly doesn’t store your recordings. The <Link href="/privacy" className="font-bold text-primary underline">privacy policy</Link> says exactly what happens.</li>
+              <li className={card}><strong>It talks back.</strong> In Premium free talk, AI plays Maya, a patient conversation partner.</li>
+              <li className={card}><strong>It doesn’t keep your voice.</strong> Voquilo doesn’t store your recordings. The <Link href="/privacy" className="font-bold text-primary underline">privacy policy</Link> says exactly what happens.</li>
             </ul>
           </div>
         </section>

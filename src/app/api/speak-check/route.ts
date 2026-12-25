@@ -7,7 +7,7 @@ import { aiGate } from "@/lib/usage";
 
 /*
  * Judges one spoken answer in a lesson, after speech-to-text (the browser's
- * recogniser or Gemini via /api/transcribe):
+ * recogniser or /api/transcribe):
  *   instant rules -> Claude Haiku (Gemini if Claude is down) -> old pattern rules.
  * Always answers 200 with a verdict, so a lesson never gets stuck.
  *
