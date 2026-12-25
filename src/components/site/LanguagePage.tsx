@@ -1,3 +1,5 @@
+"use client";
+
 import Link from "next/link";
 import { HERO_BUTTON } from "@/components/home/HomeHero";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
