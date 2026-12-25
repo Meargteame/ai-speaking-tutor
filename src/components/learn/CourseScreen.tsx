@@ -305,6 +305,7 @@ function Stat({ k, open, setOpen, label, children }: { k: Key; open: Key | null;
 /** The stats row: streak, minutes, speaking practice and the course. Streak and course open a small panel; click outside or press Esc to close. A phone's top bar has the first two already. */
 function StatsBar() {
   const [open, setOpen] = useState<Key | null>(null);
+  const soon = comingSoon(COURSES.map((c) => c.meta.id));
   const { meta: course } = useActiveCourse();
   const { today } = useCourse();
   const ref = useRef<HTMLDivElement>(null);
@@ -345,14 +346,18 @@ function StatsBar() {
             ))}
           </ul>
           {COURSES.length > 1 && <p className="mt-2 text-[13px] text-ink-muted">Your progress in each course is kept separately.</p>}
-          <p className="mt-4 text-[13px] uppercase tracking-[0.08em] text-ink-muted">Coming soon</p>
-          <ul className="mt-2 grid gap-2">
-            {comingSoon(COURSES.map((c) => c.meta.id)).map((p) => (
-              <li key={p.id} className="flex items-center gap-3 rounded-xl border-2 border-dashed border-line p-3 text-ink-muted">
-                <FlagTile course={p.id} w={40} /><span>{p.language}</span><span lang={p.htmlLang} className="ml-auto text-[13px] font-bold">{p.ownName}</span>
-              </li>
-            ))}
-          </ul>
+          {soon.length > 0 && (
+            <>
+            <p className="mt-4 text-[13px] uppercase tracking-[0.08em] text-ink-muted">Coming soon</p>
+            <ul className="mt-2 grid gap-2">
+              {soon.map((p) => (
+                <li key={p.id} className="flex items-center gap-3 rounded-xl border-2 border-dashed border-line p-3 text-ink-muted">
+                  <FlagTile course={p.id} w={40} /><span>{p.language}</span><span lang={p.htmlLang} className="ml-auto text-[13px] font-bold">{p.ownName}</span>
+                </li>
+              ))}
+            </ul>
+            </>
+          )}
         </div>
       )}
 
