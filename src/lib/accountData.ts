@@ -24,7 +24,7 @@ export async function exportAccount(userId: string) {
     one(`select "friendId","createdAt" from "friendship" where "userId" = $1`),
     one(`select * from "friendCode" where "userId" = $1`),
     one(`select * from "nudge" where "fromId" = $1 or "toId" = $1`),
-    one(`select "subject","day","calls" from "aiUsage" where "subject" in ('u:' || $1, 'u:' || $1 || '|speech') order by "day"`),
+    one(`select "subject","day","calls" from "aiUsage" where "subject" in ('u:' || $1, 'u:' || $1 || '|speech', 'u:' || $1 || '|voice') order by "day"`),
     one(`select "hour","timeZone","createdAt" from "reminder" where "userId" = $1`),
     one(`select "providerId","createdAt" from "account" where "userId" = $1`),
     one(`select "createdAt","expiresAt","userAgent" from "session" where "userId" = $1 order by "createdAt" desc`),
@@ -38,7 +38,7 @@ export async function exportAccount(userId: string) {
 
 /** Deletes the account and everything tied to it. Run inside a transaction (q). */
 export async function deleteAccountData(q: Q, who: { id: string; email: string }) {
-  await q(`delete from "aiUsage" where "subject" in ($1, $2)`, [`u:${who.id}`, `u:${who.id}|speech`]);
+  await q(`delete from "aiUsage" where "subject" in ($1, $2, $3)`, [`u:${who.id}`, `u:${who.id}|speech`, `u:${who.id}|voice`]);
   await q(`delete from "verification" where "identifier" = $1`, [who.email]);
   await q(`delete from "user" where "id" = $1`, [who.id]);
 }

@@ -77,5 +77,5 @@ export const wordsOf = (d: Drill) => d.items.flat();
 export const intervalDays = [1, 3, 7, 21, 60, 180];
 export const intervalLabels = ["1 day", "3 days", "1 week", "3 weeks", "2 months", "6 months"];
 
-export { secondTry, shaky, speakerOf } from "./practice";
+export { secondTry, shaky, speakersOf } from "./practice";
 export type * from "./types";

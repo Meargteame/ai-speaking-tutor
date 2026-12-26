@@ -42,10 +42,10 @@
   --color-focus: #5230d2;
 
   --color-accent-ink: #5230d2;
-  --color-nav-on: #2f6fe4;        /* sidebar selected item: border */
-  --color-on-nav-on: #ffffff;     /* sidebar selected item: text on the solid fill */
-  --color-nav-on-soft: #e3edff;   /* sidebar selected item: fill */
-  --color-nav-on-ink: #1b4fb8;    /* sidebar selected item: text */
+  --color-side: #6a3fd8;         /* sidebar: the panel */
+  --color-side-deep: #4a24a6;    /* sidebar: hover, the learner's card, the selected item's ledge */
+  --color-side-line: #8560e6;    /* sidebar: divider */
+  --color-side-glow: #8a63ea;    /* sidebar: light in the bottom corner */
   --color-bubble-learner: #efe9ff;
   --color-meter: #5230d2;
   --color-glow: transparent;
@@ -65,6 +65,11 @@
   --color-pastel-lilac-2: #e6dcfa;
   --color-hero-from: #f0eaff;
   --color-hero-to: #e0d5ff;
+
+  /* The blue sunshine behind a finished lesson (sun-rays) */
+  --ray: #b5dcff;
+  --ray-gap: #e4f3ff;
+  --ray-glow: #5fb4ff;
 
   --shadow-color: 106 61 240;
 
@@ -171,10 +176,10 @@
   --color-on-accent: #ffffff;
   --color-accent-soft: #352a66;
   --color-accent-ink: #c9b9ff;
-  --color-nav-on: #5b9bff;
-  --color-on-nav-on: #0b1a38;
-  --color-nav-on-soft: #1c2f57;
-  --color-nav-on-ink: #b8d2ff;
+  --color-side: #40278c;
+  --color-side-deep: #2b1866;
+  --color-side-line: #6447b8;
+  --color-side-glow: #5535ad;
   --color-focus: #c9b9ff;
   --color-meter: #c9b9ff;
   --color-companion: #7c4dff;
@@ -202,6 +207,10 @@
   --color-pastel-lilac-2: #433a72;
   --color-hero-from: #352a66;
   --color-hero-to: #1e2a5c;
+
+  --ray: #1c4274;
+  --ray-gap: #16294a;
+  --ray-glow: #2f7fd0;
 
   --shadow-color: 0 0 0;
   --tint-blue: #352a66;

@@ -87,7 +87,7 @@ async function Alerts() {
             <li><strong>AI spend</strong>: warning at 80% of the ${t.dailyBudgetUsd.toFixed(2)} daily budget, critical over it (AI_DAILY_BUDGET_USD). AI calls pause for the rest of the day at the stop point set in Settings (200% of the budget unless changed).</li>
             <li><strong>Failing calls</strong>: warning at {t.failRateWarn}%, critical at {t.failRateCritical}% of the last hour’s calls (from {t.minCallsForRate} calls).</li>
             <li><strong>Slow replies</strong>: the slowest 10% take over {t.slowP90Ms / 1000}s in the last hour.</li>
-            <li><strong>A provider down</strong>: every one of 3+ calls to Claude, Gemini or our speech server failed in the last 30 minutes.</li>
+            <li><strong>A provider down</strong>: every one of 3+ calls to Claude or Gemini failed in the last 30 minutes.</li>
             <li><strong>Daily AI limit</strong>: {t.atLimitWarn}+ learners or guests used up today’s allowance.</li>
             <li><strong>Server errors</strong>: warning when a new one appears, critical at 10+ different ones in an hour (see Errors).</li>
           </ul>

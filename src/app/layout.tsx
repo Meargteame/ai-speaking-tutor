@@ -33,6 +33,7 @@ export const viewport: Viewport = {
  * these attributes (see src/lib/htmlAttributeStore.ts). `?theme=dark` and
  * `?lang=vi` in the URL override them for that visit without saving, so a
  * link can open a page in a given theme or language (handy on a phone).
+ * A minimized sidebar gets data-sidebar="mini" (see src/hooks/useSidebar.ts).
  * A learner of a course other than the default gets data-course, which keeps
  * the page hidden until it is drawn in their course (see courseStore.ts),
  * for 3 seconds at most.
@@ -51,6 +52,7 @@ d.setAttribute("data-theme","light");
 var l=localStorage.getItem(${JSON.stringify(STORAGE_KEYS.locale)});
 if(q.get("lang")){l=q.get("lang");}
 if(${JSON.stringify(locales)}.indexOf(l)>-1){d.setAttribute("lang",l);}
+if(localStorage.getItem(${JSON.stringify(STORAGE_KEYS.sidebar)})==="mini"){d.setAttribute("data-sidebar","mini");}
 var c=localStorage.getItem(${JSON.stringify(COURSE_STORAGE_KEY)});
 if(${JSON.stringify(otherCourses)}.indexOf(c)>-1){d.setAttribute("data-course",c);setTimeout(function(){d.setAttribute("data-course-ready","");},3000);}
 }catch(e){}})();`;

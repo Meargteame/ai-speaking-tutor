@@ -11,11 +11,15 @@ import { cx } from "@/lib/cx";
 import { listenMessage, useCanListen, useListen } from "@/lib/listen";
 import { addFacts, forgetFact, getFacts, useFacts } from "@/lib/memory";
 import { useOpenPractice } from "@/lib/practiceClock";
-import { addToReview, wholeMinutes } from "@/lib/progressStore";
-import { speak } from "@/lib/speak";
-import type { Scenario } from "@/lib/course";
+import { addToReview, useCourse, wholeMinutes } from "@/lib/progressStore";
+import { rehearsalScene, rehearsalUnit, rehearse } from "@/lib/rehearsal";
+import { sfx } from "@/lib/sfx";
+import { speak, speakAs } from "@/lib/speak";
+import type { BuddyKind } from "@/components/buddy/Buddy";
+import type { CheckpointDef, Scenario } from "@/lib/course";
 import { activeCourseId, useActiveCourse } from "@/lib/courseStore";
 import { clearSessions, commonFixes, saveSession, useSessions } from "@/lib/talkStore";
+import { artOf } from "./scenes";
 import { AudioButtons, panel, PictureButton, spans, Stage, StagePage, StageTitle, type StageArt } from "./ui";
 
 type Fix = { youSaid: string; tryInstead: string; en: string; why: string };
@@ -23,8 +27,8 @@ type Msg = { who: "lucia" | "you"; es: string; en?: string; fix?: Fix | null; li
 type Done = { reply: { es: string; en: string }; correction?: Fix | null; facts?: string[]; goalsMet?: string[] };
 type Gate = "ok" | "sign-in" | "premium" | "down";
 
-/* Before a talk: Maya at a microphone, with a few of the situations in speech bubbles. During it she reacts instead. */
-const chatScene: StageArt = { src: "/talk/maya-chat.webp", w: 1000, h: 740 };
+/* Before a talk: Maya takes her key at a hotel desk, one of the situations below. During it she reacts instead. */
+const chatScene: StageArt = { src: "/talk/maya-key.webp", w: 1000, h: 526 };
 
 const topicsWith = (partner: string): { id: string; label: string; blurb: string; picture: string }[] => [
   { id: "Introduce yourself", label: "Introduce yourself", blurb: "Name, where you’re from, what you do", picture: "/illustrations/unit-hello.webp" },
@@ -36,7 +40,7 @@ const topicsWith = (partner: string): { id: string; label: string; blurb: string
 ];
 
 
-function Bubble({ m, showEn }: { m: Msg; showEn: boolean }) {
+function Bubble({ m, showEn, who }: { m: Msg; showEn: boolean; who?: BuddyKind }) {
   const lang = useActiveCourse().meta.htmlLang;
   const you = m.who === "you";
   return (
@@ -45,7 +49,7 @@ function Bubble({ m, showEn }: { m: Msg; showEn: boolean }) {
       <div className={cx(you && "rounded-[22px] rounded-br-md bg-primary px-5 py-3 text-on-primary")}>
         <p lang={lang} className={cx("font-bold", you ? "text-lg" : "text-xl")}>{m.es}</p>
         {showEn && m.en && <p className={cx("mt-0.5", you ? "text-sm" : "text-ink-muted")}>{m.en}</p>}
-        {!you && <div className="mt-2"><AudioButtons text={m.es} /></div>}
+        {!you && <div className="mt-2"><AudioButtons text={m.es} who={who} /></div>}
       </div>
       {m.fix && <FixNote fix={m.fix} />}
     </li>
@@ -67,13 +71,24 @@ function FixNote({ fix }: { fix: Fix }) {
   );
 }
 
-/** Open conversation with Maya. Premium: the server decides who is allowed in. */
+/** The free role-play being played: a checkpoint's script (see rehearsal.ts), and which of its turns is next. */
+type Script = { cp: CheckpointDef; step: number; misses: number; over: boolean };
+const upper = (x: string) => x.charAt(0).toUpperCase() + x.slice(1);
+
+/**
+ * Open conversation with Maya. Premium: the server decides who is allowed in.
+ * One role-play is free for everyone, because it runs from a script.
+ */
 export function FreeTalkScreen() {
-  const { scenarios, meta, taste } = useActiveCourse();
+  const course = useActiveCourse();
+  const { scenarios, meta, taste } = course;
+  const { units } = useCourse();
+  const freeUnit = rehearsalUnit(units);
+  const [script, setScript] = useState<Script | null>(null);
   const { signedIn, pending } = useAccount();
   const premium = usePremium();
   const canListen = useCanListen();
-  const { listen, listening } = useListen();
+  const { listen, listening, checking } = useListen();
   const facts = useFacts();
   const sessions = useSessions();
   const [topic, setTopic] = useState<string | null>(null);
@@ -155,16 +170,45 @@ export function FreeTalkScreen() {
     }
   };
 
-  const begin = (t: string, sc: Scenario | null = null) => { setTopic(t); setScenario(sc); setGoals([]); setMsgs([]); setEnded(false); setIdeas(false); sessionMinutes.current = 0; void send(null, [], t, sc, []); };
+  const beginFree = () => {
+    const { cp, scene } = rehearsalScene(course, freeUnit);
+    const [first] = cp.turns;
+    setScript({ cp, step: 0, misses: 0, over: false });
+    setTopic(scene.title); setScenario(scene); setGoals([]); setEnded(false); setIdeas(false); setNote(null); setTyped("");
+    sessionMinutes.current = 0;
+    setMsgs([{ who: "lucia", es: first.waiter, en: first.en }]);
+    speakAs(cp.kind, first.waiter, true);
+  };
+  /** An answer in the free role-play: checked and answered from the script. */
+  const answerFree = (s: Script, said: string[]) => {
+    logTime();
+    const r = rehearse(s.cp, s.step, said);
+    if (!r) {
+      sfx.miss();
+      setNote(`${upper(s.cp.who)} didn’t quite get “${said[0]}”. ${s.misses ? "Here’s an idea you can use." : "Try saying it another way."}`);
+      if (s.misses) setIdeas(true);
+      setScript({ ...s, misses: s.misses + 1 });
+      return;
+    }
+    sfx.right();
+    setNote(null); setTyped(""); setIdeas(false);
+    setGoals((g) => [...new Set([...g, r.goal])]);
+    setMsgs((m) => [...m, { who: "you", es: said[0] }, { who: "lucia", ...r.line }]);
+    speakAs(s.cp.kind, r.line.es, true);
+    setScript({ ...s, step: s.step + 1, misses: 0, over: r.over });
+  };
+  const reset = () => { setTopic(null); setScenario(null); setScript(null); setGoals([]); setMsgs([]); setNote(null); setEnded(false); };
+  const begin = (t: string, sc: Scenario | null = null) => { setScript(null); setTopic(t); setScenario(sc); setGoals([]); setMsgs([]); setEnded(false); setIdeas(false); sessionMinutes.current = 0; void send(null, [], t, sc, []); };
   const finish = () => {
     logTime();
     const fx = msgs.flatMap((m) => (m.fix ? [m.fix] : []));
-    saveSession({ at: new Date().toISOString(), title: topic ?? "Free talk", scenario: scenario?.id ?? null, turns: msgs.filter((m) => m.who === "you").length, minutes: sessionMinutes.current, goalsMet: goals.length, goalsTotal: scenario?.goals.length ?? 0, fixes: fx });
+    saveSession({ at: new Date().toISOString(), title: topic ?? "Free talk", scenario: script ? null : scenario?.id ?? null, turns: msgs.filter((m) => m.who === "you").length, minutes: sessionMinutes.current, goalsMet: goals.length, goalsTotal: scenario?.goals.length ?? 0, fixes: fx });
     setEnded(true);
   };
-  const answer = (said: string) => {
+  const answer = (said: string, others: string[] = []) => {
     const text = said.trim();
     if (!text || busy || !topic) return;
+    if (script) { if (!script.over) answerFree(script, [text, ...others]); return; }
     logTime();
     const history = msgs;
     setMsgs([...history, { who: "you", es: text }]);
@@ -175,12 +219,14 @@ export function FreeTalkScreen() {
     setNote(null);
     const r = await listen();
     if (!r.ok) { setNote(listenMessage[r.reason]); return; }
-    answer(r.alternatives[0]);
+    answer(r.alternatives[0], r.alternatives.slice(1));
   };
 
   const turns = msgs.filter((m) => m.who === "you").length;
   const fixes = msgs.flatMap((m) => (m.fix ? [m.fix] : []));
-  const locked = !pending && (!signedIn || gate === "sign-in" || gate === "premium");
+  const locked = !script && !pending && (!signedIn || gate === "sign-in" || gate === "premium");
+
+  const down = gate === "down" && !script;
 
   usePreloadCast(); // her reaction changes as you talk
 
@@ -199,13 +245,18 @@ export function FreeTalkScreen() {
     </section>
   );
 
-  const talking = !locked && gate !== "down" && topic !== null && !ended;
+  const art = artOf(meta.id, freeUnit);
+  /** The free role-play's box, wide, in the same grid as the others. */
+  const freeButton = (
+    <PictureButton span="col-span-5" picture={typeof art === "string" ? `/cast/${art}.webp` : art.src} title={course.checkpointFor(freeUnit).title} blurb="A short role-play, one line at a time" tag="Free" onClick={beginFree} />
+  );
+  const talking = !locked && !down && topic !== null && !ended;
   const stage = (
-    <Stage art={!talking && !ended && gate !== "down" ? chatScene : `maya-${gate === "down" ? "sad" : ended ? "cheer" : listening ? "listen" : busy ? "think" : "happy"}`}>
+    <Stage art={!talking && !ended && !down ? chatScene : `${script?.cp.kind ?? "maya"}-${down ? "sad" : ended ? "cheer" : listening ? "listen" : busy ? "think" : "happy"}`}>
       {premium && !talking && <p className="mb-2"><span className="inline-flex items-center gap-1 rounded-full bg-warning-soft px-3 py-1 text-sm font-bold text-warning">★ Premium</span></p>}
       {talking ? (
         <>
-          <StageTitle title={scenario?.title ?? topic} note={scenario ? `${meta.partner} plays a role. Reach your goals in ${meta.language}.` : `Talk with ${meta.partner}, no goals.`} />
+          <StageTitle title={scenario?.title ?? topic} note={script ? script.cp.scene : scenario ? `${meta.partner} plays a role. Reach your goals in ${meta.language}.` : `Talk with ${meta.partner}, no goals.`} />
           {scenario && (
             <ul aria-label="Your goals" className="mt-4 grid gap-1.5 lg:mt-6 lg:gap-2.5">
               {scenario.goals.map((g) => {
@@ -216,6 +267,8 @@ export function FreeTalkScreen() {
           )}
           {turns > 0 && <p className="mt-4 hidden text-ink-muted lg:block">{turns} {turns === 1 ? "turn" : "turns"} · {fixes.length} {fixes.length === 1 ? "fix" : "fixes"}</p>}
         </>
+      ) : script ? (
+        <StageTitle title={script.cp.title} note="That was a role-play from your course. Do it again any time." />
       ) : (
         <StageTitle title={`Free talk with ${meta.partner}`} note={`No script. Say anything in simple ${meta.language} and ${meta.partner} answers, then points out one thing to fix at a time.`} />
       )}
@@ -223,7 +276,7 @@ export function FreeTalkScreen() {
   );
 
   return (
-    <StagePage current="talk" stage={stage} fill={talking || (!locked && gate !== "down" && topic === null)} fixed>
+    <StagePage current="talk" stage={stage} fill={talking || (!locked && !down && topic === null)} fixed>
       {locked ? (
         <div>
           <section>
@@ -237,15 +290,20 @@ export function FreeTalkScreen() {
               {!signedIn || gate === "sign-in" ? "Sign in" : "See Premium"}
             </Link>
           </section>
+          <section className="mt-8 border-t-2 border-line pt-6" aria-labelledby="free">
+            <h2 id="free" className="font-display text-2xl">Try a role-play for free</h2>
+            <div className="mt-3 grid grid-cols-5">{freeButton}</div>
+          </section>
           <section className="mt-8 border-t-2 border-line pt-6" aria-labelledby="taste">
             <h2 id="taste" className="mb-3 font-display text-2xl">A taste</h2>
             <ol className="grid gap-5">{taste.map((t, i) => <Bubble key={i} m={{ who: t.who === "partner" ? "lucia" : "you", es: t.es, en: t.en }} showEn />)}</ol>
           </section>
         </div>
-      ) : gate === "down" ? (
+      ) : down ? (
         <div>
           <h2 className="font-display text-3xl">{meta.partner} isn’t available yet</h2>
-          <p className="mt-1 text-ink-muted">The talk service isn’t switched on. Please try again later.</p>
+          <p className="mt-1 text-ink-muted">The talk service isn’t switched on. Please try again later. This role-play still works:</p>
+          <div className="mt-4 grid grid-cols-5">{freeButton}</div>
         </div>
       ) : !topic ? (
           <section aria-labelledby="pick" className="flex flex-1 flex-col">
@@ -257,6 +315,7 @@ export function FreeTalkScreen() {
             {mode !== "past" && (
               <>
                 <div className="mt-4 grid grid-cols-5 gap-3 sm:gap-4 lg:flex-1 lg:auto-rows-fr short:lg:mt-3 short:lg:gap-3">
+                  {mode === "scenarios" && freeButton}
                   {mode === "scenarios"
                     ? scenarios.map((x, k) => <PictureButton key={x.id} span={spans[k % spans.length]} picture={`/talk/${x.id}.webp`} title={x.title} blurb={x.blurb} onClick={() => begin(x.title, x)} />)
                     : topicsWith(meta.partner).map((t, k) => <PictureButton key={t.id} span={spans[k % spans.length]} picture={t.picture} title={t.label} blurb={t.blurb} onClick={() => begin(t.id)} />)}
@@ -295,14 +354,14 @@ export function FreeTalkScreen() {
             <h2 id="sum" className="font-display text-3xl">Nice talking, {turns} {turns === 1 ? "turn" : "turns"} in {meta.language}</h2>
             {scenario && <p className="mt-2 text-lg">{goals.length === scenario.goals.length ? "You reached every goal." : `You reached ${goals.length} of ${scenario.goals.length} goals.`}</p>}
             {scenario && <ul className="mt-2 grid gap-1.5">{scenario.goals.map((g) => <li key={g.id} className={cx("flex items-center gap-2", goals.includes(g.id) ? "text-success" : "text-ink-muted")}><Icon name={goals.includes(g.id) ? "check" : "plus"} size={16} strokeWidth={2.75} />{g.label}</li>)}</ul>}
-            {fixes.length === 0 ? <p className="mt-2 text-ink-muted">{meta.partner} didn’t find anything to fix. Well done.</p> : (
+            {script ? null : fixes.length === 0 ? <p className="mt-2 text-ink-muted">{meta.partner} didn’t find anything to fix. Well done.</p> : (
               <>
                 <p className="mt-2 text-ink-muted">Things worth another look:</p>
                 <ul className="mt-3 grid gap-3">{fixes.slice(0, 5).map((f) => <li key={f.tryInstead}><FixNote fix={f} /></li>)}</ul>
               </>
             )}
             <div className="mt-6 flex flex-wrap gap-3">
-              <Button size="xl" onClick={() => { setTopic(null); setScenario(null); setGoals([]); setMsgs([]); setEnded(false); }}>Talk about something else</Button>
+              <Button size="xl" onClick={reset}>Talk about something else</Button>
               <Link href="/review" className={buttonClasses("secondary", "xl")}>Open review</Link>
             </div>
           </section>
@@ -315,26 +374,26 @@ export function FreeTalkScreen() {
               <Button variant="secondary" size="md" onClick={finish} disabled={turns === 0}>Finish and review</Button>
             </div>
             <ol className="grid flex-1 content-end gap-6" aria-live="polite">
-              {msgs.map((m, i) => <Bubble key={i} m={m} showEn={showEn} />)}
+              {msgs.map((m, i) => <Bubble key={i} m={m} showEn={showEn} who={script?.cp.kind} />)}
               {busy && !msgs.at(-1)?.live && <li className="text-ink-muted">{meta.partner} is typing…</li>}
             </ol>
             <div ref={end} className="scroll-mb-64" />
             {/* Above the phone's tab bar; at the window's foot on a computer. */}
             <div className="sticky bottom-[calc(6.1rem+env(safe-area-inset-bottom))] z-10 mt-4 bg-bg pt-2 lg:-bottom-2 lg:-mb-2 lg:pb-5">
             {note && <p role="status" className="mt-3 rounded-xl bg-warning-soft px-4 py-2.5">{note}</p>}
-            {scenario && (
+            {scenario && !script?.over && (
               <div className="mt-3">
                 <button type="button" aria-expanded={ideas} onClick={() => setIdeas(!ideas)} className="text-sm font-bold text-accent-ink underline">{ideas ? "Hide ideas" : "Need ideas?"}</button>
-                {ideas && <div className="mt-2 flex flex-wrap gap-2">{scenario.starters.map((x) => <button key={x} type="button" lang={meta.htmlLang} onClick={() => setTyped(x)} className="rounded-full border-2 border-line bg-surface px-3.5 py-1.5 hover:bg-primary-soft">{x}</button>)}</div>}
+                {ideas && <div className="mt-2 flex flex-wrap gap-2">{(script ? [script.cp.turns[script.step].you] : scenario.starters).map((x) => <button key={x} type="button" lang={meta.htmlLang} onClick={() => setTyped(x)} className="rounded-full border-2 border-line bg-surface px-3.5 py-1.5 hover:bg-primary-soft">{x}</button>)}</div>}
               </div>
             )}
-            <form className="mt-3 flex items-center gap-2" onSubmit={(e) => { e.preventDefault(); answer(typed); }}>
-              <button type="button" onClick={() => { void speakIt(); }} disabled={!canListen || listening || busy} aria-label="Speak" className={cx("grid size-14 shrink-0 place-items-center rounded-full text-on-primary shadow-[0_4px_0_#4a24a6] transition-[translate,box-shadow] duration-fast enabled:hover:translate-y-[2px] enabled:hover:shadow-[0_2px_0_#4a24a6] enabled:active:translate-y-1 enabled:active:shadow-none disabled:opacity-60", listening ? "bg-success" : "bg-primary")}>
+            {script?.over ? <Button size="xl" fullWidth onClick={finish}>See how it went</Button> : <form className="mt-3 flex items-center gap-2" onSubmit={(e) => { e.preventDefault(); answer(typed); }}>
+              <button type="button" onClick={() => { void speakIt(); }} disabled={!canListen || listening || checking || busy} aria-label="Speak" className={cx("grid size-14 shrink-0 place-items-center rounded-full text-on-primary shadow-[0_4px_0_#4a24a6] transition-[translate,box-shadow] duration-fast enabled:hover:translate-y-[2px] enabled:hover:shadow-[0_2px_0_#4a24a6] enabled:active:translate-y-1 enabled:active:shadow-none disabled:opacity-60", listening ? "bg-success" : "bg-primary")}>
                 <Icon name="mic" size={24} />
               </button>
-              <input value={typed} maxLength={300} onChange={(e) => setTyped(e.target.value)} lang={meta.htmlLang} placeholder={listening ? "Listening…" : `Or type in ${meta.language}…`} className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
+              <input value={typed} maxLength={300} onChange={(e) => setTyped(e.target.value)} lang={meta.htmlLang} placeholder={listening ? "Listening…" : checking ? "Checking what you said…" : `Or type in ${meta.language}…`} className="h-14 min-w-0 flex-1 rounded-2xl border border-control bg-surface px-4 text-lg outline-none focus:border-primary" />
               <Button type="submit" size="lg" disabled={busy || !typed.trim()}>Send</Button>
-            </form>
+            </form>}
             </div>
           </section>
       )}

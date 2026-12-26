@@ -3,10 +3,11 @@ import type { ReactNode } from "react";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 
-export type Tone = "idle" | "right" | "wrong";
+/** `learn`: something new the learner didn't know yet. Not a mistake, so it's neither green nor red. */
+export type Tone = "idle" | "right" | "wrong" | "learn";
 
 /** Button variant that matches the bar's colour. */
-export const toneButton = { idle: "primary", right: "success", wrong: "wrong" } as const;
+export const toneButton = { idle: "primary", right: "success", wrong: "wrong", learn: "primary" } as const;
 
 /** Top of a lesson: just a way out and how far along you are. */
 export function LessonTop({ exit, title, progress }: { exit: string; title: string; progress: number }) {
@@ -31,9 +32,10 @@ export function LessonTop({ exit, title, progress }: { exit: string; title: stri
 /**
  * One lesson step: the task scrolls on its own, and a full-width bar stays at
  * the bottom with the way out (`left`: Skip) and the way on (`action`:
- * Check or Continue). The bar turns green or red once there is an answer.
+ * Check or Continue). The bar turns green or red once there is an answer, at once:
+ * a fade would lag behind the text and button, which change in one frame.
  */
-export function LessonStep({ children, tone = "idle", title, detail, left, action, tight }: {
+export function LessonStep({ children, tone = "idle", title, detail, left, action, tight, aside }: {
   children: ReactNode;
   tone?: Tone;
   /** Result headline and explanation, shown when `tone` isn't idle. */
@@ -43,26 +45,35 @@ export function LessonStep({ children, tone = "idle", title, detail, left, actio
   action: ReactNode;
   /** Less space around the task, for the speaking steps: they fit on one screen without scrolling. */
   tight?: boolean;
+  /** A box beside the task, on screens wide enough to have room there. Anything it says must also be in `detail`, for the others. */
+  aside?: ReactNode;
 }) {
   const answered = tone !== "idle";
+  const ink = tone === "right" ? "text-success" : tone === "learn" ? "text-accent-ink" : "text-danger";
   return (
     <>
       <div className="min-h-0 flex-1 overflow-y-auto">
-        <div className={cx("mx-auto w-full max-w-[640px] px-5", tight ? "py-1.5" : "pt-4 pb-4 sm:pt-9")}>{children}</div>
+        <div className={cx("relative mx-auto w-full max-w-[640px] px-5", tight ? "py-1.5" : "pt-4 pb-4 sm:pt-9")}>
+          {children}
+          {/* Its foot lines up with the last answer. One taller than the task starts at the top instead, and scrolls with it. */}
+          <div role="status" className="absolute top-9 bottom-4 left-full hidden w-[290px] flex-col justify-end-safe xl:flex">{aside}</div>
+        </div>
       </div>
       <footer className={cx(
-        "flex shrink-0 items-center border-t-2 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))] transition-colors duration-200 sm:min-h-[140px] [&_button]:tracking-wide [&_button]:uppercase",
-        tone === "right" ? "border-transparent bg-success-soft" : tone === "wrong" ? "border-transparent bg-danger-soft" : "border-line bg-bg",
+        "flex shrink-0 items-center border-t-2 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:min-h-[140px] [&_button]:tracking-wide [&_button]:uppercase",
+        tone === "right" ? "border-success-soft bg-success-soft" : tone === "wrong" ? "border-danger-soft bg-danger-soft" : tone === "learn" ? "border-primary-soft bg-primary-soft" : "border-line bg-bg",
       )}>
         <div className={cx("mx-auto flex w-full max-w-[960px] justify-between px-5", answered ? "flex-col gap-4 sm:flex-row sm:items-center" : "items-center")}>
-          <div role="status" className={cx("min-w-0", answered && "flex max-h-[35dvh] items-start pb-2 sm:flex-1 sm:pb-1 gap-4 overflow-y-auto")}>
+          <div role="status" className={cx("min-w-0", answered && "flex items-start gap-4 sm:flex-1 sm:pb-1")}>
             {answered && (
               <>
-                <span aria-hidden="true" className={cx("animate-snap hidden size-20 shrink-0 place-items-center rounded-full bg-surface sm:grid", tone === "right" ? "text-success" : "text-danger")}>
-                  <Icon name={tone === "right" ? "check" : "close"} size={44} strokeWidth={4} />
+                <span aria-hidden="true" className={cx("animate-snap hidden size-20 shrink-0 place-items-center rounded-full bg-surface sm:grid", ink)}>
+                  <Icon name={tone === "right" ? "check" : tone === "learn" ? "hint" : "close"} size={44} strokeWidth={tone === "learn" ? 2.5 : 4} />
                 </span>
-                <div className="min-w-0 self-center">
-                  <p className={cx("font-display text-2xl", tone === "right" ? "text-success" : "text-danger")}>{title}</p>
+                {/* Only the words scroll: the icon grows past its size as it pops in, which would flash a scrollbar.
+                    The padding holds the tails of the letters, which would do the same. */}
+                <div className="max-h-[35dvh] min-w-0 self-center overflow-y-auto py-1.5">
+                  <p className={cx("font-display text-2xl", ink)}>{title}</p>
                   {detail && <div className="mt-1 text-ink">{detail}</div>}
                 </div>
               </>

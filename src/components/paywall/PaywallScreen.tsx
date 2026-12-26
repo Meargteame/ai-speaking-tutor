@@ -1,13 +1,10 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { Buddy } from "@/components/buddy/Buddy";
-import { SceneDecor, sceneGround } from "@/components/buddy/SceneDecor";
-import { FlowHeader } from "@/components/layout/FlowHeader";
-import { pageClass } from "@/components/layout/AppNav";
-import { buttonClasses } from "@/components/ui/Button";
-import { cardClasses } from "@/components/ui/Card";
+import { buttonClasses, ledge } from "@/components/ui/Button";
+import { AppPage } from "@/components/learn/ui";
 import { Icon } from "@/components/ui/Icon";
 import { useLocale } from "@/hooks/useLocale";
 import { cx } from "@/lib/cx";
@@ -17,7 +14,7 @@ import { prices } from "@/lib/mock/data";
 type PlanId = "monthly" | "yearly";
 
 /**
- * An honest paywall: what stays free is said first, both
+ * An honest paywall: Free and Premium side by side. What stays free is said first, both
  * prices show the full amount billed, nothing is preselected towards the
  * bigger charge, and the cancel terms sit under the button at body size.
  */
@@ -41,109 +38,59 @@ export function PaywallScreen() {
     },
   ];
   const chosen = plans.find((x) => x.id === plan)!;
-  const rows = [
-    { label: p.rowPractice, free: p.practiceFree, premium: p.practicePremium },
-    { label: p.rowScenarios, free: p.scenariosFree, premium: p.scenariosAll },
-    { label: p.rowReports, free: p.reportsFree, premium: p.reportsFull },
-  ];
-
   return (
-    <div className="flex min-h-dvh flex-col">
-      <FlowHeader back="/home" />
-      <main className={cx(pageClass, "grid gap-6 pt-5 pb-10 lg:grid-cols-12 lg:gap-8 lg:pt-8 lg:pb-20")}>
-        <div className="flex flex-col gap-6 lg:col-span-7">
-          <section aria-labelledby="paywall-title" className={cx(sceneGround, "min-h-[360px]")}>
-            <SceneDecor glowAt="80% 64%" />
-            <div className="relative px-6 pt-8 pb-[220px] sm:max-w-[64%] sm:pb-10 md:px-10 lg:py-12">
-              <h1 id="paywall-title" className="font-display text-[clamp(2.25rem,10.5vw,2.75rem)] font-extrabold leading-[1] tracking-[-0.02em] text-balance sm:text-6xl">
-                {p.title}
-              </h1>
-              <p className="mt-4 max-w-[30rem] text-lg text-ink-muted md:text-xl">{p.intro}</p>
-            </div>
-            <Buddy kind="sunny" mood="grin" pose="cheer" prop="crown" fx="sparkle" className="absolute right-[8%] bottom-[7%] w-[42%] max-w-[200px] animate-float sm:w-[30%]" />
-            <Buddy kind="maya" mood="smile" className="absolute right-[48%] bottom-[5%] w-[20%] max-w-[96px] sm:right-[37%] sm:w-[14%]" />
-          </section>
+    <AppPage current="talk" wide>
+      <h1 className="font-display text-4xl leading-[1.08] text-balance lg:text-5xl">{p.title}</h1>
+      <p className="mt-2 text-pretty lg:text-xl">{p.intro}</p>
 
-          <section aria-labelledby="compare-title" className={cardClasses()}>
-            <h2 id="compare-title" className="font-display text-3xl font-extrabold">
-              {p.compareTitle}
-            </h2>
-            <table className="mt-4 w-full border-separate border-spacing-y-2 text-left">
-              <thead>
-                <tr className="text-sm text-ink-muted">
-                  <th scope="col" className="font-bold">
-                    <span className="sr-only">{p.compareTitle}</span>
-                  </th>
-                  <th scope="col" className="w-[26%] px-3 font-bold">{p.free}</th>
-                  <th scope="col" className="w-[30%] rounded-t-2xl px-3 font-bold text-accent-ink">{p.premium}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {rows.map((row) => (
-                  <tr key={row.label}>
-                    <th scope="row" className="rounded-l-2xl bg-surface-2 py-3 pl-4 font-bold">{row.label}</th>
-                    <td className="bg-surface-2 px-3 py-3">{row.free}</td>
-                    <td className="rounded-r-2xl bg-primary-soft px-3 py-3 font-extrabold text-accent-ink">
-                      <span className="inline-flex items-center gap-1.5">
-                        <Icon name="check" size={18} strokeWidth={2.5} />
-                        {row.premium}
-                      </span>
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </section>
-        </div>
-
-        <section aria-labelledby="plans-title" className={cx(cardClasses(), "self-start lg:sticky lg:top-8 lg:col-span-5")}>
-          <h2 id="plans-title" className="font-display text-3xl font-extrabold">
-            {p.plansLabel}
-          </h2>
-          <fieldset className="mt-5">
-            <legend className="sr-only">{p.plansLabel}</legend>
-            <div className="flex flex-col gap-3">
-              {plans.map((x) => {
-                const on = x.id === plan;
-                return (
-                  <label
-                    key={x.id}
-                    className={cx(
-                      "relative flex cursor-pointer items-center gap-4 rounded-3xl border-2 p-5 transition-colors duration-fast has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-focus",
-                      on ? "border-primary bg-primary-soft" : "border-line hover:border-glow",
-                    )}
-                  >
-                    <input type="radio" name="plan" value={x.id} checked={on} onChange={() => setPlan(x.id)} className="sr-only" />
-                    <span aria-hidden="true" className={cx("grid size-7 shrink-0 place-items-center rounded-full border-2", on ? "border-primary bg-primary text-on-primary" : "border-line bg-surface")}>
-                      {on && <Icon name="check" size={16} strokeWidth={3} />}
-                    </span>
-                    <span className="min-w-0 flex-1">
-                      <span className="flex flex-wrap items-center gap-2">
-                        <span className="font-display text-xl font-extrabold">{x.name}</span>
-                        {x.badge && <span className="rounded-full bg-pastel-butter px-2.5 py-0.5 text-sm font-extrabold text-ink">{x.badge}</span>}
-                      </span>
-                      <span className="block font-display text-2xl font-extrabold text-accent-ink">{x.big}</span>
-                      <span className="block text-md text-ink-muted">{x.billed}</span>
-                    </span>
+      {/* Premium comes first on a phone, and sits to the right of Free on a computer. */}
+      <div className="mt-7 grid gap-5 lg:grid-cols-5 short:lg:mt-5">
+        <section aria-labelledby="premium-title" className="relative flex flex-col gap-5 overflow-hidden rounded-[24px] bg-[#6a3fd8] p-5 text-[#ffffff] shadow-[4px_4px_0_#4a24a6] sm:p-7 lg:col-span-3 short:lg:gap-4 short:lg:p-6" style={{ backgroundImage: "radial-gradient(circle at 92% 62%, #9a7bf0 0%, transparent 52%)" }}>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <h2 id="premium-title" className="font-display text-2xl">{p.premium}</h2>
+            <fieldset className="min-w-0 max-sm:w-full">
+              <legend className="sr-only">{p.plansLabel}</legend>
+              <div className="flex rounded-[16px] bg-[#4a24a6] p-1">
+                {plans.map((x) => (
+                  <label key={x.id} className={cx("relative flex min-h-11 flex-1 cursor-pointer flex-wrap items-center justify-center gap-x-1.5 rounded-[12px] px-3.5 py-1 text-center leading-tight font-bold transition-colors duration-fast has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-[#ffffff]", x.id === plan && "bg-[#ffffff] text-[#4a24a6]")}>
+                    <input type="radio" name="plan" value={x.id} checked={x.id === plan} onChange={() => setPlan(x.id)} className="sr-only" />
+                    <span>{x.name}</span>
+                    {x.badge && <span className="text-[15px]">{x.badge}</span>}
                   </label>
-                );
-              })}
-            </div>
-          </fieldset>
-          <button type="button" onClick={() => setTried(true)} className={cx(buttonClasses("primary", "xl", true), "mt-6")}>
-            {format(p.cta, { plan: chosen.name })}
-          </button>
-          <p className="mt-3 text-md text-ink">
-            {chosen.billed}. {chosen.cancel}
-          </p>
-          <p aria-live="polite" className={cx("text-md font-bold text-warning", tried && "mt-3 rounded-2xl bg-warning-soft px-4 py-3")}>
-            {tried ? p.mockNote : ""}
-          </p>
-          <Link href="/home" className={cx(buttonClasses("ghost", "lg", true), "mt-2")}>
-            {p.notNow}
-          </Link>
+                ))}
+              </div>
+            </fieldset>
+          </div>
+          <div aria-live="polite">
+            <p className="font-display text-4xl leading-none">{chosen.big}</p>
+            <p className="mt-1.5">{chosen.billed}</p>
+          </div>
+          <div className="flex items-end justify-between gap-3">
+            <Perks items={[p.premiumFree, p.premiumPractice, p.premiumScenarios, p.premiumReports]} />
+            <Image src="/cast/momo-trophy.webp" alt="" width={512} height={512} unoptimized loading="eager" draggable={false} className="-mt-10 -mr-2 h-auto w-24 shrink-0 select-none sm:w-36" />
+          </div>
+          <button type="button" onClick={() => setTried(true)} className={cx("min-h-14 w-full rounded-[16px] bg-[#ffffff] px-5 py-2 text-[17px] font-bold text-[#4a24a6] [--ledge:#4a24a6] transition-[translate,box-shadow] duration-fast focus-visible:outline-[#ffffff] active:translate-x-[3px] active:translate-y-[3px] active:shadow-none", ledge)}>{format(p.cta, { plan: chosen.name })}</button>
+          <p>{chosen.billed}. {chosen.cancel}</p>
+          <p aria-live="polite" className={cx("font-bold", tried ? "rounded-2xl bg-[#4a24a6] px-4 py-3" : "sr-only")}>{tried ? p.mockNote : ""}</p>
         </section>
-      </main>
-    </div>
+
+        <section aria-labelledby="free-title" className="flex flex-col gap-5 rounded-[24px] border-2 border-line bg-surface p-5 shadow-[4px_4px_0_var(--color-line)] sm:p-7 lg:order-first lg:col-span-2 short:lg:p-6">
+          <h2 id="free-title" className="font-display text-2xl">{p.free}</h2>
+          <Perks items={[p.freeCourse, p.freePractice]} className="text-accent-ink" />
+          <Link href="/course" className={cx(buttonClasses("secondary", "xl", true), "mt-auto")}>{p.notNow}</Link>
+        </section>
+      </div>
+    </AppPage>
+  );
+}
+
+/** What a plan includes. `className` colors the checks. */
+function Perks({ items, className }: { items: string[]; className?: string }) {
+  return (
+    <ul className="grid min-w-0 gap-2.5 text-lg leading-snug font-bold">
+      {items.map((x) => (
+        <li key={x} className="flex items-start gap-2.5"><Icon name="check" size={20} strokeWidth={3} className={cx("mt-0.5 shrink-0", className)} />{x}</li>
+      ))}
+    </ul>
   );
 }

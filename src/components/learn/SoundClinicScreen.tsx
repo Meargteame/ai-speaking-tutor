@@ -56,7 +56,7 @@ function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; 
   const { meta: { htmlLang: lang, locale }, heardAs } = useActiveCourse();
   const logTime = useContext(LogTime);
   const canListen = useCanListen();
-  const { listen, listening } = useListen();
+  const { listen, listening, checking } = useListen();
   const recorder = useRecorder();
   const [result, setResult] = useState<Result | null>(null);
   const [mine, setMine] = useState<string | null>(null);
@@ -106,10 +106,10 @@ function WordCard({ word, other, check, onResult }: { word: Word; other?: Word; 
       <button
         type="button"
         onClick={() => { void sayIt(); }}
-        disabled={!canListen || listening}
+        disabled={!canListen || listening || checking}
         className={cx("mt-4 inline-flex h-12 w-full items-center justify-center gap-2 rounded-2xl font-bold transition-[translate,box-shadow] enabled:hover:translate-x-[2px] enabled:hover:translate-y-[2px] enabled:active:translate-x-[3px] enabled:active:translate-y-[3px] enabled:active:shadow-none disabled:opacity-60", listening ? "bg-success text-on-primary shadow-[4px_4px_0_#157a44] enabled:hover:shadow-[2px_2px_0_#157a44]" : "bg-primary text-on-primary shadow-[4px_4px_0_#4a24a6] enabled:hover:shadow-[2px_2px_0_#4a24a6]")}
       >
-        <Icon name="mic" size={20} /> {listening ? "Listening…" : `Say “${word.es}”`}
+        <Icon name="mic" size={20} /> {listening ? "Listening…" : checking ? "Checking…" : `Say “${word.es}”`}
       </button>
       {!canListen && <p className="mt-2 text-sm text-ink-muted">{listenMessage.unsupported} You can still listen and compare.</p>}
 

@@ -46,8 +46,6 @@ export async function getAiReport(days: number, f: AiFilters, errPage: number): 
   // Feature filter applies to the charts and KPIs; error filters only to the error log.
   const args: unknown[] = [];
   const feat = f.feature ? (args.push(f.feature), `and "feature" = $${args.length}`) : "";
-  // Our own speech server answers so often, for free, that it would drown the AI figures: only counted in them when its feature is chosen.
-  const totals = feat || `and "provider" <> 'speech'`;
   const q = <T extends Record<string, unknown>>(sql: string, a: unknown[] = args) => pool.query<T>(sql, a).then((r) => r.rows);
 
   const errArgs: unknown[] = [];
@@ -67,12 +65,12 @@ export async function getAiReport(days: number, f: AiFilters, errPage: number): 
         (percentile_cont(0.9) within group (order by "ms") filter (where ${cur} and "ok"))::float p0,
         (percentile_cont(0.9) within group (order by "ms") filter (where ${prev} and "ok"))::float p1,
         coalesce(sum("outputTokens") filter (where ${cur}), 0)::int t0
-      from "aiCall" where true ${totals}`),
+      from "aiCall" where true ${feat}`),
     q<AiReport["days"][number]>(`with s as (select d::date as day from generate_series(current_date - ${n - 1}, current_date, interval '1 day') d)
       select to_char(s.day, 'YYYY-MM-DD') as day, coalesce(sum(c."costUsd"), 0)::float spend, count(c."id")::int calls,
         (count(c."id") filter (where not c."ok"))::int failed,
         coalesce(percentile_cont(0.9) within group (order by c."ms") filter (where c."ok"), 0)::float p90
-      from s left join "aiCall" c on c."at"::date = s.day ${totals.replace("and ", "and c.")}
+      from s left join "aiCall" c on c."at"::date = s.day ${feat.replace('"feature"', 'c."feature"')}
       group by s.day order by s.day`),
     q<AiReport["features"][number]>(`select "feature", count(*)::int calls, (count(*) filter (where not "ok"))::int failed,
         (avg("ms") filter (where "ok"))::float avg_ms, (percentile_cont(0.9) within group (order by "ms") filter (where "ok"))::float p90_ms,
@@ -86,7 +84,7 @@ export async function getAiReport(days: number, f: AiFilters, errPage: number): 
       from "aiUsage" a left join "user" u on a."subject" = 'u:' || u."id"
       where a."day" > current_date - ${n} and a."subject" like 'u:%' group by 1, 3, 4, 5 order by calls desc limit 10`, []),
     q<{ subjects: number; calls: number }>(`select count(distinct "subject")::int subjects, coalesce(sum("calls"), 0)::int calls
-      from "aiUsage" where "day" > current_date - ${n} and "subject" like 'g:%' and "subject" not like '%|speech'`, []),
+      from "aiUsage" where "day" > current_date - ${n} and "subject" like 'g:%' and "subject" not like '%|%'`, []),
     q<AiReport["errors"]["rows"][number]>(`select "at", "feature", "provider", "model", "error", "ms" from "aiCall" where ${errWhere.join(" and ")}
       order by "at" desc limit 50 offset ${Math.max(0, errPage - 1) * 50}`, errArgs),
     q<{ n: number }>(`select count(*)::int n from "aiCall" where ${errWhere.join(" and ")}`, errArgs),

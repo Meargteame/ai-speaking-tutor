@@ -1,6 +1,7 @@
 /**
  * A tiny external store backed by an attribute on <html>, persisted to
- * localStorage. Used for theme (data-theme) and locale (lang).
+ * localStorage. Used for theme (data-theme), locale (lang) and
+ * the minimized sidebar (data-sidebar).
  *
  * The attribute is the source of truth: the pre-hydration script in
  * layout.tsx sets it before first paint, and a MutationObserver notifies
@@ -41,4 +42,5 @@ export function createHtmlAttributeStore<T extends string>(options: {
 export const STORAGE_KEYS = {
   theme: "st-theme",
   locale: "st-locale",
+  sidebar: "st-sidebar",
 } as const;

@@ -39,11 +39,11 @@ export const LIMITS = () => { const s = settings(); return { guest: s.aiLimitGue
 
 export type Gate = { ok: true; subject: string; tier: "guest" | "free" | "premium"; used: number; limit: number } | { ok: false; response: Response };
 
-/** Speech checks (speech-to-text, pronunciation) are counted separately, at this many times the AI limit, so speaking never eats the AI practice. */
+/** Speech checks (speech-to-text, pronunciation) and lines spoken aloud by Gemini are each counted separately, at this many times the AI limit, so speaking never eats the AI practice. */
 export const SPEECH_FACTOR = 3;
 
-/** Counts one request for the caller and says whether it is within today’s limit. `pool: "speech"` uses the separate speech allowance. */
-export async function aiGate(pool_: "ai" | "speech" = "ai"): Promise<Gate> {
+/** Counts one request for the caller and says whether it is within today’s limit. `pool: "speech"` and `"voice"` use their own allowances. */
+export async function aiGate(pool_: "ai" | "speech" | "voice" = "ai"): Promise<Gate> {
   const [h] = await Promise.all([headers(), loadSettings()]);
   const session = await auth.api.getSession({ headers: h });
   let tier: "guest" | "free" | "premium" = "guest";
@@ -59,8 +59,8 @@ export async function aiGate(pool_: "ai" | "speech" = "ai"): Promise<Gate> {
     const ip = (h.get("x-forwarded-for") ?? h.get("x-real-ip") ?? "unknown").split(",")[0].trim();
     subject = `g:${createHash("sha256").update(ip).digest("hex").slice(0, 16)}`;
   }
-  const limit = LIMITS()[tier] * (pool_ === "speech" ? SPEECH_FACTOR : 1);
-  const key = pool_ === "speech" ? `${subject}|speech` : subject; // speech rows don’t match "u:<id>", so admin AI counts stay AI-only
+  const limit = LIMITS()[tier] * (pool_ === "ai" ? 1 : SPEECH_FACTOR);
+  const key = pool_ === "ai" ? subject : `${subject}|${pool_}`; // these rows don’t match "u:<id>", so admin AI counts stay AI-only
   const { dailyBudgetUsd, budgetStopPercent } = settings();
   const spent = await spendToday();
   if (spent !== null && spent >= (dailyBudgetUsd * budgetStopPercent) / 100) {

@@ -1,15 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { LegalPage } from "@/components/legal/LegalPage";
-import { hasSpeechServer } from "@/lib/speechServer";
 
 export const metadata: Metadata = { title: "Privacy policy" };
 
 // Keep this in step with the code: each claim below matches what the app does (see the file named in comments).
 export default function Page() {
-  const ours = hasSpeechServer(); // our own speech server listens and speaks (src/lib/speechServer.ts)
   return (
-    <LegalPage title="Privacy policy" updated={ours ? "23 December 2026" : "17 December 2026"}>
+    <LegalPage title="Privacy policy" updated="25 December 2026">
       <section>
         <h2>The short version</h2>
         <ul>
@@ -35,14 +33,8 @@ export default function Page() {
       <section>
         <h2>Your voice and what you say</h2>
         <ul>
-          {ours ? (
-            <>
-              <li>When you speak, your browser’s own speech recognition may be used (in Chrome this is run by Google), or your recording is sent to our own speech server to be written down. If that server is busy or down, it goes to Google’s Gemini instead.</li>
-              <li>Our speech server also reads out replies and translations, so their text is sent to it. It keeps neither recordings nor text.</li>
-            </>
-          ) : (
-            <li>When you speak, your browser’s own speech recognition may be used (in Chrome this is run by Google), or your recording is sent to Google’s Gemini to be written down.</li>
-          )}
+          <li>When you speak, what you say is written down either by your browser’s own speech recognition (in Chrome this is run by Google, in Edge by Microsoft) or by Google’s Gemini, which is sent your recording. Which one depends on your browser.</li>
+          <li>Lines we have no recording of, such as replies, translations and phrases with your name, are sent to Google’s Gemini to be read aloud, or read by your browser’s own voice.</li>
           <li>What you said is then checked by an AI model from Anthropic (Claude) or Google (Gemini), which also powers conversations and translations.</li>
           <li>If sound-by-sound scoring is turned on, the recording of that one word is sent to Microsoft Azure Speech.</li>
           <li>Voquilo does not keep your recordings. These providers process them to answer the request, under their own terms for business customers.</li>
@@ -54,7 +46,6 @@ export default function Page() {
         <h2>Who processes data for us</h2>
         <ul>
           <li>Vercel (hosting) and Neon (database).</li>
-          {ours && <li>The company that hosts our speech server.</li>}
           <li>Anthropic and Google (AI and speech), and Microsoft Azure (optional pronunciation scores).</li>
           <li>Google, if you choose “Continue with Google” to sign in.</li>
           <li>Your browser’s push service, if you turn on reminders.</li>

@@ -945,6 +945,8 @@ export const guides: Record<number, Guide> = {
 export const phraseNotes: Record<string, string> = {
   "Encantada": "A woman says “encantada”; a man says “encantado”.",
   "Estoy cansada": "A woman says “cansada”; a man says “cansado”.",
+  "¿Qué tal?": "Word for word it’s “what such?”. Together the two words mean “how are you?”.",
+  "Más o menos": "Word for word it’s “more or less”. As an answer to “¿Qué tal?” it means “so-so”.",
   "Estoy bien": "“Estoy” (estar) is for how you are right now. For who you are or where you’re from, use “soy”.",
   "¿Cómo te llamas?": "Friendly “you” (tú). To an older stranger: “¿Cómo se llama?”",
   "¿Y tú?": "Friendly “you” (tú). Politely: “¿Y usted?”",

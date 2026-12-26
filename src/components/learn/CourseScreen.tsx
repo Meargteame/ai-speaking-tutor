@@ -10,7 +10,7 @@ import { cx } from "@/lib/cx";
 import { COURSES, comingSoon, type Unit } from "@/lib/course";
 import { FlagTile } from "@/components/learn/FlagTile";
 import { setCourse, useActiveCourse } from "@/lib/courseStore";
-import { GUEST_LESSON_LIMIT, useCourse } from "@/lib/progressStore";
+import { GUEST_LESSON_LIMIT, todayStr, useCourse } from "@/lib/progressStore";
 import { useAccount } from "@/lib/account";
 import { readToday, useStories } from "@/lib/storyStore";
 import { InstallCard } from "./gates";
@@ -32,6 +32,20 @@ function dismissWelcome() {
   welcomeSubs.forEach((f) => f());
 }
 const subscribeWelcome = (cb: () => void) => { welcomeSubs.add(cb); return () => { welcomeSubs.delete(cb); }; };
+
+/* The purple card above the lessons, closed for today: "<day>:<which card>". The next card, or the next day, shows again. */
+const LEAD_KEY = "talkly:lead-dismissed";
+const leadSubs = new Set<() => void>();
+let closedLead: string | null = null; // also hides it when storage is unavailable
+function dismissedLead() {
+  try { return localStorage.getItem(LEAD_KEY) ?? closedLead; } catch { return closedLead; }
+}
+function dismissLead(lead: string) {
+  closedLead = `${todayStr()}:${lead}`;
+  try { localStorage.setItem(LEAD_KEY, closedLead); } catch { /* private mode */ }
+  leadSubs.forEach((f) => f());
+}
+const subscribeLead = (cb: () => void) => { leadSubs.add(cb); return () => { leadSubs.delete(cb); }; };
 
 /* Each unit has its own color: a coin (face and base) for the lesson to do next. */
 const coins = [["#6a3fd8", "#4a24a6"], ["#14816e", "#0c5a4c"], ["#cf4a22", "#8f2f10"], ["#7a45e8", "#4f27b0"], ["#c93358", "#8f1f3c"], ["#1d6fc9", "#124a8a"]];
@@ -140,7 +154,11 @@ function Today({ u }: { u: Unit }) {
   const phrases = `${due} phrase${due === 1 ? "" : "s"}`;
   const lessonDone = today.lessonsToday > 0;
 
-  const lead = u.status === "done" ? "finished" : !pending && !signedIn && guestLessons >= GUEST_LESSON_LIMIT ? "account" : lessonDone && due > 0 ? "review" : lessonDone && !storyDone ? "story" : null;
+  const closed = useSyncExternalStore(subscribeLead, dismissedLead, () => null);
+  const next = u.status === "done" ? "finished" : !pending && !signedIn && guestLessons >= GUEST_LESSON_LIMIT ? "account" : lessonDone && due > 0 ? "review" : lessonDone && !storyDone ? "story" : null;
+  // Closed: the next lesson gets the big button back, and the review or story moves to "Also today".
+  const lead = next && closed === `${todayStr()}:${next}` ? null : next;
+  const close = () => { if (next) dismissLead(next); };
   const also = [
     ...(due > 0 && lead !== "review" ? [{ href: "/review", t: `Review ${phrases}` }] : []),
     ...(!storyDone && lead !== "story" ? [{ href: "/story", t: "Read a story" }] : []),
@@ -160,10 +178,10 @@ function Today({ u }: { u: Unit }) {
           <button type="button" aria-label="Dismiss" onClick={dismissWelcome} className="grid size-11 shrink-0 place-items-center self-start lg:self-center rounded-full hover:bg-surface"><Icon name="close" size={20} /></button>
         </section>
       )}
-      {lead === "finished" && <Lead art="maya-cheer" title="You finished every unit!" note="Look back at everything you can now do, or keep your phrases fresh with a review." href="/progress" go="See what I can do" />}
-      {lead === "account" && <Lead art="maya-happy" title="Keep your progress" note={`You’ve used your ${GUEST_LESSON_LIMIT} free lessons. Create a free account to carry on.`} href="/sign-up?next=/course" go="Create account" />}
-      {lead === "review" && <Lead art="momo-cards" title="Nice work!" note="Today’s lesson is done. Next, a short review with Momo." href="/review" go={`Review ${phrases}`} />}
-      {lead === "story" && <Lead art="sunny-read" title="Nice work!" note="Today’s lesson is done. Next, a short story with Sunny." href="/story" go="Read a story" />}
+      {lead === "finished" && <Lead onClose={close} art="maya-cheer" title="You finished every unit!" note="Look back at everything you can now do, or keep your phrases fresh with a review." href="/progress" go="See what I can do" />}
+      {lead === "account" && <Lead onClose={close} art="maya-happy" title="Keep your progress" note={`You’ve used your ${GUEST_LESSON_LIMIT} free lessons. Create a free account to carry on.`} href="/sign-up?next=/course" go="Create account" />}
+      {lead === "review" && <Lead onClose={close} art="momo-cards" title="Nice work!" note="Today’s lesson is done. Next, a short review with Momo." href="/review" go={`Review ${phrases}`} />}
+      {lead === "story" && <Lead onClose={close} art="sunny-read" title="Nice work!" note="Today’s lesson is done. Next, a short story with Sunny." href="/story" go="Read a story" />}
       <Stops u={u} quiet={lead !== null} tight={setUp || lead !== null} />
       <nav aria-label="Also today" className={cx("flex flex-wrap items-center gap-x-5 border-t-2 border-line pt-3 lg:pt-1.5", also.length === 0 && "max-lg:hidden xl:hidden")}>
         <span className="font-bold">Also today</span>
@@ -177,16 +195,17 @@ function Today({ u }: { u: Unit }) {
   );
 }
 
-/** What to do next, when it isn't the next lesson: a character and the page's big button. */
-function Lead({ art, title, note, href, go }: { art: string; title: string; note: string; href: string; go: string }) {
+/** What to do next, when it isn't the next lesson: a purple card with a character and the page's big button. It can be closed. */
+function Lead({ art, title, note, href, go, onClose }: { art: string; title: string; note: string; href: string; go: string; onClose: () => void }) {
   return (
-    <section className="flex items-center gap-4 border-b-2 border-line pb-6 sm:gap-6 lg:pb-[min(1.5rem,2dvh)]">
-      <Image src={`/cast/${art}.webp`} alt="" aria-hidden="true" width={512} height={512} unoptimized loading="eager" className="h-auto w-24 shrink-0 select-none sm:w-36 lg:w-[min(9rem,16dvh)]" />
-      <div className="min-w-0">
-        <h2 className="font-display text-3xl leading-tight text-balance">{title}</h2>
-        <p className="mt-1 mb-4 text-ink-muted lg:mb-[min(1rem,1.4dvh)]">{note}</p>
-        <Link href={href} className={buttonClasses("primary", "xl")}>{go}</Link>
+    <section className="relative flex items-center gap-4 rounded-[20px] bg-[#6a3fd8] p-4 text-[#ffffff] sm:gap-6 sm:px-5 lg:py-[min(1rem,1.6dvh)]">
+      <Image src={`/cast/${art}.webp`} alt="" aria-hidden="true" width={512} height={512} unoptimized loading="eager" className="h-auto w-24 shrink-0 select-none sm:w-36 lg:w-[min(9rem,15dvh)]" />
+      <div className="min-w-0 flex-1">
+        <h2 className="pr-10 font-display text-3xl leading-tight text-balance">{title}</h2>
+        <p className="mt-1 mb-3 lg:mb-[min(0.75rem,1.2dvh)] xl:pr-10">{note}</p>
+        <Link href={href} className={buttonClasses("secondary", "lg")} style={{ "--ledge": "#4a24a6" } as React.CSSProperties}>{go}</Link>
       </div>
+      <button type="button" aria-label="Close this card for today" onClick={onClose} className="absolute top-2 right-2 grid size-11 place-items-center rounded-full transition-colors hover:bg-[#4a24a6] focus-visible:outline-[#ffffff]"><Icon name="close" size={20} /></button>
     </section>
   );
 }
@@ -294,9 +313,9 @@ function Stops({ u, quiet, tight }: { u: Unit; quiet?: boolean; /** Something si
 
 type Key = "lang" | "streak";
 
-function Stat({ k, open, setOpen, label, children }: { k: Key; open: Key | null; setOpen: (k: Key | null) => void; label: string; children: React.ReactNode }) {
+function Stat({ k, open, setOpen, label, menu, children }: { k: Key; open: Key | null; setOpen: (k: Key | null) => void; label: string; /** Opens a list to pick from: gets an outline, so it reads as a button. */ menu?: boolean; children: React.ReactNode }) {
   return (
-    <button type="button" aria-expanded={open === k} aria-label={label} onClick={() => setOpen(open === k ? null : k)} className={cx("flex min-h-11 items-center gap-2 rounded-xl px-2 text-lg font-extrabold transition-colors", open === k ? "bg-surface ring-1 ring-line" : "hover:bg-surface-2")}>
+    <button type="button" aria-expanded={open === k} aria-label={label} onClick={() => setOpen(open === k ? null : k)} className={cx("flex min-h-11 items-center gap-2 rounded-xl px-2 text-lg font-extrabold transition-colors", menu && "ring-2 ring-line", open === k ? cx("bg-surface", !menu && "ring-1 ring-line") : "hover:bg-surface-2")}>
       {children}
     </button>
   );
@@ -326,7 +345,7 @@ function StatsBar() {
         {today.showStreak && <span className="hidden lg:flex"><Stat open={open} setOpen={setOpen} k="streak" label={`${today.streak} day streak`}><Image src={today.practisedToday ? "/icons/flame-on.svg" : "/icons/flame-off.svg"} alt="" width={30} height={30} /> {today.streak} day{today.streak === 1 ? "" : "s"}</Stat></span>}
         <p className="hidden items-center gap-1.5 text-lg font-extrabold lg:flex"><ClayIcon name="mic" size={30} /> {today.minutes} of {today.goal} min</p>
         <Link href="/free-talk" className={cx(buttonClasses("secondary", "md"), "lg:max-xl:hidden xl:ml-1")}>Practice speaking</Link>
-        <span className="ml-auto"><Stat open={open} setOpen={setOpen} k="lang" label={`Course: ${course.language}`}><FlagTile course={course.id} w={36} /> <span className="lg:max-[1400px]:hidden">{course.language}</span></Stat></span>
+        <span className="ml-auto"><Stat open={open} setOpen={setOpen} k="lang" menu label={`Course: ${course.language}. Switch language`}><FlagTile course={course.id} w={36} /> <span className="lg:max-[1400px]:hidden">{course.language}</span></Stat></span>
       </div>
 
       {open === "lang" && (

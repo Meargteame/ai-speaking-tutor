@@ -1,30 +1,38 @@
+import type { BuddyKind } from "@/components/buddy/Buddy";
+import { geminiSay } from "@/lib/geminiVoice";
 import { clientAddress, rateLimiter } from "@/lib/rateLimit";
-import { askSpeechServer, hasSpeechServer, SPEECH_LANGS } from "@/lib/speechServer";
+import { translateLangs } from "@/lib/translateLangs";
+import { aiGate } from "@/lib/usage";
+import { CAST } from "@/lib/voices";
 
 /*
  * Speaks a line we have no recording of (an AI reply, a translation, the
- * learner's name) in a character's voice, with our own speech server.
+ * learner's name) with Gemini, in the character's own voice.
  *
- *   POST { text, lang: "es-ES", who: "maya", slow } -> an MP3
- *   204 when there is no speech server: the app then keeps to the browser's voice
- *   503 when it can't right now: the browser's voice says this one
+ *   POST { text, lang: "es-ES", who: "maya", slow } -> the sound as it is made (bare samples, see src/lib/pcm.ts)
+ *   429 or 503 when it can't: the app uses the browser's voice instead
+ *
+ * Needs GEMINI_API_KEY (or GOOGLE_API_KEY). Counts towards a daily voice
+ * allowance of its own, so listening never uses up the speaking checks.
  */
-const MAX_CHARS = 400; // the speech server's own limit
-const CAST = new Set(["maya", "pip", "sunny", "momo"]);
-const allowed = rateLimiter(600); // per server instance; it costs us nothing per line, but others are waiting too
+const MAX_CHARS = 400;
+const LOCALES = new Set<string>(Object.values(translateLangs).map((l) => l.locale)); // includes every course's
+const allowed = rateLimiter(300); // burst guard per server instance; the real cap is the daily allowance
 
 export async function POST(request: Request) {
-  if (!hasSpeechServer()) return new Response(null, { status: 204 });
+  const key = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
+  if (!key) return Response.json({ error: "Can’t speak that right now." }, { status: 503 });
   if (!allowed(clientAddress(request))) return Response.json({ error: "Too many lines in a short time." }, { status: 429 });
 
-  let b: Record<string, unknown> = {};
-  try { b = await request.json(); } catch { /* below */ }
-  const text = typeof b?.text === "string" ? b.text.trim() : "";
-  const lang = String(b?.lang), who = String(b?.who);
-  if (!text || !SPEECH_LANGS.has(lang) || !CAST.has(who)) return Response.json({ error: "Send text, a language and a character." }, { status: 400 });
+  const b = ((await request.json().catch(() => null)) ?? {}) as Record<string, unknown>;
+  const text = typeof b.text === "string" ? b.text.trim() : "";
+  const locale = String(b.lang), who = String(b.who);
+  if (!text || !LOCALES.has(locale) || !Object.hasOwn(CAST, who)) return Response.json({ error: "Send text, a language and a character." }, { status: 400 });
   if (text.length > MAX_CHARS) return Response.json({ error: "That line is too long." }, { status: 413 });
 
-  const spoken = await askSpeechServer("speak", "", "application/json", JSON.stringify({ text, lang, who, slow: b.slow === true }));
-  if (!spoken.ok) return Response.json({ error: "Can’t speak that right now." }, { status: 503 });
-  return new Response(spoken.body, { headers: { "Content-Type": "audio/mpeg", "Cache-Control": "private, no-store" } });
+  const gate = await aiGate("voice");
+  if (!gate.ok) return gate.response;
+  const sound = await geminiSay(key, { text, locale, who: who as BuddyKind, slow: b.slow === true });
+  if (!sound) return Response.json({ error: "Can’t speak that right now." }, { status: 502 });
+  return new Response(sound, { headers: { "Content-Type": "audio/l16;rate=24000;channels=1", "Cache-Control": "private, no-store, no-transform", "X-Accel-Buffering": "no" } });
 }

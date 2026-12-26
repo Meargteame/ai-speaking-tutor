@@ -2,21 +2,22 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useRef, useState, ViewTransition, type ReactNode } from "react";
+import { Fragment, useEffect, useRef, useState, ViewTransition, type ReactNode } from "react";
 import { useRouter } from "next/navigation";
 import { useAccount } from "@/lib/account";
 import { authClient } from "@/lib/auth-client";
 import { TabBar, pageClass, type NavKey } from "@/components/layout/AppNav";
 import type { BuddyKind } from "@/components/buddy/Buddy";
-import { Cast, castRoles, type CastMood } from "@/components/buddy/Cast";
+import { LiveCast, castRoles, type CastMood } from "@/components/buddy/Cast";
 import { useCourse } from "@/lib/progressStore";
+import { useActiveCourse } from "@/lib/courseStore";
 import { ClayIcon } from "@/components/ui/ClayIcon";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
-import { sidebar } from "@/styles/fonts";
 import { speakAs, speakIn } from "@/lib/speak";
 import { pauseSpeaking, useSpeakingPause } from "@/lib/speakingPause";
 import { useOnline } from "@/lib/online";
+import { useSidebar } from "@/hooks/useSidebar";
 import { Button, ledge } from "@/components/ui/Button";
 
 export const panel = "rounded-[24px] border-2 border-line bg-surface p-6 shadow-[4px_4px_0_var(--color-line)]";
@@ -28,7 +29,6 @@ const sideItems: { key?: NavKey; href: string; clay: keyof typeof tones; label: 
   { key: "review", href: "/review", clay: "book", label: "Review" },
   { key: "translate", href: "/translate", clay: "chat", label: "Translate" },
   { key: "progress", href: "/progress", clay: "chart", label: "Progress" },
-  { key: "profile", href: "/profile", clay: "profile", label: "Profile" },
 ];
 
 /** The learner's avatar: a soft peach disc with their initial. */
@@ -41,19 +41,24 @@ export function Avatar({ size = 36 }: { size?: number }) {
   );
 }
 
-/** Each sidebar icon is yellow, orange or green, and Free talk's microphone is purple. On the selected item it sits on a white disc so it stands out from the fill. */
-const tones = { target: "green", mic: "purple", book: "orange", stories: "yellow", chat: "yellow", chart: "green", profile: "orange", more: "yellow", headphones: "green", settings: "yellow", install: "green", logout: "orange" } as const;
-function SideIcon({ name, on }: { name: keyof typeof tones; on: boolean }) {
-  return <span className={cx("grid size-10 shrink-0 place-items-center rounded-full", on && "bg-[#ffffff]")}><ClayIcon name={name} size={30} tone={tones[name]} /></span>;
+/** Each sidebar icon is yellow, orange or green, and Free talk's microphone is purple. They sit on white discs, to stand out from the purple. */
+const tones = { target: "green", mic: "purple", book: "orange", stories: "yellow", chat: "yellow", chart: "green", profile: "orange", more: "yellow", headphones: "green", settings: "yellow", install: "green", logout: "orange", bell: "orange", smalltalk: "yellow" } as const;
+export function SideIcon({ name }: { name: keyof typeof tones }) {
+  return <span className="grid size-[38px] shrink-0 place-items-center rounded-full bg-[#ffffff]"><ClayIcon name={name} size={27} tone={tones[name]} /></span>;
 }
 
-const itemClass = (on: boolean) => cx("flex h-14 w-full items-center gap-3 rounded-md border-2 px-3 text-left text-[16px] font-bold uppercase tracking-[0.06em] transition-colors", on ? "border-nav-on bg-nav-on text-on-nav-on" : "border-transparent text-ink-muted hover:bg-surface-2");
+export const sideFocus = "focus-visible:outline-[#ffffff]";
+const sideOn = "bg-[#ffffff] text-[#4a24a6] shadow-[3px_3px_0_var(--color-side-deep)]";
+/** A row in a sidebar that never minimizes. */
+export const sideRow = (on: boolean) => cx("relative flex h-[50px] w-full items-center gap-3 rounded-[16px] pr-3 pl-2 text-left text-lg font-bold transition-colors [@media(max-height:640px)]:h-11", sideFocus, on ? sideOn : "text-[#ffffff] hover:bg-side-deep");
+const itemClass = (on: boolean) => cx(sideRow(on), "mini:justify-center mini:px-0");
 
 /** "More": a small menu with Settings and the other rarely used places. */
 function MoreMenu({ current }: { current: NavKey }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const { signedIn } = useAccount();
+  const { mini } = useSidebar();
   const router = useRouter();
   useEffect(() => {
     if (!open) return;
@@ -63,14 +68,14 @@ function MoreMenu({ current }: { current: NavKey }) {
     document.addEventListener("keydown", key);
     return () => { document.removeEventListener("mousedown", down); document.removeEventListener("keydown", key); };
   }, [open]);
-  const row = "flex h-12 items-center gap-3 rounded-sm px-3 text-[14px] uppercase tracking-[0.06em] text-ink-muted hover:bg-surface-2 hover:text-ink";
+  const row = "flex h-12 items-center gap-3 rounded-sm px-3 font-bold text-ink hover:bg-surface-2";
   return (
     <div ref={ref} className="relative">
-      <button type="button" aria-expanded={open} aria-haspopup="menu" onClick={() => setOpen(!open)} className={itemClass(open || current === "settings")}>
-        <SideIcon name="more" on={open || current === "settings"} /> More
+      <button type="button" aria-expanded={open} aria-haspopup="menu" title={mini ? "More" : undefined} onClick={() => setOpen(!open)} className={itemClass(open || current === "settings")}>
+        <SideIcon name="more" /> <span className="mini:sr-only">More</span>
       </button>
       {open && (
-        <div role="menu" className="absolute bottom-full left-0 z-30 mb-2 w-max min-w-full whitespace-nowrap rounded-md border border-line bg-surface p-2 shadow-float">
+        <div role="menu" className="absolute bottom-full left-0 z-30 mb-2 w-max min-w-full whitespace-nowrap rounded-[16px] border-2 border-line bg-surface p-2 shadow-float">
           <Link role="menuitem" href="/friends" className={row}><ClayIcon name="profile" size={32} tone={tones.profile} /> Friends</Link>
           <Link role="menuitem" href="/sound-clinic" className={row}><ClayIcon name="headphones" size={32} tone={tones.headphones} /> Sound clinic</Link>
           <Link role="menuitem" href="/settings" className={row}><ClayIcon name="settings" size={32} tone={tones.settings} /> Settings</Link>
@@ -86,47 +91,76 @@ function MoreMenu({ current }: { current: NavKey }) {
   );
 }
 
-/** Desktop left sidebar: wordmark, the main places, Profile and More, and a small invitation to talk. */
-function Sidebar({ current }: { current: NavKey }) {
+/** The purple panel down the left on a computer. */
+export function SidePanel({ label, className, children }: { label: string; className?: string; children: ReactNode }) {
   return (
-    <aside aria-label="Main" className="sticky top-0 hidden h-dvh shrink-0 flex-col border-r border-line px-4 py-6 lg:flex" style={{ width: 240 }}>
-      <Link href="/course" className="mb-6 flex items-center whitespace-nowrap px-2">
-        <span className="font-display text-2xl text-accent-ink">Voquilo</span>
-      </Link>
-      <nav className={cx("grid gap-1.5", sidebar.className)}>
-        {sideItems.map((it) => (
-          <Link key={it.label} href={it.href} aria-current={it.key === current ? "page" : undefined} className={itemClass(it.key === current)}>
-            <SideIcon name={it.clay} on={it.key === current} /> {it.label}
-          </Link>
-        ))}
-        <MoreMenu current={current} />
-      </nav>
-      <AccountCard />
+    <aside aria-label={label} className={cx("sticky top-0 z-20 hidden h-dvh w-60 shrink-0 flex-col gap-4 bg-side px-3.5 py-5 lg:flex", className)} style={{ backgroundImage: "radial-gradient(circle at 90% 100%, var(--color-side-glow) 0%, transparent 55%)" }}>
+      {children}
     </aside>
   );
 }
 
-/** Bottom of the sidebar, for guests only: an invitation to save progress. Signed-in learners reach their account via Profile. */
-function AccountCard() {
-  const { signedIn, pending } = useAccount();
-  if (pending || signedIn) return null;
+/** Desktop left sidebar: a purple panel with the wordmark, the places to practice, Progress and More, and the learner at the bottom. The button at the top minimizes it to its icons. */
+function Sidebar({ current }: { current: NavKey }) {
+  const { today } = useCourse();
+  const due = today.reviewed ? 0 : today.dueReview;
+  const { mini, toggle } = useSidebar();
+  const toggleLabel = mini ? "Expand sidebar" : "Minimize sidebar";
   return (
-    <Link href="/sign-up" className="mt-auto flex items-center gap-3 rounded-md border border-line bg-surface p-3 transition-colors hover:bg-surface-2">
-      <Cast kind="sunny" mood="talk" className="w-12 shrink-0" />
-      <span className="text-[14px]"><span className="block">Learning as a guest</span><span className="text-accent-ink">Create a free account</span></span>
-    </Link>
+    <SidePanel label="Main" className="mini:w-20">
+      <div className="flex items-center justify-between mini:justify-center">
+        <Link href="/course" className={cx("flex h-[46px] items-center rounded-[16px] px-3 whitespace-nowrap mini:hidden", sideFocus)}>
+          <span className="font-display text-2xl text-[#ffffff]">Voquilo</span>
+        </Link>
+        <button type="button" aria-label={toggleLabel} title={toggleLabel} onClick={toggle} className={cx("grid size-[46px] shrink-0 place-items-center rounded-[16px] text-[#ffffff] transition-colors hover:bg-side-deep", sideFocus)}>
+          <Icon name="sidebar" size={24} strokeWidth={2.25} />
+        </button>
+      </div>
+      <nav className="grid gap-[5px]">
+        {sideItems.map((it) => (
+          <Fragment key={it.label}>
+            {it.key === "progress" && <span aria-hidden="true" className="mx-2 my-1 h-0.5 bg-side-line" />}
+            <Link href={it.href} aria-current={it.key === current ? "page" : undefined} title={mini ? it.label : undefined} className={itemClass(it.key === current)}>
+              <SideIcon name={it.clay} /> <span className="mini:sr-only">{it.label}</span>
+              {it.key === "review" && due > 0 && <span className="ml-auto grid h-[26px] min-w-[26px] place-items-center rounded-full bg-[#ffc914] px-1.5 text-[15px] leading-none text-[#23193f] mini:absolute mini:-top-0.5 mini:-right-1 mini:h-[22px] mini:min-w-[22px] mini:px-1 mini:text-[13px]">{due}<span className="sr-only"> due</span></span>}
+            </Link>
+          </Fragment>
+        ))}
+        <MoreMenu current={current} />
+      </nav>
+      <LearnerCard on={current === "profile"} />
+    </SidePanel>
   );
 }
 
-/** Phone top bar: logo, a streak flame and today's minutes, and your avatar. */
+/** Bottom of the sidebar: the learner and their course, opening Profile. Guests also get an invitation to save their progress. */
+function LearnerCard({ on }: { on: boolean }) {
+  const { name, signedIn, pending } = useAccount();
+  const { meta } = useActiveCourse();
+  const { mini } = useSidebar();
+  return (
+    <div className={cx("mt-auto grid gap-2.5", pending && !signedIn && "invisible")}>
+      {!signedIn && <Link href="/sign-up" className={cx("rounded-[16px] px-2 py-2.5 text-center font-bold text-[#ffffff] underline underline-offset-4 hover:bg-side-deep mini:hidden", sideFocus)}>Create a free account</Link>}
+      <Link href="/profile" aria-current={on ? "page" : undefined} title={mini ? "Profile" : undefined} className={cx("flex min-h-16 items-center gap-3 rounded-[18px] px-3 py-2 transition-colors mini:min-h-13 mini:justify-center mini:p-0", sideFocus, on ? sideOn : "bg-side-deep text-[#ffffff]")}>
+        <span aria-hidden="true" className="grid size-[42px] shrink-0 place-items-center rounded-full bg-[#ece6ff] font-display text-xl leading-none text-[#4a24a6]">{(name || "Guest").charAt(0).toUpperCase()}</span>
+        <span className="min-w-0 flex-1 leading-tight mini:sr-only">
+          <span className="block truncate text-lg leading-tight font-bold">{name || "Guest"}</span>
+          <span className="block truncate text-[15px]">{meta.language}, {meta.level}</span>
+        </span>
+        <Icon name="chevron" size={20} strokeWidth={2.5} className="shrink-0 mini:hidden" />
+      </Link>
+    </div>
+  );
+}
+
+/** Phone top bar: the name, a streak flame and today's minutes, and your avatar. On a narrow phone the two counts lose their boxes. */
 function PhoneTop() {
   const { today } = useCourse();
-  const pill = "inline-flex h-11 items-center gap-1.5 rounded-2xl border-2 border-line bg-surface pr-3 pl-1.5 font-display text-lg font-extrabold tracking-[0.04em]";
+  const pill = "inline-flex h-11 items-center gap-1.5 rounded-2xl border-2 border-line bg-surface pr-3 pl-1.5 font-display text-lg font-extrabold tracking-[0.04em] max-[379px]:gap-0.5 max-[379px]:border-0 max-[379px]:bg-transparent max-[379px]:px-0 max-[379px]:text-[16px] max-[379px]:tracking-normal";
   return (
     <header className={cx(pageClass, "flex items-center justify-between gap-2 pt-[calc(var(--safe-top)+0.75rem)]")}>
-      <Link href="/course" className="flex items-center gap-1 whitespace-nowrap">
-        <Cast kind="maya" mood="talk" className="w-10" />
-        <span className="hidden font-display text-2xl text-accent-ink min-[430px]:inline">Voquilo</span>
+      <Link href="/course" className="flex min-h-11 items-center whitespace-nowrap">
+        <span className="font-display text-xl text-accent-ink min-[430px]:text-2xl">Voquilo</span>
       </Link>
       <div className="flex min-w-0 items-center gap-2">
         {today.showStreak && <p className={pill} aria-label={`${today.streak} day streak`}><ClayIcon name="flame" size={30} className={today.practisedToday ? "animate-flicker" : undefined} /><span style={{ color: "#c2410c" }}>{today.streak}</span></p>}
@@ -141,7 +175,7 @@ function PhoneTop() {
 export function Coach({ say, kind = "maya", mood = "talk", tone = "var(--color-surface)" }: { say: ReactNode; kind?: BuddyKind; mood?: CastMood; tone?: string }) {
   return (
     <div className="flex items-end gap-3">
-      <Cast kind={kind} mood={mood} className="w-20 shrink-0 sm:w-24" />
+      <LiveCast kind={kind} mood={mood} className="w-20 shrink-0 sm:w-24" />
       <div className="relative mb-3 rounded-[22px] border-2 border-line px-5 py-3 font-display text-xl leading-snug text-balance sm:text-2xl" style={{ background: tone }}>
         {say}
         <span aria-hidden="true" className="absolute bottom-4 -left-2.5 size-4 rotate-45 border-b-2 border-l-2 border-line" style={{ background: tone }} />
@@ -187,7 +221,7 @@ export const spans = ["col-span-3", "col-span-2", "col-span-2", "col-span-3"];
 /** A purple box to press, in a grid of five columns. Its picture runs off the bottom right corner. */
 export function PictureButton({ span, picture, title, blurb, tag, disabled, onClick }: { /** One of `spans`, or "col-span-5". */ span: string; picture: string; title: string; blurb: string; /** A few words at the bottom left, on a wide box's free side. */ tag?: ReactNode; disabled?: boolean; onClick: () => void }) {
   return (
-    <button type="button" disabled={disabled} onClick={onClick} className={cx("relative flex min-h-44 flex-col items-start overflow-hidden rounded-[20px] bg-[#6a3fd8] p-3.5 text-left text-[#ffffff] [--ledge:#4a24a6] transition-[translate,box-shadow] duration-fast active:translate-x-[3px] active:translate-y-[3px] active:shadow-none disabled:cursor-not-allowed disabled:opacity-50 disabled:active:translate-x-0 disabled:active:translate-y-0 sm:p-4 lg:min-h-0", span, ledge)} style={{ backgroundImage: "radial-gradient(circle at 88% 100%, #a78bf5 0%, transparent 62%)" }}>
+    <button type="button" disabled={disabled} onClick={onClick} className={cx("relative flex min-h-44 flex-col items-start overflow-hidden rounded-[20px] bg-[#6a3fd8] p-3.5 text-left text-[#ffffff] [--ledge:#4a24a6] transition-[translate,box-shadow] duration-fast active:translate-x-[3px] active:translate-y-[3px] active:shadow-none disabled:cursor-not-allowed disabled:opacity-50 disabled:active:translate-x-0 disabled:active:translate-y-0 sm:p-4 lg:min-h-0", span, ledge)}>
       <Image src={picture} alt="" width={480} height={400} unoptimized loading="eager" draggable={false} className="pointer-events-none absolute -right-2 -bottom-4 h-[66%] w-auto max-w-none select-none" />
       <span className="relative block font-display text-lg leading-tight sm:text-xl">{title}</span>
       {/* A narrow box in a narrow window has no room for this above the picture. */}
@@ -227,11 +261,11 @@ export function StagePage({ current, stage, children, fill, fixed }: { current: 
   );
 }
 
-/** An app page: left sidebar (desktop), content column, phone header and tab bar. */
-export function AppPage({ current, children, wide }: { current: NavKey; children: ReactNode; wide?: boolean }) {
+/** An app page: left sidebar (desktop), content column, phone header and tab bar. `side` replaces the main sidebar with the page's own. */
+export function AppPage({ current, children, wide, side }: { current: NavKey; children: ReactNode; wide?: boolean; side?: ReactNode }) {
   return (
     <div className="min-h-dvh lg:flex">
-      <Sidebar current={current} />
+      {side ?? <Sidebar current={current} />}
       <div className="flex min-w-0 flex-1 flex-col">
         <div className="lg:hidden"><PhoneTop /></div>
         <div className="flex flex-1 justify-center px-5 pt-6 pb-10 md:px-8 lg:pt-8 xl:px-10">
@@ -270,9 +304,9 @@ export function Banner({ title, note, kind = "maya", mood = "happy", action, art
   );
 }
 
-/** Normal and slow audio for a phrase (browser voice). */
+/** Normal and slow audio for a phrase. */
 /** `icons`: just the icons, where space is short. */
-/** `locale`: a language other than the course's, read by the browser's voice. */
+/** `locale`: a language other than the course's, read in Maya's voice. */
 export function AudioButtons({ text, who = "maya", className, icons, locale }: { text: string; who?: BuddyKind; className?: string; icons?: boolean; locale?: string }) {
   const say = (slow: boolean) => (locale ? speakIn(locale, text, slow) : speakAs(who, text, slow));
   const label = icons ? "sr-only" : undefined;

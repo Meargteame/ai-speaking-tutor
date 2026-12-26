@@ -4,16 +4,20 @@ import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from "
 import { canRecord, startRecording, type Recorder, type Recording } from "@/lib/record";
 import { getCourse } from "@/lib/course";
 import { useCourseId } from "@/lib/courseStore";
+import { onIOS } from "@/lib/onIOS";
 
 /*
  * Hearing what the learner says, in one of two ways:
- * - "browser": the browser's own recogniser (Web Speech API). Free and quick;
- *   Chrome, Edge, Safari and Firefox 160+ have one.
- * - "server": we record the answer and our server writes down exactly what was
- *   said, with our own speech server or Gemini (see /api/transcribe). Used in
- *   the installed iPhone app, where the browser's recogniser has been reported
- *   missing; in browsers without a recogniser; and on a device where the
- *   recogniser failed.
+ * - "browser": the browser's own recogniser (Web Speech API). Free and quick.
+ *   Goes first in the browsers in GOOD_BROWSERS. Elsewhere it is only the
+ *   backup, for a while after Gemini fails or the learner has used today's
+ *   speaking checks.
+ * - "server": we record the answer and our server has Gemini write down
+ *   exactly what was said (see /api/transcribe). Goes first in every other
+ *   browser, and takes over for good on a device where the browser's
+ *   recogniser has failed.
+ * On iPhones and iPads it is always Gemini, with no backup: the recogniser
+ * there is unreliable, in Safari, other browsers and the installed app alike.
  * Either way we learn which words were heard, not how well they were
  * pronounced.
  */
@@ -45,7 +49,7 @@ function ctor(): RecCtor | null {
 
 export type SpeechEngine = "browser" | "server";
 
-/** Set on this device after the browser's recogniser fails, or from the dev menu for testing. */
+/** Set on this device after the browser's recogniser fails (then it is never the backup), or from the dev menu for testing. */
 const ENGINE_KEY = "talkly-speech-engine";
 const engineListeners = new Set<() => void>();
 
@@ -59,22 +63,42 @@ export function setSpeechEngine(engine: SpeechEngine | null) {
   engineListeners.forEach((l) => l());
 }
 
-/** An iPhone or iPad running the app from its Home Screen. */
-function installedOnIOS() {
-  const n = navigator as Navigator & { standalone?: boolean };
-  const ios = /iphone|ipad|ipod/i.test(n.userAgent) || (/macintosh/i.test(n.userAgent) && n.maxTouchPoints > 1);
-  return ios && (n.standalone === true || !!window.matchMedia?.("(display-mode: standalone)").matches);
+/** While Gemini can't listen, the browser's recogniser does, until this time. */
+let geminiRestsUntil = 0;
+const REST_MS = { limit: 60 * 60_000, unavailable: 5 * 60_000 };
+
+/** The browser's recogniser is there and not known to fail on this device. */
+const browserWorks = () => ctor() !== null && chosen() !== "server" && !onIOS();
+
+/** After Gemini couldn't listen: use the browser's recogniser for a while. False if this device has no such backup. */
+function restGemini(why: keyof typeof REST_MS) {
+  if (!browserWorks()) return false;
+  geminiRestsUntil = Date.now() + REST_MS[why];
+  engineListeners.forEach((l) => l());
+  return true;
+}
+
+/**
+ * Browsers whose own recogniser goes first, by the name they give themselves.
+ * Add one only after trying it with learners' speech. Others built on Chrome
+ * (Brave, Opera, app web views) have their own names, so they aren't matched:
+ * they often have the recogniser but not the service behind it. Safari, Firefox
+ * and everything on an iPhone give no such name.
+ */
+const GOOD_BROWSERS = ["Google Chrome", "Microsoft Edge"];
+function goodBrowser() {
+  const brands = (navigator as Navigator & { userAgentData?: { brands?: { brand: string }[] } }).userAgentData?.brands;
+  return !!brands?.some((b) => GOOD_BROWSERS.includes(b.brand));
 }
 
 /** How this device listens, or null if it can't. */
 export function speechEngine(): SpeechEngine | null {
   if (typeof window === "undefined") return null;
-  const browser = ctor() !== null;
-  const server = canRecord();
-  const want = chosen() ?? (installedOnIOS() ? "server" : "browser");
-  if (want === "server" && server) return "server";
-  if (browser) return "browser";
-  return server ? "server" : null;
+  const resting = Date.now() < geminiRestsUntil;
+  const browserFirst = chosen() === "browser" || (browserWorks() && (goodBrowser() || resting));
+  if (canRecord() && !(browserFirst && ctor())) return "server";
+  if (ctor() && (!onIOS() || chosen() === "browser")) return "browser"; // on an iPhone only if picked in the dev menu
+  return canRecord() ? "server" : null;
 }
 
 function subscribeEngine(cb: () => void) {
@@ -134,7 +158,7 @@ async function transcribe(rec: Recording, lang: string): Promise<HeardResult> {
     return { ok: false, reason: "network" };
   }
   const out = (await res.json().catch(() => ({}))) as { text?: string; error?: string };
-  if (!res.ok) return { ok: false, reason: out.error === "limit" ? "limit" : res.status === 429 || res.status === 503 ? "unavailable" : "other" };
+  if (!res.ok) return { ok: false, reason: out.error === "limit" ? "limit" : res.status === 429 || res.status >= 500 ? "unavailable" : "other" };
   const text = out.text?.trim() ?? "";
   console.info("[listen] server heard:", text);
   return text ? { ok: true, alternatives: [text] } : { ok: false, reason: "silence" };
@@ -175,6 +199,8 @@ export function useListen(langOverride?: string) {
       set("checking");
       const heard = await transcribe(got.rec, lang);
       set("idle");
+      // Gemini can't listen just now. If the browser can, ask for the answer once more and hear it that way.
+      if (!heard.ok && (heard.reason === "limit" || heard.reason === "unavailable") && restGemini(heard.reason)) return { ok: false, reason: "retry" };
       return heard.ok ? { ...heard, audio: got.rec.audio } : heard;
     }
 

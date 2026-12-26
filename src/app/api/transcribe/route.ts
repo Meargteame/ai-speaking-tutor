@@ -1,23 +1,22 @@
 import { clientAddress, rateLimiter } from "@/lib/rateLimit";
 import { logCall } from "@/lib/aiLog";
-import { askSpeechServer, hasSpeechServer, SPEECH_LANGS } from "@/lib/speechServer";
 import { aiGate } from "@/lib/usage";
 
 /*
- * Speech to text, for when the browser can't recognise speech itself (the
- * installed iPhone app, browsers without a recogniser). The app records the
+ * Speech to text where the browser's own recogniser isn't used (which browsers:
+ * see src/lib/listen.ts). The app records the
  * learner's answer and sends it here, as a short 16 kHz WAV or, if the browser
- * couldn't convert it, in the browser's own format. Two models can write down
- * what was said, both word for word, mistakes included ("verbatim"), so the app
- * can check it the same way as the browser's own recogniser:
- *   1. our own speech server, if we have one. It costs nothing per answer, so
- *      learners can speak as much as they like: no daily allowance;
- *   2. Gemini, without a speech server or while it's busy or down. Needs
- *      GEMINI_API_KEY (or GOOGLE_API_KEY) and counts towards the allowance.
+ * couldn't convert it, in the browser's own format. Gemini's transcription
+ * model writes down exactly what was said, mistakes included (its default
+ * "verbatim" mode), so the app can check it the same way as the browser's own
+ * recogniser. Needs GEMINI_API_KEY (or GOOGLE_API_KEY) on the server.
  */
 
 const ENDPOINT = "https://generativelanguage.googleapis.com/v1beta/interactions";
 const MODEL = "gemini-transcribe-1";
+const LANGS = new Set(["es-ES", "fr-FR", "it-IT", "de-DE"]); // the courses' locales (src/lib/courses/*/units.ts)
+/** US dollars a minute: $0.0019 for the audio and $0.0013 for the text it gives back. */
+const USD_PER_MINUTE = 0.0032;
 const MAX_BYTES = 1024 * 1024; // ~30 s of 16 kHz mono WAV; the app stops recording at 15 s
 
 /** Formats we accept: how to recognise the file, and the type Gemini knows it by. */
@@ -27,10 +26,7 @@ const FORMATS: Record<string, { looksRight: (b: Buffer) => boolean; gemini: stri
   "audio/ogg": { looksRight: (b) => b.toString("ascii", 0, 4) === "OggS", gemini: "audio/ogg" },
   "audio/mp4": { looksRight: (b) => b.toString("ascii", 4, 8) === "ftyp", gemini: "audio/m4a" }, // Safari's recordings
 };
-// Burst guards per server instance. Gemini's real cap is the daily speech allowance (aiGate).
-const allowed = rateLimiter(1500);
-const allowedGemini = rateLimiter(300);
-const tooMany = () => Response.json({ error: "Too many answers in a short time. Try again later." }, { status: 429 });
+const allowed = rateLimiter(300); // burst guard per server instance; the real cap is the daily speech allowance (aiGate)
 
 type Interaction = {
   status?: string;
@@ -48,35 +44,29 @@ function transcriptOf(data: Interaction): string {
 }
 
 export async function POST(request: Request) {
-  if (!allowed(clientAddress(request))) return tooMany();
+  // Google's SDKs read either name; accept both.
+  const key = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
+  if (!key) {
+    console.error("transcribe: neither GEMINI_API_KEY nor GOOGLE_API_KEY is set");
+    return Response.json({ error: "Speech checking isn’t available right now." }, { status: 503 });
+  }
+  if (!allowed(clientAddress(request))) return Response.json({ error: "Too many answers in a short time. Try again later." }, { status: 429 });
 
   const lang = new URL(request.url).searchParams.get("lang") ?? "es-ES";
-  if (!SPEECH_LANGS.has(lang)) return Response.json({ error: "That language isn’t supported." }, { status: 400 });
-  const type = request.headers.get("content-type")?.split(";")[0].trim() ?? "";
-  const format = FORMATS[type];
+  if (!LANGS.has(lang)) return Response.json({ error: "That language isn’t supported." }, { status: 400 });
+  const format = FORMATS[request.headers.get("content-type")?.split(";")[0].trim() ?? ""];
   if (!format) return Response.json({ error: "Send the answer as WAV, WebM, Ogg or MP4 audio." }, { status: 415 });
 
   const audio = Buffer.from(await request.arrayBuffer());
   if (audio.length > MAX_BYTES) return Response.json({ error: "That answer is too long." }, { status: 413 });
   if (audio.length < 44 || !format.looksRight(audio)) return Response.json({ error: "That isn’t an audio recording." }, { status: 400 });
-
-  const ours = await askSpeechServer("transcribe", `?lang=${lang}`, type, audio);
-  if (ours.ok) return Response.json({ text: (JSON.parse(Buffer.from(ours.body).toString("utf8")) as { text: string }).text });
-  if (ours.why === "unusable") return Response.json({ error: "Couldn’t hear that recording. Try again." }, { status: 422 });
-
-  // Google's SDKs read either name; accept both.
-  const key = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY;
-  if (!key) {
-    if (!hasSpeechServer()) console.error("transcribe: no speech server, and neither GEMINI_API_KEY nor GOOGLE_API_KEY is set");
-    return Response.json({ error: "Speech checking isn’t available right now." }, { status: 503 });
-  }
-  if (!allowedGemini(clientAddress(request))) return tooMany();
   const gate = await aiGate("speech"); // daily speaking allowance, counted in the database
   if (!gate.ok) return gate.response;
 
   const started = Date.now();
-  // Counted and timed in the AI log; the cost is left blank because this API's usage isn't reported in tokens here.
-  const log = (ok: boolean, error?: string) => logCall({ feature: "transcribe", provider: "gemini", model: MODEL, inputTokens: 0, outputTokens: 0, ms: Date.now() - started, ok, error, costUsd: null });
+  // The answer doesn't say what it cost, so work it out from the length: our WAVs are 32,000 bytes a second. Other formats are counted as 5 seconds.
+  const seconds = format.gemini === "audio/wav" ? (audio.length - 44) / 32_000 : 5;
+  const log = (ok: boolean, error?: string) => logCall({ feature: "transcribe", provider: "gemini", model: MODEL, inputTokens: 0, outputTokens: 0, ms: Date.now() - started, ok, error, costUsd: ok ? (seconds / 60) * USD_PER_MINUTE : null });
   let res: Response;
   try {
     res = await fetch(ENDPOINT, {

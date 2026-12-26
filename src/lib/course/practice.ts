@@ -9,7 +9,12 @@ import type { Ask, BuddyKind, Ex, LangRules, LessonContent, LessonDef, Pair, Phr
  *   2. Match them all.
  *   3. Recall them: fill a gap, tap what you hear, write from the English.
  *   4. Write the very sentence the learner says out loud next.
+ * Four times along the way they say a phrase out loud: two they can read,
+ * then two they have to remember from the English.
  * A review lesson has met its phrases before, so it goes almost straight to 2.
+ *
+ * A lesson with a word list starts from its words instead: each word is taught
+ * just before the first phrase that needs it, and the matches are of words.
  *
  * Everything is worked out from the phrases and comes out the same every
  * time. Nothing is random: these pages are prerendered, and the browser has
@@ -20,7 +25,7 @@ import type { Ask, BuddyKind, Ex, LangRules, LessonContent, LessonDef, Pair, Phr
  */
 
 /** `before`: phrases from earlier lessons, the most recent lesson first. `later`: phrases of this lesson still to be introduced. */
-type Lesson = { idx: number; ph: Phrase[]; speak: Phrase; before: Phrase[]; later?: Phrase[] };
+type Lesson = { idx: number; ph: Phrase[]; speak: Phrase; before: Phrase[]; later?: Phrase[]; words?: Phrase[] };
 
 const bare = (s: string) => s.replace(/[¿?¡!,.]/g, "");
 const lower = (s: string) => bare(s).toLowerCase();
@@ -197,7 +202,45 @@ export function makeLessons({ defs, asks, rules }: { defs: Record<number, Lesson
   /** Tap what you hear: the same tiles, for a phrase that is only heard. */
   const tapHeard = (p: Phrase, l: Lesson): Ex => ({ ...write(p, l), answers: [tilesOf(p.es).join(" ")], heard: true } as Ex);
 
+  /** Meet a word: choose its English. A tap on the word shows the meaning. */
+  function meetWord(w: Phrase, n: number, words: Phrase[]): Ex {
+    const wrong = shuffle(words.filter((x) => x.en !== w.en), w.es).slice(0, 2);
+    return { t: "choose", prompt: w.es, options: place(w.en, wrong.map((x) => x.en), n), answer: w.en, ref: [w.es], fresh: true, word: true };
+  }
+
+  /**
+   * Words first, then the phrase they make. When the words' meanings add up to
+   * the phrase's ("I am" + "tired"), the learner builds it; when they don't
+   * ("¿Qué tal?"), the phrase is new in its own right and shows its meaning on a tap.
+   */
+  function meetWithWords(l: Lesson, words: Phrase[]): Ex[] {
+    const out: Ex[] = [];
+    const met = new Map<string, Phrase>();
+    let unmatched: Phrase[] = [];
+    const matchWords = (list: Phrase[]) => out.push({ ...match(list), word: true });
+    l.ph.forEach((p, i) => {
+      const ws = tilesOf(p.es).map(lower);
+      for (const w of words) {
+        if (met.has(w.es) || !ws.includes(w.es)) continue;
+        out.push(meetWord(w, out.length + l.idx, words));
+        met.set(w.es, w);
+        unmatched.push(w);
+      }
+      // Only phrases met so far lend their words, so no tile is a word still to come.
+      const now = { ...l, ph: l.ph.slice(0, i + 1) };
+      const addsUp = ws.map((w) => met.get(w)?.en ?? "").join(" ").toLowerCase() === lower(p.en);
+      out.push({ ...(addsUp ? write(p, now) : read(p, out.length + l.idx, l)), fresh: !l.before.some((x) => x.es === p.es) });
+      if (unmatched.length < 6 || i === l.ph.length - 1) return;
+      matchWords(unmatched);
+      unmatched = [];
+    });
+    // The last match has the words since the one before, and never fewer than three.
+    matchWords([...unmatched, ...words.filter((w) => !unmatched.includes(w)).slice(0, Math.max(0, 3 - unmatched.length))]);
+    return out;
+  }
+
   function practice(l: Lesson): Ex[] {
+    if (l.words?.length) return withSpeaking([...meetWithWords(l, l.words), ...recallAll(l)], l);
     const out: Ex[] = [];
     const isNew = (p: Phrase) => !l.before.some((x) => x.es === p.es);
     const fresh = l.ph.filter(isNew);
@@ -219,6 +262,12 @@ export function makeLessons({ defs, asks, rules }: { defs: Record<number, Lesson
     // 2. Match them all. Of two that mean the same, only one: the other was tested on its own above.
     out.push(match(l.ph.filter((p, i) => !l.ph.slice(0, i).some((x) => twinsOf(p.es).includes(x.es)))));
 
+    return withSpeaking([...out, ...recallAll(l, out.length)], l);
+  }
+
+  /** `from`: how many exercises come before these. */
+  function recallAll(l: Lesson, from = 0): Ex[] {
+    const out: Ex[] = [];
     // 3. Recall. The last sentence, or a longer phrase, covers the phrases inside it; those only fill up the round.
     const left = l.ph.filter((p) => !inside(p.es, l.speak.es));
     const own = left.filter((p) => !left.some((x) => x.es !== p.es && inside(p.es, x.es)));
@@ -231,13 +280,44 @@ export function makeLessons({ defs, asks, rules }: { defs: Record<number, Lesson
     const turns = [gaps[0], more[0], heard, gaps[1], ...more.slice(1)];
     for (const p of turns) {
       if (!p) continue;
-      out.push(p === heard ? tapHeard(p, l) : gaps.includes(p) ? gap(p, out.length + l.idx, l) : write(p, l));
+      out.push(p === heard ? tapHeard(p, l) : gaps.includes(p) ? gap(p, from + out.length + l.idx, l) : write(p, l));
     }
 
     // 4. The sentence they are about to say.
     const covered = l.ph.filter((p) => inside(p.es, l.speak.es)).map((p) => p.es);
     out.push(write(l.speak, l, covered.includes(l.speak.es) ? [l.speak.es] : covered.length ? covered : others(l.speak, l).filter((x) => l.ph.includes(x)).slice(0, 1).map((x) => x.es)));
     return out;
+  }
+
+  /**
+   * Puts the spoken turns between the exercises. They are added last, so the
+   * other exercises and their recordings stay exactly as they were. The
+   * lesson's own sentence is left out: the Speak step ends with it.
+   */
+  function withSpeaking(list: Ex[], l: Lesson): Ex[] {
+    const left = l.ph.filter((p) => p.es !== l.speak.es);
+    const after = new Map<number, Ex>();
+    const add = (at: number, recall: boolean, ok: (p: Phrase) => boolean) => {
+      const p = left.find(ok);
+      if (!p || after.has(at)) return false;
+      left.splice(left.indexOf(p), 1);
+      after.set(at, { t: "say", es: p.es, en: p.en, recall, ref: [p.es] });
+      return true;
+    };
+    const tests = (at: number) => (p: Phrase) => list[at].ref.includes(p.es);
+    const matchAt = list.map((e) => e.t).lastIndexOf("match"); // a lesson with a word list has more than one
+    // Read it out: straight after an exercise on the same phrase, with others in between.
+    let read = 0;
+    for (let at = 1; at < matchAt && read < 2; at++) if (!after.has(at - 1) && !after.has(at - 2) && add(at, false, tests(at))) read++;
+    // A short start can leave no room, when its second exercise is on the lesson's own sentence: then the first one goes straight after the opening.
+    if (!read && add(0, false, tests(0))) read++;
+    if (read < 2) add(matchAt, false, () => true);
+    // Remember it: not the phrase the exercise before has just shown, nor one with two right translations if there's a choice.
+    for (const at of [matchAt + 2, list.length - 2]) {
+      const hidden = (p: Phrase) => !tests(at)(p);
+      if (!add(at, true, (p) => hidden(p) && !twinsOf(p.es).length)) add(at, true, hidden);
+    }
+    return list.flatMap((e, at) => (after.has(at) ? [e, after.get(at)!] : [e]));
   }
 
   /** Phrases from the lessons before this one, the most recent lesson first. */
@@ -257,7 +337,8 @@ export function makeLessons({ defs, asks, rules }: { defs: Record<number, Lesson
     return {
       warmUp: prev ? [prev[0], prev[2], prev[4]] : [],
       phrases: d.phrases,
-      known: [...d.phrases, ...taughtBefore(unitId, idx)],
+      words: d.words ?? [],
+      known: [...d.phrases, ...(d.words ?? []), ...taughtBefore(unitId, idx)],
       speak: d.speak,
       speakTip: d.tip,
       ask: questions[Math.min(idx, questions.length - 1)],
@@ -268,7 +349,7 @@ export function makeLessons({ defs, asks, rules }: { defs: Record<number, Lesson
   function lessonPractice(unitId: number, idx: number): Ex[] {
     const list = defs[unitId] ?? defs[first];
     const at = Math.min(idx, list.length - 1);
-    return practice({ idx: at, ph: list[at].phrases, speak: list[at].speak, before: taughtBefore(unitId, at) });
+    return practice({ idx: at, ph: list[at].phrases, speak: list[at].speak, before: taughtBefore(unitId, at), words: list[at].words });
   }
 
   /** Every phrase in a unit, for the checkpoint and the unit's practice. */
@@ -326,3 +407,9 @@ export function secondTry(ex: Ex, tried: Pair[] = []): Ex {
  * (scripts/make-audio.mjs) follow this order too.
  */
 export const speakerOf = (i: number): BuddyKind => (["sunny", "pip", "maya", "momo"] as const)[(i + Math.floor(i / 4)) % 4];
+
+/** Who does each exercise of a lesson. Spoken turns and single words are Maya's, who has them all recorded, and don't use up a character's turn. */
+export function speakersOf(list: Ex[]): BuddyKind[] {
+  let n = 0;
+  return list.map((ex) => (ex.t === "say" || ex.word ? "maya" : speakerOf(n++)));
+}

@@ -6,9 +6,9 @@ checkpoint. Mobile-first, responsive on desktop, installable as a PWA.
 
 What's real in V1: lessons that teach six phrases purely through practice,
 from easy to hard (choose, listen, match, fill the gap, tap
-what you hear, write the sentence), bring the
+what you hear, write the sentence) with four short spoken turns in between, bring the
 missed ones back at the end, then have the learner say the last sentence out
-loud; speech recognition with the browser's own recogniser, spaced review
+loud; speech recognition with the browser's own recogniser or Gemini, spaced review
 (missed phrases come back tomorrow, known ones later), streak and daily goal,
 an English → Spanish translator, accounts, guest limits (2 lessons) and the
 install prompt. Screens outside V1 (`/conversation`, `/paywall`, `/report`,
@@ -45,16 +45,15 @@ for the live site (where `BETTER_AUTH_URL` must be the live address). Google
 won't redirect to a phone's network address (`192.168.x.x`), so test Google
 sign-in on `localhost` or the live site.
 
-Speech recognition works best in Chrome and Edge, and needs an internet
-connection there. Where the browser can't listen (Firefox), lessons let you
-skip the speaking step and checkpoints let you type answers.
-
-**Our own speech server (optional):** [`speech-server/`](speech-server/README.md)
-runs open speech models on a small VPS, so learners can speak as much as they
-like for a fixed monthly price. With it, recorded answers are written down
-there (Gemini is the backup), and lines without a recording are spoken there
-(the browser's voice is the backup). Set `SPEECH_SERVER_URL` and
-`SPEECH_SERVER_KEY`, then run `npm run speech:check`.
+**Speech** runs on Gemini and needs `GEMINI_API_KEY` (or `GOOGLE_API_KEY`) and an
+internet connection. In Chrome and Edge the browser's own recogniser listens;
+elsewhere Gemini writes down what learners say (`/api/transcribe`). Gemini also
+speaks lines that have no recording, in the characters' voices (`/api/speak`).
+Each is the other's backup for listening, except on iPhones and iPads, where only
+Gemini listens. The browser's voice is the backup for speaking. Gemini's
+listening and speaking each have a daily allowance per learner, three times the
+AI limit, and count towards the daily AI budget. Where nothing can listen, lessons let you skip the speaking
+step and checkpoints let you type answers.
 
 Other scripts:
 
@@ -93,6 +92,7 @@ the end of each unit, spaced-repetition review). Everything is mock data.
 | Onboarding | `/onboarding` | Language, goal, level, placement, mic check, daily habit, install |
 | Course | `/course` | The lesson path, stats panels, daily goals |
 | Lesson | `/lesson` | Warm-up, practise (10–15 exercises that also teach the new phrases, missed ones again at the end), speak, wrap-up |
+| Free talk | `/free-talk` | Live AI conversation (Premium), and one free role-play that runs from a checkpoint's script (`src/lib/rehearsal.ts`), so it needs no AI model |
 | Checkpoint | `/checkpoint` | Role-play with the waiter, tasks, three outcomes, report |
 | Review | `/review` | Daily spaced repetition |
 | Progress | `/progress` | Minutes, pronunciation trend, can-do goals, certificate |
@@ -100,8 +100,7 @@ the end of each unit, spaced-repetition review). Everything is mock data.
 | Settings | `/settings` | Account, learning, speaking, theme, language, privacy |
 | Earlier screens | `/conversation`, `/report`, `/paywall`, `/welcome`, `/level-test`, `/install`, `/open-in-browser` | The first-pass flow |
 
-Audio buttons use the browser's own Spanish voice; the mic and scoring are
-simulated. The new screens are English-only for now.
+In the earlier screens the mic and scoring are simulated. The new screens are English-only for now.
 
 ## Where things live
 

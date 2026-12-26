@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
 import type { BuddyKind } from "@/components/buddy/Buddy";
-import { Cast, type CastMood } from "@/components/buddy/Cast";
+import { LiveCast, type CastMood } from "@/components/buddy/Cast";
 import { Icon } from "@/components/ui/Icon";
 import { cx } from "@/lib/cx";
 import type { Ex, Pair } from "@/lib/course";
@@ -17,11 +17,14 @@ import { AudioButtons, Coach } from "./ui";
  * gave (for explaining a mistake), and which phrases of `ex.ref` went wrong,
  * if that can be told. `who` is the character in the exercise: everything in it
  * is said in their voice. `mood` is how they
- * take the answer.
+ * take the answer. `gentle`: the phrase or word is new, so nothing is
+ * wrong: any choice, or none, brings up the right answer.
+ * `quick`: a tap on a choice is the answer, with no Check. After a miss the
+ * right answer is purple there, like the box that explains it, and theirs red.
  */
-type Props<T extends Ex> = { ex: T; done: boolean; who: BuddyKind; mood: CastMood; onSubmit: (ok: boolean, given?: string, slips?: string[]) => void };
+type Props<T extends Ex> = { ex: T; done: boolean; who: BuddyKind; mood: CastMood; gentle?: boolean; quick?: boolean; onSubmit: (ok: boolean, given?: string, slips?: string[]) => void };
 
-const opt = "flex min-h-16 w-full items-center gap-3 rounded-[18px] border-2 px-4 text-left text-xl font-bold transition-[translate,box-shadow,background-color] duration-fast enabled:hover:translate-x-[2px] enabled:hover:translate-y-[2px] enabled:active:translate-x-[3px] enabled:active:translate-y-[3px] enabled:active:shadow-none";
+const opt = "flex min-h-16 w-full scroll-mb-3 items-center gap-3 rounded-[18px] border-2 px-4 text-left text-xl font-bold transition-[translate,box-shadow,background-color] duration-fast enabled:hover:translate-x-[2px] enabled:hover:translate-y-[2px] enabled:active:translate-x-[3px] enabled:active:translate-y-[3px] enabled:active:shadow-none";
 
 /** A word to tap, in a gap or a sentence. */
 const tile = "h-12 rounded-[12px] border-2 px-4 text-lg transition-[translate,box-shadow,background-color,border-color] duration-fast enabled:hover:translate-x-px enabled:hover:translate-y-px enabled:active:translate-x-[2px] enabled:active:translate-y-[2px] enabled:active:shadow-none";
@@ -30,42 +33,50 @@ const look = {
   right: "border-success bg-success-soft text-success shadow-[2px_2px_0_var(--color-success)] enabled:hover:shadow-[1px_1px_0_var(--color-success)]",
   wrong: "border-danger bg-danger-soft text-danger shadow-[2px_2px_0_var(--color-danger)] enabled:hover:shadow-[1px_1px_0_var(--color-danger)]",
   selected: "border-primary bg-primary-soft text-accent-ink shadow-[2px_2px_0_var(--color-primary)] enabled:hover:shadow-[1px_1px_0_var(--color-primary)]",
+  answer: "border-primary bg-primary text-on-primary shadow-[2px_2px_0_#4a24a6]",
   idle: "border-line bg-surface shadow-[2px_2px_0_var(--color-line)] enabled:hover:shadow-[1px_1px_0_var(--color-line)]",
 };
 
 /** `say`: the options are Spanish, so a tap says them too. */
-function Options({ who, options, answer, done, onSubmit, lang, say }: { who: BuddyKind; options: string[]; answer: string; done: boolean; onSubmit: (ok: boolean, given?: string) => void; lang?: string; say?: boolean }) {
+function Options({ who, options, answer, done, quick, onSubmit, lang, say }: { quick?: boolean; who: BuddyKind; options: string[]; answer: string; done: boolean; onSubmit: (ok: boolean, given?: string) => void; lang?: string; say?: boolean }) {
   const [sel, setSel] = useState<string | null>(null);
+  // The result bar grows to explain a miss: keep the right answer above it.
+  const best = useRef<HTMLButtonElement>(null);
+  useEffect(() => { if (done && quick) best.current?.scrollIntoView({ block: "nearest", behavior: "smooth" }); }, [done, quick]);
   return (
     <>
       <div role="radiogroup" className="mt-4 grid gap-3">
         {options.map((o) => {
           const right = done && o === answer;
           const wrong = done && sel === o && o !== answer;
+          const missed = right && quick && sel !== answer; // the right one, but they didn't pick it
           return (
             <button
               key={o}
+              ref={o === answer ? best : undefined}
               type="button"
               role="radio"
               aria-checked={sel === o}
               lang={lang}
               disabled={done}
-              onClick={() => { setSel(o); if (say) speakAs(who, o); }}
+              onClick={() => { setSel(o); if (say) speakAs(who, o); if (quick) onSubmit(o === answer, o); }}
               className={cx(
                 opt,
-                right ? "border-success bg-success-soft text-success shadow-[4px_4px_0_var(--color-success)] enabled:hover:shadow-[2px_2px_0_var(--color-success)]"
+                missed ? "border-primary bg-primary text-on-primary shadow-[4px_4px_0_#4a24a6]"
+                  : right ? "border-success bg-success-soft text-success shadow-[4px_4px_0_var(--color-success)] enabled:hover:shadow-[2px_2px_0_var(--color-success)]"
                   : wrong ? "border-danger bg-danger-soft text-danger shadow-[4px_4px_0_var(--color-danger)] enabled:hover:shadow-[2px_2px_0_var(--color-danger)]"
                   : sel === o ? "border-primary bg-primary text-on-primary shadow-[4px_4px_0_#4a24a6] enabled:hover:shadow-[2px_2px_0_#4a24a6]"
                   : "border-line bg-surface shadow-[4px_4px_0_var(--color-line)] enabled:hover:shadow-[2px_2px_0_var(--color-line)]",
               )}
             >
               {o}
-              {right && <Icon name="check" size={20} className="ml-auto text-success" strokeWidth={2.75} />}
+              {quick && wrong && <span className="ml-auto shrink-0 text-sm">Your answer</span>}
+              {right && <Icon name="check" size={20} className={cx("ml-auto", !missed && "text-success")} strokeWidth={2.75} />}
             </button>
           );
         })}
       </div>
-      {!done && <CheckButton disabled={!sel} onClick={() => onSubmit(sel === answer, sel ?? undefined)} />}
+      {!done && !quick && <CheckButton disabled={!sel} onClick={() => onSubmit(sel === answer, sel ?? undefined)} />}
     </>
   );
 }
@@ -130,15 +141,15 @@ function Shows({ who, mood, children }: { who: BuddyKind; mood: CastMood; childr
   return <div className="mt-3"><Coach kind={who} mood={mood} say={children} /></div>;
 }
 
-/** `tip`: say that a new phrase can be tapped, the first time there is one. */
-export function Choose({ ex, done, who, mood, onSubmit, tip }: Props<Extract<Ex, { t: "choose" }>> & { tip: boolean }) {
+/** `tip`: say that a new word or phrase can be tapped. */
+export function Choose({ ex, done, who, mood, quick, onSubmit, tip }: Props<Extract<Ex, { t: "choose" }>> & { tip: boolean }) {
   const { meta } = useActiveCourse();
   return (
     <div>
       <Title>What does this mean?</Title>
       {tip && <p className="mt-1 text-ink-muted">New to you? Tap the {meta.language} to see its meaning.</p>}
       <Says text={ex.prompt} meaning={ex.fresh ? ex.answer : undefined} who={who} mood={mood} done={done} />
-      <Options who={who} options={ex.options} answer={ex.answer} done={done} onSubmit={onSubmit} />
+      <Options who={who} options={ex.options} answer={ex.answer} done={done} quick={quick} onSubmit={onSubmit} />
     </div>
   );
 }
@@ -220,7 +231,7 @@ export function Listen({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t:
   );
 }
 
-export function Gap({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "gap" }>>) {
+export function Gap({ ex, done, who, mood, quick, onSubmit }: Props<Extract<Ex, { t: "gap" }>>) {
   const lang = useActiveCourse().meta.htmlLang;
   const [sel, setSel] = useState<string | null>(null);
   const line = !sel ? "border-control text-transparent" : !done ? "border-primary text-accent-ink" : sel === ex.answer ? "border-success text-success" : "border-danger text-danger";
@@ -237,22 +248,25 @@ export function Gap({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "g
       </Shows>
       <div className="mt-6 flex flex-wrap gap-3">
         {ex.options.map((o) => (
-          <button key={o} type="button" lang={lang} disabled={done} aria-pressed={sel === o} onClick={() => { setSel(o); speakAs(who, o); }} className={cx(tile, "font-bold", look[done && o === ex.answer ? "right" : done && sel === o ? "wrong" : sel === o ? "selected" : "idle"])}>
+          <button key={o} type="button" lang={lang} disabled={done} aria-pressed={sel === o} onClick={() => { setSel(o); speakAs(who, o); if (quick) onSubmit(o === ex.answer, o); }} className={cx(tile, "font-bold", look[done && o === ex.answer ? (quick && sel !== o ? "answer" : "right") : done && sel === o ? "wrong" : sel === o ? "selected" : "idle"])}>
             {o}
           </button>
         ))}
       </div>
-      {!done && <CheckButton disabled={!sel} onClick={() => onSubmit(sel === ex.answer, sel ?? undefined)} />}
+      {!done && !quick && <CheckButton disabled={!sel} onClick={() => onSubmit(sel === ex.answer, sel ?? undefined)} />}
     </div>
   );
 }
 
 /** Write the sentence with word tiles, from the English or (`heard`) by ear. Some don't belong. A tap says the word and moves it up, or back down. */
-export function Build({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: "build" }>>) {
+export function Build({ ex, done, who, mood, gentle, onSubmit }: Props<Extract<Ex, { t: "build" }>>) {
   const { meta } = useActiveCourse();
   const [picked, setPicked] = useState<number[]>([]);
   const built = picked.map((i) => ex.tiles[i]).join(" ");
   const ok = ex.answers.includes(built);
+  // Something new is filled in for them.
+  const filled = done && !!gentle && !ok;
+  const row = filled ? ex.answers[0].split(" ").reduce<number[]>((at, w) => [...at, ex.tiles.findIndex((x, i) => x === w && !at.includes(i))], []) : picked;
   const check = () => onSubmit(ok, built, ex.ref.filter((es) => !` ${norm(built)} `.includes(` ${norm(es)} `)));
   return (
     <div>
@@ -268,19 +282,19 @@ export function Build({ ex, done, who, mood, onSubmit }: Props<Extract<Ex, { t: 
         aria-live="polite"
         className={cx("mt-4 flex min-h-[120px] flex-wrap content-start gap-x-2 gap-y-3 pt-1 bg-[repeating-linear-gradient(transparent_0_58px,var(--color-line)_58px_60px)]", ex.answers[0].split(" ").length < 4 && "sm:min-h-[60px]")}
       >
-        {picked.map((i) => (
-          <button key={i} type="button" disabled={done} onClick={() => setPicked(picked.filter((p) => p !== i))} className={cx("animate-snap", tile, look[!done ? "idle" : ok ? "right" : "wrong"])}>{ex.tiles[i]}</button>
+        {row.map((i) => (
+          <button key={i} type="button" disabled={done} onClick={() => setPicked(picked.filter((p) => p !== i))} className={cx("animate-snap", tile, look[!done ? "idle" : ok ? "right" : filled ? "answer" : "wrong"])}>{ex.tiles[i]}</button>
         ))}
       </div>
       <div lang={meta.htmlLang} className="mt-6 flex flex-wrap justify-center gap-x-2 gap-y-2.5">
         {ex.tiles.map((w, i) => {
-          const used = picked.includes(i);
+          const used = row.includes(i);
           return (
             <button key={i} type="button" disabled={done || used} onClick={() => { setPicked([...picked, i]); speakAs(who, w); }} className={cx(tile, used ? "border-line bg-surface-2 text-transparent" : look.idle)}>{w}</button>
           );
         })}
       </div>
-      {!done && <CheckButton disabled={!picked.length} onClick={check} />}
+      {!done && <CheckButton disabled={!gentle && !picked.length} onClick={check} />}
     </div>
   );
 }
@@ -336,9 +350,9 @@ export function Match({ ex, done, who, mood, onSubmit, tried, onTry, retry }: Pr
       <div className="flex items-end justify-between gap-3">
         <div className="min-w-0">
           <Title>Match the pairs</Title>
-          {!retry && <p className="mt-2 text-ink-muted">Tap a {meta.language} phrase, then its meaning.</p>}
+          {!retry && <p className="mt-2 text-ink-muted">Tap a {meta.language} {ex.word ? "word" : "phrase"}, then its meaning.</p>}
         </div>
-        <Cast kind={who} mood={mood} className="-mt-4 w-16 shrink-0" />
+        <LiveCast kind={who} mood={mood} className="-mt-4 w-16 shrink-0" />
       </div>
       {/* Filled column by column, so a row keeps one height even when a phrase takes two lines. */}
       <div className="mt-5 grid grid-flow-col grid-cols-2 gap-x-3 gap-y-2.5" style={{ gridTemplateRows: `repeat(${ex.pairs.length}, auto)` }}>

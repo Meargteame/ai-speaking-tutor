@@ -58,12 +58,9 @@ export function evaluateAlerts(m: Metrics, t: Thresholds): Firing[] {
 
   for (const p of m.providers) {
     if (p.calls >= 3 && p.failed === p.calls) {
-      const ours = p.provider === "speech"; // our own speech server (src/lib/speechServer.ts)
-      const name = p.provider === "claude" ? "Claude" : p.provider === "gemini" ? "Gemini" : ours ? "The speech server" : p.provider;
-      const why = p.lastError?.startsWith("not-configured") ? (ours ? "its address or key looks wrong" : "the key or account looks broken (bad key, no credit, or model retired)")
-        : p.lastError?.startsWith("busy") ? (ours ? "more people are speaking at once than it can handle" : "it is rate-limiting us") : "every call errored";
-      const meanwhile = ours ? " Until it’s back, Gemini listens (that costs money) and the browser’s voice speaks." : "";
-      out.push({ key: `down:${p.provider}`, level: "critical", title: `${name} is down for us`, detail: `All ${p.calls} calls in the last 30 minutes failed: ${why}.${meanwhile}` });
+      const name = p.provider === "claude" ? "Claude" : p.provider === "gemini" ? "Gemini" : p.provider;
+      const why = p.lastError?.startsWith("not-configured") ? "the key or account looks broken (bad key, no credit, or model retired)" : p.lastError?.startsWith("busy") ? "it is rate-limiting us" : "every call errored";
+      out.push({ key: `down:${p.provider}`, level: "critical", title: `${name} is down for us`, detail: `All ${p.calls} calls in the last 30 minutes failed: ${why}.` });
     }
   }
 

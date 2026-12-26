@@ -9,14 +9,15 @@ import { cx } from "@/lib/cx";
 import { ClayIcon, type ClayIconName } from "@/components/ui/ClayIcon";
 import { format } from "@/lib/i18n/format";
 import { learner, minutesToday } from "@/lib/mock/data";
+import { useCourse } from "@/lib/progressStore";
 
 export type NavKey = "learn" | "stories" | "review" | "talk" | "translate" | "progress" | "profile" | "settings";
 
 const navItems: { key: NavKey; href: string; icon: IconName; label: string }[] = [
   { key: "learn", href: "/course", icon: "home", label: "Learn" },
+  { key: "talk", href: "/free-talk", icon: "mic", label: "Free talk" },
   { key: "review", href: "/review", icon: "replay", label: "Review" },
   { key: "translate", href: "/translate", icon: "chat", label: "Translate" },
-  { key: "progress", href: "/progress", icon: "chart", label: "Progress" },
 ];
 
 /** Page width shared by every app screen: 1240px max, 20px margins on a phone. */
@@ -79,29 +80,38 @@ export function AppHeader({ current }: { current?: NavKey }) {
   );
 }
 
-/** Phone and tablet nav: a full-width bar with clay icons. The current place sits in a solid tile; the rest are quiet. */
-const tabIcons: Partial<Record<NavKey, ClayIconName>> = { learn: "target", review: "book", talk: "chat", translate: "chat", progress: "chart" };
+/** Phone and tablet nav (Progress is reached from Profile): the sidebar's purple panel as a bottom bar. Icons sit on white discs, the current place on a white tile. */
+const tabIcons: Partial<Record<NavKey, { name: ClayIconName; tone: "green" | "purple" | "orange" | "yellow" }>> = {
+  learn: { name: "target", tone: "green" }, talk: { name: "mic", tone: "purple" }, review: { name: "book", tone: "orange" }, translate: { name: "chat", tone: "yellow" },
+};
 export function TabBar({ current }: { current?: NavKey }) {
   const { t } = useLocale();
+  const { today } = useCourse();
+  const due = today.reviewed ? 0 : today.dueReview;
   return (
     <nav
       aria-label={t.nav.label}
-      className="sticky bottom-0 z-20 mt-auto border-t-2 border-line bg-surface pb-[var(--safe-bottom)] lg:hidden [view-transition-name:tab-bar]"
+      className="sticky bottom-0 z-20 mt-auto rounded-t-[24px] bg-side pb-[var(--safe-bottom)] lg:hidden [view-transition-name:tab-bar]"
     >
-      <ul className="mx-auto grid max-w-md grid-cols-4 px-2 py-1.5">
+      <ul className="mx-auto grid max-w-md grid-cols-4 gap-1 px-2 py-2">
         {navItems.map((item) => {
           const on = item.key === current;
+          const icon = tabIcons[item.key]!;
           return (
             <li key={item.key}>
               <Link
                 href={item.href}
                 aria-current={on ? "page" : undefined}
-                className="group flex flex-col items-center gap-0.5 py-1 font-display text-[12px] font-bold tracking-[0.06em] uppercase"
+                className={cx(
+                  "flex flex-col items-center gap-0.5 rounded-[16px] pt-1 pb-1.5 text-[14px] leading-tight font-bold transition-[background-color,scale] duration-fast focus-visible:outline-[#ffffff] active:scale-95",
+                  on ? "bg-[#ffffff] text-[#4a24a6] shadow-[3px_3px_0_var(--color-side-deep)]" : "text-[#ffffff] hover:bg-side-deep",
+                )}
               >
-                <span className={cx("grid size-12 place-items-center rounded-2xl border-2 transition-[background-color,border-color,transform] duration-fast group-active:scale-95", on ? "border-primary bg-primary-soft" : "border-transparent group-hover:bg-surface-2")}>
-                  <ClayIcon name={tabIcons[item.key] ?? "target"} size={34} className={on ? undefined : "opacity-55 grayscale"} />
+                <span className="relative grid size-[38px] place-items-center rounded-full bg-[#ffffff]">
+                  <ClayIcon name={icon.name} tone={icon.tone} size={27} />
+                  {item.key === "review" && due > 0 && <span className="absolute -top-0.5 left-7 grid h-[22px] min-w-[22px] place-items-center rounded-full bg-[#ffc914] px-1 text-[13px] leading-none text-[#23193f]">{due}<span className="sr-only"> due</span></span>}
                 </span>
-                <span className={on ? "text-accent-ink" : "text-ink-muted"}>{item.label}</span>
+                {item.label}
               </Link>
             </li>
           );

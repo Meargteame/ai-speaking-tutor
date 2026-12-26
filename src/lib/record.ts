@@ -3,9 +3,9 @@
 import { clearMicLevel, reportMicLevel } from "@/lib/micLevel";
 
 /*
- * Record one spoken answer from the microphone. Used when the browser can't
- * recognise speech itself (see listen.ts): the recording goes to our server
- * to be transcribed.
+ * Record one spoken answer from the microphone. Where the
+ * browser's own recogniser isn't used (see listen.ts), the recording goes to
+ * our server to be transcribed.
  *
  * Recording stops by itself a moment after the learner stops talking, or when
  * stop() is called. The result is the browser's own recording (for playback)

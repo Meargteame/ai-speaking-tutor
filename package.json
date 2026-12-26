@@ -15,7 +15,6 @@
     "eval": "tsx --env-file=.env.local evals/run-grader.ts",
     "test": "tsx --test tests/*.test.ts",
     "test:e2e": "tsx --env-file=.env.local --test --test-concurrency=1 tests/e2e/*.e2e.mts",
-    "speech:check": "tsx --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/speech-check.mts",
     "content:export": "tsx scripts/export-review.mts",
     "content:eval": "tsx scripts/eval-content.mts"
   },

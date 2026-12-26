@@ -7,7 +7,7 @@ import { cx } from "@/lib/cx";
  */
 export type ClayIconName =
   | "briefcase" | "chat" | "coffee" | "smalltalk" | "plane" | "key"
-  | "mic" | "headphones" | "chart" | "speed" | "flame" | "check" | "target" | "book" | "stories" | "profile" | "more" | "settings" | "install" | "logout";
+  | "mic" | "headphones" | "chart" | "speed" | "flame" | "check" | "target" | "book" | "stories" | "profile" | "more" | "settings" | "install" | "logout" | "bell";
 
 type Tone = { base: string; light: string };
 const tones = {
@@ -24,7 +24,7 @@ const tones = {
 export const clayTone: Record<ClayIconName, keyof typeof tones> = {
   mic: "purple", headphones: "blue", chat: "green", book: "red", stories: "yellow", flame: "orange", target: "pink", chart: "teal",
   check: "green", speed: "yellow", plane: "blue", coffee: "orange", briefcase: "purple", key: "yellow", profile: "pink",
-  settings: "teal", smalltalk: "teal", more: "purple", install: "blue", logout: "red",
+  settings: "teal", smalltalk: "teal", more: "purple", install: "blue", logout: "red", bell: "yellow",
 };
 
 const B = "currentColor";      // main colour
@@ -182,6 +182,14 @@ const glyph: Record<ClayIconName, React.ReactNode> = {
       <path d="M16 78v18a10 10 0 0 0 10 10h68a10 10 0 0 0 10-10V78" fill="none" stroke={L} strokeWidth="14" strokeLinecap="round" />
       <rect x="52" y="10" width="16" height="50" rx="8" fill={B} />
       <path d="M32 48 60 78 88 48Z" fill={B} stroke={B} strokeWidth="10" strokeLinejoin="round" />
+    </>
+  ),
+  bell: (
+    <>
+      <circle cx="60" cy="98" r="13" fill={L} />
+      <rect x="53" y="8" width="14" height="20" rx="7" fill={B} />
+      <path d="M60 18c-22 0-34 16-34 36 0 18-4 24-12 34h92c-8-10-12-16-12-34 0-20-12-36-34-36Z" fill={B} stroke={B} strokeWidth="6" strokeLinejoin="round" />
+      <rect x="38" y="38" width="9" height="28" rx="4.5" {...shine} />
     </>
   ),
   logout: (
